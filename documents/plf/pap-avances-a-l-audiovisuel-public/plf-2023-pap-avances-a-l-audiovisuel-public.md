@@ -292,30 +292,30 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t250 pages=11 -->
-| Section / Programme 2023 2024 2025 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 841 - France Télévisions |  | 2 430 513 517 | 2 430 513 517 |  |
-| + |  | 2 430 513 517 | 2 430 513 517 |  |
-| + |  | 2 430 513 517 | 2 430 513 517 |  |
-| 842 - ARTE France |  | 303 464 377 | 303 464 377 |  |
-| + |  | 303 464 377 | 303 464 377 |  |
-| + |  | 303 464 377 | 303 464 377 |  |
-| 843 - Radio France |  | 623 406 038 | 623 406 038 |  |
-| + |  | 623 406 038 | 623 406 038 |  |
-| + |  | 623 406 038 | 623 406 038 |  |
-| 844 - France Médias Monde |  | 284 734 306 | 284 734 306 |  |
-| + |  | 284 734 306 | 284 734 306 |  |
-| + |  | 284 734 306 | 284 734 306 |  |
-| 845 - Institut national de l'audiovisuel |  | 93 629 039 | 93 629 039 |  |
-| + |  | 93 629 039 | 93 629 039 |  |
-| + |  | 93 629 039 | 93 629 039 |  |
-| 847 - TV5 Monde |  | 79 966 333 | 79 966 333 |  |
-| + |  | 79 966 333 | 79 966 333 |  |
-| + |  | 79 966 333 | 79 966 333 |  |
-| Total | 3 815 713 610 | 3 815 713 610 | 3 815 713 610 |  |
-| + | 3 815 713 610 | 3 815 713 610 | 3 815 713 610 |  |
-| + | 3 815 713 610 | 3 815 713 610 | 3 815 713 610 |  |
+<!-- tableau id=p011-t250 pages=11 lignes=2023|2024|2025 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 841 - France Télévisions | 2023 |  | 2 430 513 517 | 2 430 513 517 |  |
+| + | 2024 |  | 2 430 513 517 | 2 430 513 517 |  |
+| + | 2025 |  | 2 430 513 517 | 2 430 513 517 |  |
+| 842 - ARTE France | 2023 |  | 303 464 377 | 303 464 377 |  |
+| + | 2024 |  | 303 464 377 | 303 464 377 |  |
+| + | 2025 |  | 303 464 377 | 303 464 377 |  |
+| 843 - Radio France | 2023 |  | 623 406 038 | 623 406 038 |  |
+| + | 2024 |  | 623 406 038 | 623 406 038 |  |
+| + | 2025 |  | 623 406 038 | 623 406 038 |  |
+| 844 - France Médias Monde | 2023 |  | 284 734 306 | 284 734 306 |  |
+| + | 2024 |  | 284 734 306 | 284 734 306 |  |
+| + | 2025 |  | 284 734 306 | 284 734 306 |  |
+| 845 - Institut national de l'audiovisuel | 2023 |  | 93 629 039 | 93 629 039 |  |
+| + | 2024 |  | 93 629 039 | 93 629 039 |  |
+| + | 2025 |  | 93 629 039 | 93 629 039 |  |
+| 847 - TV5 Monde | 2023 |  | 79 966 333 | 79 966 333 |  |
+| + | 2024 |  | 79 966 333 | 79 966 333 |  |
+| + | 2025 |  | 79 966 333 | 79 966 333 |  |
+| Total | 2023 | 3 815 713 610 | 3 815 713 610 | 3 815 713 610 |  |
+| + | 2024 | 3 815 713 610 | 3 815 713 610 | 3 815 713 610 |  |
+| + | 2025 | 3 815 713 610 | 3 815 713 610 | 3 815 713 610 |  |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -339,35 +339,35 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme / Action / Sous-action LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 841 – France Télévisions | 2 406 803 300 |  |  | 2 406 803 300 |  |  |
-| + | 2 430 513 517 | \+0,99 % |  | 2 430 513 517 | \+0,99 % |  |
-| 01 – France Télévisions | 2 406 803 300 |  |  | 2 406 803 300 |  |  |
-| + | 2 430 513 517 | \+0,99 % |  | 2 430 513 517 | \+0,99 % |  |
-| 842 – ARTE France | 278 645 663 |  |  | 278 645 663 |  |  |
-| + | 303 464 377 | \+8,91 % |  | 303 464 377 | \+8,91 % |  |
-| 01 – ARTE France | 278 645 663 |  |  | 278 645 663 |  |  |
-| + | 303 464 377 | \+8,91 % |  | 303 464 377 | \+8,91 % |  |
-| 843 – Radio France | 588 791 670 |  |  | 588 791 670 |  |  |
-| + | 623 406 038 | \+5,88 % |  | 623 406 038 | \+5,88 % |  |
-| 01 – Radio France | 588 791 670 |  |  | 588 791 670 |  |  |
-| + | 623 406 038 | \+5,88 % |  | 623 406 038 | \+5,88 % |  |
-| 844 – France Médias Monde | 259 562 750 |  |  | 259 562 750 |  |  |
-| + | 284 734 306 | \+9,70 % |  | 284 734 306 | \+9,70 % |  |
-| 01 – France Médias Monde | 259 562 750 |  |  | 259 562 750 |  |  |
-| + | 284 734 306 | \+9,70 % |  | 284 734 306 | \+9,70 % |  |
-| 845 – Institut national de l'audiovisuel | 89 738 042 |  |  | 89 738 042 |  |  |
-| + | 93 629 039 | \+4,34 % |  | 93 629 039 | \+4,34 % |  |
-| 01 – Institut national de l'audiovisuel | 89 738 042 |  |  | 89 738 042 |  |  |
-| + | 93 629 039 | \+4,34 % |  | 93 629 039 | \+4,34 % |  |
-| 847 – TV5 Monde | 77 774 350 |  |  | 77 774 350 |  |  |
-| + | 79 966 333 | \+2,82 % |  | 79 966 333 | \+2,82 % |  |
-| 01 – TV5 Monde | 77 774 350 |  |  | 77 774 350 |  |  |
-| + | 79 966 333 | \+2,82 % |  | 79 966 333 | \+2,82 % |  |
-| Totaux | 3 701 315 775 |  |  | 3 701 315 775 |  |  |
-| + | 3 815 713 610 | \+3,09 % |  | 3 815 713 610 | \+3,09 % |  |
+<!-- tableau id=p013-t250 pages=13 lignes="LFI 2022|PLF 2023" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 841 – France Télévisions | LFI 2022 | 2 406 803 300 |  |  | 2 406 803 300 |  |  |
+| + | PLF 2023 | 2 430 513 517 | \+0,99 % |  | 2 430 513 517 | \+0,99 % |  |
+| 01 – France Télévisions | LFI 2022 | 2 406 803 300 |  |  | 2 406 803 300 |  |  |
+| + | PLF 2023 | 2 430 513 517 | \+0,99 % |  | 2 430 513 517 | \+0,99 % |  |
+| 842 – ARTE France | LFI 2022 | 278 645 663 |  |  | 278 645 663 |  |  |
+| + | PLF 2023 | 303 464 377 | \+8,91 % |  | 303 464 377 | \+8,91 % |  |
+| 01 – ARTE France | LFI 2022 | 278 645 663 |  |  | 278 645 663 |  |  |
+| + | PLF 2023 | 303 464 377 | \+8,91 % |  | 303 464 377 | \+8,91 % |  |
+| 843 – Radio France | LFI 2022 | 588 791 670 |  |  | 588 791 670 |  |  |
+| + | PLF 2023 | 623 406 038 | \+5,88 % |  | 623 406 038 | \+5,88 % |  |
+| 01 – Radio France | LFI 2022 | 588 791 670 |  |  | 588 791 670 |  |  |
+| + | PLF 2023 | 623 406 038 | \+5,88 % |  | 623 406 038 | \+5,88 % |  |
+| 844 – France Médias Monde | LFI 2022 | 259 562 750 |  |  | 259 562 750 |  |  |
+| + | PLF 2023 | 284 734 306 | \+9,70 % |  | 284 734 306 | \+9,70 % |  |
+| 01 – France Médias Monde | LFI 2022 | 259 562 750 |  |  | 259 562 750 |  |  |
+| + | PLF 2023 | 284 734 306 | \+9,70 % |  | 284 734 306 | \+9,70 % |  |
+| 845 – Institut national de l'audiovisuel | LFI 2022 | 89 738 042 |  |  | 89 738 042 |  |  |
+| + | PLF 2023 | 93 629 039 | \+4,34 % |  | 93 629 039 | \+4,34 % |  |
+| 01 – Institut national de l'audiovisuel | LFI 2022 | 89 738 042 |  |  | 89 738 042 |  |  |
+| + | PLF 2023 | 93 629 039 | \+4,34 % |  | 93 629 039 | \+4,34 % |  |
+| 847 – TV5 Monde | LFI 2022 | 77 774 350 |  |  | 77 774 350 |  |  |
+| + | PLF 2023 | 79 966 333 | \+2,82 % |  | 79 966 333 | \+2,82 % |  |
+| 01 – TV5 Monde | LFI 2022 | 77 774 350 |  |  | 77 774 350 |  |  |
+| + | PLF 2023 | 79 966 333 | \+2,82 % |  | 79 966 333 | \+2,82 % |  |
+| Totaux | LFI 2022 | 3 701 315 775 |  |  | 3 701 315 775 |  |  |
+| + | PLF 2023 | 3 815 713 610 | \+3,09 % |  | 3 815 713 610 | \+3,09 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -375,63 +375,63 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p014-t227 pages=14 -->
+<!-- tableau id=p014-t227 pages=14 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 841 – France Télévisions | 2 406 803 300 |  |  | 2 406 803 300 |  |  |
-| + | 2 430 513 517 | \+0,99 % |  | 2 430 513 517 | \+0,99 % |  |
-| + | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
-| + | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 2 406 803 300 |  |  | 2 406 803 300 |  |  |
-| + | 2 430 513 517 | \+0,99 % |  | 2 430 513 517 | \+0,99 % |  |
-| + | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
-| + | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
-| 842 – ARTE France | 278 645 663 |  |  | 278 645 663 |  |  |
-| + | 303 464 377 | \+8,91 % |  | 303 464 377 | \+8,91 % |  |
-| + | 303 464 377 |  |  | 303 464 377 |  |  |
-| + | 303 464 377 |  |  | 303 464 377 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 278 645 663 |  |  | 278 645 663 |  |  |
-| + | 303 464 377 | \+8,91 % |  | 303 464 377 | \+8,91 % |  |
-| + | 303 464 377 |  |  | 303 464 377 |  |  |
-| + | 303 464 377 |  |  | 303 464 377 |  |  |
-| 843 – Radio France | 588 791 670 |  |  | 588 791 670 |  |  |
-| + | 623 406 038 | \+5,88 % |  | 623 406 038 | \+5,88 % |  |
-| + | 623 406 038 |  |  | 623 406 038 |  |  |
-| + | 623 406 038 |  |  | 623 406 038 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 588 791 670 |  |  | 588 791 670 |  |  |
-| + | 623 406 038 | \+5,88 % |  | 623 406 038 | \+5,88 % |  |
-| + | 623 406 038 |  |  | 623 406 038 |  |  |
-| + | 623 406 038 |  |  | 623 406 038 |  |  |
-| 844 – France Médias Monde | 259 562 750 |  |  | 259 562 750 |  |  |
-| + | 284 734 306 | \+9,70 % |  | 284 734 306 | \+9,70 % |  |
-| + | 284 734 306 |  |  | 284 734 306 |  |  |
-| + | 284 734 306 |  |  | 284 734 306 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 259 562 750 |  |  | 259 562 750 |  |  |
-| + | 284 734 306 | \+9,70 % |  | 284 734 306 | \+9,70 % |  |
-| + | 284 734 306 |  |  | 284 734 306 |  |  |
-| + | 284 734 306 |  |  | 284 734 306 |  |  |
-| 845 – Institut national de l'audiovisuel | 89 738 042 |  |  | 89 738 042 |  |  |
-| + | 93 629 039 | \+4,34 % |  | 93 629 039 | \+4,34 % |  |
-| + | 93 629 039 |  |  | 93 629 039 |  |  |
-| + | 93 629 039 |  |  | 93 629 039 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 89 738 042 |  |  | 89 738 042 |  |  |
-| + | 93 629 039 | \+4,34 % |  | 93 629 039 | \+4,34 % |  |
-| + | 93 629 039 |  |  | 93 629 039 |  |  |
-| + | 93 629 039 |  |  | 93 629 039 |  |  |
-| 847 – TV5 Monde | 77 774 350 |  |  | 77 774 350 |  |  |
-| + | 79 966 333 | \+2,82 % |  | 79 966 333 | \+2,82 % |  |
-| + | 79 966 333 |  |  | 79 966 333 |  |  |
-| + | 79 966 333 |  |  | 79 966 333 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 77 774 350 |  |  | 77 774 350 |  |  |
-| + | 79 966 333 | \+2,82 % |  | 79 966 333 | \+2,82 % |  |
-| + | 79 966 333 |  |  | 79 966 333 |  |  |
-| + | 79 966 333 |  |  | 79 966 333 |  |  |
-| Totaux | 3 701 315 775 |  |  | 3 701 315 775 |  |  |
-| + | 3 815 713 610 | \+3,09 % |  | 3 815 713 610 | \+3,09 % |  |
-| + | 3 815 713 610 |  |  | 3 815 713 610 |  |  |
-| + | 3 815 713 610 |  |  | 3 815 713 610 |  |  |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 841 – France Télévisions | LFI 2022 | 2 406 803 300 |  |  | 2 406 803 300 |  |  |
+| + | PLF 2023 | 2 430 513 517 | \+0,99 % |  | 2 430 513 517 | \+0,99 % |  |
+| + | Prévision indicative 2024 | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
+| + | Prévision indicative 2025 | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 2 406 803 300 |  |  | 2 406 803 300 |  |  |
+| + | PLF 2023 | 2 430 513 517 | \+0,99 % |  | 2 430 513 517 | \+0,99 % |  |
+| + | Prévision indicative 2024 | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
+| + | Prévision indicative 2025 | 2 430 513 517 |  |  | 2 430 513 517 |  |  |
+| 842 – ARTE France | LFI 2022 | 278 645 663 |  |  | 278 645 663 |  |  |
+| + | PLF 2023 | 303 464 377 | \+8,91 % |  | 303 464 377 | \+8,91 % |  |
+| + | Prévision indicative 2024 | 303 464 377 |  |  | 303 464 377 |  |  |
+| + | Prévision indicative 2025 | 303 464 377 |  |  | 303 464 377 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 278 645 663 |  |  | 278 645 663 |  |  |
+| + | PLF 2023 | 303 464 377 | \+8,91 % |  | 303 464 377 | \+8,91 % |  |
+| + | Prévision indicative 2024 | 303 464 377 |  |  | 303 464 377 |  |  |
+| + | Prévision indicative 2025 | 303 464 377 |  |  | 303 464 377 |  |  |
+| 843 – Radio France | LFI 2022 | 588 791 670 |  |  | 588 791 670 |  |  |
+| + | PLF 2023 | 623 406 038 | \+5,88 % |  | 623 406 038 | \+5,88 % |  |
+| + | Prévision indicative 2024 | 623 406 038 |  |  | 623 406 038 |  |  |
+| + | Prévision indicative 2025 | 623 406 038 |  |  | 623 406 038 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 588 791 670 |  |  | 588 791 670 |  |  |
+| + | PLF 2023 | 623 406 038 | \+5,88 % |  | 623 406 038 | \+5,88 % |  |
+| + | Prévision indicative 2024 | 623 406 038 |  |  | 623 406 038 |  |  |
+| + | Prévision indicative 2025 | 623 406 038 |  |  | 623 406 038 |  |  |
+| 844 – France Médias Monde | LFI 2022 | 259 562 750 |  |  | 259 562 750 |  |  |
+| + | PLF 2023 | 284 734 306 | \+9,70 % |  | 284 734 306 | \+9,70 % |  |
+| + | Prévision indicative 2024 | 284 734 306 |  |  | 284 734 306 |  |  |
+| + | Prévision indicative 2025 | 284 734 306 |  |  | 284 734 306 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 259 562 750 |  |  | 259 562 750 |  |  |
+| + | PLF 2023 | 284 734 306 | \+9,70 % |  | 284 734 306 | \+9,70 % |  |
+| + | Prévision indicative 2024 | 284 734 306 |  |  | 284 734 306 |  |  |
+| + | Prévision indicative 2025 | 284 734 306 |  |  | 284 734 306 |  |  |
+| 845 – Institut national de l'audiovisuel | LFI 2022 | 89 738 042 |  |  | 89 738 042 |  |  |
+| + | PLF 2023 | 93 629 039 | \+4,34 % |  | 93 629 039 | \+4,34 % |  |
+| + | Prévision indicative 2024 | 93 629 039 |  |  | 93 629 039 |  |  |
+| + | Prévision indicative 2025 | 93 629 039 |  |  | 93 629 039 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 89 738 042 |  |  | 89 738 042 |  |  |
+| + | PLF 2023 | 93 629 039 | \+4,34 % |  | 93 629 039 | \+4,34 % |  |
+| + | Prévision indicative 2024 | 93 629 039 |  |  | 93 629 039 |  |  |
+| + | Prévision indicative 2025 | 93 629 039 |  |  | 93 629 039 |  |  |
+| 847 – TV5 Monde | LFI 2022 | 77 774 350 |  |  | 77 774 350 |  |  |
+| + | PLF 2023 | 79 966 333 | \+2,82 % |  | 79 966 333 | \+2,82 % |  |
+| + | Prévision indicative 2024 | 79 966 333 |  |  | 79 966 333 |  |  |
+| + | Prévision indicative 2025 | 79 966 333 |  |  | 79 966 333 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 77 774 350 |  |  | 77 774 350 |  |  |
+| + | PLF 2023 | 79 966 333 | \+2,82 % |  | 79 966 333 | \+2,82 % |  |
+| + | Prévision indicative 2024 | 79 966 333 |  |  | 79 966 333 |  |  |
+| + | Prévision indicative 2025 | 79 966 333 |  |  | 79 966 333 |  |  |
+| Totaux | LFI 2022 | 3 701 315 775 |  |  | 3 701 315 775 |  |  |
+| + | PLF 2023 | 3 815 713 610 | \+3,09 % |  | 3 815 713 610 | \+3,09 % |  |
+| + | Prévision indicative 2024 | 3 815 713 610 |  |  | 3 815 713 610 |  |  |
+| + | Prévision indicative 2025 | 3 815 713 610 |  |  | 3 815 713 610 |  |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -1046,34 +1046,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p032-t226 pages=32 -->
+<!-- tableau id=p032-t226 pages=32 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 2 406 803 300 |  | 2 406 803 300 |  |
-| + | 2 430 513 517 |  | 2 430 513 517 |  |
-| + | 2 430 513 517 |  | 2 430 513 517 |  |
-| + | 2 430 513 517 |  | 2 430 513 517 |  |
-| Totaux | 2 406 803 300 |  | 2 406 803 300 |  |
-| + | 2 430 513 517 |  | 2 430 513 517 |  |
-| + | 2 430 513 517 |  | 2 430 513 517 |  |
-| + | 2 430 513 517 |  | 2 430 513 517 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 2 406 803 300 |  | 2 406 803 300 |  |
+| + | PLF 2023 | 2 430 513 517 |  | 2 430 513 517 |  |
+| + | Prévision indicative 2024 | 2 430 513 517 |  | 2 430 513 517 |  |
+| + | Prévision indicative 2025 | 2 430 513 517 |  | 2 430 513 517 |  |
+| Totaux | LFI 2022 | 2 406 803 300 |  | 2 406 803 300 |  |
+| + | PLF 2023 | 2 430 513 517 |  | 2 430 513 517 |  |
+| + | Prévision indicative 2024 | 2 430 513 517 |  | 2 430 513 517 |  |
+| + | Prévision indicative 2025 | 2 430 513 517 |  | 2 430 513 517 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p032-t479 pages=32 -->
+<!-- tableau id=p032-t479 pages=32 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 2 406 803 300 |  | 2 406 803 300 |  |
-| + | 2 430 513 517 |  | 2 430 513 517 |  |
-| 71 – Prêts et avances | 2 406 803 300 |  | 2 406 803 300 |  |
-| + | 2 430 513 517 |  | 2 430 513 517 |  |
-| Totaux | 2 406 803 300 |  | 2 406 803 300 |  |
-| + | 2 430 513 517 |  | 2 430 513 517 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2022 | 2 406 803 300 |  | 2 406 803 300 |  |
+| + | PLF 2023 | 2 430 513 517 |  | 2 430 513 517 |  |
+| 71 – Prêts et avances | LFI 2022 | 2 406 803 300 |  | 2 406 803 300 |  |
+| + | PLF 2023 | 2 430 513 517 |  | 2 430 513 517 |  |
+| Totaux | LFI 2022 | 2 406 803 300 |  | 2 406 803 300 |  |
+| + | PLF 2023 | 2 430 513 517 |  | 2 430 513 517 |  |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -1497,34 +1497,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p046-t226 pages=46 -->
+<!-- tableau id=p046-t226 pages=46 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 278 645 663 |  | 278 645 663 |  |
-| + | 303 464 377 |  | 303 464 377 |  |
-| + | 303 464 377 |  | 303 464 377 |  |
-| + | 303 464 377 |  | 303 464 377 |  |
-| Totaux | 278 645 663 |  | 278 645 663 |  |
-| + | 303 464 377 |  | 303 464 377 |  |
-| + | 303 464 377 |  | 303 464 377 |  |
-| + | 303 464 377 |  | 303 464 377 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 278 645 663 |  | 278 645 663 |  |
+| + | PLF 2023 | 303 464 377 |  | 303 464 377 |  |
+| + | Prévision indicative 2024 | 303 464 377 |  | 303 464 377 |  |
+| + | Prévision indicative 2025 | 303 464 377 |  | 303 464 377 |  |
+| Totaux | LFI 2022 | 278 645 663 |  | 278 645 663 |  |
+| + | PLF 2023 | 303 464 377 |  | 303 464 377 |  |
+| + | Prévision indicative 2024 | 303 464 377 |  | 303 464 377 |  |
+| + | Prévision indicative 2025 | 303 464 377 |  | 303 464 377 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p046-t479 pages=46 -->
+<!-- tableau id=p046-t479 pages=46 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 278 645 663 |  | 278 645 663 |  |
-| + | 303 464 377 |  | 303 464 377 |  |
-| 71 – Prêts et avances | 278 645 663 |  | 278 645 663 |  |
-| + | 303 464 377 |  | 303 464 377 |  |
-| Totaux | 278 645 663 |  | 278 645 663 |  |
-| + | 303 464 377 |  | 303 464 377 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2022 | 278 645 663 |  | 278 645 663 |  |
+| + | PLF 2023 | 303 464 377 |  | 303 464 377 |  |
+| 71 – Prêts et avances | LFI 2022 | 278 645 663 |  | 278 645 663 |  |
+| + | PLF 2023 | 303 464 377 |  | 303 464 377 |  |
+| Totaux | LFI 2022 | 278 645 663 |  | 278 645 663 |  |
+| + | PLF 2023 | 303 464 377 |  | 303 464 377 |  |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -2084,34 +2084,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p062-t226 pages=62 -->
+<!-- tableau id=p062-t226 pages=62 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 588 791 670 |  | 588 791 670 |  |
-| + | 623 406 038 |  | 623 406 038 |  |
-| + | 623 406 038 |  | 623 406 038 |  |
-| + | 623 406 038 |  | 623 406 038 |  |
-| Totaux | 588 791 670 |  | 588 791 670 |  |
-| + | 623 406 038 |  | 623 406 038 |  |
-| + | 623 406 038 |  | 623 406 038 |  |
-| + | 623 406 038 |  | 623 406 038 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 588 791 670 |  | 588 791 670 |  |
+| + | PLF 2023 | 623 406 038 |  | 623 406 038 |  |
+| + | Prévision indicative 2024 | 623 406 038 |  | 623 406 038 |  |
+| + | Prévision indicative 2025 | 623 406 038 |  | 623 406 038 |  |
+| Totaux | LFI 2022 | 588 791 670 |  | 588 791 670 |  |
+| + | PLF 2023 | 623 406 038 |  | 623 406 038 |  |
+| + | Prévision indicative 2024 | 623 406 038 |  | 623 406 038 |  |
+| + | Prévision indicative 2025 | 623 406 038 |  | 623 406 038 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p062-t479 pages=62 -->
+<!-- tableau id=p062-t479 pages=62 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 588 791 670 |  | 588 791 670 |  |
-| + | 623 406 038 |  | 623 406 038 |  |
-| 71 – Prêts et avances | 588 791 670 |  | 588 791 670 |  |
-| + | 623 406 038 |  | 623 406 038 |  |
-| Totaux | 588 791 670 |  | 588 791 670 |  |
-| + | 623 406 038 |  | 623 406 038 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2022 | 588 791 670 |  | 588 791 670 |  |
+| + | PLF 2023 | 623 406 038 |  | 623 406 038 |  |
+| 71 – Prêts et avances | LFI 2022 | 588 791 670 |  | 588 791 670 |  |
+| + | PLF 2023 | 623 406 038 |  | 623 406 038 |  |
+| Totaux | LFI 2022 | 588 791 670 |  | 588 791 670 |  |
+| + | PLF 2023 | 623 406 038 |  | 623 406 038 |  |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -2888,34 +2888,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p084-t226 pages=84 -->
+<!-- tableau id=p084-t226 pages=84 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 259 562 750 |  | 259 562 750 |  |
-| + | 284 734 306 |  | 284 734 306 |  |
-| + | 284 734 306 |  | 284 734 306 |  |
-| + | 284 734 306 |  | 284 734 306 |  |
-| Totaux | 259 562 750 |  | 259 562 750 |  |
-| + | 284 734 306 |  | 284 734 306 |  |
-| + | 284 734 306 |  | 284 734 306 |  |
-| + | 284 734 306 |  | 284 734 306 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 259 562 750 |  | 259 562 750 |  |
+| + | PLF 2023 | 284 734 306 |  | 284 734 306 |  |
+| + | Prévision indicative 2024 | 284 734 306 |  | 284 734 306 |  |
+| + | Prévision indicative 2025 | 284 734 306 |  | 284 734 306 |  |
+| Totaux | LFI 2022 | 259 562 750 |  | 259 562 750 |  |
+| + | PLF 2023 | 284 734 306 |  | 284 734 306 |  |
+| + | Prévision indicative 2024 | 284 734 306 |  | 284 734 306 |  |
+| + | Prévision indicative 2025 | 284 734 306 |  | 284 734 306 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p084-t479 pages=84 -->
+<!-- tableau id=p084-t479 pages=84 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 259 562 750 |  | 259 562 750 |  |
-| + | 284 734 306 |  | 284 734 306 |  |
-| 71 – Prêts et avances | 259 562 750 |  | 259 562 750 |  |
-| + | 284 734 306 |  | 284 734 306 |  |
-| Totaux | 259 562 750 |  | 259 562 750 |  |
-| + | 284 734 306 |  | 284 734 306 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2022 | 259 562 750 |  | 259 562 750 |  |
+| + | PLF 2023 | 284 734 306 |  | 284 734 306 |  |
+| 71 – Prêts et avances | LFI 2022 | 259 562 750 |  | 259 562 750 |  |
+| + | PLF 2023 | 284 734 306 |  | 284 734 306 |  |
+| Totaux | LFI 2022 | 259 562 750 |  | 259 562 750 |  |
+| + | PLF 2023 | 284 734 306 |  | 284 734 306 |  |
 <!-- /tableau -->
 
 <!-- p. 85 -->
@@ -3445,34 +3445,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p103-t226 pages=103 -->
+<!-- tableau id=p103-t226 pages=103 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 89 738 042 |  | 89 738 042 |  |
-| + | 93 629 039 |  | 93 629 039 |  |
-| + | 93 629 039 |  | 93 629 039 |  |
-| + | 93 629 039 |  | 93 629 039 |  |
-| Totaux | 89 738 042 |  | 89 738 042 |  |
-| + | 93 629 039 |  | 93 629 039 |  |
-| + | 93 629 039 |  | 93 629 039 |  |
-| + | 93 629 039 |  | 93 629 039 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 89 738 042 |  | 89 738 042 |  |
+| + | PLF 2023 | 93 629 039 |  | 93 629 039 |  |
+| + | Prévision indicative 2024 | 93 629 039 |  | 93 629 039 |  |
+| + | Prévision indicative 2025 | 93 629 039 |  | 93 629 039 |  |
+| Totaux | LFI 2022 | 89 738 042 |  | 89 738 042 |  |
+| + | PLF 2023 | 93 629 039 |  | 93 629 039 |  |
+| + | Prévision indicative 2024 | 93 629 039 |  | 93 629 039 |  |
+| + | Prévision indicative 2025 | 93 629 039 |  | 93 629 039 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p103-t479 pages=103 -->
+<!-- tableau id=p103-t479 pages=103 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 89 738 042 |  | 89 738 042 |  |
-| + | 93 629 039 |  | 93 629 039 |  |
-| 71 – Prêts et avances | 89 738 042 |  | 89 738 042 |  |
-| + | 93 629 039 |  | 93 629 039 |  |
-| Totaux | 89 738 042 |  | 89 738 042 |  |
-| + | 93 629 039 |  | 93 629 039 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2022 | 89 738 042 |  | 89 738 042 |  |
+| + | PLF 2023 | 93 629 039 |  | 93 629 039 |  |
+| 71 – Prêts et avances | LFI 2022 | 89 738 042 |  | 89 738 042 |  |
+| + | PLF 2023 | 93 629 039 |  | 93 629 039 |  |
+| Totaux | LFI 2022 | 89 738 042 |  | 89 738 042 |  |
+| + | PLF 2023 | 93 629 039 |  | 93 629 039 |  |
 <!-- /tableau -->
 
 <!-- p. 104 -->
@@ -3976,34 +3976,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p117-t226 pages=117 -->
+<!-- tableau id=p117-t226 pages=117 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 77 774 350 |  | 77 774 350 |  |
-| + | 79 966 333 |  | 79 966 333 |  |
-| + | 79 966 333 |  | 79 966 333 |  |
-| + | 79 966 333 |  | 79 966 333 |  |
-| Totaux | 77 774 350 |  | 77 774 350 |  |
-| + | 79 966 333 |  | 79 966 333 |  |
-| + | 79 966 333 |  | 79 966 333 |  |
-| + | 79 966 333 |  | 79 966 333 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 77 774 350 |  | 77 774 350 |  |
+| + | PLF 2023 | 79 966 333 |  | 79 966 333 |  |
+| + | Prévision indicative 2024 | 79 966 333 |  | 79 966 333 |  |
+| + | Prévision indicative 2025 | 79 966 333 |  | 79 966 333 |  |
+| Totaux | LFI 2022 | 77 774 350 |  | 77 774 350 |  |
+| + | PLF 2023 | 79 966 333 |  | 79 966 333 |  |
+| + | Prévision indicative 2024 | 79 966 333 |  | 79 966 333 |  |
+| + | Prévision indicative 2025 | 79 966 333 |  | 79 966 333 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p117-t479 pages=117 -->
+<!-- tableau id=p117-t479 pages=117 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 77 774 350 |  | 77 774 350 |  |
-| + | 79 966 333 |  | 79 966 333 |  |
-| 71 – Prêts et avances | 77 774 350 |  | 77 774 350 |  |
-| + | 79 966 333 |  | 79 966 333 |  |
-| Totaux | 77 774 350 |  | 77 774 350 |  |
-| + | 79 966 333 |  | 79 966 333 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2022 | 77 774 350 |  | 77 774 350 |  |
+| + | PLF 2023 | 79 966 333 |  | 79 966 333 |  |
+| 71 – Prêts et avances | LFI 2022 | 77 774 350 |  | 77 774 350 |  |
+| + | PLF 2023 | 79 966 333 |  | 79 966 333 |  |
+| Totaux | LFI 2022 | 77 774 350 |  | 77 774 350 |  |
+| + | PLF 2023 | 79 966 333 |  | 79 966 333 |  |
 <!-- /tableau -->
 
 <!-- p. 118 -->

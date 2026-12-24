@@ -214,18 +214,18 @@ L’État actionnaire poursuit, par l’intermédiaire de l’APE, depuis mainte
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p013-t239 pages=13 -->
-| Section / Programme 2027 2028 2029 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 731 - Opérations en capital intéressant les participations financières de l'État |  | 2 916 948 530 | 2 916 948 530 |  |
-| + |  | 2 916 948 530 | 2 916 948 530 |  |
-| + |  | 2 916 948 530 | 2 916 948 530 |  |
-| 732 - Désendettement de l'État et d'établissements publics de l'État |  | 95 813 812 | 95 813 812 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| Total | 2 916 948 530 | 3 012 762 342 | 3 012 762 342 | -95 813 812 |
-| + | 2 916 948 530 | 2 916 948 530 | 2 916 948 530 | 0 |
-| + | 2 916 948 530 | 2 916 948 530 | 2 916 948 530 | 0 |
+<!-- tableau id=p013-t239 pages=13 lignes=2027|2028|2029 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 731 - Opérations en capital intéressant les participations financières de l'État | 2027 |  | 2 916 948 530 | 2 916 948 530 |  |
+| + | 2028 |  | 2 916 948 530 | 2 916 948 530 |  |
+| + | 2029 |  | 2 916 948 530 | 2 916 948 530 |  |
+| 732 - Désendettement de l'État et d'établissements publics de l'État | 2027 |  | 95 813 812 | 95 813 812 |  |
+| + | 2028 |  | 0 | 0 |  |
+| + | 2029 |  | 0 | 0 |  |
+| Total | 2027 | 2 916 948 530 | 3 012 762 342 | 3 012 762 342 | -95 813 812 |
+| + | 2028 | 2 916 948 530 | 2 916 948 530 | 2 916 948 530 | 0 |
+| + | 2029 | 2 916 948 530 | 2 916 948 530 | 2 916 948 530 | 0 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -316,25 +316,25 @@ Soit un montant total de ressources disponibles en recettes de 3 680,69 M€.
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p017-t262 pages=17 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 731 – Opérations en capital intéressant les participations financières de l'État | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
-| + | 2 916 948 530 | -45,82 % |  | 2 916 948 530 | -45,82 % |  |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts | 4 127 952 655 |  |  | 4 127 952 655 |  |  |
-| + | 1 214 048 530 | -70,59 % |  | 1 214 048 530 | -70,59 % |  |
-| assimilés |  |  |  |  |  |  |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société | 510 000 000 |  |  | 510 000 000 |  |  |
-| + | 1 100 000 000 | \+115,69 % |  | 1 100 000 000 | \+115,69 % |  |
-| 04 – Autres investissements financiers de nature patrimoniale | 735 200 000 |  |  | 735 200 000 |  |  |
-| + | 259 500 000 | -64,70 % |  | 259 500 000 | -64,70 % |  |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | 10 500 000 343 400 000 | \+3 170,48 % |  | 10 500 000 343 400 000 | \+3 170,48 % |  |
-| 06 – Versements au profit du Mécanisme européen de stabilité | 40 000 |  |  | 40 000 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 732 – Désendettement de l'État et d'établissements publics de l'État | 95 813 812 |  |  | 95 813 812 |  |  |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 95 813 812 |  |  | 95 813 812 |  |  |
-| Totaux | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
-| + | 3 012 762 342 | -44,04 % |  | 3 012 762 342 | -44,04 % |  |
+<!-- tableau id=p017-t262 pages=17 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | LFI 2026 | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
+| + | PLF 2027 | 2 916 948 530 | -45,82 % |  | 2 916 948 530 | -45,82 % |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts | LFI 2026 | 4 127 952 655 |  |  | 4 127 952 655 |  |  |
+| + | PLF 2027 | 1 214 048 530 | -70,59 % |  | 1 214 048 530 | -70,59 % |  |
+| + assimilés |  |  |  |  |  |  |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | LFI 2026 | 510 000 000 |  |  | 510 000 000 |  |  |
+| + | PLF 2027 | 1 100 000 000 | \+115,69 % |  | 1 100 000 000 | \+115,69 % |  |
+| 04 – Autres investissements financiers de nature patrimoniale | LFI 2026 | 735 200 000 |  |  | 735 200 000 |  |  |
+| + | PLF 2027 | 259 500 000 | -64,70 % |  | 259 500 000 | -64,70 % |  |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | PLF 2027 | 10 500 000 343 400 000 | \+3 170,48 % |  | 10 500 000 343 400 000 | \+3 170,48 % |  |
+| 06 – Versements au profit du Mécanisme européen de stabilité | LFI 2026 | 40 000 |  |  | 40 000 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| 732 – Désendettement de l'État et d'établissements publics de l'État | PLF 2027 | 95 813 812 |  |  | 95 813 812 |  |  |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | PLF 2027 | 95 813 812 |  |  | 95 813 812 |  |  |
+| Totaux | LFI 2026 | 5 383 692 655 |  |  | 5 383 692 655 |  |  |
+| + | PLF 2027 | 3 012 762 342 | -44,04 % |  | 3 012 762 342 | -44,04 % |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -824,44 +824,44 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t267 pages=39 -->
+<!-- tableau id=p039-t267 pages=39 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | 4 127 952 655 | 0 |
-| + | 1 214 048 530 | 0 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société | 510 000 000 | 0 |
-| + | 1 100 000 000 | 0 |
-| 04 – Autres investissements financiers de nature patrimoniale | 735 200 000 | 0 |
-| + | 259 500 000 | 0 |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | 10 500 000 | 0 |
-| + | 343 400 000 | 0 |
-| 06 – Versements au profit du Mécanisme européen de stabilité | 40 000 | 0 |
-| + | 0 | 0 |
-| Totaux | 5 383 692 655 | 0 |
-| + | 2 916 948 530 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | LFI 2026 | 4 127 952 655 | 0 |
+| + | PLF 2027 | 1 214 048 530 | 0 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | LFI 2026 | 510 000 000 | 0 |
+| + | PLF 2027 | 1 100 000 000 | 0 |
+| 04 – Autres investissements financiers de nature patrimoniale | LFI 2026 | 735 200 000 | 0 |
+| + | PLF 2027 | 259 500 000 | 0 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | LFI 2026 | 10 500 000 | 0 |
+| + | PLF 2027 | 343 400 000 | 0 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | LFI 2026 | 40 000 | 0 |
+| + | PLF 2027 | 0 | 0 |
+| Totaux | LFI 2026 | 5 383 692 655 | 0 |
+| + | PLF 2027 | 2 916 948 530 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p039-t485 pages=39 -->
+<!-- tableau id=p039-t485 pages=39 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | 4 127 952 655 | 0 |
-| + | 1 214 048 530 | 0 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société | 510 000 000 | 0 |
-| + | 1 100 000 000 | 0 |
-| 04 – Autres investissements financiers de nature patrimoniale | 735 200 000 | 0 |
-| + | 259 500 000 | 0 |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | 10 500 000 | 0 |
-| + | 343 400 000 | 0 |
-| 06 – Versements au profit du Mécanisme européen de stabilité | 40 000 | 0 |
-| + | 0 | 0 |
-| Totaux | 5 383 692 655 | 0 |
-| + | 2 916 948 530 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | LFI 2026 | 4 127 952 655 | 0 |
+| + | PLF 2027 | 1 214 048 530 | 0 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | LFI 2026 | 510 000 000 | 0 |
+| + | PLF 2027 | 1 100 000 000 | 0 |
+| 04 – Autres investissements financiers de nature patrimoniale | LFI 2026 | 735 200 000 | 0 |
+| + | PLF 2027 | 259 500 000 | 0 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | LFI 2026 | 10 500 000 | 0 |
+| + | PLF 2027 | 343 400 000 | 0 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | LFI 2026 | 40 000 | 0 |
+| + | PLF 2027 | 0 | 0 |
+| Totaux | LFI 2026 | 5 383 692 655 | 0 |
+| + | PLF 2027 | 2 916 948 530 | 0 |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -869,38 +869,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p040-t236 pages=40 -->
+<!-- tableau id=p040-t236 pages=40 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 5 383 692 655 |  | 5 383 692 655 |  |
-| + | 2 916 948 530 |  | 2 916 948 530 |  |
-| + | 2 916 948 530 |  | 2 916 948 530 |  |
-| + | 2 916 948 530 |  | 2 916 948 530 |  |
-| Totaux | 5 383 692 655 |  | 5 383 692 655 |  |
-| + | 2 916 948 530 |  | 2 916 948 530 |  |
-| + | 2 916 948 530 |  | 2 916 948 530 |  |
-| + | 2 916 948 530 |  | 2 916 948 530 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2026 | 5 383 692 655 |  | 5 383 692 655 |  |
+| + | PLF 2027 | 2 916 948 530 |  | 2 916 948 530 |  |
+| + | Prévision indicative 2028 | 2 916 948 530 |  | 2 916 948 530 |  |
+| + | Prévision indicative 2029 | 2 916 948 530 |  | 2 916 948 530 |  |
+| Totaux | LFI 2026 | 5 383 692 655 |  | 5 383 692 655 |  |
+| + | PLF 2027 | 2 916 948 530 |  | 2 916 948 530 |  |
+| + | Prévision indicative 2028 | 2 916 948 530 |  | 2 916 948 530 |  |
+| + | Prévision indicative 2029 | 2 916 948 530 |  | 2 916 948 530 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p040-t511 pages=40 -->
+<!-- tableau id=p040-t511 pages=40 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 5 383 692 655 | 0 | 5 383 692 655 | 0 |
-| + | 2 916 948 530 | 0 | 2 916 948 530 | 0 |
-| 73 – Dépenses de participations financières | 5 383 692 655 | 0 | 5 383 692 655 | 0 |
-| + | 2 916 948 530 | 0 | 2 916 948 530 | 0 |
-| Totaux | 5 383 692 655 | 0 | 5 383 692 655 | 0 |
-| + | 2 916 948 530 | 0 | 2 916 948 530 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2026 | 5 383 692 655 | 0 | 5 383 692 655 | 0 |
+| + | PLF 2027 | 2 916 948 530 | 0 | 2 916 948 530 | 0 |
+| 73 – Dépenses de participations financières | LFI 2026 | 5 383 692 655 | 0 | 5 383 692 655 | 0 |
+| + | PLF 2027 | 2 916 948 530 | 0 | 2 916 948 530 | 0 |
+| Totaux | LFI 2026 | 5 383 692 655 | 0 | 5 383 692 655 | 0 |
+| + | PLF 2027 | 2 916 948 530 | 0 | 2 916 948 530 | 0 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1402,17 +1398,17 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p062-t511 pages=62 -->
+<!-- tableau id=p062-t511 pages=62 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 95 813 812 | 0 | 95 813 812 | 0 |
-| 73 – Dépenses de participations financières | 0 | 0 | 0 | 0 |
-| + | 95 813 812 | 0 | 95 813 812 | 0 |
-| Totaux | 0 | 0 | 0 | 0 |
-| + | 95 813 812 | 0 | 95 813 812 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 95 813 812 | 0 | 95 813 812 | 0 |
+| 73 – Dépenses de participations financières | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 95 813 812 | 0 | 95 813 812 | 0 |
+| Totaux | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 95 813 812 | 0 | 95 813 812 | 0 |
 <!-- /tableau -->
 
 <!-- p. 63 -->

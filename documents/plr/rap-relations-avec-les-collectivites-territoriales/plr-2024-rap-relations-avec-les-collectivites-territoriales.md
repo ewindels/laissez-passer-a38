@@ -304,33 +304,33 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t239 pages=13 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 4 147 997 437 | 3 798 201 744 | 4 192 165 907 | 3 711 788 506 |
-| + | 4 250 671 646 | 3 563 327 165 | 4 145 548 865 | 3 638 023 725 |
-| 01 – Soutien aux projets des communes et groupements de communes | 1 864 538 930 | 1 970 250 000 | 1 741 842 730 | 1 829 927 797 |
-| + | 1 970 753 162 | 1 759 462 537 | 1 763 258 888 | 1 785 739 392 |
-| 02 – Dotation générale de décentralisation des communes | 135 422 209 | 141 091 268 | 135 422 209 | 141 091 268 |
-| + | 135 637 093 | 141 120 719 | 135 337 673 | 141 282 889 |
-| 03 – Soutien aux projets des départements et des régions | 211 855 969 | 211 855 969 | 163 350 433 | 154 871 382 |
-| + | 209 899 346 | 194 528 092 | 142 780 185 | 124 581 096 |
-| 04 – Dotation générale de décentralisation des départements | 265 566 808 | 265 413 480 | 265 566 808 | 265 413 480 |
-| + | 265 984 679 | 265 399 092 | 265 984 679 | 265 399 092 |
-| 05 – Dotation générale de décentralisation des régions | 1 405 030 418 | 937 541 150 | 1 405 030 418 | 937 541 150 |
-| + | 1 412 554 097 | 937 494 498 | 1 406 679 226 | 943 369 369 |
-| 06 – Dotation générale de décentralisation concours particuliers | 265 583 103 | 272 049 877 | 265 583 103 | 272 049 877 |
-| + | 265 054 319 | 273 188 733 | 265 051 270 | 272 797 402 |
-| 09 – Dotation de soutien à l'investissement local exceptionnelle | 0 | 0 | 215 370 206 | 110 893 552 |
-| + | -9 211 050 | -7 866 505 | 166 456 945 | 104 854 484 |
-| 122 – Concours spécifiques et administration | 251 780 345 | 297 776 400 | 295 678 127 | 249 836 155 |
-| + | 231 967 605 | 365 765 970 | 286 451 053 | 256 649 087 |
-| 01 – Aides exceptionnelles aux collectivités territoriales | 99 500 000 | 139 300 000 | 143 908 563 | 90 950 303 |
-| + | 78 588 556 | 209 091 767 | 135 793 169 | 99 801 614 |
-| 02 – Administration des relations avec les collectivités territoriales | 4 769 887 | 8 535 461 | 4 259 106 | 8 944 913 |
-| + | 5 791 591 | 6 746 151 | 3 070 426 | 6 919 422 |
-| 04 – Dotations Outre-Mer | 147 510 458 | 149 940 939 | 147 510 458 | 149 940 939 |
-| + | 147 587 458 | 149 928 051 | 147 587 458 | 149 928 051 |
+<!-- tableau id=p013-t239 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | Prévision LFI y.c. FdC et AdP | 4 147 997 437 | 3 798 201 744 | 4 192 165 907 | 3 711 788 506 |
+| + | Consommation | 4 250 671 646 | 3 563 327 165 | 4 145 548 865 | 3 638 023 725 |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI y.c. FdC et AdP | 1 864 538 930 | 1 970 250 000 | 1 741 842 730 | 1 829 927 797 |
+| + | Consommation | 1 970 753 162 | 1 759 462 537 | 1 763 258 888 | 1 785 739 392 |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI y.c. FdC et AdP | 135 422 209 | 141 091 268 | 135 422 209 | 141 091 268 |
+| + | Consommation | 135 637 093 | 141 120 719 | 135 337 673 | 141 282 889 |
+| 03 – Soutien aux projets des départements et des régions | Prévision LFI y.c. FdC et AdP | 211 855 969 | 211 855 969 | 163 350 433 | 154 871 382 |
+| + | Consommation | 209 899 346 | 194 528 092 | 142 780 185 | 124 581 096 |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI y.c. FdC et AdP | 265 566 808 | 265 413 480 | 265 566 808 | 265 413 480 |
+| + | Consommation | 265 984 679 | 265 399 092 | 265 984 679 | 265 399 092 |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI y.c. FdC et AdP | 1 405 030 418 | 937 541 150 | 1 405 030 418 | 937 541 150 |
+| + | Consommation | 1 412 554 097 | 937 494 498 | 1 406 679 226 | 943 369 369 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI y.c. FdC et AdP | 265 583 103 | 272 049 877 | 265 583 103 | 272 049 877 |
+| + | Consommation | 265 054 319 | 273 188 733 | 265 051 270 | 272 797 402 |
+| 09 – Dotation de soutien à l'investissement local exceptionnelle | Prévision LFI y.c. FdC et AdP | 0 | 0 | 215 370 206 | 110 893 552 |
+| + | Consommation | -9 211 050 | -7 866 505 | 166 456 945 | 104 854 484 |
+| 122 – Concours spécifiques et administration | Prévision LFI y.c. FdC et AdP | 251 780 345 | 297 776 400 | 295 678 127 | 249 836 155 |
+| + | Consommation | 231 967 605 | 365 765 970 | 286 451 053 | 256 649 087 |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI y.c. FdC et AdP | 99 500 000 | 139 300 000 | 143 908 563 | 90 950 303 |
+| + | Consommation | 78 588 556 | 209 091 767 | 135 793 169 | 99 801 614 |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI y.c. FdC et AdP | 4 769 887 | 8 535 461 | 4 259 106 | 8 944 913 |
+| + | Consommation | 5 791 591 | 6 746 151 | 3 070 426 | 6 919 422 |
+| 04 – Dotations Outre-Mer | Prévision LFI y.c. FdC et AdP | 147 510 458 | 149 940 939 | 147 510 458 | 149 940 939 |
+| + | Consommation | 147 587 458 | 149 928 051 | 147 587 458 | 149 928 051 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -338,31 +338,31 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t239 pages=14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 4 147 997 437 | 3 798 201 744 | 4 192 165 907 | 3 711 788 506 |
-| + | 4 250 671 646 | 3 563 327 165 | 4 145 548 865 | 3 638 023 725 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 0 | 1 684 | 0 | 0 |
-| › Titre 6. Dépenses d’intervention | 4 147 997 437 | 3 798 201 744 | 4 192 165 907 | 3 711 788 506 |
-| + | 4 250 671 646 | 3 563 325 481 | 4 145 548 865 | 3 638 023 725 |
-| 122 – Concours spécifiques et administration | 251 780 345 | 297 776 400 | 295 678 127 | 249 836 155 |
-| + | 231 967 605 | 365 765 970 | 286 451 053 | 256 649 087 |
-| › Titre 3. Dépenses de fonctionnement | 677 687 | 835 751 | 766 906 | 834 751 |
-| + | 2 844 253 | 2 754 197 | 2 747 041 | 3 225 854 |
-| › Titre 5. Dépenses d’investissement | 4 092 200 | 7 699 710 | 3 492 200 | 8 110 162 |
-| + | 3 247 533 | 3 956 746 | 611 414 | 3 864 575 |
-| › Titre 6. Dépenses d’intervention | 247 010 458 | 289 240 939 | 291 419 021 | 240 891 242 |
-| + | 225 875 819 | 359 055 027 | 283 092 598 | 249 558 659 |
-| Total | 4 399 777 782 | 4 095 978 144 | 4 487 844 034 | 3 961 624 661 |
-| + | 4 482 639 251 | 3 929 093 135 | 4 431 999 918 | 3 894 672 812 |
-| Titre 3. Dépenses de fonctionnement | 677 687 | 835 751 | 766 906 | 834 751 |
-| + | 2 844 253 | 2 755 881 | 2 747 041 | 3 225 854 |
-| Titre 5. Dépenses d’investissement | 4 092 200 | 7 699 710 | 3 492 200 | 8 110 162 |
-| + | 3 247 533 | 3 956 746 | 611 414 | 3 864 575 |
-| Titre 6. Dépenses d’intervention | 4 395 007 895 | 4 087 442 683 | 4 483 584 928 | 3 952 679 748 |
-| + | 4 476 547 465 | 3 922 380 508 | 4 428 641 463 | 3 887 582 383 |
+<!-- tableau id=p014-t239 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | Prévision LFI y.c. FdC et AdP | 4 147 997 437 | 3 798 201 744 | 4 192 165 907 | 3 711 788 506 |
+| + | Consommation | 4 250 671 646 | 3 563 327 165 | 4 145 548 865 | 3 638 023 725 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 1 684 | 0 | 0 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 4 147 997 437 | 3 798 201 744 | 4 192 165 907 | 3 711 788 506 |
+| + | Consommation | 4 250 671 646 | 3 563 325 481 | 4 145 548 865 | 3 638 023 725 |
+| 122 – Concours spécifiques et administration | Prévision LFI y.c. FdC et AdP | 251 780 345 | 297 776 400 | 295 678 127 | 249 836 155 |
+| + | Consommation | 231 967 605 | 365 765 970 | 286 451 053 | 256 649 087 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 677 687 | 835 751 | 766 906 | 834 751 |
+| + | Consommation | 2 844 253 | 2 754 197 | 2 747 041 | 3 225 854 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 4 092 200 | 7 699 710 | 3 492 200 | 8 110 162 |
+| + | Consommation | 3 247 533 | 3 956 746 | 611 414 | 3 864 575 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 247 010 458 | 289 240 939 | 291 419 021 | 240 891 242 |
+| + | Consommation | 225 875 819 | 359 055 027 | 283 092 598 | 249 558 659 |
+| Total | Prévision LFI y.c. FdC et AdP | 4 399 777 782 | 4 095 978 144 | 4 487 844 034 | 3 961 624 661 |
+| + | Consommation | 4 482 639 251 | 3 929 093 135 | 4 431 999 918 | 3 894 672 812 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 677 687 | 835 751 | 766 906 | 834 751 |
+| + | Consommation | 2 844 253 | 2 755 881 | 2 747 041 | 3 225 854 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 4 092 200 | 7 699 710 | 3 492 200 | 8 110 162 |
+| + | Consommation | 3 247 533 | 3 956 746 | 611 414 | 3 864 575 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 4 395 007 895 | 4 087 442 683 | 4 483 584 928 | 3 952 679 748 |
+| + | Consommation | 4 476 547 465 | 3 922 380 508 | 4 428 641 463 | 3 887 582 383 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -524,62 +524,62 @@ L’indicateur 1.3 mesure l’effet de levier de la DSIL, de la DPV, de la DSID 
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t244 pages=20 -->
+<!-- tableau id=p020-t244 pages=20 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes et groupements de communes |  | 1 970 250 000 | 1 970 250 000 | 1 970 250 000 |
-| + | 1 684 | 1 759 460 853 | 1 759 462 537 |  |
-| 02 – Dotation générale de décentralisation des communes |  | 141 091 268 | 141 091 268 | 141 091 268 |
-| + |  | 141 120 719 | 141 120 719 |  |
-| 03 – Soutien aux projets des départements et des régions |  | 211 855 969 | 211 855 969 | 211 855 969 |
-| + |  | 194 528 092 | 194 528 092 |  |
-| 04 – Dotation générale de décentralisation des départements |  | 265 413 480 | 265 413 480 | 265 413 480 |
-| + |  | 265 399 092 | 265 399 092 |  |
-| 05 – Dotation générale de décentralisation des régions |  | 937 541 150 | 937 541 150 | 937 541 150 |
-| + |  | 937 494 498 | 937 494 498 |  |
-| 06 – Dotation générale de décentralisation concours particuliers |  | 272 049 877 | 272 049 877 | 272 049 877 |
-| + |  | 273 188 733 | 273 188 733 |  |
-| 08 – Concours exceptionnels pour l'achat de masques |  |  | 0 | 0 |
-| + |  |  | 0 |  |
-| 09 – Dotation de soutien à l'investissement local exceptionnelle |  |  | 0 | 0 |
-| + |  | -7 866 505 | -7 866 505 |  |
-| Total des AE prévues en LFI 0 3 798 201 744 |  |  | 3 798 201 744 | 3 798 201 744 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -32 838 245 (hors titre 2) |  | -32 838 245 |  |
-| Total des AE ouvertes | 3 765 363 499 (hors titre 2) |  | 3 765 363 499 |  |
-| Total des AE consommées 1 684 3 563 325 481 |  |  | 3 563 327 165 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI 2024 |  | 1 970 250 000 | 1 970 250 000 | 1 970 250 000 |
+| + | Consommation 2024 | 1 684 | 1 759 460 853 | 1 759 462 537 |  |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI 2024 |  | 141 091 268 | 141 091 268 | 141 091 268 |
+| + | Consommation 2024 |  | 141 120 719 | 141 120 719 |  |
+| 03 – Soutien aux projets des départements et des régions | Prévision LFI 2024 |  | 211 855 969 | 211 855 969 | 211 855 969 |
+| + | Consommation 2024 |  | 194 528 092 | 194 528 092 |  |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI 2024 |  | 265 413 480 | 265 413 480 | 265 413 480 |
+| + | Consommation 2024 |  | 265 399 092 | 265 399 092 |  |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI 2024 |  | 937 541 150 | 937 541 150 | 937 541 150 |
+| + | Consommation 2024 |  | 937 494 498 | 937 494 498 |  |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2024 |  | 272 049 877 | 272 049 877 | 272 049 877 |
+| + | Consommation 2024 |  | 273 188 733 | 273 188 733 |  |
+| 08 – Concours exceptionnels pour l'achat de masques | Prévision LFI 2024 |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  | 0 |  |
+| 09 – Dotation de soutien à l'investissement local exceptionnelle | Prévision LFI 2024 |  |  | 0 | 0 |
+| + | Consommation 2024 |  | -7 866 505 | -7 866 505 |  |
+| Total des AE prévues en LFI 0 3 798 201 744 |  |  |  | 3 798 201 744 | 3 798 201 744 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -32 838 245 (hors titre 2) |  | -32 838 245 |  |
+| Total des AE ouvertes |  | 3 765 363 499 (hors titre 2) |  | 3 765 363 499 |  |
+| Total des AE consommées 1 684 3 563 325 481 |  |  |  | 3 563 327 165 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p020-t582 pages=20-21 -->
+<!-- tableau id=p020-t582 pages=20-21 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes et groupements de communes |  | 1 829 927 797 | 1 829 927 797 | 1 829 927 797 |
-| + |  | 1 785 739 392 | 1 785 739 392 |  |
-| 02 – Dotation générale de décentralisation des communes |  | 141 091 268 | 141 091 268 | 141 091 268 |
-| + |  | 141 282 889 | 141 282 889 |  |
-| 03 – Soutien aux projets des départements et des régions |  | 154 871 382 | 154 871 382 | 154 871 382 |
-| + |  | 124 581 096 | 124 581 096 |  |
-| 04 – Dotation générale de décentralisation des départements |  | 265 413 480 | 265 413 480 | 265 413 480 |
-| + |  | 265 399 092 | 265 399 092 |  |
-| 05 – Dotation générale de décentralisation des régions |  | 937 541 150 | 937 541 150 | 937 541 150 |
-| + |  | 943 369 369 | 943 369 369 |  |
-| 06 – Dotation générale de décentralisation concours particuliers |  | 272 049 877 | 272 049 877 | 272 049 877 |
-| + |  | 272 797 402 | 272 797 402 |  |
-| 08 – Concours exceptionnels pour l'achat de masques |  |  | 0 | 0 |
-| + |  |  | 0 |  |
-| 09 – Dotation de soutien à l'investissement local exceptionnelle |  | 110 893 552 | 110 893 552 | 110 893 552 |
-| + |  | 104 854 484 | 104 854 484 |  |
-| Total des CP prévus en LFI 0 3 711 788 506 |  |  | 3 711 788 506 | 3 711 788 506 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+9 259 931 (hors titre 2) |  | \+9 259 931 |  |
-| Total des CP ouverts | 3 721 048 437 (hors titre 2) |  | 3 721 048 437 |  |
-| Total des CP consommés 0 3 638 023 725 |  |  | 3 638 023 725 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI 2024 |  | 1 829 927 797 | 1 829 927 797 | 1 829 927 797 |
+| + | Consommation 2024 |  | 1 785 739 392 | 1 785 739 392 |  |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI 2024 |  | 141 091 268 | 141 091 268 | 141 091 268 |
+| + | Consommation 2024 |  | 141 282 889 | 141 282 889 |  |
+| 03 – Soutien aux projets des départements et des régions | Prévision LFI 2024 |  | 154 871 382 | 154 871 382 | 154 871 382 |
+| + | Consommation 2024 |  | 124 581 096 | 124 581 096 |  |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI 2024 |  | 265 413 480 | 265 413 480 | 265 413 480 |
+| + | Consommation 2024 |  | 265 399 092 | 265 399 092 |  |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI 2024 |  | 937 541 150 | 937 541 150 | 937 541 150 |
+| + | Consommation 2024 |  | 943 369 369 | 943 369 369 |  |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2024 |  | 272 049 877 | 272 049 877 | 272 049 877 |
+| + | Consommation 2024 |  | 272 797 402 | 272 797 402 |  |
+| 08 – Concours exceptionnels pour l'achat de masques | Prévision LFI 2024 |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  | 0 |  |
+| 09 – Dotation de soutien à l'investissement local exceptionnelle | Prévision LFI 2024 |  | 110 893 552 | 110 893 552 | 110 893 552 |
+| + | Consommation 2024 |  | 104 854 484 | 104 854 484 |  |
+| Total des CP prévus en LFI 0 3 711 788 506 |  |  |  | 3 711 788 506 | 3 711 788 506 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+9 259 931 (hors titre 2) |  | \+9 259 931 |  |
+| Total des CP ouverts |  | 3 721 048 437 (hors titre 2) |  | 3 721 048 437 |  |
+| Total des CP consommés 0 3 638 023 725 |  |  |  | 3 638 023 725 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -589,56 +589,56 @@ L’indicateur 1.3 mesure l’effet de levier de la DSIL, de la DPV, de la DSID 
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p021-t384 pages=21 -->
+<!-- tableau id=p021-t384 pages=21 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes et groupements de communes | 1 864 538 930 | 1 864 538 930 | 1 864 538 930 |
-| + | 1 970 753 162 |  | 1 970 753 162 |
-| 02 – Dotation générale de décentralisation des communes | 135 422 209 | 135 422 209 | 135 422 209 |
-| + | 135 637 093 |  | 135 637 093 |
-| 03 – Soutien aux projets des départements et des régions | 211 855 969 | 211 855 969 | 211 855 969 |
-| + | 209 899 346 |  | 209 899 346 |
-| 04 – Dotation générale de décentralisation des départements | 265 566 808 | 265 566 808 | 265 566 808 |
-| + | 265 984 679 |  | 265 984 679 |
-| 05 – Dotation générale de décentralisation des régions | 1 405 030 418 | 1 405 030 418 | 1 405 030 418 |
-| + | 1 412 554 097 |  | 1 412 554 097 |
-| 06 – Dotation générale de décentralisation concours particuliers | 265 583 103 | 265 583 103 | 265 583 103 |
-| + | 265 054 319 |  | 265 054 319 |
-| 08 – Concours exceptionnels pour l'achat de masques |  | 0 | 0 |
-| + |  |  | 0 |
-| 09 – Dotation de soutien à l'investissement local exceptionnelle |  | 0 | 0 |
-| + | -9 211 050 |  | -9 211 050 |
-| Total des AE prévues en LFI 4 147 997 437 |  | 4 147 997 437 | 4 147 997 437 |
-| Total des AE consommées 4 250 671 646 |  |  | 4 250 671 646 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI 2023 | 1 864 538 930 | 1 864 538 930 | 1 864 538 930 |
+| + | Consommation 2023 | 1 970 753 162 |  | 1 970 753 162 |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI 2023 | 135 422 209 | 135 422 209 | 135 422 209 |
+| + | Consommation 2023 | 135 637 093 |  | 135 637 093 |
+| 03 – Soutien aux projets des départements et des régions | Prévision LFI 2023 | 211 855 969 | 211 855 969 | 211 855 969 |
+| + | Consommation 2023 | 209 899 346 |  | 209 899 346 |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI 2023 | 265 566 808 | 265 566 808 | 265 566 808 |
+| + | Consommation 2023 | 265 984 679 |  | 265 984 679 |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI 2023 | 1 405 030 418 | 1 405 030 418 | 1 405 030 418 |
+| + | Consommation 2023 | 1 412 554 097 |  | 1 412 554 097 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2023 | 265 583 103 | 265 583 103 | 265 583 103 |
+| + | Consommation 2023 | 265 054 319 |  | 265 054 319 |
+| 08 – Concours exceptionnels pour l'achat de masques | Prévision LFI 2023 |  | 0 | 0 |
+| + | Consommation 2023 |  |  | 0 |
+| 09 – Dotation de soutien à l'investissement local exceptionnelle | Prévision LFI 2023 |  | 0 | 0 |
+| + | Consommation 2023 | -9 211 050 |  | -9 211 050 |
+| Total des AE prévues en LFI 4 147 997 437 |  |  | 4 147 997 437 | 4 147 997 437 |
+| Total des AE consommées 4 250 671 646 |  |  |  | 4 250 671 646 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p021-t681 pages=21-22 -->
+<!-- tableau id=p021-t681 pages=21-22 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes et groupements de communes | 1 741 842 730 | 1 741 842 730 | 1 741 842 730 |
-| + | 1 763 258 888 |  | 1 763 258 888 |
-| 02 – Dotation générale de décentralisation des communes | 135 422 209 | 135 422 209 | 135 422 209 |
-| + | 135 337 673 |  | 135 337 673 |
-| 03 – Soutien aux projets des départements et des régions | 163 350 433 | 163 350 433 | 163 350 433 |
-| + | 142 780 185 |  | 142 780 185 |
-| 04 – Dotation générale de décentralisation des départements | 265 566 808 | 265 566 808 | 265 566 808 |
-| + | 265 984 679 |  | 265 984 679 |
-| 05 – Dotation générale de décentralisation des régions | 1 405 030 418 | 1 405 030 418 | 1 405 030 418 |
-| + | 1 406 679 226 |  | 1 406 679 226 |
-| 06 – Dotation générale de décentralisation concours particuliers | 265 583 103 | 265 583 103 | 265 583 103 |
-| + | 265 051 270 |  | 265 051 270 |
-| 08 – Concours exceptionnels pour l'achat de masques |  | 0 | 0 |
-| + |  |  | 0 |
-| 09 – Dotation de soutien à l'investissement local exceptionnelle | 215 370 206 | 215 370 206 | 215 370 206 |
-| + | 166 456 945 |  | 166 456 945 |
-| Total des CP prévus en LFI 4 192 165 907 |  | 4 192 165 907 | 4 192 165 907 |
-| Total des CP consommés 4 145 548 865 |  |  | 4 145 548 865 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI 2023 | 1 741 842 730 | 1 741 842 730 | 1 741 842 730 |
+| + | Consommation 2023 | 1 763 258 888 |  | 1 763 258 888 |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI 2023 | 135 422 209 | 135 422 209 | 135 422 209 |
+| + | Consommation 2023 | 135 337 673 |  | 135 337 673 |
+| 03 – Soutien aux projets des départements et des régions | Prévision LFI 2023 | 163 350 433 | 163 350 433 | 163 350 433 |
+| + | Consommation 2023 | 142 780 185 |  | 142 780 185 |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI 2023 | 265 566 808 | 265 566 808 | 265 566 808 |
+| + | Consommation 2023 | 265 984 679 |  | 265 984 679 |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI 2023 | 1 405 030 418 | 1 405 030 418 | 1 405 030 418 |
+| + | Consommation 2023 | 1 406 679 226 |  | 1 406 679 226 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2023 | 265 583 103 | 265 583 103 | 265 583 103 |
+| + | Consommation 2023 | 265 051 270 |  | 265 051 270 |
+| 08 – Concours exceptionnels pour l'achat de masques | Prévision LFI 2023 |  | 0 | 0 |
+| + | Consommation 2023 |  |  | 0 |
+| 09 – Dotation de soutien à l'investissement local exceptionnelle | Prévision LFI 2023 | 215 370 206 | 215 370 206 | 215 370 206 |
+| + | Consommation 2023 | 166 456 945 |  | 166 456 945 |
+| Total des CP prévus en LFI 4 192 165 907 |  |  | 4 192 165 907 | 4 192 165 907 |
+| Total des CP consommés 4 145 548 865 |  |  |  | 4 145 548 865 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -722,34 +722,32 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p024-t254 pages=24 -->
+<!-- tableau id=p024-t254 pages=24 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |  |  |
-| Consommation |  |  |  |  |  |  |
-| 01 – Soutien aux projets des communes et |  | 1 970 250 000 | 1 970 250 000 |  | 1 829 927 797 | 1 829 927 797 |
-| + groupements de communes |  | 1 759 462 537 | 1 759 462 537 |  | 1 785 739 392 | 1 785 739 392 |
-| 02 – Dotation générale de décentralisation |  | 141 091 268 | 141 091 268 |  | 141 091 268 | 141 091 268 |
-| + des communes |  | 141 120 719 | 141 120 719 |  | 141 282 889 | 141 282 889 |
-| 03 – Soutien aux projets des |  | 211 855 969 | 211 855 969 |  | 154 871 382 | 154 871 382 |
-| + départements et des régions |  | 194 528 092 | 194 528 092 |  | 124 581 096 | 124 581 096 |
-| 04 – Dotation générale de décentralisation |  | 265 413 480 | 265 413 480 |  | 265 413 480 | 265 413 480 |
-| + des départements |  | 265 399 092 | 265 399 092 |  | 265 399 092 | 265 399 092 |
-| 05 – Dotation générale de décentralisation |  | 937 541 150 | 937 541 150 |  | 937 541 150 | 937 541 150 |
-| + des régions |  | 937 494 498 | 937 494 498 |  | 943 369 369 | 943 369 369 |
-| 06 – Dotation générale de décentralisation |  | 272 049 877 | 272 049 877 |  | 272 049 877 | 272 049 877 |
-| + concours particuliers |  | 273 188 733 | 273 188 733 |  | 272 797 402 | 272 797 402 |
-| 08 – Concours exceptionnels pour l'achat |  |  | 0 |  |  | 0 |
-| + de masques |  |  | 0 |  |  | 0 |
-| 09 – Dotation de soutien à l'investissement |  |  | 0 |  | 110 893 552 | 110 893 552 |
-| + local exceptionnelle |  | -7 866 505 | -7 866 505 |  | 104 854 484 | 104 854 484 |
-| Total des crédits prévus en LFI * | 0 | 3 798 201 744 | 3 798 201 744 | 0 | 3 711 788 506 | 3 711 788 506 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -32 838 245 | -32 838 245 |  | \+9 259 931 | \+9 259 931 |
-| Total des crédits ouverts | 0 | 3 765 363 499 | 3 765 363 499 | 0 | 3 721 048 437 | 3 721 048 437 |
-| Total des crédits consommés | 0 | 3 563 327 165 | 3 563 327 165 | 0 | 3 638 023 725 | 3 638 023 725 |
-| Crédits ouverts - crédits consommés |  | \+202 036 334 | \+202 036 334 |  | \+83 024 712 | \+83 024 712 |
+| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes et | Prévision LFI |  | 1 970 250 000 | 1 970 250 000 |  | 1 829 927 797 | 1 829 927 797 |
+| + groupements de communes | Consommation |  | 1 759 462 537 | 1 759 462 537 |  | 1 785 739 392 | 1 785 739 392 |
+| 02 – Dotation générale de décentralisation | Prévision LFI |  | 141 091 268 | 141 091 268 |  | 141 091 268 | 141 091 268 |
+| + des communes | Consommation |  | 141 120 719 | 141 120 719 |  | 141 282 889 | 141 282 889 |
+| 03 – Soutien aux projets des | Prévision LFI |  | 211 855 969 | 211 855 969 |  | 154 871 382 | 154 871 382 |
+| + départements et des régions | Consommation |  | 194 528 092 | 194 528 092 |  | 124 581 096 | 124 581 096 |
+| 04 – Dotation générale de décentralisation | Prévision LFI |  | 265 413 480 | 265 413 480 |  | 265 413 480 | 265 413 480 |
+| + des départements | Consommation |  | 265 399 092 | 265 399 092 |  | 265 399 092 | 265 399 092 |
+| 05 – Dotation générale de décentralisation | Prévision LFI |  | 937 541 150 | 937 541 150 |  | 937 541 150 | 937 541 150 |
+| + des régions | Consommation |  | 937 494 498 | 937 494 498 |  | 943 369 369 | 943 369 369 |
+| 06 – Dotation générale de décentralisation | Prévision LFI |  | 272 049 877 | 272 049 877 |  | 272 049 877 | 272 049 877 |
+| + concours particuliers | Consommation |  | 273 188 733 | 273 188 733 |  | 272 797 402 | 272 797 402 |
+| 08 – Concours exceptionnels pour l'achat | Prévision LFI |  |  | 0 |  |  | 0 |
+| + de masques | Consommation |  |  | 0 |  |  | 0 |
+| 09 – Dotation de soutien à l'investissement | Prévision LFI |  |  | 0 |  | 110 893 552 | 110 893 552 |
+| + local exceptionnelle | Consommation |  | -7 866 505 | -7 866 505 |  | 104 854 484 | 104 854 484 |
+| Total des crédits prévus en LFI * |  | 0 | 3 798 201 744 | 3 798 201 744 | 0 | 3 711 788 506 | 3 711 788 506 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -32 838 245 | -32 838 245 |  | \+9 259 931 | \+9 259 931 |
+| Total des crédits ouverts |  | 0 | 3 765 363 499 | 3 765 363 499 | 0 | 3 721 048 437 | 3 721 048 437 |
+| Total des crédits consommés |  | 0 | 3 563 327 165 | 3 563 327 165 | 0 | 3 638 023 725 | 3 638 023 725 |
+| Crédits ouverts - crédits consommés |  |  | \+202 036 334 | \+202 036 334 |  | \+83 024 712 | \+83 024 712 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1380,46 +1378,46 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p045-t244 pages=45 -->
+<!-- tableau id=p045-t244 pages=45 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales |  |  | 139 300 000 | 139 300 000 | 139 300 000 |
-| + | -35 208 |  | 209 126 976 | 209 091 767 |  |
-| 02 – Administration des relations avec les collectivités territoriales | 600 751 | 7 699 710 |  | 8 300 461 | 8 535 461 |
-| + | 2 789 406 | 3 956 746 |  | 6 746 151 |  |
-| 04 – Dotations Outre-Mer |  |  | 149 940 939 | 149 940 939 | 149 940 939 |
-| + |  |  | 149 928 051 | 149 928 051 |  |
-| 06 – Soutien à l’entretien du réseau routier local |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| Total des AE prévues en LFI 600 751 7 699 710 289 240 939 |  |  |  | 297 541 400 | 297 776 400 |
-| Ouvertures / annulations par FdC et AdP | \+11 724 364 (hors titre 2) |  |  | \+11 724 364 |  |
-| Ouvertures / annulations hors FdC et AdP | \+207 442 867 (hors titre 2) |  |  | \+207 442 867 |  |
-| Total des AE ouvertes | 516 708 631 (hors titre 2) |  |  | 516 708 631 |  |
-| Total des AE consommées 2 754 197 3 956 746 359 055 027 |  |  |  | 365 765 970 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2024 |  |  | 139 300 000 | 139 300 000 | 139 300 000 |
+| + | Consommation 2024 | -35 208 |  | 209 126 976 | 209 091 767 |  |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI 2024 | 600 751 | 7 699 710 |  | 8 300 461 | 8 535 461 |
+| + | Consommation 2024 | 2 789 406 | 3 956 746 |  | 6 746 151 |  |
+| 04 – Dotations Outre-Mer | Prévision LFI 2024 |  |  | 149 940 939 | 149 940 939 | 149 940 939 |
+| + | Consommation 2024 |  |  | 149 928 051 | 149 928 051 |  |
+| 06 – Soutien à l’entretien du réseau routier local | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  |  | 0 |  |
+| Total des AE prévues en LFI 600 751 7 699 710 289 240 939 |  |  |  |  | 297 541 400 | 297 776 400 |
+| Ouvertures / annulations par FdC et AdP |  | \+11 724 364 (hors titre 2) |  |  | \+11 724 364 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+207 442 867 (hors titre 2) |  |  | \+207 442 867 |  |
+| Total des AE ouvertes |  | 516 708 631 (hors titre 2) |  |  | 516 708 631 |  |
+| Total des AE consommées 2 754 197 3 956 746 359 055 027 |  |  |  |  | 365 765 970 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p045-t495 pages=45 -->
+<!-- tableau id=p045-t495 pages=45 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales |  |  | 90 950 303 | 90 950 303 | 90 950 303 |
-| + | 171 006 |  | 99 630 608 | 99 801 614 |  |
-| 02 – Administration des relations avec les collectivités territoriales | 599 751 | 8 110 162 |  | 8 709 913 | 8 944 913 |
-| + | 3 054 847 | 3 864 575 |  | 6 919 422 |  |
-| 04 – Dotations Outre-Mer |  |  | 149 940 939 | 149 940 939 | 149 940 939 |
-| + |  |  | 149 928 051 | 149 928 051 |  |
-| 06 – Soutien à l’entretien du réseau routier local |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| Total des CP prévus en LFI 599 751 8 110 162 240 891 242 |  |  |  | 249 601 155 | 249 836 155 |
-| Ouvertures / annulations par FdC et AdP | \+11 724 364 (hors titre 2) |  |  | \+11 724 364 |  |
-| Ouvertures / annulations hors FdC et AdP | \+155 407 491 (hors titre 2) |  |  | \+155 407 491 |  |
-| Total des CP ouverts | 416 733 010 (hors titre 2) |  |  | 416 733 010 |  |
-| Total des CP consommés 3 225 854 3 864 575 249 558 659 |  |  |  | 256 649 087 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2024 |  |  | 90 950 303 | 90 950 303 | 90 950 303 |
+| + | Consommation 2024 | 171 006 |  | 99 630 608 | 99 801 614 |  |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI 2024 | 599 751 | 8 110 162 |  | 8 709 913 | 8 944 913 |
+| + | Consommation 2024 | 3 054 847 | 3 864 575 |  | 6 919 422 |  |
+| 04 – Dotations Outre-Mer | Prévision LFI 2024 |  |  | 149 940 939 | 149 940 939 | 149 940 939 |
+| + | Consommation 2024 |  |  | 149 928 051 | 149 928 051 |  |
+| 06 – Soutien à l’entretien du réseau routier local | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  |  | 0 |  |
+| Total des CP prévus en LFI 599 751 8 110 162 240 891 242 |  |  |  |  | 249 601 155 | 249 836 155 |
+| Ouvertures / annulations par FdC et AdP |  | \+11 724 364 (hors titre 2) |  |  | \+11 724 364 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+155 407 491 (hors titre 2) |  |  | \+155 407 491 |  |
+| Total des CP ouverts |  | 416 733 010 (hors titre 2) |  |  | 416 733 010 |  |
+| Total des CP consommés 3 225 854 3 864 575 249 558 659 |  |  |  |  | 256 649 087 |  |
 <!-- /tableau -->
 
 <!-- p. 46 -->
@@ -1429,40 +1427,40 @@ De nouvelles mesures sont à l’étude pour poursuivre la simplification et l�
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p046-t175 pages=46 -->
+<!-- tableau id=p046-t175 pages=46 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales |  |  | 99 500 000 | 99 500 000 | 99 500 000 |
-| + | 323 195 |  | 78 265 361 |  | 78 588 556 |
-| 02 – Administration des relations avec les collectivités territoriales | 600 751 | 4 092 200 |  | 4 692 951 | 4 769 887 |
-| + | 2 521 058 | 3 247 533 | 23 000 |  | 5 791 591 |
-| 04 – Dotations Outre-Mer |  |  | 147 510 458 | 147 510 458 | 147 510 458 |
-| + |  |  | 147 587 458 |  | 147 587 458 |
-| 06 – Soutien à l’entretien du réseau routier local |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| Total des AE prévues en LFI 600 751 4 092 200 247 010 458 |  |  |  | 251 703 409 | 251 780 345 |
-| Total des AE consommées 2 844 253 3 247 533 225 875 819 |  |  |  |  | 231 967 605 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2023 |  |  | 99 500 000 | 99 500 000 | 99 500 000 |
+| + | Consommation 2023 | 323 195 |  | 78 265 361 |  | 78 588 556 |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI 2023 | 600 751 | 4 092 200 |  | 4 692 951 | 4 769 887 |
+| + | Consommation 2023 | 2 521 058 | 3 247 533 | 23 000 |  | 5 791 591 |
+| 04 – Dotations Outre-Mer | Prévision LFI 2023 |  |  | 147 510 458 | 147 510 458 | 147 510 458 |
+| + | Consommation 2023 |  |  | 147 587 458 |  | 147 587 458 |
+| 06 – Soutien à l’entretien du réseau routier local | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  | 0 |
+| Total des AE prévues en LFI 600 751 4 092 200 247 010 458 |  |  |  |  | 251 703 409 | 251 780 345 |
+| Total des AE consommées 2 844 253 3 247 533 225 875 819 |  |  |  |  |  | 231 967 605 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p046-t384 pages=46 -->
+<!-- tableau id=p046-t384 pages=46 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales |  |  | 143 908 563 | 143 908 563 | 143 908 563 |
-| + | 311 029 |  | 135 482 140 |  | 135 793 169 |
-| 02 – Administration des relations avec les collectivités territoriales | 689 970 | 3 492 200 |  | 4 182 170 | 4 259 106 |
-| + | 2 436 011 | 611 414 | 23 000 |  | 3 070 426 |
-| 04 – Dotations Outre-Mer |  |  | 147 510 458 | 147 510 458 | 147 510 458 |
-| + |  |  | 147 587 458 |  | 147 587 458 |
-| 06 – Soutien à l’entretien du réseau routier local |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| Total des CP prévus en LFI 689 970 3 492 200 291 419 021 |  |  |  | 295 601 191 | 295 678 127 |
-| Total des CP consommés 2 747 041 611 414 283 092 598 |  |  |  |  | 286 451 053 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2023 |  |  | 143 908 563 | 143 908 563 | 143 908 563 |
+| + | Consommation 2023 | 311 029 |  | 135 482 140 |  | 135 793 169 |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI 2023 | 689 970 | 3 492 200 |  | 4 182 170 | 4 259 106 |
+| + | Consommation 2023 | 2 436 011 | 611 414 | 23 000 |  | 3 070 426 |
+| 04 – Dotations Outre-Mer | Prévision LFI 2023 |  |  | 147 510 458 | 147 510 458 | 147 510 458 |
+| + | Consommation 2023 |  |  | 147 587 458 |  | 147 587 458 |
+| 06 – Soutien à l’entretien du réseau routier local | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  | 0 |
+| Total des CP prévus en LFI 689 970 3 492 200 291 419 021 |  |  |  |  | 295 601 191 | 295 678 127 |
+| Total des CP consommés 2 747 041 611 414 283 092 598 |  |  |  |  |  | 286 451 053 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1606,26 +1604,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p050-t254 pages=50 -->
+<!-- tableau id=p050-t254 pages=50 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |  |  |
-| Consommation |  |  |  |  |  |  |
-| 01 – Aides exceptionnelles aux collectivités territoriales |  | 139 300 000 | 139 300 000 |  | 90 950 303 | 90 950 303 |
-| + |  | 209 091 767 | 209 091 767 |  | 99 801 614 | 99 801 614 |
-| 02 – Administration des relations avec les collectivités territoriales |  | 8 300 461 | 8 535 461 |  | 8 709 913 | 8 944 913 |
-| + |  | 6 746 151 | 6 746 151 |  | 6 919 422 | 6 919 422 |
-| 04 – Dotations Outre-Mer |  | 149 940 939 | 149 940 939 |  | 149 940 939 | 149 940 939 |
-| + |  | 149 928 051 | 149 928 051 |  | 149 928 051 | 149 928 051 |
-| 06 – Soutien à l’entretien du réseau routier local |  |  | 0 |  |  | 0 |
-| + |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 | 297 541 400 | 297 541 400 | 0 | 249 601 155 | 249 601 155 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+219 167 231 | \+219 167 231 |  | \+167 131 855 | \+167 131 855 |
-| Total des crédits ouverts | 0 | 516 708 631 | 516 708 631 | 0 | 416 733 010 | 416 733 010 |
-| Total des crédits consommés | 0 | 365 765 970 | 365 765 970 | 0 | 256 649 087 | 256 649 087 |
-| Crédits ouverts - crédits consommés |  | \+150 942 661 | \+150 942 661 |  | \+160 083 923 | \+160 083 923 |
+| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI |  | 139 300 000 | 139 300 000 |  | 90 950 303 | 90 950 303 |
+| + | Consommation |  | 209 091 767 | 209 091 767 |  | 99 801 614 | 99 801 614 |
+| 02 – Administration des relations avec les collectivités territoriales | Prévision LFI |  | 8 300 461 | 8 535 461 |  | 8 709 913 | 8 944 913 |
+| + | Consommation |  | 6 746 151 | 6 746 151 |  | 6 919 422 | 6 919 422 |
+| 04 – Dotations Outre-Mer | Prévision LFI |  | 149 940 939 | 149 940 939 |  | 149 940 939 | 149 940 939 |
+| + | Consommation |  | 149 928 051 | 149 928 051 |  | 149 928 051 | 149 928 051 |
+| 06 – Soutien à l’entretien du réseau routier local | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 297 541 400 | 297 541 400 | 0 | 249 601 155 | 249 601 155 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+219 167 231 | \+219 167 231 |  | \+167 131 855 | \+167 131 855 |
+| Total des crédits ouverts |  | 0 | 516 708 631 | 516 708 631 | 0 | 416 733 010 | 416 733 010 |
+| Total des crédits consommés |  | 0 | 365 765 970 | 365 765 970 | 0 | 256 649 087 | 256 649 087 |
+| Crédits ouverts - crédits consommés |  |  | \+150 942 661 | \+150 942 661 |  | \+160 083 923 | \+160 083 923 |
 
 * hors FdC et AdP pour les montants de la LFI En 2024, les ressources disponibles sur le programme 122 (LFI, rattachement de fonds de concours, reports, transferts et annulations en loi de finances de fin de gestion) se sont élevées à 516,7 M€ en AE et 416,7 M€ en CP. En outre, 217,6 k€ en AE au titre du fonds de reconstruction – Tempête Alex ont fait l’objet d’un recyclage en gestion et n’ont pu être consommées.
 <!-- /tableau -->

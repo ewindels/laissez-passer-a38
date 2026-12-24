@@ -210,20 +210,19 @@ L’année 2018, première année de mise en œuvre du Fonds, a permis de lancer
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p011-t534 pages=11 -->
-| Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
-| --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants (nouveau) |  | 20 000 000 |  | 20 000 000 |
-| + |  | 5 620 958 |  | 1 844 468 |
-| › 11 – Etudes(nouveau) |  | 20 000 000 |  | 20 000 000 |
-| + |  | 5 310 995 |  | 1 844 468 |
-| › 12 – Travaux et gros entretien à la charge du propriétaire(nouveau) |  |  |  |  |
-| › 13 – Acquisitions, construction(nouveau) |  | 309 963 |  | 0 |
-| 349 – Fonds pour la transformation de l'action publique (nouveau) |  | 200 000 000 |  | 0 |
-| + |  | 20 145 996 |  | 0 |
-| › 01 – Fonds pour la transformation de l’action publique(nouveau) |  | 200 000 000 |  | 0 |
-| + |  | 20 145 996 |  | 0 |
+<!-- tableau id=p011-t534 pages=11 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
+| --- | --- | --- | --- | --- | --- |
+| 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants (nouveau) | Prévision LFI y.c. FDC et ADP |  | 20 000 000 |  | 20 000 000 |
+| + | Consommation |  | 5 620 958 |  | 1 844 468 |
+| › 11 – Etudes(nouveau) | Prévision LFI y.c. FDC et ADP |  | 20 000 000 |  | 20 000 000 |
+| + | Consommation |  | 5 310 995 |  | 1 844 468 |
+| › 12 – Travaux et gros entretien à la charge du propriétaire(nouveau) |  |  |  |  |  |
+| › 13 – Acquisitions, construction(nouveau) |  |  | 309 963 |  | 0 |
+| 349 – Fonds pour la transformation de l'action publique (nouveau) | Prévision LFI y.c. FDC et ADP |  | 200 000 000 |  | 0 |
+| + | Consommation |  | 20 145 996 |  | 0 |
+| › 01 – Fonds pour la transformation de l’action publique(nouveau) | Prévision LFI y.c. FDC et ADP |  | 200 000 000 |  | 0 |
+| + | Consommation |  | 20 145 996 |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -231,28 +230,28 @@ L’année 2018, première année de mise en œuvre du Fonds, a permis de lancer
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p012-t243 pages=12 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
-| --- | --- | --- | --- | --- |
-| 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants (nouveau) |  | 20 000 000 |  | 20 000 000 |
-| + |  | 5 620 958 |  | 1 844 468 |
-| Titre 3. Dépenses de fonctionnement |  | 20 000 000 |  | 20 000 000 |
-| + |  | 2 736 442 |  | 1 079 896 |
-| Titre 5. Dépenses d’investissement |  | 2 884 516 |  | 764 572 |
-| 349 – Fonds pour la transformation de l'action publique (nouveau) |  | 200 000 000 |  | 0 |
-| + |  | 20 145 996 |  | 0 |
-| › Titre 3. Dépenses de fonctionnement |  | 50 000 000 |  | 0 |
-| + |  | 145 996 |  | 0 |
-| › Titre 6. Dépenses d’intervention |  | 50 000 000 |  | 0 |
-| + |  | 20 000 000 |  | 0 |
-| Total des crédits prévus |  | 220 000 000 |  | 20 000 000 |
-| Total des crédits consommés dont : |  | 25 766 954 |  | 1 844 468 |
-| Titre 3. Dépenses de fonctionnement |  | 70 000 000 |  | 20 000 000 |
-| + |  | 2 882 438 |  | 1 079 896 |
-| Titre 5. Dépenses d’investissement |  | 50 000 000 |  | 0 |
-| + |  | 2 884 516 |  | 764 572 |
-| Titre 6. Dépenses d’intervention |  | 50 000 000 |  | 0 |
-| + |  | 20 000 000 |  | 0 |
+<!-- tableau id=p012-t243 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2017 | Autorisations d’engagement › 2018 | Crédits de paiement › 2017 | Crédits de paiement › 2018 |
+| --- | --- | --- | --- | --- | --- |
+| 348 – Rénovation des cités administratives et autres sites domaniaux multi-occupants (nouveau) | Prévision LFI y.c. FDC et ADP |  | 20 000 000 |  | 20 000 000 |
+| + | Consommation |  | 5 620 958 |  | 1 844 468 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  | 20 000 000 |  | 20 000 000 |
+| + | Consommation |  | 2 736 442 |  | 1 079 896 |
+| Titre 5. Dépenses d’investissement |  |  | 2 884 516 |  | 764 572 |
+| 349 – Fonds pour la transformation de l'action publique (nouveau) | Prévision LFI y.c. FDC et ADP |  | 200 000 000 |  | 0 |
+| + | Consommation |  | 20 145 996 |  | 0 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  | 50 000 000 |  | 0 |
+| + | Consommation |  | 145 996 |  | 0 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP |  | 50 000 000 |  | 0 |
+| + | Consommation |  | 20 000 000 |  | 0 |
+| Total des crédits prévus |  |  | 220 000 000 |  | 20 000 000 |
+| Total des crédits consommés dont : |  |  | 25 766 954 |  | 1 844 468 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  | 70 000 000 |  | 20 000 000 |
+| + | Consommation |  | 2 882 438 |  | 1 079 896 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP |  | 50 000 000 |  | 0 |
+| + | Consommation |  | 2 884 516 |  | 764 572 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP |  | 50 000 000 |  | 0 |
+| + | Consommation |  | 20 000 000 |  | 0 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

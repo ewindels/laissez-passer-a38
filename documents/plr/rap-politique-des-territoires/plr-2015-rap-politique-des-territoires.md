@@ -273,37 +273,37 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p014-t243 pages=14 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
-| --- | --- | --- | --- | --- |
-| 112 – Impulsion et coordination de la politique d'aménagement du territoire | 270 182 647 | 215 659 064 | 281 359 445 | 263 712 492 |
-| + | 209 447 866 | 161 184 746 | 251 269 612 | 249 440 286 |
-| › 01 – Attractivité économique et compétitivité des territoires | 110 385 765 | 85 015 702 | 106 533 765 | 95 346 267 |
-| + | 71 257 003 | 48 753 048 | 74 174 393 | 59 985 528 |
-| › 02 – Développement solidaire et équilibré des territoires | 124 430 785 | 86 747 000 | 139 459 583 | 124 469 863 |
-| + | 101 302 617 | 72 155 735 | 150 436 111 | 147 843 795 |
-| › 04 – Instruments de pilotage et d'étude | 35 366 097 | 43 896 362 | 35 366 097 | 43 896 362 |
-| + | 36 888 246 | 40 275 963 | 26 659 108 | 41 610 963 |
-| 162 – Interventions territoriales de l'État | 66 828 295 | 49 590 290 | 63 029 275 | 43 093 866 |
-| + | 31 696 003 | 13 265 825 | 54 770 122 | 40 038 248 |
-| › 02 – Eau - Agriculture en Bretagne | 7 341 830 | 7 038 004 | 7 192 220 | 8 103 416 |
-| + | 7 645 276 | -9 157 339 | 9 505 137 | -540 615 |
-| › 04 – Programme exceptionnel d'investissements en faveur de la Corse | 52 052 920 | 36 039 563 | 48 053 056 | 28 785 666 |
-| + | 17 687 685 | 17 585 973 | 39 009 940 | 33 270 045 |
-| › 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | 4 741 363 | 3 935 174 | 5 091 130 | 3 622 133 |
-| + | 4 201 266 | 25 689 | 4 013 478 | 3 202 901 |
-| › 08 – Plan chlordécone en Martinique et en Guadeloupe | 2 692 182 | 2 577 549 | 2 692 869 | 2 582 651 |
-| + | 2 161 776 | 4 811 502 | 2 241 567 | 4 105 917 |
-| 147 – Politique de la ville | 505 466 036 | 448 968 005 | 496 177 937 | 450 131 735 |
-| + | 434 872 047 | 409 015 291 | 439 057 780 | 409 337 335 |
-| › 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 332 610 327 | 331 819 031 | 332 610 327 | 331 819 031 |
-| + | 300 467 037 | 303 210 136 | 300 608 142 | 303 046 756 |
-| › 02 – Revitalisation économique et emploi | 130 727 591 | 83 348 996 | 118 500 364 | 83 348 996 |
-| + | 113 688 045 | 92 802 754 | 113 698 701 | 92 802 754 |
-| › 03 – Stratégie, ressources et évaluation | 42 103 118 | 33 756 978 | 42 130 743 | 34 040 708 |
-| + | 21 183 306 | 13 002 401 | 21 981 600 | 12 580 254 |
-| › 04 – Rénovation urbaine et amélioration du cadre de vie | 25 000 | 43 000 | 2 936 503 | 923 000 |
-| + | -466 341 | 0 | 2 769 337 | 907 571 |
+<!-- tableau id=p014-t243 pages=14 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
+| --- | --- | --- | --- | --- | --- |
+| 112 – Impulsion et coordination de la politique d'aménagement du territoire | Prévision LFI y.c. FDC et ADP | 270 182 647 | 215 659 064 | 281 359 445 | 263 712 492 |
+| + | Consommation | 209 447 866 | 161 184 746 | 251 269 612 | 249 440 286 |
+| › 01 – Attractivité économique et compétitivité des territoires | Prévision LFI y.c. FDC et ADP | 110 385 765 | 85 015 702 | 106 533 765 | 95 346 267 |
+| + | Consommation | 71 257 003 | 48 753 048 | 74 174 393 | 59 985 528 |
+| › 02 – Développement solidaire et équilibré des territoires | Prévision LFI y.c. FDC et ADP | 124 430 785 | 86 747 000 | 139 459 583 | 124 469 863 |
+| + | Consommation | 101 302 617 | 72 155 735 | 150 436 111 | 147 843 795 |
+| › 04 – Instruments de pilotage et d'étude | Prévision LFI y.c. FDC et ADP | 35 366 097 | 43 896 362 | 35 366 097 | 43 896 362 |
+| + | Consommation | 36 888 246 | 40 275 963 | 26 659 108 | 41 610 963 |
+| 162 – Interventions territoriales de l'État | Prévision LFI y.c. FDC et ADP | 66 828 295 | 49 590 290 | 63 029 275 | 43 093 866 |
+| + | Consommation | 31 696 003 | 13 265 825 | 54 770 122 | 40 038 248 |
+| › 02 – Eau - Agriculture en Bretagne | Prévision LFI y.c. FDC et ADP | 7 341 830 | 7 038 004 | 7 192 220 | 8 103 416 |
+| + | Consommation | 7 645 276 | -9 157 339 | 9 505 137 | -540 615 |
+| › 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI y.c. FDC et ADP | 52 052 920 | 36 039 563 | 48 053 056 | 28 785 666 |
+| + | Consommation | 17 687 685 | 17 585 973 | 39 009 940 | 33 270 045 |
+| › 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI y.c. FDC et ADP | 4 741 363 | 3 935 174 | 5 091 130 | 3 622 133 |
+| + | Consommation | 4 201 266 | 25 689 | 4 013 478 | 3 202 901 |
+| › 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI y.c. FDC et ADP | 2 692 182 | 2 577 549 | 2 692 869 | 2 582 651 |
+| + | Consommation | 2 161 776 | 4 811 502 | 2 241 567 | 4 105 917 |
+| 147 – Politique de la ville | Prévision LFI y.c. FDC et ADP | 505 466 036 | 448 968 005 | 496 177 937 | 450 131 735 |
+| + | Consommation | 434 872 047 | 409 015 291 | 439 057 780 | 409 337 335 |
+| › 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI y.c. FDC et ADP | 332 610 327 | 331 819 031 | 332 610 327 | 331 819 031 |
+| + | Consommation | 300 467 037 | 303 210 136 | 300 608 142 | 303 046 756 |
+| › 02 – Revitalisation économique et emploi | Prévision LFI y.c. FDC et ADP | 130 727 591 | 83 348 996 | 118 500 364 | 83 348 996 |
+| + | Consommation | 113 688 045 | 92 802 754 | 113 698 701 | 92 802 754 |
+| › 03 – Stratégie, ressources et évaluation | Prévision LFI y.c. FDC et ADP | 42 103 118 | 33 756 978 | 42 130 743 | 34 040 708 |
+| + | Consommation | 21 183 306 | 13 002 401 | 21 981 600 | 12 580 254 |
+| › 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI y.c. FDC et ADP | 25 000 | 43 000 | 2 936 503 | 923 000 |
+| + | Consommation | -466 341 | 0 | 2 769 337 | 907 571 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -311,50 +311,50 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p015-t243 pages=15 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
-| --- | --- | --- | --- | --- |
-| 112 / Impulsion et coordination de la politique d'aménagement du territoire | 270 182 647 | 215 659 064 | 281 359 445 | 263 712 492 |
-| + | 209 447 866 | 161 184 746 | 251 269 612 | 249 440 286 |
-| Titre 2. Dépenses de personnel | 19 724 417 | 23 579 384 | 19 724 417 | 23 579 384 |
-| + | 14 742 739 | 20 755 126 | 14 742 739 | 20 755 126 |
-| Autres dépenses : | 250 458 230 | 192 079 680 | 261 635 028 | 240 133 108 |
-| + | 194 705 127 | 140 429 620 | 236 526 873 | 228 685 160 |
-| Titre 3. Dépenses de fonctionnement | 17 589 445 | 20 502 788 | 17 589 445 | 20 502 788 |
-| + | 26 202 576 | 19 433 691 | 16 707 295 | 20 386 642 |
-| Titre 5. Dépenses d’investissement | 50 000 | 60 000 | 50 000 | 60 000 |
-| + | 20 378 | 252 300 | 0 | 216 610 |
-| Titre 6. Dépenses d’intervention | 232 818 785 | 171 516 892 | 243 995 583 | 219 570 320 |
-| + | 168 482 173 | 120 743 629 | 219 819 578 | 208 081 908 |
-| 162 / Interventions territoriales de l'État | 66 828 295 | 49 590 290 | 63 029 275 | 43 093 866 |
-| + | 31 696 003 | 13 265 825 | 54 770 122 | 40 038 248 |
-| Titre 3. Dépenses de fonctionnement | 3 324 112 | 2 534 225 | 3 324 112 | 2 536 020 |
-| + | 2 148 804 | 2 627 976 | 2 716 637 | 2 184 475 |
-| Titre 5. Dépenses d’investissement | 19 774 | 19 779 | 70 337 | 19 779 |
-| Titre 6. Dépenses d’intervention | 63 504 183 | 47 056 065 | 59 705 163 | 40 557 846 |
-| + | 29 527 425 | 10 618 070 | 51 983 148 | 37 833 994 |
-| 147 / Politique de la ville | 505 466 036 | 448 968 005 | 496 177 937 | 450 131 735 |
-| + | 434 872 047 | 409 015 291 | 439 057 780 | 409 337 335 |
-| Titre 2. Dépenses de personnel | 21 557 037 | 21 188 680 | 21 557 037 | 21 188 680 |
-| + | 1 343 623 | 1 497 870 | 1 343 623 | 1 497 870 |
-| Autres dépenses : | 483 908 999 | 427 779 325 | 474 620 900 | 428 943 055 |
-| + | 433 528 424 | 407 517 421 | 437 714 157 | 407 839 465 |
-| Titre 3. Dépenses de fonctionnement | 33 753 081 | 26 136 935 | 33 753 081 | 26 136 935 |
-| + | 33 236 400 | 29 476 379 | 34 119 850 | 28 731 352 |
-| Titre 6. Dépenses d’intervention | 450 155 918 | 401 642 390 | 440 867 819 | 402 806 120 |
-| + | 400 292 024 | 378 041 042 | 403 594 307 | 379 108 113 |
-| Total des crédits prévus | 842 476 978 | 714 217 359 | 840 566 657 | 756 938 093 |
-| Total des crédits consommés dont : | 676 015 916 | 583 465 862 | 745 097 514 | 698 815 869 |
-| Titre 2. Dépenses de personnel | 41 281 454 | 44 768 064 | 41 281 454 | 44 768 064 |
-| + | 16 086 362 | 22 252 996 | 16 086 362 | 22 252 996 |
-| Autres dépenses : | 801 195 524 | 669 449 295 | 799 285 203 | 712 170 029 |
-| + | 659 929 554 | 561 212 866 | 729 011 152 | 676 562 873 |
-| Titre 3. Dépenses de fonctionnement | 54 666 638 | 49 173 948 | 54 666 638 | 49 175 743 |
-| + | 61 587 780 | 51 538 046 | 53 543 782 | 51 302 469 |
-| Titre 5. Dépenses d’investissement | 50 000 | 60 000 | 50 000 | 60 000 |
-| + | 40 152 | 272 079 | 70 337 | 236 389 |
-| Titre 6. Dépenses d’intervention | 746 478 886 | 620 215 347 | 744 568 565 | 662 934 286 |
-| + | 598 301 622 | 509 402 741 | 675 397 033 | 625 024 015 |
+<!-- tableau id=p015-t243 pages=15 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
+| --- | --- | --- | --- | --- | --- |
+| 112 / Impulsion et coordination de la politique d'aménagement du territoire | Prévision LFI y.c. FDC et ADP | 270 182 647 | 215 659 064 | 281 359 445 | 263 712 492 |
+| + | Consommation | 209 447 866 | 161 184 746 | 251 269 612 | 249 440 286 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 19 724 417 | 23 579 384 | 19 724 417 | 23 579 384 |
+| + | Consommation | 14 742 739 | 20 755 126 | 14 742 739 | 20 755 126 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 250 458 230 | 192 079 680 | 261 635 028 | 240 133 108 |
+| + | Consommation | 194 705 127 | 140 429 620 | 236 526 873 | 228 685 160 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 17 589 445 | 20 502 788 | 17 589 445 | 20 502 788 |
+| + | Consommation | 26 202 576 | 19 433 691 | 16 707 295 | 20 386 642 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 50 000 | 60 000 | 50 000 | 60 000 |
+| + | Consommation | 20 378 | 252 300 | 0 | 216 610 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 232 818 785 | 171 516 892 | 243 995 583 | 219 570 320 |
+| + | Consommation | 168 482 173 | 120 743 629 | 219 819 578 | 208 081 908 |
+| 162 / Interventions territoriales de l'État | Prévision LFI y.c. FDC et ADP | 66 828 295 | 49 590 290 | 63 029 275 | 43 093 866 |
+| + | Consommation | 31 696 003 | 13 265 825 | 54 770 122 | 40 038 248 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 3 324 112 | 2 534 225 | 3 324 112 | 2 536 020 |
+| + | Consommation | 2 148 804 | 2 627 976 | 2 716 637 | 2 184 475 |
+| Titre 5. Dépenses d’investissement |  | 19 774 | 19 779 | 70 337 | 19 779 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 63 504 183 | 47 056 065 | 59 705 163 | 40 557 846 |
+| + | Consommation | 29 527 425 | 10 618 070 | 51 983 148 | 37 833 994 |
+| 147 / Politique de la ville | Prévision LFI y.c. FDC et ADP | 505 466 036 | 448 968 005 | 496 177 937 | 450 131 735 |
+| + | Consommation | 434 872 047 | 409 015 291 | 439 057 780 | 409 337 335 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 21 557 037 | 21 188 680 | 21 557 037 | 21 188 680 |
+| + | Consommation | 1 343 623 | 1 497 870 | 1 343 623 | 1 497 870 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 483 908 999 | 427 779 325 | 474 620 900 | 428 943 055 |
+| + | Consommation | 433 528 424 | 407 517 421 | 437 714 157 | 407 839 465 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 33 753 081 | 26 136 935 | 33 753 081 | 26 136 935 |
+| + | Consommation | 33 236 400 | 29 476 379 | 34 119 850 | 28 731 352 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 450 155 918 | 401 642 390 | 440 867 819 | 402 806 120 |
+| + | Consommation | 400 292 024 | 378 041 042 | 403 594 307 | 379 108 113 |
+| Total des crédits prévus |  | 842 476 978 | 714 217 359 | 840 566 657 | 756 938 093 |
+| Total des crédits consommés dont : |  | 676 015 916 | 583 465 862 | 745 097 514 | 698 815 869 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 41 281 454 | 44 768 064 | 41 281 454 | 44 768 064 |
+| + | Consommation | 16 086 362 | 22 252 996 | 16 086 362 | 22 252 996 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 801 195 524 | 669 449 295 | 799 285 203 | 712 170 029 |
+| + | Consommation | 659 929 554 | 561 212 866 | 729 011 152 | 676 562 873 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 54 666 638 | 49 173 948 | 54 666 638 | 49 175 743 |
+| + | Consommation | 61 587 780 | 51 538 046 | 53 543 782 | 51 302 469 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 50 000 | 60 000 | 50 000 | 60 000 |
+| + | Consommation | 40 152 | 272 079 | 70 337 | 236 389 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 746 478 886 | 620 215 347 | 744 568 565 | 662 934 286 |
+| + | Consommation | 598 301 622 | 509 402 741 | 675 397 033 | 625 024 015 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -849,42 +849,42 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p034-t255 pages=34 -->
+<!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Attractivité économique et compétitivité des territoires |  | 6 865 810 |  | 78 149 892 | 85 015 702 | 85 015 702 |
-| + |  | 7 780 701 |  | 40 972 347 | 48 753 048 |  |
-| 02 – Développement solidaire et équilibré des territoires |  |  |  | 86 747 000 | 86 747 000 | 86 747 000 |
-| + |  | 2 881 304 | 106 704 | 69 167 727 | 72 155 735 |  |
-| 04 – Instruments de pilotage et d'étude | 23 329 384 | 13 326 978 | 60 000 | 6 620 000 | 43 336 362 | 43 896 362 |
-| + | 20 755 126 | 8 771 686 | 145 596 | 10 603 555 | 40 275 963 |  |
-| Total des AE prévues en LFI | 23 329 384 | 20 192 788 | 60 000 | 171 516 892 | 215 099 064 | 215 659 064 |
-| Ouvertures par voie de FDC et ADP | 0 | \+1 096 420 |  |  | \+1 096 420 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -712 434 | -8 616 670 |  |  | -9 329 104 |  |
-| Total des AE ouvertes | 22 616 950 | 184 249 430 |  |  | 206 866 380 |  |
-| Total des AE consommées | 20 755 126 | 19 433 691 | 252 300 | 120 743 629 | 161 184 746 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Attractivité économique et compétitivité des territoires | Prévision LFI 2015 |  | 6 865 810 |  | 78 149 892 | 85 015 702 | 85 015 702 |
+| + | Consommation 2015 |  | 7 780 701 |  | 40 972 347 | 48 753 048 |  |
+| 02 – Développement solidaire et équilibré des territoires | Prévision LFI 2015 |  |  |  | 86 747 000 | 86 747 000 | 86 747 000 |
+| + | Consommation 2015 |  | 2 881 304 | 106 704 | 69 167 727 | 72 155 735 |  |
+| 04 – Instruments de pilotage et d'étude | Prévision LFI 2015 | 23 329 384 | 13 326 978 | 60 000 | 6 620 000 | 43 336 362 | 43 896 362 |
+| + | Consommation 2015 | 20 755 126 | 8 771 686 | 145 596 | 10 603 555 | 40 275 963 |  |
+| Total des AE prévues en LFI |  | 23 329 384 | 20 192 788 | 60 000 | 171 516 892 | 215 099 064 | 215 659 064 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+1 096 420 |  |  | \+1 096 420 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -712 434 | -8 616 670 |  |  | -9 329 104 |  |
+| Total des AE ouvertes |  | 22 616 950 | 184 249 430 |  |  | 206 866 380 |  |
+| Total des AE consommées |  | 20 755 126 | 19 433 691 | 252 300 | 120 743 629 | 161 184 746 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t488 pages=34 -->
+<!-- tableau id=p034-t488 pages=34 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Attractivité économique et compétitivité des territoires |  | 6 865 810 |  | 88 480 457 | 95 346 267 | 95 346 267 |
-| + |  | 7 236 707 |  | 52 748 821 | 59 985 528 |  |
-| 02 – Développement solidaire et équilibré des territoires |  |  |  | 124 469 863 | 124 469 863 | 124 469 863 |
-| + |  | 2 010 679 | 104 612 | 145 728 504 | 147 843 795 |  |
-| 04 – Instruments de pilotage et d'étude | 23 329 384 | 13 326 978 | 60 000 | 6 620 000 | 43 336 362 | 43 896 362 |
-| + | 20 755 126 | 11 139 256 | 111 998 | 9 604 583 | 41 610 963 |  |
-| Total des CP prévus en LFI | 23 329 384 | 20 192 788 | 60 000 | 219 570 320 | 263 152 492 | 263 712 492 |
-| Ouvertures par voie de FDC et ADP | 0 | \+1 096 420 |  |  | \+1 096 420 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -712 434 | -10 370 383 |  |  | -11 082 817 |  |
-| Total des CP ouverts | 22 616 950 | 230 549 145 |  |  | 253 166 095 |  |
-| Total des CP consommés | 20 755 126 | 20 386 642 | 216 610 | 208 081 908 | 249 440 286 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Attractivité économique et compétitivité des territoires | Prévision LFI 2015 |  | 6 865 810 |  | 88 480 457 | 95 346 267 | 95 346 267 |
+| + | Consommation 2015 |  | 7 236 707 |  | 52 748 821 | 59 985 528 |  |
+| 02 – Développement solidaire et équilibré des territoires | Prévision LFI 2015 |  |  |  | 124 469 863 | 124 469 863 | 124 469 863 |
+| + | Consommation 2015 |  | 2 010 679 | 104 612 | 145 728 504 | 147 843 795 |  |
+| 04 – Instruments de pilotage et d'étude | Prévision LFI 2015 | 23 329 384 | 13 326 978 | 60 000 | 6 620 000 | 43 336 362 | 43 896 362 |
+| + | Consommation 2015 | 20 755 126 | 11 139 256 | 111 998 | 9 604 583 | 41 610 963 |  |
+| Total des CP prévus en LFI |  | 23 329 384 | 20 192 788 | 60 000 | 219 570 320 | 263 152 492 | 263 712 492 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+1 096 420 |  |  | \+1 096 420 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -712 434 | -10 370 383 |  |  | -11 082 817 |  |
+| Total des CP ouverts |  | 22 616 950 | 230 549 145 |  |  | 253 166 095 |  |
+| Total des CP consommés |  | 20 755 126 | 20 386 642 | 216 610 | 208 081 908 | 249 440 286 |  |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -894,36 +894,36 @@ Le troisième sous-indicateur relatif aux opérateurs partenaires permet de mesu
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p035-t255 pages=35 -->
+<!-- tableau id=p035-t255 pages=35 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Attractivité économique et compétitivité des territoires |  | 6 997 765 |  | 103 388 000 | 110 385 765 | 110 385 765 |
-| + |  | 7 349 549 |  | 63 907 454 |  | 71 257 003 |
-| 02 – Développement solidaire et équilibré des territoires |  |  |  | 124 430 785 | 124 430 785 | 124 430 785 |
-| + |  | 979 710 |  | 100 322 907 |  | 101 302 617 |
-| 04 – Instruments de pilotage et d'étude | 19 474 417 | 10 581 680 | 50 000 | 5 000 000 | 35 106 097 | 35 366 097 |
-| + | 14 742 739 | 17 873 317 | 20 378 | 4 251 812 |  | 36 888 246 |
-| Total des AE prévues en LFI | 19 474 417 | 17 579 445 | 50 000 | 232 818 785 | 269 922 647 | 270 182 647 |
-| Total des AE consommées | 14 742 739 | 26 202 576 | 20 378 | 168 482 173 |  | 209 447 866 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Attractivité économique et compétitivité des territoires | Prévision LFI 2014 |  | 6 997 765 |  | 103 388 000 | 110 385 765 | 110 385 765 |
+| + | Consommation 2014 |  | 7 349 549 |  | 63 907 454 |  | 71 257 003 |
+| 02 – Développement solidaire et équilibré des territoires | Prévision LFI 2014 |  |  |  | 124 430 785 | 124 430 785 | 124 430 785 |
+| + | Consommation 2014 |  | 979 710 |  | 100 322 907 |  | 101 302 617 |
+| 04 – Instruments de pilotage et d'étude | Prévision LFI 2014 | 19 474 417 | 10 581 680 | 50 000 | 5 000 000 | 35 106 097 | 35 366 097 |
+| + | Consommation 2014 | 14 742 739 | 17 873 317 | 20 378 | 4 251 812 |  | 36 888 246 |
+| Total des AE prévues en LFI |  | 19 474 417 | 17 579 445 | 50 000 | 232 818 785 | 269 922 647 | 270 182 647 |
+| Total des AE consommées |  | 14 742 739 | 26 202 576 | 20 378 | 168 482 173 |  | 209 447 866 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t444 pages=35 -->
+<!-- tableau id=p035-t444 pages=35 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Attractivité économique et compétitivité des territoires |  | 6 997 765 |  | 99 536 000 | 106 533 765 | 106 533 765 |
-| + |  | 7 248 370 |  | 66 926 023 |  | 74 174 393 |
-| 02 – Développement solidaire et équilibré des territoires |  |  |  | 139 459 583 | 139 459 583 | 139 459 583 |
-| + |  | 1 503 012 |  | 148 933 099 |  | 150 436 111 |
-| 04 – Instruments de pilotage et d'étude | 19 474 417 | 10 581 680 | 50 000 | 5 000 000 | 35 106 097 | 35 366 097 |
-| + | 14 742 739 | 7 955 913 | 0 | 3 960 456 |  | 26 659 108 |
-| Total des CP prévus en LFI | 19 474 417 | 17 579 445 | 50 000 | 243 995 583 | 281 099 445 | 281 359 445 |
-| Total des CP consommés | 14 742 739 | 16 707 295 | 0 | 219 819 578 |  | 251 269 612 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Attractivité économique et compétitivité des territoires | Prévision LFI 2014 |  | 6 997 765 |  | 99 536 000 | 106 533 765 | 106 533 765 |
+| + | Consommation 2014 |  | 7 248 370 |  | 66 926 023 |  | 74 174 393 |
+| 02 – Développement solidaire et équilibré des territoires | Prévision LFI 2014 |  |  |  | 139 459 583 | 139 459 583 | 139 459 583 |
+| + | Consommation 2014 |  | 1 503 012 |  | 148 933 099 |  | 150 436 111 |
+| 04 – Instruments de pilotage et d'étude | Prévision LFI 2014 | 19 474 417 | 10 581 680 | 50 000 | 5 000 000 | 35 106 097 | 35 366 097 |
+| + | Consommation 2014 | 14 742 739 | 7 955 913 | 0 | 3 960 456 |  | 26 659 108 |
+| Total des CP prévus en LFI |  | 19 474 417 | 17 579 445 | 50 000 | 243 995 583 | 281 099 445 | 281 359 445 |
+| Total des CP consommés |  | 14 742 739 | 16 707 295 | 0 | 219 819 578 |  | 251 269 612 |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1154,22 +1154,22 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p043-t224 pages=43 -->
+<!-- tableau id=p043-t224 pages=43 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Attractivité économique et compétitivité des territoires |  | 85 015 702 | 85 015 702 |  | 95 346 267 | 95 346 267 |
-| + |  | 48 753 048 | 48 753 048 |  | 59 985 528 | 59 985 528 |
-| 02 – Développement solidaire et équilibré des territoires |  | 86 747 000 | 86 747 000 |  | 124 469 863 | 124 469 863 |
-| + |  | 72 155 735 | 72 155 735 |  | 147 843 795 | 147 843 795 |
-| 04 – Instruments de pilotage et d'étude | 23 329 384 | 20 006 978 | 43 896 362 | 23 329 384 | 20 006 978 | 43 896 362 |
-| + | 20 755 126 | 19 520 837 | 40 275 963 | 20 755 126 | 20 855 837 | 41 610 963 |
-| Total des crédits prévus en LFI | 23 329 384 | 191 769 680 | 215 659 064 | 23 329 384 | 239 823 108 | 263 712 492 |
-| Ouvertures / annulations y.c. FDC et ADP | -712 434 | -7 520 250 | -8 232 684 | -712 434 | -9 273 963 | -9 986 397 |
-| Total des crédits ouverts | 22 616 950 | 184 249 430 | 206 866 380 | 22 616 950 | 230 549 145 | 253 166 095 |
-| Total des crédits consommés | 20 755 126 | 140 429 620 | 161 184 746 | 20 755 126 | 228 685 160 | 249 440 286 |
-| Crédits ouverts - crédits consommés | \+1 861 824 | \+43 819 810 | \+45 681 634 | \+1 861 824 | \+1 863 985 | \+3 725 809 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Attractivité économique et compétitivité des territoires | Prévision LFI |  | 85 015 702 | 85 015 702 |  | 95 346 267 | 95 346 267 |
+| + | Consommation |  | 48 753 048 | 48 753 048 |  | 59 985 528 | 59 985 528 |
+| 02 – Développement solidaire et équilibré des territoires | Prévision LFI |  | 86 747 000 | 86 747 000 |  | 124 469 863 | 124 469 863 |
+| + | Consommation |  | 72 155 735 | 72 155 735 |  | 147 843 795 | 147 843 795 |
+| 04 – Instruments de pilotage et d'étude | Prévision LFI | 23 329 384 | 20 006 978 | 43 896 362 | 23 329 384 | 20 006 978 | 43 896 362 |
+| + | Consommation | 20 755 126 | 19 520 837 | 40 275 963 | 20 755 126 | 20 855 837 | 41 610 963 |
+| Total des crédits prévus en LFI |  | 23 329 384 | 191 769 680 | 215 659 064 | 23 329 384 | 239 823 108 | 263 712 492 |
+| Ouvertures / annulations y.c. FDC et ADP |  | -712 434 | -7 520 250 | -8 232 684 | -712 434 | -9 273 963 | -9 986 397 |
+| Total des crédits ouverts |  | 22 616 950 | 184 249 430 | 206 866 380 | 22 616 950 | 230 549 145 | 253 166 095 |
+| Total des crédits consommés |  | 20 755 126 | 140 429 620 | 161 184 746 | 20 755 126 | 228 685 160 | 249 440 286 |
+| Crédits ouverts - crédits consommés |  | \+1 861 824 | \+43 819 810 | \+45 681 634 | \+1 861 824 | \+1 863 985 | \+3 725 809 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2443,46 +2443,46 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p078-t255 pages=78 -->
+<!-- tableau id=p078-t255 pages=78 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne | 706 565 |  | 6 331 439 | 7 038 004 | 7 038 004 |
-| + | 1 355 649 | 19 779 | -10 532 767 | -9 157 339 |  |
-| 04 – Programme exceptionnel d'investissements en faveur de la Corse |  |  | 16 039 563 | 16 039 563 | 36 039 563 |
-| + | 0 |  | 17 585 973 | 17 585 973 |  |
-| 06 – Plan gouvernemental sur le Marais |  |  | 3 935 174 | 3 935 174 | 3 935 174 |
-| Poitevin - Poitou Charentes | 0 |  | 25 689 | 25 689 |  |
-| 08 – Plan chlordécone en Martinique et en | 1 827 660 |  | 749 889 | 2 577 549 | 2 577 549 |
-| Guadeloupe | 1 272 327 |  | 3 539 175 | 4 811 502 |  |
-| Total des AE prévues en LFI | 2 534 225 |  | 27 056 065 | 29 590 290 | 49 590 290 |
-| Ouvertures par voie de FDC et ADP | \+25 000 000 |  |  | \+25 000 000 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+810 951 |  |  | \+810 951 |  |
-| Total des AE ouvertes | 55 401 241 |  |  | 55 401 241 |  |
-| Total des AE consommées | 2 627 976 | 19 779 | 10 618 070 | 13 265 825 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI 2015 | 706 565 |  | 6 331 439 | 7 038 004 | 7 038 004 |
+| + | Consommation 2015 | 1 355 649 | 19 779 | -10 532 767 | -9 157 339 |  |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2015 |  |  | 16 039 563 | 16 039 563 | 36 039 563 |
+| + | Consommation 2015 | 0 |  | 17 585 973 | 17 585 973 |  |
+| 06 – Plan gouvernemental sur le Marais |  |  |  | 3 935 174 | 3 935 174 | 3 935 174 |
+| Poitevin - Poitou Charentes |  | 0 |  | 25 689 | 25 689 |  |
+| 08 – Plan chlordécone en Martinique et en |  | 1 827 660 |  | 749 889 | 2 577 549 | 2 577 549 |
+| Guadeloupe |  | 1 272 327 |  | 3 539 175 | 4 811 502 |  |
+| Total des AE prévues en LFI |  | 2 534 225 |  | 27 056 065 | 29 590 290 | 49 590 290 |
+| Ouvertures par voie de FDC et ADP |  | \+25 000 000 |  |  | \+25 000 000 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+810 951 |  |  | \+810 951 |  |
+| Total des AE ouvertes |  | 55 401 241 |  |  | 55 401 241 |  |
+| Total des AE consommées |  | 2 627 976 | 19 779 | 10 618 070 | 13 265 825 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p078-t505 pages=78 -->
+<!-- tableau id=p078-t505 pages=78 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne | 707 963 |  | 7 395 453 | 8 103 416 | 8 103 416 |
-| + | 1 162 750 | 19 779 | -1 723 144 | -540 615 |  |
-| 04 – Programme exceptionnel d'investissements en faveur de la Corse |  |  | 18 785 666 | 18 785 666 | 28 785 666 |
-| + | 15 635 |  | 33 254 410 | 33 270 045 |  |
-| 06 – Plan gouvernemental sur le Marais |  |  | 3 622 133 | 3 622 133 | 3 622 133 |
-| Poitevin - Poitou Charentes | 33 787 |  | 3 169 114 | 3 202 901 |  |
-| 08 – Plan chlordécone en Martinique et en | 1 828 057 |  | 754 594 | 2 582 651 | 2 582 651 |
-| Guadeloupe | 972 303 |  | 3 133 614 | 4 105 917 |  |
-| Total des CP prévus en LFI | 2 536 020 |  | 30 557 846 | 33 093 866 | 43 093 866 |
-| Ouvertures par voie de FDC et ADP | \+17 569 306 |  |  | \+17 569 306 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+14 796 921 |  |  | \+14 796 921 |  |
-| Total des CP ouverts | 65 460 093 |  |  | 65 460 093 |  |
-| Total des CP consommés | 2 184 475 | 19 779 | 37 833 994 | 40 038 248 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI 2015 | 707 963 |  | 7 395 453 | 8 103 416 | 8 103 416 |
+| + | Consommation 2015 | 1 162 750 | 19 779 | -1 723 144 | -540 615 |  |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2015 |  |  | 18 785 666 | 18 785 666 | 28 785 666 |
+| + | Consommation 2015 | 15 635 |  | 33 254 410 | 33 270 045 |  |
+| 06 – Plan gouvernemental sur le Marais |  |  |  | 3 622 133 | 3 622 133 | 3 622 133 |
+| Poitevin - Poitou Charentes |  | 33 787 |  | 3 169 114 | 3 202 901 |  |
+| 08 – Plan chlordécone en Martinique et en |  | 1 828 057 |  | 754 594 | 2 582 651 | 2 582 651 |
+| Guadeloupe |  | 972 303 |  | 3 133 614 | 4 105 917 |  |
+| Total des CP prévus en LFI |  | 2 536 020 |  | 30 557 846 | 33 093 866 | 43 093 866 |
+| Ouvertures par voie de FDC et ADP |  | \+17 569 306 |  |  | \+17 569 306 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+14 796 921 |  |  | \+14 796 921 |  |
+| Total des CP ouverts |  | 65 460 093 |  |  | 65 460 093 |  |
+| Total des CP consommés |  | 2 184 475 | 19 779 | 37 833 994 | 40 038 248 |  |
 <!-- /tableau -->
 
 <!-- p. 79 -->
@@ -2492,42 +2492,42 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p079-t255 pages=79 -->
+<!-- tableau id=p079-t255 pages=79 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne | 1 410 000 |  | 5 931 830 | 7 341 830 | 7 341 830 |
-| + | 1 130 712 | 19 621 | 6 494 943 |  | 7 645 276 |
-| 04 – Programme exceptionnel d'investissements en faveur de la |  |  | 22 052 920 | 22 052 920 | 52 052 920 |
-| + | -3 947 | -50 563 | 17 742 195 |  | 17 687 685 |
-| Corse |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais |  |  | 4 741 363 | 4 741 363 | 4 741 363 |
-| + Poitevin - Poitou Charentes | 59 497 | 50 716 | 4 091 053 |  | 4 201 266 |
-| 08 – Plan chlordécone en Martinique et en Guadeloupe | 1 914 112 |  | 778 070 | 2 692 182 | 2 692 182 |
-| + | 962 542 |  | 1 199 234 |  | 2 161 776 |
-| Total des AE prévues en LFI | 3 324 112 |  | 33 504 183 | 36 828 295 | 66 828 295 |
-| Total des AE consommées | 2 148 804 | 19 774 | 29 527 425 |  | 31 696 003 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI 2014 | 1 410 000 |  | 5 931 830 | 7 341 830 | 7 341 830 |
+| + | Consommation 2014 | 1 130 712 | 19 621 | 6 494 943 |  | 7 645 276 |
+| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2014 |  |  | 22 052 920 | 22 052 920 | 52 052 920 |
+| + | Consommation 2014 | -3 947 | -50 563 | 17 742 195 |  | 17 687 685 |
+| + Corse |  |  |  |  |  |  |
+| 06 – Plan gouvernemental sur le Marais | Prévision LFI 2014 |  |  | 4 741 363 | 4 741 363 | 4 741 363 |
+| + Poitevin - Poitou Charentes | Consommation 2014 | 59 497 | 50 716 | 4 091 053 |  | 4 201 266 |
+| 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2014 | 1 914 112 |  | 778 070 | 2 692 182 | 2 692 182 |
+| + | Consommation 2014 | 962 542 |  | 1 199 234 |  | 2 161 776 |
+| Total des AE prévues en LFI |  | 3 324 112 |  | 33 504 183 | 36 828 295 | 66 828 295 |
+| Total des AE consommées |  | 2 148 804 | 19 774 | 29 527 425 |  | 31 696 003 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p079-t473 pages=79 -->
+<!-- tableau id=p079-t473 pages=79 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne | 1 410 000 |  | 5 782 220 | 7 192 220 | 7 192 220 |
-| + | 1 112 352 | 19 621 | 8 373 164 |  | 9 505 137 |
-| 04 – Programme exceptionnel d'investissements en faveur de la |  |  | 23 053 056 | 23 053 056 | 48 053 056 |
-| + | 0 | 0 | 39 009 940 |  | 39 009 940 |
-| Corse |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais |  |  | 5 091 130 | 5 091 130 | 5 091 130 |
-| + Poitevin - Poitou Charentes | 348 534 | 50 716 | 3 614 228 |  | 4 013 478 |
-| 08 – Plan chlordécone en Martinique et en Guadeloupe | 1 914 112 |  | 778 757 | 2 692 869 | 2 692 869 |
-| + | 1 255 751 |  | 985 816 |  | 2 241 567 |
-| Total des CP prévus en LFI | 3 324 112 |  | 34 705 163 | 38 029 275 | 63 029 275 |
-| Total des CP consommés | 2 716 637 | 70 337 | 51 983 148 |  | 54 770 122 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI 2014 | 1 410 000 |  | 5 782 220 | 7 192 220 | 7 192 220 |
+| + | Consommation 2014 | 1 112 352 | 19 621 | 8 373 164 |  | 9 505 137 |
+| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2014 |  |  | 23 053 056 | 23 053 056 | 48 053 056 |
+| + | Consommation 2014 | 0 | 0 | 39 009 940 |  | 39 009 940 |
+| + Corse |  |  |  |  |  |  |
+| 06 – Plan gouvernemental sur le Marais | Prévision LFI 2014 |  |  | 5 091 130 | 5 091 130 | 5 091 130 |
+| + Poitevin - Poitou Charentes | Consommation 2014 | 348 534 | 50 716 | 3 614 228 |  | 4 013 478 |
+| 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2014 | 1 914 112 |  | 778 757 | 2 692 869 | 2 692 869 |
+| + | Consommation 2014 | 1 255 751 |  | 985 816 |  | 2 241 567 |
+| Total des CP prévus en LFI |  | 3 324 112 |  | 34 705 163 | 38 029 275 | 63 029 275 |
+| Total des CP consommés |  | 2 716 637 | 70 337 | 51 983 148 |  | 54 770 122 |
 <!-- /tableau -->
 
 <!-- p. 80 -->
@@ -2660,25 +2660,25 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p083-t224 pages=83 -->
+<!-- tableau id=p083-t224 pages=83 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne |  | 7 038 004 | 7 038 004 |  | 8 103 416 | 8 103 416 |
-| + |  | -9 157 339 | -9 157 339 |  | -540 615 | -540 615 |
-| 04 – Programme exceptionnel d'investissements en faveur de la |  | 16 039 563 | 36 039 563 |  | 18 785 666 | 28 785 666 |
-| + |  | 17 585 973 | 17 585 973 |  | 33 270 045 | 33 270 045 |
-| Corse |  |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais |  | 3 935 174 | 3 935 174 |  | 3 622 133 | 3 622 133 |
-| Poitevin - Poitou Charentes |  | 25 689 | 25 689 |  | 3 202 901 | 3 202 901 |
-| 08 – Plan chlordécone en Martinique et en Guadeloupe |  | 2 577 549 | 2 577 549 |  | 2 582 651 | 2 582 651 |
-| + |  | 4 811 502 | 4 811 502 |  | 4 105 917 | 4 105 917 |
-| Total des crédits prévus en LFI |  | 29 590 290 | 49 590 290 |  | 33 093 866 | 43 093 866 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+25 810 951 | \+25 810 951 | 0 | \+32 366 227 | \+32 366 227 |
-| Total des crédits ouverts | 0 | 55 401 241 | 55 401 241 | 0 | 65 460 093 | 65 460 093 |
-| Total des crédits consommés |  | 13 265 825 | 13 265 825 |  | 40 038 248 | 40 038 248 |
-| Crédits ouverts - crédits consommés | 0 | \+42 135 416 | \+42 135 416 | 0 | \+25 421 845 | \+25 421 845 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI |  | 7 038 004 | 7 038 004 |  | 8 103 416 | 8 103 416 |
+| + | Consommation |  | -9 157 339 | -9 157 339 |  | -540 615 | -540 615 |
+| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI |  | 16 039 563 | 36 039 563 |  | 18 785 666 | 28 785 666 |
+| + | Consommation |  | 17 585 973 | 17 585 973 |  | 33 270 045 | 33 270 045 |
+| + Corse |  |  |  |  |  |  |  |
+| 06 – Plan gouvernemental sur le Marais |  |  | 3 935 174 | 3 935 174 |  | 3 622 133 | 3 622 133 |
+| Poitevin - Poitou Charentes |  |  | 25 689 | 25 689 |  | 3 202 901 | 3 202 901 |
+| 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 2 577 549 | 2 577 549 |  | 2 582 651 | 2 582 651 |
+| + | Consommation |  | 4 811 502 | 4 811 502 |  | 4 105 917 | 4 105 917 |
+| Total des crédits prévus en LFI |  |  | 29 590 290 | 49 590 290 |  | 33 093 866 | 43 093 866 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+25 810 951 | \+25 810 951 | 0 | \+32 366 227 | \+32 366 227 |
+| Total des crédits ouverts |  | 0 | 55 401 241 | 55 401 241 | 0 | 65 460 093 | 65 460 093 |
+| Total des crédits consommés |  |  | 13 265 825 | 13 265 825 |  | 40 038 248 | 40 038 248 |
+| Crédits ouverts - crédits consommés |  | 0 | \+42 135 416 | \+42 135 416 | 0 | \+25 421 845 | \+25 421 845 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -3744,46 +3744,46 @@ Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engag�
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p112-t255 pages=112 -->
+<!-- tableau id=p112-t255 pages=112 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  |  | 331 819 031 | 331 819 031 | 331 819 031 |
-| + |  | 163 380 | 303 046 756 | 303 210 136 |  |
-| 02 – Revitalisation économique et emploi |  | 22 155 000 | 61 193 996 | 83 348 996 | 83 348 996 |
-| + |  | 23 698 198 | 69 104 556 | 92 802 754 |  |
-| 03 – Stratégie, ressources et évaluation | 21 188 680 | 3 981 935 | 8 586 363 | 33 756 978 | 33 756 978 |
-| + | 1 497 870 | 5 614 801 | 5 889 730 | 13 002 401 |  |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  | 43 000 | 43 000 | 43 000 |
-| + |  |  | 0 | 0 |  |
-| Total des AE prévues en LFI | 21 188 680 | 26 136 935 | 401 642 390 | 448 968 005 | 448 968 005 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -16 833 218 | -20 940 894 |  | -37 774 112 |  |
-| Total des AE ouvertes | 4 355 462 | 406 838 431 |  | 411 193 893 |  |
-| Total des AE consommées | 1 497 870 | 29 476 379 | 378 041 042 | 409 015 291 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2015 |  |  | 331 819 031 | 331 819 031 | 331 819 031 |
+| + | Consommation 2015 |  | 163 380 | 303 046 756 | 303 210 136 |  |
+| 02 – Revitalisation économique et emploi | Prévision LFI 2015 |  | 22 155 000 | 61 193 996 | 83 348 996 | 83 348 996 |
+| + | Consommation 2015 |  | 23 698 198 | 69 104 556 | 92 802 754 |  |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI 2015 | 21 188 680 | 3 981 935 | 8 586 363 | 33 756 978 | 33 756 978 |
+| + | Consommation 2015 | 1 497 870 | 5 614 801 | 5 889 730 | 13 002 401 |  |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2015 |  |  | 43 000 | 43 000 | 43 000 |
+| + | Consommation 2015 |  |  | 0 | 0 |  |
+| Total des AE prévues en LFI |  | 21 188 680 | 26 136 935 | 401 642 390 | 448 968 005 | 448 968 005 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -16 833 218 | -20 940 894 |  | -37 774 112 |  |
+| Total des AE ouvertes |  | 4 355 462 | 406 838 431 |  | 411 193 893 |  |
+| Total des AE consommées |  | 1 497 870 | 29 476 379 | 378 041 042 | 409 015 291 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p112-t505 pages=112 -->
+<!-- tableau id=p112-t505 pages=112 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  |  | 331 819 031 | 331 819 031 | 331 819 031 |
-| + |  | 0 | 303 046 756 | 303 046 756 |  |
-| 02 – Revitalisation économique et emploi |  | 22 155 000 | 61 193 996 | 83 348 996 | 83 348 996 |
-| + |  | 23 698 198 | 69 104 556 | 92 802 754 |  |
-| 03 – Stratégie, ressources et évaluation | 21 188 680 | 3 981 935 | 8 870 093 | 34 040 708 | 34 040 708 |
-| + | 1 497 870 | 5 033 154 | 6 049 230 | 12 580 254 |  |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  | 923 000 | 923 000 | 923 000 |
-| + |  |  | 907 571 | 907 571 |  |
-| Total des CP prévus en LFI | 21 188 680 | 26 136 935 | 402 806 120 | 450 131 735 | 450 131 735 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -16 833 218 | -20 696 565 |  | -37 529 783 |  |
-| Total des CP ouverts | 4 355 462 | 408 246 490 |  | 412 601 952 |  |
-| Total des CP consommés | 1 497 870 | 28 731 352 | 379 108 113 | 409 337 335 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2015 |  |  | 331 819 031 | 331 819 031 | 331 819 031 |
+| + | Consommation 2015 |  | 0 | 303 046 756 | 303 046 756 |  |
+| 02 – Revitalisation économique et emploi | Prévision LFI 2015 |  | 22 155 000 | 61 193 996 | 83 348 996 | 83 348 996 |
+| + | Consommation 2015 |  | 23 698 198 | 69 104 556 | 92 802 754 |  |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI 2015 | 21 188 680 | 3 981 935 | 8 870 093 | 34 040 708 | 34 040 708 |
+| + | Consommation 2015 | 1 497 870 | 5 033 154 | 6 049 230 | 12 580 254 |  |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2015 |  |  | 923 000 | 923 000 | 923 000 |
+| + | Consommation 2015 |  |  | 907 571 | 907 571 |  |
+| Total des CP prévus en LFI |  | 21 188 680 | 26 136 935 | 402 806 120 | 450 131 735 | 450 131 735 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -16 833 218 | -20 696 565 |  | -37 529 783 |  |
+| Total des CP ouverts |  | 4 355 462 | 408 246 490 |  | 412 601 952 |  |
+| Total des CP consommés |  | 1 497 870 | 28 731 352 | 379 108 113 | 409 337 335 |  |
 <!-- /tableau -->
 
 <!-- p. 113 -->
@@ -3793,40 +3793,40 @@ Il faut souligner la décroissance de l’indicateur « Nombre de plus-cd engag�
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p113-t255 pages=113 -->
+<!-- tableau id=p113-t255 pages=113 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  |  | 332 610 327 | 332 610 327 | 332 610 327 |
-| + |  |  | 300 467 037 |  | 300 467 037 |
-| 02 – Revitalisation économique et emploi |  | 22 155 000 | 108 572 591 | 130 727 591 | 130 727 591 |
-| + |  | 21 275 152 | 92 412 893 |  | 113 688 045 |
-| 03 – Stratégie, ressources et évaluation | 21 557 037 | 11 598 081 | 8 948 000 | 42 103 118 | 42 103 118 |
-| + | 1 343 623 | 11 961 248 | 7 878 435 |  | 21 183 306 |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  | 25 000 | 25 000 | 25 000 |
-| + |  |  | -466 341 |  | -466 341 |
-| Total des AE prévues en LFI | 21 557 037 | 33 753 081 | 450 155 918 | 505 466 036 | 505 466 036 |
-| Total des AE consommées | 1 343 623 | 33 236 400 | 400 292 024 |  | 434 872 047 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2014 |  |  | 332 610 327 | 332 610 327 | 332 610 327 |
+| + | Consommation 2014 |  |  | 300 467 037 |  | 300 467 037 |
+| 02 – Revitalisation économique et emploi | Prévision LFI 2014 |  | 22 155 000 | 108 572 591 | 130 727 591 | 130 727 591 |
+| + | Consommation 2014 |  | 21 275 152 | 92 412 893 |  | 113 688 045 |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI 2014 | 21 557 037 | 11 598 081 | 8 948 000 | 42 103 118 | 42 103 118 |
+| + | Consommation 2014 | 1 343 623 | 11 961 248 | 7 878 435 |  | 21 183 306 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2014 |  |  | 25 000 | 25 000 | 25 000 |
+| + | Consommation 2014 |  |  | -466 341 |  | -466 341 |
+| Total des AE prévues en LFI |  | 21 557 037 | 33 753 081 | 450 155 918 | 505 466 036 | 505 466 036 |
+| Total des AE consommées |  | 1 343 623 | 33 236 400 | 400 292 024 |  | 434 872 047 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p113-t467 pages=113 -->
+<!-- tableau id=p113-t467 pages=113 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  |  | 332 610 327 | 332 610 327 | 332 610 327 |
-| + |  |  | 300 608 142 |  | 300 608 142 |
-| 02 – Revitalisation économique et emploi |  | 22 155 000 | 96 345 364 | 118 500 364 | 118 500 364 |
-| + |  | 21 285 808 | 92 412 893 |  | 113 698 701 |
-| 03 – Stratégie, ressources et évaluation | 21 557 037 | 11 598 081 | 8 975 625 | 42 130 743 | 42 130 743 |
-| + | 1 343 623 | 12 834 042 | 7 803 935 |  | 21 981 600 |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  | 2 936 503 | 2 936 503 | 2 936 503 |
-| + |  |  | 2 769 337 |  | 2 769 337 |
-| Total des CP prévus en LFI | 21 557 037 | 33 753 081 | 440 867 819 | 496 177 937 | 496 177 937 |
-| Total des CP consommés | 1 343 623 | 34 119 850 | 403 594 307 |  | 439 057 780 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2014 |  |  | 332 610 327 | 332 610 327 | 332 610 327 |
+| + | Consommation 2014 |  |  | 300 608 142 |  | 300 608 142 |
+| 02 – Revitalisation économique et emploi | Prévision LFI 2014 |  | 22 155 000 | 96 345 364 | 118 500 364 | 118 500 364 |
+| + | Consommation 2014 |  | 21 285 808 | 92 412 893 |  | 113 698 701 |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI 2014 | 21 557 037 | 11 598 081 | 8 975 625 | 42 130 743 | 42 130 743 |
+| + | Consommation 2014 | 1 343 623 | 12 834 042 | 7 803 935 |  | 21 981 600 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2014 |  |  | 2 936 503 | 2 936 503 | 2 936 503 |
+| + | Consommation 2014 |  |  | 2 769 337 |  | 2 769 337 |
+| Total des CP prévus en LFI |  | 21 557 037 | 33 753 081 | 440 867 819 | 496 177 937 | 496 177 937 |
+| Total des CP consommés |  | 1 343 623 | 34 119 850 | 403 594 307 |  | 439 057 780 |
 <!-- /tableau -->
 
 <!-- p. 114 -->
@@ -3981,24 +3981,24 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p120-t224 pages=120 -->
+<!-- tableau id=p120-t224 pages=120 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et |  | 331 819 031 | 331 819 031 |  | 331 819 031 | 331 819 031 |
-| Dispositifs spécifiques de la politique de la ville |  | 303 210 136 | 303 210 136 |  | 303 046 756 | 303 046 756 |
-| 02 – Revitalisation économique et emploi |  | 83 348 996 | 83 348 996 |  | 83 348 996 | 83 348 996 |
-| + |  | 92 802 754 | 92 802 754 |  | 92 802 754 | 92 802 754 |
-| 03 – Stratégie, ressources et évaluation | 21 188 680 | 12 568 298 | 33 756 978 | 21 188 680 | 12 852 028 | 34 040 708 |
-| + | 1 497 870 | 11 504 531 | 13 002 401 | 1 497 870 | 11 082 384 | 12 580 254 |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  | 43 000 | 43 000 |  | 923 000 | 923 000 |
-| + |  | 0 | 0 |  | 907 571 | 907 571 |
-| Total des crédits prévus en LFI | 21 188 680 | 427 779 325 | 448 968 005 | 21 188 680 | 428 943 055 | 450 131 735 |
-| Ouvertures / annulations y.c. FDC et ADP | -16 833 218 | -20 940 894 | -37 774 112 | -16 833 218 | -20 696 565 | -37 529 783 |
-| Total des crédits ouverts | 4 355 462 | 406 838 431 | 411 193 893 | 4 355 462 | 408 246 490 | 412 601 952 |
-| Total des crédits consommés | 1 497 870 | 407 517 421 | 409 015 291 | 1 497 870 | 407 839 465 | 409 337 335 |
-| Crédits ouverts - crédits consommés | \+2 857 592 | -678 990 | \+2 178 602 | \+2 857 592 | \+407 025 | \+3 264 617 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Actions territorialisées et |  |  | 331 819 031 | 331 819 031 |  | 331 819 031 | 331 819 031 |
+| Dispositifs spécifiques de la politique de la ville |  |  | 303 210 136 | 303 210 136 |  | 303 046 756 | 303 046 756 |
+| 02 – Revitalisation économique et emploi | Prévision LFI |  | 83 348 996 | 83 348 996 |  | 83 348 996 | 83 348 996 |
+| + | Consommation |  | 92 802 754 | 92 802 754 |  | 92 802 754 | 92 802 754 |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI | 21 188 680 | 12 568 298 | 33 756 978 | 21 188 680 | 12 852 028 | 34 040 708 |
+| + | Consommation | 1 497 870 | 11 504 531 | 13 002 401 | 1 497 870 | 11 082 384 | 12 580 254 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI |  | 43 000 | 43 000 |  | 923 000 | 923 000 |
+| + | Consommation |  | 0 | 0 |  | 907 571 | 907 571 |
+| Total des crédits prévus en LFI |  | 21 188 680 | 427 779 325 | 448 968 005 | 21 188 680 | 428 943 055 | 450 131 735 |
+| Ouvertures / annulations y.c. FDC et ADP |  | -16 833 218 | -20 940 894 | -37 774 112 | -16 833 218 | -20 696 565 | -37 529 783 |
+| Total des crédits ouverts |  | 4 355 462 | 406 838 431 | 411 193 893 | 4 355 462 | 408 246 490 | 412 601 952 |
+| Total des crédits consommés |  | 1 497 870 | 407 517 421 | 409 015 291 | 1 497 870 | 407 839 465 | 409 337 335 |
+| Crédits ouverts - crédits consommés |  | \+2 857 592 | -678 990 | \+2 178 602 | \+2 857 592 | \+407 025 | \+3 264 617 |
 <!-- /tableau -->
 
 <!-- tableau id=p120-t471 pages=120 -->
@@ -5051,23 +5051,23 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p148-t182 pages=148 unite="(en milliers d’euros)" -->
+<!-- tableau id=p148-t182 pages=148 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Collèges dégradés |  |  | 5 786 |  | 5 786 |
-| + |  |  | 3 405 |  | 3 405 |
-| Fonctionnement | 8 452 | 11 672 |  | 1 226 | 21 350 |
-| + | 7 890 | 9 456 |  | 50 | 17 396 |
-| NPNRU |  |  | 10 000 |  | 10 000 |
-| + |  |  | 0 |  | 0 |
-| PNRQAD |  |  | 17 500 |  | 17 500 |
-| + |  |  | 5 619 |  | 5 619 |
-| PNRU |  |  | 1 200 000 |  | 1 200 000 |
-| + |  |  | 1 101 580 |  | 1 101 580 |
-| Total des crédits prévus | 8 452 | 11 672 | 1 233 286 | 1 226 | 1 254 636 |
-| Total des crédits consommés | 7 890 | 9 456 | 1 110 604 | 50 | 1 128 000 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Collèges dégradés | Prévision 2015 |  |  | 5 786 |  | 5 786 |
+| + | Consommation 2015 |  |  | 3 405 |  | 3 405 |
+| Fonctionnement | Prévision 2015 | 8 452 | 11 672 |  | 1 226 | 21 350 |
+| + | Consommation 2015 | 7 890 | 9 456 |  | 50 | 17 396 |
+| NPNRU | Prévision 2015 |  |  | 10 000 |  | 10 000 |
+| + | Consommation 2015 |  |  | 0 |  | 0 |
+| PNRQAD | Prévision 2015 |  |  | 17 500 |  | 17 500 |
+| + | Consommation 2015 |  |  | 5 619 |  | 5 619 |
+| PNRU | Prévision 2015 |  |  | 1 200 000 |  | 1 200 000 |
+| + | Consommation 2015 |  |  | 1 101 580 |  | 1 101 580 |
+| Total des crédits prévus |  | 8 452 | 11 672 | 1 233 286 | 1 226 | 1 254 636 |
+| Total des crédits consommés |  | 7 890 | 9 456 | 1 110 604 | 50 | 1 128 000 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

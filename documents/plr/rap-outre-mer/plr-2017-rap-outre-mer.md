@@ -232,35 +232,35 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t243 pages=12 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
-| --- | --- | --- | --- | --- |
-| 138 – Emploi outre-mer | 1 374 062 677 | 1 292 318 165 | 1 374 354 784 | 1 295 623 497 |
-| + | 1 257 007 128 | 1 295 642 040 | 1 247 688 476 | 1 297 175 669 |
-| › 01 – Soutien aux entreprises | 1 111 233 258 | 1 027 625 023 | 1 110 953 258 | 1 030 387 552 |
-| + | 988 378 961 | 1 035 087 268 | 989 234 114 | 1 032 172 569 |
-| › 02 – Aide à l'insertion et à la qualification professionnelle | 260 384 656 | 262 561 149 | 260 956 763 | 263 103 952 |
-| + | 265 882 676 | 257 995 371 | 255 985 977 | 262 307 441 |
-| › 03 – Pilotage des politiques des outre-mer | 2 444 763 | 2 131 993 | 2 444 763 | 2 131 993 |
-| + | 2 745 491 | 2 559 401 | 2 468 385 | 2 695 659 |
-| 123 – Conditions de vie outre-mer | 717 831 398 | 848 943 502 | 701 259 557 | 787 828 950 |
-| + | 636 741 963 | 724 522 265 | 653 437 794 | 732 576 638 |
-| › 01 – Logement | 247 600 000 | 246 000 000 | 234 668 057 | 231 750 000 |
-| + | 197 801 930 | 168 210 944 | 216 455 873 | 199 240 138 |
-| › 02 – Aménagement du territoire | 143 624 103 | 144 382 023 | 175 515 332 | 163 877 738 |
-| + | 138 147 549 | 112 282 056 | 145 772 101 | 123 156 277 |
-| › 03 – Continuité territoriale | 41 860 689 | 41 662 353 | 42 648 914 | 41 662 353 |
-| + | 39 387 124 | 43 385 510 | 39 744 143 | 42 803 486 |
-| › 04 – Sanitaire, social, culture, jeunesse et sports | 20 387 136 | 29 975 836 | 20 387 136 | 21 725 836 |
-| + | 21 697 937 | 23 273 738 | 18 823 561 | 24 261 638 |
-| › 06 – Collectivités territoriales | 198 778 077 | 300 345 536 | 188 107 045 | 279 860 466 |
-| + | 184 678 636 | 297 145 943 | 182 850 164 | 302 749 837 |
-| › 07 – Insertion économique et coopération régionales | 1 000 000 | 954 500 | 1 000 000 | 954 500 |
-| + | 881 555 | 510 070 | 1 144 524 | 778 023 |
-| › 08 – Fonds exceptionnel d'investissement | 40 000 000 | 40 000 000 | 27 251 111 | 34 767 379 |
-| + | 39 436 946 | 42 426 857 | 29 330 298 | 25 611 483 |
-| › 09 – Appui à l'accès aux financements bancaires | 24 581 393 | 45 623 254 | 11 681 962 | 13 230 678 |
-| + | 14 710 286 | 37 287 147 | 19 317 130 | 13 975 756 |
+<!-- tableau id=p012-t243 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
+| --- | --- | --- | --- | --- | --- |
+| 138 – Emploi outre-mer | Prévision LFI y.c. FDC et ADP | 1 374 062 677 | 1 292 318 165 | 1 374 354 784 | 1 295 623 497 |
+| + | Consommation | 1 257 007 128 | 1 295 642 040 | 1 247 688 476 | 1 297 175 669 |
+| › 01 – Soutien aux entreprises | Prévision LFI y.c. FDC et ADP | 1 111 233 258 | 1 027 625 023 | 1 110 953 258 | 1 030 387 552 |
+| + | Consommation | 988 378 961 | 1 035 087 268 | 989 234 114 | 1 032 172 569 |
+| › 02 – Aide à l'insertion et à la qualification professionnelle | Prévision LFI y.c. FDC et ADP | 260 384 656 | 262 561 149 | 260 956 763 | 263 103 952 |
+| + | Consommation | 265 882 676 | 257 995 371 | 255 985 977 | 262 307 441 |
+| › 03 – Pilotage des politiques des outre-mer | Prévision LFI y.c. FDC et ADP | 2 444 763 | 2 131 993 | 2 444 763 | 2 131 993 |
+| + | Consommation | 2 745 491 | 2 559 401 | 2 468 385 | 2 695 659 |
+| 123 – Conditions de vie outre-mer | Prévision LFI y.c. FDC et ADP | 717 831 398 | 848 943 502 | 701 259 557 | 787 828 950 |
+| + | Consommation | 636 741 963 | 724 522 265 | 653 437 794 | 732 576 638 |
+| › 01 – Logement | Prévision LFI y.c. FDC et ADP | 247 600 000 | 246 000 000 | 234 668 057 | 231 750 000 |
+| + | Consommation | 197 801 930 | 168 210 944 | 216 455 873 | 199 240 138 |
+| › 02 – Aménagement du territoire | Prévision LFI y.c. FDC et ADP | 143 624 103 | 144 382 023 | 175 515 332 | 163 877 738 |
+| + | Consommation | 138 147 549 | 112 282 056 | 145 772 101 | 123 156 277 |
+| › 03 – Continuité territoriale | Prévision LFI y.c. FDC et ADP | 41 860 689 | 41 662 353 | 42 648 914 | 41 662 353 |
+| + | Consommation | 39 387 124 | 43 385 510 | 39 744 143 | 42 803 486 |
+| › 04 – Sanitaire, social, culture, jeunesse et sports | Prévision LFI y.c. FDC et ADP | 20 387 136 | 29 975 836 | 20 387 136 | 21 725 836 |
+| + | Consommation | 21 697 937 | 23 273 738 | 18 823 561 | 24 261 638 |
+| › 06 – Collectivités territoriales | Prévision LFI y.c. FDC et ADP | 198 778 077 | 300 345 536 | 188 107 045 | 279 860 466 |
+| + | Consommation | 184 678 636 | 297 145 943 | 182 850 164 | 302 749 837 |
+| › 07 – Insertion économique et coopération régionales | Prévision LFI y.c. FDC et ADP | 1 000 000 | 954 500 | 1 000 000 | 954 500 |
+| + | Consommation | 881 555 | 510 070 | 1 144 524 | 778 023 |
+| › 08 – Fonds exceptionnel d'investissement | Prévision LFI y.c. FDC et ADP | 40 000 000 | 40 000 000 | 27 251 111 | 34 767 379 |
+| + | Consommation | 39 436 946 | 42 426 857 | 29 330 298 | 25 611 483 |
+| › 09 – Appui à l'accès aux financements bancaires | Prévision LFI y.c. FDC et ADP | 24 581 393 | 45 623 254 | 11 681 962 | 13 230 678 |
+| + | Consommation | 14 710 286 | 37 287 147 | 19 317 130 | 13 975 756 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -268,41 +268,41 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t243 pages=13 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
-| --- | --- | --- | --- | --- |
-| 138 – Emploi outre-mer | 1 374 062 677 | 1 292 318 165 | 1 374 354 784 | 1 295 623 497 |
-| + | 1 257 007 128 | 1 295 642 040 | 1 247 688 476 | 1 297 175 669 |
-| Titre 2. Dépenses de personnel | 144 468 089 | 148 972 599 | 144 468 089 | 148 972 599 |
-| + | 143 453 056 | 146 892 761 | 143 453 056 | 146 892 761 |
-| Autres dépenses : | 1 229 594 588 | 1 143 345 566 | 1 229 886 695 | 1 146 650 898 |
-| + | 1 113 554 072 | 1 148 749 279 | 1 104 235 420 | 1 150 282 908 |
-| Titre 3. Dépenses de fonctionnement | 57 046 206 | 56 050 543 | 57 046 206 | 56 050 543 |
-| + | 63 483 082 | 61 247 344 | 62 514 559 | 61 779 925 |
-| Titre 5. Dépenses d’investissement | 17 600 000 | 18 450 000 | 23 172 107 | 18 992 803 |
-| + | 22 386 807 | 18 987 588 | 20 552 498 | 24 103 898 |
-| Titre 6. Dépenses d’intervention | 1 154 948 382 | 1 068 845 023 | 1 149 668 382 | 1 071 607 552 |
-| + | 1 027 684 183 | 1 068 514 347 | 1 021 168 363 | 1 064 399 085 |
-| 123 – Conditions de vie outre-mer | 717 831 398 | 848 943 502 | 701 259 557 | 787 828 950 |
-| + | 636 741 963 | 724 522 265 | 653 437 794 | 732 576 638 |
-| › Titre 3. Dépenses de fonctionnement | 1 667 646 | 733 101 | 1 667 646 | 733 101 |
-| + | 11 939 112 | 14 070 115 | 11 834 021 | 14 047 622 |
-| › Titre 5. Dépenses d’investissement |  | 85 648 353 |  | 76 879 900 |
-| + | 20 723 | 455 165 | 824 054 | 610 530 |
-| › Titre 6. Dépenses d’intervention | 716 163 752 | 762 562 048 | 699 591 911 | 710 215 949 |
-| + | 624 782 128 | 709 996 985 | 640 779 719 | 717 918 486 |
-| Total des crédits prévus | 2 091 894 075 | 2 141 261 667 | 2 075 614 341 | 2 083 452 447 |
-| Total des crédits consommés dont : | 1 893 749 091 | 2 020 164 305 | 1 901 126 270 | 2 029 752 307 |
-| Titre 2. Dépenses de personnel | 144 468 089 | 148 972 599 | 144 468 089 | 148 972 599 |
-| + | 143 453 056 | 146 892 761 | 143 453 056 | 146 892 761 |
-| Autres dépenses : | 1 947 425 986 | 1 992 289 068 | 1 931 146 252 | 1 934 479 848 |
-| + | 1 750 296 035 | 1 873 271 544 | 1 757 673 214 | 1 882 859 546 |
-| Titre 3. Dépenses de fonctionnement | 58 713 852 | 56 783 644 | 58 713 852 | 56 783 644 |
-| + | 75 422 194 | 75 317 459 | 74 348 580 | 75 827 547 |
-| Titre 5. Dépenses d’investissement | 17 600 000 | 104 098 353 | 23 172 107 | 95 872 703 |
-| + | 22 407 530 | 19 442 753 | 21 376 552 | 24 714 428 |
-| Titre 6. Dépenses d’intervention | 1 871 112 134 | 1 831 407 071 | 1 849 260 293 | 1 781 823 501 |
-| + | 1 652 466 311 | 1 778 511 332 | 1 661 948 082 | 1 782 317 571 |
+<!-- tableau id=p013-t243 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
+| --- | --- | --- | --- | --- | --- |
+| 138 – Emploi outre-mer | Prévision LFI y.c. FDC et ADP | 1 374 062 677 | 1 292 318 165 | 1 374 354 784 | 1 295 623 497 |
+| + | Consommation | 1 257 007 128 | 1 295 642 040 | 1 247 688 476 | 1 297 175 669 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 144 468 089 | 148 972 599 | 144 468 089 | 148 972 599 |
+| + | Consommation | 143 453 056 | 146 892 761 | 143 453 056 | 146 892 761 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 229 594 588 | 1 143 345 566 | 1 229 886 695 | 1 146 650 898 |
+| + | Consommation | 1 113 554 072 | 1 148 749 279 | 1 104 235 420 | 1 150 282 908 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 57 046 206 | 56 050 543 | 57 046 206 | 56 050 543 |
+| + | Consommation | 63 483 082 | 61 247 344 | 62 514 559 | 61 779 925 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 17 600 000 | 18 450 000 | 23 172 107 | 18 992 803 |
+| + | Consommation | 22 386 807 | 18 987 588 | 20 552 498 | 24 103 898 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 154 948 382 | 1 068 845 023 | 1 149 668 382 | 1 071 607 552 |
+| + | Consommation | 1 027 684 183 | 1 068 514 347 | 1 021 168 363 | 1 064 399 085 |
+| 123 – Conditions de vie outre-mer | Prévision LFI y.c. FDC et ADP | 717 831 398 | 848 943 502 | 701 259 557 | 787 828 950 |
+| + | Consommation | 636 741 963 | 724 522 265 | 653 437 794 | 732 576 638 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 667 646 | 733 101 | 1 667 646 | 733 101 |
+| + | Consommation | 11 939 112 | 14 070 115 | 11 834 021 | 14 047 622 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP |  | 85 648 353 |  | 76 879 900 |
+| + | Consommation | 20 723 | 455 165 | 824 054 | 610 530 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 716 163 752 | 762 562 048 | 699 591 911 | 710 215 949 |
+| + | Consommation | 624 782 128 | 709 996 985 | 640 779 719 | 717 918 486 |
+| Total des crédits prévus |  | 2 091 894 075 | 2 141 261 667 | 2 075 614 341 | 2 083 452 447 |
+| Total des crédits consommés dont : |  | 1 893 749 091 | 2 020 164 305 | 1 901 126 270 | 2 029 752 307 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 144 468 089 | 148 972 599 | 144 468 089 | 148 972 599 |
+| + | Consommation | 143 453 056 | 146 892 761 | 143 453 056 | 146 892 761 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 947 425 986 | 1 992 289 068 | 1 931 146 252 | 1 934 479 848 |
+| + | Consommation | 1 750 296 035 | 1 873 271 544 | 1 757 673 214 | 1 882 859 546 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 58 713 852 | 56 783 644 | 58 713 852 | 56 783 644 |
+| + | Consommation | 75 422 194 | 75 317 459 | 74 348 580 | 75 827 547 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 17 600 000 | 104 098 353 | 23 172 107 | 95 872 703 |
+| + | Consommation | 22 407 530 | 19 442 753 | 21 376 552 | 24 714 428 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 871 112 134 | 1 831 407 071 | 1 849 260 293 | 1 781 823 501 |
+| + | Consommation | 1 652 466 311 | 1 778 511 332 | 1 661 948 082 | 1 782 317 571 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -683,42 +683,42 @@ Dans l’objectif d’augmenter la visibilité des compétences obtenues après 
 
 #### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p027-t255 pages=27 -->
+<!-- tableau id=p027-t255 pages=27 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises |  |  |  | 1 027 625 023 | 1 027 625 023 | 1 027 625 023 |
-| + |  | 370 272 |  | 1 034 716 996 | 1 035 087 268 |  |
-| 02 – Aide à l'insertion et à la qualification professionnelle | 148 972 599 | 38 918 550 | 17 050 000 | 41 220 000 | 246 161 149 | 262 561 149 |
-| + | 146 892 761 | 58 418 911 | 18 926 856 | 33 756 843 | 257 995 371 |  |
-| 03 – Pilotage des politiques des outre-mer |  | 2 131 993 |  |  | 2 131 993 | 2 131 993 |
-| + |  | 2 458 161 | 60 732 | 40 508 | 2 559 401 |  |
-| Total des AE prévues en LFI | 148 972 599 | 41 050 543 | 17 050 000 | 1 068 845 023 | 1 275 918 165 | 1 292 318 165 |
-| Ouvertures par voie de FDC et ADP | 0 | \+30 051 352 |  |  | \+30 051 352 |  |
-| Ouvertures / annulations (hors FDC et ADP) | 0 | \+13 448 913 |  |  | \+13 448 913 |  |
-| Total des AE ouvertes | 148 972 599 | 1 170 445 831 |  |  | 1 319 418 430 |  |
-| Total des AE consommées | 146 892 761 | 61 247 344 | 18 987 588 | 1 068 514 347 | 1 295 642 040 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | Prévision LFI 2017 |  |  |  | 1 027 625 023 | 1 027 625 023 | 1 027 625 023 |
+| + | Consommation 2017 |  | 370 272 |  | 1 034 716 996 | 1 035 087 268 |  |
+| 02 – Aide à l'insertion et à la qualification professionnelle | Prévision LFI 2017 | 148 972 599 | 38 918 550 | 17 050 000 | 41 220 000 | 246 161 149 | 262 561 149 |
+| + | Consommation 2017 | 146 892 761 | 58 418 911 | 18 926 856 | 33 756 843 | 257 995 371 |  |
+| 03 – Pilotage des politiques des outre-mer | Prévision LFI 2017 |  | 2 131 993 |  |  | 2 131 993 | 2 131 993 |
+| + | Consommation 2017 |  | 2 458 161 | 60 732 | 40 508 | 2 559 401 |  |
+| Total des AE prévues en LFI |  | 148 972 599 | 41 050 543 | 17 050 000 | 1 068 845 023 | 1 275 918 165 | 1 292 318 165 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+30 051 352 |  |  | \+30 051 352 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+13 448 913 |  |  | \+13 448 913 |  |
+| Total des AE ouvertes |  | 148 972 599 | 1 170 445 831 |  |  | 1 319 418 430 |  |
+| Total des AE consommées |  | 146 892 761 | 61 247 344 | 18 987 588 | 1 068 514 347 | 1 295 642 040 |  |
 <!-- /tableau -->
 
 #### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t488 pages=27 -->
+<!-- tableau id=p027-t488 pages=27 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises |  |  |  | 1 030 387 552 | 1 030 387 552 | 1 030 387 552 |
-| + |  | 148 109 |  | 1 032 024 460 | 1 032 172 569 |  |
-| 02 – Aide à l'insertion et à la qualification professionnelle | 148 972 599 | 38 918 550 | 17 592 803 | 41 220 000 | 246 703 952 | 263 103 952 |
-| + | 146 892 761 | 59 009 273 | 24 065 290 | 32 340 117 | 262 307 441 |  |
-| 03 – Pilotage des politiques des outre-mer |  | 2 131 993 |  |  | 2 131 993 | 2 131 993 |
-| + |  | 2 622 543 | 38 608 | 34 508 | 2 695 659 |  |
-| Total des CP prévus en LFI | 148 972 599 | 41 050 543 | 17 592 803 | 1 071 607 552 | 1 279 223 497 | 1 295 623 497 |
-| Ouvertures par voie de FDC et ADP | 0 | \+30 051 352 |  |  | \+30 051 352 |  |
-| Ouvertures / annulations (hors FDC et ADP) | 0 | \+10 700 004 |  |  | \+10 700 004 |  |
-| Total des CP ouverts | 148 972 599 | 1 171 002 254 |  |  | 1 319 974 853 |  |
-| Total des CP consommés | 146 892 761 | 61 779 925 | 24 103 898 | 1 064 399 085 | 1 297 175 669 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | Prévision LFI 2017 |  |  |  | 1 030 387 552 | 1 030 387 552 | 1 030 387 552 |
+| + | Consommation 2017 |  | 148 109 |  | 1 032 024 460 | 1 032 172 569 |  |
+| 02 – Aide à l'insertion et à la qualification professionnelle | Prévision LFI 2017 | 148 972 599 | 38 918 550 | 17 592 803 | 41 220 000 | 246 703 952 | 263 103 952 |
+| + | Consommation 2017 | 146 892 761 | 59 009 273 | 24 065 290 | 32 340 117 | 262 307 441 |  |
+| 03 – Pilotage des politiques des outre-mer | Prévision LFI 2017 |  | 2 131 993 |  |  | 2 131 993 | 2 131 993 |
+| + | Consommation 2017 |  | 2 622 543 | 38 608 | 34 508 | 2 695 659 |  |
+| Total des CP prévus en LFI |  | 148 972 599 | 41 050 543 | 17 592 803 | 1 071 607 552 | 1 279 223 497 | 1 295 623 497 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+30 051 352 |  |  | \+30 051 352 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+10 700 004 |  |  | \+10 700 004 |  |
+| Total des CP ouverts |  | 148 972 599 | 1 171 002 254 |  |  | 1 319 974 853 |  |
+| Total des CP consommés |  | 146 892 761 | 61 779 925 | 24 103 898 | 1 064 399 085 | 1 297 175 669 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -728,36 +728,36 @@ Dans l’objectif d’augmenter la visibilité des compétences obtenues après 
 
 #### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p028-t255 pages=28 -->
+<!-- tableau id=p028-t255 pages=28 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises |  |  |  | 1 111 233 258 | 1 111 233 258 | 1 111 233 258 |
-| + |  | 85 493 |  | 988 293 468 |  | 988 378 961 |
-| 02 – Aide à l'insertion et à la qualification professionnelle | 144 468 089 | 41 201 443 | 17 000 000 | 43 715 124 | 246 384 656 | 260 384 656 |
-| + | 143 453 056 | 60 693 098 | 22 386 807 | 39 349 715 |  | 265 882 676 |
-| 03 – Pilotage des politiques des outre-mer |  | 2 444 763 |  |  | 2 444 763 | 2 444 763 |
-| + |  | 2 704 491 |  | 41 000 |  | 2 745 491 |
-| Total des AE prévues en LFI | 144 468 089 | 43 646 206 | 17 000 000 | 1 154 948 382 | 1 360 062 677 | 1 374 062 677 |
-| Total des AE consommées | 143 453 056 | 63 483 082 | 22 386 807 | 1 027 684 183 |  | 1 257 007 128 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | Prévision LFI 2016 |  |  |  | 1 111 233 258 | 1 111 233 258 | 1 111 233 258 |
+| + | Consommation 2016 |  | 85 493 |  | 988 293 468 |  | 988 378 961 |
+| 02 – Aide à l'insertion et à la qualification professionnelle | Prévision LFI 2016 | 144 468 089 | 41 201 443 | 17 000 000 | 43 715 124 | 246 384 656 | 260 384 656 |
+| + | Consommation 2016 | 143 453 056 | 60 693 098 | 22 386 807 | 39 349 715 |  | 265 882 676 |
+| 03 – Pilotage des politiques des outre-mer | Prévision LFI 2016 |  | 2 444 763 |  |  | 2 444 763 | 2 444 763 |
+| + | Consommation 2016 |  | 2 704 491 |  | 41 000 |  | 2 745 491 |
+| Total des AE prévues en LFI |  | 144 468 089 | 43 646 206 | 17 000 000 | 1 154 948 382 | 1 360 062 677 | 1 374 062 677 |
+| Total des AE consommées |  | 143 453 056 | 63 483 082 | 22 386 807 | 1 027 684 183 |  | 1 257 007 128 |
 <!-- /tableau -->
 
 #### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t444 pages=28 -->
+<!-- tableau id=p028-t444 pages=28 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises |  |  |  | 1 110 953 258 | 1 110 953 258 | 1 110 953 258 |
-| + |  | 50 000 |  | 989 184 114 |  | 989 234 114 |
-| 02 – Aide à l'insertion et à la qualification professionnelle | 144 468 089 | 41 201 443 | 22 572 107 | 38 715 124 | 246 956 763 | 260 956 763 |
-| + | 143 453 056 | 60 037 174 | 20 552 498 | 31 943 249 |  | 255 985 977 |
-| 03 – Pilotage des politiques des outre-mer |  | 2 444 763 |  |  | 2 444 763 | 2 444 763 |
-| + |  | 2 427 385 |  | 41 000 |  | 2 468 385 |
-| Total des CP prévus en LFI | 144 468 089 | 43 646 206 | 22 572 107 | 1 149 668 382 | 1 360 354 784 | 1 374 354 784 |
-| Total des CP consommés | 143 453 056 | 62 514 559 | 20 552 498 | 1 021 168 363 |  | 1 247 688 476 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | Prévision LFI 2016 |  |  |  | 1 110 953 258 | 1 110 953 258 | 1 110 953 258 |
+| + | Consommation 2016 |  | 50 000 |  | 989 184 114 |  | 989 234 114 |
+| 02 – Aide à l'insertion et à la qualification professionnelle | Prévision LFI 2016 | 144 468 089 | 41 201 443 | 22 572 107 | 38 715 124 | 246 956 763 | 260 956 763 |
+| + | Consommation 2016 | 143 453 056 | 60 037 174 | 20 552 498 | 31 943 249 |  | 255 985 977 |
+| 03 – Pilotage des politiques des outre-mer | Prévision LFI 2016 |  | 2 444 763 |  |  | 2 444 763 | 2 444 763 |
+| + | Consommation 2016 |  | 2 427 385 |  | 41 000 |  | 2 468 385 |
+| Total des CP prévus en LFI |  | 144 468 089 | 43 646 206 | 22 572 107 | 1 149 668 382 | 1 360 354 784 | 1 374 354 784 |
+| Total des CP consommés |  | 143 453 056 | 62 514 559 | 20 552 498 | 1 021 168 363 |  | 1 247 688 476 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -928,22 +928,22 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p034-t224 pages=34 -->
+<!-- tableau id=p034-t224 pages=34 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux entreprises |  | 1 027 625 023 | 1 027 625 023 |  | 1 030 387 552 | 1 030 387 552 |
-| + |  | 1 035 087 268 | 1 035 087 268 |  | 1 032 172 569 | 1 032 172 569 |
-| 02 – Aide à l'insertion et à la qualification professionnelle | 148 972 599 | 97 188 550 | 262 561 149 | 148 972 599 | 97 731 353 | 263 103 952 |
-| + | 146 892 761 | 111 102 610 | 257 995 371 | 146 892 761 | 115 414 680 | 262 307 441 |
-| 03 – Pilotage des politiques des outre-mer |  | 2 131 993 | 2 131 993 |  | 2 131 993 | 2 131 993 |
-| + |  | 2 559 401 | 2 559 401 |  | 2 695 659 | 2 695 659 |
-| Total des crédits prévus en LFI | 148 972 599 | 1 126 945 566 | 1 292 318 165 | 148 972 599 | 1 130 250 898 | 1 295 623 497 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+43 500 265 | \+43 500 265 | 0 | \+40 751 356 | \+40 751 356 |
-| Total des crédits ouverts | 148 972 599 | 1 170 445 831 | 1 319 418 430 | 148 972 599 | 1 171 002 254 | 1 319 974 853 |
-| Total des crédits consommés | 146 892 761 | 1 148 749 279 | 1 295 642 040 | 146 892 761 | 1 150 282 908 | 1 297 175 669 |
-| Crédits ouverts - crédits consommés | \+2 079 838 | \+21 696 552 | \+23 776 390 | \+2 079 838 | \+20 719 346 | \+22 799 184 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux entreprises | Prévision LFI |  | 1 027 625 023 | 1 027 625 023 |  | 1 030 387 552 | 1 030 387 552 |
+| + | Consommation |  | 1 035 087 268 | 1 035 087 268 |  | 1 032 172 569 | 1 032 172 569 |
+| 02 – Aide à l'insertion et à la qualification professionnelle | Prévision LFI | 148 972 599 | 97 188 550 | 262 561 149 | 148 972 599 | 97 731 353 | 263 103 952 |
+| + | Consommation | 146 892 761 | 111 102 610 | 257 995 371 | 146 892 761 | 115 414 680 | 262 307 441 |
+| 03 – Pilotage des politiques des outre-mer | Prévision LFI |  | 2 131 993 | 2 131 993 |  | 2 131 993 | 2 131 993 |
+| + | Consommation |  | 2 559 401 | 2 559 401 |  | 2 695 659 | 2 695 659 |
+| Total des crédits prévus en LFI |  | 148 972 599 | 1 126 945 566 | 1 292 318 165 | 148 972 599 | 1 130 250 898 | 1 295 623 497 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+43 500 265 | \+43 500 265 | 0 | \+40 751 356 | \+40 751 356 |
+| Total des crédits ouverts |  | 148 972 599 | 1 170 445 831 | 1 319 418 430 | 148 972 599 | 1 171 002 254 | 1 319 974 853 |
+| Total des crédits consommés |  | 146 892 761 | 1 148 749 279 | 1 295 642 040 | 146 892 761 | 1 150 282 908 | 1 297 175 669 |
+| Crédits ouverts - crédits consommés |  | \+2 079 838 | \+21 696 552 | \+23 776 390 | \+2 079 838 | \+20 719 346 | \+22 799 184 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2377,19 +2377,19 @@ Dans le cadre des contrats d'avenir, qui permettent à certains employeurs de b�
 
 Avertissement
 
-<!-- tableau id=p075-t184 pages=75 unite="(en milliers d’euros)" -->
+<!-- tableau id=p075-t184 pages=75 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Charges de personnel | 9 281 |  |  |  |  |  |  | 9 281 | 9 281 |
-| + | 8 772 |  |  |  |  |  |  | 8 772 | 8 772 |
-| Formation professionnelle |  |  |  | 37 663 | 37 663 |  |  | 37 663 | 37 663 |
-| + |  |  |  | 37 607 | 9 248 |  |  | 37 607 | 9 248 |
-| Frais généraux |  | 8 102 | 8 102 |  |  | 550 | 550 | 8 652 | 8 652 |
-| + |  | 4 769 | 3 866 |  |  | 419 | 326 | 5 188 | 4 192 |
-| Budget initial 2017 | 9 281 | 8 102 | 8 102 | 37 663 | 37 663 | 550 | 550 | 55 596 | 55 596 |
-| Compte financier 2017 (1) | 8 772 | 4 769 | 3 866 | 37 607 | 9 248 | 419 | 326 | 51 567 | 22 212 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Charges de personnel | Budget initial 2017 | 9 281 |  |  |  |  |  |  | 9 281 | 9 281 |
+| + | Compte de résultat 2017 (1) | 8 772 |  |  |  |  |  |  | 8 772 | 8 772 |
+| Formation professionnelle | Budget initial 2017 |  |  |  | 37 663 | 37 663 |  |  | 37 663 | 37 663 |
+| + | Compte de résultat 2017 (1) |  |  |  | 37 607 | 9 248 |  |  | 37 607 | 9 248 |
+| Frais généraux | Budget initial 2017 |  | 8 102 | 8 102 |  |  | 550 | 550 | 8 652 | 8 652 |
+| + | Compte de résultat 2017 (1) |  | 4 769 | 3 866 |  |  | 419 | 326 | 5 188 | 4 192 |
+| Budget initial 2017 |  | 9 281 | 8 102 | 8 102 | 37 663 | 37 663 | 550 | 550 | 55 596 | 55 596 |
+| Compte financier 2017 (1) |  | 8 772 | 4 769 | 3 866 | 37 607 | 9 248 | 419 | 326 | 51 567 | 22 212 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -2712,32 +2712,32 @@ Enfin, pour la troisième année consécutive, en 2017, l’aide à la reconvers
 
 #### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p086-t255 pages=86 -->
+<!-- tableau id=p086-t255 pages=86 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Logement | 0 |  | 246 000 000 | 246 000 000 | 246 000 000 |
-| + | 494 147 |  | 167 716 797 | 168 210 944 |  |
-| 02 – Aménagement du territoire | 85 000 |  | 144 147 023 | 144 232 023 | 144 382 023 |
-| + | 4 595 849 | 455 165 | 107 231 042 | 112 282 056 |  |
-| 03 – Continuité territoriale |  |  | 41 662 353 | 41 662 353 | 41 662 353 |
-| + | 6 462 039 |  | 36 923 471 | 43 385 510 |  |
-| 04 – Sanitaire, social, culture, jeunesse et sports |  |  | 29 975 836 | 29 975 836 | 29 975 836 |
-| + | 181 795 |  | 23 091 943 | 23 273 738 |  |
-| 06 – Collectivités territoriales | 413 101 | 85 648 353 | 214 284 082 | 300 345 536 | 300 345 536 |
-| + | 2 079 437 |  | 295 066 506 | 297 145 943 |  |
-| 07 – Insertion économique et coopération régionales | 85 000 |  | 869 500 | 954 500 | 954 500 |
-| + | 256 833 |  | 253 237 | 510 070 |  |
-| 08 – Fonds exceptionnel d'investissement |  |  | 40 000 000 | 40 000 000 | 40 000 000 |
-| + |  |  | 42 426 857 | 42 426 857 |  |
-| 09 – Appui à l'accès aux financements bancaires |  |  | 45 623 254 | 45 623 254 | 45 623 254 |
-| + | 15 |  | 37 287 132 | 37 287 147 |  |
-| Total des AE prévues en LFI | 583 101 | 85 648 353 | 762 562 048 | 848 793 502 | 848 943 502 |
-| Ouvertures par voie de FDC et ADP | \+805 521 |  |  | \+805 521 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -55 689 438 |  |  | -55 689 438 |  |
-| Total des AE ouvertes | 793 909 585 |  |  | 793 909 585 |  |
-| Total des AE consommées | 14 070 115 | 455 165 | 709 996 985 | 724 522 265 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | Prévision LFI 2017 | 0 |  | 246 000 000 | 246 000 000 | 246 000 000 |
+| + | Consommation 2017 | 494 147 |  | 167 716 797 | 168 210 944 |  |
+| 02 – Aménagement du territoire | Prévision LFI 2017 | 85 000 |  | 144 147 023 | 144 232 023 | 144 382 023 |
+| + | Consommation 2017 | 4 595 849 | 455 165 | 107 231 042 | 112 282 056 |  |
+| 03 – Continuité territoriale | Prévision LFI 2017 |  |  | 41 662 353 | 41 662 353 | 41 662 353 |
+| + | Consommation 2017 | 6 462 039 |  | 36 923 471 | 43 385 510 |  |
+| 04 – Sanitaire, social, culture, jeunesse et sports | Prévision LFI 2017 |  |  | 29 975 836 | 29 975 836 | 29 975 836 |
+| + | Consommation 2017 | 181 795 |  | 23 091 943 | 23 273 738 |  |
+| 06 – Collectivités territoriales | Prévision LFI 2017 | 413 101 | 85 648 353 | 214 284 082 | 300 345 536 | 300 345 536 |
+| + | Consommation 2017 | 2 079 437 |  | 295 066 506 | 297 145 943 |  |
+| 07 – Insertion économique et coopération régionales | Prévision LFI 2017 | 85 000 |  | 869 500 | 954 500 | 954 500 |
+| + | Consommation 2017 | 256 833 |  | 253 237 | 510 070 |  |
+| 08 – Fonds exceptionnel d'investissement | Prévision LFI 2017 |  |  | 40 000 000 | 40 000 000 | 40 000 000 |
+| + | Consommation 2017 |  |  | 42 426 857 | 42 426 857 |  |
+| 09 – Appui à l'accès aux financements bancaires | Prévision LFI 2017 |  |  | 45 623 254 | 45 623 254 | 45 623 254 |
+| + | Consommation 2017 | 15 |  | 37 287 132 | 37 287 147 |  |
+| Total des AE prévues en LFI |  | 583 101 | 85 648 353 | 762 562 048 | 848 793 502 | 848 943 502 |
+| Ouvertures par voie de FDC et ADP |  | \+805 521 |  |  | \+805 521 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -55 689 438 |  |  | -55 689 438 |  |
+| Total des AE ouvertes |  | 793 909 585 |  |  | 793 909 585 |  |
+| Total des AE consommées |  | 14 070 115 | 455 165 | 709 996 985 | 724 522 265 |  |
 <!-- /tableau -->
 
 <!-- p. 87 -->
@@ -2745,32 +2745,32 @@ Enfin, pour la troisième année consécutive, en 2017, l’aide à la reconvers
 
 #### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p087-t256 pages=87 -->
+<!-- tableau id=p087-t256 pages=87 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Logement | 0 |  | 231 750 000 | 231 750 000 | 231 750 000 |
-| + | 637 666 |  | 198 602 472 | 199 240 138 |  |
-| 02 – Aménagement du territoire | 85 000 |  | 163 642 738 | 163 727 738 | 163 877 738 |
-| + | 5 135 004 | 610 530 | 117 410 743 | 123 156 277 |  |
-| 03 – Continuité territoriale |  |  | 41 662 353 | 41 662 353 | 41 662 353 |
-| + | 5 717 008 |  | 37 086 478 | 42 803 486 |  |
-| 04 – Sanitaire, social, culture, jeunesse et sports |  |  | 21 725 836 | 21 725 836 | 21 725 836 |
-| + | 161 453 |  | 24 100 185 | 24 261 638 |  |
-| 06 – Collectivités territoriales | 413 101 | 76 879 900 | 202 567 465 | 279 860 466 | 279 860 466 |
-| + | 2 073 196 |  | 300 676 641 | 302 749 837 |  |
-| 07 – Insertion économique et coopération régionales | 85 000 |  | 869 500 | 954 500 | 954 500 |
-| + | 323 280 |  | 454 743 | 778 023 |  |
-| 08 – Fonds exceptionnel d'investissement |  |  | 34 767 379 | 34 767 379 | 34 767 379 |
-| + |  |  | 25 611 483 | 25 611 483 |  |
-| 09 – Appui à l'accès aux financements bancaires |  |  | 13 230 678 | 13 230 678 | 13 230 678 |
-| + | 15 |  | 13 975 741 | 13 975 756 |  |
-| Total des CP prévus en LFI | 583 101 | 76 879 900 | 710 215 949 | 787 678 950 | 787 828 950 |
-| Ouvertures par voie de FDC et ADP | \+805 521 |  |  | \+805 521 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -53 719 416 |  |  | -53 719 416 |  |
-| Total des CP ouverts | 734 765 055 |  |  | 734 765 055 |  |
-| Total des CP consommés | 14 047 622 | 610 530 | 717 918 486 | 732 576 638 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | Prévision LFI 2017 | 0 |  | 231 750 000 | 231 750 000 | 231 750 000 |
+| + | Consommation 2017 | 637 666 |  | 198 602 472 | 199 240 138 |  |
+| 02 – Aménagement du territoire | Prévision LFI 2017 | 85 000 |  | 163 642 738 | 163 727 738 | 163 877 738 |
+| + | Consommation 2017 | 5 135 004 | 610 530 | 117 410 743 | 123 156 277 |  |
+| 03 – Continuité territoriale | Prévision LFI 2017 |  |  | 41 662 353 | 41 662 353 | 41 662 353 |
+| + | Consommation 2017 | 5 717 008 |  | 37 086 478 | 42 803 486 |  |
+| 04 – Sanitaire, social, culture, jeunesse et sports | Prévision LFI 2017 |  |  | 21 725 836 | 21 725 836 | 21 725 836 |
+| + | Consommation 2017 | 161 453 |  | 24 100 185 | 24 261 638 |  |
+| 06 – Collectivités territoriales | Prévision LFI 2017 | 413 101 | 76 879 900 | 202 567 465 | 279 860 466 | 279 860 466 |
+| + | Consommation 2017 | 2 073 196 |  | 300 676 641 | 302 749 837 |  |
+| 07 – Insertion économique et coopération régionales | Prévision LFI 2017 | 85 000 |  | 869 500 | 954 500 | 954 500 |
+| + | Consommation 2017 | 323 280 |  | 454 743 | 778 023 |  |
+| 08 – Fonds exceptionnel d'investissement | Prévision LFI 2017 |  |  | 34 767 379 | 34 767 379 | 34 767 379 |
+| + | Consommation 2017 |  |  | 25 611 483 | 25 611 483 |  |
+| 09 – Appui à l'accès aux financements bancaires | Prévision LFI 2017 |  |  | 13 230 678 | 13 230 678 | 13 230 678 |
+| + | Consommation 2017 | 15 |  | 13 975 741 | 13 975 756 |  |
+| Total des CP prévus en LFI |  | 583 101 | 76 879 900 | 710 215 949 | 787 678 950 | 787 828 950 |
+| Ouvertures par voie de FDC et ADP |  | \+805 521 |  |  | \+805 521 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -53 719 416 |  |  | -53 719 416 |  |
+| Total des CP ouverts |  | 734 765 055 |  |  | 734 765 055 |  |
+| Total des CP consommés |  | 14 047 622 | 610 530 | 717 918 486 | 732 576 638 |  |
 <!-- /tableau -->
 
 <!-- p. 88 -->
@@ -2780,56 +2780,56 @@ Enfin, pour la troisième année consécutive, en 2017, l’aide à la reconvers
 
 #### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p088-t255 pages=88 -->
+<!-- tableau id=p088-t255 pages=88 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Logement | 900 000 |  | 246 700 000 | 247 600 000 | 247 600 000 |
-| + | 405 690 | -569 | 197 396 809 |  | 197 801 930 |
-| 02 – Aménagement du territoire | 90 000 |  | 143 384 103 | 143 474 103 | 143 624 103 |
-| + | 4 299 237 | 9 292 | 133 839 020 |  | 138 147 549 |
-| 03 – Continuité territoriale |  |  | 41 860 689 | 41 860 689 | 41 860 689 |
-| + | 6 531 577 |  | 32 855 547 |  | 39 387 124 |
-| 04 – Sanitaire, social, culture, jeunesse et sports |  |  | 20 387 136 | 20 387 136 | 20 387 136 |
-| + | 45 718 |  | 21 652 219 |  | 21 697 937 |
-| 06 – Collectivités territoriales | 437 646 |  | 198 340 431 | 198 778 077 | 198 778 077 |
-| + | 338 931 | 12 000 | 184 327 705 |  | 184 678 636 |
-| 07 – Insertion économique et coopération régionales | 90 000 |  | 910 000 | 1 000 000 | 1 000 000 |
-| + | 317 959 |  | 563 596 |  | 881 555 |
-| 08 – Fonds exceptionnel d'investissement |  |  | 40 000 000 | 40 000 000 | 40 000 000 |
-| + |  |  | 39 436 946 |  | 39 436 946 |
-| 09 – Appui à l'accès aux financements bancaires |  |  | 24 581 393 | 24 581 393 | 24 581 393 |
-| + |  |  | 14 710 286 |  | 14 710 286 |
-| Total des AE prévues en LFI | 1 517 646 |  | 716 163 752 | 717 681 398 | 717 831 398 |
-| Total des AE consommées | 11 939 112 | 20 723 | 624 782 128 |  | 636 741 963 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | Prévision LFI 2016 | 900 000 |  | 246 700 000 | 247 600 000 | 247 600 000 |
+| + | Consommation 2016 | 405 690 | -569 | 197 396 809 |  | 197 801 930 |
+| 02 – Aménagement du territoire | Prévision LFI 2016 | 90 000 |  | 143 384 103 | 143 474 103 | 143 624 103 |
+| + | Consommation 2016 | 4 299 237 | 9 292 | 133 839 020 |  | 138 147 549 |
+| 03 – Continuité territoriale | Prévision LFI 2016 |  |  | 41 860 689 | 41 860 689 | 41 860 689 |
+| + | Consommation 2016 | 6 531 577 |  | 32 855 547 |  | 39 387 124 |
+| 04 – Sanitaire, social, culture, jeunesse et sports | Prévision LFI 2016 |  |  | 20 387 136 | 20 387 136 | 20 387 136 |
+| + | Consommation 2016 | 45 718 |  | 21 652 219 |  | 21 697 937 |
+| 06 – Collectivités territoriales | Prévision LFI 2016 | 437 646 |  | 198 340 431 | 198 778 077 | 198 778 077 |
+| + | Consommation 2016 | 338 931 | 12 000 | 184 327 705 |  | 184 678 636 |
+| 07 – Insertion économique et coopération régionales | Prévision LFI 2016 | 90 000 |  | 910 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2016 | 317 959 |  | 563 596 |  | 881 555 |
+| 08 – Fonds exceptionnel d'investissement | Prévision LFI 2016 |  |  | 40 000 000 | 40 000 000 | 40 000 000 |
+| + | Consommation 2016 |  |  | 39 436 946 |  | 39 436 946 |
+| 09 – Appui à l'accès aux financements bancaires | Prévision LFI 2016 |  |  | 24 581 393 | 24 581 393 | 24 581 393 |
+| + | Consommation 2016 |  |  | 14 710 286 |  | 14 710 286 |
+| Total des AE prévues en LFI |  | 1 517 646 |  | 716 163 752 | 717 681 398 | 717 831 398 |
+| Total des AE consommées |  | 11 939 112 | 20 723 | 624 782 128 |  | 636 741 963 |
 <!-- /tableau -->
 
 #### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p088-t542 pages=88 -->
+<!-- tableau id=p088-t542 pages=88 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Logement | 900 000 |  | 233 768 057 | 234 668 057 | 234 668 057 |
-| + | 290 851 | 0 | 216 165 022 |  | 216 455 873 |
-| 02 – Aménagement du territoire | 90 000 |  | 175 275 332 | 175 365 332 | 175 515 332 |
-| + | 4 112 145 | 812 054 | 140 847 902 |  | 145 772 101 |
-| 03 – Continuité territoriale |  |  | 42 648 914 | 42 648 914 | 42 648 914 |
-| + | 6 771 079 |  | 32 973 064 |  | 39 744 143 |
-| 04 – Sanitaire, social, culture, jeunesse et sports |  |  | 20 387 136 | 20 387 136 | 20 387 136 |
-| + | 63 788 |  | 18 759 773 |  | 18 823 561 |
-| 06 – Collectivités territoriales | 437 646 |  | 187 669 399 | 188 107 045 | 188 107 045 |
-| + | 348 295 | 12 000 | 182 489 869 |  | 182 850 164 |
-| 07 – Insertion économique et coopération régionales | 90 000 |  | 910 000 | 1 000 000 | 1 000 000 |
-| + | 247 863 |  | 896 661 |  | 1 144 524 |
-| 08 – Fonds exceptionnel d'investissement |  |  | 27 251 111 | 27 251 111 | 27 251 111 |
-| + |  |  | 29 330 298 |  | 29 330 298 |
-| 09 – Appui à l'accès aux financements bancaires |  |  | 11 681 962 | 11 681 962 | 11 681 962 |
-| + |  |  | 19 317 130 |  | 19 317 130 |
-| Total des CP prévus en LFI | 1 517 646 |  | 699 591 911 | 701 109 557 | 701 259 557 |
-| Total des CP consommés | 11 834 021 | 824 054 | 640 779 719 |  | 653 437 794 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | Prévision LFI 2016 | 900 000 |  | 233 768 057 | 234 668 057 | 234 668 057 |
+| + | Consommation 2016 | 290 851 | 0 | 216 165 022 |  | 216 455 873 |
+| 02 – Aménagement du territoire | Prévision LFI 2016 | 90 000 |  | 175 275 332 | 175 365 332 | 175 515 332 |
+| + | Consommation 2016 | 4 112 145 | 812 054 | 140 847 902 |  | 145 772 101 |
+| 03 – Continuité territoriale | Prévision LFI 2016 |  |  | 42 648 914 | 42 648 914 | 42 648 914 |
+| + | Consommation 2016 | 6 771 079 |  | 32 973 064 |  | 39 744 143 |
+| 04 – Sanitaire, social, culture, jeunesse et sports | Prévision LFI 2016 |  |  | 20 387 136 | 20 387 136 | 20 387 136 |
+| + | Consommation 2016 | 63 788 |  | 18 759 773 |  | 18 823 561 |
+| 06 – Collectivités territoriales | Prévision LFI 2016 | 437 646 |  | 187 669 399 | 188 107 045 | 188 107 045 |
+| + | Consommation 2016 | 348 295 | 12 000 | 182 489 869 |  | 182 850 164 |
+| 07 – Insertion économique et coopération régionales | Prévision LFI 2016 | 90 000 |  | 910 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2016 | 247 863 |  | 896 661 |  | 1 144 524 |
+| 08 – Fonds exceptionnel d'investissement | Prévision LFI 2016 |  |  | 27 251 111 | 27 251 111 | 27 251 111 |
+| + | Consommation 2016 |  |  | 29 330 298 |  | 29 330 298 |
+| 09 – Appui à l'accès aux financements bancaires | Prévision LFI 2016 |  |  | 11 681 962 | 11 681 962 | 11 681 962 |
+| + | Consommation 2016 |  |  | 19 317 130 |  | 19 317 130 |
+| Total des CP prévus en LFI |  | 1 517 646 |  | 699 591 911 | 701 109 557 | 701 259 557 |
+| Total des CP consommés |  | 11 834 021 | 824 054 | 640 779 719 |  | 653 437 794 |
 <!-- /tableau -->
 
 <!-- p. 89 -->
@@ -3023,32 +3023,32 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p095-t224 pages=95 -->
+<!-- tableau id=p095-t224 pages=95 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Logement |  | 246 000 000 | 246 000 000 |  | 231 750 000 | 231 750 000 |
-| + |  | 168 210 944 | 168 210 944 |  | 199 240 138 | 199 240 138 |
-| 02 – Aménagement du territoire |  | 144 232 023 | 144 382 023 |  | 163 727 738 | 163 877 738 |
-| + |  | 112 282 056 | 112 282 056 |  | 123 156 277 | 123 156 277 |
-| 03 – Continuité territoriale |  | 41 662 353 | 41 662 353 |  | 41 662 353 | 41 662 353 |
-| + |  | 43 385 510 | 43 385 510 |  | 42 803 486 | 42 803 486 |
-| 04 – Sanitaire, social, culture, jeunesse et sports |  | 29 975 836 | 29 975 836 |  | 21 725 836 | 21 725 836 |
-| + |  | 23 273 738 | 23 273 738 |  | 24 261 638 | 24 261 638 |
-| 06 – Collectivités territoriales |  | 300 345 536 | 300 345 536 |  | 279 860 466 | 279 860 466 |
-| + |  | 297 145 943 | 297 145 943 |  | 302 749 837 | 302 749 837 |
-| 07 – Insertion économique et coopération régionales |  | 954 500 | 954 500 |  | 954 500 | 954 500 |
-| + |  | 510 070 | 510 070 |  | 778 023 | 778 023 |
-| 08 – Fonds exceptionnel d'investissement |  | 40 000 000 | 40 000 000 |  | 34 767 379 | 34 767 379 |
-| + |  | 42 426 857 | 42 426 857 |  | 25 611 483 | 25 611 483 |
-| 09 – Appui à l'accès aux financements bancaires |  | 45 623 254 | 45 623 254 |  | 13 230 678 | 13 230 678 |
-| + |  | 37 287 147 | 37 287 147 |  | 13 975 756 | 13 975 756 |
-| Total des crédits prévus en LFI |  | 848 793 502 | 848 943 502 |  | 787 678 950 | 787 828 950 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | -54 883 917 | -54 883 917 | 0 | -52 913 895 | -52 913 895 |
-| Total des crédits ouverts | 0 | 793 909 585 | 793 909 585 | 0 | 734 765 055 | 734 765 055 |
-| Total des crédits consommés |  | 724 522 265 | 724 522 265 |  | 732 576 638 | 732 576 638 |
-| Crédits ouverts - crédits consommés | 0 | \+69 387 320 | \+69 387 320 | 0 | \+2 188 417 | \+2 188 417 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Logement | Prévision LFI |  | 246 000 000 | 246 000 000 |  | 231 750 000 | 231 750 000 |
+| + | Consommation |  | 168 210 944 | 168 210 944 |  | 199 240 138 | 199 240 138 |
+| 02 – Aménagement du territoire | Prévision LFI |  | 144 232 023 | 144 382 023 |  | 163 727 738 | 163 877 738 |
+| + | Consommation |  | 112 282 056 | 112 282 056 |  | 123 156 277 | 123 156 277 |
+| 03 – Continuité territoriale | Prévision LFI |  | 41 662 353 | 41 662 353 |  | 41 662 353 | 41 662 353 |
+| + | Consommation |  | 43 385 510 | 43 385 510 |  | 42 803 486 | 42 803 486 |
+| 04 – Sanitaire, social, culture, jeunesse et sports | Prévision LFI |  | 29 975 836 | 29 975 836 |  | 21 725 836 | 21 725 836 |
+| + | Consommation |  | 23 273 738 | 23 273 738 |  | 24 261 638 | 24 261 638 |
+| 06 – Collectivités territoriales | Prévision LFI |  | 300 345 536 | 300 345 536 |  | 279 860 466 | 279 860 466 |
+| + | Consommation |  | 297 145 943 | 297 145 943 |  | 302 749 837 | 302 749 837 |
+| 07 – Insertion économique et coopération régionales | Prévision LFI |  | 954 500 | 954 500 |  | 954 500 | 954 500 |
+| + | Consommation |  | 510 070 | 510 070 |  | 778 023 | 778 023 |
+| 08 – Fonds exceptionnel d'investissement | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 34 767 379 | 34 767 379 |
+| + | Consommation |  | 42 426 857 | 42 426 857 |  | 25 611 483 | 25 611 483 |
+| 09 – Appui à l'accès aux financements bancaires | Prévision LFI |  | 45 623 254 | 45 623 254 |  | 13 230 678 | 13 230 678 |
+| + | Consommation |  | 37 287 147 | 37 287 147 |  | 13 975 756 | 13 975 756 |
+| Total des crédits prévus en LFI |  |  | 848 793 502 | 848 943 502 |  | 787 678 950 | 787 828 950 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -54 883 917 | -54 883 917 | 0 | -52 913 895 | -52 913 895 |
+| Total des crédits ouverts |  | 0 | 793 909 585 | 793 909 585 | 0 | 734 765 055 | 734 765 055 |
+| Total des crédits consommés |  |  | 724 522 265 | 724 522 265 |  | 732 576 638 | 732 576 638 |
+| Crédits ouverts - crédits consommés |  | 0 | \+69 387 320 | \+69 387 320 | 0 | \+2 188 417 | \+2 188 417 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

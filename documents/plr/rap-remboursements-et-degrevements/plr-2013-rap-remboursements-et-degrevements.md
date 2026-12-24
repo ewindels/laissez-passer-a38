@@ -150,28 +150,28 @@ Par ailleurs, l'exécution 2013 s'est soldée pour ce programme par un niveau de
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p010-t242 pages=10 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
-| --- | --- | --- | --- | --- |
-| 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | 75 153 430 000 | 85 240 591 000 | 75 153 430 000 | 85 240 591 000 |
-| + | 79 119 519 639 | 74 542 568 776 | 79 093 009 185 | 74 570 162 439 |
-| › 11 Remboursements et restitutions liés à la mécanique de l’impôt | 59 723 098 000 | 65 050 000 000 | 59 723 098 000 | 65 050 000 000 |
-| + | 61 800 330 942 | 57 862 980 728 | 61 800 655 927 | 57 867 814 413 |
-| › 12 Remboursements et dégrèvements liées à des politiques publiques | 8 634 417 000 | 6 632 540 000 | 8 634 417 000 | 6 632 540 000 |
-| + | 7 591 992 177 | 6 514 773 326 | 7 591 189 965 | 6 514 678 582 |
-| › 13 Remboursements et dégrèvements liés à la gestion des produits de l’Etat | 6 795 915 000 | 13 558 051 000 | 6 795 915 000 | 13 558 051 000 |
-| + | 9 727 196 520 | 10 164 814 722 | 9 701 163 293 | 10 187 669 444 |
-| 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | 10 284 500 000 | 10 922 900 000 | 10 284 500 000 | 10 922 900 000 |
-| + | 11 474 389 268 | 11 635 989 284 | 11 466 018 019 | 11 644 645 618 |
-| › 01 Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la | 5 610 000 000 | 5 979 000 000 | 5 610 000 000 | 5 979 000 000 |
-| + | 6 828 502 306 | 6 868 738 857 | 6 829 144 917 | 6 868 385 435 |
-| › taxe professionnelle |  |  |  |  |
-| › 02 Taxes foncières | 798 500 000 | 856 900 000 | 798 500 000 | 856 900 000 |
-| + | 846 448 722 | 835 560 664 | 838 432 361 | 843 588 880 |
-| › 03 Taxe d’habitation | 3 476 000 000 | 3 697 000 000 | 3 476 000 000 | 3 697 000 000 |
-| + | 3 364 783 506 | 3 486 723 640 | 3 363 607 524 | 3 487 883 549 |
-| › 04 Admission en non valeur d’impôts locaux | 400 000 000 | 390 000 000 | 400 000 000 | 390 000 000 |
-| + | 434 654 734 | 444 966 123 | 434 833 217 | 444 787 754 |
+<!-- tableau id=p010-t242 pages=10 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
+| --- | --- | --- | --- | --- | --- |
+| 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 75 153 430 000 | 85 240 591 000 | 75 153 430 000 | 85 240 591 000 |
+| + | Consommation | 79 119 519 639 | 74 542 568 776 | 79 093 009 185 | 74 570 162 439 |
+| › 11 Remboursements et restitutions liés à la mécanique de l’impôt | Prévision LFI y.c. FDC et ADP | 59 723 098 000 | 65 050 000 000 | 59 723 098 000 | 65 050 000 000 |
+| + | Consommation | 61 800 330 942 | 57 862 980 728 | 61 800 655 927 | 57 867 814 413 |
+| › 12 Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI y.c. FDC et ADP | 8 634 417 000 | 6 632 540 000 | 8 634 417 000 | 6 632 540 000 |
+| + | Consommation | 7 591 992 177 | 6 514 773 326 | 7 591 189 965 | 6 514 678 582 |
+| › 13 Remboursements et dégrèvements liés à la gestion des produits de l’Etat | Prévision LFI y.c. FDC et ADP | 6 795 915 000 | 13 558 051 000 | 6 795 915 000 | 13 558 051 000 |
+| + | Consommation | 9 727 196 520 | 10 164 814 722 | 9 701 163 293 | 10 187 669 444 |
+| 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 10 284 500 000 | 10 922 900 000 | 10 284 500 000 | 10 922 900 000 |
+| + | Consommation | 11 474 389 268 | 11 635 989 284 | 11 466 018 019 | 11 644 645 618 |
+| › 01 Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la | Prévision LFI y.c. FDC et ADP | 5 610 000 000 | 5 979 000 000 | 5 610 000 000 | 5 979 000 000 |
+| + | Consommation | 6 828 502 306 | 6 868 738 857 | 6 829 144 917 | 6 868 385 435 |
+| + taxe professionnelle |  |  |  |  |  |
+| › 02 Taxes foncières | Prévision LFI y.c. FDC et ADP | 798 500 000 | 856 900 000 | 798 500 000 | 856 900 000 |
+| + | Consommation | 846 448 722 | 835 560 664 | 838 432 361 | 843 588 880 |
+| › 03 Taxe d’habitation | Prévision LFI y.c. FDC et ADP | 3 476 000 000 | 3 697 000 000 | 3 476 000 000 | 3 697 000 000 |
+| + | Consommation | 3 364 783 506 | 3 486 723 640 | 3 363 607 524 | 3 487 883 549 |
+| › 04 Admission en non valeur d’impôts locaux | Prévision LFI y.c. FDC et ADP | 400 000 000 | 390 000 000 | 400 000 000 | 390 000 000 |
+| + | Consommation | 434 654 734 | 444 966 123 | 434 833 217 | 444 787 754 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -179,26 +179,26 @@ Par ailleurs, l'exécution 2013 s'est soldée pour ce programme par un niveau de
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p011-t242 pages=11 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
-| --- | --- | --- | --- | --- |
-| 200 / Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | 75 153 430 000 | 85 240 591 000 | 75 153 430 000 | 85 240 591 000 |
-| + | 79 119 519 639 | 74 542 568 776 | 79 093 009 185 | 74 570 162 439 |
-| › Titre 3. Dépenses de fonctionnement | 1 025 164 000 | 3 344 769 000 | 1 025 164 000 | 3 344 769 000 |
-| + | 2 795 538 427 | 3 033 442 758 | 2 776 472 436 | 3 052 093 274 |
-| › Titre 6. Dépenses d’intervention | 74 128 266 000 | 81 895 822 000 | 74 128 266 000 | 81 895 822 000 |
-| + | 76 323 981 212 | 71 509 126 018 | 76 316 536 749 | 71 518 069 165 |
-| 201 / Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | 10 284 500 000 | 10 922 900 000 | 10 284 500 000 | 10 922 900 000 |
-| + | 11 474 389 268 | 11 635 989 284 | 11 466 018 019 | 11 644 645 618 |
-| › Titre 6. Dépenses d’intervention | 10 284 500 000 | 10 922 900 000 | 10 284 500 000 | 10 922 900 000 |
-| + | 11 474 389 268 | 11 635 989 284 | 11 466 018 019 | 11 644 645 618 |
-| Total des crédits prévus | 85 437 930 000 | 96 163 491 000 | 85 437 930 000 | 96 163 491 000 |
-| Total des crédits consommés | 90 593 908 907 | 86 178 558 060 | 90 559 027 204 | 86 214 808 057 |
-| Dont : |  |  |  |  |
-| Titre 3. Dépenses de fonctionnement | 1 025 164 000 | 3 344 769 000 | 1 025 164 000 | 3 344 769 000 |
-| + | 2 795 538 427 | 3 033 442 758 | 2 776 472 436 | 3 052 093 274 |
-| Titre 6. Dépenses d’intervention | 84 412 766 000 | 92 818 722 000 | 84 412 766 000 | 92 818 722 000 |
-| + | 87 798 370 480 | 83 145 115 302 | 87 782 554 768 | 83 162 714 783 |
+<!-- tableau id=p011-t242 pages=11 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
+| --- | --- | --- | --- | --- | --- |
+| 200 / Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 75 153 430 000 | 85 240 591 000 | 75 153 430 000 | 85 240 591 000 |
+| + | Consommation | 79 119 519 639 | 74 542 568 776 | 79 093 009 185 | 74 570 162 439 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 025 164 000 | 3 344 769 000 | 1 025 164 000 | 3 344 769 000 |
+| + | Consommation | 2 795 538 427 | 3 033 442 758 | 2 776 472 436 | 3 052 093 274 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 74 128 266 000 | 81 895 822 000 | 74 128 266 000 | 81 895 822 000 |
+| + | Consommation | 76 323 981 212 | 71 509 126 018 | 76 316 536 749 | 71 518 069 165 |
+| 201 / Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 10 284 500 000 | 10 922 900 000 | 10 284 500 000 | 10 922 900 000 |
+| + | Consommation | 11 474 389 268 | 11 635 989 284 | 11 466 018 019 | 11 644 645 618 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 10 284 500 000 | 10 922 900 000 | 10 284 500 000 | 10 922 900 000 |
+| + | Consommation | 11 474 389 268 | 11 635 989 284 | 11 466 018 019 | 11 644 645 618 |
+| Total des crédits prévus |  | 85 437 930 000 | 96 163 491 000 | 85 437 930 000 | 96 163 491 000 |
+| Total des crédits consommés |  | 90 593 908 907 | 86 178 558 060 | 90 559 027 204 | 86 214 808 057 |
+| Dont : |  |  |  |  |  |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 025 164 000 | 3 344 769 000 | 1 025 164 000 | 3 344 769 000 |
+| + | Consommation | 2 795 538 427 | 3 033 442 758 | 2 776 472 436 | 3 052 093 274 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 84 412 766 000 | 92 818 722 000 | 84 412 766 000 | 92 818 722 000 |
+| + | Consommation | 87 798 370 480 | 83 145 115 302 | 87 782 554 768 | 83 162 714 783 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -749,18 +749,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- p. 29 -->
 <!-- entete-page: PLR 2013 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
-<!-- tableau id=p029-t113 pages=29 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 13-07 Autres remboursements et |  | 1 885 000 000 | 1 885 000 000 |  | 1 885 000 000 | 1 885 000 000 |
-| + dégrèvements liés à la gestion des produits de l’Etat - Admissions en non valeur - Créances liées aux impôts |  | 2 155 751 503 | 2 155 751 503 |  | 2 152 751 279 | 2 152 751 279 |
-| 13-08 Autres remboursements et |  | 996 051 000 | 996 051 000 |  | 996 051 000 | 996 051 000 |
-| + dégrèvements liés à la gestion des produits de l’Etat - Dations en paiement, intérêts moratoires, remises de débets |  | 405 415 959 | 405 415 959 |  | 406 724 999 | 406 724 999 |
-| Total des crédits prévus en LFI |  | 85 240 591 000 | 85 240 591 000 |  | 85 240 591 000 | 85 240 591 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -9 176 066 000 | -9 176 066 000 |  | -9 176 066 000 | -9 176 066 000 |
-| Total des crédits ouverts |  | 76 064 525 000 | 76 064 525 000 |  | 76 064 525 000 | 76 064 525 000 |
-| Total des crédits consommés |  | 74 542 568 776 | 74 542 568 776 |  | 74 570 162 439 | 74 570 162 439 |
-| Crédits ouverts - crédits consommés |  | \+1 521 956 224 | \+1 521 956 224 |  | \+1 494 362 561 | \+1 494 362 561 |
+<!-- tableau id=p029-t113 pages=29 lignes="Prévision LFI|Consommation" -->
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 13-07 Autres remboursements et | Prévision LFI |  | 1 885 000 000 | 1 885 000 000 |  | 1 885 000 000 | 1 885 000 000 |
+| + dégrèvements liés à la gestion des produits de l’Etat - Admissions en non valeur - Créances liées aux impôts | Consommation |  | 2 155 751 503 | 2 155 751 503 |  | 2 152 751 279 | 2 152 751 279 |
+| 13-08 Autres remboursements et | Prévision LFI |  | 996 051 000 | 996 051 000 |  | 996 051 000 | 996 051 000 |
+| + dégrèvements liés à la gestion des produits de l’Etat - Dations en paiement, intérêts moratoires, remises de débets | Consommation |  | 405 415 959 | 405 415 959 |  | 406 724 999 | 406 724 999 |
+| Total des crédits prévus en LFI |  |  | 85 240 591 000 | 85 240 591 000 |  | 85 240 591 000 | 85 240 591 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -9 176 066 000 | -9 176 066 000 |  | -9 176 066 000 | -9 176 066 000 |
+| Total des crédits ouverts |  |  | 76 064 525 000 | 76 064 525 000 |  | 76 064 525 000 | 76 064 525 000 |
+| Total des crédits consommés |  |  | 74 542 568 776 | 74 542 568 776 |  | 74 570 162 439 | 74 570 162 439 |
+| Crédits ouverts - crédits consommés |  |  | \+1 521 956 224 | \+1 521 956 224 |  | \+1 494 362 561 | \+1 494 362 561 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI Les crédits ouverts pour le programme 200 ont été revus à la hausse entre le PLF 2013 et la LFI 2013 à la suite d’amendements parlementaires. La prévision pour 2013 des remboursements et dégrèvements d’impôt sur le revenu liés à des politiques publiques a ainsi été augmentée de 20 M€ (sous-action 200-12-02), les remboursements et dégrèvements de TICPE ont été revus à la hausse de 40 M€ (sous-action 200-12-04), et les dégrèvements prévus de contribution à l’audiovisuel public ont été augmentés de 8 M€ (sous-action 200-12-06).
@@ -1149,52 +1149,48 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p042-t254 pages=42 -->
+<!-- tableau id=p042-t254 pages=42 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |
-| Consommation 2013 |  |  |  |
-| 01 | Taxe professionnelle et contribution économique | 5 979 000 000 | 5 979 000 000 |
-| + |  | 6 868 738 857 |  |
-|  | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |
-| 02 | Taxes foncières | 856 900 000 | 856 900 000 |
-| + |  | 835 560 664 |  |
-| 03 | Taxe d’habitation | 3 697 000 000 | 3 697 000 000 |
-| + |  | 3 486 723 640 |  |
-| 04 | Admission en non valeur d’impôts locaux | 390 000 000 | 390 000 000 |
-| + |  | 444 966 123 |  |
-| Total des crédits prévus en LFI |  | 10 922 900 000 | 10 922 900 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+958 774 000 |  |
-| Total des crédits ouverts |  | 11 881 674 000 |  |
-| Total des crédits consommés |  | 11 635 989 284 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2013 | 5 979 000 000 | 5 979 000 000 |
+| + |  | Consommation 2013 | 6 868 738 857 |  |
+| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |
+| 02 | Taxes foncières | Prévision LFI 2013 | 856 900 000 | 856 900 000 |
+| + |  | Consommation 2013 | 835 560 664 |  |
+| 03 | Taxe d’habitation | Prévision LFI 2013 | 3 697 000 000 | 3 697 000 000 |
+| + |  | Consommation 2013 | 3 486 723 640 |  |
+| 04 | Admission en non valeur d’impôts locaux | Prévision LFI 2013 | 390 000 000 | 390 000 000 |
+| + |  | Consommation 2013 | 444 966 123 |  |
+| Total des crédits prévus en LFI |  |  | 10 922 900 000 | 10 922 900 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+958 774 000 |  |
+| Total des crédits ouverts |  |  | 11 881 674 000 |  |
+| Total des crédits consommés |  |  | 11 635 989 284 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p042-t538 pages=42 -->
+<!-- tableau id=p042-t538 pages=42 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |
-| Consommation 2013 |  |  |  |
-| 01 | Taxe professionnelle et contribution économique | 5 979 000 000 | 5 979 000 000 |
-| + |  | 6 868 385 435 |  |
-|  | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |
-| 02 | Taxes foncières | 856 900 000 | 856 900 000 |
-| + |  | 843 588 880 |  |
-| 03 | Taxe d’habitation | 3 697 000 000 | 3 697 000 000 |
-| + |  | 3 487 883 549 |  |
-| 04 | Admission en non valeur d’impôts locaux | 390 000 000 | 390 000 000 |
-| + |  | 444 787 754 |  |
-| Total des CP prévus en LFI |  | 10 922 900 000 | 10 922 900 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+958 774 000 |  |
-| Total des CP ouverts |  | 11 881 674 000 |  |
-| Total des CP consommés |  | 11 644 645 618 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2013 | 5 979 000 000 | 5 979 000 000 |
+| + |  | Consommation 2013 | 6 868 385 435 |  |
+| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |
+| 02 | Taxes foncières | Prévision LFI 2013 | 856 900 000 | 856 900 000 |
+| + |  | Consommation 2013 | 843 588 880 |  |
+| 03 | Taxe d’habitation | Prévision LFI 2013 | 3 697 000 000 | 3 697 000 000 |
+| + |  | Consommation 2013 | 3 487 883 549 |  |
+| 04 | Admission en non valeur d’impôts locaux | Prévision LFI 2013 | 390 000 000 | 390 000 000 |
+| + |  | Consommation 2013 | 444 787 754 |  |
+| Total des CP prévus en LFI |  |  | 10 922 900 000 | 10 922 900 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+958 774 000 |  |
+| Total des CP ouverts |  |  | 11 881 674 000 |  |
+| Total des CP consommés |  |  | 11 644 645 618 |  |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -1204,46 +1200,42 @@ Cet indicateur couvre plus de 25 % du contentieux traité par les services locau
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p043-t255 pages=43 -->
+<!-- tableau id=p043-t255 pages=43 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Taxe professionnelle et contribution économique | 5 610 000 000 | 5 610 000 000 |
-| + |  | 6 828 502 306 | 6 828 502 306 |
-|  | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |
-| 02 | Taxes foncières | 798 500 000 | 798 500 000 |
-| + |  | 846 448 722 | 846 448 722 |
-| 03 | Taxe d’habitation | 3 476 000 000 | 3 476 000 000 |
-| + |  | 3 364 783 506 | 3 364 783 506 |
-| 04 | Admission en non valeur d’impôts locaux | 400 000 000 | 400 000 000 |
-| + |  | 434 654 734 | 434 654 734 |
-| Total des AE prévues en LFI |  | 10 284 500 000 | 10 284 500 000 |
-| Total des AE consommées |  | 11 474 389 268 | 11 474 389 268 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
+| + |  | Consommation 2012 | 6 828 502 306 | 6 828 502 306 |
+| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |
+| 02 | Taxes foncières | Prévision LFI 2012 | 798 500 000 | 798 500 000 |
+| + |  | Consommation 2012 | 846 448 722 | 846 448 722 |
+| 03 | Taxe d’habitation | Prévision LFI 2012 | 3 476 000 000 | 3 476 000 000 |
+| + |  | Consommation 2012 | 3 364 783 506 | 3 364 783 506 |
+| 04 | Admission en non valeur d’impôts locaux | Prévision LFI 2012 | 400 000 000 | 400 000 000 |
+| + |  | Consommation 2012 | 434 654 734 | 434 654 734 |
+| Total des AE prévues en LFI |  |  | 10 284 500 000 | 10 284 500 000 |
+| Total des AE consommées |  |  | 11 474 389 268 | 11 474 389 268 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p043-t494 pages=43 -->
+<!-- tableau id=p043-t494 pages=43 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |
-| Consommation 2012 |  |  |  |
-| 01 | Taxe professionnelle et contribution économique | 5 610 000 000 | 5 610 000 000 |
-| + |  | 6 829 144 917 | 6 829 144 917 |
-|  | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |
-| 02 | Taxes foncières | 798 500 000 | 798 500 000 |
-| + |  | 838 432 361 | 838 432 361 |
-| 03 | Taxe d’habitation | 3 476 000 000 | 3 476 000 000 |
-| + |  | 3 363 607 524 | 3 363 607 524 |
-| 04 | Admission en non valeur d’impôts locaux | 400 000 000 | 400 000 000 |
-| + |  | 434 833 217 | 434 833 217 |
-| Total des CP prévus en LFI |  | 10 284 500 000 | 10 284 500 000 |
-| Total des CP consommés |  | 11 466 018 019 | 11 466 018 019 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Taxe professionnelle et contribution économique | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
+| + |  | Consommation 2012 | 6 829 144 917 | 6 829 144 917 |
+| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |
+| 02 | Taxes foncières | Prévision LFI 2012 | 798 500 000 | 798 500 000 |
+| + |  | Consommation 2012 | 838 432 361 | 838 432 361 |
+| 03 | Taxe d’habitation | Prévision LFI 2012 | 3 476 000 000 | 3 476 000 000 |
+| + |  | Consommation 2012 | 3 363 607 524 | 3 363 607 524 |
+| 04 | Admission en non valeur d’impôts locaux | Prévision LFI 2012 | 400 000 000 | 400 000 000 |
+| + |  | Consommation 2012 | 434 833 217 | 434 833 217 |
+| Total des CP prévus en LFI |  |  | 10 284 500 000 | 10 284 500 000 |
+| Total des CP consommés |  |  | 11 466 018 019 | 11 466 018 019 |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -1299,25 +1291,25 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p046-t221 pages=46 -->
+<!-- tableau id=p046-t221 pages=46 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle et contribution économique |  | 5 979 000 000 | 5 979 000 000 |  | 5 979 000 000 | 5 979 000 000 |
-| + |  |  | 6 868 738 857 | 6 868 738 857 |  | 6 868 385 435 | 6 868 385 435 |
-|  | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |
-| 02 | Taxes foncières |  | 856 900 000 | 856 900 000 |  | 856 900 000 | 856 900 000 |
-| + |  |  | 835 560 664 | 835 560 664 |  | 843 588 880 | 843 588 880 |
-| 03 | Taxe d’habitation |  | 3 697 000 000 | 3 697 000 000 |  | 3 697 000 000 | 3 697 000 000 |
-| + |  |  | 3 486 723 640 | 3 486 723 640 |  | 3 487 883 549 | 3 487 883 549 |
-| 04 | Admission en non valeur d’impôts locaux |  | 390 000 000 | 390 000 000 |  | 390 000 000 | 390 000 000 |
-| + |  |  | 444 966 123 | 444 966 123 |  | 444 787 754 | 444 787 754 |
-| Total des crédits prévus en LFI |  |  | 10 922 900 000 | 10 922 900 000 |  | 10 922 900 000 | 10 922 900 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+958 774 000 | \+958 774 000 |  | \+958 774 000 | \+958 774 000 |
-| Total des crédits ouverts |  |  | 11 881 674 000 | 11 881 674 000 |  | 11 881 674 000 | 11 881 674 000 |
-| Total des crédits consommés |  |  | 11 635 989 284 | 11 635 989 284 |  | 11 644 645 618 | 11 644 645 618 |
-| Crédits ouverts - crédits consommés |  |  | \+245 684 716 | \+245 684 716 |  | \+237 028 382 | \+237 028 382 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Taxe professionnelle et contribution économique | Prévision LFI |  | 5 979 000 000 | 5 979 000 000 |  | 5 979 000 000 | 5 979 000 000 |
+| + |  | Consommation |  | 6 868 738 857 | 6 868 738 857 |  | 6 868 385 435 | 6 868 385 435 |
+| + | territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |  |
+| 02 | Taxes foncières | Prévision LFI |  | 856 900 000 | 856 900 000 |  | 856 900 000 | 856 900 000 |
+| + |  | Consommation |  | 835 560 664 | 835 560 664 |  | 843 588 880 | 843 588 880 |
+| 03 | Taxe d’habitation | Prévision LFI |  | 3 697 000 000 | 3 697 000 000 |  | 3 697 000 000 | 3 697 000 000 |
+| + |  | Consommation |  | 3 486 723 640 | 3 486 723 640 |  | 3 487 883 549 | 3 487 883 549 |
+| 04 | Admission en non valeur d’impôts locaux | Prévision LFI |  | 390 000 000 | 390 000 000 |  | 390 000 000 | 390 000 000 |
+| + |  | Consommation |  | 444 966 123 | 444 966 123 |  | 444 787 754 | 444 787 754 |
+| Total des crédits prévus en LFI |  |  |  | 10 922 900 000 | 10 922 900 000 |  | 10 922 900 000 | 10 922 900 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+958 774 000 | \+958 774 000 |  | \+958 774 000 | \+958 774 000 |
+| Total des crédits ouverts |  |  |  | 11 881 674 000 | 11 881 674 000 |  | 11 881 674 000 | 11 881 674 000 |
+| Total des crédits consommés |  |  |  | 11 635 989 284 | 11 635 989 284 |  | 11 644 645 618 | 11 644 645 618 |
+| Crédits ouverts - crédits consommés |  |  |  | \+245 684 716 | \+245 684 716 |  | \+237 028 382 | \+237 028 382 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI Les crédits ouverts pour le programme 201 ont été revus à la hausse de 64 M€ entre le PLF 2013 et la LFI 2013 à la suite d’amendements parlementaires, cette hausse ayant porté sur l’action 201-01 uniquement.

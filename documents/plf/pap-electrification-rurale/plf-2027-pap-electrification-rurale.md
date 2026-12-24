@@ -174,18 +174,18 @@ L’objectif pour 2026 était fixé à 0,85 année mais paraît déjà délicat 
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t239 pages=11 -->
-| Section / Programme 2027 2028 2029 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 793 - Électrification rurale |  | 355 300 000 | 355 300 000 |  |
-| + |  | 355 300 000 | 355 300 000 |  |
-| + |  | 355 300 000 | 355 300 000 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou |  | 3 000 000 | 3 000 000 |  |
-| + |  | 3 000 000 | 3 000 000 |  |
-| + de production de proximité dans les zones non interconnectées |  | 3 000 000 | 3 000 000 |  |
-| Total | 391 460 589 | 358 300 000 | 358 300 000 | \+33 160 589 |
-| + | 398 311 149 | 358 300 000 | 358 300 000 | \+40 011 149 |
-| + | 405 281 594 | 358 300 000 | 358 300 000 | \+46 981 594 |
+<!-- tableau id=p011-t239 pages=11 lignes=2027|2028|2029 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 793 - Électrification rurale | 2027 |  | 355 300 000 | 355 300 000 |  |
+| + | 2028 |  | 355 300 000 | 355 300 000 |  |
+| + | 2029 |  | 355 300 000 | 355 300 000 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou | 2027 |  | 3 000 000 | 3 000 000 |  |
+| + | 2028 |  | 3 000 000 | 3 000 000 |  |
+| + de production de proximité dans les zones non interconnectées | 2029 |  | 3 000 000 | 3 000 000 |  |
+| Total | 2027 | 391 460 589 | 358 300 000 | 358 300 000 | \+33 160 589 |
+| + | 2028 | 398 311 149 | 358 300 000 | 358 300 000 | \+40 011 149 |
+| + | 2029 | 405 281 594 | 358 300 000 | 358 300 000 | \+46 981 594 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -216,40 +216,40 @@ Compte tenu des prévisions d’inflation, le niveau des recettes anticipées du
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p013-t262 pages=13 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 355 300 000 |  |  | 355 300 000 |  |  |
-| + | 355 300 000 |  |  | 355 300 000 |  |  |
-| 03 – Renforcement des réseaux | 179 400 000 |  |  | 179 400 000 |  |  |
-| + | 187 600 000 | \+4,57 % |  | 187 600 000 | \+4,57 % |  |
-| 04 – Extension des réseaux | 32 000 000 |  |  | 32 000 000 |  |  |
-| + | 30 000 000 | -6,25 % |  | 30 000 000 | -6,25 % |  |
-| 05 – Enfouissement et pose en façade | 42 000 000 |  |  | 42 000 000 |  |  |
-| + | 45 000 000 | \+7,14 % |  | 45 000 000 | \+7,14 % |  |
-| 08 – Fonctionnement | 700 000 |  |  | 700 000 |  |  |
-| + | 700 000 |  |  | 700 000 |  |  |
-| 09 – Déclaration d'utilité publique (Très haute tension) | 200 000 |  |  | 200 000 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 10 – Intempéries | 11 000 000 |  |  | 11 000 000 |  |  |
-| + | 30 000 000 | \+172,73 % |  | 30 000 000 | \+172,73 % |  |
-| 11 – Sécurisation de fils nus | 90 000 000 |  |  | 90 000 000 |  |  |
-| + | 62 000 000 | -31,11 % |  | 62 000 000 | -31,11 % |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |
-| 02 – Sites isolés | 500 000 |  |  | 500 000 |  |  |
-| + | 400 000 | -20,00 % |  | 400 000 | -20,00 % |  |
-| 03 – Installations de proximité en zone non interconnectée | 500 000 |  |  | 500 000 |  |  |
-| + | 1 100 000 | \+120,00 % |  | 1 100 000 | \+120,00 % |  |
-| 04 – Maîtrise de la demande d'énergie | 500 000 |  |  | 500 000 |  |  |
-| + | 200 000 | -60,00 % |  | 200 000 | -60,00 % |  |
-| 07 – Transition énergétique | 1 000 000 |  |  | 1 000 000 |  |  |
-| + | 1 000 000 |  |  | 1 000 000 |  |  |
-| 08 – Appel à projets innovants | 500 000 |  |  | 500 000 |  |  |
-| + | 300 000 | -40,00 % |  | 300 000 | -40,00 % |  |
-| Totaux | 358 300 000 |  |  | 358 300 000 |  |  |
-| + | 358 300 000 |  |  | 358 300 000 |  |  |
+<!-- tableau id=p013-t262 pages=13 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | LFI 2026 | 355 300 000 |  |  | 355 300 000 |  |  |
+| + | PLF 2027 | 355 300 000 |  |  | 355 300 000 |  |  |
+| 03 – Renforcement des réseaux | LFI 2026 | 179 400 000 |  |  | 179 400 000 |  |  |
+| + | PLF 2027 | 187 600 000 | \+4,57 % |  | 187 600 000 | \+4,57 % |  |
+| 04 – Extension des réseaux | LFI 2026 | 32 000 000 |  |  | 32 000 000 |  |  |
+| + | PLF 2027 | 30 000 000 | -6,25 % |  | 30 000 000 | -6,25 % |  |
+| 05 – Enfouissement et pose en façade | LFI 2026 | 42 000 000 |  |  | 42 000 000 |  |  |
+| + | PLF 2027 | 45 000 000 | \+7,14 % |  | 45 000 000 | \+7,14 % |  |
+| 08 – Fonctionnement | LFI 2026 | 700 000 |  |  | 700 000 |  |  |
+| + | PLF 2027 | 700 000 |  |  | 700 000 |  |  |
+| 09 – Déclaration d'utilité publique (Très haute tension) | LFI 2026 | 200 000 |  |  | 200 000 |  |  |
+| + | PLF 2027 |  | -100,00 % |  |  | -100,00 % |  |
+| 10 – Intempéries | LFI 2026 | 11 000 000 |  |  | 11 000 000 |  |  |
+| + | PLF 2027 | 30 000 000 | \+172,73 % |  | 30 000 000 | \+172,73 % |  |
+| 11 – Sécurisation de fils nus | LFI 2026 | 90 000 000 |  |  | 90 000 000 |  |  |
+| + | PLF 2027 | 62 000 000 | -31,11 % |  | 62 000 000 | -31,11 % |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | PLF 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |  |
+| 02 – Sites isolés | LFI 2026 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2027 | 400 000 | -20,00 % |  | 400 000 | -20,00 % |  |
+| 03 – Installations de proximité en zone non interconnectée | LFI 2026 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2027 | 1 100 000 | \+120,00 % |  | 1 100 000 | \+120,00 % |  |
+| 04 – Maîtrise de la demande d'énergie | LFI 2026 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2027 | 200 000 | -60,00 % |  | 200 000 | -60,00 % |  |
+| 07 – Transition énergétique | LFI 2026 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | PLF 2027 | 1 000 000 |  |  | 1 000 000 |  |  |
+| 08 – Appel à projets innovants | LFI 2026 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2027 | 300 000 | -40,00 % |  | 300 000 | -40,00 % |  |
+| Totaux | LFI 2026 | 358 300 000 |  |  | 358 300 000 |  |  |
+| + | PLF 2027 | 358 300 000 |  |  | 358 300 000 |  |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -257,33 +257,33 @@ Compte tenu des prévisions d’inflation, le niveau des recettes anticipées du
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p014-t169 pages=14 -->
-| Programme / Titre LFI 2026 PLF 2027 Prévision indicative 2028 Prévision indicative 2029 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 355 300 000 |  |  | 355 300 000 |  |  |
-| + | 355 300 000 |  |  | 355 300 000 |  |  |
-| + | 355 300 000 |  |  | 355 300 000 |  |  |
-| + | 355 300 000 |  |  | 355 300 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 700 000 |  |  | 700 000 |  |  |
-| + | 700 000 |  |  | 700 000 |  |  |
-| + | 700 000 |  |  | 700 000 |  |  |
-| + | 700 000 |  |  | 700 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 354 600 000 |  |  | 354 600 000 |  |  |
-| + | 354 600 000 |  |  | 354 600 000 |  |  |
-| + | 354 600 000 |  |  | 354 600 000 |  |  |
-| + | 354 600 000 |  |  | 354 600 000 |  |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| Totaux | 358 300 000 |  |  | 358 300 000 |  |  |
-| + | 358 300 000 |  |  | 358 300 000 |  |  |
-| + | 358 300 000 |  |  | 358 300 000 |  |  |
-| + | 358 300 000 |  |  | 358 300 000 |  |  |
+<!-- tableau id=p014-t169 pages=14 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | LFI 2026 | 355 300 000 |  |  | 355 300 000 |  |  |
+| + | PLF 2027 | 355 300 000 |  |  | 355 300 000 |  |  |
+| + | Prévision indicative 2028 | 355 300 000 |  |  | 355 300 000 |  |  |
+| + | Prévision indicative 2029 | 355 300 000 |  |  | 355 300 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 700 000 |  |  | 700 000 |  |  |
+| + | PLF 2027 | 700 000 |  |  | 700 000 |  |  |
+| + | Prévision indicative 2028 | 700 000 |  |  | 700 000 |  |  |
+| + | Prévision indicative 2029 | 700 000 |  |  | 700 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 354 600 000 |  |  | 354 600 000 |  |  |
+| + | PLF 2027 | 354 600 000 |  |  | 354 600 000 |  |  |
+| + | Prévision indicative 2028 | 354 600 000 |  |  | 354 600 000 |  |  |
+| + | Prévision indicative 2029 | 354 600 000 |  |  | 354 600 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | PLF 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision indicative 2028 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | Prévision indicative 2029 | 3 000 000 |  |  | 3 000 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | PLF 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | Prévision indicative 2028 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | Prévision indicative 2029 | 3 000 000 |  |  | 3 000 000 |  |  |
+| Totaux | LFI 2026 | 358 300 000 |  |  | 358 300 000 |  |  |
+| + | PLF 2027 | 358 300 000 |  |  | 358 300 000 |  |  |
+| + | Prévision indicative 2028 | 358 300 000 |  |  | 358 300 000 |  |  |
+| + | Prévision indicative 2029 | 358 300 000 |  |  | 358 300 000 |  |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -422,52 +422,52 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p022-t267 pages=22 -->
+<!-- tableau id=p022-t267 pages=22 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux | 0 | 179 400 000 | 179 400 000 | 0 |
-| + | 0 | 187 600 000 | 187 600 000 | 0 |
-| 04 – Extension des réseaux | 0 | 32 000 000 | 32 000 000 | 0 |
-| + | 0 | 30 000 000 | 30 000 000 | 0 |
-| 05 – Enfouissement et pose en façade | 0 | 42 000 000 | 42 000 000 | 0 |
-| + | 0 | 45 000 000 | 45 000 000 | 0 |
-| 08 – Fonctionnement | 700 000 | 0 | 700 000 | 0 |
-| + | 700 000 | 0 | 700 000 | 0 |
-| 09 – Déclaration d'utilité publique (Très haute tension) | 0 | 200 000 | 200 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 10 – Intempéries | 0 | 11 000 000 | 11 000 000 | 0 |
-| + | 0 | 30 000 000 | 30 000 000 | 0 |
-| 11 – Sécurisation de fils nus | 0 | 90 000 000 | 90 000 000 | 0 |
-| + | 0 | 62 000 000 | 62 000 000 | 0 |
-| Totaux | 700 000 | 354 600 000 | 355 300 000 | 0 |
-| + | 700 000 | 354 600 000 | 355 300 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | LFI 2026 | 0 | 179 400 000 | 179 400 000 | 0 |
+| + | PLF 2027 | 0 | 187 600 000 | 187 600 000 | 0 |
+| 04 – Extension des réseaux | LFI 2026 | 0 | 32 000 000 | 32 000 000 | 0 |
+| + | PLF 2027 | 0 | 30 000 000 | 30 000 000 | 0 |
+| 05 – Enfouissement et pose en façade | LFI 2026 | 0 | 42 000 000 | 42 000 000 | 0 |
+| + | PLF 2027 | 0 | 45 000 000 | 45 000 000 | 0 |
+| 08 – Fonctionnement | LFI 2026 | 700 000 | 0 | 700 000 | 0 |
+| + | PLF 2027 | 700 000 | 0 | 700 000 | 0 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | LFI 2026 | 0 | 200 000 | 200 000 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
+| 10 – Intempéries | LFI 2026 | 0 | 11 000 000 | 11 000 000 | 0 |
+| + | PLF 2027 | 0 | 30 000 000 | 30 000 000 | 0 |
+| 11 – Sécurisation de fils nus | LFI 2026 | 0 | 90 000 000 | 90 000 000 | 0 |
+| + | PLF 2027 | 0 | 62 000 000 | 62 000 000 | 0 |
+| Totaux | LFI 2026 | 700 000 | 354 600 000 | 355 300 000 | 0 |
+| + | PLF 2027 | 700 000 | 354 600 000 | 355 300 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p022-t528 pages=22 -->
+<!-- tableau id=p022-t528 pages=22 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux | 0 | 179 400 000 | 179 400 000 | 0 |
-| + | 0 | 187 600 000 | 187 600 000 | 0 |
-| 04 – Extension des réseaux | 0 | 32 000 000 | 32 000 000 | 0 |
-| + | 0 | 30 000 000 | 30 000 000 | 0 |
-| 05 – Enfouissement et pose en façade | 0 | 42 000 000 | 42 000 000 | 0 |
-| + | 0 | 45 000 000 | 45 000 000 | 0 |
-| 08 – Fonctionnement | 700 000 | 0 | 700 000 | 0 |
-| + | 700 000 | 0 | 700 000 | 0 |
-| 09 – Déclaration d'utilité publique (Très haute tension) | 0 | 200 000 | 200 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 10 – Intempéries | 0 | 11 000 000 | 11 000 000 | 0 |
-| + | 0 | 30 000 000 | 30 000 000 | 0 |
-| 11 – Sécurisation de fils nus | 0 | 90 000 000 | 90 000 000 | 0 |
-| + | 0 | 62 000 000 | 62 000 000 | 0 |
-| Totaux | 700 000 | 354 600 000 | 355 300 000 | 0 |
-| + | 700 000 | 354 600 000 | 355 300 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | LFI 2026 | 0 | 179 400 000 | 179 400 000 | 0 |
+| + | PLF 2027 | 0 | 187 600 000 | 187 600 000 | 0 |
+| 04 – Extension des réseaux | LFI 2026 | 0 | 32 000 000 | 32 000 000 | 0 |
+| + | PLF 2027 | 0 | 30 000 000 | 30 000 000 | 0 |
+| 05 – Enfouissement et pose en façade | LFI 2026 | 0 | 42 000 000 | 42 000 000 | 0 |
+| + | PLF 2027 | 0 | 45 000 000 | 45 000 000 | 0 |
+| 08 – Fonctionnement | LFI 2026 | 700 000 | 0 | 700 000 | 0 |
+| + | PLF 2027 | 700 000 | 0 | 700 000 | 0 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | LFI 2026 | 0 | 200 000 | 200 000 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
+| 10 – Intempéries | LFI 2026 | 0 | 11 000 000 | 11 000 000 | 0 |
+| + | PLF 2027 | 0 | 30 000 000 | 30 000 000 | 0 |
+| 11 – Sécurisation de fils nus | LFI 2026 | 0 | 90 000 000 | 90 000 000 | 0 |
+| + | PLF 2027 | 0 | 62 000 000 | 62 000 000 | 0 |
+| Totaux | LFI 2026 | 700 000 | 354 600 000 | 355 300 000 | 0 |
+| + | PLF 2027 | 700 000 | 354 600 000 | 355 300 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -475,42 +475,42 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p023-t236 pages=23 -->
+<!-- tableau id=p023-t236 pages=23 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre LFI 2026 PLF 2027 Prévision indicative 2028 Prévision indicative 2029 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 700 000 |  | 700 000 |  |
-| + | 700 000 |  | 700 000 |  |
-| + | 700 000 |  | 700 000 |  |
-| + | 700 000 |  | 700 000 |  |
-| 6 - Dépenses d’intervention | 354 600 000 |  | 354 600 000 |  |
-| + | 354 600 000 |  | 354 600 000 |  |
-| + | 354 600 000 |  | 354 600 000 |  |
-| + | 354 600 000 |  | 354 600 000 |  |
-| Totaux | 355 300 000 |  | 355 300 000 |  |
-| + | 355 300 000 |  | 355 300 000 |  |
-| + | 355 300 000 |  | 355 300 000 |  |
-| + | 355 300 000 |  | 355 300 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 700 000 |  | 700 000 |  |
+| + | PLF 2027 | 700 000 |  | 700 000 |  |
+| + | Prévision indicative 2028 | 700 000 |  | 700 000 |  |
+| + | Prévision indicative 2029 | 700 000 |  | 700 000 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 354 600 000 |  | 354 600 000 |  |
+| + | PLF 2027 | 354 600 000 |  | 354 600 000 |  |
+| + | Prévision indicative 2028 | 354 600 000 |  | 354 600 000 |  |
+| + | Prévision indicative 2029 | 354 600 000 |  | 354 600 000 |  |
+| Totaux | LFI 2026 | 355 300 000 |  | 355 300 000 |  |
+| + | PLF 2027 | 355 300 000 |  | 355 300 000 |  |
+| + | Prévision indicative 2028 | 355 300 000 |  | 355 300 000 |  |
+| + | Prévision indicative 2029 | 355 300 000 |  | 355 300 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p023-t549 pages=23 -->
+<!-- tableau id=p023-t549 pages=23 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 700 000 | 0 | 700 000 | 0 |
-| + | 700 000 | 0 | 700 000 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 700 000 | 0 | 700 000 | 0 |
-| + | 700 000 | 0 | 700 000 | 0 |
-| › 6 – Dépenses d’intervention | 354 600 000 | 0 | 354 600 000 | 0 |
-| + | 354 600 000 | 0 | 354 600 000 | 0 |
-| 63 – Transferts aux collectivités territoriales | 354 600 000 | 0 | 354 600 000 | 0 |
-| + | 354 600 000 | 0 | 354 600 000 | 0 |
-| Totaux | 355 300 000 | 0 | 355 300 000 | 0 |
-| + | 355 300 000 | 0 | 355 300 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 700 000 | 0 | 700 000 | 0 |
+| + | PLF 2027 | 700 000 | 0 | 700 000 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 700 000 | 0 | 700 000 | 0 |
+| + | PLF 2027 | 700 000 | 0 | 700 000 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2026 | 354 600 000 | 0 | 354 600 000 | 0 |
+| + | PLF 2027 | 354 600 000 | 0 | 354 600 000 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 354 600 000 | 0 | 354 600 000 | 0 |
+| + | PLF 2027 | 354 600 000 | 0 | 354 600 000 | 0 |
+| Totaux | LFI 2026 | 355 300 000 | 0 | 355 300 000 | 0 |
+| + | PLF 2027 | 355 300 000 | 0 | 355 300 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -790,44 +790,44 @@ Le bien-fondé des opérations à financer fait l’objet d’un examen au cas p
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t267 pages=35 -->
+<!-- tableau id=p035-t267 pages=35 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Sites isolés | 500 000 | 0 |
-| + | 400 000 | 0 |
-| 03 – Installations de proximité en zone non interconnectée | 500 000 | 0 |
-| + | 1 100 000 | 0 |
-| 04 – Maîtrise de la demande d'énergie | 500 000 | 0 |
-| + | 200 000 | 0 |
-| 07 – Transition énergétique | 1 000 000 | 0 |
-| + | 1 000 000 | 0 |
-| 08 – Appel à projets innovants | 500 000 | 0 |
-| + | 300 000 | 0 |
-| Totaux | 3 000 000 | 0 |
-| + | 3 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Sites isolés | LFI 2026 | 500 000 | 0 |
+| + | PLF 2027 | 400 000 | 0 |
+| 03 – Installations de proximité en zone non interconnectée | LFI 2026 | 500 000 | 0 |
+| + | PLF 2027 | 1 100 000 | 0 |
+| 04 – Maîtrise de la demande d'énergie | LFI 2026 | 500 000 | 0 |
+| + | PLF 2027 | 200 000 | 0 |
+| 07 – Transition énergétique | LFI 2026 | 1 000 000 | 0 |
+| + | PLF 2027 | 1 000 000 | 0 |
+| 08 – Appel à projets innovants | LFI 2026 | 500 000 | 0 |
+| + | PLF 2027 | 300 000 | 0 |
+| Totaux | LFI 2026 | 3 000 000 | 0 |
+| + | PLF 2027 | 3 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p035-t485 pages=35 -->
+<!-- tableau id=p035-t485 pages=35 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Sites isolés | 500 000 | 0 |
-| + | 400 000 | 0 |
-| 03 – Installations de proximité en zone non interconnectée | 500 000 | 0 |
-| + | 1 100 000 | 0 |
-| 04 – Maîtrise de la demande d'énergie | 500 000 | 0 |
-| + | 200 000 | 0 |
-| 07 – Transition énergétique | 1 000 000 | 0 |
-| + | 1 000 000 | 0 |
-| 08 – Appel à projets innovants | 500 000 | 0 |
-| + | 300 000 | 0 |
-| Totaux | 3 000 000 | 0 |
-| + | 3 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Sites isolés | LFI 2026 | 500 000 | 0 |
+| + | PLF 2027 | 400 000 | 0 |
+| 03 – Installations de proximité en zone non interconnectée | LFI 2026 | 500 000 | 0 |
+| + | PLF 2027 | 1 100 000 | 0 |
+| 04 – Maîtrise de la demande d'énergie | LFI 2026 | 500 000 | 0 |
+| + | PLF 2027 | 200 000 | 0 |
+| 07 – Transition énergétique | LFI 2026 | 1 000 000 | 0 |
+| + | PLF 2027 | 1 000 000 | 0 |
+| 08 – Appel à projets innovants | LFI 2026 | 500 000 | 0 |
+| + | PLF 2027 | 300 000 | 0 |
+| Totaux | LFI 2026 | 3 000 000 | 0 |
+| + | PLF 2027 | 3 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -835,38 +835,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p036-t236 pages=36 -->
+<!-- tableau id=p036-t236 pages=36 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 6 - Dépenses d’intervention | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| Totaux | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2026 | 3 000 000 |  | 3 000 000 |  |
+| + | PLF 2027 | 3 000 000 |  | 3 000 000 |  |
+| + | Prévision indicative 2028 | 3 000 000 |  | 3 000 000 |  |
+| + | Prévision indicative 2029 | 3 000 000 |  | 3 000 000 |  |
+| Totaux | LFI 2026 | 3 000 000 |  | 3 000 000 |  |
+| + | PLF 2027 | 3 000 000 |  | 3 000 000 |  |
+| + | Prévision indicative 2028 | 3 000 000 |  | 3 000 000 |  |
+| + | Prévision indicative 2029 | 3 000 000 |  | 3 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p036-t511 pages=36 -->
+<!-- tableau id=p036-t511 pages=36 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 3 000 000 | 0 | 3 000 000 | 0 |
-| + | 3 000 000 | 0 | 3 000 000 | 0 |
-| 63 – Transferts aux collectivités territoriales | 3 000 000 | 0 | 3 000 000 | 0 |
-| + | 3 000 000 | 0 | 3 000 000 | 0 |
-| Totaux | 3 000 000 | 0 | 3 000 000 | 0 |
-| + | 3 000 000 | 0 | 3 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2026 | 3 000 000 | 0 | 3 000 000 | 0 |
+| + | PLF 2027 | 3 000 000 | 0 | 3 000 000 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 3 000 000 | 0 | 3 000 000 | 0 |
+| + | PLF 2027 | 3 000 000 | 0 | 3 000 000 | 0 |
+| Totaux | LFI 2026 | 3 000 000 | 0 | 3 000 000 | 0 |
+| + | PLF 2027 | 3 000 000 | 0 | 3 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 37 -->

@@ -237,23 +237,23 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t250 pages=10 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 841 - France Télévisions |  | 2 421 053 594 | 2 421 053 594 |  |
-| + |  | 2 421 053 594 | 2 421 053 594 |  |
-| 842 - ARTE France |  | 279 047 063 | 279 047 063 |  |
-| + |  | 279 047 063 | 279 047 063 |  |
-| 843 - Radio France |  | 591 434 670 | 591 434 670 |  |
-| + |  | 591 434 670 | 591 434 670 |  |
-| 844 - France Médias Monde |  | 259 997 750 | 259 997 750 |  |
-| + |  | 259 997 750 | 259 997 750 |  |
-| 845 - Institut national de l'audiovisuel |  | 89 738 042 | 89 738 042 |  |
-| + |  | 89 738 042 | 89 738 042 |  |
-| 847 - TV5 Monde |  | 77 749 150 | 77 749 150 |  |
-| + |  | 77 749 150 | 77 749 150 |  |
-| Total et solde | 3 719 020 269 | 3 719 020 269 | 3 719 020 269 |  |
-| + | 3 719 079 295 | 3 719 020 269 | 3 719 020 269 | \+59 026 |
+<!-- tableau id=p010-t250 pages=10 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 841 - France Télévisions | Prévision LFI |  | 2 421 053 594 | 2 421 053 594 |  |
+| + | Exécution |  | 2 421 053 594 | 2 421 053 594 |  |
+| 842 - ARTE France | Prévision LFI |  | 279 047 063 | 279 047 063 |  |
+| + | Exécution |  | 279 047 063 | 279 047 063 |  |
+| 843 - Radio France | Prévision LFI |  | 591 434 670 | 591 434 670 |  |
+| + | Exécution |  | 591 434 670 | 591 434 670 |  |
+| 844 - France Médias Monde | Prévision LFI |  | 259 997 750 | 259 997 750 |  |
+| + | Exécution |  | 259 997 750 | 259 997 750 |  |
+| 845 - Institut national de l'audiovisuel | Prévision LFI |  | 89 738 042 | 89 738 042 |  |
+| + | Exécution |  | 89 738 042 | 89 738 042 |  |
+| 847 - TV5 Monde | Prévision LFI |  | 77 749 150 | 77 749 150 |  |
+| + | Exécution |  | 77 749 150 | 77 749 150 |  |
+| Total et solde | Prévision LFI | 3 719 020 269 | 3 719 020 269 | 3 719 020 269 |  |
+| + | Exécution | 3 719 079 295 | 3 719 020 269 | 3 719 020 269 | \+59 026 |
 <!-- /tableau -->
 
 (+: excédent ; - : charge)
@@ -323,33 +323,33 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 841 – France Télévisions | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
-| + | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
-| 01 – France Télévisions | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
-| + | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
-| 842 – ARTE France | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
-| + | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
-| 01 – ARTE France | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
-| + | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
-| 843 – Radio France | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
-| + | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
-| 01 – Radio France | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
-| + | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
-| 844 – France Médias Monde | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
-| + | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
-| 01 – France Médias Monde | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
-| + | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
-| 845 – Institut national de l'audiovisuel | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
-| + | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
-| 01 – Institut national de l'audiovisuel | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
-| + | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
-| 847 – TV5 Monde | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
-| + | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
-| 01 – TV5 Monde | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
-| + | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
+<!-- tableau id=p013-t250 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 841 – France Télévisions | Prévision LFI y.c. FdC et AdP | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
+| + | Consommation | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
+| 01 – France Télévisions | Prévision LFI y.c. FdC et AdP | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
+| + | Consommation | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
+| 842 – ARTE France | Prévision LFI y.c. FdC et AdP | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
+| + | Consommation | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
+| 01 – ARTE France | Prévision LFI y.c. FdC et AdP | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
+| + | Consommation | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
+| 843 – Radio France | Prévision LFI y.c. FdC et AdP | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
+| + | Consommation | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
+| 01 – Radio France | Prévision LFI y.c. FdC et AdP | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
+| + | Consommation | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
+| 844 – France Médias Monde | Prévision LFI y.c. FdC et AdP | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
+| + | Consommation | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
+| 01 – France Médias Monde | Prévision LFI y.c. FdC et AdP | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
+| + | Consommation | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
+| 845 – Institut national de l'audiovisuel | Prévision LFI y.c. FdC et AdP | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
+| + | Consommation | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
+| 01 – Institut national de l'audiovisuel | Prévision LFI y.c. FdC et AdP | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
+| + | Consommation | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
+| 847 – TV5 Monde | Prévision LFI y.c. FdC et AdP | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
+| + | Consommation | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
+| 01 – TV5 Monde | Prévision LFI y.c. FdC et AdP | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
+| + | Consommation | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -357,37 +357,37 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 841 – France Télévisions | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
-| + | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
-| › Titre 7. Dépenses d’opérations financières | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
-| + | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
-| 842 – ARTE France | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
-| + | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
-| › Titre 7. Dépenses d’opérations financières | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
-| + | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
-| 843 – Radio France | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
-| + | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
-| › Titre 7. Dépenses d’opérations financières | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
-| + | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
-| 844 – France Médias Monde | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
-| + | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
-| › Titre 7. Dépenses d’opérations financières | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
-| + | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
-| 845 – Institut national de l'audiovisuel | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
-| + | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
-| › Titre 7. Dépenses d’opérations financières | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
-| + | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
-| 847 – TV5 Monde | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
-| + | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
-| › Titre 7. Dépenses d’opérations financières | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
-| + | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
-| Total | 3 789 020 769 | 3 719 020 269 | 3 789 020 769 | 3 719 020 269 |
-| + | 3 789 020 769 | 3 719 020 269 | 3 789 020 769 | 3 719 020 269 |
-| Titre 7. Dépenses d’opérations financières | 3 789 020 769 | 3 719 020 269 | 3 789 020 769 | 3 719 020 269 |
-| + | 3 789 020 769 | 3 719 020 269 | 3 789 020 769 | 3 719 020 269 |
+<!-- tableau id=p014-t250 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 841 – France Télévisions | Prévision LFI y.c. FdC et AdP | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
+| + | Consommation | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
+| + | Consommation | 2 481 865 294 | 2 421 053 594 | 2 481 865 294 | 2 421 053 594 |
+| 842 – ARTE France | Prévision LFI y.c. FdC et AdP | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
+| + | Consommation | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
+| + | Consommation | 281 109 563 | 279 047 063 | 281 109 563 | 279 047 063 |
+| 843 – Radio France | Prévision LFI y.c. FdC et AdP | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
+| + | Consommation | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
+| + | Consommation | 599 602 670 | 591 434 670 | 599 602 670 | 591 434 670 |
+| 844 – France Médias Monde | Prévision LFI y.c. FdC et AdP | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
+| + | Consommation | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
+| + | Consommation | 260 508 150 | 259 997 750 | 260 508 150 | 259 997 750 |
+| 845 – Institut national de l'audiovisuel | Prévision LFI y.c. FdC et AdP | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
+| + | Consommation | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
+| + | Consommation | 88 185 942 | 89 738 042 | 88 185 942 | 89 738 042 |
+| 847 – TV5 Monde | Prévision LFI y.c. FdC et AdP | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
+| + | Consommation | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
+| + | Consommation | 77 749 150 | 77 749 150 | 77 749 150 | 77 749 150 |
+| Total | Prévision LFI y.c. FdC et AdP | 3 789 020 769 | 3 719 020 269 | 3 789 020 769 | 3 719 020 269 |
+| + | Consommation | 3 789 020 769 | 3 719 020 269 | 3 789 020 769 | 3 719 020 269 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 3 789 020 769 | 3 719 020 269 | 3 789 020 769 | 3 719 020 269 |
+| + | Consommation | 3 789 020 769 | 3 719 020 269 | 3 789 020 769 | 3 719 020 269 |
 <!-- /tableau -->
 
 <!-- p. 15 -->

@@ -233,26 +233,26 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p011-t249 pages=11 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
-| --- | --- | --- | --- | --- |
-| 356 – Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire | 0 | 0 | 0 | 0 |
-| + | 0 | 17 806 210 861 | 0 | 17 806 210 861 |
-| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | 0 | 0 | 0 | 0 |
-| + | 0 | 17 806 210 861 | 0 | 17 806 210 861 |
-| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 0 | 0 | 0 | 0 |
-| + | 0 | 11 809 872 342 | 0 | 11 809 292 717 |
-| 01 – Soutenir les entreprises éligibles au fonds de solidarité | 0 | 0 | 0 | 0 |
-| + | 0 | 11 809 872 342 | 0 | 11 809 292 717 |
-| 358 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 0 | 0 | 0 | 0 |
-| + | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
-| 01 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 0 | 0 | 0 | 0 |
-| + | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
-| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise | 0 | 0 | 0 | 0 |
-| + | 0 | 3 900 000 000 | 0 | 3 900 000 000 |
-| sanitaire |  |  |  |  |
-| 01 – Soutenir les entreprises dans leur reprise d'activité | 0 | 0 | 0 | 0 |
-| + | 0 | 3 900 000 000 | 0 | 3 900 000 000 |
+<!-- tableau id=p011-t249 pages=11 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
+| --- | --- | --- | --- | --- | --- |
+| 356 – Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 17 806 210 861 | 0 | 17 806 210 861 |
+| 01 – Favoriser le recours à l'activité partielle pour prévenir les licenciements | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 17 806 210 861 | 0 | 17 806 210 861 |
+| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 11 809 872 342 | 0 | 11 809 292 717 |
+| 01 – Soutenir les entreprises éligibles au fonds de solidarité | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 11 809 872 342 | 0 | 11 809 292 717 |
+| 358 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
+| 01 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
+| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 3 900 000 000 | 0 | 3 900 000 000 |
+| + sanitaire |  |  |  |  |  |
+| 01 – Soutenir les entreprises dans leur reprise d'activité | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 3 900 000 000 | 0 | 3 900 000 000 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -260,32 +260,32 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p012-t249 pages=12 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
-| --- | --- | --- | --- | --- |
-| 356 – Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire | 0 | 0 | 0 | 0 |
-| + | 0 | 17 806 210 861 | 0 | 17 806 210 861 |
-| › Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 0 | 17 806 210 861 | 0 | 17 806 210 861 |
-| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | 0 | 0 | 0 | 0 |
-| + | 0 | 11 809 872 342 | 0 | 11 809 292 717 |
-| › Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 0 | 11 809 872 342 | 0 | 11 809 292 717 |
-| 358 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | 0 | 0 | 0 | 0 |
-| + | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
-| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise | 0 | 0 | 0 | 0 |
-| + | 0 | 3 900 000 000 | 0 | 3 900 000 000 |
-| sanitaire |  |  |  |  |
-| › Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 0 | 3 900 000 000 | 0 | 3 900 000 000 |
-| Total | 0 | 0 | 0 | 0 |
-| + | 0 | 41 820 083 203 | 0 | 41 819 503 578 |
-| Titre 3. Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
-| Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 0 | 33 516 083 203 | 0 | 33 515 503 578 |
+<!-- tableau id=p012-t249 pages=12 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
+| --- | --- | --- | --- | --- | --- |
+| 356 – Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 17 806 210 861 | 0 | 17 806 210 861 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 17 806 210 861 | 0 | 17 806 210 861 |
+| 357 – Fonds de solidarité pour les entreprises à la suite de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 11 809 872 342 | 0 | 11 809 292 717 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 11 809 872 342 | 0 | 11 809 292 717 |
+| 358 – Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
+| 360 – Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 3 900 000 000 | 0 | 3 900 000 000 |
+| sanitaire |  |  |  |  |  |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 3 900 000 000 | 0 | 3 900 000 000 |
+| Total | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 41 820 083 203 | 0 | 41 819 503 578 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 8 304 000 000 | 0 | 8 304 000 000 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 33 516 083 203 | 0 | 33 515 503 578 |
 <!-- /tableau -->
 
 <!-- p. 13 -->

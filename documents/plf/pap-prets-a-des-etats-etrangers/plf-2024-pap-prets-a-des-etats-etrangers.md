@@ -264,30 +264,30 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Programme / Action / Sous-action LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services | 1 000 000 000 |  |  | 647 512 269 |  |  |
-| + | 1 000 000 000 |  |  | 762 002 804 | \+17,68 % |  |
-| concourant au développement du commerce extérieur de la France |  |  |  |  |  |  |
-| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au | 1 000 000 000 |  |  | 647 512 269 |  |  |
-| + | 1 000 000 000 |  |  | 762 002 804 | \+17,68 % |  |
-| développement du commerce extérieur de la |  |  |  |  |  |  |
-| France |  |  |  |  |  |  |
-| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | 217 111 952 |  |  | 217 111 952 |  |  |
-| + | 287 122 390 | \+32,25 % |  | 287 122 390 | \+32,25 % |  |
-| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et | 217 111 952 |  |  | 217 111 952 |  |  |
-| + | 287 122 390 | \+32,25 % |  | 287 122 390 | \+32,25 % |  |
-| portant consolidation des dettes de leur pays envers la France |  |  |  |  |  |  |
-| 853 – Prêts à l'Agence française de développement en vue de favoriser le |  |  |  | 150 000 000 |  |  |
-| + |  |  |  | 150 000 000 |  |  |
-| développement économique et social dans des |  |  |  |  |  |  |
-| États étrangers |  |  |  |  |  |  |
-| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement |  |  |  | 150 000 000 |  |  |
-| + |  |  |  | 150 000 000 |  |  |
-| économique et social dans des États étrangers |  |  |  |  |  |  |
-| Totaux | 1 217 111 952 |  |  | 1 014 624 221 |  |  |
-| + | 1 287 122 390 | \+5,75 % |  | 1 199 125 194 | \+18,18 % |  |
+<!-- tableau id=p012-t250 pages=12 lignes="LFI 2023|PLF 2024" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services | LFI 2023 | 1 000 000 000 |  |  | 647 512 269 |  |  |
+| + | PLF 2024 | 1 000 000 000 |  |  | 762 002 804 | \+17,68 % |  |
+| + concourant au développement du commerce extérieur de la France |  |  |  |  |  |  |  |
+| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au | LFI 2023 | 1 000 000 000 |  |  | 647 512 269 |  |  |
+| + | PLF 2024 | 1 000 000 000 |  |  | 762 002 804 | \+17,68 % |  |
+| + développement du commerce extérieur de la |  |  |  |  |  |  |  |
+| + France |  |  |  |  |  |  |  |
+| 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | LFI 2023 | 217 111 952 |  |  | 217 111 952 |  |  |
+| + | PLF 2024 | 287 122 390 | \+32,25 % |  | 287 122 390 | \+32,25 % |  |
+| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et | LFI 2023 | 217 111 952 |  |  | 217 111 952 |  |  |
+| + | PLF 2024 | 287 122 390 | \+32,25 % |  | 287 122 390 | \+32,25 % |  |
+| + portant consolidation des dettes de leur pays envers la France |  |  |  |  |  |  |  |
+| 853 – Prêts à l'Agence française de développement en vue de favoriser le | LFI 2023 |  |  |  | 150 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 150 000 000 |  |  |
+| + développement économique et social dans des |  |  |  |  |  |  |  |
+| + États étrangers |  |  |  |  |  |  |  |
+| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement | LFI 2023 |  |  |  | 150 000 000 |  |  |
+| + | PLF 2024 |  |  |  | 150 000 000 |  |  |
+| + économique et social dans des États étrangers |  |  |  |  |  |  |  |
+| Totaux | LFI 2023 | 1 217 111 952 |  |  | 1 014 624 221 |  |  |
+| + | PLF 2024 | 1 287 122 390 | \+5,75 % |  | 1 199 125 194 | \+18,18 % |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -520,34 +520,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p021-t227 pages=21 -->
+<!-- tableau id=p021-t227 pages=21 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 1 000 000 000 |  | 647 512 269 |  |
-| + | 1 000 000 000 |  | 762 002 804 |  |
-| + | 1 000 000 000 |  | 815 580 617 |  |
-| + | 1 000 000 000 |  | 942 269 124 |  |
-| Totaux | 1 000 000 000 |  | 647 512 269 |  |
-| + | 1 000 000 000 |  | 762 002 804 |  |
-| + | 1 000 000 000 |  | 815 580 617 |  |
-| + | 1 000 000 000 |  | 942 269 124 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2023 | 1 000 000 000 |  | 647 512 269 |  |
+| + | PLF 2024 | 1 000 000 000 |  | 762 002 804 |  |
+| + | Prévision indicative 2025 | 1 000 000 000 |  | 815 580 617 |  |
+| + | Prévision indicative 2026 | 1 000 000 000 |  | 942 269 124 |  |
+| Totaux | LFI 2023 | 1 000 000 000 |  | 647 512 269 |  |
+| + | PLF 2024 | 1 000 000 000 |  | 762 002 804 |  |
+| + | Prévision indicative 2025 | 1 000 000 000 |  | 815 580 617 |  |
+| + | Prévision indicative 2026 | 1 000 000 000 |  | 942 269 124 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p021-t483 pages=21 -->
+<!-- tableau id=p021-t483 pages=21 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 1 000 000 000 |  | 647 512 269 |  |
-| + | 1 000 000 000 |  | 762 002 804 |  |
-| 71 – Prêts et avances | 1 000 000 000 |  | 647 512 269 |  |
-| + | 1 000 000 000 |  | 762 002 804 |  |
-| Totaux | 1 000 000 000 |  | 647 512 269 |  |
-| + | 1 000 000 000 |  | 762 002 804 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2023 | 1 000 000 000 |  | 647 512 269 |  |
+| + | PLF 2024 | 1 000 000 000 |  | 762 002 804 |  |
+| 71 – Prêts et avances | LFI 2023 | 1 000 000 000 |  | 647 512 269 |  |
+| + | PLF 2024 | 1 000 000 000 |  | 762 002 804 |  |
+| Totaux | LFI 2023 | 1 000 000 000 |  | 647 512 269 |  |
+| + | PLF 2024 | 1 000 000 000 |  | 762 002 804 |  |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -815,17 +815,17 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p033-t483 pages=33 -->
+<!-- tableau id=p033-t483 pages=33 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 217 111 952 |  | 217 111 952 |  |
-| + | 287 122 390 |  | 287 122 390 |  |
-| 71 – Prêts et avances | 217 111 952 |  | 217 111 952 |  |
-| + | 287 122 390 |  | 287 122 390 |  |
-| Totaux | 217 111 952 |  | 217 111 952 |  |
-| + | 287 122 390 |  | 287 122 390 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2023 | 217 111 952 |  | 217 111 952 |  |
+| + | PLF 2024 | 287 122 390 |  | 287 122 390 |  |
+| 71 – Prêts et avances | LFI 2023 | 217 111 952 |  | 217 111 952 |  |
+| + | PLF 2024 | 287 122 390 |  | 287 122 390 |  |
+| Totaux | LFI 2023 | 217 111 952 |  | 217 111 952 |  |
+| + | PLF 2024 | 287 122 390 |  | 287 122 390 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1007,34 +1007,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p040-t227 pages=40 -->
+<!-- tableau id=p040-t227 pages=40 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières |  |  | 150 000 000 |  |
-| + |  |  | 150 000 000 |  |
-| + |  |  | 85 000 000 |  |
-| + |  |  | 65 000 000 |  |
-| Totaux |  |  | 150 000 000 |  |
-| + |  |  | 150 000 000 |  |
-| + |  |  | 85 000 000 |  |
-| + |  |  | 65 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2023 |  |  | 150 000 000 |  |
+| + | PLF 2024 |  |  | 150 000 000 |  |
+| + | Prévision indicative 2025 |  |  | 85 000 000 |  |
+| + | Prévision indicative 2026 |  |  | 65 000 000 |  |
+| Totaux | LFI 2023 |  |  | 150 000 000 |  |
+| + | PLF 2024 |  |  | 150 000 000 |  |
+| + | Prévision indicative 2025 |  |  | 85 000 000 |  |
+| + | Prévision indicative 2026 |  |  | 65 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p040-t483 pages=40 -->
+<!-- tableau id=p040-t483 pages=40 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières |  |  | 150 000 000 |  |
-| + |  |  | 150 000 000 |  |
-| 71 – Prêts et avances |  |  | 150 000 000 |  |
-| + |  |  | 150 000 000 |  |
-| Totaux |  |  | 150 000 000 |  |
-| + |  |  | 150 000 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2023 |  |  | 150 000 000 |  |
+| + | PLF 2024 |  |  | 150 000 000 |  |
+| 71 – Prêts et avances | LFI 2023 |  |  | 150 000 000 |  |
+| + | PLF 2024 |  |  | 150 000 000 |  |
+| Totaux | LFI 2023 |  |  | 150 000 000 |  |
+| + | PLF 2024 |  |  | 150 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 41 -->

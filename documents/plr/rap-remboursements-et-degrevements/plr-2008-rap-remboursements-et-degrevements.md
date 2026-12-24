@@ -107,31 +107,31 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p008-t226 pages=8 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | 62 372 000 000 | 67 186 700 000 | 62 372 000 000 | 67 186 700 000 |
-| + | 67 508 949 624 | 75 961 506 364 | 67 508 949 624 | 75 961 506 364 |
-| › 01 Prime pour l’emploi | 3 283 000 000 | 3 100 000 000 | 3 283 000 000 | 3 100 000 000 |
-| + | 3 967 375 222 | 4 095 179 892 | 3 967 375 222 | 4 095 179 892 |
-| › 02 Impôt sur le revenu | 2 200 000 000 | 3 607 000 000 | 2 200 000 000 | 3 607 000 000 |
-| + | 2 304 392 225 | 3 362 843 326 | 2 304 392 225 | 3 362 843 326 |
-| › 03 Impôt sur les sociétés | 9 300 000 000 | 9 900 000 000 | 9 300 000 000 | 9 900 000 000 |
-| + | 12 109 101 011 | 13 284 557 562 | 12 109 101 011 | 13 284 557 562 |
-| › 04 Taxe sur la valeur ajoutée | 41 300 000 000 | 44 400 000 000 | 41 300 000 000 | 44 400 000 000 |
-| + | 42 412 580 526 | 48 258 389 982 | 42 412 580 526 | 48 258 389 982 |
-| › 05 Autres produits directs indirects et divers | 6 289 000 000 | 6 179 700 000 | 6 289 000 000 | 6 179 700 000 |
-| + | 6 715 500 640 | 6 960 535 602 | 6 715 500 640 | 6 960 535 602 |
-| 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | 14 088 000 000 | 16 030 000 000 | 14 088 000 000 | 16 030 000 000 |
-| + | 13 490 466 272 | 16 212 699 028 | 13 490 466 272 | 16 212 699 028 |
-| › 01 Taxe professionnelle | 9 800 000 000 | 11 700 000 000 | 9 800 000 000 | 11 700 000 000 |
-| + | 9 356 406 109 | 11 908 573 507 | 9 356 406 109 | 11 908 573 507 |
-| › 02 Taxes foncières | 588 000 000 | 640 000 000 | 588 000 000 | 640 000 000 |
-| + | 583 442 395 | 725 519 915 | 583 442 395 | 725 519 915 |
-| › 03 Taxe d’habitation | 3 020 000 000 | 3 220 000 000 | 3 020 000 000 | 3 220 000 000 |
-| + | 3 027 896 103 | 3 063 006 348 | 3 027 896 103 | 3 063 006 348 |
-| › 04 Admission en non valeur d’impôts locaux | 680 000 000 | 470 000 000 | 680 000 000 | 470 000 000 |
-| + | 522 721 665 | 515 599 258 | 522 721 665 | 515 599 258 |
+<!-- tableau id=p008-t226 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 200 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 62 372 000 000 | 67 186 700 000 | 62 372 000 000 | 67 186 700 000 |
+| + | Consommation | 67 508 949 624 | 75 961 506 364 | 67 508 949 624 | 75 961 506 364 |
+| › 01 Prime pour l’emploi | Prévision LFI y.c. FDC et ADP | 3 283 000 000 | 3 100 000 000 | 3 283 000 000 | 3 100 000 000 |
+| + | Consommation | 3 967 375 222 | 4 095 179 892 | 3 967 375 222 | 4 095 179 892 |
+| › 02 Impôt sur le revenu | Prévision LFI y.c. FDC et ADP | 2 200 000 000 | 3 607 000 000 | 2 200 000 000 | 3 607 000 000 |
+| + | Consommation | 2 304 392 225 | 3 362 843 326 | 2 304 392 225 | 3 362 843 326 |
+| › 03 Impôt sur les sociétés | Prévision LFI y.c. FDC et ADP | 9 300 000 000 | 9 900 000 000 | 9 300 000 000 | 9 900 000 000 |
+| + | Consommation | 12 109 101 011 | 13 284 557 562 | 12 109 101 011 | 13 284 557 562 |
+| › 04 Taxe sur la valeur ajoutée | Prévision LFI y.c. FDC et ADP | 41 300 000 000 | 44 400 000 000 | 41 300 000 000 | 44 400 000 000 |
+| + | Consommation | 42 412 580 526 | 48 258 389 982 | 42 412 580 526 | 48 258 389 982 |
+| › 05 Autres produits directs indirects et divers | Prévision LFI y.c. FDC et ADP | 6 289 000 000 | 6 179 700 000 | 6 289 000 000 | 6 179 700 000 |
+| + | Consommation | 6 715 500 640 | 6 960 535 602 | 6 715 500 640 | 6 960 535 602 |
+| 201 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 14 088 000 000 | 16 030 000 000 | 14 088 000 000 | 16 030 000 000 |
+| + | Consommation | 13 490 466 272 | 16 212 699 028 | 13 490 466 272 | 16 212 699 028 |
+| › 01 Taxe professionnelle | Prévision LFI y.c. FDC et ADP | 9 800 000 000 | 11 700 000 000 | 9 800 000 000 | 11 700 000 000 |
+| + | Consommation | 9 356 406 109 | 11 908 573 507 | 9 356 406 109 | 11 908 573 507 |
+| › 02 Taxes foncières | Prévision LFI y.c. FDC et ADP | 588 000 000 | 640 000 000 | 588 000 000 | 640 000 000 |
+| + | Consommation | 583 442 395 | 725 519 915 | 583 442 395 | 725 519 915 |
+| › 03 Taxe d’habitation | Prévision LFI y.c. FDC et ADP | 3 020 000 000 | 3 220 000 000 | 3 020 000 000 | 3 220 000 000 |
+| + | Consommation | 3 027 896 103 | 3 063 006 348 | 3 027 896 103 | 3 063 006 348 |
+| › 04 Admission en non valeur d’impôts locaux | Prévision LFI y.c. FDC et ADP | 680 000 000 | 470 000 000 | 680 000 000 | 470 000 000 |
+| + | Consommation | 522 721 665 | 515 599 258 | 522 721 665 | 515 599 258 |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -139,26 +139,26 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p009-t226 pages=9 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 200 / Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | 62 372 000 000 | 67 186 700 000 | 62 372 000 000 | 67 186 700 000 |
-| + | 67 508 949 624 | 75 961 506 364 | 67 508 949 624 | 75 961 506 364 |
-| › Titre 3. Dépenses de fonctionnement |  | 2 186 500 000 |  | 2 186 500 000 |
-| + | 2 370 241 021 | 2 208 110 414 | 2 370 241 021 | 2 208 110 414 |
-| › Titre 6. Dépenses d’intervention | 62 372 000 000 | 65 000 200 000 | 62 372 000 000 | 65 000 200 000 |
-| + | 65 138 708 603 | 73 753 395 950 | 65 138 708 603 | 73 753 395 950 |
-| 201 / Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | 14 088 000 000 | 16 030 000 000 | 14 088 000 000 | 16 030 000 000 |
-| + | 13 490 466 272 | 16 212 699 028 | 13 490 466 272 | 16 212 699 028 |
-| › Titre 6. Dépenses d’intervention | 14 088 000 000 | 16 030 000 000 | 14 088 000 000 | 16 030 000 000 |
-| + | 13 490 466 272 | 16 212 699 028 | 13 490 466 272 | 16 212 699 028 |
-| Total des crédits prévus | 76 460 000 000 | 83 216 700 000 | 76 460 000 000 | 83 216 700 000 |
-| Total des crédits consommés | 80 999 415 896 | 92 174 205 392 | 80 999 415 896 | 92 174 205 392 |
-| Dont : |  |  |  |  |
-| Titre 3. Dépenses de fonctionnement |  | 2 186 500 000 |  | 2 186 500 000 |
-| + | 2 370 241 021 | 2 208 110 414 | 2 370 241 021 | 2 208 110 414 |
-| Titre 6. Dépenses d’intervention | 76 460 000 000 | 81 030 200 000 | 76 460 000 000 | 81 030 200 000 |
-| + | 78 629 174 875 | 89 966 094 978 | 78 629 174 875 | 89 966 094 978 |
+<!-- tableau id=p009-t226 pages=9 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 200 / Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 62 372 000 000 | 67 186 700 000 | 62 372 000 000 | 67 186 700 000 |
+| + | Consommation | 67 508 949 624 | 75 961 506 364 | 67 508 949 624 | 75 961 506 364 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  | 2 186 500 000 |  | 2 186 500 000 |
+| + | Consommation | 2 370 241 021 | 2 208 110 414 | 2 370 241 021 | 2 208 110 414 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 62 372 000 000 | 65 000 200 000 | 62 372 000 000 | 65 000 200 000 |
+| + | Consommation | 65 138 708 603 | 73 753 395 950 | 65 138 708 603 | 73 753 395 950 |
+| 201 / Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) | Prévision LFI y.c. FDC et ADP | 14 088 000 000 | 16 030 000 000 | 14 088 000 000 | 16 030 000 000 |
+| + | Consommation | 13 490 466 272 | 16 212 699 028 | 13 490 466 272 | 16 212 699 028 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 14 088 000 000 | 16 030 000 000 | 14 088 000 000 | 16 030 000 000 |
+| + | Consommation | 13 490 466 272 | 16 212 699 028 | 13 490 466 272 | 16 212 699 028 |
+| Total des crédits prévus |  | 76 460 000 000 | 83 216 700 000 | 76 460 000 000 | 83 216 700 000 |
+| Total des crédits consommés |  | 80 999 415 896 | 92 174 205 392 | 80 999 415 896 | 92 174 205 392 |
+| Dont : |  |  |  |  |  |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  | 2 186 500 000 |  | 2 186 500 000 |
+| + | Consommation | 2 370 241 021 | 2 208 110 414 | 2 370 241 021 | 2 208 110 414 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 76 460 000 000 | 81 030 200 000 | 76 460 000 000 | 81 030 200 000 |
+| + | Consommation | 78 629 174 875 | 89 966 094 978 | 78 629 174 875 | 89 966 094 978 |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -660,39 +660,39 @@ Les réalisations des indicateurs de performance du programme " Remboursements e
 <!-- p. 27 -->
 <!-- entete-page: PLR 2008 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
-<!-- tableau id=p027-t113 pages=27 -->
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 05-23 Plafonnement des impositions directes (nouveau) |  | 810 000 000 | 810 000 000 |  | 810 000 000 | 810 000 000 |
-| + |  | 463 244 000 | 463 244 000 |  | 463 244 000 | 463 244 000 |
-| 05-25 Remises et annulations |  | 525 000 000 | 525 000 000 |  | 525 000 000 | 525 000 000 |
-| + |  | 517 490 378 | 517 490 378 |  | 517 490 378 | 517 490 378 |
-| 05-26 Autres impôts directs (dont majorations et pénalités sur l’impôt |  | 1 100 000 000 | 1 100 000 000 |  | 1 100 000 000 | 1 100 000 000 |
-| + |  | 2 062 354 388 | 2 062 354 388 |  | 2 062 354 388 | 2 062 354 388 |
-| sur le revenu) |  |  |  |  |  |  |
-| 05-27 Admissions en non valeur non individualisées comptablement |  | 1 300 000 000 | 1 300 000 000 |  | 1 300 000 000 | 1 300 000 000 |
-| + |  | 1 124 691 061 | 1 124 691 061 |  | 1 124 691 061 | 1 124 691 061 |
-| impôts d’Etat |  |  |  |  |  |  |
-| 05-28 Enregistrement, domaine, timbre et contributions indirectes |  | 215 000 000 | 215 000 000 |  | 215 000 000 | 215 000 000 |
-| + |  | 274 959 142 | 274 959 142 |  | 274 959 142 | 274 959 142 |
-| 05-29 Produits et remboursements divers |  | 190 000 000 | 190 000 000 |  | 190 000 000 | 190 000 000 |
-| (dont contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions) |  | 266 664 005 | 266 664 005 |  | 266 664 005 | 266 664 005 |
-| 05-30 Application de la loi sur les violences routières |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
-| + |  | 4 427 367 | 4 427 367 |  | 4 427 367 | 4 427 367 |
-| 05-31 Redevance audiovisuelle - |  | 545 200 000 | 545 200 000 |  | 545 200 000 | 545 200 000 |
-| Dégrèvements et restitutions de sommes indûment perçues |  | 521 154 604 | 521 154 604 |  | 521 154 604 | 521 154 604 |
-| 05-32 Redevance audiovisuelle - |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-| Admissions en non valeur |  | 102 087 | 102 087 |  | 102 087 | 102 087 |
-| 05-33 Intérêts moratoires |  | 170 000 000 | 170 000 000 |  | 170 000 000 | 170 000 000 |
-| + |  | 356 630 401 | 356 630 401 |  | 356 630 401 | 356 630 401 |
-| 05-34 Remises de débets |  | 60 000 000 | 60 000 000 |  | 60 000 000 | 60 000 000 |
-| + |  | 66 464 150 | 66 464 150 |  | 66 464 150 | 66 464 150 |
-| 05-35 Taxe additionnelle à la taxe sur les certificats d’immatriculation (Ecotaxe) - restitutions de sommes indûment perçues (nouveau) |  | 768 457 | 768 457 |  | 768 457 | 768 457 |
-| Total des crédits prévus en LFI |  | 67 186 700 000 | 67 186 700 000 |  | 67 186 700 000 | 67 186 700 000 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+7 696 000 000 | \+7 696 000 000 | 0 | \+7 696 000 000 | \+7 696 000 000 |
-| Total des crédits ouverts | 0 | 74 882 700 000 | 74 882 700 000 | 0 | 74 882 700 000 | 74 882 700 000 |
-| Total des crédits consommés |  | 75 961 506 364 | 75 961 506 364 |  | 75 961 506 364 | 75 961 506 364 |
-| Crédits consommés - crédits ouverts | 0 | \+1 078 806 364 | \+1 078 806 364 | 0 | \+1 078 806 364 | \+1 078 806 364 |
+<!-- tableau id=p027-t113 pages=27 lignes="Prévision LFI|Consommation" -->
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 05-23 Plafonnement des impositions directes (nouveau) | Prévision LFI |  | 810 000 000 | 810 000 000 |  | 810 000 000 | 810 000 000 |
+| + | Consommation |  | 463 244 000 | 463 244 000 |  | 463 244 000 | 463 244 000 |
+| 05-25 Remises et annulations | Prévision LFI |  | 525 000 000 | 525 000 000 |  | 525 000 000 | 525 000 000 |
+| + | Consommation |  | 517 490 378 | 517 490 378 |  | 517 490 378 | 517 490 378 |
+| 05-26 Autres impôts directs (dont majorations et pénalités sur l’impôt | Prévision LFI |  | 1 100 000 000 | 1 100 000 000 |  | 1 100 000 000 | 1 100 000 000 |
+| + | Consommation |  | 2 062 354 388 | 2 062 354 388 |  | 2 062 354 388 | 2 062 354 388 |
+| + sur le revenu) |  |  |  |  |  |  |  |
+| 05-27 Admissions en non valeur non individualisées comptablement | Prévision LFI |  | 1 300 000 000 | 1 300 000 000 |  | 1 300 000 000 | 1 300 000 000 |
+| + | Consommation |  | 1 124 691 061 | 1 124 691 061 |  | 1 124 691 061 | 1 124 691 061 |
+| + impôts d’Etat |  |  |  |  |  |  |  |
+| 05-28 Enregistrement, domaine, timbre et contributions indirectes | Prévision LFI |  | 215 000 000 | 215 000 000 |  | 215 000 000 | 215 000 000 |
+| + | Consommation |  | 274 959 142 | 274 959 142 |  | 274 959 142 | 274 959 142 |
+| 05-29 Produits et remboursements divers |  |  | 190 000 000 | 190 000 000 |  | 190 000 000 | 190 000 000 |
+| (dont contribution des organismes aux retraites de leurs personnels soumis au régime général des pensions) |  |  | 266 664 005 | 266 664 005 |  | 266 664 005 | 266 664 005 |
+| 05-30 Application de la loi sur les violences routières | Prévision LFI |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| + | Consommation |  | 4 427 367 | 4 427 367 |  | 4 427 367 | 4 427 367 |
+| 05-31 Redevance audiovisuelle - |  |  | 545 200 000 | 545 200 000 |  | 545 200 000 | 545 200 000 |
+| Dégrèvements et restitutions de sommes indûment perçues |  |  | 521 154 604 | 521 154 604 |  | 521 154 604 | 521 154 604 |
+| 05-32 Redevance audiovisuelle - |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| Admissions en non valeur |  |  | 102 087 | 102 087 |  | 102 087 | 102 087 |
+| 05-33 Intérêts moratoires | Prévision LFI |  | 170 000 000 | 170 000 000 |  | 170 000 000 | 170 000 000 |
+| + | Consommation |  | 356 630 401 | 356 630 401 |  | 356 630 401 | 356 630 401 |
+| 05-34 Remises de débets | Prévision LFI |  | 60 000 000 | 60 000 000 |  | 60 000 000 | 60 000 000 |
+| + | Consommation |  | 66 464 150 | 66 464 150 |  | 66 464 150 | 66 464 150 |
+| 05-35 Taxe additionnelle à la taxe sur les certificats d’immatriculation (Ecotaxe) - restitutions de sommes indûment perçues (nouveau) |  |  | 768 457 | 768 457 |  | 768 457 | 768 457 |
+| Total des crédits prévus en LFI |  |  | 67 186 700 000 | 67 186 700 000 |  | 67 186 700 000 | 67 186 700 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+7 696 000 000 | \+7 696 000 000 | 0 | \+7 696 000 000 | \+7 696 000 000 |
+| Total des crédits ouverts |  | 0 | 74 882 700 000 | 74 882 700 000 | 0 | 74 882 700 000 | 74 882 700 000 |
+| Total des crédits consommés |  |  | 75 961 506 364 | 75 961 506 364 |  | 75 961 506 364 | 75 961 506 364 |
+| Crédits consommés - crédits ouverts |  | 0 | \+1 078 806 364 | \+1 078 806 364 | 0 | \+1 078 806 364 | \+1 078 806 364 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -913,24 +913,24 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p037-t254 pages=37 -->
+<!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| 01 | Taxe professionnelle | 11 700 000 000 | 11 700 000 000 |
-| + |  | 11 908 573 507 |  |
-| 02 | Taxes foncières | 640 000 000 | 640 000 000 |
-| + |  | 725 519 915 |  |
-| 03 | Taxe d’habitation | 3 220 000 000 | 3 220 000 000 |
-| + |  | 3 063 006 348 |  |
-| 04 | Admission en non valeur d’impôts locaux | 470 000 000 | 470 000 000 |
-| + |  | 515 599 258 |  |
-| Total des crédits prévus en LFI |  | 16 030 000 000 | 16 030 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+160 000 000 |  |
-| Total des crédits ouverts |  | 16 190 000 000 |  |
-| Total des crédits consommés |  | 16 212 699 028 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Taxe professionnelle | Prévision LFI 2008 | 11 700 000 000 | 11 700 000 000 |
+| + |  | Consommation 2008 | 11 908 573 507 |  |
+| 02 | Taxes foncières | Prévision LFI 2008 | 640 000 000 | 640 000 000 |
+| + |  | Consommation 2008 | 725 519 915 |  |
+| 03 | Taxe d’habitation | Prévision LFI 2008 | 3 220 000 000 | 3 220 000 000 |
+| + |  | Consommation 2008 | 3 063 006 348 |  |
+| 04 | Admission en non valeur d’impôts locaux | Prévision LFI 2008 | 470 000 000 | 470 000 000 |
+| + |  | Consommation 2008 | 515 599 258 |  |
+| Total des crédits prévus en LFI |  |  | 16 030 000 000 | 16 030 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+160 000 000 |  |
+| Total des crédits ouverts |  |  | 16 190 000 000 |  |
+| Total des crédits consommés |  |  | 16 212 699 028 |  |
 <!-- /tableau -->
 
 <!-- p. 38 -->
@@ -940,23 +940,21 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p038-t255 pages=38 -->
+<!-- tableau id=p038-t255 pages=38 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |
-| Consommation 2007 |  |  |  |
-| 01 | Taxe professionnelle | 9 800 000 000 | 9 800 000 000 |
-| + |  | 9 356 406 109 | 9 356 406 109 |
-| 02 | Taxes foncières | 588 000 000 | 588 000 000 |
-| + |  | 583 442 395 | 583 442 395 |
-| 03 | Taxe d’habitation | 3 020 000 000 | 3 020 000 000 |
-| + |  | 3 027 896 103 | 3 027 896 103 |
-| 04 | Admission en non valeur d’impôts locaux | 680 000 000 | 680 000 000 |
-| + |  | 522 721 665 | 522 721 665 |
-| Total des crédits prévus en LFI |  | 14 088 000 000 | 14 088 000 000 |
-| Total des crédits consommés |  | 13 490 466 272 | 13 490 466 272 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Taxe professionnelle | Prévision LFI 2007 | 9 800 000 000 | 9 800 000 000 |
+| + |  | Consommation 2007 | 9 356 406 109 | 9 356 406 109 |
+| 02 | Taxes foncières | Prévision LFI 2007 | 588 000 000 | 588 000 000 |
+| + |  | Consommation 2007 | 583 442 395 | 583 442 395 |
+| 03 | Taxe d’habitation | Prévision LFI 2007 | 3 020 000 000 | 3 020 000 000 |
+| + |  | Consommation 2007 | 3 027 896 103 | 3 027 896 103 |
+| 04 | Admission en non valeur d’impôts locaux | Prévision LFI 2007 | 680 000 000 | 680 000 000 |
+| + |  | Consommation 2007 | 522 721 665 | 522 721 665 |
+| Total des crédits prévus en LFI |  |  | 14 088 000 000 | 14 088 000 000 |
+| Total des crédits consommés |  |  | 13 490 466 272 | 13 490 466 272 |
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -1082,24 +1080,24 @@ La réalisation de l'indicateur est supérieure au niveau cible inscrit dans le 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p044-t221 pages=44 -->
+<!-- tableau id=p044-t221 pages=44 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Taxe professionnelle |  | 11 700 000 000 | 11 700 000 000 |  | 11 700 000 000 | 11 700 000 000 |
-| + |  |  | 11 908 573 507 | 11 908 573 507 |  | 11 908 573 507 | 11 908 573 507 |
-| 02 | Taxes foncières |  | 640 000 000 | 640 000 000 |  | 640 000 000 | 640 000 000 |
-| + |  |  | 725 519 915 | 725 519 915 |  | 725 519 915 | 725 519 915 |
-| 03 | Taxe d’habitation |  | 3 220 000 000 | 3 220 000 000 |  | 3 220 000 000 | 3 220 000 000 |
-| + |  |  | 3 063 006 348 | 3 063 006 348 |  | 3 063 006 348 | 3 063 006 348 |
-| 04 | Admission en non valeur d’impôts locaux |  | 470 000 000 | 470 000 000 |  | 470 000 000 | 470 000 000 |
-| + |  |  | 515 599 258 | 515 599 258 |  | 515 599 258 | 515 599 258 |
-| Total des crédits prévus en LFI |  |  | 16 030 000 000 | 16 030 000 000 |  | 16 030 000 000 | 16 030 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+160 000 000 | \+160 000 000 |  | \+160 000 000 | \+160 000 000 |
-| Total des crédits ouverts |  |  | 16 190 000 000 | 16 190 000 000 |  | 16 190 000 000 | 16 190 000 000 |
-| Total des crédits consommés |  |  | 16 212 699 028 | 16 212 699 028 |  | 16 212 699 028 | 16 212 699 028 |
-| Crédits consommés - crédits ouverts |  |  | \+22 699 028 | \+22 699 028 |  | \+22 699 028 | \+22 699 028 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Taxe professionnelle | Prévision LFI |  | 11 700 000 000 | 11 700 000 000 |  | 11 700 000 000 | 11 700 000 000 |
+| + |  | Consommation |  | 11 908 573 507 | 11 908 573 507 |  | 11 908 573 507 | 11 908 573 507 |
+| 02 | Taxes foncières | Prévision LFI |  | 640 000 000 | 640 000 000 |  | 640 000 000 | 640 000 000 |
+| + |  | Consommation |  | 725 519 915 | 725 519 915 |  | 725 519 915 | 725 519 915 |
+| 03 | Taxe d’habitation | Prévision LFI |  | 3 220 000 000 | 3 220 000 000 |  | 3 220 000 000 | 3 220 000 000 |
+| + |  | Consommation |  | 3 063 006 348 | 3 063 006 348 |  | 3 063 006 348 | 3 063 006 348 |
+| 04 | Admission en non valeur d’impôts locaux | Prévision LFI |  | 470 000 000 | 470 000 000 |  | 470 000 000 | 470 000 000 |
+| + |  | Consommation |  | 515 599 258 | 515 599 258 |  | 515 599 258 | 515 599 258 |
+| Total des crédits prévus en LFI |  |  |  | 16 030 000 000 | 16 030 000 000 |  | 16 030 000 000 | 16 030 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+160 000 000 | \+160 000 000 |  | \+160 000 000 | \+160 000 000 |
+| Total des crédits ouverts |  |  |  | 16 190 000 000 | 16 190 000 000 |  | 16 190 000 000 | 16 190 000 000 |
+| Total des crédits consommés |  |  |  | 16 212 699 028 | 16 212 699 028 |  | 16 212 699 028 | 16 212 699 028 |
+| Crédits consommés - crédits ouverts |  |  |  | \+22 699 028 | \+22 699 028 |  | \+22 699 028 | \+22 699 028 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

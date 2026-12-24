@@ -187,24 +187,24 @@ Indicateur P843.2.1 : Audience des antennes de Radio France (du point de vue du 
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t243 pages=10 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| France Télévisions |  | 2 567 907 594 | 2 567 907 594 |  |
-| + |  | 2 567 907 594 | 2 567 907 594 |  |
-| ARTE France |  | 285 372 563 | 285 372 563 |  |
-| + |  | 285 372 563 | 285 372 563 |  |
-| Radio France |  | 608 791 670 | 608 791 670 |  |
-| + |  | 608 791 670 | 608 791 670 |  |
-| France Médias Monde |  | 263 162 750 | 263 162 750 |  |
-| + |  | 263 162 750 | 263 162 750 |  |
-| Institut national de l'audiovisuel |  | 90 411 142 | 90 411 142 |  |
-| + |  | 90 411 142 | 90 411 142 |  |
-| TV5 Monde |  | 78 974 350 | 78 974 350 |  |
-| + |  | 78 974 350 | 78 974 350 |  |
-| Total | 3 894 620 069 | 3 894 620 069 | 3 894 620 069 | 0 |
-| + | 3 894 677 204 | 3 894 620 069 | 3 894 620 069 | \+57 135 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+3 883 714 |
+<!-- tableau id=p010-t243 pages=10 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| France Télévisions | Prévision LFI |  | 2 567 907 594 | 2 567 907 594 |  |
+| + | Exécution |  | 2 567 907 594 | 2 567 907 594 |  |
+| ARTE France | Prévision LFI |  | 285 372 563 | 285 372 563 |  |
+| + | Exécution |  | 285 372 563 | 285 372 563 |  |
+| Radio France | Prévision LFI |  | 608 791 670 | 608 791 670 |  |
+| + | Exécution |  | 608 791 670 | 608 791 670 |  |
+| France Médias Monde | Prévision LFI |  | 263 162 750 | 263 162 750 |  |
+| + | Exécution |  | 263 162 750 | 263 162 750 |  |
+| Institut national de l'audiovisuel | Prévision LFI |  | 90 411 142 | 90 411 142 |  |
+| + | Exécution |  | 90 411 142 | 90 411 142 |  |
+| TV5 Monde | Prévision LFI |  | 78 974 350 | 78 974 350 |  |
+| + | Exécution |  | 78 974 350 | 78 974 350 |  |
+| Total | Prévision LFI | 3 894 620 069 | 3 894 620 069 | 3 894 620 069 | 0 |
+| + | Exécution | 3 894 677 204 | 3 894 620 069 | 3 894 620 069 | \+57 135 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+3 883 714 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

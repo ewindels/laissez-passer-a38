@@ -178,18 +178,18 @@ La valeur cible de la part des départements disposant d’un stock de subventio
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t239 pages=11 -->
-| Section / Programme 2025 2026 2027 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 793 - Électrification rurale |  | 357 000 000 | 357 000 000 |  |
-| + |  | 357 000 000 | 357 000 000 |  |
-| + |  | 357 000 000 | 357 000 000 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou |  | 3 000 000 | 3 000 000 |  |
-| + |  | 3 000 000 | 3 000 000 |  |
-| + de production de proximité dans les zones non interconnectées |  | 3 000 000 | 3 000 000 |  |
-| Total | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
-| + | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
-| + | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
+<!-- tableau id=p011-t239 pages=11 lignes=2025|2026|2027 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 793 - Électrification rurale | 2025 |  | 357 000 000 | 357 000 000 |  |
+| + | 2026 |  | 357 000 000 | 357 000 000 |  |
+| + | 2027 |  | 357 000 000 | 357 000 000 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou | 2025 |  | 3 000 000 | 3 000 000 |  |
+| + | 2026 |  | 3 000 000 | 3 000 000 |  |
+| + de production de proximité dans les zones non interconnectées | 2027 |  | 3 000 000 | 3 000 000 |  |
+| Total | 2025 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
+| + | 2026 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
+| + | 2027 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -220,40 +220,40 @@ Pour rappel, ce projet de loi de finances comporte un article prévoyant la réf
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2024 ET 2025
 
-<!-- tableau id=p013-t239 pages=13 -->
-| Programme / Action / Sous-action LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 357 000 000 |  |  | 357 000 000 |  |  |
-| + | 357 000 000 |  |  | 357 000 000 |  |  |
-| 03 – Renforcement des réseaux | 181 000 000 |  |  | 181 000 000 |  |  |
-| + | 187 000 000 | \+3,31 % |  | 187 000 000 | \+3,31 % |  |
-| 04 – Extension des réseaux | 30 000 000 |  |  | 30 000 000 |  |  |
-| + | 30 000 000 |  |  | 30 000 000 |  |  |
-| 05 – Enfouissement et pose en façade | 45 000 000 |  |  | 45 000 000 |  |  |
-| + | 46 200 000 | \+2,67 % |  | 46 200 000 | \+2,67 % |  |
-| 08 – Fonctionnement | 800 000 |  |  | 800 000 |  |  |
-| + | 700 000 | -12,50 % |  | 700 000 | -12,50 % |  |
-| 09 – Déclaration d'utilité publique (Très haute tension) | 200 000 |  |  | 200 000 |  |  |
-| + | 100 000 | -50,00 % |  | 100 000 | -50,00 % |  |
-| 10 – Intempéries | 5 000 000 |  |  | 5 000 000 |  |  |
-| + | 3 000 000 | -40,00 % |  | 3 000 000 | -40,00 % |  |
-| 11 – Sécurisation de fils nus | 95 000 000 |  |  | 95 000 000 |  |  |
-| + | 90 000 000 | -5,26 % |  | 90 000 000 | -5,26 % |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |
-| 02 – Sites isolés | 500 000 |  |  | 500 000 |  |  |
-| + | 300 000 | -40,00 % |  | 300 000 | -40,00 % |  |
-| 03 – Installations de proximité en zone non interconnectée | 500 000 |  |  | 500 000 |  |  |
-| + | 500 000 |  |  | 500 000 |  |  |
-| 04 – Maîtrise de la demande d'énergie | 500 000 |  |  | 500 000 |  |  |
-| + | 100 000 | -80,00 % |  | 100 000 | -80,00 % |  |
-| 07 – Transition énergétique | 1 000 000 |  |  | 1 000 000 |  |  |
-| + | 2 000 000 | \+100,00 % |  | 2 000 000 | \+100,00 % |  |
-| 08 – Appel à projets innovants | 500 000 |  |  | 500 000 |  |  |
-| + | 100 000 | -80,00 % |  | 100 000 | -80,00 % |  |
-| Totaux | 360 000 000 |  |  | 360 000 000 |  |  |
-| + | 360 000 000 |  |  | 360 000 000 |  |  |
+<!-- tableau id=p013-t239 pages=13 lignes="LFI 2024|PLF 2025" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | LFI 2024 | 357 000 000 |  |  | 357 000 000 |  |  |
+| + | PLF 2025 | 357 000 000 |  |  | 357 000 000 |  |  |
+| 03 – Renforcement des réseaux | LFI 2024 | 181 000 000 |  |  | 181 000 000 |  |  |
+| + | PLF 2025 | 187 000 000 | \+3,31 % |  | 187 000 000 | \+3,31 % |  |
+| 04 – Extension des réseaux | LFI 2024 | 30 000 000 |  |  | 30 000 000 |  |  |
+| + | PLF 2025 | 30 000 000 |  |  | 30 000 000 |  |  |
+| 05 – Enfouissement et pose en façade | LFI 2024 | 45 000 000 |  |  | 45 000 000 |  |  |
+| + | PLF 2025 | 46 200 000 | \+2,67 % |  | 46 200 000 | \+2,67 % |  |
+| 08 – Fonctionnement | LFI 2024 | 800 000 |  |  | 800 000 |  |  |
+| + | PLF 2025 | 700 000 | -12,50 % |  | 700 000 | -12,50 % |  |
+| 09 – Déclaration d'utilité publique (Très haute tension) | LFI 2024 | 200 000 |  |  | 200 000 |  |  |
+| + | PLF 2025 | 100 000 | -50,00 % |  | 100 000 | -50,00 % |  |
+| 10 – Intempéries | LFI 2024 | 5 000 000 |  |  | 5 000 000 |  |  |
+| + | PLF 2025 | 3 000 000 | -40,00 % |  | 3 000 000 | -40,00 % |  |
+| 11 – Sécurisation de fils nus | LFI 2024 | 95 000 000 |  |  | 95 000 000 |  |  |
+| + | PLF 2025 | 90 000 000 | -5,26 % |  | 90 000 000 | -5,26 % |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2024 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | PLF 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |  |
+| 02 – Sites isolés | LFI 2024 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2025 | 300 000 | -40,00 % |  | 300 000 | -40,00 % |  |
+| 03 – Installations de proximité en zone non interconnectée | LFI 2024 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2025 | 500 000 |  |  | 500 000 |  |  |
+| 04 – Maîtrise de la demande d'énergie | LFI 2024 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2025 | 100 000 | -80,00 % |  | 100 000 | -80,00 % |  |
+| 07 – Transition énergétique | LFI 2024 | 1 000 000 |  |  | 1 000 000 |  |  |
+| + | PLF 2025 | 2 000 000 | \+100,00 % |  | 2 000 000 | \+100,00 % |  |
+| 08 – Appel à projets innovants | LFI 2024 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2025 | 100 000 | -80,00 % |  | 100 000 | -80,00 % |  |
+| Totaux | LFI 2024 | 360 000 000 |  |  | 360 000 000 |  |  |
+| + | PLF 2025 | 360 000 000 |  |  | 360 000 000 |  |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -261,33 +261,33 @@ Pour rappel, ce projet de loi de finances comporte un article prévoyant la réf
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p014-t169 pages=14 -->
-| Programme / Titre LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 793 – Électrification rurale | 357 000 000 |  |  | 357 000 000 |  |  |
-| + | 357 000 000 |  |  | 357 000 000 |  |  |
-| + | 357 000 000 |  |  | 357 000 000 |  |  |
-| + | 357 000 000 |  |  | 357 000 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 800 000 |  |  | 800 000 |  |  |
-| + | 700 000 | -12,50 % |  | 700 000 | -12,50 % |  |
-| + | 400 000 | -42,86 % |  | 400 000 | -42,86 % |  |
-| + | 200 000 | -50,00 % |  | 200 000 | -50,00 % |  |
-| › Titre 6 – Dépenses d’intervention | 356 200 000 |  |  | 356 200 000 |  |  |
-| + | 356 300 000 | \+0,03 % |  | 356 300 000 | \+0,03 % |  |
-| + | 356 600 000 | \+0,08 % |  | 356 600 000 | \+0,08 % |  |
-| + | 356 800 000 | \+0,06 % |  | 356 800 000 | \+0,06 % |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| + | 3 000 000 |  |  | 3 000 000 |  |  |
-| Totaux | 360 000 000 |  |  | 360 000 000 |  |  |
-| + | 360 000 000 |  |  | 360 000 000 |  |  |
-| + | 360 000 000 |  |  | 360 000 000 |  |  |
-| + | 360 000 000 |  |  | 360 000 000 |  |  |
+<!-- tableau id=p014-t169 pages=14 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 793 – Électrification rurale | LFI 2024 | 357 000 000 |  |  | 357 000 000 |  |  |
+| + | PLF 2025 | 357 000 000 |  |  | 357 000 000 |  |  |
+| + | Prévision indicative 2026 | 357 000 000 |  |  | 357 000 000 |  |  |
+| + | Prévision indicative 2027 | 357 000 000 |  |  | 357 000 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 800 000 |  |  | 800 000 |  |  |
+| + | PLF 2025 | 700 000 | -12,50 % |  | 700 000 | -12,50 % |  |
+| + | Prévision indicative 2026 | 400 000 | -42,86 % |  | 400 000 | -42,86 % |  |
+| + | Prévision indicative 2027 | 200 000 | -50,00 % |  | 200 000 | -50,00 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 356 200 000 |  |  | 356 200 000 |  |  |
+| + | PLF 2025 | 356 300 000 | \+0,03 % |  | 356 300 000 | \+0,03 % |  |
+| + | Prévision indicative 2026 | 356 600 000 | \+0,08 % |  | 356 600 000 | \+0,08 % |  |
+| + | Prévision indicative 2027 | 356 800 000 | \+0,06 % |  | 356 800 000 | \+0,06 % |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2024 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | PLF 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision indicative 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | Prévision indicative 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | PLF 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | Prévision indicative 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | Prévision indicative 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
+| Totaux | LFI 2024 | 360 000 000 |  |  | 360 000 000 |  |  |
+| + | PLF 2025 | 360 000 000 |  |  | 360 000 000 |  |  |
+| + | Prévision indicative 2026 | 360 000 000 |  |  | 360 000 000 |  |  |
+| + | Prévision indicative 2027 | 360 000 000 |  |  | 360 000 000 |  |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -413,52 +413,52 @@ L’indicateur mesure la diminution du linéaire de fils nus, élément de fragi
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p021-t266 pages=21 -->
+<!-- tableau id=p021-t266 pages=21 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux | 0 | 181 000 000 | 181 000 000 | 0 |
-| + | 0 | 187 000 000 | 187 000 000 | 0 |
-| 04 – Extension des réseaux | 0 | 30 000 000 | 30 000 000 | 0 |
-| + | 0 | 30 000 000 | 30 000 000 | 0 |
-| 05 – Enfouissement et pose en façade | 0 | 45 000 000 | 45 000 000 | 0 |
-| + | 0 | 46 200 000 | 46 200 000 | 0 |
-| 08 – Fonctionnement | 800 000 | 0 | 800 000 | 0 |
-| + | 700 000 | 0 | 700 000 | 0 |
-| 09 – Déclaration d'utilité publique (Très haute tension) | 0 | 200 000 | 200 000 | 0 |
-| + | 0 | 100 000 | 100 000 | 0 |
-| 10 – Intempéries | 0 | 5 000 000 | 5 000 000 | 0 |
-| + | 0 | 3 000 000 | 3 000 000 | 0 |
-| 11 – Sécurisation de fils nus | 0 | 95 000 000 | 95 000 000 | 0 |
-| + | 0 | 90 000 000 | 90 000 000 | 0 |
-| Totaux | 800 000 | 356 200 000 | 357 000 000 | 0 |
-| + | 700 000 | 356 300 000 | 357 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | LFI 2024 | 0 | 181 000 000 | 181 000 000 | 0 |
+| + | PLF 2025 | 0 | 187 000 000 | 187 000 000 | 0 |
+| 04 – Extension des réseaux | LFI 2024 | 0 | 30 000 000 | 30 000 000 | 0 |
+| + | PLF 2025 | 0 | 30 000 000 | 30 000 000 | 0 |
+| 05 – Enfouissement et pose en façade | LFI 2024 | 0 | 45 000 000 | 45 000 000 | 0 |
+| + | PLF 2025 | 0 | 46 200 000 | 46 200 000 | 0 |
+| 08 – Fonctionnement | LFI 2024 | 800 000 | 0 | 800 000 | 0 |
+| + | PLF 2025 | 700 000 | 0 | 700 000 | 0 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | LFI 2024 | 0 | 200 000 | 200 000 | 0 |
+| + | PLF 2025 | 0 | 100 000 | 100 000 | 0 |
+| 10 – Intempéries | LFI 2024 | 0 | 5 000 000 | 5 000 000 | 0 |
+| + | PLF 2025 | 0 | 3 000 000 | 3 000 000 | 0 |
+| 11 – Sécurisation de fils nus | LFI 2024 | 0 | 95 000 000 | 95 000 000 | 0 |
+| + | PLF 2025 | 0 | 90 000 000 | 90 000 000 | 0 |
+| Totaux | LFI 2024 | 800 000 | 356 200 000 | 357 000 000 | 0 |
+| + | PLF 2025 | 700 000 | 356 300 000 | 357 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p021-t528 pages=21 -->
+<!-- tableau id=p021-t528 pages=21 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 03 – Renforcement des réseaux | 0 | 181 000 000 | 181 000 000 | 0 |
-| + | 0 | 187 000 000 | 187 000 000 | 0 |
-| 04 – Extension des réseaux | 0 | 30 000 000 | 30 000 000 | 0 |
-| + | 0 | 30 000 000 | 30 000 000 | 0 |
-| 05 – Enfouissement et pose en façade | 0 | 45 000 000 | 45 000 000 | 0 |
-| + | 0 | 46 200 000 | 46 200 000 | 0 |
-| 08 – Fonctionnement | 800 000 | 0 | 800 000 | 0 |
-| + | 700 000 | 0 | 700 000 | 0 |
-| 09 – Déclaration d'utilité publique (Très haute tension) | 0 | 200 000 | 200 000 | 0 |
-| + | 0 | 100 000 | 100 000 | 0 |
-| 10 – Intempéries | 0 | 5 000 000 | 5 000 000 | 0 |
-| + | 0 | 3 000 000 | 3 000 000 | 0 |
-| 11 – Sécurisation de fils nus | 0 | 95 000 000 | 95 000 000 | 0 |
-| + | 0 | 90 000 000 | 90 000 000 | 0 |
-| Totaux | 800 000 | 356 200 000 | 357 000 000 | 0 |
-| + | 700 000 | 356 300 000 | 357 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 03 – Renforcement des réseaux | LFI 2024 | 0 | 181 000 000 | 181 000 000 | 0 |
+| + | PLF 2025 | 0 | 187 000 000 | 187 000 000 | 0 |
+| 04 – Extension des réseaux | LFI 2024 | 0 | 30 000 000 | 30 000 000 | 0 |
+| + | PLF 2025 | 0 | 30 000 000 | 30 000 000 | 0 |
+| 05 – Enfouissement et pose en façade | LFI 2024 | 0 | 45 000 000 | 45 000 000 | 0 |
+| + | PLF 2025 | 0 | 46 200 000 | 46 200 000 | 0 |
+| 08 – Fonctionnement | LFI 2024 | 800 000 | 0 | 800 000 | 0 |
+| + | PLF 2025 | 700 000 | 0 | 700 000 | 0 |
+| 09 – Déclaration d'utilité publique (Très haute tension) | LFI 2024 | 0 | 200 000 | 200 000 | 0 |
+| + | PLF 2025 | 0 | 100 000 | 100 000 | 0 |
+| 10 – Intempéries | LFI 2024 | 0 | 5 000 000 | 5 000 000 | 0 |
+| + | PLF 2025 | 0 | 3 000 000 | 3 000 000 | 0 |
+| 11 – Sécurisation de fils nus | LFI 2024 | 0 | 95 000 000 | 95 000 000 | 0 |
+| + | PLF 2025 | 0 | 90 000 000 | 90 000 000 | 0 |
+| Totaux | LFI 2024 | 800 000 | 356 200 000 | 357 000 000 | 0 |
+| + | PLF 2025 | 700 000 | 356 300 000 | 357 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -466,42 +466,42 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p022-t236 pages=22 -->
+<!-- tableau id=p022-t236 pages=22 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 800 000 |  | 800 000 |  |
-| + | 700 000 |  | 700 000 |  |
-| + | 400 000 |  | 400 000 |  |
-| + | 200 000 |  | 200 000 |  |
-| 6 - Dépenses d’intervention | 356 200 000 |  | 356 200 000 |  |
-| + | 356 300 000 |  | 356 300 000 |  |
-| + | 356 600 000 |  | 356 600 000 |  |
-| + | 356 800 000 |  | 356 800 000 |  |
-| Totaux | 357 000 000 |  | 357 000 000 |  |
-| + | 357 000 000 |  | 357 000 000 |  |
-| + | 357 000 000 |  | 357 000 000 |  |
-| + | 357 000 000 |  | 357 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 800 000 |  | 800 000 |  |
+| + | PLF 2025 | 700 000 |  | 700 000 |  |
+| + | Prévision indicative 2026 | 400 000 |  | 400 000 |  |
+| + | Prévision indicative 2027 | 200 000 |  | 200 000 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 356 200 000 |  | 356 200 000 |  |
+| + | PLF 2025 | 356 300 000 |  | 356 300 000 |  |
+| + | Prévision indicative 2026 | 356 600 000 |  | 356 600 000 |  |
+| + | Prévision indicative 2027 | 356 800 000 |  | 356 800 000 |  |
+| Totaux | LFI 2024 | 357 000 000 |  | 357 000 000 |  |
+| + | PLF 2025 | 357 000 000 |  | 357 000 000 |  |
+| + | Prévision indicative 2026 | 357 000 000 |  | 357 000 000 |  |
+| + | Prévision indicative 2027 | 357 000 000 |  | 357 000 000 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p022-t549 pages=22 -->
+<!-- tableau id=p022-t549 pages=22 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 800 000 |  | 800 000 |  |
-| + | 700 000 |  | 700 000 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 800 000 |  | 800 000 |  |
-| + | 700 000 |  | 700 000 |  |
-| 6 – Dépenses d’intervention | 356 200 000 |  | 356 200 000 |  |
-| + | 356 300 000 |  | 356 300 000 |  |
-| 63 – Transferts aux collectivités territoriales | 356 200 000 |  | 356 200 000 |  |
-| + | 356 300 000 |  | 356 300 000 |  |
-| Totaux | 357 000 000 |  | 357 000 000 |  |
-| + | 357 000 000 |  | 357 000 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 800 000 |  | 800 000 |  |
+| + | PLF 2025 | 700 000 |  | 700 000 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 800 000 |  | 800 000 |  |
+| + | PLF 2025 | 700 000 |  | 700 000 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 356 200 000 |  | 356 200 000 |  |
+| + | PLF 2025 | 356 300 000 |  | 356 300 000 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2024 | 356 200 000 |  | 356 200 000 |  |
+| + | PLF 2025 | 356 300 000 |  | 356 300 000 |  |
+| Totaux | LFI 2024 | 357 000 000 |  | 357 000 000 |  |
+| + | PLF 2025 | 357 000 000 |  | 357 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 23 -->
@@ -784,44 +784,44 @@ Le présent programme est la traduction financière du soutien apporté par le c
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p033-t266 pages=33 -->
+<!-- tableau id=p033-t266 pages=33 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Sites isolés | 500 000 | 0 |
-| + | 300 000 | 0 |
-| 03 – Installations de proximité en zone non interconnectée | 500 000 | 0 |
-| + | 500 000 | 0 |
-| 04 – Maîtrise de la demande d'énergie | 500 000 | 0 |
-| + | 100 000 | 0 |
-| 07 – Transition énergétique | 1 000 000 | 0 |
-| + | 2 000 000 | 0 |
-| 08 – Appel à projets innovants | 500 000 | 0 |
-| + | 100 000 | 0 |
-| Totaux | 3 000 000 | 0 |
-| + | 3 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Sites isolés | LFI 2024 | 500 000 | 0 |
+| + | PLF 2025 | 300 000 | 0 |
+| 03 – Installations de proximité en zone non interconnectée | LFI 2024 | 500 000 | 0 |
+| + | PLF 2025 | 500 000 | 0 |
+| 04 – Maîtrise de la demande d'énergie | LFI 2024 | 500 000 | 0 |
+| + | PLF 2025 | 100 000 | 0 |
+| 07 – Transition énergétique | LFI 2024 | 1 000 000 | 0 |
+| + | PLF 2025 | 2 000 000 | 0 |
+| 08 – Appel à projets innovants | LFI 2024 | 500 000 | 0 |
+| + | PLF 2025 | 100 000 | 0 |
+| Totaux | LFI 2024 | 3 000 000 | 0 |
+| + | PLF 2025 | 3 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p033-t485 pages=33 -->
+<!-- tableau id=p033-t485 pages=33 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 02 – Sites isolés | 500 000 | 0 |
-| + | 300 000 | 0 |
-| 03 – Installations de proximité en zone non interconnectée | 500 000 | 0 |
-| + | 500 000 | 0 |
-| 04 – Maîtrise de la demande d'énergie | 500 000 | 0 |
-| + | 100 000 | 0 |
-| 07 – Transition énergétique | 1 000 000 | 0 |
-| + | 2 000 000 | 0 |
-| 08 – Appel à projets innovants | 500 000 | 0 |
-| + | 100 000 | 0 |
-| Totaux | 3 000 000 | 0 |
-| + | 3 000 000 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 02 – Sites isolés | LFI 2024 | 500 000 | 0 |
+| + | PLF 2025 | 300 000 | 0 |
+| 03 – Installations de proximité en zone non interconnectée | LFI 2024 | 500 000 | 0 |
+| + | PLF 2025 | 500 000 | 0 |
+| 04 – Maîtrise de la demande d'énergie | LFI 2024 | 500 000 | 0 |
+| + | PLF 2025 | 100 000 | 0 |
+| 07 – Transition énergétique | LFI 2024 | 1 000 000 | 0 |
+| + | PLF 2025 | 2 000 000 | 0 |
+| 08 – Appel à projets innovants | LFI 2024 | 500 000 | 0 |
+| + | PLF 2025 | 100 000 | 0 |
+| Totaux | LFI 2024 | 3 000 000 | 0 |
+| + | PLF 2025 | 3 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -829,38 +829,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p034-t236 pages=34 -->
+<!-- tableau id=p034-t236 pages=34 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 6 - Dépenses d’intervention | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| Totaux | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2024 | 3 000 000 |  | 3 000 000 |  |
+| + | PLF 2025 | 3 000 000 |  | 3 000 000 |  |
+| + | Prévision indicative 2026 | 3 000 000 |  | 3 000 000 |  |
+| + | Prévision indicative 2027 | 3 000 000 |  | 3 000 000 |  |
+| Totaux | LFI 2024 | 3 000 000 |  | 3 000 000 |  |
+| + | PLF 2025 | 3 000 000 |  | 3 000 000 |  |
+| + | Prévision indicative 2026 | 3 000 000 |  | 3 000 000 |  |
+| + | Prévision indicative 2027 | 3 000 000 |  | 3 000 000 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p034-t511 pages=34 -->
+<!-- tableau id=p034-t511 pages=34 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| 63 – Transferts aux collectivités territoriales | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
-| Totaux | 3 000 000 |  | 3 000 000 |  |
-| + | 3 000 000 |  | 3 000 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2024 | 3 000 000 |  | 3 000 000 |  |
+| + | PLF 2025 | 3 000 000 |  | 3 000 000 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2024 | 3 000 000 |  | 3 000 000 |  |
+| + | PLF 2025 | 3 000 000 |  | 3 000 000 |  |
+| Totaux | LFI 2024 | 3 000 000 |  | 3 000 000 |  |
+| + | PLF 2025 | 3 000 000 |  | 3 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 35 -->

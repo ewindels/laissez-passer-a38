@@ -150,51 +150,51 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p008-t226 pages=8 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 181 Prévention des risques et lutte contre les pollutions | 181 510 497 | 142 093 378 | 181 402 997 | 179 445 078 |
-| + | 166 783 074 | -12 074 076 | 152 260 663 | 144 832 141 |
-| › 01 Prévention des risques technologiques et des pollutions | 70 901 725 | 61 048 927 | 67 670 560 | 63 048 927 |
-| + | 68 161 482 | 17 335 681 | 60 888 124 | 54 527 967 |
-| › 02 Prévention des risques naturels | 12 349 015 | 11 027 453 | 6 409 922 | 29 357 453 |
-| + | 11 127 250 | 16 435 455 | 11 951 101 | 20 496 386 |
-| › 03 Gestion des crues | 56 244 595 | 51 512 689 | 44 066 034 | 70 415 824 |
-| + | 41 282 132 | 41 128 406 | 27 129 037 | 52 072 408 |
-| › 04 Gestion des déchets et évaluation des produits | 20 737 512 | 7 627 021 | 41 293 434 | 7 279 521 |
-| + | 22 335 977 | -97 490 162 | 24 100 462 | 6 817 262 |
-| › 05 Lutte contre les pollutions de l’eau et des milieux aquatiques | 10 886 667 | 10 877 288 | 11 631 667 | 9 343 353 |
-| + | 14 259 130 | 10 516 544 | 18 548 105 | 10 918 118 |
-| › 06 Lutte contre le changement climatique (ancien) | 10 390 983 |  | 10 331 380 |  |
-| + | 9 617 103 |  | 9 643 834 |  |
-| 153 Gestion des milieux et biodiversité | 168 963 434 | 201 067 858 | 155 751 913 | 189 168 658 |
-| + | 158 589 633 | 189 282 074 | 153 804 730 | 180 937 889 |
-| › 01 Préservation du bon état écologique de l’eau et des milieux aquatiques | 34 778 230 | 43 331 272 | 38 036 613 | 38 022 072 |
-| + | 33 272 130 | 39 235 143 | 35 916 696 | 35 535 247 |
-| › 02 Gouvernance dans le domaine de l’eau | 7 228 722 | 6 826 759 | 7 228 722 | 6 766 759 |
-| + | 8 577 428 | 8 166 828 | 6 576 153 | 8 073 000 |
-| › 03 Développement du réseau des espaces réglementés au titre de la nature et des paysages | 45 639 278 | 65 230 379 | 44 055 455 | 63 859 809 |
-| + | 49 343 034 | 67 827 048 | 46 803 899 | 68 524 148 |
-| › 04 Incitation à la gestion durable du patrimoine naturel | 81 317 204 | 85 679 448 | 66 431 123 | 80 520 018 |
-| + | 67 397 041 | 74 053 055 | 64 507 982 | 68 805 494 |
-| 211 Conduite et pilotage des politiques environnementales et développement durable | 288 032 645 | 358 615 716 | 287 972 462 | 317 115 716 |
-| + | 72 946 831 | 86 734 469 | 66 521 190 | 84 376 012 |
-| › 01 Développement durable | 9 838 928 | 19 767 200 | 9 192 410 | 19 765 666 |
-| + | 9 743 425 | 18 404 977 | 9 252 589 | 19 851 610 |
-| › 02 Connaissance environnementale | 2 830 992 | 3 108 256 | 2 830 992 | 3 108 256 |
-| + | 2 663 749 | 2 754 729 | 2 172 268 | 2 118 529 |
-| › 03 Action internationale | 2 453 552 | 2 442 612 | 2 544 802 | 2 533 720 |
-| + | 3 318 461 | 2 436 591 | 2 071 079 | 2 136 951 |
-| › 04 Qualité de la réglementation et efficacité de la police de l’environnement | 1 055 674 | 1 843 418 | 1 055 674 | 1 843 418 |
-| + | 1 647 046 | 60 991 | 1 618 174 | 77 486 |
-| › 05 Management et soutien | 263 737 225 | 322 206 262 | 264 604 100 | 280 616 688 |
-| + | 48 190 728 | 56 464 183 | 44 345 045 | 53 618 679 |
-| › 06 Information et communication | 2 214 299 | 3 174 124 | 2 214 299 | 3 174 124 |
-| + | 3 879 475 | 3 518 845 | 3 707 666 | 3 578 787 |
-| › 07 Evaluation et expertise | 3 980 868 | 4 143 535 | 3 609 078 | 4 143 535 |
-| + | 1 969 003 | 1 947 881 | 1 844 512 | 1 822 405 |
-| › 08 Commission nationale du débat public | 1 921 107 | 1 930 309 | 1 921 107 | 1 930 309 |
-| + | 1 534 944 | 1 146 272 | 1 509 857 | 1 171 565 |
+<!-- tableau id=p008-t226 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 181 Prévention des risques et lutte contre les pollutions | Prévision LFI y.c. FDC et ADP | 181 510 497 | 142 093 378 | 181 402 997 | 179 445 078 |
+| + | Consommation | 166 783 074 | -12 074 076 | 152 260 663 | 144 832 141 |
+| › 01 Prévention des risques technologiques et des pollutions | Prévision LFI y.c. FDC et ADP | 70 901 725 | 61 048 927 | 67 670 560 | 63 048 927 |
+| + | Consommation | 68 161 482 | 17 335 681 | 60 888 124 | 54 527 967 |
+| › 02 Prévention des risques naturels | Prévision LFI y.c. FDC et ADP | 12 349 015 | 11 027 453 | 6 409 922 | 29 357 453 |
+| + | Consommation | 11 127 250 | 16 435 455 | 11 951 101 | 20 496 386 |
+| › 03 Gestion des crues | Prévision LFI y.c. FDC et ADP | 56 244 595 | 51 512 689 | 44 066 034 | 70 415 824 |
+| + | Consommation | 41 282 132 | 41 128 406 | 27 129 037 | 52 072 408 |
+| › 04 Gestion des déchets et évaluation des produits | Prévision LFI y.c. FDC et ADP | 20 737 512 | 7 627 021 | 41 293 434 | 7 279 521 |
+| + | Consommation | 22 335 977 | -97 490 162 | 24 100 462 | 6 817 262 |
+| › 05 Lutte contre les pollutions de l’eau et des milieux aquatiques | Prévision LFI y.c. FDC et ADP | 10 886 667 | 10 877 288 | 11 631 667 | 9 343 353 |
+| + | Consommation | 14 259 130 | 10 516 544 | 18 548 105 | 10 918 118 |
+| › 06 Lutte contre le changement climatique (ancien) | Prévision LFI y.c. FDC et ADP | 10 390 983 |  | 10 331 380 |  |
+| + | Consommation | 9 617 103 |  | 9 643 834 |  |
+| 153 Gestion des milieux et biodiversité | Prévision LFI y.c. FDC et ADP | 168 963 434 | 201 067 858 | 155 751 913 | 189 168 658 |
+| + | Consommation | 158 589 633 | 189 282 074 | 153 804 730 | 180 937 889 |
+| › 01 Préservation du bon état écologique de l’eau et des milieux aquatiques | Prévision LFI y.c. FDC et ADP | 34 778 230 | 43 331 272 | 38 036 613 | 38 022 072 |
+| + | Consommation | 33 272 130 | 39 235 143 | 35 916 696 | 35 535 247 |
+| › 02 Gouvernance dans le domaine de l’eau | Prévision LFI y.c. FDC et ADP | 7 228 722 | 6 826 759 | 7 228 722 | 6 766 759 |
+| + | Consommation | 8 577 428 | 8 166 828 | 6 576 153 | 8 073 000 |
+| › 03 Développement du réseau des espaces réglementés au titre de la nature et des paysages | Prévision LFI y.c. FDC et ADP | 45 639 278 | 65 230 379 | 44 055 455 | 63 859 809 |
+| + | Consommation | 49 343 034 | 67 827 048 | 46 803 899 | 68 524 148 |
+| › 04 Incitation à la gestion durable du patrimoine naturel | Prévision LFI y.c. FDC et ADP | 81 317 204 | 85 679 448 | 66 431 123 | 80 520 018 |
+| + | Consommation | 67 397 041 | 74 053 055 | 64 507 982 | 68 805 494 |
+| 211 Conduite et pilotage des politiques environnementales et développement durable | Prévision LFI y.c. FDC et ADP | 288 032 645 | 358 615 716 | 287 972 462 | 317 115 716 |
+| + | Consommation | 72 946 831 | 86 734 469 | 66 521 190 | 84 376 012 |
+| › 01 Développement durable | Prévision LFI y.c. FDC et ADP | 9 838 928 | 19 767 200 | 9 192 410 | 19 765 666 |
+| + | Consommation | 9 743 425 | 18 404 977 | 9 252 589 | 19 851 610 |
+| › 02 Connaissance environnementale | Prévision LFI y.c. FDC et ADP | 2 830 992 | 3 108 256 | 2 830 992 | 3 108 256 |
+| + | Consommation | 2 663 749 | 2 754 729 | 2 172 268 | 2 118 529 |
+| › 03 Action internationale | Prévision LFI y.c. FDC et ADP | 2 453 552 | 2 442 612 | 2 544 802 | 2 533 720 |
+| + | Consommation | 3 318 461 | 2 436 591 | 2 071 079 | 2 136 951 |
+| › 04 Qualité de la réglementation et efficacité de la police de l’environnement | Prévision LFI y.c. FDC et ADP | 1 055 674 | 1 843 418 | 1 055 674 | 1 843 418 |
+| + | Consommation | 1 647 046 | 60 991 | 1 618 174 | 77 486 |
+| › 05 Management et soutien | Prévision LFI y.c. FDC et ADP | 263 737 225 | 322 206 262 | 264 604 100 | 280 616 688 |
+| + | Consommation | 48 190 728 | 56 464 183 | 44 345 045 | 53 618 679 |
+| › 06 Information et communication | Prévision LFI y.c. FDC et ADP | 2 214 299 | 3 174 124 | 2 214 299 | 3 174 124 |
+| + | Consommation | 3 879 475 | 3 518 845 | 3 707 666 | 3 578 787 |
+| › 07 Evaluation et expertise | Prévision LFI y.c. FDC et ADP | 3 980 868 | 4 143 535 | 3 609 078 | 4 143 535 |
+| + | Consommation | 1 969 003 | 1 947 881 | 1 844 512 | 1 822 405 |
+| › 08 Commission nationale du débat public | Prévision LFI y.c. FDC et ADP | 1 921 107 | 1 930 309 | 1 921 107 | 1 930 309 |
+| + | Consommation | 1 534 944 | 1 146 272 | 1 509 857 | 1 171 565 |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -202,50 +202,50 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p009-t226 pages=9 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 181 / Prévention des risques et lutte contre les pollutions | 181 510 497 | 142 093 378 | 181 402 997 | 179 445 078 |
-| + | 166 783 074 | -12 074 076 | 152 260 663 | 144 832 141 |
-| › Titre 3. Dépenses de fonctionnement | 103 909 531 | 82 632 013 | 128 768 871 | 85 486 471 |
-| + | 118 217 453 | -58 206 175 | 113 038 022 | 86 858 832 |
-| › Titre 5. Dépenses d’investissement | 29 148 487 | 14 132 865 | 20 159 500 | 21 625 042 |
-| + | 8 106 685 | 12 999 077 | 5 526 526 | 7 141 344 |
-| › Titre 6. Dépenses d’intervention | 48 452 479 | 45 328 500 | 32 474 626 | 72 333 565 |
-| + | 40 458 936 | 33 133 022 | 33 696 115 | 50 831 965 |
-| 153 / Gestion des milieux et biodiversité | 168 963 434 | 201 067 858 | 155 751 913 | 189 168 658 |
-| + | 158 589 633 | 189 282 074 | 153 804 730 | 180 937 889 |
-| › Titre 3. Dépenses de fonctionnement | 104 942 453 | 132 732 431 | 101 003 200 | 122 087 931 |
-| + | 103 462 277 | 127 950 617 | 96 865 516 | 120 096 508 |
-| › Titre 5. Dépenses d’investissement | 2 457 000 | 660 000 | 3 757 000 | 600 000 |
-| + | 2 602 317 | 3 175 366 | 2 706 691 | 2 045 056 |
-| › Titre 6. Dépenses d’intervention | 61 563 981 | 67 675 427 | 50 991 713 | 66 480 727 |
-| + | 52 525 039 | 58 156 091 | 54 232 523 | 58 796 325 |
-| 211 / Conduite et pilotage des politiques environnementales et développement durable | 288 032 645 | 358 615 716 | 287 972 462 | 317 115 716 |
-| + | 72 946 831 | 86 734 469 | 66 521 190 | 84 376 012 |
-| Titre 2. Dépenses de personnel | 224 239 650 | 227 247 000 | 224 239 650 | 227 247 000 |
-| + | 8 138 372 | 9 269 447 | 8 138 372 | 9 269 447 |
-| Autres dépenses : | 63 792 995 | 131 368 716 | 63 732 812 | 89 868 716 |
-| + | 64 808 459 | 77 465 022 | 58 382 818 | 75 106 565 |
-| Titre 3. Dépenses de fonctionnement | 47 887 138 | 113 766 180 | 47 520 348 | 73 342 873 |
-| + | 46 643 460 | 63 747 976 | 40 969 431 | 58 577 231 |
-| Titre 5. Dépenses d’investissement | 5 033 625 | 6 995 801 | 5 900 500 | 5 829 534 |
-| + | 7 200 427 | 3 147 240 | 6 074 718 | 4 695 434 |
-| Titre 6. Dépenses d’intervention | 10 872 232 | 10 606 735 | 10 311 964 | 10 696 309 |
-| + | 10 964 572 | 10 569 806 | 11 338 669 | 11 833 900 |
-| Totaux des crédits prévus | 638 506 576 | 701 776 952 | 625 127 372 | 685 729 452 |
-| Totaux des crédits consommés | 398 319 538 | 263 942 467 | 372 586 583 | 410 146 042 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 224 239 650 | 227 247 000 | 224 239 650 | 227 247 000 |
-| + | 8 138 372 | 9 269 447 | 8 138 372 | 9 269 447 |
-| Autres dépenses : | 414 266 926 | 474 529 952 | 400 887 722 | 458 482 452 |
-| + | 390 181 166 | 254 673 020 | 364 448 211 | 400 876 595 |
-| Titre 3. Dépenses de fonctionnement | 256 739 122 | 329 130 624 | 277 292 419 | 280 917 275 |
-| + | 268 323 190 | 133 492 418 | 250 872 969 | 265 532 571 |
-| Titre 5. Dépenses d’investissement | 36 639 112 | 21 788 666 | 29 817 000 | 28 054 576 |
-| + | 17 909 429 | 19 321 683 | 14 307 935 | 13 881 834 |
-| Titre 6. Dépenses d’intervention | 120 888 692 | 123 610 662 | 93 778 303 | 149 510 601 |
-| + | 103 948 547 | 101 858 919 | 99 267 307 | 121 462 190 |
+<!-- tableau id=p009-t226 pages=9 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 181 / Prévention des risques et lutte contre les pollutions | Prévision LFI y.c. FDC et ADP | 181 510 497 | 142 093 378 | 181 402 997 | 179 445 078 |
+| + | Consommation | 166 783 074 | -12 074 076 | 152 260 663 | 144 832 141 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 103 909 531 | 82 632 013 | 128 768 871 | 85 486 471 |
+| + | Consommation | 118 217 453 | -58 206 175 | 113 038 022 | 86 858 832 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 29 148 487 | 14 132 865 | 20 159 500 | 21 625 042 |
+| + | Consommation | 8 106 685 | 12 999 077 | 5 526 526 | 7 141 344 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 48 452 479 | 45 328 500 | 32 474 626 | 72 333 565 |
+| + | Consommation | 40 458 936 | 33 133 022 | 33 696 115 | 50 831 965 |
+| 153 / Gestion des milieux et biodiversité | Prévision LFI y.c. FDC et ADP | 168 963 434 | 201 067 858 | 155 751 913 | 189 168 658 |
+| + | Consommation | 158 589 633 | 189 282 074 | 153 804 730 | 180 937 889 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 104 942 453 | 132 732 431 | 101 003 200 | 122 087 931 |
+| + | Consommation | 103 462 277 | 127 950 617 | 96 865 516 | 120 096 508 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 2 457 000 | 660 000 | 3 757 000 | 600 000 |
+| + | Consommation | 2 602 317 | 3 175 366 | 2 706 691 | 2 045 056 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 61 563 981 | 67 675 427 | 50 991 713 | 66 480 727 |
+| + | Consommation | 52 525 039 | 58 156 091 | 54 232 523 | 58 796 325 |
+| 211 / Conduite et pilotage des politiques environnementales et développement durable | Prévision LFI y.c. FDC et ADP | 288 032 645 | 358 615 716 | 287 972 462 | 317 115 716 |
+| + | Consommation | 72 946 831 | 86 734 469 | 66 521 190 | 84 376 012 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 224 239 650 | 227 247 000 | 224 239 650 | 227 247 000 |
+| + | Consommation | 8 138 372 | 9 269 447 | 8 138 372 | 9 269 447 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 63 792 995 | 131 368 716 | 63 732 812 | 89 868 716 |
+| + | Consommation | 64 808 459 | 77 465 022 | 58 382 818 | 75 106 565 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 47 887 138 | 113 766 180 | 47 520 348 | 73 342 873 |
+| + | Consommation | 46 643 460 | 63 747 976 | 40 969 431 | 58 577 231 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 5 033 625 | 6 995 801 | 5 900 500 | 5 829 534 |
+| + | Consommation | 7 200 427 | 3 147 240 | 6 074 718 | 4 695 434 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 10 872 232 | 10 606 735 | 10 311 964 | 10 696 309 |
+| + | Consommation | 10 964 572 | 10 569 806 | 11 338 669 | 11 833 900 |
+| Totaux des crédits prévus |  | 638 506 576 | 701 776 952 | 625 127 372 | 685 729 452 |
+| Totaux des crédits consommés |  | 398 319 538 | 263 942 467 | 372 586 583 | 410 146 042 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 224 239 650 | 227 247 000 | 224 239 650 | 227 247 000 |
+| + | Consommation | 8 138 372 | 9 269 447 | 8 138 372 | 9 269 447 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 414 266 926 | 474 529 952 | 400 887 722 | 458 482 452 |
+| + | Consommation | 390 181 166 | 254 673 020 | 364 448 211 | 400 876 595 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 256 739 122 | 329 130 624 | 277 292 419 | 280 917 275 |
+| + | Consommation | 268 323 190 | 133 492 418 | 250 872 969 | 265 532 571 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 36 639 112 | 21 788 666 | 29 817 000 | 28 054 576 |
+| + | Consommation | 17 909 429 | 19 321 683 | 14 307 935 | 13 881 834 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 120 888 692 | 123 610 662 | 93 778 303 | 149 510 601 |
+| + | Consommation | 103 948 547 | 101 858 919 | 99 267 307 | 121 462 190 |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -342,50 +342,50 @@ Sur le plan managérial, la réorganisation des services déconcentrés de l’�
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p016-t254 pages=16 -->
+<!-- tableau id=p016-t254 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention des risques technologiques et des pollutions | 52 166 927 | 4 270 000 | 4 612 000 | 61 048 927 | 61 048 927 |
-| + |  | 14 559 244 | 2 201 170 | 575 267 | 17 335 681 |  |
-| 02 | Prévention des risques naturels | 8 234 453 |  | 2 793 000 | 11 027 453 | 11 027 453 |
-| + |  | 7 565 821 | 4 067 503 | 4 802 131 | 16 435 455 |  |
-| 03 | Gestion des crues | 10 926 324 | 9 162 865 | 29 075 000 | 49 164 189 | 51 512 689 |
-| + |  | 13 467 698 | 6 020 784 | 21 639 924 | 41 128 406 |  |
-| 04 | Gestion des déchets et évaluation des produits | 7 577 021 |  | 50 000 | 7 627 021 | 7 627 021 |
-| + |  | -98 554 297 | 681 120 | 383 015 | -97 490 162 |  |
-| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | 3 727 288 | 700 000 | 6 450 000 | 10 877 288 | 10 877 288 |
-| + |  | 4 755 359 | 28 500 | 5 732 685 | 10 516 544 |  |
-| Totaux des AE prévues en LFI |  | 82 632 013 | 14 132 865 | 42 980 000 | 139 744 878 | 142 093 378 |
-| Ouvertures par voie de FDC et ADP |  | \+2 869 559 |  |  | \+2 869 559 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 714 158 |  |  | \+1 714 158 |  |
-| Totaux des AE ouvertes |  | 144 328 595 |  |  | 144 328 595 |  |
-| Totaux des AE consommées |  | -58 206 175 | 12 999 077 | 33 133 022 | -12 074 076 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention des risques technologiques et des pollutions | Prévision LFI 2007 | 52 166 927 | 4 270 000 | 4 612 000 | 61 048 927 | 61 048 927 |
+| + |  | Consommation 2007 | 14 559 244 | 2 201 170 | 575 267 | 17 335 681 |  |
+| 02 | Prévention des risques naturels | Prévision LFI 2007 | 8 234 453 |  | 2 793 000 | 11 027 453 | 11 027 453 |
+| + |  | Consommation 2007 | 7 565 821 | 4 067 503 | 4 802 131 | 16 435 455 |  |
+| 03 | Gestion des crues | Prévision LFI 2007 | 10 926 324 | 9 162 865 | 29 075 000 | 49 164 189 | 51 512 689 |
+| + |  | Consommation 2007 | 13 467 698 | 6 020 784 | 21 639 924 | 41 128 406 |  |
+| 04 | Gestion des déchets et évaluation des produits | Prévision LFI 2007 | 7 577 021 |  | 50 000 | 7 627 021 | 7 627 021 |
+| + |  | Consommation 2007 | -98 554 297 | 681 120 | 383 015 | -97 490 162 |  |
+| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | Prévision LFI 2007 | 3 727 288 | 700 000 | 6 450 000 | 10 877 288 | 10 877 288 |
+| + |  | Consommation 2007 | 4 755 359 | 28 500 | 5 732 685 | 10 516 544 |  |
+| Totaux des AE prévues en LFI |  |  | 82 632 013 | 14 132 865 | 42 980 000 | 139 744 878 | 142 093 378 |
+| Ouvertures par voie de FDC et ADP |  |  | \+2 869 559 |  |  | \+2 869 559 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 714 158 |  |  | \+1 714 158 |  |
+| Totaux des AE ouvertes |  |  | 144 328 595 |  |  | 144 328 595 |  |
+| Totaux des AE consommées |  |  | -58 206 175 | 12 999 077 | 33 133 022 | -12 074 076 |  |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p016-t525 pages=16 -->
+<!-- tableau id=p016-t525 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention des risques technologiques et des pollutions | 54 591 885 | 4 945 042 | 3 512 000 | 63 048 927 | 63 048 927 |
-| + |  | 48 923 866 | 1 290 133 | 4 313 968 | 54 527 967 |  |
-| 02 | Prévention des risques naturels | 6 941 453 |  | 2 416 000 | 9 357 453 | 29 357 453 |
-| + |  | 9 426 426 | 331 236 | 10 738 724 | 20 496 386 |  |
-| 03 | Gestion des crues | 13 026 324 | 10 880 000 | 19 161 000 | 43 067 324 | 70 415 824 |
-| + |  | 17 760 007 | 5 423 799 | 28 888 602 | 52 072 408 |  |
-| 04 | Gestion des déchets et évaluation des produits | 7 229 521 |  | 50 000 | 7 279 521 | 7 279 521 |
-| + |  | 6 462 324 | 57 027 | 297 911 | 6 817 262 |  |
-| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | 3 697 288 | 800 000 | 4 846 065 | 9 343 353 | 9 343 353 |
-| + |  | 4 286 209 | 39 149 | 6 592 760 | 10 918 118 |  |
-| Totaux des CP prévus en LFI |  | 85 486 471 | 16 625 042 | 29 985 065 | 132 096 578 | 179 445 078 |
-| Ouvertures par voie de FDC et ADP |  | \+24 954 614 |  |  | \+24 954 614 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -6 997 549 |  |  | -6 997 549 |  |
-| Totaux des CP ouverts |  | 150 053 643 |  |  | 150 053 643 |  |
-| Totaux des CP consommés |  | 86 858 832 | 7 141 344 | 50 831 965 | 144 832 141 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention des risques technologiques et des pollutions | Prévision LFI 2007 | 54 591 885 | 4 945 042 | 3 512 000 | 63 048 927 | 63 048 927 |
+| + |  | Consommation 2007 | 48 923 866 | 1 290 133 | 4 313 968 | 54 527 967 |  |
+| 02 | Prévention des risques naturels | Prévision LFI 2007 | 6 941 453 |  | 2 416 000 | 9 357 453 | 29 357 453 |
+| + |  | Consommation 2007 | 9 426 426 | 331 236 | 10 738 724 | 20 496 386 |  |
+| 03 | Gestion des crues | Prévision LFI 2007 | 13 026 324 | 10 880 000 | 19 161 000 | 43 067 324 | 70 415 824 |
+| + |  | Consommation 2007 | 17 760 007 | 5 423 799 | 28 888 602 | 52 072 408 |  |
+| 04 | Gestion des déchets et évaluation des produits | Prévision LFI 2007 | 7 229 521 |  | 50 000 | 7 279 521 | 7 279 521 |
+| + |  | Consommation 2007 | 6 462 324 | 57 027 | 297 911 | 6 817 262 |  |
+| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | Prévision LFI 2007 | 3 697 288 | 800 000 | 4 846 065 | 9 343 353 | 9 343 353 |
+| + |  | Consommation 2007 | 4 286 209 | 39 149 | 6 592 760 | 10 918 118 |  |
+| Totaux des CP prévus en LFI |  |  | 85 486 471 | 16 625 042 | 29 985 065 | 132 096 578 | 179 445 078 |
+| Ouvertures par voie de FDC et ADP |  |  | \+24 954 614 |  |  | \+24 954 614 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -6 997 549 |  |  | -6 997 549 |  |
+| Totaux des CP ouverts |  |  | 150 053 643 |  |  | 150 053 643 |  |
+| Totaux des CP consommés |  |  | 86 858 832 | 7 141 344 | 50 831 965 | 144 832 141 |  |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -395,52 +395,48 @@ Sur le plan managérial, la réorganisation des services déconcentrés de l’�
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p017-t255 pages=17 -->
+<!-- tableau id=p017-t255 pages=17 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |
-| 01 | Prévention des risques technologiques et des pollutions | 58 026 749 | 7 175 747 | 5 699 229 | 70 901 725 | 70 901 725 |
-| + |  | 59 667 466 | 2 003 716 | 6 490 300 |  | 68 161 482 |
-| 02 | Prévention des risques naturels | 1 868 565 | 5 665 000 | 4 815 450 | 12 349 015 | 12 349 015 |
-| + |  | 5 166 851 | 1 559 654 | 4 400 745 |  | 11 127 250 |
-| 03 | Gestion des crues | 8 964 595 | 13 500 000 | 29 490 000 | 51 954 595 | 56 244 595 |
-| + |  | 16 813 704 | 4 157 244 | 20 311 184 |  | 41 282 132 |
-| 04 | Gestion des déchets et évaluation des produits | 20 737 512 |  |  | 20 737 512 | 20 737 512 |
-| + |  | 22 019 844 | 3 000 | 313 133 |  | 22 335 977 |
-| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | 4 037 867 | 700 000 | 6 148 800 | 10 886 667 | 10 886 667 |
-| + |  | 4 932 485 | 383 071 | 8 943 574 |  | 14 259 130 |
-| 06 | Lutte contre le changement climatique | 10 274 243 | 107 740 | 9 000 | 10 390 983 | 10 390 983 |
-| + |  | 9 617 103 |  |  |  | 9 617 103 |
-| Totaux des AE prévues en LFI |  | 103 909 531 | 27 148 487 | 46 162 479 | 177 220 497 | 181 510 497 |
-| Totaux des AE consommées |  | 118 217 453 | 8 106 685 | 40 458 936 |  | 166 783 074 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention des risques technologiques et des pollutions | Prévision LFI 2006 | 58 026 749 | 7 175 747 | 5 699 229 | 70 901 725 | 70 901 725 |
+| + |  | Consommation 2006 | 59 667 466 | 2 003 716 | 6 490 300 |  | 68 161 482 |
+| 02 | Prévention des risques naturels | Prévision LFI 2006 | 1 868 565 | 5 665 000 | 4 815 450 | 12 349 015 | 12 349 015 |
+| + |  | Consommation 2006 | 5 166 851 | 1 559 654 | 4 400 745 |  | 11 127 250 |
+| 03 | Gestion des crues | Prévision LFI 2006 | 8 964 595 | 13 500 000 | 29 490 000 | 51 954 595 | 56 244 595 |
+| + |  | Consommation 2006 | 16 813 704 | 4 157 244 | 20 311 184 |  | 41 282 132 |
+| 04 | Gestion des déchets et évaluation des produits | Prévision LFI 2006 | 20 737 512 |  |  | 20 737 512 | 20 737 512 |
+| + |  | Consommation 2006 | 22 019 844 | 3 000 | 313 133 |  | 22 335 977 |
+| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | Prévision LFI 2006 | 4 037 867 | 700 000 | 6 148 800 | 10 886 667 | 10 886 667 |
+| + |  | Consommation 2006 | 4 932 485 | 383 071 | 8 943 574 |  | 14 259 130 |
+| 06 | Lutte contre le changement climatique | Prévision LFI 2006 | 10 274 243 | 107 740 | 9 000 | 10 390 983 | 10 390 983 |
+| + |  | Consommation 2006 | 9 617 103 |  |  |  | 9 617 103 |
+| Totaux des AE prévues en LFI |  |  | 103 909 531 | 27 148 487 | 46 162 479 | 177 220 497 | 181 510 497 |
+| Totaux des AE consommées |  |  | 118 217 453 | 8 106 685 | 40 458 936 |  | 166 783 074 |
 <!-- /tableau -->
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t511 pages=17 -->
+<!-- tableau id=p017-t511 pages=17 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |
-| 01 | Prévention des risques technologiques et des pollutions | 62 480 618 | 2 634 672 | 2 555 270 | 67 670 560 | 67 670 560 |
-| + |  | 55 588 193 | 1 652 479 | 3 647 452 |  | 60 888 124 |
-| 02 | Prévention des risques naturels | 1 718 114 | 2 526 691 | 2 165 117 | 6 409 922 | 6 409 922 |
-| + |  | 6 617 053 | 748 982 | 4 585 066 |  | 11 951 101 |
-| 03 | Gestion des crues | 8 964 595 | 8 050 000 | 18 761 439 | 35 776 034 | 44 066 034 |
-| + |  | 12 997 193 | 2 657 502 | 11 474 342 |  | 27 129 037 |
-| 04 | Gestion des déchets et évaluation des produits | 41 293 434 |  |  | 41 293 434 | 41 293 434 |
-| + |  | 23 595 992 | 130 703 | 373 767 |  | 24 100 462 |
-| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | 4 037 867 | 900 000 | 6 693 800 | 11 631 667 | 11 631 667 |
-| + |  | 4 595 757 | 336 860 | 13 615 488 |  | 18 548 105 |
-| 06 | Lutte contre le changement climatique | 10 274 243 | 48 137 | 9 000 | 10 331 380 | 10 331 380 |
-| + |  | 9 643 834 |  |  |  | 9 643 834 |
-| Totaux des CP prévus en LFI |  | 128 768 871 | 14 159 500 | 30 184 626 | 173 112 997 | 181 402 997 |
-| Totaux des CP consommés |  | 113 038 022 | 5 526 526 | 33 696 115 |  | 152 260 663 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention des risques technologiques et des pollutions | Prévision LFI 2006 | 62 480 618 | 2 634 672 | 2 555 270 | 67 670 560 | 67 670 560 |
+| + |  | Consommation 2006 | 55 588 193 | 1 652 479 | 3 647 452 |  | 60 888 124 |
+| 02 | Prévention des risques naturels | Prévision LFI 2006 | 1 718 114 | 2 526 691 | 2 165 117 | 6 409 922 | 6 409 922 |
+| + |  | Consommation 2006 | 6 617 053 | 748 982 | 4 585 066 |  | 11 951 101 |
+| 03 | Gestion des crues | Prévision LFI 2006 | 8 964 595 | 8 050 000 | 18 761 439 | 35 776 034 | 44 066 034 |
+| + |  | Consommation 2006 | 12 997 193 | 2 657 502 | 11 474 342 |  | 27 129 037 |
+| 04 | Gestion des déchets et évaluation des produits | Prévision LFI 2006 | 41 293 434 |  |  | 41 293 434 | 41 293 434 |
+| + |  | Consommation 2006 | 23 595 992 | 130 703 | 373 767 |  | 24 100 462 |
+| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | Prévision LFI 2006 | 4 037 867 | 900 000 | 6 693 800 | 11 631 667 | 11 631 667 |
+| + |  | Consommation 2006 | 4 595 757 | 336 860 | 13 615 488 |  | 18 548 105 |
+| 06 | Lutte contre le changement climatique | Prévision LFI 2006 | 10 274 243 | 48 137 | 9 000 | 10 331 380 | 10 331 380 |
+| + |  | Consommation 2006 | 9 643 834 |  |  |  | 9 643 834 |
+| Totaux des CP prévus en LFI |  |  | 128 768 871 | 14 159 500 | 30 184 626 | 173 112 997 | 181 402 997 |
+| Totaux des CP consommés |  |  | 113 038 022 | 5 526 526 | 33 696 115 |  | 152 260 663 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -953,27 +949,27 @@ Concernant la pollution par les nitrates, les résultats de 2007 reprennent les 
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p036-t221 pages=36 -->
+<!-- tableau id=p036-t221 pages=36 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prévention des risques technologiques et des |  | 61 048 927 | 61 048 927 |  | 63 048 927 | 63 048 927 |
-| + |  |  | 17 335 681 | 17 335 681 |  | 54 527 967 | 54 527 967 |
-|  | pollutions |  |  |  |  |  |  |
-| 02 | Prévention des risques naturels |  | 11 027 453 | 11 027 453 |  | 9 357 453 | 29 357 453 |
-| + |  |  | 16 435 455 | 16 435 455 |  | 20 496 386 | 20 496 386 |
-| 03 | Gestion des crues |  | 49 164 189 | 51 512 689 |  | 43 067 324 | 70 415 824 |
-| + |  |  | 41 128 406 | 41 128 406 |  | 52 072 408 | 52 072 408 |
-| 04 | Gestion des déchets et évaluation des produits |  | 7 627 021 | 7 627 021 |  | 7 279 521 | 7 279 521 |
-| + |  |  | -97 490 162 | -97 490 162 |  | 6 817 262 | 6 817 262 |
-| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques |  | 10 877 288 | 10 877 288 |  | 9 343 353 | 9 343 353 |
-| + |  |  | 10 516 544 | 10 516 544 |  | 10 918 118 | 10 918 118 |
-| Totaux des crédits prévus en LFI |  |  | 139 744 878 | 142 093 378 |  | 132 096 578 | 179 445 078 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+4 583 717 | \+4 583 717 | 0 | \+17 957 065 | \+17 957 065 |
-| Totaux des crédits ouverts |  | 0 | 144 328 595 | 144 328 595 | 0 | 150 053 643 | 150 053 643 |
-| Totaux des crédits consommés |  |  | -12 074 076 | -12 074 076 |  | 144 832 141 | 144 832 141 |
-| Crédits consommés - crédits ouverts |  | 0 | -156 402 671 | -156 402 671 | 0 | -5 221 502 | -5 221 502 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prévention des risques technologiques et des | Prévision LFI |  | 61 048 927 | 61 048 927 |  | 63 048 927 | 63 048 927 |
+| + |  | Consommation |  | 17 335 681 | 17 335 681 |  | 54 527 967 | 54 527 967 |
+| + | pollutions |  |  |  |  |  |  |  |
+| 02 | Prévention des risques naturels | Prévision LFI |  | 11 027 453 | 11 027 453 |  | 9 357 453 | 29 357 453 |
+| + |  | Consommation |  | 16 435 455 | 16 435 455 |  | 20 496 386 | 20 496 386 |
+| 03 | Gestion des crues | Prévision LFI |  | 49 164 189 | 51 512 689 |  | 43 067 324 | 70 415 824 |
+| + |  | Consommation |  | 41 128 406 | 41 128 406 |  | 52 072 408 | 52 072 408 |
+| 04 | Gestion des déchets et évaluation des produits | Prévision LFI |  | 7 627 021 | 7 627 021 |  | 7 279 521 | 7 279 521 |
+| + |  | Consommation |  | -97 490 162 | -97 490 162 |  | 6 817 262 | 6 817 262 |
+| 05 | Lutte contre les pollutions de l’eau et des milieux aquatiques | Prévision LFI |  | 10 877 288 | 10 877 288 |  | 9 343 353 | 9 343 353 |
+| + |  | Consommation |  | 10 516 544 | 10 516 544 |  | 10 918 118 | 10 918 118 |
+| Totaux des crédits prévus en LFI |  |  |  | 139 744 878 | 142 093 378 |  | 132 096 578 | 179 445 078 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+4 583 717 | \+4 583 717 | 0 | \+17 957 065 | \+17 957 065 |
+| Totaux des crédits ouverts |  |  | 0 | 144 328 595 | 144 328 595 | 0 | 150 053 643 | 150 053 643 |
+| Totaux des crédits consommés |  |  |  | -12 074 076 | -12 074 076 |  | 144 832 141 | 144 832 141 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -156 402 671 | -156 402 671 | 0 | -5 221 502 | -5 221 502 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES HORS PERSONNEL
@@ -2252,46 +2248,46 @@ Enfin, les agences de l’eau et l’ONEMA apporteront leur soutien financier au
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p077-t254 pages=77 -->
+<!-- tableau id=p077-t254 pages=77 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préservation du bon état | 39 562 672 | 490 000 | 1 777 100 | 41 829 772 | 43 331 272 |
-| + | écologique de l’eau et des milieux aquatiques | 36 524 085 | 161 341 | 2 549 717 | 39 235 143 |  |
-| 02 | Gouvernance dans le domaine de | 4 887 759 | 170 000 | 1 769 000 | 6 826 759 | 6 826 759 |
-| + | l’eau | 4 774 149 | 1 338 816 | 2 053 863 | 8 166 828 |  |
-| 03 | Développement du réseau des | 50 067 000 |  | 15 163 379 | 65 230 379 | 65 230 379 |
-| + | espaces réglementés au titre de la nature et des paysages | 54 967 734 | 493 644 | 12 365 670 | 67 827 048 |  |
-| 04 | Incitation à la gestion durable du | 37 415 000 |  | 48 264 448 | 85 679 448 | 85 679 448 |
-| + | patrimoine naturel | 31 684 649 | 1 181 565 | 41 186 841 | 74 053 055 |  |
-| Totaux des AE prévues en LFI |  | 131 932 431 | 660 000 | 66 973 927 | 199 566 358 | 201 067 858 |
-| Ouvertures par voie de FDC et ADP |  | \+988 199 |  |  | \+988 199 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -7 467 265 |  |  | -7 467 265 |  |
-| Totaux des AE ouvertes |  | 193 087 292 |  |  | 193 087 292 |  |
-| Totaux des AE consommées |  | 127 950 617 | 3 175 366 | 58 156 091 | 189 282 074 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Préservation du bon état | Prévision LFI 2007 | 39 562 672 | 490 000 | 1 777 100 | 41 829 772 | 43 331 272 |
+| + | écologique de l’eau et des milieux aquatiques | Consommation 2007 | 36 524 085 | 161 341 | 2 549 717 | 39 235 143 |  |
+| 02 | Gouvernance dans le domaine de | Prévision LFI 2007 | 4 887 759 | 170 000 | 1 769 000 | 6 826 759 | 6 826 759 |
+| + | l’eau | Consommation 2007 | 4 774 149 | 1 338 816 | 2 053 863 | 8 166 828 |  |
+| 03 | Développement du réseau des | Prévision LFI 2007 | 50 067 000 |  | 15 163 379 | 65 230 379 | 65 230 379 |
+| + | espaces réglementés au titre de la nature et des paysages | Consommation 2007 | 54 967 734 | 493 644 | 12 365 670 | 67 827 048 |  |
+| 04 | Incitation à la gestion durable du | Prévision LFI 2007 | 37 415 000 |  | 48 264 448 | 85 679 448 | 85 679 448 |
+| + | patrimoine naturel | Consommation 2007 | 31 684 649 | 1 181 565 | 41 186 841 | 74 053 055 |  |
+| Totaux des AE prévues en LFI |  |  | 131 932 431 | 660 000 | 66 973 927 | 199 566 358 | 201 067 858 |
+| Ouvertures par voie de FDC et ADP |  |  | \+988 199 |  |  | \+988 199 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -7 467 265 |  |  | -7 467 265 |  |
+| Totaux des AE ouvertes |  |  | 193 087 292 |  |  | 193 087 292 |  |
+| Totaux des AE consommées |  |  | 127 950 617 | 3 175 366 | 58 156 091 | 189 282 074 |  |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p077-t513 pages=77 -->
+<!-- tableau id=p077-t513 pages=77 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préservation du bon état | 31 957 672 | 430 000 | 4 132 900 | 36 520 572 | 38 022 072 |
-| + | écologique de l’eau et des milieux aquatiques | 27 794 917 | 299 866 | 7 440 464 | 35 535 247 |  |
-| 02 | Gouvernance dans le domaine de | 5 327 759 | 170 000 | 1 269 000 | 6 766 759 | 6 766 759 |
-| + | l’eau | 4 864 724 | 882 802 | 2 325 474 | 8 073 000 |  |
-| 03 | Développement du réseau des | 48 067 000 |  | 15 792 809 | 63 859 809 | 63 859 809 |
-| + | espaces réglementés au titre de la nature et des paysages | 57 140 562 | 151 000 | 11 232 586 | 68 524 148 |  |
-| 04 | Incitation à la gestion durable du | 35 935 500 |  | 44 584 518 | 80 520 018 | 80 520 018 |
-| + | patrimoine naturel | 30 296 305 | 711 388 | 37 797 801 | 68 805 494 |  |
-| Totaux des CP prévus en LFI |  | 121 287 931 | 600 000 | 65 779 227 | 187 667 158 | 189 168 658 |
-| Ouvertures par voie de FDC et ADP |  | \+988 199 |  |  | \+988 199 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -5 290 521 |  |  | -5 290 521 |  |
-| Totaux des CP ouverts |  | 183 364 836 |  |  | 183 364 836 |  |
-| Totaux des CP consommés |  | 120 096 508 | 2 045 056 | 58 796 325 | 180 937 889 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Préservation du bon état | Prévision LFI 2007 | 31 957 672 | 430 000 | 4 132 900 | 36 520 572 | 38 022 072 |
+| + | écologique de l’eau et des milieux aquatiques | Consommation 2007 | 27 794 917 | 299 866 | 7 440 464 | 35 535 247 |  |
+| 02 | Gouvernance dans le domaine de | Prévision LFI 2007 | 5 327 759 | 170 000 | 1 269 000 | 6 766 759 | 6 766 759 |
+| + | l’eau | Consommation 2007 | 4 864 724 | 882 802 | 2 325 474 | 8 073 000 |  |
+| 03 | Développement du réseau des | Prévision LFI 2007 | 48 067 000 |  | 15 792 809 | 63 859 809 | 63 859 809 |
+| + | espaces réglementés au titre de la nature et des paysages | Consommation 2007 | 57 140 562 | 151 000 | 11 232 586 | 68 524 148 |  |
+| 04 | Incitation à la gestion durable du | Prévision LFI 2007 | 35 935 500 |  | 44 584 518 | 80 520 018 | 80 520 018 |
+| + | patrimoine naturel | Consommation 2007 | 30 296 305 | 711 388 | 37 797 801 | 68 805 494 |  |
+| Totaux des CP prévus en LFI |  |  | 121 287 931 | 600 000 | 65 779 227 | 187 667 158 | 189 168 658 |
+| Ouvertures par voie de FDC et ADP |  |  | \+988 199 |  |  | \+988 199 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -5 290 521 |  |  | -5 290 521 |  |
+| Totaux des CP ouverts |  |  | 183 364 836 |  |  | 183 364 836 |  |
+| Totaux des CP consommés |  |  | 120 096 508 | 2 045 056 | 58 796 325 | 180 937 889 |  |
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -2301,44 +2297,40 @@ Enfin, les agences de l’eau et l’ONEMA apporteront leur soutien financier au
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p078-t255 pages=78 -->
+<!-- tableau id=p078-t255 pages=78 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |
-| 01 | Préservation du bon état | 29 903 230 | 1 957 000 | 1 358 000 | 33 218 230 | 34 778 230 |
-| + | écologique de l’eau et des milieux aquatiques | 27 866 095 | 1 240 310 | 4 165 725 |  | 33 272 130 |
-| 02 | Gouvernance dans le domaine de | 5 431 722 |  | 1 797 000 | 7 228 722 | 7 228 722 |
-| + | l’eau | 6 470 774 | 48 438 | 2 058 216 |  | 8 577 428 |
-| 03 | Développement du réseau des | 32 128 778 | 500 000 | 13 010 500 | 45 639 278 | 45 639 278 |
-| + | espaces réglementés au titre de la nature et des paysages | 37 727 385 | 391 563 | 11 224 086 |  | 49 343 034 |
-| 04 | Incitation à la gestion durable du | 36 678 723 |  | 44 638 481 | 81 317 204 | 81 317 204 |
-| + | patrimoine naturel | 31 398 023 | 922 006 | 35 077 012 |  | 67 397 041 |
-| Totaux des AE prévues en LFI |  | 104 142 453 | 2 457 000 | 60 803 981 | 167 403 434 | 168 963 434 |
-| Totaux des AE consommées |  | 103 462 277 | 2 602 317 | 52 525 039 |  | 158 589 633 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Préservation du bon état | Prévision LFI 2006 | 29 903 230 | 1 957 000 | 1 358 000 | 33 218 230 | 34 778 230 |
+| + | écologique de l’eau et des milieux aquatiques | Consommation 2006 | 27 866 095 | 1 240 310 | 4 165 725 |  | 33 272 130 |
+| 02 | Gouvernance dans le domaine de | Prévision LFI 2006 | 5 431 722 |  | 1 797 000 | 7 228 722 | 7 228 722 |
+| + | l’eau | Consommation 2006 | 6 470 774 | 48 438 | 2 058 216 |  | 8 577 428 |
+| 03 | Développement du réseau des | Prévision LFI 2006 | 32 128 778 | 500 000 | 13 010 500 | 45 639 278 | 45 639 278 |
+| + | espaces réglementés au titre de la nature et des paysages | Consommation 2006 | 37 727 385 | 391 563 | 11 224 086 |  | 49 343 034 |
+| 04 | Incitation à la gestion durable du | Prévision LFI 2006 | 36 678 723 |  | 44 638 481 | 81 317 204 | 81 317 204 |
+| + | patrimoine naturel | Consommation 2006 | 31 398 023 | 922 006 | 35 077 012 |  | 67 397 041 |
+| Totaux des AE prévues en LFI |  |  | 104 142 453 | 2 457 000 | 60 803 981 | 167 403 434 | 168 963 434 |
+| Totaux des AE consommées |  |  | 103 462 277 | 2 602 317 | 52 525 039 |  | 158 589 633 |
 <!-- /tableau -->
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p078-t476 pages=78 -->
+<!-- tableau id=p078-t476 pages=78 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |
-| 01 | Préservation du bon état | 29 307 230 | 3 257 000 | 3 912 383 | 36 476 613 | 38 036 613 |
-| + | écologique de l’eau et des milieux aquatiques | 27 262 682 | 2 249 108 | 6 404 906 |  | 35 916 696 |
-| 02 | Gouvernance dans le domaine de | 5 431 722 |  | 1 797 000 | 7 228 722 | 7 228 722 |
-| + | l’eau | 4 813 209 |  | 1 762 944 |  | 6 576 153 |
-| 03 | Développement du réseau des | 30 915 525 | 500 000 | 12 639 930 | 44 055 455 | 44 055 455 |
-| + | espaces réglementés au titre de la nature et des paysages | 33 547 533 | 87 544 | 13 168 822 |  | 46 803 899 |
-| 04 | Incitation à la gestion durable du | 34 548 723 |  | 31 882 400 | 66 431 123 | 66 431 123 |
-| + | patrimoine naturel | 31 242 092 | 370 039 | 32 895 851 |  | 64 507 982 |
-| Totaux des CP prévus en LFI |  | 100 203 200 | 3 757 000 | 50 231 713 | 154 191 913 | 155 751 913 |
-| Totaux des CP consommés |  | 96 865 516 | 2 706 691 | 54 232 523 |  | 153 804 730 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Préservation du bon état | Prévision LFI 2006 | 29 307 230 | 3 257 000 | 3 912 383 | 36 476 613 | 38 036 613 |
+| + | écologique de l’eau et des milieux aquatiques | Consommation 2006 | 27 262 682 | 2 249 108 | 6 404 906 |  | 35 916 696 |
+| 02 | Gouvernance dans le domaine de | Prévision LFI 2006 | 5 431 722 |  | 1 797 000 | 7 228 722 | 7 228 722 |
+| + | l’eau | Consommation 2006 | 4 813 209 |  | 1 762 944 |  | 6 576 153 |
+| 03 | Développement du réseau des | Prévision LFI 2006 | 30 915 525 | 500 000 | 12 639 930 | 44 055 455 | 44 055 455 |
+| + | espaces réglementés au titre de la nature et des paysages | Consommation 2006 | 33 547 533 | 87 544 | 13 168 822 |  | 46 803 899 |
+| 04 | Incitation à la gestion durable du | Prévision LFI 2006 | 34 548 723 |  | 31 882 400 | 66 431 123 | 66 431 123 |
+| + | patrimoine naturel | Consommation 2006 | 31 242 092 | 370 039 | 32 895 851 |  | 64 507 982 |
+| Totaux des CP prévus en LFI |  |  | 100 203 200 | 3 757 000 | 50 231 713 | 154 191 913 | 155 751 913 |
+| Totaux des CP consommés |  |  | 96 865 516 | 2 706 691 | 54 232 523 |  | 153 804 730 |
 <!-- /tableau -->
 
 <!-- p. 79 -->
@@ -2738,24 +2730,24 @@ Le sous-indicateur 2 vise à mesurer l’efficience des mesures contractuelles N
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p094-t221 pages=94 -->
+<!-- tableau id=p094-t221 pages=94 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préservation du bon état |  | 41 829 772 | 43 331 272 |  | 36 520 572 | 38 022 072 |
-| + | écologique de l’eau et des milieux aquatiques |  | 39 235 143 | 39 235 143 |  | 35 535 247 | 35 535 247 |
-| 02 | Gouvernance dans le domaine |  | 6 826 759 | 6 826 759 |  | 6 766 759 | 6 766 759 |
-| + | de l’eau |  | 8 166 828 | 8 166 828 |  | 8 073 000 | 8 073 000 |
-| 03 | Développement du réseau des |  | 65 230 379 | 65 230 379 |  | 63 859 809 | 63 859 809 |
-| + | espaces réglementés au titre de la nature et des paysages |  | 67 827 048 | 67 827 048 |  | 68 524 148 | 68 524 148 |
-| 04 | Incitation à la gestion durable |  | 85 679 448 | 85 679 448 |  | 80 520 018 | 80 520 018 |
-| + | du patrimoine naturel |  | 74 053 055 | 74 053 055 |  | 68 805 494 | 68 805 494 |
-| Totaux des crédits prévus en LFI |  |  | 199 566 358 | 201 067 858 |  | 187 667 158 | 189 168 658 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -6 479 066 | -6 479 066 | 0 | -4 302 322 | -4 302 322 |
-| Totaux des crédits ouverts |  | 0 | 193 087 292 | 193 087 292 | 0 | 183 364 836 | 183 364 836 |
-| Totaux des crédits consommés |  |  | 189 282 074 | 189 282 074 |  | 180 937 889 | 180 937 889 |
-| Crédits consommés - crédits ouverts |  | 0 | -3 805 218 | -3 805 218 | 0 | -2 426 947 | -2 426 947 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Préservation du bon état | Prévision LFI |  | 41 829 772 | 43 331 272 |  | 36 520 572 | 38 022 072 |
+| + | écologique de l’eau et des milieux aquatiques | Consommation |  | 39 235 143 | 39 235 143 |  | 35 535 247 | 35 535 247 |
+| 02 | Gouvernance dans le domaine | Prévision LFI |  | 6 826 759 | 6 826 759 |  | 6 766 759 | 6 766 759 |
+| + | de l’eau | Consommation |  | 8 166 828 | 8 166 828 |  | 8 073 000 | 8 073 000 |
+| 03 | Développement du réseau des | Prévision LFI |  | 65 230 379 | 65 230 379 |  | 63 859 809 | 63 859 809 |
+| + | espaces réglementés au titre de la nature et des paysages | Consommation |  | 67 827 048 | 67 827 048 |  | 68 524 148 | 68 524 148 |
+| 04 | Incitation à la gestion durable | Prévision LFI |  | 85 679 448 | 85 679 448 |  | 80 520 018 | 80 520 018 |
+| + | du patrimoine naturel | Consommation |  | 74 053 055 | 74 053 055 |  | 68 805 494 | 68 805 494 |
+| Totaux des crédits prévus en LFI |  |  |  | 199 566 358 | 201 067 858 |  | 187 667 158 | 189 168 658 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -6 479 066 | -6 479 066 | 0 | -4 302 322 | -4 302 322 |
+| Totaux des crédits ouverts |  |  | 0 | 193 087 292 | 193 087 292 | 0 | 183 364 836 | 183 364 836 |
+| Totaux des crédits consommés |  |  |  | 189 282 074 | 189 282 074 |  | 180 937 889 | 180 937 889 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -3 805 218 | -3 805 218 | 0 | -2 426 947 | -2 426 947 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES HORS PERSONNEL
@@ -4357,33 +4349,33 @@ L’intégration de la dimension environnementale dans les politiques publiques 
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p142-t254 pages=142 -->
+<!-- tableau id=p142-t254 pages=142 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement durable |  | 12 295 235 |  | 7 471 965 | 19 767 200 | 19 767 200 |
-| + |  |  | 11 452 028 | -61 848 | 7 014 797 | 18 404 977 |  |
-| 02 | Connaissance environnementale |  | 2 502 256 | 150 000 | 456 000 | 3 108 256 | 3 108 256 |
-| + |  |  | 2 287 784 |  | 466 945 | 2 754 729 |  |
-| 03 | Action internationale |  | 715 069 |  | 1 727 543 | 2 442 612 | 2 442 612 |
-| + |  |  | 231 464 |  | 2 205 127 | 2 436 591 |  |
-| 04 | Qualité de la réglementation et efficacité de la police de |  | 1 843 418 |  |  | 1 843 418 | 1 843 418 |
-| + |  |  | 60 991 |  |  | 60 991 |  |
-|  | l’environnement |  |  |  |  |  |  |
-| 05 | Management et soutien | 225 912 943 | 88 997 518 | 6 845 801 |  | 321 756 262 | 322 206 262 |
-| + |  | 8 576 692 | 44 705 850 | 3 175 641 | 6 000 | 56 464 183 |  |
-| 06 | Information et communication |  | 2 048 624 |  | 62 500 | 2 111 124 | 3 174 124 |
-| + |  |  | 3 395 345 |  | 123 500 | 3 518 845 |  |
-| 07 | Evaluation et expertise |  | 3 254 808 |  | 888 727 | 4 143 535 | 4 143 535 |
-| + |  |  | 1 160 997 | 33 447 | 753 437 | 1 947 881 |  |
-| 08 | Commission nationale du débat public | 1 134 057 | 796 252 |  |  | 1 930 309 | 1 930 309 |
-| + |  | 692 755 | 453 517 |  |  | 1 146 272 |  |
-| Totaux des AE prévues en LFI |  | 227 047 000 | 112 453 180 | 6 995 801 | 10 606 735 | 357 102 716 | 358 615 716 |
-| Ouvertures par voie de FDC et ADP |  | \+70 290 | \+117 294 |  |  | \+187 584 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -215 915 001 | -27 649 837 |  |  | -243 564 838 |  |
-| Totaux des AE ouvertes |  | 11 202 289 | 102 523 173 |  |  | 113 725 462 |  |
-| Totaux des AE consommées |  | 9 269 447 | 63 747 976 | 3 147 240 | 10 569 806 | 86 734 469 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement durable | Prévision LFI 2007 |  | 12 295 235 |  | 7 471 965 | 19 767 200 | 19 767 200 |
+| + |  | Consommation 2007 |  | 11 452 028 | -61 848 | 7 014 797 | 18 404 977 |  |
+| 02 | Connaissance environnementale | Prévision LFI 2007 |  | 2 502 256 | 150 000 | 456 000 | 3 108 256 | 3 108 256 |
+| + |  | Consommation 2007 |  | 2 287 784 |  | 466 945 | 2 754 729 |  |
+| 03 | Action internationale | Prévision LFI 2007 |  | 715 069 |  | 1 727 543 | 2 442 612 | 2 442 612 |
+| + |  | Consommation 2007 |  | 231 464 |  | 2 205 127 | 2 436 591 |  |
+| 04 | Qualité de la réglementation et efficacité de la police de | Prévision LFI 2007 |  | 1 843 418 |  |  | 1 843 418 | 1 843 418 |
+| + |  | Consommation 2007 |  | 60 991 |  |  | 60 991 |  |
+| + | l’environnement |  |  |  |  |  |  |  |
+| 05 | Management et soutien | Prévision LFI 2007 | 225 912 943 | 88 997 518 | 6 845 801 |  | 321 756 262 | 322 206 262 |
+| + |  | Consommation 2007 | 8 576 692 | 44 705 850 | 3 175 641 | 6 000 | 56 464 183 |  |
+| 06 | Information et communication | Prévision LFI 2007 |  | 2 048 624 |  | 62 500 | 2 111 124 | 3 174 124 |
+| + |  | Consommation 2007 |  | 3 395 345 |  | 123 500 | 3 518 845 |  |
+| 07 | Evaluation et expertise | Prévision LFI 2007 |  | 3 254 808 |  | 888 727 | 4 143 535 | 4 143 535 |
+| + |  | Consommation 2007 |  | 1 160 997 | 33 447 | 753 437 | 1 947 881 |  |
+| 08 | Commission nationale du débat public | Prévision LFI 2007 | 1 134 057 | 796 252 |  |  | 1 930 309 | 1 930 309 |
+| + |  | Consommation 2007 | 692 755 | 453 517 |  |  | 1 146 272 |  |
+| Totaux des AE prévues en LFI |  |  | 227 047 000 | 112 453 180 | 6 995 801 | 10 606 735 | 357 102 716 | 358 615 716 |
+| Ouvertures par voie de FDC et ADP |  |  | \+70 290 | \+117 294 |  |  | \+187 584 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -215 915 001 | -27 649 837 |  |  | -243 564 838 |  |
+| Totaux des AE ouvertes |  |  | 11 202 289 | 102 523 173 |  |  | 113 725 462 |  |
+| Totaux des AE consommées |  |  | 9 269 447 | 63 747 976 | 3 147 240 | 10 569 806 | 86 734 469 |  |
 <!-- /tableau -->
 
 <!-- p. 143 -->
@@ -4391,33 +4383,33 @@ L’intégration de la dimension environnementale dans les politiques publiques 
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p143-t254 pages=143 -->
+<!-- tableau id=p143-t254 pages=143 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement durable |  | 12 295 235 |  | 7 470 431 | 19 765 666 | 19 765 666 |
-| + |  |  | 11 370 836 |  | 8 480 774 | 19 851 610 |  |
-| 02 | Connaissance environnementale |  | 2 502 256 | 150 000 | 456 000 | 3 108 256 | 3 108 256 |
-| + |  |  | 1 651 981 |  | 466 548 | 2 118 529 |  |
-| 03 | Action internationale |  | 715 069 |  | 1 818 651 | 2 533 720 | 2 533 720 |
-| + |  |  | 92 442 |  | 2 044 509 | 2 136 951 |  |
-| 04 | Qualité de la réglementation et efficacité de la police de |  | 1 843 418 |  |  | 1 843 418 | 1 843 418 |
-| + |  |  | 77 486 |  |  | 77 486 |  |
-|  | l’environnement |  |  |  |  |  |  |
-| 05 | Management et soutien | 225 912 943 | 48 574 211 | 5 679 534 |  | 280 166 688 | 280 616 688 |
-| + |  | 8 576 692 | 40 340 553 | 4 695 434 | 6 000 | 53 618 679 |  |
-| 06 | Information et communication |  | 2 048 624 |  | 62 500 | 2 111 124 | 3 174 124 |
-| + |  |  | 3 455 287 |  | 123 500 | 3 578 787 |  |
-| 07 | Evaluation et expertise |  | 3 254 808 |  | 888 727 | 4 143 535 | 4 143 535 |
-| + |  |  | 1 109 836 |  | 712 569 | 1 822 405 |  |
-| 08 | Commission nationale du débat public | 1 134 057 | 796 252 |  |  | 1 930 309 | 1 930 309 |
-| + |  | 692 755 | 478 810 |  |  | 1 171 565 |  |
-| Totaux des CP prévus en LFI |  | 227 047 000 | 72 029 873 | 5 829 534 | 10 696 309 | 315 602 716 | 317 115 716 |
-| Ouvertures par voie de FDC et ADP |  | \+70 290 | \+117 294 |  |  | \+187 584 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -215 915 001 | -8 240 210 |  |  | -224 155 211 |  |
-| Totaux des CP ouverts |  | 11 202 289 | 80 432 800 |  |  | 91 635 089 |  |
-| Totaux des CP consommés |  | 9 269 447 | 58 577 231 | 4 695 434 | 11 833 900 | 84 376 012 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement durable | Prévision LFI 2007 |  | 12 295 235 |  | 7 470 431 | 19 765 666 | 19 765 666 |
+| + |  | Consommation 2007 |  | 11 370 836 |  | 8 480 774 | 19 851 610 |  |
+| 02 | Connaissance environnementale | Prévision LFI 2007 |  | 2 502 256 | 150 000 | 456 000 | 3 108 256 | 3 108 256 |
+| + |  | Consommation 2007 |  | 1 651 981 |  | 466 548 | 2 118 529 |  |
+| 03 | Action internationale | Prévision LFI 2007 |  | 715 069 |  | 1 818 651 | 2 533 720 | 2 533 720 |
+| + |  | Consommation 2007 |  | 92 442 |  | 2 044 509 | 2 136 951 |  |
+| 04 | Qualité de la réglementation et efficacité de la police de | Prévision LFI 2007 |  | 1 843 418 |  |  | 1 843 418 | 1 843 418 |
+| + |  | Consommation 2007 |  | 77 486 |  |  | 77 486 |  |
+| + | l’environnement |  |  |  |  |  |  |  |
+| 05 | Management et soutien | Prévision LFI 2007 | 225 912 943 | 48 574 211 | 5 679 534 |  | 280 166 688 | 280 616 688 |
+| + |  | Consommation 2007 | 8 576 692 | 40 340 553 | 4 695 434 | 6 000 | 53 618 679 |  |
+| 06 | Information et communication | Prévision LFI 2007 |  | 2 048 624 |  | 62 500 | 2 111 124 | 3 174 124 |
+| + |  | Consommation 2007 |  | 3 455 287 |  | 123 500 | 3 578 787 |  |
+| 07 | Evaluation et expertise | Prévision LFI 2007 |  | 3 254 808 |  | 888 727 | 4 143 535 | 4 143 535 |
+| + |  | Consommation 2007 |  | 1 109 836 |  | 712 569 | 1 822 405 |  |
+| 08 | Commission nationale du débat public | Prévision LFI 2007 | 1 134 057 | 796 252 |  |  | 1 930 309 | 1 930 309 |
+| + |  | Consommation 2007 | 692 755 | 478 810 |  |  | 1 171 565 |  |
+| Totaux des CP prévus en LFI |  |  | 227 047 000 | 72 029 873 | 5 829 534 | 10 696 309 | 315 602 716 | 317 115 716 |
+| Ouvertures par voie de FDC et ADP |  |  | \+70 290 | \+117 294 |  |  | \+187 584 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -215 915 001 | -8 240 210 |  |  | -224 155 211 |  |
+| Totaux des CP ouverts |  |  | 11 202 289 | 80 432 800 |  |  | 91 635 089 |  |
+| Totaux des CP consommés |  |  | 9 269 447 | 58 577 231 | 4 695 434 | 11 833 900 | 84 376 012 |  |
 <!-- /tableau -->
 
 <!-- p. 144 -->
@@ -4427,32 +4419,30 @@ L’intégration de la dimension environnementale dans les politiques publiques 
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p144-t255 pages=144 -->
+<!-- tableau id=p144-t255 pages=144 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Développement durable |  | 1 598 448 |  | 8 240 480 | 9 838 928 | 9 838 928 |
-| + |  |  | 1 819 248 | 245 250 | 7 678 927 |  | 9 743 425 |
-| 02 | Connaissance environnementale |  | 2 430 992 | 400 000 |  | 2 830 992 | 2 830 992 |
-| + |  |  | 2 237 722 | 11 027 | 415 000 |  | 2 663 749 |
-| 03 | Action internationale |  | 716 510 |  | 1 737 042 | 2 453 552 | 2 453 552 |
-| + |  |  | 1 171 971 | 11 302 | 2 135 188 |  | 3 318 461 |
-| 04 | Qualité de la réglementation et efficacité de la police de |  | 1 051 674 |  | 4 000 | 1 055 674 | 1 055 674 |
-| + |  |  | 1 647 046 |  |  |  | 1 647 046 |
-|  | l’environnement |  |  |  |  |  |  |
-| 05 | Management et soutien | 223 558 359 | 34 931 876 | 4 633 625 |  | 263 123 860 | 263 737 225 |
-| + |  | 7 187 642 | 34 193 775 | 6 803 311 | 6 000 |  | 48 190 728 |
-| 06 | Information et communication |  | 2 057 799 |  | 112 500 | 2 170 299 | 2 214 299 |
-| + |  |  | 3 879 475 |  |  |  | 3 879 475 |
-| 07 | Evaluation et expertise |  | 3 202 658 |  | 778 210 | 3 980 868 | 3 980 868 |
-| + |  |  | 1 110 009 | 129 537 | 729 457 |  | 1 969 003 |
-| 08 | Commission nationale du débat public | 481 291 | 1 439 816 |  |  | 1 921 107 | 1 921 107 |
-| + |  | 950 730 | 584 214 |  |  |  | 1 534 944 |
-| Totaux des AE prévues en LFI |  | 224 039 650 | 47 429 773 | 5 033 625 | 10 872 232 | 287 375 280 | 288 032 645 |
-| Totaux des AE consommées |  | 8 138 372 | 46 643 460 | 7 200 427 | 10 964 572 |  | 72 946 831 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement durable | Prévision LFI 2006 |  | 1 598 448 |  | 8 240 480 | 9 838 928 | 9 838 928 |
+| + |  | Consommation 2006 |  | 1 819 248 | 245 250 | 7 678 927 |  | 9 743 425 |
+| 02 | Connaissance environnementale | Prévision LFI 2006 |  | 2 430 992 | 400 000 |  | 2 830 992 | 2 830 992 |
+| + |  | Consommation 2006 |  | 2 237 722 | 11 027 | 415 000 |  | 2 663 749 |
+| 03 | Action internationale | Prévision LFI 2006 |  | 716 510 |  | 1 737 042 | 2 453 552 | 2 453 552 |
+| + |  | Consommation 2006 |  | 1 171 971 | 11 302 | 2 135 188 |  | 3 318 461 |
+| 04 | Qualité de la réglementation et efficacité de la police de | Prévision LFI 2006 |  | 1 051 674 |  | 4 000 | 1 055 674 | 1 055 674 |
+| + |  | Consommation 2006 |  | 1 647 046 |  |  |  | 1 647 046 |
+| + | l’environnement |  |  |  |  |  |  |  |
+| 05 | Management et soutien | Prévision LFI 2006 | 223 558 359 | 34 931 876 | 4 633 625 |  | 263 123 860 | 263 737 225 |
+| + |  | Consommation 2006 | 7 187 642 | 34 193 775 | 6 803 311 | 6 000 |  | 48 190 728 |
+| 06 | Information et communication | Prévision LFI 2006 |  | 2 057 799 |  | 112 500 | 2 170 299 | 2 214 299 |
+| + |  | Consommation 2006 |  | 3 879 475 |  |  |  | 3 879 475 |
+| 07 | Evaluation et expertise | Prévision LFI 2006 |  | 3 202 658 |  | 778 210 | 3 980 868 | 3 980 868 |
+| + |  | Consommation 2006 |  | 1 110 009 | 129 537 | 729 457 |  | 1 969 003 |
+| 08 | Commission nationale du débat public | Prévision LFI 2006 | 481 291 | 1 439 816 |  |  | 1 921 107 | 1 921 107 |
+| + |  | Consommation 2006 | 950 730 | 584 214 |  |  |  | 1 534 944 |
+| Totaux des AE prévues en LFI |  |  | 224 039 650 | 47 429 773 | 5 033 625 | 10 872 232 | 287 375 280 | 288 032 645 |
+| Totaux des AE consommées |  |  | 8 138 372 | 46 643 460 | 7 200 427 | 10 964 572 |  | 72 946 831 |
 <!-- /tableau -->
 
 <!-- p. 145 -->
@@ -4460,32 +4450,30 @@ L’intégration de la dimension environnementale dans les politiques publiques 
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p145-t254 pages=145 -->
+<!-- tableau id=p145-t254 pages=145 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Développement durable |  | 1 603 448 |  | 7 588 962 | 9 192 410 | 9 192 410 |
-| + |  |  | 1 000 267 | 40 360 | 8 211 962 |  | 9 252 589 |
-| 02 | Connaissance environnementale |  | 2 430 992 | 400 000 |  | 2 830 992 | 2 830 992 |
-| + |  |  | 1 766 991 | 11 027 | 394 250 |  | 2 172 268 |
-| 03 | Action internationale |  | 716 510 |  | 1 828 292 | 2 544 802 | 2 544 802 |
-| + |  |  | 70 891 |  | 2 000 188 |  | 2 071 079 |
-| 04 | Qualité de la réglementation et efficacité de la police de |  | 1 051 674 |  | 4 000 | 1 055 674 | 1 055 674 |
-| + |  |  | 1 618 174 |  |  |  | 1 618 174 |
-|  | l’environnement |  |  |  |  |  |  |
-| 05 | Management et soutien | 223 558 359 | 34 931 876 | 5 500 500 |  | 263 990 735 | 264 604 100 |
-| + |  | 7 187 642 | 31 134 072 | 6 023 331 |  |  | 44 345 045 |
-| 06 | Information et communication |  | 2 057 799 |  | 112 500 | 2 170 299 | 2 214 299 |
-| + |  |  | 3 707 666 |  |  |  | 3 707 666 |
-| 07 | Evaluation et expertise |  | 2 830 868 |  | 778 210 | 3 609 078 | 3 609 078 |
-| + |  |  | 1 112 243 |  | 732 269 |  | 1 844 512 |
-| 08 | Commission nationale du débat public | 481 291 | 1 439 816 |  |  | 1 921 107 | 1 921 107 |
-| + |  | 950 730 | 559 127 |  |  |  | 1 509 857 |
-| Totaux des CP prévus en LFI |  | 224 039 650 | 47 062 983 | 5 900 500 | 10 311 964 | 287 315 097 | 287 972 462 |
-| Totaux des CP consommés |  | 8 138 372 | 40 969 431 | 6 074 718 | 11 338 669 |  | 66 521 190 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement durable | Prévision LFI 2006 |  | 1 603 448 |  | 7 588 962 | 9 192 410 | 9 192 410 |
+| + |  | Consommation 2006 |  | 1 000 267 | 40 360 | 8 211 962 |  | 9 252 589 |
+| 02 | Connaissance environnementale | Prévision LFI 2006 |  | 2 430 992 | 400 000 |  | 2 830 992 | 2 830 992 |
+| + |  | Consommation 2006 |  | 1 766 991 | 11 027 | 394 250 |  | 2 172 268 |
+| 03 | Action internationale | Prévision LFI 2006 |  | 716 510 |  | 1 828 292 | 2 544 802 | 2 544 802 |
+| + |  | Consommation 2006 |  | 70 891 |  | 2 000 188 |  | 2 071 079 |
+| 04 | Qualité de la réglementation et efficacité de la police de | Prévision LFI 2006 |  | 1 051 674 |  | 4 000 | 1 055 674 | 1 055 674 |
+| + |  | Consommation 2006 |  | 1 618 174 |  |  |  | 1 618 174 |
+| + | l’environnement |  |  |  |  |  |  |  |
+| 05 | Management et soutien | Prévision LFI 2006 | 223 558 359 | 34 931 876 | 5 500 500 |  | 263 990 735 | 264 604 100 |
+| + |  | Consommation 2006 | 7 187 642 | 31 134 072 | 6 023 331 |  |  | 44 345 045 |
+| 06 | Information et communication | Prévision LFI 2006 |  | 2 057 799 |  | 112 500 | 2 170 299 | 2 214 299 |
+| + |  | Consommation 2006 |  | 3 707 666 |  |  |  | 3 707 666 |
+| 07 | Evaluation et expertise | Prévision LFI 2006 |  | 2 830 868 |  | 778 210 | 3 609 078 | 3 609 078 |
+| + |  | Consommation 2006 |  | 1 112 243 |  | 732 269 |  | 1 844 512 |
+| 08 | Commission nationale du débat public | Prévision LFI 2006 | 481 291 | 1 439 816 |  |  | 1 921 107 | 1 921 107 |
+| + |  | Consommation 2006 | 950 730 | 559 127 |  |  |  | 1 509 857 |
+| Totaux des CP prévus en LFI |  |  | 224 039 650 | 47 062 983 | 5 900 500 | 10 311 964 | 287 315 097 | 287 972 462 |
+| Totaux des CP consommés |  |  | 8 138 372 | 40 969 431 | 6 074 718 | 11 338 669 |  | 66 521 190 |
 <!-- /tableau -->
 
 <!-- p. 146 -->
@@ -4959,33 +4947,33 @@ Compte tenu de la réalisation de l’indicateur en 2006, il apparaît que le co
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p161-t221 pages=161 -->
+<!-- tableau id=p161-t221 pages=161 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Développement durable |  | 19 767 200 | 19 767 200 |  | 19 765 666 | 19 765 666 |
-| + |  |  | 18 404 977 | 18 404 977 |  | 19 851 610 | 19 851 610 |
-| 02 | Connaissance environnementale |  | 3 108 256 | 3 108 256 |  | 3 108 256 | 3 108 256 |
-| + |  |  | 2 754 729 | 2 754 729 |  | 2 118 529 | 2 118 529 |
-| 03 | Action internationale |  | 2 442 612 | 2 442 612 |  | 2 533 720 | 2 533 720 |
-| + |  |  | 2 436 591 | 2 436 591 |  | 2 136 951 | 2 136 951 |
-| 04 | Qualité de la réglementation et efficacité de la police de |  | 1 843 418 | 1 843 418 |  | 1 843 418 | 1 843 418 |
-| + |  |  | 60 991 | 60 991 |  | 77 486 | 77 486 |
-|  | l’environnement |  |  |  |  |  |  |
-| 05 | Management et soutien | 225 912 943 | 95 843 319 | 322 206 262 | 225 912 943 | 54 253 745 | 280 616 688 |
-| + |  | 8 576 692 | 47 887 491 | 56 464 183 | 8 576 692 | 45 041 987 | 53 618 679 |
-| 06 | Information et communication |  | 2 111 124 | 3 174 124 |  | 2 111 124 | 3 174 124 |
-| + |  |  | 3 518 845 | 3 518 845 |  | 3 578 787 | 3 578 787 |
-| 07 | Evaluation et expertise |  | 4 143 535 | 4 143 535 |  | 4 143 535 | 4 143 535 |
-| + |  |  | 1 947 881 | 1 947 881 |  | 1 822 405 | 1 822 405 |
-| 08 | Commission nationale du débat public | 1 134 057 | 796 252 | 1 930 309 | 1 134 057 | 796 252 | 1 930 309 |
-| + |  | 692 755 | 453 517 | 1 146 272 | 692 755 | 478 810 | 1 171 565 |
-| Totaux des crédits prévus en LFI |  | 227 047 000 | 130 055 716 | 358 615 716 | 227 047 000 | 88 555 716 | 317 115 716 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -215 844 711 | -27 532 543 | -243 377 254 | -215 844 711 | -8 122 916 | -223 967 627 |
-| Totaux des crédits ouverts |  | 11 202 289 | 102 523 173 | 113 725 462 | 11 202 289 | 80 432 800 | 91 635 089 |
-| Totaux des crédits consommés |  | 9 269 447 | 77 465 022 | 86 734 469 | 9 269 447 | 75 106 565 | 84 376 012 |
-| Crédits consommés - crédits ouverts |  | -1 932 842 | -25 058 151 | -26 990 993 | -1 932 842 | -5 326 235 | -7 259 077 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Développement durable | Prévision LFI |  | 19 767 200 | 19 767 200 |  | 19 765 666 | 19 765 666 |
+| + |  | Consommation |  | 18 404 977 | 18 404 977 |  | 19 851 610 | 19 851 610 |
+| 02 | Connaissance environnementale | Prévision LFI |  | 3 108 256 | 3 108 256 |  | 3 108 256 | 3 108 256 |
+| + |  | Consommation |  | 2 754 729 | 2 754 729 |  | 2 118 529 | 2 118 529 |
+| 03 | Action internationale | Prévision LFI |  | 2 442 612 | 2 442 612 |  | 2 533 720 | 2 533 720 |
+| + |  | Consommation |  | 2 436 591 | 2 436 591 |  | 2 136 951 | 2 136 951 |
+| 04 | Qualité de la réglementation et efficacité de la police de | Prévision LFI |  | 1 843 418 | 1 843 418 |  | 1 843 418 | 1 843 418 |
+| + |  | Consommation |  | 60 991 | 60 991 |  | 77 486 | 77 486 |
+| + | l’environnement |  |  |  |  |  |  |  |
+| 05 | Management et soutien | Prévision LFI | 225 912 943 | 95 843 319 | 322 206 262 | 225 912 943 | 54 253 745 | 280 616 688 |
+| + |  | Consommation | 8 576 692 | 47 887 491 | 56 464 183 | 8 576 692 | 45 041 987 | 53 618 679 |
+| 06 | Information et communication | Prévision LFI |  | 2 111 124 | 3 174 124 |  | 2 111 124 | 3 174 124 |
+| + |  | Consommation |  | 3 518 845 | 3 518 845 |  | 3 578 787 | 3 578 787 |
+| 07 | Evaluation et expertise | Prévision LFI |  | 4 143 535 | 4 143 535 |  | 4 143 535 | 4 143 535 |
+| + |  | Consommation |  | 1 947 881 | 1 947 881 |  | 1 822 405 | 1 822 405 |
+| 08 | Commission nationale du débat public | Prévision LFI | 1 134 057 | 796 252 | 1 930 309 | 1 134 057 | 796 252 | 1 930 309 |
+| + |  | Consommation | 692 755 | 453 517 | 1 146 272 | 692 755 | 478 810 | 1 171 565 |
+| Totaux des crédits prévus en LFI |  |  | 227 047 000 | 130 055 716 | 358 615 716 | 227 047 000 | 88 555 716 | 317 115 716 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -215 844 711 | -27 532 543 | -243 377 254 | -215 844 711 | -8 122 916 | -223 967 627 |
+| Totaux des crédits ouverts |  |  | 11 202 289 | 102 523 173 | 113 725 462 | 11 202 289 | 80 432 800 | 91 635 089 |
+| Totaux des crédits consommés |  |  | 9 269 447 | 77 465 022 | 86 734 469 | 9 269 447 | 75 106 565 | 84 376 012 |
+| Crédits consommés - crédits ouverts |  |  | -1 932 842 | -25 058 151 | -26 990 993 | -1 932 842 | -5 326 235 | -7 259 077 |
 <!-- /tableau -->
 
 <!-- tableau id=p161-t603 pages=161 -->

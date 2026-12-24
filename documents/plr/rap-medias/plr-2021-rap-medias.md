@@ -315,27 +315,27 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p015-t250 pages=15 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 180 – Presse et médias | 280 397 363 | 287 359 363 | 280 397 363 | 287 359 363 |
-| + | 419 183 552 | 275 750 356 | 411 402 658 | 276 100 294 |
-| 01 – Relations financières avec l'AFP | 135 476 239 | 134 976 239 | 135 476 239 | 134 976 239 |
-| + | 135 476 239 | 134 976 239 | 135 476 239 | 134 976 239 |
-| 02 – Aides à la presse | 110 924 325 | 116 886 325 | 110 924 325 | 116 886 325 |
-| + | 249 643 789 | 91 913 786 | 241 877 895 | 92 248 724 |
-| 05 – Soutien aux médias de proximité | 1 581 660 | 1 831 660 | 1 581 660 | 1 831 660 |
-| + | 1 526 702 | 1 870 878 | 1 511 702 | 1 885 878 |
-| 06 – Soutien à l'expression radiophonique locale | 30 748 639 | 31 998 639 | 30 748 639 | 31 998 639 |
-| + | 30 870 322 | 45 322 953 | 30 870 322 | 45 322 953 |
-| 07 – Compagnie internationale de radio et télévision (CIRT) | 1 666 500 | 1 666 500 | 1 666 500 | 1 666 500 |
-| + | 1 666 500 | 1 666 500 | 1 666 500 | 1 666 500 |
-| 334 – Livre et industries culturelles | 296 462 448 | 335 728 626 | 309 352 665 | 320 379 728 |
-| + | 728 073 637 | 488 869 729 | 735 058 081 | 469 425 036 |
-| 01 – Livre et lecture | 273 414 033 | 305 680 211 | 286 304 250 | 290 331 313 |
-| + | 322 274 490 | 309 981 534 | 328 304 505 | 290 370 619 |
-| 02 – Industries culturelles | 23 048 415 | 30 048 415 | 23 048 415 | 30 048 415 |
-| + | 405 799 147 | 178 888 195 | 406 753 576 | 179 054 416 |
+<!-- tableau id=p015-t250 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | Prévision LFI y.c. FdC et AdP | 280 397 363 | 287 359 363 | 280 397 363 | 287 359 363 |
+| + | Consommation | 419 183 552 | 275 750 356 | 411 402 658 | 276 100 294 |
+| 01 – Relations financières avec l'AFP | Prévision LFI y.c. FdC et AdP | 135 476 239 | 134 976 239 | 135 476 239 | 134 976 239 |
+| + | Consommation | 135 476 239 | 134 976 239 | 135 476 239 | 134 976 239 |
+| 02 – Aides à la presse | Prévision LFI y.c. FdC et AdP | 110 924 325 | 116 886 325 | 110 924 325 | 116 886 325 |
+| + | Consommation | 249 643 789 | 91 913 786 | 241 877 895 | 92 248 724 |
+| 05 – Soutien aux médias de proximité | Prévision LFI y.c. FdC et AdP | 1 581 660 | 1 831 660 | 1 581 660 | 1 831 660 |
+| + | Consommation | 1 526 702 | 1 870 878 | 1 511 702 | 1 885 878 |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI y.c. FdC et AdP | 30 748 639 | 31 998 639 | 30 748 639 | 31 998 639 |
+| + | Consommation | 30 870 322 | 45 322 953 | 30 870 322 | 45 322 953 |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI y.c. FdC et AdP | 1 666 500 | 1 666 500 | 1 666 500 | 1 666 500 |
+| + | Consommation | 1 666 500 | 1 666 500 | 1 666 500 | 1 666 500 |
+| 334 – Livre et industries culturelles | Prévision LFI y.c. FdC et AdP | 296 462 448 | 335 728 626 | 309 352 665 | 320 379 728 |
+| + | Consommation | 728 073 637 | 488 869 729 | 735 058 081 | 469 425 036 |
+| 01 – Livre et lecture | Prévision LFI y.c. FdC et AdP | 273 414 033 | 305 680 211 | 286 304 250 | 290 331 313 |
+| + | Consommation | 322 274 490 | 309 981 534 | 328 304 505 | 290 370 619 |
+| 02 – Industries culturelles | Prévision LFI y.c. FdC et AdP | 23 048 415 | 30 048 415 | 23 048 415 | 30 048 415 |
+| + | Consommation | 405 799 147 | 178 888 195 | 406 753 576 | 179 054 416 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -343,35 +343,35 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p016-t250 pages=16 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 180 – Presse et médias | 280 397 363 | 287 359 363 | 280 397 363 | 287 359 363 |
-| + | 419 183 552 | 275 750 356 | 411 402 658 | 276 100 294 |
-| › Titre 3. Dépenses de fonctionnement | 21 778 375 | 21 782 374 | 21 778 375 | 21 782 374 |
-| + | 22 577 188 | 21 884 287 | 22 268 870 | 22 047 987 |
-| › Titre 6. Dépenses d’intervention | 258 618 988 | 265 576 989 | 258 618 988 | 265 576 989 |
-| + | 396 606 364 | 253 866 069 | 389 133 788 | 254 052 307 |
-| 334 – Livre et industries culturelles | 296 462 448 | 335 728 626 | 309 352 665 | 320 379 728 |
-| + | 728 073 637 | 488 869 729 | 735 058 081 | 469 425 036 |
-| › Titre 3. Dépenses de fonctionnement | 235 756 769 | 246 322 947 | 235 756 769 | 246 322 947 |
-| + | 331 213 254 | 250 317 244 | 331 374 990 | 250 327 494 |
-| › Titre 5. Dépenses d’investissement | 0 | 0 | 14 500 000 | 11 473 000 |
-| + | 6 899 000 | 10 885 000 | 14 489 500 | 16 533 000 |
-| › Titre 6. Dépenses d’intervention | 32 570 084 | 31 270 084 | 32 570 084 | 31 270 084 |
-| + | 362 576 211 | 174 423 598 | 363 353 812 | 174 548 191 |
-| › Titre 7. Dépenses d’opérations financières | 28 135 595 | 58 135 595 | 26 525 812 | 31 313 697 |
-| + | 27 385 172 | 53 243 887 | 25 839 780 | 28 016 350 |
-| Total | 576 859 811 | 623 087 989 | 589 750 028 | 607 739 091 |
-| + | 1 147 257 189 | 764 620 085 | 1 146 460 740 | 745 525 329 |
-| Titre 3. Dépenses de fonctionnement | 257 535 144 | 268 105 321 | 257 535 144 | 268 105 321 |
-| + | 353 790 442 | 272 201 531 | 353 643 860 | 272 375 481 |
-| Titre 5. Dépenses d’investissement | 0 | 0 | 14 500 000 | 11 473 000 |
-| + | 6 899 000 | 10 885 000 | 14 489 500 | 16 533 000 |
-| Titre 6. Dépenses d’intervention | 291 189 072 | 296 847 073 | 291 189 072 | 296 847 073 |
-| + | 759 182 575 | 428 289 667 | 752 487 600 | 428 600 498 |
-| Titre 7. Dépenses d’opérations financières | 28 135 595 | 58 135 595 | 26 525 812 | 31 313 697 |
-| + | 27 385 172 | 53 243 887 | 25 839 780 | 28 016 350 |
+<!-- tableau id=p016-t250 pages=16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 180 – Presse et médias | Prévision LFI y.c. FdC et AdP | 280 397 363 | 287 359 363 | 280 397 363 | 287 359 363 |
+| + | Consommation | 419 183 552 | 275 750 356 | 411 402 658 | 276 100 294 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 21 778 375 | 21 782 374 | 21 778 375 | 21 782 374 |
+| + | Consommation | 22 577 188 | 21 884 287 | 22 268 870 | 22 047 987 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 258 618 988 | 265 576 989 | 258 618 988 | 265 576 989 |
+| + | Consommation | 396 606 364 | 253 866 069 | 389 133 788 | 254 052 307 |
+| 334 – Livre et industries culturelles | Prévision LFI y.c. FdC et AdP | 296 462 448 | 335 728 626 | 309 352 665 | 320 379 728 |
+| + | Consommation | 728 073 637 | 488 869 729 | 735 058 081 | 469 425 036 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 235 756 769 | 246 322 947 | 235 756 769 | 246 322 947 |
+| + | Consommation | 331 213 254 | 250 317 244 | 331 374 990 | 250 327 494 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 14 500 000 | 11 473 000 |
+| + | Consommation | 6 899 000 | 10 885 000 | 14 489 500 | 16 533 000 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 32 570 084 | 31 270 084 | 32 570 084 | 31 270 084 |
+| + | Consommation | 362 576 211 | 174 423 598 | 363 353 812 | 174 548 191 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 28 135 595 | 58 135 595 | 26 525 812 | 31 313 697 |
+| + | Consommation | 27 385 172 | 53 243 887 | 25 839 780 | 28 016 350 |
+| Total | Prévision LFI y.c. FdC et AdP | 576 859 811 | 623 087 989 | 589 750 028 | 607 739 091 |
+| + | Consommation | 1 147 257 189 | 764 620 085 | 1 146 460 740 | 745 525 329 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 257 535 144 | 268 105 321 | 257 535 144 | 268 105 321 |
+| + | Consommation | 353 790 442 | 272 201 531 | 353 643 860 | 272 375 481 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 14 500 000 | 11 473 000 |
+| + | Consommation | 6 899 000 | 10 885 000 | 14 489 500 | 16 533 000 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 291 189 072 | 296 847 073 | 291 189 072 | 296 847 073 |
+| + | Consommation | 759 182 575 | 428 289 667 | 752 487 600 | 428 600 498 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 28 135 595 | 58 135 595 | 26 525 812 | 31 313 697 |
+| + | Consommation | 27 385 172 | 53 243 887 | 25 839 780 | 28 016 350 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -686,50 +686,50 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p027-t263 pages=27 -->
+<!-- tableau id=p027-t263 pages=27 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
-| + | 21 655 380 | 113 320 859 | 134 976 239 |  |
-| 02 – Aides à la presse |  | 116 886 325 | 116 886 325 | 116 886 325 |
-| + | 226 642 | 91 687 144 | 91 913 786 |  |
-| 05 – Soutien aux médias de proximité |  | 1 831 660 | 1 831 660 | 1 831 660 |
-| + |  | 1 870 878 | 1 870 878 |  |
-| 06 – Soutien à l'expression radiophonique locale | 126 994 | 31 871 645 | 31 998 639 | 31 998 639 |
-| + | 2 265 | 45 320 688 | 45 322 953 |  |
-| 07 – Compagnie internationale de radio et télévision (CIRT) |  | 1 666 500 | 1 666 500 | 1 666 500 |
-| + |  | 1 666 500 | 1 666 500 |  |
-| Total des AE prévues en LFI | 21 782 374 | 265 576 989 | 287 359 363 | 287 359 363 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +11 442 608 (hors titre 2) |  |  | \+11 442 608 |  |
-| Total des AE ouvertes 298 801 971 (hors titre 2) |  |  | 298 801 971 |  |
-| Total des AE consommées | 21 884 287 | 253 866 069 | 275 750 356 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI 2021 | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
+| + | Consommation 2021 | 21 655 380 | 113 320 859 | 134 976 239 |  |
+| 02 – Aides à la presse | Prévision LFI 2021 |  | 116 886 325 | 116 886 325 | 116 886 325 |
+| + | Consommation 2021 | 226 642 | 91 687 144 | 91 913 786 |  |
+| 05 – Soutien aux médias de proximité | Prévision LFI 2021 |  | 1 831 660 | 1 831 660 | 1 831 660 |
+| + | Consommation 2021 |  | 1 870 878 | 1 870 878 |  |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI 2021 | 126 994 | 31 871 645 | 31 998 639 | 31 998 639 |
+| + | Consommation 2021 | 2 265 | 45 320 688 | 45 322 953 |  |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI 2021 |  | 1 666 500 | 1 666 500 | 1 666 500 |
+| + | Consommation 2021 |  | 1 666 500 | 1 666 500 |  |
+| Total des AE prévues en LFI |  | 21 782 374 | 265 576 989 | 287 359 363 | 287 359 363 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +11 442 608 (hors titre 2) |  |  |  | \+11 442 608 |  |
+| Total des AE ouvertes 298 801 971 (hors titre 2) |  |  |  | 298 801 971 |  |
+| Total des AE consommées |  | 21 884 287 | 253 866 069 | 275 750 356 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t537 pages=27 -->
+<!-- tableau id=p027-t537 pages=27 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
-| + | 21 655 380 | 113 320 859 | 134 976 239 |  |
-| 02 – Aides à la presse |  | 116 886 325 | 116 886 325 | 116 886 325 |
-| + | 390 342 | 91 858 382 | 92 248 724 |  |
-| 05 – Soutien aux médias de proximité |  | 1 831 660 | 1 831 660 | 1 831 660 |
-| + |  | 1 885 878 | 1 885 878 |  |
-| 06 – Soutien à l'expression radiophonique locale | 126 994 | 31 871 645 | 31 998 639 | 31 998 639 |
-| + | 2 265 | 45 320 688 | 45 322 953 |  |
-| 07 – Compagnie internationale de radio et télévision (CIRT) |  | 1 666 500 | 1 666 500 | 1 666 500 |
-| + |  | 1 666 500 | 1 666 500 |  |
-| Total des CP prévus en LFI | 21 782 374 | 265 576 989 | 287 359 363 | 287 359 363 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +17 642 601 (hors titre 2) |  |  | \+17 642 601 |  |
-| Total des CP ouverts 305 001 964 (hors titre 2) |  |  | 305 001 964 |  |
-| Total des CP consommés | 22 047 987 | 254 052 307 | 276 100 294 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI 2021 | 21 655 380 | 113 320 859 | 134 976 239 | 134 976 239 |
+| + | Consommation 2021 | 21 655 380 | 113 320 859 | 134 976 239 |  |
+| 02 – Aides à la presse | Prévision LFI 2021 |  | 116 886 325 | 116 886 325 | 116 886 325 |
+| + | Consommation 2021 | 390 342 | 91 858 382 | 92 248 724 |  |
+| 05 – Soutien aux médias de proximité | Prévision LFI 2021 |  | 1 831 660 | 1 831 660 | 1 831 660 |
+| + | Consommation 2021 |  | 1 885 878 | 1 885 878 |  |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI 2021 | 126 994 | 31 871 645 | 31 998 639 | 31 998 639 |
+| + | Consommation 2021 | 2 265 | 45 320 688 | 45 322 953 |  |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI 2021 |  | 1 666 500 | 1 666 500 | 1 666 500 |
+| + | Consommation 2021 |  | 1 666 500 | 1 666 500 |  |
+| Total des CP prévus en LFI |  | 21 782 374 | 265 576 989 | 287 359 363 | 287 359 363 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +17 642 601 (hors titre 2) |  |  |  | \+17 642 601 |  |
+| Total des CP ouverts 305 001 964 (hors titre 2) |  |  |  | 305 001 964 |  |
+| Total des CP consommés |  | 22 047 987 | 254 052 307 | 276 100 294 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -739,44 +739,44 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t189 pages=28 -->
+<!-- tableau id=p028-t189 pages=28 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP | 21 655 380 | 113 820 859 | 135 476 239 | 135 476 239 |
-| + | 21 655 380 | 113 820 859 |  | 135 476 239 |
-| 02 – Aides à la presse |  | 110 924 325 | 110 924 325 | 110 924 325 |
-| + | 917 334 | 248 726 455 |  | 249 643 789 |
-| 05 – Soutien aux médias de proximité |  | 1 581 660 | 1 581 660 | 1 581 660 |
-| + |  | 1 526 702 |  | 1 526 702 |
-| 06 – Soutien à l'expression radiophonique locale | 122 995 | 30 625 644 | 30 748 639 | 30 748 639 |
-| + | 4 474 | 30 865 848 |  | 30 870 322 |
-| 07 – Compagnie internationale de radio et télévision (CIRT) |  | 1 666 500 | 1 666 500 | 1 666 500 |
-| + |  | 1 666 500 |  | 1 666 500 |
-| Total des AE prévues en LFI 21 778 375 258 618 988 |  |  | 280 397 363 | 280 397 363 |
-| Total des AE consommées 22 577 188 396 606 364 |  |  |  | 419 183 552 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI 2020 | 21 655 380 | 113 820 859 | 135 476 239 | 135 476 239 |
+| + | Consommation 2020 | 21 655 380 | 113 820 859 |  | 135 476 239 |
+| 02 – Aides à la presse | Prévision LFI 2020 |  | 110 924 325 | 110 924 325 | 110 924 325 |
+| + | Consommation 2020 | 917 334 | 248 726 455 |  | 249 643 789 |
+| 05 – Soutien aux médias de proximité | Prévision LFI 2020 |  | 1 581 660 | 1 581 660 | 1 581 660 |
+| + | Consommation 2020 |  | 1 526 702 |  | 1 526 702 |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI 2020 | 122 995 | 30 625 644 | 30 748 639 | 30 748 639 |
+| + | Consommation 2020 | 4 474 | 30 865 848 |  | 30 870 322 |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI 2020 |  | 1 666 500 | 1 666 500 | 1 666 500 |
+| + | Consommation 2020 |  | 1 666 500 |  | 1 666 500 |
+| Total des AE prévues en LFI 21 778 375 258 618 988 |  |  |  | 280 397 363 | 280 397 363 |
+| Total des AE consommées 22 577 188 396 606 364 |  |  |  |  | 419 183 552 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t423 pages=28 -->
+<!-- tableau id=p028-t423 pages=28 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP | 21 655 380 | 113 820 859 | 135 476 239 | 135 476 239 |
-| + | 21 655 380 | 113 820 859 |  | 135 476 239 |
-| 02 – Aides à la presse |  | 110 924 325 | 110 924 325 | 110 924 325 |
-| + | 609 016 | 241 268 879 |  | 241 877 895 |
-| 05 – Soutien aux médias de proximité |  | 1 581 660 | 1 581 660 | 1 581 660 |
-| + |  | 1 511 702 |  | 1 511 702 |
-| 06 – Soutien à l'expression radiophonique locale | 122 995 | 30 625 644 | 30 748 639 | 30 748 639 |
-| + | 4 474 | 30 865 848 |  | 30 870 322 |
-| 07 – Compagnie internationale de radio et télévision (CIRT) |  | 1 666 500 | 1 666 500 | 1 666 500 |
-| + |  | 1 666 500 |  | 1 666 500 |
-| Total des CP prévus en LFI 21 778 375 258 618 988 |  |  | 280 397 363 | 280 397 363 |
-| Total des CP consommés 22 268 870 389 133 788 |  |  |  | 411 402 658 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI 2020 | 21 655 380 | 113 820 859 | 135 476 239 | 135 476 239 |
+| + | Consommation 2020 | 21 655 380 | 113 820 859 |  | 135 476 239 |
+| 02 – Aides à la presse | Prévision LFI 2020 |  | 110 924 325 | 110 924 325 | 110 924 325 |
+| + | Consommation 2020 | 609 016 | 241 268 879 |  | 241 877 895 |
+| 05 – Soutien aux médias de proximité | Prévision LFI 2020 |  | 1 581 660 | 1 581 660 | 1 581 660 |
+| + | Consommation 2020 |  | 1 511 702 |  | 1 511 702 |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI 2020 | 122 995 | 30 625 644 | 30 748 639 | 30 748 639 |
+| + | Consommation 2020 | 4 474 | 30 865 848 |  | 30 870 322 |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI 2020 |  | 1 666 500 | 1 666 500 | 1 666 500 |
+| + | Consommation 2020 |  | 1 666 500 |  | 1 666 500 |
+| Total des CP prévus en LFI 21 778 375 258 618 988 |  |  |  | 280 397 363 | 280 397 363 |
+| Total des CP consommés 22 268 870 389 133 788 |  |  |  |  | 411 402 658 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -924,26 +924,26 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p034-t240 pages=34 -->
+<!-- tableau id=p034-t240 pages=34 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Relations financières avec l'AFP |  | 134 976 239 | 134 976 239 |  | 134 976 239 | 134 976 239 |
-| + |  | 134 976 239 | 134 976 239 |  | 134 976 239 | 134 976 239 |
-| 02 – Aides à la presse |  | 116 886 325 | 116 886 325 |  | 116 886 325 | 116 886 325 |
-| + |  | 91 913 786 | 91 913 786 |  | 92 248 724 | 92 248 724 |
-| 05 – Soutien aux médias de proximité |  | 1 831 660 | 1 831 660 |  | 1 831 660 | 1 831 660 |
-| + |  | 1 870 878 | 1 870 878 |  | 1 885 878 | 1 885 878 |
-| 06 – Soutien à l'expression radiophonique locale |  | 31 998 639 | 31 998 639 |  | 31 998 639 | 31 998 639 |
-| + |  | 45 322 953 | 45 322 953 |  | 45 322 953 | 45 322 953 |
-| 07 – Compagnie internationale de radio et télévision (CIRT) |  | 1 666 500 | 1 666 500 |  | 1 666 500 | 1 666 500 |
-| + |  | 1 666 500 | 1 666 500 |  | 1 666 500 | 1 666 500 |
-| Total des crédits prévus en LFI * | 0 | 287 359 363 | 287 359 363 | 0 | 287 359 363 | 287 359 363 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+11 442 608 | \+11 442 608 |  | \+17 642 601 | \+17 642 601 |
-| Total des crédits ouverts | 0 | 298 801 971 | 298 801 971 | 0 | 305 001 964 | 305 001 964 |
-| Total des crédits consommés | 0 | 275 750 356 | 275 750 356 | 0 | 276 100 294 | 276 100 294 |
-| Crédits ouverts - crédits consommés |  | \+23 051 615 | \+23 051 615 |  | \+28 901 670 | \+28 901 670 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Relations financières avec l'AFP | Prévision LFI |  | 134 976 239 | 134 976 239 |  | 134 976 239 | 134 976 239 |
+| + | Consommation |  | 134 976 239 | 134 976 239 |  | 134 976 239 | 134 976 239 |
+| 02 – Aides à la presse | Prévision LFI |  | 116 886 325 | 116 886 325 |  | 116 886 325 | 116 886 325 |
+| + | Consommation |  | 91 913 786 | 91 913 786 |  | 92 248 724 | 92 248 724 |
+| 05 – Soutien aux médias de proximité | Prévision LFI |  | 1 831 660 | 1 831 660 |  | 1 831 660 | 1 831 660 |
+| + | Consommation |  | 1 870 878 | 1 870 878 |  | 1 885 878 | 1 885 878 |
+| 06 – Soutien à l'expression radiophonique locale | Prévision LFI |  | 31 998 639 | 31 998 639 |  | 31 998 639 | 31 998 639 |
+| + | Consommation |  | 45 322 953 | 45 322 953 |  | 45 322 953 | 45 322 953 |
+| 07 – Compagnie internationale de radio et télévision (CIRT) | Prévision LFI |  | 1 666 500 | 1 666 500 |  | 1 666 500 | 1 666 500 |
+| + | Consommation |  | 1 666 500 | 1 666 500 |  | 1 666 500 | 1 666 500 |
+| Total des crédits prévus en LFI * |  | 0 | 287 359 363 | 287 359 363 | 0 | 287 359 363 | 287 359 363 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+11 442 608 | \+11 442 608 |  | \+17 642 601 | \+17 642 601 |
+| Total des crédits ouverts |  | 0 | 298 801 971 | 298 801 971 | 0 | 305 001 964 | 305 001 964 |
+| Total des crédits consommés |  | 0 | 275 750 356 | 275 750 356 | 0 | 276 100 294 | 276 100 294 |
+| Crédits ouverts - crédits consommés |  |  | \+23 051 615 | \+23 051 615 |  | \+28 901 670 | \+28 901 670 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1939,38 +1939,38 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p068-t263 pages=68 -->
+<!-- tableau id=p068-t263 pages=68 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture | 230 527 947 |  | 17 016 669 | 58 135 595 | 305 680 211 | 305 680 211 |
-| + | 230 034 026 | 10 885 000 | 15 818 621 | 53 243 887 | 309 981 534 |  |
-| 02 – Industries culturelles | 15 795 000 |  | 14 253 415 |  | 30 048 415 | 30 048 415 |
-| + | 20 283 218 |  | 158 604 977 |  | 178 888 195 |  |
-| Total des AE prévues en LFI | 246 322 947 | 0 | 31 270 084 | 58 135 595 | 335 728 626 | 335 728 626 |
-| Ouvertures / annulations par FdC et AdP +1 485 000 (hors titre 2) |  |  |  |  | \+1 485 000 |  |
-| Ouvertures / annulations +155 667 118 (hors titre 2) hors FdC et AdP |  |  |  |  | \+155 667 118 |  |
-| Total des AE ouvertes 492 880 744 (hors titre 2) |  |  |  |  | 492 880 744 |  |
-| Total des AE consommées | 250 317 244 | 10 885 000 | 174 423 598 | 53 243 887 | 488 869 729 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI 2021 | 230 527 947 |  | 17 016 669 | 58 135 595 | 305 680 211 | 305 680 211 |
+| + | Consommation 2021 | 230 034 026 | 10 885 000 | 15 818 621 | 53 243 887 | 309 981 534 |  |
+| 02 – Industries culturelles | Prévision LFI 2021 | 15 795 000 |  | 14 253 415 |  | 30 048 415 | 30 048 415 |
+| + | Consommation 2021 | 20 283 218 |  | 158 604 977 |  | 178 888 195 |  |
+| Total des AE prévues en LFI |  | 246 322 947 | 0 | 31 270 084 | 58 135 595 | 335 728 626 | 335 728 626 |
+| Ouvertures / annulations par FdC et AdP +1 485 000 (hors titre 2) |  |  |  |  |  | \+1 485 000 |  |
+| Ouvertures / annulations +155 667 118 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+155 667 118 |  |
+| Total des AE ouvertes 492 880 744 (hors titre 2) |  |  |  |  |  | 492 880 744 |  |
+| Total des AE consommées |  | 250 317 244 | 10 885 000 | 174 423 598 | 53 243 887 | 488 869 729 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p068-t480 pages=68 -->
+<!-- tableau id=p068-t480 pages=68 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture | 230 527 947 | 8 023 500 | 17 016 669 | 31 313 697 | 286 881 813 | 290 331 313 |
-| + | 230 003 848 | 16 533 000 | 15 817 421 | 28 016 350 | 290 370 619 |  |
-| 02 – Industries culturelles | 15 795 000 |  | 14 253 415 |  | 30 048 415 | 30 048 415 |
-| + | 20 323 646 |  | 158 730 770 |  | 179 054 416 |  |
-| Total des CP prévus en LFI | 246 322 947 | 8 023 500 | 31 270 084 | 31 313 697 | 316 930 228 | 320 379 728 |
-| Ouvertures / annulations par FdC et AdP +1 485 000 (hors titre 2) |  |  |  |  | \+1 485 000 |  |
-| Ouvertures / annulations +159 620 933 (hors titre 2) hors FdC et AdP |  |  |  |  | \+159 620 933 |  |
-| Total des CP ouverts 478 036 161 (hors titre 2) |  |  |  |  | 478 036 161 |  |
-| Total des CP consommés | 250 327 494 | 16 533 000 | 174 548 191 | 28 016 350 | 469 425 036 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI 2021 | 230 527 947 | 8 023 500 | 17 016 669 | 31 313 697 | 286 881 813 | 290 331 313 |
+| + | Consommation 2021 | 230 003 848 | 16 533 000 | 15 817 421 | 28 016 350 | 290 370 619 |  |
+| 02 – Industries culturelles | Prévision LFI 2021 | 15 795 000 |  | 14 253 415 |  | 30 048 415 | 30 048 415 |
+| + | Consommation 2021 | 20 323 646 |  | 158 730 770 |  | 179 054 416 |  |
+| Total des CP prévus en LFI |  | 246 322 947 | 8 023 500 | 31 270 084 | 31 313 697 | 316 930 228 | 320 379 728 |
+| Ouvertures / annulations par FdC et AdP +1 485 000 (hors titre 2) |  |  |  |  |  | \+1 485 000 |  |
+| Ouvertures / annulations +159 620 933 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+159 620 933 |  |
+| Total des CP ouverts 478 036 161 (hors titre 2) |  |  |  |  |  | 478 036 161 |  |
+| Total des CP consommés |  | 250 327 494 | 16 533 000 | 174 548 191 | 28 016 350 | 469 425 036 |  |
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -1980,32 +1980,32 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p069-t189 pages=69 -->
+<!-- tableau id=p069-t189 pages=69 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture | 227 761 769 |  | 17 516 669 | 28 135 595 | 273 414 033 | 273 414 033 |
-| + | 266 424 849 | 6 899 000 | 21 565 469 | 27 385 172 |  | 322 274 490 |
-| 02 – Industries culturelles | 7 995 000 |  | 15 053 415 |  | 23 048 415 | 23 048 415 |
-| + | 64 788 405 |  | 341 010 742 |  |  | 405 799 147 |
-| Total des AE prévues en LFI 235 756 769 0 32 570 084 28 135 595 |  |  |  |  | 296 462 448 | 296 462 448 |
-| Total des AE consommées 331 213 254 6 899 000 362 576 211 27 385 172 |  |  |  |  |  | 728 073 637 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI 2020 | 227 761 769 |  | 17 516 669 | 28 135 595 | 273 414 033 | 273 414 033 |
+| + | Consommation 2020 | 266 424 849 | 6 899 000 | 21 565 469 | 27 385 172 |  | 322 274 490 |
+| 02 – Industries culturelles | Prévision LFI 2020 | 7 995 000 |  | 15 053 415 |  | 23 048 415 | 23 048 415 |
+| + | Consommation 2020 | 64 788 405 |  | 341 010 742 |  |  | 405 799 147 |
+| Total des AE prévues en LFI 235 756 769 0 32 570 084 28 135 595 |  |  |  |  |  | 296 462 448 | 296 462 448 |
+| Total des AE consommées 331 213 254 6 899 000 362 576 211 27 385 172 |  |  |  |  |  |  | 728 073 637 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p069-t358 pages=69 -->
+<!-- tableau id=p069-t358 pages=69 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture | 227 761 769 | 11 500 000 | 17 516 669 | 26 525 812 | 283 304 250 | 286 304 250 |
-| + | 266 409 756 | 14 489 500 | 21 565 469 | 25 839 780 |  | 328 304 505 |
-| 02 – Industries culturelles | 7 995 000 |  | 15 053 415 |  | 23 048 415 | 23 048 415 |
-| + | 64 965 233 |  | 341 788 343 |  |  | 406 753 576 |
-| Total des CP prévus en LFI 235 756 769 11 500 000 32 570 084 26 525 812 |  |  |  |  | 306 352 665 | 309 352 665 |
-| Total des CP consommés 331 374 990 14 489 500 363 353 812 25 839 780 |  |  |  |  |  | 735 058 081 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI 2020 | 227 761 769 | 11 500 000 | 17 516 669 | 26 525 812 | 283 304 250 | 286 304 250 |
+| + | Consommation 2020 | 266 409 756 | 14 489 500 | 21 565 469 | 25 839 780 |  | 328 304 505 |
+| 02 – Industries culturelles | Prévision LFI 2020 | 7 995 000 |  | 15 053 415 |  | 23 048 415 | 23 048 415 |
+| + | Consommation 2020 | 64 965 233 |  | 341 788 343 |  |  | 406 753 576 |
+| Total des CP prévus en LFI 235 756 769 11 500 000 32 570 084 26 525 812 |  |  |  |  |  | 306 352 665 | 309 352 665 |
+| Total des CP consommés 331 374 990 14 489 500 363 353 812 25 839 780 |  |  |  |  |  |  | 735 058 081 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2177,20 +2177,20 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p074-t258 pages=74 -->
+<!-- tableau id=p074-t258 pages=74 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Livre et lecture |  | 305 680 211 | 305 680 211 |  | 286 881 813 | 290 331 313 |
-| + |  | 309 981 534 | 309 981 534 |  | 290 370 619 | 290 370 619 |
-| 02 – Industries culturelles |  | 30 048 415 | 30 048 415 |  | 30 048 415 | 30 048 415 |
-| + |  | 178 888 195 | 178 888 195 |  | 179 054 416 | 179 054 416 |
-| Total des crédits prévus en LFI * | 0 | 335 728 626 | 335 728 626 | 0 | 316 930 228 | 316 930 228 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+157 152 118 | \+157 152 118 |  | \+161 105 933 | \+161 105 933 |
-| Total des crédits ouverts | 0 | 492 880 744 | 492 880 744 | 0 | 478 036 161 | 478 036 161 |
-| Total des crédits consommés | 0 | 488 869 729 | 488 869 729 | 0 | 469 425 036 | 469 425 036 |
-| Crédits ouverts - crédits consommés |  | \+4 011 015 | \+4 011 015 |  | \+8 611 125 | \+8 611 125 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Livre et lecture | Prévision LFI |  | 305 680 211 | 305 680 211 |  | 286 881 813 | 290 331 313 |
+| + | Consommation |  | 309 981 534 | 309 981 534 |  | 290 370 619 | 290 370 619 |
+| 02 – Industries culturelles | Prévision LFI |  | 30 048 415 | 30 048 415 |  | 30 048 415 | 30 048 415 |
+| + | Consommation |  | 178 888 195 | 178 888 195 |  | 179 054 416 | 179 054 416 |
+| Total des crédits prévus en LFI * |  | 0 | 335 728 626 | 335 728 626 | 0 | 316 930 228 | 316 930 228 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+157 152 118 | \+157 152 118 |  | \+161 105 933 | \+161 105 933 |
+| Total des crédits ouverts |  | 0 | 492 880 744 | 492 880 744 | 0 | 478 036 161 | 478 036 161 |
+| Total des crédits consommés |  | 0 | 488 869 729 | 488 869 729 | 0 | 469 425 036 | 469 425 036 |
+| Crédits ouverts - crédits consommés |  |  | \+4 011 015 | \+4 011 015 |  | \+8 611 125 | \+8 611 125 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2799,32 +2799,32 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p089-t169 pages=89 -->
+<!-- tableau id=p089-t169 pages=89 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| BnF - Bibliothèque nationale de France | 0 | 2 161 | 6 | 0 | 0 | 0 |
-| + | 0 | 2 212 | 0 | 0 | 0 | 0 |
-| + | 0 | 2 138 | 15 | 0 | 0 | 0 |
-| BPI - Bibliothèque publique d'information | 194 | 45 | 5 | 0 | 1 | 0 |
-| + | 206 | 60 | 8 | 0 | 0 | 0 |
-| + | 194 | 48 | 6 | 1 | 0 | 0 |
-| CNM - Centre national de la musique | 0 | 46 | 4 | 0 | 0 | 0 |
-| + | 0 | 111 | 5 | 0 | 0 | 0 |
-| + | 0 | 102 | 5 | 0 | 0 | 0 |
-| CNL - Centre national du livre | 15 | 49 | 0 | 0 | 0 | 0 |
-| + | 16 | 49 | 0 | 0 | 0 | 0 |
-| + | 14 | 50 | 0 | 0 | 0 | 0 |
-| CNC - Centre national du cinéma et de l'image animée | 0 | 450 | 7 | 1 | 5 | 0 |
-| + | 0 | 453 | 12 | 5 | 6 | 0 |
-| + | 0 | 457 | 7 | 5 | 3 | 0 |
-| Cinémathèque française | 0 | 203 | 4 | 3 | 0 | 0 |
-| + | 0 | 213 | 0 | 0 | 0 | 0 |
-| + | 0 | 203 | 0 | 0 | 0 | 0 |
-| Total | 209 | 2 954 | 26 | 4 | 6 | 0 |
-| + | 222 | 3 098 | 25 | 5 | 6 | 0 |
-| + | 208 | 2 998 | 33 | 6 | 3 | 0 |
+| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BnF - Bibliothèque nationale de France | Réalisation 2020 | 0 | 2 161 | 6 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 2 212 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 2 138 | 15 | 0 | 0 | 0 |
+| BPI - Bibliothèque publique d'information | Réalisation 2020 | 194 | 45 | 5 | 0 | 1 | 0 |
+| + | Prévision 2021 | 206 | 60 | 8 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 194 | 48 | 6 | 1 | 0 | 0 |
+| CNM - Centre national de la musique | Réalisation 2020 | 0 | 46 | 4 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 111 | 5 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 102 | 5 | 0 | 0 | 0 |
+| CNL - Centre national du livre | Réalisation 2020 | 15 | 49 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 16 | 49 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 14 | 50 | 0 | 0 | 0 | 0 |
+| CNC - Centre national du cinéma et de l'image animée | Réalisation 2020 | 0 | 450 | 7 | 1 | 5 | 0 |
+| + | Prévision 2021 | 0 | 453 | 12 | 5 | 6 | 0 |
+| + | Réalisation 2021 | 0 | 457 | 7 | 5 | 3 | 0 |
+| Cinémathèque française | Réalisation 2020 | 0 | 203 | 4 | 3 | 0 | 0 |
+| + | Prévision 2021 | 0 | 213 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 203 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2020 | 209 | 2 954 | 26 | 4 | 6 | 0 |
+| + | Prévision 2021 | 222 | 3 098 | 25 | 5 | 6 | 0 |
+| + | Réalisation 2021 | 208 | 2 998 | 33 | 6 | 3 | 0 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
@@ -3035,21 +3035,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p094-t141 pages=94 unite="(en milliers d'euros)" -->
+<!-- tableau id=p094-t141 pages=94 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Diffusion valorisation | 48 205 | 7 149 | 7 140 | 0 | 0 | 5 689 | 6 815 | 61 043 | 62 161 |
-| + | 48 844 | 5 868 | 5 465 | 0 | 0 | 6 511 | 6 272 | 61 223 | 60 581 |
-| Fonctions support | 30 397 | 34 376 | 31 751 | 0 | 0 | 4 225 | 4 003 | 68 998 | 66 151 |
-| + | 30 800 | 28 728 | 28 536 | 0 | 0 | 3 519 | 3 579 | 63 046 | 62 915 |
-| Patrimoine collection | 65 123 | 7 804 | 7 895 | 0 | 0 | 26 051 | 25 739 | 98 978 | 98 757 |
-| + | 65 986 | 7 474 | 7 374 | 0 | 0 | 14 652 | 14 199 | 88 112 | 87 559 |
-| Patrimoine Immobilier | 2 012 | 10 130 | 9 087 | 0 | 0 | 17 308 | 14 258 | 29 449 | 25 357 |
-| + | 2 038 | 9 967 | 8 465 | 0 | 0 | 17 058 | 13 730 | 29 064 | 24 233 |
-| Total | 145 738 | 59 459 | 55 873 | 0 | 0 | 53 272 | 50 815 | 258 469 | 252 426 |
-| + | 147 669 | 52 037 | 49 839 | 0 | 0 | 41 740 | 37 780 | 241 445 | 235 288 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Diffusion valorisation | Budget initial | 48 205 | 7 149 | 7 140 | 0 | 0 | 5 689 | 6 815 | 61 043 | 62 161 |
+| + | Compte financier * | 48 844 | 5 868 | 5 465 | 0 | 0 | 6 511 | 6 272 | 61 223 | 60 581 |
+| Fonctions support | Budget initial | 30 397 | 34 376 | 31 751 | 0 | 0 | 4 225 | 4 003 | 68 998 | 66 151 |
+| + | Compte financier * | 30 800 | 28 728 | 28 536 | 0 | 0 | 3 519 | 3 579 | 63 046 | 62 915 |
+| Patrimoine collection | Budget initial | 65 123 | 7 804 | 7 895 | 0 | 0 | 26 051 | 25 739 | 98 978 | 98 757 |
+| + | Compte financier * | 65 986 | 7 474 | 7 374 | 0 | 0 | 14 652 | 14 199 | 88 112 | 87 559 |
+| Patrimoine Immobilier | Budget initial | 2 012 | 10 130 | 9 087 | 0 | 0 | 17 308 | 14 258 | 29 449 | 25 357 |
+| + | Compte financier * | 2 038 | 9 967 | 8 465 | 0 | 0 | 17 058 | 13 730 | 29 064 | 24 233 |
+| Total | Budget initial | 145 738 | 59 459 | 55 873 | 0 | 0 | 53 272 | 50 815 | 258 469 | 252 426 |
+| + | Compte financier * | 147 669 | 52 037 | 49 839 | 0 | 0 | 41 740 | 37 780 | 241 445 | 235 288 |
 
 * Voté
 <!-- /tableau -->
@@ -3288,23 +3288,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p099-t701 pages=99-100 unite="(en milliers d'euros)" -->
+<!-- tableau id=p099-t701 pages=99-100 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accueil des publics | 374 | 161 | 186 | 0 | 0 | 85 | 85 | 620 | 645 |
-| + | 339 | 144 | 169 | 0 | 0 | 148 | 148 | 632 | 656 |
-| Coopération | 0 | 228 | 242 | 0 | 0 | 100 | 100 | 328 | 342 |
-| + | 0 | 162 | 154 | 0 | 0 | 129 | 129 | 291 | 283 |
-| Fonctions supports | 2 063 | 1 337 | 1 363 | 0 | 0 | 1 345 | 3 668 | 4 745 | 7 095 |
-| + | 1 654 | 1 152 | 1 095 | 0 | 0 | 634 | 388 | 3 441 | 3 137 |
-| Offre documentaire | 339 | 1 572 | 1 573 | 0 | 0 | 0 | 0 | 1 911 | 1 912 |
-| + | 248 | 1 560 | 1 486 | 0 | 0 | 0 | 62 | 1 809 | 1 796 |
-| Valorisation de l'offre documentaire | 319 | 721 | 731 | 0 | 0 | 10 | 10 | 1 051 | 1 061 |
-| + | 335 | 549 | 568 | 0 | 0 | 34 | 34 | 919 | 936 |
-| Total | 3 096 | 4 019 | 4 095 | 0 | 0 | 1 540 | 3 863 | 8 655 | 11 054 |
-| + | 2 577 | 3 568 | 3 471 | 0 | 0 | 946 | 761 | 7 090 | 6 808 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accueil des publics | Budget initial | 374 | 161 | 186 | 0 | 0 | 85 | 85 | 620 | 645 |
+| + | Compte financier * | 339 | 144 | 169 | 0 | 0 | 148 | 148 | 632 | 656 |
+| Coopération | Budget initial | 0 | 228 | 242 | 0 | 0 | 100 | 100 | 328 | 342 |
+| + | Compte financier * | 0 | 162 | 154 | 0 | 0 | 129 | 129 | 291 | 283 |
+| Fonctions supports | Budget initial | 2 063 | 1 337 | 1 363 | 0 | 0 | 1 345 | 3 668 | 4 745 | 7 095 |
+| + | Compte financier * | 1 654 | 1 152 | 1 095 | 0 | 0 | 634 | 388 | 3 441 | 3 137 |
+| Offre documentaire | Budget initial | 339 | 1 572 | 1 573 | 0 | 0 | 0 | 0 | 1 911 | 1 912 |
+| + | Compte financier * | 248 | 1 560 | 1 486 | 0 | 0 | 0 | 62 | 1 809 | 1 796 |
+| Valorisation de l'offre documentaire | Budget initial | 319 | 721 | 731 | 0 | 0 | 10 | 10 | 1 051 | 1 061 |
+| + | Compte financier * | 335 | 549 | 568 | 0 | 0 | 34 | 34 | 919 | 936 |
+| Total | Budget initial | 3 096 | 4 019 | 4 095 | 0 | 0 | 1 540 | 3 863 | 8 655 | 11 054 |
+| + | Compte financier * | 2 577 | 3 568 | 3 471 | 0 | 0 | 946 | 761 | 7 090 | 6 808 |
 
 * Voté
 <!-- /tableau -->
@@ -3544,23 +3544,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p105-t394 pages=105 unite="(en milliers d'euros)" -->
+<!-- tableau id=p105-t394 pages=105 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Édition | 0 | 96 | 81 | 0 | 0 | 0 | 0 | 96 | 81 |
-| + | 0 | 34 | 23 | 0 | 0 | 0 | 0 | 34 | 23 |
-| Formation | 0 | 256 | 218 | 0 | 0 | 5 | 4 | 261 | 222 |
-| + | 0 | 98 | 71 | 0 | 0 | 0 | 0 | 98 | 71 |
-| Ressource Observation | 0 | 1 538 | 1 307 | 0 | 0 | 0 | 0 | 1 538 | 1 307 |
-| + | 0 | 377 | 354 | 0 | 0 | 0 | 0 | 377 | 354 |
-| Support | 8 400 | 6 539 | 5 558 | 0 | 0 | 2 215 | 1 882 | 17 154 | 15 841 |
-| + | 7 223 | 4 908 | 4 508 | 0 | 0 | 1 336 | 619 | 13 467 | 12 350 |
-| Taxe Fiscales | 0 | 0 | 0 | 267 835 | 229 990 | 0 | 0 | 267 835 | 229 990 |
-| + | 0 | 0 | 0 | 181 118 | 149 125 | 0 | 0 | 181 118 | 149 125 |
-| Total | 8 400 | 8 429 | 7 164 | 267 835 | 229 990 | 2 220 | 1 887 | 286 883 | 247 441 |
-| + | 7 223 | 5 417 | 4 956 | 181 118 | 149 125 | 1 336 | 619 | 195 094 | 161 923 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Édition | Budget initial | 0 | 96 | 81 | 0 | 0 | 0 | 0 | 96 | 81 |
+| + | Compte financier * | 0 | 34 | 23 | 0 | 0 | 0 | 0 | 34 | 23 |
+| Formation | Budget initial | 0 | 256 | 218 | 0 | 0 | 5 | 4 | 261 | 222 |
+| + | Compte financier * | 0 | 98 | 71 | 0 | 0 | 0 | 0 | 98 | 71 |
+| Ressource Observation | Budget initial | 0 | 1 538 | 1 307 | 0 | 0 | 0 | 0 | 1 538 | 1 307 |
+| + | Compte financier * | 0 | 377 | 354 | 0 | 0 | 0 | 0 | 377 | 354 |
+| Support | Budget initial | 8 400 | 6 539 | 5 558 | 0 | 0 | 2 215 | 1 882 | 17 154 | 15 841 |
+| + | Compte financier * | 7 223 | 4 908 | 4 508 | 0 | 0 | 1 336 | 619 | 13 467 | 12 350 |
+| Taxe Fiscales | Budget initial | 0 | 0 | 0 | 267 835 | 229 990 | 0 | 0 | 267 835 | 229 990 |
+| + | Compte financier * | 0 | 0 | 0 | 181 118 | 149 125 | 0 | 0 | 181 118 | 149 125 |
+| Total | Budget initial | 8 400 | 8 429 | 7 164 | 267 835 | 229 990 | 2 220 | 1 887 | 286 883 | 247 441 |
+| + | Compte financier * | 7 223 | 5 417 | 4 956 | 181 118 | 149 125 | 1 336 | 619 | 195 094 | 161 923 |
 
 * Voté
 <!-- /tableau -->
@@ -3798,21 +3798,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p110-t601 pages=110 unite="(en milliers d'euros)" -->
+<!-- tableau id=p110-t601 pages=110 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonction support | 3 800 | 1 186 | 1 528 | 0 | 0 | 72 | 72 | 5 058 | 5 400 |
-| + | 3 613 | 2 288 | 1 537 | 0 | 0 | 72 | 67 | 5 973 | 5 217 |
-| Soutien à la création | 0 | 0 | 0 | 10 261 | 10 252 | 0 | 0 | 10 261 | 10 252 |
-| + | 0 | 0 | 0 | 11 123 | 10 923 | 0 | 0 | 11 123 | 10 923 |
-| Soutien à la diffusion | 0 | 28 | 28 | 4 099 | 4 108 | 0 | 0 | 4 127 | 4 136 |
-| + | 0 | 28 | 28 | 18 687 | 17 791 | 0 | 0 | 18 715 | 17 819 |
-| Valorisation | 0 | 1 145 | 1 145 | 3 488 | 3 488 | 0 | 0 | 4 633 | 4 633 |
-| + | 0 | 1 136 | 854 | 3 518 | 3 518 | 0 | 0 | 4 654 | 4 371 |
-| Total | 3 800 | 2 359 | 2 701 | 17 848 | 17 848 | 72 | 72 | 24 079 | 24 421 |
-| + | 3 613 | 3 452 | 2 418 | 33 328 | 32 231 | 72 | 67 | 40 464 | 38 330 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonction support | Budget initial | 3 800 | 1 186 | 1 528 | 0 | 0 | 72 | 72 | 5 058 | 5 400 |
+| + | Compte financier * | 3 613 | 2 288 | 1 537 | 0 | 0 | 72 | 67 | 5 973 | 5 217 |
+| Soutien à la création | Budget initial | 0 | 0 | 0 | 10 261 | 10 252 | 0 | 0 | 10 261 | 10 252 |
+| + | Compte financier * | 0 | 0 | 0 | 11 123 | 10 923 | 0 | 0 | 11 123 | 10 923 |
+| Soutien à la diffusion | Budget initial | 0 | 28 | 28 | 4 099 | 4 108 | 0 | 0 | 4 127 | 4 136 |
+| + | Compte financier * | 0 | 28 | 28 | 18 687 | 17 791 | 0 | 0 | 18 715 | 17 819 |
+| Valorisation | Budget initial | 0 | 1 145 | 1 145 | 3 488 | 3 488 | 0 | 0 | 4 633 | 4 633 |
+| + | Compte financier * | 0 | 1 136 | 854 | 3 518 | 3 518 | 0 | 0 | 4 654 | 4 371 |
+| Total | Budget initial | 3 800 | 2 359 | 2 701 | 17 848 | 17 848 | 72 | 72 | 24 079 | 24 421 |
+| + | Compte financier * | 3 613 | 3 452 | 2 418 | 33 328 | 32 231 | 72 | 67 | 40 464 | 38 330 |
 
 * Voté
 <!-- /tableau -->
@@ -4080,28 +4080,28 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p117-t394 pages=117 unite="(en milliers d'euros)" -->
+<!-- tableau id=p117-t394 pages=117 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres soutiens aux industries cinématographiques et | 1 309 | 17 222 | 17 384 | 119 188 | 122 063 | 0 | 0 | 137 718 | 140 757 |
-| + | 1 269 | 38 852 | 38 853 | 147 765 | 140 420 | 0 | 0 | 187 885 | 180 542 |
-| audiovisuelles |  |  |  |  |  |  |  |  |  |
-| Distribution, diffusion et promotion du cinéma et de l'audiovisuel | 6 553 | 1 993 | 2 065 | 180 877 | 184 769 | 32 595 | 32 595 | 222 018 | 225 982 |
-| + | 6 352 | 1 608 | 1 657 | 170 193 | 164 529 | 22 906 | 23 096 | 201 059 | 195 634 |
-| Fonctions support | 13 580 | 11 559 | 12 765 | 0 | 0 | 7 798 | 8 000 | 32 937 | 34 345 |
-| + | 12 754 | 10 026 | 9 470 | 0 | 0 | 6 447 | 6 620 | 29 227 | 28 844 |
-| Industries techniques et innovation | 909 | 0 | 0 | 30 627 | 28 386 | 0 | 0 | 31 536 | 29 295 |
-| + | 881 | 0 | 0 | 35 814 | 25 636 | 0 | 0 | 36 695 | 26 517 |
-| Plan numérique | 5 262 | 2 410 | 3 874 | 5 200 | 8 712 | 1 218 | 1 847 | 14 089 | 19 695 |
-| + | 5 101 | 1 449 | 1 339 | 2 620 | 6 658 | 397 | 548 | 9 566 | 13 646 |
-| Production et création audiovisuelles | 3 060 | 100 | 50 | 280 467 | 286 291 | 17 000 | 17 000 | 300 627 | 306 401 |
-| + | 2 966 | 0 | 0 | 283 370 | 260 616 | 17 001 | 16 774 | 303 338 | 280 356 |
-| Production et création cinématographiques | 3 210 | 398 | 199 | 115 170 | 114 666 | 24 949 | 19 787 | 143 728 | 137 863 |
-| + | 3 112 | 0 | 40 | 120 128 | 115 447 | 32 305 | 30 166 | 155 544 | 148 765 |
-| Total | 33 883 | 33 681 | 36 338 | 731 529 | 744 887 | 83 560 | 79 230 | 882 653 | 894 337 |
-| + | 32 434 | 51 935 | 51 359 | 759 890 | 713 307 | 79 056 | 77 204 | 923 315 | 874 304 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres soutiens aux industries cinématographiques et | Budget initial | 1 309 | 17 222 | 17 384 | 119 188 | 122 063 | 0 | 0 | 137 718 | 140 757 |
+| + | Compte financier * | 1 269 | 38 852 | 38 853 | 147 765 | 140 420 | 0 | 0 | 187 885 | 180 542 |
+| + audiovisuelles |  |  |  |  |  |  |  |  |  |  |
+| Distribution, diffusion et promotion du cinéma et de l'audiovisuel | Budget initial | 6 553 | 1 993 | 2 065 | 180 877 | 184 769 | 32 595 | 32 595 | 222 018 | 225 982 |
+| + | Compte financier * | 6 352 | 1 608 | 1 657 | 170 193 | 164 529 | 22 906 | 23 096 | 201 059 | 195 634 |
+| Fonctions support | Budget initial | 13 580 | 11 559 | 12 765 | 0 | 0 | 7 798 | 8 000 | 32 937 | 34 345 |
+| + | Compte financier * | 12 754 | 10 026 | 9 470 | 0 | 0 | 6 447 | 6 620 | 29 227 | 28 844 |
+| Industries techniques et innovation | Budget initial | 909 | 0 | 0 | 30 627 | 28 386 | 0 | 0 | 31 536 | 29 295 |
+| + | Compte financier * | 881 | 0 | 0 | 35 814 | 25 636 | 0 | 0 | 36 695 | 26 517 |
+| Plan numérique | Budget initial | 5 262 | 2 410 | 3 874 | 5 200 | 8 712 | 1 218 | 1 847 | 14 089 | 19 695 |
+| + | Compte financier * | 5 101 | 1 449 | 1 339 | 2 620 | 6 658 | 397 | 548 | 9 566 | 13 646 |
+| Production et création audiovisuelles | Budget initial | 3 060 | 100 | 50 | 280 467 | 286 291 | 17 000 | 17 000 | 300 627 | 306 401 |
+| + | Compte financier * | 2 966 | 0 | 0 | 283 370 | 260 616 | 17 001 | 16 774 | 303 338 | 280 356 |
+| Production et création cinématographiques | Budget initial | 3 210 | 398 | 199 | 115 170 | 114 666 | 24 949 | 19 787 | 143 728 | 137 863 |
+| + | Compte financier * | 3 112 | 0 | 40 | 120 128 | 115 447 | 32 305 | 30 166 | 155 544 | 148 765 |
+| Total | Budget initial | 33 883 | 33 681 | 36 338 | 731 529 | 744 887 | 83 560 | 79 230 | 882 653 | 894 337 |
+| + | Compte financier * | 32 434 | 51 935 | 51 359 | 759 890 | 713 307 | 79 056 | 77 204 | 923 315 | 874 304 |
 
 * Voté
 <!-- /tableau -->

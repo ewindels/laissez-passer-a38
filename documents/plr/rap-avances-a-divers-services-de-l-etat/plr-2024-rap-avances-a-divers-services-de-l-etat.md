@@ -313,34 +313,34 @@ Les prêts et avances constituent un relais financier provisoire pour les béné
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p012-t239 pages=12 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la |  | 10 000 000 000 | 10 000 000 000 |  |
-| + |  | 7 552 942 000 | 7 552 942 000 |  |
-| politique agricole commune |  |  |  |  |
-| 823 - Avances à des organismes distincts de l'État et gérant des services publics |  | 210 000 000 | 210 000 000 |  |
-| + |  | 193 897 187 | 193 897 187 |  |
-| 824 - Prêts et avances à des services de l'État |  | 238 217 124 | 238 217 124 |  |
-| + |  | 0 | 0 |  |
-| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des |  | 15 000 000 | 15 000 000 |  |
-| + |  | 0 | 0 |  |
-| infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |
-| 826 - Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 827 - Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 828 - Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| covid-19 |  |  |  |  |
-| 829 - Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix- |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| Marseille-Provence |  |  |  |  |
-| 830 - Prêts à FranceAgriMer au titre des préfinancements de fonds européens |  | 70 000 000 | 70 000 000 |  |
-| + |  | 70 000 000 | 70 000 000 |  |
-| Total et solde | 10 819 214 091 | 10 533 217 124 | 10 533 217 124 | \+285 996 967 |
-| + | 8 287 726 744 | 7 816 839 187 | 7 816 839 187 | \+470 887 557 |
-| Solde cumulé du compte depuis sa création |  |  |  | -5 595 102 074 |
+<!-- tableau id=p012-t239 pages=12 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la | Prévision LFI |  | 10 000 000 000 | 10 000 000 000 |  |
+| + | Exécution |  | 7 552 942 000 | 7 552 942 000 |  |
+| + politique agricole commune |  |  |  |  |  |
+| 823 - Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI |  | 210 000 000 | 210 000 000 |  |
+| + | Exécution |  | 193 897 187 | 193 897 187 |  |
+| 824 - Prêts et avances à des services de l'État | Prévision LFI |  | 238 217 124 | 238 217 124 |  |
+| + | Exécution |  | 0 | 0 |  |
+| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des | Prévision LFI |  | 15 000 000 | 15 000 000 |  |
+| + | Exécution |  | 0 | 0 |  |
+| + infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
+| 826 - Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 0 | 0 |  |
+| 827 - Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 0 | 0 |  |
+| 828 - Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 0 | 0 |  |
+| + covid-19 |  |  |  |  |  |
+| 829 - Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix- | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 0 | 0 |  |
+| + Marseille-Provence |  |  |  |  |  |
+| 830 - Prêts à FranceAgriMer au titre des préfinancements de fonds européens | Prévision LFI |  | 70 000 000 | 70 000 000 |  |
+| + | Exécution |  | 70 000 000 | 70 000 000 |  |
+| Total et solde | Prévision LFI | 10 819 214 091 | 10 533 217 124 | 10 533 217 124 | \+285 996 967 |
+| + | Exécution | 8 287 726 744 | 7 816 839 187 | 7 816 839 187 | \+470 887 557 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -5 595 102 074 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -575,41 +575,41 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p021-t239 pages=21 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
-| + | 7 935 628 000 | 7 552 942 000 | 7 935 628 000 | 7 552 942 000 |
-| commune |  |  |  |  |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
-| + | 7 935 628 000 | 7 552 942 000 | 7 935 628 000 | 7 552 942 000 |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 228 800 000 | 210 000 000 | 228 800 000 | 210 000 000 |
-| + | 42 400 000 | 193 897 187 | 42 400 000 | 193 897 187 |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 228 800 000 | 210 000 000 | 228 800 000 | 210 000 000 |
-| + | 42 400 000 | 193 897 187 | 42 400 000 | 193 897 187 |
-| 824 – Prêts et avances à des services de l'État | 256 619 989 | 238 217 124 | 256 619 989 | 238 217 124 |
-| + | 50 000 000 | 0 | 50 000 000 | 0 |
-| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | 256 619 989 | 238 217 124 | 256 619 989 | 238 217 124 |
-| + | 50 000 000 | 0 | 50 000 000 | 0 |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + Benfluorex | 0 | 0 | 0 | 0 |
-| 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 827 – Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 828 – Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence | 0 | 0 | 100 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 01 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d’Aix-Marseille-Provence | 0 | 0 | 100 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
-| + | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
-| 01 – Prêts au titre du financement des aides européennes versées à | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
-| + FranceAgriMer | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
+<!-- tableau id=p021-t239 pages=21 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
+| + | Consommation | 7 935 628 000 | 7 552 942 000 | 7 935 628 000 | 7 552 942 000 |
+| + commune |  |  |  |  |  |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
+| + | Consommation | 7 935 628 000 | 7 552 942 000 | 7 935 628 000 | 7 552 942 000 |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI y.c. FdC et AdP | 228 800 000 | 210 000 000 | 228 800 000 | 210 000 000 |
+| + | Consommation | 42 400 000 | 193 897 187 | 42 400 000 | 193 897 187 |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI y.c. FdC et AdP | 228 800 000 | 210 000 000 | 228 800 000 | 210 000 000 |
+| + | Consommation | 42 400 000 | 193 897 187 | 42 400 000 | 193 897 187 |
+| 824 – Prêts et avances à des services de l'État | Prévision LFI y.c. FdC et AdP | 256 619 989 | 238 217 124 | 256 619 989 | 238 217 124 |
+| + | Consommation | 50 000 000 | 0 | 50 000 000 | 0 |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI y.c. FdC et AdP | 256 619 989 | 238 217 124 | 256 619 989 | 238 217 124 |
+| + | Consommation | 50 000 000 | 0 | 50 000 000 | 0 |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + Benfluorex | Consommation | 0 | 0 | 0 | 0 |
+| 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 827 – Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 828 – Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence | Prévision LFI y.c. FdC et AdP | 0 | 0 | 100 000 000 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 01 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d’Aix-Marseille-Provence | Prévision LFI y.c. FdC et AdP | 0 | 0 | 100 000 000 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | Prévision LFI y.c. FdC et AdP | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
+| + | Consommation | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
+| 01 – Prêts au titre du financement des aides européennes versées à | Prévision LFI y.c. FdC et AdP | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
+| + FranceAgriMer | Consommation | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -617,45 +617,45 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p022-t239 pages=22 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
-| + | 7 935 628 000 | 7 552 942 000 | 7 935 628 000 | 7 552 942 000 |
-| commune |  |  |  |  |
-| › Titre 7. Dépenses d’opérations financières | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
-| + | 7 935 628 000 | 7 552 942 000 | 7 935 628 000 | 7 552 942 000 |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 228 800 000 | 210 000 000 | 228 800 000 | 210 000 000 |
-| + | 42 400 000 | 193 897 187 | 42 400 000 | 193 897 187 |
-| › Titre 7. Dépenses d’opérations financières | 228 800 000 | 210 000 000 | 228 800 000 | 210 000 000 |
-| + | 42 400 000 | 193 897 187 | 42 400 000 | 193 897 187 |
-| 824 – Prêts et avances à des services de l'État | 256 619 989 | 238 217 124 | 256 619 989 | 238 217 124 |
-| + | 50 000 000 | 0 | 50 000 000 | 0 |
-| › Titre 7. Dépenses d’opérations financières | 256 619 989 | 238 217 124 | 256 619 989 | 238 217 124 |
-| + | 50 000 000 | 0 | 50 000 000 | 0 |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |
-| › Titre 7. Dépenses d’opérations financières | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 827 – Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 828 – Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence | 0 | 0 | 100 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 100 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
-| + | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
-| › Titre 7. Dépenses d’opérations financières | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
-| + | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
-| Total | 10 600 419 989 | 10 533 217 124 | 10 700 419 989 | 10 533 217 124 |
-| + | 8 128 028 000 | 7 816 839 187 | 8 128 028 000 | 7 816 839 187 |
-| Titre 7. Dépenses d’opérations financières | 10 600 419 989 | 10 533 217 124 | 10 700 419 989 | 10 533 217 124 |
-| + | 8 128 028 000 | 7 816 839 187 | 8 128 028 000 | 7 816 839 187 |
+<!-- tableau id=p022-t239 pages=22 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
+| + | Consommation | 7 935 628 000 | 7 552 942 000 | 7 935 628 000 | 7 552 942 000 |
+| commune |  |  |  |  |  |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
+| + | Consommation | 7 935 628 000 | 7 552 942 000 | 7 935 628 000 | 7 552 942 000 |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI y.c. FdC et AdP | 228 800 000 | 210 000 000 | 228 800 000 | 210 000 000 |
+| + | Consommation | 42 400 000 | 193 897 187 | 42 400 000 | 193 897 187 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 228 800 000 | 210 000 000 | 228 800 000 | 210 000 000 |
+| + | Consommation | 42 400 000 | 193 897 187 | 42 400 000 | 193 897 187 |
+| 824 – Prêts et avances à des services de l'État | Prévision LFI y.c. FdC et AdP | 256 619 989 | 238 217 124 | 256 619 989 | 238 217 124 |
+| + | Consommation | 50 000 000 | 0 | 50 000 000 | 0 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 256 619 989 | 238 217 124 | 256 619 989 | 238 217 124 |
+| + | Consommation | 50 000 000 | 0 | 50 000 000 | 0 |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 827 – Prêts destinés à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 828 – Prêts destinés à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence | Prévision LFI y.c. FdC et AdP | 0 | 0 | 100 000 000 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 100 000 000 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | Prévision LFI y.c. FdC et AdP | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
+| + | Consommation | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
+| + | Consommation | 100 000 000 | 70 000 000 | 100 000 000 | 70 000 000 |
+| Total | Prévision LFI y.c. FdC et AdP | 10 600 419 989 | 10 533 217 124 | 10 700 419 989 | 10 533 217 124 |
+| + | Consommation | 8 128 028 000 | 7 816 839 187 | 8 128 028 000 | 7 816 839 187 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 10 600 419 989 | 10 533 217 124 | 10 700 419 989 | 10 533 217 124 |
+| + | Consommation | 8 128 028 000 | 7 816 839 187 | 8 128 028 000 | 7 816 839 187 |
 <!-- /tableau -->
 
 <!-- p. 23 -->

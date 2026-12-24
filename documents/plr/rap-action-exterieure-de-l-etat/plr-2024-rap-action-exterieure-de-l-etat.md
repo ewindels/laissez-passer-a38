@@ -360,47 +360,47 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p014-t239 pages=14 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 105 – Action de la France en Europe et dans le monde | 2 089 889 415 | 2 270 886 190 | 2 088 077 594 | 2 269 080 403 |
-| + | 2 024 761 121 | 2 119 912 818 | 1 982 478 807 | 2 105 038 840 |
-| 01 – Coordination de l'action diplomatique | 106 855 766 | 123 819 010 | 106 855 766 | 123 819 010 |
-| + | 105 678 762 | 124 453 701 | 105 276 585 | 113 660 972 |
-| 02 – Action européenne | 134 817 096 | 211 444 199 | 134 817 096 | 211 444 199 |
-| + | 98 743 150 | 164 555 182 | 98 737 940 | 164 562 182 |
-| 04 – Contributions internationales | 707 469 304 | 728 878 952 | 707 469 304 | 728 878 952 |
-| + | 681 115 855 | 671 144 975 | 681 115 855 | 670 894 975 |
-| 05 – Coopération de sécurité et de défense | 115 412 180 | 119 539 383 | 115 412 180 | 119 539 383 |
-| + | 88 182 609 | 91 494 443 | 89 883 545 | 90 834 912 |
-| 06 – Soutien | 271 735 014 | 291 262 702 | 278 661 029 | 300 994 751 |
-| + | 261 737 894 | 300 972 786 | 265 121 610 | 305 153 428 |
-| 07 – Réseau diplomatique | 753 600 055 | 795 941 944 | 744 862 219 | 784 404 108 |
-| + | 789 302 852 | 767 291 730 | 742 343 273 | 759 932 370 |
-| 185 – Diplomatie culturelle et d'influence | 745 762 450 | 807 972 195 | 745 762 450 | 807 972 195 |
-| + | 742 431 353 | 766 901 990 | 740 708 265 | 769 581 187 |
-| 01 – Appui au réseau | 42 345 662 | 46 095 662 | 42 345 662 | 46 095 662 |
-| + | 41 309 016 | 50 253 322 | 41 365 675 | 49 815 133 |
-| 02 – Coopération culturelle et promotion du français | 68 410 439 | 86 340 928 | 68 410 439 | 86 340 928 |
-| + | 71 062 369 | 81 335 029 | 70 858 974 | 81 535 810 |
-| 03 – Objectifs de développement durable | 2 350 342 | 2 350 342 | 2 350 342 | 2 350 342 |
-| + | 1 615 959 | 1 166 279 | 1 615 959 | 1 166 279 |
-| 04 – Enseignement supérieur et recherche | 101 157 003 | 123 042 038 | 101 157 003 | 123 042 038 |
-| + | 98 792 856 | 88 484 207 | 98 821 388 | 89 795 927 |
-| 05 – Agence pour l'enseignement français à l'étranger | 446 928 726 | 454 928 726 | 446 928 726 | 454 928 726 |
-| + | 439 359 376 | 445 549 840 | 439 359 376 | 445 549 840 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | 72 584 671 | 84 794 416 | 72 584 671 | 84 794 416 |
-| + | 78 301 330 | 84 682 884 | 78 301 330 | 84 682 884 |
-| 07 – Diplomatie économique et attractivité | 11 985 607 | 10 420 083 | 11 985 607 | 10 420 083 |
-| + | 11 990 447 | 15 430 429 | 10 385 563 | 17 035 314 |
-| 151 – Français à l'étranger et affaires consulaires | 391 635 832 | 437 281 702 | 391 405 832 | 436 881 702 |
-| + | 389 992 084 | 415 247 422 | 390 897 235 | 413 928 723 |
-| 01 – Offre d'un service public de qualité aux Français à l'étranger | 227 453 663 | 249 920 789 | 227 223 663 | 249 520 789 |
-| + | 219 239 309 | 239 941 826 | 220 147 990 | 238 620 898 |
-| 02 – Accès des élèves français au réseau AEFE et à la langue française | 105 750 000 | 120 500 000 | 105 750 000 | 120 500 000 |
-| + | 105 750 000 | 107 610 000 | 105 750 000 | 107 610 000 |
-| 03 – Instruction des demandes de visa | 58 432 169 | 66 860 913 | 58 432 169 | 66 860 913 |
-| + | 65 002 775 | 67 695 595 | 64 999 245 | 67 697 825 |
+<!-- tableau id=p014-t239 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 105 – Action de la France en Europe et dans le monde | Prévision LFI y.c. FdC et AdP | 2 089 889 415 | 2 270 886 190 | 2 088 077 594 | 2 269 080 403 |
+| + | Consommation | 2 024 761 121 | 2 119 912 818 | 1 982 478 807 | 2 105 038 840 |
+| 01 – Coordination de l'action diplomatique | Prévision LFI y.c. FdC et AdP | 106 855 766 | 123 819 010 | 106 855 766 | 123 819 010 |
+| + | Consommation | 105 678 762 | 124 453 701 | 105 276 585 | 113 660 972 |
+| 02 – Action européenne | Prévision LFI y.c. FdC et AdP | 134 817 096 | 211 444 199 | 134 817 096 | 211 444 199 |
+| + | Consommation | 98 743 150 | 164 555 182 | 98 737 940 | 164 562 182 |
+| 04 – Contributions internationales | Prévision LFI y.c. FdC et AdP | 707 469 304 | 728 878 952 | 707 469 304 | 728 878 952 |
+| + | Consommation | 681 115 855 | 671 144 975 | 681 115 855 | 670 894 975 |
+| 05 – Coopération de sécurité et de défense | Prévision LFI y.c. FdC et AdP | 115 412 180 | 119 539 383 | 115 412 180 | 119 539 383 |
+| + | Consommation | 88 182 609 | 91 494 443 | 89 883 545 | 90 834 912 |
+| 06 – Soutien | Prévision LFI y.c. FdC et AdP | 271 735 014 | 291 262 702 | 278 661 029 | 300 994 751 |
+| + | Consommation | 261 737 894 | 300 972 786 | 265 121 610 | 305 153 428 |
+| 07 – Réseau diplomatique | Prévision LFI y.c. FdC et AdP | 753 600 055 | 795 941 944 | 744 862 219 | 784 404 108 |
+| + | Consommation | 789 302 852 | 767 291 730 | 742 343 273 | 759 932 370 |
+| 185 – Diplomatie culturelle et d'influence | Prévision LFI y.c. FdC et AdP | 745 762 450 | 807 972 195 | 745 762 450 | 807 972 195 |
+| + | Consommation | 742 431 353 | 766 901 990 | 740 708 265 | 769 581 187 |
+| 01 – Appui au réseau | Prévision LFI y.c. FdC et AdP | 42 345 662 | 46 095 662 | 42 345 662 | 46 095 662 |
+| + | Consommation | 41 309 016 | 50 253 322 | 41 365 675 | 49 815 133 |
+| 02 – Coopération culturelle et promotion du français | Prévision LFI y.c. FdC et AdP | 68 410 439 | 86 340 928 | 68 410 439 | 86 340 928 |
+| + | Consommation | 71 062 369 | 81 335 029 | 70 858 974 | 81 535 810 |
+| 03 – Objectifs de développement durable | Prévision LFI y.c. FdC et AdP | 2 350 342 | 2 350 342 | 2 350 342 | 2 350 342 |
+| + | Consommation | 1 615 959 | 1 166 279 | 1 615 959 | 1 166 279 |
+| 04 – Enseignement supérieur et recherche | Prévision LFI y.c. FdC et AdP | 101 157 003 | 123 042 038 | 101 157 003 | 123 042 038 |
+| + | Consommation | 98 792 856 | 88 484 207 | 98 821 388 | 89 795 927 |
+| 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI y.c. FdC et AdP | 446 928 726 | 454 928 726 | 446 928 726 | 454 928 726 |
+| + | Consommation | 439 359 376 | 445 549 840 | 439 359 376 | 445 549 840 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI y.c. FdC et AdP | 72 584 671 | 84 794 416 | 72 584 671 | 84 794 416 |
+| + | Consommation | 78 301 330 | 84 682 884 | 78 301 330 | 84 682 884 |
+| 07 – Diplomatie économique et attractivité | Prévision LFI y.c. FdC et AdP | 11 985 607 | 10 420 083 | 11 985 607 | 10 420 083 |
+| + | Consommation | 11 990 447 | 15 430 429 | 10 385 563 | 17 035 314 |
+| 151 – Français à l'étranger et affaires consulaires | Prévision LFI y.c. FdC et AdP | 391 635 832 | 437 281 702 | 391 405 832 | 436 881 702 |
+| + | Consommation | 389 992 084 | 415 247 422 | 390 897 235 | 413 928 723 |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI y.c. FdC et AdP | 227 453 663 | 249 920 789 | 227 223 663 | 249 520 789 |
+| + | Consommation | 219 239 309 | 239 941 826 | 220 147 990 | 238 620 898 |
+| 02 – Accès des élèves français au réseau AEFE et à la langue française | Prévision LFI y.c. FdC et AdP | 105 750 000 | 120 500 000 | 105 750 000 | 120 500 000 |
+| + | Consommation | 105 750 000 | 107 610 000 | 105 750 000 | 107 610 000 |
+| 03 – Instruction des demandes de visa | Prévision LFI y.c. FdC et AdP | 58 432 169 | 66 860 913 | 58 432 169 | 66 860 913 |
+| + | Consommation | 65 002 775 | 67 695 595 | 64 999 245 | 67 697 825 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -408,65 +408,65 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p015-t239 pages=15-16 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
-| --- | --- | --- | --- | --- |
-| 105 – Action de la France en Europe et dans le monde | 2 089 889 415 | 2 270 886 190 | 2 088 077 594 | 2 269 080 403 |
-| + | 2 024 761 121 | 2 119 912 818 | 1 982 478 807 | 2 105 038 840 |
-| Titre 2. Dépenses de personnel | 774 711 573 | 789 227 766 | 774 711 573 | 789 227 766 |
-| + | 742 542 019 | 768 754 525 | 742 542 019 | 768 754 525 |
-| Autres dépenses : | 1 315 177 842 | 1 481 658 424 | 1 313 366 021 | 1 479 852 637 |
-| + | 1 282 219 101 | 1 351 158 293 | 1 239 936 788 | 1 336 284 315 |
-| Titre 3. Dépenses de fonctionnement | 344 226 109 | 388 339 950 | 351 511 654 | 396 971 999 |
-| + | 376 355 933 | 398 279 132 | 371 831 809 | 392 971 495 |
-| Titre 5. Dépenses d’investissement | 104 328 853 | 124 953 080 | 95 231 487 | 114 515 244 |
-| + | 108 422 524 | 94 730 423 | 68 932 983 | 85 928 054 |
-| Titre 6. Dépenses d’intervention | 866 622 880 | 968 365 394 | 866 622 880 | 968 365 394 |
-| + | 797 248 059 | 857 976 697 | 798 979 411 | 857 212 724 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 192 585 | 172 042 | 192 585 | 172 042 |
-| 185 – Diplomatie culturelle et d'influence | 745 762 450 | 807 972 195 | 745 762 450 | 807 972 195 |
-| + | 742 431 353 | 766 901 990 | 740 708 265 | 769 581 187 |
-| Titre 2. Dépenses de personnel | 72 584 671 | 84 794 416 | 72 584 671 | 84 794 416 |
-| + | 78 301 330 | 84 682 884 | 78 301 330 | 84 682 884 |
-| Autres dépenses : | 673 177 779 | 723 177 779 | 673 177 779 | 723 177 779 |
-| + | 664 130 023 | 682 219 107 | 662 406 935 | 684 898 303 |
-| Titre 3. Dépenses de fonctionnement | 526 247 532 | 538 447 532 | 526 247 532 | 538 447 532 |
-| + | 518 934 484 | 530 342 364 | 517 428 247 | 531 980 975 |
-| Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 0 | 665 494 | 0 | 180 863 |
-| Titre 6. Dépenses d’intervention | 146 930 247 | 184 730 247 | 146 930 247 | 184 730 247 |
-| + | 145 195 439 | 151 211 249 | 144 978 588 | 152 736 465 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 100 | 0 | 100 | 0 |
-| 151 – Français à l'étranger et affaires consulaires | 391 635 832 | 437 281 702 | 391 405 832 | 436 881 702 |
-| + | 389 992 084 | 415 247 422 | 390 897 235 | 413 928 723 |
-| Titre 2. Dépenses de personnel | 250 332 832 | 271 654 955 | 250 332 832 | 271 654 955 |
-| + | 250 368 851 | 261 083 759 | 250 368 851 | 261 083 759 |
-| Autres dépenses : | 141 303 000 | 165 626 747 | 141 073 000 | 165 226 747 |
-| + | 139 623 233 | 154 163 663 | 140 528 384 | 152 844 964 |
-| Titre 3. Dépenses de fonctionnement | 13 503 000 | 23 106 747 | 13 273 000 | 22 706 747 |
-| + | 12 978 902 | 25 036 726 | 13 745 135 | 23 893 903 |
-| Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 1 212 329 | 1 789 569 | 1 461 659 | 1 556 213 |
-| Titre 6. Dépenses d’intervention | 127 800 000 | 142 520 000 | 127 800 000 | 142 520 000 |
-| + | 125 430 582 | 127 337 367 | 125 320 170 | 127 394 848 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 1 420 | 0 | 1 420 | 0 |
-| Total | 3 227 287 697 | 3 516 140 087 | 3 225 245 876 | 3 513 934 300 |
-| + | 3 157 184 557 | 3 302 062 230 | 3 114 084 307 | 3 288 548 749 |
-| Titre 2. Dépenses de personnel | 1 097 629 076 | 1 145 677 137 | 1 097 629 076 | 1 145 677 137 |
-| + | 1 071 212 200 | 1 114 521 168 | 1 071 212 200 | 1 114 521 168 |
-| Autres dépenses : | 2 129 658 621 | 2 370 462 950 | 2 127 616 800 | 2 368 257 163 |
-| + | 2 085 972 357 | 2 187 541 062 | 2 042 872 107 | 2 174 027 582 |
-| › Titre 3. Dépenses de fonctionnement | 883 976 641 | 949 894 229 | 891 032 186 | 958 126 278 |
-| + | 908 269 320 | 953 658 222 | 903 005 191 | 948 846 373 |
-| › Titre 5. Dépenses d’investissement | 104 328 853 | 124 953 080 | 95 231 487 | 114 515 244 |
-| + | 109 634 853 | 97 185 486 | 70 394 642 | 87 665 130 |
-| › Titre 6. Dépenses d’intervention | 1 141 353 127 | 1 295 615 641 | 1 141 353 127 | 1 295 615 641 |
-| + | 1 067 874 080 | 1 136 525 313 | 1 069 278 169 | 1 137 344 037 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 194 105 | 172 042 | 194 105 | 172 042 |
+<!-- tableau id=p015-t239 pages=15-16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2023 | Autorisations d'engagement › 2024 | Crédits de paiement › 2023 | Crédits de paiement › 2024 |
+| --- | --- | --- | --- | --- | --- |
+| 105 – Action de la France en Europe et dans le monde | Prévision LFI y.c. FdC et AdP | 2 089 889 415 | 2 270 886 190 | 2 088 077 594 | 2 269 080 403 |
+| + | Consommation | 2 024 761 121 | 2 119 912 818 | 1 982 478 807 | 2 105 038 840 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 774 711 573 | 789 227 766 | 774 711 573 | 789 227 766 |
+| + | Consommation | 742 542 019 | 768 754 525 | 742 542 019 | 768 754 525 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 1 315 177 842 | 1 481 658 424 | 1 313 366 021 | 1 479 852 637 |
+| + | Consommation | 1 282 219 101 | 1 351 158 293 | 1 239 936 788 | 1 336 284 315 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 344 226 109 | 388 339 950 | 351 511 654 | 396 971 999 |
+| + | Consommation | 376 355 933 | 398 279 132 | 371 831 809 | 392 971 495 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 104 328 853 | 124 953 080 | 95 231 487 | 114 515 244 |
+| + | Consommation | 108 422 524 | 94 730 423 | 68 932 983 | 85 928 054 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 866 622 880 | 968 365 394 | 866 622 880 | 968 365 394 |
+| + | Consommation | 797 248 059 | 857 976 697 | 798 979 411 | 857 212 724 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 192 585 | 172 042 | 192 585 | 172 042 |
+| 185 – Diplomatie culturelle et d'influence | Prévision LFI y.c. FdC et AdP | 745 762 450 | 807 972 195 | 745 762 450 | 807 972 195 |
+| + | Consommation | 742 431 353 | 766 901 990 | 740 708 265 | 769 581 187 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 72 584 671 | 84 794 416 | 72 584 671 | 84 794 416 |
+| + | Consommation | 78 301 330 | 84 682 884 | 78 301 330 | 84 682 884 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 673 177 779 | 723 177 779 | 673 177 779 | 723 177 779 |
+| + | Consommation | 664 130 023 | 682 219 107 | 662 406 935 | 684 898 303 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 526 247 532 | 538 447 532 | 526 247 532 | 538 447 532 |
+| + | Consommation | 518 934 484 | 530 342 364 | 517 428 247 | 531 980 975 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 665 494 | 0 | 180 863 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 146 930 247 | 184 730 247 | 146 930 247 | 184 730 247 |
+| + | Consommation | 145 195 439 | 151 211 249 | 144 978 588 | 152 736 465 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 100 | 0 | 100 | 0 |
+| 151 – Français à l'étranger et affaires consulaires | Prévision LFI y.c. FdC et AdP | 391 635 832 | 437 281 702 | 391 405 832 | 436 881 702 |
+| + | Consommation | 389 992 084 | 415 247 422 | 390 897 235 | 413 928 723 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 250 332 832 | 271 654 955 | 250 332 832 | 271 654 955 |
+| + | Consommation | 250 368 851 | 261 083 759 | 250 368 851 | 261 083 759 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 141 303 000 | 165 626 747 | 141 073 000 | 165 226 747 |
+| + | Consommation | 139 623 233 | 154 163 663 | 140 528 384 | 152 844 964 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 13 503 000 | 23 106 747 | 13 273 000 | 22 706 747 |
+| + | Consommation | 12 978 902 | 25 036 726 | 13 745 135 | 23 893 903 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 1 212 329 | 1 789 569 | 1 461 659 | 1 556 213 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 127 800 000 | 142 520 000 | 127 800 000 | 142 520 000 |
+| + | Consommation | 125 430 582 | 127 337 367 | 125 320 170 | 127 394 848 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 1 420 | 0 | 1 420 | 0 |
+| Total | Prévision LFI y.c. FdC et AdP | 3 227 287 697 | 3 516 140 087 | 3 225 245 876 | 3 513 934 300 |
+| + | Consommation | 3 157 184 557 | 3 302 062 230 | 3 114 084 307 | 3 288 548 749 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 1 097 629 076 | 1 145 677 137 | 1 097 629 076 | 1 145 677 137 |
+| + | Consommation | 1 071 212 200 | 1 114 521 168 | 1 071 212 200 | 1 114 521 168 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 2 129 658 621 | 2 370 462 950 | 2 127 616 800 | 2 368 257 163 |
+| + | Consommation | 2 085 972 357 | 2 187 541 062 | 2 042 872 107 | 2 174 027 582 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 883 976 641 | 949 894 229 | 891 032 186 | 958 126 278 |
+| + | Consommation | 908 269 320 | 953 658 222 | 903 005 191 | 948 846 373 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 104 328 853 | 124 953 080 | 95 231 487 | 114 515 244 |
+| + | Consommation | 109 634 853 | 97 185 486 | 70 394 642 | 87 665 130 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 141 353 127 | 1 295 615 641 | 1 141 353 127 | 1 295 615 641 |
+| + | Consommation | 1 067 874 080 | 1 136 525 313 | 1 069 278 169 | 1 137 344 037 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 194 105 | 172 042 | 194 105 | 172 042 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -1010,54 +1010,54 @@ Les résultats 2024 sont optimisés grâce notamment aux éléments suivants :
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p033-t230 pages=33 -->
+<!-- tableau id=p033-t230 pages=33 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de l'action diplomatique | 80 005 426 | 38 065 772 |  | 5 603 017 |  | 123 674 215 | 123 819 010 |
-| + | 73 031 680 | 45 618 553 | 56 636 | 5 746 832 |  | 124 453 701 |  |
-| 02 – Action européenne | 11 891 587 | 15 000 |  | 199 537 612 |  | 211 444 199 | 211 444 199 |
-| + | 12 537 082 | 6 762 |  | 152 011 338 |  | 164 555 182 |  |
-| 04 – Contributions internationales |  |  |  | 728 878 952 |  | 728 878 952 | 728 878 952 |
-| + |  |  |  | 671 144 975 |  | 671 144 975 |  |
-| 05 – Coopération de sécurité et de défense | 80 601 738 | 4 591 832 |  | 34 345 813 |  | 119 539 383 | 119 539 383 |
-| + | 55 535 232 | 7 307 533 |  | 28 651 678 |  | 91 494 443 |  |
-| 06 – Soutien | 148 769 562 | 124 043 140 | 18 340 000 |  |  | 291 152 702 | 291 262 702 |
-| + | 164 915 112 | 123 165 808 | 12 747 774 | 144 093 |  | 300 972 786 |  |
-| 07 – Réseau diplomatique | 467 959 453 | 217 119 411 | 105 813 080 |  |  | 790 891 944 | 795 941 944 |
-| + | 462 735 419 | 222 180 476 | 81 926 013 | 277 780 | 172 042 | 767 291 730 |  |
-| Total des AE prévues en LFI 789 227 766 383 835 155 124 153 080 968 365 394 0 |  |  |  |  |  | 2 265 581 395 | 2 270 886 190 |
-| Ouvertures / annulations par FdC et AdP |  |  | \+27 481 802 (hors titre 2) |  |  | \+27 481 802 |  |
-| Ouvertures / annulations -16 127 499 -74 797 952 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -90 925 451 |  |
-| Total des AE ouvertes 773 100 267 1 429 037 479 (hors titre 2) |  |  |  |  |  | 2 202 137 746 |  |
-| Total des AE consommées 768 754 525 398 279 132 94 730 423 857 976 697 172 042 |  |  |  |  |  | 2 119 912 818 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de l'action diplomatique | Prévision LFI 2024 | 80 005 426 | 38 065 772 |  | 5 603 017 |  | 123 674 215 | 123 819 010 |
+| + | Consommation 2024 | 73 031 680 | 45 618 553 | 56 636 | 5 746 832 |  | 124 453 701 |  |
+| 02 – Action européenne | Prévision LFI 2024 | 11 891 587 | 15 000 |  | 199 537 612 |  | 211 444 199 | 211 444 199 |
+| + | Consommation 2024 | 12 537 082 | 6 762 |  | 152 011 338 |  | 164 555 182 |  |
+| 04 – Contributions internationales | Prévision LFI 2024 |  |  |  | 728 878 952 |  | 728 878 952 | 728 878 952 |
+| + | Consommation 2024 |  |  |  | 671 144 975 |  | 671 144 975 |  |
+| 05 – Coopération de sécurité et de défense | Prévision LFI 2024 | 80 601 738 | 4 591 832 |  | 34 345 813 |  | 119 539 383 | 119 539 383 |
+| + | Consommation 2024 | 55 535 232 | 7 307 533 |  | 28 651 678 |  | 91 494 443 |  |
+| 06 – Soutien | Prévision LFI 2024 | 148 769 562 | 124 043 140 | 18 340 000 |  |  | 291 152 702 | 291 262 702 |
+| + | Consommation 2024 | 164 915 112 | 123 165 808 | 12 747 774 | 144 093 |  | 300 972 786 |  |
+| 07 – Réseau diplomatique | Prévision LFI 2024 | 467 959 453 | 217 119 411 | 105 813 080 |  |  | 790 891 944 | 795 941 944 |
+| + | Consommation 2024 | 462 735 419 | 222 180 476 | 81 926 013 | 277 780 | 172 042 | 767 291 730 |  |
+| Total des AE prévues en LFI 789 227 766 383 835 155 124 153 080 968 365 394 0 |  |  |  |  |  |  | 2 265 581 395 | 2 270 886 190 |
+| Ouvertures / annulations par FdC et AdP |  |  |  | \+27 481 802 (hors titre 2) |  |  | \+27 481 802 |  |
+| Ouvertures / annulations -16 127 499 -74 797 952 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -90 925 451 |  |
+| Total des AE ouvertes 773 100 267 1 429 037 479 (hors titre 2) |  |  |  |  |  |  | 2 202 137 746 |  |
+| Total des AE consommées 768 754 525 398 279 132 94 730 423 857 976 697 172 042 |  |  |  |  |  |  | 2 119 912 818 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p033-t540 pages=33 -->
+<!-- tableau id=p033-t540 pages=33 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de l'action diplomatique | 80 005 426 | 38 065 772 |  | 5 603 017 |  | 123 674 215 | 123 819 010 |
-| + | 73 031 680 | 34 843 352 | 39 108 | 5 746 832 |  | 113 660 972 |  |
-| 02 – Action européenne | 11 891 587 | 15 000 |  | 199 537 612 |  | 211 444 199 | 211 444 199 |
-| + | 12 537 082 | 13 762 |  | 152 011 338 |  | 164 562 182 |  |
-| 04 – Contributions internationales |  |  |  | 728 878 952 |  | 728 878 952 | 728 878 952 |
-| + |  |  |  | 670 894 975 |  | 670 894 975 |  |
-| 05 – Coopération de sécurité et de défense | 80 601 738 | 4 591 832 |  | 34 345 813 |  | 119 539 383 | 119 539 383 |
-| + | 55 535 232 | 7 151 570 |  | 28 148 110 |  | 90 834 912 |  |
-| 06 – Soutien | 148 769 562 | 132 675 189 | 19 440 000 |  |  | 300 884 751 | 300 994 751 |
-| + | 164 915 112 | 129 125 839 | 10 978 788 | 133 688 |  | 305 153 428 |  |
-| 07 – Réseau diplomatique | 467 959 453 | 217 119 411 | 94 275 244 |  |  | 779 354 108 | 784 404 108 |
-| + | 462 735 419 | 221 836 972 | 74 910 157 | 277 780 | 172 042 | 759 932 370 |  |
-| Total des CP prévus en LFI 789 227 766 392 467 204 113 715 244 968 365 394 0 |  |  |  |  |  | 2 263 775 608 | 2 269 080 403 |
-| Ouvertures / annulations par FdC et AdP |  |  | \+27 481 802 (hors titre 2) |  |  | \+27 481 802 |  |
-| Ouvertures / annulations -16 127 499 -97 566 903 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -113 694 402 |  |
-| Total des CP ouverts 773 100 267 1 404 462 741 (hors titre 2) |  |  |  |  |  | 2 177 563 008 |  |
-| Total des CP consommés 768 754 525 392 971 495 85 928 054 857 212 724 172 042 |  |  |  |  |  | 2 105 038 840 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de l'action diplomatique | Prévision LFI 2024 | 80 005 426 | 38 065 772 |  | 5 603 017 |  | 123 674 215 | 123 819 010 |
+| + | Consommation 2024 | 73 031 680 | 34 843 352 | 39 108 | 5 746 832 |  | 113 660 972 |  |
+| 02 – Action européenne | Prévision LFI 2024 | 11 891 587 | 15 000 |  | 199 537 612 |  | 211 444 199 | 211 444 199 |
+| + | Consommation 2024 | 12 537 082 | 13 762 |  | 152 011 338 |  | 164 562 182 |  |
+| 04 – Contributions internationales | Prévision LFI 2024 |  |  |  | 728 878 952 |  | 728 878 952 | 728 878 952 |
+| + | Consommation 2024 |  |  |  | 670 894 975 |  | 670 894 975 |  |
+| 05 – Coopération de sécurité et de défense | Prévision LFI 2024 | 80 601 738 | 4 591 832 |  | 34 345 813 |  | 119 539 383 | 119 539 383 |
+| + | Consommation 2024 | 55 535 232 | 7 151 570 |  | 28 148 110 |  | 90 834 912 |  |
+| 06 – Soutien | Prévision LFI 2024 | 148 769 562 | 132 675 189 | 19 440 000 |  |  | 300 884 751 | 300 994 751 |
+| + | Consommation 2024 | 164 915 112 | 129 125 839 | 10 978 788 | 133 688 |  | 305 153 428 |  |
+| 07 – Réseau diplomatique | Prévision LFI 2024 | 467 959 453 | 217 119 411 | 94 275 244 |  |  | 779 354 108 | 784 404 108 |
+| + | Consommation 2024 | 462 735 419 | 221 836 972 | 74 910 157 | 277 780 | 172 042 | 759 932 370 |  |
+| Total des CP prévus en LFI 789 227 766 392 467 204 113 715 244 968 365 394 0 |  |  |  |  |  |  | 2 263 775 608 | 2 269 080 403 |
+| Ouvertures / annulations par FdC et AdP |  |  |  | \+27 481 802 (hors titre 2) |  |  | \+27 481 802 |  |
+| Ouvertures / annulations -16 127 499 -97 566 903 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -113 694 402 |  |
+| Total des CP ouverts 773 100 267 1 404 462 741 (hors titre 2) |  |  |  |  |  |  | 2 177 563 008 |  |
+| Total des CP consommés 768 754 525 392 971 495 85 928 054 857 212 724 172 042 |  |  |  |  |  |  | 2 105 038 840 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1067,48 +1067,48 @@ Les résultats 2024 sont optimisés grâce notamment aux éléments suivants :
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t245 pages=34 -->
+<!-- tableau id=p034-t245 pages=34 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de l'action diplomatique | 78 390 262 | 23 827 987 |  | 4 527 517 |  | 106 745 766 | 106 855 766 |
-| + | 72 045 765 | 29 286 395 |  | 4 346 603 |  |  | 105 678 762 |
-| 02 – Action européenne | 12 521 850 | 15 000 |  | 122 280 246 |  | 134 817 096 | 134 817 096 |
-| + | 12 634 231 | 9 216 |  | 86 099 703 |  |  | 98 743 150 |
-| 04 – Contributions internationales |  |  |  | 707 469 304 |  | 707 469 304 | 707 469 304 |
-| + |  |  |  | 681 115 855 |  |  | 681 115 855 |
-| 05 – Coopération de sécurité et de défense | 78 974 535 | 4 091 832 |  | 32 345 813 |  | 115 412 180 | 115 412 180 |
-| + | 56 110 147 | 6 773 578 |  | 25 298 885 |  |  | 88 182 609 |
-| 06 – Soutien | 145 325 259 | 110 200 225 | 15 799 530 |  |  | 271 325 014 | 271 735 014 |
-| + | 138 226 906 | 120 069 515 | 3 315 557 | 125 915 |  |  | 261 737 894 |
-| 07 – Réseau diplomatique | 459 499 667 | 203 571 065 | 85 929 323 |  |  | 749 000 055 | 753 600 055 |
-| + | 463 524 971 | 220 217 230 | 105 106 966 | 261 099 | 192 585 |  | 789 302 852 |
-| Total des AE prévues en LFI 774 711 573 341 706 109 101 728 853 866 622 880 0 |  |  |  |  |  | 2 084 769 415 | 2 089 889 415 |
-| Total des AE consommées 742 542 019 376 355 933 108 422 524 797 248 059 192 585 |  |  |  |  |  |  | 2 024 761 121 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de l'action diplomatique | Prévision LFI 2023 | 78 390 262 | 23 827 987 |  | 4 527 517 |  | 106 745 766 | 106 855 766 |
+| + | Consommation 2023 | 72 045 765 | 29 286 395 |  | 4 346 603 |  |  | 105 678 762 |
+| 02 – Action européenne | Prévision LFI 2023 | 12 521 850 | 15 000 |  | 122 280 246 |  | 134 817 096 | 134 817 096 |
+| + | Consommation 2023 | 12 634 231 | 9 216 |  | 86 099 703 |  |  | 98 743 150 |
+| 04 – Contributions internationales | Prévision LFI 2023 |  |  |  | 707 469 304 |  | 707 469 304 | 707 469 304 |
+| + | Consommation 2023 |  |  |  | 681 115 855 |  |  | 681 115 855 |
+| 05 – Coopération de sécurité et de défense | Prévision LFI 2023 | 78 974 535 | 4 091 832 |  | 32 345 813 |  | 115 412 180 | 115 412 180 |
+| + | Consommation 2023 | 56 110 147 | 6 773 578 |  | 25 298 885 |  |  | 88 182 609 |
+| 06 – Soutien | Prévision LFI 2023 | 145 325 259 | 110 200 225 | 15 799 530 |  |  | 271 325 014 | 271 735 014 |
+| + | Consommation 2023 | 138 226 906 | 120 069 515 | 3 315 557 | 125 915 |  |  | 261 737 894 |
+| 07 – Réseau diplomatique | Prévision LFI 2023 | 459 499 667 | 203 571 065 | 85 929 323 |  |  | 749 000 055 | 753 600 055 |
+| + | Consommation 2023 | 463 524 971 | 220 217 230 | 105 106 966 | 261 099 | 192 585 |  | 789 302 852 |
+| Total des AE prévues en LFI 774 711 573 341 706 109 101 728 853 866 622 880 0 |  |  |  |  |  |  | 2 084 769 415 | 2 089 889 415 |
+| Total des AE consommées 742 542 019 376 355 933 108 422 524 797 248 059 192 585 |  |  |  |  |  |  |  | 2 024 761 121 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p034-t498 pages=34 -->
+<!-- tableau id=p034-t498 pages=34 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de l'action diplomatique | 78 390 262 | 23 827 987 |  | 4 527 517 |  | 106 745 766 | 106 855 766 |
-| + | 72 045 765 | 29 005 566 |  | 4 225 254 |  |  | 105 276 585 |
-| 02 – Action européenne | 12 521 850 | 15 000 |  | 122 280 246 |  | 134 817 096 | 134 817 096 |
-| + | 12 634 231 | 4 006 |  | 86 099 703 |  |  | 98 737 940 |
-| 04 – Contributions internationales |  |  |  | 707 469 304 |  | 707 469 304 | 707 469 304 |
-| + |  |  |  | 681 115 855 |  |  | 681 115 855 |
-| 05 – Coopération de sécurité et de défense | 78 974 535 | 4 091 832 |  | 32 345 813 |  | 115 412 180 | 115 412 180 |
-| + | 56 110 147 | 6 613 313 |  | 27 160 085 |  |  | 89 883 545 |
-| 06 – Soutien | 145 325 259 | 117 685 770 | 15 240 000 |  |  | 278 251 029 | 278 661 029 |
-| + | 138 226 906 | 120 827 595 | 5 949 693 | 117 415 |  |  | 265 121 610 |
-| 07 – Réseau diplomatique | 459 499 667 | 203 371 065 | 77 391 487 |  |  | 740 262 219 | 744 862 219 |
-| + | 463 524 971 | 215 381 328 | 62 983 290 | 261 099 | 192 585 |  | 742 343 273 |
-| Total des CP prévus en LFI 774 711 573 348 991 654 92 631 487 866 622 880 0 |  |  |  |  |  | 2 082 957 594 | 2 088 077 594 |
-| Total des CP consommés 742 542 019 371 831 809 68 932 983 798 979 411 192 585 |  |  |  |  |  |  | 1 982 478 807 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de l'action diplomatique | Prévision LFI 2023 | 78 390 262 | 23 827 987 |  | 4 527 517 |  | 106 745 766 | 106 855 766 |
+| + | Consommation 2023 | 72 045 765 | 29 005 566 |  | 4 225 254 |  |  | 105 276 585 |
+| 02 – Action européenne | Prévision LFI 2023 | 12 521 850 | 15 000 |  | 122 280 246 |  | 134 817 096 | 134 817 096 |
+| + | Consommation 2023 | 12 634 231 | 4 006 |  | 86 099 703 |  |  | 98 737 940 |
+| 04 – Contributions internationales | Prévision LFI 2023 |  |  |  | 707 469 304 |  | 707 469 304 | 707 469 304 |
+| + | Consommation 2023 |  |  |  | 681 115 855 |  |  | 681 115 855 |
+| 05 – Coopération de sécurité et de défense | Prévision LFI 2023 | 78 974 535 | 4 091 832 |  | 32 345 813 |  | 115 412 180 | 115 412 180 |
+| + | Consommation 2023 | 56 110 147 | 6 613 313 |  | 27 160 085 |  |  | 89 883 545 |
+| 06 – Soutien | Prévision LFI 2023 | 145 325 259 | 117 685 770 | 15 240 000 |  |  | 278 251 029 | 278 661 029 |
+| + | Consommation 2023 | 138 226 906 | 120 827 595 | 5 949 693 | 117 415 |  |  | 265 121 610 |
+| 07 – Réseau diplomatique | Prévision LFI 2023 | 459 499 667 | 203 371 065 | 77 391 487 |  |  | 740 262 219 | 744 862 219 |
+| + | Consommation 2023 | 463 524 971 | 215 381 328 | 62 983 290 | 261 099 | 192 585 |  | 742 343 273 |
+| Total des CP prévus en LFI 774 711 573 348 991 654 92 631 487 866 622 880 0 |  |  |  |  |  |  | 2 082 957 594 | 2 088 077 594 |
+| Total des CP consommés 742 542 019 371 831 809 68 932 983 798 979 411 192 585 |  |  |  |  |  |  |  | 1 982 478 807 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1312,28 +1312,28 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p039-t254 pages=39 -->
+<!-- tableau id=p039-t254 pages=39 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de l'action diplomatique | 80 005 426 | 43 668 789 | 123 819 010 | 80 005 426 | 43 668 789 | 123 819 010 |
-| + | 73 031 680 | 51 422 021 | 124 453 701 | 73 031 680 | 40 629 292 | 113 660 972 |
-| 02 – Action européenne | 11 891 587 | 199 552 612 | 211 444 199 | 11 891 587 | 199 552 612 | 211 444 199 |
-| + | 12 537 082 | 152 018 100 | 164 555 182 | 12 537 082 | 152 025 100 | 164 562 182 |
-| 04 – Contributions internationales |  | 728 878 952 | 728 878 952 |  | 728 878 952 | 728 878 952 |
-| + |  | 671 144 975 | 671 144 975 |  | 670 894 975 | 670 894 975 |
-| 05 – Coopération de sécurité et de défense | 80 601 738 | 38 937 645 | 119 539 383 | 80 601 738 | 38 937 645 | 119 539 383 |
-| + | 55 535 232 | 35 959 211 | 91 494 443 | 55 535 232 | 35 299 680 | 90 834 912 |
-| 06 – Soutien | 148 769 562 | 142 383 140 | 291 262 702 | 148 769 562 | 152 115 189 | 300 994 751 |
-| + | 164 915 112 | 136 057 674 | 300 972 786 | 164 915 112 | 140 238 315 | 305 153 428 |
-| 07 – Réseau diplomatique | 467 959 453 | 322 932 491 | 795 941 944 | 467 959 453 | 311 394 655 | 784 404 108 |
-| + | 462 735 419 | 304 556 311 | 767 291 730 | 462 735 419 | 297 196 951 | 759 932 370 |
-| Total des crédits prévus en LFI * | 789 227 766 | 1 476 353 629 | 2 265 581 395 | 789 227 766 | 1 474 547 842 | 2 263 775 608 |
-| Ouvertures / annulations y.c. FdC et AdP | -16 127 499 | -47 316 150 | -63 443 649 | -16 127 499 | -70 085 101 | -86 212 600 |
-| Total des crédits ouverts | 773 100 267 | 1 429 037 479 | 2 202 137 746 | 773 100 267 | 1 404 462 741 | 2 177 563 008 |
-| Total des crédits consommés | 768 754 525 | 1 351 158 293 | 2 119 912 818 | 768 754 525 | 1 336 284 315 | 2 105 038 840 |
-| Crédits ouverts - crédits consommés | \+4 345 742 | \+77 879 185 | \+82 224 927 | \+4 345 742 | \+68 178 426 | \+72 524 168 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de l'action diplomatique | Prévision LFI | 80 005 426 | 43 668 789 | 123 819 010 | 80 005 426 | 43 668 789 | 123 819 010 |
+| + | Consommation | 73 031 680 | 51 422 021 | 124 453 701 | 73 031 680 | 40 629 292 | 113 660 972 |
+| 02 – Action européenne | Prévision LFI | 11 891 587 | 199 552 612 | 211 444 199 | 11 891 587 | 199 552 612 | 211 444 199 |
+| + | Consommation | 12 537 082 | 152 018 100 | 164 555 182 | 12 537 082 | 152 025 100 | 164 562 182 |
+| 04 – Contributions internationales | Prévision LFI |  | 728 878 952 | 728 878 952 |  | 728 878 952 | 728 878 952 |
+| + | Consommation |  | 671 144 975 | 671 144 975 |  | 670 894 975 | 670 894 975 |
+| 05 – Coopération de sécurité et de défense | Prévision LFI | 80 601 738 | 38 937 645 | 119 539 383 | 80 601 738 | 38 937 645 | 119 539 383 |
+| + | Consommation | 55 535 232 | 35 959 211 | 91 494 443 | 55 535 232 | 35 299 680 | 90 834 912 |
+| 06 – Soutien | Prévision LFI | 148 769 562 | 142 383 140 | 291 262 702 | 148 769 562 | 152 115 189 | 300 994 751 |
+| + | Consommation | 164 915 112 | 136 057 674 | 300 972 786 | 164 915 112 | 140 238 315 | 305 153 428 |
+| 07 – Réseau diplomatique | Prévision LFI | 467 959 453 | 322 932 491 | 795 941 944 | 467 959 453 | 311 394 655 | 784 404 108 |
+| + | Consommation | 462 735 419 | 304 556 311 | 767 291 730 | 462 735 419 | 297 196 951 | 759 932 370 |
+| Total des crédits prévus en LFI * |  | 789 227 766 | 1 476 353 629 | 2 265 581 395 | 789 227 766 | 1 474 547 842 | 2 263 775 608 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -16 127 499 | -47 316 150 | -63 443 649 | -16 127 499 | -70 085 101 | -86 212 600 |
+| Total des crédits ouverts |  | 773 100 267 | 1 429 037 479 | 2 202 137 746 | 773 100 267 | 1 404 462 741 | 2 177 563 008 |
+| Total des crédits consommés |  | 768 754 525 | 1 351 158 293 | 2 119 912 818 | 768 754 525 | 1 336 284 315 | 2 105 038 840 |
+| Crédits ouverts - crédits consommés |  | \+4 345 742 | \+77 879 185 | \+82 224 927 | \+4 345 742 | \+68 178 426 | \+72 524 168 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -4141,60 +4141,60 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p120-t244 pages=120 -->
+<!-- tableau id=p120-t244 pages=120 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Appui au réseau |  | 44 095 662 |  |  | 44 095 662 | 46 095 662 |
-| + |  | 47 411 053 | 665 494 | 2 176 775 | 50 253 322 |  |
-| 02 – Coopération culturelle et promotion du français |  | 28 267 161 |  | 58 073 767 | 86 340 928 | 86 340 928 |
-| + |  | 28 835 556 |  | 52 499 474 | 81 335 029 |  |
-| 03 – Objectifs de développement durable |  |  |  | 2 350 342 | 2 350 342 | 2 350 342 |
-| + |  | 3 810 |  | 1 162 469 | 1 166 279 |  |
-| 04 – Enseignement supérieur et recherche |  | 9 155 983 |  | 113 886 055 | 123 042 038 | 123 042 038 |
-| + |  | 8 153 597 |  | 80 330 610 | 88 484 207 |  |
-| 05 – Agence pour l'enseignement français à l'étranger |  | 454 928 726 |  |  | 454 928 726 | 454 928 726 |
-| + |  | 445 549 840 |  |  | 445 549 840 |  |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | 84 794 416 |  |  |  | 84 794 416 | 84 794 416 |
-| + | 84 682 884 |  |  |  | 84 682 884 |  |
-| d'influence" |  |  |  |  |  |  |
-| 07 – Diplomatie économique et attractivité |  |  |  | 10 420 083 | 10 420 083 | 10 420 083 |
-| + |  | 388 508 |  | 15 041 921 | 15 430 429 |  |
-| Total des AE prévues en LFI 84 794 416 536 447 532 0 184 730 247 |  |  |  |  | 805 972 195 | 807 972 195 |
-| Ouvertures / annulations par FdC et AdP |  | \+4 601 923 (hors titre 2) |  |  | \+4 601 923 |  |
-| Ouvertures / annulations +871 067 -42 267 774 (hors titre 2) hors FdC et AdP |  |  |  |  | -41 396 707 |  |
-| Total des AE ouvertes 85 665 483 683 511 928 (hors titre 2) |  |  |  |  | 769 177 411 |  |
-| Total des AE consommées 84 682 884 530 342 364 665 494 151 211 249 |  |  |  |  | 766 901 990 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Appui au réseau | Prévision LFI 2024 |  | 44 095 662 |  |  | 44 095 662 | 46 095 662 |
+| + | Consommation 2024 |  | 47 411 053 | 665 494 | 2 176 775 | 50 253 322 |  |
+| 02 – Coopération culturelle et promotion du français | Prévision LFI 2024 |  | 28 267 161 |  | 58 073 767 | 86 340 928 | 86 340 928 |
+| + | Consommation 2024 |  | 28 835 556 |  | 52 499 474 | 81 335 029 |  |
+| 03 – Objectifs de développement durable | Prévision LFI 2024 |  |  |  | 2 350 342 | 2 350 342 | 2 350 342 |
+| + | Consommation 2024 |  | 3 810 |  | 1 162 469 | 1 166 279 |  |
+| 04 – Enseignement supérieur et recherche | Prévision LFI 2024 |  | 9 155 983 |  | 113 886 055 | 123 042 038 | 123 042 038 |
+| + | Consommation 2024 |  | 8 153 597 |  | 80 330 610 | 88 484 207 |  |
+| 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2024 |  | 454 928 726 |  |  | 454 928 726 | 454 928 726 |
+| + | Consommation 2024 |  | 445 549 840 |  |  | 445 549 840 |  |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2024 | 84 794 416 |  |  |  | 84 794 416 | 84 794 416 |
+| + | Consommation 2024 | 84 682 884 |  |  |  | 84 682 884 |  |
+| + d'influence" |  |  |  |  |  |  |  |
+| 07 – Diplomatie économique et attractivité | Prévision LFI 2024 |  |  |  | 10 420 083 | 10 420 083 | 10 420 083 |
+| + | Consommation 2024 |  | 388 508 |  | 15 041 921 | 15 430 429 |  |
+| Total des AE prévues en LFI 84 794 416 536 447 532 0 184 730 247 |  |  |  |  |  | 805 972 195 | 807 972 195 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+4 601 923 (hors titre 2) |  |  | \+4 601 923 |  |
+| Ouvertures / annulations +871 067 -42 267 774 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -41 396 707 |  |
+| Total des AE ouvertes 85 665 483 683 511 928 (hors titre 2) |  |  |  |  |  | 769 177 411 |  |
+| Total des AE consommées 84 682 884 530 342 364 665 494 151 211 249 |  |  |  |  |  | 766 901 990 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p120-t576 pages=120-121 -->
+<!-- tableau id=p120-t576 pages=120-121 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Appui au réseau |  | 44 095 662 |  |  | 44 095 662 | 46 095 662 |
-| + |  | 47 449 894 | 180 863 | 2 184 375 | 49 815 133 |  |
-| 02 – Coopération culturelle et promotion du français |  | 28 267 161 |  | 58 073 767 | 86 340 928 | 86 340 928 |
-| + |  | 28 835 556 |  | 52 700 255 | 81 535 810 |  |
-| 03 – Objectifs de développement durable |  |  |  | 2 350 342 | 2 350 342 | 2 350 342 |
-| + |  | 3 810 |  | 1 162 469 | 1 166 279 |  |
-| 04 – Enseignement supérieur et recherche |  | 9 155 983 |  | 113 886 055 | 123 042 038 | 123 042 038 |
-| + |  | 8 152 795 |  | 81 643 132 | 89 795 927 |  |
-| 05 – Agence pour l'enseignement français à l'étranger |  | 454 928 726 |  |  | 454 928 726 | 454 928 726 |
-| + |  | 445 549 840 |  |  | 445 549 840 |  |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | 84 794 416 |  |  |  | 84 794 416 | 84 794 416 |
-| + | 84 682 884 |  |  |  | 84 682 884 |  |
-| d'influence" |  |  |  |  |  |  |
-| 07 – Diplomatie économique et attractivité |  |  |  | 10 420 083 | 10 420 083 | 10 420 083 |
-| + |  | 1 989 080 |  | 15 046 234 | 17 035 314 |  |
-| Total des CP prévus en LFI 84 794 416 536 447 532 0 184 730 247 |  |  |  |  | 805 972 195 | 807 972 195 |
-| Ouvertures / annulations par FdC et AdP |  | \+4 601 923 (hors titre 2) |  |  | \+4 601 923 |  |
-| Ouvertures / annulations +871 067 -40 632 123 (hors titre 2) hors FdC et AdP |  |  |  |  | -39 761 056 |  |
-| Total des CP ouverts 85 665 483 685 147 579 (hors titre 2) |  |  |  |  | 770 813 062 |  |
-| Total des CP consommés 84 682 884 531 980 975 180 863 152 736 465 |  |  |  |  | 769 581 187 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Appui au réseau | Prévision LFI 2024 |  | 44 095 662 |  |  | 44 095 662 | 46 095 662 |
+| + | Consommation 2024 |  | 47 449 894 | 180 863 | 2 184 375 | 49 815 133 |  |
+| 02 – Coopération culturelle et promotion du français | Prévision LFI 2024 |  | 28 267 161 |  | 58 073 767 | 86 340 928 | 86 340 928 |
+| + | Consommation 2024 |  | 28 835 556 |  | 52 700 255 | 81 535 810 |  |
+| 03 – Objectifs de développement durable | Prévision LFI 2024 |  |  |  | 2 350 342 | 2 350 342 | 2 350 342 |
+| + | Consommation 2024 |  | 3 810 |  | 1 162 469 | 1 166 279 |  |
+| 04 – Enseignement supérieur et recherche | Prévision LFI 2024 |  | 9 155 983 |  | 113 886 055 | 123 042 038 | 123 042 038 |
+| + | Consommation 2024 |  | 8 152 795 |  | 81 643 132 | 89 795 927 |  |
+| 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2024 |  | 454 928 726 |  |  | 454 928 726 | 454 928 726 |
+| + | Consommation 2024 |  | 445 549 840 |  |  | 445 549 840 |  |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2024 | 84 794 416 |  |  |  | 84 794 416 | 84 794 416 |
+| + | Consommation 2024 | 84 682 884 |  |  |  | 84 682 884 |  |
+| + d'influence" |  |  |  |  |  |  |  |
+| 07 – Diplomatie économique et attractivité | Prévision LFI 2024 |  |  |  | 10 420 083 | 10 420 083 | 10 420 083 |
+| + | Consommation 2024 |  | 1 989 080 |  | 15 046 234 | 17 035 314 |  |
+| Total des CP prévus en LFI 84 794 416 536 447 532 0 184 730 247 |  |  |  |  |  | 805 972 195 | 807 972 195 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+4 601 923 (hors titre 2) |  |  | \+4 601 923 |  |
+| Ouvertures / annulations +871 067 -40 632 123 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -39 761 056 |  |
+| Total des CP ouverts 85 665 483 685 147 579 (hors titre 2) |  |  |  |  |  | 770 813 062 |  |
+| Total des CP consommés 84 682 884 531 980 975 180 863 152 736 465 |  |  |  |  |  | 769 581 187 |  |
 <!-- /tableau -->
 
 <!-- p. 121 -->
@@ -4204,53 +4204,53 @@ Enfin, on remarque de façon générale que les SCAC fusionnés à un EAF parvie
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p121-t363 pages=121 -->
+<!-- tableau id=p121-t363 pages=121 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Appui au réseau |  | 40 345 662 |  |  | 40 345 662 | 42 345 662 |
-| + |  | 40 545 454 | 763 461 | 100 |  | 41 309 016 |
-| 02 – Coopération culturelle et promotion du français |  | 28 267 161 | 40 143 278 |  | 68 410 439 | 68 410 439 |
-| + |  | 28 143 609 | 42 918 761 |  |  | 71 062 369 |
-| 03 – Objectifs de développement durable |  |  | 2 350 342 |  | 2 350 342 | 2 350 342 |
-| + |  | 5 694 | 1 610 265 |  |  | 1 615 959 |
-| 04 – Enseignement supérieur et recherche |  | 8 705 983 | 92 451 020 |  | 101 157 003 | 101 157 003 |
-| + |  | 8 298 410 | 90 494 446 |  |  | 98 792 856 |
-| 05 – Agence pour l'enseignement français à l'étranger |  | 446 928 726 |  |  | 446 928 726 | 446 928 726 |
-| + |  | 439 359 376 |  |  |  | 439 359 376 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | 72 584 671 |  |  |  | 72 584 671 | 72 584 671 |
-| + | 78 301 330 |  |  |  |  | 78 301 330 |
-| d'influence" |  |  |  |  |  |  |
-| 07 – Diplomatie économique et attractivité |  |  | 11 985 607 |  | 11 985 607 | 11 985 607 |
-| + |  | 2 581 941 | 9 408 507 |  |  | 11 990 447 |
-| Total des AE prévues en LFI 72 584 671 524 247 532 146 930 247 0 |  |  |  |  | 743 762 450 | 745 762 450 |
-| Total des AE consommées 78 301 330 518 934 484 145 195 439 100 |  |  |  |  |  | 742 431 353 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Appui au réseau | Prévision LFI 2023 |  | 40 345 662 |  |  | 40 345 662 | 42 345 662 |
+| + | Consommation 2023 |  | 40 545 454 | 763 461 | 100 |  | 41 309 016 |
+| 02 – Coopération culturelle et promotion du français | Prévision LFI 2023 |  | 28 267 161 | 40 143 278 |  | 68 410 439 | 68 410 439 |
+| + | Consommation 2023 |  | 28 143 609 | 42 918 761 |  |  | 71 062 369 |
+| 03 – Objectifs de développement durable | Prévision LFI 2023 |  |  | 2 350 342 |  | 2 350 342 | 2 350 342 |
+| + | Consommation 2023 |  | 5 694 | 1 610 265 |  |  | 1 615 959 |
+| 04 – Enseignement supérieur et recherche | Prévision LFI 2023 |  | 8 705 983 | 92 451 020 |  | 101 157 003 | 101 157 003 |
+| + | Consommation 2023 |  | 8 298 410 | 90 494 446 |  |  | 98 792 856 |
+| 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2023 |  | 446 928 726 |  |  | 446 928 726 | 446 928 726 |
+| + | Consommation 2023 |  | 439 359 376 |  |  |  | 439 359 376 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2023 | 72 584 671 |  |  |  | 72 584 671 | 72 584 671 |
+| + | Consommation 2023 | 78 301 330 |  |  |  |  | 78 301 330 |
+| + d'influence" |  |  |  |  |  |  |  |
+| 07 – Diplomatie économique et attractivité | Prévision LFI 2023 |  |  | 11 985 607 |  | 11 985 607 | 11 985 607 |
+| + | Consommation 2023 |  | 2 581 941 | 9 408 507 |  |  | 11 990 447 |
+| Total des AE prévues en LFI 72 584 671 524 247 532 146 930 247 0 |  |  |  |  |  | 743 762 450 | 745 762 450 |
+| Total des AE consommées 78 301 330 518 934 484 145 195 439 100 |  |  |  |  |  |  | 742 431 353 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p121-t646 pages=121-122 -->
+<!-- tableau id=p121-t646 pages=121-122 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Appui au réseau |  | 40 345 662 |  |  | 40 345 662 | 42 345 662 |
-| + |  | 40 609 714 | 755 861 | 100 |  | 41 365 675 |
-| 02 – Coopération culturelle et promotion du français |  | 28 267 161 | 40 143 278 |  | 68 410 439 | 68 410 439 |
-| + |  | 28 144 401 | 42 714 573 |  |  | 70 858 974 |
-| 03 – Objectifs de développement durable |  |  | 2 350 342 |  | 2 350 342 | 2 350 342 |
-| + |  | 5 694 | 1 610 265 |  |  | 1 615 959 |
-| 04 – Enseignement supérieur et recherche |  | 8 705 983 | 92 451 020 |  | 101 157 003 | 101 157 003 |
-| + |  | 8 327 693 | 90 493 696 |  |  | 98 821 388 |
-| 05 – Agence pour l'enseignement français à l'étranger |  | 446 928 726 |  |  | 446 928 726 | 446 928 726 |
-| + |  | 439 359 376 |  |  |  | 439 359 376 |
-| 06 – Dépenses de personnel concourant | 72 584 671 |  |  |  | 72 584 671 | 72 584 671 |
-| + au programme "Diplomatie culturelle et d'influence" | 78 301 330 |  |  |  |  | 78 301 330 |
-| 07 – Diplomatie économique et |  |  | 11 985 607 |  | 11 985 607 | 11 985 607 |
-| + attractivité |  | 981 370 | 9 404 193 |  |  | 10 385 563 |
-| Total des CP prévus en LFI 72 584 671 524 247 532 146 930 247 0 |  |  |  |  | 743 762 450 | 745 762 450 |
-| Total des CP consommés 78 301 330 517 428 247 144 978 588 100 |  |  |  |  |  | 740 708 265 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Appui au réseau | Prévision LFI 2023 |  | 40 345 662 |  |  | 40 345 662 | 42 345 662 |
+| + | Consommation 2023 |  | 40 609 714 | 755 861 | 100 |  | 41 365 675 |
+| 02 – Coopération culturelle et promotion du français | Prévision LFI 2023 |  | 28 267 161 | 40 143 278 |  | 68 410 439 | 68 410 439 |
+| + | Consommation 2023 |  | 28 144 401 | 42 714 573 |  |  | 70 858 974 |
+| 03 – Objectifs de développement durable | Prévision LFI 2023 |  |  | 2 350 342 |  | 2 350 342 | 2 350 342 |
+| + | Consommation 2023 |  | 5 694 | 1 610 265 |  |  | 1 615 959 |
+| 04 – Enseignement supérieur et recherche | Prévision LFI 2023 |  | 8 705 983 | 92 451 020 |  | 101 157 003 | 101 157 003 |
+| + | Consommation 2023 |  | 8 327 693 | 90 493 696 |  |  | 98 821 388 |
+| 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2023 |  | 446 928 726 |  |  | 446 928 726 | 446 928 726 |
+| + | Consommation 2023 |  | 439 359 376 |  |  |  | 439 359 376 |
+| 06 – Dépenses de personnel concourant | Prévision LFI 2023 | 72 584 671 |  |  |  | 72 584 671 | 72 584 671 |
+| + au programme "Diplomatie culturelle et d'influence" | Consommation 2023 | 78 301 330 |  |  |  |  | 78 301 330 |
+| 07 – Diplomatie économique et | Prévision LFI 2023 |  |  | 11 985 607 |  | 11 985 607 | 11 985 607 |
+| + attractivité | Consommation 2023 |  | 981 370 | 9 404 193 |  |  | 10 385 563 |
+| Total des CP prévus en LFI 72 584 671 524 247 532 146 930 247 0 |  |  |  |  |  | 743 762 450 | 745 762 450 |
+| Total des CP consommés 78 301 330 517 428 247 144 978 588 100 |  |  |  |  |  |  | 740 708 265 |
 <!-- /tableau -->
 
 <!-- p. 122 -->
@@ -7603,42 +7603,42 @@ Ce succès a été confirmé durant l’année 2024 au cours de laquelle le taux
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p210-t244 pages=210 -->
+<!-- tableau id=p210-t244 pages=210 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux Français à l'étranger | 207 374 042 | 20 526 747 |  | 22 020 000 | 249 920 789 | 249 920 789 |
-| + | 195 812 819 | 22 612 070 | 1 789 569 | 19 727 367 | 239 941 826 |  |
-| 02 – Accès des élèves français au réseau AEFE et à la langue française |  |  |  | 120 500 000 | 120 500 000 | 120 500 000 |
-| + |  |  |  | 107 610 000 | 107 610 000 |  |
-| 03 – Instruction des demandes de visa | 64 280 913 | 2 580 000 |  |  | 66 860 913 | 66 860 913 |
-| + | 65 270 940 | 2 424 656 |  |  | 67 695 595 |  |
-| Total des AE prévues en LFI 271 654 955 23 106 747 0 142 520 000 |  |  |  |  | 437 281 702 | 437 281 702 |
-| Ouvertures / annulations par FdC et AdP +1 559 760 +125 809 (hors titre 2) |  |  |  |  | \+1 685 569 |  |
-| Ouvertures / annulations -9 609 580 -3 506 775 (hors titre 2) hors FdC et AdP |  |  |  |  | -13 116 355 |  |
-| Total des AE ouvertes 263 605 135 162 245 781 (hors titre 2) |  |  |  |  | 425 850 916 |  |
-| Total des AE consommées 261 083 759 25 036 726 1 789 569 127 337 367 |  |  |  |  | 415 247 422 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2024 | 207 374 042 | 20 526 747 |  | 22 020 000 | 249 920 789 | 249 920 789 |
+| + | Consommation 2024 | 195 812 819 | 22 612 070 | 1 789 569 | 19 727 367 | 239 941 826 |  |
+| 02 – Accès des élèves français au réseau AEFE et à la langue française | Prévision LFI 2024 |  |  |  | 120 500 000 | 120 500 000 | 120 500 000 |
+| + | Consommation 2024 |  |  |  | 107 610 000 | 107 610 000 |  |
+| 03 – Instruction des demandes de visa | Prévision LFI 2024 | 64 280 913 | 2 580 000 |  |  | 66 860 913 | 66 860 913 |
+| + | Consommation 2024 | 65 270 940 | 2 424 656 |  |  | 67 695 595 |  |
+| Total des AE prévues en LFI 271 654 955 23 106 747 0 142 520 000 |  |  |  |  |  | 437 281 702 | 437 281 702 |
+| Ouvertures / annulations par FdC et AdP +1 559 760 +125 809 (hors titre 2) |  |  |  |  |  | \+1 685 569 |  |
+| Ouvertures / annulations -9 609 580 -3 506 775 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -13 116 355 |  |
+| Total des AE ouvertes 263 605 135 162 245 781 (hors titre 2) |  |  |  |  |  | 425 850 916 |  |
+| Total des AE consommées 261 083 759 25 036 726 1 789 569 127 337 367 |  |  |  |  |  | 415 247 422 |  |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p210-t481 pages=210 -->
+<!-- tableau id=p210-t481 pages=210 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux Français à l'étranger | 207 374 042 | 20 126 747 |  | 22 020 000 | 249 520 789 | 249 520 789 |
-| + | 195 812 819 | 21 467 018 | 1 556 213 | 19 784 848 | 238 620 898 |  |
-| 02 – Accès des élèves français au réseau AEFE et à la langue française |  |  |  | 120 500 000 | 120 500 000 | 120 500 000 |
-| + |  |  |  | 107 610 000 | 107 610 000 |  |
-| 03 – Instruction des demandes de visa | 64 280 913 | 2 580 000 |  |  | 66 860 913 | 66 860 913 |
-| + | 65 270 940 | 2 426 885 |  |  | 67 697 825 |  |
-| Total des CP prévus en LFI 271 654 955 22 706 747 0 142 520 000 |  |  |  |  | 436 881 702 | 436 881 702 |
-| Ouvertures / annulations par FdC et AdP +1 559 760 +125 809 (hors titre 2) |  |  |  |  | \+1 685 569 |  |
-| Ouvertures / annulations -9 609 580 -2 516 369 (hors titre 2) hors FdC et AdP |  |  |  |  | -12 125 949 |  |
-| Total des CP ouverts 263 605 135 162 836 187 (hors titre 2) |  |  |  |  | 426 441 322 |  |
-| Total des CP consommés 261 083 759 23 893 903 1 556 213 127 394 848 |  |  |  |  | 413 928 723 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI 2024 | 207 374 042 | 20 126 747 |  | 22 020 000 | 249 520 789 | 249 520 789 |
+| + | Consommation 2024 | 195 812 819 | 21 467 018 | 1 556 213 | 19 784 848 | 238 620 898 |  |
+| 02 – Accès des élèves français au réseau AEFE et à la langue française | Prévision LFI 2024 |  |  |  | 120 500 000 | 120 500 000 | 120 500 000 |
+| + | Consommation 2024 |  |  |  | 107 610 000 | 107 610 000 |  |
+| 03 – Instruction des demandes de visa | Prévision LFI 2024 | 64 280 913 | 2 580 000 |  |  | 66 860 913 | 66 860 913 |
+| + | Consommation 2024 | 65 270 940 | 2 426 885 |  |  | 67 697 825 |  |
+| Total des CP prévus en LFI 271 654 955 22 706 747 0 142 520 000 |  |  |  |  |  | 436 881 702 | 436 881 702 |
+| Ouvertures / annulations par FdC et AdP +1 559 760 +125 809 (hors titre 2) |  |  |  |  |  | \+1 685 569 |  |
+| Ouvertures / annulations -9 609 580 -2 516 369 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -12 125 949 |  |
+| Total des CP ouverts 263 605 135 162 836 187 (hors titre 2) |  |  |  |  |  | 426 441 322 |  |
+| Total des CP consommés 261 083 759 23 893 903 1 556 213 127 394 848 |  |  |  |  |  | 413 928 723 |  |
 <!-- /tableau -->
 
 <!-- p. 211 -->
@@ -7648,36 +7648,36 @@ Ce succès a été confirmé durant l’année 2024 au cours de laquelle le taux
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p211-t175 pages=211 -->
+<!-- tableau id=p211-t175 pages=211 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de | 193 600 663 | 11 803 000 |  | 22 050 000 |  | 227 453 663 | 227 453 663 |
-| + qualité aux Français à l'étranger | 187 776 636 | 10 568 342 | 1 212 329 | 19 680 582 | 1 420 |  | 219 239 309 |
-| 02 – Accès des élèves français au |  |  |  | 105 750 000 |  | 105 750 000 | 105 750 000 |
-| + réseau AEFE et à la langue française |  |  |  | 105 750 000 |  |  | 105 750 000 |
-| 03 – Instruction des demandes de | 56 732 169 | 1 700 000 |  |  |  | 58 432 169 | 58 432 169 |
-| + visa | 62 592 215 | 2 410 560 |  |  |  |  | 65 002 775 |
-| Total des AE prévues en LFI 250 332 832 13 503 000 0 127 800 000 0 |  |  |  |  |  | 391 635 832 | 391 635 832 |
-| Total des AE consommées 250 368 851 12 978 902 1 212 329 125 430 582 1 420 |  |  |  |  |  |  | 389 992 084 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de | Prévision LFI 2023 | 193 600 663 | 11 803 000 |  | 22 050 000 |  | 227 453 663 | 227 453 663 |
+| + qualité aux Français à l'étranger | Consommation 2023 | 187 776 636 | 10 568 342 | 1 212 329 | 19 680 582 | 1 420 |  | 219 239 309 |
+| 02 – Accès des élèves français au | Prévision LFI 2023 |  |  |  | 105 750 000 |  | 105 750 000 | 105 750 000 |
+| + réseau AEFE et à la langue française | Consommation 2023 |  |  |  | 105 750 000 |  |  | 105 750 000 |
+| 03 – Instruction des demandes de | Prévision LFI 2023 | 56 732 169 | 1 700 000 |  |  |  | 58 432 169 | 58 432 169 |
+| + visa | Consommation 2023 | 62 592 215 | 2 410 560 |  |  |  |  | 65 002 775 |
+| Total des AE prévues en LFI 250 332 832 13 503 000 0 127 800 000 0 |  |  |  |  |  |  | 391 635 832 | 391 635 832 |
+| Total des AE consommées 250 368 851 12 978 902 1 212 329 125 430 582 1 420 |  |  |  |  |  |  |  | 389 992 084 |
 <!-- /tableau -->
 
 ##### 2023 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p211-t370 pages=211 -->
+<!-- tableau id=p211-t370 pages=211 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de | 193 600 663 | 11 573 000 |  | 22 050 000 |  | 227 223 663 | 227 223 663 |
-| + qualité aux Français à l'étranger | 187 776 636 | 11 338 106 | 1 461 659 | 19 570 170 | 1 420 |  | 220 147 990 |
-| 02 – Accès des élèves français au |  |  |  | 105 750 000 |  | 105 750 000 | 105 750 000 |
-| + réseau AEFE et à la langue française |  |  |  | 105 750 000 |  |  | 105 750 000 |
-| 03 – Instruction des demandes de | 56 732 169 | 1 700 000 |  |  |  | 58 432 169 | 58 432 169 |
-| + visa | 62 592 215 | 2 407 030 |  |  |  |  | 64 999 245 |
-| Total des CP prévus en LFI 250 332 832 13 273 000 0 127 800 000 0 |  |  |  |  |  | 391 405 832 | 391 405 832 |
-| Total des CP consommés 250 368 851 13 745 135 1 461 659 125 320 170 1 420 |  |  |  |  |  |  | 390 897 235 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de | Prévision LFI 2023 | 193 600 663 | 11 573 000 |  | 22 050 000 |  | 227 223 663 | 227 223 663 |
+| + qualité aux Français à l'étranger | Consommation 2023 | 187 776 636 | 11 338 106 | 1 461 659 | 19 570 170 | 1 420 |  | 220 147 990 |
+| 02 – Accès des élèves français au | Prévision LFI 2023 |  |  |  | 105 750 000 |  | 105 750 000 | 105 750 000 |
+| + réseau AEFE et à la langue française | Consommation 2023 |  |  |  | 105 750 000 |  |  | 105 750 000 |
+| 03 – Instruction des demandes de | Prévision LFI 2023 | 56 732 169 | 1 700 000 |  |  |  | 58 432 169 | 58 432 169 |
+| + visa | Consommation 2023 | 62 592 215 | 2 407 030 |  |  |  |  | 64 999 245 |
+| Total des CP prévus en LFI 250 332 832 13 273 000 0 127 800 000 0 |  |  |  |  |  |  | 391 405 832 | 391 405 832 |
+| Total des CP consommés 250 368 851 13 745 135 1 461 659 125 320 170 1 420 |  |  |  |  |  |  |  | 390 897 235 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -7844,22 +7844,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p215-t254 pages=215 -->
+<!-- tableau id=p215-t254 pages=215 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux Français à l'étranger | 207 374 042 | 42 546 747 | 249 920 789 | 207 374 042 | 42 146 747 | 249 520 789 |
-| + | 195 812 819 | 44 129 007 | 239 941 826 | 195 812 819 | 42 808 079 | 238 620 898 |
-| 02 – Accès des élèves français au réseau |  | 120 500 000 | 120 500 000 |  | 120 500 000 | 120 500 000 |
-| AEFE et à la langue française |  | 107 610 000 | 107 610 000 |  | 107 610 000 | 107 610 000 |
-| 03 – Instruction des demandes de visa | 64 280 913 | 2 580 000 | 66 860 913 | 64 280 913 | 2 580 000 | 66 860 913 |
-| + | 65 270 940 | 2 424 656 | 67 695 595 | 65 270 940 | 2 426 885 | 67 697 825 |
-| Total des crédits prévus en LFI * | 271 654 955 | 165 626 747 | 437 281 702 | 271 654 955 | 165 226 747 | 436 881 702 |
-| Ouvertures / annulations y.c. FdC et AdP | -8 049 820 | -3 380 966 | -11 430 786 | -8 049 820 | -2 390 560 | -10 440 380 |
-| Total des crédits ouverts | 263 605 135 | 162 245 781 | 425 850 916 | 263 605 135 | 162 836 187 | 426 441 322 |
-| Total des crédits consommés | 261 083 759 | 154 163 663 | 415 247 422 | 261 083 759 | 152 844 964 | 413 928 723 |
-| Crédits ouverts - crédits consommés | \+2 521 376 | \+8 082 118 | \+10 603 494 | \+2 521 376 | \+9 991 223 | \+12 512 599 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | Prévision LFI | 207 374 042 | 42 546 747 | 249 920 789 | 207 374 042 | 42 146 747 | 249 520 789 |
+| + | Consommation | 195 812 819 | 44 129 007 | 239 941 826 | 195 812 819 | 42 808 079 | 238 620 898 |
+| 02 – Accès des élèves français au réseau |  |  | 120 500 000 | 120 500 000 |  | 120 500 000 | 120 500 000 |
+| AEFE et à la langue française |  |  | 107 610 000 | 107 610 000 |  | 107 610 000 | 107 610 000 |
+| 03 – Instruction des demandes de visa | Prévision LFI | 64 280 913 | 2 580 000 | 66 860 913 | 64 280 913 | 2 580 000 | 66 860 913 |
+| + | Consommation | 65 270 940 | 2 424 656 | 67 695 595 | 65 270 940 | 2 426 885 | 67 697 825 |
+| Total des crédits prévus en LFI * |  | 271 654 955 | 165 626 747 | 437 281 702 | 271 654 955 | 165 226 747 | 436 881 702 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -8 049 820 | -3 380 966 | -11 430 786 | -8 049 820 | -2 390 560 | -10 440 380 |
+| Total des crédits ouverts |  | 263 605 135 | 162 245 781 | 425 850 916 | 263 605 135 | 162 836 187 | 426 441 322 |
+| Total des crédits consommés |  | 261 083 759 | 154 163 663 | 415 247 422 | 261 083 759 | 152 844 964 | 413 928 723 |
+| Crédits ouverts - crédits consommés |  | \+2 521 376 | \+8 082 118 | \+10 603 494 | \+2 521 376 | \+9 991 223 | \+12 512 599 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

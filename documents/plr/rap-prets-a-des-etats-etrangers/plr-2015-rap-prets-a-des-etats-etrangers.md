@@ -150,26 +150,26 @@ La deuxième section, qui retrace l’exécution des accords conclus avec les go
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la | 329 000 000 | 330 000 000 | 440 000 000 | -111 000 000 |
-| + | 341 504 867 | 115 787 613 | 182 948 235 | \+158 556 632 |
-| France |  |  |  |  |
-| Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France |  | 330 000 000 | 440 000 000 |  |
-| + |  | 115 787 613 | 182 948 235 |  |
-| Section : Prêts à des États étrangers pour consolidation de dettes envers la | 258 140 000 | 652 100 000 | 652 100 000 | -393 960 000 |
-| France | 145 340 434 | 129 211 397 | 129 211 397 | \+16 129 037 |
-| Prêts à des États étrangers pour consolidation de dettes envers la France |  | 652 100 000 | 652 100 000 |  |
-| + |  | 129 211 397 | 129 211 397 |  |
-| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 165 000 000 | 760 000 000 | 390 000 000 | -225 000 000 |
-| + | 165 242 881 | 480 000 000 | 380 000 000 | -214 757 119 |
-| Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 760 000 000 | 390 000 000 |  |
-| + |  | 480 000 000 | 380 000 000 |  |
-| Section : Prêts aux États membres de la zone euro | 0 | 0 | 0 | 0 |
-| Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  | 0 | 0 |  |
-| Total | 752 140 000 | 1 742 100 000 | 1 482 100 000 | -729 960 000 |
-| + | 652 088 182 | 724 999 010 | 692 159 632 | -40 071 450 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la | Prévision LFI | 329 000 000 | 330 000 000 | 440 000 000 | -111 000 000 |
+| + | Exécution | 341 504 867 | 115 787 613 | 182 948 235 | \+158 556 632 |
+| + France |  |  |  |  |  |
+| Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI |  | 330 000 000 | 440 000 000 |  |
+| + | Exécution |  | 115 787 613 | 182 948 235 |  |
+| Section : Prêts à des États étrangers pour consolidation de dettes envers la |  | 258 140 000 | 652 100 000 | 652 100 000 | -393 960 000 |
+| France |  | 145 340 434 | 129 211 397 | 129 211 397 | \+16 129 037 |
+| Prêts à des États étrangers pour consolidation de dettes envers la France | Prévision LFI |  | 652 100 000 | 652 100 000 |  |
+| + | Exécution |  | 129 211 397 | 129 211 397 |  |
+| Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI | 165 000 000 | 760 000 000 | 390 000 000 | -225 000 000 |
+| + | Exécution | 165 242 881 | 480 000 000 | 380 000 000 | -214 757 119 |
+| Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI |  | 760 000 000 | 390 000 000 |  |
+| + | Exécution |  | 480 000 000 | 380 000 000 |  |
+| Section : Prêts aux États membres de la zone euro |  | 0 | 0 | 0 | 0 |
+| Prêts aux États membres de l'Union européenne dont la monnaie est l'euro |  |  | 0 | 0 |  |
+| Total | Prévision LFI | 752 140 000 | 1 742 100 000 | 1 482 100 000 | -729 960 000 |
+| + | Exécution | 652 088 182 | 724 999 010 | 692 159 632 | -40 071 450 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

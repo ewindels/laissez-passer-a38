@@ -154,42 +154,42 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p011-t242 pages=11 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
-| --- | --- | --- | --- | --- |
-| 315 Programme exceptionnel d’investissement public |  |  |  | 1 454 000 000 |
-| + | 1 147 790 000 | 15 988 000 | 694 424 000 | 469 354 000 |
-| › 01 Infrastructures et équipements civils |  |  |  | 484 000 000 |
-| + | 909 000 000 | 0 | 496 000 000 | 413 000 000 |
-| › 02 Enseignement supérieur et recherche |  |  |  | 126 000 000 |
-| + | 212 340 000 | 15 988 000 | 173 264 000 | 55 064 000 |
-| › 03 Equipements de défense et de sécurité |  |  |  | 700 000 000 |
-| › 04 Patrimoine |  |  |  | 144 000 000 |
-| + | 26 450 000 | 0 | 25 160 000 | 1 290 000 |
-| 316 Soutien exceptionnel à l’activité économique et à l’emploi |  | 2 050 000 000 |  | 2 050 000 000 |
-| + | 5 668 002 431 | 1 359 173 698 | 5 432 158 802 | 1 595 017 329 |
-| 01 Financement des petites et moyennes entreprises | 850 000 000 | 10 000 000 | 850 000 000 | 10 000 000 |
-| 02 Avances versées sur les marchés publics de l’Etat |  |  |  |  |
-| 03 Aide au remplacement des véhicules anciens |  | 240 000 000 |  | 240 000 000 |
-| + | 532 000 000 | 668 961 114 | 531 895 850 | 669 065 265 |
-| 04 Aide à l’embauche dans les très petites entreprises |  | 410 000 000 |  | 410 000 000 |
-| + | 535 000 000 | 79 628 547 | 368 105 644 | 246 522 903 |
-| 05 Politiques actives de l’emploi |  | 1 400 000 000 |  | 1 400 000 000 |
-| + | 511 002 431 | 661 584 037 | 466 157 308 | 706 429 161 |
-| 06 Fonds stratégique d’investissement | 2 940 000 000 |  | 2 940 000 000 |  |
-| 07 Distribution de chèques emploi-services universels préfinancés par l’Etat | 300 000 000 | -61 000 000 | 276 000 000 | -37 000 000 |
-| 317 Effort exceptionnel en faveur du logement et de la solidarité |  | 290 000 000 |  | 598 000 000 |
-| + | 2 159 743 300 | 129 715 996 | 1 915 030 485 | 374 428 811 |
-| 01 Soutien à la construction et à l’accession sociale |  | 10 000 000 |  | 101 000 000 |
-| 02 Accélération de la rénovation urbaine |  |  |  | 150 000 000 |
-| + | 350 000 000 | 0 | 200 000 000 | 150 000 000 |
-| 03 Lutte contre l’habitat indigne et rénovation thermique du parc privé |  |  |  | 67 000 000 |
-| + | 200 000 000 | 0 | 133 000 000 | 67 000 000 |
-| 04 Hébergement et structures d’accueil | 57 000 000 | 8 000 000 | 32 000 000 | 33 000 000 |
-| 05 Prime de solidarité active | 885 000 000 | -303 781 | 882 766 185 | 1 930 034 |
-| 06 Prime aux familles modestes ayant des enfants scolarisés | 463 743 300 | 19 777 | 463 264 300 | 498 777 |
-| 07 Revenu supplémentaire temporaire d’activité |  | 280 000 000 |  | 280 000 000 |
-| + | 204 000 000 | 122 000 000 | 204 000 000 | 122 000 000 |
+<!-- tableau id=p011-t242 pages=11 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
+| --- | --- | --- | --- | --- | --- |
+| 315 Programme exceptionnel d’investissement public | Prévision LFI y.c. FDC et ADP |  |  |  | 1 454 000 000 |
+| + | Consommation | 1 147 790 000 | 15 988 000 | 694 424 000 | 469 354 000 |
+| › 01 Infrastructures et équipements civils | Prévision LFI y.c. FDC et ADP |  |  |  | 484 000 000 |
+| + | Consommation | 909 000 000 | 0 | 496 000 000 | 413 000 000 |
+| › 02 Enseignement supérieur et recherche | Prévision LFI y.c. FDC et ADP |  |  |  | 126 000 000 |
+| + | Consommation | 212 340 000 | 15 988 000 | 173 264 000 | 55 064 000 |
+| › 03 Equipements de défense et de sécurité |  |  |  |  | 700 000 000 |
+| › 04 Patrimoine | Prévision LFI y.c. FDC et ADP |  |  |  | 144 000 000 |
+| + | Consommation | 26 450 000 | 0 | 25 160 000 | 1 290 000 |
+| 316 Soutien exceptionnel à l’activité économique et à l’emploi | Prévision LFI y.c. FDC et ADP |  | 2 050 000 000 |  | 2 050 000 000 |
+| + | Consommation | 5 668 002 431 | 1 359 173 698 | 5 432 158 802 | 1 595 017 329 |
+| 01 Financement des petites et moyennes entreprises |  | 850 000 000 | 10 000 000 | 850 000 000 | 10 000 000 |
+| 02 Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |
+| 03 Aide au remplacement des véhicules anciens | Prévision LFI y.c. FDC et ADP |  | 240 000 000 |  | 240 000 000 |
+| + | Consommation | 532 000 000 | 668 961 114 | 531 895 850 | 669 065 265 |
+| 04 Aide à l’embauche dans les très petites entreprises | Prévision LFI y.c. FDC et ADP |  | 410 000 000 |  | 410 000 000 |
+| + | Consommation | 535 000 000 | 79 628 547 | 368 105 644 | 246 522 903 |
+| 05 Politiques actives de l’emploi | Prévision LFI y.c. FDC et ADP |  | 1 400 000 000 |  | 1 400 000 000 |
+| + | Consommation | 511 002 431 | 661 584 037 | 466 157 308 | 706 429 161 |
+| 06 Fonds stratégique d’investissement |  | 2 940 000 000 |  | 2 940 000 000 |  |
+| 07 Distribution de chèques emploi-services universels préfinancés par l’Etat |  | 300 000 000 | -61 000 000 | 276 000 000 | -37 000 000 |
+| 317 Effort exceptionnel en faveur du logement et de la solidarité | Prévision LFI y.c. FDC et ADP |  | 290 000 000 |  | 598 000 000 |
+| + | Consommation | 2 159 743 300 | 129 715 996 | 1 915 030 485 | 374 428 811 |
+| 01 Soutien à la construction et à l’accession sociale |  |  | 10 000 000 |  | 101 000 000 |
+| 02 Accélération de la rénovation urbaine | Prévision LFI y.c. FDC et ADP |  |  |  | 150 000 000 |
+| + | Consommation | 350 000 000 | 0 | 200 000 000 | 150 000 000 |
+| 03 Lutte contre l’habitat indigne et rénovation thermique du parc privé | Prévision LFI y.c. FDC et ADP |  |  |  | 67 000 000 |
+| + | Consommation | 200 000 000 | 0 | 133 000 000 | 67 000 000 |
+| 04 Hébergement et structures d’accueil |  | 57 000 000 | 8 000 000 | 32 000 000 | 33 000 000 |
+| 05 Prime de solidarité active |  | 885 000 000 | -303 781 | 882 766 185 | 1 930 034 |
+| 06 Prime aux familles modestes ayant des enfants scolarisés |  | 463 743 300 | 19 777 | 463 264 300 | 498 777 |
+| 07 Revenu supplémentaire temporaire d’activité | Prévision LFI y.c. FDC et ADP |  | 280 000 000 |  | 280 000 000 |
+| + | Consommation | 204 000 000 | 122 000 000 | 204 000 000 | 122 000 000 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -197,35 +197,35 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p012-t242 pages=12 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
-| --- | --- | --- | --- | --- |
-| 315 / Programme exceptionnel d’investissement public |  |  |  | 1 454 000 000 |
-| + | 1 147 790 000 | 15 988 000 | 694 424 000 | 469 354 000 |
-| Titre 3. Dépenses de fonctionnement |  |  |  | 316 676 000 |
-| + | 856 334 000 | 0 | 488 658 000 | 367 676 000 |
-| Titre 6. Dépenses d’intervention |  |  |  | 174 292 000 |
-| + | 291 456 000 | 15 988 000 | 205 766 000 | 101 678 000 |
-| 316 / Soutien exceptionnel à l’activité économique et à l’emploi |  | 2 050 000 000 |  | 2 050 000 000 |
-| + | 5 668 002 431 | 1 359 173 698 | 5 432 158 802 | 1 595 017 329 |
-| › Titre 3. Dépenses de fonctionnement |  | 17 246 129 |  | 17 246 129 |
-| + | 2 943 841 781 | 48 565 036 | 2 943 581 667 | 48 825 151 |
-| › Titre 6. Dépenses d’intervention |  | 2 032 753 871 |  | 2 032 753 871 |
-| + | 2 724 160 650 | 1 310 608 662 | 2 488 577 135 | 1 546 192 178 |
-| 317 / Effort exceptionnel en faveur du logement et de la solidarité |  | 290 000 000 |  | 598 000 000 |
-| + | 2 159 743 300 | 129 715 996 | 1 915 030 485 | 374 428 811 |
-| Titre 3. Dépenses de fonctionnement | 9 000 000 | 10 000 000 | 9 000 000 | 10 000 000 |
-| Titre 6. Dépenses d’intervention |  | 290 000 000 |  | 598 000 000 |
-| + | 2 113 743 300 | 119 715 996 | 1 894 030 485 | 339 428 811 |
-| Titre 7. Dépenses d’opérations financières | 37 000 000 | 0 | 12 000 000 | 25 000 000 |
-| Total des crédits prévus |  | 2 340 000 000 |  | 4 102 000 000 |
-| Total des crédits consommés | 8 975 535 731 | 1 504 877 694 | 8 041 613 287 | 2 438 800 140 |
-| Dont : |  |  |  |  |
-| Titre 3. Dépenses de fonctionnement |  | 17 246 129 |  | 333 922 129 |
-| + | 3 809 175 781 | 58 565 036 | 3 441 239 667 | 426 501 151 |
-| Titre 6. Dépenses d’intervention |  | 2 322 753 871 |  | 2 805 045 871 |
-| + | 5 129 359 950 | 1 446 312 658 | 4 588 373 620 | 1 987 298 989 |
-| Titre 7. Dépenses d’opérations financières | 37 000 000 | 0 | 12 000 000 | 25 000 000 |
+<!-- tableau id=p012-t242 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
+| --- | --- | --- | --- | --- | --- |
+| 315 / Programme exceptionnel d’investissement public | Prévision LFI y.c. FDC et ADP |  |  |  | 1 454 000 000 |
+| + | Consommation | 1 147 790 000 | 15 988 000 | 694 424 000 | 469 354 000 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  |  |  | 316 676 000 |
+| + | Consommation | 856 334 000 | 0 | 488 658 000 | 367 676 000 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP |  |  |  | 174 292 000 |
+| + | Consommation | 291 456 000 | 15 988 000 | 205 766 000 | 101 678 000 |
+| 316 / Soutien exceptionnel à l’activité économique et à l’emploi | Prévision LFI y.c. FDC et ADP |  | 2 050 000 000 |  | 2 050 000 000 |
+| + | Consommation | 5 668 002 431 | 1 359 173 698 | 5 432 158 802 | 1 595 017 329 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  | 17 246 129 |  | 17 246 129 |
+| + | Consommation | 2 943 841 781 | 48 565 036 | 2 943 581 667 | 48 825 151 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP |  | 2 032 753 871 |  | 2 032 753 871 |
+| + | Consommation | 2 724 160 650 | 1 310 608 662 | 2 488 577 135 | 1 546 192 178 |
+| 317 / Effort exceptionnel en faveur du logement et de la solidarité | Prévision LFI y.c. FDC et ADP |  | 290 000 000 |  | 598 000 000 |
+| + | Consommation | 2 159 743 300 | 129 715 996 | 1 915 030 485 | 374 428 811 |
+| Titre 3. Dépenses de fonctionnement |  | 9 000 000 | 10 000 000 | 9 000 000 | 10 000 000 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP |  | 290 000 000 |  | 598 000 000 |
+| + | Consommation | 2 113 743 300 | 119 715 996 | 1 894 030 485 | 339 428 811 |
+| Titre 7. Dépenses d’opérations financières |  | 37 000 000 | 0 | 12 000 000 | 25 000 000 |
+| Total des crédits prévus |  |  | 2 340 000 000 |  | 4 102 000 000 |
+| Total des crédits consommés |  | 8 975 535 731 | 1 504 877 694 | 8 041 613 287 | 2 438 800 140 |
+| Dont : |  |  |  |  |  |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP |  | 17 246 129 |  | 333 922 129 |
+| + | Consommation | 3 809 175 781 | 58 565 036 | 3 441 239 667 | 426 501 151 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP |  | 2 322 753 871 |  | 2 805 045 871 |
+| + | Consommation | 5 129 359 950 | 1 446 312 658 | 4 588 373 620 | 1 987 298 989 |
+| Titre 7. Dépenses d’opérations financières |  | 37 000 000 | 0 | 12 000 000 | 25 000 000 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -2463,26 +2463,26 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p076-t254 pages=76 -->
+<!-- tableau id=p076-t254 pages=76 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Financement des petites et moyennes entreprises |  | 10 000 000 | 10 000 000 |  |
-| 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |
-| 03 | Aide au remplacement des véhicules anciens |  | 240 000 000 | 240 000 000 | 240 000 000 |
-| + |  |  | 668 961 114 | 668 961 114 |  |
-| 04 | Aide à l’embauche dans les très petites entreprises |  | 410 000 000 | 410 000 000 | 410 000 000 |
-| + |  | 5 089 729 | 74 538 818 | 79 628 547 |  |
-| 05 | Politiques actives de l’emploi | 17 246 129 | 1 382 753 871 | 1 400 000 000 | 1 400 000 000 |
-| + |  | 43 475 307 | 618 108 730 | 661 584 037 |  |
-| 06 | Fonds stratégique d’investissement |  |  |  |  |
-| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat |  | -61 000 000 | -61 000 000 |  |
-| Total des AE prévues en LFI |  | 17 246 129 | 2 032 753 871 | 2 050 000 000 | 2 050 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -657 144 969 |  | -657 144 969 |  |
-| Total des AE ouvertes |  | 1 392 855 031 |  | 1 392 855 031 |  |
-| Total des AE consommées |  | 48 565 036 | 1 310 608 662 | 1 359 173 698 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Financement des petites et moyennes entreprises |  |  | 10 000 000 | 10 000 000 |  |
+| 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |
+| 03 | Aide au remplacement des véhicules anciens | Prévision LFI 2010 |  | 240 000 000 | 240 000 000 | 240 000 000 |
+| + |  | Consommation 2010 |  | 668 961 114 | 668 961 114 |  |
+| 04 | Aide à l’embauche dans les très petites entreprises | Prévision LFI 2010 |  | 410 000 000 | 410 000 000 | 410 000 000 |
+| + |  | Consommation 2010 | 5 089 729 | 74 538 818 | 79 628 547 |  |
+| 05 | Politiques actives de l’emploi | Prévision LFI 2010 | 17 246 129 | 1 382 753 871 | 1 400 000 000 | 1 400 000 000 |
+| + |  | Consommation 2010 | 43 475 307 | 618 108 730 | 661 584 037 |  |
+| 06 | Fonds stratégique d’investissement |  |  |  |  |  |
+| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat |  |  | -61 000 000 | -61 000 000 |  |
+| Total des AE prévues en LFI |  |  | 17 246 129 | 2 032 753 871 | 2 050 000 000 | 2 050 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -657 144 969 |  | -657 144 969 |  |
+| Total des AE ouvertes |  |  | 1 392 855 031 |  | 1 392 855 031 |  |
+| Total des AE consommées |  |  | 48 565 036 | 1 310 608 662 | 1 359 173 698 |  |
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -2490,26 +2490,26 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p077-t254 pages=77 -->
+<!-- tableau id=p077-t254 pages=77 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Financement des petites et moyennes entreprises |  | 10 000 000 | 10 000 000 |  |
-| 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |
-| 03 | Aide au remplacement des véhicules anciens |  | 240 000 000 | 240 000 000 | 240 000 000 |
-| + |  |  | 669 065 265 | 669 065 265 |  |
-| 04 | Aide à l’embauche dans les très petites entreprises |  | 410 000 000 | 410 000 000 | 410 000 000 |
-| + |  | 5 089 729 | 241 433 174 | 246 522 903 |  |
-| 05 | Politiques actives de l’emploi | 17 246 129 | 1 382 753 871 | 1 400 000 000 | 1 400 000 000 |
-| + |  | 43 735 422 | 662 693 739 | 706 429 161 |  |
-| 06 | Fonds stratégique d’investissement |  |  |  |  |
-| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat |  | -37 000 000 | -37 000 000 |  |
-| Total des CP prévus en LFI |  | 17 246 129 | 2 032 753 871 | 2 050 000 000 | 2 050 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -435 972 811 |  | -435 972 811 |  |
-| Total des CP ouverts |  | 1 614 027 189 |  | 1 614 027 189 |  |
-| Total des CP consommés |  | 48 825 151 | 1 546 192 178 | 1 595 017 329 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Financement des petites et moyennes entreprises |  |  | 10 000 000 | 10 000 000 |  |
+| 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |
+| 03 | Aide au remplacement des véhicules anciens | Prévision LFI 2010 |  | 240 000 000 | 240 000 000 | 240 000 000 |
+| + |  | Consommation 2010 |  | 669 065 265 | 669 065 265 |  |
+| 04 | Aide à l’embauche dans les très petites entreprises | Prévision LFI 2010 |  | 410 000 000 | 410 000 000 | 410 000 000 |
+| + |  | Consommation 2010 | 5 089 729 | 241 433 174 | 246 522 903 |  |
+| 05 | Politiques actives de l’emploi | Prévision LFI 2010 | 17 246 129 | 1 382 753 871 | 1 400 000 000 | 1 400 000 000 |
+| + |  | Consommation 2010 | 43 735 422 | 662 693 739 | 706 429 161 |  |
+| 06 | Fonds stratégique d’investissement |  |  |  |  |  |
+| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat |  |  | -37 000 000 | -37 000 000 |  |
+| Total des CP prévus en LFI |  |  | 17 246 129 | 2 032 753 871 | 2 050 000 000 | 2 050 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -435 972 811 |  | -435 972 811 |  |
+| Total des CP ouverts |  |  | 1 614 027 189 |  | 1 614 027 189 |  |
+| Total des CP consommés |  |  | 48 825 151 | 1 546 192 178 | 1 595 017 329 |  |
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -3046,26 +3046,26 @@ Les investissements décidés en 2010 par le FSI et les fonds qu’il finance on
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p092-t221 pages=92 -->
+<!-- tableau id=p092-t221 pages=92 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Financement des petites et moyennes entreprises |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |  |
-| 03 | Aide au remplacement des véhicules anciens |  | 240 000 000 | 240 000 000 |  | 240 000 000 | 240 000 000 |
-| + |  |  | 668 961 114 | 668 961 114 |  | 669 065 265 | 669 065 265 |
-| 04 | Aide à l’embauche dans les très petites entreprises |  | 410 000 000 | 410 000 000 |  | 410 000 000 | 410 000 000 |
-| + |  |  | 79 628 547 | 79 628 547 |  | 246 522 903 | 246 522 903 |
-| 05 | Politiques actives de l’emploi |  | 1 400 000 000 | 1 400 000 000 |  | 1 400 000 000 | 1 400 000 000 |
-| + |  |  | 661 584 037 | 661 584 037 |  | 706 429 161 | 706 429 161 |
-| 06 | Fonds stratégique d’investissement |  |  |  |  |  |  |
-| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat |  | -61 000 000 | -61 000 000 |  | -37 000 000 | -37 000 000 |
-| Total des crédits prévus en LFI |  |  | 2 050 000 000 | 2 050 000 000 |  | 2 050 000 000 | 2 050 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -657 144 969 | -657 144 969 | 0 | -435 972 811 | -435 972 811 |
-| Total des crédits ouverts |  | 0 | 1 392 855 031 | 1 392 855 031 | 0 | 1 614 027 189 | 1 614 027 189 |
-| Total des crédits consommés |  |  | 1 359 173 698 | 1 359 173 698 |  | 1 595 017 329 | 1 595 017 329 |
-| Crédits consommés - crédits ouverts |  | 0 | -33 681 333 | -33 681 333 | 0 | -19 009 860 | -19 009 860 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Financement des petites et moyennes entreprises |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |  |  |
+| 03 | Aide au remplacement des véhicules anciens | Prévision LFI |  | 240 000 000 | 240 000 000 |  | 240 000 000 | 240 000 000 |
+| + |  | Consommation |  | 668 961 114 | 668 961 114 |  | 669 065 265 | 669 065 265 |
+| 04 | Aide à l’embauche dans les très petites entreprises | Prévision LFI |  | 410 000 000 | 410 000 000 |  | 410 000 000 | 410 000 000 |
+| + |  | Consommation |  | 79 628 547 | 79 628 547 |  | 246 522 903 | 246 522 903 |
+| 05 | Politiques actives de l’emploi | Prévision LFI |  | 1 400 000 000 | 1 400 000 000 |  | 1 400 000 000 | 1 400 000 000 |
+| + |  | Consommation |  | 661 584 037 | 661 584 037 |  | 706 429 161 | 706 429 161 |
+| 06 | Fonds stratégique d’investissement |  |  |  |  |  |  |  |
+| 07 | Distribution de chèques emploi-services universels préfinancés par l’Etat |  |  | -61 000 000 | -61 000 000 |  | -37 000 000 | -37 000 000 |
+| Total des crédits prévus en LFI |  |  |  | 2 050 000 000 | 2 050 000 000 |  | 2 050 000 000 | 2 050 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -657 144 969 | -657 144 969 | 0 | -435 972 811 | -435 972 811 |
+| Total des crédits ouverts |  |  | 0 | 1 392 855 031 | 1 392 855 031 | 0 | 1 614 027 189 | 1 614 027 189 |
+| Total des crédits consommés |  |  |  | 1 359 173 698 | 1 359 173 698 |  | 1 595 017 329 | 1 595 017 329 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -33 681 333 | -33 681 333 | 0 | -19 009 860 | -19 009 860 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -3976,26 +3976,26 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p119-t254 pages=119 -->
+<!-- tableau id=p119-t254 pages=119 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la construction et à l’accession sociale |  | 101 000 000 |  | 101 000 000 | 101 000 000 |
-| 02 | Accélération de la rénovation |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
-| + | urbaine |  | 150 000 000 |  | 150 000 000 |  |
-| 03 | Lutte contre l’habitat indigne et |  | 67 000 000 |  | 67 000 000 | 67 000 000 |
-| + | rénovation thermique du parc privé |  | 67 000 000 |  | 67 000 000 |  |
-| 04 | Hébergement et structures d’accueil |  | 8 000 000 | 25 000 000 | 33 000 000 |  |
-| 05 | Prime de solidarité active |  | 1 930 034 |  | 1 930 034 |  |
-| 06 | Prime aux familles modestes ayant des enfants scolarisés |  | 498 777 |  | 498 777 |  |
-| 07 | Revenu supplémentaire temporaire |  | 280 000 000 |  | 280 000 000 | 280 000 000 |
-| + | d’activité | 10 000 000 | 112 000 000 |  | 122 000 000 |  |
-| Total des CP prévus en LFI |  |  | 598 000 000 |  | 598 000 000 | 598 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -208 030 485 |  |  | -208 030 485 |  |
-| Total des CP ouverts |  | 389 969 515 |  |  | 389 969 515 |  |
-| Total des CP consommés |  | 10 000 000 | 339 428 811 | 25 000 000 | 374 428 811 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à la construction et à l’accession sociale |  |  | 101 000 000 |  | 101 000 000 | 101 000 000 |
+| 02 | Accélération de la rénovation | Prévision LFI 2010 |  | 150 000 000 |  | 150 000 000 | 150 000 000 |
+| + | urbaine | Consommation 2010 |  | 150 000 000 |  | 150 000 000 |  |
+| 03 | Lutte contre l’habitat indigne et | Prévision LFI 2010 |  | 67 000 000 |  | 67 000 000 | 67 000 000 |
+| + | rénovation thermique du parc privé | Consommation 2010 |  | 67 000 000 |  | 67 000 000 |  |
+| 04 | Hébergement et structures d’accueil |  |  | 8 000 000 | 25 000 000 | 33 000 000 |  |
+| 05 | Prime de solidarité active |  |  | 1 930 034 |  | 1 930 034 |  |
+| 06 | Prime aux familles modestes ayant des enfants scolarisés |  |  | 498 777 |  | 498 777 |  |
+| 07 | Revenu supplémentaire temporaire | Prévision LFI 2010 |  | 280 000 000 |  | 280 000 000 | 280 000 000 |
+| + | d’activité | Consommation 2010 | 10 000 000 | 112 000 000 |  | 122 000 000 |  |
+| Total des CP prévus en LFI |  |  |  | 598 000 000 |  | 598 000 000 | 598 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -208 030 485 |  |  | -208 030 485 |  |
+| Total des CP ouverts |  |  | 389 969 515 |  |  | 389 969 515 |  |
+| Total des CP consommés |  |  | 10 000 000 | 339 428 811 | 25 000 000 | 374 428 811 |  |
 <!-- /tableau -->
 
 <!-- p. 120 -->
@@ -4469,26 +4469,26 @@ L’objectif principal des crédits du  plan de relance était de débloquer en 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p132-t221 pages=132 -->
+<!-- tableau id=p132-t221 pages=132 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la construction et à l’accession sociale |  | 10 000 000 | 10 000 000 |  | 101 000 000 | 101 000 000 |
-| 02 | Accélération de la rénovation |  |  |  |  | 150 000 000 | 150 000 000 |
-| + | urbaine |  | 0 | 0 |  | 150 000 000 | 150 000 000 |
-| 03 | Lutte contre l’habitat indigne et |  |  |  |  | 67 000 000 | 67 000 000 |
-| + | rénovation thermique du parc privé |  | 0 | 0 |  | 67 000 000 | 67 000 000 |
-| 04 | Hébergement et structures d’accueil |  | 8 000 000 | 8 000 000 |  | 33 000 000 | 33 000 000 |
-| 05 | Prime de solidarité active |  | -303 781 | -303 781 |  | 1 930 034 | 1 930 034 |
-| 06 | Prime aux familles modestes ayant des enfants scolarisés |  | 19 777 | 19 777 |  | 498 777 | 498 777 |
-| 07 | Revenu supplémentaire |  | 280 000 000 | 280 000 000 |  | 280 000 000 | 280 000 000 |
-| + | temporaire d’activité |  | 122 000 000 | 122 000 000 |  | 122 000 000 | 122 000 000 |
-| Total des crédits prévus en LFI |  |  | 290 000 000 | 290 000 000 |  | 598 000 000 | 598 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -159 743 300 | -159 743 300 | 0 | -208 030 485 | -208 030 485 |
-| Total des crédits ouverts |  | 0 | 130 256 700 | 130 256 700 | 0 | 389 969 515 | 389 969 515 |
-| Total des crédits consommés |  |  | 129 715 996 | 129 715 996 |  | 374 428 811 | 374 428 811 |
-| Crédits consommés - crédits ouverts |  | 0 | -540 704 | -540 704 | 0 | -15 540 704 | -15 540 704 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à la construction et à l’accession sociale |  |  | 10 000 000 | 10 000 000 |  | 101 000 000 | 101 000 000 |
+| 02 | Accélération de la rénovation | Prévision LFI |  |  |  |  | 150 000 000 | 150 000 000 |
+| + | urbaine | Consommation |  | 0 | 0 |  | 150 000 000 | 150 000 000 |
+| 03 | Lutte contre l’habitat indigne et | Prévision LFI |  |  |  |  | 67 000 000 | 67 000 000 |
+| + | rénovation thermique du parc privé | Consommation |  | 0 | 0 |  | 67 000 000 | 67 000 000 |
+| 04 | Hébergement et structures d’accueil |  |  | 8 000 000 | 8 000 000 |  | 33 000 000 | 33 000 000 |
+| 05 | Prime de solidarité active |  |  | -303 781 | -303 781 |  | 1 930 034 | 1 930 034 |
+| 06 | Prime aux familles modestes ayant des enfants scolarisés |  |  | 19 777 | 19 777 |  | 498 777 | 498 777 |
+| 07 | Revenu supplémentaire | Prévision LFI |  | 280 000 000 | 280 000 000 |  | 280 000 000 | 280 000 000 |
+| + | temporaire d’activité | Consommation |  | 122 000 000 | 122 000 000 |  | 122 000 000 | 122 000 000 |
+| Total des crédits prévus en LFI |  |  |  | 290 000 000 | 290 000 000 |  | 598 000 000 | 598 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -159 743 300 | -159 743 300 | 0 | -208 030 485 | -208 030 485 |
+| Total des crédits ouverts |  |  | 0 | 130 256 700 | 130 256 700 | 0 | 389 969 515 | 389 969 515 |
+| Total des crédits consommés |  |  |  | 129 715 996 | 129 715 996 |  | 374 428 811 | 374 428 811 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -540 704 | -540 704 | 0 | -15 540 704 | -15 540 704 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

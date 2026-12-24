@@ -128,17 +128,17 @@ Il est débité du montant des avances accordées et crédité des remboursement
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune |  | 7 200 000 000 | 7 200 000 000 |  |
-| + |  | 6 755 278 664 | 6 755 278 664 |  |
-| Avances à des organismes distincts de l'État et gérant des services publics |  | 59 500 000 | 59 500 000 |  |
-| Avances à des services de l'État |  | 267 188 426 | 267 188 426 |  |
-| + |  | 267 188 426 | 267 188 426 |  |
-| Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  | 15 000 000 | 15 000 000 |  |
-| Total | 7 548 428 293 | 7 541 688 426 | 7 541 688 426 | \+6 739 867 |
-| + | 7 006 563 627 | 7 022 467 090 | 7 022 467 090 | -15 903 463 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI |  | 7 200 000 000 | 7 200 000 000 |  |
+| + | Exécution |  | 6 755 278 664 | 6 755 278 664 |  |
+| Avances à des organismes distincts de l'État et gérant des services publics |  |  | 59 500 000 | 59 500 000 |  |
+| Avances à des services de l'État | Prévision LFI |  | 267 188 426 | 267 188 426 |  |
+| + | Exécution |  | 267 188 426 | 267 188 426 |  |
+| Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  | 15 000 000 | 15 000 000 |  |
+| Total | Prévision LFI | 7 548 428 293 | 7 541 688 426 | 7 541 688 426 | \+6 739 867 |
+| + | Exécution | 7 006 563 627 | 7 022 467 090 | 7 022 467 090 | -15 903 463 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

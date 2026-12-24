@@ -161,16 +161,16 @@ f) La DIE participe à la politique de mobilisation du foncier public pour la co
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p012-t243 pages=12 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Contribution au désendettement de l'État |  | 155 000 000 | 155 000 000 |  |
-| + |  | 180 897 344 | 180 897 344 |  |
-| Contribution aux dépenses immobilières |  | 433 821 451 | 420 000 000 |  |
-| + |  | 241 995 639 | 315 952 900 |  |
-| Total | 502 000 000 | 588 821 451 | 575 000 000 | -73 000 000 |
-| + | 573 744 918 | 422 892 983 | 496 850 244 | \+76 894 674 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+896 322 277 |
+<!-- tableau id=p012-t243 pages=12 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Contribution au désendettement de l'État | Prévision LFI |  | 155 000 000 | 155 000 000 |  |
+| + | Exécution |  | 180 897 344 | 180 897 344 |  |
+| Contribution aux dépenses immobilières | Prévision LFI |  | 433 821 451 | 420 000 000 |  |
+| + | Exécution |  | 241 995 639 | 315 952 900 |  |
+| Total | Prévision LFI | 502 000 000 | 588 821 451 | 575 000 000 | -73 000 000 |
+| + | Exécution | 573 744 918 | 422 892 983 | 496 850 244 | \+76 894 674 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+896 322 277 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

@@ -292,58 +292,58 @@ Ce délai est mesuré entre la date de dépôt de la demande auprès du poste di
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p012-t239 pages=12-13 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 105 – Action de la France en Europe et dans le monde | 2 645 369 590 |  | 5 260 000 | 2 649 938 602 |  | 5 260 000 |
-| + | 2 693 105 108 | \+1,80 % | 14 916 330 | 2 697 674 120 | \+1,80 % | 14 916 330 |
-| 01 – Coordination de l'action diplomatique | 134 687 381 |  | 150 000 | 134 687 381 |  | 150 000 |
-| + | 132 695 459 | -1,48 % | 236 330 | 132 695 459 | -1,48 % | 236 330 |
-| 02 – Action européenne | 171 951 322 |  |  | 171 951 322 |  |  |
-| + | 178 396 684 | \+3,75 % |  | 178 396 684 | \+3,75 % |  |
-| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | 90 302 258 |  |  | 90 302 258 |  |  |
-| + | 93 553 293 | \+3,60 % |  | 93 553 293 | \+3,60 % |  |
-| 04 – Contributions internationales | 644 256 440 |  |  | 644 256 440 |  |  |
-| + | 602 869 335 | -6,42 % |  | 602 869 335 | -6,42 % |  |
-| 05 – Coopération de sécurité et de défense | 118 111 408 |  |  | 118 111 408 |  |  |
-| + | 118 094 690 | -0,01 % |  | 118 094 690 | -0,01 % |  |
-| 06 – Soutien | 284 761 208 |  | 110 000 | 293 107 148 |  | 110 000 |
-| + | 300 361 038 | \+5,48 % | 280 000 | 308 699 429 | \+5,32 % | 280 000 |
-| 07 – Réseau diplomatique | 758 154 218 |  | 5 000 000 | 754 377 290 |  | 5 000 000 |
-| + | 787 683 994 | \+3,89 % | 14 400 000 | 783 914 615 | \+3,92 % | 14 400 000 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en | 172 043 247 |  |  | 172 043 247 |  |  |
-| + | 178 790 737 | \+3,92 % |  | 178 790 737 | \+3,92 % |  |
-| développement" |  |  |  |  |  |  |
-| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à | 206 693 388 |  |  | 206 693 388 |  |  |
-| + | 214 133 092 | \+3,60 % |  | 214 133 092 | \+3,60 % |  |
-| l'étranger" |  |  |  |  |  |  |
-| 10 – Personnel concourant à l'action "Instruction des demandes de visa" | 64 408 720 |  |  | 64 408 720 |  |  |
-| + | 66 526 786 | \+3,29 % |  | 66 526 786 | \+3,29 % |  |
-| 12 – Présidence française du G7 | 20 000 000 |  |  | 20 000 000 |  |  |
-| 185 – Diplomatie culturelle et d'influence | 651 744 733 |  | 2 000 000 | 651 744 733 |  | 2 000 000 |
-| + | 605 940 405 | -7,03 % | 2 000 000 | 605 940 405 | -7,03 % | 2 000 000 |
-| 01 – Appui au réseau | 44 897 874 | -100,00 % | 2 000 000 | 44 897 874 | -100,00 % | 2 000 000 |
-| 02 – Coopération culturelle et promotion du français | 75 569 580 |  |  | 75 569 580 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 03 – Objectifs de développement durable | 1 769 355 | -100,00 % |  | 1 769 355 | -100,00 % |  |
-| 04 – Enseignement supérieur et recherche | 100 869 959 | -100,00 % |  | 100 869 959 | -100,00 % |  |
-| 05 – Agence pour l'enseignement français à l'étranger | 423 637 965 |  |  | 423 637 965 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 07 – Diplomatie économique et attractivité | 5 000 000 | -100,00 % |  | 5 000 000 | -100,00 % |  |
-| 08 – Appui au réseau culturel et de coopération | 103 445 956 |  | 2 000 000 | 103 445 956 |  | 2 000 000 |
-| 09 – Mobilité étudiante | 56 272 657 |  |  | 56 272 657 |  |  |
-| 10 – Opérateurs | 420 542 722 |  |  | 420 542 722 |  |  |
-| 11 – Crédits centraux | 25 679 070 |  |  | 25 679 070 |  |  |
-| 151 – Français à l'étranger et affaires consulaires | 154 907 100 |  |  | 155 310 800 |  |  |
-| + | 153 407 100 | -0,97 % |  | 153 810 800 | -0,97 % |  |
-| 01 – Offre d'un service public de qualité aux | 39 627 100 |  |  | 40 030 800 |  |  |
-| + Français à l'étranger | 44 182 357 | \+11,50 % |  | 44 586 057 | \+11,38 % |  |
-| 02 – Accès des élèves français au réseau AEFE et à la langue française | 111 500 000 |  |  | 111 500 000 |  |  |
-| + | 107 024 743 | -4,01 % |  | 107 024 743 | -4,01 % |  |
-| 03 – Instruction des demandes de visa | 3 780 000 |  |  | 3 780 000 |  |  |
-| + | 2 200 000 | -41,80 % |  | 2 200 000 | -41,80 % |  |
-| Totaux | 3 452 021 423 |  | 7 260 000 | 3 456 994 135 |  | 7 260 000 |
-| + | 3 452 452 613 | \+0,01 % | 16 916 330 | 3 457 425 325 | \+0,01 % | 16 916 330 |
+<!-- tableau id=p012-t239 pages=12-13 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 105 – Action de la France en Europe et dans le monde | LFI 2025 | 2 645 369 590 |  | 5 260 000 | 2 649 938 602 |  | 5 260 000 |
+| + | PLF 2026 | 2 693 105 108 | \+1,80 % | 14 916 330 | 2 697 674 120 | \+1,80 % | 14 916 330 |
+| 01 – Coordination de l'action diplomatique | LFI 2025 | 134 687 381 |  | 150 000 | 134 687 381 |  | 150 000 |
+| + | PLF 2026 | 132 695 459 | -1,48 % | 236 330 | 132 695 459 | -1,48 % | 236 330 |
+| 02 – Action européenne | LFI 2025 | 171 951 322 |  |  | 171 951 322 |  |  |
+| + | PLF 2026 | 178 396 684 | \+3,75 % |  | 178 396 684 | \+3,75 % |  |
+| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | LFI 2025 | 90 302 258 |  |  | 90 302 258 |  |  |
+| + | PLF 2026 | 93 553 293 | \+3,60 % |  | 93 553 293 | \+3,60 % |  |
+| 04 – Contributions internationales | LFI 2025 | 644 256 440 |  |  | 644 256 440 |  |  |
+| + | PLF 2026 | 602 869 335 | -6,42 % |  | 602 869 335 | -6,42 % |  |
+| 05 – Coopération de sécurité et de défense | LFI 2025 | 118 111 408 |  |  | 118 111 408 |  |  |
+| + | PLF 2026 | 118 094 690 | -0,01 % |  | 118 094 690 | -0,01 % |  |
+| 06 – Soutien | LFI 2025 | 284 761 208 |  | 110 000 | 293 107 148 |  | 110 000 |
+| + | PLF 2026 | 300 361 038 | \+5,48 % | 280 000 | 308 699 429 | \+5,32 % | 280 000 |
+| 07 – Réseau diplomatique | LFI 2025 | 758 154 218 |  | 5 000 000 | 754 377 290 |  | 5 000 000 |
+| + | PLF 2026 | 787 683 994 | \+3,89 % | 14 400 000 | 783 914 615 | \+3,92 % | 14 400 000 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en | LFI 2025 | 172 043 247 |  |  | 172 043 247 |  |  |
+| + | PLF 2026 | 178 790 737 | \+3,92 % |  | 178 790 737 | \+3,92 % |  |
+| + développement" |  |  |  |  |  |  |  |
+| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à | LFI 2025 | 206 693 388 |  |  | 206 693 388 |  |  |
+| + | PLF 2026 | 214 133 092 | \+3,60 % |  | 214 133 092 | \+3,60 % |  |
+| + l'étranger" |  |  |  |  |  |  |  |
+| 10 – Personnel concourant à l'action "Instruction des demandes de visa" | LFI 2025 | 64 408 720 |  |  | 64 408 720 |  |  |
+| + | PLF 2026 | 66 526 786 | \+3,29 % |  | 66 526 786 | \+3,29 % |  |
+| 12 – Présidence française du G7 | PLF 2026 | 20 000 000 |  |  | 20 000 000 |  |  |
+| 185 – Diplomatie culturelle et d'influence | LFI 2025 | 651 744 733 |  | 2 000 000 | 651 744 733 |  | 2 000 000 |
+| + | PLF 2026 | 605 940 405 | -7,03 % | 2 000 000 | 605 940 405 | -7,03 % | 2 000 000 |
+| 01 – Appui au réseau | LFI 2025 | 44 897 874 | -100,00 % | 2 000 000 | 44 897 874 | -100,00 % | 2 000 000 |
+| 02 – Coopération culturelle et promotion du français | LFI 2025 | 75 569 580 |  |  | 75 569 580 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
+| 03 – Objectifs de développement durable | LFI 2025 | 1 769 355 | -100,00 % |  | 1 769 355 | -100,00 % |  |
+| 04 – Enseignement supérieur et recherche | LFI 2025 | 100 869 959 | -100,00 % |  | 100 869 959 | -100,00 % |  |
+| 05 – Agence pour l'enseignement français à l'étranger | LFI 2025 | 423 637 965 |  |  | 423 637 965 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
+| 07 – Diplomatie économique et attractivité | LFI 2025 | 5 000 000 | -100,00 % |  | 5 000 000 | -100,00 % |  |
+| 08 – Appui au réseau culturel et de coopération | PLF 2026 | 103 445 956 |  | 2 000 000 | 103 445 956 |  | 2 000 000 |
+| 09 – Mobilité étudiante | PLF 2026 | 56 272 657 |  |  | 56 272 657 |  |  |
+| 10 – Opérateurs | PLF 2026 | 420 542 722 |  |  | 420 542 722 |  |  |
+| 11 – Crédits centraux | PLF 2026 | 25 679 070 |  |  | 25 679 070 |  |  |
+| 151 – Français à l'étranger et affaires consulaires | LFI 2025 | 154 907 100 |  |  | 155 310 800 |  |  |
+| + | PLF 2026 | 153 407 100 | -0,97 % |  | 153 810 800 | -0,97 % |  |
+| 01 – Offre d'un service public de qualité aux | LFI 2025 | 39 627 100 |  |  | 40 030 800 |  |  |
+| + Français à l'étranger | PLF 2026 | 44 182 357 | \+11,50 % |  | 44 586 057 | \+11,38 % |  |
+| 02 – Accès des élèves français au réseau AEFE et à la langue française | LFI 2025 | 111 500 000 |  |  | 111 500 000 |  |  |
+| + | PLF 2026 | 107 024 743 | -4,01 % |  | 107 024 743 | -4,01 % |  |
+| 03 – Instruction des demandes de visa | LFI 2025 | 3 780 000 |  |  | 3 780 000 |  |  |
+| + | PLF 2026 | 2 200 000 | -41,80 % |  | 2 200 000 | -41,80 % |  |
+| Totaux | LFI 2025 | 3 452 021 423 |  | 7 260 000 | 3 456 994 135 |  | 7 260 000 |
+| + | PLF 2026 | 3 452 452 613 | \+0,01 % | 16 916 330 | 3 457 425 325 | \+0,01 % | 16 916 330 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -354,61 +354,57 @@ Ce délai est mesuré entre la date de dépôt de la demande auprès du poste di
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p014-t169 pages=14 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |  |  |
-| PLF 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| 105 – Action de la France en Europe et dans le monde | 2 645 369 590 |  | 5 260 000 | 2 649 938 602 |  | 5 260 000 |
-| + | 2 693 105 108 | \+1,80 % | 14 916 330 | 2 697 674 120 | \+1,80 % | 14 916 330 |
-| + | 2 665 942 965 | -1,01 % |  | 2 670 511 977 | -1,01 % |  |
-| + | 2 656 073 458 | -0,37 % |  | 2 660 642 470 | -0,37 % |  |
-| › Titre 2 – Dépenses de personnel | 1 339 439 190 |  |  | 1 339 439 190 |  |  |
-| + | 1 385 974 708 | \+3,47 % |  | 1 385 974 708 | \+3,47 % |  |
-| + | 1 401 332 564 | \+1,11 % |  | 1 401 332 564 | \+1,11 % |  |
-| + | 1 406 463 057 | \+0,37 % |  | 1 406 463 057 | \+0,37 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 379 684 977 |  | 4 460 000 | 385 777 792 |  | 4 460 000 |
-| + | 410 721 952 | \+8,17 % | 11 916 330 | 416 807 215 | \+8,04 % | 11 916 330 |
-| + | 368 201 953 | -10,35 % |  | 374 213 845 | -10,22 % |  |
-| + | 353 201 953 | -4,07 % |  | 359 213 845 | -4,01 % |  |
-| › Titre 5 – Dépenses d’investissement | 86 950 873 |  | 800 000 | 85 427 070 |  | 800 000 |
-| + | 92 487 767 | \+6,37 % | 3 000 000 | 90 971 516 | \+6,49 % | 3 000 000 |
-| + | 92 487 767 |  |  | 91 044 887 | \+0,08 % |  |
-| + | 92 487 767 |  |  | 91 044 887 |  |  |
-| › Titre 6 – Dépenses d’intervention | 839 294 550 |  |  | 839 294 550 |  |  |
-| + | 803 920 681 | -4,21 % |  | 803 920 681 | -4,21 % |  |
-| + | 803 920 681 |  |  | 803 920 681 |  |  |
-| + | 803 920 681 |  |  | 803 920 681 |  |  |
-| 185 – Diplomatie culturelle et d'influence | 651 744 733 |  | 2 000 000 | 651 744 733 |  | 2 000 000 |
-| + | 605 940 405 | -7,03 % | 2 000 000 | 605 940 405 | -7,03 % | 2 000 000 |
-| + | 595 940 405 | -1,65 % | 2 000 000 | 595 940 405 | -1,65 % | 2 000 000 |
-| + | 585 940 405 | -1,68 % | 2 000 000 | 585 940 405 | -1,68 % | 2 000 000 |
-| › Titre 3 – Dépenses de fonctionnement | 503 134 727 |  | 2 000 000 | 503 134 727 |  | 2 000 000 |
-| + | 470 134 727 | -6,56 % | 2 000 000 | 470 134 727 | -6,56 % | 2 000 000 |
-| + | 464 127 845 | -1,28 % | 2 000 000 | 464 127 845 | -1,28 % | 2 000 000 |
-| + | 457 627 845 | -1,40 % | 2 000 000 | 457 627 845 | -1,40 % | 2 000 000 |
-| › Titre 6 – Dépenses d’intervention | 148 610 006 |  |  | 148 610 006 |  |  |
-| + | 135 805 678 | -8,62 % |  | 135 805 678 | -8,62 % |  |
-| + | 131 812 560 | -2,94 % |  | 131 812 560 | -2,94 % |  |
-| + | 128 312 560 | -2,66 % |  | 128 312 560 | -2,66 % |  |
-| 151 – Français à l'étranger et affaires consulaires | 154 907 100 |  |  | 155 310 800 |  |  |
-| + | 153 407 100 | -0,97 % |  | 153 810 800 | -0,97 % |  |
-| + | 163 407 100 | \+6,52 % |  | 163 810 800 | \+6,50 % |  |
-| + | 145 007 551 | -11,26 % |  | 144 906 445 | -11,54 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 22 607 100 |  |  | 22 952 600 |  |  |
-| + | 26 302 357 | \+16,35 % |  | 26 706 057 | \+16,35 % |  |
-| + | 35 827 100 | \+36,21 % |  | 36 230 800 | \+35,67 % |  |
-| + | 17 427 551 | -51,36 % |  | 17 326 445 | -52,18 % |  |
-| › Titre 6 – Dépenses d’intervention | 132 300 000 |  |  | 132 358 200 |  |  |
-| + | 127 104 743 | -3,93 % |  | 127 104 743 | -3,97 % |  |
-| + | 127 580 000 | \+0,37 % |  | 127 580 000 | \+0,37 % |  |
-| + | 127 580 000 |  |  | 127 580 000 |  |  |
-| Totaux | 3 452 021 423 |  | 7 260 000 | 3 456 994 135 |  | 7 260 000 |
-| + | 3 452 452 613 | \+0,01 % | 16 916 330 | 3 457 425 325 | \+0,01 % | 16 916 330 |
-| + | 3 425 290 470 | -0,79 % | 2 000 000 | 3 430 263 182 | -0,79 % | 2 000 000 |
-| + | 3 387 021 414 | -1,12 % | 2 000 000 | 3 391 489 320 | -1,13 % | 2 000 000 |
+<!-- tableau id=p014-t169 pages=14 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 105 – Action de la France en Europe et dans le monde | LFI 2025 | 2 645 369 590 |  | 5 260 000 | 2 649 938 602 |  | 5 260 000 |
+| + | PLF 2026 | 2 693 105 108 | \+1,80 % | 14 916 330 | 2 697 674 120 | \+1,80 % | 14 916 330 |
+| + | Prévision indicative 2027 | 2 665 942 965 | -1,01 % |  | 2 670 511 977 | -1,01 % |  |
+| + | Prévision indicative 2028 | 2 656 073 458 | -0,37 % |  | 2 660 642 470 | -0,37 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2025 | 1 339 439 190 |  |  | 1 339 439 190 |  |  |
+| + | PLF 2026 | 1 385 974 708 | \+3,47 % |  | 1 385 974 708 | \+3,47 % |  |
+| + | Prévision indicative 2027 | 1 401 332 564 | \+1,11 % |  | 1 401 332 564 | \+1,11 % |  |
+| + | Prévision indicative 2028 | 1 406 463 057 | \+0,37 % |  | 1 406 463 057 | \+0,37 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 379 684 977 |  | 4 460 000 | 385 777 792 |  | 4 460 000 |
+| + | PLF 2026 | 410 721 952 | \+8,17 % | 11 916 330 | 416 807 215 | \+8,04 % | 11 916 330 |
+| + | Prévision indicative 2027 | 368 201 953 | -10,35 % |  | 374 213 845 | -10,22 % |  |
+| + | Prévision indicative 2028 | 353 201 953 | -4,07 % |  | 359 213 845 | -4,01 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2025 | 86 950 873 |  | 800 000 | 85 427 070 |  | 800 000 |
+| + | PLF 2026 | 92 487 767 | \+6,37 % | 3 000 000 | 90 971 516 | \+6,49 % | 3 000 000 |
+| + | Prévision indicative 2027 | 92 487 767 |  |  | 91 044 887 | \+0,08 % |  |
+| + | Prévision indicative 2028 | 92 487 767 |  |  | 91 044 887 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 839 294 550 |  |  | 839 294 550 |  |  |
+| + | PLF 2026 | 803 920 681 | -4,21 % |  | 803 920 681 | -4,21 % |  |
+| + | Prévision indicative 2027 | 803 920 681 |  |  | 803 920 681 |  |  |
+| + | Prévision indicative 2028 | 803 920 681 |  |  | 803 920 681 |  |  |
+| 185 – Diplomatie culturelle et d'influence | LFI 2025 | 651 744 733 |  | 2 000 000 | 651 744 733 |  | 2 000 000 |
+| + | PLF 2026 | 605 940 405 | -7,03 % | 2 000 000 | 605 940 405 | -7,03 % | 2 000 000 |
+| + | Prévision indicative 2027 | 595 940 405 | -1,65 % | 2 000 000 | 595 940 405 | -1,65 % | 2 000 000 |
+| + | Prévision indicative 2028 | 585 940 405 | -1,68 % | 2 000 000 | 585 940 405 | -1,68 % | 2 000 000 |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 503 134 727 |  | 2 000 000 | 503 134 727 |  | 2 000 000 |
+| + | PLF 2026 | 470 134 727 | -6,56 % | 2 000 000 | 470 134 727 | -6,56 % | 2 000 000 |
+| + | Prévision indicative 2027 | 464 127 845 | -1,28 % | 2 000 000 | 464 127 845 | -1,28 % | 2 000 000 |
+| + | Prévision indicative 2028 | 457 627 845 | -1,40 % | 2 000 000 | 457 627 845 | -1,40 % | 2 000 000 |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 148 610 006 |  |  | 148 610 006 |  |  |
+| + | PLF 2026 | 135 805 678 | -8,62 % |  | 135 805 678 | -8,62 % |  |
+| + | Prévision indicative 2027 | 131 812 560 | -2,94 % |  | 131 812 560 | -2,94 % |  |
+| + | Prévision indicative 2028 | 128 312 560 | -2,66 % |  | 128 312 560 | -2,66 % |  |
+| 151 – Français à l'étranger et affaires consulaires | LFI 2025 | 154 907 100 |  |  | 155 310 800 |  |  |
+| + | PLF 2026 | 153 407 100 | -0,97 % |  | 153 810 800 | -0,97 % |  |
+| + | Prévision indicative 2027 | 163 407 100 | \+6,52 % |  | 163 810 800 | \+6,50 % |  |
+| + | Prévision indicative 2028 | 145 007 551 | -11,26 % |  | 144 906 445 | -11,54 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 22 607 100 |  |  | 22 952 600 |  |  |
+| + | PLF 2026 | 26 302 357 | \+16,35 % |  | 26 706 057 | \+16,35 % |  |
+| + | Prévision indicative 2027 | 35 827 100 | \+36,21 % |  | 36 230 800 | \+35,67 % |  |
+| + | Prévision indicative 2028 | 17 427 551 | -51,36 % |  | 17 326 445 | -52,18 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 132 300 000 |  |  | 132 358 200 |  |  |
+| + | PLF 2026 | 127 104 743 | -3,93 % |  | 127 104 743 | -3,97 % |  |
+| + | Prévision indicative 2027 | 127 580 000 | \+0,37 % |  | 127 580 000 | \+0,37 % |  |
+| + | Prévision indicative 2028 | 127 580 000 |  |  | 127 580 000 |  |  |
+| Totaux | LFI 2025 | 3 452 021 423 |  | 7 260 000 | 3 456 994 135 |  | 7 260 000 |
+| + | PLF 2026 | 3 452 452 613 | \+0,01 % | 16 916 330 | 3 457 425 325 | \+0,01 % | 16 916 330 |
+| + | Prévision indicative 2027 | 3 425 290 470 | -0,79 % | 2 000 000 | 3 430 263 182 | -0,79 % | 2 000 000 |
+| + | Prévision indicative 2028 | 3 387 021 414 | -1,12 % | 2 000 000 | 3 391 489 320 | -1,13 % | 2 000 000 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -1008,72 +1004,72 @@ Le Ministère de l’Europe et des Affaires étrangères partant d’un score de
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p032-t268 pages=32 -->
+<!-- tableau id=p032-t268 pages=32 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de l'action diplomatique | 81 799 787 | 47 880 841 | 0 | 5 006 753 | 134 687 381 | 150 000 |
-| + | 83 158 483 | 44 470 665 | 0 | 5 066 311 | 132 695 459 | 236 330 |
-| 02 – Action européenne | 11 982 088 | 15 000 | 0 | 159 954 234 | 171 951 322 | 0 |
-| + | 12 473 772 | 15 000 | 0 | 165 907 912 | 178 396 684 | 0 |
-| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | 90 302 258 | 0 | 0 | 0 | 90 302 258 | 0 |
-| + | 93 553 293 | 0 | 0 | 0 | 93 553 293 | 0 |
-| d'influence" |  |  |  |  |  |  |
-| 04 – Contributions internationales | 0 | 0 | 0 | 644 256 440 | 644 256 440 | 0 |
-| + | 0 | 0 | 0 | 602 869 335 | 602 869 335 | 0 |
-| 05 – Coopération de sécurité et de défense | 82 482 213 | 5 552 072 | 0 | 30 077 123 | 118 111 408 | 0 |
-| + | 82 465 495 | 5 552 072 | 0 | 30 077 123 | 118 094 690 | 0 |
-| 06 – Soutien | 151 995 298 | 119 722 081 | 13 043 829 | 0 | 284 761 208 | 110 000 |
-| + | 160 080 079 | 126 669 231 | 13 611 728 | 0 | 300 361 038 | 280 000 |
-| 07 – Réseau diplomatique | 477 732 191 | 206 514 983 | 73 907 044 | 0 | 758 154 218 | 5 000 000 |
-| + | 494 792 971 | 214 014 984 | 78 876 039 | 0 | 787 683 994 | 14 400 000 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité | 172 043 247 | 0 | 0 | 0 | 172 043 247 | 0 |
-| + | 178 790 737 | 0 | 0 | 0 | 178 790 737 | 0 |
-| à l'égard des pays en développement" |  |  |  |  |  |  |
-| 09 – Personnel concourant à l'action | 206 693 388 | 0 | 0 | 0 | 206 693 388 | 0 |
-| + "Offre d'un service public de qualité aux français à l'étranger" | 214 133 092 | 0 | 0 | 0 | 214 133 092 | 0 |
-| 10 – Personnel concourant à l'action | 64 408 720 | 0 | 0 | 0 | 64 408 720 | 0 |
-| + "Instruction des demandes de visa" | 66 526 786 | 0 | 0 | 0 | 66 526 786 | 0 |
-| 12 – Présidence française du G7 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 20 000 000 | 0 | 0 | 20 000 000 | 0 |
-| Totaux | 1 339 439 190 | 379 684 977 | 86 950 873 | 839 294 550 | 2 645 369 590 | 5 260 000 |
-| + | 1 385 974 708 | 410 721 952 | 92 487 767 | 803 920 681 | 2 693 105 108 | 14 916 330 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de l'action diplomatique | LFI 2025 | 81 799 787 | 47 880 841 | 0 | 5 006 753 | 134 687 381 | 150 000 |
+| + | PLF 2026 | 83 158 483 | 44 470 665 | 0 | 5 066 311 | 132 695 459 | 236 330 |
+| 02 – Action européenne | LFI 2025 | 11 982 088 | 15 000 | 0 | 159 954 234 | 171 951 322 | 0 |
+| + | PLF 2026 | 12 473 772 | 15 000 | 0 | 165 907 912 | 178 396 684 | 0 |
+| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | LFI 2025 | 90 302 258 | 0 | 0 | 0 | 90 302 258 | 0 |
+| + | PLF 2026 | 93 553 293 | 0 | 0 | 0 | 93 553 293 | 0 |
+| + d'influence" |  |  |  |  |  |  |  |
+| 04 – Contributions internationales | LFI 2025 | 0 | 0 | 0 | 644 256 440 | 644 256 440 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 602 869 335 | 602 869 335 | 0 |
+| 05 – Coopération de sécurité et de défense | LFI 2025 | 82 482 213 | 5 552 072 | 0 | 30 077 123 | 118 111 408 | 0 |
+| + | PLF 2026 | 82 465 495 | 5 552 072 | 0 | 30 077 123 | 118 094 690 | 0 |
+| 06 – Soutien | LFI 2025 | 151 995 298 | 119 722 081 | 13 043 829 | 0 | 284 761 208 | 110 000 |
+| + | PLF 2026 | 160 080 079 | 126 669 231 | 13 611 728 | 0 | 300 361 038 | 280 000 |
+| 07 – Réseau diplomatique | LFI 2025 | 477 732 191 | 206 514 983 | 73 907 044 | 0 | 758 154 218 | 5 000 000 |
+| + | PLF 2026 | 494 792 971 | 214 014 984 | 78 876 039 | 0 | 787 683 994 | 14 400 000 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité | LFI 2025 | 172 043 247 | 0 | 0 | 0 | 172 043 247 | 0 |
+| + | PLF 2026 | 178 790 737 | 0 | 0 | 0 | 178 790 737 | 0 |
+| + à l'égard des pays en développement" |  |  |  |  |  |  |  |
+| 09 – Personnel concourant à l'action | LFI 2025 | 206 693 388 | 0 | 0 | 0 | 206 693 388 | 0 |
+| + "Offre d'un service public de qualité aux français à l'étranger" | PLF 2026 | 214 133 092 | 0 | 0 | 0 | 214 133 092 | 0 |
+| 10 – Personnel concourant à l'action | LFI 2025 | 64 408 720 | 0 | 0 | 0 | 64 408 720 | 0 |
+| + "Instruction des demandes de visa" | PLF 2026 | 66 526 786 | 0 | 0 | 0 | 66 526 786 | 0 |
+| 12 – Présidence française du G7 | LFI 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 20 000 000 | 0 | 0 | 20 000 000 | 0 |
+| Totaux | LFI 2025 | 1 339 439 190 | 379 684 977 | 86 950 873 | 839 294 550 | 2 645 369 590 | 5 260 000 |
+| + | PLF 2026 | 1 385 974 708 | 410 721 952 | 92 487 767 | 803 920 681 | 2 693 105 108 | 14 916 330 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p032-t640 pages=32-33 -->
+<!-- tableau id=p032-t640 pages=32-33 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de l'action diplomatique | 81 799 787 | 47 880 841 | 0 | 5 006 753 | 134 687 381 | 150 000 |
-| + | 83 158 483 | 44 470 665 | 0 | 5 066 311 | 132 695 459 | 236 330 |
-| 02 – Action européenne | 11 982 088 | 15 000 | 0 | 159 954 234 | 171 951 322 | 0 |
-| + | 12 473 772 | 15 000 | 0 | 165 907 912 | 178 396 684 | 0 |
-| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | 90 302 258 | 0 | 0 | 0 | 90 302 258 | 0 |
-| + | 93 553 293 | 0 | 0 | 0 | 93 553 293 | 0 |
-| d'influence" |  |  |  |  |  |  |
-| 04 – Contributions internationales | 0 | 0 | 0 | 644 256 440 | 644 256 440 | 0 |
-| + | 0 | 0 | 0 | 602 869 335 | 602 869 335 | 0 |
-| 05 – Coopération de sécurité et de défense | 82 482 213 | 5 552 072 | 0 | 30 077 123 | 118 111 408 | 0 |
-| + | 82 465 495 | 5 552 072 | 0 | 30 077 123 | 118 094 690 | 0 |
-| 06 – Soutien | 151 995 298 | 125 823 515 | 15 288 335 | 0 | 293 107 148 | 110 000 |
-| + | 160 080 079 | 132 763 115 | 15 856 235 | 0 | 308 699 429 | 280 000 |
-| 07 – Réseau diplomatique | 477 732 191 | 206 506 364 | 70 138 735 | 0 | 754 377 290 | 5 000 000 |
-| + | 494 792 971 | 214 006 363 | 75 115 281 | 0 | 783 914 615 | 14 400 000 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité | 172 043 247 | 0 | 0 | 0 | 172 043 247 | 0 |
-| + | 178 790 737 | 0 | 0 | 0 | 178 790 737 | 0 |
-| à l'égard des pays en développement" |  |  |  |  |  |  |
-| 09 – Personnel concourant à l'action | 206 693 388 | 0 | 0 | 0 | 206 693 388 | 0 |
-| + "Offre d'un service public de qualité aux français à l'étranger" | 214 133 092 | 0 | 0 | 0 | 214 133 092 | 0 |
-| 10 – Personnel concourant à l'action | 64 408 720 | 0 | 0 | 0 | 64 408 720 | 0 |
-| + "Instruction des demandes de visa" | 66 526 786 | 0 | 0 | 0 | 66 526 786 | 0 |
-| 12 – Présidence française du G7 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 20 000 000 | 0 | 0 | 20 000 000 | 0 |
-| Totaux | 1 339 439 190 | 385 777 792 | 85 427 070 | 839 294 550 | 2 649 938 602 | 5 260 000 |
-| + | 1 385 974 708 | 416 807 215 | 90 971 516 | 803 920 681 | 2 697 674 120 | 14 916 330 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination de l'action diplomatique | LFI 2025 | 81 799 787 | 47 880 841 | 0 | 5 006 753 | 134 687 381 | 150 000 |
+| + | PLF 2026 | 83 158 483 | 44 470 665 | 0 | 5 066 311 | 132 695 459 | 236 330 |
+| 02 – Action européenne | LFI 2025 | 11 982 088 | 15 000 | 0 | 159 954 234 | 171 951 322 | 0 |
+| + | PLF 2026 | 12 473 772 | 15 000 | 0 | 165 907 912 | 178 396 684 | 0 |
+| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | LFI 2025 | 90 302 258 | 0 | 0 | 0 | 90 302 258 | 0 |
+| + | PLF 2026 | 93 553 293 | 0 | 0 | 0 | 93 553 293 | 0 |
+| + d'influence" |  |  |  |  |  |  |  |
+| 04 – Contributions internationales | LFI 2025 | 0 | 0 | 0 | 644 256 440 | 644 256 440 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 602 869 335 | 602 869 335 | 0 |
+| 05 – Coopération de sécurité et de défense | LFI 2025 | 82 482 213 | 5 552 072 | 0 | 30 077 123 | 118 111 408 | 0 |
+| + | PLF 2026 | 82 465 495 | 5 552 072 | 0 | 30 077 123 | 118 094 690 | 0 |
+| 06 – Soutien | LFI 2025 | 151 995 298 | 125 823 515 | 15 288 335 | 0 | 293 107 148 | 110 000 |
+| + | PLF 2026 | 160 080 079 | 132 763 115 | 15 856 235 | 0 | 308 699 429 | 280 000 |
+| 07 – Réseau diplomatique | LFI 2025 | 477 732 191 | 206 506 364 | 70 138 735 | 0 | 754 377 290 | 5 000 000 |
+| + | PLF 2026 | 494 792 971 | 214 006 363 | 75 115 281 | 0 | 783 914 615 | 14 400 000 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité | LFI 2025 | 172 043 247 | 0 | 0 | 0 | 172 043 247 | 0 |
+| + | PLF 2026 | 178 790 737 | 0 | 0 | 0 | 178 790 737 | 0 |
+| + à l'égard des pays en développement" |  |  |  |  |  |  |  |
+| 09 – Personnel concourant à l'action | LFI 2025 | 206 693 388 | 0 | 0 | 0 | 206 693 388 | 0 |
+| + "Offre d'un service public de qualité aux français à l'étranger" | PLF 2026 | 214 133 092 | 0 | 0 | 0 | 214 133 092 | 0 |
+| 10 – Personnel concourant à l'action | LFI 2025 | 64 408 720 | 0 | 0 | 0 | 64 408 720 | 0 |
+| + "Instruction des demandes de visa" | PLF 2026 | 66 526 786 | 0 | 0 | 0 | 66 526 786 | 0 |
+| 12 – Présidence française du G7 | LFI 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 20 000 000 | 0 | 0 | 20 000 000 | 0 |
+| Totaux | LFI 2025 | 1 339 439 190 | 385 777 792 | 85 427 070 | 839 294 550 | 2 649 938 602 | 5 260 000 |
+| + | PLF 2026 | 1 385 974 708 | 416 807 215 | 90 971 516 | 803 920 681 | 2 697 674 120 | 14 916 330 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -1081,35 +1077,31 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p033-t439 pages=33 -->
+<!-- tableau id=p033-t439 pages=33 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 2 - Dépenses de personnel | 1 339 439 190 |  | 1 339 439 190 |  |
-| + | 1 385 974 708 |  | 1 385 974 708 |  |
-| + | 1 401 332 564 |  | 1 401 332 564 |  |
-| + | 1 406 463 057 |  | 1 406 463 057 |  |
-| 3 - Dépenses de fonctionnement | 379 684 977 | 4 460 000 | 385 777 792 | 4 460 000 |
-| + | 410 721 952 | 11 916 330 | 416 807 215 | 11 916 330 |
-| + | 368 201 953 |  | 374 213 845 |  |
-| + | 353 201 953 |  | 359 213 845 |  |
-| 5 - Dépenses d’investissement | 86 950 873 | 800 000 | 85 427 070 | 800 000 |
-| + | 92 487 767 | 3 000 000 | 90 971 516 | 3 000 000 |
-| + | 92 487 767 |  | 91 044 887 |  |
-| + | 92 487 767 |  | 91 044 887 |  |
-| 6 - Dépenses d’intervention | 839 294 550 |  | 839 294 550 |  |
-| + | 803 920 681 |  | 803 920 681 |  |
-| + | 803 920 681 |  | 803 920 681 |  |
-| + | 803 920 681 |  | 803 920 681 |  |
-| Totaux | 2 645 369 590 | 5 260 000 | 2 649 938 602 | 5 260 000 |
-| + | 2 693 105 108 | 14 916 330 | 2 697 674 120 | 14 916 330 |
-| + | 2 665 942 965 |  | 2 670 511 977 |  |
-| + | 2 656 073 458 |  | 2 660 642 470 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2025 | 1 339 439 190 |  | 1 339 439 190 |  |
+| + | PLF 2026 | 1 385 974 708 |  | 1 385 974 708 |  |
+| + | Prévision indicative 2027 | 1 401 332 564 |  | 1 401 332 564 |  |
+| + | Prévision indicative 2028 | 1 406 463 057 |  | 1 406 463 057 |  |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 379 684 977 | 4 460 000 | 385 777 792 | 4 460 000 |
+| + | PLF 2026 | 410 721 952 | 11 916 330 | 416 807 215 | 11 916 330 |
+| + | Prévision indicative 2027 | 368 201 953 |  | 374 213 845 |  |
+| + | Prévision indicative 2028 | 353 201 953 |  | 359 213 845 |  |
+| 5 - Dépenses d’investissement | LFI 2025 | 86 950 873 | 800 000 | 85 427 070 | 800 000 |
+| + | PLF 2026 | 92 487 767 | 3 000 000 | 90 971 516 | 3 000 000 |
+| + | Prévision indicative 2027 | 92 487 767 |  | 91 044 887 |  |
+| + | Prévision indicative 2028 | 92 487 767 |  | 91 044 887 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 839 294 550 |  | 839 294 550 |  |
+| + | PLF 2026 | 803 920 681 |  | 803 920 681 |  |
+| + | Prévision indicative 2027 | 803 920 681 |  | 803 920 681 |  |
+| + | Prévision indicative 2028 | 803 920 681 |  | 803 920 681 |  |
+| Totaux | LFI 2025 | 2 645 369 590 | 5 260 000 | 2 649 938 602 | 5 260 000 |
+| + | PLF 2026 | 2 693 105 108 | 14 916 330 | 2 697 674 120 | 14 916 330 |
+| + | Prévision indicative 2027 | 2 665 942 965 |  | 2 670 511 977 |  |
+| + | Prévision indicative 2028 | 2 656 073 458 |  | 2 660 642 470 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1117,35 +1109,35 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p034-t152 pages=34 -->
+<!-- tableau id=p034-t152 pages=34 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 1 339 439 190 | 0 | 1 339 439 190 | 0 |
-| + | 1 385 974 708 | 0 | 1 385 974 708 | 0 |
-| 21 – Rémunérations d’activité | 1 053 412 103 | 0 | 1 053 412 103 | 0 |
-| + | 1 081 060 271 | 0 | 1 081 060 271 | 0 |
-| 22 – Cotisations et contributions sociales | 276 273 104 | 0 | 276 273 104 | 0 |
-| + | 291 054 689 | 0 | 291 054 689 | 0 |
-| 23 – Prestations sociales et allocations diverses | 9 753 983 | 0 | 9 753 983 | 0 |
-| + | 13 859 748 | 0 | 13 859 748 | 0 |
-| 3 – Dépenses de fonctionnement | 379 684 977 | 4 460 000 | 385 777 792 | 4 460 000 |
-| + | 410 721 952 | 11 916 330 | 416 807 215 | 11 916 330 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 379 684 977 | 4 460 000 | 385 777 792 | 4 460 000 |
-| + | 410 721 952 | 11 916 330 | 416 807 215 | 11 916 330 |
-| 5 – Dépenses d’investissement | 86 950 873 | 800 000 | 85 427 070 | 800 000 |
-| + | 92 487 767 | 3 000 000 | 90 971 516 | 3 000 000 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 86 950 873 | 800 000 | 85 427 070 | 800 000 |
-| + | 92 487 767 | 3 000 000 | 90 971 516 | 3 000 000 |
-| 6 – Dépenses d’intervention | 839 294 550 | 0 | 839 294 550 | 0 |
-| + | 803 920 681 | 0 | 803 920 681 | 0 |
-| 61 – Transferts aux ménages | 5 006 753 | 0 | 5 006 753 | 0 |
-| + | 5 066 311 | 0 | 5 066 311 | 0 |
-| 64 – Transferts aux autres collectivités | 834 287 797 | 0 | 834 287 797 | 0 |
-| + | 798 854 370 | 0 | 798 854 370 | 0 |
-| Totaux | 2 645 369 590 | 5 260 000 | 2 649 938 602 | 5 260 000 |
-| + | 2 693 105 108 | 14 916 330 | 2 697 674 120 | 14 916 330 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2025 | 1 339 439 190 | 0 | 1 339 439 190 | 0 |
+| + | PLF 2026 | 1 385 974 708 | 0 | 1 385 974 708 | 0 |
+| 21 – Rémunérations d’activité | LFI 2025 | 1 053 412 103 | 0 | 1 053 412 103 | 0 |
+| + | PLF 2026 | 1 081 060 271 | 0 | 1 081 060 271 | 0 |
+| 22 – Cotisations et contributions sociales | LFI 2025 | 276 273 104 | 0 | 276 273 104 | 0 |
+| + | PLF 2026 | 291 054 689 | 0 | 291 054 689 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2025 | 9 753 983 | 0 | 9 753 983 | 0 |
+| + | PLF 2026 | 13 859 748 | 0 | 13 859 748 | 0 |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 379 684 977 | 4 460 000 | 385 777 792 | 4 460 000 |
+| + | PLF 2026 | 410 721 952 | 11 916 330 | 416 807 215 | 11 916 330 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 379 684 977 | 4 460 000 | 385 777 792 | 4 460 000 |
+| + | PLF 2026 | 410 721 952 | 11 916 330 | 416 807 215 | 11 916 330 |
+| 5 – Dépenses d’investissement | LFI 2025 | 86 950 873 | 800 000 | 85 427 070 | 800 000 |
+| + | PLF 2026 | 92 487 767 | 3 000 000 | 90 971 516 | 3 000 000 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2025 | 86 950 873 | 800 000 | 85 427 070 | 800 000 |
+| + | PLF 2026 | 92 487 767 | 3 000 000 | 90 971 516 | 3 000 000 |
+| 6 – Dépenses d’intervention | LFI 2025 | 839 294 550 | 0 | 839 294 550 | 0 |
+| + | PLF 2026 | 803 920 681 | 0 | 803 920 681 | 0 |
+| 61 – Transferts aux ménages | LFI 2025 | 5 006 753 | 0 | 5 006 753 | 0 |
+| + | PLF 2026 | 5 066 311 | 0 | 5 066 311 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 834 287 797 | 0 | 834 287 797 | 0 |
+| + | PLF 2026 | 798 854 370 | 0 | 798 854 370 | 0 |
+| Totaux | LFI 2025 | 2 645 369 590 | 5 260 000 | 2 649 938 602 | 5 260 000 |
+| + | PLF 2026 | 2 693 105 108 | 14 916 330 | 2 697 674 120 | 14 916 330 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -3129,64 +3121,64 @@ Le montant des participations externes levées par le réseau dans la mise en œ
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p089-t267 pages=89 -->
+<!-- tableau id=p089-t267 pages=89 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Appui au réseau | 44 897 874 | 0 | 44 897 874 | 2 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| 02 – Coopération culturelle et promotion du français | 26 521 625 | 49 047 955 | 75 569 580 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 03 – Objectifs de développement durable | 0 | 1 769 355 | 1 769 355 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 04 – Enseignement supérieur et recherche | 8 077 263 | 92 792 696 | 100 869 959 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 05 – Agence pour l'enseignement français à l'étranger | 423 637 965 | 0 | 423 637 965 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 07 – Diplomatie économique et attractivité | 0 | 5 000 000 | 5 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 08 – Appui au réseau culturel et de coopération | 0 | 0 | 0 | 0 |
-| + | 47 212 935 | 56 233 021 | 103 445 956 | 2 000 000 |
-| 09 – Mobilité étudiante | 0 | 0 | 0 | 0 |
-| + | 0 | 56 272 657 | 56 272 657 | 0 |
-| 10 – Opérateurs | 0 | 0 | 0 | 0 |
-| + | 420 542 722 | 0 | 420 542 722 | 0 |
-| 11 – Crédits centraux | 0 | 0 | 0 | 0 |
-| + | 2 379 070 | 23 300 000 | 25 679 070 | 0 |
-| Totaux | 503 134 727 | 148 610 006 | 651 744 733 | 2 000 000 |
-| + | 470 134 727 | 135 805 678 | 605 940 405 | 2 000 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Appui au réseau | LFI 2025 | 44 897 874 | 0 | 44 897 874 | 2 000 000 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 02 – Coopération culturelle et promotion du français | LFI 2025 | 26 521 625 | 49 047 955 | 75 569 580 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 03 – Objectifs de développement durable | LFI 2025 | 0 | 1 769 355 | 1 769 355 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 04 – Enseignement supérieur et recherche | LFI 2025 | 8 077 263 | 92 792 696 | 100 869 959 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 05 – Agence pour l'enseignement français à l'étranger | LFI 2025 | 423 637 965 | 0 | 423 637 965 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 07 – Diplomatie économique et attractivité | LFI 2025 | 0 | 5 000 000 | 5 000 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 08 – Appui au réseau culturel et de coopération | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 47 212 935 | 56 233 021 | 103 445 956 | 2 000 000 |
+| 09 – Mobilité étudiante | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 56 272 657 | 56 272 657 | 0 |
+| 10 – Opérateurs | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 420 542 722 | 0 | 420 542 722 | 0 |
+| 11 – Crédits centraux | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 2 379 070 | 23 300 000 | 25 679 070 | 0 |
+| Totaux | LFI 2025 | 503 134 727 | 148 610 006 | 651 744 733 | 2 000 000 |
+| + | PLF 2026 | 470 134 727 | 135 805 678 | 605 940 405 | 2 000 000 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p089-t594 pages=89-90 -->
+<!-- tableau id=p089-t594 pages=89-90 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Appui au réseau | 44 897 874 | 0 | 44 897 874 | 2 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| 02 – Coopération culturelle et promotion du français | 26 521 625 | 49 047 955 | 75 569 580 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 03 – Objectifs de développement durable | 0 | 1 769 355 | 1 769 355 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 04 – Enseignement supérieur et recherche | 8 077 263 | 92 792 696 | 100 869 959 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 05 – Agence pour l'enseignement français à l'étranger | 423 637 965 | 0 | 423 637 965 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 07 – Diplomatie économique et attractivité | 0 | 5 000 000 | 5 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 08 – Appui au réseau culturel et de coopération | 0 | 0 | 0 | 0 |
-| + | 47 212 935 | 56 233 021 | 103 445 956 | 2 000 000 |
-| 09 – Mobilité étudiante | 0 | 0 | 0 | 0 |
-| + | 0 | 56 272 657 | 56 272 657 | 0 |
-| 10 – Opérateurs | 0 | 0 | 0 | 0 |
-| + | 420 542 722 | 0 | 420 542 722 | 0 |
-| 11 – Crédits centraux | 0 | 0 | 0 | 0 |
-| + | 2 379 070 | 23 300 000 | 25 679 070 | 0 |
-| Totaux | 503 134 727 | 148 610 006 | 651 744 733 | 2 000 000 |
-| + | 470 134 727 | 135 805 678 | 605 940 405 | 2 000 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Appui au réseau | LFI 2025 | 44 897 874 | 0 | 44 897 874 | 2 000 000 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 02 – Coopération culturelle et promotion du français | LFI 2025 | 26 521 625 | 49 047 955 | 75 569 580 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 03 – Objectifs de développement durable | LFI 2025 | 0 | 1 769 355 | 1 769 355 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 04 – Enseignement supérieur et recherche | LFI 2025 | 8 077 263 | 92 792 696 | 100 869 959 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 05 – Agence pour l'enseignement français à l'étranger | LFI 2025 | 423 637 965 | 0 | 423 637 965 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 07 – Diplomatie économique et attractivité | LFI 2025 | 0 | 5 000 000 | 5 000 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 08 – Appui au réseau culturel et de coopération | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 47 212 935 | 56 233 021 | 103 445 956 | 2 000 000 |
+| 09 – Mobilité étudiante | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 56 272 657 | 56 272 657 | 0 |
+| 10 – Opérateurs | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 420 542 722 | 0 | 420 542 722 | 0 |
+| 11 – Crédits centraux | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 2 379 070 | 23 300 000 | 25 679 070 | 0 |
+| Totaux | LFI 2025 | 503 134 727 | 148 610 006 | 651 744 733 | 2 000 000 |
+| + | PLF 2026 | 470 134 727 | 135 805 678 | 605 940 405 | 2 000 000 |
 <!-- /tableau -->
 
 <!-- p. 90 -->
@@ -3194,50 +3186,46 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p090-t311 pages=90 -->
+<!-- tableau id=p090-t311 pages=90 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 503 134 727 | 2 000 000 | 503 134 727 | 2 000 000 |
-| + | 470 134 727 | 2 000 000 | 470 134 727 | 2 000 000 |
-| + | 464 127 845 | 2 000 000 | 464 127 845 | 2 000 000 |
-| + | 457 627 845 | 2 000 000 | 457 627 845 | 2 000 000 |
-| 6 - Dépenses d’intervention | 148 610 006 |  | 148 610 006 |  |
-| + | 135 805 678 |  | 135 805 678 |  |
-| + | 131 812 560 |  | 131 812 560 |  |
-| + | 128 312 560 |  | 128 312 560 |  |
-| Totaux | 651 744 733 | 2 000 000 | 651 744 733 | 2 000 000 |
-| + | 605 940 405 | 2 000 000 | 605 940 405 | 2 000 000 |
-| + | 595 940 405 | 2 000 000 | 595 940 405 | 2 000 000 |
-| + | 585 940 405 | 2 000 000 | 585 940 405 | 2 000 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 503 134 727 | 2 000 000 | 503 134 727 | 2 000 000 |
+| + | PLF 2026 | 470 134 727 | 2 000 000 | 470 134 727 | 2 000 000 |
+| + | Prévision indicative 2027 | 464 127 845 | 2 000 000 | 464 127 845 | 2 000 000 |
+| + | Prévision indicative 2028 | 457 627 845 | 2 000 000 | 457 627 845 | 2 000 000 |
+| 6 - Dépenses d’intervention | LFI 2025 | 148 610 006 |  | 148 610 006 |  |
+| + | PLF 2026 | 135 805 678 |  | 135 805 678 |  |
+| + | Prévision indicative 2027 | 131 812 560 |  | 131 812 560 |  |
+| + | Prévision indicative 2028 | 128 312 560 |  | 128 312 560 |  |
+| Totaux | LFI 2025 | 651 744 733 | 2 000 000 | 651 744 733 | 2 000 000 |
+| + | PLF 2026 | 605 940 405 | 2 000 000 | 605 940 405 | 2 000 000 |
+| + | Prévision indicative 2027 | 595 940 405 | 2 000 000 | 595 940 405 | 2 000 000 |
+| + | Prévision indicative 2028 | 585 940 405 | 2 000 000 | 585 940 405 | 2 000 000 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p090-t586 pages=90 -->
+<!-- tableau id=p090-t586 pages=90 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 503 134 727 | 2 000 000 | 503 134 727 | 2 000 000 |
-| + | 470 134 727 | 2 000 000 | 470 134 727 | 2 000 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 49 592 005 | 2 000 000 | 49 592 005 | 2 000 000 |
-| + | 49 592 005 | 2 000 000 | 49 592 005 | 2 000 000 |
-| 32 – Subventions pour charges de service public | 453 542 722 | 0 | 453 542 722 | 0 |
-| + | 420 542 722 | 0 | 420 542 722 | 0 |
-| › 6 – Dépenses d’intervention | 148 610 006 | 0 | 148 610 006 | 0 |
-| + | 135 805 678 | 0 | 135 805 678 | 0 |
-| 61 – Transferts aux ménages | 75 637 012 | 0 | 75 637 012 | 0 |
-| + | 67 037 012 | 0 | 67 037 012 | 0 |
-| 64 – Transferts aux autres collectivités | 72 972 994 | 0 | 72 972 994 | 0 |
-| + | 68 768 666 | 0 | 68 768 666 | 0 |
-| Totaux | 651 744 733 | 2 000 000 | 651 744 733 | 2 000 000 |
-| + | 605 940 405 | 2 000 000 | 605 940 405 | 2 000 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 503 134 727 | 2 000 000 | 503 134 727 | 2 000 000 |
+| + | PLF 2026 | 470 134 727 | 2 000 000 | 470 134 727 | 2 000 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 49 592 005 | 2 000 000 | 49 592 005 | 2 000 000 |
+| + | PLF 2026 | 49 592 005 | 2 000 000 | 49 592 005 | 2 000 000 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 453 542 722 | 0 | 453 542 722 | 0 |
+| + | PLF 2026 | 420 542 722 | 0 | 420 542 722 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 148 610 006 | 0 | 148 610 006 | 0 |
+| + | PLF 2026 | 135 805 678 | 0 | 135 805 678 | 0 |
+| 61 – Transferts aux ménages | LFI 2025 | 75 637 012 | 0 | 75 637 012 | 0 |
+| + | PLF 2026 | 67 037 012 | 0 | 67 037 012 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 72 972 994 | 0 | 72 972 994 | 0 |
+| + | PLF 2026 | 68 768 666 | 0 | 68 768 666 | 0 |
+| Totaux | LFI 2025 | 651 744 733 | 2 000 000 | 651 744 733 | 2 000 000 |
+| + | PLF 2026 | 605 940 405 | 2 000 000 | 605 940 405 | 2 000 000 |
 <!-- /tableau -->
 
 <!-- p. 91 -->
@@ -4608,36 +4596,36 @@ Après la hausse exceptionnelle de 2024, effet des élections européennes et l�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p131-t267 pages=131 -->
+<!-- tableau id=p131-t267 pages=131 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux Français à l'étranger | 18 827 100 | 20 800 000 | 39 627 100 | 0 |
-| + | 24 102 357 | 20 080 000 | 44 182 357 | 0 |
-| 02 – Accès des élèves français au réseau AEFE et à la langue française | 0 | 111 500 000 | 111 500 000 | 0 |
-| + | 0 | 107 024 743 | 107 024 743 | 0 |
-| 03 – Instruction des demandes de visa | 3 780 000 | 0 | 3 780 000 | 0 |
-| + | 2 200 000 | 0 | 2 200 000 | 0 |
-| Totaux | 22 607 100 | 132 300 000 | 154 907 100 | 0 |
-| + | 26 302 357 | 127 104 743 | 153 407 100 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | LFI 2025 | 18 827 100 | 20 800 000 | 39 627 100 | 0 |
+| + | PLF 2026 | 24 102 357 | 20 080 000 | 44 182 357 | 0 |
+| 02 – Accès des élèves français au réseau AEFE et à la langue française | LFI 2025 | 0 | 111 500 000 | 111 500 000 | 0 |
+| + | PLF 2026 | 0 | 107 024 743 | 107 024 743 | 0 |
+| 03 – Instruction des demandes de visa | LFI 2025 | 3 780 000 | 0 | 3 780 000 | 0 |
+| + | PLF 2026 | 2 200 000 | 0 | 2 200 000 | 0 |
+| Totaux | LFI 2025 | 22 607 100 | 132 300 000 | 154 907 100 | 0 |
+| + | PLF 2026 | 26 302 357 | 127 104 743 | 153 407 100 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p131-t441 pages=131 -->
+<!-- tableau id=p131-t441 pages=131 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Offre d'un service public de qualité aux Français à l'étranger | 19 172 600 | 20 858 200 | 40 030 800 | 0 |
-| + | 24 506 057 | 20 080 000 | 44 586 057 | 0 |
-| 02 – Accès des élèves français au réseau AEFE et à la langue française | 0 | 111 500 000 | 111 500 000 | 0 |
-| + | 0 | 107 024 743 | 107 024 743 | 0 |
-| 03 – Instruction des demandes de visa | 3 780 000 | 0 | 3 780 000 | 0 |
-| + | 2 200 000 | 0 | 2 200 000 | 0 |
-| Totaux | 22 952 600 | 132 358 200 | 155 310 800 | 0 |
-| + | 26 706 057 | 127 104 743 | 153 810 800 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | LFI 2025 | 19 172 600 | 20 858 200 | 40 030 800 | 0 |
+| + | PLF 2026 | 24 506 057 | 20 080 000 | 44 586 057 | 0 |
+| 02 – Accès des élèves français au réseau AEFE et à la langue française | LFI 2025 | 0 | 111 500 000 | 111 500 000 | 0 |
+| + | PLF 2026 | 0 | 107 024 743 | 107 024 743 | 0 |
+| 03 – Instruction des demandes de visa | LFI 2025 | 3 780 000 | 0 | 3 780 000 | 0 |
+| + | PLF 2026 | 2 200 000 | 0 | 2 200 000 | 0 |
+| Totaux | LFI 2025 | 22 952 600 | 132 358 200 | 155 310 800 | 0 |
+| + | PLF 2026 | 26 706 057 | 127 104 743 | 153 810 800 | 0 |
 <!-- /tableau -->
 
 <!-- p. 132 -->
@@ -4645,48 +4633,44 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p132-t209 pages=132 -->
+<!-- tableau id=p132-t209 pages=132 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 22 607 100 |  | 22 952 600 |  |
-| + | 26 302 357 |  | 26 706 057 |  |
-| + | 35 827 100 |  | 36 230 800 |  |
-| + | 17 427 551 |  | 17 326 445 |  |
-| 6 - Dépenses d’intervention | 132 300 000 |  | 132 358 200 |  |
-| + | 127 104 743 |  | 127 104 743 |  |
-| + | 127 580 000 |  | 127 580 000 |  |
-| + | 127 580 000 |  | 127 580 000 |  |
-| Totaux | 154 907 100 |  | 155 310 800 |  |
-| + | 153 407 100 |  | 153 810 800 |  |
-| + | 163 407 100 |  | 163 810 800 |  |
-| + | 145 007 551 |  | 144 906 445 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 22 607 100 |  | 22 952 600 |  |
+| + | PLF 2026 | 26 302 357 |  | 26 706 057 |  |
+| + | Prévision indicative 2027 | 35 827 100 |  | 36 230 800 |  |
+| + | Prévision indicative 2028 | 17 427 551 |  | 17 326 445 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 132 300 000 |  | 132 358 200 |  |
+| + | PLF 2026 | 127 104 743 |  | 127 104 743 |  |
+| + | Prévision indicative 2027 | 127 580 000 |  | 127 580 000 |  |
+| + | Prévision indicative 2028 | 127 580 000 |  | 127 580 000 |  |
+| Totaux | LFI 2025 | 154 907 100 |  | 155 310 800 |  |
+| + | PLF 2026 | 153 407 100 |  | 153 810 800 |  |
+| + | Prévision indicative 2027 | 163 407 100 |  | 163 810 800 |  |
+| + | Prévision indicative 2028 | 145 007 551 |  | 144 906 445 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p132-t509 pages=132 -->
+<!-- tableau id=p132-t509 pages=132 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 22 607 100 | 0 | 22 952 600 | 0 |
-| + | 26 302 357 | 0 | 26 706 057 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 22 607 100 | 0 | 22 952 600 | 0 |
-| + | 26 302 357 | 0 | 26 706 057 | 0 |
-| › 6 – Dépenses d’intervention | 132 300 000 | 0 | 132 358 200 | 0 |
-| + | 127 104 743 | 0 | 127 104 743 | 0 |
-| 61 – Transferts aux ménages | 128 000 000 | 0 | 128 000 000 | 0 |
-| + | 123 024 743 | 0 | 123 024 743 | 0 |
-| 64 – Transferts aux autres collectivités | 4 300 000 | 0 | 4 358 200 | 0 |
-| + | 4 080 000 | 0 | 4 080 000 | 0 |
-| Totaux | 154 907 100 | 0 | 155 310 800 | 0 |
-| + | 153 407 100 | 0 | 153 810 800 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 22 607 100 | 0 | 22 952 600 | 0 |
+| + | PLF 2026 | 26 302 357 | 0 | 26 706 057 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 22 607 100 | 0 | 22 952 600 | 0 |
+| + | PLF 2026 | 26 302 357 | 0 | 26 706 057 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 132 300 000 | 0 | 132 358 200 | 0 |
+| + | PLF 2026 | 127 104 743 | 0 | 127 104 743 | 0 |
+| 61 – Transferts aux ménages | LFI 2025 | 128 000 000 | 0 | 128 000 000 | 0 |
+| + | PLF 2026 | 123 024 743 | 0 | 123 024 743 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 4 300 000 | 0 | 4 358 200 | 0 |
+| + | PLF 2026 | 4 080 000 | 0 | 4 080 000 | 0 |
+| Totaux | LFI 2025 | 154 907 100 | 0 | 155 310 800 | 0 |
+| + | PLF 2026 | 153 407 100 | 0 | 153 810 800 | 0 |
 <!-- /tableau -->
 
 <!-- p. 133 -->

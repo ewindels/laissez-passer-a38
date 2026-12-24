@@ -194,18 +194,18 @@ L'objectif reste celui du strict respect des règles de durée.
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t243 pages=11 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune |  | 7 200 000 000 | 7 200 000 000 |  |
-| + |  | 6 864 311 501 | 6 864 311 501 |  |
-| Avances à des organismes distincts de l'État et gérant des services publics |  | 56 000 000 | 56 000 000 |  |
-| + |  | 9 932 002 | 9 932 002 |  |
-| Avances à des services de l'État |  | 167 856 329 | 167 856 329 |  |
-| + |  | 167 856 329 | 167 856 329 |  |
-| Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  | 15 000 000 | 15 000 000 |  |
-| Total | 7 532 659 664 | 7 438 856 329 | 7 438 856 329 | \+93 803 335 |
-| + | 7 128 549 391 | 7 042 099 832 | 7 042 099 832 | \+86 449 559 |
+<!-- tableau id=p011-t243 pages=11 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI |  | 7 200 000 000 | 7 200 000 000 |  |
+| + | Exécution |  | 6 864 311 501 | 6 864 311 501 |  |
+| Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI |  | 56 000 000 | 56 000 000 |  |
+| + | Exécution |  | 9 932 002 | 9 932 002 |  |
+| Avances à des services de l'État | Prévision LFI |  | 167 856 329 | 167 856 329 |  |
+| + | Exécution |  | 167 856 329 | 167 856 329 |  |
+| Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  | 15 000 000 | 15 000 000 |  |
+| Total | Prévision LFI | 7 532 659 664 | 7 438 856 329 | 7 438 856 329 | \+93 803 335 |
+| + | Exécution | 7 128 549 391 | 7 042 099 832 | 7 042 099 832 | \+86 449 559 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

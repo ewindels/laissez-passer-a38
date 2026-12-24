@@ -917,141 +917,141 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2024 ET 2025
 
-<!-- tableau id=p028-t239 pages=28-30 -->
-| Programme / Action / Sous-action LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 150 – Formations supérieures et recherche universitaire | 15 277 052 720 |  | 10 000 000 | 15 180 783 720 |  | 39 453 969 |
-| + | 15 217 011 402 | -0,39 % | 25 220 000 | 15 279 678 402 | \+0,65 % | 44 297 083 |
-| 01 – Formation initiale et continue du baccalauréat à la licence | 3 920 780 830 |  |  | 3 920 780 830 |  |  |
-| + | 3 956 349 840 | \+0,91 % |  | 3 956 349 840 | \+0,91 % |  |
-| 02 – Formation initiale et continue de niveau master | 2 696 354 388 |  |  | 2 696 354 388 |  |  |
-| + | 2 755 552 790 | \+2,20 % |  | 2 755 552 790 | \+2,20 % |  |
-| 03 – Formation initiale et continue de niveau doctorat | 494 278 222 |  |  | 494 278 222 |  |  |
-| + | 521 443 426 | \+5,50 % |  | 521 443 426 | \+5,50 % |  |
-| 04 – Établissements d'enseignement privés | 94 895 852 |  |  | 94 895 852 |  |  |
-| + | 94 895 852 |  |  | 94 895 852 |  |  |
-| 05 – Bibliothèques et documentation | 481 839 914 |  |  | 481 839 914 |  |  |
-| + | 493 485 950 | \+2,42 % |  | 493 485 950 | \+2,42 % |  |
-| 13 – Diffusion des savoirs et musées | 133 666 517 |  |  | 133 666 517 |  |  |
-| + | 142 192 178 | \+6,38 % |  | 142 192 178 | \+6,38 % |  |
-| 14 – Immobilier | 1 368 905 682 |  | 10 000 000 | 1 272 636 682 |  | 39 453 969 |
-| + | 1 186 086 449 | -13,36 % | 25 220 000 | 1 248 753 449 | -1,88 % | 44 297 083 |
-| 15 – Pilotage et support du programme | 1 769 704 760 |  |  | 1 769 704 760 |  |  |
-| + | 1 788 787 294 | \+1,08 % |  | 1 788 787 294 | \+1,08 % |  |
-| 17 – Recherche | 4 316 626 555 |  |  | 4 316 626 555 |  |  |
-| + | 4 278 217 623 | -0,89 % |  | 4 278 217 623 | -0,89 % |  |
-| 231 – Vie étudiante | 3 357 406 410 |  | 1 400 000 | 3 326 639 077 |  | 900 000 |
-| + | 3 280 409 211 | -2,29 % |  | 3 249 641 878 | -2,31 % |  |
-| 01 – Aides directes | 2 658 635 083 |  | 400 000 | 2 658 635 083 |  | 400 000 |
-| + | 2 538 437 884 | -4,52 % |  | 2 538 437 884 | -4,52 % |  |
-| 02 – Aides indirectes | 492 494 116 |  | 1 000 000 | 461 726 783 |  | 500 000 |
-| + | 530 894 116 | \+7,80 % |  | 500 126 783 | \+8,32 % |  |
-| 03 – Santé des étudiants et activités associatives, culturelles et sportives | 93 914 295 |  |  | 93 914 295 |  |  |
-| + | 93 914 295 |  |  | 93 914 295 |  |  |
-| 04 – Pilotage et animation du programme | 112 362 916 |  |  | 112 362 916 |  |  |
-| + | 117 162 916 | \+4,27 % |  | 117 162 916 | \+4,27 % |  |
-| 172 – Recherches scientifiques et technologiques pluridisciplinaires | 8 642 699 505 |  |  | 8 201 401 634 |  |  |
-| + | 8 701 105 312 | \+0,68 % |  | 8 259 807 441 | \+0,71 % |  |
-| 01 – Pilotage et animation | 463 675 505 |  |  | 346 077 634 |  |  |
-| + | 332 888 312 | -28,21 % |  | 315 290 441 | -8,90 % |  |
-| 02 – Agence nationale de la recherche | 1 349 700 000 |  |  | 1 086 000 000 |  |  |
-| + | 1 469 700 000 | \+8,89 % |  | 1 086 000 000 |  |  |
-| 11 – Recherches interdisciplinaires et transversales | 82 765 740 |  |  | 82 765 740 |  |  |
-| + | 83 838 180 | \+1,30 % |  | 83 838 180 | \+1,30 % |  |
-| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | 171 520 900 |  |  | 171 520 900 |  |  |
-| + | 175 295 920 | \+2,20 % |  | 175 295 920 | \+2,20 % |  |
-| 13 – Grandes infrastructures de recherche | 377 705 000 |  |  | 317 705 000 |  |  |
-| + | 377 705 000 |  |  | 337 705 000 | \+6,30 % |  |
-| 14 – Moyens généraux et d'appui à la recherche | 1 140 064 180 |  |  | 1 140 064 180 |  |  |
-| + | 1 152 840 920 | \+1,12 % |  | 1 152 840 920 | \+1,12 % |  |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | 1 364 715 106 |  |  | 1 364 715 106 |  |  |
-| + | 1 367 976 027 | \+0,24 % |  | 1 367 976 027 | \+0,24 % |  |
-| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | 1 103 566 400 |  |  | 1 103 566 400 |  |  |
-| + | 1 123 274 520 | \+1,79 % |  | 1 123 274 520 | \+1,79 % |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | 899 557 326 |  |  | 899 557 326 |  |  |
-| + | 897 478 759 | -0,23 % |  | 897 478 759 | -0,23 % |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | 1 238 448 128 |  |  | 1 238 448 128 |  |  |
-| + | 1 264 193 674 | \+2,08 % |  | 1 264 193 674 | \+2,08 % |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | 450 981 220 |  |  | 450 981 220 |  |  |
-| + | 455 914 000 | \+1,09 % |  | 455 914 000 | \+1,09 % |  |
-| 193 – Recherche spatiale | 1 900 179 541 |  |  | 1 900 179 541 |  |  |
-| + | 1 915 679 541 | \+0,82 % |  | 1 915 679 541 | \+0,82 % |  |
-| 01 – Développement de la technologie spatiale au service de la science | 287 337 495 |  |  | 287 337 495 |  |  |
-| + | 287 065 574 | -0,09 % |  | 287 065 574 | -0,09 % |  |
-| 02 – Développement de la technologie spatiale au service de l'observation de la terre | 362 536 366 |  |  | 362 536 366 |  |  |
-| + | 341 482 249 | -5,81 % |  | 341 482 249 | -5,81 % |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de | 113 153 342 |  |  | 113 153 342 |  |  |
-| + | 118 686 597 | \+4,89 % |  | 118 686 597 | \+4,89 % |  |
-| l'information et de la communication |  |  |  |  |  |  |
-| 04 – Maîtrise de l'accès à l'espace | 615 890 209 |  |  | 615 890 209 |  |  |
-| + | 656 121 876 | \+6,53 % |  | 656 121 876 | \+6,53 % |  |
-| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | 273 423 036 |  |  | 273 423 036 |  |  |
-| + | 290 308 833 | \+6,18 % |  | 290 308 833 | \+6,18 % |  |
-| 06 – Moyens généraux et d'appui à la recherche | 184 262 843 |  |  | 184 262 843 |  |  |
-| + | 157 438 162 | -14,56 % |  | 157 438 162 | -14,56 % |  |
-| 07 – Développement des satellites de météorologie | 63 576 250 |  |  | 63 576 250 |  |  |
-| + | 64 576 250 | \+1,57 % |  | 64 576 250 | \+1,57 % |  |
-| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 1 888 583 219 |  |  | 1 948 483 219 |  |  |
-| + | 1 638 605 399 | -13,24 % |  | 1 628 195 137 | -16,44 % |  |
-| 11 – Recherche dans le domaine des risques | 188 988 778 |  |  | 188 988 778 |  |  |
-| + | 6 373 110 | -96,63 % |  | 6 373 110 | -96,63 % |  |
-| 11-01 – Institut national de l'environnement industriel et des risques (INERIS) | 6 373 110 |  |  | 6 373 110 |  |  |
-| + | 6 373 110 |  |  | 6 373 110 |  |  |
-| 11-02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | 182 615 668 |  |  | 182 615 668 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | 101 533 447 |  |  | 101 533 447 |  |  |
-| + | 101 062 640 | -0,46 % |  | 101 062 640 | -0,46 % |  |
-| 12-01 – Université Gustave Eiffel | 85 310 044 |  |  | 85 310 044 |  |  |
-| + | 84 839 237 | -0,55 % |  | 84 839 237 | -0,55 % |  |
-| 12-03 – Centre scientifique et technique du bâtiment (CSTB) | 16 223 403 |  |  | 16 223 403 |  |  |
-| + | 16 223 403 |  |  | 16 223 403 |  |  |
-| 13 – Recherche partenariale dans le développement et l'aménagement durable | 1 551 198 |  |  | 1 551 198 |  |  |
-| + | 1 551 198 |  |  | 1 551 198 |  |  |
-| 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et | 1 551 198 |  |  | 1 551 198 |  |  |
-| + | 1 551 198 |  |  | 1 551 198 |  |  |
-| du travail (ANSES) |  |  |  |  |  |  |
-| 14 – Recherche et développement dans le domaine de l'aéronautique civile | 70 000 000 |  |  | 129 900 000 |  |  |
-| + | 65 000 000 | -7,14 % |  | 54 589 738 | -57,98 % |  |
-| 14-01 – Recherches en amont | 59 500 000 |  |  | 110 415 000 |  |  |
-| + | 48 481 481 | -18,52 % |  | 35 426 227 | -67,92 % |  |
-| 14-03 – Equipementier | 10 500 000 |  |  | 19 485 000 |  |  |
-| + | 16 518 519 | \+57,32 % |  | 19 163 511 | -1,65 % |  |
-| 15 – Charges nucléaires de long terme des installations du CEA | 780 000 000 |  |  | 780 000 000 |  |  |
-| + | 780 000 000 |  |  | 780 000 000 |  |  |
-| 16 – Recherche dans le domaine de l'énergie nucléaire | 558 293 105 |  |  | 558 293 105 |  |  |
-| + | 499 327 699 | -10,56 % |  | 499 327 699 | -10,56 % |  |
-| 16-01 – Soutien aux activités nucléaires du CEA | 558 293 105 |  |  | 558 293 105 |  |  |
-| + | 499 327 699 | -10,56 % |  | 499 327 699 | -10,56 % |  |
-| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 188 216 691 |  |  | 188 216 691 |  |  |
-| + | 185 290 752 | -1,55 % |  | 185 290 752 | -1,55 % |  |
-| 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | 61 000 000 |  |  | 61 000 000 |  |  |
-| + | 61 000 000 |  |  | 61 000 000 |  |  |
-| 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | 127 216 691 |  |  | 127 216 691 |  |  |
-| + | 124 290 752 | -2,30 % |  | 124 290 752 | -2,30 % |  |
-| 192 – Recherche et enseignement supérieur en matière économique et industrielle | 678 136 541 |  |  | 688 636 541 |  |  |
-| + | 367 158 599 | -45,86 % |  | 371 158 599 | -46,10 % |  |
-| 01 – Organismes de formation supérieure et de recherche | 351 609 892 |  |  | 351 609 892 |  |  |
-| + | 342 425 572 | -2,61 % |  | 346 425 572 | -1,47 % |  |
-| 02 – Soutien et diffusion de l'innovation technologique | 326 405 631 |  |  | 326 405 631 |  |  |
-| + | 24 625 631 | -92,46 % |  | 24 625 631 | -92,46 % |  |
-| 03 – Soutien de la recherche industrielle stratégique | 121 018 |  |  | 10 621 018 |  |  |
-| + | 107 396 | -11,26 % |  | 107 396 | -98,99 % |  |
-| 191 – Recherche duale (civile et militaire) | 150 019 167 |  |  | 150 019 167 |  |  |
-| + | 150 019 167 |  |  | 150 019 167 |  |  |
-| 01 – Recherche duale en lutte contre la menace | 12 000 000 |  |  | 12 000 000 |  |  |
-| + NRBC-E | 12 000 000 |  |  | 12 000 000 |  |  |
-| 03 – Recherche duale dans le domaine aérospatial | 127 701 136 |  |  | 127 701 136 |  |  |
-| + | 127 701 136 |  |  | 127 701 136 |  |  |
-| 04 – Autres recherches et développements technologiques duaux | 10 318 031 |  |  | 10 318 031 |  |  |
-| + | 10 318 031 |  |  | 10 318 031 |  |  |
-| 142 – Enseignement supérieur et recherche agricoles | 445 100 218 |  |  | 443 008 004 |  |  |
-| + | 433 619 971 | -2,58 % |  | 431 527 757 | -2,59 % |  |
-| 01 – Enseignement supérieur | 405 503 209 |  |  | 403 410 995 |  |  |
-| + | 395 366 081 | -2,50 % |  | 393 273 867 | -2,51 % |  |
-| 02 – Recherche, développement et transfert de technologie | 39 597 009 |  |  | 39 597 009 |  |  |
-| + | 38 253 890 | -3,39 % |  | 38 253 890 | -3,39 % |  |
-| Totaux | 32 339 177 321 |  | 11 400 000 | 31 839 150 903 |  | 40 353 969 |
-| + | 31 703 608 602 | -1,97 % | 25 220 000 | 31 285 707 922 | -1,74 % | 44 297 083 |
+<!-- tableau id=p028-t239 pages=28-30 lignes="LFI 2024|PLF 2025" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 150 – Formations supérieures et recherche universitaire | LFI 2024 | 15 277 052 720 |  | 10 000 000 | 15 180 783 720 |  | 39 453 969 |
+| + | PLF 2025 | 15 217 011 402 | -0,39 % | 25 220 000 | 15 279 678 402 | \+0,65 % | 44 297 083 |
+| 01 – Formation initiale et continue du baccalauréat à la licence | LFI 2024 | 3 920 780 830 |  |  | 3 920 780 830 |  |  |
+| + | PLF 2025 | 3 956 349 840 | \+0,91 % |  | 3 956 349 840 | \+0,91 % |  |
+| 02 – Formation initiale et continue de niveau master | LFI 2024 | 2 696 354 388 |  |  | 2 696 354 388 |  |  |
+| + | PLF 2025 | 2 755 552 790 | \+2,20 % |  | 2 755 552 790 | \+2,20 % |  |
+| 03 – Formation initiale et continue de niveau doctorat | LFI 2024 | 494 278 222 |  |  | 494 278 222 |  |  |
+| + | PLF 2025 | 521 443 426 | \+5,50 % |  | 521 443 426 | \+5,50 % |  |
+| 04 – Établissements d'enseignement privés | LFI 2024 | 94 895 852 |  |  | 94 895 852 |  |  |
+| + | PLF 2025 | 94 895 852 |  |  | 94 895 852 |  |  |
+| 05 – Bibliothèques et documentation | LFI 2024 | 481 839 914 |  |  | 481 839 914 |  |  |
+| + | PLF 2025 | 493 485 950 | \+2,42 % |  | 493 485 950 | \+2,42 % |  |
+| 13 – Diffusion des savoirs et musées | LFI 2024 | 133 666 517 |  |  | 133 666 517 |  |  |
+| + | PLF 2025 | 142 192 178 | \+6,38 % |  | 142 192 178 | \+6,38 % |  |
+| 14 – Immobilier | LFI 2024 | 1 368 905 682 |  | 10 000 000 | 1 272 636 682 |  | 39 453 969 |
+| + | PLF 2025 | 1 186 086 449 | -13,36 % | 25 220 000 | 1 248 753 449 | -1,88 % | 44 297 083 |
+| 15 – Pilotage et support du programme | LFI 2024 | 1 769 704 760 |  |  | 1 769 704 760 |  |  |
+| + | PLF 2025 | 1 788 787 294 | \+1,08 % |  | 1 788 787 294 | \+1,08 % |  |
+| 17 – Recherche | LFI 2024 | 4 316 626 555 |  |  | 4 316 626 555 |  |  |
+| + | PLF 2025 | 4 278 217 623 | -0,89 % |  | 4 278 217 623 | -0,89 % |  |
+| 231 – Vie étudiante | LFI 2024 | 3 357 406 410 |  | 1 400 000 | 3 326 639 077 |  | 900 000 |
+| + | PLF 2025 | 3 280 409 211 | -2,29 % |  | 3 249 641 878 | -2,31 % |  |
+| 01 – Aides directes | LFI 2024 | 2 658 635 083 |  | 400 000 | 2 658 635 083 |  | 400 000 |
+| + | PLF 2025 | 2 538 437 884 | -4,52 % |  | 2 538 437 884 | -4,52 % |  |
+| 02 – Aides indirectes | LFI 2024 | 492 494 116 |  | 1 000 000 | 461 726 783 |  | 500 000 |
+| + | PLF 2025 | 530 894 116 | \+7,80 % |  | 500 126 783 | \+8,32 % |  |
+| 03 – Santé des étudiants et activités associatives, culturelles et sportives | LFI 2024 | 93 914 295 |  |  | 93 914 295 |  |  |
+| + | PLF 2025 | 93 914 295 |  |  | 93 914 295 |  |  |
+| 04 – Pilotage et animation du programme | LFI 2024 | 112 362 916 |  |  | 112 362 916 |  |  |
+| + | PLF 2025 | 117 162 916 | \+4,27 % |  | 117 162 916 | \+4,27 % |  |
+| 172 – Recherches scientifiques et technologiques pluridisciplinaires | LFI 2024 | 8 642 699 505 |  |  | 8 201 401 634 |  |  |
+| + | PLF 2025 | 8 701 105 312 | \+0,68 % |  | 8 259 807 441 | \+0,71 % |  |
+| 01 – Pilotage et animation | LFI 2024 | 463 675 505 |  |  | 346 077 634 |  |  |
+| + | PLF 2025 | 332 888 312 | -28,21 % |  | 315 290 441 | -8,90 % |  |
+| 02 – Agence nationale de la recherche | LFI 2024 | 1 349 700 000 |  |  | 1 086 000 000 |  |  |
+| + | PLF 2025 | 1 469 700 000 | \+8,89 % |  | 1 086 000 000 |  |  |
+| 11 – Recherches interdisciplinaires et transversales | LFI 2024 | 82 765 740 |  |  | 82 765 740 |  |  |
+| + | PLF 2025 | 83 838 180 | \+1,30 % |  | 83 838 180 | \+1,30 % |  |
+| 12 – Diffusion, valorisation et transfert des connaissances et des technologies | LFI 2024 | 171 520 900 |  |  | 171 520 900 |  |  |
+| + | PLF 2025 | 175 295 920 | \+2,20 % |  | 175 295 920 | \+2,20 % |  |
+| 13 – Grandes infrastructures de recherche | LFI 2024 | 377 705 000 |  |  | 317 705 000 |  |  |
+| + | PLF 2025 | 377 705 000 |  |  | 337 705 000 | \+6,30 % |  |
+| 14 – Moyens généraux et d'appui à la recherche | LFI 2024 | 1 140 064 180 |  |  | 1 140 064 180 |  |  |
+| + | PLF 2025 | 1 152 840 920 | \+1,12 % |  | 1 152 840 920 | \+1,12 % |  |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie et de la santé | LFI 2024 | 1 364 715 106 |  |  | 1 364 715 106 |  |  |
+| + | PLF 2025 | 1 367 976 027 | \+0,24 % |  | 1 367 976 027 | \+0,24 % |  |
+| 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information | LFI 2024 | 1 103 566 400 |  |  | 1 103 566 400 |  |  |
+| + | PLF 2025 | 1 123 274 520 | \+1,79 % |  | 1 123 274 520 | \+1,79 % |  |
+| 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie | LFI 2024 | 899 557 326 |  |  | 899 557 326 |  |  |
+| + | PLF 2025 | 897 478 759 | -0,23 % |  | 897 478 759 | -0,23 % |  |
+| 18 – Recherches scientifiques et technologiques dans le domaine de l'environnement | LFI 2024 | 1 238 448 128 |  |  | 1 238 448 128 |  |  |
+| + | PLF 2025 | 1 264 193 674 | \+2,08 % |  | 1 264 193 674 | \+2,08 % |  |
+| 19 – Recherches scientifiques et technologiques en sciences humaines et sciences sociales | LFI 2024 | 450 981 220 |  |  | 450 981 220 |  |  |
+| + | PLF 2025 | 455 914 000 | \+1,09 % |  | 455 914 000 | \+1,09 % |  |
+| 193 – Recherche spatiale | LFI 2024 | 1 900 179 541 |  |  | 1 900 179 541 |  |  |
+| + | PLF 2025 | 1 915 679 541 | \+0,82 % |  | 1 915 679 541 | \+0,82 % |  |
+| 01 – Développement de la technologie spatiale au service de la science | LFI 2024 | 287 337 495 |  |  | 287 337 495 |  |  |
+| + | PLF 2025 | 287 065 574 | -0,09 % |  | 287 065 574 | -0,09 % |  |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2024 | 362 536 366 |  |  | 362 536 366 |  |  |
+| + | PLF 2025 | 341 482 249 | -5,81 % |  | 341 482 249 | -5,81 % |  |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de | LFI 2024 | 113 153 342 |  |  | 113 153 342 |  |  |
+| + | PLF 2025 | 118 686 597 | \+4,89 % |  | 118 686 597 | \+4,89 % |  |
+| + l'information et de la communication |  |  |  |  |  |  |  |
+| 04 – Maîtrise de l'accès à l'espace | LFI 2024 | 615 890 209 |  |  | 615 890 209 |  |  |
+| + | PLF 2025 | 656 121 876 | \+6,53 % |  | 656 121 876 | \+6,53 % |  |
+| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2024 | 273 423 036 |  |  | 273 423 036 |  |  |
+| + | PLF 2025 | 290 308 833 | \+6,18 % |  | 290 308 833 | \+6,18 % |  |
+| 06 – Moyens généraux et d'appui à la recherche | LFI 2024 | 184 262 843 |  |  | 184 262 843 |  |  |
+| + | PLF 2025 | 157 438 162 | -14,56 % |  | 157 438 162 | -14,56 % |  |
+| 07 – Développement des satellites de météorologie | LFI 2024 | 63 576 250 |  |  | 63 576 250 |  |  |
+| + | PLF 2025 | 64 576 250 | \+1,57 % |  | 64 576 250 | \+1,57 % |  |
+| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | LFI 2024 | 1 888 583 219 |  |  | 1 948 483 219 |  |  |
+| + | PLF 2025 | 1 638 605 399 | -13,24 % |  | 1 628 195 137 | -16,44 % |  |
+| 11 – Recherche dans le domaine des risques | LFI 2024 | 188 988 778 |  |  | 188 988 778 |  |  |
+| + | PLF 2025 | 6 373 110 | -96,63 % |  | 6 373 110 | -96,63 % |  |
+| 11-01 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2024 | 6 373 110 |  |  | 6 373 110 |  |  |
+| + | PLF 2025 | 6 373 110 |  |  | 6 373 110 |  |  |
+| 11-02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | LFI 2024 | 182 615 668 |  |  | 182 615 668 |  |  |
+| + | PLF 2025 |  | -100,00 % |  |  | -100,00 % |  |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2024 | 101 533 447 |  |  | 101 533 447 |  |  |
+| + | PLF 2025 | 101 062 640 | -0,46 % |  | 101 062 640 | -0,46 % |  |
+| 12-01 – Université Gustave Eiffel | LFI 2024 | 85 310 044 |  |  | 85 310 044 |  |  |
+| + | PLF 2025 | 84 839 237 | -0,55 % |  | 84 839 237 | -0,55 % |  |
+| 12-03 – Centre scientifique et technique du bâtiment (CSTB) | LFI 2024 | 16 223 403 |  |  | 16 223 403 |  |  |
+| + | PLF 2025 | 16 223 403 |  |  | 16 223 403 |  |  |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2024 | 1 551 198 |  |  | 1 551 198 |  |  |
+| + | PLF 2025 | 1 551 198 |  |  | 1 551 198 |  |  |
+| 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et | LFI 2024 | 1 551 198 |  |  | 1 551 198 |  |  |
+| + | PLF 2025 | 1 551 198 |  |  | 1 551 198 |  |  |
+| + du travail (ANSES) |  |  |  |  |  |  |  |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2024 | 70 000 000 |  |  | 129 900 000 |  |  |
+| + | PLF 2025 | 65 000 000 | -7,14 % |  | 54 589 738 | -57,98 % |  |
+| 14-01 – Recherches en amont | LFI 2024 | 59 500 000 |  |  | 110 415 000 |  |  |
+| + | PLF 2025 | 48 481 481 | -18,52 % |  | 35 426 227 | -67,92 % |  |
+| 14-03 – Equipementier | LFI 2024 | 10 500 000 |  |  | 19 485 000 |  |  |
+| + | PLF 2025 | 16 518 519 | \+57,32 % |  | 19 163 511 | -1,65 % |  |
+| 15 – Charges nucléaires de long terme des installations du CEA | LFI 2024 | 780 000 000 |  |  | 780 000 000 |  |  |
+| + | PLF 2025 | 780 000 000 |  |  | 780 000 000 |  |  |
+| 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2024 | 558 293 105 |  |  | 558 293 105 |  |  |
+| + | PLF 2025 | 499 327 699 | -10,56 % |  | 499 327 699 | -10,56 % |  |
+| 16-01 – Soutien aux activités nucléaires du CEA | LFI 2024 | 558 293 105 |  |  | 558 293 105 |  |  |
+| + | PLF 2025 | 499 327 699 | -10,56 % |  | 499 327 699 | -10,56 % |  |
+| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2024 | 188 216 691 |  |  | 188 216 691 |  |  |
+| + | PLF 2025 | 185 290 752 | -1,55 % |  | 185 290 752 | -1,55 % |  |
+| 17-01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2024 | 61 000 000 |  |  | 61 000 000 |  |  |
+| + | PLF 2025 | 61 000 000 |  |  | 61 000 000 |  |  |
+| 17-02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2024 | 127 216 691 |  |  | 127 216 691 |  |  |
+| + | PLF 2025 | 124 290 752 | -2,30 % |  | 124 290 752 | -2,30 % |  |
+| 192 – Recherche et enseignement supérieur en matière économique et industrielle | LFI 2024 | 678 136 541 |  |  | 688 636 541 |  |  |
+| + | PLF 2025 | 367 158 599 | -45,86 % |  | 371 158 599 | -46,10 % |  |
+| 01 – Organismes de formation supérieure et de recherche | LFI 2024 | 351 609 892 |  |  | 351 609 892 |  |  |
+| + | PLF 2025 | 342 425 572 | -2,61 % |  | 346 425 572 | -1,47 % |  |
+| 02 – Soutien et diffusion de l'innovation technologique | LFI 2024 | 326 405 631 |  |  | 326 405 631 |  |  |
+| + | PLF 2025 | 24 625 631 | -92,46 % |  | 24 625 631 | -92,46 % |  |
+| 03 – Soutien de la recherche industrielle stratégique | LFI 2024 | 121 018 |  |  | 10 621 018 |  |  |
+| + | PLF 2025 | 107 396 | -11,26 % |  | 107 396 | -98,99 % |  |
+| 191 – Recherche duale (civile et militaire) | LFI 2024 | 150 019 167 |  |  | 150 019 167 |  |  |
+| + | PLF 2025 | 150 019 167 |  |  | 150 019 167 |  |  |
+| 01 – Recherche duale en lutte contre la menace | LFI 2024 | 12 000 000 |  |  | 12 000 000 |  |  |
+| + NRBC-E | PLF 2025 | 12 000 000 |  |  | 12 000 000 |  |  |
+| 03 – Recherche duale dans le domaine aérospatial | LFI 2024 | 127 701 136 |  |  | 127 701 136 |  |  |
+| + | PLF 2025 | 127 701 136 |  |  | 127 701 136 |  |  |
+| 04 – Autres recherches et développements technologiques duaux | LFI 2024 | 10 318 031 |  |  | 10 318 031 |  |  |
+| + | PLF 2025 | 10 318 031 |  |  | 10 318 031 |  |  |
+| 142 – Enseignement supérieur et recherche agricoles | LFI 2024 | 445 100 218 |  |  | 443 008 004 |  |  |
+| + | PLF 2025 | 433 619 971 | -2,58 % |  | 431 527 757 | -2,59 % |  |
+| 01 – Enseignement supérieur | LFI 2024 | 405 503 209 |  |  | 403 410 995 |  |  |
+| + | PLF 2025 | 395 366 081 | -2,50 % |  | 393 273 867 | -2,51 % |  |
+| 02 – Recherche, développement et transfert de technologie | LFI 2024 | 39 597 009 |  |  | 39 597 009 |  |  |
+| + | PLF 2025 | 38 253 890 | -3,39 % |  | 38 253 890 | -3,39 % |  |
+| Totaux | LFI 2024 | 32 339 177 321 |  | 11 400 000 | 31 839 150 903 |  | 40 353 969 |
+| + | PLF 2025 | 31 703 608 602 | -1,97 % | 25 220 000 | 31 285 707 922 | -1,74 % | 44 297 083 |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -1062,151 +1062,151 @@ En parallèle, le travail de fond sur la mise à disposition à la communauté s
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p031-t169 pages=31-33 -->
-| Programme / Titre LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 150 – Formations supérieures et recherche universitaire | 15 277 052 720 |  | 10 000 000 | 15 180 783 720 |  | 39 453 969 |
-| + | 15 217 011 402 | -0,39 % | 25 220 000 | 15 279 678 402 | \+0,65 % | 44 297 083 |
-| + | 15 262 126 367 | \+0,30 % |  | 15 372 228 367 | \+0,61 % |  |
-| + | 15 314 818 172 | \+0,35 % |  | 15 443 824 172 | \+0,47 % |  |
-| › Titre 2 – Dépenses de personnel | 431 823 270 |  |  | 431 823 270 |  |  |
-| + | 438 692 629 | \+1,59 % |  | 438 692 629 | \+1,59 % |  |
-| + | 442 890 789 | \+0,96 % |  | 442 890 789 | \+0,96 % |  |
-| + | 446 626 691 | \+0,84 % |  | 446 626 691 | \+0,84 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 14 299 157 582 |  |  | 14 299 157 582 |  |  |
-| + | 14 391 182 905 | \+0,64 % |  | 14 391 182 905 | \+0,64 % |  |
-| + | 14 479 534 710 | \+0,61 % |  | 14 479 534 710 | \+0,61 % |  |
-| + | 14 547 394 613 | \+0,47 % |  | 14 547 394 613 | \+0,47 % |  |
-| › Titre 5 – Dépenses d’investissement | 370 173 000 |  | 10 000 000 | 225 117 680 |  | 39 453 969 |
-| + | 204 364 340 | -44,79 % | 25 220 000 | 248 721 995 | \+10,49 % | 44 297 083 |
-| + | 171 968 595 | -15,85 % |  | 277 057 570 | \+11,39 % |  |
-| + | 155 302 072 | -9,69 % |  | 277 057 570 |  |  |
-| › Titre 6 – Dépenses d’intervention | 161 879 042 |  |  | 161 879 042 |  |  |
-| + | 161 879 042 |  |  | 161 879 042 |  |  |
-| + | 161 879 042 |  |  | 161 879 042 |  |  |
-| + | 161 879 042 |  |  | 161 879 042 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 14 019 826 |  |  | 62 806 146 |  |  |
-| + | 20 892 486 | \+49,02 % |  | 39 201 831 | -37,58 % |  |
-| + | 5 853 231 | -71,98 % |  | 10 866 256 | -72,28 % |  |
-| + | 3 615 754 | -38,23 % |  | 10 866 256 |  |  |
-| 231 – Vie étudiante | 3 357 406 410 |  | 1 400 000 | 3 326 639 077 |  | 900 000 |
-| + | 3 280 409 211 | -2,29 % |  | 3 249 641 878 | -2,31 % |  |
-| + | 3 229 845 486 | -1,54 % |  | 3 199 078 153 | -1,56 % |  |
-| + | 3 217 215 486 | -0,39 % |  | 3 186 448 153 | -0,39 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 584 949 668 |  |  | 584 949 668 |  |  |
-| + | 603 549 668 | \+3,18 % |  | 603 549 668 | \+3,18 % |  |
-| + | 562 370 643 | -6,82 % |  | 562 370 643 | -6,82 % |  |
-| + | 560 150 397 | -0,39 % |  | 560 150 397 | -0,39 % |  |
-| › Titre 5 – Dépenses d’investissement | 137 920 000 |  | 1 000 000 | 107 152 667 |  | 500 000 |
-| + | 137 920 000 |  |  | 107 152 667 |  |  |
-| + | 132 783 625 | -3,72 % |  | 102 016 292 | -4,79 % |  |
-| + | 132 285 538 | -0,38 % |  | 101 518 205 | -0,49 % |  |
-| › Titre 6 – Dépenses d’intervention | 2 634 536 742 |  |  | 2 634 536 742 |  |  |
-| + | 2 538 939 543 | -3,63 % |  | 2 538 939 543 | -3,63 % |  |
-| + | 2 534 691 218 | -0,17 % |  | 2 534 691 218 | -0,17 % |  |
-| + | 2 524 779 551 | -0,39 % |  | 2 524 779 551 | -0,39 % |  |
-| › Titre 7 – Dépenses d’opérations financières |  |  | 400 000 |  |  | 400 000 |
-| 172 – Recherches scientifiques et technologiques pluridisciplinaires | 8 642 699 505 |  |  | 8 201 401 634 |  |  |
-| + | 8 701 105 312 | \+0,68 % |  | 8 259 807 441 | \+0,71 % |  |
-| + | 8 891 071 409 | \+2,18 % |  | 8 449 773 538 | \+2,30 % |  |
-| + | 9 063 071 409 | \+1,93 % |  | 8 621 773 538 | \+2,04 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 6 284 875 395 |  |  | 6 280 204 475 |  |  |
-| + | 6 277 592 322 | -0,12 % |  | 6 277 012 319 | -0,05 % |  |
-| + | 6 353 163 551 | \+1,20 % |  | 6 353 434 995 | \+1,22 % |  |
-| + | 6 425 158 684 | \+1,13 % |  | 6 442 475 444 | \+1,40 % |  |
-| › Titre 5 – Dépenses d’investissement | 176 172 903 |  |  | 79 755 881 |  |  |
-| + | 180 895 701 | \+2,68 % |  | 124 140 518 | \+55,65 % |  |
-| + | 198 305 658 | \+9,62 % |  | 139 811 447 | \+12,62 % |  |
-| + | 196 758 059 | -0,78 % |  | 154 227 033 | \+10,31 % |  |
-| › Titre 6 – Dépenses d’intervention | 2 181 651 207 |  |  | 1 821 441 278 |  |  |
-| + | 2 242 617 289 | \+2,79 % |  | 1 858 654 604 | \+2,04 % |  |
-| + | 2 339 602 200 | \+4,32 % |  | 1 956 527 096 | \+5,27 % |  |
-| + | 2 441 154 666 | \+4,34 % |  | 2 025 071 061 | \+3,50 % |  |
-| › Titre 7 – Dépenses d’opérations financières |  |  |  | 20 000 000 | -100,00 % |  |
-| 193 – Recherche spatiale | 1 900 179 541 |  |  | 1 900 179 541 |  |  |
-| + | 1 915 679 541 | \+0,82 % |  | 1 915 679 541 | \+0,82 % |  |
-| + | 1 931 179 541 | \+0,81 % |  | 1 931 179 541 | \+0,81 % |  |
-| + | 1 947 179 541 | \+0,83 % |  | 1 947 179 541 | \+0,83 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 692 933 593 |  |  | 692 933 593 |  |  |
-| + | 713 325 373 | \+2,94 % |  | 713 325 373 | \+2,94 % |  |
-| + | 719 096 977 | \+0,81 % |  | 719 096 977 | \+0,81 % |  |
-| + | 725 054 762 | \+0,83 % |  | 725 054 762 | \+0,83 % |  |
-| › Titre 5 – Dépenses d’investissement | 76 825 955 |  |  | 76 825 955 |  |  |
-| + | 83 686 217 | \+8,93 % |  | 83 686 217 | \+8,93 % |  |
-| + | 84 363 333 | \+0,81 % |  | 84 363 333 | \+0,81 % |  |
-| + | 85 062 290 | \+0,83 % |  | 85 062 290 | \+0,83 % |  |
-| › Titre 6 – Dépenses d’intervention | 1 130 419 993 |  |  | 1 130 419 993 |  |  |
-| + | 1 118 667 951 | -1,04 % |  | 1 118 667 951 | -1,04 % |  |
-| + | 1 127 719 231 | \+0,81 % |  | 1 127 719 231 | \+0,81 % |  |
-| + | 1 137 062 489 | \+0,83 % |  | 1 137 062 489 | \+0,83 % |  |
-| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | 1 888 583 219 |  |  | 1 948 483 219 |  |  |
-| + | 1 638 605 399 | -13,24 % |  | 1 628 195 137 | -16,44 % |  |
-| + | 1 642 405 399 | \+0,23 % |  | 1 625 895 137 | -0,14 % |  |
-| + | 1 654 905 399 | \+0,76 % |  | 1 658 394 356 | \+2,00 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 1 802 359 816 |  |  | 1 802 359 816 |  |  |
-| + | 1 557 381 996 | -13,59 % |  | 1 557 381 996 | -13,59 % |  |
-| + | 1 577 405 399 | \+1,29 % |  | 1 577 405 399 | \+1,29 % |  |
-| + | 1 589 905 399 | \+0,79 % |  | 1 589 905 400 | \+0,79 % |  |
-| › Titre 6 – Dépenses d’intervention | 59 500 000 |  |  | 110 415 000 |  |  |
-| + | 48 481 481 | -18,52 % |  | 35 426 227 | -67,92 % |  |
-| + | 52 000 000 | \+7,26 % |  | 30 644 182 | -13,50 % |  |
-| + | 52 000 000 |  |  | 45 601 989 | \+48,81 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 26 723 403 |  |  | 35 708 403 |  |  |
-| + | 32 741 922 | \+22,52 % |  | 35 386 914 | -0,90 % |  |
-| + | 13 000 000 | -60,30 % |  | 17 845 556 | -49,57 % |  |
-| + | 13 000 000 |  |  | 22 886 967 | \+28,25 % |  |
-| 192 – Recherche et enseignement supérieur en matière économique et industrielle | 678 136 541 |  |  | 688 636 541 |  |  |
-| + | 367 158 599 | -45,86 % |  | 371 158 599 | -46,10 % |  |
-| + | 370 039 763 | \+0,78 % |  | 374 039 763 | \+0,78 % |  |
-| + | 369 239 503 | -0,22 % |  | 369 239 503 | -1,28 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 357 256 000 |  |  | 357 256 000 |  |  |
-| + | 351 727 000 | -1,55 % |  | 351 727 000 | -1,55 % |  |
-| + | 354 507 000 | \+0,79 % |  | 354 507 000 | \+0,79 % |  |
-| + | 353 507 000 | -0,28 % |  | 353 507 000 | -0,28 % |  |
-| › Titre 5 – Dépenses d’investissement | 6 476 908 |  |  | 6 476 908 |  |  |
-| + | 2 476 908 | -61,76 % |  | 6 476 908 |  |  |
-| + | 2 476 908 |  |  | 6 476 908 |  |  |
-| + | 2 476 908 |  |  | 2 476 908 | -61,76 % |  |
-| › Titre 6 – Dépenses d’intervention | 314 403 633 |  |  | 324 903 633 |  |  |
-| + | 12 954 691 | -95,88 % |  | 12 954 691 | -96,01 % |  |
-| + | 13 055 855 | \+0,78 % |  | 13 055 855 | \+0,78 % |  |
-| + | 13 255 595 | \+1,53 % |  | 13 255 595 | \+1,53 % |  |
-| 191 – Recherche duale (civile et militaire) | 150 019 167 |  |  | 150 019 167 |  |  |
-| + | 150 019 167 |  |  | 150 019 167 |  |  |
-| + | 150 019 167 |  |  | 150 019 167 |  |  |
-| + | 150 019 167 |  |  | 150 019 167 |  |  |
-| Titre 3 – Dépenses de fonctionnement | 137 249 053 |  |  | 137 249 053 |  |  |
-| + | 137 249 053 |  |  | 137 249 053 |  |  |
-| + | 137 249 053 |  |  | 137 249 053 |  |  |
-| + | 137 249 053 |  |  | 137 249 053 |  |  |
-| Titre 5 – Dépenses d’investissement | 12 770 114 |  |  | 12 770 114 |  |  |
-| + | 12 770 114 |  |  | 12 770 114 |  |  |
-| + | 12 770 114 |  |  | 12 770 114 |  |  |
-| + | 12 770 114 |  |  | 12 770 114 |  |  |
-| 142 – Enseignement supérieur et recherche agricoles | 445 100 218 |  |  | 443 008 004 |  |  |
-| + | 433 619 971 | -2,58 % |  | 431 527 757 | -2,59 % |  |
-| + | 436 596 782 | \+0,69 % |  | 434 504 568 | \+0,69 % |  |
-| + | 435 413 656 | -0,27 % |  | 433 321 442 | -0,27 % |  |
-| Titre 2 – Dépenses de personnel | 266 389 570 |  |  | 266 389 570 |  |  |
-| + | 261 080 027 | -1,99 % |  | 261 080 027 | -1,99 % |  |
-| + | 262 845 064 | \+0,68 % |  | 262 845 064 | \+0,68 % |  |
-| + | 264 688 446 | \+0,70 % |  | 264 688 446 | \+0,70 % |  |
-| Titre 3 – Dépenses de fonctionnement | 79 481 491 |  |  | 79 481 491 |  |  |
-| + | 77 310 787 | -2,73 % |  | 77 310 787 | -2,73 % |  |
-| + | 78 522 562 | \+1,57 % |  | 78 522 562 | \+1,57 % |  |
-| + | 75 496 054 | -3,85 % |  | 75 496 054 | -3,85 % |  |
-| Titre 5 – Dépenses d’investissement | 20 464 041 |  |  | 18 371 827 |  |  |
-| + | 20 464 041 |  |  | 18 371 827 |  |  |
-| + | 20 464 041 |  |  | 18 371 827 |  |  |
-| + | 20 464 041 |  |  | 18 371 827 |  |  |
-| Titre 6 – Dépenses d’intervention | 78 765 116 |  |  | 78 765 116 |  |  |
-| + | 74 765 116 | -5,08 % |  | 74 765 116 | -5,08 % |  |
-| + | 74 765 115 | 0,00 % |  | 74 765 115 | 0,00 % |  |
-| + | 74 765 115 |  |  | 74 765 115 |  |  |
-| Totaux | 32 339 177 321 |  | 11 400 000 | 31 839 150 903 |  | 40 353 969 |
-| + | 31 703 608 602 | -1,97 % | 25 220 000 | 31 285 707 922 | -1,74 % | 44 297 083 |
-| + | 31 913 283 914 | \+0,66 % |  | 31 536 718 234 | \+0,80 % |  |
-| + | 32 151 862 333 | \+0,75 % |  | 31 810 199 872 | \+0,87 % |  |
+<!-- tableau id=p031-t169 pages=31-33 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 150 – Formations supérieures et recherche universitaire | LFI 2024 | 15 277 052 720 |  | 10 000 000 | 15 180 783 720 |  | 39 453 969 |
+| + | PLF 2025 | 15 217 011 402 | -0,39 % | 25 220 000 | 15 279 678 402 | \+0,65 % | 44 297 083 |
+| + | Prévision indicative 2026 | 15 262 126 367 | \+0,30 % |  | 15 372 228 367 | \+0,61 % |  |
+| + | Prévision indicative 2027 | 15 314 818 172 | \+0,35 % |  | 15 443 824 172 | \+0,47 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2024 | 431 823 270 |  |  | 431 823 270 |  |  |
+| + | PLF 2025 | 438 692 629 | \+1,59 % |  | 438 692 629 | \+1,59 % |  |
+| + | Prévision indicative 2026 | 442 890 789 | \+0,96 % |  | 442 890 789 | \+0,96 % |  |
+| + | Prévision indicative 2027 | 446 626 691 | \+0,84 % |  | 446 626 691 | \+0,84 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 14 299 157 582 |  |  | 14 299 157 582 |  |  |
+| + | PLF 2025 | 14 391 182 905 | \+0,64 % |  | 14 391 182 905 | \+0,64 % |  |
+| + | Prévision indicative 2026 | 14 479 534 710 | \+0,61 % |  | 14 479 534 710 | \+0,61 % |  |
+| + | Prévision indicative 2027 | 14 547 394 613 | \+0,47 % |  | 14 547 394 613 | \+0,47 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 | 370 173 000 |  | 10 000 000 | 225 117 680 |  | 39 453 969 |
+| + | PLF 2025 | 204 364 340 | -44,79 % | 25 220 000 | 248 721 995 | \+10,49 % | 44 297 083 |
+| + | Prévision indicative 2026 | 171 968 595 | -15,85 % |  | 277 057 570 | \+11,39 % |  |
+| + | Prévision indicative 2027 | 155 302 072 | -9,69 % |  | 277 057 570 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 161 879 042 |  |  | 161 879 042 |  |  |
+| + | PLF 2025 | 161 879 042 |  |  | 161 879 042 |  |  |
+| + | Prévision indicative 2026 | 161 879 042 |  |  | 161 879 042 |  |  |
+| + | Prévision indicative 2027 | 161 879 042 |  |  | 161 879 042 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2024 | 14 019 826 |  |  | 62 806 146 |  |  |
+| + | PLF 2025 | 20 892 486 | \+49,02 % |  | 39 201 831 | -37,58 % |  |
+| + | Prévision indicative 2026 | 5 853 231 | -71,98 % |  | 10 866 256 | -72,28 % |  |
+| + | Prévision indicative 2027 | 3 615 754 | -38,23 % |  | 10 866 256 |  |  |
+| 231 – Vie étudiante | LFI 2024 | 3 357 406 410 |  | 1 400 000 | 3 326 639 077 |  | 900 000 |
+| + | PLF 2025 | 3 280 409 211 | -2,29 % |  | 3 249 641 878 | -2,31 % |  |
+| + | Prévision indicative 2026 | 3 229 845 486 | -1,54 % |  | 3 199 078 153 | -1,56 % |  |
+| + | Prévision indicative 2027 | 3 217 215 486 | -0,39 % |  | 3 186 448 153 | -0,39 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 584 949 668 |  |  | 584 949 668 |  |  |
+| + | PLF 2025 | 603 549 668 | \+3,18 % |  | 603 549 668 | \+3,18 % |  |
+| + | Prévision indicative 2026 | 562 370 643 | -6,82 % |  | 562 370 643 | -6,82 % |  |
+| + | Prévision indicative 2027 | 560 150 397 | -0,39 % |  | 560 150 397 | -0,39 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 | 137 920 000 |  | 1 000 000 | 107 152 667 |  | 500 000 |
+| + | PLF 2025 | 137 920 000 |  |  | 107 152 667 |  |  |
+| + | Prévision indicative 2026 | 132 783 625 | -3,72 % |  | 102 016 292 | -4,79 % |  |
+| + | Prévision indicative 2027 | 132 285 538 | -0,38 % |  | 101 518 205 | -0,49 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 2 634 536 742 |  |  | 2 634 536 742 |  |  |
+| + | PLF 2025 | 2 538 939 543 | -3,63 % |  | 2 538 939 543 | -3,63 % |  |
+| + | Prévision indicative 2026 | 2 534 691 218 | -0,17 % |  | 2 534 691 218 | -0,17 % |  |
+| + | Prévision indicative 2027 | 2 524 779 551 | -0,39 % |  | 2 524 779 551 | -0,39 % |  |
+| › Titre 7 – Dépenses d’opérations financières |  |  |  | 400 000 |  |  | 400 000 |
+| 172 – Recherches scientifiques et technologiques pluridisciplinaires | LFI 2024 | 8 642 699 505 |  |  | 8 201 401 634 |  |  |
+| + | PLF 2025 | 8 701 105 312 | \+0,68 % |  | 8 259 807 441 | \+0,71 % |  |
+| + | Prévision indicative 2026 | 8 891 071 409 | \+2,18 % |  | 8 449 773 538 | \+2,30 % |  |
+| + | Prévision indicative 2027 | 9 063 071 409 | \+1,93 % |  | 8 621 773 538 | \+2,04 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 6 284 875 395 |  |  | 6 280 204 475 |  |  |
+| + | PLF 2025 | 6 277 592 322 | -0,12 % |  | 6 277 012 319 | -0,05 % |  |
+| + | Prévision indicative 2026 | 6 353 163 551 | \+1,20 % |  | 6 353 434 995 | \+1,22 % |  |
+| + | Prévision indicative 2027 | 6 425 158 684 | \+1,13 % |  | 6 442 475 444 | \+1,40 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 | 176 172 903 |  |  | 79 755 881 |  |  |
+| + | PLF 2025 | 180 895 701 | \+2,68 % |  | 124 140 518 | \+55,65 % |  |
+| + | Prévision indicative 2026 | 198 305 658 | \+9,62 % |  | 139 811 447 | \+12,62 % |  |
+| + | Prévision indicative 2027 | 196 758 059 | -0,78 % |  | 154 227 033 | \+10,31 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 2 181 651 207 |  |  | 1 821 441 278 |  |  |
+| + | PLF 2025 | 2 242 617 289 | \+2,79 % |  | 1 858 654 604 | \+2,04 % |  |
+| + | Prévision indicative 2026 | 2 339 602 200 | \+4,32 % |  | 1 956 527 096 | \+5,27 % |  |
+| + | Prévision indicative 2027 | 2 441 154 666 | \+4,34 % |  | 2 025 071 061 | \+3,50 % |  |
+| › Titre 7 – Dépenses d’opérations financières |  |  |  |  | 20 000 000 | -100,00 % |  |
+| 193 – Recherche spatiale | LFI 2024 | 1 900 179 541 |  |  | 1 900 179 541 |  |  |
+| + | PLF 2025 | 1 915 679 541 | \+0,82 % |  | 1 915 679 541 | \+0,82 % |  |
+| + | Prévision indicative 2026 | 1 931 179 541 | \+0,81 % |  | 1 931 179 541 | \+0,81 % |  |
+| + | Prévision indicative 2027 | 1 947 179 541 | \+0,83 % |  | 1 947 179 541 | \+0,83 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 692 933 593 |  |  | 692 933 593 |  |  |
+| + | PLF 2025 | 713 325 373 | \+2,94 % |  | 713 325 373 | \+2,94 % |  |
+| + | Prévision indicative 2026 | 719 096 977 | \+0,81 % |  | 719 096 977 | \+0,81 % |  |
+| + | Prévision indicative 2027 | 725 054 762 | \+0,83 % |  | 725 054 762 | \+0,83 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 | 76 825 955 |  |  | 76 825 955 |  |  |
+| + | PLF 2025 | 83 686 217 | \+8,93 % |  | 83 686 217 | \+8,93 % |  |
+| + | Prévision indicative 2026 | 84 363 333 | \+0,81 % |  | 84 363 333 | \+0,81 % |  |
+| + | Prévision indicative 2027 | 85 062 290 | \+0,83 % |  | 85 062 290 | \+0,83 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 1 130 419 993 |  |  | 1 130 419 993 |  |  |
+| + | PLF 2025 | 1 118 667 951 | -1,04 % |  | 1 118 667 951 | -1,04 % |  |
+| + | Prévision indicative 2026 | 1 127 719 231 | \+0,81 % |  | 1 127 719 231 | \+0,81 % |  |
+| + | Prévision indicative 2027 | 1 137 062 489 | \+0,83 % |  | 1 137 062 489 | \+0,83 % |  |
+| 190 – Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | LFI 2024 | 1 888 583 219 |  |  | 1 948 483 219 |  |  |
+| + | PLF 2025 | 1 638 605 399 | -13,24 % |  | 1 628 195 137 | -16,44 % |  |
+| + | Prévision indicative 2026 | 1 642 405 399 | \+0,23 % |  | 1 625 895 137 | -0,14 % |  |
+| + | Prévision indicative 2027 | 1 654 905 399 | \+0,76 % |  | 1 658 394 356 | \+2,00 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 1 802 359 816 |  |  | 1 802 359 816 |  |  |
+| + | PLF 2025 | 1 557 381 996 | -13,59 % |  | 1 557 381 996 | -13,59 % |  |
+| + | Prévision indicative 2026 | 1 577 405 399 | \+1,29 % |  | 1 577 405 399 | \+1,29 % |  |
+| + | Prévision indicative 2027 | 1 589 905 399 | \+0,79 % |  | 1 589 905 400 | \+0,79 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 59 500 000 |  |  | 110 415 000 |  |  |
+| + | PLF 2025 | 48 481 481 | -18,52 % |  | 35 426 227 | -67,92 % |  |
+| + | Prévision indicative 2026 | 52 000 000 | \+7,26 % |  | 30 644 182 | -13,50 % |  |
+| + | Prévision indicative 2027 | 52 000 000 |  |  | 45 601 989 | \+48,81 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2024 | 26 723 403 |  |  | 35 708 403 |  |  |
+| + | PLF 2025 | 32 741 922 | \+22,52 % |  | 35 386 914 | -0,90 % |  |
+| + | Prévision indicative 2026 | 13 000 000 | -60,30 % |  | 17 845 556 | -49,57 % |  |
+| + | Prévision indicative 2027 | 13 000 000 |  |  | 22 886 967 | \+28,25 % |  |
+| 192 – Recherche et enseignement supérieur en matière économique et industrielle | LFI 2024 | 678 136 541 |  |  | 688 636 541 |  |  |
+| + | PLF 2025 | 367 158 599 | -45,86 % |  | 371 158 599 | -46,10 % |  |
+| + | Prévision indicative 2026 | 370 039 763 | \+0,78 % |  | 374 039 763 | \+0,78 % |  |
+| + | Prévision indicative 2027 | 369 239 503 | -0,22 % |  | 369 239 503 | -1,28 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 357 256 000 |  |  | 357 256 000 |  |  |
+| + | PLF 2025 | 351 727 000 | -1,55 % |  | 351 727 000 | -1,55 % |  |
+| + | Prévision indicative 2026 | 354 507 000 | \+0,79 % |  | 354 507 000 | \+0,79 % |  |
+| + | Prévision indicative 2027 | 353 507 000 | -0,28 % |  | 353 507 000 | -0,28 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2024 | 6 476 908 |  |  | 6 476 908 |  |  |
+| + | PLF 2025 | 2 476 908 | -61,76 % |  | 6 476 908 |  |  |
+| + | Prévision indicative 2026 | 2 476 908 |  |  | 6 476 908 |  |  |
+| + | Prévision indicative 2027 | 2 476 908 |  |  | 2 476 908 | -61,76 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 314 403 633 |  |  | 324 903 633 |  |  |
+| + | PLF 2025 | 12 954 691 | -95,88 % |  | 12 954 691 | -96,01 % |  |
+| + | Prévision indicative 2026 | 13 055 855 | \+0,78 % |  | 13 055 855 | \+0,78 % |  |
+| + | Prévision indicative 2027 | 13 255 595 | \+1,53 % |  | 13 255 595 | \+1,53 % |  |
+| 191 – Recherche duale (civile et militaire) | LFI 2024 | 150 019 167 |  |  | 150 019 167 |  |  |
+| + | PLF 2025 | 150 019 167 |  |  | 150 019 167 |  |  |
+| + | Prévision indicative 2026 | 150 019 167 |  |  | 150 019 167 |  |  |
+| + | Prévision indicative 2027 | 150 019 167 |  |  | 150 019 167 |  |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2024 | 137 249 053 |  |  | 137 249 053 |  |  |
+| + | PLF 2025 | 137 249 053 |  |  | 137 249 053 |  |  |
+| + | Prévision indicative 2026 | 137 249 053 |  |  | 137 249 053 |  |  |
+| + | Prévision indicative 2027 | 137 249 053 |  |  | 137 249 053 |  |  |
+| Titre 5 – Dépenses d’investissement | LFI 2024 | 12 770 114 |  |  | 12 770 114 |  |  |
+| + | PLF 2025 | 12 770 114 |  |  | 12 770 114 |  |  |
+| + | Prévision indicative 2026 | 12 770 114 |  |  | 12 770 114 |  |  |
+| + | Prévision indicative 2027 | 12 770 114 |  |  | 12 770 114 |  |  |
+| 142 – Enseignement supérieur et recherche agricoles | LFI 2024 | 445 100 218 |  |  | 443 008 004 |  |  |
+| + | PLF 2025 | 433 619 971 | -2,58 % |  | 431 527 757 | -2,59 % |  |
+| + | Prévision indicative 2026 | 436 596 782 | \+0,69 % |  | 434 504 568 | \+0,69 % |  |
+| + | Prévision indicative 2027 | 435 413 656 | -0,27 % |  | 433 321 442 | -0,27 % |  |
+| Titre 2 – Dépenses de personnel | LFI 2024 | 266 389 570 |  |  | 266 389 570 |  |  |
+| + | PLF 2025 | 261 080 027 | -1,99 % |  | 261 080 027 | -1,99 % |  |
+| + | Prévision indicative 2026 | 262 845 064 | \+0,68 % |  | 262 845 064 | \+0,68 % |  |
+| + | Prévision indicative 2027 | 264 688 446 | \+0,70 % |  | 264 688 446 | \+0,70 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2024 | 79 481 491 |  |  | 79 481 491 |  |  |
+| + | PLF 2025 | 77 310 787 | -2,73 % |  | 77 310 787 | -2,73 % |  |
+| + | Prévision indicative 2026 | 78 522 562 | \+1,57 % |  | 78 522 562 | \+1,57 % |  |
+| + | Prévision indicative 2027 | 75 496 054 | -3,85 % |  | 75 496 054 | -3,85 % |  |
+| Titre 5 – Dépenses d’investissement | LFI 2024 | 20 464 041 |  |  | 18 371 827 |  |  |
+| + | PLF 2025 | 20 464 041 |  |  | 18 371 827 |  |  |
+| + | Prévision indicative 2026 | 20 464 041 |  |  | 18 371 827 |  |  |
+| + | Prévision indicative 2027 | 20 464 041 |  |  | 18 371 827 |  |  |
+| Titre 6 – Dépenses d’intervention | LFI 2024 | 78 765 116 |  |  | 78 765 116 |  |  |
+| + | PLF 2025 | 74 765 116 | -5,08 % |  | 74 765 116 | -5,08 % |  |
+| + | Prévision indicative 2026 | 74 765 115 | 0,00 % |  | 74 765 115 | 0,00 % |  |
+| + | Prévision indicative 2027 | 74 765 115 |  |  | 74 765 115 |  |  |
+| Totaux | LFI 2024 | 32 339 177 321 |  | 11 400 000 | 31 839 150 903 |  | 40 353 969 |
+| + | PLF 2025 | 31 703 608 602 | -1,97 % | 25 220 000 | 31 285 707 922 | -1,74 % | 44 297 083 |
+| + | Prévision indicative 2026 | 31 913 283 914 | \+0,66 % |  | 31 536 718 234 | \+0,80 % |  |
+| + | Prévision indicative 2027 | 32 151 862 333 | \+0,75 % |  | 31 810 199 872 | \+0,87 % |  |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -2186,31 +2186,31 @@ Le développement des ressources propres nécessite une évolution des pratiques
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p063-t266 pages=63 -->
+<!-- tableau id=p063-t266 pages=63 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation initiale et continue du baccalauréat à la licence | 47 306 234 | 3 873 474 596 | 0 | 0 | 0 | 3 920 780 830 | 0 |
-| + | 63 256 583 | 3 893 093 257 | 0 | 0 | 0 | 3 956 349 840 | 0 |
-| 02 – Formation initiale et continue de niveau master | 27 176 327 | 2 667 469 487 | 0 | 1 708 574 | 0 | 2 696 354 388 | 0 |
-| + | 73 919 950 | 2 679 924 266 | 0 | 1 708 574 | 0 | 2 755 552 790 | 0 |
-| 03 – Formation initiale et continue de niveau doctorat | 10 152 947 | 478 262 182 | 0 | 5 863 093 | 0 | 494 278 222 | 0 |
-| + | 14 053 651 | 501 526 682 | 0 | 5 863 093 | 0 | 521 443 426 | 0 |
-| 04 – Établissements d'enseignement privés | 0 | 0 | 0 | 94 895 852 | 0 | 94 895 852 | 0 |
-| + | 0 | 0 | 0 | 94 895 852 | 0 | 94 895 852 | 0 |
-| 05 – Bibliothèques et documentation | 30 357 101 | 449 333 211 | 0 | 2 149 602 | 0 | 481 839 914 | 0 |
-| + | 40 089 615 | 451 246 733 | 0 | 2 149 602 | 0 | 493 485 950 | 0 |
-| 13 – Diffusion des savoirs et musées | 24 779 425 | 108 087 470 | 0 | 499 622 | 300 000 | 133 666 517 | 0 |
-| + | 33 028 918 | 108 363 638 | 300 000 | 499 622 | 0 | 142 192 178 | 0 |
-| 14 – Immobilier | 49 259 510 | 935 753 346 | 370 173 000 | 0 | 13 719 826 | 1 368 905 682 | 10 000 000 |
-| + | 22 965 901 | 938 163 722 | 204 064 340 | 0 | 20 892 486 | 1 186 086 449 | 25 220 000 |
-| 15 – Pilotage et support du programme | 132 185 829 | 1 581 277 760 | 0 | 56 241 171 | 0 | 1 769 704 760 | 0 |
-| + | 144 029 779 | 1 588 516 344 | 0 | 56 241 171 | 0 | 1 788 787 294 | 0 |
-| 17 – Recherche | 110 605 897 | 4 205 499 530 | 0 | 521 128 | 0 | 4 316 626 555 | 0 |
-| + | 47 348 232 | 4 230 348 263 | 0 | 521 128 | 0 | 4 278 217 623 | 0 |
-| Totaux | 431 823 270 | 14 299 157 582 | 370 173 000 | 161 879 042 | 14 019 826 | 15 277 052 720 | 10 000 000 |
-| + | 438 692 629 | 14 391 182 905 | 204 364 340 | 161 879 042 | 20 892 486 | 15 217 011 402 | 25 220 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation initiale et continue du baccalauréat à la licence | LFI 2024 | 47 306 234 | 3 873 474 596 | 0 | 0 | 0 | 3 920 780 830 | 0 |
+| + | PLF 2025 | 63 256 583 | 3 893 093 257 | 0 | 0 | 0 | 3 956 349 840 | 0 |
+| 02 – Formation initiale et continue de niveau master | LFI 2024 | 27 176 327 | 2 667 469 487 | 0 | 1 708 574 | 0 | 2 696 354 388 | 0 |
+| + | PLF 2025 | 73 919 950 | 2 679 924 266 | 0 | 1 708 574 | 0 | 2 755 552 790 | 0 |
+| 03 – Formation initiale et continue de niveau doctorat | LFI 2024 | 10 152 947 | 478 262 182 | 0 | 5 863 093 | 0 | 494 278 222 | 0 |
+| + | PLF 2025 | 14 053 651 | 501 526 682 | 0 | 5 863 093 | 0 | 521 443 426 | 0 |
+| 04 – Établissements d'enseignement privés | LFI 2024 | 0 | 0 | 0 | 94 895 852 | 0 | 94 895 852 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 94 895 852 | 0 | 94 895 852 | 0 |
+| 05 – Bibliothèques et documentation | LFI 2024 | 30 357 101 | 449 333 211 | 0 | 2 149 602 | 0 | 481 839 914 | 0 |
+| + | PLF 2025 | 40 089 615 | 451 246 733 | 0 | 2 149 602 | 0 | 493 485 950 | 0 |
+| 13 – Diffusion des savoirs et musées | LFI 2024 | 24 779 425 | 108 087 470 | 0 | 499 622 | 300 000 | 133 666 517 | 0 |
+| + | PLF 2025 | 33 028 918 | 108 363 638 | 300 000 | 499 622 | 0 | 142 192 178 | 0 |
+| 14 – Immobilier | LFI 2024 | 49 259 510 | 935 753 346 | 370 173 000 | 0 | 13 719 826 | 1 368 905 682 | 10 000 000 |
+| + | PLF 2025 | 22 965 901 | 938 163 722 | 204 064 340 | 0 | 20 892 486 | 1 186 086 449 | 25 220 000 |
+| 15 – Pilotage et support du programme | LFI 2024 | 132 185 829 | 1 581 277 760 | 0 | 56 241 171 | 0 | 1 769 704 760 | 0 |
+| + | PLF 2025 | 144 029 779 | 1 588 516 344 | 0 | 56 241 171 | 0 | 1 788 787 294 | 0 |
+| 17 – Recherche | LFI 2024 | 110 605 897 | 4 205 499 530 | 0 | 521 128 | 0 | 4 316 626 555 | 0 |
+| + | PLF 2025 | 47 348 232 | 4 230 348 263 | 0 | 521 128 | 0 | 4 278 217 623 | 0 |
+| Totaux | LFI 2024 | 431 823 270 | 14 299 157 582 | 370 173 000 | 161 879 042 | 14 019 826 | 15 277 052 720 | 10 000 000 |
+| + | PLF 2025 | 438 692 629 | 14 391 182 905 | 204 364 340 | 161 879 042 | 20 892 486 | 15 217 011 402 | 25 220 000 |
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -2218,64 +2218,64 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p064-t136 pages=64 -->
+<!-- tableau id=p064-t136 pages=64 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Formation initiale et continue du baccalauréat à la licence | 47 306 234 | 3 873 474 596 | 0 | 0 | 0 | 3 920 780 830 | 0 |
-| + | 63 256 583 | 3 893 093 257 | 0 | 0 | 0 | 3 956 349 840 | 0 |
-| 02 – Formation initiale et continue de niveau master | 27 176 327 | 2 667 469 487 | 0 | 1 708 574 | 0 | 2 696 354 388 | 0 |
-| + | 73 919 950 | 2 679 924 266 | 0 | 1 708 574 | 0 | 2 755 552 790 | 0 |
-| 03 – Formation initiale et continue de niveau doctorat | 10 152 947 | 478 262 182 | 0 | 5 863 093 | 0 | 494 278 222 | 0 |
-| + | 14 053 651 | 501 526 682 | 0 | 5 863 093 | 0 | 521 443 426 | 0 |
-| 04 – Établissements d'enseignement privés | 0 | 0 | 0 | 94 895 852 | 0 | 94 895 852 | 0 |
-| + | 0 | 0 | 0 | 94 895 852 | 0 | 94 895 852 | 0 |
-| 05 – Bibliothèques et documentation | 30 357 101 | 449 333 211 | 0 | 2 149 602 | 0 | 481 839 914 | 0 |
-| + | 40 089 615 | 451 246 733 | 0 | 2 149 602 | 0 | 493 485 950 | 0 |
-| 13 – Diffusion des savoirs et musées | 24 779 425 | 108 087 470 | 0 | 499 622 | 300 000 | 133 666 517 | 0 |
-| + | 33 028 918 | 108 363 638 | 300 000 | 499 622 | 0 | 142 192 178 | 0 |
-| 14 – Immobilier | 49 259 510 | 935 753 346 | 225 117 680 | 0 | 62 506 146 | 1 272 636 682 | 39 453 969 |
-| + | 22 965 901 | 938 163 722 | 248 421 995 | 0 | 39 201 831 | 1 248 753 449 | 44 297 083 |
-| 15 – Pilotage et support du programme | 132 185 829 | 1 581 277 760 | 0 | 56 241 171 | 0 | 1 769 704 760 | 0 |
-| + | 144 029 779 | 1 588 516 344 | 0 | 56 241 171 | 0 | 1 788 787 294 | 0 |
-| 17 – Recherche | 110 605 897 | 4 205 499 530 | 0 | 521 128 | 0 | 4 316 626 555 | 0 |
-| + | 47 348 232 | 4 230 348 263 | 0 | 521 128 | 0 | 4 278 217 623 | 0 |
-| Totaux | 431 823 270 | 14 299 157 582 | 225 117 680 | 161 879 042 | 62 806 146 | 15 180 783 720 | 39 453 969 |
-| + | 438 692 629 | 14 391 182 905 | 248 721 995 | 161 879 042 | 39 201 831 | 15 279 678 402 | 44 297 083 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Formation initiale et continue du baccalauréat à la licence | LFI 2024 | 47 306 234 | 3 873 474 596 | 0 | 0 | 0 | 3 920 780 830 | 0 |
+| + | PLF 2025 | 63 256 583 | 3 893 093 257 | 0 | 0 | 0 | 3 956 349 840 | 0 |
+| 02 – Formation initiale et continue de niveau master | LFI 2024 | 27 176 327 | 2 667 469 487 | 0 | 1 708 574 | 0 | 2 696 354 388 | 0 |
+| + | PLF 2025 | 73 919 950 | 2 679 924 266 | 0 | 1 708 574 | 0 | 2 755 552 790 | 0 |
+| 03 – Formation initiale et continue de niveau doctorat | LFI 2024 | 10 152 947 | 478 262 182 | 0 | 5 863 093 | 0 | 494 278 222 | 0 |
+| + | PLF 2025 | 14 053 651 | 501 526 682 | 0 | 5 863 093 | 0 | 521 443 426 | 0 |
+| 04 – Établissements d'enseignement privés | LFI 2024 | 0 | 0 | 0 | 94 895 852 | 0 | 94 895 852 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 94 895 852 | 0 | 94 895 852 | 0 |
+| 05 – Bibliothèques et documentation | LFI 2024 | 30 357 101 | 449 333 211 | 0 | 2 149 602 | 0 | 481 839 914 | 0 |
+| + | PLF 2025 | 40 089 615 | 451 246 733 | 0 | 2 149 602 | 0 | 493 485 950 | 0 |
+| 13 – Diffusion des savoirs et musées | LFI 2024 | 24 779 425 | 108 087 470 | 0 | 499 622 | 300 000 | 133 666 517 | 0 |
+| + | PLF 2025 | 33 028 918 | 108 363 638 | 300 000 | 499 622 | 0 | 142 192 178 | 0 |
+| 14 – Immobilier | LFI 2024 | 49 259 510 | 935 753 346 | 225 117 680 | 0 | 62 506 146 | 1 272 636 682 | 39 453 969 |
+| + | PLF 2025 | 22 965 901 | 938 163 722 | 248 421 995 | 0 | 39 201 831 | 1 248 753 449 | 44 297 083 |
+| 15 – Pilotage et support du programme | LFI 2024 | 132 185 829 | 1 581 277 760 | 0 | 56 241 171 | 0 | 1 769 704 760 | 0 |
+| + | PLF 2025 | 144 029 779 | 1 588 516 344 | 0 | 56 241 171 | 0 | 1 788 787 294 | 0 |
+| 17 – Recherche | LFI 2024 | 110 605 897 | 4 205 499 530 | 0 | 521 128 | 0 | 4 316 626 555 | 0 |
+| + | PLF 2025 | 47 348 232 | 4 230 348 263 | 0 | 521 128 | 0 | 4 278 217 623 | 0 |
+| Totaux | LFI 2024 | 431 823 270 | 14 299 157 582 | 225 117 680 | 161 879 042 | 62 806 146 | 15 180 783 720 | 39 453 969 |
+| + | PLF 2025 | 438 692 629 | 14 391 182 905 | 248 721 995 | 161 879 042 | 39 201 831 | 15 279 678 402 | 44 297 083 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p064-t513 pages=64 -->
+<!-- tableau id=p064-t513 pages=64 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 431 823 270 |  | 431 823 270 |  |
-| + | 438 692 629 |  | 438 692 629 |  |
-| + | 442 890 789 |  | 442 890 789 |  |
-| + | 446 626 691 |  | 446 626 691 |  |
-| 3 - Dépenses de fonctionnement | 14 299 157 582 |  | 14 299 157 582 |  |
-| + | 14 391 182 905 |  | 14 391 182 905 |  |
-| + | 14 479 534 710 |  | 14 479 534 710 |  |
-| + | 14 547 394 613 |  | 14 547 394 613 |  |
-| 5 - Dépenses d’investissement | 370 173 000 | 10 000 000 | 225 117 680 | 39 453 969 |
-| + | 204 364 340 | 25 220 000 | 248 721 995 | 44 297 083 |
-| + | 171 968 595 |  | 277 057 570 |  |
-| + | 155 302 072 |  | 277 057 570 |  |
-| 6 - Dépenses d’intervention | 161 879 042 |  | 161 879 042 |  |
-| + | 161 879 042 |  | 161 879 042 |  |
-| + | 161 879 042 |  | 161 879 042 |  |
-| + | 161 879 042 |  | 161 879 042 |  |
-| 7 - Dépenses d’opérations financières | 14 019 826 |  | 62 806 146 |  |
-| + | 20 892 486 |  | 39 201 831 |  |
-| + | 5 853 231 |  | 10 866 256 |  |
-| + | 3 615 754 |  | 10 866 256 |  |
-| Totaux | 15 277 052 720 | 10 000 000 | 15 180 783 720 | 39 453 969 |
-| + | 15 217 011 402 | 25 220 000 | 15 279 678 402 | 44 297 083 |
-| + | 15 262 126 367 |  | 15 372 228 367 |  |
-| + | 15 314 818 172 |  | 15 443 824 172 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2024 | 431 823 270 |  | 431 823 270 |  |
+| + | PLF 2025 | 438 692 629 |  | 438 692 629 |  |
+| + | Prévision indicative 2026 | 442 890 789 |  | 442 890 789 |  |
+| + | Prévision indicative 2027 | 446 626 691 |  | 446 626 691 |  |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 14 299 157 582 |  | 14 299 157 582 |  |
+| + | PLF 2025 | 14 391 182 905 |  | 14 391 182 905 |  |
+| + | Prévision indicative 2026 | 14 479 534 710 |  | 14 479 534 710 |  |
+| + | Prévision indicative 2027 | 14 547 394 613 |  | 14 547 394 613 |  |
+| 5 - Dépenses d’investissement | LFI 2024 | 370 173 000 | 10 000 000 | 225 117 680 | 39 453 969 |
+| + | PLF 2025 | 204 364 340 | 25 220 000 | 248 721 995 | 44 297 083 |
+| + | Prévision indicative 2026 | 171 968 595 |  | 277 057 570 |  |
+| + | Prévision indicative 2027 | 155 302 072 |  | 277 057 570 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 161 879 042 |  | 161 879 042 |  |
+| + | PLF 2025 | 161 879 042 |  | 161 879 042 |  |
+| + | Prévision indicative 2026 | 161 879 042 |  | 161 879 042 |  |
+| + | Prévision indicative 2027 | 161 879 042 |  | 161 879 042 |  |
+| 7 - Dépenses d’opérations financières | LFI 2024 | 14 019 826 |  | 62 806 146 |  |
+| + | PLF 2025 | 20 892 486 |  | 39 201 831 |  |
+| + | Prévision indicative 2026 | 5 853 231 |  | 10 866 256 |  |
+| + | Prévision indicative 2027 | 3 615 754 |  | 10 866 256 |  |
+| Totaux | LFI 2024 | 15 277 052 720 | 10 000 000 | 15 180 783 720 | 39 453 969 |
+| + | PLF 2025 | 15 217 011 402 | 25 220 000 | 15 279 678 402 | 44 297 083 |
+| + | Prévision indicative 2026 | 15 262 126 367 |  | 15 372 228 367 |  |
+| + | Prévision indicative 2027 | 15 314 818 172 |  | 15 443 824 172 |  |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -2283,41 +2283,41 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p065-t157 pages=65 -->
+<!-- tableau id=p065-t157 pages=65 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 431 823 270 |  | 431 823 270 |  |
-| + | 438 692 629 |  | 438 692 629 |  |
-| 21 – Rémunérations d’activité | 249 365 446 |  | 249 365 446 |  |
-| + | 260 898 772 |  | 260 898 772 |  |
-| 22 – Cotisations et contributions sociales | 177 650 425 |  | 177 650 425 |  |
-| + | 173 056 564 |  | 173 056 564 |  |
-| 23 – Prestations sociales et allocations diverses | 4 807 399 |  | 4 807 399 |  |
-| + | 4 737 293 |  | 4 737 293 |  |
-| 3 – Dépenses de fonctionnement | 14 299 157 582 |  | 14 299 157 582 |  |
-| + | 14 391 182 905 |  | 14 391 182 905 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 10 378 237 |  | 10 378 237 |  |
-| + | 10 378 237 |  | 10 378 237 |  |
-| 32 – Subventions pour charges de service public | 14 288 779 345 |  | 14 288 779 345 |  |
-| + | 14 380 804 668 |  | 14 380 804 668 |  |
-| 5 – Dépenses d’investissement | 370 173 000 | 10 000 000 | 225 117 680 | 39 453 969 |
-| + | 204 364 340 | 25 220 000 | 248 721 995 | 44 297 083 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 24 545 000 | 10 000 000 | 37 653 880 | 39 453 969 |
-| + | 30 990 000 | 25 220 000 | 29 505 000 | 44 297 083 |
-| 53 – Subventions pour charges d'investissement | 345 628 000 |  | 187 463 800 |  |
-| + | 173 374 340 |  | 219 216 995 |  |
-| 6 – Dépenses d’intervention | 161 879 042 |  | 161 879 042 |  |
-| + | 161 879 042 |  | 161 879 042 |  |
-| 64 – Transferts aux autres collectivités | 161 879 042 |  | 161 879 042 |  |
-| + | 161 879 042 |  | 161 879 042 |  |
-| 7 – Dépenses d’opérations financières | 14 019 826 |  | 62 806 146 |  |
-| + | 20 892 486 |  | 39 201 831 |  |
-| 72 – Dotations en fonds propres | 14 019 826 |  | 62 806 146 |  |
-| + | 20 892 486 |  | 39 201 831 |  |
-| Totaux | 15 277 052 720 | 10 000 000 | 15 180 783 720 | 39 453 969 |
-| + | 15 217 011 402 | 25 220 000 | 15 279 678 402 | 44 297 083 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2024 | 431 823 270 |  | 431 823 270 |  |
+| + | PLF 2025 | 438 692 629 |  | 438 692 629 |  |
+| 21 – Rémunérations d’activité | LFI 2024 | 249 365 446 |  | 249 365 446 |  |
+| + | PLF 2025 | 260 898 772 |  | 260 898 772 |  |
+| 22 – Cotisations et contributions sociales | LFI 2024 | 177 650 425 |  | 177 650 425 |  |
+| + | PLF 2025 | 173 056 564 |  | 173 056 564 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2024 | 4 807 399 |  | 4 807 399 |  |
+| + | PLF 2025 | 4 737 293 |  | 4 737 293 |  |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 14 299 157 582 |  | 14 299 157 582 |  |
+| + | PLF 2025 | 14 391 182 905 |  | 14 391 182 905 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 10 378 237 |  | 10 378 237 |  |
+| + | PLF 2025 | 10 378 237 |  | 10 378 237 |  |
+| 32 – Subventions pour charges de service public | LFI 2024 | 14 288 779 345 |  | 14 288 779 345 |  |
+| + | PLF 2025 | 14 380 804 668 |  | 14 380 804 668 |  |
+| 5 – Dépenses d’investissement | LFI 2024 | 370 173 000 | 10 000 000 | 225 117 680 | 39 453 969 |
+| + | PLF 2025 | 204 364 340 | 25 220 000 | 248 721 995 | 44 297 083 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2024 | 24 545 000 | 10 000 000 | 37 653 880 | 39 453 969 |
+| + | PLF 2025 | 30 990 000 | 25 220 000 | 29 505 000 | 44 297 083 |
+| 53 – Subventions pour charges d'investissement | LFI 2024 | 345 628 000 |  | 187 463 800 |  |
+| + | PLF 2025 | 173 374 340 |  | 219 216 995 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 161 879 042 |  | 161 879 042 |  |
+| + | PLF 2025 | 161 879 042 |  | 161 879 042 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 161 879 042 |  | 161 879 042 |  |
+| + | PLF 2025 | 161 879 042 |  | 161 879 042 |  |
+| 7 – Dépenses d’opérations financières | LFI 2024 | 14 019 826 |  | 62 806 146 |  |
+| + | PLF 2025 | 20 892 486 |  | 39 201 831 |  |
+| 72 – Dotations en fonds propres | LFI 2024 | 14 019 826 |  | 62 806 146 |  |
+| + | PLF 2025 | 20 892 486 |  | 39 201 831 |  |
+| Totaux | LFI 2024 | 15 277 052 720 | 10 000 000 | 15 180 783 720 | 39 453 969 |
+| + | PLF 2025 | 15 217 011 402 | 25 220 000 | 15 279 678 402 | 44 297 083 |
 <!-- /tableau -->
 
 ##### TAXES AFFECTEES PLAFONNEES
@@ -4916,40 +4916,40 @@ Les cibles sont déterminées en fonction des éléments suivant :
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p139-t266 pages=139 -->
+<!-- tableau id=p139-t266 pages=139 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides directes | 38 709 641 | 0 | 2 619 925 442 | 0 | 2 658 635 083 | 400 000 |
-| + | 38 709 641 | 0 | 2 499 728 243 | 0 | 2 538 437 884 | 0 |
-| 02 – Aides indirectes | 351 491 821 | 135 038 539 | 5 963 756 | 0 | 492 494 116 | 1 000 000 |
-| + | 365 291 821 | 135 038 539 | 30 563 756 | 0 | 530 894 116 | 0 |
-| 03 – Santé des étudiants et activités associatives, culturelles et sportives | 85 266 751 | 0 | 8 647 544 | 0 | 93 914 295 | 0 |
-| + | 85 266 751 | 0 | 8 647 544 | 0 | 93 914 295 | 0 |
-| 04 – Pilotage et animation du programme | 109 481 455 | 2 881 461 | 0 | 0 | 112 362 916 | 0 |
-| + | 114 281 455 | 2 881 461 | 0 | 0 | 117 162 916 | 0 |
-| Totaux | 584 949 668 | 137 920 000 | 2 634 536 742 | 0 | 3 357 406 410 | 1 400 000 |
-| + | 603 549 668 | 137 920 000 | 2 538 939 543 | 0 | 3 280 409 211 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides directes | LFI 2024 | 38 709 641 | 0 | 2 619 925 442 | 0 | 2 658 635 083 | 400 000 |
+| + | PLF 2025 | 38 709 641 | 0 | 2 499 728 243 | 0 | 2 538 437 884 | 0 |
+| 02 – Aides indirectes | LFI 2024 | 351 491 821 | 135 038 539 | 5 963 756 | 0 | 492 494 116 | 1 000 000 |
+| + | PLF 2025 | 365 291 821 | 135 038 539 | 30 563 756 | 0 | 530 894 116 | 0 |
+| 03 – Santé des étudiants et activités associatives, culturelles et sportives | LFI 2024 | 85 266 751 | 0 | 8 647 544 | 0 | 93 914 295 | 0 |
+| + | PLF 2025 | 85 266 751 | 0 | 8 647 544 | 0 | 93 914 295 | 0 |
+| 04 – Pilotage et animation du programme | LFI 2024 | 109 481 455 | 2 881 461 | 0 | 0 | 112 362 916 | 0 |
+| + | PLF 2025 | 114 281 455 | 2 881 461 | 0 | 0 | 117 162 916 | 0 |
+| Totaux | LFI 2024 | 584 949 668 | 137 920 000 | 2 634 536 742 | 0 | 3 357 406 410 | 1 400 000 |
+| + | PLF 2025 | 603 549 668 | 137 920 000 | 2 538 939 543 | 0 | 3 280 409 211 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p139-t465 pages=139 -->
+<!-- tableau id=p139-t465 pages=139 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides directes | 38 709 641 | 0 | 2 619 925 442 | 0 | 2 658 635 083 | 400 000 |
-| + | 38 709 641 | 0 | 2 499 728 243 | 0 | 2 538 437 884 | 0 |
-| 02 – Aides indirectes | 351 491 821 | 104 271 206 | 5 963 756 | 0 | 461 726 783 | 500 000 |
-| + | 365 291 821 | 104 271 206 | 30 563 756 | 0 | 500 126 783 | 0 |
-| 03 – Santé des étudiants et activités associatives, culturelles et sportives | 85 266 751 | 0 | 8 647 544 | 0 | 93 914 295 | 0 |
-| + | 85 266 751 | 0 | 8 647 544 | 0 | 93 914 295 | 0 |
-| 04 – Pilotage et animation du programme | 109 481 455 | 2 881 461 | 0 | 0 | 112 362 916 | 0 |
-| + | 114 281 455 | 2 881 461 | 0 | 0 | 117 162 916 | 0 |
-| Totaux | 584 949 668 | 107 152 667 | 2 634 536 742 | 0 | 3 326 639 077 | 900 000 |
-| + | 603 549 668 | 107 152 667 | 2 538 939 543 | 0 | 3 249 641 878 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides directes | LFI 2024 | 38 709 641 | 0 | 2 619 925 442 | 0 | 2 658 635 083 | 400 000 |
+| + | PLF 2025 | 38 709 641 | 0 | 2 499 728 243 | 0 | 2 538 437 884 | 0 |
+| 02 – Aides indirectes | LFI 2024 | 351 491 821 | 104 271 206 | 5 963 756 | 0 | 461 726 783 | 500 000 |
+| + | PLF 2025 | 365 291 821 | 104 271 206 | 30 563 756 | 0 | 500 126 783 | 0 |
+| 03 – Santé des étudiants et activités associatives, culturelles et sportives | LFI 2024 | 85 266 751 | 0 | 8 647 544 | 0 | 93 914 295 | 0 |
+| + | PLF 2025 | 85 266 751 | 0 | 8 647 544 | 0 | 93 914 295 | 0 |
+| 04 – Pilotage et animation du programme | LFI 2024 | 109 481 455 | 2 881 461 | 0 | 0 | 112 362 916 | 0 |
+| + | PLF 2025 | 114 281 455 | 2 881 461 | 0 | 0 | 117 162 916 | 0 |
+| Totaux | LFI 2024 | 584 949 668 | 107 152 667 | 2 634 536 742 | 0 | 3 326 639 077 | 900 000 |
+| + | PLF 2025 | 603 549 668 | 107 152 667 | 2 538 939 543 | 0 | 3 249 641 878 | 0 |
 <!-- /tableau -->
 
 <!-- p. 140 -->
@@ -4957,65 +4957,61 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p140-t152 pages=140 -->
+<!-- tableau id=p140-t152 pages=140 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 584 949 668 |  | 584 949 668 |  |
-| + | 603 549 668 |  | 603 549 668 |  |
-| + | 562 370 643 |  | 562 370 643 |  |
-| + | 560 150 397 |  | 560 150 397 |  |
-| 5 - Dépenses d’investissement | 137 920 000 | 1 000 000 | 107 152 667 | 500 000 |
-| + | 137 920 000 |  | 107 152 667 |  |
-| + | 132 783 625 |  | 102 016 292 |  |
-| + | 132 285 538 |  | 101 518 205 |  |
-| 6 - Dépenses d’intervention | 2 634 536 742 |  | 2 634 536 742 |  |
-| + | 2 538 939 543 |  | 2 538 939 543 |  |
-| + | 2 534 691 218 |  | 2 534 691 218 |  |
-| + | 2 524 779 551 |  | 2 524 779 551 |  |
-| 7 - Dépenses d’opérations financières |  | 400 000 |  | 400 000 |
-| Totaux | 3 357 406 410 | 1 400 000 | 3 326 639 077 | 900 000 |
-| + | 3 280 409 211 |  | 3 249 641 878 |  |
-| + | 3 229 845 486 |  | 3 199 078 153 |  |
-| + | 3 217 215 486 |  | 3 186 448 153 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 584 949 668 |  | 584 949 668 |  |
+| + | PLF 2025 | 603 549 668 |  | 603 549 668 |  |
+| + | Prévision indicative 2026 | 562 370 643 |  | 562 370 643 |  |
+| + | Prévision indicative 2027 | 560 150 397 |  | 560 150 397 |  |
+| 5 - Dépenses d’investissement | LFI 2024 | 137 920 000 | 1 000 000 | 107 152 667 | 500 000 |
+| + | PLF 2025 | 137 920 000 |  | 107 152 667 |  |
+| + | Prévision indicative 2026 | 132 783 625 |  | 102 016 292 |  |
+| + | Prévision indicative 2027 | 132 285 538 |  | 101 518 205 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 2 634 536 742 |  | 2 634 536 742 |  |
+| + | PLF 2025 | 2 538 939 543 |  | 2 538 939 543 |  |
+| + | Prévision indicative 2026 | 2 534 691 218 |  | 2 534 691 218 |  |
+| + | Prévision indicative 2027 | 2 524 779 551 |  | 2 524 779 551 |  |
+| 7 - Dépenses d’opérations financières |  |  | 400 000 |  | 400 000 |
+| Totaux | LFI 2024 | 3 357 406 410 | 1 400 000 | 3 326 639 077 | 900 000 |
+| + | PLF 2025 | 3 280 409 211 |  | 3 249 641 878 |  |
+| + | Prévision indicative 2026 | 3 229 845 486 |  | 3 199 078 153 |  |
+| + | Prévision indicative 2027 | 3 217 215 486 |  | 3 186 448 153 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p140-t541 pages=140-141 -->
+<!-- tableau id=p140-t541 pages=140-141 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 584 949 668 |  | 584 949 668 |  |
-| + | 603 549 668 |  | 603 549 668 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 3 385 000 |  | 3 385 000 |  |
-| + | 3 385 000 |  | 3 385 000 |  |
-| 32 – Subventions pour charges de service public | 581 564 668 |  | 581 564 668 |  |
-| + | 600 164 668 |  | 600 164 668 |  |
-| 5 – Dépenses d’investissement | 137 920 000 | 1 000 000 | 107 152 667 | 500 000 |
-| + | 137 920 000 |  | 107 152 667 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 17 700 000 | 1 000 000 | 17 432 500 | 500 000 |
-| + | 17 700 000 |  | 17 432 500 |  |
-| 53 – Subventions pour charges d'investissement | 120 220 000 |  | 89 720 167 |  |
-| + | 120 220 000 |  | 89 720 167 |  |
-| 6 – Dépenses d’intervention | 2 634 536 742 |  | 2 634 536 742 |  |
-| + | 2 538 939 543 |  | 2 538 939 543 |  |
-| 61 – Transferts aux ménages | 2 615 766 200 |  | 2 615 766 200 |  |
-| + | 2 495 569 001 |  | 2 495 569 001 |  |
-| 62 – Transferts aux entreprises | 4 159 242 |  | 4 159 242 |  |
-| + | 4 159 242 |  | 4 159 242 |  |
-| 64 – Transferts aux autres collectivités | 14 611 300 |  | 14 611 300 |  |
-| + | 39 211 300 |  | 39 211 300 |  |
-| 7 – Dépenses d’opérations financières |  | 400 000 |  | 400 000 |
-| 71 – Prêts et avances |  | 400 000 |  | 400 000 |
-| Totaux | 3 357 406 410 | 1 400 000 | 3 326 639 077 | 900 000 |
-| + | 3 280 409 211 |  | 3 249 641 878 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 584 949 668 |  | 584 949 668 |  |
+| + | PLF 2025 | 603 549 668 |  | 603 549 668 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 3 385 000 |  | 3 385 000 |  |
+| + | PLF 2025 | 3 385 000 |  | 3 385 000 |  |
+| 32 – Subventions pour charges de service public | LFI 2024 | 581 564 668 |  | 581 564 668 |  |
+| + | PLF 2025 | 600 164 668 |  | 600 164 668 |  |
+| 5 – Dépenses d’investissement | LFI 2024 | 137 920 000 | 1 000 000 | 107 152 667 | 500 000 |
+| + | PLF 2025 | 137 920 000 |  | 107 152 667 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2024 | 17 700 000 | 1 000 000 | 17 432 500 | 500 000 |
+| + | PLF 2025 | 17 700 000 |  | 17 432 500 |  |
+| 53 – Subventions pour charges d'investissement | LFI 2024 | 120 220 000 |  | 89 720 167 |  |
+| + | PLF 2025 | 120 220 000 |  | 89 720 167 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 2 634 536 742 |  | 2 634 536 742 |  |
+| + | PLF 2025 | 2 538 939 543 |  | 2 538 939 543 |  |
+| 61 – Transferts aux ménages | LFI 2024 | 2 615 766 200 |  | 2 615 766 200 |  |
+| + | PLF 2025 | 2 495 569 001 |  | 2 495 569 001 |  |
+| 62 – Transferts aux entreprises | LFI 2024 | 4 159 242 |  | 4 159 242 |  |
+| + | PLF 2025 | 4 159 242 |  | 4 159 242 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 14 611 300 |  | 14 611 300 |  |
+| + | PLF 2025 | 39 211 300 |  | 39 211 300 |  |
+| 7 – Dépenses d’opérations financières | PLF 2025 |  | 400 000 |  | 400 000 |
+| 71 – Prêts et avances | PLF 2025 |  | 400 000 |  | 400 000 |
+| Totaux | LFI 2024 | 3 357 406 410 | 1 400 000 | 3 326 639 077 | 900 000 |
+| + | PLF 2025 | 3 280 409 211 |  | 3 249 641 878 |  |
 <!-- /tableau -->
 
 <!-- p. 141 -->
@@ -6428,80 +6424,80 @@ Les mesures mises en place face à la crise sanitaire et le lancement d’initia
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p183-t266 pages=183 -->
+<!-- tableau id=p183-t266 pages=183 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et animation | 212 813 395 | 56 172 903 | 194 689 207 | 0 | 463 675 505 | 0 |
-| + | 136 337 322 | 60 895 701 | 135 655 289 | 0 | 332 888 312 | 0 |
-| 02 – Agence nationale de la recherche | 40 000 000 | 0 | 1 309 700 000 | 0 | 1 349 700 000 | 0 |
-| + | 40 000 000 | 0 | 1 429 700 000 | 0 | 1 469 700 000 | 0 |
-| 11 – Recherches interdisciplinaires et transversales | 82 765 740 | 0 | 0 | 0 | 82 765 740 | 0 |
-| + | 83 838 180 | 0 | 0 | 0 | 83 838 180 | 0 |
-| 12 – Diffusion, valorisation et transfert des connaissances et des | 171 520 900 | 0 | 0 | 0 | 171 520 900 | 0 |
-| + | 175 295 920 | 0 | 0 | 0 | 175 295 920 | 0 |
-| technologies |  |  |  |  |  |  |
-| 13 – Grandes infrastructures de recherche | 241 780 000 | 120 000 000 | 15 925 000 | 0 | 377 705 000 | 0 |
-| + | 241 780 000 | 120 000 000 | 15 925 000 | 0 | 377 705 000 | 0 |
-| 14 – Moyens généraux et d'appui à la recherche | 1 140 064 180 | 0 | 0 | 0 | 1 140 064 180 | 0 |
-| + | 1 152 840 920 | 0 | 0 | 0 | 1 152 840 920 | 0 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie | 1 253 622 000 | 0 | 111 093 106 | 0 | 1 364 715 106 | 0 |
-| + | 1 254 055 900 | 0 | 113 920 127 | 0 | 1 367 976 027 | 0 |
-| et de la santé |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et | 1 102 940 400 | 0 | 626 000 | 0 | 1 103 566 400 | 0 |
-| + | 1 122 648 520 | 0 | 626 000 | 0 | 1 123 274 520 | 0 |
-| techniques de l'information |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | 420 550 400 | 0 | 479 006 926 | 0 | 899 557 326 | 0 |
-| + | 425 696 720 | 0 | 471 782 039 | 0 | 897 478 759 | 0 |
-| l'énergie |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | 1 169 058 160 | 0 | 69 389 968 | 0 | 1 238 448 128 | 0 |
-| + | 1 190 405 840 | 0 | 73 787 834 | 0 | 1 264 193 674 | 0 |
-| l'environnement |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines | 449 760 220 | 0 | 1 221 000 | 0 | 450 981 220 | 0 |
-| + | 454 693 000 | 0 | 1 221 000 | 0 | 455 914 000 | 0 |
-| et sciences sociales |  |  |  |  |  |  |
-| Totaux | 6 284 875 395 | 176 172 903 | 2 181 651 207 | 0 | 8 642 699 505 | 0 |
-| + | 6 277 592 322 | 180 895 701 | 2 242 617 289 | 0 | 8 701 105 312 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et animation | LFI 2024 | 212 813 395 | 56 172 903 | 194 689 207 | 0 | 463 675 505 | 0 |
+| + | PLF 2025 | 136 337 322 | 60 895 701 | 135 655 289 | 0 | 332 888 312 | 0 |
+| 02 – Agence nationale de la recherche | LFI 2024 | 40 000 000 | 0 | 1 309 700 000 | 0 | 1 349 700 000 | 0 |
+| + | PLF 2025 | 40 000 000 | 0 | 1 429 700 000 | 0 | 1 469 700 000 | 0 |
+| 11 – Recherches interdisciplinaires et transversales | LFI 2024 | 82 765 740 | 0 | 0 | 0 | 82 765 740 | 0 |
+| + | PLF 2025 | 83 838 180 | 0 | 0 | 0 | 83 838 180 | 0 |
+| 12 – Diffusion, valorisation et transfert des connaissances et des | LFI 2024 | 171 520 900 | 0 | 0 | 0 | 171 520 900 | 0 |
+| + | PLF 2025 | 175 295 920 | 0 | 0 | 0 | 175 295 920 | 0 |
+| + technologies |  |  |  |  |  |  |  |
+| 13 – Grandes infrastructures de recherche | LFI 2024 | 241 780 000 | 120 000 000 | 15 925 000 | 0 | 377 705 000 | 0 |
+| + | PLF 2025 | 241 780 000 | 120 000 000 | 15 925 000 | 0 | 377 705 000 | 0 |
+| 14 – Moyens généraux et d'appui à la recherche | LFI 2024 | 1 140 064 180 | 0 | 0 | 0 | 1 140 064 180 | 0 |
+| + | PLF 2025 | 1 152 840 920 | 0 | 0 | 0 | 1 152 840 920 | 0 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie | LFI 2024 | 1 253 622 000 | 0 | 111 093 106 | 0 | 1 364 715 106 | 0 |
+| + | PLF 2025 | 1 254 055 900 | 0 | 113 920 127 | 0 | 1 367 976 027 | 0 |
+| + et de la santé |  |  |  |  |  |  |  |
+| 16 – Recherches scientifiques et technologiques en sciences et | LFI 2024 | 1 102 940 400 | 0 | 626 000 | 0 | 1 103 566 400 | 0 |
+| + | PLF 2025 | 1 122 648 520 | 0 | 626 000 | 0 | 1 123 274 520 | 0 |
+| + techniques de l'information |  |  |  |  |  |  |  |
+| 17 – Recherches scientifiques et technologiques dans le domaine de | LFI 2024 | 420 550 400 | 0 | 479 006 926 | 0 | 899 557 326 | 0 |
+| + | PLF 2025 | 425 696 720 | 0 | 471 782 039 | 0 | 897 478 759 | 0 |
+| + l'énergie |  |  |  |  |  |  |  |
+| 18 – Recherches scientifiques et technologiques dans le domaine de | LFI 2024 | 1 169 058 160 | 0 | 69 389 968 | 0 | 1 238 448 128 | 0 |
+| + | PLF 2025 | 1 190 405 840 | 0 | 73 787 834 | 0 | 1 264 193 674 | 0 |
+| + l'environnement |  |  |  |  |  |  |  |
+| 19 – Recherches scientifiques et technologiques en sciences humaines | LFI 2024 | 449 760 220 | 0 | 1 221 000 | 0 | 450 981 220 | 0 |
+| + | PLF 2025 | 454 693 000 | 0 | 1 221 000 | 0 | 455 914 000 | 0 |
+| + et sciences sociales |  |  |  |  |  |  |  |
+| Totaux | LFI 2024 | 6 284 875 395 | 176 172 903 | 2 181 651 207 | 0 | 8 642 699 505 | 0 |
+| + | PLF 2025 | 6 277 592 322 | 180 895 701 | 2 242 617 289 | 0 | 8 701 105 312 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p183-t666 pages=183-184 -->
+<!-- tableau id=p183-t666 pages=183-184 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et animation | 208 142 475 | 39 755 881 | 98 179 278 | 0 | 346 077 634 | 0 |
-| + | 135 757 319 | 44 140 518 | 135 392 604 | 0 | 315 290 441 | 0 |
-| 02 – Agence nationale de la recherche | 40 000 000 | 0 | 1 046 000 000 | 0 | 1 086 000 000 | 0 |
-| + | 40 000 000 | 0 | 1 046 000 000 | 0 | 1 086 000 000 | 0 |
-| 11 – Recherches interdisciplinaires et transversales | 82 765 740 | 0 | 0 | 0 | 82 765 740 | 0 |
-| + | 83 838 180 | 0 | 0 | 0 | 83 838 180 | 0 |
-| 12 – Diffusion, valorisation et transfert des connaissances et des | 171 520 900 | 0 | 0 | 0 | 171 520 900 | 0 |
-| + | 175 295 920 | 0 | 0 | 0 | 175 295 920 | 0 |
-| technologies |  |  |  |  |  |  |
-| 13 – Grandes infrastructures de recherche | 241 780 000 | 40 000 000 | 15 925 000 | 20 000 000 | 317 705 000 | 0 |
-| + | 241 780 000 | 80 000 000 | 15 925 000 | 0 | 337 705 000 | 0 |
-| 14 – Moyens généraux et d'appui à la recherche | 1 140 064 180 | 0 | 0 | 0 | 1 140 064 180 | 0 |
-| + | 1 152 840 920 | 0 | 0 | 0 | 1 152 840 920 | 0 |
-| 15 – Recherches scientifiques et technologiques en sciences de la vie | 1 253 622 000 | 0 | 111 093 106 | 0 | 1 364 715 106 | 0 |
-| + | 1 254 055 900 | 0 | 113 920 127 | 0 | 1 367 976 027 | 0 |
-| et de la santé |  |  |  |  |  |  |
-| 16 – Recherches scientifiques et technologiques en sciences et | 1 102 940 400 | 0 | 626 000 | 0 | 1 103 566 400 | 0 |
-| + | 1 122 648 520 | 0 | 626 000 | 0 | 1 123 274 520 | 0 |
-| techniques de l'information |  |  |  |  |  |  |
-| 17 – Recherches scientifiques et technologiques dans le domaine de | 420 550 400 | 0 | 479 006 926 | 0 | 899 557 326 | 0 |
-| + | 425 696 720 | 0 | 471 782 039 | 0 | 897 478 759 | 0 |
-| l'énergie |  |  |  |  |  |  |
-| 18 – Recherches scientifiques et technologiques dans le domaine de | 1 169 058 160 | 0 | 69 389 968 | 0 | 1 238 448 128 | 0 |
-| + | 1 190 405 840 | 0 | 73 787 834 | 0 | 1 264 193 674 | 0 |
-| l'environnement |  |  |  |  |  |  |
-| 19 – Recherches scientifiques et technologiques en sciences humaines | 449 760 220 | 0 | 1 221 000 | 0 | 450 981 220 | 0 |
-| + | 454 693 000 | 0 | 1 221 000 | 0 | 455 914 000 | 0 |
-| et sciences sociales |  |  |  |  |  |  |
-| Totaux | 6 280 204 475 | 79 755 881 | 1 821 441 278 | 20 000 000 | 8 201 401 634 | 0 |
-| + | 6 277 012 319 | 124 140 518 | 1 858 654 604 | 0 | 8 259 807 441 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et animation | LFI 2024 | 208 142 475 | 39 755 881 | 98 179 278 | 0 | 346 077 634 | 0 |
+| + | PLF 2025 | 135 757 319 | 44 140 518 | 135 392 604 | 0 | 315 290 441 | 0 |
+| 02 – Agence nationale de la recherche | LFI 2024 | 40 000 000 | 0 | 1 046 000 000 | 0 | 1 086 000 000 | 0 |
+| + | PLF 2025 | 40 000 000 | 0 | 1 046 000 000 | 0 | 1 086 000 000 | 0 |
+| 11 – Recherches interdisciplinaires et transversales | LFI 2024 | 82 765 740 | 0 | 0 | 0 | 82 765 740 | 0 |
+| + | PLF 2025 | 83 838 180 | 0 | 0 | 0 | 83 838 180 | 0 |
+| 12 – Diffusion, valorisation et transfert des connaissances et des | LFI 2024 | 171 520 900 | 0 | 0 | 0 | 171 520 900 | 0 |
+| + | PLF 2025 | 175 295 920 | 0 | 0 | 0 | 175 295 920 | 0 |
+| + technologies |  |  |  |  |  |  |  |
+| 13 – Grandes infrastructures de recherche | LFI 2024 | 241 780 000 | 40 000 000 | 15 925 000 | 20 000 000 | 317 705 000 | 0 |
+| + | PLF 2025 | 241 780 000 | 80 000 000 | 15 925 000 | 0 | 337 705 000 | 0 |
+| 14 – Moyens généraux et d'appui à la recherche | LFI 2024 | 1 140 064 180 | 0 | 0 | 0 | 1 140 064 180 | 0 |
+| + | PLF 2025 | 1 152 840 920 | 0 | 0 | 0 | 1 152 840 920 | 0 |
+| 15 – Recherches scientifiques et technologiques en sciences de la vie | LFI 2024 | 1 253 622 000 | 0 | 111 093 106 | 0 | 1 364 715 106 | 0 |
+| + | PLF 2025 | 1 254 055 900 | 0 | 113 920 127 | 0 | 1 367 976 027 | 0 |
+| + et de la santé |  |  |  |  |  |  |  |
+| 16 – Recherches scientifiques et technologiques en sciences et | LFI 2024 | 1 102 940 400 | 0 | 626 000 | 0 | 1 103 566 400 | 0 |
+| + | PLF 2025 | 1 122 648 520 | 0 | 626 000 | 0 | 1 123 274 520 | 0 |
+| + techniques de l'information |  |  |  |  |  |  |  |
+| 17 – Recherches scientifiques et technologiques dans le domaine de | LFI 2024 | 420 550 400 | 0 | 479 006 926 | 0 | 899 557 326 | 0 |
+| + | PLF 2025 | 425 696 720 | 0 | 471 782 039 | 0 | 897 478 759 | 0 |
+| + l'énergie |  |  |  |  |  |  |  |
+| 18 – Recherches scientifiques et technologiques dans le domaine de | LFI 2024 | 1 169 058 160 | 0 | 69 389 968 | 0 | 1 238 448 128 | 0 |
+| + | PLF 2025 | 1 190 405 840 | 0 | 73 787 834 | 0 | 1 264 193 674 | 0 |
+| + l'environnement |  |  |  |  |  |  |  |
+| 19 – Recherches scientifiques et technologiques en sciences humaines | LFI 2024 | 449 760 220 | 0 | 1 221 000 | 0 | 450 981 220 | 0 |
+| + | PLF 2025 | 454 693 000 | 0 | 1 221 000 | 0 | 455 914 000 | 0 |
+| + et sciences sociales |  |  |  |  |  |  |  |
+| Totaux | LFI 2024 | 6 280 204 475 | 79 755 881 | 1 821 441 278 | 20 000 000 | 8 201 401 634 | 0 |
+| + | PLF 2025 | 6 277 012 319 | 124 140 518 | 1 858 654 604 | 0 | 8 259 807 441 | 0 |
 <!-- /tableau -->
 
 <!-- p. 184 -->
@@ -6509,32 +6505,28 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p184-t487 pages=184 -->
+<!-- tableau id=p184-t487 pages=184 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 6 284 875 395 |  | 6 280 204 475 |  |
-| + | 6 277 592 322 |  | 6 277 012 319 |  |
-| + | 6 353 163 551 |  | 6 353 434 995 |  |
-| + | 6 425 158 684 |  | 6 442 475 444 |  |
-| 5 - Dépenses d’investissement | 176 172 903 |  | 79 755 881 |  |
-| + | 180 895 701 |  | 124 140 518 |  |
-| + | 198 305 658 |  | 139 811 447 |  |
-| + | 196 758 059 |  | 154 227 033 |  |
-| 6 - Dépenses d’intervention | 2 181 651 207 |  | 1 821 441 278 |  |
-| + | 2 242 617 289 |  | 1 858 654 604 |  |
-| + | 2 339 602 200 |  | 1 956 527 096 |  |
-| + | 2 441 154 666 |  | 2 025 071 061 |  |
-| 7 - Dépenses d’opérations financières |  |  | 20 000 000 |  |
-| Totaux | 8 642 699 505 |  | 8 201 401 634 |  |
-| + | 8 701 105 312 |  | 8 259 807 441 |  |
-| + | 8 891 071 409 |  | 8 449 773 538 |  |
-| + | 9 063 071 409 |  | 8 621 773 538 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 6 284 875 395 |  | 6 280 204 475 |  |
+| + | PLF 2025 | 6 277 592 322 |  | 6 277 012 319 |  |
+| + | Prévision indicative 2026 | 6 353 163 551 |  | 6 353 434 995 |  |
+| + | Prévision indicative 2027 | 6 425 158 684 |  | 6 442 475 444 |  |
+| 5 - Dépenses d’investissement | LFI 2024 | 176 172 903 |  | 79 755 881 |  |
+| + | PLF 2025 | 180 895 701 |  | 124 140 518 |  |
+| + | Prévision indicative 2026 | 198 305 658 |  | 139 811 447 |  |
+| + | Prévision indicative 2027 | 196 758 059 |  | 154 227 033 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 2 181 651 207 |  | 1 821 441 278 |  |
+| + | PLF 2025 | 2 242 617 289 |  | 1 858 654 604 |  |
+| + | Prévision indicative 2026 | 2 339 602 200 |  | 1 956 527 096 |  |
+| + | Prévision indicative 2027 | 2 441 154 666 |  | 2 025 071 061 |  |
+| 7 - Dépenses d’opérations financières |  |  |  | 20 000 000 |  |
+| Totaux | LFI 2024 | 8 642 699 505 |  | 8 201 401 634 |  |
+| + | PLF 2025 | 8 701 105 312 |  | 8 259 807 441 |  |
+| + | Prévision indicative 2026 | 8 891 071 409 |  | 8 449 773 538 |  |
+| + | Prévision indicative 2027 | 9 063 071 409 |  | 8 621 773 538 |  |
 <!-- /tableau -->
 
 <!-- p. 185 -->
@@ -6542,37 +6534,37 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p185-t152 pages=185 -->
+<!-- tableau id=p185-t152 pages=185 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 6 284 875 395 |  | 6 280 204 475 |  |
-| + | 6 277 592 322 |  | 6 277 012 319 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 28 715 053 |  | 24 044 133 |  |
-| + | 36 040 330 |  | 35 460 327 |  |
-| 32 – Subventions pour charges de service public | 6 256 160 342 |  | 6 256 160 342 |  |
-| + | 6 241 551 992 |  | 6 241 551 992 |  |
-| 5 – Dépenses d’investissement | 176 172 903 |  | 79 755 881 |  |
-| + | 180 895 701 |  | 124 140 518 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 25 850 649 |  | 9 242 865 |  |
-| 53 – Subventions pour charges d'investissement | 176 172 903 |  | 79 755 881 |  |
-| + | 155 045 052 |  | 114 897 653 |  |
-| 6 – Dépenses d’intervention | 2 181 651 207 |  | 1 821 441 278 |  |
-| + | 2 242 617 289 |  | 1 858 654 604 |  |
-| 61 – Transferts aux ménages | 697 028 |  | 525 623 |  |
-| + | 650 060 |  | 647 326 |  |
-| 62 – Transferts aux entreprises | 116 511 026 |  | 44 109 352 |  |
-| + | 89 125 000 |  | 89 125 000 |  |
-| 63 – Transferts aux collectivités territoriales | 1 785 662 |  | 1 299 140 |  |
-| + | 1 265 727 |  | 1 260 404 |  |
-| 64 – Transferts aux autres collectivités | 2 062 657 491 |  | 1 775 507 163 |  |
-| + | 2 151 576 502 |  | 1 767 621 874 |  |
-| 7 – Dépenses d’opérations financières |  |  | 20 000 000 |  |
-| 72 – Dotations en fonds propres |  |  | 17 619 355 |  |
-| 73 – Dépenses de participations financières |  |  | 2 380 645 |  |
-| Totaux | 8 642 699 505 |  | 8 201 401 634 |  |
-| + | 8 701 105 312 |  | 8 259 807 441 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 6 284 875 395 |  | 6 280 204 475 |  |
+| + | PLF 2025 | 6 277 592 322 |  | 6 277 012 319 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 28 715 053 |  | 24 044 133 |  |
+| + | PLF 2025 | 36 040 330 |  | 35 460 327 |  |
+| 32 – Subventions pour charges de service public | LFI 2024 | 6 256 160 342 |  | 6 256 160 342 |  |
+| + | PLF 2025 | 6 241 551 992 |  | 6 241 551 992 |  |
+| 5 – Dépenses d’investissement | LFI 2024 | 176 172 903 |  | 79 755 881 |  |
+| + | PLF 2025 | 180 895 701 |  | 124 140 518 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | PLF 2025 | 25 850 649 |  | 9 242 865 |  |
+| 53 – Subventions pour charges d'investissement | LFI 2024 | 176 172 903 |  | 79 755 881 |  |
+| + | PLF 2025 | 155 045 052 |  | 114 897 653 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 2 181 651 207 |  | 1 821 441 278 |  |
+| + | PLF 2025 | 2 242 617 289 |  | 1 858 654 604 |  |
+| 61 – Transferts aux ménages | LFI 2024 | 697 028 |  | 525 623 |  |
+| + | PLF 2025 | 650 060 |  | 647 326 |  |
+| 62 – Transferts aux entreprises | LFI 2024 | 116 511 026 |  | 44 109 352 |  |
+| + | PLF 2025 | 89 125 000 |  | 89 125 000 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2024 | 1 785 662 |  | 1 299 140 |  |
+| + | PLF 2025 | 1 265 727 |  | 1 260 404 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 2 062 657 491 |  | 1 775 507 163 |  |
+| + | PLF 2025 | 2 151 576 502 |  | 1 767 621 874 |  |
+| 7 – Dépenses d’opérations financières | PLF 2025 |  |  | 20 000 000 |  |
+| 72 – Dotations en fonds propres | PLF 2025 |  |  | 17 619 355 |  |
+| 73 – Dépenses de participations financières | PLF 2025 |  |  | 2 380 645 |  |
+| Totaux | LFI 2024 | 8 642 699 505 |  | 8 201 401 634 |  |
+| + | PLF 2025 | 8 701 105 312 |  | 8 259 807 441 |  |
 <!-- /tableau -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
@@ -9563,54 +9555,54 @@ Le volet spatial de France 2030, actuellement en place, permet de fournir aussi 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p284-t266 pages=284 -->
+<!-- tableau id=p284-t266 pages=284 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la technologie spatiale au service de la science | 52 662 953 | 17 785 209 | 216 889 333 | 287 337 495 | 0 |
-| + | 52 643 413 | 9 824 762 | 224 597 399 | 287 065 574 | 0 |
-| 02 – Développement de la technologie spatiale au service de l'observation de la terre | 115 304 150 | 35 570 417 | 211 661 799 | 362 536 366 | 0 |
-| + | 129 967 883 | 26 905 119 | 184 609 247 | 341 482 249 | 0 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la | 37 834 174 | 0 | 75 319 168 | 113 153 342 | 0 |
-| + | 22 897 744 | 0 | 95 788 853 | 118 686 597 | 0 |
-| communication |  |  |  |  |  |
-| 04 – Maîtrise de l'accès à l'espace | 134 636 997 | 0 | 481 253 212 | 615 890 209 | 0 |
-| + | 180 185 989 | 0 | 475 935 887 | 656 121 876 | 0 |
-| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | 234 696 608 | 0 | 38 726 428 | 273 423 036 | 0 |
-| + | 250 876 534 | 0 | 39 432 299 | 290 308 833 | 0 |
-| 06 – Moyens généraux et d'appui à la recherche | 117 798 711 | 23 470 329 | 42 993 803 | 184 262 843 | 0 |
-| + | 76 753 810 | 46 956 336 | 33 728 016 | 157 438 162 | 0 |
-| 07 – Développement des satellites de météorologie | 0 | 0 | 63 576 250 | 63 576 250 | 0 |
-| + | 0 | 0 | 64 576 250 | 64 576 250 | 0 |
-| Totaux | 692 933 593 | 76 825 955 | 1 130 419 993 | 1 900 179 541 | 0 |
-| + | 713 325 373 | 83 686 217 | 1 118 667 951 | 1 915 679 541 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la technologie spatiale au service de la science | LFI 2024 | 52 662 953 | 17 785 209 | 216 889 333 | 287 337 495 | 0 |
+| + | PLF 2025 | 52 643 413 | 9 824 762 | 224 597 399 | 287 065 574 | 0 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2024 | 115 304 150 | 35 570 417 | 211 661 799 | 362 536 366 | 0 |
+| + | PLF 2025 | 129 967 883 | 26 905 119 | 184 609 247 | 341 482 249 | 0 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la | LFI 2024 | 37 834 174 | 0 | 75 319 168 | 113 153 342 | 0 |
+| + | PLF 2025 | 22 897 744 | 0 | 95 788 853 | 118 686 597 | 0 |
+| + communication |  |  |  |  |  |  |
+| 04 – Maîtrise de l'accès à l'espace | LFI 2024 | 134 636 997 | 0 | 481 253 212 | 615 890 209 | 0 |
+| + | PLF 2025 | 180 185 989 | 0 | 475 935 887 | 656 121 876 | 0 |
+| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2024 | 234 696 608 | 0 | 38 726 428 | 273 423 036 | 0 |
+| + | PLF 2025 | 250 876 534 | 0 | 39 432 299 | 290 308 833 | 0 |
+| 06 – Moyens généraux et d'appui à la recherche | LFI 2024 | 117 798 711 | 23 470 329 | 42 993 803 | 184 262 843 | 0 |
+| + | PLF 2025 | 76 753 810 | 46 956 336 | 33 728 016 | 157 438 162 | 0 |
+| 07 – Développement des satellites de météorologie | LFI 2024 | 0 | 0 | 63 576 250 | 63 576 250 | 0 |
+| + | PLF 2025 | 0 | 0 | 64 576 250 | 64 576 250 | 0 |
+| Totaux | LFI 2024 | 692 933 593 | 76 825 955 | 1 130 419 993 | 1 900 179 541 | 0 |
+| + | PLF 2025 | 713 325 373 | 83 686 217 | 1 118 667 951 | 1 915 679 541 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p284-t536 pages=284 -->
+<!-- tableau id=p284-t536 pages=284 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la technologie spatiale au service de la science | 52 662 953 | 17 785 209 | 216 889 333 | 287 337 495 | 0 |
-| + | 52 643 413 | 9 824 762 | 224 597 399 | 287 065 574 | 0 |
-| 02 – Développement de la technologie spatiale au service de l'observation de la terre | 115 304 150 | 35 570 417 | 211 661 799 | 362 536 366 | 0 |
-| + | 129 967 883 | 26 905 119 | 184 609 247 | 341 482 249 | 0 |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la | 37 834 174 | 0 | 75 319 168 | 113 153 342 | 0 |
-| + | 22 897 744 | 0 | 95 788 853 | 118 686 597 | 0 |
-| communication |  |  |  |  |  |
-| 04 – Maîtrise de l'accès à l'espace | 134 636 997 | 0 | 481 253 212 | 615 890 209 | 0 |
-| + | 180 185 989 | 0 | 475 935 887 | 656 121 876 | 0 |
-| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | 234 696 608 | 0 | 38 726 428 | 273 423 036 | 0 |
-| + | 250 876 534 | 0 | 39 432 299 | 290 308 833 | 0 |
-| 06 – Moyens généraux et d'appui à la recherche | 117 798 711 | 23 470 329 | 42 993 803 | 184 262 843 | 0 |
-| + | 76 753 810 | 46 956 336 | 33 728 016 | 157 438 162 | 0 |
-| 07 – Développement des satellites de météorologie | 0 | 0 | 63 576 250 | 63 576 250 | 0 |
-| + | 0 | 0 | 64 576 250 | 64 576 250 | 0 |
-| Totaux | 692 933 593 | 76 825 955 | 1 130 419 993 | 1 900 179 541 | 0 |
-| + | 713 325 373 | 83 686 217 | 1 118 667 951 | 1 915 679 541 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la technologie spatiale au service de la science | LFI 2024 | 52 662 953 | 17 785 209 | 216 889 333 | 287 337 495 | 0 |
+| + | PLF 2025 | 52 643 413 | 9 824 762 | 224 597 399 | 287 065 574 | 0 |
+| 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2024 | 115 304 150 | 35 570 417 | 211 661 799 | 362 536 366 | 0 |
+| + | PLF 2025 | 129 967 883 | 26 905 119 | 184 609 247 | 341 482 249 | 0 |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la | LFI 2024 | 37 834 174 | 0 | 75 319 168 | 113 153 342 | 0 |
+| + | PLF 2025 | 22 897 744 | 0 | 95 788 853 | 118 686 597 | 0 |
+| + communication |  |  |  |  |  |  |
+| 04 – Maîtrise de l'accès à l'espace | LFI 2024 | 134 636 997 | 0 | 481 253 212 | 615 890 209 | 0 |
+| + | PLF 2025 | 180 185 989 | 0 | 475 935 887 | 656 121 876 | 0 |
+| 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2024 | 234 696 608 | 0 | 38 726 428 | 273 423 036 | 0 |
+| + | PLF 2025 | 250 876 534 | 0 | 39 432 299 | 290 308 833 | 0 |
+| 06 – Moyens généraux et d'appui à la recherche | LFI 2024 | 117 798 711 | 23 470 329 | 42 993 803 | 184 262 843 | 0 |
+| + | PLF 2025 | 76 753 810 | 46 956 336 | 33 728 016 | 157 438 162 | 0 |
+| 07 – Développement des satellites de météorologie | LFI 2024 | 0 | 0 | 63 576 250 | 63 576 250 | 0 |
+| + | PLF 2025 | 0 | 0 | 64 576 250 | 64 576 250 | 0 |
+| Totaux | LFI 2024 | 692 933 593 | 76 825 955 | 1 130 419 993 | 1 900 179 541 | 0 |
+| + | PLF 2025 | 713 325 373 | 83 686 217 | 1 118 667 951 | 1 915 679 541 | 0 |
 <!-- /tableau -->
 
 <!-- p. 285 -->
@@ -9618,54 +9610,50 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p285-t157 pages=285 -->
+<!-- tableau id=p285-t157 pages=285 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 692 933 593 |  | 692 933 593 |  |
-| + | 713 325 373 |  | 713 325 373 |  |
-| + | 719 096 977 |  | 719 096 977 |  |
-| + | 725 054 762 |  | 725 054 762 |  |
-| 5 - Dépenses d’investissement | 76 825 955 |  | 76 825 955 |  |
-| + | 83 686 217 |  | 83 686 217 |  |
-| + | 84 363 333 |  | 84 363 333 |  |
-| + | 85 062 290 |  | 85 062 290 |  |
-| 6 - Dépenses d’intervention | 1 130 419 993 |  | 1 130 419 993 |  |
-| + | 1 118 667 951 |  | 1 118 667 951 |  |
-| + | 1 127 719 231 |  | 1 127 719 231 |  |
-| + | 1 137 062 489 |  | 1 137 062 489 |  |
-| Totaux | 1 900 179 541 |  | 1 900 179 541 |  |
-| + | 1 915 679 541 |  | 1 915 679 541 |  |
-| + | 1 931 179 541 |  | 1 931 179 541 |  |
-| + | 1 947 179 541 |  | 1 947 179 541 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 692 933 593 |  | 692 933 593 |  |
+| + | PLF 2025 | 713 325 373 |  | 713 325 373 |  |
+| + | Prévision indicative 2026 | 719 096 977 |  | 719 096 977 |  |
+| + | Prévision indicative 2027 | 725 054 762 |  | 725 054 762 |  |
+| 5 - Dépenses d’investissement | LFI 2024 | 76 825 955 |  | 76 825 955 |  |
+| + | PLF 2025 | 83 686 217 |  | 83 686 217 |  |
+| + | Prévision indicative 2026 | 84 363 333 |  | 84 363 333 |  |
+| + | Prévision indicative 2027 | 85 062 290 |  | 85 062 290 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 1 130 419 993 |  | 1 130 419 993 |  |
+| + | PLF 2025 | 1 118 667 951 |  | 1 118 667 951 |  |
+| + | Prévision indicative 2026 | 1 127 719 231 |  | 1 127 719 231 |  |
+| + | Prévision indicative 2027 | 1 137 062 489 |  | 1 137 062 489 |  |
+| Totaux | LFI 2024 | 1 900 179 541 |  | 1 900 179 541 |  |
+| + | PLF 2025 | 1 915 679 541 |  | 1 915 679 541 |  |
+| + | Prévision indicative 2026 | 1 931 179 541 |  | 1 931 179 541 |  |
+| + | Prévision indicative 2027 | 1 947 179 541 |  | 1 947 179 541 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p285-t508 pages=285 -->
+<!-- tableau id=p285-t508 pages=285 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 692 933 593 |  | 692 933 593 |  |
-| + | 713 325 373 |  | 713 325 373 |  |
-| 32 – Subventions pour charges de service public | 692 933 593 |  | 692 933 593 |  |
-| + | 713 325 373 |  | 713 325 373 |  |
-| 5 – Dépenses d’investissement | 76 825 955 |  | 76 825 955 |  |
-| + | 83 686 217 |  | 83 686 217 |  |
-| 53 – Subventions pour charges d'investissement | 76 825 955 |  | 76 825 955 |  |
-| + | 83 686 217 |  | 83 686 217 |  |
-| 6 – Dépenses d’intervention | 1 130 419 993 |  | 1 130 419 993 |  |
-| + | 1 118 667 951 |  | 1 118 667 951 |  |
-| 64 – Transferts aux autres collectivités | 1 130 419 993 |  | 1 130 419 993 |  |
-| + | 1 118 667 951 |  | 1 118 667 951 |  |
-| Totaux | 1 900 179 541 |  | 1 900 179 541 |  |
-| + | 1 915 679 541 |  | 1 915 679 541 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 692 933 593 |  | 692 933 593 |  |
+| + | PLF 2025 | 713 325 373 |  | 713 325 373 |  |
+| 32 – Subventions pour charges de service public | LFI 2024 | 692 933 593 |  | 692 933 593 |  |
+| + | PLF 2025 | 713 325 373 |  | 713 325 373 |  |
+| 5 – Dépenses d’investissement | LFI 2024 | 76 825 955 |  | 76 825 955 |  |
+| + | PLF 2025 | 83 686 217 |  | 83 686 217 |  |
+| 53 – Subventions pour charges d'investissement | LFI 2024 | 76 825 955 |  | 76 825 955 |  |
+| + | PLF 2025 | 83 686 217 |  | 83 686 217 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 1 130 419 993 |  | 1 130 419 993 |  |
+| + | PLF 2025 | 1 118 667 951 |  | 1 118 667 951 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 1 130 419 993 |  | 1 130 419 993 |  |
+| + | PLF 2025 | 1 118 667 951 |  | 1 118 667 951 |  |
+| Totaux | LFI 2024 | 1 900 179 541 |  | 1 900 179 541 |  |
+| + | PLF 2025 | 1 915 679 541 |  | 1 915 679 541 |  |
 <!-- /tableau -->
 
 <!-- p. 286 -->
@@ -10580,48 +10568,48 @@ Selon les données récentes issues des plans moyen terme (PMT) des principaux i
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p317-t266 pages=317 -->
+<!-- tableau id=p317-t266 pages=317 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques | 188 988 778 | 0 | 0 | 188 988 778 | 0 |
-| + | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
-| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
-| + | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire | 182 615 668 | 0 | 0 | 182 615 668 | 0 |
-| + (IRSN) | 0 | 0 | 0 | 0 | 0 |
-| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | 85 310 044 | 0 | 16 223 403 | 101 533 447 | 0 |
-| + | 84 839 237 | 0 | 16 223 403 | 101 062 640 | 0 |
-| › 12.01 – Université Gustave Eiffel | 85 310 044 | 0 | 0 | 85 310 044 | 0 |
-| + | 84 839 237 | 0 | 0 | 84 839 237 | 0 |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
-| + | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
-| 13 – Recherche partenariale dans le développement et l'aménagement durable | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| + | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| + | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| › (ANSES) |  |  |  |  |  |
-| 14 – Recherche et développement dans le domaine de l'aéronautique civile | 0 | 59 500 000 | 10 500 000 | 70 000 000 | 0 |
-| + | 0 | 48 481 481 | 16 518 519 | 65 000 000 | 0 |
-| › 14.01 – Recherches en amont | 0 | 59 500 000 | 0 | 59 500 000 | 0 |
-| + | 0 | 48 481 481 | 0 | 48 481 481 | 0 |
-| › 14.03 – Equipementier | 0 | 0 | 10 500 000 | 10 500 000 | 0 |
-| + | 0 | 0 | 16 518 519 | 16 518 519 | 0 |
-| 15 – Charges nucléaires de long terme des installations du | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
-| + CEA | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
-| 16 – Recherche dans le domaine de l'énergie nucléaire | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
-| + | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
-| › 16.01 – Soutien aux activités nucléaires du CEA | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
-| + | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
-| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 188 216 691 | 0 | 0 | 188 216 691 | 0 |
-| + | 185 290 752 | 0 | 0 | 185 290 752 | 0 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| + (CEA) | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | 127 216 691 | 0 | 0 | 127 216 691 | 0 |
-| + (IFPEN) | 124 290 752 | 0 | 0 | 124 290 752 | 0 |
-| Totaux | 1 802 359 816 | 59 500 000 | 26 723 403 | 1 888 583 219 | 0 |
-| + | 1 557 381 996 | 48 481 481 | 32 741 922 | 1 638 605 399 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Recherche dans le domaine des risques | LFI 2024 | 188 988 778 | 0 | 0 | 188 988 778 | 0 |
+| + | PLF 2025 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
+| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2024 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
+| + | PLF 2025 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire | LFI 2024 | 182 615 668 | 0 | 0 | 182 615 668 | 0 |
+| + (IRSN) | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2024 | 85 310 044 | 0 | 16 223 403 | 101 533 447 | 0 |
+| + | PLF 2025 | 84 839 237 | 0 | 16 223 403 | 101 062 640 | 0 |
+| › 12.01 – Université Gustave Eiffel | LFI 2024 | 85 310 044 | 0 | 0 | 85 310 044 | 0 |
+| + | PLF 2025 | 84 839 237 | 0 | 0 | 84 839 237 | 0 |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | LFI 2024 | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
+| + | PLF 2025 | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2024 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| + | PLF 2025 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | LFI 2024 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| + | PLF 2025 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| + (ANSES) |  |  |  |  |  |  |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2024 | 0 | 59 500 000 | 10 500 000 | 70 000 000 | 0 |
+| + | PLF 2025 | 0 | 48 481 481 | 16 518 519 | 65 000 000 | 0 |
+| › 14.01 – Recherches en amont | LFI 2024 | 0 | 59 500 000 | 0 | 59 500 000 | 0 |
+| + | PLF 2025 | 0 | 48 481 481 | 0 | 48 481 481 | 0 |
+| › 14.03 – Equipementier | LFI 2024 | 0 | 0 | 10 500 000 | 10 500 000 | 0 |
+| + | PLF 2025 | 0 | 0 | 16 518 519 | 16 518 519 | 0 |
+| 15 – Charges nucléaires de long terme des installations du | LFI 2024 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| + CEA | PLF 2025 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2024 | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
+| + | PLF 2025 | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | LFI 2024 | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
+| + | PLF 2025 | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
+| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2024 | 188 216 691 | 0 | 0 | 188 216 691 | 0 |
+| + | PLF 2025 | 185 290 752 | 0 | 0 | 185 290 752 | 0 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie | LFI 2024 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| + (CEA) | PLF 2025 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie | LFI 2024 | 127 216 691 | 0 | 0 | 127 216 691 | 0 |
+| + (IFPEN) | PLF 2025 | 124 290 752 | 0 | 0 | 124 290 752 | 0 |
+| Totaux | LFI 2024 | 1 802 359 816 | 59 500 000 | 26 723 403 | 1 888 583 219 | 0 |
+| + | PLF 2025 | 1 557 381 996 | 48 481 481 | 32 741 922 | 1 638 605 399 | 0 |
 <!-- /tableau -->
 
 <!-- p. 318 -->
@@ -10629,48 +10617,48 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p318-t136 pages=318 -->
+<!-- tableau id=p318-t136 pages=318 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Recherche dans le domaine des risques | 188 988 778 | 0 | 0 | 188 988 778 | 0 |
-| + | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
-| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
-| + | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire | 182 615 668 | 0 | 0 | 182 615 668 | 0 |
-| + (IRSN) | 0 | 0 | 0 | 0 | 0 |
-| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | 85 310 044 | 0 | 16 223 403 | 101 533 447 | 0 |
-| + | 84 839 237 | 0 | 16 223 403 | 101 062 640 | 0 |
-| › 12.01 – Université Gustave Eiffel | 85 310 044 | 0 | 0 | 85 310 044 | 0 |
-| + | 84 839 237 | 0 | 0 | 84 839 237 | 0 |
-| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
-| + | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
-| 13 – Recherche partenariale dans le développement et l'aménagement durable | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| + | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| + | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| › (ANSES) |  |  |  |  |  |
-| 14 – Recherche et développement dans le domaine de l'aéronautique civile | 0 | 110 415 000 | 19 485 000 | 129 900 000 | 0 |
-| + | 0 | 35 426 227 | 19 163 511 | 54 589 738 | 0 |
-| › 14.01 – Recherches en amont | 0 | 110 415 000 | 0 | 110 415 000 | 0 |
-| + | 0 | 35 426 227 | 0 | 35 426 227 | 0 |
-| › 14.03 – Equipementier | 0 | 0 | 19 485 000 | 19 485 000 | 0 |
-| + | 0 | 0 | 19 163 511 | 19 163 511 | 0 |
-| 15 – Charges nucléaires de long terme des installations du | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
-| + CEA | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
-| 16 – Recherche dans le domaine de l'énergie nucléaire | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
-| + | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
-| › 16.01 – Soutien aux activités nucléaires du CEA | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
-| + | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
-| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | 188 216 691 | 0 | 0 | 188 216 691 | 0 |
-| + | 185 290 752 | 0 | 0 | 185 290 752 | 0 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| + (CEA) | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | 127 216 691 | 0 | 0 | 127 216 691 | 0 |
-| + (IFPEN) | 124 290 752 | 0 | 0 | 124 290 752 | 0 |
-| Totaux | 1 802 359 816 | 110 415 000 | 35 708 403 | 1 948 483 219 | 0 |
-| + | 1 557 381 996 | 35 426 227 | 35 386 914 | 1 628 195 137 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Recherche dans le domaine des risques | LFI 2024 | 188 988 778 | 0 | 0 | 188 988 778 | 0 |
+| + | PLF 2025 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
+| › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2024 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
+| + | PLF 2025 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire | LFI 2024 | 182 615 668 | 0 | 0 | 182 615 668 | 0 |
+| + (IRSN) | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
+| 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2024 | 85 310 044 | 0 | 16 223 403 | 101 533 447 | 0 |
+| + | PLF 2025 | 84 839 237 | 0 | 16 223 403 | 101 062 640 | 0 |
+| › 12.01 – Université Gustave Eiffel | LFI 2024 | 85 310 044 | 0 | 0 | 85 310 044 | 0 |
+| + | PLF 2025 | 84 839 237 | 0 | 0 | 84 839 237 | 0 |
+| › 12.03 – Centre scientifique et technique du bâtiment (CSTB) | LFI 2024 | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
+| + | PLF 2025 | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
+| 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2024 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| + | PLF 2025 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | LFI 2024 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| + | PLF 2025 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| + (ANSES) |  |  |  |  |  |  |
+| 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2024 | 0 | 110 415 000 | 19 485 000 | 129 900 000 | 0 |
+| + | PLF 2025 | 0 | 35 426 227 | 19 163 511 | 54 589 738 | 0 |
+| › 14.01 – Recherches en amont | LFI 2024 | 0 | 110 415 000 | 0 | 110 415 000 | 0 |
+| + | PLF 2025 | 0 | 35 426 227 | 0 | 35 426 227 | 0 |
+| › 14.03 – Equipementier | LFI 2024 | 0 | 0 | 19 485 000 | 19 485 000 | 0 |
+| + | PLF 2025 | 0 | 0 | 19 163 511 | 19 163 511 | 0 |
+| 15 – Charges nucléaires de long terme des installations du | LFI 2024 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| + CEA | PLF 2025 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2024 | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
+| + | PLF 2025 | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
+| › 16.01 – Soutien aux activités nucléaires du CEA | LFI 2024 | 558 293 105 | 0 | 0 | 558 293 105 | 0 |
+| + | PLF 2025 | 499 327 699 | 0 | 0 | 499 327 699 | 0 |
+| 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2024 | 188 216 691 | 0 | 0 | 188 216 691 | 0 |
+| + | PLF 2025 | 185 290 752 | 0 | 0 | 185 290 752 | 0 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie | LFI 2024 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| + (CEA) | PLF 2025 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie | LFI 2024 | 127 216 691 | 0 | 0 | 127 216 691 | 0 |
+| + (IFPEN) | PLF 2025 | 124 290 752 | 0 | 0 | 124 290 752 | 0 |
+| Totaux | LFI 2024 | 1 802 359 816 | 110 415 000 | 35 708 403 | 1 948 483 219 | 0 |
+| + | PLF 2025 | 1 557 381 996 | 35 426 227 | 35 386 914 | 1 628 195 137 | 0 |
 <!-- /tableau -->
 
 <!-- p. 319 -->
@@ -10678,56 +10666,52 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p319-t152 pages=319 -->
+<!-- tableau id=p319-t152 pages=319 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 1 802 359 816 |  | 1 802 359 816 |  |
-| + | 1 557 381 996 |  | 1 557 381 996 |  |
-| + | 1 577 405 399 |  | 1 577 405 399 |  |
-| + | 1 589 905 399 |  | 1 589 905 400 |  |
-| 6 - Dépenses d’intervention | 59 500 000 |  | 110 415 000 |  |
-| + | 48 481 481 |  | 35 426 227 |  |
-| + | 52 000 000 |  | 30 644 182 |  |
-| + | 52 000 000 |  | 45 601 989 |  |
-| 7 - Dépenses d’opérations financières | 26 723 403 |  | 35 708 403 |  |
-| + | 32 741 922 |  | 35 386 914 |  |
-| + | 13 000 000 |  | 17 845 556 |  |
-| + | 13 000 000 |  | 22 886 967 |  |
-| Totaux | 1 888 583 219 |  | 1 948 483 219 |  |
-| + | 1 638 605 399 |  | 1 628 195 137 |  |
-| + | 1 642 405 399 |  | 1 625 895 137 |  |
-| + | 1 654 905 399 |  | 1 658 394 356 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 1 802 359 816 |  | 1 802 359 816 |  |
+| + | PLF 2025 | 1 557 381 996 |  | 1 557 381 996 |  |
+| + | Prévision indicative 2026 | 1 577 405 399 |  | 1 577 405 399 |  |
+| + | Prévision indicative 2027 | 1 589 905 399 |  | 1 589 905 400 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 59 500 000 |  | 110 415 000 |  |
+| + | PLF 2025 | 48 481 481 |  | 35 426 227 |  |
+| + | Prévision indicative 2026 | 52 000 000 |  | 30 644 182 |  |
+| + | Prévision indicative 2027 | 52 000 000 |  | 45 601 989 |  |
+| 7 - Dépenses d’opérations financières | LFI 2024 | 26 723 403 |  | 35 708 403 |  |
+| + | PLF 2025 | 32 741 922 |  | 35 386 914 |  |
+| + | Prévision indicative 2026 | 13 000 000 |  | 17 845 556 |  |
+| + | Prévision indicative 2027 | 13 000 000 |  | 22 886 967 |  |
+| Totaux | LFI 2024 | 1 888 583 219 |  | 1 948 483 219 |  |
+| + | PLF 2025 | 1 638 605 399 |  | 1 628 195 137 |  |
+| + | Prévision indicative 2026 | 1 642 405 399 |  | 1 625 895 137 |  |
+| + | Prévision indicative 2027 | 1 654 905 399 |  | 1 658 394 356 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p319-t503 pages=319 -->
+<!-- tableau id=p319-t503 pages=319 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 1 802 359 816 |  | 1 802 359 816 |  |
-| + | 1 557 381 996 |  | 1 557 381 996 |  |
-| 32 – Subventions pour charges de service public | 1 802 359 816 |  | 1 802 359 816 |  |
-| + | 1 557 381 996 |  | 1 557 381 996 |  |
-| 6 – Dépenses d’intervention | 59 500 000 |  | 110 415 000 |  |
-| + | 48 481 481 |  | 35 426 227 |  |
-| 62 – Transferts aux entreprises | 59 500 000 |  | 110 415 000 |  |
-| + | 48 481 481 |  | 35 426 227 |  |
-| 7 – Dépenses d’opérations financières | 26 723 403 |  | 35 708 403 |  |
-| + | 32 741 922 |  | 35 386 914 |  |
-| 71 – Prêts et avances | 10 500 000 |  | 19 485 000 |  |
-| + | 16 518 519 |  | 19 163 511 |  |
-| 72 – Dotations en fonds propres | 16 223 403 |  | 16 223 403 |  |
-| + | 16 223 403 |  | 16 223 403 |  |
-| Totaux | 1 888 583 219 |  | 1 948 483 219 |  |
-| + | 1 638 605 399 |  | 1 628 195 137 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 1 802 359 816 |  | 1 802 359 816 |  |
+| + | PLF 2025 | 1 557 381 996 |  | 1 557 381 996 |  |
+| 32 – Subventions pour charges de service public | LFI 2024 | 1 802 359 816 |  | 1 802 359 816 |  |
+| + | PLF 2025 | 1 557 381 996 |  | 1 557 381 996 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 59 500 000 |  | 110 415 000 |  |
+| + | PLF 2025 | 48 481 481 |  | 35 426 227 |  |
+| 62 – Transferts aux entreprises | LFI 2024 | 59 500 000 |  | 110 415 000 |  |
+| + | PLF 2025 | 48 481 481 |  | 35 426 227 |  |
+| 7 – Dépenses d’opérations financières | LFI 2024 | 26 723 403 |  | 35 708 403 |  |
+| + | PLF 2025 | 32 741 922 |  | 35 386 914 |  |
+| 71 – Prêts et avances | LFI 2024 | 10 500 000 |  | 19 485 000 |  |
+| + | PLF 2025 | 16 518 519 |  | 19 163 511 |  |
+| 72 – Dotations en fonds propres | LFI 2024 | 16 223 403 |  | 16 223 403 |  |
+| + | PLF 2025 | 16 223 403 |  | 16 223 403 |  |
+| Totaux | LFI 2024 | 1 888 583 219 |  | 1 948 483 219 |  |
+| + | PLF 2025 | 1 638 605 399 |  | 1 628 195 137 |  |
 <!-- /tableau -->
 
 <!-- p. 320 -->
@@ -11764,36 +11748,36 @@ La cible des années 2025 à 2027 est fixée à 95, dans la continuité de la ci
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p355-t266 pages=355 -->
+<!-- tableau id=p355-t266 pages=355 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure et de recherche | 339 811 329 | 4 000 000 | 7 798 563 | 351 609 892 | 0 |
-| + | 334 462 329 | 0 | 7 963 243 | 342 425 572 | 0 |
-| 02 – Soutien et diffusion de l'innovation technologique | 17 444 671 | 2 476 908 | 306 484 052 | 326 405 631 | 0 |
-| + | 17 264 671 | 2 476 908 | 4 884 052 | 24 625 631 | 0 |
-| 03 – Soutien de la recherche industrielle stratégique | 0 | 0 | 121 018 | 121 018 | 0 |
-| + | 0 | 0 | 107 396 | 107 396 | 0 |
-| Totaux | 357 256 000 | 6 476 908 | 314 403 633 | 678 136 541 | 0 |
-| + | 351 727 000 | 2 476 908 | 12 954 691 | 367 158 599 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Organismes de formation supérieure et de recherche | LFI 2024 | 339 811 329 | 4 000 000 | 7 798 563 | 351 609 892 | 0 |
+| + | PLF 2025 | 334 462 329 | 0 | 7 963 243 | 342 425 572 | 0 |
+| 02 – Soutien et diffusion de l'innovation technologique | LFI 2024 | 17 444 671 | 2 476 908 | 306 484 052 | 326 405 631 | 0 |
+| + | PLF 2025 | 17 264 671 | 2 476 908 | 4 884 052 | 24 625 631 | 0 |
+| 03 – Soutien de la recherche industrielle stratégique | LFI 2024 | 0 | 0 | 121 018 | 121 018 | 0 |
+| + | PLF 2025 | 0 | 0 | 107 396 | 107 396 | 0 |
+| Totaux | LFI 2024 | 357 256 000 | 6 476 908 | 314 403 633 | 678 136 541 | 0 |
+| + | PLF 2025 | 351 727 000 | 2 476 908 | 12 954 691 | 367 158 599 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p355-t441 pages=355 -->
+<!-- tableau id=p355-t441 pages=355 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Organismes de formation supérieure et de recherche | 339 811 329 | 4 000 000 | 7 798 563 | 351 609 892 | 0 |
-| + | 334 462 329 | 4 000 000 | 7 963 243 | 346 425 572 | 0 |
-| 02 – Soutien et diffusion de l'innovation technologique | 17 444 671 | 2 476 908 | 306 484 052 | 326 405 631 | 0 |
-| + | 17 264 671 | 2 476 908 | 4 884 052 | 24 625 631 | 0 |
-| 03 – Soutien de la recherche industrielle stratégique | 0 | 0 | 10 621 018 | 10 621 018 | 0 |
-| + | 0 | 0 | 107 396 | 107 396 | 0 |
-| Totaux | 357 256 000 | 6 476 908 | 324 903 633 | 688 636 541 | 0 |
-| + | 351 727 000 | 6 476 908 | 12 954 691 | 371 158 599 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Organismes de formation supérieure et de recherche | LFI 2024 | 339 811 329 | 4 000 000 | 7 798 563 | 351 609 892 | 0 |
+| + | PLF 2025 | 334 462 329 | 4 000 000 | 7 963 243 | 346 425 572 | 0 |
+| 02 – Soutien et diffusion de l'innovation technologique | LFI 2024 | 17 444 671 | 2 476 908 | 306 484 052 | 326 405 631 | 0 |
+| + | PLF 2025 | 17 264 671 | 2 476 908 | 4 884 052 | 24 625 631 | 0 |
+| 03 – Soutien de la recherche industrielle stratégique | LFI 2024 | 0 | 0 | 10 621 018 | 10 621 018 | 0 |
+| + | PLF 2025 | 0 | 0 | 107 396 | 107 396 | 0 |
+| Totaux | LFI 2024 | 357 256 000 | 6 476 908 | 324 903 633 | 688 636 541 | 0 |
+| + | PLF 2025 | 351 727 000 | 6 476 908 | 12 954 691 | 371 158 599 | 0 |
 <!-- /tableau -->
 
 <!-- p. 356 -->
@@ -11801,57 +11785,53 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p356-t152 pages=356 -->
+<!-- tableau id=p356-t152 pages=356 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 357 256 000 |  | 357 256 000 |  |
-| + | 351 727 000 |  | 351 727 000 |  |
-| + | 354 507 000 |  | 354 507 000 |  |
-| + | 353 507 000 |  | 353 507 000 |  |
-| 5 - Dépenses d’investissement | 6 476 908 |  | 6 476 908 |  |
-| + | 2 476 908 |  | 6 476 908 |  |
-| + | 2 476 908 |  | 6 476 908 |  |
-| + | 2 476 908 |  | 2 476 908 |  |
-| 6 - Dépenses d’intervention | 314 403 633 |  | 324 903 633 |  |
-| + | 12 954 691 |  | 12 954 691 |  |
-| + | 13 055 855 |  | 13 055 855 |  |
-| + | 13 255 595 |  | 13 255 595 |  |
-| Totaux | 678 136 541 |  | 688 636 541 |  |
-| + | 367 158 599 |  | 371 158 599 |  |
-| + | 370 039 763 |  | 374 039 763 |  |
-| + | 369 239 503 |  | 369 239 503 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 357 256 000 |  | 357 256 000 |  |
+| + | PLF 2025 | 351 727 000 |  | 351 727 000 |  |
+| + | Prévision indicative 2026 | 354 507 000 |  | 354 507 000 |  |
+| + | Prévision indicative 2027 | 353 507 000 |  | 353 507 000 |  |
+| 5 - Dépenses d’investissement | LFI 2024 | 6 476 908 |  | 6 476 908 |  |
+| + | PLF 2025 | 2 476 908 |  | 6 476 908 |  |
+| + | Prévision indicative 2026 | 2 476 908 |  | 6 476 908 |  |
+| + | Prévision indicative 2027 | 2 476 908 |  | 2 476 908 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 314 403 633 |  | 324 903 633 |  |
+| + | PLF 2025 | 12 954 691 |  | 12 954 691 |  |
+| + | Prévision indicative 2026 | 13 055 855 |  | 13 055 855 |  |
+| + | Prévision indicative 2027 | 13 255 595 |  | 13 255 595 |  |
+| Totaux | LFI 2024 | 678 136 541 |  | 688 636 541 |  |
+| + | PLF 2025 | 367 158 599 |  | 371 158 599 |  |
+| + | Prévision indicative 2026 | 370 039 763 |  | 374 039 763 |  |
+| + | Prévision indicative 2027 | 369 239 503 |  | 369 239 503 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p356-t503 pages=356 -->
+<!-- tableau id=p356-t503 pages=356 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 357 256 000 |  | 357 256 000 |  |
-| + | 351 727 000 |  | 351 727 000 |  |
-| 32 – Subventions pour charges de service public | 357 256 000 |  | 357 256 000 |  |
-| + | 351 727 000 |  | 351 727 000 |  |
-| 5 – Dépenses d’investissement | 6 476 908 |  | 6 476 908 |  |
-| + | 2 476 908 |  | 6 476 908 |  |
-| 53 – Subventions pour charges d'investissement | 6 476 908 |  | 6 476 908 |  |
-| + | 2 476 908 |  | 6 476 908 |  |
-| 6 – Dépenses d’intervention | 314 403 633 |  | 324 903 633 |  |
-| + | 12 954 691 |  | 12 954 691 |  |
-| 61 – Transferts aux ménages | 7 581 880 |  | 7 581 880 |  |
-| + | 7 746 560 |  | 7 746 560 |  |
-| 62 – Transferts aux entreprises | 301 600 000 |  | 312 100 000 |  |
-| 64 – Transferts aux autres collectivités | 5 221 753 |  | 5 221 753 |  |
-| + | 5 208 131 |  | 5 208 131 |  |
-| Totaux | 678 136 541 |  | 688 636 541 |  |
-| + | 367 158 599 |  | 371 158 599 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 357 256 000 |  | 357 256 000 |  |
+| + | PLF 2025 | 351 727 000 |  | 351 727 000 |  |
+| 32 – Subventions pour charges de service public | LFI 2024 | 357 256 000 |  | 357 256 000 |  |
+| + | PLF 2025 | 351 727 000 |  | 351 727 000 |  |
+| 5 – Dépenses d’investissement | LFI 2024 | 6 476 908 |  | 6 476 908 |  |
+| + | PLF 2025 | 2 476 908 |  | 6 476 908 |  |
+| 53 – Subventions pour charges d'investissement | LFI 2024 | 6 476 908 |  | 6 476 908 |  |
+| + | PLF 2025 | 2 476 908 |  | 6 476 908 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 314 403 633 |  | 324 903 633 |  |
+| + | PLF 2025 | 12 954 691 |  | 12 954 691 |  |
+| 61 – Transferts aux ménages | LFI 2024 | 7 581 880 |  | 7 581 880 |  |
+| + | PLF 2025 | 7 746 560 |  | 7 746 560 |  |
+| 62 – Transferts aux entreprises | PLF 2025 | 301 600 000 |  | 312 100 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 5 221 753 |  | 5 221 753 |  |
+| + | PLF 2025 | 5 208 131 |  | 5 208 131 |  |
+| Totaux | LFI 2024 | 678 136 541 |  | 688 636 541 |  |
+| + | PLF 2025 | 367 158 599 |  | 371 158 599 |  |
 <!-- /tableau -->
 
 <!-- p. 357 -->
@@ -12480,36 +12460,36 @@ La cible de l’indicateur est fixée à un niveau correspondant au financement 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p376-t266 pages=376 -->
+<!-- tableau id=p376-t266 pages=376 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche duale en lutte contre la menace NRBC-E | 12 000 000 | 0 | 12 000 000 | 0 |
-| + | 12 000 000 | 0 | 12 000 000 | 0 |
-| 03 – Recherche duale dans le domaine aérospatial | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
-| + | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
-| 04 – Autres recherches et développements technologiques duaux | 10 318 031 | 0 | 10 318 031 | 0 |
-| + | 10 318 031 | 0 | 10 318 031 | 0 |
-| Totaux | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
-| + | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche duale en lutte contre la menace NRBC-E | LFI 2024 | 12 000 000 | 0 | 12 000 000 | 0 |
+| + | PLF 2025 | 12 000 000 | 0 | 12 000 000 | 0 |
+| 03 – Recherche duale dans le domaine aérospatial | LFI 2024 | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
+| + | PLF 2025 | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
+| 04 – Autres recherches et développements technologiques duaux | LFI 2024 | 10 318 031 | 0 | 10 318 031 | 0 |
+| + | PLF 2025 | 10 318 031 | 0 | 10 318 031 | 0 |
+| Totaux | LFI 2024 | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
+| + | PLF 2025 | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p376-t441 pages=376 -->
+<!-- tableau id=p376-t441 pages=376 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Recherche duale en lutte contre la menace NRBC-E | 12 000 000 | 0 | 12 000 000 | 0 |
-| + | 12 000 000 | 0 | 12 000 000 | 0 |
-| 03 – Recherche duale dans le domaine aérospatial | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
-| + | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
-| 04 – Autres recherches et développements technologiques duaux | 10 318 031 | 0 | 10 318 031 | 0 |
-| + | 10 318 031 | 0 | 10 318 031 | 0 |
-| Totaux | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
-| + | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Recherche duale en lutte contre la menace NRBC-E | LFI 2024 | 12 000 000 | 0 | 12 000 000 | 0 |
+| + | PLF 2025 | 12 000 000 | 0 | 12 000 000 | 0 |
+| 03 – Recherche duale dans le domaine aérospatial | LFI 2024 | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
+| + | PLF 2025 | 114 931 022 | 12 770 114 | 127 701 136 | 0 |
+| 04 – Autres recherches et développements technologiques duaux | LFI 2024 | 10 318 031 | 0 | 10 318 031 | 0 |
+| + | PLF 2025 | 10 318 031 | 0 | 10 318 031 | 0 |
+| Totaux | LFI 2024 | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
+| + | PLF 2025 | 137 249 053 | 12 770 114 | 150 019 167 | 0 |
 <!-- /tableau -->
 
 <!-- p. 377 -->
@@ -12517,46 +12497,42 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p377-t152 pages=377 -->
+<!-- tableau id=p377-t152 pages=377 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 137 249 053 |  | 137 249 053 |  |
-| + | 137 249 053 |  | 137 249 053 |  |
-| + | 137 249 053 |  | 137 249 053 |  |
-| + | 137 249 053 |  | 137 249 053 |  |
-| 5 - Dépenses d’investissement | 12 770 114 |  | 12 770 114 |  |
-| + | 12 770 114 |  | 12 770 114 |  |
-| + | 12 770 114 |  | 12 770 114 |  |
-| + | 12 770 114 |  | 12 770 114 |  |
-| Totaux | 150 019 167 |  | 150 019 167 |  |
-| + | 150 019 167 |  | 150 019 167 |  |
-| + | 150 019 167 |  | 150 019 167 |  |
-| + | 150 019 167 |  | 150 019 167 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 137 249 053 |  | 137 249 053 |  |
+| + | PLF 2025 | 137 249 053 |  | 137 249 053 |  |
+| + | Prévision indicative 2026 | 137 249 053 |  | 137 249 053 |  |
+| + | Prévision indicative 2027 | 137 249 053 |  | 137 249 053 |  |
+| 5 - Dépenses d’investissement | LFI 2024 | 12 770 114 |  | 12 770 114 |  |
+| + | PLF 2025 | 12 770 114 |  | 12 770 114 |  |
+| + | Prévision indicative 2026 | 12 770 114 |  | 12 770 114 |  |
+| + | Prévision indicative 2027 | 12 770 114 |  | 12 770 114 |  |
+| Totaux | LFI 2024 | 150 019 167 |  | 150 019 167 |  |
+| + | PLF 2025 | 150 019 167 |  | 150 019 167 |  |
+| + | Prévision indicative 2026 | 150 019 167 |  | 150 019 167 |  |
+| + | Prévision indicative 2027 | 150 019 167 |  | 150 019 167 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p377-t465 pages=377 -->
+<!-- tableau id=p377-t465 pages=377 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 137 249 053 |  | 137 249 053 |  |
-| + | 137 249 053 |  | 137 249 053 |  |
-| 32 – Subventions pour charges de service public | 137 249 053 |  | 137 249 053 |  |
-| + | 137 249 053 |  | 137 249 053 |  |
-| 5 – Dépenses d’investissement | 12 770 114 |  | 12 770 114 |  |
-| + | 12 770 114 |  | 12 770 114 |  |
-| 53 – Subventions pour charges d'investissement | 12 770 114 |  | 12 770 114 |  |
-| + | 12 770 114 |  | 12 770 114 |  |
-| Totaux | 150 019 167 |  | 150 019 167 |  |
-| + | 150 019 167 |  | 150 019 167 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 137 249 053 |  | 137 249 053 |  |
+| + | PLF 2025 | 137 249 053 |  | 137 249 053 |  |
+| 32 – Subventions pour charges de service public | LFI 2024 | 137 249 053 |  | 137 249 053 |  |
+| + | PLF 2025 | 137 249 053 |  | 137 249 053 |  |
+| 5 – Dépenses d’investissement | LFI 2024 | 12 770 114 |  | 12 770 114 |  |
+| + | PLF 2025 | 12 770 114 |  | 12 770 114 |  |
+| 53 – Subventions pour charges d'investissement | LFI 2024 | 12 770 114 |  | 12 770 114 |  |
+| + | PLF 2025 | 12 770 114 |  | 12 770 114 |  |
+| Totaux | LFI 2024 | 150 019 167 |  | 150 019 167 |  |
+| + | PLF 2025 | 150 019 167 |  | 150 019 167 |  |
 <!-- /tableau -->
 
 <!-- p. 378 -->
@@ -13143,32 +13119,32 @@ Pour mémoire, cet indicateur ne rend pas complètement compte de toute la diver
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p397-t266 pages=397 -->
+<!-- tableau id=p397-t266 pages=397 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement supérieur | 263 195 416 | 47 314 159 | 20 464 041 | 74 529 593 | 405 503 209 | 0 |
-| + | 257 058 288 | 47 314 159 | 20 464 041 | 70 529 593 | 395 366 081 | 0 |
-| 02 – Recherche, développement et transfert de technologie | 3 194 154 | 32 167 332 | 0 | 4 235 523 | 39 597 009 | 0 |
-| + | 4 021 739 | 29 996 628 | 0 | 4 235 523 | 38 253 890 | 0 |
-| Totaux | 266 389 570 | 79 481 491 | 20 464 041 | 78 765 116 | 445 100 218 | 0 |
-| + | 261 080 027 | 77 310 787 | 20 464 041 | 74 765 116 | 433 619 971 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement supérieur | LFI 2024 | 263 195 416 | 47 314 159 | 20 464 041 | 74 529 593 | 405 503 209 | 0 |
+| + | PLF 2025 | 257 058 288 | 47 314 159 | 20 464 041 | 70 529 593 | 395 366 081 | 0 |
+| 02 – Recherche, développement et transfert de technologie | LFI 2024 | 3 194 154 | 32 167 332 | 0 | 4 235 523 | 39 597 009 | 0 |
+| + | PLF 2025 | 4 021 739 | 29 996 628 | 0 | 4 235 523 | 38 253 890 | 0 |
+| Totaux | LFI 2024 | 266 389 570 | 79 481 491 | 20 464 041 | 78 765 116 | 445 100 218 | 0 |
+| + | PLF 2025 | 261 080 027 | 77 310 787 | 20 464 041 | 74 765 116 | 433 619 971 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p397-t420 pages=397 -->
+<!-- tableau id=p397-t420 pages=397 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement supérieur | 263 195 416 | 47 314 159 | 18 371 827 | 74 529 593 | 403 410 995 | 0 |
-| + | 257 058 288 | 47 314 159 | 18 371 827 | 70 529 593 | 393 273 867 | 0 |
-| 02 – Recherche, développement et transfert de technologie | 3 194 154 | 32 167 332 | 0 | 4 235 523 | 39 597 009 | 0 |
-| + | 4 021 739 | 29 996 628 | 0 | 4 235 523 | 38 253 890 | 0 |
-| Totaux | 266 389 570 | 79 481 491 | 18 371 827 | 78 765 116 | 443 008 004 | 0 |
-| + | 261 080 027 | 77 310 787 | 18 371 827 | 74 765 116 | 431 527 757 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement supérieur | LFI 2024 | 263 195 416 | 47 314 159 | 18 371 827 | 74 529 593 | 403 410 995 | 0 |
+| + | PLF 2025 | 257 058 288 | 47 314 159 | 18 371 827 | 70 529 593 | 393 273 867 | 0 |
+| 02 – Recherche, développement et transfert de technologie | LFI 2024 | 3 194 154 | 32 167 332 | 0 | 4 235 523 | 39 597 009 | 0 |
+| + | PLF 2025 | 4 021 739 | 29 996 628 | 0 | 4 235 523 | 38 253 890 | 0 |
+| Totaux | LFI 2024 | 266 389 570 | 79 481 491 | 18 371 827 | 78 765 116 | 443 008 004 | 0 |
+| + | PLF 2025 | 261 080 027 | 77 310 787 | 18 371 827 | 74 765 116 | 431 527 757 | 0 |
 <!-- /tableau -->
 
 <!-- p. 398 -->
@@ -13176,70 +13152,66 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p398-t152 pages=398 -->
+<!-- tableau id=p398-t152 pages=398 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2024 |  |  |  |  |
-| PLF 2025 |  |  |  |  |
-| Prévision indicative 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| 2 - Dépenses de personnel | 266 389 570 |  | 266 389 570 |  |
-| + | 261 080 027 |  | 261 080 027 |  |
-| + | 262 845 064 |  | 262 845 064 |  |
-| + | 264 688 446 |  | 264 688 446 |  |
-| 3 - Dépenses de fonctionnement | 79 481 491 |  | 79 481 491 |  |
-| + | 77 310 787 |  | 77 310 787 |  |
-| + | 78 522 562 |  | 78 522 562 |  |
-| + | 75 496 054 |  | 75 496 054 |  |
-| 5 - Dépenses d’investissement | 20 464 041 |  | 18 371 827 |  |
-| + | 20 464 041 |  | 18 371 827 |  |
-| + | 20 464 041 |  | 18 371 827 |  |
-| + | 20 464 041 |  | 18 371 827 |  |
-| 6 - Dépenses d’intervention | 78 765 116 |  | 78 765 116 |  |
-| + | 74 765 116 |  | 74 765 116 |  |
-| + | 74 765 115 |  | 74 765 115 |  |
-| + | 74 765 115 |  | 74 765 115 |  |
-| Totaux | 445 100 218 |  | 443 008 004 |  |
-| + | 433 619 971 |  | 431 527 757 |  |
-| + | 436 596 782 |  | 434 504 568 |  |
-| + | 435 413 656 |  | 433 321 442 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2024 | 266 389 570 |  | 266 389 570 |  |
+| + | PLF 2025 | 261 080 027 |  | 261 080 027 |  |
+| + | Prévision indicative 2026 | 262 845 064 |  | 262 845 064 |  |
+| + | Prévision indicative 2027 | 264 688 446 |  | 264 688 446 |  |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 79 481 491 |  | 79 481 491 |  |
+| + | PLF 2025 | 77 310 787 |  | 77 310 787 |  |
+| + | Prévision indicative 2026 | 78 522 562 |  | 78 522 562 |  |
+| + | Prévision indicative 2027 | 75 496 054 |  | 75 496 054 |  |
+| 5 - Dépenses d’investissement | LFI 2024 | 20 464 041 |  | 18 371 827 |  |
+| + | PLF 2025 | 20 464 041 |  | 18 371 827 |  |
+| + | Prévision indicative 2026 | 20 464 041 |  | 18 371 827 |  |
+| + | Prévision indicative 2027 | 20 464 041 |  | 18 371 827 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 78 765 116 |  | 78 765 116 |  |
+| + | PLF 2025 | 74 765 116 |  | 74 765 116 |  |
+| + | Prévision indicative 2026 | 74 765 115 |  | 74 765 115 |  |
+| + | Prévision indicative 2027 | 74 765 115 |  | 74 765 115 |  |
+| Totaux | LFI 2024 | 445 100 218 |  | 443 008 004 |  |
+| + | PLF 2025 | 433 619 971 |  | 431 527 757 |  |
+| + | Prévision indicative 2026 | 436 596 782 |  | 434 504 568 |  |
+| + | Prévision indicative 2027 | 435 413 656 |  | 433 321 442 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p398-t541 pages=398-399 -->
+<!-- tableau id=p398-t541 pages=398-399 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 266 389 570 |  | 266 389 570 |  |
-| + | 261 080 027 |  | 261 080 027 |  |
-| 21 – Rémunérations d’activité | 156 405 436 |  | 156 405 436 |  |
-| + | 152 707 560 |  | 152 707 560 |  |
-| 22 – Cotisations et contributions sociales | 108 648 160 |  | 108 648 160 |  |
-| + | 106 441 227 |  | 106 441 227 |  |
-| 23 – Prestations sociales et allocations diverses | 1 335 974 |  | 1 335 974 |  |
-| + | 1 931 240 |  | 1 931 240 |  |
-| 3 – Dépenses de fonctionnement | 79 481 491 |  | 79 481 491 |  |
-| + | 77 310 787 |  | 77 310 787 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 150 000 |  | 150 000 |  |
-| + | 150 000 |  | 150 000 |  |
-| 32 – Subventions pour charges de service public | 79 331 491 |  | 79 331 491 |  |
-| + | 77 160 787 |  | 77 160 787 |  |
-| 5 – Dépenses d’investissement | 20 464 041 |  | 18 371 827 |  |
-| + | 20 464 041 |  | 18 371 827 |  |
-| 53 – Subventions pour charges d'investissement | 20 464 041 |  | 18 371 827 |  |
-| + | 20 464 041 |  | 18 371 827 |  |
-| 6 – Dépenses d’intervention | 78 765 116 |  | 78 765 116 |  |
-| + | 74 765 116 |  | 74 765 116 |  |
-| 61 – Transferts aux ménages | 39 462 476 |  | 39 462 476 |  |
-| + | 35 462 476 |  | 35 462 476 |  |
-| 64 – Transferts aux autres collectivités | 39 302 640 |  | 39 302 640 |  |
-| + | 39 302 640 |  | 39 302 640 |  |
-| Totaux | 445 100 218 |  | 443 008 004 |  |
-| + | 433 619 971 |  | 431 527 757 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2024 | 266 389 570 |  | 266 389 570 |  |
+| + | PLF 2025 | 261 080 027 |  | 261 080 027 |  |
+| 21 – Rémunérations d’activité | LFI 2024 | 156 405 436 |  | 156 405 436 |  |
+| + | PLF 2025 | 152 707 560 |  | 152 707 560 |  |
+| 22 – Cotisations et contributions sociales | LFI 2024 | 108 648 160 |  | 108 648 160 |  |
+| + | PLF 2025 | 106 441 227 |  | 106 441 227 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2024 | 1 335 974 |  | 1 335 974 |  |
+| + | PLF 2025 | 1 931 240 |  | 1 931 240 |  |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 79 481 491 |  | 79 481 491 |  |
+| + | PLF 2025 | 77 310 787 |  | 77 310 787 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 150 000 |  | 150 000 |  |
+| + | PLF 2025 | 150 000 |  | 150 000 |  |
+| 32 – Subventions pour charges de service public | LFI 2024 | 79 331 491 |  | 79 331 491 |  |
+| + | PLF 2025 | 77 160 787 |  | 77 160 787 |  |
+| 5 – Dépenses d’investissement | LFI 2024 | 20 464 041 |  | 18 371 827 |  |
+| + | PLF 2025 | 20 464 041 |  | 18 371 827 |  |
+| 53 – Subventions pour charges d'investissement | LFI 2024 | 20 464 041 |  | 18 371 827 |  |
+| + | PLF 2025 | 20 464 041 |  | 18 371 827 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 78 765 116 |  | 78 765 116 |  |
+| + | PLF 2025 | 74 765 116 |  | 74 765 116 |  |
+| 61 – Transferts aux ménages | LFI 2024 | 39 462 476 |  | 39 462 476 |  |
+| + | PLF 2025 | 35 462 476 |  | 35 462 476 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 39 302 640 |  | 39 302 640 |  |
+| + | PLF 2025 | 39 302 640 |  | 39 302 640 |  |
+| Totaux | LFI 2024 | 445 100 218 |  | 443 008 004 |  |
+| + | PLF 2025 | 433 619 971 |  | 431 527 757 |  |
 <!-- /tableau -->
 
 <!-- p. 399 -->

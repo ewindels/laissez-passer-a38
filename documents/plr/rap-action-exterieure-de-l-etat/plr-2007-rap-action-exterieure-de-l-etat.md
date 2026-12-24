@@ -149,47 +149,47 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p008-t226 pages=8 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 105 Action de la France en Europe et dans le monde | 1 471 444 234 | 1 758 909 138 | 1 430 413 737 | 1 457 457 890 |
-| + | 1 542 277 204 | 1 638 082 036 | 1 516 614 004 | 1 560 156 870 |
-| › 01 Coordination de l’action diplomatique | 418 752 059 | 88 123 099 | 418 367 059 | 83 842 061 |
-| + | 360 235 192 | 108 868 832 | 356 927 919 | 104 153 351 |
-| › 02 Action européenne | 72 144 213 | 64 787 112 | 72 144 213 | 53 764 112 |
-| + | 72 858 941 | 66 433 573 | 72 492 259 | 54 811 638 |
-| › 03 Régulation de la mondialisation (ancien) | 259 814 803 |  | 259 814 803 |  |
-| + | 270 602 951 |  | 270 609 305 |  |
-| › 04 Contributions internationales (libellé modifié) | 226 293 928 | 541 545 154 | 226 293 928 | 541 545 154 |
-| + | 351 016 761 | 670 982 214 | 351 016 761 | 670 831 753 |
-| › 05 Coopération militaire et de défense | 114 880 722 | 108 999 585 | 114 080 722 | 107 096 252 |
-| + | 106 932 379 | 104 950 358 | 105 820 927 | 103 426 483 |
-| › 06 Soutien | 379 558 509 | 521 210 563 | 339 713 012 | 236 966 686 |
-| + | 380 630 980 | 281 892 583 | 359 746 833 | 222 576 899 |
-| › 07 Réseau diplomatique (nouveau) |  | 434 243 625 |  | 434 243 625 |
-| + |  | 404 954 476 |  | 404 356 746 |
-| 185 Rayonnement culturel et scientifique | 520 833 728 | 481 266 076 | 519 803 728 | 481 266 076 |
-| + | 510 994 094 | 475 877 293 | 508 889 361 | 476 070 808 |
-| › 01 Animation du réseau | 19 946 041 | 22 115 611 | 19 946 041 | 22 115 611 |
-| + | 58 967 574 | 28 180 220 | 58 714 954 | 27 964 543 |
-| › 02 Langue et culture française, diversité linguistique et culturelle | 111 275 455 | 110 603 262 | 110 245 455 | 110 603 262 |
-| + | 101 011 056 | 103 230 254 | 99 515 035 | 103 961 966 |
-| › 04 Renforcement des échanges scientifiques, techniques et universitaires | 65 312 232 | 65 111 570 | 65 312 232 | 65 111 570 |
-| + | 34 265 354 | 62 855 150 | 33 909 262 | 62 532 630 |
-| › 05 Service public d’enseignement à l’étranger | 324 300 000 | 283 435 633 | 324 300 000 | 283 435 633 |
-| + | 316 750 110 | 281 611 669 | 316 750 110 | 281 611 669 |
-| 151 Français à l’étranger et étrangers en France | 281 623 017 | 334 329 571 | 281 623 017 | 334 329 571 |
-| + | 283 548 467 | 334 499 508 | 281 945 502 | 331 663 157 |
-| › 01 Offre d’un service public de qualité aux Français à l’étranger | 180 813 470 | 222 171 997 | 180 813 470 | 222 171 997 |
-| + | 185 189 755 | 239 509 546 | 183 590 064 | 236 669 931 |
-| › 03 Instruction des demandes de visa | 47 624 179 | 62 964 328 | 47 624 179 | 62 964 328 |
-| + | 48 464 238 | 49 499 022 | 48 460 963 | 49 502 286 |
-| › 04 Garantie de l’exercice du droit d’asile | 53 185 368 | 49 193 246 | 53 185 368 | 49 193 246 |
-| + | 49 894 474 | 45 490 940 | 49 894 475 | 45 490 940 |
-| 115 Audiovisuel extérieur | 160 177 232 |  | 160 177 232 |  |
-| + | 157 356 660 |  | 157 356 660 |  |
-| › 01 Audiovisuel extérieur | 160 177 232 |  | 160 177 232 |  |
-| + | 157 356 660 |  | 157 356 660 |  |
+<!-- tableau id=p008-t226 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 105 Action de la France en Europe et dans le monde | Prévision LFI y.c. FDC et ADP | 1 471 444 234 | 1 758 909 138 | 1 430 413 737 | 1 457 457 890 |
+| + | Consommation | 1 542 277 204 | 1 638 082 036 | 1 516 614 004 | 1 560 156 870 |
+| › 01 Coordination de l’action diplomatique | Prévision LFI y.c. FDC et ADP | 418 752 059 | 88 123 099 | 418 367 059 | 83 842 061 |
+| + | Consommation | 360 235 192 | 108 868 832 | 356 927 919 | 104 153 351 |
+| › 02 Action européenne | Prévision LFI y.c. FDC et ADP | 72 144 213 | 64 787 112 | 72 144 213 | 53 764 112 |
+| + | Consommation | 72 858 941 | 66 433 573 | 72 492 259 | 54 811 638 |
+| › 03 Régulation de la mondialisation (ancien) | Prévision LFI y.c. FDC et ADP | 259 814 803 |  | 259 814 803 |  |
+| + | Consommation | 270 602 951 |  | 270 609 305 |  |
+| › 04 Contributions internationales (libellé modifié) | Prévision LFI y.c. FDC et ADP | 226 293 928 | 541 545 154 | 226 293 928 | 541 545 154 |
+| + | Consommation | 351 016 761 | 670 982 214 | 351 016 761 | 670 831 753 |
+| › 05 Coopération militaire et de défense | Prévision LFI y.c. FDC et ADP | 114 880 722 | 108 999 585 | 114 080 722 | 107 096 252 |
+| + | Consommation | 106 932 379 | 104 950 358 | 105 820 927 | 103 426 483 |
+| › 06 Soutien | Prévision LFI y.c. FDC et ADP | 379 558 509 | 521 210 563 | 339 713 012 | 236 966 686 |
+| + | Consommation | 380 630 980 | 281 892 583 | 359 746 833 | 222 576 899 |
+| › 07 Réseau diplomatique (nouveau) | Prévision LFI y.c. FDC et ADP |  | 434 243 625 |  | 434 243 625 |
+| + | Consommation |  | 404 954 476 |  | 404 356 746 |
+| 185 Rayonnement culturel et scientifique | Prévision LFI y.c. FDC et ADP | 520 833 728 | 481 266 076 | 519 803 728 | 481 266 076 |
+| + | Consommation | 510 994 094 | 475 877 293 | 508 889 361 | 476 070 808 |
+| › 01 Animation du réseau | Prévision LFI y.c. FDC et ADP | 19 946 041 | 22 115 611 | 19 946 041 | 22 115 611 |
+| + | Consommation | 58 967 574 | 28 180 220 | 58 714 954 | 27 964 543 |
+| › 02 Langue et culture française, diversité linguistique et culturelle | Prévision LFI y.c. FDC et ADP | 111 275 455 | 110 603 262 | 110 245 455 | 110 603 262 |
+| + | Consommation | 101 011 056 | 103 230 254 | 99 515 035 | 103 961 966 |
+| › 04 Renforcement des échanges scientifiques, techniques et universitaires | Prévision LFI y.c. FDC et ADP | 65 312 232 | 65 111 570 | 65 312 232 | 65 111 570 |
+| + | Consommation | 34 265 354 | 62 855 150 | 33 909 262 | 62 532 630 |
+| › 05 Service public d’enseignement à l’étranger | Prévision LFI y.c. FDC et ADP | 324 300 000 | 283 435 633 | 324 300 000 | 283 435 633 |
+| + | Consommation | 316 750 110 | 281 611 669 | 316 750 110 | 281 611 669 |
+| 151 Français à l’étranger et étrangers en France | Prévision LFI y.c. FDC et ADP | 281 623 017 | 334 329 571 | 281 623 017 | 334 329 571 |
+| + | Consommation | 283 548 467 | 334 499 508 | 281 945 502 | 331 663 157 |
+| › 01 Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI y.c. FDC et ADP | 180 813 470 | 222 171 997 | 180 813 470 | 222 171 997 |
+| + | Consommation | 185 189 755 | 239 509 546 | 183 590 064 | 236 669 931 |
+| › 03 Instruction des demandes de visa | Prévision LFI y.c. FDC et ADP | 47 624 179 | 62 964 328 | 47 624 179 | 62 964 328 |
+| + | Consommation | 48 464 238 | 49 499 022 | 48 460 963 | 49 502 286 |
+| › 04 Garantie de l’exercice du droit d’asile | Prévision LFI y.c. FDC et ADP | 53 185 368 | 49 193 246 | 53 185 368 | 49 193 246 |
+| + | Consommation | 49 894 474 | 45 490 940 | 49 894 475 | 45 490 940 |
+| 115 Audiovisuel extérieur | Prévision LFI y.c. FDC et ADP | 160 177 232 |  | 160 177 232 |  |
+| + | Consommation | 157 356 660 |  | 157 356 660 |  |
+| › 01 Audiovisuel extérieur | Prévision LFI y.c. FDC et ADP | 160 177 232 |  | 160 177 232 |  |
+| + | Consommation | 157 356 660 |  | 157 356 660 |  |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -197,62 +197,62 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p009-t226 pages=9-10 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
-| --- | --- | --- | --- | --- |
-| 105 / Action de la France en Europe et dans le monde | 1 471 444 234 | 1 758 909 138 | 1 430 413 737 | 1 457 457 890 |
-| + | 1 542 277 204 | 1 638 082 036 | 1 516 614 004 | 1 560 156 870 |
-| Titre 2. Dépenses de personnel | 554 501 766 | 506 192 367 | 554 501 766 | 506 192 367 |
-| + | 510 399 475 | 495 326 652 | 510 399 475 | 495 326 652 |
-| Autres dépenses : | 916 942 468 | 1 252 716 771 | 875 911 971 | 951 265 523 |
-| + | 1 031 877 729 | 1 142 755 384 | 1 006 214 529 | 1 064 830 218 |
-| Titre 3. Dépenses de fonctionnement | 284 332 255 | 381 004 120 | 264 101 758 | 286 212 903 |
-| + | 274 056 555 | 322 296 796 | 247 097 049 | 257 315 643 |
-| Titre 5. Dépenses d’investissement | 43 275 138 | 221 305 483 | 23 275 138 | 27 571 785 |
-| + | 40 538 596 | 40 578 261 | 43 142 923 | 39 715 003 |
-| Titre 6. Dépenses d’intervention | 589 335 075 | 650 407 168 | 588 535 075 | 637 480 835 |
-| + | 717 282 578 | 779 880 327 | 715 974 557 | 767 799 572 |
-| 185 / Rayonnement culturel et scientifique | 520 833 728 | 481 266 076 | 519 803 728 | 481 266 076 |
-| + | 510 994 094 | 475 877 293 | 508 889 361 | 476 070 808 |
-| Titre 2. Dépenses de personnel | 89 062 728 | 91 946 805 | 89 062 728 | 91 946 805 |
-| + | 90 584 166 | 91 239 178 | 90 584 166 | 91 239 178 |
-| Autres dépenses : | 431 771 000 | 389 319 271 | 430 741 000 | 389 319 271 |
-| + | 420 409 928 | 384 638 115 | 418 305 195 | 384 831 630 |
-| Titre 3. Dépenses de fonctionnement | 355 911 560 | 312 449 796 | 355 911 560 | 312 449 796 |
-| + | 355 931 732 | 317 271 046 | 355 645 757 | 316 864 835 |
-| Titre 5. Dépenses d’investissement | 1 030 000 |  | 0 |  |
-| + | 450 | 145 000 |  | 145 000 |
-| Titre 6. Dépenses d’intervention | 74 829 440 | 76 869 475 | 74 829 440 | 76 869 475 |
-| + | 64 477 746 | 67 222 069 | 62 659 438 | 67 821 795 |
-| 151 / Français à l’étranger et étrangers en France | 281 623 017 | 334 329 571 | 281 623 017 | 334 329 571 |
-| + | 283 548 467 | 334 499 508 | 281 945 502 | 331 663 157 |
-| Titre 2. Dépenses de personnel | 196 599 658 | 189 469 854 | 196 599 658 | 189 469 854 |
-| + | 189 142 782 | 189 309 410 | 189 142 782 | 189 309 410 |
-| Autres dépenses : | 85 023 359 | 144 859 717 | 85 023 359 | 144 859 717 |
-| + | 94 405 685 | 145 190 098 | 92 802 720 | 142 353 747 |
-| Titre 3. Dépenses de fonctionnement | 64 404 374 | 65 114 366 | 64 404 374 | 65 114 366 |
-| + | 79 511 482 | 66 191 524 | 78 496 004 | 65 270 315 |
-| Titre 5. Dépenses d’investissement |  | 9 934 592 |  | 9 934 592 |
-| + | 4 153 928 | 7 256 263 | 3 851 037 | 5 534 652 |
-| Titre 6. Dépenses d’intervention | 20 618 985 | 69 810 759 | 20 618 985 | 69 810 759 |
-| + | 10 740 275 | 71 742 311 | 10 455 679 | 71 548 780 |
-| 115 / Audiovisuel extérieur | 160 177 232 |  | 160 177 232 |  |
-| + | 157 356 660 |  | 157 356 660 |  |
-| › Titre 6. Dépenses d’intervention | 160 177 232 |  | 160 177 232 |  |
-| + | 157 356 660 |  | 157 356 660 |  |
-| Totaux des crédits prévus | 2 434 078 211 | 2 574 504 785 | 2 392 017 714 | 2 273 053 537 |
-| Totaux des crédits consommés | 2 494 176 425 | 2 448 458 837 | 2 464 805 527 | 2 367 890 835 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 840 164 152 | 787 609 026 | 840 164 152 | 787 609 026 |
-| + | 790 126 423 | 775 875 240 | 790 126 423 | 775 875 240 |
-| Autres dépenses : | 1 593 914 059 | 1 786 895 759 | 1 551 853 562 | 1 485 444 511 |
-| + | 1 704 050 002 | 1 672 583 597 | 1 674 679 104 | 1 592 015 595 |
-| Titre 3. Dépenses de fonctionnement | 704 648 189 | 758 568 282 | 684 417 692 | 663 777 065 |
-| + | 709 499 769 | 705 759 366 | 681 238 810 | 639 450 793 |
-| Titre 5. Dépenses d’investissement | 44 305 138 | 231 240 075 | 23 275 138 | 37 506 377 |
-| + | 44 692 974 | 47 979 524 | 46 993 960 | 45 394 655 |
-| Titre 6. Dépenses d’intervention | 844 960 732 | 797 087 402 | 844 160 732 | 784 161 069 |
-| + | 949 857 259 | 918 844 707 | 946 446 334 | 907 170 147 |
+<!-- tableau id=p009-t226 pages=9-10 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2006 | Autorisations d’engagement › 2007 | Crédits de paiement › 2006 | Crédits de paiement › 2007 |
+| --- | --- | --- | --- | --- | --- |
+| 105 / Action de la France en Europe et dans le monde | Prévision LFI y.c. FDC et ADP | 1 471 444 234 | 1 758 909 138 | 1 430 413 737 | 1 457 457 890 |
+| + | Consommation | 1 542 277 204 | 1 638 082 036 | 1 516 614 004 | 1 560 156 870 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 554 501 766 | 506 192 367 | 554 501 766 | 506 192 367 |
+| + | Consommation | 510 399 475 | 495 326 652 | 510 399 475 | 495 326 652 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 916 942 468 | 1 252 716 771 | 875 911 971 | 951 265 523 |
+| + | Consommation | 1 031 877 729 | 1 142 755 384 | 1 006 214 529 | 1 064 830 218 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 284 332 255 | 381 004 120 | 264 101 758 | 286 212 903 |
+| + | Consommation | 274 056 555 | 322 296 796 | 247 097 049 | 257 315 643 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 43 275 138 | 221 305 483 | 23 275 138 | 27 571 785 |
+| + | Consommation | 40 538 596 | 40 578 261 | 43 142 923 | 39 715 003 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 589 335 075 | 650 407 168 | 588 535 075 | 637 480 835 |
+| + | Consommation | 717 282 578 | 779 880 327 | 715 974 557 | 767 799 572 |
+| 185 / Rayonnement culturel et scientifique | Prévision LFI y.c. FDC et ADP | 520 833 728 | 481 266 076 | 519 803 728 | 481 266 076 |
+| + | Consommation | 510 994 094 | 475 877 293 | 508 889 361 | 476 070 808 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 89 062 728 | 91 946 805 | 89 062 728 | 91 946 805 |
+| + | Consommation | 90 584 166 | 91 239 178 | 90 584 166 | 91 239 178 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 431 771 000 | 389 319 271 | 430 741 000 | 389 319 271 |
+| + | Consommation | 420 409 928 | 384 638 115 | 418 305 195 | 384 831 630 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 355 911 560 | 312 449 796 | 355 911 560 | 312 449 796 |
+| + | Consommation | 355 931 732 | 317 271 046 | 355 645 757 | 316 864 835 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 1 030 000 |  | 0 |  |
+| + | Consommation | 450 | 145 000 |  | 145 000 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 74 829 440 | 76 869 475 | 74 829 440 | 76 869 475 |
+| + | Consommation | 64 477 746 | 67 222 069 | 62 659 438 | 67 821 795 |
+| 151 / Français à l’étranger et étrangers en France | Prévision LFI y.c. FDC et ADP | 281 623 017 | 334 329 571 | 281 623 017 | 334 329 571 |
+| + | Consommation | 283 548 467 | 334 499 508 | 281 945 502 | 331 663 157 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 196 599 658 | 189 469 854 | 196 599 658 | 189 469 854 |
+| + | Consommation | 189 142 782 | 189 309 410 | 189 142 782 | 189 309 410 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 85 023 359 | 144 859 717 | 85 023 359 | 144 859 717 |
+| + | Consommation | 94 405 685 | 145 190 098 | 92 802 720 | 142 353 747 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 64 404 374 | 65 114 366 | 64 404 374 | 65 114 366 |
+| + | Consommation | 79 511 482 | 66 191 524 | 78 496 004 | 65 270 315 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP |  | 9 934 592 |  | 9 934 592 |
+| + | Consommation | 4 153 928 | 7 256 263 | 3 851 037 | 5 534 652 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 20 618 985 | 69 810 759 | 20 618 985 | 69 810 759 |
+| + | Consommation | 10 740 275 | 71 742 311 | 10 455 679 | 71 548 780 |
+| 115 / Audiovisuel extérieur | Prévision LFI y.c. FDC et ADP | 160 177 232 |  | 160 177 232 |  |
+| + | Consommation | 157 356 660 |  | 157 356 660 |  |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 160 177 232 |  | 160 177 232 |  |
+| + | Consommation | 157 356 660 |  | 157 356 660 |  |
+| Totaux des crédits prévus |  | 2 434 078 211 | 2 574 504 785 | 2 392 017 714 | 2 273 053 537 |
+| Totaux des crédits consommés |  | 2 494 176 425 | 2 448 458 837 | 2 464 805 527 | 2 367 890 835 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 840 164 152 | 787 609 026 | 840 164 152 | 787 609 026 |
+| + | Consommation | 790 126 423 | 775 875 240 | 790 126 423 | 775 875 240 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 593 914 059 | 1 786 895 759 | 1 551 853 562 | 1 485 444 511 |
+| + | Consommation | 1 704 050 002 | 1 672 583 597 | 1 674 679 104 | 1 592 015 595 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 704 648 189 | 758 568 282 | 684 417 692 | 663 777 065 |
+| + | Consommation | 709 499 769 | 705 759 366 | 681 238 810 | 639 450 793 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 44 305 138 | 231 240 075 | 23 275 138 | 37 506 377 |
+| + | Consommation | 44 692 974 | 47 979 524 | 46 993 960 | 45 394 655 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 844 960 732 | 797 087 402 | 844 160 732 | 784 161 069 |
+| + | Consommation | 949 857 259 | 918 844 707 | 946 446 334 | 907 170 147 |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -366,54 +366,54 @@ France.
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p017-t254 pages=17 -->
+<!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de l’action diplomatique | 43 555 298 | 40 967 153 |  | 3 550 648 | 88 073 099 | 88 123 099 |
-| + |  | 65 334 339 | 39 478 546 | 1 | 4 055 946 | 108 868 832 |  |
-| 02 | Action européenne | 4 024 642 | 1 296 846 |  | 59 465 624 | 64 787 112 | 64 787 112 |
-| + |  | 4 213 596 | 202 898 |  | 62 017 079 | 66 433 573 |  |
-| 04 | Contributions internationales |  |  |  | 541 545 154 | 541 545 154 | 541 545 154 |
-| + | (libellé modifié) |  |  |  | 670 982 214 | 670 982 214 |  |
-| 05 | Coopération militaire et de défense | 57 116 689 | 6 037 154 |  | 44 845 742 | 107 999 585 | 108 999 585 |
-| + |  | 54 985 331 | 7 097 101 | 42 838 | 42 825 088 | 104 950 358 |  |
-| 06 | Soutien | 92 708 408 | 213 302 271 | 205 721 384 |  | 511 732 063 | 521 210 563 |
-| + |  | 87 524 469 | 163 810 206 | 30 557 908 |  | 281 892 583 |  |
-| 07 | Réseau diplomatique (nouveau) | 308 787 330 | 116 898 196 | 6 740 599 |  | 432 426 125 | 434 243 625 |
-| + |  | 283 268 917 | 111 708 045 | 9 977 514 |  | 404 954 476 |  |
-| Totaux des AE prévues en LFI |  | 506 192 367 | 378 501 620 | 212 461 983 | 649 407 168 | 1 746 563 138 | 1 758 909 138 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+12 965 687 |  |  | \+12 965 687 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+10 029 336 | \+200 662 923 |  |  | \+210 692 259 |  |
-| Totaux des AE ouvertes |  | 516 221 703 | 1 453 999 381 |  |  | 1 970 221 084 |  |
-| Totaux des AE consommées |  | 495 326 652 | 322 296 796 | 40 578 261 | 779 880 327 | 1 638 082 036 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de l’action diplomatique | Prévision LFI 2007 | 43 555 298 | 40 967 153 |  | 3 550 648 | 88 073 099 | 88 123 099 |
+| + |  | Consommation 2007 | 65 334 339 | 39 478 546 | 1 | 4 055 946 | 108 868 832 |  |
+| 02 | Action européenne | Prévision LFI 2007 | 4 024 642 | 1 296 846 |  | 59 465 624 | 64 787 112 | 64 787 112 |
+| + |  | Consommation 2007 | 4 213 596 | 202 898 |  | 62 017 079 | 66 433 573 |  |
+| 04 | Contributions internationales | Prévision LFI 2007 |  |  |  | 541 545 154 | 541 545 154 | 541 545 154 |
+| + | (libellé modifié) | Consommation 2007 |  |  |  | 670 982 214 | 670 982 214 |  |
+| 05 | Coopération militaire et de défense | Prévision LFI 2007 | 57 116 689 | 6 037 154 |  | 44 845 742 | 107 999 585 | 108 999 585 |
+| + |  | Consommation 2007 | 54 985 331 | 7 097 101 | 42 838 | 42 825 088 | 104 950 358 |  |
+| 06 | Soutien | Prévision LFI 2007 | 92 708 408 | 213 302 271 | 205 721 384 |  | 511 732 063 | 521 210 563 |
+| + |  | Consommation 2007 | 87 524 469 | 163 810 206 | 30 557 908 |  | 281 892 583 |  |
+| 07 | Réseau diplomatique (nouveau) | Prévision LFI 2007 | 308 787 330 | 116 898 196 | 6 740 599 |  | 432 426 125 | 434 243 625 |
+| + |  | Consommation 2007 | 283 268 917 | 111 708 045 | 9 977 514 |  | 404 954 476 |  |
+| Totaux des AE prévues en LFI |  |  | 506 192 367 | 378 501 620 | 212 461 983 | 649 407 168 | 1 746 563 138 | 1 758 909 138 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+12 965 687 |  |  | \+12 965 687 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+10 029 336 | \+200 662 923 |  |  | \+210 692 259 |  |
+| Totaux des AE ouvertes |  |  | 516 221 703 | 1 453 999 381 |  |  | 1 970 221 084 |  |
+| Totaux des AE consommées |  |  | 495 326 652 | 322 296 796 | 40 578 261 | 779 880 327 | 1 638 082 036 |  |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p017-t525 pages=17 -->
+<!-- tableau id=p017-t525 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de l’action diplomatique | 43 555 298 | 36 686 115 |  | 3 550 648 | 83 792 061 | 83 842 061 |
-| + |  | 65 334 339 | 34 703 355 |  | 4 115 657 | 104 153 351 |  |
-| 02 | Action européenne | 4 024 642 | 1 296 846 |  | 48 442 624 | 53 764 112 | 53 764 112 |
-| + |  | 4 213 596 | 150 882 |  | 50 447 160 | 54 811 638 |  |
-| 04 | Contributions internationales |  |  |  | 541 545 154 | 541 545 154 | 541 545 154 |
-| + | (libellé modifié) |  |  |  | 670 831 753 | 670 831 753 |  |
-| 05 | Coopération militaire et de défense | 57 116 689 | 6 037 154 |  | 42 942 409 | 106 096 252 | 107 096 252 |
-| + |  | 54 985 331 | 5 993 312 | 42 838 | 42 405 002 | 103 426 483 |  |
-| 06 | Soutien | 92 708 408 | 122 792 092 | 11 987 686 |  | 227 488 186 | 236 966 686 |
-| + |  | 87 524 469 | 106 714 755 | 28 337 675 |  | 222 576 899 |  |
-| 07 | Réseau diplomatique (nouveau) | 308 787 330 | 116 898 196 | 6 740 599 |  | 432 426 125 | 434 243 625 |
-| + |  | 283 268 917 | 109 753 339 | 11 334 490 |  | 404 356 746 |  |
-| Totaux des CP prévus en LFI |  | 506 192 367 | 283 710 403 | 18 728 285 | 636 480 835 | 1 445 111 890 | 1 457 457 890 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+12 965 687 |  |  | \+12 965 687 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+10 029 336 | \+135 789 422 |  |  | \+145 818 758 |  |
-| Totaux des CP ouverts |  | 516 221 703 | 1 087 674 632 |  |  | 1 603 896 335 |  |
-| Totaux des CP consommés |  | 495 326 652 | 257 315 643 | 39 715 003 | 767 799 572 | 1 560 156 870 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de l’action diplomatique | Prévision LFI 2007 | 43 555 298 | 36 686 115 |  | 3 550 648 | 83 792 061 | 83 842 061 |
+| + |  | Consommation 2007 | 65 334 339 | 34 703 355 |  | 4 115 657 | 104 153 351 |  |
+| 02 | Action européenne | Prévision LFI 2007 | 4 024 642 | 1 296 846 |  | 48 442 624 | 53 764 112 | 53 764 112 |
+| + |  | Consommation 2007 | 4 213 596 | 150 882 |  | 50 447 160 | 54 811 638 |  |
+| 04 | Contributions internationales | Prévision LFI 2007 |  |  |  | 541 545 154 | 541 545 154 | 541 545 154 |
+| + | (libellé modifié) | Consommation 2007 |  |  |  | 670 831 753 | 670 831 753 |  |
+| 05 | Coopération militaire et de défense | Prévision LFI 2007 | 57 116 689 | 6 037 154 |  | 42 942 409 | 106 096 252 | 107 096 252 |
+| + |  | Consommation 2007 | 54 985 331 | 5 993 312 | 42 838 | 42 405 002 | 103 426 483 |  |
+| 06 | Soutien | Prévision LFI 2007 | 92 708 408 | 122 792 092 | 11 987 686 |  | 227 488 186 | 236 966 686 |
+| + |  | Consommation 2007 | 87 524 469 | 106 714 755 | 28 337 675 |  | 222 576 899 |  |
+| 07 | Réseau diplomatique (nouveau) | Prévision LFI 2007 | 308 787 330 | 116 898 196 | 6 740 599 |  | 432 426 125 | 434 243 625 |
+| + |  | Consommation 2007 | 283 268 917 | 109 753 339 | 11 334 490 |  | 404 356 746 |  |
+| Totaux des CP prévus en LFI |  |  | 506 192 367 | 283 710 403 | 18 728 285 | 636 480 835 | 1 445 111 890 | 1 457 457 890 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+12 965 687 |  |  | \+12 965 687 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+10 029 336 | \+135 789 422 |  |  | \+145 818 758 |  |
+| Totaux des CP ouverts |  |  | 516 221 703 | 1 087 674 632 |  |  | 1 603 896 335 |  |
+| Totaux des CP consommés |  |  | 495 326 652 | 257 315 643 | 39 715 003 | 767 799 572 | 1 560 156 870 |  |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -423,52 +423,48 @@ France.
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Coordination de l’action diplomatique | 265 662 599 | 145 988 523 | 1 090 000 | 3 703 437 | 416 444 559 | 418 752 059 |
-| + |  | 237 024 529 | 116 551 826 | 2 244 950 | 4 413 887 |  | 360 235 192 |
-| 02 | Action européenne | 12 698 913 | 11 262 393 |  | 48 182 907 | 72 144 213 | 72 144 213 |
-| + |  | 12 053 166 | 11 308 545 | 106 769 | 49 390 461 |  | 72 858 941 |
-| 03 | Régulation de la mondialisation |  |  |  | 259 814 803 | 259 814 803 | 259 814 803 |
-| + |  |  |  |  | 270 602 951 |  | 270 602 951 |
-| 04 | Contributions internationales |  |  |  | 226 293 928 | 226 293 928 | 226 293 928 |
-| + | (libellé modifié) |  |  |  | 351 016 761 |  | 351 016 761 |
-| 05 | Coopération militaire et de défense | 62 515 722 | 225 000 |  | 50 575 000 | 113 315 722 | 114 880 722 |
-| + |  | 57 987 921 | 7 085 940 |  | 41 858 518 |  | 106 932 379 |
-| 06 | Soutien | 213 624 532 | 124 447 839 | 32 893 638 |  | 370 966 009 | 379 558 509 |
-| + |  | 203 333 859 | 139 110 244 | 38 186 877 |  |  | 380 630 980 |
-| Totaux des AE prévues en LFI |  | 554 501 766 | 281 923 755 | 33 983 638 | 588 570 075 | 1 458 979 234 | 1 471 444 234 |
-| Totaux des AE consommées |  | 510 399 475 | 274 056 555 | 40 538 596 | 717 282 578 |  | 1 542 277 204 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de l’action diplomatique | Prévision LFI 2006 | 265 662 599 | 145 988 523 | 1 090 000 | 3 703 437 | 416 444 559 | 418 752 059 |
+| + |  | Consommation 2006 | 237 024 529 | 116 551 826 | 2 244 950 | 4 413 887 |  | 360 235 192 |
+| 02 | Action européenne | Prévision LFI 2006 | 12 698 913 | 11 262 393 |  | 48 182 907 | 72 144 213 | 72 144 213 |
+| + |  | Consommation 2006 | 12 053 166 | 11 308 545 | 106 769 | 49 390 461 |  | 72 858 941 |
+| 03 | Régulation de la mondialisation | Prévision LFI 2006 |  |  |  | 259 814 803 | 259 814 803 | 259 814 803 |
+| + |  | Consommation 2006 |  |  |  | 270 602 951 |  | 270 602 951 |
+| 04 | Contributions internationales | Prévision LFI 2006 |  |  |  | 226 293 928 | 226 293 928 | 226 293 928 |
+| + | (libellé modifié) | Consommation 2006 |  |  |  | 351 016 761 |  | 351 016 761 |
+| 05 | Coopération militaire et de défense | Prévision LFI 2006 | 62 515 722 | 225 000 |  | 50 575 000 | 113 315 722 | 114 880 722 |
+| + |  | Consommation 2006 | 57 987 921 | 7 085 940 |  | 41 858 518 |  | 106 932 379 |
+| 06 | Soutien | Prévision LFI 2006 | 213 624 532 | 124 447 839 | 32 893 638 |  | 370 966 009 | 379 558 509 |
+| + |  | Consommation 2006 | 203 333 859 | 139 110 244 | 38 186 877 |  |  | 380 630 980 |
+| Totaux des AE prévues en LFI |  |  | 554 501 766 | 281 923 755 | 33 983 638 | 588 570 075 | 1 458 979 234 | 1 471 444 234 |
+| Totaux des AE consommées |  |  | 510 399 475 | 274 056 555 | 40 538 596 | 717 282 578 |  | 1 542 277 204 |
 <!-- /tableau -->
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t511 pages=18 -->
+<!-- tableau id=p018-t511 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Coordination de l’action diplomatique | 265 662 599 | 145 603 523 | 1 090 000 | 3 703 437 | 416 059 559 | 418 367 059 |
-| + |  | 237 024 529 | 113 471 589 | 2 072 925 | 4 358 876 |  | 356 927 919 |
-| 02 | Action européenne | 12 698 913 | 11 262 393 |  | 48 182 907 | 72 144 213 | 72 144 213 |
-| + |  | 12 053 166 | 11 304 696 | 113 446 | 49 020 951 |  | 72 492 259 |
-| 03 | Régulation de la mondialisation |  |  |  | 259 814 803 | 259 814 803 | 259 814 803 |
-| + |  |  |  |  | 270 609 305 |  | 270 609 305 |
-| 04 | Contributions internationales |  |  |  | 226 293 928 | 226 293 928 | 226 293 928 |
-| + | (libellé modifié) |  |  |  | 351 016 761 |  | 351 016 761 |
-| 05 | Coopération militaire et de défense | 62 515 722 | 225 000 |  | 49 775 000 | 112 515 722 | 114 080 722 |
-| + |  | 57 987 921 | 6 864 342 |  | 40 968 664 |  | 105 820 927 |
-| 06 | Soutien | 213 624 532 | 104 602 342 | 12 893 638 |  | 331 120 512 | 339 713 012 |
-| + |  | 203 333 859 | 115 456 422 | 40 956 552 |  |  | 359 746 833 |
-| Totaux des CP prévus en LFI |  | 554 501 766 | 261 693 258 | 13 983 638 | 587 770 075 | 1 417 948 737 | 1 430 413 737 |
-| Totaux des CP consommés |  | 510 399 475 | 247 097 049 | 43 142 923 | 715 974 557 |  | 1 516 614 004 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de l’action diplomatique | Prévision LFI 2006 | 265 662 599 | 145 603 523 | 1 090 000 | 3 703 437 | 416 059 559 | 418 367 059 |
+| + |  | Consommation 2006 | 237 024 529 | 113 471 589 | 2 072 925 | 4 358 876 |  | 356 927 919 |
+| 02 | Action européenne | Prévision LFI 2006 | 12 698 913 | 11 262 393 |  | 48 182 907 | 72 144 213 | 72 144 213 |
+| + |  | Consommation 2006 | 12 053 166 | 11 304 696 | 113 446 | 49 020 951 |  | 72 492 259 |
+| 03 | Régulation de la mondialisation | Prévision LFI 2006 |  |  |  | 259 814 803 | 259 814 803 | 259 814 803 |
+| + |  | Consommation 2006 |  |  |  | 270 609 305 |  | 270 609 305 |
+| 04 | Contributions internationales | Prévision LFI 2006 |  |  |  | 226 293 928 | 226 293 928 | 226 293 928 |
+| + | (libellé modifié) | Consommation 2006 |  |  |  | 351 016 761 |  | 351 016 761 |
+| 05 | Coopération militaire et de défense | Prévision LFI 2006 | 62 515 722 | 225 000 |  | 49 775 000 | 112 515 722 | 114 080 722 |
+| + |  | Consommation 2006 | 57 987 921 | 6 864 342 |  | 40 968 664 |  | 105 820 927 |
+| 06 | Soutien | Prévision LFI 2006 | 213 624 532 | 104 602 342 | 12 893 638 |  | 331 120 512 | 339 713 012 |
+| + |  | Consommation 2006 | 203 333 859 | 115 456 422 | 40 956 552 |  |  | 359 746 833 |
+| Totaux des CP prévus en LFI |  |  | 554 501 766 | 261 693 258 | 13 983 638 | 587 770 075 | 1 417 948 737 | 1 430 413 737 |
+| Totaux des CP consommés |  |  | 510 399 475 | 247 097 049 | 43 142 923 | 715 974 557 |  | 1 516 614 004 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -1121,28 +1117,28 @@ L’amélioration de la qualité, et de l’efficacité  et de l'efficience de l
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p042-t221 pages=42 -->
+<!-- tableau id=p042-t221 pages=42 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de l’action diplomatique | 43 555 298 | 44 517 801 | 88 123 099 | 43 555 298 | 40 236 763 | 83 842 061 |
-| + |  | 65 334 339 | 43 534 493 | 108 868 832 | 65 334 339 | 38 819 012 | 104 153 351 |
-| 02 | Action européenne | 4 024 642 | 60 762 470 | 64 787 112 | 4 024 642 | 49 739 470 | 53 764 112 |
-| + |  | 4 213 596 | 62 219 977 | 66 433 573 | 4 213 596 | 50 598 042 | 54 811 638 |
-| 04 | Contributions internationales |  | 541 545 154 | 541 545 154 |  | 541 545 154 | 541 545 154 |
-| + | (libellé modifié) |  | 670 982 214 | 670 982 214 |  | 670 831 753 | 670 831 753 |
-| 05 | Coopération militaire et de défense | 57 116 689 | 50 882 896 | 108 999 585 | 57 116 689 | 48 979 563 | 107 096 252 |
-| + |  | 54 985 331 | 49 965 027 | 104 950 358 | 54 985 331 | 48 441 152 | 103 426 483 |
-| 06 | Soutien | 92 708 408 | 419 023 655 | 521 210 563 | 92 708 408 | 134 779 778 | 236 966 686 |
-| + |  | 87 524 469 | 194 368 114 | 281 892 583 | 87 524 469 | 135 052 430 | 222 576 899 |
-| 07 | Réseau diplomatique (nouveau) | 308 787 330 | 123 638 795 | 434 243 625 | 308 787 330 | 123 638 795 | 434 243 625 |
-| + |  | 283 268 917 | 121 685 559 | 404 954 476 | 283 268 917 | 121 087 829 | 404 356 746 |
-| Totaux des crédits prévus en LFI |  | 506 192 367 | 1 240 370 771 | 1 758 909 138 | 506 192 367 | 938 919 523 | 1 457 457 890 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+10 029 336 | \+213 628 610 | \+223 657 946 | \+10 029 336 | \+148 755 109 | \+158 784 445 |
-| Totaux des crédits ouverts |  | 516 221 703 | 1 453 999 381 | 1 970 221 084 | 516 221 703 | 1 087 674 632 | 1 603 896 335 |
-| Totaux des crédits consommés |  | 495 326 652 | 1 142 755 384 | 1 638 082 036 | 495 326 652 | 1 064 830 218 | 1 560 156 870 |
-| Crédits consommés - crédits ouverts |  | -20 895 051 | -311 243 997 | -332 139 048 | -20 895 051 | -22 844 414 | -43 739 465 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de l’action diplomatique | Prévision LFI | 43 555 298 | 44 517 801 | 88 123 099 | 43 555 298 | 40 236 763 | 83 842 061 |
+| + |  | Consommation | 65 334 339 | 43 534 493 | 108 868 832 | 65 334 339 | 38 819 012 | 104 153 351 |
+| 02 | Action européenne | Prévision LFI | 4 024 642 | 60 762 470 | 64 787 112 | 4 024 642 | 49 739 470 | 53 764 112 |
+| + |  | Consommation | 4 213 596 | 62 219 977 | 66 433 573 | 4 213 596 | 50 598 042 | 54 811 638 |
+| 04 | Contributions internationales | Prévision LFI |  | 541 545 154 | 541 545 154 |  | 541 545 154 | 541 545 154 |
+| + | (libellé modifié) | Consommation |  | 670 982 214 | 670 982 214 |  | 670 831 753 | 670 831 753 |
+| 05 | Coopération militaire et de défense | Prévision LFI | 57 116 689 | 50 882 896 | 108 999 585 | 57 116 689 | 48 979 563 | 107 096 252 |
+| + |  | Consommation | 54 985 331 | 49 965 027 | 104 950 358 | 54 985 331 | 48 441 152 | 103 426 483 |
+| 06 | Soutien | Prévision LFI | 92 708 408 | 419 023 655 | 521 210 563 | 92 708 408 | 134 779 778 | 236 966 686 |
+| + |  | Consommation | 87 524 469 | 194 368 114 | 281 892 583 | 87 524 469 | 135 052 430 | 222 576 899 |
+| 07 | Réseau diplomatique (nouveau) | Prévision LFI | 308 787 330 | 123 638 795 | 434 243 625 | 308 787 330 | 123 638 795 | 434 243 625 |
+| + |  | Consommation | 283 268 917 | 121 685 559 | 404 954 476 | 283 268 917 | 121 087 829 | 404 356 746 |
+| Totaux des crédits prévus en LFI |  |  | 506 192 367 | 1 240 370 771 | 1 758 909 138 | 506 192 367 | 938 919 523 | 1 457 457 890 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+10 029 336 | \+213 628 610 | \+223 657 946 | \+10 029 336 | \+148 755 109 | \+158 784 445 |
+| Totaux des crédits ouverts |  |  | 516 221 703 | 1 453 999 381 | 1 970 221 084 | 516 221 703 | 1 087 674 632 | 1 603 896 335 |
+| Totaux des crédits consommés |  |  | 495 326 652 | 1 142 755 384 | 1 638 082 036 | 495 326 652 | 1 064 830 218 | 1 560 156 870 |
+| Crédits consommés - crédits ouverts |  |  | -20 895 051 | -311 243 997 | -332 139 048 | -20 895 051 | -22 844 414 | -43 739 465 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES HORS PERSONNEL
@@ -2752,48 +2748,48 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p089-t254 pages=89 -->
+<!-- tableau id=p089-t254 pages=89 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation du réseau | 19 371 663 | 2 743 948 |  |  | 22 115 611 | 22 115 611 |
-| + |  | 24 859 283 | 3 177 264 | 145 000 | -1 327 | 28 180 220 |  |
-| 02 | Langue et culture française, diversité linguistique et culturelle | 50 933 797 | 26 237 129 |  | 33 322 336 | 110 493 262 | 110 603 262 |
-| + |  | 47 953 992 | 29 266 766 |  | 26 009 496 | 103 230 254 |  |
-| 04 | Renforcement des échanges scientifiques, techniques et | 19 601 345 | 1 963 086 |  | 41 507 139 | 63 071 570 | 65 111 570 |
-| + |  | 18 425 903 | 3 215 347 |  | 41 213 900 | 62 855 150 |  |
-|  | universitaires |  |  |  |  |  |  |
-| 05 | Service public d’enseignement à l’étranger |  | 281 395 633 |  | 2 040 000 | 283 435 633 | 283 435 633 |
-| + |  |  | 281 611 669 |  |  | 281 611 669 |  |
-| Totaux des AE prévues en LFI |  | 89 906 805 | 312 339 796 |  | 76 869 475 | 479 116 076 | 481 266 076 |
-| Ouvertures par voie de FDC et ADP |  | \+395 624 | \+439 292 |  |  | \+834 916 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+3 416 234 | -4 845 277 |  |  | -1 429 043 |  |
-| Totaux des AE ouvertes |  | 93 718 663 | 384 803 286 |  |  | 478 521 949 |  |
-| Totaux des AE consommées |  | 91 239 178 | 317 271 046 | 145 000 | 67 222 069 | 475 877 293 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Animation du réseau | Prévision LFI 2007 | 19 371 663 | 2 743 948 |  |  | 22 115 611 | 22 115 611 |
+| + |  | Consommation 2007 | 24 859 283 | 3 177 264 | 145 000 | -1 327 | 28 180 220 |  |
+| 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI 2007 | 50 933 797 | 26 237 129 |  | 33 322 336 | 110 493 262 | 110 603 262 |
+| + |  | Consommation 2007 | 47 953 992 | 29 266 766 |  | 26 009 496 | 103 230 254 |  |
+| 04 | Renforcement des échanges scientifiques, techniques et | Prévision LFI 2007 | 19 601 345 | 1 963 086 |  | 41 507 139 | 63 071 570 | 65 111 570 |
+| + |  | Consommation 2007 | 18 425 903 | 3 215 347 |  | 41 213 900 | 62 855 150 |  |
+| + | universitaires |  |  |  |  |  |  |  |
+| 05 | Service public d’enseignement à l’étranger | Prévision LFI 2007 |  | 281 395 633 |  | 2 040 000 | 283 435 633 | 283 435 633 |
+| + |  | Consommation 2007 |  | 281 611 669 |  |  | 281 611 669 |  |
+| Totaux des AE prévues en LFI |  |  | 89 906 805 | 312 339 796 |  | 76 869 475 | 479 116 076 | 481 266 076 |
+| Ouvertures par voie de FDC et ADP |  |  | \+395 624 | \+439 292 |  |  | \+834 916 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+3 416 234 | -4 845 277 |  |  | -1 429 043 |  |
+| Totaux des AE ouvertes |  |  | 93 718 663 | 384 803 286 |  |  | 478 521 949 |  |
+| Totaux des AE consommées |  |  | 91 239 178 | 317 271 046 | 145 000 | 67 222 069 | 475 877 293 |  |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p089-t507 pages=89 -->
+<!-- tableau id=p089-t507 pages=89 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Animation du réseau | 19 371 663 | 2 743 948 |  |  | 22 115 611 | 22 115 611 |
-| + |  | 24 859 283 | 2 960 260 | 145 000 |  | 27 964 543 |  |
-| 02 | Langue et culture française, diversité linguistique et culturelle | 50 933 797 | 26 237 129 |  | 33 322 336 | 110 493 262 | 110 603 262 |
-| + |  | 47 953 992 | 29 125 933 |  | 26 882 041 | 103 961 966 |  |
-| 04 | Renforcement des échanges scientifiques, techniques et | 19 601 345 | 1 963 086 |  | 41 507 139 | 63 071 570 | 65 111 570 |
-| + |  | 18 425 903 | 3 166 973 |  | 40 939 754 | 62 532 630 |  |
-|  | universitaires |  |  |  |  |  |  |
-| 05 | Service public d’enseignement à l’étranger |  | 281 395 633 |  | 2 040 000 | 283 435 633 | 283 435 633 |
-| + |  |  | 281 611 669 |  |  | 281 611 669 |  |
-| Totaux des CP prévus en LFI |  | 89 906 805 | 312 339 796 |  | 76 869 475 | 479 116 076 | 481 266 076 |
-| Ouvertures par voie de FDC et ADP |  | \+395 624 | \+439 292 |  |  | \+834 916 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+3 416 234 | -4 072 627 |  |  | -656 393 |  |
-| Totaux des CP ouverts |  | 93 718 663 | 385 575 936 |  |  | 479 294 599 |  |
-| Totaux des CP consommés |  | 91 239 178 | 316 864 835 | 145 000 | 67 821 795 | 476 070 808 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Animation du réseau | Prévision LFI 2007 | 19 371 663 | 2 743 948 |  |  | 22 115 611 | 22 115 611 |
+| + |  | Consommation 2007 | 24 859 283 | 2 960 260 | 145 000 |  | 27 964 543 |  |
+| 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI 2007 | 50 933 797 | 26 237 129 |  | 33 322 336 | 110 493 262 | 110 603 262 |
+| + |  | Consommation 2007 | 47 953 992 | 29 125 933 |  | 26 882 041 | 103 961 966 |  |
+| 04 | Renforcement des échanges scientifiques, techniques et | Prévision LFI 2007 | 19 601 345 | 1 963 086 |  | 41 507 139 | 63 071 570 | 65 111 570 |
+| + |  | Consommation 2007 | 18 425 903 | 3 166 973 |  | 40 939 754 | 62 532 630 |  |
+| + | universitaires |  |  |  |  |  |  |  |
+| 05 | Service public d’enseignement à l’étranger | Prévision LFI 2007 |  | 281 395 633 |  | 2 040 000 | 283 435 633 | 283 435 633 |
+| + |  | Consommation 2007 |  | 281 611 669 |  |  | 281 611 669 |  |
+| Totaux des CP prévus en LFI |  |  | 89 906 805 | 312 339 796 |  | 76 869 475 | 479 116 076 | 481 266 076 |
+| Ouvertures par voie de FDC et ADP |  |  | \+395 624 | \+439 292 |  |  | \+834 916 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+3 416 234 | -4 072 627 |  |  | -656 393 |  |
+| Totaux des CP ouverts |  |  | 93 718 663 | 385 575 936 |  |  | 479 294 599 |  |
+| Totaux des CP consommés |  |  | 91 239 178 | 316 864 835 | 145 000 | 67 821 795 | 476 070 808 |  |
 <!-- /tableau -->
 
 <!-- p. 90 -->
@@ -2803,46 +2799,42 @@ Entièrement consacrée à l’appui apporté à notre présence scolaire dans t
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p090-t255 pages=90 -->
+<!-- tableau id=p090-t255 pages=90 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Animation du réseau | 16 274 041 | 2 672 000 |  | 1 000 000 | 19 946 041 | 19 946 041 |
-| + |  | 24 268 233 | 4 941 731 | 450 | 29 757 160 |  | 58 967 574 |
-| 02 | Langue et culture française, diversité linguistique et culturelle | 52 998 455 | 26 709 000 | 1 030 000 | 30 427 600 | 111 165 055 | 111 275 455 |
-| + |  | 48 308 355 | 31 722 585 |  | 20 980 116 |  | 101 011 056 |
-| 04 | Renforcement des échanges scientifiques, techniques et | 19 790 232 | 1 976 000 |  | 41 506 000 | 63 272 232 | 65 312 232 |
-| + |  | 18 007 578 | 2 517 306 |  | 13 740 470 |  | 34 265 354 |
-|  | universitaires |  |  |  |  |  |  |
-| 05 | Service public d’enseignement à l’étranger |  | 324 300 000 |  |  | 324 300 000 | 324 300 000 |
-| + |  |  | 316 750 110 |  |  |  | 316 750 110 |
-| Totaux des AE prévues en LFI |  | 89 062 728 | 355 657 000 | 1 030 000 | 72 933 600 | 518 683 328 | 520 833 728 |
-| Totaux des AE consommées |  | 90 584 166 | 355 931 732 | 450 | 64 477 746 |  | 510 994 094 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Animation du réseau | Prévision LFI 2006 | 16 274 041 | 2 672 000 |  | 1 000 000 | 19 946 041 | 19 946 041 |
+| + |  | Consommation 2006 | 24 268 233 | 4 941 731 | 450 | 29 757 160 |  | 58 967 574 |
+| 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI 2006 | 52 998 455 | 26 709 000 | 1 030 000 | 30 427 600 | 111 165 055 | 111 275 455 |
+| + |  | Consommation 2006 | 48 308 355 | 31 722 585 |  | 20 980 116 |  | 101 011 056 |
+| 04 | Renforcement des échanges scientifiques, techniques et | Prévision LFI 2006 | 19 790 232 | 1 976 000 |  | 41 506 000 | 63 272 232 | 65 312 232 |
+| + |  | Consommation 2006 | 18 007 578 | 2 517 306 |  | 13 740 470 |  | 34 265 354 |
+| + | universitaires |  |  |  |  |  |  |  |
+| 05 | Service public d’enseignement à l’étranger | Prévision LFI 2006 |  | 324 300 000 |  |  | 324 300 000 | 324 300 000 |
+| + |  | Consommation 2006 |  | 316 750 110 |  |  |  | 316 750 110 |
+| Totaux des AE prévues en LFI |  |  | 89 062 728 | 355 657 000 | 1 030 000 | 72 933 600 | 518 683 328 | 520 833 728 |
+| Totaux des AE consommées |  |  | 90 584 166 | 355 931 732 | 450 | 64 477 746 |  | 510 994 094 |
 <!-- /tableau -->
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p090-t470 pages=90 -->
+<!-- tableau id=p090-t470 pages=90 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Animation du réseau | 16 274 041 | 2 672 000 |  | 1 000 000 | 19 946 041 | 19 946 041 |
-| + |  | 24 268 233 | 4 696 088 |  | 29 750 633 |  | 58 714 954 |
-| 02 | Langue et culture française, diversité linguistique et culturelle | 52 998 455 | 26 709 000 | 0 | 30 427 600 | 110 135 055 | 110 245 455 |
-| + |  | 48 308 355 | 31 683 141 |  | 19 523 539 |  | 99 515 035 |
-| 04 | Renforcement des échanges scientifiques, techniques et | 19 790 232 | 1 976 000 |  | 41 506 000 | 63 272 232 | 65 312 232 |
-| + |  | 18 007 578 | 2 516 418 |  | 13 385 266 |  | 33 909 262 |
-|  | universitaires |  |  |  |  |  |  |
-| 05 | Service public d’enseignement à l’étranger |  | 324 300 000 |  |  | 324 300 000 | 324 300 000 |
-| + |  |  | 316 750 110 |  |  |  | 316 750 110 |
-| Totaux des CP prévus en LFI |  | 89 062 728 | 355 657 000 | 0 | 72 933 600 | 517 653 328 | 519 803 728 |
-| Totaux des CP consommés |  | 90 584 166 | 355 645 757 |  | 62 659 438 |  | 508 889 361 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Animation du réseau | Prévision LFI 2006 | 16 274 041 | 2 672 000 |  | 1 000 000 | 19 946 041 | 19 946 041 |
+| + |  | Consommation 2006 | 24 268 233 | 4 696 088 |  | 29 750 633 |  | 58 714 954 |
+| 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI 2006 | 52 998 455 | 26 709 000 | 0 | 30 427 600 | 110 135 055 | 110 245 455 |
+| + |  | Consommation 2006 | 48 308 355 | 31 683 141 |  | 19 523 539 |  | 99 515 035 |
+| 04 | Renforcement des échanges scientifiques, techniques et | Prévision LFI 2006 | 19 790 232 | 1 976 000 |  | 41 506 000 | 63 272 232 | 65 312 232 |
+| + |  | Consommation 2006 | 18 007 578 | 2 516 418 |  | 13 385 266 |  | 33 909 262 |
+| + | universitaires |  |  |  |  |  |  |  |
+| 05 | Service public d’enseignement à l’étranger | Prévision LFI 2006 |  | 324 300 000 |  |  | 324 300 000 | 324 300 000 |
+| + |  | Consommation 2006 |  | 316 750 110 |  |  |  | 316 750 110 |
+| Totaux des CP prévus en LFI |  |  | 89 062 728 | 355 657 000 | 0 | 72 933 600 | 517 653 328 | 519 803 728 |
+| Totaux des CP consommés |  |  | 90 584 166 | 355 645 757 |  | 62 659 438 |  | 508 889 361 |
 <!-- /tableau -->
 
 <!-- p. 91 -->
@@ -3308,34 +3300,34 @@ Le nombre d’élèves scolarisés dans les établissements d’enseignement fra
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p110-t224 pages=110 -->
+<!-- tableau id=p110-t224 pages=110 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI Consommation |  | Autorisations d’engagement | Autorisations d’engagement › de personnel | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) |  | y.c. FDC et ADP | Total › y.c. FDC et ADP | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › de personnel | Crédits de paiement › Autres titres › (*) | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 Animation du réseau |  |  |  | 19 371 663 | 2 743 948 |  |  | 22 115 611 |  | 19 371 | 663 | 2 743 948 | 22 115 611 |
-| + |  |  |  | 24 859 283 | 3 320 937 |  |  | 28 180 220 |  | 24 859 | 283 | 3 105 260 | 27 964 543 |
-| 02 Langue et culture française, diversité linguistique et culturelle |  |  |  | 50 933 797 | 59 559 465 |  |  | 110 603 262 |  | 50 933 | 797 | 59 559 465 | 110 603 262 |
-| + |  |  |  | 47 953 992 | 55 276 262 |  |  | 103 230 254 |  | 47 953 | 992 | 56 007 974 | 103 961 966 |
-| 04 Renforcement des échanges scientifiques, techniques et universitaires |  |  |  | 19 601 345 | 43 470 225 |  |  | 65 111 570 |  | 19 601 | 345 | 43 470 225 | 65 111 570 |
-| + |  |  |  | 18 425 903 | 44 429 247 |  |  | 62 855 150 |  | 18 425 | 903 | 44 106 727 | 62 532 630 |
-| 05 Service public d’enseignement à l’étranger |  |  |  |  | 283 435 633 |  |  | 283 435 633 |  |  |  | 283 435 633 | 283 435 633 |
-| + |  |  |  |  | 281 611 669 |  |  | 281 611 669 |  |  |  | 281 611 669 | 281 611 669 |
-| Totaux des crédits prévus en LFI |  |  |  | 89 906 805 | 389 209 271 |  |  | 481 266 076 |  | 89 906 | 805 | 389 209 271 | 481 266 076 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+3 811 858 | -4 405 985 |  |  | -594 127 |  | \+3 811 | 858 | -3 633 335 | \+178 523 |
-| Totaux des crédits ouverts |  |  |  | 93 718 663 | 384 803 286 |  |  | 478 521 949 |  | 93 718 | 663 | 385 575 936 | 479 294 599 |
-| Totaux des crédits consommés |  |  |  | 91 239 178 | 384 638 115 |  |  | 475 877 293 |  | 91 239 | 178 | 384 831 630 | 476 070 808 |
-| Crédits consommés - crédits ouverts |  |  |  | -2 479 485 | -165 171 |  |  | -2 644 656 |  | -2 479 | 485 | -744 306 | -3 223 791 |
-| (*) hors FDC et ADP pour les montants de la | LFI |  |  |  |  |  |  |  |  |  |  |  |  |
-| DÉPENSES DE PERSONNEL |  |  |  |  |  |  |  |  |  |  |  |  |  |
-|  |  |  |  |  | Emplois exprimés en |  |  | ETPT |  |  |  |  | Dépenses |
-| › Catégorie d’emplois |  |  |  |  | Réalisation |  | LFI | Transferts |  | Réalisation |  | Écart à la LFI 2007 | Réalisation |
-| › |  |  |  |  | 2006 | 2007 de gestion |  |  |  | 2007 |  | (après transferts) | 2007 |
-| › Titulaires et CDI en administration centrale |  |  |  |  | 113 |  |  | 94 |  | 139 |  | \+45 | 9 076 001 |
-| › Titulaires et CDI dans le réseau |  |  |  |  | 71 |  |  | 60 |  |  | 65 | \+5 | 8 268 812 |
-| › CDD et volontaires internationaux |  |  |  |  | 872 |  |  | 950 |  | 868 |  | -82 | 66 387 642 |
-| › Agents de droit local |  |  |  |  | 245 |  |  | 246 |  | 245 |  | -1 | 7 506 723 |
-| Totaux |  |  |  |  | 1 301 |  | 1 | 350 |  | 1 317 |  | -33 | 91 239 178 |
+| Numéro et intitulé de l’action › / sous-action |  |  | Autorisations d’engagement | Autorisations d’engagement › de personnel | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) |  | y.c. FDC et ADP | Total › y.c. FDC et ADP | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › de personnel | Crédits de paiement › Autres titres › (*) | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 Animation du réseau |  | Prévision LFI |  |  | 19 371 663 | 2 743 948 |  |  | 22 115 611 |  | 19 371 | 663 | 2 743 948 | 22 115 611 |
+| + |  | Consommation |  |  | 24 859 283 | 3 320 937 |  |  | 28 180 220 |  | 24 859 | 283 | 3 105 260 | 27 964 543 |
+| 02 Langue et culture française, diversité linguistique et culturelle |  | Prévision LFI |  |  | 50 933 797 | 59 559 465 |  |  | 110 603 262 |  | 50 933 | 797 | 59 559 465 | 110 603 262 |
+| + |  | Consommation |  |  | 47 953 992 | 55 276 262 |  |  | 103 230 254 |  | 47 953 | 992 | 56 007 974 | 103 961 966 |
+| 04 Renforcement des échanges scientifiques, techniques et universitaires |  | Prévision LFI |  |  | 19 601 345 | 43 470 225 |  |  | 65 111 570 |  | 19 601 | 345 | 43 470 225 | 65 111 570 |
+| + |  | Consommation |  |  | 18 425 903 | 44 429 247 |  |  | 62 855 150 |  | 18 425 | 903 | 44 106 727 | 62 532 630 |
+| 05 Service public d’enseignement à l’étranger |  | Prévision LFI |  |  |  | 283 435 633 |  |  | 283 435 633 |  |  |  | 283 435 633 | 283 435 633 |
+| + |  | Consommation |  |  |  | 281 611 669 |  |  | 281 611 669 |  |  |  | 281 611 669 | 281 611 669 |
+| Totaux des crédits prévus en LFI |  |  |  |  | 89 906 805 | 389 209 271 |  |  | 481 266 076 |  | 89 906 | 805 | 389 209 271 | 481 266 076 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  | \+3 811 858 | -4 405 985 |  |  | -594 127 |  | \+3 811 | 858 | -3 633 335 | \+178 523 |
+| Totaux des crédits ouverts |  |  |  |  | 93 718 663 | 384 803 286 |  |  | 478 521 949 |  | 93 718 | 663 | 385 575 936 | 479 294 599 |
+| Totaux des crédits consommés |  |  |  |  | 91 239 178 | 384 638 115 |  |  | 475 877 293 |  | 91 239 | 178 | 384 831 630 | 476 070 808 |
+| Crédits consommés - crédits ouverts |  | Prévision LFI |  |  | -2 479 485 | -165 171 |  |  | -2 644 656 |  | -2 479 | 485 | -744 306 | -3 223 791 |
+| + (*) hors FDC et ADP pour les montants de la | LFI |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| + DÉPENSES DE PERSONNEL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| + |  | Consommation |  |  |  | Emplois exprimés en |  |  | ETPT |  |  |  |  | Dépenses |
+| › Catégorie d’emplois |  | Prévision LFI |  |  |  | Réalisation |  | LFI | Transferts |  | Réalisation |  | Écart à la LFI 2007 | Réalisation |
+| + |  | Consommation |  |  |  | 2006 | 2007 de gestion |  |  |  | 2007 |  | (après transferts) | 2007 |
+| › Titulaires et CDI en administration centrale |  |  |  |  |  | 113 |  |  | 94 |  | 139 |  | \+45 | 9 076 001 |
+| › Titulaires et CDI dans le réseau |  |  |  |  |  | 71 |  |  | 60 |  |  | 65 | \+5 | 8 268 812 |
+| › CDD et volontaires internationaux |  |  |  |  |  | 872 |  |  | 950 |  | 868 |  | -82 | 66 387 642 |
+| › Agents de droit local |  |  |  |  |  | 245 |  |  | 246 |  | 245 |  | -1 | 7 506 723 |
+| Totaux |  |  |  |  |  | 1 301 |  | 1 | 350 |  | 1 317 |  | -33 | 91 239 178 |
 <!-- /tableau -->
 
 <!-- tableau id=p110-t650 pages=110 -->
@@ -4553,42 +4545,42 @@ délai de traitement d’une demande de visa.
 
 #### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p145-t254 pages=145 -->
+<!-- tableau id=p145-t254 pages=145 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Offre d’un service public de qualité aux Français à l’étranger | 138 666 394 | 13 766 516 |  | 69 559 087 | 221 991 997 | 222 171 997 |
-| + |  | 138 862 414 | 22 003 723 | 7 256 263 | 71 387 146 | 239 509 546 |  |
-| 03 | Instruction des demandes de visa | 47 068 981 | 5 960 755 | 9 934 592 |  | 62 964 328 | 62 964 328 |
-| + |  | 46 911 221 | 2 587 801 |  |  | 49 499 022 |  |
-| 04 | Garantie de l’exercice du droit d’asile | 3 734 479 | 45 257 095 |  | 201 672 | 49 193 246 | 49 193 246 |
-| + |  | 3 535 775 | 41 600 000 |  | 355 165 | 45 490 940 |  |
-| Totaux des AE prévues en LFI |  | 189 469 854 | 64 984 366 | 9 934 592 | 69 760 759 | 334 149 571 | 334 329 571 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+106 677 |  |  | \+106 677 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 053 911 | \+1 299 328 |  |  | \+2 353 239 |  |
-| Totaux des AE ouvertes |  | 190 523 765 | 146 085 722 |  |  | 336 609 487 |  |
-| Totaux des AE consommées |  | 189 309 410 | 66 191 524 | 7 256 263 | 71 742 311 | 334 499 508 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2007 | 138 666 394 | 13 766 516 |  | 69 559 087 | 221 991 997 | 222 171 997 |
+| + |  | Consommation 2007 | 138 862 414 | 22 003 723 | 7 256 263 | 71 387 146 | 239 509 546 |  |
+| 03 | Instruction des demandes de visa | Prévision LFI 2007 | 47 068 981 | 5 960 755 | 9 934 592 |  | 62 964 328 | 62 964 328 |
+| + |  | Consommation 2007 | 46 911 221 | 2 587 801 |  |  | 49 499 022 |  |
+| 04 | Garantie de l’exercice du droit d’asile | Prévision LFI 2007 | 3 734 479 | 45 257 095 |  | 201 672 | 49 193 246 | 49 193 246 |
+| + |  | Consommation 2007 | 3 535 775 | 41 600 000 |  | 355 165 | 45 490 940 |  |
+| Totaux des AE prévues en LFI |  |  | 189 469 854 | 64 984 366 | 9 934 592 | 69 760 759 | 334 149 571 | 334 329 571 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+106 677 |  |  | \+106 677 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 053 911 | \+1 299 328 |  |  | \+2 353 239 |  |
+| Totaux des AE ouvertes |  |  | 190 523 765 | 146 085 722 |  |  | 336 609 487 |  |
+| Totaux des AE consommées |  |  | 189 309 410 | 66 191 524 | 7 256 263 | 71 742 311 | 334 499 508 |  |
 <!-- /tableau -->
 
 #### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p145-t479 pages=145 -->
+<!-- tableau id=p145-t479 pages=145 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Offre d’un service public de qualité aux Français à l’étranger | 138 666 394 | 13 766 516 |  | 69 559 087 | 221 991 997 | 222 171 997 |
-| + |  | 138 862 414 | 21 079 250 | 5 534 652 | 71 193 615 | 236 669 931 |  |
-| 03 | Instruction des demandes de visa | 47 068 981 | 5 960 755 | 9 934 592 |  | 62 964 328 | 62 964 328 |
-| + |  | 46 911 221 | 2 591 065 |  |  | 49 502 286 |  |
-| 04 | Garantie de l’exercice du droit d’asile | 3 734 479 | 45 257 095 |  | 201 672 | 49 193 246 | 49 193 246 |
-| + |  | 3 535 775 | 41 600 000 |  | 355 165 | 45 490 940 |  |
-| Totaux des CP prévus en LFI |  | 189 469 854 | 64 984 366 | 9 934 592 | 69 760 759 | 334 149 571 | 334 329 571 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+106 677 |  |  | \+106 677 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 053 911 | \+3 522 811 |  |  | \+4 576 722 |  |
-| Totaux des CP ouverts |  | 190 523 765 | 148 309 205 |  |  | 338 832 970 |  |
-| Totaux des CP consommés |  | 189 309 410 | 65 270 315 | 5 534 652 | 71 548 780 | 331 663 157 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2007 | 138 666 394 | 13 766 516 |  | 69 559 087 | 221 991 997 | 222 171 997 |
+| + |  | Consommation 2007 | 138 862 414 | 21 079 250 | 5 534 652 | 71 193 615 | 236 669 931 |  |
+| 03 | Instruction des demandes de visa | Prévision LFI 2007 | 47 068 981 | 5 960 755 | 9 934 592 |  | 62 964 328 | 62 964 328 |
+| + |  | Consommation 2007 | 46 911 221 | 2 591 065 |  |  | 49 502 286 |  |
+| 04 | Garantie de l’exercice du droit d’asile | Prévision LFI 2007 | 3 734 479 | 45 257 095 |  | 201 672 | 49 193 246 | 49 193 246 |
+| + |  | Consommation 2007 | 3 535 775 | 41 600 000 |  | 355 165 | 45 490 940 |  |
+| Totaux des CP prévus en LFI |  |  | 189 469 854 | 64 984 366 | 9 934 592 | 69 760 759 | 334 149 571 | 334 329 571 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+106 677 |  |  | \+106 677 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 053 911 | \+3 522 811 |  |  | \+4 576 722 |  |
+| Totaux des CP ouverts |  |  | 190 523 765 | 148 309 205 |  |  | 338 832 970 |  |
+| Totaux des CP consommés |  |  | 189 309 410 | 65 270 315 | 5 534 652 | 71 548 780 | 331 663 157 |  |
 <!-- /tableau -->
 
 <!-- p. 146 -->
@@ -4598,40 +4590,36 @@ délai de traitement d’une demande de visa.
 
 #### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p146-t255 pages=146 -->
+<!-- tableau id=p146-t255 pages=146 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Offre d’un service public de qualité aux Français à l’étranger | 144 948 470 | 15 269 374 |  | 20 430 626 | 180 648 470 | 180 813 470 |
-| + |  | 138 618 828 | 32 040 757 | 4 153 928 | 10 376 242 |  | 185 189 755 |
-| 03 | Instruction des demandes de visa | 47 624 179 |  |  |  | 47 624 179 | 47 624 179 |
-| + |  | 46 993 512 | 1 470 726 |  |  |  | 48 464 238 |
-| 04 | Garantie de l’exercice du droit d’asile | 4 027 009 | 49 000 000 |  | 158 359 | 53 185 368 | 53 185 368 |
-| + |  | 3 530 442 | 45 999 999 |  | 364 033 |  | 49 894 474 |
-| Totaux des AE prévues en LFI |  | 196 599 658 | 64 269 374 |  | 20 588 985 | 281 458 017 | 281 623 017 |
-| Totaux des AE consommées |  | 189 142 782 | 79 511 482 | 4 153 928 | 10 740 275 |  | 283 548 467 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2006 | 144 948 470 | 15 269 374 |  | 20 430 626 | 180 648 470 | 180 813 470 |
+| + |  | Consommation 2006 | 138 618 828 | 32 040 757 | 4 153 928 | 10 376 242 |  | 185 189 755 |
+| 03 | Instruction des demandes de visa | Prévision LFI 2006 | 47 624 179 |  |  |  | 47 624 179 | 47 624 179 |
+| + |  | Consommation 2006 | 46 993 512 | 1 470 726 |  |  |  | 48 464 238 |
+| 04 | Garantie de l’exercice du droit d’asile | Prévision LFI 2006 | 4 027 009 | 49 000 000 |  | 158 359 | 53 185 368 | 53 185 368 |
+| + |  | Consommation 2006 | 3 530 442 | 45 999 999 |  | 364 033 |  | 49 894 474 |
+| Totaux des AE prévues en LFI |  |  | 196 599 658 | 64 269 374 |  | 20 588 985 | 281 458 017 | 281 623 017 |
+| Totaux des AE consommées |  |  | 189 142 782 | 79 511 482 | 4 153 928 | 10 740 275 |  | 283 548 467 |
 <!-- /tableau -->
 
 #### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p146-t441 pages=146 -->
+<!-- tableau id=p146-t441 pages=146 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |  |  |
-| 01 | Offre d’un service public de qualité aux Français à l’étranger | 144 948 470 | 15 269 374 |  | 20 430 626 | 180 648 470 | 180 813 470 |
-| + |  | 138 618 828 | 31 028 553 | 3 851 037 | 10 091 646 |  | 183 590 064 |
-| 03 | Instruction des demandes de visa | 47 624 179 |  |  |  | 47 624 179 | 47 624 179 |
-| + |  | 46 993 512 | 1 467 451 |  |  |  | 48 460 963 |
-| 04 | Garantie de l’exercice du droit d’asile | 4 027 009 | 49 000 000 |  | 158 359 | 53 185 368 | 53 185 368 |
-| + |  | 3 530 442 | 46 000 000 |  | 364 033 |  | 49 894 475 |
-| Totaux des CP prévus en LFI |  | 196 599 658 | 64 269 374 |  | 20 588 985 | 281 458 017 | 281 623 017 |
-| Totaux des CP consommés |  | 189 142 782 | 78 496 004 | 3 851 037 | 10 455 679 |  | 281 945 502 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI 2006 | 144 948 470 | 15 269 374 |  | 20 430 626 | 180 648 470 | 180 813 470 |
+| + |  | Consommation 2006 | 138 618 828 | 31 028 553 | 3 851 037 | 10 091 646 |  | 183 590 064 |
+| 03 | Instruction des demandes de visa | Prévision LFI 2006 | 47 624 179 |  |  |  | 47 624 179 | 47 624 179 |
+| + |  | Consommation 2006 | 46 993 512 | 1 467 451 |  |  |  | 48 460 963 |
+| 04 | Garantie de l’exercice du droit d’asile | Prévision LFI 2006 | 4 027 009 | 49 000 000 |  | 158 359 | 53 185 368 | 53 185 368 |
+| + |  | Consommation 2006 | 3 530 442 | 46 000 000 |  | 364 033 |  | 49 894 475 |
+| Totaux des CP prévus en LFI |  |  | 196 599 658 | 64 269 374 |  | 20 588 985 | 281 458 017 | 281 623 017 |
+| Totaux des CP consommés |  |  | 189 142 782 | 78 496 004 | 3 851 037 | 10 455 679 |  | 281 945 502 |
 <!-- /tableau -->
 
 <!-- p. 147 -->
@@ -4996,22 +4984,22 @@ La demande d'asile a augmenté en 2007 du fait de mesures gouvernementales. L'an
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p159-t221 pages=159 -->
+<!-- tableau id=p159-t221 pages=159 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Offre d’un service public de | 138 666 394 | 83 325 603 | 222 171 997 | 138 666 394 | 83 325 603 | 222 171 997 |
-| + | qualité aux Français à l’étranger | 138 862 414 | 100 647 132 | 239 509 546 | 138 862 414 | 97 807 517 | 236 669 931 |
-| 03 | Instruction des demandes de | 47 068 981 | 15 895 347 | 62 964 328 | 47 068 981 | 15 895 347 | 62 964 328 |
-| + | visa | 46 911 221 | 2 587 801 | 49 499 022 | 46 911 221 | 2 591 065 | 49 502 286 |
-| 04 | Garantie de l’exercice du droit | 3 734 479 | 45 458 767 | 49 193 246 | 3 734 479 | 45 458 767 | 49 193 246 |
-| + | d’asile | 3 535 775 | 41 955 165 | 45 490 940 | 3 535 775 | 41 955 165 | 45 490 940 |
-| Totaux des crédits prévus en LFI |  | 189 469 854 | 144 679 717 | 334 329 571 | 189 469 854 | 144 679 717 | 334 329 571 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+1 053 911 | \+1 406 005 | \+2 459 916 | \+1 053 911 | \+3 629 488 | \+4 683 399 |
-| Totaux des crédits ouverts |  | 190 523 765 | 146 085 722 | 336 609 487 | 190 523 765 | 148 309 205 | 338 832 970 |
-| Totaux des crédits consommés |  | 189 309 410 | 145 190 098 | 334 499 508 | 189 309 410 | 142 353 747 | 331 663 157 |
-| Crédits consommés - crédits ouverts |  | -1 214 355 | -895 624 | -2 109 979 | -1 214 355 | -5 955 458 | -7 169 813 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Offre d’un service public de | Prévision LFI | 138 666 394 | 83 325 603 | 222 171 997 | 138 666 394 | 83 325 603 | 222 171 997 |
+| + | qualité aux Français à l’étranger | Consommation | 138 862 414 | 100 647 132 | 239 509 546 | 138 862 414 | 97 807 517 | 236 669 931 |
+| 03 | Instruction des demandes de | Prévision LFI | 47 068 981 | 15 895 347 | 62 964 328 | 47 068 981 | 15 895 347 | 62 964 328 |
+| + | visa | Consommation | 46 911 221 | 2 587 801 | 49 499 022 | 46 911 221 | 2 591 065 | 49 502 286 |
+| 04 | Garantie de l’exercice du droit | Prévision LFI | 3 734 479 | 45 458 767 | 49 193 246 | 3 734 479 | 45 458 767 | 49 193 246 |
+| + | d’asile | Consommation | 3 535 775 | 41 955 165 | 45 490 940 | 3 535 775 | 41 955 165 | 45 490 940 |
+| Totaux des crédits prévus en LFI |  |  | 189 469 854 | 144 679 717 | 334 329 571 | 189 469 854 | 144 679 717 | 334 329 571 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+1 053 911 | \+1 406 005 | \+2 459 916 | \+1 053 911 | \+3 629 488 | \+4 683 399 |
+| Totaux des crédits ouverts |  |  | 190 523 765 | 146 085 722 | 336 609 487 | 190 523 765 | 148 309 205 | 338 832 970 |
+| Totaux des crédits consommés |  |  | 189 309 410 | 145 190 098 | 334 499 508 | 189 309 410 | 142 353 747 | 331 663 157 |
+| Crédits consommés - crédits ouverts |  |  | -1 214 355 | -895 624 | -2 109 979 | -1 214 355 | -5 955 458 | -7 169 813 |
 <!-- /tableau -->
 
 <!-- tableau id=p159-t484 pages=159 -->

@@ -741,22 +741,22 @@ S’agissant des commissions de placement payées aux banques sur ces deux opér
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p031-t221 pages=31 -->
+<!-- tableau id=p031-t221 pages=31 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Augmentations de capital, |  | 1 300 000 000 | 1 300 000 000 |  | 1 300 000 000 | 1 300 000 000 |
-| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 464 052 317 | 464 052 317 |  | 464 052 317 | 464 052 317 |
-| 03 | Achats ou souscriptions de titres, parts ou droits de société |  | -268 780 564 | -268 780 564 |  | 5 | 5 |
-| 04 | Autres investissements financiers de nature patrimoniale |  | 3 567 143 | 3 567 143 |  | 3 567 143 | 3 567 143 |
-| 05 | Prestations de services : |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État |  | 44 785 703 | 44 785 703 |  | 44 785 703 | 44 785 703 |
-| Totaux des crédits prévus en LFI |  |  | 1 400 000 000 | 1 400 000 000 |  | 1 400 000 000 | 1 400 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  | \+2 725 279 896 | \+2 725 279 896 |  | \+2 725 279 896 | \+2 725 279 896 |
-| Totaux des crédits ouverts |  |  | 4 125 279 896 | 4 125 279 896 |  | 4 125 279 896 | 4 125 279 896 |
-| Totaux des crédits consommés |  |  | 243 624 599 | 243 624 599 |  | 512 405 168 | 512 405 168 |
-| Crédits consommés - crédits ouverts |  |  | -3 881 655 297 | -3 881 655 297 |  | -3 612 874 728 | -3 612 874 728 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Augmentations de capital, | Prévision LFI |  | 1 300 000 000 | 1 300 000 000 |  | 1 300 000 000 | 1 300 000 000 |
+| + | dotations en fonds propres, avances d’actionnaire et prêts assimilés | Consommation |  | 464 052 317 | 464 052 317 |  | 464 052 317 | 464 052 317 |
+| 03 | Achats ou souscriptions de titres, parts ou droits de société |  |  | -268 780 564 | -268 780 564 |  | 5 | 5 |
+| 04 | Autres investissements financiers de nature patrimoniale |  |  | 3 567 143 | 3 567 143 |  | 3 567 143 | 3 567 143 |
+| 05 | Prestations de services : | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État | Consommation |  | 44 785 703 | 44 785 703 |  | 44 785 703 | 44 785 703 |
+| Totaux des crédits prévus en LFI |  |  |  | 1 400 000 000 | 1 400 000 000 |  | 1 400 000 000 | 1 400 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  | \+2 725 279 896 | \+2 725 279 896 |  | \+2 725 279 896 | \+2 725 279 896 |
+| Totaux des crédits ouverts |  |  |  | 4 125 279 896 | 4 125 279 896 |  | 4 125 279 896 | 4 125 279 896 |
+| Totaux des crédits consommés |  |  |  | 243 624 599 | 243 624 599 |  | 512 405 168 | 512 405 168 |
+| Crédits consommés - crédits ouverts |  |  |  | -3 881 655 297 | -3 881 655 297 |  | -3 612 874 728 | -3 612 874 728 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

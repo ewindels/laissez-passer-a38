@@ -322,139 +322,138 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p015-t243 pages=15-17 -->
-| Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
-| --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 203 – Infrastructures et services de transports | 4 664 884 059 | 4 595 569 410 | 4 617 336 584 | 4 628 578 293 |
-| + | 4 459 268 890 | 4 648 482 561 | 4 406 483 489 | 4 632 768 196 |
-| › 01 – Développement des infrastructures routières | 691 005 000 | 623 501 000 | 670 830 479 | 691 574 197 |
-| + | 605 070 143 | 547 521 126 | 618 693 526 | 619 319 725 |
-| › 10 – Infrastructures de transports collectifs et ferroviaires | 2 872 026 531 | 2 796 677 026 | 2 796 133 247 | 2 728 783 159 |
-| + | 2 605 511 909 | 2 873 468 364 | 2 588 200 991 | 2 797 739 300 |
-| › 11 – Infrastructures fluviales, portuaires et aéroportuaires | 367 697 360 | 347 867 064 | 372 373 364 | 355 756 064 |
-| + | 368 822 066 | 365 498 243 | 326 352 290 | 379 127 286 |
-| › 12 – Entretien et exploitation du réseau routier national | 602 493 461 | 706 231 432 | 649 519 531 | 728 313 350 |
-| + | 717 121 965 | 694 031 084 | 743 313 085 | 679 899 576 |
-| › 13 – Soutien, régulation, contrôle et sécurité des services de transports terrestres | 79 471 170 | 79 517 383 | 80 179 503 | 76 962 383 |
-| + | 74 907 206 | 84 449 787 | 53 211 933 | 77 079 263 |
-| › 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens | 28 324 273 | 26 409 452 | 30 004 273 | 29 249 452 |
-| + | 37 204 052 | 25 357 519 | 26 646 653 | 25 083 625 |
-| › 15 – Stratégie et soutien | 23 866 264 | 15 366 053 | 18 296 187 | 17 939 688 |
-| + | 50 631 549 | 58 156 438 | 50 065 011 | 54 519 421 |
-| 205 – Sécurité et affaires maritimes, pêche et aquaculture | 198 294 104 | 207 417 166 | 195 744 631 | 204 037 166 |
-| + | 100 096 919 | 172 014 003 | 158 191 639 | 168 305 636 |
-| › 01 – Sécurité et sûreté maritimes | 32 835 940 | 32 450 000 | 30 230 415 | 29 470 000 |
-| + | 29 196 765 | 23 894 722 | 26 397 353 | 25 419 818 |
-| › 02 – Gens de mer et enseignement maritime | 27 831 755 | 28 215 190 | 27 831 755 | 27 915 190 |
-| + | 26 315 234 | 25 800 066 | 26 868 110 | 25 711 026 |
-| › 03 – Flotte de commerce | 64 451 600 | 83 500 000 | 64 451 600 | 83 500 000 |
-| + | 62 691 131 | 72 035 677 | 62 691 131 | 72 035 677 |
-| › 04 – Action interministérielle de la mer | 11 626 914 | 9 340 000 | 11 626 914 | 9 240 000 |
-| + | 9 357 420 | 10 026 245 | 8 726 382 | 7 361 095 |
-| › 05 – Soutien au programme | 7 165 428 | 7 069 376 | 7 221 480 | 7 069 376 |
-| + | 9 135 289 | 8 762 236 | 9 279 932 | 8 662 538 |
-| › 06 – Gestion durable des Pêches et de l'Aquaculture | 54 382 467 | 46 842 600 | 54 382 467 | 46 842 600 |
-| + | -36 598 920 | 31 495 057 | 24 228 731 | 29 115 482 |
-| 170 – Météorologie (ancien) | 190 236 590 |  | 190 236 590 |  |
-| › 01 – Observation et prévision météorologiques(ancien) | 169 191 414 |  | 169 191 414 |  |
-| › 02 – Recherche dans le domaine météorologique(ancien) | 21 045 176 |  | 21 045 176 |  |
-| 113 – Paysages, eau et biodiversité | 285 583 184 | 291 478 888 | 296 283 184 | 291 478 888 |
-| + | 259 029 416 | 256 411 902 | 242 741 738 | 266 042 058 |
-| › 01 – Sites, paysages, publicité | 6 980 146 | 6 968 325 | 6 980 146 | 6 968 325 |
-| + | 4 369 089 | 5 488 457 | 5 005 392 | 4 680 630 |
-| › 02 – logistique, formation et contentieux | 5 554 568 | 5 631 514 | 5 554 568 | 5 631 514 |
-| + | 6 440 409 | 6 277 960 | 5 963 622 | 6 084 230 |
-| › 07 – Gestion des milieux et biodiversité | 273 048 470 | 278 879 049 | 283 748 470 | 278 879 049 |
-| + | 248 219 918 | 244 645 485 | 231 772 724 | 255 277 198 |
-| › Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 159 – Expertise, information géographique et météorologie (libellé modifié) | 293 346 794 | 497 014 276 | 293 346 794 | 497 084 276 |
-| + | 92 412 187 | 479 807 346 | 92 331 019 | 479 777 859 |
-| › 01 – Production de l'information géographique(ancien) | 77 526 340 |  | 77 526 340 |  |
-| › 02 – Recherche dans le domaine de l'information géographique(ancien) | 14 435 119 |  | 14 435 119 |  |
-| › 03 – Pilotage de la politique d'information géographique(ancien) | 450 728 |  | 369 560 |  |
-| › 11 – Etudes et expertise en matière de développement durable |  | 210 792 008 |  | 210 792 008 |
-| + |  | 205 564 817 |  | 205 564 817 |
-| › 12 – Information géographique et cartographique | 95 105 775 | 93 181 916 | 95 105 775 | 93 251 916 |
-| + |  | 89 511 484 |  | 89 481 997 |
-| › 13 – Météorologie | 198 241 019 | 193 040 352 | 198 241 019 | 193 040 352 |
-| + |  | 184 731 045 |  | 184 731 045 |
-| 181 – Prévention des risques | 283 667 603 | 239 227 176 | 222 732 967 | 229 375 678 |
-| + | -16 173 814 | 153 613 496 | -32 432 350 | 146 771 499 |
-| › 01 – Prévention des risques technologiques et des pollutions | 150 335 970 | 103 438 322 | 83 936 062 | 88 208 322 |
-| + | 86 759 062 | 29 781 529 | 74 748 743 | 20 818 150 |
-| › 09 – Contrôle de la sûreté nucléaire et de la radioprotection | 55 360 800 | 58 201 500 | 60 376 072 | 63 201 500 |
-| + | 51 680 937 | 54 710 248 | 51 571 446 | 54 521 941 |
-| › 10 – Prévention des risques naturels et hydrauliques | 39 270 833 | 39 913 423 | 39 720 833 | 40 291 925 |
-| + | 39 089 236 | 30 860 213 | 43 341 715 | 33 608 164 |
-| › 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | 38 700 000 | 37 673 931 | 38 700 000 | 37 673 931 |
-| + | -193 703 049 | 38 261 506 | -202 094 254 | 37 823 244 |
-| 174 – Énergie, climat et après-mines | 507 231 111 | 455 443 798 | 509 585 597 | 456 143 798 |
-| + | 965 001 637 | 410 302 762 | 464 211 565 | 635 706 605 |
-| › 01 – Politique de l'énergie | 4 143 723 | 3 983 900 | 4 158 209 | 3 983 900 |
-| + | 11 227 574 | 294 670 | 10 032 575 | 774 800 |
-| › 04 – Gestion économique et sociale de l'après-mines | 473 986 000 | 422 907 573 | 476 326 000 | 423 607 573 |
-| + | 427 370 532 | 382 403 658 | 426 930 850 | 382 501 506 |
-| › 05 – Lutte contre le changement climatique | 27 949 546 | 27 425 762 | 27 949 546 | 27 425 762 |
-| + | 524 096 943 | 25 739 324 | 25 203 737 | 250 606 158 |
-| › 06 – Soutien | 1 151 842 | 1 126 563 | 1 151 842 | 1 126 563 |
-| + | 2 306 588 | 1 865 110 | 2 044 403 | 1 824 141 |
-| 345 – Service public de l'énergie | 2 049 600 000 | 2 545 000 000 | 2 049 600 000 | 2 545 000 000 |
-| + | 1 955 471 447 | 2 545 000 000 | 1 955 471 447 | 2 543 859 638 |
-| › 01 – Solidarité avec les zones non interconnectées au réseau métropolitain | 1 072 700 000 | 1 380 300 000 | 1 072 700 000 | 1 380 300 000 |
-| + | 1 051 106 543 | 1 490 784 466 | 1 051 106 543 | 1 490 784 466 |
-| › 02 – Protection des consommateurs en situation de précarité énergétique | 316 100 000 | 496 900 000 | 316 100 000 | 496 900 000 |
-| + | 330 560 204 | 471 928 098 | 330 560 204 | 470 787 736 |
-| › 03 – Soutien à la cogénération | 468 200 000 | 562 600 000 | 468 200 000 | 562 600 000 |
-| + | 468 786 234 | 456 530 547 | 468 786 234 | 456 530 547 |
-| › 04 – Compensation carbone(ancien) | 93 000 000 |  | 93 000 000 |  |
-| › 05 – Frais de support | 93 900 000 | 99 870 000 | 93 900 000 | 99 870 000 |
-| + | 99 446 466 | 120 756 889 | 99 446 466 | 120 756 889 |
-| › 06 – Médiateur de l'énergie | 5 700 000 | 5 330 000 | 5 700 000 | 5 330 000 |
-| + | 5 572 000 | 5 000 000 | 5 572 000 | 5 000 000 |
-| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | 2 485 496 310 | 2 267 032 783 | 2 529 125 204 | 2 316 164 641 |
-| + | 3 211 988 156 | 2 946 424 821 | 3 259 107 430 | 3 022 826 085 |
-| 01 – Stratégie, expertise et études en matière de développement durable | 237 993 303 | 19 726 479 | 237 993 303 | 19 726 479 |
-| + | 229 353 204 | 15 677 075 | 230 264 135 | 17 043 072 |
-| 02 – Fonction juridique | 2 586 743 | 2 511 592 | 2 586 743 | 2 511 592 |
-| + | 1 356 574 | 1 387 911 | 1 303 514 | 1 425 740 |
-| 03 – Politique et programmation de l'immobilier et des moyens de fonctionnement | 113 215 417 | 77 684 816 | 157 194 311 | 126 816 674 |
-| + | 95 173 224 | 38 349 587 | 143 197 411 | 112 149 958 |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 04 – Politique et gestion des systèmes d'information et des réseaux informatiques | 22 635 884 | 21 644 238 | 22 285 884 | 21 644 238 |
-| + | 21 891 223 | 22 802 262 | 19 997 566 | 23 193 212 |
-| 05 – Politique des ressources humaines et formation | 211 874 572 | 215 505 050 | 211 874 572 | 215 505 050 |
-| + | 206 570 561 | 206 168 390 | 206 682 456 | 206 353 454 |
-| 06 – Action européenne et internationale | 9 056 575 | 8 791 891 | 9 056 575 | 8 791 891 |
-| + | 17 897 810 | 8 730 997 | 17 880 679 | 8 621 392 |
-| 07 – Personnels œuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité | 488 103 956 | 497 613 923 | 488 103 956 | 497 613 923 |
-| + | 632 758 852 | 633 140 758 | 632 758 852 | 633 140 758 |
-| durables" |  |  |  |  |
-| 08 – Personnels œuvrant pour les politiques du programme "Infrastructures et services de transports" | 605 327 682 | 606 296 341 | 605 327 682 | 606 296 341 |
-| + | 586 206 289 | 587 593 371 | 586 206 289 | 587 593 371 |
-| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et éducation routières" | 1 689 743 | 1 412 145 | 1 689 743 | 1 412 145 |
-| + | 36 498 523 | 36 564 151 | 36 498 523 | 36 564 151 |
-| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et affaires maritimes" | 181 720 076 | 187 465 597 | 181 720 076 | 187 465 597 |
-| + | 197 145 019 | 204 553 217 | 197 145 019 | 204 553 217 |
-| 13 – Personnels œuvrant pour les politiques du programme "Paysages, eau et biodiversité" | 232 409 250 | 253 320 654 | 232 409 250 | 253 320 654 |
-| + | 239 965 184 | 259 822 360 | 239 965 184 | 259 822 360 |
-| 15 – Personnels relevant du ministère du logement et de l'égalité des territoires | 150 000 | 150 000 | 150 000 | 150 000 |
-| + | 594 283 681 | 589 827 126 | 594 283 681 | 589 827 126 |
-| 16 – Personnels œuvrant pour les politiques du programme "Prévention des risques" | 232 576 473 | 240 882 165 | 232 576 473 | 240 882 165 |
-| + | 234 372 966 | 236 542 986 | 234 372 966 | 236 542 986 |
-| 18 – Personnels relevant de programmes d'autres ministères | 6 260 683 | 3 606 584 | 6 260 683 | 3 606 584 |
-| 22 – Personnels transférés aux collectivités territoriales | 85 146 273 | 49 835 507 | 85 146 273 | 49 835 507 |
-| + | 49 984 669 | 18 851 203 | 49 984 669 | 18 851 203 |
-| 23 – Personnels œuvrant pour les politiques des programmes "énergie, climat et après-mines" | 54 848 052 | 56 336 446 | 54 848 052 | 56 336 446 |
-| + | 56 838 851 | 57 523 515 | 56 838 851 | 57 523 515 |
-| 24 – Personnels œuvrant dans le domaine des transports aériens | 2 068 097 | 2 099 616 | 2 068 097 | 2 099 616 |
-| + | 1 961 160 | 2 084 313 | 1 961 160 | 2 084 313 |
-| 25 – Commission nationale du débat public | 2 415 069 | 3 451 000 | 2 415 069 | 3 451 000 |
-| + | 1 894 836 | 2 134 572 | 1 931 802 | 1 939 528 |
-| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 1 679 145 | 1 700 000 | 1 679 145 | 1 700 000 |
-| + | 1 574 847 | 1 551 875 | 1 573 990 | 1 551 862 |
-| 27 – Commission de régulation de l'énergie (CRE)(nouveau) |  | 20 605 323 |  | 20 605 323 |
-| + |  | 19 512 568 |  | 20 438 283 |
+<!-- tableau id=p015-t243 pages=15-17 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
+| --- | --- | --- | --- | --- | --- |
+| 203 – Infrastructures et services de transports | Prévision LFI y.c. FDC et ADP | 4 664 884 059 | 4 595 569 410 | 4 617 336 584 | 4 628 578 293 |
+| + | Consommation | 4 459 268 890 | 4 648 482 561 | 4 406 483 489 | 4 632 768 196 |
+| › 01 – Développement des infrastructures routières | Prévision LFI y.c. FDC et ADP | 691 005 000 | 623 501 000 | 670 830 479 | 691 574 197 |
+| + | Consommation | 605 070 143 | 547 521 126 | 618 693 526 | 619 319 725 |
+| › 10 – Infrastructures de transports collectifs et ferroviaires | Prévision LFI y.c. FDC et ADP | 2 872 026 531 | 2 796 677 026 | 2 796 133 247 | 2 728 783 159 |
+| + | Consommation | 2 605 511 909 | 2 873 468 364 | 2 588 200 991 | 2 797 739 300 |
+| › 11 – Infrastructures fluviales, portuaires et aéroportuaires | Prévision LFI y.c. FDC et ADP | 367 697 360 | 347 867 064 | 372 373 364 | 355 756 064 |
+| + | Consommation | 368 822 066 | 365 498 243 | 326 352 290 | 379 127 286 |
+| › 12 – Entretien et exploitation du réseau routier national | Prévision LFI y.c. FDC et ADP | 602 493 461 | 706 231 432 | 649 519 531 | 728 313 350 |
+| + | Consommation | 717 121 965 | 694 031 084 | 743 313 085 | 679 899 576 |
+| › 13 – Soutien, régulation, contrôle et sécurité des services de transports terrestres | Prévision LFI y.c. FDC et ADP | 79 471 170 | 79 517 383 | 80 179 503 | 76 962 383 |
+| + | Consommation | 74 907 206 | 84 449 787 | 53 211 933 | 77 079 263 |
+| › 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens | Prévision LFI y.c. FDC et ADP | 28 324 273 | 26 409 452 | 30 004 273 | 29 249 452 |
+| + | Consommation | 37 204 052 | 25 357 519 | 26 646 653 | 25 083 625 |
+| › 15 – Stratégie et soutien | Prévision LFI y.c. FDC et ADP | 23 866 264 | 15 366 053 | 18 296 187 | 17 939 688 |
+| + | Consommation | 50 631 549 | 58 156 438 | 50 065 011 | 54 519 421 |
+| 205 – Sécurité et affaires maritimes, pêche et aquaculture | Prévision LFI y.c. FDC et ADP | 198 294 104 | 207 417 166 | 195 744 631 | 204 037 166 |
+| + | Consommation | 100 096 919 | 172 014 003 | 158 191 639 | 168 305 636 |
+| › 01 – Sécurité et sûreté maritimes | Prévision LFI y.c. FDC et ADP | 32 835 940 | 32 450 000 | 30 230 415 | 29 470 000 |
+| + | Consommation | 29 196 765 | 23 894 722 | 26 397 353 | 25 419 818 |
+| › 02 – Gens de mer et enseignement maritime | Prévision LFI y.c. FDC et ADP | 27 831 755 | 28 215 190 | 27 831 755 | 27 915 190 |
+| + | Consommation | 26 315 234 | 25 800 066 | 26 868 110 | 25 711 026 |
+| › 03 – Flotte de commerce | Prévision LFI y.c. FDC et ADP | 64 451 600 | 83 500 000 | 64 451 600 | 83 500 000 |
+| + | Consommation | 62 691 131 | 72 035 677 | 62 691 131 | 72 035 677 |
+| › 04 – Action interministérielle de la mer | Prévision LFI y.c. FDC et ADP | 11 626 914 | 9 340 000 | 11 626 914 | 9 240 000 |
+| + | Consommation | 9 357 420 | 10 026 245 | 8 726 382 | 7 361 095 |
+| › 05 – Soutien au programme | Prévision LFI y.c. FDC et ADP | 7 165 428 | 7 069 376 | 7 221 480 | 7 069 376 |
+| + | Consommation | 9 135 289 | 8 762 236 | 9 279 932 | 8 662 538 |
+| › 06 – Gestion durable des Pêches et de l'Aquaculture | Prévision LFI y.c. FDC et ADP | 54 382 467 | 46 842 600 | 54 382 467 | 46 842 600 |
+| + | Consommation | -36 598 920 | 31 495 057 | 24 228 731 | 29 115 482 |
+| 170 – Météorologie (ancien) |  | 190 236 590 |  | 190 236 590 |  |
+| › 01 – Observation et prévision météorologiques(ancien) |  | 169 191 414 |  | 169 191 414 |  |
+| › 02 – Recherche dans le domaine météorologique(ancien) |  | 21 045 176 |  | 21 045 176 |  |
+| 113 – Paysages, eau et biodiversité | Prévision LFI y.c. FDC et ADP | 285 583 184 | 291 478 888 | 296 283 184 | 291 478 888 |
+| + | Consommation | 259 029 416 | 256 411 902 | 242 741 738 | 266 042 058 |
+| › 01 – Sites, paysages, publicité | Prévision LFI y.c. FDC et ADP | 6 980 146 | 6 968 325 | 6 980 146 | 6 968 325 |
+| + | Consommation | 4 369 089 | 5 488 457 | 5 005 392 | 4 680 630 |
+| › 02 – logistique, formation et contentieux | Prévision LFI y.c. FDC et ADP | 5 554 568 | 5 631 514 | 5 554 568 | 5 631 514 |
+| + | Consommation | 6 440 409 | 6 277 960 | 5 963 622 | 6 084 230 |
+| › 07 – Gestion des milieux et biodiversité | Prévision LFI y.c. FDC et ADP | 273 048 470 | 278 879 049 | 283 748 470 | 278 879 049 |
+| + | Consommation | 248 219 918 | 244 645 485 | 231 772 724 | 255 277 198 |
+| + Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |  |
+| 159 – Expertise, information géographique et météorologie (libellé modifié) | Prévision LFI y.c. FDC et ADP | 293 346 794 | 497 014 276 | 293 346 794 | 497 084 276 |
+| + | Consommation | 92 412 187 | 479 807 346 | 92 331 019 | 479 777 859 |
+| › 01 – Production de l'information géographique(ancien) |  | 77 526 340 |  | 77 526 340 |  |
+| › 02 – Recherche dans le domaine de l'information géographique(ancien) |  | 14 435 119 |  | 14 435 119 |  |
+| › 03 – Pilotage de la politique d'information géographique(ancien) |  | 450 728 |  | 369 560 |  |
+| › 11 – Etudes et expertise en matière de développement durable | Prévision LFI y.c. FDC et ADP |  | 210 792 008 |  | 210 792 008 |
+| + | Consommation |  | 205 564 817 |  | 205 564 817 |
+| › 12 – Information géographique et cartographique | Prévision LFI y.c. FDC et ADP | 95 105 775 | 93 181 916 | 95 105 775 | 93 251 916 |
+| + | Consommation |  | 89 511 484 |  | 89 481 997 |
+| › 13 – Météorologie | Prévision LFI y.c. FDC et ADP | 198 241 019 | 193 040 352 | 198 241 019 | 193 040 352 |
+| + | Consommation |  | 184 731 045 |  | 184 731 045 |
+| 181 – Prévention des risques | Prévision LFI y.c. FDC et ADP | 283 667 603 | 239 227 176 | 222 732 967 | 229 375 678 |
+| + | Consommation | -16 173 814 | 153 613 496 | -32 432 350 | 146 771 499 |
+| › 01 – Prévention des risques technologiques et des pollutions | Prévision LFI y.c. FDC et ADP | 150 335 970 | 103 438 322 | 83 936 062 | 88 208 322 |
+| + | Consommation | 86 759 062 | 29 781 529 | 74 748 743 | 20 818 150 |
+| › 09 – Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI y.c. FDC et ADP | 55 360 800 | 58 201 500 | 60 376 072 | 63 201 500 |
+| + | Consommation | 51 680 937 | 54 710 248 | 51 571 446 | 54 521 941 |
+| › 10 – Prévention des risques naturels et hydrauliques | Prévision LFI y.c. FDC et ADP | 39 270 833 | 39 913 423 | 39 720 833 | 40 291 925 |
+| + | Consommation | 39 089 236 | 30 860 213 | 43 341 715 | 33 608 164 |
+| › 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | Prévision LFI y.c. FDC et ADP | 38 700 000 | 37 673 931 | 38 700 000 | 37 673 931 |
+| + | Consommation | -193 703 049 | 38 261 506 | -202 094 254 | 37 823 244 |
+| 174 – Énergie, climat et après-mines | Prévision LFI y.c. FDC et ADP | 507 231 111 | 455 443 798 | 509 585 597 | 456 143 798 |
+| + | Consommation | 965 001 637 | 410 302 762 | 464 211 565 | 635 706 605 |
+| › 01 – Politique de l'énergie | Prévision LFI y.c. FDC et ADP | 4 143 723 | 3 983 900 | 4 158 209 | 3 983 900 |
+| + | Consommation | 11 227 574 | 294 670 | 10 032 575 | 774 800 |
+| › 04 – Gestion économique et sociale de l'après-mines | Prévision LFI y.c. FDC et ADP | 473 986 000 | 422 907 573 | 476 326 000 | 423 607 573 |
+| + | Consommation | 427 370 532 | 382 403 658 | 426 930 850 | 382 501 506 |
+| › 05 – Lutte contre le changement climatique | Prévision LFI y.c. FDC et ADP | 27 949 546 | 27 425 762 | 27 949 546 | 27 425 762 |
+| + | Consommation | 524 096 943 | 25 739 324 | 25 203 737 | 250 606 158 |
+| › 06 – Soutien | Prévision LFI y.c. FDC et ADP | 1 151 842 | 1 126 563 | 1 151 842 | 1 126 563 |
+| + | Consommation | 2 306 588 | 1 865 110 | 2 044 403 | 1 824 141 |
+| 345 – Service public de l'énergie | Prévision LFI y.c. FDC et ADP | 2 049 600 000 | 2 545 000 000 | 2 049 600 000 | 2 545 000 000 |
+| + | Consommation | 1 955 471 447 | 2 545 000 000 | 1 955 471 447 | 2 543 859 638 |
+| › 01 – Solidarité avec les zones non interconnectées au réseau métropolitain | Prévision LFI y.c. FDC et ADP | 1 072 700 000 | 1 380 300 000 | 1 072 700 000 | 1 380 300 000 |
+| + | Consommation | 1 051 106 543 | 1 490 784 466 | 1 051 106 543 | 1 490 784 466 |
+| › 02 – Protection des consommateurs en situation de précarité énergétique | Prévision LFI y.c. FDC et ADP | 316 100 000 | 496 900 000 | 316 100 000 | 496 900 000 |
+| + | Consommation | 330 560 204 | 471 928 098 | 330 560 204 | 470 787 736 |
+| › 03 – Soutien à la cogénération | Prévision LFI y.c. FDC et ADP | 468 200 000 | 562 600 000 | 468 200 000 | 562 600 000 |
+| + | Consommation | 468 786 234 | 456 530 547 | 468 786 234 | 456 530 547 |
+| › 04 – Compensation carbone(ancien) |  | 93 000 000 |  | 93 000 000 |  |
+| › 05 – Frais de support | Prévision LFI y.c. FDC et ADP | 93 900 000 | 99 870 000 | 93 900 000 | 99 870 000 |
+| + | Consommation | 99 446 466 | 120 756 889 | 99 446 466 | 120 756 889 |
+| › 06 – Médiateur de l'énergie | Prévision LFI y.c. FDC et ADP | 5 700 000 | 5 330 000 | 5 700 000 | 5 330 000 |
+| + | Consommation | 5 572 000 | 5 000 000 | 5 572 000 | 5 000 000 |
+| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | Prévision LFI y.c. FDC et ADP | 2 485 496 310 | 2 267 032 783 | 2 529 125 204 | 2 316 164 641 |
+| + | Consommation | 3 211 988 156 | 2 946 424 821 | 3 259 107 430 | 3 022 826 085 |
+| 01 – Stratégie, expertise et études en matière de développement durable | Prévision LFI y.c. FDC et ADP | 237 993 303 | 19 726 479 | 237 993 303 | 19 726 479 |
+| + | Consommation | 229 353 204 | 15 677 075 | 230 264 135 | 17 043 072 |
+| 02 – Fonction juridique | Prévision LFI y.c. FDC et ADP | 2 586 743 | 2 511 592 | 2 586 743 | 2 511 592 |
+| + | Consommation | 1 356 574 | 1 387 911 | 1 303 514 | 1 425 740 |
+| 03 – Politique et programmation de l'immobilier et des moyens de fonctionnement | Prévision LFI y.c. FDC et ADP | 113 215 417 | 77 684 816 | 157 194 311 | 126 816 674 |
+| + | Consommation | 95 173 224 | 38 349 587 | 143 197 411 | 112 149 958 |
+| + Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |  |
+| 04 – Politique et gestion des systèmes d'information et des réseaux informatiques | Prévision LFI y.c. FDC et ADP | 22 635 884 | 21 644 238 | 22 285 884 | 21 644 238 |
+| + | Consommation | 21 891 223 | 22 802 262 | 19 997 566 | 23 193 212 |
+| 05 – Politique des ressources humaines et formation | Prévision LFI y.c. FDC et ADP | 211 874 572 | 215 505 050 | 211 874 572 | 215 505 050 |
+| + | Consommation | 206 570 561 | 206 168 390 | 206 682 456 | 206 353 454 |
+| 06 – Action européenne et internationale | Prévision LFI y.c. FDC et ADP | 9 056 575 | 8 791 891 | 9 056 575 | 8 791 891 |
+| + | Consommation | 17 897 810 | 8 730 997 | 17 880 679 | 8 621 392 |
+| 07 – Personnels œuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité | Prévision LFI y.c. FDC et ADP | 488 103 956 | 497 613 923 | 488 103 956 | 497 613 923 |
+| + | Consommation | 632 758 852 | 633 140 758 | 632 758 852 | 633 140 758 |
+| + durables" |  |  |  |  |  |
+| 08 – Personnels œuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI y.c. FDC et ADP | 605 327 682 | 606 296 341 | 605 327 682 | 606 296 341 |
+| + | Consommation | 586 206 289 | 587 593 371 | 586 206 289 | 587 593 371 |
+| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et éducation routières" | Prévision LFI y.c. FDC et ADP | 1 689 743 | 1 412 145 | 1 689 743 | 1 412 145 |
+| + | Consommation | 36 498 523 | 36 564 151 | 36 498 523 | 36 564 151 |
+| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et affaires maritimes" | Prévision LFI y.c. FDC et ADP | 181 720 076 | 187 465 597 | 181 720 076 | 187 465 597 |
+| + | Consommation | 197 145 019 | 204 553 217 | 197 145 019 | 204 553 217 |
+| 13 – Personnels œuvrant pour les politiques du programme "Paysages, eau et biodiversité" | Prévision LFI y.c. FDC et ADP | 232 409 250 | 253 320 654 | 232 409 250 | 253 320 654 |
+| + | Consommation | 239 965 184 | 259 822 360 | 239 965 184 | 259 822 360 |
+| 15 – Personnels relevant du ministère du logement et de l'égalité des territoires | Prévision LFI y.c. FDC et ADP | 150 000 | 150 000 | 150 000 | 150 000 |
+| + | Consommation | 594 283 681 | 589 827 126 | 594 283 681 | 589 827 126 |
+| 16 – Personnels œuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI y.c. FDC et ADP | 232 576 473 | 240 882 165 | 232 576 473 | 240 882 165 |
+| + | Consommation | 234 372 966 | 236 542 986 | 234 372 966 | 236 542 986 |
+| 18 – Personnels relevant de programmes d'autres ministères |  | 6 260 683 | 3 606 584 | 6 260 683 | 3 606 584 |
+| 22 – Personnels transférés aux collectivités territoriales | Prévision LFI y.c. FDC et ADP | 85 146 273 | 49 835 507 | 85 146 273 | 49 835 507 |
+| + | Consommation | 49 984 669 | 18 851 203 | 49 984 669 | 18 851 203 |
+| 23 – Personnels œuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI y.c. FDC et ADP | 54 848 052 | 56 336 446 | 54 848 052 | 56 336 446 |
+| + | Consommation | 56 838 851 | 57 523 515 | 56 838 851 | 57 523 515 |
+| 24 – Personnels œuvrant dans le domaine des transports aériens | Prévision LFI y.c. FDC et ADP | 2 068 097 | 2 099 616 | 2 068 097 | 2 099 616 |
+| + | Consommation | 1 961 160 | 2 084 313 | 1 961 160 | 2 084 313 |
+| 25 – Commission nationale du débat public | Prévision LFI y.c. FDC et ADP | 2 415 069 | 3 451 000 | 2 415 069 | 3 451 000 |
+| + | Consommation | 1 894 836 | 2 134 572 | 1 931 802 | 1 939 528 |
+| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | Prévision LFI y.c. FDC et ADP | 1 679 145 | 1 700 000 | 1 679 145 | 1 700 000 |
+| + | Consommation | 1 574 847 | 1 551 875 | 1 573 990 | 1 551 862 |
+| 27 – Commission de régulation de l'énergie (CRE)(nouveau) | Prévision LFI y.c. FDC et ADP |  | 20 605 323 |  | 20 605 323 |
+| + | Consommation |  | 19 512 568 |  | 20 438 283 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -465,97 +464,97 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p018-t243 pages=18-19 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
-| --- | --- | --- | --- | --- |
-| 203 – Infrastructures et services de transports | 4 664 884 059 | 4 595 569 410 | 4 617 336 584 | 4 628 578 293 |
-| + | 4 459 268 890 | 4 648 482 561 | 4 406 483 489 | 4 632 768 196 |
-| Titre 3. Dépenses de fonctionnement | 443 186 005 | 460 909 159 | 437 615 928 | 463 482 794 |
-| + | 588 966 304 | 587 073 002 | 592 711 608 | 589 579 836 |
-| Titre 5. Dépenses d’investissement | 1 127 927 029 | 1 126 472 142 | 1 140 383 718 | 1 216 022 257 |
-| + | 993 784 148 | 940 282 161 | 1 029 619 607 | 993 178 659 |
-| Titre 6. Dépenses d’intervention | 3 093 771 025 | 3 008 188 109 | 3 039 336 938 | 2 949 073 242 |
-| + | 2 876 516 738 | 3 121 123 538 | 2 784 152 274 | 3 050 004 141 |
-| Titre 7. Dépenses d’opérations financières | 1 700 | 3 860 | 0 | 5 560 |
-| 205 – Sécurité et affaires maritimes, pêche et aquaculture | 198 294 104 | 207 417 166 | 195 744 631 | 204 037 166 |
-| + | 100 096 919 | 172 014 003 | 158 191 639 | 168 305 636 |
-| › Titre 3. Dépenses de fonctionnement | 57 978 611 | 57 088 143 | 56 467 673 | 57 018 143 |
-| + | 64 134 015 | 62 906 597 | 61 470 656 | 62 311 197 |
-| › Titre 5. Dépenses d’investissement | 11 138 763 | 10 221 000 | 10 100 228 | 6 911 000 |
-| + | 9 349 251 | 6 344 182 | 5 578 997 | 4 843 860 |
-| › Titre 6. Dépenses d’intervention | 129 176 730 | 140 108 023 | 129 176 730 | 140 108 023 |
-| + | 26 613 653 | 102 763 224 | 91 141 986 | 101 150 579 |
-| 170 – Météorologie (ancien) | 190 236 590 |  | 190 236 590 |  |
-| › Titre 3. Dépenses de fonctionnement | 189 956 133 |  | 189 956 133 |  |
-| › Titre 6. Dépenses d’intervention | 280 457 |  | 280 457 |  |
-| 113 – Paysages, eau et biodiversité | 285 583 184 | 291 478 888 | 296 283 184 | 291 478 888 |
-| + | 259 029 416 | 256 411 902 | 242 741 738 | 266 042 058 |
-| › Titre 3. Dépenses de fonctionnement | 178 000 885 | 167 687 860 | 178 517 835 | 167 780 157 |
-| + | 167 022 766 | 156 773 601 | 151 804 595 | 167 007 311 |
-| › Titre 5. Dépenses d’investissement | 10 694 106 | 11 535 609 | 19 334 106 | 11 493 521 |
-| + | 397 501 | 3 304 267 | 630 684 | 1 429 839 |
-| › Titre 6. Dépenses d’intervention | 95 888 193 | 111 255 419 | 97 431 243 | 111 205 210 |
-| + | 89 571 649 | 95 603 286 | 89 307 959 | 95 635 068 |
-| › Titre 7. Dépenses d’opérations financières | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 2 037 500 | 730 748 | 998 500 | 1 969 840 |
-| 159 – Expertise, information géographique et météorologie (libellé modifié) | 293 346 794 | 497 014 276 | 293 346 794 | 497 084 276 |
-| + | 92 412 187 | 479 807 346 | 92 331 019 | 479 777 859 |
-| › Titre 3. Dépenses de fonctionnement | 293 330 794 | 496 999 276 | 293 330 794 | 497 069 276 |
-| + | 91 579 187 | 479 515 186 | 91 548 019 | 479 488 699 |
-| › Titre 6. Dépenses d’intervention | 16 000 | 15 000 | 16 000 | 15 000 |
-| + | 833 000 | 292 160 | 783 000 | 289 160 |
-| 181 – Prévention des risques | 283 667 603 | 239 227 176 | 222 732 967 | 229 375 678 |
-| + | -16 173 814 | 153 613 496 | -32 432 350 | 146 771 499 |
-| Titre 2. Dépenses de personnel | 41 931 062 | 44 924 373 | 41 931 062 | 44 924 373 |
-| + | 33 543 495 | 36 179 350 | 33 543 495 | 36 179 350 |
-| Autres dépenses : | 241 736 541 | 194 302 803 | 180 801 905 | 184 451 305 |
-| + | -49 717 309 | 117 434 146 | -65 975 845 | 110 592 149 |
-| Titre 3. Dépenses de fonctionnement | 120 997 346 | 118 985 607 | 124 102 618 | 122 380 109 |
-| + | 131 644 445 | 69 364 747 | 125 305 214 | 65 423 475 |
-| Titre 5. Dépenses d’investissement | 3 970 000 | 4 970 000 | 4 330 000 | 5 554 000 |
-| + | 2 511 687 | 2 777 758 | 1 921 563 | 3 015 367 |
-| Titre 6. Dépenses d’intervention | 116 769 195 | 70 347 196 | 52 369 287 | 56 517 196 |
-| + | -183 873 441 | 45 291 641 | -193 202 622 | 42 153 307 |
-| 174 – Énergie, climat et après-mines | 507 231 111 | 455 443 798 | 509 585 597 | 456 143 798 |
-| + | 965 001 637 | 410 302 762 | 464 211 565 | 635 706 605 |
-| Titre 3. Dépenses de fonctionnement | 22 528 640 | 21 310 785 | 22 539 817 | 21 310 785 |
-| + | 528 477 057 | -39 209 894 | 27 561 919 | 186 593 502 |
-| Titre 6. Dépenses d’intervention | 484 702 471 | 434 133 013 | 487 045 780 | 434 833 013 |
-| + | 436 186 580 | 449 452 656 | 436 315 246 | 449 049 503 |
-| Titre 7. Dépenses d’opérations financières | 338 000 | 60 000 | 334 400 | 63 600 |
-| 345 – Service public de l'énergie | 2 049 600 000 | 2 545 000 000 | 2 049 600 000 | 2 545 000 000 |
-| + | 1 955 471 447 | 2 545 000 000 | 1 955 471 447 | 2 543 859 638 |
-| Titre 3. Dépenses de fonctionnement | 5 700 000 | 5 330 000 | 5 700 000 | 5 330 000 |
-| + | 2 787 110 | 3 040 485 | 2 787 110 | 1 900 123 |
-| Titre 6. Dépenses d’intervention | 2 043 900 000 | 2 539 670 000 | 2 043 900 000 | 2 539 670 000 |
-| + | 1 952 684 337 | 2 541 959 515 | 1 952 684 337 | 2 541 959 515 |
-| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | 2 485 496 310 | 2 267 032 783 | 2 529 125 204 | 2 316 164 641 |
-| + | 3 211 988 156 | 2 946 424 821 | 3 259 107 430 | 3 022 826 085 |
-| Titre 2. Dépenses de personnel | 2 019 596 165 | 2 044 750 120 | 2 019 596 165 | 2 044 750 120 |
-| + | 2 769 819 891 | 2 776 123 434 | 2 769 819 891 | 2 776 123 434 |
-| Autres dépenses : | 465 900 145 | 222 282 663 | 509 529 039 | 271 414 521 |
-| + | 442 168 265 | 170 301 387 | 489 287 539 | 246 702 651 |
-| Titre 3. Dépenses de fonctionnement | 442 359 168 | 201 250 093 | 486 968 867 | 251 080 582 |
-| + | 386 642 603 | 143 456 443 | 454 703 987 | 205 526 649 |
-| Titre 5. Dépenses d’investissement | 6 855 289 | 5 033 864 | 5 874 484 | 4 335 233 |
-| + | 27 689 229 | 9 337 542 | 6 192 974 | 23 211 503 |
-| Titre 6. Dépenses d’intervention | 16 685 688 | 15 998 706 | 16 685 688 | 15 998 706 |
-| + | 27 836 433 | 17 405 242 | 28 390 578 | 17 862 339 |
-| Titre 7. Dépenses d’opérations financières |  | 102 160 |  | 102 160 |
-| Total des crédits prévus | 10 768 103 165 | 11 098 183 497 | 10 713 754 961 | 11 167 862 740 |
-| Total des crédits consommés dont : | 11 217 331 428 | 11 612 056 891 | 10 736 342 567 | 11 896 057 576 |
-| Titre 2. Dépenses de personnel | 2 061 527 227 | 2 089 674 493 | 2 061 527 227 | 2 089 674 493 |
-| + | 2 803 363 386 | 2 812 302 784 | 2 803 363 386 | 2 812 302 784 |
-| Autres dépenses : | 8 706 575 938 | 9 008 509 004 | 8 652 227 734 | 9 078 188 247 |
-| + | 8 413 968 042 | 8 799 754 107 | 7 932 979 181 | 9 083 754 792 |
-| Titre 3. Dépenses de fonctionnement | 1 564 081 449 | 1 529 560 923 | 1 605 243 532 | 1 585 451 846 |
-| + | 2 151 209 620 | 1 462 920 167 | 1 697 849 241 | 1 757 830 792 |
-| Titre 5. Dépenses d’investissement | 1 160 585 187 | 1 158 232 615 | 1 180 022 536 | 1 244 316 011 |
-| + | 1 033 731 816 | 962 045 910 | 1 043 943 825 | 1 025 679 228 |
-| Titre 6. Dépenses d’intervention | 5 980 909 302 | 6 319 715 466 | 5 865 961 666 | 6 247 420 390 |
-| + | 5 226 649 406 | 6 373 891 262 | 5 189 853 215 | 6 298 103 612 |
-| Titre 7. Dépenses d’opérations financières | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 2 377 200 | 896 768 | 1 332 900 | 2 141 160 |
+<!-- tableau id=p018-t243 pages=18-19 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
+| --- | --- | --- | --- | --- | --- |
+| 203 – Infrastructures et services de transports | Prévision LFI y.c. FDC et ADP | 4 664 884 059 | 4 595 569 410 | 4 617 336 584 | 4 628 578 293 |
+| + | Consommation | 4 459 268 890 | 4 648 482 561 | 4 406 483 489 | 4 632 768 196 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 443 186 005 | 460 909 159 | 437 615 928 | 463 482 794 |
+| + | Consommation | 588 966 304 | 587 073 002 | 592 711 608 | 589 579 836 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 1 127 927 029 | 1 126 472 142 | 1 140 383 718 | 1 216 022 257 |
+| + | Consommation | 993 784 148 | 940 282 161 | 1 029 619 607 | 993 178 659 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 3 093 771 025 | 3 008 188 109 | 3 039 336 938 | 2 949 073 242 |
+| + | Consommation | 2 876 516 738 | 3 121 123 538 | 2 784 152 274 | 3 050 004 141 |
+| Titre 7. Dépenses d’opérations financières |  | 1 700 | 3 860 | 0 | 5 560 |
+| 205 – Sécurité et affaires maritimes, pêche et aquaculture | Prévision LFI y.c. FDC et ADP | 198 294 104 | 207 417 166 | 195 744 631 | 204 037 166 |
+| + | Consommation | 100 096 919 | 172 014 003 | 158 191 639 | 168 305 636 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 57 978 611 | 57 088 143 | 56 467 673 | 57 018 143 |
+| + | Consommation | 64 134 015 | 62 906 597 | 61 470 656 | 62 311 197 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 11 138 763 | 10 221 000 | 10 100 228 | 6 911 000 |
+| + | Consommation | 9 349 251 | 6 344 182 | 5 578 997 | 4 843 860 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 129 176 730 | 140 108 023 | 129 176 730 | 140 108 023 |
+| + | Consommation | 26 613 653 | 102 763 224 | 91 141 986 | 101 150 579 |
+| 170 – Météorologie (ancien) |  | 190 236 590 |  | 190 236 590 |  |
+| › Titre 3. Dépenses de fonctionnement |  | 189 956 133 |  | 189 956 133 |  |
+| › Titre 6. Dépenses d’intervention |  | 280 457 |  | 280 457 |  |
+| 113 – Paysages, eau et biodiversité | Prévision LFI y.c. FDC et ADP | 285 583 184 | 291 478 888 | 296 283 184 | 291 478 888 |
+| + | Consommation | 259 029 416 | 256 411 902 | 242 741 738 | 266 042 058 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 178 000 885 | 167 687 860 | 178 517 835 | 167 780 157 |
+| + | Consommation | 167 022 766 | 156 773 601 | 151 804 595 | 167 007 311 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 10 694 106 | 11 535 609 | 19 334 106 | 11 493 521 |
+| + | Consommation | 397 501 | 3 304 267 | 630 684 | 1 429 839 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 95 888 193 | 111 255 419 | 97 431 243 | 111 205 210 |
+| + | Consommation | 89 571 649 | 95 603 286 | 89 307 959 | 95 635 068 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation | 2 037 500 | 730 748 | 998 500 | 1 969 840 |
+| 159 – Expertise, information géographique et météorologie (libellé modifié) | Prévision LFI y.c. FDC et ADP | 293 346 794 | 497 014 276 | 293 346 794 | 497 084 276 |
+| + | Consommation | 92 412 187 | 479 807 346 | 92 331 019 | 479 777 859 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 293 330 794 | 496 999 276 | 293 330 794 | 497 069 276 |
+| + | Consommation | 91 579 187 | 479 515 186 | 91 548 019 | 479 488 699 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 16 000 | 15 000 | 16 000 | 15 000 |
+| + | Consommation | 833 000 | 292 160 | 783 000 | 289 160 |
+| 181 – Prévention des risques | Prévision LFI y.c. FDC et ADP | 283 667 603 | 239 227 176 | 222 732 967 | 229 375 678 |
+| + | Consommation | -16 173 814 | 153 613 496 | -32 432 350 | 146 771 499 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 41 931 062 | 44 924 373 | 41 931 062 | 44 924 373 |
+| + | Consommation | 33 543 495 | 36 179 350 | 33 543 495 | 36 179 350 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 241 736 541 | 194 302 803 | 180 801 905 | 184 451 305 |
+| + | Consommation | -49 717 309 | 117 434 146 | -65 975 845 | 110 592 149 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 120 997 346 | 118 985 607 | 124 102 618 | 122 380 109 |
+| + | Consommation | 131 644 445 | 69 364 747 | 125 305 214 | 65 423 475 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 3 970 000 | 4 970 000 | 4 330 000 | 5 554 000 |
+| + | Consommation | 2 511 687 | 2 777 758 | 1 921 563 | 3 015 367 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 116 769 195 | 70 347 196 | 52 369 287 | 56 517 196 |
+| + | Consommation | -183 873 441 | 45 291 641 | -193 202 622 | 42 153 307 |
+| 174 – Énergie, climat et après-mines | Prévision LFI y.c. FDC et ADP | 507 231 111 | 455 443 798 | 509 585 597 | 456 143 798 |
+| + | Consommation | 965 001 637 | 410 302 762 | 464 211 565 | 635 706 605 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 22 528 640 | 21 310 785 | 22 539 817 | 21 310 785 |
+| + | Consommation | 528 477 057 | -39 209 894 | 27 561 919 | 186 593 502 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 484 702 471 | 434 133 013 | 487 045 780 | 434 833 013 |
+| + | Consommation | 436 186 580 | 449 452 656 | 436 315 246 | 449 049 503 |
+| Titre 7. Dépenses d’opérations financières |  | 338 000 | 60 000 | 334 400 | 63 600 |
+| 345 – Service public de l'énergie | Prévision LFI y.c. FDC et ADP | 2 049 600 000 | 2 545 000 000 | 2 049 600 000 | 2 545 000 000 |
+| + | Consommation | 1 955 471 447 | 2 545 000 000 | 1 955 471 447 | 2 543 859 638 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 5 700 000 | 5 330 000 | 5 700 000 | 5 330 000 |
+| + | Consommation | 2 787 110 | 3 040 485 | 2 787 110 | 1 900 123 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 2 043 900 000 | 2 539 670 000 | 2 043 900 000 | 2 539 670 000 |
+| + | Consommation | 1 952 684 337 | 2 541 959 515 | 1 952 684 337 | 2 541 959 515 |
+| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | Prévision LFI y.c. FDC et ADP | 2 485 496 310 | 2 267 032 783 | 2 529 125 204 | 2 316 164 641 |
+| + | Consommation | 3 211 988 156 | 2 946 424 821 | 3 259 107 430 | 3 022 826 085 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 2 019 596 165 | 2 044 750 120 | 2 019 596 165 | 2 044 750 120 |
+| + | Consommation | 2 769 819 891 | 2 776 123 434 | 2 769 819 891 | 2 776 123 434 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 465 900 145 | 222 282 663 | 509 529 039 | 271 414 521 |
+| + | Consommation | 442 168 265 | 170 301 387 | 489 287 539 | 246 702 651 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 442 359 168 | 201 250 093 | 486 968 867 | 251 080 582 |
+| + | Consommation | 386 642 603 | 143 456 443 | 454 703 987 | 205 526 649 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 6 855 289 | 5 033 864 | 5 874 484 | 4 335 233 |
+| + | Consommation | 27 689 229 | 9 337 542 | 6 192 974 | 23 211 503 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 16 685 688 | 15 998 706 | 16 685 688 | 15 998 706 |
+| + | Consommation | 27 836 433 | 17 405 242 | 28 390 578 | 17 862 339 |
+| Titre 7. Dépenses d’opérations financières |  |  | 102 160 |  | 102 160 |
+| Total des crédits prévus |  | 10 768 103 165 | 11 098 183 497 | 10 713 754 961 | 11 167 862 740 |
+| Total des crédits consommés dont : |  | 11 217 331 428 | 11 612 056 891 | 10 736 342 567 | 11 896 057 576 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 2 061 527 227 | 2 089 674 493 | 2 061 527 227 | 2 089 674 493 |
+| + | Consommation | 2 803 363 386 | 2 812 302 784 | 2 803 363 386 | 2 812 302 784 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 8 706 575 938 | 9 008 509 004 | 8 652 227 734 | 9 078 188 247 |
+| + | Consommation | 8 413 968 042 | 8 799 754 107 | 7 932 979 181 | 9 083 754 792 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 564 081 449 | 1 529 560 923 | 1 605 243 532 | 1 585 451 846 |
+| + | Consommation | 2 151 209 620 | 1 462 920 167 | 1 697 849 241 | 1 757 830 792 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 1 160 585 187 | 1 158 232 615 | 1 180 022 536 | 1 244 316 011 |
+| + | Consommation | 1 033 731 816 | 962 045 910 | 1 043 943 825 | 1 025 679 228 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 5 980 909 302 | 6 319 715 466 | 5 865 961 666 | 6 247 420 390 |
+| + | Consommation | 5 226 649 406 | 6 373 891 262 | 5 189 853 215 | 6 298 103 612 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation | 2 377 200 | 896 768 | 1 332 900 | 2 141 160 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -1561,30 +1560,30 @@ En 2017, le nombre de véhicules en infraction atteint plus de 18 %, supérieure
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p051-t255 pages=51 -->
+<!-- tableau id=p051-t255 pages=51 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des infrastructures routières |  |  | 1 000 |  | 1 000 | 623 501 000 |
-| + | 34 903 998 | 472 580 495 | 40 036 633 |  | 547 521 126 |  |
-| 10 – Infrastructures de transports collectifs et ferroviaires |  |  | 2 426 677 026 |  | 2 426 677 026 | 2 796 677 026 |
-| + | 4 684 495 | -1 040 368 | 2 869 824 237 |  | 2 873 468 364 |  |
-| 11 – Infrastructures fluviales, portuaires et aéroportuaires | 253 911 964 | 1 434 751 | 48 520 349 |  | 303 867 064 | 347 867 064 |
-| + | 250 246 897 | 3 280 890 | 111 970 456 |  | 365 498 243 |  |
-| 12 – Entretien et exploitation du réseau routier national | 185 635 680 | 120 095 752 | 5 500 000 |  | 311 231 432 | 706 231 432 |
-| + | 240 274 149 | 450 231 600 | 3 525 335 |  | 694 031 084 |  |
-| 13 – Soutien, régulation, contrôle et sécurité des services de transports terrestres | 1 000 962 | 2 041 639 | 39 474 782 |  | 42 517 383 | 79 517 383 |
-| + | 2 932 158 | 13 705 180 | 67 812 449 |  | 84 449 787 |  |
-| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens |  |  | 26 409 452 |  | 26 409 452 | 26 409 452 |
-| + | 98 259 |  | 25 259 260 |  | 25 357 519 |  |
-| 15 – Stratégie et soutien | 13 510 553 |  | 5 500 |  | 13 516 053 | 15 366 053 |
-| + | 53 933 046 | 1 524 364 | 2 695 168 | 3 860 | 58 156 438 |  |
-| Total des AE prévues en LFI | 454 059 159 | 123 572 142 | 2 546 588 109 |  | 3 124 219 410 | 4 595 569 410 |
-| Ouvertures par voie de FDC et ADP | \+1 718 169 776 |  |  |  | \+1 718 169 776 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+553 074 502 |  |  |  | \+553 074 502 |  |
-| Total des AE ouvertes | 5 395 463 688 |  |  |  | 5 395 463 688 |  |
-| Total des AE consommées | 587 073 002 | 940 282 161 | 3 121 123 538 | 3 860 | 4 648 482 561 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des infrastructures routières | Prévision LFI 2017 |  |  | 1 000 |  | 1 000 | 623 501 000 |
+| + | Consommation 2017 | 34 903 998 | 472 580 495 | 40 036 633 |  | 547 521 126 |  |
+| 10 – Infrastructures de transports collectifs et ferroviaires | Prévision LFI 2017 |  |  | 2 426 677 026 |  | 2 426 677 026 | 2 796 677 026 |
+| + | Consommation 2017 | 4 684 495 | -1 040 368 | 2 869 824 237 |  | 2 873 468 364 |  |
+| 11 – Infrastructures fluviales, portuaires et aéroportuaires | Prévision LFI 2017 | 253 911 964 | 1 434 751 | 48 520 349 |  | 303 867 064 | 347 867 064 |
+| + | Consommation 2017 | 250 246 897 | 3 280 890 | 111 970 456 |  | 365 498 243 |  |
+| 12 – Entretien et exploitation du réseau routier national | Prévision LFI 2017 | 185 635 680 | 120 095 752 | 5 500 000 |  | 311 231 432 | 706 231 432 |
+| + | Consommation 2017 | 240 274 149 | 450 231 600 | 3 525 335 |  | 694 031 084 |  |
+| 13 – Soutien, régulation, contrôle et sécurité des services de transports terrestres | Prévision LFI 2017 | 1 000 962 | 2 041 639 | 39 474 782 |  | 42 517 383 | 79 517 383 |
+| + | Consommation 2017 | 2 932 158 | 13 705 180 | 67 812 449 |  | 84 449 787 |  |
+| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens | Prévision LFI 2017 |  |  | 26 409 452 |  | 26 409 452 | 26 409 452 |
+| + | Consommation 2017 | 98 259 |  | 25 259 260 |  | 25 357 519 |  |
+| 15 – Stratégie et soutien | Prévision LFI 2017 | 13 510 553 |  | 5 500 |  | 13 516 053 | 15 366 053 |
+| + | Consommation 2017 | 53 933 046 | 1 524 364 | 2 695 168 | 3 860 | 58 156 438 |  |
+| Total des AE prévues en LFI |  | 454 059 159 | 123 572 142 | 2 546 588 109 |  | 3 124 219 410 | 4 595 569 410 |
+| Ouvertures par voie de FDC et ADP |  | \+1 718 169 776 |  |  |  | \+1 718 169 776 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+553 074 502 |  |  |  | \+553 074 502 |  |
+| Total des AE ouvertes |  | 5 395 463 688 |  |  |  | 5 395 463 688 |  |
+| Total des AE consommées |  | 587 073 002 | 940 282 161 | 3 121 123 538 | 3 860 | 4 648 482 561 |  |
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1592,30 +1591,30 @@ En 2017, le nombre de véhicules en infraction atteint plus de 18 %, supérieure
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p052-t256 pages=52 -->
+<!-- tableau id=p052-t256 pages=52 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des infrastructures routières |  |  | 1 000 |  | 1 000 | 691 574 197 |
-| + | 51 402 188 | 536 142 879 | 31 774 658 |  | 619 319 725 |  |
-| 10 – Infrastructures de transports collectifs et ferroviaires |  |  | 2 426 677 026 |  | 2 426 677 026 | 2 728 783 159 |
-| + | 3 645 658 | 1 125 413 | 2 792 968 229 |  | 2 797 739 300 |  |
-| 11 – Infrastructures fluviales, portuaires et aéroportuaires | 253 911 964 | 7 784 751 | 50 520 349 |  | 312 217 064 | 355 756 064 |
-| + | 248 704 224 | 6 575 604 | 123 847 458 |  | 379 127 286 |  |
-| 12 – Entretien et exploitation du réseau routier national | 185 635 680 | 126 177 670 | 5 500 000 |  | 317 313 350 | 728 313 350 |
-| + | 232 683 369 | 443 670 568 | 3 545 639 |  | 679 899 576 |  |
-| 13 – Soutien, régulation, contrôle et sécurité des services de transports terrestres | 1 000 962 | 2 041 639 | 44 474 782 |  | 47 517 383 | 76 962 383 |
-| + | 3 058 699 | 4 047 697 | 69 972 867 |  | 77 079 263 |  |
-| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens |  |  | 25 999 452 |  | 25 999 452 | 29 249 452 |
-| + | 49 389 |  | 25 034 236 |  | 25 083 625 |  |
-| 15 – Stratégie et soutien | 16 084 188 |  | 5 500 |  | 16 089 688 | 17 939 688 |
-| + | 50 036 309 | 1 616 498 | 2 861 054 | 5 560 | 54 519 421 |  |
-| Total des CP prévus en LFI | 456 632 794 | 136 004 060 | 2 553 178 109 |  | 3 145 814 963 | 4 628 578 293 |
-| Ouvertures par voie de FDC et ADP | \+1 710 966 005 |  |  |  | \+1 710 966 005 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+73 189 260 |  |  |  | \+73 189 260 |  |
-| Total des CP ouverts | 4 929 970 228 |  |  |  | 4 929 970 228 |  |
-| Total des CP consommés | 589 579 836 | 993 178 659 | 3 050 004 141 | 5 560 | 4 632 768 196 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des infrastructures routières | Prévision LFI 2017 |  |  | 1 000 |  | 1 000 | 691 574 197 |
+| + | Consommation 2017 | 51 402 188 | 536 142 879 | 31 774 658 |  | 619 319 725 |  |
+| 10 – Infrastructures de transports collectifs et ferroviaires | Prévision LFI 2017 |  |  | 2 426 677 026 |  | 2 426 677 026 | 2 728 783 159 |
+| + | Consommation 2017 | 3 645 658 | 1 125 413 | 2 792 968 229 |  | 2 797 739 300 |  |
+| 11 – Infrastructures fluviales, portuaires et aéroportuaires | Prévision LFI 2017 | 253 911 964 | 7 784 751 | 50 520 349 |  | 312 217 064 | 355 756 064 |
+| + | Consommation 2017 | 248 704 224 | 6 575 604 | 123 847 458 |  | 379 127 286 |  |
+| 12 – Entretien et exploitation du réseau routier national | Prévision LFI 2017 | 185 635 680 | 126 177 670 | 5 500 000 |  | 317 313 350 | 728 313 350 |
+| + | Consommation 2017 | 232 683 369 | 443 670 568 | 3 545 639 |  | 679 899 576 |  |
+| 13 – Soutien, régulation, contrôle et sécurité des services de transports terrestres | Prévision LFI 2017 | 1 000 962 | 2 041 639 | 44 474 782 |  | 47 517 383 | 76 962 383 |
+| + | Consommation 2017 | 3 058 699 | 4 047 697 | 69 972 867 |  | 77 079 263 |  |
+| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens | Prévision LFI 2017 |  |  | 25 999 452 |  | 25 999 452 | 29 249 452 |
+| + | Consommation 2017 | 49 389 |  | 25 034 236 |  | 25 083 625 |  |
+| 15 – Stratégie et soutien | Prévision LFI 2017 | 16 084 188 |  | 5 500 |  | 16 089 688 | 17 939 688 |
+| + | Consommation 2017 | 50 036 309 | 1 616 498 | 2 861 054 | 5 560 | 54 519 421 |  |
+| Total des CP prévus en LFI |  | 456 632 794 | 136 004 060 | 2 553 178 109 |  | 3 145 814 963 | 4 628 578 293 |
+| Ouvertures par voie de FDC et ADP |  | \+1 710 966 005 |  |  |  | \+1 710 966 005 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+73 189 260 |  |  |  | \+73 189 260 |  |
+| Total des CP ouverts |  | 4 929 970 228 |  |  |  | 4 929 970 228 |  |
+| Total des CP consommés |  | 589 579 836 | 993 178 659 | 3 050 004 141 | 5 560 | 4 632 768 196 |  |
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -1625,56 +1624,56 @@ En 2017, le nombre de véhicules en infraction atteint plus de 18 %, supérieure
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p053-t245 pages=53 -->
+<!-- tableau id=p053-t245 pages=53 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des infrastructures routières |  |  | 5 000 |  | 5 000 | 691 005 000 |
-| + | 47 552 635 | 519 456 771 | 38 060 737 |  |  | 605 070 143 |
-| 10 – Infrastructures de transports collectifs et ferroviaires |  |  | 2 457 026 531 |  | 2 457 026 531 | 2 872 026 531 |
-| + | 4 630 275 | 633 476 | 2 600 248 158 |  |  | 2 605 511 909 |
-| 11 – Infrastructures fluviales, portuaires et aéroportuaires | 253 168 877 | 11 840 911 | 52 087 572 |  | 317 097 360 | 367 697 360 |
-| + | 247 886 908 | 9 192 983 | 111 742 175 |  |  | 368 822 066 |
-| 12 – Entretien et exploitation du réseau routier national | 160 198 433 | 150 007 948 | 5 287 080 |  | 315 493 461 | 602 493 461 |
-| + | 239 308 244 | 461 310 232 | 16 503 489 |  |  | 717 121 965 |
-| 13 – Soutien, régulation, contrôle et sécurité des services de transports | 964 431 | 2 078 170 | 39 428 569 |  | 42 471 170 | 79 471 170 |
-| + | 3 265 197 | 1 429 977 | 70 212 032 |  |  | 74 907 206 |
-| terrestres |  |  |  |  |  |  |
-| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, |  |  | 28 324 273 |  | 28 324 273 | 28 324 273 |
-| + | 26 881 |  | 37 177 171 |  |  | 37 204 052 |
-| maritimes et aériens |  |  |  |  |  |  |
-| 15 – Stratégie et soutien | 22 004 264 |  | 12 000 |  | 22 016 264 | 23 866 264 |
-| + | 46 296 164 | 1 760 709 | 2 572 976 | 1 700 |  | 50 631 549 |
-| Total des AE prévues en LFI | 436 336 005 | 163 927 029 | 2 582 171 025 |  | 3 182 434 059 | 4 664 884 059 |
-| Total des AE consommées | 588 966 304 | 993 784 148 | 2 876 516 738 | 1 700 |  | 4 459 268 890 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des infrastructures routières | Prévision LFI 2016 |  |  | 5 000 |  | 5 000 | 691 005 000 |
+| + | Consommation 2016 | 47 552 635 | 519 456 771 | 38 060 737 |  |  | 605 070 143 |
+| 10 – Infrastructures de transports collectifs et ferroviaires | Prévision LFI 2016 |  |  | 2 457 026 531 |  | 2 457 026 531 | 2 872 026 531 |
+| + | Consommation 2016 | 4 630 275 | 633 476 | 2 600 248 158 |  |  | 2 605 511 909 |
+| 11 – Infrastructures fluviales, portuaires et aéroportuaires | Prévision LFI 2016 | 253 168 877 | 11 840 911 | 52 087 572 |  | 317 097 360 | 367 697 360 |
+| + | Consommation 2016 | 247 886 908 | 9 192 983 | 111 742 175 |  |  | 368 822 066 |
+| 12 – Entretien et exploitation du réseau routier national | Prévision LFI 2016 | 160 198 433 | 150 007 948 | 5 287 080 |  | 315 493 461 | 602 493 461 |
+| + | Consommation 2016 | 239 308 244 | 461 310 232 | 16 503 489 |  |  | 717 121 965 |
+| 13 – Soutien, régulation, contrôle et sécurité des services de transports | Prévision LFI 2016 | 964 431 | 2 078 170 | 39 428 569 |  | 42 471 170 | 79 471 170 |
+| + | Consommation 2016 | 3 265 197 | 1 429 977 | 70 212 032 |  |  | 74 907 206 |
+| + terrestres |  |  |  |  |  |  |  |
+| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, | Prévision LFI 2016 |  |  | 28 324 273 |  | 28 324 273 | 28 324 273 |
+| + | Consommation 2016 | 26 881 |  | 37 177 171 |  |  | 37 204 052 |
+| + maritimes et aériens |  |  |  |  |  |  |  |
+| 15 – Stratégie et soutien | Prévision LFI 2016 | 22 004 264 |  | 12 000 |  | 22 016 264 | 23 866 264 |
+| + | Consommation 2016 | 46 296 164 | 1 760 709 | 2 572 976 | 1 700 |  | 50 631 549 |
+| Total des AE prévues en LFI |  | 436 336 005 | 163 927 029 | 2 582 171 025 |  | 3 182 434 059 | 4 664 884 059 |
+| Total des AE consommées |  | 588 966 304 | 993 784 148 | 2 876 516 738 | 1 700 |  | 4 459 268 890 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p053-t544 pages=53 -->
+<!-- tableau id=p053-t544 pages=53 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des infrastructures routières |  |  | 5 000 |  | 5 000 | 670 830 479 |
-| + | 56 495 616 | 519 165 724 | 43 032 186 |  |  | 618 693 526 |
-| 10 – Infrastructures de transports collectifs et ferroviaires |  |  | 2 457 026 531 |  | 2 457 026 531 | 2 796 133 247 |
-| + | 4 154 739 | 11 348 456 | 2 572 697 796 |  |  | 2 588 200 991 |
-| 11 – Infrastructures fluviales, portuaires et aéroportuaires | 253 168 877 | 8 017 911 | 51 826 872 |  | 313 013 660 | 372 373 364 |
-| + | 247 444 363 | 5 013 421 | 73 894 506 |  |  | 326 352 290 |
-| 12 – Entretien et exploitation du réseau routier national | 160 198 433 | 155 797 948 | 5 287 080 |  | 321 283 461 | 649 519 531 |
-| + | 237 040 202 | 487 633 464 | 18 639 419 |  |  | 743 313 085 |
-| 13 – Soutien, régulation, contrôle et sécurité des services de transports | 964 431 | 2 078 170 | 44 428 569 |  | 47 471 170 | 80 179 503 |
-| + | 3 168 130 | 4 377 435 | 45 666 368 |  |  | 53 211 933 |
-| terrestres |  |  |  |  |  |  |
-| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, |  |  | 26 754 273 |  | 26 754 273 | 30 004 273 |
-| + | 18 468 |  | 26 628 185 |  |  | 26 646 653 |
-| maritimes et aériens |  |  |  |  |  |  |
-| 15 – Stratégie et soutien | 16 434 187 |  | 12 000 |  | 16 446 187 | 18 296 187 |
-| + | 44 390 090 | 2 081 107 | 3 593 814 | 0 |  | 50 065 011 |
-| Total des CP prévus en LFI | 430 765 928 | 165 894 029 | 2 585 340 325 |  | 3 182 000 282 | 4 617 336 584 |
-| Total des CP consommés | 592 711 608 | 1 029 619 607 | 2 784 152 274 | 0 |  | 4 406 483 489 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des infrastructures routières | Prévision LFI 2016 |  |  | 5 000 |  | 5 000 | 670 830 479 |
+| + | Consommation 2016 | 56 495 616 | 519 165 724 | 43 032 186 |  |  | 618 693 526 |
+| 10 – Infrastructures de transports collectifs et ferroviaires | Prévision LFI 2016 |  |  | 2 457 026 531 |  | 2 457 026 531 | 2 796 133 247 |
+| + | Consommation 2016 | 4 154 739 | 11 348 456 | 2 572 697 796 |  |  | 2 588 200 991 |
+| 11 – Infrastructures fluviales, portuaires et aéroportuaires | Prévision LFI 2016 | 253 168 877 | 8 017 911 | 51 826 872 |  | 313 013 660 | 372 373 364 |
+| + | Consommation 2016 | 247 444 363 | 5 013 421 | 73 894 506 |  |  | 326 352 290 |
+| 12 – Entretien et exploitation du réseau routier national | Prévision LFI 2016 | 160 198 433 | 155 797 948 | 5 287 080 |  | 321 283 461 | 649 519 531 |
+| + | Consommation 2016 | 237 040 202 | 487 633 464 | 18 639 419 |  |  | 743 313 085 |
+| 13 – Soutien, régulation, contrôle et sécurité des services de transports | Prévision LFI 2016 | 964 431 | 2 078 170 | 44 428 569 |  | 47 471 170 | 80 179 503 |
+| + | Consommation 2016 | 3 168 130 | 4 377 435 | 45 666 368 |  |  | 53 211 933 |
+| + terrestres |  |  |  |  |  |  |  |
+| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, | Prévision LFI 2016 |  |  | 26 754 273 |  | 26 754 273 | 30 004 273 |
+| + | Consommation 2016 | 18 468 |  | 26 628 185 |  |  | 26 646 653 |
+| + maritimes et aériens |  |  |  |  |  |  |  |
+| 15 – Stratégie et soutien | Prévision LFI 2016 | 16 434 187 |  | 12 000 |  | 16 446 187 | 18 296 187 |
+| + | Consommation 2016 | 44 390 090 | 2 081 107 | 3 593 814 | 0 |  | 50 065 011 |
+| Total des CP prévus en LFI |  | 430 765 928 | 165 894 029 | 2 585 340 325 |  | 3 182 000 282 | 4 617 336 584 |
+| Total des CP consommés |  | 592 711 608 | 1 029 619 607 | 2 784 152 274 | 0 |  | 4 406 483 489 |
 <!-- /tableau -->
 
 <!-- p. 54 -->
@@ -1900,32 +1899,32 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p060-t224 pages=60 -->
+<!-- tableau id=p060-t224 pages=60 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement des infrastructures routières |  | 1 000 | 623 501 000 |  | 1 000 | 691 574 197 |
-| + |  | 547 521 126 | 547 521 126 |  | 619 319 725 | 619 319 725 |
-| 10 – Infrastructures de transports collectifs et ferroviaires |  | 2 426 677 026 | 2 796 677 026 |  | 2 426 677 026 | 2 728 783 159 |
-| + |  | 2 873 468 364 | 2 873 468 364 |  | 2 797 739 300 | 2 797 739 300 |
-| 11 – Infrastructures fluviales, portuaires et aéroportuaires |  | 303 867 064 | 347 867 064 |  | 312 217 064 | 355 756 064 |
-| + |  | 365 498 243 | 365 498 243 |  | 379 127 286 | 379 127 286 |
-| 12 – Entretien et exploitation du réseau routier national |  | 311 231 432 | 706 231 432 |  | 317 313 350 | 728 313 350 |
-| + |  | 694 031 084 | 694 031 084 |  | 679 899 576 | 679 899 576 |
-| 13 – Soutien, régulation, contrôle et sécurité des services de transports |  | 42 517 383 | 79 517 383 |  | 47 517 383 | 76 962 383 |
-| + |  | 84 449 787 | 84 449 787 |  | 77 079 263 | 77 079 263 |
-| terrestres |  |  |  |  |  |  |
-| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, |  | 26 409 452 | 26 409 452 |  | 25 999 452 | 29 249 452 |
-| + |  | 25 357 519 | 25 357 519 |  | 25 083 625 | 25 083 625 |
-| maritimes et aériens |  |  |  |  |  |  |
-| 15 – Stratégie et soutien |  | 13 516 053 | 15 366 053 |  | 16 089 688 | 17 939 688 |
-| + |  | 58 156 438 | 58 156 438 |  | 54 519 421 | 54 519 421 |
-| Total des crédits prévus en LFI |  | 3 124 219 410 | 4 595 569 410 |  | 3 145 814 963 | 4 628 578 293 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+2 271 244 278 | \+2 271 244 278 | 0 | \+1 784 155 265 | \+1 784 155 265 |
-| Total des crédits ouverts | 0 | 5 395 463 688 | 5 395 463 688 | 0 | 4 929 970 228 | 4 929 970 228 |
-| Total des crédits consommés |  | 4 648 482 561 | 4 648 482 561 |  | 4 632 768 196 | 4 632 768 196 |
-| Crédits ouverts - crédits consommés | 0 | \+746 981 127 | \+746 981 127 | 0 | \+297 202 032 | \+297 202 032 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement des infrastructures routières | Prévision LFI |  | 1 000 | 623 501 000 |  | 1 000 | 691 574 197 |
+| + | Consommation |  | 547 521 126 | 547 521 126 |  | 619 319 725 | 619 319 725 |
+| 10 – Infrastructures de transports collectifs et ferroviaires | Prévision LFI |  | 2 426 677 026 | 2 796 677 026 |  | 2 426 677 026 | 2 728 783 159 |
+| + | Consommation |  | 2 873 468 364 | 2 873 468 364 |  | 2 797 739 300 | 2 797 739 300 |
+| 11 – Infrastructures fluviales, portuaires et aéroportuaires | Prévision LFI |  | 303 867 064 | 347 867 064 |  | 312 217 064 | 355 756 064 |
+| + | Consommation |  | 365 498 243 | 365 498 243 |  | 379 127 286 | 379 127 286 |
+| 12 – Entretien et exploitation du réseau routier national | Prévision LFI |  | 311 231 432 | 706 231 432 |  | 317 313 350 | 728 313 350 |
+| + | Consommation |  | 694 031 084 | 694 031 084 |  | 679 899 576 | 679 899 576 |
+| 13 – Soutien, régulation, contrôle et sécurité des services de transports | Prévision LFI |  | 42 517 383 | 79 517 383 |  | 47 517 383 | 76 962 383 |
+| + | Consommation |  | 84 449 787 | 84 449 787 |  | 77 079 263 | 77 079 263 |
+| + terrestres |  |  |  |  |  |  |  |
+| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, | Prévision LFI |  | 26 409 452 | 26 409 452 |  | 25 999 452 | 29 249 452 |
+| + | Consommation |  | 25 357 519 | 25 357 519 |  | 25 083 625 | 25 083 625 |
+| + maritimes et aériens |  |  |  |  |  |  |  |
+| 15 – Stratégie et soutien | Prévision LFI |  | 13 516 053 | 15 366 053 |  | 16 089 688 | 17 939 688 |
+| + | Consommation |  | 58 156 438 | 58 156 438 |  | 54 519 421 | 54 519 421 |
+| Total des crédits prévus en LFI |  |  | 3 124 219 410 | 4 595 569 410 |  | 3 145 814 963 | 4 628 578 293 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+2 271 244 278 | \+2 271 244 278 | 0 | \+1 784 155 265 | \+1 784 155 265 |
+| Total des crédits ouverts |  | 0 | 5 395 463 688 | 5 395 463 688 | 0 | 4 929 970 228 | 4 929 970 228 |
+| Total des crédits consommés |  |  | 4 648 482 561 | 4 648 482 561 |  | 4 632 768 196 | 4 632 768 196 |
+| Crédits ouverts - crédits consommés |  | 0 | \+746 981 127 | \+746 981 127 | 0 | \+297 202 032 | \+297 202 032 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -3529,21 +3528,21 @@ Le compte financier 2017 apparaît en bénéfice, alors que le budget initial pr
 
 Avertissement
 
-<!-- tableau id=p097-t270 pages=97 unite="(en milliers d’euros)" -->
+<!-- tableau id=p097-t270 pages=97 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autorisation | 2 524 | 697 | 727 | 0 | 0 | 158 | 158 | 3 379 | 3 409 |
-| + | 2 482 | 866 | 853 | 0 | 0 | 30 | 30 | 3 378 | 3 365 |
-| Contrôle | 3 474 | 805 | 805 | 0 | 0 | 563 | 563 | 4 842 | 4 842 |
-| + | 3 115 | 877 | 649 | 0 | 0 | 16 | 31 | 4 008 | 3 795 |
-| Référentiel | 1 935 | 334 | 334 | 0 | 0 | 0 | 0 | 2 269 | 2 269 |
-| + | 2 193 | 244 | 244 | 0 | 0 | 0 | 0 | 2 437 | 2 437 |
-| Support | 1 702 | 10 391 | 9 720 | 0 | 0 | 431 | 431 | 12 524 | 11 853 |
-| + | 1 954 | 2 044 | 1 920 | 0 | 0 | 79 | 54 | 4 077 | 3 928 |
-| Budget initial 2017 | 9 635 | 12 227 | 11 586 | 0 | 0 | 1 152 | 1 152 | 23 014 | 22 373 |
-| Compte financier 2017 (1) | 9 744 | 4 031 | 3 666 | 0 | 0 | 125 | 115 | 13 900 | 13 525 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autorisation | Budget initial 2017 | 2 524 | 697 | 727 | 0 | 0 | 158 | 158 | 3 379 | 3 409 |
+| + | Compte de résultat 2017 (1) | 2 482 | 866 | 853 | 0 | 0 | 30 | 30 | 3 378 | 3 365 |
+| Contrôle | Budget initial 2017 | 3 474 | 805 | 805 | 0 | 0 | 563 | 563 | 4 842 | 4 842 |
+| + | Compte de résultat 2017 (1) | 3 115 | 877 | 649 | 0 | 0 | 16 | 31 | 4 008 | 3 795 |
+| Référentiel | Budget initial 2017 | 1 935 | 334 | 334 | 0 | 0 | 0 | 0 | 2 269 | 2 269 |
+| + | Compte de résultat 2017 (1) | 2 193 | 244 | 244 | 0 | 0 | 0 | 0 | 2 437 | 2 437 |
+| Support | Budget initial 2017 | 1 702 | 10 391 | 9 720 | 0 | 0 | 431 | 431 | 12 524 | 11 853 |
+| + | Compte de résultat 2017 (1) | 1 954 | 2 044 | 1 920 | 0 | 0 | 79 | 54 | 4 077 | 3 928 |
+| Budget initial 2017 |  | 9 635 | 12 227 | 11 586 | 0 | 0 | 1 152 | 1 152 | 23 014 | 22 373 |
+| Compte financier 2017 (1) |  | 9 744 | 4 031 | 3 666 | 0 | 0 | 125 | 115 | 13 900 | 13 525 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -3728,19 +3727,19 @@ Les autres produits en 2017 correspondent à 5 titres de recettes émis par l’
 
 Avertissement
 
-<!-- tableau id=p101-t196 pages=101 unite="(en milliers d’euros)" -->
+<!-- tableau id=p101-t196 pages=101 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Financement des infrastructures | 0 | 0 | 0 | 3 219 682 | 2 247 820 | 0 | 0 | 3 219 682 | 2 247 820 |
-| + | 0 | 0 | 0 | 1 944 181 | 2 154 631 | 0 | 0 | 1 944 181 | 2 154 631 |
-| Fonctionnement de l'Agence | 512 | 178 | 178 | 0 | 0 | 30 | 30 | 720 | 720 |
-| + | 429 | 158 | 158 | 0 | 0 | 0 | 0 | 587 | 587 |
-| Remboursement Avance de l'État | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Budget initial 2017 | 512 | 178 | 178 | 3 219 682 | 2 247 820 | 30 | 30 | 3 220 402 | 2 248 540 |
-| Compte financier 2017 (1) | 429 | 158 | 158 | 1 944 181 | 2 154 631 | 0 | 0 | 1 944 768 | 2 155 218 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Financement des infrastructures | Budget initial 2017 | 0 | 0 | 0 | 3 219 682 | 2 247 820 | 0 | 0 | 3 219 682 | 2 247 820 |
+| + | Compte de résultat 2017 (1) | 0 | 0 | 0 | 1 944 181 | 2 154 631 | 0 | 0 | 1 944 181 | 2 154 631 |
+| Fonctionnement de l'Agence | Budget initial 2017 | 512 | 178 | 178 | 0 | 0 | 30 | 30 | 720 | 720 |
+| + | Compte de résultat 2017 (1) | 429 | 158 | 158 | 0 | 0 | 0 | 0 | 587 | 587 |
+| Remboursement Avance de l'État | Budget initial 2017 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte de résultat 2017 (1) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Budget initial 2017 |  | 512 | 178 | 178 | 3 219 682 | 2 247 820 | 30 | 30 | 3 220 402 | 2 248 540 |
+| Compte financier 2017 (1) |  | 429 | 158 | 158 | 1 944 181 | 2 154 631 | 0 | 0 | 1 944 768 | 2 155 218 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -4148,21 +4147,21 @@ Le traitement comptable du partenariat public-privé sur les barrages de l'Aisne
 
 Avertissement
 
-<!-- tableau id=p109-t184 pages=109 unite="(en milliers d’euros)" -->
+<!-- tableau id=p109-t184 pages=109 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Développement | 0 | 9 168 | 8 811 | 0 | 0 | 4 772 | 7 746 | 13 940 | 16 557 |
-| + | 0 | 8 387 | 8 214 | 0 | 0 | 3 816 | 6 321 | 12 203 | 14 535 |
-| Fonctionnement de l'EPA | 253 203 | 27 509 | 27 256 | 0 | 0 | 14 886 | 13 264 | 295 598 | 293 723 |
-| + | 255 054 | 29 929 | 24 352 | 0 | 0 | 14 301 | 15 097 | 299 284 | 294 503 |
-| Infrastructures et environnement | 0 | 81 223 | 77 320 | 0 | 0 | 143 127 | 135 534 | 224 350 | 212 854 |
-| + | 0 | 80 113 | 76 278 | 0 | 0 | 154 911 | 136 193 | 235 024 | 212 471 |
-| Seine-nord Europe | 3 172 | 45 300 | 45 175 | 0 | 0 | 222 842 | 74 836 | 271 314 | 123 183 |
-| + | 2 017 | 15 102 | 15 062 | 0 | 0 | 1 664 | 3 574 | 18 783 | 20 653 |
-| Budget initial 2017 | 256 375 | 163 200 | 158 562 | 0 | 0 | 385 627 | 231 380 | 805 202 | 646 317 |
-| Compte financier 2017 (1) | 257 071 | 133 531 | 123 906 | 0 | 0 | 174 692 | 161 185 | 565 294 | 542 162 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Développement | Budget initial 2017 | 0 | 9 168 | 8 811 | 0 | 0 | 4 772 | 7 746 | 13 940 | 16 557 |
+| + | Compte de résultat 2017 (1) | 0 | 8 387 | 8 214 | 0 | 0 | 3 816 | 6 321 | 12 203 | 14 535 |
+| Fonctionnement de l'EPA | Budget initial 2017 | 253 203 | 27 509 | 27 256 | 0 | 0 | 14 886 | 13 264 | 295 598 | 293 723 |
+| + | Compte de résultat 2017 (1) | 255 054 | 29 929 | 24 352 | 0 | 0 | 14 301 | 15 097 | 299 284 | 294 503 |
+| Infrastructures et environnement | Budget initial 2017 | 0 | 81 223 | 77 320 | 0 | 0 | 143 127 | 135 534 | 224 350 | 212 854 |
+| + | Compte de résultat 2017 (1) | 0 | 80 113 | 76 278 | 0 | 0 | 154 911 | 136 193 | 235 024 | 212 471 |
+| Seine-nord Europe | Budget initial 2017 | 3 172 | 45 300 | 45 175 | 0 | 0 | 222 842 | 74 836 | 271 314 | 123 183 |
+| + | Compte de résultat 2017 (1) | 2 017 | 15 102 | 15 062 | 0 | 0 | 1 664 | 3 574 | 18 783 | 20 653 |
+| Budget initial 2017 |  | 256 375 | 163 200 | 158 562 | 0 | 0 | 385 627 | 231 380 | 805 202 | 646 317 |
+| Compte financier 2017 (1) |  | 257 071 | 133 531 | 123 906 | 0 | 0 | 174 692 | 161 185 | 565 294 | 542 162 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -4589,54 +4588,54 @@ Cette tendance, qui devrait se poursuivre en 2018, doit conduire à consolider l
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p121-t255 pages=121 -->
+<!-- tableau id=p121-t255 pages=121 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Sécurité et sûreté maritimes | 18 929 000 | 6 121 000 | 3 900 000 | 28 950 000 | 32 450 000 |
-| + | 17 898 335 | 2 153 646 | 3 842 741 | 23 894 722 |  |
-| 02 – Gens de mer et enseignement maritime | 19 070 000 | 850 000 | 7 995 190 | 27 915 190 | 28 215 190 |
-| + | 19 261 065 |  | 6 539 001 | 25 800 066 |  |
-| 03 – Flotte de commerce |  |  | 83 500 000 | 83 500 000 | 83 500 000 |
-| + |  |  | 72 035 677 | 72 035 677 |  |
-| 04 – Action interministérielle de la mer | 5 972 000 | 3 250 000 | 118 000 | 9 340 000 | 9 340 000 |
-| + | 5 685 846 | 4 015 398 | 325 001 | 10 026 245 |  |
-| 05 – Soutien au programme | 6 719 376 |  |  | 6 719 376 | 7 069 376 |
-| + | 8 535 934 | 175 138 | 51 164 | 8 762 236 |  |
-| 06 – Gestion durable des Pêches et de l'Aquaculture | 2 547 767 |  | 42 294 833 | 44 842 600 | 46 842 600 |
-| + | 11 525 417 |  | 19 969 640 | 31 495 057 |  |
-| Total des AE prévues en LFI | 53 238 143 | 10 221 000 | 137 808 023 | 201 267 166 | 207 417 166 |
-| Ouvertures par voie de FDC et ADP | \+5 207 641 |  |  | \+5 207 641 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -16 878 765 |  |  | -16 878 765 |  |
-| Total des AE ouvertes | 189 596 042 |  |  | 189 596 042 |  |
-| Total des AE consommées | 62 906 597 | 6 344 182 | 102 763 224 | 172 014 003 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sécurité et sûreté maritimes | Prévision LFI 2017 | 18 929 000 | 6 121 000 | 3 900 000 | 28 950 000 | 32 450 000 |
+| + | Consommation 2017 | 17 898 335 | 2 153 646 | 3 842 741 | 23 894 722 |  |
+| 02 – Gens de mer et enseignement maritime | Prévision LFI 2017 | 19 070 000 | 850 000 | 7 995 190 | 27 915 190 | 28 215 190 |
+| + | Consommation 2017 | 19 261 065 |  | 6 539 001 | 25 800 066 |  |
+| 03 – Flotte de commerce | Prévision LFI 2017 |  |  | 83 500 000 | 83 500 000 | 83 500 000 |
+| + | Consommation 2017 |  |  | 72 035 677 | 72 035 677 |  |
+| 04 – Action interministérielle de la mer | Prévision LFI 2017 | 5 972 000 | 3 250 000 | 118 000 | 9 340 000 | 9 340 000 |
+| + | Consommation 2017 | 5 685 846 | 4 015 398 | 325 001 | 10 026 245 |  |
+| 05 – Soutien au programme | Prévision LFI 2017 | 6 719 376 |  |  | 6 719 376 | 7 069 376 |
+| + | Consommation 2017 | 8 535 934 | 175 138 | 51 164 | 8 762 236 |  |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Prévision LFI 2017 | 2 547 767 |  | 42 294 833 | 44 842 600 | 46 842 600 |
+| + | Consommation 2017 | 11 525 417 |  | 19 969 640 | 31 495 057 |  |
+| Total des AE prévues en LFI |  | 53 238 143 | 10 221 000 | 137 808 023 | 201 267 166 | 207 417 166 |
+| Ouvertures par voie de FDC et ADP |  | \+5 207 641 |  |  | \+5 207 641 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -16 878 765 |  |  | -16 878 765 |  |
+| Total des AE ouvertes |  | 189 596 042 |  |  | 189 596 042 |  |
+| Total des AE consommées |  | 62 906 597 | 6 344 182 | 102 763 224 | 172 014 003 |  |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p121-t541 pages=121 -->
+<!-- tableau id=p121-t541 pages=121 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Sécurité et sûreté maritimes | 18 859 000 | 3 211 000 | 3 900 000 | 25 970 000 | 29 470 000 |
-| + | 17 821 955 | 3 098 582 | 4 499 281 | 25 419 818 |  |
-| 02 – Gens de mer et enseignement maritime | 19 070 000 | 550 000 | 7 995 190 | 27 615 190 | 27 915 190 |
-| + | 19 201 481 |  | 6 509 545 | 25 711 026 |  |
-| 03 – Flotte de commerce |  |  | 83 500 000 | 83 500 000 | 83 500 000 |
-| + |  |  | 72 035 677 | 72 035 677 |  |
-| 04 – Action interministérielle de la mer | 5 972 000 | 3 150 000 | 118 000 | 9 240 000 | 9 240 000 |
-| + | 5 497 758 | 1 538 337 | 325 000 | 7 361 095 |  |
-| 05 – Soutien au programme | 6 719 376 |  |  | 6 719 376 | 7 069 376 |
-| + | 8 426 833 | 206 941 | 28 764 | 8 662 538 |  |
-| 06 – Gestion durable des Pêches et de l'Aquaculture | 2 547 767 |  | 42 294 833 | 44 842 600 | 46 842 600 |
-| + | 11 363 170 |  | 17 752 312 | 29 115 482 |  |
-| Total des CP prévus en LFI | 53 168 143 | 6 911 000 | 137 808 023 | 197 887 166 | 204 037 166 |
-| Ouvertures par voie de FDC et ADP | \+5 207 641 |  |  | \+5 207 641 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -31 548 405 |  |  | -31 548 405 |  |
-| Total des CP ouverts | 171 546 402 |  |  | 171 546 402 |  |
-| Total des CP consommés | 62 311 197 | 4 843 860 | 101 150 579 | 168 305 636 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sécurité et sûreté maritimes | Prévision LFI 2017 | 18 859 000 | 3 211 000 | 3 900 000 | 25 970 000 | 29 470 000 |
+| + | Consommation 2017 | 17 821 955 | 3 098 582 | 4 499 281 | 25 419 818 |  |
+| 02 – Gens de mer et enseignement maritime | Prévision LFI 2017 | 19 070 000 | 550 000 | 7 995 190 | 27 615 190 | 27 915 190 |
+| + | Consommation 2017 | 19 201 481 |  | 6 509 545 | 25 711 026 |  |
+| 03 – Flotte de commerce | Prévision LFI 2017 |  |  | 83 500 000 | 83 500 000 | 83 500 000 |
+| + | Consommation 2017 |  |  | 72 035 677 | 72 035 677 |  |
+| 04 – Action interministérielle de la mer | Prévision LFI 2017 | 5 972 000 | 3 150 000 | 118 000 | 9 240 000 | 9 240 000 |
+| + | Consommation 2017 | 5 497 758 | 1 538 337 | 325 000 | 7 361 095 |  |
+| 05 – Soutien au programme | Prévision LFI 2017 | 6 719 376 |  |  | 6 719 376 | 7 069 376 |
+| + | Consommation 2017 | 8 426 833 | 206 941 | 28 764 | 8 662 538 |  |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Prévision LFI 2017 | 2 547 767 |  | 42 294 833 | 44 842 600 | 46 842 600 |
+| + | Consommation 2017 | 11 363 170 |  | 17 752 312 | 29 115 482 |  |
+| Total des CP prévus en LFI |  | 53 168 143 | 6 911 000 | 137 808 023 | 197 887 166 | 204 037 166 |
+| Ouvertures par voie de FDC et ADP |  | \+5 207 641 |  |  | \+5 207 641 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -31 548 405 |  |  | -31 548 405 |  |
+| Total des CP ouverts |  | 171 546 402 |  |  | 171 546 402 |  |
+| Total des CP consommés |  | 62 311 197 | 4 843 860 | 101 150 579 | 168 305 636 |  |
 <!-- /tableau -->
 
 <!-- p. 122 -->
@@ -4646,48 +4645,48 @@ Cette tendance, qui devrait se poursuivre en 2018, doit conduire à consolider l
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p122-t255 pages=122 -->
+<!-- tableau id=p122-t255 pages=122 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Sécurité et sûreté maritimes | 19 886 899 | 5 449 041 | 4 000 000 | 29 335 940 | 32 835 940 |
-| + | 18 407 162 | 6 825 937 | 3 963 666 |  | 29 196 765 |
-| 02 – Gens de mer et enseignement maritime | 18 558 987 | 380 105 | 8 812 663 | 27 751 755 | 27 831 755 |
-| + | 18 981 691 |  | 7 333 543 |  | 26 315 234 |
-| 03 – Flotte de commerce |  |  | 64 451 600 | 64 451 600 | 64 451 600 |
-| + | 1 544 |  | 62 689 587 |  | 62 691 131 |
-| 04 – Action interministérielle de la mer | 6 317 297 | 5 009 617 | 100 000 | 11 426 914 | 11 626 914 |
-| + | 6 886 109 | 2 207 241 | 264 070 |  | 9 357 420 |
-| 05 – Soutien au programme | 6 365 428 | 300 000 |  | 6 665 428 | 7 165 428 |
-| + | 8 803 216 | 316 073 | 16 000 |  | 9 135 289 |
-| 06 – Gestion durable des Pêches et de l'Aquaculture | 2 650 000 |  | 43 732 467 | 46 382 467 | 54 382 467 |
-| + | 11 054 293 |  | -47 653 213 |  | -36 598 920 |
-| Total des AE prévues en LFI | 53 778 611 | 11 138 763 | 121 096 730 | 186 014 104 | 198 294 104 |
-| Total des AE consommées | 64 134 015 | 9 349 251 | 26 613 653 |  | 100 096 919 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sécurité et sûreté maritimes | Prévision LFI 2016 | 19 886 899 | 5 449 041 | 4 000 000 | 29 335 940 | 32 835 940 |
+| + | Consommation 2016 | 18 407 162 | 6 825 937 | 3 963 666 |  | 29 196 765 |
+| 02 – Gens de mer et enseignement maritime | Prévision LFI 2016 | 18 558 987 | 380 105 | 8 812 663 | 27 751 755 | 27 831 755 |
+| + | Consommation 2016 | 18 981 691 |  | 7 333 543 |  | 26 315 234 |
+| 03 – Flotte de commerce | Prévision LFI 2016 |  |  | 64 451 600 | 64 451 600 | 64 451 600 |
+| + | Consommation 2016 | 1 544 |  | 62 689 587 |  | 62 691 131 |
+| 04 – Action interministérielle de la mer | Prévision LFI 2016 | 6 317 297 | 5 009 617 | 100 000 | 11 426 914 | 11 626 914 |
+| + | Consommation 2016 | 6 886 109 | 2 207 241 | 264 070 |  | 9 357 420 |
+| 05 – Soutien au programme | Prévision LFI 2016 | 6 365 428 | 300 000 |  | 6 665 428 | 7 165 428 |
+| + | Consommation 2016 | 8 803 216 | 316 073 | 16 000 |  | 9 135 289 |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Prévision LFI 2016 | 2 650 000 |  | 43 732 467 | 46 382 467 | 54 382 467 |
+| + | Consommation 2016 | 11 054 293 |  | -47 653 213 |  | -36 598 920 |
+| Total des AE prévues en LFI |  | 53 778 611 | 11 138 763 | 121 096 730 | 186 014 104 | 198 294 104 |
+| Total des AE consommées |  | 64 134 015 | 9 349 251 | 26 613 653 |  | 100 096 919 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p122-t513 pages=122 -->
+<!-- tableau id=p122-t513 pages=122 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Sécurité et sûreté maritimes | 18 519 909 | 4 210 506 | 4 000 000 | 26 730 415 | 30 230 415 |
-| + | 18 138 422 | 3 812 127 | 4 446 804 |  | 26 397 353 |
-| 02 – Gens de mer et enseignement maritime | 18 558 987 | 380 105 | 8 812 663 | 27 751 755 | 27 831 755 |
-| + | 19 542 393 |  | 7 325 717 |  | 26 868 110 |
-| 03 – Flotte de commerce |  |  | 64 451 600 | 64 451 600 | 64 451 600 |
-| + | 1 544 |  | 62 689 587 |  | 62 691 131 |
-| 04 – Action interministérielle de la mer | 6 117 297 | 5 209 617 | 100 000 | 11 426 914 | 11 626 914 |
-| + | 6 995 886 | 1 400 926 | 329 570 |  | 8 726 382 |
-| 05 – Soutien au programme | 6 421 480 | 300 000 |  | 6 721 480 | 7 221 480 |
-| + | 8 897 988 | 365 944 | 16 000 |  | 9 279 932 |
-| 06 – Gestion durable des Pêches et de l'Aquaculture | 2 650 000 |  | 43 732 467 | 46 382 467 | 54 382 467 |
-| + | 7 894 423 |  | 16 334 308 |  | 24 228 731 |
-| Total des CP prévus en LFI | 52 267 673 | 10 100 228 | 121 096 730 | 183 464 631 | 195 744 631 |
-| Total des CP consommés | 61 470 656 | 5 578 997 | 91 141 986 |  | 158 191 639 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sécurité et sûreté maritimes | Prévision LFI 2016 | 18 519 909 | 4 210 506 | 4 000 000 | 26 730 415 | 30 230 415 |
+| + | Consommation 2016 | 18 138 422 | 3 812 127 | 4 446 804 |  | 26 397 353 |
+| 02 – Gens de mer et enseignement maritime | Prévision LFI 2016 | 18 558 987 | 380 105 | 8 812 663 | 27 751 755 | 27 831 755 |
+| + | Consommation 2016 | 19 542 393 |  | 7 325 717 |  | 26 868 110 |
+| 03 – Flotte de commerce | Prévision LFI 2016 |  |  | 64 451 600 | 64 451 600 | 64 451 600 |
+| + | Consommation 2016 | 1 544 |  | 62 689 587 |  | 62 691 131 |
+| 04 – Action interministérielle de la mer | Prévision LFI 2016 | 6 117 297 | 5 209 617 | 100 000 | 11 426 914 | 11 626 914 |
+| + | Consommation 2016 | 6 995 886 | 1 400 926 | 329 570 |  | 8 726 382 |
+| 05 – Soutien au programme | Prévision LFI 2016 | 6 421 480 | 300 000 |  | 6 721 480 | 7 221 480 |
+| + | Consommation 2016 | 8 897 988 | 365 944 | 16 000 |  | 9 279 932 |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Prévision LFI 2016 | 2 650 000 |  | 43 732 467 | 46 382 467 | 54 382 467 |
+| + | Consommation 2016 | 7 894 423 |  | 16 334 308 |  | 24 228 731 |
+| Total des CP prévus en LFI |  | 52 267 673 | 10 100 228 | 121 096 730 | 183 464 631 | 195 744 631 |
+| Total des CP consommés |  | 61 470 656 | 5 578 997 | 91 141 986 |  | 158 191 639 |
 <!-- /tableau -->
 
 <!-- p. 123 -->
@@ -4893,28 +4892,28 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p128-t224 pages=128 -->
+<!-- tableau id=p128-t224 pages=128 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Sécurité et sûreté maritimes |  | 28 950 000 | 32 450 000 |  | 25 970 000 | 29 470 000 |
-| + |  | 23 894 722 | 23 894 722 |  | 25 419 818 | 25 419 818 |
-| 02 – Gens de mer et enseignement maritime |  | 27 915 190 | 28 215 190 |  | 27 615 190 | 27 915 190 |
-| + |  | 25 800 066 | 25 800 066 |  | 25 711 026 | 25 711 026 |
-| 03 – Flotte de commerce |  | 83 500 000 | 83 500 000 |  | 83 500 000 | 83 500 000 |
-| + |  | 72 035 677 | 72 035 677 |  | 72 035 677 | 72 035 677 |
-| 04 – Action interministérielle de la mer |  | 9 340 000 | 9 340 000 |  | 9 240 000 | 9 240 000 |
-| + |  | 10 026 245 | 10 026 245 |  | 7 361 095 | 7 361 095 |
-| 05 – Soutien au programme |  | 6 719 376 | 7 069 376 |  | 6 719 376 | 7 069 376 |
-| + |  | 8 762 236 | 8 762 236 |  | 8 662 538 | 8 662 538 |
-| 06 – Gestion durable des Pêches et de l'Aquaculture |  | 44 842 600 | 46 842 600 |  | 44 842 600 | 46 842 600 |
-| + |  | 31 495 057 | 31 495 057 |  | 29 115 482 | 29 115 482 |
-| Total des crédits prévus en LFI |  | 201 267 166 | 207 417 166 |  | 197 887 166 | 204 037 166 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | -11 671 124 | -11 671 124 | 0 | -26 340 764 | -26 340 764 |
-| Total des crédits ouverts | 0 | 189 596 042 | 189 596 042 | 0 | 171 546 402 | 171 546 402 |
-| Total des crédits consommés |  | 172 014 003 | 172 014 003 |  | 168 305 636 | 168 305 636 |
-| Crédits ouverts - crédits consommés | 0 | \+17 582 039 | \+17 582 039 | 0 | \+3 240 766 | \+3 240 766 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sécurité et sûreté maritimes | Prévision LFI |  | 28 950 000 | 32 450 000 |  | 25 970 000 | 29 470 000 |
+| + | Consommation |  | 23 894 722 | 23 894 722 |  | 25 419 818 | 25 419 818 |
+| 02 – Gens de mer et enseignement maritime | Prévision LFI |  | 27 915 190 | 28 215 190 |  | 27 615 190 | 27 915 190 |
+| + | Consommation |  | 25 800 066 | 25 800 066 |  | 25 711 026 | 25 711 026 |
+| 03 – Flotte de commerce | Prévision LFI |  | 83 500 000 | 83 500 000 |  | 83 500 000 | 83 500 000 |
+| + | Consommation |  | 72 035 677 | 72 035 677 |  | 72 035 677 | 72 035 677 |
+| 04 – Action interministérielle de la mer | Prévision LFI |  | 9 340 000 | 9 340 000 |  | 9 240 000 | 9 240 000 |
+| + | Consommation |  | 10 026 245 | 10 026 245 |  | 7 361 095 | 7 361 095 |
+| 05 – Soutien au programme | Prévision LFI |  | 6 719 376 | 7 069 376 |  | 6 719 376 | 7 069 376 |
+| + | Consommation |  | 8 762 236 | 8 762 236 |  | 8 662 538 | 8 662 538 |
+| 06 – Gestion durable des Pêches et de l'Aquaculture | Prévision LFI |  | 44 842 600 | 46 842 600 |  | 44 842 600 | 46 842 600 |
+| + | Consommation |  | 31 495 057 | 31 495 057 |  | 29 115 482 | 29 115 482 |
+| Total des crédits prévus en LFI |  |  | 201 267 166 | 207 417 166 |  | 197 887 166 | 204 037 166 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -11 671 124 | -11 671 124 | 0 | -26 340 764 | -26 340 764 |
+| Total des crédits ouverts |  | 0 | 189 596 042 | 189 596 042 | 0 | 171 546 402 | 171 546 402 |
+| Total des crédits consommés |  |  | 172 014 003 | 172 014 003 |  | 168 305 636 | 168 305 636 |
+| Crédits ouverts - crédits consommés |  | 0 | \+17 582 039 | \+17 582 039 | 0 | \+3 240 766 | \+3 240 766 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -5760,19 +5759,19 @@ Plusieurs faits importants peuvent être soulevés :
 
 Avertissement
 
-<!-- tableau id=p149-t184 pages=149 unite="(en milliers d’euros)" -->
+<!-- tableau id=p149-t184 pages=149 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Enseignement | 13 125 | 1 925 | 2 175 |  |  | 387 | 387 | 15 437 | 15 687 |
-| + | 11 779 | 1 999 | 1 936 |  |  | 750 | 529 | 14 528 | 14 244 |
-| Recherche | 446 | 216 | 216 |  |  |  |  | 662 | 662 |
-| + | 0 | 183 | 99 |  |  |  |  | 183 | 99 |
-| Support et international | 4 879 | 2 109 | 2 359 |  |  | 119 | 119 | 7 107 | 7 357 |
-| + | 6 069 | 1 998 | 1 784 |  |  | 139 | 149 | 8 206 | 8 002 |
-| Budget initial 2017 | 18 450 | 4 250 | 4 750 |  |  | 506 | 506 | 23 206 | 23 706 |
-| Compte financier 2017 (1) | 17 848 | 4 180 | 3 819 |  |  | 889 | 678 | 22 917 | 22 345 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Enseignement | Budget initial 2017 | 13 125 | 1 925 | 2 175 |  |  | 387 | 387 | 15 437 | 15 687 |
+| + | Compte de résultat 2017 (1) | 11 779 | 1 999 | 1 936 |  |  | 750 | 529 | 14 528 | 14 244 |
+| Recherche | Budget initial 2017 | 446 | 216 | 216 |  |  |  |  | 662 | 662 |
+| + | Compte de résultat 2017 (1) | 0 | 183 | 99 |  |  |  |  | 183 | 99 |
+| Support et international | Budget initial 2017 | 4 879 | 2 109 | 2 359 |  |  | 119 | 119 | 7 107 | 7 357 |
+| + | Compte de résultat 2017 (1) | 6 069 | 1 998 | 1 784 |  |  | 139 | 149 | 8 206 | 8 002 |
+| Budget initial 2017 |  | 18 450 | 4 250 | 4 750 |  |  | 506 | 506 | 23 206 | 23 706 |
+| Compte financier 2017 (1) |  | 17 848 | 4 180 | 3 819 |  |  | 889 | 678 | 22 917 | 22 345 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -6287,42 +6286,42 @@ Il est rappelé que les collectivités du Pacifique (Polynésie française, Nouv
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p165-t255 pages=165 -->
+<!-- tableau id=p165-t255 pages=165 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Sites, paysages, publicité | 3 656 509 |  | 3 311 816 |  | 6 968 325 | 6 968 325 |
-| + | 1 770 182 |  | 3 718 275 |  | 5 488 457 |  |
-| 02 – logistique, formation et contentieux | 5 631 514 |  |  |  | 5 631 514 | 5 631 514 |
-| + | 5 390 151 | 0 | 887 809 |  | 6 277 960 |  |
-| 07 – Gestion des milieux et biodiversité | 157 870 633 | 3 068 342 | 106 355 990 | 1 000 000 | 268 294 965 | 278 879 049 |
-| + | 149 613 268 | 3 304 267 | 90 997 202 | 730 748 | 244 645 485 |  |
-| Total des AE prévues en LFI | 167 158 656 | 3 068 342 | 109 667 806 | 1 000 000 | 280 894 804 | 291 478 888 |
-| Ouvertures par voie de FDC et ADP | \+6 592 922 |  |  |  | \+6 592 922 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -5 627 187 |  |  |  | -5 627 187 |  |
-| Total des AE ouvertes | 281 860 539 |  |  |  | 281 860 539 |  |
-| Total des AE consommées | 156 773 601 | 3 304 267 | 95 603 286 | 730 748 | 256 411 902 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sites, paysages, publicité | Prévision LFI 2017 | 3 656 509 |  | 3 311 816 |  | 6 968 325 | 6 968 325 |
+| + | Consommation 2017 | 1 770 182 |  | 3 718 275 |  | 5 488 457 |  |
+| 02 – logistique, formation et contentieux | Prévision LFI 2017 | 5 631 514 |  |  |  | 5 631 514 | 5 631 514 |
+| + | Consommation 2017 | 5 390 151 | 0 | 887 809 |  | 6 277 960 |  |
+| 07 – Gestion des milieux et biodiversité | Prévision LFI 2017 | 157 870 633 | 3 068 342 | 106 355 990 | 1 000 000 | 268 294 965 | 278 879 049 |
+| + | Consommation 2017 | 149 613 268 | 3 304 267 | 90 997 202 | 730 748 | 244 645 485 |  |
+| Total des AE prévues en LFI |  | 167 158 656 | 3 068 342 | 109 667 806 | 1 000 000 | 280 894 804 | 291 478 888 |
+| Ouvertures par voie de FDC et ADP |  | \+6 592 922 |  |  |  | \+6 592 922 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -5 627 187 |  |  |  | -5 627 187 |  |
+| Total des AE ouvertes |  | 281 860 539 |  |  |  | 281 860 539 |  |
+| Total des AE consommées |  | 156 773 601 | 3 304 267 | 95 603 286 | 730 748 | 256 411 902 |  |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p165-t495 pages=165 -->
+<!-- tableau id=p165-t495 pages=165 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Sites, paysages, publicité | 3 656 509 |  | 3 311 816 |  | 6 968 325 | 6 968 325 |
-| + | 1 780 664 |  | 2 899 966 |  | 4 680 630 |  |
-| 02 – logistique, formation et contentieux | 5 631 514 |  |  |  | 5 631 514 | 5 631 514 |
-| + | 5 253 778 | 98 732 | 731 720 |  | 6 084 230 |  |
-| 07 – Gestion des milieux et biodiversité | 157 962 930 | 3 026 254 | 106 305 781 | 1 000 000 | 268 294 965 | 278 879 049 |
-| + | 159 972 869 | 1 331 107 | 92 003 382 | 1 969 840 | 255 277 198 |  |
-| Total des CP prévus en LFI | 167 250 953 | 3 026 254 | 109 617 597 | 1 000 000 | 280 894 804 | 291 478 888 |
-| Ouvertures par voie de FDC et ADP | \+9 232 731 |  |  |  | \+9 232 731 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+2 229 021 |  |  |  | \+2 229 021 |  |
-| Total des CP ouverts | 292 356 556 |  |  |  | 292 356 556 |  |
-| Total des CP consommés | 167 007 311 | 1 429 839 | 95 635 068 | 1 969 840 | 266 042 058 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sites, paysages, publicité | Prévision LFI 2017 | 3 656 509 |  | 3 311 816 |  | 6 968 325 | 6 968 325 |
+| + | Consommation 2017 | 1 780 664 |  | 2 899 966 |  | 4 680 630 |  |
+| 02 – logistique, formation et contentieux | Prévision LFI 2017 | 5 631 514 |  |  |  | 5 631 514 | 5 631 514 |
+| + | Consommation 2017 | 5 253 778 | 98 732 | 731 720 |  | 6 084 230 |  |
+| 07 – Gestion des milieux et biodiversité | Prévision LFI 2017 | 157 962 930 | 3 026 254 | 106 305 781 | 1 000 000 | 268 294 965 | 278 879 049 |
+| + | Consommation 2017 | 159 972 869 | 1 331 107 | 92 003 382 | 1 969 840 | 255 277 198 |  |
+| Total des CP prévus en LFI |  | 167 250 953 | 3 026 254 | 109 617 597 | 1 000 000 | 280 894 804 | 291 478 888 |
+| Ouvertures par voie de FDC et ADP |  | \+9 232 731 |  |  |  | \+9 232 731 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+2 229 021 |  |  |  | \+2 229 021 |  |
+| Total des CP ouverts |  | 292 356 556 |  |  |  | 292 356 556 |  |
+| Total des CP consommés |  | 167 007 311 | 1 429 839 | 95 635 068 | 1 969 840 | 266 042 058 |  |
 <!-- /tableau -->
 
 <!-- p. 166 -->
@@ -6332,36 +6331,36 @@ Il est rappelé que les collectivités du Pacifique (Polynésie française, Nouv
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p166-t255 pages=166 -->
+<!-- tableau id=p166-t255 pages=166 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Sites, paysages, publicité | 3 820 735 |  | 3 159 411 |  | 6 980 146 | 6 980 146 |
-| + | 1 560 330 |  | 2 808 759 |  |  | 4 369 089 |
-| 02 – logistique, formation et contentieux | 5 541 568 |  | 13 000 |  | 5 554 568 | 5 554 568 |
-| + | 4 748 152 | 98 732 | 1 593 525 |  |  | 6 440 409 |
-| 07 – Gestion des milieux et biodiversité | 168 133 698 | 3 026 255 | 91 201 130 | 1 000 000 | 263 361 083 | 273 048 470 |
-| + | 160 714 284 | 298 769 | 85 169 365 | 2 037 500 |  | 248 219 918 |
-| Total des AE prévues en LFI | 177 496 001 | 3 026 255 | 94 373 541 | 1 000 000 | 275 895 797 | 285 583 184 |
-| Total des AE consommées | 167 022 766 | 397 501 | 89 571 649 | 2 037 500 |  | 259 029 416 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sites, paysages, publicité | Prévision LFI 2016 | 3 820 735 |  | 3 159 411 |  | 6 980 146 | 6 980 146 |
+| + | Consommation 2016 | 1 560 330 |  | 2 808 759 |  |  | 4 369 089 |
+| 02 – logistique, formation et contentieux | Prévision LFI 2016 | 5 541 568 |  | 13 000 |  | 5 554 568 | 5 554 568 |
+| + | Consommation 2016 | 4 748 152 | 98 732 | 1 593 525 |  |  | 6 440 409 |
+| 07 – Gestion des milieux et biodiversité | Prévision LFI 2016 | 168 133 698 | 3 026 255 | 91 201 130 | 1 000 000 | 263 361 083 | 273 048 470 |
+| + | Consommation 2016 | 160 714 284 | 298 769 | 85 169 365 | 2 037 500 |  | 248 219 918 |
+| Total des AE prévues en LFI |  | 177 496 001 | 3 026 255 | 94 373 541 | 1 000 000 | 275 895 797 | 285 583 184 |
+| Total des AE consommées |  | 167 022 766 | 397 501 | 89 571 649 | 2 037 500 |  | 259 029 416 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p166-t451 pages=166 -->
+<!-- tableau id=p166-t451 pages=166 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Sites, paysages, publicité | 3 820 735 |  | 3 159 411 |  | 6 980 146 | 6 980 146 |
-| + | 1 623 516 |  | 3 381 876 |  |  | 5 005 392 |
-| 02 – logistique, formation et contentieux | 5 541 568 |  | 13 000 |  | 5 554 568 | 5 554 568 |
-| + | 4 348 847 | 0 | 1 614 775 |  |  | 5 963 622 |
-| 07 – Gestion des milieux et biodiversité | 168 135 648 | 3 026 255 | 91 199 180 | 1 000 000 | 263 361 083 | 283 748 470 |
-| + | 145 832 232 | 630 684 | 84 311 308 | 998 500 |  | 231 772 724 |
-| Total des CP prévus en LFI | 177 497 951 | 3 026 255 | 94 371 591 | 1 000 000 | 275 895 797 | 296 283 184 |
-| Total des CP consommés | 151 804 595 | 630 684 | 89 307 959 | 998 500 |  | 242 741 738 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sites, paysages, publicité | Prévision LFI 2016 | 3 820 735 |  | 3 159 411 |  | 6 980 146 | 6 980 146 |
+| + | Consommation 2016 | 1 623 516 |  | 3 381 876 |  |  | 5 005 392 |
+| 02 – logistique, formation et contentieux | Prévision LFI 2016 | 5 541 568 |  | 13 000 |  | 5 554 568 | 5 554 568 |
+| + | Consommation 2016 | 4 348 847 | 0 | 1 614 775 |  |  | 5 963 622 |
+| 07 – Gestion des milieux et biodiversité | Prévision LFI 2016 | 168 135 648 | 3 026 255 | 91 199 180 | 1 000 000 | 263 361 083 | 283 748 470 |
+| + | Consommation 2016 | 145 832 232 | 630 684 | 84 311 308 | 998 500 |  | 231 772 724 |
+| Total des CP prévus en LFI |  | 177 497 951 | 3 026 255 | 94 371 591 | 1 000 000 | 275 895 797 | 296 283 184 |
+| Total des CP consommés |  | 151 804 595 | 630 684 | 89 307 959 | 998 500 |  | 242 741 738 |
 <!-- /tableau -->
 
 <!-- p. 167 -->
@@ -6545,22 +6544,22 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT 
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p172-t224 pages=172 -->
+<!-- tableau id=p172-t224 pages=172 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Sites, paysages, publicité |  | 6 968 325 | 6 968 325 |  | 6 968 325 | 6 968 325 |
-| + |  | 5 488 457 | 5 488 457 |  | 4 680 630 | 4 680 630 |
-| 02 – logistique, formation et contentieux |  | 5 631 514 | 5 631 514 |  | 5 631 514 | 5 631 514 |
-| + |  | 6 277 960 | 6 277 960 |  | 6 084 230 | 6 084 230 |
-| 07 – Gestion des milieux et biodiversité |  | 268 294 965 | 278 879 049 |  | 268 294 965 | 278 879 049 |
-| + |  | 244 645 485 | 244 645 485 |  | 255 277 198 | 255 277 198 |
-| Total des crédits prévus en LFI |  | 280 894 804 | 291 478 888 |  | 280 894 804 | 291 478 888 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+965 735 | \+965 735 | 0 | \+11 461 752 | \+11 461 752 |
-| Total des crédits ouverts | 0 | 281 860 539 | 281 860 539 | 0 | 292 356 556 | 292 356 556 |
-| Total des crédits consommés |  | 256 411 902 | 256 411 902 |  | 266 042 058 | 266 042 058 |
-| Crédits ouverts - crédits consommés | 0 | \+25 448 637 | \+25 448 637 | 0 | \+26 314 498 | \+26 314 498 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Sites, paysages, publicité | Prévision LFI |  | 6 968 325 | 6 968 325 |  | 6 968 325 | 6 968 325 |
+| + | Consommation |  | 5 488 457 | 5 488 457 |  | 4 680 630 | 4 680 630 |
+| 02 – logistique, formation et contentieux | Prévision LFI |  | 5 631 514 | 5 631 514 |  | 5 631 514 | 5 631 514 |
+| + | Consommation |  | 6 277 960 | 6 277 960 |  | 6 084 230 | 6 084 230 |
+| 07 – Gestion des milieux et biodiversité | Prévision LFI |  | 268 294 965 | 278 879 049 |  | 268 294 965 | 278 879 049 |
+| + | Consommation |  | 244 645 485 | 244 645 485 |  | 255 277 198 | 255 277 198 |
+| Total des crédits prévus en LFI |  |  | 280 894 804 | 291 478 888 |  | 280 894 804 | 291 478 888 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+965 735 | \+965 735 | 0 | \+11 461 752 | \+11 461 752 |
+| Total des crédits ouverts |  | 0 | 281 860 539 | 281 860 539 | 0 | 292 356 556 | 292 356 556 |
+| Total des crédits consommés |  |  | 256 411 902 | 256 411 902 |  | 266 042 058 | 266 042 058 |
+| Crédits ouverts - crédits consommés |  | 0 | \+25 448 637 | \+25 448 637 | 0 | \+26 314 498 | \+26 314 498 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -8018,23 +8017,23 @@ De même, le niveau de trésorerie s’élève à 531,7 M€ fin 2017 (contre 54
 
 Avertissement
 
-<!-- tableau id=p210-t546 pages=210 unite="(en milliers d’euros)" -->
+<!-- tableau id=p210-t546 pages=210 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Conduite et développement des politiques | 0 | 0 | 0 | 122 411 | 107 694 | 0 | 0 | 122 411 | 107 694 |
-| + | 0 | 0 | 0 | 112 695 | 90 877 | 0 | 0 | 112 695 | 90 877 |
-| Contribution à l’AFB | 0 | 0 | 0 | 149 631 | 149 631 | 0 | 0 | 149 631 | 149 631 |
-| + | 0 | 0 | 0 | 145 785 | 145 785 | 0 | 0 | 145 785 | 145 785 |
-| Gestion des Milieux | 0 | 0 | 0 | 632 912 | 483 140 | 110 | 110 | 633 022 | 483 250 |
-| + | 0 | 0 | 0 | 647 824 | 526 164 | 83 | 60 | 647 907 | 526 224 |
-| Lutte contre la pollution | 0 | 0 | 0 | 1 453 357 | 1 179 005 | 0 | 0 | 1 453 357 | 1 179 005 |
-| + | 0 | 0 | 0 | 1 482 855 | 1 082 098 | 0 | 0 | 1 482 855 | 1 082 098 |
-| Support et Management | 125 587 | 49 343 | 47 490 | 20 112 | 20 337 | 18 505 | 24 103 | 213 547 | 217 517 |
-| + | 123 802 | 38 648 | 39 348 | 19 752 | 18 882 | 13 548 | 14 509 | 195 750 | 196 541 |
-| Budget initial 2017 | 125 587 | 49 343 | 47 490 | 2 378 423 | 1 939 807 | 18 615 | 24 213 | 2 571 968 | 2 137 097 |
-| Compte financier 2017 (1) | 123 802 | 38 648 | 39 348 | 2 408 911 | 1 863 806 | 13 631 | 14 569 | 2 584 992 | 2 041 525 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Conduite et développement des politiques | Budget initial 2017 | 0 | 0 | 0 | 122 411 | 107 694 | 0 | 0 | 122 411 | 107 694 |
+| + | Compte de résultat 2017 (1) | 0 | 0 | 0 | 112 695 | 90 877 | 0 | 0 | 112 695 | 90 877 |
+| Contribution à l’AFB | Budget initial 2017 | 0 | 0 | 0 | 149 631 | 149 631 | 0 | 0 | 149 631 | 149 631 |
+| + | Compte de résultat 2017 (1) | 0 | 0 | 0 | 145 785 | 145 785 | 0 | 0 | 145 785 | 145 785 |
+| Gestion des Milieux | Budget initial 2017 | 0 | 0 | 0 | 632 912 | 483 140 | 110 | 110 | 633 022 | 483 250 |
+| + | Compte de résultat 2017 (1) | 0 | 0 | 0 | 647 824 | 526 164 | 83 | 60 | 647 907 | 526 224 |
+| Lutte contre la pollution | Budget initial 2017 | 0 | 0 | 0 | 1 453 357 | 1 179 005 | 0 | 0 | 1 453 357 | 1 179 005 |
+| + | Compte de résultat 2017 (1) | 0 | 0 | 0 | 1 482 855 | 1 082 098 | 0 | 0 | 1 482 855 | 1 082 098 |
+| Support et Management | Budget initial 2017 | 125 587 | 49 343 | 47 490 | 20 112 | 20 337 | 18 505 | 24 103 | 213 547 | 217 517 |
+| + | Compte de résultat 2017 (1) | 123 802 | 38 648 | 39 348 | 19 752 | 18 882 | 13 548 | 14 509 | 195 750 | 196 541 |
+| Budget initial 2017 |  | 125 587 | 49 343 | 47 490 | 2 378 423 | 1 939 807 | 18 615 | 24 213 | 2 571 968 | 2 137 097 |
+| Compte financier 2017 (1) |  | 123 802 | 38 648 | 39 348 | 2 408 911 | 1 863 806 | 13 631 | 14 569 | 2 584 992 | 2 041 525 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -8307,27 +8306,27 @@ Fin 2017, le rapport « fonds de roulement/ reste-à-payer » est de 44 % contre
 
 Avertissement
 
-<!-- tableau id=p216-t563 pages=216 unite="(en milliers d’euros)" -->
+<!-- tableau id=p216-t563 pages=216 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Appui financier aux politiques publiques | 0 | 1 000 | 1 000 | 67 500 | 56 610 | 0 | 0 | 68 500 | 57 610 |
-| + | 0 | 734 | 635 | 83 870 | 53 759 | 0 | 0 | 84 604 | 54 394 |
-| Appui technique aux politiques publiques | 0 | 342 | 342 | 8 853 | 6 752 | 0 | 0 | 9 195 | 7 094 |
-| + | 0 | 342 | 302 | 7 926 | 6 033 | 0 | 0 | 8 268 | 6 335 |
-| Formation, éducation | 0 | 1 750 | 1 750 | 0 | 0 | 0 | 0 | 1 750 | 1 750 |
-| + | 0 | 3 088 | 2 357 | 1 508 | 840 | 114 | 79 | 4 710 | 3 276 |
-| Gestion ou appui à la gestion des aires protégées | 0 | 520 | 520 | 6 000 | 6 000 | 0 | 0 | 6 520 | 6 520 |
-| + | 0 | 300 | 596 | 2 127 | 1 725 | 74 | 73 | 2 501 | 2 394 |
-| Police | 0 | 910 | 910 | 470 | 500 | 2 450 | 1 200 | 3 830 | 2 610 |
-| + | 0 | 333 | 449 | 20 | 7 | 1 595 | 641 | 1 948 | 1 097 |
-| Recherche, développement, innovation | 0 | 30 | 30 | 21 630 | 21 366 | 2 240 | 1 710 | 23 900 | 23 106 |
-| + | 0 | 440 | 334 | 29 196 | 33 877 | 1 205 | 1 123 | 30 841 | 35 334 |
-| Soutien et management | 81 400 | 25 179 | 23 191 | 200 | 200 | 4 161 | 7 929 | 110 940 | 112 720 |
-| + | 76 652 | 21 951 | 18 454 | 0 | 0 | 4 861 | 4 285 | 103 464 | 99 391 |
-| Budget initial 2017 | 81 400 | 29 731 | 27 743 | 104 653 | 91 428 | 8 851 | 10 839 | 224 635 | 211 410 |
-| Compte financier 2017 (1) | 76 652 | 27 188 | 23 127 | 124 647 | 96 241 | 7 849 | 6 201 | 236 336 | 202 221 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Appui financier aux politiques publiques | Budget initial 2017 | 0 | 1 000 | 1 000 | 67 500 | 56 610 | 0 | 0 | 68 500 | 57 610 |
+| + | Compte de résultat 2017 (1) | 0 | 734 | 635 | 83 870 | 53 759 | 0 | 0 | 84 604 | 54 394 |
+| Appui technique aux politiques publiques | Budget initial 2017 | 0 | 342 | 342 | 8 853 | 6 752 | 0 | 0 | 9 195 | 7 094 |
+| + | Compte de résultat 2017 (1) | 0 | 342 | 302 | 7 926 | 6 033 | 0 | 0 | 8 268 | 6 335 |
+| Formation, éducation | Budget initial 2017 | 0 | 1 750 | 1 750 | 0 | 0 | 0 | 0 | 1 750 | 1 750 |
+| + | Compte de résultat 2017 (1) | 0 | 3 088 | 2 357 | 1 508 | 840 | 114 | 79 | 4 710 | 3 276 |
+| Gestion ou appui à la gestion des aires protégées | Budget initial 2017 | 0 | 520 | 520 | 6 000 | 6 000 | 0 | 0 | 6 520 | 6 520 |
+| + | Compte de résultat 2017 (1) | 0 | 300 | 596 | 2 127 | 1 725 | 74 | 73 | 2 501 | 2 394 |
+| Police | Budget initial 2017 | 0 | 910 | 910 | 470 | 500 | 2 450 | 1 200 | 3 830 | 2 610 |
+| + | Compte de résultat 2017 (1) | 0 | 333 | 449 | 20 | 7 | 1 595 | 641 | 1 948 | 1 097 |
+| Recherche, développement, innovation | Budget initial 2017 | 0 | 30 | 30 | 21 630 | 21 366 | 2 240 | 1 710 | 23 900 | 23 106 |
+| + | Compte de résultat 2017 (1) | 0 | 440 | 334 | 29 196 | 33 877 | 1 205 | 1 123 | 30 841 | 35 334 |
+| Soutien et management | Budget initial 2017 | 81 400 | 25 179 | 23 191 | 200 | 200 | 4 161 | 7 929 | 110 940 | 112 720 |
+| + | Compte de résultat 2017 (1) | 76 652 | 21 951 | 18 454 | 0 | 0 | 4 861 | 4 285 | 103 464 | 99 391 |
+| Budget initial 2017 |  | 81 400 | 29 731 | 27 743 | 104 653 | 91 428 | 8 851 | 10 839 | 224 635 | 211 410 |
+| Compte financier 2017 (1) |  | 76 652 | 27 188 | 23 127 | 124 647 | 96 241 | 7 849 | 6 201 | 236 336 | 202 221 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -8565,21 +8564,21 @@ Sur la cohérence entre les tableaux de financements de l’État et la comptabi
 
 Avertissement
 
-<!-- tableau id=p222-t354 pages=222 unite="(en milliers d’euros)" -->
+<!-- tableau id=p222-t354 pages=222 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Acquisitions foncières | 3 379 | 100 | 100 | 0 | 0 | 27 000 | 18 389 | 30 479 | 21 868 |
-| + | 3 194 | 216 | 210 | 0 | 0 | 20 219 | 24 289 | 23 629 | 27 693 |
-| Diffusion / Valorisation | 739 | 1 700 | 924 | 0 | 0 | 0 | 0 | 2 439 | 1 663 |
-| + | 699 | 692 | 652 | 0 | 0 | 0 | 0 | 1 391 | 1 351 |
-| Missions de propriétaire | 4 435 | 4 100 | 3 888 | 0 | 0 | 16 600 | 11 016 | 25 135 | 19 339 |
-| + | 4 192 | 3 666 | 4 006 | 0 | 0 | 16 193 | 12 790 | 24 051 | 20 988 |
-| Pilotage et support | 2 007 | 2 800 | 2 567 | 0 | 0 | 900 | 857 | 5 707 | 5 431 |
-| + | 1 896 | 3 245 | 2 600 | 0 | 0 | 488 | 650 | 5 629 | 5 146 |
-| Budget initial 2017 | 10 560 | 8 700 | 7 479 | 0 | 0 | 44 500 | 30 262 | 63 760 | 48 301 |
-| Compte financier 2017 (1) | 9 981 | 7 819 | 7 468 | 0 | 0 | 36 900 | 37 729 | 54 700 | 55 178 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Acquisitions foncières | Budget initial 2017 | 3 379 | 100 | 100 | 0 | 0 | 27 000 | 18 389 | 30 479 | 21 868 |
+| + | Compte de résultat 2017 (1) | 3 194 | 216 | 210 | 0 | 0 | 20 219 | 24 289 | 23 629 | 27 693 |
+| Diffusion / Valorisation | Budget initial 2017 | 739 | 1 700 | 924 | 0 | 0 | 0 | 0 | 2 439 | 1 663 |
+| + | Compte de résultat 2017 (1) | 699 | 692 | 652 | 0 | 0 | 0 | 0 | 1 391 | 1 351 |
+| Missions de propriétaire | Budget initial 2017 | 4 435 | 4 100 | 3 888 | 0 | 0 | 16 600 | 11 016 | 25 135 | 19 339 |
+| + | Compte de résultat 2017 (1) | 4 192 | 3 666 | 4 006 | 0 | 0 | 16 193 | 12 790 | 24 051 | 20 988 |
+| Pilotage et support | Budget initial 2017 | 2 007 | 2 800 | 2 567 | 0 | 0 | 900 | 857 | 5 707 | 5 431 |
+| + | Compte de résultat 2017 (1) | 1 896 | 3 245 | 2 600 | 0 | 0 | 488 | 650 | 5 629 | 5 146 |
+| Budget initial 2017 |  | 10 560 | 8 700 | 7 479 | 0 | 0 | 44 500 | 30 262 | 63 760 | 48 301 |
+| Compte financier 2017 (1) |  | 9 981 | 7 819 | 7 468 | 0 | 0 | 36 900 | 37 729 | 54 700 | 55 178 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -8841,19 +8840,19 @@ En conclusion, l’année 2017 est une fois de plus marquée par la réduction d
 
 Avertissement
 
-<!-- tableau id=p228-t434 pages=228 unite="(en milliers d’euros)" -->
+<!-- tableau id=p228-t434 pages=228 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration générale et logistique | 146 | 133 | 133 | 0 | 0 | 3 | 3 | 282 | 282 |
-| + (support) | 124 | 103 | 106 | 0 | 0 | 10 | 10 | 237 | 240 |
-| Gestion de l'eau | 279 | 220 | 309 | 500 | 700 | 10 | 96 | 1 009 | 1 384 |
-| + | 283 | 124 | 163 | 533 | 695 | 10 | 92 | 950 | 1 233 |
-| Gestion de la biodiversité | 170 | 293 | 440 | 500 | 500 | 150 | 150 | 1 113 | 1 260 |
-| + | 176 | 565 | 373 | 513 | 553 | 38 | 38 | 1 292 | 1 140 |
-| Budget initial 2017 | 595 | 646 | 882 | 1 000 | 1 200 | 163 | 249 | 2 404 | 2 926 |
-| Compte financier 2017 (1) | 583 | 792 | 642 | 1 046 | 1 248 | 58 | 140 | 2 479 | 2 613 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Administration générale et logistique | Budget initial 2017 | 146 | 133 | 133 | 0 | 0 | 3 | 3 | 282 | 282 |
+| + (support) | Compte de résultat 2017 (1) | 124 | 103 | 106 | 0 | 0 | 10 | 10 | 237 | 240 |
+| Gestion de l'eau | Budget initial 2017 | 279 | 220 | 309 | 500 | 700 | 10 | 96 | 1 009 | 1 384 |
+| + | Compte de résultat 2017 (1) | 283 | 124 | 163 | 533 | 695 | 10 | 92 | 950 | 1 233 |
+| Gestion de la biodiversité | Budget initial 2017 | 170 | 293 | 440 | 500 | 500 | 150 | 150 | 1 113 | 1 260 |
+| + | Compte de résultat 2017 (1) | 176 | 565 | 373 | 513 | 553 | 38 | 38 | 1 292 | 1 140 |
+| Budget initial 2017 |  | 595 | 646 | 882 | 1 000 | 1 200 | 163 | 249 | 2 404 | 2 926 |
+| Compte financier 2017 (1) |  | 583 | 792 | 642 | 1 046 | 1 248 | 58 | 140 | 2 479 | 2 613 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -9101,21 +9100,21 @@ S’agissant de la cohérence entre la comptabilisation de l’établissement da
 
 Avertissement
 
-<!-- tableau id=p235-t246 pages=235 unite="(en milliers d’euros)" -->
+<!-- tableau id=p235-t246 pages=235 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Appui technique aux politiques publiques de l'eau et de la biodiversité | 12 724 | 5 163 | 5 605 | 0 | 0 | 509 | 774 | 18 396 | 19 103 |
-| + | 14 708 | 4 872 | 4 776 | 0 | 0 | 971 | 967 | 20 551 | 20 451 |
-| Connaissance | 14 106 | 3 375 | 3 757 | 0 | 0 | 525 | 762 | 18 006 | 18 625 |
-| + | 13 731 | 3 584 | 3 490 | 0 | 0 | 704 | 616 | 18 019 | 17 837 |
-| Police | 56 108 | 7 777 | 8 483 | 0 | 0 | 1 195 | 2 086 | 65 080 | 66 677 |
-| + | 52 562 | 6 927 | 7 208 | 0 | 0 | 2 405 | 2 133 | 61 894 | 61 903 |
-| Soutien et management | 11 717 | 2 661 | 3 006 | 0 | 0 | 294 | 434 | 14 672 | 15 157 |
-| + | 11 159 | 3 065 | 2 859 | 0 | 0 | 347 | 371 | 14 571 | 14 389 |
-| Budget initial 2017 | 94 655 | 18 976 | 20 851 | 0 | 0 | 2 523 | 4 056 | 116 154 | 119 562 |
-| Compte financier 2017 (1) | 92 160 | 18 448 | 18 333 | 0 | 0 | 4 427 | 4 087 | 115 035 | 114 580 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Appui technique aux politiques publiques de l'eau et de la biodiversité | Budget initial 2017 | 12 724 | 5 163 | 5 605 | 0 | 0 | 509 | 774 | 18 396 | 19 103 |
+| + | Compte de résultat 2017 (1) | 14 708 | 4 872 | 4 776 | 0 | 0 | 971 | 967 | 20 551 | 20 451 |
+| Connaissance | Budget initial 2017 | 14 106 | 3 375 | 3 757 | 0 | 0 | 525 | 762 | 18 006 | 18 625 |
+| + | Compte de résultat 2017 (1) | 13 731 | 3 584 | 3 490 | 0 | 0 | 704 | 616 | 18 019 | 17 837 |
+| Police | Budget initial 2017 | 56 108 | 7 777 | 8 483 | 0 | 0 | 1 195 | 2 086 | 65 080 | 66 677 |
+| + | Compte de résultat 2017 (1) | 52 562 | 6 927 | 7 208 | 0 | 0 | 2 405 | 2 133 | 61 894 | 61 903 |
+| Soutien et management | Budget initial 2017 | 11 717 | 2 661 | 3 006 | 0 | 0 | 294 | 434 | 14 672 | 15 157 |
+| + | Compte de résultat 2017 (1) | 11 159 | 3 065 | 2 859 | 0 | 0 | 347 | 371 | 14 571 | 14 389 |
+| Budget initial 2017 |  | 94 655 | 18 976 | 20 851 | 0 | 0 | 2 523 | 4 056 | 116 154 | 119 562 |
+| Compte financier 2017 (1) |  | 92 160 | 18 448 | 18 333 | 0 | 0 | 4 427 | 4 087 | 115 035 | 114 580 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -9383,25 +9382,25 @@ Concernant la cohérence entre la comptabilisation des parcs dans leurs comptes 
 
 Avertissement
 
-<!-- tableau id=p242-t184 pages=242 unite="(en milliers d’euros)" -->
+<!-- tableau id=p242-t184 pages=242 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Accompagner les acteurs du territoire | 4 756 | 1 927 | 1 890 | 1 371 | 1 351 | 717 | 984 | 8 771 | 8 981 |
-| + | 7 038 | 1 544 | 1 854 | 1 356 | 1 148 | 554 | 508 | 10 492 | 10 548 |
-| Connaître et diffuser les connaissances | 5 628 | 947 | 958 | 22 | 19 | 96 | 52 | 6 693 | 6 657 |
-| + | 4 831 | 1 334 | 1 279 | 85 | 92 | 94 | 103 | 6 344 | 6 305 |
-| Faire connaître le patrimoine et accueillir les visiteurs | 9 175 | 3 107 | 2 885 | 370 | 283 | 1 885 | 1 520 | 14 537 | 13 863 |
-| + | 9 644 | 2 626 | 2 508 | 321 | 290 | 1 161 | 1 023 | 13 752 | 13 465 |
-| Gérer l'établissement public | 20 869 | 6 768 | 7 488 | 2 | 302 | 2 539 | 4 409 | 30 178 | 33 068 |
-| + | 22 877 | 7 744 | 7 526 | 203 | 292 | 3 423 | 4 106 | 34 247 | 34 801 |
-| Piloter la politique des PN | 2 066 | 496 | 516 | 137 | 108 | 77 | 102 | 2 776 | 2 792 |
-| + | 1 147 | 461 | 367 | 58 | 27 | 27 | 32 | 1 693 | 1 573 |
-| Protéger et restaurer un patrimoine naturel, culturel et paysager | 8 865 | 3 496 | 2 490 | 274 | 256 | 1 527 | 1 359 | 14 162 | 12 970 |
-| + | 4 790 | 1 863 | 1 486 | 278 | 314 | 939 | 615 | 7 870 | 7 205 |
-| Budget initial 2017 | 51 359 | 16 741 | 16 227 | 2 176 | 2 319 | 6 841 | 8 426 | 77 117 | 78 331 |
-| Compte financier 2017 (1) | 50 327 | 15 572 | 15 020 | 2 301 | 2 163 | 6 198 | 6 387 | 74 398 | 73 897 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Accompagner les acteurs du territoire | Budget initial 2017 | 4 756 | 1 927 | 1 890 | 1 371 | 1 351 | 717 | 984 | 8 771 | 8 981 |
+| + | Compte de résultat 2017 (1) | 7 038 | 1 544 | 1 854 | 1 356 | 1 148 | 554 | 508 | 10 492 | 10 548 |
+| Connaître et diffuser les connaissances | Budget initial 2017 | 5 628 | 947 | 958 | 22 | 19 | 96 | 52 | 6 693 | 6 657 |
+| + | Compte de résultat 2017 (1) | 4 831 | 1 334 | 1 279 | 85 | 92 | 94 | 103 | 6 344 | 6 305 |
+| Faire connaître le patrimoine et accueillir les visiteurs | Budget initial 2017 | 9 175 | 3 107 | 2 885 | 370 | 283 | 1 885 | 1 520 | 14 537 | 13 863 |
+| + | Compte de résultat 2017 (1) | 9 644 | 2 626 | 2 508 | 321 | 290 | 1 161 | 1 023 | 13 752 | 13 465 |
+| Gérer l'établissement public | Budget initial 2017 | 20 869 | 6 768 | 7 488 | 2 | 302 | 2 539 | 4 409 | 30 178 | 33 068 |
+| + | Compte de résultat 2017 (1) | 22 877 | 7 744 | 7 526 | 203 | 292 | 3 423 | 4 106 | 34 247 | 34 801 |
+| Piloter la politique des PN | Budget initial 2017 | 2 066 | 496 | 516 | 137 | 108 | 77 | 102 | 2 776 | 2 792 |
+| + | Compte de résultat 2017 (1) | 1 147 | 461 | 367 | 58 | 27 | 27 | 32 | 1 693 | 1 573 |
+| Protéger et restaurer un patrimoine naturel, culturel et paysager | Budget initial 2017 | 8 865 | 3 496 | 2 490 | 274 | 256 | 1 527 | 1 359 | 14 162 | 12 970 |
+| + | Compte de résultat 2017 (1) | 4 790 | 1 863 | 1 486 | 278 | 314 | 939 | 615 | 7 870 | 7 205 |
+| Budget initial 2017 |  | 51 359 | 16 741 | 16 227 | 2 176 | 2 319 | 6 841 | 8 426 | 77 117 | 78 331 |
+| Compte financier 2017 (1) |  | 50 327 | 15 572 | 15 020 | 2 301 | 2 163 | 6 198 | 6 387 | 74 398 | 73 897 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -10030,42 +10029,42 @@ Cet indicateur reste particulièrement complexe à interpréter et très dépend
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p259-t255 pages=259 -->
+<!-- tableau id=p259-t255 pages=259 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Etudes et expertise en matière de développement durable | 210 792 008 |  | 210 792 008 | 210 792 008 |
-| + | 205 509 274 | 55 543 | 205 564 817 |  |
-| 12 – Information géographique et cartographique | 93 166 916 | 15 000 | 93 181 916 | 93 181 916 |
-| + | 89 315 399 | 196 085 | 89 511 484 |  |
-| 13 – Météorologie | 193 040 352 |  | 193 040 352 | 193 040 352 |
-| + | 184 690 513 | 40 532 | 184 731 045 |  |
-| Total des AE prévues en LFI | 496 999 276 | 15 000 | 497 014 276 | 497 014 276 |
-| Ouvertures par voie de FDC et ADP | \+222 000 |  | \+222 000 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -17 203 368 |  | -17 203 368 |  |
-| Total des AE ouvertes | 480 032 908 |  | 480 032 908 |  |
-| Total des AE consommées | 479 515 186 | 292 160 | 479 807 346 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Etudes et expertise en matière de développement durable | Prévision LFI 2017 | 210 792 008 |  | 210 792 008 | 210 792 008 |
+| + | Consommation 2017 | 205 509 274 | 55 543 | 205 564 817 |  |
+| 12 – Information géographique et cartographique | Prévision LFI 2017 | 93 166 916 | 15 000 | 93 181 916 | 93 181 916 |
+| + | Consommation 2017 | 89 315 399 | 196 085 | 89 511 484 |  |
+| 13 – Météorologie | Prévision LFI 2017 | 193 040 352 |  | 193 040 352 | 193 040 352 |
+| + | Consommation 2017 | 184 690 513 | 40 532 | 184 731 045 |  |
+| Total des AE prévues en LFI |  | 496 999 276 | 15 000 | 497 014 276 | 497 014 276 |
+| Ouvertures par voie de FDC et ADP |  | \+222 000 |  | \+222 000 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -17 203 368 |  | -17 203 368 |  |
+| Total des AE ouvertes |  | 480 032 908 |  | 480 032 908 |  |
+| Total des AE consommées |  | 479 515 186 | 292 160 | 479 807 346 |  |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p259-t482 pages=259 -->
+<!-- tableau id=p259-t482 pages=259 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Etudes et expertise en matière de développement durable | 210 792 008 |  | 210 792 008 | 210 792 008 |
-| + | 205 509 274 | 55 543 | 205 564 817 |  |
-| 12 – Information géographique et cartographique | 93 236 916 | 15 000 | 93 251 916 | 93 251 916 |
-| + | 89 288 912 | 193 085 | 89 481 997 |  |
-| 13 – Météorologie | 193 040 352 |  | 193 040 352 | 193 040 352 |
-| + | 184 690 513 | 40 532 | 184 731 045 |  |
-| Total des CP prévus en LFI | 497 069 276 | 15 000 | 497 084 276 | 497 084 276 |
-| Ouvertures par voie de FDC et ADP | \+222 000 |  | \+222 000 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -17 208 968 |  | -17 208 968 |  |
-| Total des CP ouverts | 480 097 308 |  | 480 097 308 |  |
-| Total des CP consommés | 479 488 699 | 289 160 | 479 777 859 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Etudes et expertise en matière de développement durable | Prévision LFI 2017 | 210 792 008 |  | 210 792 008 | 210 792 008 |
+| + | Consommation 2017 | 205 509 274 | 55 543 | 205 564 817 |  |
+| 12 – Information géographique et cartographique | Prévision LFI 2017 | 93 236 916 | 15 000 | 93 251 916 | 93 251 916 |
+| + | Consommation 2017 | 89 288 912 | 193 085 | 89 481 997 |  |
+| 13 – Météorologie | Prévision LFI 2017 | 193 040 352 |  | 193 040 352 | 193 040 352 |
+| + | Consommation 2017 | 184 690 513 | 40 532 | 184 731 045 |  |
+| Total des CP prévus en LFI |  | 497 069 276 | 15 000 | 497 084 276 | 497 084 276 |
+| Ouvertures par voie de FDC et ADP |  | \+222 000 |  | \+222 000 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -17 208 968 |  | -17 208 968 |  |
+| Total des CP ouverts |  | 480 097 308 |  | 480 097 308 |  |
+| Total des CP consommés |  | 479 488 699 | 289 160 | 479 777 859 |  |
 <!-- /tableau -->
 
 <!-- p. 260 -->
@@ -10215,22 +10214,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p264-t224 pages=264 -->
+<!-- tableau id=p264-t224 pages=264 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Etudes et expertise en matière de développement durable |  | 210 792 008 | 210 792 008 |  | 210 792 008 | 210 792 008 |
-| + |  | 205 564 817 | 205 564 817 |  | 205 564 817 | 205 564 817 |
-| 12 – Information géographique et cartographique |  | 93 181 916 | 93 181 916 |  | 93 251 916 | 93 251 916 |
-| + |  | 89 511 484 | 89 511 484 |  | 89 481 997 | 89 481 997 |
-| 13 – Météorologie |  | 193 040 352 | 193 040 352 |  | 193 040 352 | 193 040 352 |
-| + |  | 184 731 045 | 184 731 045 |  | 184 731 045 | 184 731 045 |
-| Total des crédits prévus en LFI |  | 497 014 276 | 497 014 276 |  | 497 084 276 | 497 084 276 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | -16 981 368 | -16 981 368 | 0 | -16 986 968 | -16 986 968 |
-| Total des crédits ouverts | 0 | 480 032 908 | 480 032 908 | 0 | 480 097 308 | 480 097 308 |
-| Total des crédits consommés |  | 479 807 346 | 479 807 346 |  | 479 777 859 | 479 777 859 |
-| Crédits ouverts - crédits consommés | 0 | \+225 562 | \+225 562 | 0 | \+319 449 | \+319 449 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Etudes et expertise en matière de développement durable | Prévision LFI |  | 210 792 008 | 210 792 008 |  | 210 792 008 | 210 792 008 |
+| + | Consommation |  | 205 564 817 | 205 564 817 |  | 205 564 817 | 205 564 817 |
+| 12 – Information géographique et cartographique | Prévision LFI |  | 93 181 916 | 93 181 916 |  | 93 251 916 | 93 251 916 |
+| + | Consommation |  | 89 511 484 | 89 511 484 |  | 89 481 997 | 89 481 997 |
+| 13 – Météorologie | Prévision LFI |  | 193 040 352 | 193 040 352 |  | 193 040 352 | 193 040 352 |
+| + | Consommation |  | 184 731 045 | 184 731 045 |  | 184 731 045 | 184 731 045 |
+| Total des crédits prévus en LFI |  |  | 497 014 276 | 497 014 276 |  | 497 084 276 | 497 084 276 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -16 981 368 | -16 981 368 | 0 | -16 986 968 | -16 986 968 |
+| Total des crédits ouverts |  | 0 | 480 032 908 | 480 032 908 | 0 | 480 097 308 | 480 097 308 |
+| Total des crédits consommés |  |  | 479 807 346 | 479 807 346 |  | 479 777 859 | 479 777 859 |
+| Crédits ouverts - crédits consommés |  | 0 | \+225 562 | \+225 562 | 0 | \+319 449 | \+319 449 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -10834,31 +10833,31 @@ Ces deux éléments cumulés conduisent à un écart de 3,4 M€ entre le montan
 
 Avertissement
 
-<!-- tableau id=p281-t184 pages=281 unite="(en milliers d’euros)" -->
+<!-- tableau id=p281-t184 pages=281 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Actions commerciales | 18 156 | 6 550 | 6 430 |  |  | 1 130 | 570 | 25 836 | 25 156 |
-| + | 18 058 | 6 012 | 6 036 |  |  | 596 | 368 | 24 666 | 24 462 |
-| Aéronautique | 25 389 | 855 | 800 |  |  | 3 770 | 1 550 | 30 014 | 27 739 |
-| + | 25 252 | 717 | 721 |  |  | 1 180 | 959 | 27 149 | 26 932 |
-| Contrats de recherche | 3 080 | 2 550 | 2 700 |  |  | 550 | 550 | 6 180 | 6 330 |
-| + | 2 395 | 2 496 | 2 006 |  |  | 238 | 149 | 5 129 | 4 550 |
-| Fonctions support | 61 730 | 19 725 | 19 050 |  |  | 2 770 | 2 770 | 84 225 | 83 550 |
-| + | 61 396 | 21 007 | 19 250 |  |  | 2 612 | 2 598 | 85 015 | 83 244 |
-| Formation | 6 030 | 1 150 | 1 150 |  |  | 60 | 60 | 7 240 | 7 240 |
-| + | 5 997 | 1 171 | 1 101 |  |  | 99 | 99 | 7 267 | 7 197 |
-| Informatique et transmission | 20 892 | 5 575 | 11 070 |  |  | 1 994 | 4 800 | 28 461 | 36 762 |
-| + | 20 779 | 7 467 | 10 897 |  |  | 2 816 | 5 350 | 31 062 | 37 026 |
-| Observation | 27 632 | 6 295 | 5 930 | 72 448 | 72 448 | 8 480 | 8 250 | 114 855 | 114 260 |
-| + | 27 483 | 6 073 | 5 416 | 78 682 | 78 682 | 7 109 | 7 379 | 119 347 | 118 960 |
-| Production | 73 989 | 1 190 | 1 120 |  |  | 1 246 | 900 | 76 425 | 76 009 |
-| + | 73 589 | 905 | 977 |  |  | 189 | 192 | 74 683 | 74 758 |
-| Recherche | 19 670 | 4 350 | 4 350 |  |  | 600 | 600 | 24 620 | 24 620 |
-| + | 19 563 | 3 893 | 3 991 |  |  | 599 | 589 | 24 055 | 24 143 |
-| Budget initial 2017 | 256 568 | 48 240 | 52 600 | 72 448 | 72 448 | 20 600 | 20 050 | 397 856 | 401 666 |
-| Compte financier 2017 (1) | 254 512 | 49 741 | 50 395 | 78 682 | 78 682 | 15 438 | 17 683 | 398 373 | 401 272 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actions commerciales | Budget initial 2017 | 18 156 | 6 550 | 6 430 |  |  | 1 130 | 570 | 25 836 | 25 156 |
+| + | Compte de résultat 2017 (1) | 18 058 | 6 012 | 6 036 |  |  | 596 | 368 | 24 666 | 24 462 |
+| Aéronautique | Budget initial 2017 | 25 389 | 855 | 800 |  |  | 3 770 | 1 550 | 30 014 | 27 739 |
+| + | Compte de résultat 2017 (1) | 25 252 | 717 | 721 |  |  | 1 180 | 959 | 27 149 | 26 932 |
+| Contrats de recherche | Budget initial 2017 | 3 080 | 2 550 | 2 700 |  |  | 550 | 550 | 6 180 | 6 330 |
+| + | Compte de résultat 2017 (1) | 2 395 | 2 496 | 2 006 |  |  | 238 | 149 | 5 129 | 4 550 |
+| Fonctions support | Budget initial 2017 | 61 730 | 19 725 | 19 050 |  |  | 2 770 | 2 770 | 84 225 | 83 550 |
+| + | Compte de résultat 2017 (1) | 61 396 | 21 007 | 19 250 |  |  | 2 612 | 2 598 | 85 015 | 83 244 |
+| Formation | Budget initial 2017 | 6 030 | 1 150 | 1 150 |  |  | 60 | 60 | 7 240 | 7 240 |
+| + | Compte de résultat 2017 (1) | 5 997 | 1 171 | 1 101 |  |  | 99 | 99 | 7 267 | 7 197 |
+| Informatique et transmission | Budget initial 2017 | 20 892 | 5 575 | 11 070 |  |  | 1 994 | 4 800 | 28 461 | 36 762 |
+| + | Compte de résultat 2017 (1) | 20 779 | 7 467 | 10 897 |  |  | 2 816 | 5 350 | 31 062 | 37 026 |
+| Observation | Budget initial 2017 | 27 632 | 6 295 | 5 930 | 72 448 | 72 448 | 8 480 | 8 250 | 114 855 | 114 260 |
+| + | Compte de résultat 2017 (1) | 27 483 | 6 073 | 5 416 | 78 682 | 78 682 | 7 109 | 7 379 | 119 347 | 118 960 |
+| Production | Budget initial 2017 | 73 989 | 1 190 | 1 120 |  |  | 1 246 | 900 | 76 425 | 76 009 |
+| + | Compte de résultat 2017 (1) | 73 589 | 905 | 977 |  |  | 189 | 192 | 74 683 | 74 758 |
+| Recherche | Budget initial 2017 | 19 670 | 4 350 | 4 350 |  |  | 600 | 600 | 24 620 | 24 620 |
+| + | Compte de résultat 2017 (1) | 19 563 | 3 893 | 3 991 |  |  | 599 | 589 | 24 055 | 24 143 |
+| Budget initial 2017 |  | 256 568 | 48 240 | 52 600 | 72 448 | 72 448 | 20 600 | 20 050 | 397 856 | 401 666 |
+| Compte financier 2017 (1) |  | 254 512 | 49 741 | 50 395 | 78 682 | 78 682 | 15 438 | 17 683 | 398 373 | 401 272 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -11126,29 +11125,29 @@ La trésorerie s’établit à hauteur de 15,61 M€ contre 11,62 M€ en 2016. 
 
 Avertissement
 
-<!-- tableau id=p288-t184 pages=288 unite="(en milliers d’euros)" -->
+<!-- tableau id=p288-t184 pages=288 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1. Produire des connaissances, des compétences et des innovations dans le | 16 571 | 1 744 | 1 306 |  |  | 1 132 | 720 | 19 447 | 18 597 |
-| + | 15 682 | 1 398 | 1 365 |  |  | 182 | 166 | 17 262 | 17 213 |
-| domaine de la géomatique et de la foresterie |  |  |  |  |  |  |  |  |  |
-| 2. Spécifier, produire ou agréger des données et des référentiels faisant | 46 654 | 6 380 | 5 709 |  |  | 2 059 | 1 310 | 55 093 | 53 673 |
-| + | 45 925 | 4 638 | 4 316 |  |  | 742 | 1 039 | 51 305 | 51 280 |
-| autorité sur la géodésie, la géolocalisation, les ressources ou écosystèmes forestiers |  |  |  |  |  |  |  |  |  |
-| 3. Stocker, gérer et diffuser des données multi-thématiques produites par l’IGN ou | 17 235 | 5 483 | 5 373 |  |  | 2 083 | 1 326 | 24 801 | 23 934 |
-| + | 16 802 | 5 571 | 3 750 |  |  | 2 900 | 1 134 | 25 273 | 21 686 |
-| provenant d’autres acteurs, éventuellement mises en cohérence par l’IGN |  |  |  |  |  |  |  |  |  |
-| 4. Développer des services d’accès aux données et de croisement ou d’analyse | 8 749 | 498 | 485 |  |  | 172 | 109 | 9 419 | 9 343 |
-| + | 8 961 | 2 457 | 1 705 |  |  | 842 | 580 | 12 260 | 11 246 |
-| d’informations |  |  |  |  |  |  |  |  |  |
-| 5. Participer à la défense nationale | 6 367 | 20 708 | 13 507 |  |  | 509 | 324 | 27 584 | 20 198 |
-| + | 6 721 | 17 725 | 11 706 |  |  | 6 | 3 | 24 452 | 18 430 |
-| 6. Pilotage et administration générale | 18 941 | 11 104 | 10 932 |  |  | 5 045 | 3 210 | 35 090 | 33 083 |
-| + | 19 760 | 13 463 | 11 251 |  |  | 1 682 | 2 569 | 34 905 | 33 580 |
-| Budget initial 2017 | 114 517 | 45 917 | 37 312 |  |  | 11 000 | 6 999 | 171 434 | 158 828 |
-| Compte financier 2017 (1) | 113 851 | 45 252 | 34 093 |  |  | 6 354 | 5 491 | 165 457 | 153 435 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. Produire des connaissances, des compétences et des innovations dans le | Budget initial 2017 | 16 571 | 1 744 | 1 306 |  |  | 1 132 | 720 | 19 447 | 18 597 |
+| + | Compte de résultat 2017 (1) | 15 682 | 1 398 | 1 365 |  |  | 182 | 166 | 17 262 | 17 213 |
+| + domaine de la géomatique et de la foresterie |  |  |  |  |  |  |  |  |  |  |
+| 2. Spécifier, produire ou agréger des données et des référentiels faisant | Budget initial 2017 | 46 654 | 6 380 | 5 709 |  |  | 2 059 | 1 310 | 55 093 | 53 673 |
+| + | Compte de résultat 2017 (1) | 45 925 | 4 638 | 4 316 |  |  | 742 | 1 039 | 51 305 | 51 280 |
+| + autorité sur la géodésie, la géolocalisation, les ressources ou écosystèmes forestiers |  |  |  |  |  |  |  |  |  |  |
+| 3. Stocker, gérer et diffuser des données multi-thématiques produites par l’IGN ou | Budget initial 2017 | 17 235 | 5 483 | 5 373 |  |  | 2 083 | 1 326 | 24 801 | 23 934 |
+| + | Compte de résultat 2017 (1) | 16 802 | 5 571 | 3 750 |  |  | 2 900 | 1 134 | 25 273 | 21 686 |
+| + provenant d’autres acteurs, éventuellement mises en cohérence par l’IGN |  |  |  |  |  |  |  |  |  |  |
+| 4. Développer des services d’accès aux données et de croisement ou d’analyse | Budget initial 2017 | 8 749 | 498 | 485 |  |  | 172 | 109 | 9 419 | 9 343 |
+| + | Compte de résultat 2017 (1) | 8 961 | 2 457 | 1 705 |  |  | 842 | 580 | 12 260 | 11 246 |
+| + d’informations |  |  |  |  |  |  |  |  |  |  |
+| 5. Participer à la défense nationale | Budget initial 2017 | 6 367 | 20 708 | 13 507 |  |  | 509 | 324 | 27 584 | 20 198 |
+| + | Compte de résultat 2017 (1) | 6 721 | 17 725 | 11 706 |  |  | 6 | 3 | 24 452 | 18 430 |
+| 6. Pilotage et administration générale | Budget initial 2017 | 18 941 | 11 104 | 10 932 |  |  | 5 045 | 3 210 | 35 090 | 33 083 |
+| + | Compte de résultat 2017 (1) | 19 760 | 13 463 | 11 251 |  |  | 1 682 | 2 569 | 34 905 | 33 580 |
+| Budget initial 2017 |  | 114 517 | 45 917 | 37 312 |  |  | 11 000 | 6 999 | 171 434 | 158 828 |
+| Compte financier 2017 (1) |  | 113 851 | 45 252 | 34 093 |  |  | 6 354 | 5 491 | 165 457 | 153 435 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -11436,39 +11435,39 @@ Le tableau de financement fait apparaître une dotation en fonds propres de 93 k
 
 Avertissement
 
-<!-- tableau id=p294-t672 pages=294-295 unite="(en milliers d’euros)" -->
+<!-- tableau id=p294-t672 pages=294-295 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Action sociale | 181 | 985 | 979 |  |  |  |  | 1 166 | 1 160 |
-| + | 198 | 928 | 939 |  |  | 29 | 29 | 1 155 | 1 166 |
-| Activité scientifique et technique |  | 26 763 | 25 719 |  |  | 4 964 | 4 964 | 31 727 | 30 683 |
-| + |  | 25 075 | 24 203 |  |  | 4 426 | 4 066 | 29 501 | 28 269 |
-| Développement de compétences |  | 1 693 | 1 701 |  |  |  |  | 1 693 | 1 701 |
-| + |  | 1 611 | 1 589 |  |  |  |  | 1 611 | 1 589 |
-| Documentation scientifique et technique |  | 224 | 224 |  |  |  |  | 224 | 224 |
-| + |  | 152 | 150 |  |  |  |  | 152 | 150 |
-| Editions et publications |  | 394 | 397 |  |  |  |  | 394 | 397 |
-| + |  | 326 | 314 |  |  |  |  | 326 | 314 |
-| Grands équipements et matériels informatiques |  |  |  |  |  | 900 | 900 | 900 | 900 |
-| + |  | 42 | 42 |  |  | 481 | 453 | 523 | 495 |
-| Grands équipements scientifiques et techniques |  |  |  |  |  | 500 | 500 | 500 | 500 |
-| + |  | 367 | 362 |  |  | 965 | 811 | 1 332 | 1 173 |
-| Immobilier |  | 1 144 | 1 845 |  |  | 1 130 | 1 130 | 2 274 | 2 975 |
-| + |  | 1 111 | 1 911 |  |  | 988 | 891 | 2 099 | 2 802 |
-| Opérations nationales et opérations financières et fiscales |  | 528 | 528 |  |  |  |  | 528 | 528 |
-| + | 10 306 | 920 | 920 |  |  |  |  | 11 226 | 11 226 |
-| Opérations personnel | 202 639 |  |  |  |  |  |  | 202 639 | 202 639 |
-| + | 191 140 |  |  |  |  |  |  | 191 140 | 191 140 |
-| Opérations tranversales |  | 4 767 | 4 194 |  |  | 352 | 352 | 5 119 | 4 546 |
-| + |  | 3 143 | 3 130 |  |  | 279 | 299 | 3 422 | 3 429 |
-| Pilotage transversal et animation |  | 210 | 210 |  |  |  |  | 210 | 210 |
-| + |  | 253 | 251 |  |  |  |  | 253 | 251 |
-| Support |  | 857 | 768 |  |  | 23 | 23 | 880 | 791 |
-| + |  | 572 | 539 |  |  | 4 | 3 | 576 | 542 |
-| Budget initial 2017 | 202 820 | 37 565 | 36 565 |  |  | 7 869 | 7 869 | 248 254 | 247 254 |
-| Compte financier 2017 (1) | 201 644 | 34 500 | 34 350 |  |  | 7 172 | 6 552 | 243 316 | 242 546 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Action sociale | Budget initial 2017 | 181 | 985 | 979 |  |  |  |  | 1 166 | 1 160 |
+| + | Compte de résultat 2017 (1) | 198 | 928 | 939 |  |  | 29 | 29 | 1 155 | 1 166 |
+| Activité scientifique et technique | Budget initial 2017 |  | 26 763 | 25 719 |  |  | 4 964 | 4 964 | 31 727 | 30 683 |
+| + | Compte de résultat 2017 (1) |  | 25 075 | 24 203 |  |  | 4 426 | 4 066 | 29 501 | 28 269 |
+| Développement de compétences | Budget initial 2017 |  | 1 693 | 1 701 |  |  |  |  | 1 693 | 1 701 |
+| + | Compte de résultat 2017 (1) |  | 1 611 | 1 589 |  |  |  |  | 1 611 | 1 589 |
+| Documentation scientifique et technique | Budget initial 2017 |  | 224 | 224 |  |  |  |  | 224 | 224 |
+| + | Compte de résultat 2017 (1) |  | 152 | 150 |  |  |  |  | 152 | 150 |
+| Editions et publications | Budget initial 2017 |  | 394 | 397 |  |  |  |  | 394 | 397 |
+| + | Compte de résultat 2017 (1) |  | 326 | 314 |  |  |  |  | 326 | 314 |
+| Grands équipements et matériels informatiques | Budget initial 2017 |  |  |  |  |  | 900 | 900 | 900 | 900 |
+| + | Compte de résultat 2017 (1) |  | 42 | 42 |  |  | 481 | 453 | 523 | 495 |
+| Grands équipements scientifiques et techniques | Budget initial 2017 |  |  |  |  |  | 500 | 500 | 500 | 500 |
+| + | Compte de résultat 2017 (1) |  | 367 | 362 |  |  | 965 | 811 | 1 332 | 1 173 |
+| Immobilier | Budget initial 2017 |  | 1 144 | 1 845 |  |  | 1 130 | 1 130 | 2 274 | 2 975 |
+| + | Compte de résultat 2017 (1) |  | 1 111 | 1 911 |  |  | 988 | 891 | 2 099 | 2 802 |
+| Opérations nationales et opérations financières et fiscales | Budget initial 2017 |  | 528 | 528 |  |  |  |  | 528 | 528 |
+| + | Compte de résultat 2017 (1) | 10 306 | 920 | 920 |  |  |  |  | 11 226 | 11 226 |
+| Opérations personnel | Budget initial 2017 | 202 639 |  |  |  |  |  |  | 202 639 | 202 639 |
+| + | Compte de résultat 2017 (1) | 191 140 |  |  |  |  |  |  | 191 140 | 191 140 |
+| Opérations tranversales | Budget initial 2017 |  | 4 767 | 4 194 |  |  | 352 | 352 | 5 119 | 4 546 |
+| + | Compte de résultat 2017 (1) |  | 3 143 | 3 130 |  |  | 279 | 299 | 3 422 | 3 429 |
+| Pilotage transversal et animation | Budget initial 2017 |  | 210 | 210 |  |  |  |  | 210 | 210 |
+| + | Compte de résultat 2017 (1) |  | 253 | 251 |  |  |  |  | 253 | 251 |
+| Support | Budget initial 2017 |  | 857 | 768 |  |  | 23 | 23 | 880 | 791 |
+| + | Compte de résultat 2017 (1) |  | 572 | 539 |  |  | 4 | 3 | 576 | 542 |
+| Budget initial 2017 |  | 202 820 | 37 565 | 36 565 |  |  | 7 869 | 7 869 | 248 254 | 247 254 |
+| Compte financier 2017 (1) |  | 201 644 | 34 500 | 34 350 |  |  | 7 172 | 6 552 | 243 316 | 242 546 |
 <!-- /tableau -->
 
 <!-- p. 295 -->
@@ -12039,46 +12038,46 @@ Malgré toutes les actions et l’investissement de l’ASN pour accroître sa n
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p311-t255 pages=311 -->
+<!-- tableau id=p311-t255 pages=311 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques |  | 56 045 626 | 100 000 | 47 292 696 | 103 438 322 | 103 438 322 |
-| + technologiques et des pollutions |  | -5 484 731 | 138 389 | 35 127 871 | 29 781 529 |  |
-| 09 – Contrôle de la sûreté nucléaire et de | 44 924 373 | 11 275 627 | 150 000 | 1 451 500 | 57 801 500 | 58 201 500 |
-| + la radioprotection | 36 179 350 | 16 963 410 | 235 502 | 1 331 986 | 54 710 248 |  |
-| 10 – Prévention des risques naturels et |  | 22 197 723 | 4 200 000 | 12 853 000 | 39 250 723 | 39 913 423 |
-| + hydrauliques |  | 23 028 980 | 2 403 867 | 5 427 366 | 30 860 213 |  |
-| 11 – Gestion de l'après-mine et travaux |  | 28 403 931 | 520 000 | 8 750 000 | 37 673 931 | 37 673 931 |
-| + de mise en sécurité, indemnisations et expropriations sur les sites |  | 34 857 088 |  | 3 404 418 | 38 261 506 |  |
-| Total des AE prévues en LFI | 44 924 373 | 117 922 907 | 4 970 000 | 70 347 196 | 238 164 476 | 239 227 176 |
-| Ouvertures par voie de FDC et ADP | 0 | \+5 077 589 |  |  | \+5 077 589 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -500 000 | -79 021 561 |  |  | -79 521 561 |  |
-| Total des AE ouvertes | 44 424 373 | 119 296 131 |  |  | 163 720 504 |  |
-| Total des AE consommées | 36 179 350 | 69 364 747 | 2 777 758 | 45 291 641 | 153 613 496 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prévention des risques | Prévision LFI 2017 |  | 56 045 626 | 100 000 | 47 292 696 | 103 438 322 | 103 438 322 |
+| + technologiques et des pollutions | Consommation 2017 |  | -5 484 731 | 138 389 | 35 127 871 | 29 781 529 |  |
+| 09 – Contrôle de la sûreté nucléaire et de | Prévision LFI 2017 | 44 924 373 | 11 275 627 | 150 000 | 1 451 500 | 57 801 500 | 58 201 500 |
+| + la radioprotection | Consommation 2017 | 36 179 350 | 16 963 410 | 235 502 | 1 331 986 | 54 710 248 |  |
+| 10 – Prévention des risques naturels et | Prévision LFI 2017 |  | 22 197 723 | 4 200 000 | 12 853 000 | 39 250 723 | 39 913 423 |
+| + hydrauliques | Consommation 2017 |  | 23 028 980 | 2 403 867 | 5 427 366 | 30 860 213 |  |
+| 11 – Gestion de l'après-mine et travaux | Prévision LFI 2017 |  | 28 403 931 | 520 000 | 8 750 000 | 37 673 931 | 37 673 931 |
+| + de mise en sécurité, indemnisations et expropriations sur les sites | Consommation 2017 |  | 34 857 088 |  | 3 404 418 | 38 261 506 |  |
+| Total des AE prévues en LFI |  | 44 924 373 | 117 922 907 | 4 970 000 | 70 347 196 | 238 164 476 | 239 227 176 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+5 077 589 |  |  | \+5 077 589 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -500 000 | -79 021 561 |  |  | -79 521 561 |  |
+| Total des AE ouvertes |  | 44 424 373 | 119 296 131 |  |  | 163 720 504 |  |
+| Total des AE consommées |  | 36 179 350 | 69 364 747 | 2 777 758 | 45 291 641 | 153 613 496 |  |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p311-t517 pages=311 -->
+<!-- tableau id=p311-t517 pages=311 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques |  | 54 645 626 | 100 000 | 33 462 696 | 88 208 322 | 88 208 322 |
-| + technologiques et des pollutions |  | -6 003 721 | 404 502 | 26 417 369 | 20 818 150 |  |
-| 09 – Contrôle de la sûreté nucléaire et de | 44 924 373 | 16 275 627 | 150 000 | 1 451 500 | 62 801 500 | 63 201 500 |
-| + la radioprotection | 36 179 350 | 16 976 536 | 244 069 | 1 121 986 | 54 521 941 |  |
-| 10 – Prévention des risques naturels et |  | 21 846 225 | 4 200 000 | 12 853 000 | 38 899 225 | 40 291 925 |
-| + hydrauliques |  | 21 710 083 | 2 366 796 | 9 531 285 | 33 608 164 |  |
-| 11 – Gestion de l'après-mine et travaux |  | 28 403 931 | 520 000 | 8 750 000 | 37 673 931 | 37 673 931 |
-| + de mise en sécurité, indemnisations et expropriations sur les sites |  | 32 740 577 |  | 5 082 667 | 37 823 244 |  |
-| Total des CP prévus en LFI | 44 924 373 | 121 171 409 | 4 970 000 | 56 517 196 | 227 582 978 | 229 375 678 |
-| Ouvertures par voie de FDC et ADP | 0 | \+3 230 684 |  |  | \+3 230 684 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -500 000 | -62 273 588 |  |  | -62 773 588 |  |
-| Total des CP ouverts | 44 424 373 | 123 615 701 |  |  | 168 040 074 |  |
-| Total des CP consommés | 36 179 350 | 65 423 475 | 3 015 367 | 42 153 307 | 146 771 499 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prévention des risques | Prévision LFI 2017 |  | 54 645 626 | 100 000 | 33 462 696 | 88 208 322 | 88 208 322 |
+| + technologiques et des pollutions | Consommation 2017 |  | -6 003 721 | 404 502 | 26 417 369 | 20 818 150 |  |
+| 09 – Contrôle de la sûreté nucléaire et de | Prévision LFI 2017 | 44 924 373 | 16 275 627 | 150 000 | 1 451 500 | 62 801 500 | 63 201 500 |
+| + la radioprotection | Consommation 2017 | 36 179 350 | 16 976 536 | 244 069 | 1 121 986 | 54 521 941 |  |
+| 10 – Prévention des risques naturels et | Prévision LFI 2017 |  | 21 846 225 | 4 200 000 | 12 853 000 | 38 899 225 | 40 291 925 |
+| + hydrauliques | Consommation 2017 |  | 21 710 083 | 2 366 796 | 9 531 285 | 33 608 164 |  |
+| 11 – Gestion de l'après-mine et travaux | Prévision LFI 2017 |  | 28 403 931 | 520 000 | 8 750 000 | 37 673 931 | 37 673 931 |
+| + de mise en sécurité, indemnisations et expropriations sur les sites | Consommation 2017 |  | 32 740 577 |  | 5 082 667 | 37 823 244 |  |
+| Total des CP prévus en LFI |  | 44 924 373 | 121 171 409 | 4 970 000 | 56 517 196 | 227 582 978 | 229 375 678 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+3 230 684 |  |  | \+3 230 684 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -500 000 | -62 273 588 |  |  | -62 773 588 |  |
+| Total des CP ouverts |  | 44 424 373 | 123 615 701 |  |  | 168 040 074 |  |
+| Total des CP consommés |  | 36 179 350 | 65 423 475 | 3 015 367 | 42 153 307 | 146 771 499 |  |
 <!-- /tableau -->
 
 <!-- p. 312 -->
@@ -12088,40 +12087,40 @@ Malgré toutes les actions et l’investissement de l’ASN pour accroître sa n
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p312-t255 pages=312 -->
+<!-- tableau id=p312-t255 pages=312 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques |  | 57 204 075 | 100 000 | 93 031 895 | 150 335 970 | 150 335 970 |
-| + technologiques et des pollutions |  | 46 638 997 | 159 968 | 39 960 097 |  | 86 759 062 |
-| 09 – Contrôle de la sûreté nucléaire et de la | 41 931 062 | 11 325 438 | 150 000 | 1 454 300 | 54 860 800 | 55 360 800 |
-| + radioprotection | 33 543 495 | 16 592 757 | 406 045 | 1 138 640 |  | 51 680 937 |
-| 10 – Prévention des risques naturels et |  | 21 987 833 | 3 200 000 | 13 483 000 | 38 670 833 | 39 270 833 |
-| + hydrauliques |  | 29 551 060 | 1 945 674 | 7 592 502 |  | 39 089 236 |
-| 11 – Gestion de l'après-mine et travaux de |  | 29 380 000 | 520 000 | 8 800 000 | 38 700 000 | 38 700 000 |
-| + mise en sécurité, indemnisations et expropriations sur les sites |  | 38 861 631 |  | -232 564 680 |  | -193 703 049 |
-| Total des AE prévues en LFI | 41 931 062 | 119 897 346 | 3 970 000 | 116 769 195 | 282 567 603 | 283 667 603 |
-| Total des AE consommées | 33 543 495 | 131 644 445 | 2 511 687 | -183 873 441 |  | -16 173 814 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prévention des risques | Prévision LFI 2016 |  | 57 204 075 | 100 000 | 93 031 895 | 150 335 970 | 150 335 970 |
+| + technologiques et des pollutions | Consommation 2016 |  | 46 638 997 | 159 968 | 39 960 097 |  | 86 759 062 |
+| 09 – Contrôle de la sûreté nucléaire et de la | Prévision LFI 2016 | 41 931 062 | 11 325 438 | 150 000 | 1 454 300 | 54 860 800 | 55 360 800 |
+| + radioprotection | Consommation 2016 | 33 543 495 | 16 592 757 | 406 045 | 1 138 640 |  | 51 680 937 |
+| 10 – Prévention des risques naturels et | Prévision LFI 2016 |  | 21 987 833 | 3 200 000 | 13 483 000 | 38 670 833 | 39 270 833 |
+| + hydrauliques | Consommation 2016 |  | 29 551 060 | 1 945 674 | 7 592 502 |  | 39 089 236 |
+| 11 – Gestion de l'après-mine et travaux de | Prévision LFI 2016 |  | 29 380 000 | 520 000 | 8 800 000 | 38 700 000 | 38 700 000 |
+| + mise en sécurité, indemnisations et expropriations sur les sites | Consommation 2016 |  | 38 861 631 |  | -232 564 680 |  | -193 703 049 |
+| Total des AE prévues en LFI |  | 41 931 062 | 119 897 346 | 3 970 000 | 116 769 195 | 282 567 603 | 283 667 603 |
+| Total des AE consommées |  | 33 543 495 | 131 644 445 | 2 511 687 | -183 873 441 |  | -16 173 814 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p312-t473 pages=312 -->
+<!-- tableau id=p312-t473 pages=312 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques |  | 55 204 075 | 100 000 | 28 631 987 | 83 936 062 | 83 936 062 |
-| + technologiques et des pollutions |  | 48 500 424 | 144 605 | 26 103 714 |  | 74 748 743 |
-| 09 – Contrôle de la sûreté nucléaire et de la | 41 931 062 | 16 340 710 | 150 000 | 1 454 300 | 59 876 072 | 60 376 072 |
-| + radioprotection | 33 543 495 | 16 421 237 | 477 374 | 1 129 340 |  | 51 571 446 |
-| 10 – Prévention des risques naturels et |  | 21 987 833 | 3 200 000 | 13 483 000 | 38 670 833 | 39 720 833 |
-| + hydrauliques |  | 30 422 656 | 1 299 584 | 11 619 475 |  | 43 341 715 |
-| 11 – Gestion de l'après-mine et travaux de |  | 29 380 000 | 520 000 | 8 800 000 | 38 700 000 | 38 700 000 |
-| + mise en sécurité, indemnisations et expropriations sur les sites |  | 29 960 897 |  | -232 055 151 |  | -202 094 254 |
-| Total des CP prévus en LFI | 41 931 062 | 122 912 618 | 3 970 000 | 52 369 287 | 221 182 967 | 222 732 967 |
-| Total des CP consommés | 33 543 495 | 125 305 214 | 1 921 563 | -193 202 622 |  | -32 432 350 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prévention des risques | Prévision LFI 2016 |  | 55 204 075 | 100 000 | 28 631 987 | 83 936 062 | 83 936 062 |
+| + technologiques et des pollutions | Consommation 2016 |  | 48 500 424 | 144 605 | 26 103 714 |  | 74 748 743 |
+| 09 – Contrôle de la sûreté nucléaire et de la | Prévision LFI 2016 | 41 931 062 | 16 340 710 | 150 000 | 1 454 300 | 59 876 072 | 60 376 072 |
+| + radioprotection | Consommation 2016 | 33 543 495 | 16 421 237 | 477 374 | 1 129 340 |  | 51 571 446 |
+| 10 – Prévention des risques naturels et | Prévision LFI 2016 |  | 21 987 833 | 3 200 000 | 13 483 000 | 38 670 833 | 39 720 833 |
+| + hydrauliques | Consommation 2016 |  | 30 422 656 | 1 299 584 | 11 619 475 |  | 43 341 715 |
+| 11 – Gestion de l'après-mine et travaux de | Prévision LFI 2016 |  | 29 380 000 | 520 000 | 8 800 000 | 38 700 000 | 38 700 000 |
+| + mise en sécurité, indemnisations et expropriations sur les sites | Consommation 2016 |  | 29 960 897 |  | -232 055 151 |  | -202 094 254 |
+| Total des CP prévus en LFI |  | 41 931 062 | 122 912 618 | 3 970 000 | 52 369 287 | 221 182 967 | 222 732 967 |
+| Total des CP consommés |  | 33 543 495 | 125 305 214 | 1 921 563 | -193 202 622 |  | -32 432 350 |
 <!-- /tableau -->
 
 <!-- p. 313 -->
@@ -12339,24 +12338,24 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p319-t224 pages=319 -->
+<!-- tableau id=p319-t224 pages=319 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques |  | 103 438 322 | 103 438 322 |  | 88 208 322 | 88 208 322 |
-| + technologiques et des pollutions |  | 29 781 529 | 29 781 529 |  | 20 818 150 | 20 818 150 |
-| 09 – Contrôle de la sûreté nucléaire et | 44 924 373 | 12 877 127 | 58 201 500 | 44 924 373 | 17 877 127 | 63 201 500 |
-| + de la radioprotection | 36 179 350 | 18 530 898 | 54 710 248 | 36 179 350 | 18 342 591 | 54 521 941 |
-| 10 – Prévention des risques naturels et |  | 39 250 723 | 39 913 423 |  | 38 899 225 | 40 291 925 |
-| + hydrauliques |  | 30 860 213 | 30 860 213 |  | 33 608 164 | 33 608 164 |
-| 11 – Gestion de l'après-mine et travaux |  | 37 673 931 | 37 673 931 |  | 37 673 931 | 37 673 931 |
-| + de mise en sécurité, indemnisations et expropriations sur les sites |  | 38 261 506 | 38 261 506 |  | 37 823 244 | 37 823 244 |
-| Total des crédits prévus en LFI | 44 924 373 | 193 240 103 | 239 227 176 | 44 924 373 | 182 658 605 | 229 375 678 |
-| Ouvertures / annulations y.c. FDC et ADP | -500 000 | -73 943 972 | -74 443 972 | -500 000 | -59 042 904 | -59 542 904 |
-| Total des crédits ouverts | 44 424 373 | 119 296 131 | 163 720 504 | 44 424 373 | 123 615 701 | 168 040 074 |
-| Total des crédits consommés | 36 179 350 | 117 434 146 | 153 613 496 | 36 179 350 | 110 592 149 | 146 771 499 |
-| Crédits ouverts - crédits consommés | \+8 245 023 | \+1 861 985 | \+10 107 008 | \+8 245 023 | \+13 023 552 | \+21 268 575 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prévention des risques | Prévision LFI |  | 103 438 322 | 103 438 322 |  | 88 208 322 | 88 208 322 |
+| + technologiques et des pollutions | Consommation |  | 29 781 529 | 29 781 529 |  | 20 818 150 | 20 818 150 |
+| 09 – Contrôle de la sûreté nucléaire et | Prévision LFI | 44 924 373 | 12 877 127 | 58 201 500 | 44 924 373 | 17 877 127 | 63 201 500 |
+| + de la radioprotection | Consommation | 36 179 350 | 18 530 898 | 54 710 248 | 36 179 350 | 18 342 591 | 54 521 941 |
+| 10 – Prévention des risques naturels et | Prévision LFI |  | 39 250 723 | 39 913 423 |  | 38 899 225 | 40 291 925 |
+| + hydrauliques | Consommation |  | 30 860 213 | 30 860 213 |  | 33 608 164 | 33 608 164 |
+| 11 – Gestion de l'après-mine et travaux | Prévision LFI |  | 37 673 931 | 37 673 931 |  | 37 673 931 | 37 673 931 |
+| + de mise en sécurité, indemnisations et expropriations sur les sites | Consommation |  | 38 261 506 | 38 261 506 |  | 37 823 244 | 37 823 244 |
+| Total des crédits prévus en LFI |  | 44 924 373 | 193 240 103 | 239 227 176 | 44 924 373 | 182 658 605 | 229 375 678 |
+| Ouvertures / annulations y.c. FDC et ADP |  | -500 000 | -73 943 972 | -74 443 972 | -500 000 | -59 042 904 | -59 542 904 |
+| Total des crédits ouverts |  | 44 424 373 | 119 296 131 | 163 720 504 | 44 424 373 | 123 615 701 | 168 040 074 |
+| Total des crédits consommés |  | 36 179 350 | 117 434 146 | 153 613 496 | 36 179 350 | 110 592 149 | 146 771 499 |
+| Crédits ouverts - crédits consommés |  | \+8 245 023 | \+1 861 985 | \+10 107 008 | \+8 245 023 | \+13 023 552 | \+21 268 575 |
 <!-- /tableau -->
 
 <!-- tableau id=p319-t471 pages=319 -->
@@ -14401,25 +14400,25 @@ Le résultat net comptable de fin d’exercice est sensiblement différent du r�
 
 Avertissement
 
-<!-- tableau id=p366-t208 pages=366 unite="(en milliers d’euros)" -->
+<!-- tableau id=p366-t208 pages=366 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Autres actions | 3 500 | 49 982 | 44 532 | 77 418 | 75 133 | 841 | 666 | 131 741 | 123 831 |
-| + | 3 478 | 38 520 | 36 738 | 76 340 | 59 309 | 1 302 | 824 | 119 640 | 100 349 |
-| Bâtiments économes en énergie |  | 12 187 | 8 975 | 32 648 | 39 366 | 285 | 116 | 45 120 | 48 457 |
-| + | 0 | 9 882 | 9 114 | 31 624 | 33 779 | 70 | 147 | 41 576 | 43 040 |
-| Budget de moyens | 76 166 | 17 637 | 19 119 | 0 | 0 | 4 281 | 4 407 | 98 084 | 99 692 |
-| + | 73 617 | 25 366 | 18 341 | 0 | 0 | 2 952 | 3 124 | 101 935 | 95 082 |
-| Chaleur renouvelable |  | 21 928 | 3 672 | 200 642 | 181 697 |  | 59 | 222 570 | 185 428 |
-| + | 0 | 1 970 | 2 368 | 195 285 | 117 600 | 0 | 0 | 197 255 | 119 968 |
-| Déchets et économie circulaire |  | 30 241 | 7 120 | 159 254 | 152 091 | 1 074 | 1 359 | 190 569 | 160 570 |
-| + | 0 | 15 385 | 17 035 | 150 082 | 112 316 | 342 | 231 | 165 809 | 129 582 |
-| Ressources propres | 2 500 | 13 654 | 4 536 | 3 500 | 7 060 |  |  | 19 654 | 14 096 |
-| + | 1 772 | 5 888 | 5 563 | 1 097 | 11 175 | 57 | 63 | 8 814 | 18 573 |
-| Budget initial 2017 | 82 166 | 145 629 | 87 954 | 473 462 | 455 347 | 6 481 | 6 607 | 707 738 | 632 074 |
-| Compte financier 2017 (1) | 78 867 | 97 011 | 89 159 | 454 428 | 334 179 | 4 723 | 4 389 | 635 029 | 506 594 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Autres actions | Budget initial 2017 | 3 500 | 49 982 | 44 532 | 77 418 | 75 133 | 841 | 666 | 131 741 | 123 831 |
+| + | Compte de résultat 2017 (1) | 3 478 | 38 520 | 36 738 | 76 340 | 59 309 | 1 302 | 824 | 119 640 | 100 349 |
+| Bâtiments économes en énergie | Budget initial 2017 |  | 12 187 | 8 975 | 32 648 | 39 366 | 285 | 116 | 45 120 | 48 457 |
+| + | Compte de résultat 2017 (1) | 0 | 9 882 | 9 114 | 31 624 | 33 779 | 70 | 147 | 41 576 | 43 040 |
+| Budget de moyens | Budget initial 2017 | 76 166 | 17 637 | 19 119 | 0 | 0 | 4 281 | 4 407 | 98 084 | 99 692 |
+| + | Compte de résultat 2017 (1) | 73 617 | 25 366 | 18 341 | 0 | 0 | 2 952 | 3 124 | 101 935 | 95 082 |
+| Chaleur renouvelable | Budget initial 2017 |  | 21 928 | 3 672 | 200 642 | 181 697 |  | 59 | 222 570 | 185 428 |
+| + | Compte de résultat 2017 (1) | 0 | 1 970 | 2 368 | 195 285 | 117 600 | 0 | 0 | 197 255 | 119 968 |
+| Déchets et économie circulaire | Budget initial 2017 |  | 30 241 | 7 120 | 159 254 | 152 091 | 1 074 | 1 359 | 190 569 | 160 570 |
+| + | Compte de résultat 2017 (1) | 0 | 15 385 | 17 035 | 150 082 | 112 316 | 342 | 231 | 165 809 | 129 582 |
+| Ressources propres | Budget initial 2017 | 2 500 | 13 654 | 4 536 | 3 500 | 7 060 |  |  | 19 654 | 14 096 |
+| + | Compte de résultat 2017 (1) | 1 772 | 5 888 | 5 563 | 1 097 | 11 175 | 57 | 63 | 8 814 | 18 573 |
+| Budget initial 2017 |  | 82 166 | 145 629 | 87 954 | 473 462 | 455 347 | 6 481 | 6 607 | 707 738 | 632 074 |
+| Compte financier 2017 (1) |  | 78 867 | 97 011 | 89 159 | 454 428 | 334 179 | 4 723 | 4 389 | 635 029 | 506 594 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -14785,25 +14784,25 @@ L’écart entre la somme des subventions du tableau de financement de LFI 2017 
 
 Avertissement
 
-<!-- tableau id=p373-t674 pages=373-374 unite="(en milliers d’euros)" -->
+<!-- tableau id=p373-t674 pages=373-374 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Masse salariale | 42 469 |  |  | 0 | 0 |  |  | 42 469 | 42 469 |
-| + | 41 078 | 0 | 0 | 0 | 0 | 0 | 0 | 41 078 | 41 078 |
-| Risques accidentels |  | 1 710 | 1 685 | 0 | 0 | 3 394 | 1 174 | 5 104 | 2 859 |
-| + |  | 1 465 | 1 687 | 0 | 0 | 1 384 | 1 756 | 2 849 | 3 443 |
-| Risques chroniques |  | 3 927 | 4 017 | 0 | 0 | 2 001 | 2 186 | 5 928 | 6 203 |
-| + |  | 3 916 | 4 268 | 0 | 0 | 1 169 | 1 429 | 5 085 | 5 697 |
-| Risques du sol et du sous-sol |  | 1 128 | 1 108 | 0 | 0 | 800 | 800 | 1 928 | 1 908 |
-| + |  | 643 | 724 | 0 | 0 | 352 | 294 | 995 | 1 018 |
-| Services aux entreprises et certification |  | 1 267 | 1 267 | 0 | 0 | 599 | 599 | 1 866 | 1 866 |
-| + |  | 984 | 1 240 | 0 | 0 | 15 | 17 | 999 | 1 257 |
-| Support: Informatique, Moyens généraux, |  | 19 899 | 16 077 | 0 | 0 | 4 009 | 3 279 | 23 908 | 19 356 |
-| RH, Financier et juridique |  | 15 525 | 17 521 | 0 | 0 | 1 503 | 1 643 | 17 028 | 19 164 |
-| Budget initial 2017 | 42 469 | 27 931 | 24 154 | 0 | 0 | 10 803 | 8 038 | 81 203 | 74 661 |
-| Compte financier 2017 (1) | 41 078 | 22 533 | 25 440 | 0 | 0 | 4 423 | 5 139 | 68 034 | 71 657 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Masse salariale | Budget initial 2017 | 42 469 |  |  | 0 | 0 |  |  | 42 469 | 42 469 |
+| + | Compte de résultat 2017 (1) | 41 078 | 0 | 0 | 0 | 0 | 0 | 0 | 41 078 | 41 078 |
+| Risques accidentels | Budget initial 2017 |  | 1 710 | 1 685 | 0 | 0 | 3 394 | 1 174 | 5 104 | 2 859 |
+| + | Compte de résultat 2017 (1) |  | 1 465 | 1 687 | 0 | 0 | 1 384 | 1 756 | 2 849 | 3 443 |
+| Risques chroniques | Budget initial 2017 |  | 3 927 | 4 017 | 0 | 0 | 2 001 | 2 186 | 5 928 | 6 203 |
+| + | Compte de résultat 2017 (1) |  | 3 916 | 4 268 | 0 | 0 | 1 169 | 1 429 | 5 085 | 5 697 |
+| Risques du sol et du sous-sol | Budget initial 2017 |  | 1 128 | 1 108 | 0 | 0 | 800 | 800 | 1 928 | 1 908 |
+| + | Compte de résultat 2017 (1) |  | 643 | 724 | 0 | 0 | 352 | 294 | 995 | 1 018 |
+| Services aux entreprises et certification | Budget initial 2017 |  | 1 267 | 1 267 | 0 | 0 | 599 | 599 | 1 866 | 1 866 |
+| + | Compte de résultat 2017 (1) |  | 984 | 1 240 | 0 | 0 | 15 | 17 | 999 | 1 257 |
+| Support: Informatique, Moyens généraux, |  |  | 19 899 | 16 077 | 0 | 0 | 4 009 | 3 279 | 23 908 | 19 356 |
+| RH, Financier et juridique |  |  | 15 525 | 17 521 | 0 | 0 | 1 503 | 1 643 | 17 028 | 19 164 |
+| Budget initial 2017 |  | 42 469 | 27 931 | 24 154 | 0 | 0 | 10 803 | 8 038 | 81 203 | 74 661 |
+| Compte financier 2017 (1) |  | 41 078 | 22 533 | 25 440 | 0 | 0 | 4 423 | 5 139 | 68 034 | 71 657 |
 <!-- /tableau -->
 
 <!-- p. 374 -->
@@ -15099,46 +15098,46 @@ Selon les données actuellement disponibles (données du service statistique du 
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p383-t255 pages=383 -->
+<!-- tableau id=p383-t255 pages=383 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Politique de l'énergie | 3 517 400 | 466 500 |  | 3 983 900 | 3 983 900 |
-| + | -446 528 | 741 198 |  | 294 670 |  |
-| 04 – Gestion économique et sociale de l'après-mines | 12 833 060 | 410 074 513 |  | 422 907 573 | 422 907 573 |
-| + | 12 608 969 | 369 794 689 |  | 382 403 658 |  |
-| 05 – Lutte contre le changement climatique | 3 844 762 | 23 581 000 |  | 27 425 762 | 27 425 762 |
-| + | -53 231 445 | 78 910 769 | 60 000 | 25 739 324 |  |
-| 06 – Soutien | 1 115 563 | 11 000 |  | 1 126 563 | 1 126 563 |
-| + | 1 859 110 | 6 000 |  | 1 865 110 |  |
-| Total des AE prévues en LFI | 21 310 785 | 434 133 013 |  | 455 443 798 | 455 443 798 |
-| Ouvertures par voie de FDC et ADP | \+292 142 |  |  | \+292 142 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -42 957 965 |  |  | -42 957 965 |  |
-| Total des AE ouvertes | 412 777 975 |  |  | 412 777 975 |  |
-| Total des AE consommées | -39 209 894 | 449 452 656 | 60 000 | 410 302 762 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Politique de l'énergie | Prévision LFI 2017 | 3 517 400 | 466 500 |  | 3 983 900 | 3 983 900 |
+| + | Consommation 2017 | -446 528 | 741 198 |  | 294 670 |  |
+| 04 – Gestion économique et sociale de l'après-mines | Prévision LFI 2017 | 12 833 060 | 410 074 513 |  | 422 907 573 | 422 907 573 |
+| + | Consommation 2017 | 12 608 969 | 369 794 689 |  | 382 403 658 |  |
+| 05 – Lutte contre le changement climatique | Prévision LFI 2017 | 3 844 762 | 23 581 000 |  | 27 425 762 | 27 425 762 |
+| + | Consommation 2017 | -53 231 445 | 78 910 769 | 60 000 | 25 739 324 |  |
+| 06 – Soutien | Prévision LFI 2017 | 1 115 563 | 11 000 |  | 1 126 563 | 1 126 563 |
+| + | Consommation 2017 | 1 859 110 | 6 000 |  | 1 865 110 |  |
+| Total des AE prévues en LFI |  | 21 310 785 | 434 133 013 |  | 455 443 798 | 455 443 798 |
+| Ouvertures par voie de FDC et ADP |  | \+292 142 |  |  | \+292 142 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -42 957 965 |  |  | -42 957 965 |  |
+| Total des AE ouvertes |  | 412 777 975 |  |  | 412 777 975 |  |
+| Total des AE consommées |  | -39 209 894 | 449 452 656 | 60 000 | 410 302 762 |  |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p383-t512 pages=383 -->
+<!-- tableau id=p383-t512 pages=383 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Politique de l'énergie | 3 517 400 | 466 500 |  | 3 983 900 | 3 983 900 |
-| + | 33 602 | 741 198 |  | 774 800 |  |
-| 04 – Gestion économique et sociale de l'après-mines | 12 833 060 | 410 774 513 |  | 423 607 573 | 423 607 573 |
-| + | 12 611 333 | 369 890 173 |  | 382 501 506 |  |
-| 05 – Lutte contre le changement climatique | 3 844 762 | 23 581 000 |  | 27 425 762 | 27 425 762 |
-| + | 172 130 426 | 78 412 132 | 63 600 | 250 606 158 |  |
-| 06 – Soutien | 1 115 563 | 11 000 |  | 1 126 563 | 1 126 563 |
-| + | 1 818 141 | 6 000 |  | 1 824 141 |  |
-| Total des CP prévus en LFI | 21 310 785 | 434 833 013 |  | 456 143 798 | 456 143 798 |
-| Ouvertures par voie de FDC et ADP | \+292 142 |  |  | \+292 142 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+181 762 980 |  |  | \+181 762 980 |  |
-| Total des CP ouverts | 638 198 920 |  |  | 638 198 920 |  |
-| Total des CP consommés | 186 593 502 | 449 049 503 | 63 600 | 635 706 605 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Politique de l'énergie | Prévision LFI 2017 | 3 517 400 | 466 500 |  | 3 983 900 | 3 983 900 |
+| + | Consommation 2017 | 33 602 | 741 198 |  | 774 800 |  |
+| 04 – Gestion économique et sociale de l'après-mines | Prévision LFI 2017 | 12 833 060 | 410 774 513 |  | 423 607 573 | 423 607 573 |
+| + | Consommation 2017 | 12 611 333 | 369 890 173 |  | 382 501 506 |  |
+| 05 – Lutte contre le changement climatique | Prévision LFI 2017 | 3 844 762 | 23 581 000 |  | 27 425 762 | 27 425 762 |
+| + | Consommation 2017 | 172 130 426 | 78 412 132 | 63 600 | 250 606 158 |  |
+| 06 – Soutien | Prévision LFI 2017 | 1 115 563 | 11 000 |  | 1 126 563 | 1 126 563 |
+| + | Consommation 2017 | 1 818 141 | 6 000 |  | 1 824 141 |  |
+| Total des CP prévus en LFI |  | 21 310 785 | 434 833 013 |  | 456 143 798 | 456 143 798 |
+| Ouvertures par voie de FDC et ADP |  | \+292 142 |  |  | \+292 142 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+181 762 980 |  |  | \+181 762 980 |  |
+| Total des CP ouverts |  | 638 198 920 |  |  | 638 198 920 |  |
+| Total des CP consommés |  | 186 593 502 | 449 049 503 | 63 600 | 635 706 605 |  |
 <!-- /tableau -->
 
 <!-- p. 384 -->
@@ -15148,40 +15147,40 @@ Selon les données actuellement disponibles (données du service statistique du 
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p384-t255 pages=384 -->
+<!-- tableau id=p384-t255 pages=384 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Politique de l'énergie | 3 756 223 | 387 500 |  | 4 143 723 | 4 143 723 |
-| + | 10 040 321 | 1 187 253 |  |  | 11 227 574 |
-| 04 – Gestion économique et sociale de l'après-mines | 13 460 000 | 460 526 000 |  | 473 986 000 | 473 986 000 |
-| + | 13 113 128 | 414 257 404 |  |  | 427 370 532 |
-| 05 – Lutte contre le changement climatique | 4 167 575 | 23 781 971 |  | 27 949 546 | 27 949 546 |
-| + | 503 024 020 | 20 734 923 | 338 000 |  | 524 096 943 |
-| 06 – Soutien | 1 144 842 | 7 000 |  | 1 151 842 | 1 151 842 |
-| + | 2 299 588 | 7 000 |  |  | 2 306 588 |
-| Total des AE prévues en LFI | 22 528 640 | 484 702 471 |  | 507 231 111 | 507 231 111 |
-| Total des AE consommées | 528 477 057 | 436 186 580 | 338 000 |  | 965 001 637 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Politique de l'énergie | Prévision LFI 2016 | 3 756 223 | 387 500 |  | 4 143 723 | 4 143 723 |
+| + | Consommation 2016 | 10 040 321 | 1 187 253 |  |  | 11 227 574 |
+| 04 – Gestion économique et sociale de l'après-mines | Prévision LFI 2016 | 13 460 000 | 460 526 000 |  | 473 986 000 | 473 986 000 |
+| + | Consommation 2016 | 13 113 128 | 414 257 404 |  |  | 427 370 532 |
+| 05 – Lutte contre le changement climatique | Prévision LFI 2016 | 4 167 575 | 23 781 971 |  | 27 949 546 | 27 949 546 |
+| + | Consommation 2016 | 503 024 020 | 20 734 923 | 338 000 |  | 524 096 943 |
+| 06 – Soutien | Prévision LFI 2016 | 1 144 842 | 7 000 |  | 1 151 842 | 1 151 842 |
+| + | Consommation 2016 | 2 299 588 | 7 000 |  |  | 2 306 588 |
+| Total des AE prévues en LFI |  | 22 528 640 | 484 702 471 |  | 507 231 111 | 507 231 111 |
+| Total des AE consommées |  | 528 477 057 | 436 186 580 | 338 000 |  | 965 001 637 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p384-t474 pages=384 -->
+<!-- tableau id=p384-t474 pages=384 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Politique de l'énergie | 3 767 400 | 390 809 |  | 4 158 209 | 4 158 209 |
-| + | 8 831 784 | 1 200 791 |  |  | 10 032 575 |
-| 04 – Gestion économique et sociale de l'après-mines | 13 460 000 | 462 866 000 |  | 476 326 000 | 476 326 000 |
-| + | 13 099 063 | 413 831 787 |  |  | 426 930 850 |
-| 05 – Lutte contre le changement climatique | 4 167 575 | 23 781 971 |  | 27 949 546 | 27 949 546 |
-| + | 3 593 669 | 21 275 668 | 334 400 |  | 25 203 737 |
-| 06 – Soutien | 1 144 842 | 7 000 |  | 1 151 842 | 1 151 842 |
-| + | 2 037 403 | 7 000 |  |  | 2 044 403 |
-| Total des CP prévus en LFI | 22 539 817 | 487 045 780 |  | 509 585 597 | 509 585 597 |
-| Total des CP consommés | 27 561 919 | 436 315 246 | 334 400 |  | 464 211 565 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Politique de l'énergie | Prévision LFI 2016 | 3 767 400 | 390 809 |  | 4 158 209 | 4 158 209 |
+| + | Consommation 2016 | 8 831 784 | 1 200 791 |  |  | 10 032 575 |
+| 04 – Gestion économique et sociale de l'après-mines | Prévision LFI 2016 | 13 460 000 | 462 866 000 |  | 476 326 000 | 476 326 000 |
+| + | Consommation 2016 | 13 099 063 | 413 831 787 |  |  | 426 930 850 |
+| 05 – Lutte contre le changement climatique | Prévision LFI 2016 | 4 167 575 | 23 781 971 |  | 27 949 546 | 27 949 546 |
+| + | Consommation 2016 | 3 593 669 | 21 275 668 | 334 400 |  | 25 203 737 |
+| 06 – Soutien | Prévision LFI 2016 | 1 144 842 | 7 000 |  | 1 151 842 | 1 151 842 |
+| + | Consommation 2016 | 2 037 403 | 7 000 |  |  | 2 044 403 |
+| Total des CP prévus en LFI |  | 22 539 817 | 487 045 780 |  | 509 585 597 | 509 585 597 |
+| Total des CP consommés |  | 27 561 919 | 436 315 246 | 334 400 |  | 464 211 565 |
 <!-- /tableau -->
 
 <!-- p. 385 -->
@@ -15397,24 +15396,24 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p392-t224 pages=392 -->
+<!-- tableau id=p392-t224 pages=392 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Politique de l'énergie |  | 3 983 900 | 3 983 900 |  | 3 983 900 | 3 983 900 |
-| + |  | 294 670 | 294 670 |  | 774 800 | 774 800 |
-| 04 – Gestion économique et sociale de l'après-mines |  | 422 907 573 | 422 907 573 |  | 423 607 573 | 423 607 573 |
-| + |  | 382 403 658 | 382 403 658 |  | 382 501 506 | 382 501 506 |
-| 05 – Lutte contre le changement climatique |  | 27 425 762 | 27 425 762 |  | 27 425 762 | 27 425 762 |
-| + |  | 25 739 324 | 25 739 324 |  | 250 606 158 | 250 606 158 |
-| 06 – Soutien |  | 1 126 563 | 1 126 563 |  | 1 126 563 | 1 126 563 |
-| + |  | 1 865 110 | 1 865 110 |  | 1 824 141 | 1 824 141 |
-| Total des crédits prévus en LFI |  | 455 443 798 | 455 443 798 |  | 456 143 798 | 456 143 798 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | -42 665 823 | -42 665 823 | 0 | \+182 055 122 | \+182 055 122 |
-| Total des crédits ouverts | 0 | 412 777 975 | 412 777 975 | 0 | 638 198 920 | 638 198 920 |
-| Total des crédits consommés |  | 410 302 762 | 410 302 762 |  | 635 706 605 | 635 706 605 |
-| Crédits ouverts - crédits consommés | 0 | \+2 475 213 | \+2 475 213 | 0 | \+2 492 315 | \+2 492 315 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Politique de l'énergie | Prévision LFI |  | 3 983 900 | 3 983 900 |  | 3 983 900 | 3 983 900 |
+| + | Consommation |  | 294 670 | 294 670 |  | 774 800 | 774 800 |
+| 04 – Gestion économique et sociale de l'après-mines | Prévision LFI |  | 422 907 573 | 422 907 573 |  | 423 607 573 | 423 607 573 |
+| + | Consommation |  | 382 403 658 | 382 403 658 |  | 382 501 506 | 382 501 506 |
+| 05 – Lutte contre le changement climatique | Prévision LFI |  | 27 425 762 | 27 425 762 |  | 27 425 762 | 27 425 762 |
+| + | Consommation |  | 25 739 324 | 25 739 324 |  | 250 606 158 | 250 606 158 |
+| 06 – Soutien | Prévision LFI |  | 1 126 563 | 1 126 563 |  | 1 126 563 | 1 126 563 |
+| + | Consommation |  | 1 865 110 | 1 865 110 |  | 1 824 141 | 1 824 141 |
+| Total des crédits prévus en LFI |  |  | 455 443 798 | 455 443 798 |  | 456 143 798 | 456 143 798 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -42 665 823 | -42 665 823 | 0 | \+182 055 122 | \+182 055 122 |
+| Total des crédits ouverts |  | 0 | 412 777 975 | 412 777 975 | 0 | 638 198 920 | 638 198 920 |
+| Total des crédits consommés |  |  | 410 302 762 | 410 302 762 |  | 635 706 605 | 635 706 605 |
+| Crédits ouverts - crédits consommés |  | 0 | \+2 475 213 | \+2 475 213 | 0 | \+2 492 315 | \+2 492 315 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -16229,24 +16228,24 @@ S’agissant du tableau de financement abrégé, l’écart entre le budget init
 
 Avertissement
 
-<!-- tableau id=p414-t690 pages=414-415 unite="(en milliers d’euros)" -->
+<!-- tableau id=p414-t690 pages=414-415 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Agence performante, évaluée et autres | 63 |  | 9 422 |  | 0 |  | 2 209 | 63 | 11 694 |
-| + activités | 1 752 |  | 191 |  |  |  | 378 | 1 752 | 2 321 |
-| Centre de diffusion et de valorisation en | 1 165 |  | 1 688 |  | 0 |  | 0 | 1 165 | 2 853 |
-| France et à l'étranger | 1 990 |  | 923 |  |  |  | 0 | 1 990 | 2 913 |
-| Concepteur ensemblier innovant, | 45 471 |  | 213 693 |  | 0 |  | 28 160 | 45 471 | 287 324 |
-| + disposant d'une recherche de haut niveau | 42 223 |  | 144 053 |  |  |  | 26 440 | 42 223 | 212 716 |
-| Expert public garant de l'exhaustivité des solutions de gestion des déchets | 1 227 |  | 3 699 |  | 0 |  | 10 | 1 227 | 4 936 |
-| + | 565 |  | 53 |  |  |  |  | 565 | 618 |
-| radioactifs |  |  |  |  |  |  |  |  |  |
-| Exploitant industriel exemplaire | 17 320 |  | 48 654 |  | 0 |  | 14 344 | 17 320 | 80 318 |
-| + | 16 658 |  | 38 824 |  |  |  | 5 040 | 16 658 | 60 522 |
-| Budget initial 2017 | 65 246 |  | 277 156 |  | 0 |  | 44 723 | 65 246 | 387 125 |
-| Compte financier 2017 (1) | 63 188 |  | 184 044 |  |  |  | 31 858 | 63 188 | 279 090 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Agence performante, évaluée et autres | Budget initial 2017 | 63 |  | 9 422 |  | 0 |  | 2 209 | 63 | 11 694 |
+| + activités | Compte de résultat 2017 (1) | 1 752 |  | 191 |  |  |  | 378 | 1 752 | 2 321 |
+| Centre de diffusion et de valorisation en |  | 1 165 |  | 1 688 |  | 0 |  | 0 | 1 165 | 2 853 |
+| France et à l'étranger |  | 1 990 |  | 923 |  |  |  | 0 | 1 990 | 2 913 |
+| Concepteur ensemblier innovant, | Budget initial 2017 | 45 471 |  | 213 693 |  | 0 |  | 28 160 | 45 471 | 287 324 |
+| + disposant d'une recherche de haut niveau | Compte de résultat 2017 (1) | 42 223 |  | 144 053 |  |  |  | 26 440 | 42 223 | 212 716 |
+| Expert public garant de l'exhaustivité des solutions de gestion des déchets | Budget initial 2017 | 1 227 |  | 3 699 |  | 0 |  | 10 | 1 227 | 4 936 |
+| + | Compte de résultat 2017 (1) | 565 |  | 53 |  |  |  |  | 565 | 618 |
+| + radioactifs |  |  |  |  |  |  |  |  |  |  |
+| Exploitant industriel exemplaire | Budget initial 2017 | 17 320 |  | 48 654 |  | 0 |  | 14 344 | 17 320 | 80 318 |
+| + | Compte de résultat 2017 (1) | 16 658 |  | 38 824 |  |  |  | 5 040 | 16 658 | 60 522 |
+| Budget initial 2017 |  | 65 246 |  | 277 156 |  | 0 |  | 44 723 | 65 246 | 387 125 |
+| Compte financier 2017 (1) |  | 63 188 |  | 184 044 |  |  |  | 31 858 | 63 188 | 279 090 |
 <!-- /tableau -->
 
 <!-- p. 415 -->
@@ -16718,52 +16717,52 @@ Dans l’attente, il n’est pas possible d’indiquer à ce stade le réalisé 
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p427-t255 pages=427 -->
+<!-- tableau id=p427-t255 pages=427 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Solidarité avec les zones non interconnectées au réseau |  | 1 380 300 000 | 1 380 300 000 | 1 380 300 000 |
-| + |  | 1 490 784 466 | 1 490 784 466 |  |
-| métropolitain |  |  |  |  |
-| 02 – Protection des consommateurs en situation de précarité énergétique |  | 496 900 000 | 496 900 000 | 496 900 000 |
-| + | 3 040 485 | 468 887 613 | 471 928 098 |  |
-| 03 – Soutien à la cogénération |  | 562 600 000 | 562 600 000 | 562 600 000 |
-| + |  | 456 530 547 | 456 530 547 |  |
-| 05 – Frais de support |  | 99 870 000 | 99 870 000 | 99 870 000 |
-| + |  | 120 756 889 | 120 756 889 |  |
-| 06 – Médiateur de l'énergie | 5 330 000 |  | 5 330 000 | 5 330 000 |
-| + |  | 5 000 000 | 5 000 000 |  |
-| Total des AE prévues en LFI | 5 330 000 | 2 539 670 000 | 2 545 000 000 | 2 545 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+446 000 000 |  | \+446 000 000 |  |
-| Total des AE ouvertes | 2 991 000 000 |  | 2 991 000 000 |  |
-| Total des AE consommées | 3 040 485 | 2 541 959 515 | 2 545 000 000 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Solidarité avec les zones non interconnectées au réseau | Prévision LFI 2017 |  | 1 380 300 000 | 1 380 300 000 | 1 380 300 000 |
+| + | Consommation 2017 |  | 1 490 784 466 | 1 490 784 466 |  |
+| + métropolitain |  |  |  |  |  |
+| 02 – Protection des consommateurs en situation de précarité énergétique | Prévision LFI 2017 |  | 496 900 000 | 496 900 000 | 496 900 000 |
+| + | Consommation 2017 | 3 040 485 | 468 887 613 | 471 928 098 |  |
+| 03 – Soutien à la cogénération | Prévision LFI 2017 |  | 562 600 000 | 562 600 000 | 562 600 000 |
+| + | Consommation 2017 |  | 456 530 547 | 456 530 547 |  |
+| 05 – Frais de support | Prévision LFI 2017 |  | 99 870 000 | 99 870 000 | 99 870 000 |
+| + | Consommation 2017 |  | 120 756 889 | 120 756 889 |  |
+| 06 – Médiateur de l'énergie | Prévision LFI 2017 | 5 330 000 |  | 5 330 000 | 5 330 000 |
+| + | Consommation 2017 |  | 5 000 000 | 5 000 000 |  |
+| Total des AE prévues en LFI |  | 5 330 000 | 2 539 670 000 | 2 545 000 000 | 2 545 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+446 000 000 |  | \+446 000 000 |  |
+| Total des AE ouvertes |  | 2 991 000 000 |  | 2 991 000 000 |  |
+| Total des AE consommées |  | 3 040 485 | 2 541 959 515 | 2 545 000 000 |  |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p427-t534 pages=427 -->
+<!-- tableau id=p427-t534 pages=427 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Solidarité avec les zones non interconnectées au réseau |  | 1 380 300 000 | 1 380 300 000 | 1 380 300 000 |
-| + |  | 1 490 784 466 | 1 490 784 466 |  |
-| métropolitain |  |  |  |  |
-| 02 – Protection des consommateurs en situation de précarité énergétique |  | 496 900 000 | 496 900 000 | 496 900 000 |
-| + | 1 900 123 | 468 887 613 | 470 787 736 |  |
-| 03 – Soutien à la cogénération |  | 562 600 000 | 562 600 000 | 562 600 000 |
-| + |  | 456 530 547 | 456 530 547 |  |
-| 05 – Frais de support |  | 99 870 000 | 99 870 000 | 99 870 000 |
-| + |  | 120 756 889 | 120 756 889 |  |
-| 06 – Médiateur de l'énergie | 5 330 000 |  | 5 330 000 | 5 330 000 |
-| + |  | 5 000 000 | 5 000 000 |  |
-| Total des CP prévus en LFI | 5 330 000 | 2 539 670 000 | 2 545 000 000 | 2 545 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | 0 |  | 0 |  |
-| Total des CP ouverts | 2 545 000 000 |  | 2 545 000 000 |  |
-| Total des CP consommés | 1 900 123 | 2 541 959 515 | 2 543 859 638 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Solidarité avec les zones non interconnectées au réseau | Prévision LFI 2017 |  | 1 380 300 000 | 1 380 300 000 | 1 380 300 000 |
+| + | Consommation 2017 |  | 1 490 784 466 | 1 490 784 466 |  |
+| + métropolitain |  |  |  |  |  |
+| 02 – Protection des consommateurs en situation de précarité énergétique | Prévision LFI 2017 |  | 496 900 000 | 496 900 000 | 496 900 000 |
+| + | Consommation 2017 | 1 900 123 | 468 887 613 | 470 787 736 |  |
+| 03 – Soutien à la cogénération | Prévision LFI 2017 |  | 562 600 000 | 562 600 000 | 562 600 000 |
+| + | Consommation 2017 |  | 456 530 547 | 456 530 547 |  |
+| 05 – Frais de support | Prévision LFI 2017 |  | 99 870 000 | 99 870 000 | 99 870 000 |
+| + | Consommation 2017 |  | 120 756 889 | 120 756 889 |  |
+| 06 – Médiateur de l'énergie | Prévision LFI 2017 | 5 330 000 |  | 5 330 000 | 5 330 000 |
+| + | Consommation 2017 |  | 5 000 000 | 5 000 000 |  |
+| Total des CP prévus en LFI |  | 5 330 000 | 2 539 670 000 | 2 545 000 000 | 2 545 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | 0 |  | 0 |  |
+| Total des CP ouverts |  | 2 545 000 000 |  | 2 545 000 000 |  |
+| Total des CP consommés |  | 1 900 123 | 2 541 959 515 | 2 543 859 638 |  |
 <!-- /tableau -->
 
 <!-- p. 428 -->
@@ -16773,48 +16772,48 @@ Dans l’attente, il n’est pas possible d’indiquer à ce stade le réalisé 
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p428-t255 pages=428 -->
+<!-- tableau id=p428-t255 pages=428 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Solidarité avec les zones non interconnectées au réseau |  | 1 072 700 000 | 1 072 700 000 | 1 072 700 000 |
-| + |  | 1 051 106 543 |  | 1 051 106 543 |
-| métropolitain |  |  |  |  |
-| 02 – Protection des consommateurs en situation de précarité énergétique |  | 316 100 000 | 316 100 000 | 316 100 000 |
-| + | 2 787 110 | 327 773 094 |  | 330 560 204 |
-| 03 – Soutien à la cogénération |  | 468 200 000 | 468 200 000 | 468 200 000 |
-| + |  | 468 786 234 |  | 468 786 234 |
-| 04 – Compensation carbone |  | 93 000 000 | 93 000 000 | 93 000 000 |
-| 05 – Frais de support |  | 93 900 000 | 93 900 000 | 93 900 000 |
-| + |  | 99 446 466 |  | 99 446 466 |
-| 06 – Médiateur de l'énergie | 5 700 000 |  | 5 700 000 | 5 700 000 |
-| + |  | 5 572 000 |  | 5 572 000 |
-| Total des AE prévues en LFI | 5 700 000 | 2 043 900 000 | 2 049 600 000 | 2 049 600 000 |
-| Total des AE consommées | 2 787 110 | 1 952 684 337 |  | 1 955 471 447 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Solidarité avec les zones non interconnectées au réseau | Prévision LFI 2016 |  | 1 072 700 000 | 1 072 700 000 | 1 072 700 000 |
+| + | Consommation 2016 |  | 1 051 106 543 |  | 1 051 106 543 |
+| + métropolitain |  |  |  |  |  |
+| 02 – Protection des consommateurs en situation de précarité énergétique | Prévision LFI 2016 |  | 316 100 000 | 316 100 000 | 316 100 000 |
+| + | Consommation 2016 | 2 787 110 | 327 773 094 |  | 330 560 204 |
+| 03 – Soutien à la cogénération | Prévision LFI 2016 |  | 468 200 000 | 468 200 000 | 468 200 000 |
+| + | Consommation 2016 |  | 468 786 234 |  | 468 786 234 |
+| 04 – Compensation carbone |  |  | 93 000 000 | 93 000 000 | 93 000 000 |
+| 05 – Frais de support | Prévision LFI 2016 |  | 93 900 000 | 93 900 000 | 93 900 000 |
+| + | Consommation 2016 |  | 99 446 466 |  | 99 446 466 |
+| 06 – Médiateur de l'énergie | Prévision LFI 2016 | 5 700 000 |  | 5 700 000 | 5 700 000 |
+| + | Consommation 2016 |  | 5 572 000 |  | 5 572 000 |
+| Total des AE prévues en LFI |  | 5 700 000 | 2 043 900 000 | 2 049 600 000 | 2 049 600 000 |
+| Total des AE consommées |  | 2 787 110 | 1 952 684 337 |  | 1 955 471 447 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p428-t519 pages=428 -->
+<!-- tableau id=p428-t519 pages=428 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Solidarité avec les zones non interconnectées au réseau |  | 1 072 700 000 | 1 072 700 000 | 1 072 700 000 |
-| + |  | 1 051 106 543 |  | 1 051 106 543 |
-| métropolitain |  |  |  |  |
-| 02 – Protection des consommateurs en situation de précarité énergétique |  | 316 100 000 | 316 100 000 | 316 100 000 |
-| + | 2 787 110 | 327 773 094 |  | 330 560 204 |
-| 03 – Soutien à la cogénération |  | 468 200 000 | 468 200 000 | 468 200 000 |
-| + |  | 468 786 234 |  | 468 786 234 |
-| 04 – Compensation carbone |  | 93 000 000 | 93 000 000 | 93 000 000 |
-| 05 – Frais de support |  | 93 900 000 | 93 900 000 | 93 900 000 |
-| + |  | 99 446 466 |  | 99 446 466 |
-| 06 – Médiateur de l'énergie | 5 700 000 |  | 5 700 000 | 5 700 000 |
-| + |  | 5 572 000 |  | 5 572 000 |
-| Total des CP prévus en LFI | 5 700 000 | 2 043 900 000 | 2 049 600 000 | 2 049 600 000 |
-| Total des CP consommés | 2 787 110 | 1 952 684 337 |  | 1 955 471 447 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Solidarité avec les zones non interconnectées au réseau | Prévision LFI 2016 |  | 1 072 700 000 | 1 072 700 000 | 1 072 700 000 |
+| + | Consommation 2016 |  | 1 051 106 543 |  | 1 051 106 543 |
+| + métropolitain |  |  |  |  |  |
+| 02 – Protection des consommateurs en situation de précarité énergétique | Prévision LFI 2016 |  | 316 100 000 | 316 100 000 | 316 100 000 |
+| + | Consommation 2016 | 2 787 110 | 327 773 094 |  | 330 560 204 |
+| 03 – Soutien à la cogénération | Prévision LFI 2016 |  | 468 200 000 | 468 200 000 | 468 200 000 |
+| + | Consommation 2016 |  | 468 786 234 |  | 468 786 234 |
+| 04 – Compensation carbone |  |  | 93 000 000 | 93 000 000 | 93 000 000 |
+| 05 – Frais de support | Prévision LFI 2016 |  | 93 900 000 | 93 900 000 | 93 900 000 |
+| + | Consommation 2016 |  | 99 446 466 |  | 99 446 466 |
+| 06 – Médiateur de l'énergie | Prévision LFI 2016 | 5 700 000 |  | 5 700 000 | 5 700 000 |
+| + | Consommation 2016 |  | 5 572 000 |  | 5 572 000 |
+| Total des CP prévus en LFI |  | 5 700 000 | 2 043 900 000 | 2 049 600 000 | 2 049 600 000 |
+| Total des CP consommés |  | 2 787 110 | 1 952 684 337 |  | 1 955 471 447 |
 <!-- /tableau -->
 
 <!-- p. 429 -->
@@ -16884,27 +16883,27 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p431-t224 pages=431 -->
+<!-- tableau id=p431-t224 pages=431 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Solidarité avec les zones non interconnectées au réseau |  | 1 380 300 000 | 1 380 300 000 |  | 1 380 300 000 | 1 380 300 000 |
-| + |  | 1 490 784 466 | 1 490 784 466 |  | 1 490 784 466 | 1 490 784 466 |
-| métropolitain |  |  |  |  |  |  |
-| 02 – Protection des consommateurs en situation de précarité énergétique |  | 496 900 000 | 496 900 000 |  | 496 900 000 | 496 900 000 |
-| + |  | 471 928 098 | 471 928 098 |  | 470 787 736 | 470 787 736 |
-| 03 – Soutien à la cogénération |  | 562 600 000 | 562 600 000 |  | 562 600 000 | 562 600 000 |
-| + |  | 456 530 547 | 456 530 547 |  | 456 530 547 | 456 530 547 |
-| 05 – Frais de support |  | 99 870 000 | 99 870 000 |  | 99 870 000 | 99 870 000 |
-| + |  | 120 756 889 | 120 756 889 |  | 120 756 889 | 120 756 889 |
-| 06 – Médiateur de l'énergie |  | 5 330 000 | 5 330 000 |  | 5 330 000 | 5 330 000 |
-| + |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
-| Total des crédits prévus en LFI |  | 2 545 000 000 | 2 545 000 000 |  | 2 545 000 000 | 2 545 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+446 000 000 | \+446 000 000 | 0 | 0 | 0 |
-| Total des crédits ouverts | 0 | 2 991 000 000 | 2 991 000 000 | 0 | 2 545 000 000 | 2 545 000 000 |
-| Total des crédits consommés |  | 2 545 000 000 | 2 545 000 000 |  | 2 543 859 638 | 2 543 859 638 |
-| Crédits ouverts - crédits consommés | 0 | \+446 000 000 | \+446 000 000 | 0 | \+1 140 362 | \+1 140 362 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Solidarité avec les zones non interconnectées au réseau | Prévision LFI |  | 1 380 300 000 | 1 380 300 000 |  | 1 380 300 000 | 1 380 300 000 |
+| + | Consommation |  | 1 490 784 466 | 1 490 784 466 |  | 1 490 784 466 | 1 490 784 466 |
+| + métropolitain |  |  |  |  |  |  |  |
+| 02 – Protection des consommateurs en situation de précarité énergétique | Prévision LFI |  | 496 900 000 | 496 900 000 |  | 496 900 000 | 496 900 000 |
+| + | Consommation |  | 471 928 098 | 471 928 098 |  | 470 787 736 | 470 787 736 |
+| 03 – Soutien à la cogénération | Prévision LFI |  | 562 600 000 | 562 600 000 |  | 562 600 000 | 562 600 000 |
+| + | Consommation |  | 456 530 547 | 456 530 547 |  | 456 530 547 | 456 530 547 |
+| 05 – Frais de support | Prévision LFI |  | 99 870 000 | 99 870 000 |  | 99 870 000 | 99 870 000 |
+| + | Consommation |  | 120 756 889 | 120 756 889 |  | 120 756 889 | 120 756 889 |
+| 06 – Médiateur de l'énergie | Prévision LFI |  | 5 330 000 | 5 330 000 |  | 5 330 000 | 5 330 000 |
+| + | Consommation |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
+| Total des crédits prévus en LFI |  |  | 2 545 000 000 | 2 545 000 000 |  | 2 545 000 000 | 2 545 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+446 000 000 | \+446 000 000 | 0 | 0 | 0 |
+| Total des crédits ouverts |  | 0 | 2 991 000 000 | 2 991 000 000 | 0 | 2 545 000 000 | 2 545 000 000 |
+| Total des crédits consommés |  |  | 2 545 000 000 | 2 545 000 000 |  | 2 543 859 638 | 2 543 859 638 |
+| Crédits ouverts - crédits consommés |  | 0 | \+446 000 000 | \+446 000 000 | 0 | \+1 140 362 | \+1 140 362 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -17725,65 +17724,65 @@ Les résultats définitifs seront connus à la fin du mois de mai 2018. Néanmoi
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p453-t255 pages=453-454 -->
+<!-- tableau id=p453-t255 pages=453-454 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Stratégie, expertise et études en matière de développement durable |  | 10 331 602 | 444 580 | 8 040 297 |  | 18 816 479 | 19 726 479 |
-| + |  | 8 039 641 | 18 754 | 7 618 680 |  | 15 677 075 |  |
-| 02 – Fonction juridique |  | 2 511 592 |  |  |  | 2 511 592 | 2 511 592 |
-| + |  | 1 387 911 |  |  |  | 1 387 911 |  |
-| 03 – Politique et programmation de l'immobilier et des moyens de |  | 74 103 109 | 2 517 707 |  |  | 76 620 816 | 77 684 816 |
-| + |  | 32 780 135 | 5 456 452 | 113 000 |  | 38 349 587 |  |
-| fonctionnement |  |  |  |  |  |  |  |
-| 04 – Politique et gestion des systèmes d'information et des réseaux |  | 19 372 661 | 2 071 577 |  |  | 21 444 238 | 21 644 238 |
-| + |  | 19 039 855 | 3 762 407 |  |  | 22 802 262 |  |
-| informatiques |  |  |  |  |  |  |  |
-| 05 – Politique des ressources humaines et formation | 131 392 403 | 82 882 647 |  |  |  | 214 275 050 | 215 505 050 |
-| + | 129 549 145 | 74 930 543 | 61 904 | 1 624 638 | 2 160 | 206 168 390 |  |
-| 06 – Action européenne et internationale |  | 833 482 |  | 7 958 409 |  | 8 791 891 | 8 791 891 |
-| + |  | 711 476 |  | 7 919 521 | 100 000 | 8 730 997 |  |
-| 07 – Personnels œuvrant pour les politiques du programme "Conduite | 497 613 923 |  |  |  |  | 497 613 923 | 497 613 923 |
-| + | 633 140 758 |  |  |  |  | 633 140 758 |  |
-| et pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |
-| 08 – Personnels œuvrant pour les politiques du programme | 606 106 341 |  |  |  |  | 606 106 341 | 606 296 341 |
-| + | 587 593 371 |  |  |  |  | 587 593 371 |  |
-| "Infrastructures et services de transports" |  |  |  |  |  |  |  |
-| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et | 1 412 145 |  |  |  |  | 1 412 145 | 1 412 145 |
-| + | 36 564 151 |  |  |  |  | 36 564 151 |  |
-| éducation routières" |  |  |  |  |  |  |  |
-| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et | 187 465 597 |  |  |  |  | 187 465 597 | 187 465 597 |
-| + | 204 553 217 |  |  |  |  | 204 553 217 |  |
-| affaires maritimes" |  |  |  |  |  |  |  |
-| 13 – Personnels œuvrant pour les politiques du programme "Paysages, | 253 320 654 |  |  |  |  | 253 320 654 | 253 320 654 |
-| + | 259 822 360 |  |  |  |  | 259 822 360 |  |
-| eau et biodiversité" |  |  |  |  |  |  |  |
-| 15 – Personnels relevant du ministère du logement et de l'égalité des |  |  |  |  |  |  | 150 000 |
-| + | 589 827 126 |  |  |  |  | 589 827 126 |  |
-| territoires |  |  |  |  |  |  |  |
-| 16 – Personnels œuvrant pour les politiques du programme | 240 882 165 |  |  |  |  | 240 882 165 | 240 882 165 |
-| + | 236 542 986 |  |  |  |  | 236 542 986 |  |
-| "Prévention des risques" |  |  |  |  |  |  |  |
-| 18 – Personnels relevant de programmes d'autres ministères | 3 606 584 |  |  |  |  | 3 606 584 |  |
-| 22 – Personnels transférés aux collectivités territoriales | 6 765 507 |  |  |  |  | 6 765 507 | 49 835 507 |
-| + | 18 851 203 |  |  |  |  | 18 851 203 |  |
-| 23 – Personnels œuvrant pour les politiques des programmes "énergie, | 56 336 446 |  |  |  |  | 56 336 446 | 56 336 446 |
-| + | 57 523 515 |  |  |  |  | 57 523 515 |  |
-| climat et après-mines" |  |  |  |  |  |  |  |
-| 24 – Personnels œuvrant dans le domaine des transports aériens | 2 099 616 |  |  |  |  | 2 099 616 | 2 099 616 |
-| + | 2 084 313 |  |  |  |  | 2 084 313 |  |
-| 25 – Commission nationale du débat public | 2 450 000 | 1 001 000 |  |  |  | 3 451 000 | 3 451 000 |
-| + | 1 343 939 | 790 633 |  |  |  | 2 134 572 |  |
-| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 1 200 000 | 500 000 |  |  |  | 1 700 000 | 1 700 000 |
-| + | 1 104 686 | 447 189 |  |  |  | 1 551 875 |  |
-| 27 – Commission de régulation de | 14 295 323 | 6 310 000 |  |  |  | 20 605 323 | 20 605 323 |
-| + l'énergie (CRE)(nouveau) | 14 016 080 | 5 329 060 | 38 025 | 129 403 |  | 19 512 568 |  |
-| Total des AE prévues en LFI | 2 001 340 120 | 197 846 093 | 5 033 864 | 15 998 706 |  | 2 220 218 783 | 2 267 032 783 |
-| Ouvertures par voie de FDC et ADP | \+17 641 939 | \+2 690 807 |  |  |  | \+20 332 746 |  |
-| Ouvertures/annulations (hors FDC et ADP) | \+814 336 177 | -17 186 710 |  |  |  | \+797 149 467 |  |
-| Total des AE ouvertes | 2 833 318 236 | 204 382 760 |  |  |  | 3 037 700 996 |  |
-| Total des AE consommées | 2 776 123 434 | 143 456 443 | 9 337 542 | 17 405 242 | 102 160 | 2 946 424 821 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Stratégie, expertise et études en matière de développement durable | Prévision LFI 2017 |  | 10 331 602 | 444 580 | 8 040 297 |  | 18 816 479 | 19 726 479 |
+| + | Consommation 2017 |  | 8 039 641 | 18 754 | 7 618 680 |  | 15 677 075 |  |
+| 02 – Fonction juridique | Prévision LFI 2017 |  | 2 511 592 |  |  |  | 2 511 592 | 2 511 592 |
+| + | Consommation 2017 |  | 1 387 911 |  |  |  | 1 387 911 |  |
+| 03 – Politique et programmation de l'immobilier et des moyens de | Prévision LFI 2017 |  | 74 103 109 | 2 517 707 |  |  | 76 620 816 | 77 684 816 |
+| + | Consommation 2017 |  | 32 780 135 | 5 456 452 | 113 000 |  | 38 349 587 |  |
+| + fonctionnement |  |  |  |  |  |  |  |  |
+| 04 – Politique et gestion des systèmes d'information et des réseaux | Prévision LFI 2017 |  | 19 372 661 | 2 071 577 |  |  | 21 444 238 | 21 644 238 |
+| + | Consommation 2017 |  | 19 039 855 | 3 762 407 |  |  | 22 802 262 |  |
+| + informatiques |  |  |  |  |  |  |  |  |
+| 05 – Politique des ressources humaines et formation | Prévision LFI 2017 | 131 392 403 | 82 882 647 |  |  |  | 214 275 050 | 215 505 050 |
+| + | Consommation 2017 | 129 549 145 | 74 930 543 | 61 904 | 1 624 638 | 2 160 | 206 168 390 |  |
+| 06 – Action européenne et internationale | Prévision LFI 2017 |  | 833 482 |  | 7 958 409 |  | 8 791 891 | 8 791 891 |
+| + | Consommation 2017 |  | 711 476 |  | 7 919 521 | 100 000 | 8 730 997 |  |
+| 07 – Personnels œuvrant pour les politiques du programme "Conduite | Prévision LFI 2017 | 497 613 923 |  |  |  |  | 497 613 923 | 497 613 923 |
+| + | Consommation 2017 | 633 140 758 |  |  |  |  | 633 140 758 |  |
+| + et pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |  |
+| 08 – Personnels œuvrant pour les politiques du programme | Prévision LFI 2017 | 606 106 341 |  |  |  |  | 606 106 341 | 606 296 341 |
+| + | Consommation 2017 | 587 593 371 |  |  |  |  | 587 593 371 |  |
+| + "Infrastructures et services de transports" |  |  |  |  |  |  |  |  |
+| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2017 | 1 412 145 |  |  |  |  | 1 412 145 | 1 412 145 |
+| + | Consommation 2017 | 36 564 151 |  |  |  |  | 36 564 151 |  |
+| + éducation routières" |  |  |  |  |  |  |  |  |
+| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2017 | 187 465 597 |  |  |  |  | 187 465 597 | 187 465 597 |
+| + | Consommation 2017 | 204 553 217 |  |  |  |  | 204 553 217 |  |
+| + affaires maritimes" |  |  |  |  |  |  |  |  |
+| 13 – Personnels œuvrant pour les politiques du programme "Paysages, | Prévision LFI 2017 | 253 320 654 |  |  |  |  | 253 320 654 | 253 320 654 |
+| + | Consommation 2017 | 259 822 360 |  |  |  |  | 259 822 360 |  |
+| + eau et biodiversité" |  |  |  |  |  |  |  |  |
+| 15 – Personnels relevant du ministère du logement et de l'égalité des | Prévision LFI 2017 |  |  |  |  |  |  | 150 000 |
+| + | Consommation 2017 | 589 827 126 |  |  |  |  | 589 827 126 |  |
+| + territoires |  |  |  |  |  |  |  |  |
+| 16 – Personnels œuvrant pour les politiques du programme | Prévision LFI 2017 | 240 882 165 |  |  |  |  | 240 882 165 | 240 882 165 |
+| + | Consommation 2017 | 236 542 986 |  |  |  |  | 236 542 986 |  |
+| + "Prévention des risques" |  |  |  |  |  |  |  |  |
+| 18 – Personnels relevant de programmes d'autres ministères |  | 3 606 584 |  |  |  |  | 3 606 584 |  |
+| 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2017 | 6 765 507 |  |  |  |  | 6 765 507 | 49 835 507 |
+| + | Consommation 2017 | 18 851 203 |  |  |  |  | 18 851 203 |  |
+| 23 – Personnels œuvrant pour les politiques des programmes "énergie, | Prévision LFI 2017 | 56 336 446 |  |  |  |  | 56 336 446 | 56 336 446 |
+| + | Consommation 2017 | 57 523 515 |  |  |  |  | 57 523 515 |  |
+| + climat et après-mines" |  |  |  |  |  |  |  |  |
+| 24 – Personnels œuvrant dans le domaine des transports aériens | Prévision LFI 2017 | 2 099 616 |  |  |  |  | 2 099 616 | 2 099 616 |
+| + | Consommation 2017 | 2 084 313 |  |  |  |  | 2 084 313 |  |
+| 25 – Commission nationale du débat public | Prévision LFI 2017 | 2 450 000 | 1 001 000 |  |  |  | 3 451 000 | 3 451 000 |
+| + | Consommation 2017 | 1 343 939 | 790 633 |  |  |  | 2 134 572 |  |
+| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | Prévision LFI 2017 | 1 200 000 | 500 000 |  |  |  | 1 700 000 | 1 700 000 |
+| + | Consommation 2017 | 1 104 686 | 447 189 |  |  |  | 1 551 875 |  |
+| 27 – Commission de régulation de | Prévision LFI 2017 | 14 295 323 | 6 310 000 |  |  |  | 20 605 323 | 20 605 323 |
+| + l'énergie (CRE)(nouveau) | Consommation 2017 | 14 016 080 | 5 329 060 | 38 025 | 129 403 |  | 19 512 568 |  |
+| Total des AE prévues en LFI |  | 2 001 340 120 | 197 846 093 | 5 033 864 | 15 998 706 |  | 2 220 218 783 | 2 267 032 783 |
+| Ouvertures par voie de FDC et ADP |  | \+17 641 939 | \+2 690 807 |  |  |  | \+20 332 746 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | \+814 336 177 | -17 186 710 |  |  |  | \+797 149 467 |  |
+| Total des AE ouvertes |  | 2 833 318 236 | 204 382 760 |  |  |  | 3 037 700 996 |  |
+| Total des AE consommées |  | 2 776 123 434 | 143 456 443 | 9 337 542 | 17 405 242 | 102 160 | 2 946 424 821 |  |
 <!-- /tableau -->
 
 <!-- p. 454 -->
@@ -17794,65 +17793,65 @@ Les résultats définitifs seront connus à la fin du mois de mai 2018. Néanmoi
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p455-t256 pages=455-456 -->
+<!-- tableau id=p455-t256 pages=455-456 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Stratégie, expertise et études en matière de développement durable |  | 10 331 602 | 444 580 | 8 040 297 |  | 18 816 479 | 19 726 479 |
-| + |  | 8 860 267 | 35 675 | 8 147 130 |  | 17 043 072 |  |
-| 02 – Fonction juridique |  | 2 511 592 |  |  |  | 2 511 592 | 2 511 592 |
-| + |  | 1 425 740 |  |  |  | 1 425 740 |  |
-| 03 – Politique et programmation de l'immobilier et des moyens de |  | 124 653 598 | 1 099 076 |  |  | 125 752 674 | 126 816 674 |
-| + |  | 92 093 178 | 19 934 890 | 121 890 |  | 112 149 958 |  |
-| fonctionnement |  |  |  |  |  |  |  |
-| 04 – Politique et gestion des systèmes d'information et des réseaux |  | 18 652 661 | 2 791 577 |  |  | 21 444 238 | 21 644 238 |
-| + |  | 19 998 221 | 3 194 991 |  |  | 23 193 212 |  |
-| informatiques |  |  |  |  |  |  |  |
-| 05 – Politique des ressources humaines et formation | 131 392 403 | 82 882 647 |  |  |  | 214 275 050 | 215 505 050 |
-| + | 129 549 145 | 75 155 319 | 32 435 | 1 614 395 | 2 160 | 206 353 454 |  |
-| 06 – Action européenne et internationale |  | 833 482 |  | 7 958 409 |  | 8 791 891 | 8 791 891 |
-| + |  | 671 871 |  | 7 849 521 | 100 000 | 8 621 392 |  |
-| 07 – Personnels œuvrant pour les politiques du programme "Conduite | 497 613 923 |  |  |  |  | 497 613 923 | 497 613 923 |
-| + | 633 140 758 |  |  |  |  | 633 140 758 |  |
-| et pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |
-| 08 – Personnels œuvrant pour les politiques du programme | 606 106 341 |  |  |  |  | 606 106 341 | 606 296 341 |
-| + | 587 593 371 |  |  |  |  | 587 593 371 |  |
-| "Infrastructures et services de transports" |  |  |  |  |  |  |  |
-| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et | 1 412 145 |  |  |  |  | 1 412 145 | 1 412 145 |
-| + | 36 564 151 |  |  |  |  | 36 564 151 |  |
-| éducation routières" |  |  |  |  |  |  |  |
-| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et | 187 465 597 |  |  |  |  | 187 465 597 | 187 465 597 |
-| + | 204 553 217 |  |  |  |  | 204 553 217 |  |
-| affaires maritimes" |  |  |  |  |  |  |  |
-| 13 – Personnels œuvrant pour les politiques du programme "Paysages, | 253 320 654 |  |  |  |  | 253 320 654 | 253 320 654 |
-| + | 259 822 360 |  |  |  |  | 259 822 360 |  |
-| eau et biodiversité" |  |  |  |  |  |  |  |
-| 15 – Personnels relevant du ministère du logement et de l'égalité des |  |  |  |  |  |  | 150 000 |
-| + | 589 827 126 |  |  |  |  | 589 827 126 |  |
-| territoires |  |  |  |  |  |  |  |
-| 16 – Personnels œuvrant pour les politiques du programme | 240 882 165 |  |  |  |  | 240 882 165 | 240 882 165 |
-| + | 236 542 986 |  |  |  |  | 236 542 986 |  |
-| "Prévention des risques" |  |  |  |  |  |  |  |
-| 18 – Personnels relevant de programmes d'autres ministères | 3 606 584 |  |  |  |  | 3 606 584 |  |
-| 22 – Personnels transférés aux collectivités territoriales | 6 765 507 |  |  |  |  | 6 765 507 | 49 835 507 |
-| + | 18 851 203 |  |  |  |  | 18 851 203 |  |
-| 23 – Personnels œuvrant pour les politiques des programmes "énergie, | 56 336 446 |  |  |  |  | 56 336 446 | 56 336 446 |
-| + | 57 523 515 |  |  |  |  | 57 523 515 |  |
-| climat et après-mines" |  |  |  |  |  |  |  |
-| 24 – Personnels œuvrant dans le domaine des transports aériens | 2 099 616 |  |  |  |  | 2 099 616 | 2 099 616 |
-| + | 2 084 313 |  |  |  |  | 2 084 313 |  |
-| 25 – Commission nationale du débat public | 2 450 000 | 1 001 000 |  |  |  | 3 451 000 | 3 451 000 |
-| + | 1 343 939 | 595 589 |  |  |  | 1 939 528 |  |
-| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 1 200 000 | 500 000 |  |  |  | 1 700 000 | 1 700 000 |
-| + | 1 104 686 | 447 176 |  |  |  | 1 551 862 |  |
-| 27 – Commission de régulation de | 14 295 323 | 6 310 000 |  |  |  | 20 605 323 | 20 605 323 |
-| + l'énergie (CRE)(nouveau) | 14 016 080 | 6 279 288 | 13 512 | 129 403 |  | 20 438 283 |  |
-| Total des CP prévus en LFI | 2 001 340 120 | 247 676 582 | 4 335 233 | 15 998 706 |  | 2 269 350 641 | 2 316 164 641 |
-| Ouvertures par voie de FDC et ADP | \+17 641 939 | \+2 690 807 |  |  |  | \+20 332 746 |  |
-| Ouvertures/annulations (hors FDC et ADP) | \+814 336 177 | -19 302 117 |  |  |  | \+795 034 060 |  |
-| Total des CP ouverts | 2 833 318 236 | 251 399 211 |  |  |  | 3 084 717 447 |  |
-| Total des CP consommés | 2 776 123 434 | 205 526 649 | 23 211 503 | 17 862 339 | 102 160 | 3 022 826 085 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Stratégie, expertise et études en matière de développement durable | Prévision LFI 2017 |  | 10 331 602 | 444 580 | 8 040 297 |  | 18 816 479 | 19 726 479 |
+| + | Consommation 2017 |  | 8 860 267 | 35 675 | 8 147 130 |  | 17 043 072 |  |
+| 02 – Fonction juridique | Prévision LFI 2017 |  | 2 511 592 |  |  |  | 2 511 592 | 2 511 592 |
+| + | Consommation 2017 |  | 1 425 740 |  |  |  | 1 425 740 |  |
+| 03 – Politique et programmation de l'immobilier et des moyens de | Prévision LFI 2017 |  | 124 653 598 | 1 099 076 |  |  | 125 752 674 | 126 816 674 |
+| + | Consommation 2017 |  | 92 093 178 | 19 934 890 | 121 890 |  | 112 149 958 |  |
+| + fonctionnement |  |  |  |  |  |  |  |  |
+| 04 – Politique et gestion des systèmes d'information et des réseaux | Prévision LFI 2017 |  | 18 652 661 | 2 791 577 |  |  | 21 444 238 | 21 644 238 |
+| + | Consommation 2017 |  | 19 998 221 | 3 194 991 |  |  | 23 193 212 |  |
+| + informatiques |  |  |  |  |  |  |  |  |
+| 05 – Politique des ressources humaines et formation | Prévision LFI 2017 | 131 392 403 | 82 882 647 |  |  |  | 214 275 050 | 215 505 050 |
+| + | Consommation 2017 | 129 549 145 | 75 155 319 | 32 435 | 1 614 395 | 2 160 | 206 353 454 |  |
+| 06 – Action européenne et internationale | Prévision LFI 2017 |  | 833 482 |  | 7 958 409 |  | 8 791 891 | 8 791 891 |
+| + | Consommation 2017 |  | 671 871 |  | 7 849 521 | 100 000 | 8 621 392 |  |
+| 07 – Personnels œuvrant pour les politiques du programme "Conduite | Prévision LFI 2017 | 497 613 923 |  |  |  |  | 497 613 923 | 497 613 923 |
+| + | Consommation 2017 | 633 140 758 |  |  |  |  | 633 140 758 |  |
+| + et pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |  |
+| 08 – Personnels œuvrant pour les politiques du programme | Prévision LFI 2017 | 606 106 341 |  |  |  |  | 606 106 341 | 606 296 341 |
+| + | Consommation 2017 | 587 593 371 |  |  |  |  | 587 593 371 |  |
+| + "Infrastructures et services de transports" |  |  |  |  |  |  |  |  |
+| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2017 | 1 412 145 |  |  |  |  | 1 412 145 | 1 412 145 |
+| + | Consommation 2017 | 36 564 151 |  |  |  |  | 36 564 151 |  |
+| + éducation routières" |  |  |  |  |  |  |  |  |
+| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2017 | 187 465 597 |  |  |  |  | 187 465 597 | 187 465 597 |
+| + | Consommation 2017 | 204 553 217 |  |  |  |  | 204 553 217 |  |
+| + affaires maritimes" |  |  |  |  |  |  |  |  |
+| 13 – Personnels œuvrant pour les politiques du programme "Paysages, | Prévision LFI 2017 | 253 320 654 |  |  |  |  | 253 320 654 | 253 320 654 |
+| + | Consommation 2017 | 259 822 360 |  |  |  |  | 259 822 360 |  |
+| + eau et biodiversité" |  |  |  |  |  |  |  |  |
+| 15 – Personnels relevant du ministère du logement et de l'égalité des | Prévision LFI 2017 |  |  |  |  |  |  | 150 000 |
+| + | Consommation 2017 | 589 827 126 |  |  |  |  | 589 827 126 |  |
+| + territoires |  |  |  |  |  |  |  |  |
+| 16 – Personnels œuvrant pour les politiques du programme | Prévision LFI 2017 | 240 882 165 |  |  |  |  | 240 882 165 | 240 882 165 |
+| + | Consommation 2017 | 236 542 986 |  |  |  |  | 236 542 986 |  |
+| + "Prévention des risques" |  |  |  |  |  |  |  |  |
+| 18 – Personnels relevant de programmes d'autres ministères |  | 3 606 584 |  |  |  |  | 3 606 584 |  |
+| 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2017 | 6 765 507 |  |  |  |  | 6 765 507 | 49 835 507 |
+| + | Consommation 2017 | 18 851 203 |  |  |  |  | 18 851 203 |  |
+| 23 – Personnels œuvrant pour les politiques des programmes "énergie, | Prévision LFI 2017 | 56 336 446 |  |  |  |  | 56 336 446 | 56 336 446 |
+| + | Consommation 2017 | 57 523 515 |  |  |  |  | 57 523 515 |  |
+| + climat et après-mines" |  |  |  |  |  |  |  |  |
+| 24 – Personnels œuvrant dans le domaine des transports aériens | Prévision LFI 2017 | 2 099 616 |  |  |  |  | 2 099 616 | 2 099 616 |
+| + | Consommation 2017 | 2 084 313 |  |  |  |  | 2 084 313 |  |
+| 25 – Commission nationale du débat public | Prévision LFI 2017 | 2 450 000 | 1 001 000 |  |  |  | 3 451 000 | 3 451 000 |
+| + | Consommation 2017 | 1 343 939 | 595 589 |  |  |  | 1 939 528 |  |
+| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | Prévision LFI 2017 | 1 200 000 | 500 000 |  |  |  | 1 700 000 | 1 700 000 |
+| + | Consommation 2017 | 1 104 686 | 447 176 |  |  |  | 1 551 862 |  |
+| 27 – Commission de régulation de | Prévision LFI 2017 | 14 295 323 | 6 310 000 |  |  |  | 20 605 323 | 20 605 323 |
+| + l'énergie (CRE)(nouveau) | Consommation 2017 | 14 016 080 | 6 279 288 | 13 512 | 129 403 |  | 20 438 283 |  |
+| Total des CP prévus en LFI |  | 2 001 340 120 | 247 676 582 | 4 335 233 | 15 998 706 |  | 2 269 350 641 | 2 316 164 641 |
+| Ouvertures par voie de FDC et ADP |  | \+17 641 939 | \+2 690 807 |  |  |  | \+20 332 746 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | \+814 336 177 | -19 302 117 |  |  |  | \+795 034 060 |  |
+| Total des CP ouverts |  | 2 833 318 236 | 251 399 211 |  |  |  | 3 084 717 447 |  |
+| Total des CP consommés |  | 2 776 123 434 | 205 526 649 | 23 211 503 | 17 862 339 | 102 160 | 3 022 826 085 |  |
 <!-- /tableau -->
 
 <!-- p. 456 -->
@@ -17865,59 +17864,59 @@ Les résultats définitifs seront connus à la fin du mois de mai 2018. Néanmoi
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p457-t215 pages=457 -->
+<!-- tableau id=p457-t215 pages=457 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Stratégie, expertise et études en matière de développement durable |  | 227 988 143 | 444 594 | 8 560 566 | 236 993 303 | 237 993 303 |
-| + |  | 220 550 650 | 91 969 | 8 710 585 |  | 229 353 204 |
-| 02 – Fonction juridique |  | 2 586 743 |  |  | 2 586 743 | 2 586 743 |
-| + |  | 1 356 574 |  |  |  | 1 356 574 |
-| 03 – Politique et programmation de l'immobilier et des moyens de |  | 108 990 478 | 2 464 939 |  | 111 455 417 | 113 215 417 |
-| + |  | 69 628 535 | 25 483 889 | 60 800 |  | 95 173 224 |
-| fonctionnement |  |  |  |  |  |  |
-| 04 – Politique et gestion des systèmes d'information et des réseaux |  | 18 490 128 | 3 945 756 |  | 22 435 884 | 22 635 884 |
-| + |  | 19 842 223 | 2 049 000 |  |  | 21 891 223 |
-| informatiques |  |  |  |  |  |  |
-| 05 – Politique des ressources humaines et formation | 132 731 563 | 77 913 009 |  |  | 210 644 572 | 211 874 572 |
-| + | 131 154 525 | 73 810 227 | 64 371 | 1 541 438 |  | 206 570 561 |
-| 06 – Action européenne et internationale |  | 936 453 |  | 8 120 122 | 9 056 575 | 9 056 575 |
-| + |  | 399 733 |  | 17 498 077 |  | 17 897 810 |
-| 07 – Personnels œuvrant pour les politiques du programme "Conduite et | 488 098 956 | 0 |  | 5 000 | 488 103 956 | 488 103 956 |
-| + | 632 757 659 | 1 193 |  |  |  | 632 758 852 |
-| pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |
-| 08 – Personnels œuvrant pour les politiques du programme | 605 137 682 |  |  |  | 605 137 682 | 605 327 682 |
-| + | 586 206 289 |  |  |  |  | 586 206 289 |
-| "Infrastructures et services de transports" |  |  |  |  |  |  |
-| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et | 1 689 743 |  |  |  | 1 689 743 | 1 689 743 |
-| + | 36 498 523 |  |  |  |  | 36 498 523 |
-| éducation routières" |  |  |  |  |  |  |
-| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et | 181 720 076 |  |  |  | 181 720 076 | 181 720 076 |
-| + | 197 145 019 |  |  |  |  | 197 145 019 |
-| affaires maritimes" |  |  |  |  |  |  |
-| 13 – Personnels œuvrant pour les politiques du programme "Paysages, eau | 232 409 250 |  |  |  | 232 409 250 | 232 409 250 |
-| + | 239 965 184 |  |  |  |  | 239 965 184 |
-| et biodiversité" |  |  |  |  |  |  |
-| 15 – Personnels relevant du ministère du logement et de l'égalité des territoires |  |  |  |  |  | 150 000 |
-| + | 594 283 681 |  |  |  |  | 594 283 681 |
-| 16 – Personnels œuvrant pour les politiques du programme "Prévention | 232 576 473 |  |  |  | 232 576 473 | 232 576 473 |
-| + | 234 372 966 |  |  |  |  | 234 372 966 |
-| des risques" |  |  |  |  |  |  |
-| 18 – Personnels relevant de programmes d'autres ministères | 6 260 683 |  |  |  |  | 6 260 683 |
-| 22 – Personnels transférés aux collectivités territoriales | 9 436 273 |  |  |  | 9 436 273 | 85 146 273 |
-| + | 49 984 669 |  |  |  |  | 49 984 669 |
-| 23 – Personnels œuvrant pour les politiques des programmes "énergie, | 54 848 052 |  |  |  | 54 848 052 | 54 848 052 |
-| + | 56 838 851 |  |  |  |  | 56 838 851 |
-| climat et après-mines" |  |  |  |  |  |  |
-| 24 – Personnels œuvrant dans le domaine des transports aériens | 2 068 097 |  |  |  | 2 068 097 | 2 068 097 |
-| + | 1 961 160 |  |  |  |  | 1 961 160 |
-| 25 – Commission nationale du débat public | 1 630 000 | 785 069 |  |  | 2 415 069 | 2 415 069 |
-| + | 1 249 520 | 620 317 |  | 24 999 |  | 1 894 836 |
-| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 1 200 000 | 479 145 |  |  | 1 679 145 | 1 679 145 |
-| + | 1 141 162 | 433 151 |  | 534 |  | 1 574 847 |
-| Total des AE prévues en LFI | 1 943 546 165 | 438 169 168 | 6 855 289 | 16 685 688 | 2 405 256 310 | 2 485 496 310 |
-| Total des AE consommées | 2 769 819 891 | 386 642 603 | 27 689 229 | 27 836 433 |  | 3 211 988 156 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Stratégie, expertise et études en matière de développement durable | Prévision LFI 2016 |  | 227 988 143 | 444 594 | 8 560 566 | 236 993 303 | 237 993 303 |
+| + | Consommation 2016 |  | 220 550 650 | 91 969 | 8 710 585 |  | 229 353 204 |
+| 02 – Fonction juridique | Prévision LFI 2016 |  | 2 586 743 |  |  | 2 586 743 | 2 586 743 |
+| + | Consommation 2016 |  | 1 356 574 |  |  |  | 1 356 574 |
+| 03 – Politique et programmation de l'immobilier et des moyens de | Prévision LFI 2016 |  | 108 990 478 | 2 464 939 |  | 111 455 417 | 113 215 417 |
+| + | Consommation 2016 |  | 69 628 535 | 25 483 889 | 60 800 |  | 95 173 224 |
+| + fonctionnement |  |  |  |  |  |  |  |
+| 04 – Politique et gestion des systèmes d'information et des réseaux | Prévision LFI 2016 |  | 18 490 128 | 3 945 756 |  | 22 435 884 | 22 635 884 |
+| + | Consommation 2016 |  | 19 842 223 | 2 049 000 |  |  | 21 891 223 |
+| + informatiques |  |  |  |  |  |  |  |
+| 05 – Politique des ressources humaines et formation | Prévision LFI 2016 | 132 731 563 | 77 913 009 |  |  | 210 644 572 | 211 874 572 |
+| + | Consommation 2016 | 131 154 525 | 73 810 227 | 64 371 | 1 541 438 |  | 206 570 561 |
+| 06 – Action européenne et internationale | Prévision LFI 2016 |  | 936 453 |  | 8 120 122 | 9 056 575 | 9 056 575 |
+| + | Consommation 2016 |  | 399 733 |  | 17 498 077 |  | 17 897 810 |
+| 07 – Personnels œuvrant pour les politiques du programme "Conduite et | Prévision LFI 2016 | 488 098 956 | 0 |  | 5 000 | 488 103 956 | 488 103 956 |
+| + | Consommation 2016 | 632 757 659 | 1 193 |  |  |  | 632 758 852 |
+| + pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |
+| 08 – Personnels œuvrant pour les politiques du programme | Prévision LFI 2016 | 605 137 682 |  |  |  | 605 137 682 | 605 327 682 |
+| + | Consommation 2016 | 586 206 289 |  |  |  |  | 586 206 289 |
+| + "Infrastructures et services de transports" |  |  |  |  |  |  |  |
+| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2016 | 1 689 743 |  |  |  | 1 689 743 | 1 689 743 |
+| + | Consommation 2016 | 36 498 523 |  |  |  |  | 36 498 523 |
+| + éducation routières" |  |  |  |  |  |  |  |
+| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2016 | 181 720 076 |  |  |  | 181 720 076 | 181 720 076 |
+| + | Consommation 2016 | 197 145 019 |  |  |  |  | 197 145 019 |
+| + affaires maritimes" |  |  |  |  |  |  |  |
+| 13 – Personnels œuvrant pour les politiques du programme "Paysages, eau | Prévision LFI 2016 | 232 409 250 |  |  |  | 232 409 250 | 232 409 250 |
+| + | Consommation 2016 | 239 965 184 |  |  |  |  | 239 965 184 |
+| + et biodiversité" |  |  |  |  |  |  |  |
+| 15 – Personnels relevant du ministère du logement et de l'égalité des territoires | Prévision LFI 2016 |  |  |  |  |  | 150 000 |
+| + | Consommation 2016 | 594 283 681 |  |  |  |  | 594 283 681 |
+| 16 – Personnels œuvrant pour les politiques du programme "Prévention | Prévision LFI 2016 | 232 576 473 |  |  |  | 232 576 473 | 232 576 473 |
+| + | Consommation 2016 | 234 372 966 |  |  |  |  | 234 372 966 |
+| + des risques" |  |  |  |  |  |  |  |
+| 18 – Personnels relevant de programmes d'autres ministères |  | 6 260 683 |  |  |  |  | 6 260 683 |
+| 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2016 | 9 436 273 |  |  |  | 9 436 273 | 85 146 273 |
+| + | Consommation 2016 | 49 984 669 |  |  |  |  | 49 984 669 |
+| 23 – Personnels œuvrant pour les politiques des programmes "énergie, | Prévision LFI 2016 | 54 848 052 |  |  |  | 54 848 052 | 54 848 052 |
+| + | Consommation 2016 | 56 838 851 |  |  |  |  | 56 838 851 |
+| + climat et après-mines" |  |  |  |  |  |  |  |
+| 24 – Personnels œuvrant dans le domaine des transports aériens | Prévision LFI 2016 | 2 068 097 |  |  |  | 2 068 097 | 2 068 097 |
+| + | Consommation 2016 | 1 961 160 |  |  |  |  | 1 961 160 |
+| 25 – Commission nationale du débat public | Prévision LFI 2016 | 1 630 000 | 785 069 |  |  | 2 415 069 | 2 415 069 |
+| + | Consommation 2016 | 1 249 520 | 620 317 |  | 24 999 |  | 1 894 836 |
+| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | Prévision LFI 2016 | 1 200 000 | 479 145 |  |  | 1 679 145 | 1 679 145 |
+| + | Consommation 2016 | 1 141 162 | 433 151 |  | 534 |  | 1 574 847 |
+| Total des AE prévues en LFI |  | 1 943 546 165 | 438 169 168 | 6 855 289 | 16 685 688 | 2 405 256 310 | 2 485 496 310 |
+| Total des AE consommées |  | 2 769 819 891 | 386 642 603 | 27 689 229 | 27 836 433 |  | 3 211 988 156 |
 <!-- /tableau -->
 
 <!-- p. 458 -->
@@ -17925,59 +17924,59 @@ Les résultats définitifs seront connus à la fin du mois de mai 2018. Néanmoi
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p458-t156 pages=458 -->
+<!-- tableau id=p458-t156 pages=458 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Stratégie, expertise et études en matière de développement durable |  | 227 988 143 | 444 594 | 8 560 566 | 236 993 303 | 237 993 303 |
-| + |  | 221 070 864 | 191 346 | 9 001 925 |  | 230 264 135 |
-| 02 – Fonction juridique |  | 2 586 743 |  |  | 2 586 743 | 2 586 743 |
-| + |  | 1 303 514 |  |  |  | 1 303 514 |
-| 03 – Politique et programmation de l'immobilier et des moyens de |  | 153 950 177 | 1 484 134 |  | 155 434 311 | 157 194 311 |
-| + |  | 140 257 637 | 2 878 974 | 60 800 |  | 143 197 411 |
-| fonctionnement |  |  |  |  |  |  |
-| 04 – Politique et gestion des systèmes d'information et des réseaux |  | 18 140 128 | 3 945 756 |  | 22 085 884 | 22 285 884 |
-| + |  | 17 019 193 | 2 978 373 |  |  | 19 997 566 |
-| informatiques |  |  |  |  |  |  |
-| 05 – Politique des ressources humaines et formation | 132 731 563 | 77 913 009 |  |  | 210 644 572 | 211 874 572 |
-| + | 131 154 525 | 73 579 407 | 144 281 | 1 804 243 |  | 206 682 456 |
-| 06 – Action européenne et internationale |  | 936 453 |  | 8 120 122 | 9 056 575 | 9 056 575 |
-| + |  | 382 602 |  | 17 498 077 |  | 17 880 679 |
-| 07 – Personnels œuvrant pour les politiques du programme "Conduite et | 488 098 956 | 0 |  | 5 000 | 488 103 956 | 488 103 956 |
-| + | 632 757 659 | 1 193 |  |  |  | 632 758 852 |
-| pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |
-| 08 – Personnels œuvrant pour les politiques du programme | 605 137 682 |  |  |  | 605 137 682 | 605 327 682 |
-| + | 586 206 289 |  |  |  |  | 586 206 289 |
-| "Infrastructures et services de transports" |  |  |  |  |  |  |
-| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et | 1 689 743 |  |  |  | 1 689 743 | 1 689 743 |
-| + | 36 498 523 |  |  |  |  | 36 498 523 |
-| éducation routières" |  |  |  |  |  |  |
-| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et | 181 720 076 |  |  |  | 181 720 076 | 181 720 076 |
-| + | 197 145 019 |  |  |  |  | 197 145 019 |
-| affaires maritimes" |  |  |  |  |  |  |
-| 13 – Personnels œuvrant pour les politiques du programme "Paysages, eau | 232 409 250 |  |  |  | 232 409 250 | 232 409 250 |
-| + | 239 965 184 |  |  |  |  | 239 965 184 |
-| et biodiversité" |  |  |  |  |  |  |
-| 15 – Personnels relevant du ministère du logement et de l'égalité des territoires |  |  |  |  |  | 150 000 |
-| + | 594 283 681 |  |  |  |  | 594 283 681 |
-| 16 – Personnels œuvrant pour les politiques du programme "Prévention | 232 576 473 |  |  |  | 232 576 473 | 232 576 473 |
-| + | 234 372 966 |  |  |  |  | 234 372 966 |
-| des risques" |  |  |  |  |  |  |
-| 18 – Personnels relevant de programmes d'autres ministères | 6 260 683 |  |  |  |  | 6 260 683 |
-| 22 – Personnels transférés aux collectivités territoriales | 9 436 273 |  |  |  | 9 436 273 | 85 146 273 |
-| + | 49 984 669 |  |  |  |  | 49 984 669 |
-| 23 – Personnels œuvrant pour les politiques des programmes "énergie, | 54 848 052 |  |  |  | 54 848 052 | 54 848 052 |
-| + | 56 838 851 |  |  |  |  | 56 838 851 |
-| climat et après-mines" |  |  |  |  |  |  |
-| 24 – Personnels œuvrant dans le domaine des transports aériens | 2 068 097 |  |  |  | 2 068 097 | 2 068 097 |
-| + | 1 961 160 |  |  |  |  | 1 961 160 |
-| 25 – Commission nationale du débat public | 1 630 000 | 785 069 |  |  | 2 415 069 | 2 415 069 |
-| + | 1 249 520 | 657 283 |  | 24 999 |  | 1 931 802 |
-| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 1 200 000 | 479 145 |  |  | 1 679 145 | 1 679 145 |
-| + | 1 141 162 | 432 294 |  | 534 |  | 1 573 990 |
-| Total des CP prévus en LFI | 1 943 546 165 | 482 778 867 | 5 874 484 | 16 685 688 | 2 448 885 204 | 2 529 125 204 |
-| Total des CP consommés | 2 769 819 891 | 454 703 987 | 6 192 974 | 28 390 578 |  | 3 259 107 430 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Stratégie, expertise et études en matière de développement durable | Prévision LFI 2016 |  | 227 988 143 | 444 594 | 8 560 566 | 236 993 303 | 237 993 303 |
+| + | Consommation 2016 |  | 221 070 864 | 191 346 | 9 001 925 |  | 230 264 135 |
+| 02 – Fonction juridique | Prévision LFI 2016 |  | 2 586 743 |  |  | 2 586 743 | 2 586 743 |
+| + | Consommation 2016 |  | 1 303 514 |  |  |  | 1 303 514 |
+| 03 – Politique et programmation de l'immobilier et des moyens de | Prévision LFI 2016 |  | 153 950 177 | 1 484 134 |  | 155 434 311 | 157 194 311 |
+| + | Consommation 2016 |  | 140 257 637 | 2 878 974 | 60 800 |  | 143 197 411 |
+| + fonctionnement |  |  |  |  |  |  |  |
+| 04 – Politique et gestion des systèmes d'information et des réseaux | Prévision LFI 2016 |  | 18 140 128 | 3 945 756 |  | 22 085 884 | 22 285 884 |
+| + | Consommation 2016 |  | 17 019 193 | 2 978 373 |  |  | 19 997 566 |
+| + informatiques |  |  |  |  |  |  |  |
+| 05 – Politique des ressources humaines et formation | Prévision LFI 2016 | 132 731 563 | 77 913 009 |  |  | 210 644 572 | 211 874 572 |
+| + | Consommation 2016 | 131 154 525 | 73 579 407 | 144 281 | 1 804 243 |  | 206 682 456 |
+| 06 – Action européenne et internationale | Prévision LFI 2016 |  | 936 453 |  | 8 120 122 | 9 056 575 | 9 056 575 |
+| + | Consommation 2016 |  | 382 602 |  | 17 498 077 |  | 17 880 679 |
+| 07 – Personnels œuvrant pour les politiques du programme "Conduite et | Prévision LFI 2016 | 488 098 956 | 0 |  | 5 000 | 488 103 956 | 488 103 956 |
+| + | Consommation 2016 | 632 757 659 | 1 193 |  |  |  | 632 758 852 |
+| + pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |
+| 08 – Personnels œuvrant pour les politiques du programme | Prévision LFI 2016 | 605 137 682 |  |  |  | 605 137 682 | 605 327 682 |
+| + | Consommation 2016 | 586 206 289 |  |  |  |  | 586 206 289 |
+| + "Infrastructures et services de transports" |  |  |  |  |  |  |  |
+| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2016 | 1 689 743 |  |  |  | 1 689 743 | 1 689 743 |
+| + | Consommation 2016 | 36 498 523 |  |  |  |  | 36 498 523 |
+| + éducation routières" |  |  |  |  |  |  |  |
+| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2016 | 181 720 076 |  |  |  | 181 720 076 | 181 720 076 |
+| + | Consommation 2016 | 197 145 019 |  |  |  |  | 197 145 019 |
+| + affaires maritimes" |  |  |  |  |  |  |  |
+| 13 – Personnels œuvrant pour les politiques du programme "Paysages, eau | Prévision LFI 2016 | 232 409 250 |  |  |  | 232 409 250 | 232 409 250 |
+| + | Consommation 2016 | 239 965 184 |  |  |  |  | 239 965 184 |
+| + et biodiversité" |  |  |  |  |  |  |  |
+| 15 – Personnels relevant du ministère du logement et de l'égalité des territoires | Prévision LFI 2016 |  |  |  |  |  | 150 000 |
+| + | Consommation 2016 | 594 283 681 |  |  |  |  | 594 283 681 |
+| 16 – Personnels œuvrant pour les politiques du programme "Prévention | Prévision LFI 2016 | 232 576 473 |  |  |  | 232 576 473 | 232 576 473 |
+| + | Consommation 2016 | 234 372 966 |  |  |  |  | 234 372 966 |
+| + des risques" |  |  |  |  |  |  |  |
+| 18 – Personnels relevant de programmes d'autres ministères |  | 6 260 683 |  |  |  |  | 6 260 683 |
+| 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2016 | 9 436 273 |  |  |  | 9 436 273 | 85 146 273 |
+| + | Consommation 2016 | 49 984 669 |  |  |  |  | 49 984 669 |
+| 23 – Personnels œuvrant pour les politiques des programmes "énergie, | Prévision LFI 2016 | 54 848 052 |  |  |  | 54 848 052 | 54 848 052 |
+| + | Consommation 2016 | 56 838 851 |  |  |  |  | 56 838 851 |
+| + climat et après-mines" |  |  |  |  |  |  |  |
+| 24 – Personnels œuvrant dans le domaine des transports aériens | Prévision LFI 2016 | 2 068 097 |  |  |  | 2 068 097 | 2 068 097 |
+| + | Consommation 2016 | 1 961 160 |  |  |  |  | 1 961 160 |
+| 25 – Commission nationale du débat public | Prévision LFI 2016 | 1 630 000 | 785 069 |  |  | 2 415 069 | 2 415 069 |
+| + | Consommation 2016 | 1 249 520 | 657 283 |  | 24 999 |  | 1 931 802 |
+| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | Prévision LFI 2016 | 1 200 000 | 479 145 |  |  | 1 679 145 | 1 679 145 |
+| + | Consommation 2016 | 1 141 162 | 432 294 |  | 534 |  | 1 573 990 |
+| Total des CP prévus en LFI |  | 1 943 546 165 | 482 778 867 | 5 874 484 | 16 685 688 | 2 448 885 204 | 2 529 125 204 |
+| Total des CP consommés |  | 2 769 819 891 | 454 703 987 | 6 192 974 | 28 390 578 |  | 3 259 107 430 |
 <!-- /tableau -->
 
 <!-- p. 459 -->
@@ -18205,65 +18204,65 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p465-t224 pages=465-466 -->
+<!-- tableau id=p465-t224 pages=465-466 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Stratégie, expertise et études en matière de développement durable |  | 18 816 479 | 19 726 479 |  | 18 816 479 | 19 726 479 |
-| + |  | 15 677 075 | 15 677 075 |  | 17 043 072 | 17 043 072 |
-| 02 – Fonction juridique |  | 2 511 592 | 2 511 592 |  | 2 511 592 | 2 511 592 |
-| + |  | 1 387 911 | 1 387 911 |  | 1 425 740 | 1 425 740 |
-| 03 – Politique et programmation de l'immobilier et des moyens de |  | 76 620 816 | 77 684 816 |  | 125 752 674 | 126 816 674 |
-| + |  | 38 349 587 | 38 349 587 |  | 112 149 958 | 112 149 958 |
-| fonctionnement |  |  |  |  |  |  |
-| 04 – Politique et gestion des systèmes d'information et des réseaux |  | 21 444 238 | 21 644 238 |  | 21 444 238 | 21 644 238 |
-| + |  | 22 802 262 | 22 802 262 |  | 23 193 212 | 23 193 212 |
-| informatiques |  |  |  |  |  |  |
-| 05 – Politique des ressources humaines et formation | 131 392 403 | 82 882 647 | 215 505 050 | 131 392 403 | 82 882 647 | 215 505 050 |
-| + | 129 549 145 | 76 619 245 | 206 168 390 | 129 549 145 | 76 804 309 | 206 353 454 |
-| 06 – Action européenne et internationale |  | 8 791 891 | 8 791 891 |  | 8 791 891 | 8 791 891 |
-| + |  | 8 730 997 | 8 730 997 |  | 8 621 392 | 8 621 392 |
-| 07 – Personnels œuvrant pour les politiques du programme "Conduite | 497 613 923 | 0 | 497 613 923 | 497 613 923 | 0 | 497 613 923 |
-| + | 633 140 758 | 0 | 633 140 758 | 633 140 758 | 0 | 633 140 758 |
-| et pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |
-| 08 – Personnels œuvrant pour les politiques du programme | 606 106 341 | 0 | 606 296 341 | 606 106 341 | 0 | 606 296 341 |
-| + | 587 593 371 | 0 | 587 593 371 | 587 593 371 | 0 | 587 593 371 |
-| "Infrastructures et services de transports" |  |  |  |  |  |  |
-| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et | 1 412 145 | 0 | 1 412 145 | 1 412 145 | 0 | 1 412 145 |
-| + | 36 564 151 | 0 | 36 564 151 | 36 564 151 | 0 | 36 564 151 |
-| éducation routières" |  |  |  |  |  |  |
-| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et | 187 465 597 | 0 | 187 465 597 | 187 465 597 | 0 | 187 465 597 |
-| + | 204 553 217 | 0 | 204 553 217 | 204 553 217 | 0 | 204 553 217 |
-| affaires maritimes" |  |  |  |  |  |  |
-| 13 – Personnels œuvrant pour les politiques du programme "Paysages, | 253 320 654 | 0 | 253 320 654 | 253 320 654 | 0 | 253 320 654 |
-| + | 259 822 360 | 0 | 259 822 360 | 259 822 360 | 0 | 259 822 360 |
-| eau et biodiversité" |  |  |  |  |  |  |
-| 15 – Personnels relevant du ministère du logement et de l'égalité des |  |  | 150 000 |  |  | 150 000 |
-| + | 589 827 126 | 0 | 589 827 126 | 589 827 126 | 0 | 589 827 126 |
-| territoires |  |  |  |  |  |  |
-| 16 – Personnels œuvrant pour les politiques du programme "Prévention | 240 882 165 | 0 | 240 882 165 | 240 882 165 | 0 | 240 882 165 |
-| + | 236 542 986 | 0 | 236 542 986 | 236 542 986 | 0 | 236 542 986 |
-| des risques" |  |  |  |  |  |  |
-| 18 – Personnels relevant de programmes d'autres ministères | 3 606 584 | 0 | 3 606 584 | 3 606 584 | 0 | 3 606 584 |
-| 22 – Personnels transférés aux collectivités territoriales | 6 765 507 | 0 | 49 835 507 | 6 765 507 | 0 | 49 835 507 |
-| + | 18 851 203 | 0 | 18 851 203 | 18 851 203 | 0 | 18 851 203 |
-| 23 – Personnels œuvrant pour les politiques des programmes "énergie, | 56 336 446 | 0 | 56 336 446 | 56 336 446 | 0 | 56 336 446 |
-| + | 57 523 515 | 0 | 57 523 515 | 57 523 515 | 0 | 57 523 515 |
-| climat et après-mines" |  |  |  |  |  |  |
-| 24 – Personnels œuvrant dans le domaine des transports aériens | 2 099 616 | 0 | 2 099 616 | 2 099 616 | 0 | 2 099 616 |
-| + | 2 084 313 | 0 | 2 084 313 | 2 084 313 | 0 | 2 084 313 |
-| 25 – Commission nationale du débat public | 2 450 000 | 1 001 000 | 3 451 000 | 2 450 000 | 1 001 000 | 3 451 000 |
-| + | 1 343 939 | 790 633 | 2 134 572 | 1 343 939 | 595 589 | 1 939 528 |
-| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | 1 200 000 | 500 000 | 1 700 000 | 1 200 000 | 500 000 | 1 700 000 |
-| + | 1 104 686 | 447 189 | 1 551 875 | 1 104 686 | 447 176 | 1 551 862 |
-| 27 – Commission de régulation de | 14 295 323 | 6 310 000 | 20 605 323 | 14 295 323 | 6 310 000 | 20 605 323 |
-| + l'énergie (CRE)(nouveau) | 14 016 080 | 5 496 488 | 19 512 568 | 14 016 080 | 6 422 203 | 20 438 283 |
-| Total des crédits prévus en LFI | 2 001 340 120 | 218 878 663 | 2 267 032 783 | 2 001 340 120 | 268 010 521 | 2 316 164 641 |
-| Ouvertures / annulations y.c. FDC et ADP | \+831 978 116 | -14 495 903 | \+817 482 213 | \+831 978 116 | -16 611 310 | \+815 366 806 |
-| Total des crédits ouverts | 2 833 318 236 | 204 382 760 | 3 037 700 996 | 2 833 318 236 | 251 399 211 | 3 084 717 447 |
-| Total des crédits consommés | 2 776 123 434 | 170 301 387 | 2 946 424 821 | 2 776 123 434 | 246 702 651 | 3 022 826 085 |
-| Crédits ouverts - crédits consommés | \+57 194 802 | \+34 081 373 | \+91 276 175 | \+57 194 802 | \+4 696 560 | \+61 891 362 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Stratégie, expertise et études en matière de développement durable | Prévision LFI |  | 18 816 479 | 19 726 479 |  | 18 816 479 | 19 726 479 |
+| + | Consommation |  | 15 677 075 | 15 677 075 |  | 17 043 072 | 17 043 072 |
+| 02 – Fonction juridique | Prévision LFI |  | 2 511 592 | 2 511 592 |  | 2 511 592 | 2 511 592 |
+| + | Consommation |  | 1 387 911 | 1 387 911 |  | 1 425 740 | 1 425 740 |
+| 03 – Politique et programmation de l'immobilier et des moyens de | Prévision LFI |  | 76 620 816 | 77 684 816 |  | 125 752 674 | 126 816 674 |
+| + | Consommation |  | 38 349 587 | 38 349 587 |  | 112 149 958 | 112 149 958 |
+| + fonctionnement |  |  |  |  |  |  |  |
+| 04 – Politique et gestion des systèmes d'information et des réseaux | Prévision LFI |  | 21 444 238 | 21 644 238 |  | 21 444 238 | 21 644 238 |
+| + | Consommation |  | 22 802 262 | 22 802 262 |  | 23 193 212 | 23 193 212 |
+| + informatiques |  |  |  |  |  |  |  |
+| 05 – Politique des ressources humaines et formation | Prévision LFI | 131 392 403 | 82 882 647 | 215 505 050 | 131 392 403 | 82 882 647 | 215 505 050 |
+| + | Consommation | 129 549 145 | 76 619 245 | 206 168 390 | 129 549 145 | 76 804 309 | 206 353 454 |
+| 06 – Action européenne et internationale | Prévision LFI |  | 8 791 891 | 8 791 891 |  | 8 791 891 | 8 791 891 |
+| + | Consommation |  | 8 730 997 | 8 730 997 |  | 8 621 392 | 8 621 392 |
+| 07 – Personnels œuvrant pour les politiques du programme "Conduite | Prévision LFI | 497 613 923 | 0 | 497 613 923 | 497 613 923 | 0 | 497 613 923 |
+| + | Consommation | 633 140 758 | 0 | 633 140 758 | 633 140 758 | 0 | 633 140 758 |
+| + et pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |
+| 08 – Personnels œuvrant pour les politiques du programme | Prévision LFI | 606 106 341 | 0 | 606 296 341 | 606 106 341 | 0 | 606 296 341 |
+| + | Consommation | 587 593 371 | 0 | 587 593 371 | 587 593 371 | 0 | 587 593 371 |
+| + "Infrastructures et services de transports" |  |  |  |  |  |  |  |
+| 09 – Personnels œuvrant pour les politiques du programme "Sécurité et | Prévision LFI | 1 412 145 | 0 | 1 412 145 | 1 412 145 | 0 | 1 412 145 |
+| + | Consommation | 36 564 151 | 0 | 36 564 151 | 36 564 151 | 0 | 36 564 151 |
+| + éducation routières" |  |  |  |  |  |  |  |
+| 11 – Personnels œuvrant pour les politiques du programme "Sécurité et | Prévision LFI | 187 465 597 | 0 | 187 465 597 | 187 465 597 | 0 | 187 465 597 |
+| + | Consommation | 204 553 217 | 0 | 204 553 217 | 204 553 217 | 0 | 204 553 217 |
+| + affaires maritimes" |  |  |  |  |  |  |  |
+| 13 – Personnels œuvrant pour les politiques du programme "Paysages, | Prévision LFI | 253 320 654 | 0 | 253 320 654 | 253 320 654 | 0 | 253 320 654 |
+| + | Consommation | 259 822 360 | 0 | 259 822 360 | 259 822 360 | 0 | 259 822 360 |
+| + eau et biodiversité" |  |  |  |  |  |  |  |
+| 15 – Personnels relevant du ministère du logement et de l'égalité des | Prévision LFI |  |  | 150 000 |  |  | 150 000 |
+| + | Consommation | 589 827 126 | 0 | 589 827 126 | 589 827 126 | 0 | 589 827 126 |
+| + territoires |  |  |  |  |  |  |  |
+| 16 – Personnels œuvrant pour les politiques du programme "Prévention | Prévision LFI | 240 882 165 | 0 | 240 882 165 | 240 882 165 | 0 | 240 882 165 |
+| + | Consommation | 236 542 986 | 0 | 236 542 986 | 236 542 986 | 0 | 236 542 986 |
+| + des risques" |  |  |  |  |  |  |  |
+| 18 – Personnels relevant de programmes d'autres ministères |  | 3 606 584 | 0 | 3 606 584 | 3 606 584 | 0 | 3 606 584 |
+| 22 – Personnels transférés aux collectivités territoriales | Prévision LFI | 6 765 507 | 0 | 49 835 507 | 6 765 507 | 0 | 49 835 507 |
+| + | Consommation | 18 851 203 | 0 | 18 851 203 | 18 851 203 | 0 | 18 851 203 |
+| 23 – Personnels œuvrant pour les politiques des programmes "énergie, | Prévision LFI | 56 336 446 | 0 | 56 336 446 | 56 336 446 | 0 | 56 336 446 |
+| + | Consommation | 57 523 515 | 0 | 57 523 515 | 57 523 515 | 0 | 57 523 515 |
+| + climat et après-mines" |  |  |  |  |  |  |  |
+| 24 – Personnels œuvrant dans le domaine des transports aériens | Prévision LFI | 2 099 616 | 0 | 2 099 616 | 2 099 616 | 0 | 2 099 616 |
+| + | Consommation | 2 084 313 | 0 | 2 084 313 | 2 084 313 | 0 | 2 084 313 |
+| 25 – Commission nationale du débat public | Prévision LFI | 2 450 000 | 1 001 000 | 3 451 000 | 2 450 000 | 1 001 000 | 3 451 000 |
+| + | Consommation | 1 343 939 | 790 633 | 2 134 572 | 1 343 939 | 595 589 | 1 939 528 |
+| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | Prévision LFI | 1 200 000 | 500 000 | 1 700 000 | 1 200 000 | 500 000 | 1 700 000 |
+| + | Consommation | 1 104 686 | 447 189 | 1 551 875 | 1 104 686 | 447 176 | 1 551 862 |
+| 27 – Commission de régulation de | Prévision LFI | 14 295 323 | 6 310 000 | 20 605 323 | 14 295 323 | 6 310 000 | 20 605 323 |
+| + l'énergie (CRE)(nouveau) | Consommation | 14 016 080 | 5 496 488 | 19 512 568 | 14 016 080 | 6 422 203 | 20 438 283 |
+| Total des crédits prévus en LFI |  | 2 001 340 120 | 218 878 663 | 2 267 032 783 | 2 001 340 120 | 268 010 521 | 2 316 164 641 |
+| Ouvertures / annulations y.c. FDC et ADP |  | \+831 978 116 | -14 495 903 | \+817 482 213 | \+831 978 116 | -16 611 310 | \+815 366 806 |
+| Total des crédits ouverts |  | 2 833 318 236 | 204 382 760 | 3 037 700 996 | 2 833 318 236 | 251 399 211 | 3 084 717 447 |
+| Total des crédits consommés |  | 2 776 123 434 | 170 301 387 | 2 946 424 821 | 2 776 123 434 | 246 702 651 | 3 022 826 085 |
+| Crédits ouverts - crédits consommés |  | \+57 194 802 | \+34 081 373 | \+91 276 175 | \+57 194 802 | \+4 696 560 | \+61 891 362 |
 <!-- /tableau -->
 
 <!-- p. 466 -->
@@ -20638,21 +20637,21 @@ Le montant de 285 k€ figurant dans le tableau de financement abrégé au titre
 
 Avertissement
 
-<!-- tableau id=p520-t574 pages=520 unite="(en milliers d’euros)" -->
+<!-- tableau id=p520-t574 pages=520 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Diffusion des connaissances | 1 151 | 304 | 259 |  |  | 683 | 340 | 2 138 | 1 750 |
-| + | 1 162 | 324 | 295 |  |  | 672 | 512 | 2 158 | 1 969 |
-| Enseignement | 7 574 | 3 496 | 3 669 |  |  | 103 | 103 | 11 173 | 11 346 |
-| + | 7 729 | 2 270 | 2 016 |  |  | 37 | 172 | 10 036 | 9 917 |
-| Recherche | 16 964 | 2 432 | 2 587 |  |  | 924 | 1 009 | 20 320 | 20 560 |
-| + | 17 101 | 1 597 | 1 669 |  |  | 329 | 842 | 19 027 | 19 612 |
-| Soutien | 5 866 | 6 915 | 4 011 |  |  | 1 049 | 1 038 | 13 830 | 10 915 |
-| + | 6 053 | 6 302 | 6 905 |  |  | 947 | 1 157 | 13 302 | 14 115 |
-| Budget initial 2017 | 31 555 | 13 147 | 10 526 |  |  | 2 759 | 2 490 | 47 461 | 44 571 |
-| Compte financier 2017 (1) | 32 045 | 10 493 | 10 885 |  |  | 1 985 | 2 683 | 44 523 | 45 613 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Diffusion des connaissances | Budget initial 2017 | 1 151 | 304 | 259 |  |  | 683 | 340 | 2 138 | 1 750 |
+| + | Compte de résultat 2017 (1) | 1 162 | 324 | 295 |  |  | 672 | 512 | 2 158 | 1 969 |
+| Enseignement | Budget initial 2017 | 7 574 | 3 496 | 3 669 |  |  | 103 | 103 | 11 173 | 11 346 |
+| + | Compte de résultat 2017 (1) | 7 729 | 2 270 | 2 016 |  |  | 37 | 172 | 10 036 | 9 917 |
+| Recherche | Budget initial 2017 | 16 964 | 2 432 | 2 587 |  |  | 924 | 1 009 | 20 320 | 20 560 |
+| + | Compte de résultat 2017 (1) | 17 101 | 1 597 | 1 669 |  |  | 329 | 842 | 19 027 | 19 612 |
+| Soutien | Budget initial 2017 | 5 866 | 6 915 | 4 011 |  |  | 1 049 | 1 038 | 13 830 | 10 915 |
+| + | Compte de résultat 2017 (1) | 6 053 | 6 302 | 6 905 |  |  | 947 | 1 157 | 13 302 | 14 115 |
+| Budget initial 2017 |  | 31 555 | 13 147 | 10 526 |  |  | 2 759 | 2 490 | 47 461 | 44 571 |
+| Compte financier 2017 (1) |  | 32 045 | 10 493 | 10 885 |  |  | 1 985 | 2 683 | 44 523 | 45 613 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -20896,21 +20895,21 @@ Un décalage dans les travaux de réhabilitation énergétique du bâtiment A de
 
 Avertissement
 
-<!-- tableau id=p526-t328 pages=526 unite="(en milliers d’euros)" -->
+<!-- tableau id=p526-t328 pages=526 unite="(en milliers d’euros)" lignes="Budget initial 2017|Compte de résultat 2017 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2017 Compte de résultat 2017 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Diffusion des connaissances | 239 | 130 | 130 |  |  |  |  | 369 | 369 |
-| + | 249 | 102 | 138 |  |  |  | 10 | 351 | 397 |
-| Enseignement | 5 553 | 1 070 | 1 070 |  |  | 30 | 200 | 6 653 | 6 823 |
-| + | 4 606 | 1 547 | 1 807 |  |  | 154 | 264 | 6 307 | 6 677 |
-| Recherche | 5 210 | 658 | 658 |  |  | 500 | 500 | 6 368 | 6 368 |
-| + | 6 105 | 606 | 605 |  |  | 598 | 609 | 7 309 | 7 319 |
-| Soutien-support | 4 240 | 3 200 | 2 820 |  |  | 2 040 | 3 300 | 9 480 | 10 360 |
-| + | 4 319 | 2 697 | 2 548 |  |  | 2 972 | 2 588 | 9 988 | 9 455 |
-| Budget initial 2017 | 15 242 | 5 058 | 4 678 |  |  | 2 570 | 4 000 | 22 870 | 23 920 |
-| Compte financier 2017 (1) | 15 279 | 4 952 | 5 098 |  |  | 3 724 | 3 471 | 23 955 | 23 848 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Diffusion des connaissances | Budget initial 2017 | 239 | 130 | 130 |  |  |  |  | 369 | 369 |
+| + | Compte de résultat 2017 (1) | 249 | 102 | 138 |  |  |  | 10 | 351 | 397 |
+| Enseignement | Budget initial 2017 | 5 553 | 1 070 | 1 070 |  |  | 30 | 200 | 6 653 | 6 823 |
+| + | Compte de résultat 2017 (1) | 4 606 | 1 547 | 1 807 |  |  | 154 | 264 | 6 307 | 6 677 |
+| Recherche | Budget initial 2017 | 5 210 | 658 | 658 |  |  | 500 | 500 | 6 368 | 6 368 |
+| + | Compte de résultat 2017 (1) | 6 105 | 606 | 605 |  |  | 598 | 609 | 7 309 | 7 319 |
+| Soutien-support | Budget initial 2017 | 4 240 | 3 200 | 2 820 |  |  | 2 040 | 3 300 | 9 480 | 10 360 |
+| + | Compte de résultat 2017 (1) | 4 319 | 2 697 | 2 548 |  |  | 2 972 | 2 588 | 9 988 | 9 455 |
+| Budget initial 2017 |  | 15 242 | 5 058 | 4 678 |  |  | 2 570 | 4 000 | 22 870 | 23 920 |
+| Compte financier 2017 (1) |  | 15 279 | 4 952 | 5 098 |  |  | 3 724 | 3 471 | 23 955 | 23 848 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.

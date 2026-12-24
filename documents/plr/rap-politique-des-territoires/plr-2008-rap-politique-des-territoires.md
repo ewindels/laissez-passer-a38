@@ -115,35 +115,35 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p008-t226 pages=8 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 112 Impulsion et coordination de la politique d’aménagement du territoire (libellé modifié) | 317 781 343 | 283 831 058 | 400 751 343 | 373 831 058 |
-| + | 390 189 130 | 273 695 553 | 404 547 146 | 377 767 245 |
-| › 01 Attractivité économique et compétitivité des territoires | 109 612 000 | 115 270 000 | 95 012 000 | 137 270 000 |
-| + | 112 604 888 | 98 903 958 | 102 307 681 | 146 410 455 |
-| › 02 Développement solidaire et équilibré des territoires (libellé modifié) | 153 101 500 | 144 295 058 | 263 751 500 | 212 295 058 |
-| + | 203 520 702 | 158 648 232 | 214 391 278 | 214 452 943 |
-| › 03 Grands projets interministériels d’aménagement du territoire (ancien) | 38 150 000 |  | 25 070 000 |  |
-| + | 56 987 110 |  | 73 449 961 |  |
-| › 04 Instruments de pilotage et d’étude | 16 917 843 | 24 266 000 | 16 917 843 | 24 266 000 |
-| + | 17 076 430 | 16 143 363 | 14 398 226 | 16 903 847 |
-| 162 Interventions territoriales de l’État | 130 683 411 | 151 475 085 | 65 259 709 | 87 258 883 |
-| + | 172 873 564 | 113 110 635 | 104 776 659 | 101 553 918 |
-| › 01 Le Rhin et la bande rhénane - Alsace | 2 621 476 | 1 136 059 | 1 629 874 | 251 377 |
-| + | 363 186 | 73 638 | 705 847 | 241 094 |
-| › 02 Eau - Agriculture en Bretagne | 8 471 724 | 30 593 484 | 5 724 026 | 16 879 674 |
-| + | 43 645 092 | 12 527 391 | 22 664 058 | 13 032 261 |
-| › 03 Plan Loire Grandeur Nature - Centre | 26 555 202 | 22 384 303 | 22 313 723 | 26 094 769 |
-| + | 26 840 387 | 6 611 442 | 19 927 959 | 24 968 921 |
-| › 04 Programme exceptionnel d’investissements en faveur de la Corse | 79 937 473 | 84 098 787 | 26 044 313 | 35 095 396 |
-| + | 89 402 115 | 81 821 977 | 52 360 092 | 54 885 304 |
-| › 05 Filière bois - Auvergne et Limousin | 5 116 290 | 5 052 750 | 4 860 131 | 4 743 920 |
-| + | 5 236 510 | 4 696 037 | 4 995 761 | 4 480 955 |
-| › 06 Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | 4 772 937 | 4 814 813 | 2 777 581 | 2 860 365 |
-| + | 5 082 643 | 4 388 902 | 3 189 415 | 2 725 071 |
-| › 07 Plan Durance multi-usages - Provence-Alpes-Côte d’Azur | 3 208 309 | 3 394 889 | 1 910 061 | 1 333 382 |
-| + | 2 303 631 | 2 991 248 | 933 527 | 1 220 312 |
+<!-- tableau id=p008-t226 pages=8 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 112 Impulsion et coordination de la politique d’aménagement du territoire (libellé modifié) | Prévision LFI y.c. FDC et ADP | 317 781 343 | 283 831 058 | 400 751 343 | 373 831 058 |
+| + | Consommation | 390 189 130 | 273 695 553 | 404 547 146 | 377 767 245 |
+| › 01 Attractivité économique et compétitivité des territoires | Prévision LFI y.c. FDC et ADP | 109 612 000 | 115 270 000 | 95 012 000 | 137 270 000 |
+| + | Consommation | 112 604 888 | 98 903 958 | 102 307 681 | 146 410 455 |
+| › 02 Développement solidaire et équilibré des territoires (libellé modifié) | Prévision LFI y.c. FDC et ADP | 153 101 500 | 144 295 058 | 263 751 500 | 212 295 058 |
+| + | Consommation | 203 520 702 | 158 648 232 | 214 391 278 | 214 452 943 |
+| › 03 Grands projets interministériels d’aménagement du territoire (ancien) | Prévision LFI y.c. FDC et ADP | 38 150 000 |  | 25 070 000 |  |
+| + | Consommation | 56 987 110 |  | 73 449 961 |  |
+| › 04 Instruments de pilotage et d’étude | Prévision LFI y.c. FDC et ADP | 16 917 843 | 24 266 000 | 16 917 843 | 24 266 000 |
+| + | Consommation | 17 076 430 | 16 143 363 | 14 398 226 | 16 903 847 |
+| 162 Interventions territoriales de l’État | Prévision LFI y.c. FDC et ADP | 130 683 411 | 151 475 085 | 65 259 709 | 87 258 883 |
+| + | Consommation | 172 873 564 | 113 110 635 | 104 776 659 | 101 553 918 |
+| › 01 Le Rhin et la bande rhénane - Alsace | Prévision LFI y.c. FDC et ADP | 2 621 476 | 1 136 059 | 1 629 874 | 251 377 |
+| + | Consommation | 363 186 | 73 638 | 705 847 | 241 094 |
+| › 02 Eau - Agriculture en Bretagne | Prévision LFI y.c. FDC et ADP | 8 471 724 | 30 593 484 | 5 724 026 | 16 879 674 |
+| + | Consommation | 43 645 092 | 12 527 391 | 22 664 058 | 13 032 261 |
+| › 03 Plan Loire Grandeur Nature - Centre | Prévision LFI y.c. FDC et ADP | 26 555 202 | 22 384 303 | 22 313 723 | 26 094 769 |
+| + | Consommation | 26 840 387 | 6 611 442 | 19 927 959 | 24 968 921 |
+| › 04 Programme exceptionnel d’investissements en faveur de la Corse | Prévision LFI y.c. FDC et ADP | 79 937 473 | 84 098 787 | 26 044 313 | 35 095 396 |
+| + | Consommation | 89 402 115 | 81 821 977 | 52 360 092 | 54 885 304 |
+| › 05 Filière bois - Auvergne et Limousin | Prévision LFI y.c. FDC et ADP | 5 116 290 | 5 052 750 | 4 860 131 | 4 743 920 |
+| + | Consommation | 5 236 510 | 4 696 037 | 4 995 761 | 4 480 955 |
+| › 06 Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI y.c. FDC et ADP | 4 772 937 | 4 814 813 | 2 777 581 | 2 860 365 |
+| + | Consommation | 5 082 643 | 4 388 902 | 3 189 415 | 2 725 071 |
+| › 07 Plan Durance multi-usages - Provence-Alpes-Côte d’Azur | Prévision LFI y.c. FDC et ADP | 3 208 309 | 3 394 889 | 1 910 061 | 1 333 382 |
+| + | Consommation | 2 303 631 | 2 991 248 | 933 527 | 1 220 312 |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -151,42 +151,42 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p009-t226 pages=9 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 112 / Impulsion et coordination de la politique d’aménagement du territoire (libellé modifié) | 317 781 343 | 283 831 058 | 400 751 343 | 373 831 058 |
-| + | 390 189 130 | 273 695 553 | 404 547 146 | 377 767 245 |
-| Titre 2. Dépenses de personnel | 9 317 843 | 9 516 000 | 9 317 843 | 9 516 000 |
-| + | 8 368 304 | 9 519 373 | 8 368 304 | 9 519 373 |
-| Autres dépenses : | 308 463 500 | 274 315 058 | 391 433 500 | 364 315 058 |
-| + | 381 820 826 | 264 176 180 | 396 178 842 | 368 247 872 |
-| Titre 3. Dépenses de fonctionnement | 15 650 000 | 16 800 000 | 15 650 000 | 16 800 000 |
-| + | 18 024 676 | 16 690 193 | 15 413 635 | 16 474 905 |
-| Titre 5. Dépenses d’investissement | 500 000 | 400 000 | 500 000 | 400 000 |
-| + | 108 908 | 550 659 | 176 766 | 53 031 |
-| Titre 6. Dépenses d’intervention | 292 313 500 | 257 115 058 | 375 283 500 | 347 115 058 |
-| + | 363 687 242 | 246 935 328 | 380 588 441 | 351 719 936 |
-| 162 / Interventions territoriales de l’État | 130 683 411 | 151 475 085 | 65 259 709 | 87 258 883 |
-| + | 172 873 564 | 113 110 635 | 104 776 659 | 101 553 918 |
-| › Titre 3. Dépenses de fonctionnement | 3 206 760 | 3 280 937 | 3 166 760 | 3 183 660 |
-| + | 3 408 055 | 3 892 225 | 4 420 901 | 4 304 751 |
-| › Titre 5. Dépenses d’investissement | 17 858 000 | 16 124 000 | 15 758 000 | 19 706 000 |
-| + | 19 361 954 | 1 174 109 | 10 930 004 | 16 542 069 |
-| › Titre 6. Dépenses d’intervention | 109 618 651 | 132 070 148 | 46 334 949 | 64 369 223 |
-| + | 150 103 555 | 108 044 301 | 89 425 754 | 80 707 098 |
-| Total des crédits prévus | 448 464 754 | 435 306 143 | 466 011 052 | 461 089 941 |
-| Total des crédits consommés | 563 062 694 | 386 806 188 | 509 323 805 | 479 321 163 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 9 317 843 | 9 516 000 | 9 317 843 | 9 516 000 |
-| + | 8 368 304 | 9 519 373 | 8 368 304 | 9 519 373 |
-| Autres dépenses : | 439 146 911 | 425 790 143 | 456 693 209 | 451 573 941 |
-| + | 554 694 390 | 377 286 815 | 500 955 501 | 469 801 790 |
-| Titre 3. Dépenses de fonctionnement | 18 856 760 | 20 080 937 | 18 816 760 | 19 983 660 |
-| + | 21 432 731 | 20 582 418 | 19 834 536 | 20 779 656 |
-| Titre 5. Dépenses d’investissement | 18 358 000 | 16 524 000 | 16 258 000 | 20 106 000 |
-| + | 19 470 862 | 1 724 768 | 11 106 770 | 16 595 100 |
-| Titre 6. Dépenses d’intervention | 401 932 151 | 389 185 206 | 421 618 449 | 411 484 281 |
-| + | 513 790 797 | 354 979 629 | 470 014 195 | 432 427 034 |
+<!-- tableau id=p009-t226 pages=9 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 112 / Impulsion et coordination de la politique d’aménagement du territoire (libellé modifié) | Prévision LFI y.c. FDC et ADP | 317 781 343 | 283 831 058 | 400 751 343 | 373 831 058 |
+| + | Consommation | 390 189 130 | 273 695 553 | 404 547 146 | 377 767 245 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 9 317 843 | 9 516 000 | 9 317 843 | 9 516 000 |
+| + | Consommation | 8 368 304 | 9 519 373 | 8 368 304 | 9 519 373 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 308 463 500 | 274 315 058 | 391 433 500 | 364 315 058 |
+| + | Consommation | 381 820 826 | 264 176 180 | 396 178 842 | 368 247 872 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 15 650 000 | 16 800 000 | 15 650 000 | 16 800 000 |
+| + | Consommation | 18 024 676 | 16 690 193 | 15 413 635 | 16 474 905 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 500 000 | 400 000 | 500 000 | 400 000 |
+| + | Consommation | 108 908 | 550 659 | 176 766 | 53 031 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 292 313 500 | 257 115 058 | 375 283 500 | 347 115 058 |
+| + | Consommation | 363 687 242 | 246 935 328 | 380 588 441 | 351 719 936 |
+| 162 / Interventions territoriales de l’État | Prévision LFI y.c. FDC et ADP | 130 683 411 | 151 475 085 | 65 259 709 | 87 258 883 |
+| + | Consommation | 172 873 564 | 113 110 635 | 104 776 659 | 101 553 918 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 3 206 760 | 3 280 937 | 3 166 760 | 3 183 660 |
+| + | Consommation | 3 408 055 | 3 892 225 | 4 420 901 | 4 304 751 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 17 858 000 | 16 124 000 | 15 758 000 | 19 706 000 |
+| + | Consommation | 19 361 954 | 1 174 109 | 10 930 004 | 16 542 069 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 109 618 651 | 132 070 148 | 46 334 949 | 64 369 223 |
+| + | Consommation | 150 103 555 | 108 044 301 | 89 425 754 | 80 707 098 |
+| Total des crédits prévus |  | 448 464 754 | 435 306 143 | 466 011 052 | 461 089 941 |
+| Total des crédits consommés |  | 563 062 694 | 386 806 188 | 509 323 805 | 479 321 163 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 9 317 843 | 9 516 000 | 9 317 843 | 9 516 000 |
+| + | Consommation | 8 368 304 | 9 519 373 | 8 368 304 | 9 519 373 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 439 146 911 | 425 790 143 | 456 693 209 | 451 573 941 |
+| + | Consommation | 554 694 390 | 377 286 815 | 500 955 501 | 469 801 790 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 18 856 760 | 20 080 937 | 18 816 760 | 19 983 660 |
+| + | Consommation | 21 432 731 | 20 582 418 | 19 834 536 | 20 779 656 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 18 358 000 | 16 524 000 | 16 258 000 | 20 106 000 |
+| + | Consommation | 19 470 862 | 1 724 768 | 11 106 770 | 16 595 100 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 401 932 151 | 389 185 206 | 421 618 449 | 411 484 281 |
+| + | Consommation | 513 790 797 | 354 979 629 | 470 014 195 | 432 427 034 |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -268,44 +268,44 @@ La DIACT a facilité la promotion des projets cofinançables par les fonds europ
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p015-t254 pages=15 -->
+<!-- tableau id=p015-t254 pages=15 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Attractivité économique et compétitivité des territoires |  | 8 250 000 |  | 107 020 000 | 115 270 000 | 115 270 000 |
-| + |  |  | 9 300 749 |  | 89 603 209 | 98 903 958 |  |
-| 02 | Développement solidaire et équilibré des territoires (libellé |  |  |  | 144 295 058 | 144 295 058 | 144 295 058 |
-| + |  |  | 888 935 | 497 628 | 157 261 669 | 158 648 232 |  |
-|  | modifié) |  |  |  |  |  |  |
-| 04 | Instruments de pilotage et d’étude | 9 516 000 | 8 200 000 | 400 000 | 5 800 000 | 23 916 000 | 24 266 000 |
-| + |  | 9 519 373 | 6 500 509 | 53 031 | 70 450 | 16 143 363 |  |
-| Total des AE prévues en LFI |  | 9 516 000 | 16 450 000 | 400 000 | 257 115 058 | 283 481 058 | 283 831 058 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+186 881 |  |  | \+186 881 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+876 420 | \+9 244 614 |  |  | \+10 121 034 |  |
-| Total des AE ouvertes |  | 10 392 420 | 283 396 553 |  |  | 293 788 973 |  |
-| Total des AE consommées |  | 9 519 373 | 16 690 193 | 550 659 | 246 935 328 | 273 695 553 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2008 |  | 8 250 000 |  | 107 020 000 | 115 270 000 | 115 270 000 |
+| + |  | Consommation 2008 |  | 9 300 749 |  | 89 603 209 | 98 903 958 |  |
+| 02 | Développement solidaire et équilibré des territoires (libellé | Prévision LFI 2008 |  |  |  | 144 295 058 | 144 295 058 | 144 295 058 |
+| + |  | Consommation 2008 |  | 888 935 | 497 628 | 157 261 669 | 158 648 232 |  |
+| + | modifié) |  |  |  |  |  |  |  |
+| 04 | Instruments de pilotage et d’étude | Prévision LFI 2008 | 9 516 000 | 8 200 000 | 400 000 | 5 800 000 | 23 916 000 | 24 266 000 |
+| + |  | Consommation 2008 | 9 519 373 | 6 500 509 | 53 031 | 70 450 | 16 143 363 |  |
+| Total des AE prévues en LFI |  |  | 9 516 000 | 16 450 000 | 400 000 | 257 115 058 | 283 481 058 | 283 831 058 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+186 881 |  |  | \+186 881 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+876 420 | \+9 244 614 |  |  | \+10 121 034 |  |
+| Total des AE ouvertes |  |  | 10 392 420 | 283 396 553 |  |  | 293 788 973 |  |
+| Total des AE consommées |  |  | 9 519 373 | 16 690 193 | 550 659 | 246 935 328 | 273 695 553 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p015-t484 pages=15 -->
+<!-- tableau id=p015-t484 pages=15 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Attractivité économique et compétitivité des territoires |  | 8 250 000 |  | 129 020 000 | 137 270 000 | 137 270 000 |
-| + |  |  | 8 563 763 |  | 137 846 692 | 146 410 455 |  |
-| 02 | Développement solidaire et équilibré des territoires (libellé |  |  |  | 212 295 058 | 212 295 058 | 212 295 058 |
-| + |  |  | 579 699 | 0 | 213 873 244 | 214 452 943 |  |
-|  | modifié) |  |  |  |  |  |  |
-| 04 | Instruments de pilotage et d’étude | 9 516 000 | 8 200 000 | 400 000 | 5 800 000 | 23 916 000 | 24 266 000 |
-| + |  | 9 519 373 | 7 331 443 | 53 031 | 0 | 16 903 847 |  |
-| Total des CP prévus en LFI |  | 9 516 000 | 16 450 000 | 400 000 | 347 115 058 | 373 481 058 | 373 831 058 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+186 881 |  |  | \+186 881 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+876 420 | \+5 717 600 |  |  | \+6 594 020 |  |
-| Total des CP ouverts |  | 10 392 420 | 369 869 539 |  |  | 380 261 959 |  |
-| Total des CP consommés |  | 9 519 373 | 16 474 905 | 53 031 | 351 719 936 | 377 767 245 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2008 |  | 8 250 000 |  | 129 020 000 | 137 270 000 | 137 270 000 |
+| + |  | Consommation 2008 |  | 8 563 763 |  | 137 846 692 | 146 410 455 |  |
+| 02 | Développement solidaire et équilibré des territoires (libellé | Prévision LFI 2008 |  |  |  | 212 295 058 | 212 295 058 | 212 295 058 |
+| + |  | Consommation 2008 |  | 579 699 | 0 | 213 873 244 | 214 452 943 |  |
+| + | modifié) |  |  |  |  |  |  |  |
+| 04 | Instruments de pilotage et d’étude | Prévision LFI 2008 | 9 516 000 | 8 200 000 | 400 000 | 5 800 000 | 23 916 000 | 24 266 000 |
+| + |  | Consommation 2008 | 9 519 373 | 7 331 443 | 53 031 | 0 | 16 903 847 |  |
+| Total des CP prévus en LFI |  |  | 9 516 000 | 16 450 000 | 400 000 | 347 115 058 | 373 481 058 | 373 831 058 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+186 881 |  |  | \+186 881 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+876 420 | \+5 717 600 |  |  | \+6 594 020 |  |
+| Total des CP ouverts |  |  | 10 392 420 | 369 869 539 |  |  | 380 261 959 |  |
+| Total des CP consommés |  |  | 9 519 373 | 16 474 905 | 53 031 | 351 719 936 | 377 767 245 |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -315,46 +315,42 @@ La DIACT a facilité la promotion des projets cofinançables par les fonds europ
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p016-t255 pages=16 -->
+<!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | Attractivité économique et compétitivité des territoires |  | 8 200 000 |  | 101 412 000 | 109 612 000 | 109 612 000 |
-| + |  |  | 8 844 367 |  | 103 760 521 |  | 112 604 888 |
-| 02 | Développement solidaire et équilibré des territoires (libellé |  |  |  | 152 951 500 | 152 951 500 | 153 101 500 |
-| + |  |  | 545 498 |  | 202 975 204 |  | 203 520 702 |
-|  | modifié) |  |  |  |  |  |  |
-| 03 | Grands projets interministériels d’aménagement du territoire |  |  |  | 37 950 000 | 37 950 000 | 38 150 000 |
-| + |  |  | 48 093 |  | 56 939 017 |  | 56 987 110 |
-| 04 | Instruments de pilotage et d’étude | 9 317 843 | 7 100 000 | 500 000 |  | 16 917 843 | 16 917 843 |
-| + |  | 8 368 304 | 8 586 718 | 108 908 | 12 500 |  | 17 076 430 |
-| Total des AE prévues en LFI |  | 9 317 843 | 15 300 000 | 500 000 | 292 313 500 | 317 431 343 | 317 781 343 |
-| Total des AE consommées |  | 8 368 304 | 18 024 676 | 108 908 | 363 687 242 |  | 390 189 130 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2007 |  | 8 200 000 |  | 101 412 000 | 109 612 000 | 109 612 000 |
+| + |  | Consommation 2007 |  | 8 844 367 |  | 103 760 521 |  | 112 604 888 |
+| 02 | Développement solidaire et équilibré des territoires (libellé | Prévision LFI 2007 |  |  |  | 152 951 500 | 152 951 500 | 153 101 500 |
+| + |  | Consommation 2007 |  | 545 498 |  | 202 975 204 |  | 203 520 702 |
+| + | modifié) |  |  |  |  |  |  |  |
+| 03 | Grands projets interministériels d’aménagement du territoire | Prévision LFI 2007 |  |  |  | 37 950 000 | 37 950 000 | 38 150 000 |
+| + |  | Consommation 2007 |  | 48 093 |  | 56 939 017 |  | 56 987 110 |
+| 04 | Instruments de pilotage et d’étude | Prévision LFI 2007 | 9 317 843 | 7 100 000 | 500 000 |  | 16 917 843 | 16 917 843 |
+| + |  | Consommation 2007 | 8 368 304 | 8 586 718 | 108 908 | 12 500 |  | 17 076 430 |
+| Total des AE prévues en LFI |  |  | 9 317 843 | 15 300 000 | 500 000 | 292 313 500 | 317 431 343 | 317 781 343 |
+| Total des AE consommées |  |  | 8 368 304 | 18 024 676 | 108 908 | 363 687 242 |  | 390 189 130 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p016-t470 pages=16 -->
+<!-- tableau id=p016-t470 pages=16 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | Attractivité économique et compétitivité des territoires |  | 8 200 000 |  | 86 812 000 | 95 012 000 | 95 012 000 |
-| + |  |  | 8 689 437 |  | 93 618 244 |  | 102 307 681 |
-| 02 | Développement solidaire et équilibré des territoires (libellé |  |  |  | 263 601 500 | 263 601 500 | 263 751 500 |
-| + |  |  | 765 062 |  | 213 626 216 |  | 214 391 278 |
-|  | modifié) |  |  |  |  |  |  |
-| 03 | Grands projets interministériels d’aménagement du territoire |  |  |  | 24 870 000 | 24 870 000 | 25 070 000 |
-| + |  |  | 105 980 |  | 73 343 981 |  | 73 449 961 |
-| 04 | Instruments de pilotage et d’étude | 9 317 843 | 7 100 000 | 500 000 |  | 16 917 843 | 16 917 843 |
-| + |  | 8 368 304 | 5 853 156 | 176 766 |  |  | 14 398 226 |
-| Total des CP prévus en LFI |  | 9 317 843 | 15 300 000 | 500 000 | 375 283 500 | 400 401 343 | 400 751 343 |
-| Total des CP consommés |  | 8 368 304 | 15 413 635 | 176 766 | 380 588 441 |  | 404 547 146 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2007 |  | 8 200 000 |  | 86 812 000 | 95 012 000 | 95 012 000 |
+| + |  | Consommation 2007 |  | 8 689 437 |  | 93 618 244 |  | 102 307 681 |
+| 02 | Développement solidaire et équilibré des territoires (libellé | Prévision LFI 2007 |  |  |  | 263 601 500 | 263 601 500 | 263 751 500 |
+| + |  | Consommation 2007 |  | 765 062 |  | 213 626 216 |  | 214 391 278 |
+| + | modifié) |  |  |  |  |  |  |  |
+| 03 | Grands projets interministériels d’aménagement du territoire | Prévision LFI 2007 |  |  |  | 24 870 000 | 24 870 000 | 25 070 000 |
+| + |  | Consommation 2007 |  | 105 980 |  | 73 343 981 |  | 73 449 961 |
+| 04 | Instruments de pilotage et d’étude | Prévision LFI 2007 | 9 317 843 | 7 100 000 | 500 000 |  | 16 917 843 | 16 917 843 |
+| + |  | Consommation 2007 | 8 368 304 | 5 853 156 | 176 766 |  |  | 14 398 226 |
+| Total des CP prévus en LFI |  |  | 9 317 843 | 15 300 000 | 500 000 | 375 283 500 | 400 401 343 | 400 751 343 |
+| Total des CP consommés |  |  | 8 368 304 | 15 413 635 | 176 766 | 380 588 441 |  | 404 547 146 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -977,22 +973,22 @@ La DIACT confirme sa mission de veille et d’analyse auprès des différents ac
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p035-t221 pages=35 -->
+<!-- tableau id=p035-t221 pages=35 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Attractivité économique et |  | 115 270 000 | 115 270 000 |  | 137 270 000 | 137 270 000 |
-| + | compétitivité des territoires |  | 98 903 958 | 98 903 958 |  | 146 410 455 | 146 410 455 |
-| 02 | Développement solidaire et |  | 144 295 058 | 144 295 058 |  | 212 295 058 | 212 295 058 |
-| + | équilibré des territoires (libellé modifié) |  | 158 648 232 | 158 648 232 |  | 214 452 943 | 214 452 943 |
-| 04 | Instruments de pilotage et | 9 516 000 | 14 400 000 | 24 266 000 | 9 516 000 | 14 400 000 | 24 266 000 |
-| + | d’étude | 9 519 373 | 6 623 990 | 16 143 363 | 9 519 373 | 7 384 474 | 16 903 847 |
-| Total des crédits prévus en LFI |  | 9 516 000 | 273 965 058 | 283 831 058 | 9 516 000 | 363 965 058 | 373 831 058 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+876 420 | \+9 431 495 | \+10 307 915 | \+876 420 | \+5 904 481 | \+6 780 901 |
-| Total des crédits ouverts |  | 10 392 420 | 283 396 553 | 293 788 973 | 10 392 420 | 369 869 539 | 380 261 959 |
-| Total des crédits consommés |  | 9 519 373 | 264 176 180 | 273 695 553 | 9 519 373 | 368 247 872 | 377 767 245 |
-| Crédits consommés - crédits ouverts |  | -873 047 | -19 220 373 | -20 093 420 | -873 047 | -1 621 667 | -2 494 714 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Attractivité économique et | Prévision LFI |  | 115 270 000 | 115 270 000 |  | 137 270 000 | 137 270 000 |
+| + | compétitivité des territoires | Consommation |  | 98 903 958 | 98 903 958 |  | 146 410 455 | 146 410 455 |
+| 02 | Développement solidaire et | Prévision LFI |  | 144 295 058 | 144 295 058 |  | 212 295 058 | 212 295 058 |
+| + | équilibré des territoires (libellé modifié) | Consommation |  | 158 648 232 | 158 648 232 |  | 214 452 943 | 214 452 943 |
+| 04 | Instruments de pilotage et | Prévision LFI | 9 516 000 | 14 400 000 | 24 266 000 | 9 516 000 | 14 400 000 | 24 266 000 |
+| + | d’étude | Consommation | 9 519 373 | 6 623 990 | 16 143 363 | 9 519 373 | 7 384 474 | 16 903 847 |
+| Total des crédits prévus en LFI |  |  | 9 516 000 | 273 965 058 | 283 831 058 | 9 516 000 | 363 965 058 | 373 831 058 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+876 420 | \+9 431 495 | \+10 307 915 | \+876 420 | \+5 904 481 | \+6 780 901 |
+| Total des crédits ouverts |  |  | 10 392 420 | 283 396 553 | 293 788 973 | 10 392 420 | 369 869 539 | 380 261 959 |
+| Total des crédits consommés |  |  | 9 519 373 | 264 176 180 | 273 695 553 | 9 519 373 | 368 247 872 | 377 767 245 |
+| Crédits consommés - crédits ouverts |  |  | -873 047 | -19 220 373 | -20 093 420 | -873 047 | -1 621 667 | -2 494 714 |
 <!-- /tableau -->
 
 <!-- tableau id=p035-t488 pages=35 -->
@@ -1745,31 +1741,31 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p060-t254 pages=60 -->
+<!-- tableau id=p060-t254 pages=60 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Le Rhin et la bande rhénane - | 104 690 | 30 000 | 18 869 | 153 559 | 1 136 059 |
-|  | Alsace | 54 390 |  | 19 248 | 73 638 |  |
-| 02 | Eau - Agriculture en Bretagne | 772 375 | 30 000 | 29 791 109 | 30 593 484 | 30 593 484 |
-| + |  | 787 967 | 32 157 | 11 707 267 | 12 527 391 |  |
-| 03 | Plan Loire Grandeur Nature - | 2 000 000 | 6 430 000 | 4 320 303 | 12 750 303 | 22 384 303 |
-|  | Centre | 2 989 533 | 1 141 952 | 2 479 957 | 6 611 442 |  |
-| 04 | Programme exceptionnel d’investissements en faveur de la |  |  | 11 798 787 | 11 798 787 | 84 098 787 |
-| + |  |  |  | 81 821 977 | 81 821 977 |  |
-|  | Corse |  |  |  |  |  |
-| 05 | Filière bois - Auvergne et Limousin |  |  | 5 052 750 | 5 052 750 | 5 052 750 |
-| + |  |  |  | 4 696 037 | 4 696 037 |  |
-| 06 | Plan gouvernemental sur le Marais |  |  | 4 814 813 | 4 814 813 | 4 814 813 |
-|  | Poitevin - Poitou Charentes |  |  | 4 388 902 | 4 388 902 |  |
-| 07 | Plan Durance multi-usages - | 403 872 |  | 2 991 017 | 3 394 889 | 3 394 889 |
-|  | Provence-Alpes-Côte d’Azur | 60 335 |  | 2 930 913 | 2 991 248 |  |
-| Total des AE prévues en LFI |  | 3 280 937 | 6 490 000 | 58 787 648 | 68 558 585 | 151 475 085 |
-| Ouvertures par voie de FDC et ADP |  | \+78 393 162 |  |  | \+78 393 162 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+10 742 053 |  |  | \+10 742 053 |  |
-| Total des AE ouvertes |  | 157 693 800 |  |  | 157 693 800 |  |
-| Total des AE consommées |  | 3 892 225 | 1 174 109 | 108 044 301 | 113 110 635 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Le Rhin et la bande rhénane - | Prévision LFI 2008 | 104 690 | 30 000 | 18 869 | 153 559 | 1 136 059 |
+| + | Alsace | Consommation 2008 | 54 390 |  | 19 248 | 73 638 |  |
+| 02 | Eau - Agriculture en Bretagne | Prévision LFI 2008 | 772 375 | 30 000 | 29 791 109 | 30 593 484 | 30 593 484 |
+| + |  | Consommation 2008 | 787 967 | 32 157 | 11 707 267 | 12 527 391 |  |
+| 03 | Plan Loire Grandeur Nature - | Prévision LFI 2008 | 2 000 000 | 6 430 000 | 4 320 303 | 12 750 303 | 22 384 303 |
+| + | Centre | Consommation 2008 | 2 989 533 | 1 141 952 | 2 479 957 | 6 611 442 |  |
+| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2008 |  |  | 11 798 787 | 11 798 787 | 84 098 787 |
+| + |  | Consommation 2008 |  |  | 81 821 977 | 81 821 977 |  |
+| + | Corse |  |  |  |  |  |  |
+| 05 | Filière bois - Auvergne et Limousin | Prévision LFI 2008 |  |  | 5 052 750 | 5 052 750 | 5 052 750 |
+| + |  | Consommation 2008 |  |  | 4 696 037 | 4 696 037 |  |
+| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2008 |  |  | 4 814 813 | 4 814 813 | 4 814 813 |
+| + | Poitevin - Poitou Charentes | Consommation 2008 |  |  | 4 388 902 | 4 388 902 |  |
+| 07 | Plan Durance multi-usages - | Prévision LFI 2008 | 403 872 |  | 2 991 017 | 3 394 889 | 3 394 889 |
+| + | Provence-Alpes-Côte d’Azur | Consommation 2008 | 60 335 |  | 2 930 913 | 2 991 248 |  |
+| Total des AE prévues en LFI |  |  | 3 280 937 | 6 490 000 | 58 787 648 | 68 558 585 | 151 475 085 |
+| Ouvertures par voie de FDC et ADP |  |  | \+78 393 162 |  |  | \+78 393 162 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+10 742 053 |  |  | \+10 742 053 |  |
+| Total des AE ouvertes |  |  | 157 693 800 |  |  | 157 693 800 |  |
+| Total des AE consommées |  |  | 3 892 225 | 1 174 109 | 108 044 301 | 113 110 635 |  |
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -1777,31 +1773,31 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p061-t254 pages=61 -->
+<!-- tableau id=p061-t254 pages=61 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Le Rhin et la bande rhénane - | 222 368 | 12 000 | 17 009 | 251 377 | 251 377 |
-|  | Alsace | 95 278 |  | 145 816 | 241 094 |  |
-| 02 | Eau - Agriculture en Bretagne | 715 415 | 30 000 | 16 134 259 | 16 879 674 | 16 879 674 |
-| + |  | 754 689 | 35 685 | 12 241 887 | 13 032 261 |  |
-| 03 | Plan Loire Grandeur Nature - | 2 000 000 | 4 830 000 | 4 430 769 | 11 260 769 | 26 094 769 |
-|  | Centre | 3 392 888 | 16 506 384 | 5 069 649 | 24 968 921 |  |
-| 04 | Programme exceptionnel d’investissements en faveur de la |  |  | 5 095 396 | 5 095 396 | 35 095 396 |
-| + |  |  |  | 54 885 304 | 54 885 304 |  |
-|  | Corse |  |  |  |  |  |
-| 05 | Filière bois - Auvergne et Limousin |  |  | 4 743 920 | 4 743 920 | 4 743 920 |
-| + |  |  |  | 4 480 955 | 4 480 955 |  |
-| 06 | Plan gouvernemental sur le Marais |  |  | 2 860 365 | 2 860 365 | 2 860 365 |
-|  | Poitevin - Poitou Charentes |  |  | 2 725 071 | 2 725 071 |  |
-| 07 | Plan Durance multi-usages - | 245 877 |  | 1 087 505 | 1 333 382 | 1 333 382 |
-|  | Provence-Alpes-Côte d’Azur | 61 896 |  | 1 158 416 | 1 220 312 |  |
-| Total des CP prévus en LFI |  | 3 183 660 | 4 872 000 | 34 369 223 | 42 424 883 | 87 258 883 |
-| Ouvertures par voie de FDC et ADP |  | \+54 095 258 |  |  | \+54 095 258 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+18 390 725 |  |  | \+18 390 725 |  |
-| Total des CP ouverts |  | 114 910 866 |  |  | 114 910 866 |  |
-| Total des CP consommés |  | 4 304 751 | 16 542 069 | 80 707 098 | 101 553 918 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Le Rhin et la bande rhénane - | Prévision LFI 2008 | 222 368 | 12 000 | 17 009 | 251 377 | 251 377 |
+| + | Alsace | Consommation 2008 | 95 278 |  | 145 816 | 241 094 |  |
+| 02 | Eau - Agriculture en Bretagne | Prévision LFI 2008 | 715 415 | 30 000 | 16 134 259 | 16 879 674 | 16 879 674 |
+| + |  | Consommation 2008 | 754 689 | 35 685 | 12 241 887 | 13 032 261 |  |
+| 03 | Plan Loire Grandeur Nature - | Prévision LFI 2008 | 2 000 000 | 4 830 000 | 4 430 769 | 11 260 769 | 26 094 769 |
+| + | Centre | Consommation 2008 | 3 392 888 | 16 506 384 | 5 069 649 | 24 968 921 |  |
+| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2008 |  |  | 5 095 396 | 5 095 396 | 35 095 396 |
+| + |  | Consommation 2008 |  |  | 54 885 304 | 54 885 304 |  |
+| + | Corse |  |  |  |  |  |  |
+| 05 | Filière bois - Auvergne et Limousin | Prévision LFI 2008 |  |  | 4 743 920 | 4 743 920 | 4 743 920 |
+| + |  | Consommation 2008 |  |  | 4 480 955 | 4 480 955 |  |
+| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2008 |  |  | 2 860 365 | 2 860 365 | 2 860 365 |
+| + | Poitevin - Poitou Charentes | Consommation 2008 |  |  | 2 725 071 | 2 725 071 |  |
+| 07 | Plan Durance multi-usages - | Prévision LFI 2008 | 245 877 |  | 1 087 505 | 1 333 382 | 1 333 382 |
+| + | Provence-Alpes-Côte d’Azur | Consommation 2008 | 61 896 |  | 1 158 416 | 1 220 312 |  |
+| Total des CP prévus en LFI |  |  | 3 183 660 | 4 872 000 | 34 369 223 | 42 424 883 | 87 258 883 |
+| Ouvertures par voie de FDC et ADP |  |  | \+54 095 258 |  |  | \+54 095 258 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+18 390 725 |  |  | \+18 390 725 |  |
+| Total des CP ouverts |  |  | 114 910 866 |  |  | 114 910 866 |  |
+| Total des CP consommés |  |  | 4 304 751 | 16 542 069 | 80 707 098 | 101 553 918 |  |
 <!-- /tableau -->
 
 <!-- p. 62 -->
@@ -1811,58 +1807,54 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p062-t255 pages=62 -->
+<!-- tableau id=p062-t255 pages=62 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Le Rhin et la bande rhénane - | 225 000 | 200 000 | 196 476 | 621 476 | 2 621 476 |
-|  | Alsace | 203 420 | 99 572 | 60 194 |  | 363 186 |
-| 02 | Eau - Agriculture en Bretagne | 731 760 | 78 000 | 7 661 964 | 8 471 724 | 8 471 724 |
-| + |  | 795 806 | 58 573 | 42 790 713 |  | 43 645 092 |
-| 03 | Plan Loire Grandeur Nature - | 1 800 000 | 5 980 000 | 7 175 202 | 14 955 202 | 26 555 202 |
-|  | Centre | 2 389 229 | 19 065 534 | 5 385 624 |  | 26 840 387 |
-| 04 | Programme exceptionnel d’investissements en faveur de la |  |  | 11 027 473 | 11 027 473 | 79 937 473 |
-| + |  | 1 100 | -12 190 | 89 413 205 |  | 89 402 115 |
-|  | Corse |  |  |  |  |  |
-| 05 | Filière bois - Auvergne et Limousin |  |  | 5 116 290 | 5 116 290 | 5 116 290 |
-| + |  |  |  | 5 236 510 |  | 5 236 510 |
-| 06 | Plan gouvernemental sur le Marais |  |  | 4 772 937 | 4 772 937 | 4 772 937 |
-|  | Poitevin - Poitou Charentes |  | 150 465 | 4 932 178 |  | 5 082 643 |
-| 07 | Plan Durance multi-usages - | 450 000 |  | 2 758 309 | 3 208 309 | 3 208 309 |
-|  | Provence-Alpes-Côte d’Azur | 18 500 |  | 2 285 131 |  | 2 303 631 |
-| Total des AE prévues en LFI |  | 3 206 760 | 6 258 000 | 38 708 651 | 48 173 411 | 130 683 411 |
-| Total des AE consommées |  | 3 408 055 | 19 361 954 | 150 103 555 |  | 172 873 564 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Le Rhin et la bande rhénane - | Prévision LFI 2007 | 225 000 | 200 000 | 196 476 | 621 476 | 2 621 476 |
+| + | Alsace | Consommation 2007 | 203 420 | 99 572 | 60 194 |  | 363 186 |
+| 02 | Eau - Agriculture en Bretagne | Prévision LFI 2007 | 731 760 | 78 000 | 7 661 964 | 8 471 724 | 8 471 724 |
+| + |  | Consommation 2007 | 795 806 | 58 573 | 42 790 713 |  | 43 645 092 |
+| 03 | Plan Loire Grandeur Nature - | Prévision LFI 2007 | 1 800 000 | 5 980 000 | 7 175 202 | 14 955 202 | 26 555 202 |
+| + | Centre | Consommation 2007 | 2 389 229 | 19 065 534 | 5 385 624 |  | 26 840 387 |
+| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2007 |  |  | 11 027 473 | 11 027 473 | 79 937 473 |
+| + |  | Consommation 2007 | 1 100 | -12 190 | 89 413 205 |  | 89 402 115 |
+| + | Corse |  |  |  |  |  |  |
+| 05 | Filière bois - Auvergne et Limousin | Prévision LFI 2007 |  |  | 5 116 290 | 5 116 290 | 5 116 290 |
+| + |  | Consommation 2007 |  |  | 5 236 510 |  | 5 236 510 |
+| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2007 |  |  | 4 772 937 | 4 772 937 | 4 772 937 |
+| + | Poitevin - Poitou Charentes | Consommation 2007 |  | 150 465 | 4 932 178 |  | 5 082 643 |
+| 07 | Plan Durance multi-usages - | Prévision LFI 2007 | 450 000 |  | 2 758 309 | 3 208 309 | 3 208 309 |
+| + | Provence-Alpes-Côte d’Azur | Consommation 2007 | 18 500 |  | 2 285 131 |  | 2 303 631 |
+| Total des AE prévues en LFI |  |  | 3 206 760 | 6 258 000 | 38 708 651 | 48 173 411 | 130 683 411 |
+| Total des AE consommées |  |  | 3 408 055 | 19 361 954 | 150 103 555 |  | 172 873 564 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p062-t539 pages=62 -->
+<!-- tableau id=p062-t539 pages=62 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Le Rhin et la bande rhénane - | 225 000 | 200 000 | 74 874 | 499 874 | 1 629 874 |
-|  | Alsace | 124 502 | 12 718 | 568 627 |  | 705 847 |
-| 02 | Eau - Agriculture en Bretagne | 731 760 | 78 000 | 4 914 266 | 5 724 026 | 5 724 026 |
-| + |  | 775 270 | 65 592 | 21 823 196 |  | 22 664 058 |
-| 03 | Plan Loire Grandeur Nature - | 1 800 000 | 5 280 000 | 5 033 723 | 12 113 723 | 22 313 723 |
-|  | Centre | 3 426 479 | 10 701 229 | 5 800 251 |  | 19 927 959 |
-| 04 | Programme exceptionnel d’investissements en faveur de la |  |  | 7 844 313 | 7 844 313 | 26 044 313 |
-| + |  |  |  | 52 360 092 |  | 52 360 092 |
-|  | Corse |  |  |  |  |  |
-| 05 | Filière bois - Auvergne et Limousin |  |  | 4 860 131 | 4 860 131 | 4 860 131 |
-| + |  |  |  | 4 995 761 |  | 4 995 761 |
-| 06 | Plan gouvernemental sur le Marais |  |  | 2 777 581 | 2 777 581 | 2 777 581 |
-|  | Poitevin - Poitou Charentes |  | 150 465 | 3 038 950 |  | 3 189 415 |
-| 07 | Plan Durance multi-usages - | 410 000 |  | 1 500 061 | 1 910 061 | 1 910 061 |
-|  | Provence-Alpes-Côte d’Azur | 94 650 |  | 838 877 |  | 933 527 |
-| Total des CP prévus en LFI |  | 3 166 760 | 5 558 000 | 27 004 949 | 35 729 709 | 65 259 709 |
-| Total des CP consommés |  | 4 420 901 | 10 930 004 | 89 425 754 |  | 104 776 659 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Le Rhin et la bande rhénane - | Prévision LFI 2007 | 225 000 | 200 000 | 74 874 | 499 874 | 1 629 874 |
+| + | Alsace | Consommation 2007 | 124 502 | 12 718 | 568 627 |  | 705 847 |
+| 02 | Eau - Agriculture en Bretagne | Prévision LFI 2007 | 731 760 | 78 000 | 4 914 266 | 5 724 026 | 5 724 026 |
+| + |  | Consommation 2007 | 775 270 | 65 592 | 21 823 196 |  | 22 664 058 |
+| 03 | Plan Loire Grandeur Nature - | Prévision LFI 2007 | 1 800 000 | 5 280 000 | 5 033 723 | 12 113 723 | 22 313 723 |
+| + | Centre | Consommation 2007 | 3 426 479 | 10 701 229 | 5 800 251 |  | 19 927 959 |
+| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2007 |  |  | 7 844 313 | 7 844 313 | 26 044 313 |
+| + |  | Consommation 2007 |  |  | 52 360 092 |  | 52 360 092 |
+| + | Corse |  |  |  |  |  |  |
+| 05 | Filière bois - Auvergne et Limousin | Prévision LFI 2007 |  |  | 4 860 131 | 4 860 131 | 4 860 131 |
+| + |  | Consommation 2007 |  |  | 4 995 761 |  | 4 995 761 |
+| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2007 |  |  | 2 777 581 | 2 777 581 | 2 777 581 |
+| + | Poitevin - Poitou Charentes | Consommation 2007 |  | 150 465 | 3 038 950 |  | 3 189 415 |
+| 07 | Plan Durance multi-usages - | Prévision LFI 2007 | 410 000 |  | 1 500 061 | 1 910 061 | 1 910 061 |
+| + | Provence-Alpes-Côte d’Azur | Consommation 2007 | 94 650 |  | 838 877 |  | 933 527 |
+| Total des CP prévus en LFI |  |  | 3 166 760 | 5 558 000 | 27 004 949 | 35 729 709 | 65 259 709 |
+| Total des CP consommés |  |  | 4 420 901 | 10 930 004 | 89 425 754 |  | 104 776 659 |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -2256,32 +2248,32 @@ L’objectif de l’indicateur de performance pour 2008 a été légèrement dé
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p075-t221 pages=75 -->
+<!-- tableau id=p075-t221 pages=75 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Le Rhin et la bande rhénane - |  | 153 559 | 1 136 059 |  | 251 377 | 251 377 |
-|  | Alsace |  | 73 638 | 73 638 |  | 241 094 | 241 094 |
-| 02 | Eau - Agriculture en Bretagne |  | 30 593 484 | 30 593 484 |  | 16 879 674 | 16 879 674 |
-| + |  |  | 12 527 391 | 12 527 391 |  | 13 032 261 | 13 032 261 |
-| 03 | Plan Loire Grandeur Nature - |  | 12 750 303 | 22 384 303 |  | 11 260 769 | 26 094 769 |
-|  | Centre |  | 6 611 442 | 6 611 442 |  | 24 968 921 | 24 968 921 |
-| 04 | Programme exceptionnel d’investissements en faveur de |  | 11 798 787 | 84 098 787 |  | 5 095 396 | 35 095 396 |
-| + |  |  | 81 821 977 | 81 821 977 |  | 54 885 304 | 54 885 304 |
-|  | la Corse |  |  |  |  |  |  |
-| 05 | Filière bois - Auvergne et |  | 5 052 750 | 5 052 750 |  | 4 743 920 | 4 743 920 |
-|  | Limousin |  | 4 696 037 | 4 696 037 |  | 4 480 955 | 4 480 955 |
-| 06 | Plan gouvernemental sur le |  | 4 814 813 | 4 814 813 |  | 2 860 365 | 2 860 365 |
-|  | Marais Poitevin - Poitou |  | 4 388 902 | 4 388 902 |  | 2 725 071 | 2 725 071 |
-|  | Charentes |  |  |  |  |  |  |
-| 07 | Plan Durance multi-usages - |  | 3 394 889 | 3 394 889 |  | 1 333 382 | 1 333 382 |
-|  | Provence-Alpes-Côte d’Azur |  | 2 991 248 | 2 991 248 |  | 1 220 312 | 1 220 312 |
-| Total des crédits prévus en LFI |  |  | 68 558 585 | 151 475 085 |  | 42 424 883 | 87 258 883 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+89 135 215 | \+89 135 215 | 0 | \+72 485 983 | \+72 485 983 |
-| Total des crédits ouverts |  | 0 | 157 693 800 | 157 693 800 | 0 | 114 910 866 | 114 910 866 |
-| Total des crédits consommés |  |  | 113 110 635 | 113 110 635 |  | 101 553 918 | 101 553 918 |
-| Crédits consommés - crédits ouverts |  | 0 | -44 583 165 | -44 583 165 | 0 | -13 356 948 | -13 356 948 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Le Rhin et la bande rhénane - | Prévision LFI |  | 153 559 | 1 136 059 |  | 251 377 | 251 377 |
+| + | Alsace | Consommation |  | 73 638 | 73 638 |  | 241 094 | 241 094 |
+| 02 | Eau - Agriculture en Bretagne | Prévision LFI |  | 30 593 484 | 30 593 484 |  | 16 879 674 | 16 879 674 |
+| + |  | Consommation |  | 12 527 391 | 12 527 391 |  | 13 032 261 | 13 032 261 |
+| 03 | Plan Loire Grandeur Nature - | Prévision LFI |  | 12 750 303 | 22 384 303 |  | 11 260 769 | 26 094 769 |
+| + | Centre | Consommation |  | 6 611 442 | 6 611 442 |  | 24 968 921 | 24 968 921 |
+| 04 | Programme exceptionnel d’investissements en faveur de | Prévision LFI |  | 11 798 787 | 84 098 787 |  | 5 095 396 | 35 095 396 |
+| + |  | Consommation |  | 81 821 977 | 81 821 977 |  | 54 885 304 | 54 885 304 |
+| + | la Corse |  |  |  |  |  |  |  |
+| 05 | Filière bois - Auvergne et | Prévision LFI |  | 5 052 750 | 5 052 750 |  | 4 743 920 | 4 743 920 |
+| + | Limousin | Consommation |  | 4 696 037 | 4 696 037 |  | 4 480 955 | 4 480 955 |
+| 06 | Plan gouvernemental sur le | Prévision LFI |  | 4 814 813 | 4 814 813 |  | 2 860 365 | 2 860 365 |
+| + | Marais Poitevin - Poitou | Consommation |  | 4 388 902 | 4 388 902 |  | 2 725 071 | 2 725 071 |
+| + | Charentes |  |  |  |  |  |  |  |
+| 07 | Plan Durance multi-usages - | Prévision LFI |  | 3 394 889 | 3 394 889 |  | 1 333 382 | 1 333 382 |
+| + | Provence-Alpes-Côte d’Azur | Consommation |  | 2 991 248 | 2 991 248 |  | 1 220 312 | 1 220 312 |
+| Total des crédits prévus en LFI |  |  |  | 68 558 585 | 151 475 085 |  | 42 424 883 | 87 258 883 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+89 135 215 | \+89 135 215 | 0 | \+72 485 983 | \+72 485 983 |
+| Total des crédits ouverts |  |  | 0 | 157 693 800 | 157 693 800 | 0 | 114 910 866 | 114 910 866 |
+| Total des crédits consommés |  |  |  | 113 110 635 | 113 110 635 |  | 101 553 918 | 101 553 918 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -44 583 165 | -44 583 165 | 0 | -13 356 948 | -13 356 948 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES HORS PERSONNEL

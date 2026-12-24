@@ -226,33 +226,30 @@ Par convention, les prévisions pluriannuelles 2026 et 2027 reposent sur une hyp
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p013-t239 pages=13 -->
-| Section / Programme | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 2025 |  |  |  |  |
-| 2026 |  |  |  |  |
-| 2027 |  |  |  |  |
-| › Section : Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 64 036 580 716 | 65 143 656 244 | 65 143 656 244 | -1 107 075 528 |
-| + | 64 825 320 165 | 66 392 999 026 | 66 392 999 026 | -1 567 678 861 |
-| + | 65 483 472 051 | 67 510 465 514 | 67 510 465 514 | -2 026 993 463 |
-| › 741 - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité |  | 65 143 656 244 | 65 143 656 244 |  |
-| + |  | 66 392 999 026 | 66 392 999 026 |  |
-| + |  | 67 510 465 514 | 67 510 465 514 |  |
-| › Section : Ouvriers des établissements industriels de l'État | 2 127 428 293 | 2 090 010 904 | 2 090 010 904 | \+37 417 389 |
-| + | 2 105 217 052 | 2 105 217 052 | 2 105 217 052 |  |
-| + | 2 119 256 996 | 2 119 256 995 | 2 119 256 995 | \+1 |
-| › 742 - Ouvriers des établissements industriels de l'État |  | 2 090 010 904 | 2 090 010 904 |  |
-| + |  | 2 105 217 052 | 2 105 217 052 |  |
-| + |  | 2 119 256 995 | 2 119 256 995 |  |
-| › Section : Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 249 961 691 | 1 249 961 691 | 1 249 961 691 |  |
-| + | 1 158 592 489 | 1 158 592 488 | 1 158 592 488 | \+1 |
-| + | 1 070 794 536 | 1 070 794 536 | 1 070 794 536 |  |
-| › 743 - Pensions militaires d'invalidité et des victimes de guerre et autres pensions |  | 1 249 961 691 | 1 249 961 691 |  |
-| + |  | 1 158 592 488 | 1 158 592 488 |  |
-| + |  | 1 070 794 536 | 1 070 794 536 |  |
-| Total | 67 413 970 700 | 68 483 628 839 | 68 483 628 839 | -1 069 658 139 |
-| + | 68 089 129 706 | 69 656 808 566 | 69 656 808 566 | -1 567 678 860 |
-| + | 68 673 523 583 | 70 700 517 045 | 70 700 517 045 | -2 026 993 462 |
+<!-- tableau id=p013-t239 pages=13 lignes=2025|2026|2027 -->
+| Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 2025 | 64 036 580 716 | 65 143 656 244 | 65 143 656 244 | -1 107 075 528 |
+| + | 2026 | 64 825 320 165 | 66 392 999 026 | 66 392 999 026 | -1 567 678 861 |
+| + | 2027 | 65 483 472 051 | 67 510 465 514 | 67 510 465 514 | -2 026 993 463 |
+| › 741 - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 2025 |  | 65 143 656 244 | 65 143 656 244 |  |
+| + | 2026 |  | 66 392 999 026 | 66 392 999 026 |  |
+| + | 2027 |  | 67 510 465 514 | 67 510 465 514 |  |
+| › Section : Ouvriers des établissements industriels de l'État | 2025 | 2 127 428 293 | 2 090 010 904 | 2 090 010 904 | \+37 417 389 |
+| + | 2026 | 2 105 217 052 | 2 105 217 052 | 2 105 217 052 |  |
+| + | 2027 | 2 119 256 996 | 2 119 256 995 | 2 119 256 995 | \+1 |
+| › 742 - Ouvriers des établissements industriels de l'État | 2025 |  | 2 090 010 904 | 2 090 010 904 |  |
+| + | 2026 |  | 2 105 217 052 | 2 105 217 052 |  |
+| + | 2027 |  | 2 119 256 995 | 2 119 256 995 |  |
+| › Section : Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 2025 | 1 249 961 691 | 1 249 961 691 | 1 249 961 691 |  |
+| + | 2026 | 1 158 592 489 | 1 158 592 488 | 1 158 592 488 | \+1 |
+| + | 2027 | 1 070 794 536 | 1 070 794 536 | 1 070 794 536 |  |
+| › 743 - Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 2025 |  | 1 249 961 691 | 1 249 961 691 |  |
+| + | 2026 |  | 1 158 592 488 | 1 158 592 488 |  |
+| + | 2027 |  | 1 070 794 536 | 1 070 794 536 |  |
+| Total | 2025 | 67 413 970 700 | 68 483 628 839 | 68 483 628 839 | -1 069 658 139 |
+| + | 2026 | 68 089 129 706 | 69 656 808 566 | 69 656 808 566 | -1 567 678 860 |
+| + | 2027 | 68 673 523 583 | 70 700 517 045 | 70 700 517 045 | -2 026 993 462 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -503,45 +500,45 @@ Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 20
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2024 ET 2025
 
-<!-- tableau id=p024-t239 pages=24 -->
-| Programme / Action / Sous-action LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 64 234 342 692 |  |  | 64 234 342 692 |  |  |
-| + | 65 143 656 244 | \+1,42 % |  | 65 143 656 244 | \+1,42 % |  |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 52 978 030 507 |  |  | 52 978 030 507 |  |  |
-| + | 53 834 682 163 | \+1,62 % |  | 53 834 682 163 | \+1,62 % |  |
-| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | 11 115 056 437 |  |  | 11 115 056 437 |  |  |
-| + | 11 166 294 372 | \+0,46 % |  | 11 166 294 372 | \+0,46 % |  |
-| 03 – Allocations temporaires d'invalidité | 141 255 748 |  |  | 141 255 748 |  |  |
-| + | 142 679 709 | \+1,01 % |  | 142 679 709 | \+1,01 % |  |
-| 742 – Ouvriers des établissements industriels de l'État | 2 052 182 942 |  |  | 2 052 182 942 |  |  |
-| + | 2 090 010 904 | \+1,84 % |  | 2 090 010 904 | \+1,84 % |  |
-| 01 – Prestations vieillesse et invalidité | 1 986 870 272 |  |  | 1 986 870 272 |  |  |
-| + | 2 022 106 253 | \+1,77 % |  | 2 022 106 253 | \+1,77 % |  |
-| 03 – Autres dépenses spécifiques | 1 066 135 |  |  | 1 066 135 |  |  |
-| + | 133 492 | -87,48 % |  | 133 492 | -87,48 % |  |
-| 04 – Gestion du régime | 6 213 000 |  |  | 6 213 000 |  |  |
-| + | 6 726 036 | \+8,26 % |  | 6 726 036 | \+8,26 % |  |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 58 033 535 |  |  | 58 033 535 |  |  |
-| + | 61 045 123 | \+5,19 % |  | 61 045 123 | \+5,19 % |  |
-| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 297 179 775 |  |  | 1 297 179 775 |  |  |
-| + | 1 249 961 691 | -3,64 % |  | 1 249 961 691 | -3,64 % |  |
-| 01 – Reconnaissance de la Nation | 537 202 130 |  |  | 537 202 130 |  |  |
-| + | 505 813 499 | -5,84 % |  | 505 813 499 | -5,84 % |  |
-| 02 – Réparation | 690 347 441 |  |  | 690 347 441 |  |  |
-| + | 662 080 762 | -4,09 % |  | 662 080 762 | -4,09 % |  |
-| 03 – Pensions d'Alsace-Moselle | 16 000 000 |  |  | 16 000 000 |  |  |
-| + | 17 000 000 | \+6,25 % |  | 17 000 000 | \+6,25 % |  |
-| 04 – Allocations de reconnaissance des anciens supplétifs | 41 702 301 |  |  | 41 702 301 |  |  |
-| + | 52 789 530 | \+26,59 % |  | 52 789 530 | \+26,59 % |  |
-| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | 27 206 |  |  | 27 206 |  |  |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes | 11 855 903 |  |  | 11 855 903 |  |  |
-| + | 12 188 694 | \+2,81 % |  | 12 188 694 | \+2,81 % |  |
-| d'accident |  |  |  |  |  |  |
-| 07 – Pensions de l'ORTF | 72 000 |  |  | 72 000 |  |  |
-| + | 62 000 | -13,89 % |  | 62 000 | -13,89 % |  |
-| Totaux | 67 583 705 409 |  |  | 67 583 705 409 |  |  |
-| + | 68 483 628 839 | \+1,33 % |  | 68 483 628 839 | \+1,33 % |  |
+<!-- tableau id=p024-t239 pages=24 lignes="LFI 2024|PLF 2025" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | LFI 2024 | 64 234 342 692 |  |  | 64 234 342 692 |  |  |
+| + | PLF 2025 | 65 143 656 244 | \+1,42 % |  | 65 143 656 244 | \+1,42 % |  |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | LFI 2024 | 52 978 030 507 |  |  | 52 978 030 507 |  |  |
+| + | PLF 2025 | 53 834 682 163 | \+1,62 % |  | 53 834 682 163 | \+1,62 % |  |
+| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | LFI 2024 | 11 115 056 437 |  |  | 11 115 056 437 |  |  |
+| + | PLF 2025 | 11 166 294 372 | \+0,46 % |  | 11 166 294 372 | \+0,46 % |  |
+| 03 – Allocations temporaires d'invalidité | LFI 2024 | 141 255 748 |  |  | 141 255 748 |  |  |
+| + | PLF 2025 | 142 679 709 | \+1,01 % |  | 142 679 709 | \+1,01 % |  |
+| 742 – Ouvriers des établissements industriels de l'État | LFI 2024 | 2 052 182 942 |  |  | 2 052 182 942 |  |  |
+| + | PLF 2025 | 2 090 010 904 | \+1,84 % |  | 2 090 010 904 | \+1,84 % |  |
+| 01 – Prestations vieillesse et invalidité | LFI 2024 | 1 986 870 272 |  |  | 1 986 870 272 |  |  |
+| + | PLF 2025 | 2 022 106 253 | \+1,77 % |  | 2 022 106 253 | \+1,77 % |  |
+| 03 – Autres dépenses spécifiques | LFI 2024 | 1 066 135 |  |  | 1 066 135 |  |  |
+| + | PLF 2025 | 133 492 | -87,48 % |  | 133 492 | -87,48 % |  |
+| 04 – Gestion du régime | LFI 2024 | 6 213 000 |  |  | 6 213 000 |  |  |
+| + | PLF 2025 | 6 726 036 | \+8,26 % |  | 6 726 036 | \+8,26 % |  |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | LFI 2024 | 58 033 535 |  |  | 58 033 535 |  |  |
+| + | PLF 2025 | 61 045 123 | \+5,19 % |  | 61 045 123 | \+5,19 % |  |
+| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | LFI 2024 | 1 297 179 775 |  |  | 1 297 179 775 |  |  |
+| + | PLF 2025 | 1 249 961 691 | -3,64 % |  | 1 249 961 691 | -3,64 % |  |
+| 01 – Reconnaissance de la Nation | LFI 2024 | 537 202 130 |  |  | 537 202 130 |  |  |
+| + | PLF 2025 | 505 813 499 | -5,84 % |  | 505 813 499 | -5,84 % |  |
+| 02 – Réparation | LFI 2024 | 690 347 441 |  |  | 690 347 441 |  |  |
+| + | PLF 2025 | 662 080 762 | -4,09 % |  | 662 080 762 | -4,09 % |  |
+| 03 – Pensions d'Alsace-Moselle | LFI 2024 | 16 000 000 |  |  | 16 000 000 |  |  |
+| + | PLF 2025 | 17 000 000 | \+6,25 % |  | 17 000 000 | \+6,25 % |  |
+| 04 – Allocations de reconnaissance des anciens supplétifs | LFI 2024 | 41 702 301 |  |  | 41 702 301 |  |  |
+| + | PLF 2025 | 52 789 530 | \+26,59 % |  | 52 789 530 | \+26,59 % |  |
+| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | PLF 2025 | 27 206 |  |  | 27 206 |  |  |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes | LFI 2024 | 11 855 903 |  |  | 11 855 903 |  |  |
+| + | PLF 2025 | 12 188 694 | \+2,81 % |  | 12 188 694 | \+2,81 % |  |
+| + d'accident |  |  |  |  |  |  |  |
+| 07 – Pensions de l'ORTF | LFI 2024 | 72 000 |  |  | 72 000 |  |  |
+| + | PLF 2025 | 62 000 | -13,89 % |  | 62 000 | -13,89 % |  |
+| Totaux | LFI 2024 | 67 583 705 409 |  |  | 67 583 705 409 |  |  |
+| + | PLF 2025 | 68 483 628 839 | \+1,33 % |  | 68 483 628 839 | \+1,33 % |  |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -549,57 +546,57 @@ Il s’agit de signaler qu’en application de l’article 15 de la LFSS pour 20
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p025-t169 pages=25 -->
-| Programme / Titre LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 64 234 342 692 |  |  | 64 234 342 692 |  |  |
-| + | 65 143 656 244 | \+1,42 % |  | 65 143 656 244 | \+1,42 % |  |
-| + | 66 392 999 026 | \+1,92 % |  | 66 392 999 026 | \+1,92 % |  |
-| + | 67 510 465 514 | \+1,68 % |  | 67 510 465 514 | \+1,68 % |  |
-| › Titre 2 – Dépenses de personnel | 64 231 092 692 |  |  | 64 231 092 692 |  |  |
-| + | 65 140 406 244 | \+1,42 % |  | 65 140 406 244 | \+1,42 % |  |
-| + | 66 389 549 026 | \+1,92 % |  | 66 389 549 026 | \+1,92 % |  |
-| + | 67 506 815 514 | \+1,68 % |  | 67 506 815 514 | \+1,68 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 350 000 |  |  | 350 000 |  |  |
-| + | 350 000 |  |  | 350 000 |  |  |
-| + | 350 000 |  |  | 350 000 |  |  |
-| + | 350 000 |  |  | 350 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 2 900 000 |  |  | 2 900 000 |  |  |
-| + | 2 900 000 |  |  | 2 900 000 |  |  |
-| + | 3 100 000 | \+6,90 % |  | 3 100 000 | \+6,90 % |  |
-| + | 3 300 000 | \+6,45 % |  | 3 300 000 | \+6,45 % |  |
-| 742 – Ouvriers des établissements industriels de l'État | 2 052 182 942 |  |  | 2 052 182 942 |  |  |
-| + | 2 090 010 904 | \+1,84 % |  | 2 090 010 904 | \+1,84 % |  |
-| + | 2 105 217 052 | \+0,73 % |  | 2 105 217 052 | \+0,73 % |  |
-| + | 2 119 256 995 | \+0,67 % |  | 2 119 256 995 | \+0,67 % |  |
-| › Titre 2 – Dépenses de personnel | 2 045 324 902 |  |  | 2 045 324 902 |  |  |
-| + | 2 082 609 533 | \+1,82 % |  | 2 082 609 533 | \+1,82 % |  |
-| + | 2 097 277 628 | \+0,70 % |  | 2 097 277 628 | \+0,70 % |  |
-| + | 2 111 070 111 | \+0,66 % |  | 2 111 070 111 | \+0,66 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 6 858 040 |  |  | 6 858 040 |  |  |
-| + | 7 401 371 | \+7,92 % |  | 7 401 371 | \+7,92 % |  |
-| + | 7 939 424 | \+7,27 % |  | 7 939 424 | \+7,27 % |  |
-| + | 8 186 884 | \+3,12 % |  | 8 186 884 | \+3,12 % |  |
-| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 297 179 775 |  |  | 1 297 179 775 |  |  |
-| + | 1 249 961 691 | -3,64 % |  | 1 249 961 691 | -3,64 % |  |
-| + | 1 158 592 488 | -7,31 % |  | 1 158 592 488 | -7,31 % |  |
-| + | 1 070 794 536 | -7,58 % |  | 1 070 794 536 | -7,58 % |  |
-| › Titre 2 – Dépenses de personnel | 16 000 000 |  |  | 16 000 000 |  |  |
-| + | 17 000 000 | \+6,25 % |  | 17 000 000 | \+6,25 % |  |
-| + | 17 500 000 | \+2,94 % |  | 17 500 000 | \+2,94 % |  |
-| + | 18 000 000 | \+2,86 % |  | 18 000 000 | \+2,86 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 474 378 |  |  | 474 378 |  |  |
-| + | 493 560 | \+4,04 % |  | 493 560 | \+4,04 % |  |
-| + | 493 769 | \+0,04 % |  | 493 769 | \+0,04 % |  |
-| + | 494 425 | \+0,13 % |  | 494 425 | \+0,13 % |  |
-| › Titre 6 – Dépenses d’intervention | 1 280 705 397 |  |  | 1 280 705 397 |  |  |
-| + | 1 232 468 131 | -3,77 % |  | 1 232 468 131 | -3,77 % |  |
-| + | 1 140 598 719 | -7,45 % |  | 1 140 598 719 | -7,45 % |  |
-| + | 1 052 300 111 | -7,74 % |  | 1 052 300 111 | -7,74 % |  |
-| Totaux | 67 583 705 409 |  |  | 67 583 705 409 |  |  |
-| + | 68 483 628 839 | \+1,33 % |  | 68 483 628 839 | \+1,33 % |  |
-| + | 69 656 808 566 | \+1,71 % |  | 69 656 808 566 | \+1,71 % |  |
-| + | 70 700 517 045 | \+1,50 % |  | 70 700 517 045 | \+1,50 % |  |
+<!-- tableau id=p025-t169 pages=25 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | LFI 2024 | 64 234 342 692 |  |  | 64 234 342 692 |  |  |
+| + | PLF 2025 | 65 143 656 244 | \+1,42 % |  | 65 143 656 244 | \+1,42 % |  |
+| + | Prévision indicative 2026 | 66 392 999 026 | \+1,92 % |  | 66 392 999 026 | \+1,92 % |  |
+| + | Prévision indicative 2027 | 67 510 465 514 | \+1,68 % |  | 67 510 465 514 | \+1,68 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2024 | 64 231 092 692 |  |  | 64 231 092 692 |  |  |
+| + | PLF 2025 | 65 140 406 244 | \+1,42 % |  | 65 140 406 244 | \+1,42 % |  |
+| + | Prévision indicative 2026 | 66 389 549 026 | \+1,92 % |  | 66 389 549 026 | \+1,92 % |  |
+| + | Prévision indicative 2027 | 67 506 815 514 | \+1,68 % |  | 67 506 815 514 | \+1,68 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 350 000 |  |  | 350 000 |  |  |
+| + | PLF 2025 | 350 000 |  |  | 350 000 |  |  |
+| + | Prévision indicative 2026 | 350 000 |  |  | 350 000 |  |  |
+| + | Prévision indicative 2027 | 350 000 |  |  | 350 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 2 900 000 |  |  | 2 900 000 |  |  |
+| + | PLF 2025 | 2 900 000 |  |  | 2 900 000 |  |  |
+| + | Prévision indicative 2026 | 3 100 000 | \+6,90 % |  | 3 100 000 | \+6,90 % |  |
+| + | Prévision indicative 2027 | 3 300 000 | \+6,45 % |  | 3 300 000 | \+6,45 % |  |
+| 742 – Ouvriers des établissements industriels de l'État | LFI 2024 | 2 052 182 942 |  |  | 2 052 182 942 |  |  |
+| + | PLF 2025 | 2 090 010 904 | \+1,84 % |  | 2 090 010 904 | \+1,84 % |  |
+| + | Prévision indicative 2026 | 2 105 217 052 | \+0,73 % |  | 2 105 217 052 | \+0,73 % |  |
+| + | Prévision indicative 2027 | 2 119 256 995 | \+0,67 % |  | 2 119 256 995 | \+0,67 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2024 | 2 045 324 902 |  |  | 2 045 324 902 |  |  |
+| + | PLF 2025 | 2 082 609 533 | \+1,82 % |  | 2 082 609 533 | \+1,82 % |  |
+| + | Prévision indicative 2026 | 2 097 277 628 | \+0,70 % |  | 2 097 277 628 | \+0,70 % |  |
+| + | Prévision indicative 2027 | 2 111 070 111 | \+0,66 % |  | 2 111 070 111 | \+0,66 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 6 858 040 |  |  | 6 858 040 |  |  |
+| + | PLF 2025 | 7 401 371 | \+7,92 % |  | 7 401 371 | \+7,92 % |  |
+| + | Prévision indicative 2026 | 7 939 424 | \+7,27 % |  | 7 939 424 | \+7,27 % |  |
+| + | Prévision indicative 2027 | 8 186 884 | \+3,12 % |  | 8 186 884 | \+3,12 % |  |
+| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | LFI 2024 | 1 297 179 775 |  |  | 1 297 179 775 |  |  |
+| + | PLF 2025 | 1 249 961 691 | -3,64 % |  | 1 249 961 691 | -3,64 % |  |
+| + | Prévision indicative 2026 | 1 158 592 488 | -7,31 % |  | 1 158 592 488 | -7,31 % |  |
+| + | Prévision indicative 2027 | 1 070 794 536 | -7,58 % |  | 1 070 794 536 | -7,58 % |  |
+| › Titre 2 – Dépenses de personnel | LFI 2024 | 16 000 000 |  |  | 16 000 000 |  |  |
+| + | PLF 2025 | 17 000 000 | \+6,25 % |  | 17 000 000 | \+6,25 % |  |
+| + | Prévision indicative 2026 | 17 500 000 | \+2,94 % |  | 17 500 000 | \+2,94 % |  |
+| + | Prévision indicative 2027 | 18 000 000 | \+2,86 % |  | 18 000 000 | \+2,86 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2024 | 474 378 |  |  | 474 378 |  |  |
+| + | PLF 2025 | 493 560 | \+4,04 % |  | 493 560 | \+4,04 % |  |
+| + | Prévision indicative 2026 | 493 769 | \+0,04 % |  | 493 769 | \+0,04 % |  |
+| + | Prévision indicative 2027 | 494 425 | \+0,13 % |  | 494 425 | \+0,13 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2024 | 1 280 705 397 |  |  | 1 280 705 397 |  |  |
+| + | PLF 2025 | 1 232 468 131 | -3,77 % |  | 1 232 468 131 | -3,77 % |  |
+| + | Prévision indicative 2026 | 1 140 598 719 | -7,45 % |  | 1 140 598 719 | -7,45 % |  |
+| + | Prévision indicative 2027 | 1 052 300 111 | -7,74 % |  | 1 052 300 111 | -7,74 % |  |
+| Totaux | LFI 2024 | 67 583 705 409 |  |  | 67 583 705 409 |  |  |
+| + | PLF 2025 | 68 483 628 839 | \+1,33 % |  | 68 483 628 839 | \+1,33 % |  |
+| + | Prévision indicative 2026 | 69 656 808 566 | \+1,71 % |  | 69 656 808 566 | \+1,71 % |  |
+| + | Prévision indicative 2027 | 70 700 517 045 | \+1,50 % |  | 70 700 517 045 | \+1,50 % |  |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -867,36 +864,36 @@ L’observation des comportements de départ par le Service des retraites de l�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t266 pages=35 -->
+<!-- tableau id=p035-t266 pages=35 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 52 974 930 507 | 200 000 | 2 900 000 | 52 978 030 507 | 0 |
-| + | 53 831 582 163 | 200 000 | 2 900 000 | 53 834 682 163 | 0 |
-| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | 11 114 956 437 | 100 000 | 0 | 11 115 056 437 | 0 |
-| + | 11 166 194 372 | 100 000 | 0 | 11 166 294 372 | 0 |
-| 03 – Allocations temporaires d'invalidité | 141 205 748 | 50 000 | 0 | 141 255 748 | 0 |
-| + | 142 629 709 | 50 000 | 0 | 142 679 709 | 0 |
-| Totaux | 64 231 092 692 | 350 000 | 2 900 000 | 64 234 342 692 | 0 |
-| + | 65 140 406 244 | 350 000 | 2 900 000 | 65 143 656 244 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | LFI 2024 | 52 974 930 507 | 200 000 | 2 900 000 | 52 978 030 507 | 0 |
+| + | PLF 2025 | 53 831 582 163 | 200 000 | 2 900 000 | 53 834 682 163 | 0 |
+| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | LFI 2024 | 11 114 956 437 | 100 000 | 0 | 11 115 056 437 | 0 |
+| + | PLF 2025 | 11 166 194 372 | 100 000 | 0 | 11 166 294 372 | 0 |
+| 03 – Allocations temporaires d'invalidité | LFI 2024 | 141 205 748 | 50 000 | 0 | 141 255 748 | 0 |
+| + | PLF 2025 | 142 629 709 | 50 000 | 0 | 142 679 709 | 0 |
+| Totaux | LFI 2024 | 64 231 092 692 | 350 000 | 2 900 000 | 64 234 342 692 | 0 |
+| + | PLF 2025 | 65 140 406 244 | 350 000 | 2 900 000 | 65 143 656 244 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p035-t441 pages=35 -->
+<!-- tableau id=p035-t441 pages=35 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 52 974 930 507 | 200 000 | 2 900 000 | 52 978 030 507 | 0 |
-| + | 53 831 582 163 | 200 000 | 2 900 000 | 53 834 682 163 | 0 |
-| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | 11 114 956 437 | 100 000 | 0 | 11 115 056 437 | 0 |
-| + | 11 166 194 372 | 100 000 | 0 | 11 166 294 372 | 0 |
-| 03 – Allocations temporaires d'invalidité | 141 205 748 | 50 000 | 0 | 141 255 748 | 0 |
-| + | 142 629 709 | 50 000 | 0 | 142 679 709 | 0 |
-| Totaux | 64 231 092 692 | 350 000 | 2 900 000 | 64 234 342 692 | 0 |
-| + | 65 140 406 244 | 350 000 | 2 900 000 | 65 143 656 244 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | LFI 2024 | 52 974 930 507 | 200 000 | 2 900 000 | 52 978 030 507 | 0 |
+| + | PLF 2025 | 53 831 582 163 | 200 000 | 2 900 000 | 53 834 682 163 | 0 |
+| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | LFI 2024 | 11 114 956 437 | 100 000 | 0 | 11 115 056 437 | 0 |
+| + | PLF 2025 | 11 166 194 372 | 100 000 | 0 | 11 166 294 372 | 0 |
+| 03 – Allocations temporaires d'invalidité | LFI 2024 | 141 205 748 | 50 000 | 0 | 141 255 748 | 0 |
+| + | PLF 2025 | 142 629 709 | 50 000 | 0 | 142 679 709 | 0 |
+| Totaux | LFI 2024 | 64 231 092 692 | 350 000 | 2 900 000 | 64 234 342 692 | 0 |
+| + | PLF 2025 | 65 140 406 244 | 350 000 | 2 900 000 | 65 143 656 244 | 0 |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -904,54 +901,54 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p036-t152 pages=36 -->
+<!-- tableau id=p036-t152 pages=36 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 64 231 092 692 |  | 64 231 092 692 |  |
-| + | 65 140 406 244 |  | 65 140 406 244 |  |
-| + | 66 389 549 026 |  | 66 389 549 026 |  |
-| + | 67 506 815 514 |  | 67 506 815 514 |  |
-| 3 - Dépenses de fonctionnement | 350 000 |  | 350 000 |  |
-| + | 350 000 |  | 350 000 |  |
-| + | 350 000 |  | 350 000 |  |
-| + | 350 000 |  | 350 000 |  |
-| 6 - Dépenses d’intervention | 2 900 000 |  | 2 900 000 |  |
-| + | 2 900 000 |  | 2 900 000 |  |
-| + | 3 100 000 |  | 3 100 000 |  |
-| + | 3 300 000 |  | 3 300 000 |  |
-| Totaux | 64 234 342 692 |  | 64 234 342 692 |  |
-| + | 65 143 656 244 |  | 65 143 656 244 |  |
-| + | 66 392 999 026 |  | 66 392 999 026 |  |
-| + | 67 510 465 514 |  | 67 510 465 514 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2024 | 64 231 092 692 |  | 64 231 092 692 |  |
+| + | PLF 2025 | 65 140 406 244 |  | 65 140 406 244 |  |
+| + | Prévision indicative 2026 | 66 389 549 026 |  | 66 389 549 026 |  |
+| + | Prévision indicative 2027 | 67 506 815 514 |  | 67 506 815 514 |  |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 350 000 |  | 350 000 |  |
+| + | PLF 2025 | 350 000 |  | 350 000 |  |
+| + | Prévision indicative 2026 | 350 000 |  | 350 000 |  |
+| + | Prévision indicative 2027 | 350 000 |  | 350 000 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 2 900 000 |  | 2 900 000 |  |
+| + | PLF 2025 | 2 900 000 |  | 2 900 000 |  |
+| + | Prévision indicative 2026 | 3 100 000 |  | 3 100 000 |  |
+| + | Prévision indicative 2027 | 3 300 000 |  | 3 300 000 |  |
+| Totaux | LFI 2024 | 64 234 342 692 |  | 64 234 342 692 |  |
+| + | PLF 2025 | 65 143 656 244 |  | 65 143 656 244 |  |
+| + | Prévision indicative 2026 | 66 392 999 026 |  | 66 392 999 026 |  |
+| + | Prévision indicative 2027 | 67 510 465 514 |  | 67 510 465 514 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p036-t503 pages=36 -->
+<!-- tableau id=p036-t503 pages=36 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 64 231 092 692 |  | 64 231 092 692 |  |
-| + | 65 140 406 244 |  | 65 140 406 244 |  |
-| 22 – Cotisations et contributions sociales | 747 682 516 |  | 747 682 516 |  |
-| + | 827 628 120 |  | 827 628 120 |  |
-| 23 – Prestations sociales et allocations diverses | 63 483 410 176 |  | 63 483 410 176 |  |
-| + | 64 312 778 124 |  | 64 312 778 124 |  |
-| 3 – Dépenses de fonctionnement | 350 000 |  | 350 000 |  |
-| + | 350 000 |  | 350 000 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 350 000 |  | 350 000 |  |
-| + | 350 000 |  | 350 000 |  |
-| 6 – Dépenses d’intervention | 2 900 000 |  | 2 900 000 |  |
-| + | 2 900 000 |  | 2 900 000 |  |
-| 61 – Transferts aux ménages | 100 000 |  | 100 000 |  |
-| + | 100 000 |  | 100 000 |  |
-| 64 – Transferts aux autres collectivités | 2 800 000 |  | 2 800 000 |  |
-| + | 2 800 000 |  | 2 800 000 |  |
-| Totaux | 64 234 342 692 |  | 64 234 342 692 |  |
-| + | 65 143 656 244 |  | 65 143 656 244 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2024 | 64 231 092 692 |  | 64 231 092 692 |  |
+| + | PLF 2025 | 65 140 406 244 |  | 65 140 406 244 |  |
+| 22 – Cotisations et contributions sociales | LFI 2024 | 747 682 516 |  | 747 682 516 |  |
+| + | PLF 2025 | 827 628 120 |  | 827 628 120 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2024 | 63 483 410 176 |  | 63 483 410 176 |  |
+| + | PLF 2025 | 64 312 778 124 |  | 64 312 778 124 |  |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 350 000 |  | 350 000 |  |
+| + | PLF 2025 | 350 000 |  | 350 000 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 350 000 |  | 350 000 |  |
+| + | PLF 2025 | 350 000 |  | 350 000 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 2 900 000 |  | 2 900 000 |  |
+| + | PLF 2025 | 2 900 000 |  | 2 900 000 |  |
+| 61 – Transferts aux ménages | LFI 2024 | 100 000 |  | 100 000 |  |
+| + | PLF 2025 | 100 000 |  | 100 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2024 | 2 800 000 |  | 2 800 000 |  |
+| + | PLF 2025 | 2 800 000 |  | 2 800 000 |  |
+| Totaux | LFI 2024 | 64 234 342 692 |  | 64 234 342 692 |  |
+| + | PLF 2025 | 65 143 656 244 |  | 65 143 656 244 |  |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -1348,40 +1345,40 @@ S’agissant du reste des dépenses, on constate une sous-exécution de -0,9 M�
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p050-t266 pages=50 -->
+<!-- tableau id=p050-t266 pages=50 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Prestations vieillesse et invalidité | 1 986 870 272 | 0 | 1 986 870 272 | 0 |
-| + | 2 022 106 253 | 0 | 2 022 106 253 | 0 |
-| 03 – Autres dépenses spécifiques | 1 066 135 | 0 | 1 066 135 | 0 |
-| + | 133 492 | 0 | 133 492 | 0 |
-| 04 – Gestion du régime | 0 | 6 213 000 | 6 213 000 | 0 |
-| + | 0 | 6 726 036 | 6 726 036 | 0 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 57 388 495 | 645 040 | 58 033 535 | 0 |
-| + | 60 369 788 | 675 335 | 61 045 123 | 0 |
-| Totaux | 2 045 324 902 | 6 858 040 | 2 052 182 942 | 0 |
-| + | 2 082 609 533 | 7 401 371 | 2 090 010 904 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Prestations vieillesse et invalidité | LFI 2024 | 1 986 870 272 | 0 | 1 986 870 272 | 0 |
+| + | PLF 2025 | 2 022 106 253 | 0 | 2 022 106 253 | 0 |
+| 03 – Autres dépenses spécifiques | LFI 2024 | 1 066 135 | 0 | 1 066 135 | 0 |
+| + | PLF 2025 | 133 492 | 0 | 133 492 | 0 |
+| 04 – Gestion du régime | LFI 2024 | 0 | 6 213 000 | 6 213 000 | 0 |
+| + | PLF 2025 | 0 | 6 726 036 | 6 726 036 | 0 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | LFI 2024 | 57 388 495 | 645 040 | 58 033 535 | 0 |
+| + | PLF 2025 | 60 369 788 | 675 335 | 61 045 123 | 0 |
+| Totaux | LFI 2024 | 2 045 324 902 | 6 858 040 | 2 052 182 942 | 0 |
+| + | PLF 2025 | 2 082 609 533 | 7 401 371 | 2 090 010 904 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p050-t463 pages=50 -->
+<!-- tableau id=p050-t463 pages=50 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 01 – Prestations vieillesse et invalidité | 1 986 870 272 | 0 | 1 986 870 272 | 0 |
-| + | 2 022 106 253 | 0 | 2 022 106 253 | 0 |
-| 03 – Autres dépenses spécifiques | 1 066 135 | 0 | 1 066 135 | 0 |
-| + | 133 492 | 0 | 133 492 | 0 |
-| 04 – Gestion du régime | 0 | 6 213 000 | 6 213 000 | 0 |
-| + | 0 | 6 726 036 | 6 726 036 | 0 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 57 388 495 | 645 040 | 58 033 535 | 0 |
-| + | 60 369 788 | 675 335 | 61 045 123 | 0 |
-| Totaux | 2 045 324 902 | 6 858 040 | 2 052 182 942 | 0 |
-| + | 2 082 609 533 | 7 401 371 | 2 090 010 904 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Prestations vieillesse et invalidité | LFI 2024 | 1 986 870 272 | 0 | 1 986 870 272 | 0 |
+| + | PLF 2025 | 2 022 106 253 | 0 | 2 022 106 253 | 0 |
+| 03 – Autres dépenses spécifiques | LFI 2024 | 1 066 135 | 0 | 1 066 135 | 0 |
+| + | PLF 2025 | 133 492 | 0 | 133 492 | 0 |
+| 04 – Gestion du régime | LFI 2024 | 0 | 6 213 000 | 6 213 000 | 0 |
+| + | PLF 2025 | 0 | 6 726 036 | 6 726 036 | 0 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | LFI 2024 | 57 388 495 | 645 040 | 58 033 535 | 0 |
+| + | PLF 2025 | 60 369 788 | 675 335 | 61 045 123 | 0 |
+| Totaux | LFI 2024 | 2 045 324 902 | 6 858 040 | 2 052 182 942 | 0 |
+| + | PLF 2025 | 2 082 609 533 | 7 401 371 | 2 090 010 904 | 0 |
 <!-- /tableau -->
 
 <!-- p. 51 -->
@@ -1389,42 +1386,42 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p051-t152 pages=51 -->
+<!-- tableau id=p051-t152 pages=51 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 2 045 324 902 |  | 2 045 324 902 |  |
-| + | 2 082 609 533 |  | 2 082 609 533 |  |
-| + | 2 097 277 628 |  | 2 097 277 628 |  |
-| + | 2 111 070 111 |  | 2 111 070 111 |  |
-| 3 - Dépenses de fonctionnement | 6 858 040 |  | 6 858 040 |  |
-| + | 7 401 371 |  | 7 401 371 |  |
-| + | 7 939 424 |  | 7 939 424 |  |
-| + | 8 186 884 |  | 8 186 884 |  |
-| Totaux | 2 052 182 942 |  | 2 052 182 942 |  |
-| + | 2 090 010 904 |  | 2 090 010 904 |  |
-| + | 2 105 217 052 |  | 2 105 217 052 |  |
-| + | 2 119 256 995 |  | 2 119 256 995 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2024 | 2 045 324 902 |  | 2 045 324 902 |  |
+| + | PLF 2025 | 2 082 609 533 |  | 2 082 609 533 |  |
+| + | Prévision indicative 2026 | 2 097 277 628 |  | 2 097 277 628 |  |
+| + | Prévision indicative 2027 | 2 111 070 111 |  | 2 111 070 111 |  |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 6 858 040 |  | 6 858 040 |  |
+| + | PLF 2025 | 7 401 371 |  | 7 401 371 |  |
+| + | Prévision indicative 2026 | 7 939 424 |  | 7 939 424 |  |
+| + | Prévision indicative 2027 | 8 186 884 |  | 8 186 884 |  |
+| Totaux | LFI 2024 | 2 052 182 942 |  | 2 052 182 942 |  |
+| + | PLF 2025 | 2 090 010 904 |  | 2 090 010 904 |  |
+| + | Prévision indicative 2026 | 2 105 217 052 |  | 2 105 217 052 |  |
+| + | Prévision indicative 2027 | 2 119 256 995 |  | 2 119 256 995 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p051-t465 pages=51 -->
+<!-- tableau id=p051-t465 pages=51 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 2 045 324 902 |  | 2 045 324 902 |  |
-| + | 2 082 609 533 |  | 2 082 609 533 |  |
-| 23 – Prestations sociales et allocations diverses | 2 045 324 902 |  | 2 045 324 902 |  |
-| + | 2 082 609 533 |  | 2 082 609 533 |  |
-| 3 – Dépenses de fonctionnement | 6 858 040 |  | 6 858 040 |  |
-| + | 7 401 371 |  | 7 401 371 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 6 858 040 |  | 6 858 040 |  |
-| + | 7 401 371 |  | 7 401 371 |  |
-| Totaux | 2 052 182 942 |  | 2 052 182 942 |  |
-| + | 2 090 010 904 |  | 2 090 010 904 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2024 | 2 045 324 902 |  | 2 045 324 902 |  |
+| + | PLF 2025 | 2 082 609 533 |  | 2 082 609 533 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2024 | 2 045 324 902 |  | 2 045 324 902 |  |
+| + | PLF 2025 | 2 082 609 533 |  | 2 082 609 533 |  |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 6 858 040 |  | 6 858 040 |  |
+| + | PLF 2025 | 7 401 371 |  | 7 401 371 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 6 858 040 |  | 6 858 040 |  |
+| + | PLF 2025 | 7 401 371 |  | 7 401 371 |  |
+| Totaux | LFI 2024 | 2 052 182 942 |  | 2 052 182 942 |  |
+| + | PLF 2025 | 2 090 010 904 |  | 2 090 010 904 |  |
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1686,52 +1683,52 @@ Chaque action bénéficie d’un financement identifié par le programme support
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p060-t266 pages=60 -->
+<!-- tableau id=p060-t266 pages=60 lignes="LFI 2024|PLF 2025" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Reconnaissance de la Nation | 0 | 0 | 537 202 130 | 537 202 130 | 0 |
-| + | 0 | 0 | 505 813 499 | 505 813 499 | 0 |
-| 02 – Réparation | 0 | 100 000 | 690 247 441 | 690 347 441 | 0 |
-| + | 0 | 100 000 | 661 980 762 | 662 080 762 | 0 |
-| 03 – Pensions d'Alsace-Moselle | 16 000 000 | 0 | 0 | 16 000 000 | 0 |
-| + | 17 000 000 | 0 | 0 | 17 000 000 | 0 |
-| 04 – Allocations de reconnaissance des anciens supplétifs | 0 | 0 | 41 702 301 | 41 702 301 | 0 |
-| + | 0 | 0 | 52 789 530 | 52 789 530 | 0 |
-| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 7 622 | 19 584 | 27 206 | 0 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | 0 | 350 378 | 11 505 525 | 11 855 903 | 0 |
-| + | 0 | 363 055 | 11 825 639 | 12 188 694 | 0 |
-| 07 – Pensions de l'ORTF | 0 | 24 000 | 48 000 | 72 000 | 0 |
-| + | 0 | 22 883 | 39 117 | 62 000 | 0 |
-| Totaux | 16 000 000 | 474 378 | 1 280 705 397 | 1 297 179 775 | 0 |
-| + | 17 000 000 | 493 560 | 1 232 468 131 | 1 249 961 691 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Reconnaissance de la Nation | LFI 2024 | 0 | 0 | 537 202 130 | 537 202 130 | 0 |
+| + | PLF 2025 | 0 | 0 | 505 813 499 | 505 813 499 | 0 |
+| 02 – Réparation | LFI 2024 | 0 | 100 000 | 690 247 441 | 690 347 441 | 0 |
+| + | PLF 2025 | 0 | 100 000 | 661 980 762 | 662 080 762 | 0 |
+| 03 – Pensions d'Alsace-Moselle | LFI 2024 | 16 000 000 | 0 | 0 | 16 000 000 | 0 |
+| + | PLF 2025 | 17 000 000 | 0 | 0 | 17 000 000 | 0 |
+| 04 – Allocations de reconnaissance des anciens supplétifs | LFI 2024 | 0 | 0 | 41 702 301 | 41 702 301 | 0 |
+| + | PLF 2025 | 0 | 0 | 52 789 530 | 52 789 530 | 0 |
+| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2025 | 0 | 7 622 | 19 584 | 27 206 | 0 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | LFI 2024 | 0 | 350 378 | 11 505 525 | 11 855 903 | 0 |
+| + | PLF 2025 | 0 | 363 055 | 11 825 639 | 12 188 694 | 0 |
+| 07 – Pensions de l'ORTF | LFI 2024 | 0 | 24 000 | 48 000 | 72 000 | 0 |
+| + | PLF 2025 | 0 | 22 883 | 39 117 | 62 000 | 0 |
+| Totaux | LFI 2024 | 16 000 000 | 474 378 | 1 280 705 397 | 1 297 179 775 | 0 |
+| + | PLF 2025 | 17 000 000 | 493 560 | 1 232 468 131 | 1 249 961 691 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p060-t528 pages=60 -->
+<!-- tableau id=p060-t528 pages=60 lignes="LFI 2024|PLF 2025" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2024 PLF 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Reconnaissance de la Nation | 0 | 0 | 537 202 130 | 537 202 130 | 0 |
-| + | 0 | 0 | 505 813 499 | 505 813 499 | 0 |
-| 02 – Réparation | 0 | 100 000 | 690 247 441 | 690 347 441 | 0 |
-| + | 0 | 100 000 | 661 980 762 | 662 080 762 | 0 |
-| 03 – Pensions d'Alsace-Moselle | 16 000 000 | 0 | 0 | 16 000 000 | 0 |
-| + | 17 000 000 | 0 | 0 | 17 000 000 | 0 |
-| 04 – Allocations de reconnaissance des anciens supplétifs | 0 | 0 | 41 702 301 | 41 702 301 | 0 |
-| + | 0 | 0 | 52 789 530 | 52 789 530 | 0 |
-| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 7 622 | 19 584 | 27 206 | 0 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | 0 | 350 378 | 11 505 525 | 11 855 903 | 0 |
-| + | 0 | 363 055 | 11 825 639 | 12 188 694 | 0 |
-| 07 – Pensions de l'ORTF | 0 | 24 000 | 48 000 | 72 000 | 0 |
-| + | 0 | 22 883 | 39 117 | 62 000 | 0 |
-| Totaux | 16 000 000 | 474 378 | 1 280 705 397 | 1 297 179 775 | 0 |
-| + | 17 000 000 | 493 560 | 1 232 468 131 | 1 249 961 691 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Reconnaissance de la Nation | LFI 2024 | 0 | 0 | 537 202 130 | 537 202 130 | 0 |
+| + | PLF 2025 | 0 | 0 | 505 813 499 | 505 813 499 | 0 |
+| 02 – Réparation | LFI 2024 | 0 | 100 000 | 690 247 441 | 690 347 441 | 0 |
+| + | PLF 2025 | 0 | 100 000 | 661 980 762 | 662 080 762 | 0 |
+| 03 – Pensions d'Alsace-Moselle | LFI 2024 | 16 000 000 | 0 | 0 | 16 000 000 | 0 |
+| + | PLF 2025 | 17 000 000 | 0 | 0 | 17 000 000 | 0 |
+| 04 – Allocations de reconnaissance des anciens supplétifs | LFI 2024 | 0 | 0 | 41 702 301 | 41 702 301 | 0 |
+| + | PLF 2025 | 0 | 0 | 52 789 530 | 52 789 530 | 0 |
+| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2025 | 0 | 7 622 | 19 584 | 27 206 | 0 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | LFI 2024 | 0 | 350 378 | 11 505 525 | 11 855 903 | 0 |
+| + | PLF 2025 | 0 | 363 055 | 11 825 639 | 12 188 694 | 0 |
+| 07 – Pensions de l'ORTF | LFI 2024 | 0 | 24 000 | 48 000 | 72 000 | 0 |
+| + | PLF 2025 | 0 | 22 883 | 39 117 | 62 000 | 0 |
+| Totaux | LFI 2024 | 16 000 000 | 474 378 | 1 280 705 397 | 1 297 179 775 | 0 |
+| + | PLF 2025 | 17 000 000 | 493 560 | 1 232 468 131 | 1 249 961 691 | 0 |
 <!-- /tableau -->
 
 <!-- p. 61 -->
@@ -1739,50 +1736,50 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-<!-- tableau id=p061-t157 pages=61 -->
+<!-- tableau id=p061-t157 pages=61 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 16 000 000 |  | 16 000 000 |  |
-| + | 17 000 000 |  | 17 000 000 |  |
-| + | 17 500 000 |  | 17 500 000 |  |
-| + | 18 000 000 |  | 18 000 000 |  |
-| 3 - Dépenses de fonctionnement | 474 378 |  | 474 378 |  |
-| + | 493 560 |  | 493 560 |  |
-| + | 493 769 |  | 493 769 |  |
-| + | 494 425 |  | 494 425 |  |
-| 6 - Dépenses d’intervention | 1 280 705 397 |  | 1 280 705 397 |  |
-| + | 1 232 468 131 |  | 1 232 468 131 |  |
-| + | 1 140 598 719 |  | 1 140 598 719 |  |
-| + | 1 052 300 111 |  | 1 052 300 111 |  |
-| Totaux | 1 297 179 775 |  | 1 297 179 775 |  |
-| + | 1 249 961 691 |  | 1 249 961 691 |  |
-| + | 1 158 592 488 |  | 1 158 592 488 |  |
-| + | 1 070 794 536 |  | 1 070 794 536 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2024 | 16 000 000 |  | 16 000 000 |  |
+| + | PLF 2025 | 17 000 000 |  | 17 000 000 |  |
+| + | Prévision indicative 2026 | 17 500 000 |  | 17 500 000 |  |
+| + | Prévision indicative 2027 | 18 000 000 |  | 18 000 000 |  |
+| 3 - Dépenses de fonctionnement | LFI 2024 | 474 378 |  | 474 378 |  |
+| + | PLF 2025 | 493 560 |  | 493 560 |  |
+| + | Prévision indicative 2026 | 493 769 |  | 493 769 |  |
+| + | Prévision indicative 2027 | 494 425 |  | 494 425 |  |
+| 6 - Dépenses d’intervention | LFI 2024 | 1 280 705 397 |  | 1 280 705 397 |  |
+| + | PLF 2025 | 1 232 468 131 |  | 1 232 468 131 |  |
+| + | Prévision indicative 2026 | 1 140 598 719 |  | 1 140 598 719 |  |
+| + | Prévision indicative 2027 | 1 052 300 111 |  | 1 052 300 111 |  |
+| Totaux | LFI 2024 | 1 297 179 775 |  | 1 297 179 775 |  |
+| + | PLF 2025 | 1 249 961 691 |  | 1 249 961 691 |  |
+| + | Prévision indicative 2026 | 1 158 592 488 |  | 1 158 592 488 |  |
+| + | Prévision indicative 2027 | 1 070 794 536 |  | 1 070 794 536 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-<!-- tableau id=p061-t508 pages=61 -->
+<!-- tableau id=p061-t508 pages=61 lignes="LFI 2024|PLF 2025" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2024 ET 2025
 
-| Titre / Catégorie LFI 2024 PLF 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 16 000 000 |  | 16 000 000 |  |
-| + | 17 000 000 |  | 17 000 000 |  |
-| 23 – Prestations sociales et allocations diverses | 16 000 000 |  | 16 000 000 |  |
-| + | 17 000 000 |  | 17 000 000 |  |
-| 3 – Dépenses de fonctionnement | 474 378 |  | 474 378 |  |
-| + | 493 560 |  | 493 560 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 474 378 |  | 474 378 |  |
-| + | 493 560 |  | 493 560 |  |
-| 6 – Dépenses d’intervention | 1 280 705 397 |  | 1 280 705 397 |  |
-| + | 1 232 468 131 |  | 1 232 468 131 |  |
-| 61 – Transferts aux ménages | 1 280 705 397 |  | 1 280 705 397 |  |
-| + | 1 232 468 131 |  | 1 232 468 131 |  |
-| Totaux | 1 297 179 775 |  | 1 297 179 775 |  |
-| + | 1 249 961 691 |  | 1 249 961 691 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2024 | 16 000 000 |  | 16 000 000 |  |
+| + | PLF 2025 | 17 000 000 |  | 17 000 000 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2024 | 16 000 000 |  | 16 000 000 |  |
+| + | PLF 2025 | 17 000 000 |  | 17 000 000 |  |
+| 3 – Dépenses de fonctionnement | LFI 2024 | 474 378 |  | 474 378 |  |
+| + | PLF 2025 | 493 560 |  | 493 560 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2024 | 474 378 |  | 474 378 |  |
+| + | PLF 2025 | 493 560 |  | 493 560 |  |
+| 6 – Dépenses d’intervention | LFI 2024 | 1 280 705 397 |  | 1 280 705 397 |  |
+| + | PLF 2025 | 1 232 468 131 |  | 1 232 468 131 |  |
+| 61 – Transferts aux ménages | LFI 2024 | 1 280 705 397 |  | 1 280 705 397 |  |
+| + | PLF 2025 | 1 232 468 131 |  | 1 232 468 131 |  |
+| Totaux | LFI 2024 | 1 297 179 775 |  | 1 297 179 775 |  |
+| + | PLF 2025 | 1 249 961 691 |  | 1 249 961 691 |  |
 <!-- /tableau -->
 
 <!-- p. 62 -->

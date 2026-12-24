@@ -685,127 +685,127 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p023-t249 pages=23-25 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 140 – Enseignement scolaire public du premier degré | 22 036 418 753 | 22 542 812 652 | 22 036 418 753 | 22 542 812 652 |
-| + | 22 001 026 281 | 22 549 125 668 | 22 000 915 126 | 22 549 351 830 |
-| 01 – Enseignement pré-élémentaire | 5 294 821 211 | 5 386 050 366 | 5 294 821 211 | 5 386 050 366 |
-| + | 5 487 365 934 | 5 550 577 071 | 5 487 328 397 | 5 550 601 410 |
-| 02 – Enseignement élémentaire | 10 781 148 411 | 11 079 196 875 | 10 781 148 411 | 11 079 196 875 |
-| + | 11 067 382 938 | 11 473 910 204 | 11 067 351 634 | 11 474 021 478 |
-| 03 – Besoins éducatifs particuliers | 1 867 670 877 | 1 897 644 328 | 1 867 670 877 | 1 897 644 328 |
-| + | 1 628 554 794 | 1 678 726 839 | 1 628 601 998 | 1 678 757 180 |
-| 04 – Formation des personnels enseignants | 852 510 191 | 864 906 960 | 852 510 191 | 864 906 960 |
-| + | 782 228 491 | 694 494 973 | 782 131 620 | 694 553 705 |
-| 05 – Remplacement | 1 851 045 469 | 1 898 186 061 | 1 851 045 469 | 1 898 186 061 |
-| + | 1 757 680 871 | 1 807 620 176 | 1 757 680 871 | 1 807 620 176 |
-| 06 – Pilotage et encadrement pédagogique | 1 292 488 266 | 1 318 703 751 | 1 292 488 266 | 1 318 703 751 |
-| + | 1 208 297 332 | 1 248 289 787 | 1 208 304 685 | 1 248 291 264 |
-| 07 – Personnels en situations diverses | 96 734 328 | 98 124 311 | 96 734 328 | 98 124 311 |
-| + | 69 515 921 | 95 506 618 | 69 515 921 | 95 506 618 |
-| 141 – Enseignement scolaire public du second degré | 32 752 963 425 | 33 196 643 208 | 32 752 963 425 | 33 196 643 208 |
-| + | 32 916 385 645 | 33 203 500 404 | 32 916 816 428 | 33 204 037 312 |
-| 01 – Enseignement en collège | 11 586 968 963 | 11 729 040 627 | 11 586 968 963 | 11 729 040 627 |
-| + | 11 650 705 394 | 11 766 701 905 | 11 651 527 734 | 11 766 718 182 |
-| 02 – Enseignement général et technologique en lycée | 7 267 923 954 | 7 358 817 170 | 7 267 923 954 | 7 358 817 170 |
-| + | 9 058 669 295 | 9 177 704 515 | 9 058 738 864 | 9 177 990 452 |
-| 03 – Enseignement professionnel sous statut scolaire | 4 420 192 072 | 4 445 670 847 | 4 420 192 072 | 4 445 670 847 |
-| + | 3 882 808 880 | 3 840 521 975 | 3 882 570 638 | 3 840 666 148 |
-| 04 – Apprentissage | 7 273 414 | 7 345 741 | 7 273 414 | 7 345 741 |
-| + | 6 493 262 | 6 193 790 | 6 491 587 | 6 198 865 |
-| 05 – Enseignement post-baccalauréat en lycée | 2 124 321 286 | 2 139 498 864 | 2 124 321 286 | 2 139 498 864 |
-| + | 1 178 988 934 | 1 202 579 789 | 1 178 991 973 | 1 202 581 618 |
-| 06 – Besoins éducatifs particuliers | 1 226 887 916 | 1 300 882 249 | 1 226 887 916 | 1 300 882 249 |
-| + | 885 049 895 | 909 758 117 | 885 064 841 | 909 738 888 |
-| 07 – Aide à l'insertion professionnelle | 58 261 172 | 57 467 829 | 58 261 172 | 57 467 829 |
-| + | 48 811 116 | 48 119 896 | 48 825 207 | 48 124 513 |
-| 08 – Information et orientation | 324 414 779 | 327 802 296 | 324 414 779 | 327 802 296 |
-| + | 282 395 407 | 284 341 700 | 282 388 331 | 284 347 481 |
-| 09 – Formation continue des adultes et validation des acquis de l'expérience | 124 065 760 | 125 064 536 | 124 065 760 | 125 064 536 |
-| + | 84 436 292 | 82 606 038 | 84 436 742 | 82 609 139 |
-| 10 – Formation des personnels enseignants et d'orientation | 688 617 198 | 677 407 311 | 688 617 198 | 677 407 311 |
-| + | 556 217 443 | 508 717 121 | 555 956 134 | 508 797 681 |
-| 11 – Remplacement | 1 483 297 147 | 1 483 916 683 | 1 483 297 147 | 1 483 916 683 |
-| + | 1 417 668 992 | 1 475 943 576 | 1 417 668 992 | 1 475 943 576 |
-| 12 – Pilotage, administration et encadrement pédagogique | 3 347 143 390 | 3 448 590 232 | 3 347 143 390 | 3 448 590 232 |
-| + | 3 687 571 129 | 3 721 424 753 | 3 687 585 779 | 3 721 433 541 |
-| 13 – Personnels en situations diverses | 93 596 374 | 95 138 823 | 93 596 374 | 95 138 823 |
-| + | 176 569 606 | 178 887 229 | 176 569 606 | 178 887 229 |
-| 230 – Vie de l'élève | 5 414 264 960 | 5 682 346 775 | 5 414 264 960 | 5 682 346 775 |
-| + | 5 418 342 615 | 5 637 753 332 | 5 418 027 807 | 5 638 925 343 |
-| 01 – Vie scolaire et éducation à la responsabilité | 2 480 432 942 | 2 476 636 628 | 2 480 432 942 | 2 476 636 628 |
-| + | 2 460 411 515 | 2 448 972 568 | 2 460 237 210 | 2 449 028 665 |
-| 02 – Santé scolaire | 505 727 758 | 511 677 096 | 505 727 758 | 511 677 096 |
-| + | 561 597 269 | 566 987 236 | 561 601 618 | 566 987 915 |
-| 03 – Inclusion scolaire des élèves en situation de handicap | 1 169 857 714 | 1 552 424 812 | 1 169 857 714 | 1 552 424 812 |
-| + | 1 145 134 904 | 1 508 390 596 | 1 145 196 110 | 1 508 476 412 |
-| 04 – Action sociale | 878 802 402 | 913 241 459 | 878 802 402 | 913 241 459 |
-| + | 920 094 594 | 925 126 985 | 921 241 067 | 924 841 515 |
-| 05 – Politique de l'internat et établissements à la charge de l'Etat | 55 396 558 | 77 641 026 | 55 396 558 | 77 641 026 |
-| + | 62 994 329 | 64 301 515 | 63 005 477 | 64 302 674 |
-| 06 – Actions éducatives complémentaires aux enseignements | 324 047 586 | 150 725 754 | 324 047 586 | 150 725 754 |
-| + | 268 110 004 | 123 974 433 | 266 746 325 | 125 288 163 |
-| 139 – Enseignement privé du premier et du second degrés | 7 552 820 491 | 7 600 542 067 | 7 552 820 491 | 7 600 542 067 |
-| + | 7 564 274 308 | 7 626 720 870 | 7 564 521 048 | 7 626 733 281 |
-| 01 – Enseignement pré-élémentaire | 481 570 872 | 485 109 659 | 481 570 872 | 485 109 659 |
-| + | 434 111 734 | 435 305 341 | 434 111 734 | 435 305 341 |
-| 02 – Enseignement élémentaire | 1 280 575 380 | 1 290 033 771 | 1 280 575 380 | 1 290 033 771 |
-| + | 1 260 712 994 | 1 262 711 801 | 1 260 712 994 | 1 262 711 801 |
-| 03 – Enseignement en collège | 1 969 346 095 | 1 982 872 334 | 1 969 346 095 | 1 982 872 334 |
-| + | 2 038 632 900 | 2 065 475 572 | 2 038 632 900 | 2 065 475 572 |
-| 04 – Enseignement général et technologique en lycée | 1 277 044 700 | 1 319 254 558 | 1 277 044 700 | 1 319 254 558 |
-| + | 1 549 176 476 | 1 567 758 822 | 1 549 176 476 | 1 567 758 822 |
-| 05 – Enseignement professionnel sous statut scolaire | 790 593 967 | 786 856 095 | 790 593 967 | 786 856 095 |
-| + | 684 739 780 | 672 844 576 | 684 739 780 | 672 844 576 |
-| 06 – Enseignement post-baccalauréat en lycée | 270 937 000 | 266 130 099 | 270 937 000 | 266 130 099 |
-| + | 171 556 848 | 187 846 323 | 171 556 848 | 187 846 323 |
-| 07 – Dispositifs spécifiques de scolarisation | 159 539 120 | 163 729 429 | 159 539 120 | 163 729 429 |
-| + | 175 130 128 | 176 645 545 | 175 130 128 | 176 645 545 |
-| 08 – Actions sociales en faveur des élèves | 73 850 911 | 73 927 290 | 73 850 911 | 73 927 290 |
-| + | 78 371 911 | 78 234 803 | 78 412 043 | 78 245 337 |
-| 09 – Fonctionnement des établissements | 677 187 666 | 680 258 759 | 677 187 666 | 680 258 759 |
-| + | 669 423 316 | 675 759 918 | 669 631 409 | 675 760 291 |
-| 10 – Formation initiale et continue des enseignants | 153 085 988 | 146 133 699 | 153 085 988 | 146 133 699 |
-| + | 128 027 979 | 119 205 467 | 128 027 979 | 119 205 467 |
-| 11 – Remplacement | 180 573 953 | 184 693 186 | 180 573 953 | 184 693 186 |
-| + | 174 288 506 | 180 486 080 | 174 288 506 | 180 486 080 |
-| 12 – Soutien | 238 514 839 | 221 543 188 | 238 514 839 | 221 543 188 |
-| + | 200 101 736 | 204 446 622 | 200 100 251 | 204 448 127 |
-| 214 – Soutien de la politique de l'éducation nationale | 2 466 432 718 | 2 352 619 596 | 2 395 955 438 | 2 322 000 604 |
-| + | 2 327 309 146 | 2 319 369 599 | 2 331 142 225 | 2 263 939 602 |
-| 01 – Pilotage et mise en oeuvre des politiques éducatives | 427 154 996 | 431 879 140 | 427 154 996 | 431 879 140 |
-| + | 483 591 130 | 493 827 976 | 483 591 130 | 493 827 976 |
-| 02 – Évaluation et contrôle | 82 578 679 | 83 453 062 | 82 578 679 | 83 453 062 |
-| + | 92 876 147 | 95 056 022 | 92 638 022 | 95 152 131 |
-| 03 – Communication | 14 128 197 | 14 120 697 | 14 128 197 | 14 120 697 |
-| + | 15 767 480 | 15 199 387 | 14 991 576 | 16 253 167 |
-| 04 – Expertise juridique | 17 141 156 | 17 131 186 | 17 141 156 | 17 131 186 |
-| + | 25 400 346 | 25 592 423 | 25 430 586 | 25 599 985 |
-| 05 – Action internationale | 13 961 316 | 13 520 222 | 13 961 316 | 13 520 222 |
-| + | 14 489 761 | 14 584 277 | 14 519 236 | 14 587 508 |
-| 06 – Politique des ressources humaines | 738 809 225 | 733 133 341 | 738 809 225 | 733 133 341 |
-| + | 641 509 647 | 618 855 641 | 642 760 965 | 618 585 805 |
-| 07 – Établissements d'appui de la politique éducative | 156 668 611 | 158 078 457 | 156 668 611 | 158 078 457 |
-| + | 154 823 005 | 156 751 487 | 154 823 005 | 156 751 487 |
-| 08 – Logistique, système d'information, immobilier | 809 161 101 | 693 134 784 | 738 683 821 | 662 515 792 |
-| + | 724 681 971 | 722 201 327 | 728 142 002 | 666 211 028 |
-| 09 – Certification | 203 506 592 | 204 845 862 | 203 506 592 | 204 845 862 |
-| + | 170 975 542 | 174 166 185 | 171 034 990 | 173 836 788 |
-| 10 – Transports scolaires | 3 322 845 | 3 322 845 | 3 322 845 | 3 322 845 |
-| + | 3 194 117 | 3 134 874 | 3 210 713 | 3 133 726 |
-| 143 – Enseignement technique agricole | 1 448 347 567 | 1 466 836 825 | 1 448 347 567 | 1 466 836 825 |
-| + | 1 430 177 245 | 1 433 284 720 | 1 429 680 898 | 1 432 649 469 |
-| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | 755 208 701 | 770 542 359 | 755 208 701 | 770 542 359 |
-| + | 755 747 028 | 762 639 930 | 755 720 972 | 762 002 396 |
-| 02 – Mise en oeuvre des enseignements dans les établissements privés | 588 263 245 | 601 458 341 | 588 263 245 | 601 458 341 |
-| + | 584 258 769 | 581 044 701 | 584 257 605 | 581 053 861 |
-| 03 – Aide sociale aux élèves (enseignement public et privé) | 95 969 408 | 84 935 328 | 95 969 408 | 84 935 328 |
-| + | 80 043 846 | 79 417 626 | 79 605 729 | 79 476 107 |
-| 04 – Évolution des compétences et dynamique territoriale | 3 384 218 | 3 564 218 | 3 384 218 | 3 564 218 |
-| + | 4 874 011 | 4 394 427 | 4 875 853 | 4 398 600 |
-| 05 – Moyens communs à l'enseignement technique agricole, public et privé | 5 521 995 | 6 336 579 | 5 521 995 | 6 336 579 |
-| + | 5 253 591 | 5 788 036 | 5 220 739 | 5 718 506 |
+<!-- tableau id=p023-t249 pages=23-25 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 140 – Enseignement scolaire public du premier degré | Prévision LFI y.c. FdC et AdP | 22 036 418 753 | 22 542 812 652 | 22 036 418 753 | 22 542 812 652 |
+| + | Consommation | 22 001 026 281 | 22 549 125 668 | 22 000 915 126 | 22 549 351 830 |
+| 01 – Enseignement pré-élémentaire | Prévision LFI y.c. FdC et AdP | 5 294 821 211 | 5 386 050 366 | 5 294 821 211 | 5 386 050 366 |
+| + | Consommation | 5 487 365 934 | 5 550 577 071 | 5 487 328 397 | 5 550 601 410 |
+| 02 – Enseignement élémentaire | Prévision LFI y.c. FdC et AdP | 10 781 148 411 | 11 079 196 875 | 10 781 148 411 | 11 079 196 875 |
+| + | Consommation | 11 067 382 938 | 11 473 910 204 | 11 067 351 634 | 11 474 021 478 |
+| 03 – Besoins éducatifs particuliers | Prévision LFI y.c. FdC et AdP | 1 867 670 877 | 1 897 644 328 | 1 867 670 877 | 1 897 644 328 |
+| + | Consommation | 1 628 554 794 | 1 678 726 839 | 1 628 601 998 | 1 678 757 180 |
+| 04 – Formation des personnels enseignants | Prévision LFI y.c. FdC et AdP | 852 510 191 | 864 906 960 | 852 510 191 | 864 906 960 |
+| + | Consommation | 782 228 491 | 694 494 973 | 782 131 620 | 694 553 705 |
+| 05 – Remplacement | Prévision LFI y.c. FdC et AdP | 1 851 045 469 | 1 898 186 061 | 1 851 045 469 | 1 898 186 061 |
+| + | Consommation | 1 757 680 871 | 1 807 620 176 | 1 757 680 871 | 1 807 620 176 |
+| 06 – Pilotage et encadrement pédagogique | Prévision LFI y.c. FdC et AdP | 1 292 488 266 | 1 318 703 751 | 1 292 488 266 | 1 318 703 751 |
+| + | Consommation | 1 208 297 332 | 1 248 289 787 | 1 208 304 685 | 1 248 291 264 |
+| 07 – Personnels en situations diverses | Prévision LFI y.c. FdC et AdP | 96 734 328 | 98 124 311 | 96 734 328 | 98 124 311 |
+| + | Consommation | 69 515 921 | 95 506 618 | 69 515 921 | 95 506 618 |
+| 141 – Enseignement scolaire public du second degré | Prévision LFI y.c. FdC et AdP | 32 752 963 425 | 33 196 643 208 | 32 752 963 425 | 33 196 643 208 |
+| + | Consommation | 32 916 385 645 | 33 203 500 404 | 32 916 816 428 | 33 204 037 312 |
+| 01 – Enseignement en collège | Prévision LFI y.c. FdC et AdP | 11 586 968 963 | 11 729 040 627 | 11 586 968 963 | 11 729 040 627 |
+| + | Consommation | 11 650 705 394 | 11 766 701 905 | 11 651 527 734 | 11 766 718 182 |
+| 02 – Enseignement général et technologique en lycée | Prévision LFI y.c. FdC et AdP | 7 267 923 954 | 7 358 817 170 | 7 267 923 954 | 7 358 817 170 |
+| + | Consommation | 9 058 669 295 | 9 177 704 515 | 9 058 738 864 | 9 177 990 452 |
+| 03 – Enseignement professionnel sous statut scolaire | Prévision LFI y.c. FdC et AdP | 4 420 192 072 | 4 445 670 847 | 4 420 192 072 | 4 445 670 847 |
+| + | Consommation | 3 882 808 880 | 3 840 521 975 | 3 882 570 638 | 3 840 666 148 |
+| 04 – Apprentissage | Prévision LFI y.c. FdC et AdP | 7 273 414 | 7 345 741 | 7 273 414 | 7 345 741 |
+| + | Consommation | 6 493 262 | 6 193 790 | 6 491 587 | 6 198 865 |
+| 05 – Enseignement post-baccalauréat en lycée | Prévision LFI y.c. FdC et AdP | 2 124 321 286 | 2 139 498 864 | 2 124 321 286 | 2 139 498 864 |
+| + | Consommation | 1 178 988 934 | 1 202 579 789 | 1 178 991 973 | 1 202 581 618 |
+| 06 – Besoins éducatifs particuliers | Prévision LFI y.c. FdC et AdP | 1 226 887 916 | 1 300 882 249 | 1 226 887 916 | 1 300 882 249 |
+| + | Consommation | 885 049 895 | 909 758 117 | 885 064 841 | 909 738 888 |
+| 07 – Aide à l'insertion professionnelle | Prévision LFI y.c. FdC et AdP | 58 261 172 | 57 467 829 | 58 261 172 | 57 467 829 |
+| + | Consommation | 48 811 116 | 48 119 896 | 48 825 207 | 48 124 513 |
+| 08 – Information et orientation | Prévision LFI y.c. FdC et AdP | 324 414 779 | 327 802 296 | 324 414 779 | 327 802 296 |
+| + | Consommation | 282 395 407 | 284 341 700 | 282 388 331 | 284 347 481 |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | Prévision LFI y.c. FdC et AdP | 124 065 760 | 125 064 536 | 124 065 760 | 125 064 536 |
+| + | Consommation | 84 436 292 | 82 606 038 | 84 436 742 | 82 609 139 |
+| 10 – Formation des personnels enseignants et d'orientation | Prévision LFI y.c. FdC et AdP | 688 617 198 | 677 407 311 | 688 617 198 | 677 407 311 |
+| + | Consommation | 556 217 443 | 508 717 121 | 555 956 134 | 508 797 681 |
+| 11 – Remplacement | Prévision LFI y.c. FdC et AdP | 1 483 297 147 | 1 483 916 683 | 1 483 297 147 | 1 483 916 683 |
+| + | Consommation | 1 417 668 992 | 1 475 943 576 | 1 417 668 992 | 1 475 943 576 |
+| 12 – Pilotage, administration et encadrement pédagogique | Prévision LFI y.c. FdC et AdP | 3 347 143 390 | 3 448 590 232 | 3 347 143 390 | 3 448 590 232 |
+| + | Consommation | 3 687 571 129 | 3 721 424 753 | 3 687 585 779 | 3 721 433 541 |
+| 13 – Personnels en situations diverses | Prévision LFI y.c. FdC et AdP | 93 596 374 | 95 138 823 | 93 596 374 | 95 138 823 |
+| + | Consommation | 176 569 606 | 178 887 229 | 176 569 606 | 178 887 229 |
+| 230 – Vie de l'élève | Prévision LFI y.c. FdC et AdP | 5 414 264 960 | 5 682 346 775 | 5 414 264 960 | 5 682 346 775 |
+| + | Consommation | 5 418 342 615 | 5 637 753 332 | 5 418 027 807 | 5 638 925 343 |
+| 01 – Vie scolaire et éducation à la responsabilité | Prévision LFI y.c. FdC et AdP | 2 480 432 942 | 2 476 636 628 | 2 480 432 942 | 2 476 636 628 |
+| + | Consommation | 2 460 411 515 | 2 448 972 568 | 2 460 237 210 | 2 449 028 665 |
+| 02 – Santé scolaire | Prévision LFI y.c. FdC et AdP | 505 727 758 | 511 677 096 | 505 727 758 | 511 677 096 |
+| + | Consommation | 561 597 269 | 566 987 236 | 561 601 618 | 566 987 915 |
+| 03 – Inclusion scolaire des élèves en situation de handicap | Prévision LFI y.c. FdC et AdP | 1 169 857 714 | 1 552 424 812 | 1 169 857 714 | 1 552 424 812 |
+| + | Consommation | 1 145 134 904 | 1 508 390 596 | 1 145 196 110 | 1 508 476 412 |
+| 04 – Action sociale | Prévision LFI y.c. FdC et AdP | 878 802 402 | 913 241 459 | 878 802 402 | 913 241 459 |
+| + | Consommation | 920 094 594 | 925 126 985 | 921 241 067 | 924 841 515 |
+| 05 – Politique de l'internat et établissements à la charge de l'Etat | Prévision LFI y.c. FdC et AdP | 55 396 558 | 77 641 026 | 55 396 558 | 77 641 026 |
+| + | Consommation | 62 994 329 | 64 301 515 | 63 005 477 | 64 302 674 |
+| 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI y.c. FdC et AdP | 324 047 586 | 150 725 754 | 324 047 586 | 150 725 754 |
+| + | Consommation | 268 110 004 | 123 974 433 | 266 746 325 | 125 288 163 |
+| 139 – Enseignement privé du premier et du second degrés | Prévision LFI y.c. FdC et AdP | 7 552 820 491 | 7 600 542 067 | 7 552 820 491 | 7 600 542 067 |
+| + | Consommation | 7 564 274 308 | 7 626 720 870 | 7 564 521 048 | 7 626 733 281 |
+| 01 – Enseignement pré-élémentaire | Prévision LFI y.c. FdC et AdP | 481 570 872 | 485 109 659 | 481 570 872 | 485 109 659 |
+| + | Consommation | 434 111 734 | 435 305 341 | 434 111 734 | 435 305 341 |
+| 02 – Enseignement élémentaire | Prévision LFI y.c. FdC et AdP | 1 280 575 380 | 1 290 033 771 | 1 280 575 380 | 1 290 033 771 |
+| + | Consommation | 1 260 712 994 | 1 262 711 801 | 1 260 712 994 | 1 262 711 801 |
+| 03 – Enseignement en collège | Prévision LFI y.c. FdC et AdP | 1 969 346 095 | 1 982 872 334 | 1 969 346 095 | 1 982 872 334 |
+| + | Consommation | 2 038 632 900 | 2 065 475 572 | 2 038 632 900 | 2 065 475 572 |
+| 04 – Enseignement général et technologique en lycée | Prévision LFI y.c. FdC et AdP | 1 277 044 700 | 1 319 254 558 | 1 277 044 700 | 1 319 254 558 |
+| + | Consommation | 1 549 176 476 | 1 567 758 822 | 1 549 176 476 | 1 567 758 822 |
+| 05 – Enseignement professionnel sous statut scolaire | Prévision LFI y.c. FdC et AdP | 790 593 967 | 786 856 095 | 790 593 967 | 786 856 095 |
+| + | Consommation | 684 739 780 | 672 844 576 | 684 739 780 | 672 844 576 |
+| 06 – Enseignement post-baccalauréat en lycée | Prévision LFI y.c. FdC et AdP | 270 937 000 | 266 130 099 | 270 937 000 | 266 130 099 |
+| + | Consommation | 171 556 848 | 187 846 323 | 171 556 848 | 187 846 323 |
+| 07 – Dispositifs spécifiques de scolarisation | Prévision LFI y.c. FdC et AdP | 159 539 120 | 163 729 429 | 159 539 120 | 163 729 429 |
+| + | Consommation | 175 130 128 | 176 645 545 | 175 130 128 | 176 645 545 |
+| 08 – Actions sociales en faveur des élèves | Prévision LFI y.c. FdC et AdP | 73 850 911 | 73 927 290 | 73 850 911 | 73 927 290 |
+| + | Consommation | 78 371 911 | 78 234 803 | 78 412 043 | 78 245 337 |
+| 09 – Fonctionnement des établissements | Prévision LFI y.c. FdC et AdP | 677 187 666 | 680 258 759 | 677 187 666 | 680 258 759 |
+| + | Consommation | 669 423 316 | 675 759 918 | 669 631 409 | 675 760 291 |
+| 10 – Formation initiale et continue des enseignants | Prévision LFI y.c. FdC et AdP | 153 085 988 | 146 133 699 | 153 085 988 | 146 133 699 |
+| + | Consommation | 128 027 979 | 119 205 467 | 128 027 979 | 119 205 467 |
+| 11 – Remplacement | Prévision LFI y.c. FdC et AdP | 180 573 953 | 184 693 186 | 180 573 953 | 184 693 186 |
+| + | Consommation | 174 288 506 | 180 486 080 | 174 288 506 | 180 486 080 |
+| 12 – Soutien | Prévision LFI y.c. FdC et AdP | 238 514 839 | 221 543 188 | 238 514 839 | 221 543 188 |
+| + | Consommation | 200 101 736 | 204 446 622 | 200 100 251 | 204 448 127 |
+| 214 – Soutien de la politique de l'éducation nationale | Prévision LFI y.c. FdC et AdP | 2 466 432 718 | 2 352 619 596 | 2 395 955 438 | 2 322 000 604 |
+| + | Consommation | 2 327 309 146 | 2 319 369 599 | 2 331 142 225 | 2 263 939 602 |
+| 01 – Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI y.c. FdC et AdP | 427 154 996 | 431 879 140 | 427 154 996 | 431 879 140 |
+| + | Consommation | 483 591 130 | 493 827 976 | 483 591 130 | 493 827 976 |
+| 02 – Évaluation et contrôle | Prévision LFI y.c. FdC et AdP | 82 578 679 | 83 453 062 | 82 578 679 | 83 453 062 |
+| + | Consommation | 92 876 147 | 95 056 022 | 92 638 022 | 95 152 131 |
+| 03 – Communication | Prévision LFI y.c. FdC et AdP | 14 128 197 | 14 120 697 | 14 128 197 | 14 120 697 |
+| + | Consommation | 15 767 480 | 15 199 387 | 14 991 576 | 16 253 167 |
+| 04 – Expertise juridique | Prévision LFI y.c. FdC et AdP | 17 141 156 | 17 131 186 | 17 141 156 | 17 131 186 |
+| + | Consommation | 25 400 346 | 25 592 423 | 25 430 586 | 25 599 985 |
+| 05 – Action internationale | Prévision LFI y.c. FdC et AdP | 13 961 316 | 13 520 222 | 13 961 316 | 13 520 222 |
+| + | Consommation | 14 489 761 | 14 584 277 | 14 519 236 | 14 587 508 |
+| 06 – Politique des ressources humaines | Prévision LFI y.c. FdC et AdP | 738 809 225 | 733 133 341 | 738 809 225 | 733 133 341 |
+| + | Consommation | 641 509 647 | 618 855 641 | 642 760 965 | 618 585 805 |
+| 07 – Établissements d'appui de la politique éducative | Prévision LFI y.c. FdC et AdP | 156 668 611 | 158 078 457 | 156 668 611 | 158 078 457 |
+| + | Consommation | 154 823 005 | 156 751 487 | 154 823 005 | 156 751 487 |
+| 08 – Logistique, système d'information, immobilier | Prévision LFI y.c. FdC et AdP | 809 161 101 | 693 134 784 | 738 683 821 | 662 515 792 |
+| + | Consommation | 724 681 971 | 722 201 327 | 728 142 002 | 666 211 028 |
+| 09 – Certification | Prévision LFI y.c. FdC et AdP | 203 506 592 | 204 845 862 | 203 506 592 | 204 845 862 |
+| + | Consommation | 170 975 542 | 174 166 185 | 171 034 990 | 173 836 788 |
+| 10 – Transports scolaires | Prévision LFI y.c. FdC et AdP | 3 322 845 | 3 322 845 | 3 322 845 | 3 322 845 |
+| + | Consommation | 3 194 117 | 3 134 874 | 3 210 713 | 3 133 726 |
+| 143 – Enseignement technique agricole | Prévision LFI y.c. FdC et AdP | 1 448 347 567 | 1 466 836 825 | 1 448 347 567 | 1 466 836 825 |
+| + | Consommation | 1 430 177 245 | 1 433 284 720 | 1 429 680 898 | 1 432 649 469 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI y.c. FdC et AdP | 755 208 701 | 770 542 359 | 755 208 701 | 770 542 359 |
+| + | Consommation | 755 747 028 | 762 639 930 | 755 720 972 | 762 002 396 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI y.c. FdC et AdP | 588 263 245 | 601 458 341 | 588 263 245 | 601 458 341 |
+| + | Consommation | 584 258 769 | 581 044 701 | 584 257 605 | 581 053 861 |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI y.c. FdC et AdP | 95 969 408 | 84 935 328 | 95 969 408 | 84 935 328 |
+| + | Consommation | 80 043 846 | 79 417 626 | 79 605 729 | 79 476 107 |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI y.c. FdC et AdP | 3 384 218 | 3 564 218 | 3 384 218 | 3 564 218 |
+| + | Consommation | 4 874 011 | 4 394 427 | 4 875 853 | 4 398 600 |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI y.c. FdC et AdP | 5 521 995 | 6 336 579 | 5 521 995 | 6 336 579 |
+| + | Consommation | 5 253 591 | 5 788 036 | 5 220 739 | 5 718 506 |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -816,95 +816,95 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p026-t249 pages=26-27 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 140 – Enseignement scolaire public du premier degré | 22 036 418 753 | 22 542 812 652 | 22 036 418 753 | 22 542 812 652 |
-| + | 22 001 026 281 | 22 549 125 668 | 22 000 915 126 | 22 549 351 830 |
-| Titre 2. Dépenses de personnel | 21 995 818 496 | 22 501 332 725 | 21 995 818 496 | 22 501 332 725 |
-| + | 21 957 039 145 | 22 499 002 024 | 21 957 039 145 | 22 499 002 024 |
-| Autres dépenses : | 40 600 257 | 41 479 927 | 40 600 257 | 41 479 927 |
-| + | 43 987 136 | 50 123 644 | 43 875 981 | 50 349 806 |
-| Titre 3. Dépenses de fonctionnement | 33 200 626 | 34 046 767 | 33 200 626 | 34 046 767 |
-| + | 29 060 342 | 29 800 304 | 28 957 180 | 30 023 875 |
-| Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 16 800 | 0 | 16 800 | 0 |
-| Titre 6. Dépenses d’intervention | 7 399 631 | 7 433 160 | 7 399 631 | 7 433 160 |
-| + | 14 909 994 | 20 323 340 | 14 902 001 | 20 325 931 |
-| 141 – Enseignement scolaire public du second degré | 32 752 963 425 | 33 196 643 208 | 32 752 963 425 | 33 196 643 208 |
-| + | 32 916 385 645 | 33 203 500 404 | 32 916 816 428 | 33 204 037 312 |
-| Titre 2. Dépenses de personnel | 32 618 377 979 | 33 062 051 272 | 32 618 377 979 | 33 062 051 272 |
-| + | 32 778 980 849 | 33 083 453 274 | 32 778 980 849 | 33 083 453 274 |
-| Autres dépenses : | 134 585 446 | 134 591 936 | 134 585 446 | 134 591 936 |
-| + | 137 404 796 | 120 047 131 | 137 835 579 | 120 584 038 |
-| Titre 3. Dépenses de fonctionnement | 58 863 573 | 55 664 230 | 58 863 573 | 55 664 230 |
-| + | 47 081 818 | 51 942 017 | 46 877 492 | 52 515 857 |
-| Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 37 804 | 12 299 | 37 804 | 12 299 |
-| Titre 6. Dépenses d’intervention | 75 721 873 | 78 927 706 | 75 721 873 | 78 927 706 |
-| + | 90 285 174 | 68 092 815 | 90 920 283 | 68 055 882 |
-| 230 – Vie de l'élève | 5 414 264 960 | 5 682 346 775 | 5 414 264 960 | 5 682 346 775 |
-| + | 5 418 342 615 | 5 637 753 332 | 5 418 027 807 | 5 638 925 343 |
-| Titre 2. Dépenses de personnel | 2 502 827 132 | 2 694 239 983 | 2 502 827 132 | 2 694 239 983 |
-| + | 2 525 080 722 | 2 721 358 027 | 2 525 080 722 | 2 721 358 027 |
-| Autres dépenses : | 2 911 437 828 | 2 988 106 792 | 2 911 437 828 | 2 988 106 792 |
-| + | 2 893 261 893 | 2 916 395 305 | 2 892 947 085 | 2 917 567 315 |
-| Titre 3. Dépenses de fonctionnement | 56 841 006 | 53 652 507 | 56 841 006 | 53 652 507 |
-| + | 41 610 375 | 44 642 192 | 40 323 609 | 45 988 355 |
-| Titre 6. Dépenses d’intervention | 2 854 596 822 | 2 934 454 285 | 2 854 596 822 | 2 934 454 285 |
-| + | 2 851 651 518 | 2 871 753 113 | 2 852 623 476 | 2 871 578 961 |
-| 139 – Enseignement privé du premier et du second degrés | 7 552 820 491 | 7 600 542 067 | 7 552 820 491 | 7 600 542 067 |
-| + | 7 564 274 308 | 7 626 720 870 | 7 564 521 048 | 7 626 733 281 |
-| Titre 2. Dépenses de personnel | 6 758 861 074 | 6 806 107 381 | 6 758 861 074 | 6 806 107 381 |
-| + | 6 775 291 090 | 6 833 789 235 | 6 775 291 090 | 6 833 789 235 |
-| Autres dépenses : | 793 959 417 | 794 434 686 | 793 959 417 | 794 434 686 |
-| + | 788 983 218 | 792 931 635 | 789 229 958 | 792 944 046 |
-| Titre 3. Dépenses de fonctionnement | 5 081 961 | 3 993 091 | 5 081 961 | 3 993 091 |
-| + | 3 090 284 | 3 093 868 | 3 088 840 | 3 093 872 |
-| Titre 6. Dépenses d’intervention | 788 877 456 | 790 441 595 | 788 877 456 | 790 441 595 |
-| + | 785 892 934 | 789 837 767 | 786 141 118 | 789 850 174 |
-| 214 – Soutien de la politique de l'éducation nationale | 2 466 432 718 | 2 352 619 596 | 2 395 955 438 | 2 322 000 604 |
-| + | 2 327 309 146 | 2 319 369 599 | 2 331 142 225 | 2 263 939 602 |
-| Titre 2. Dépenses de personnel | 1 617 649 893 | 1 615 581 741 | 1 617 649 893 | 1 615 581 741 |
-| + | 1 579 286 343 | 1 577 011 456 | 1 579 286 343 | 1 577 011 456 |
-| Autres dépenses : | 848 782 825 | 737 037 855 | 778 305 545 | 706 418 863 |
-| + | 748 022 803 | 742 358 143 | 751 855 882 | 686 928 146 |
-| Titre 3. Dépenses de fonctionnement | 679 679 390 | 573 174 552 | 640 512 082 | 580 782 195 |
-| + | 609 613 935 | 565 976 361 | 616 652 604 | 548 100 493 |
-| Titre 5. Dépenses d’investissement | 129 606 047 | 109 336 915 | 98 296 075 | 78 610 280 |
-| + | 94 599 971 | 127 082 292 | 84 998 009 | 104 900 413 |
-| Titre 6. Dépenses d’intervention | 39 497 388 | 54 526 388 | 39 497 388 | 47 026 388 |
-| + | 43 808 897 | 49 497 940 | 50 205 269 | 33 925 689 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | -198 450 | 0 | 1 550 |
-| 143 – Enseignement technique agricole | 1 448 347 567 | 1 466 836 825 | 1 448 347 567 | 1 466 836 825 |
-| + | 1 430 177 245 | 1 433 284 720 | 1 429 680 898 | 1 432 649 469 |
-| Titre 2. Dépenses de personnel | 951 494 076 | 972 133 579 | 951 494 076 | 972 133 579 |
-| + | 919 062 036 | 924 865 085 | 919 062 036 | 924 865 085 |
-| Autres dépenses : | 496 853 491 | 494 703 246 | 496 853 491 | 494 703 246 |
-| + | 511 115 209 | 508 419 635 | 510 618 862 | 507 784 385 |
-| Titre 3. Dépenses de fonctionnement | 9 456 495 | 11 201 209 | 9 456 495 | 11 201 209 |
-| + | 11 969 977 | 11 438 716 | 11 928 016 | 10 723 459 |
-| Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 0 | 17 714 | 0 | 17 714 |
-| Titre 6. Dépenses d’intervention | 487 226 996 | 483 332 037 | 487 226 996 | 483 332 037 |
-| + | 497 631 997 | 495 974 085 | 497 177 611 | 496 054 092 |
-| Titre 7. Dépenses d’opérations financières | 170 000 | 170 000 | 170 000 | 170 000 |
-| + | 1 513 235 | 989 119 | 1 513 235 | 989 119 |
-| Total | 71 671 247 914 | 72 841 801 123 | 71 600 770 634 | 72 811 182 131 |
-| + | 71 657 515 240 | 72 769 754 594 | 71 661 103 532 | 72 715 636 837 |
-| Titre 2. Dépenses de personnel | 66 445 028 650 | 67 651 446 681 | 66 445 028 650 | 67 651 446 681 |
-| + | 66 534 740 185 | 67 639 479 102 | 66 534 740 185 | 67 639 479 102 |
-| Autres dépenses : | 5 226 219 264 | 5 190 354 442 | 5 155 741 984 | 5 159 735 450 |
-| + | 5 122 775 055 | 5 130 275 492 | 5 126 363 347 | 5 076 157 736 |
-| › Titre 3. Dépenses de fonctionnement | 843 123 051 | 731 732 356 | 803 955 743 | 739 339 999 |
-| + | 742 426 731 | 706 893 458 | 747 827 741 | 690 445 911 |
-| › Titre 5. Dépenses d’investissement | 129 606 047 | 109 336 915 | 98 296 075 | 78 610 280 |
-| + | 94 654 575 | 127 112 306 | 85 052 613 | 104 930 426 |
-| › Titre 6. Dépenses d’intervention | 4 253 320 166 | 4 349 115 171 | 4 253 320 166 | 4 341 615 171 |
-| + | 4 284 180 514 | 4 295 479 060 | 4 291 969 758 | 4 279 790 729 |
-| › Titre 7. Dépenses d’opérations financières | 170 000 | 170 000 | 170 000 | 170 000 |
-| + | 1 513 235 | 790 669 | 1 513 235 | 990 669 |
+<!-- tableau id=p026-t249 pages=26-27 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 140 – Enseignement scolaire public du premier degré | Prévision LFI y.c. FdC et AdP | 22 036 418 753 | 22 542 812 652 | 22 036 418 753 | 22 542 812 652 |
+| + | Consommation | 22 001 026 281 | 22 549 125 668 | 22 000 915 126 | 22 549 351 830 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 21 995 818 496 | 22 501 332 725 | 21 995 818 496 | 22 501 332 725 |
+| + | Consommation | 21 957 039 145 | 22 499 002 024 | 21 957 039 145 | 22 499 002 024 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 40 600 257 | 41 479 927 | 40 600 257 | 41 479 927 |
+| + | Consommation | 43 987 136 | 50 123 644 | 43 875 981 | 50 349 806 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 33 200 626 | 34 046 767 | 33 200 626 | 34 046 767 |
+| + | Consommation | 29 060 342 | 29 800 304 | 28 957 180 | 30 023 875 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 16 800 | 0 | 16 800 | 0 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 7 399 631 | 7 433 160 | 7 399 631 | 7 433 160 |
+| + | Consommation | 14 909 994 | 20 323 340 | 14 902 001 | 20 325 931 |
+| 141 – Enseignement scolaire public du second degré | Prévision LFI y.c. FdC et AdP | 32 752 963 425 | 33 196 643 208 | 32 752 963 425 | 33 196 643 208 |
+| + | Consommation | 32 916 385 645 | 33 203 500 404 | 32 916 816 428 | 33 204 037 312 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 32 618 377 979 | 33 062 051 272 | 32 618 377 979 | 33 062 051 272 |
+| + | Consommation | 32 778 980 849 | 33 083 453 274 | 32 778 980 849 | 33 083 453 274 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 134 585 446 | 134 591 936 | 134 585 446 | 134 591 936 |
+| + | Consommation | 137 404 796 | 120 047 131 | 137 835 579 | 120 584 038 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 58 863 573 | 55 664 230 | 58 863 573 | 55 664 230 |
+| + | Consommation | 47 081 818 | 51 942 017 | 46 877 492 | 52 515 857 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 37 804 | 12 299 | 37 804 | 12 299 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 75 721 873 | 78 927 706 | 75 721 873 | 78 927 706 |
+| + | Consommation | 90 285 174 | 68 092 815 | 90 920 283 | 68 055 882 |
+| 230 – Vie de l'élève | Prévision LFI y.c. FdC et AdP | 5 414 264 960 | 5 682 346 775 | 5 414 264 960 | 5 682 346 775 |
+| + | Consommation | 5 418 342 615 | 5 637 753 332 | 5 418 027 807 | 5 638 925 343 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 2 502 827 132 | 2 694 239 983 | 2 502 827 132 | 2 694 239 983 |
+| + | Consommation | 2 525 080 722 | 2 721 358 027 | 2 525 080 722 | 2 721 358 027 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 2 911 437 828 | 2 988 106 792 | 2 911 437 828 | 2 988 106 792 |
+| + | Consommation | 2 893 261 893 | 2 916 395 305 | 2 892 947 085 | 2 917 567 315 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 56 841 006 | 53 652 507 | 56 841 006 | 53 652 507 |
+| + | Consommation | 41 610 375 | 44 642 192 | 40 323 609 | 45 988 355 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 2 854 596 822 | 2 934 454 285 | 2 854 596 822 | 2 934 454 285 |
+| + | Consommation | 2 851 651 518 | 2 871 753 113 | 2 852 623 476 | 2 871 578 961 |
+| 139 – Enseignement privé du premier et du second degrés | Prévision LFI y.c. FdC et AdP | 7 552 820 491 | 7 600 542 067 | 7 552 820 491 | 7 600 542 067 |
+| + | Consommation | 7 564 274 308 | 7 626 720 870 | 7 564 521 048 | 7 626 733 281 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 6 758 861 074 | 6 806 107 381 | 6 758 861 074 | 6 806 107 381 |
+| + | Consommation | 6 775 291 090 | 6 833 789 235 | 6 775 291 090 | 6 833 789 235 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 793 959 417 | 794 434 686 | 793 959 417 | 794 434 686 |
+| + | Consommation | 788 983 218 | 792 931 635 | 789 229 958 | 792 944 046 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 5 081 961 | 3 993 091 | 5 081 961 | 3 993 091 |
+| + | Consommation | 3 090 284 | 3 093 868 | 3 088 840 | 3 093 872 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 788 877 456 | 790 441 595 | 788 877 456 | 790 441 595 |
+| + | Consommation | 785 892 934 | 789 837 767 | 786 141 118 | 789 850 174 |
+| 214 – Soutien de la politique de l'éducation nationale | Prévision LFI y.c. FdC et AdP | 2 466 432 718 | 2 352 619 596 | 2 395 955 438 | 2 322 000 604 |
+| + | Consommation | 2 327 309 146 | 2 319 369 599 | 2 331 142 225 | 2 263 939 602 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 1 617 649 893 | 1 615 581 741 | 1 617 649 893 | 1 615 581 741 |
+| + | Consommation | 1 579 286 343 | 1 577 011 456 | 1 579 286 343 | 1 577 011 456 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 848 782 825 | 737 037 855 | 778 305 545 | 706 418 863 |
+| + | Consommation | 748 022 803 | 742 358 143 | 751 855 882 | 686 928 146 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 679 679 390 | 573 174 552 | 640 512 082 | 580 782 195 |
+| + | Consommation | 609 613 935 | 565 976 361 | 616 652 604 | 548 100 493 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 129 606 047 | 109 336 915 | 98 296 075 | 78 610 280 |
+| + | Consommation | 94 599 971 | 127 082 292 | 84 998 009 | 104 900 413 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 39 497 388 | 54 526 388 | 39 497 388 | 47 026 388 |
+| + | Consommation | 43 808 897 | 49 497 940 | 50 205 269 | 33 925 689 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | -198 450 | 0 | 1 550 |
+| 143 – Enseignement technique agricole | Prévision LFI y.c. FdC et AdP | 1 448 347 567 | 1 466 836 825 | 1 448 347 567 | 1 466 836 825 |
+| + | Consommation | 1 430 177 245 | 1 433 284 720 | 1 429 680 898 | 1 432 649 469 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 951 494 076 | 972 133 579 | 951 494 076 | 972 133 579 |
+| + | Consommation | 919 062 036 | 924 865 085 | 919 062 036 | 924 865 085 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 496 853 491 | 494 703 246 | 496 853 491 | 494 703 246 |
+| + | Consommation | 511 115 209 | 508 419 635 | 510 618 862 | 507 784 385 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 9 456 495 | 11 201 209 | 9 456 495 | 11 201 209 |
+| + | Consommation | 11 969 977 | 11 438 716 | 11 928 016 | 10 723 459 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 17 714 | 0 | 17 714 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 487 226 996 | 483 332 037 | 487 226 996 | 483 332 037 |
+| + | Consommation | 497 631 997 | 495 974 085 | 497 177 611 | 496 054 092 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 170 000 | 170 000 | 170 000 | 170 000 |
+| + | Consommation | 1 513 235 | 989 119 | 1 513 235 | 989 119 |
+| Total | Prévision LFI y.c. FdC et AdP | 71 671 247 914 | 72 841 801 123 | 71 600 770 634 | 72 811 182 131 |
+| + | Consommation | 71 657 515 240 | 72 769 754 594 | 71 661 103 532 | 72 715 636 837 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 66 445 028 650 | 67 651 446 681 | 66 445 028 650 | 67 651 446 681 |
+| + | Consommation | 66 534 740 185 | 67 639 479 102 | 66 534 740 185 | 67 639 479 102 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 5 226 219 264 | 5 190 354 442 | 5 155 741 984 | 5 159 735 450 |
+| + | Consommation | 5 122 775 055 | 5 130 275 492 | 5 126 363 347 | 5 076 157 736 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 843 123 051 | 731 732 356 | 803 955 743 | 739 339 999 |
+| + | Consommation | 742 426 731 | 706 893 458 | 747 827 741 | 690 445 911 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 129 606 047 | 109 336 915 | 98 296 075 | 78 610 280 |
+| + | Consommation | 94 654 575 | 127 112 306 | 85 052 613 | 104 930 426 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 4 253 320 166 | 4 349 115 171 | 4 253 320 166 | 4 341 615 171 |
+| + | Consommation | 4 284 180 514 | 4 295 479 060 | 4 291 969 758 | 4 279 790 729 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 170 000 | 170 000 | 170 000 | 170 000 |
+| + | Consommation | 1 513 235 | 790 669 | 1 513 235 | 990 669 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -1277,58 +1277,58 @@ La cible 2020, fixée au PAP 2018 à 40 %, alors que les modalités de calcul d
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p042-t262 pages=42 -->
+<!-- tableau id=p042-t262 pages=42 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 5 385 324 164 | 726 202 |  | 5 386 050 366 | 5 386 050 366 |
-| + | 5 549 852 477 | 471 334 | 253 260 | 5 550 577 071 |  |
-| 02 – Enseignement élémentaire | 11 067 504 485 | 4 259 230 | 7 433 160 | 11 079 196 875 | 11 079 196 875 |
-| + | 11 448 749 286 | 6 452 738 | 18 708 180 | 11 473 910 204 |  |
-| 03 – Besoins éducatifs particuliers | 1 893 427 038 | 4 217 290 |  | 1 897 644 328 | 1 897 644 328 |
-| + | 1 674 679 551 | 3 920 343 | 126 945 | 1 678 726 839 |  |
-| 04 – Formation des personnels enseignants | 847 967 451 | 16 939 509 |  | 864 906 960 | 864 906 960 |
-| + | 681 297 490 | 11 980 437 | 1 217 046 | 694 494 973 |  |
-| 05 – Remplacement | 1 898 186 061 |  |  | 1 898 186 061 | 1 898 186 061 |
-| + | 1 807 620 176 |  |  | 1 807 620 176 |  |
-| 06 – Pilotage et encadrement pédagogique | 1 310 799 215 | 7 734 536 |  | 1 318 533 751 | 1 318 703 751 |
-| + | 1 241 296 427 | 6 975 451 | 17 909 | 1 248 289 787 |  |
-| 07 – Personnels en situations diverses | 98 124 311 |  |  | 98 124 311 | 98 124 311 |
-| + | 95 506 618 |  |  | 95 506 618 |  |
-| Total des AE prévues en LFI | 22 501 332 725 | 33 876 767 | 7 433 160 | 22 542 642 652 | 22 542 812 652 |
-| Ouvertures / annulations par FdC et AdP |  | \+105 627 |  | \+105 627 |  |
-| Ouvertures / annulations hors FdC et AdP | \+25 838 514 | -408 122 |  | \+25 430 392 |  |
-| Total des AE ouvertes | 22 527 171 239 | 41 007 432 |  | 22 568 178 671 |  |
-| Total des AE consommées | 22 499 002 024 | 29 800 304 | 20 323 340 | 22 549 125 668 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI 2019 | 5 385 324 164 | 726 202 |  | 5 386 050 366 | 5 386 050 366 |
+| + | Consommation 2019 | 5 549 852 477 | 471 334 | 253 260 | 5 550 577 071 |  |
+| 02 – Enseignement élémentaire | Prévision LFI 2019 | 11 067 504 485 | 4 259 230 | 7 433 160 | 11 079 196 875 | 11 079 196 875 |
+| + | Consommation 2019 | 11 448 749 286 | 6 452 738 | 18 708 180 | 11 473 910 204 |  |
+| 03 – Besoins éducatifs particuliers | Prévision LFI 2019 | 1 893 427 038 | 4 217 290 |  | 1 897 644 328 | 1 897 644 328 |
+| + | Consommation 2019 | 1 674 679 551 | 3 920 343 | 126 945 | 1 678 726 839 |  |
+| 04 – Formation des personnels enseignants | Prévision LFI 2019 | 847 967 451 | 16 939 509 |  | 864 906 960 | 864 906 960 |
+| + | Consommation 2019 | 681 297 490 | 11 980 437 | 1 217 046 | 694 494 973 |  |
+| 05 – Remplacement | Prévision LFI 2019 | 1 898 186 061 |  |  | 1 898 186 061 | 1 898 186 061 |
+| + | Consommation 2019 | 1 807 620 176 |  |  | 1 807 620 176 |  |
+| 06 – Pilotage et encadrement pédagogique | Prévision LFI 2019 | 1 310 799 215 | 7 734 536 |  | 1 318 533 751 | 1 318 703 751 |
+| + | Consommation 2019 | 1 241 296 427 | 6 975 451 | 17 909 | 1 248 289 787 |  |
+| 07 – Personnels en situations diverses | Prévision LFI 2019 | 98 124 311 |  |  | 98 124 311 | 98 124 311 |
+| + | Consommation 2019 | 95 506 618 |  |  | 95 506 618 |  |
+| Total des AE prévues en LFI |  | 22 501 332 725 | 33 876 767 | 7 433 160 | 22 542 642 652 | 22 542 812 652 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+105 627 |  | \+105 627 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+25 838 514 | -408 122 |  | \+25 430 392 |  |
+| Total des AE ouvertes |  | 22 527 171 239 | 41 007 432 |  | 22 568 178 671 |  |
+| Total des AE consommées |  | 22 499 002 024 | 29 800 304 | 20 323 340 | 22 549 125 668 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p042-t594 pages=42-43 -->
+<!-- tableau id=p042-t594 pages=42-43 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 5 385 324 164 | 726 202 |  | 5 386 050 366 | 5 386 050 366 |
-| + | 5 549 852 477 | 495 673 | 253 260 | 5 550 601 410 |  |
-| 02 – Enseignement élémentaire | 11 067 504 485 | 4 259 230 | 7 433 160 | 11 079 196 875 | 11 079 196 875 |
-| + | 11 448 749 286 | 6 561 422 | 18 710 771 | 11 474 021 478 |  |
-| 03 – Besoins éducatifs particuliers | 1 893 427 038 | 4 217 290 |  | 1 897 644 328 | 1 897 644 328 |
-| + | 1 674 679 551 | 3 950 684 | 126 945 | 1 678 757 180 |  |
-| 04 – Formation des personnels enseignants | 847 967 451 | 16 939 509 |  | 864 906 960 | 864 906 960 |
-| + | 681 297 490 | 12 039 169 | 1 217 046 | 694 553 705 |  |
-| 05 – Remplacement | 1 898 186 061 |  |  | 1 898 186 061 | 1 898 186 061 |
-| + | 1 807 620 176 |  |  | 1 807 620 176 |  |
-| 06 – Pilotage et encadrement pédagogique | 1 310 799 215 | 7 734 536 |  | 1 318 533 751 | 1 318 703 751 |
-| + | 1 241 296 427 | 6 976 928 | 17 909 | 1 248 291 264 |  |
-| 07 – Personnels en situations diverses | 98 124 311 |  |  | 98 124 311 | 98 124 311 |
-| + | 95 506 618 |  |  | 95 506 618 |  |
-| Total des CP prévus en LFI | 22 501 332 725 | 33 876 767 | 7 433 160 | 22 542 642 652 | 22 542 812 652 |
-| Ouvertures / annulations par FdC et AdP |  | \+105 627 |  | \+105 627 |  |
-| Ouvertures / annulations hors FdC et AdP | \+25 838 514 | \+96 183 |  | \+25 934 697 |  |
-| Total des CP ouverts | 22 527 171 239 | 41 511 737 |  | 22 568 682 976 |  |
-| Total des CP consommés | 22 499 002 024 | 30 023 875 | 20 325 931 | 22 549 351 830 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI 2019 | 5 385 324 164 | 726 202 |  | 5 386 050 366 | 5 386 050 366 |
+| + | Consommation 2019 | 5 549 852 477 | 495 673 | 253 260 | 5 550 601 410 |  |
+| 02 – Enseignement élémentaire | Prévision LFI 2019 | 11 067 504 485 | 4 259 230 | 7 433 160 | 11 079 196 875 | 11 079 196 875 |
+| + | Consommation 2019 | 11 448 749 286 | 6 561 422 | 18 710 771 | 11 474 021 478 |  |
+| 03 – Besoins éducatifs particuliers | Prévision LFI 2019 | 1 893 427 038 | 4 217 290 |  | 1 897 644 328 | 1 897 644 328 |
+| + | Consommation 2019 | 1 674 679 551 | 3 950 684 | 126 945 | 1 678 757 180 |  |
+| 04 – Formation des personnels enseignants | Prévision LFI 2019 | 847 967 451 | 16 939 509 |  | 864 906 960 | 864 906 960 |
+| + | Consommation 2019 | 681 297 490 | 12 039 169 | 1 217 046 | 694 553 705 |  |
+| 05 – Remplacement | Prévision LFI 2019 | 1 898 186 061 |  |  | 1 898 186 061 | 1 898 186 061 |
+| + | Consommation 2019 | 1 807 620 176 |  |  | 1 807 620 176 |  |
+| 06 – Pilotage et encadrement pédagogique | Prévision LFI 2019 | 1 310 799 215 | 7 734 536 |  | 1 318 533 751 | 1 318 703 751 |
+| + | Consommation 2019 | 1 241 296 427 | 6 976 928 | 17 909 | 1 248 291 264 |  |
+| 07 – Personnels en situations diverses | Prévision LFI 2019 | 98 124 311 |  |  | 98 124 311 | 98 124 311 |
+| + | Consommation 2019 | 95 506 618 |  |  | 95 506 618 |  |
+| Total des CP prévus en LFI |  | 22 501 332 725 | 33 876 767 | 7 433 160 | 22 542 642 652 | 22 542 812 652 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+105 627 |  | \+105 627 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+25 838 514 | \+96 183 |  | \+25 934 697 |  |
+| Total des CP ouverts |  | 22 527 171 239 | 41 511 737 |  | 22 568 682 976 |  |
+| Total des CP consommés |  | 22 499 002 024 | 30 023 875 | 20 325 931 | 22 549 351 830 |  |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -1338,52 +1338,52 @@ La cible 2020, fixée au PAP 2018 à 40 %, alors que les modalités de calcul d
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p043-t373 pages=43 -->
+<!-- tableau id=p043-t373 pages=43 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 5 294 490 736 | 330 475 |  |  | 5 294 821 211 | 5 294 821 211 |
-| + | 5 486 767 759 | 504 109 |  | 94 066 |  | 5 487 365 934 |
-| 02 – Enseignement élémentaire | 10 771 090 520 | 2 658 260 |  | 7 399 631 | 10 781 148 411 | 10 781 148 411 |
-| + | 11 046 983 001 | 6 463 014 | 16 800 | 13 920 123 |  | 11 067 382 938 |
-| 03 – Besoins éducatifs particuliers | 1 864 467 285 | 3 203 592 |  |  | 1 867 670 877 | 1 867 670 877 |
-| + | 1 624 858 234 | 3 630 707 |  | 65 853 |  | 1 628 554 794 |
-| 04 – Formation des personnels enseignants | 832 031 892 | 20 478 299 |  |  | 852 510 191 | 852 510 191 |
-| + | 769 473 685 | 11 924 854 |  | 829 952 |  | 782 228 491 |
-| 05 – Remplacement | 1 851 045 469 |  |  |  | 1 851 045 469 | 1 851 045 469 |
-| + | 1 757 680 871 |  |  |  |  | 1 757 680 871 |
-| 06 – Pilotage et encadrement pédagogique | 1 285 958 266 | 6 470 000 |  |  | 1 292 428 266 | 1 292 488 266 |
-| + | 1 201 759 674 | 6 537 658 |  |  |  | 1 208 297 332 |
-| 07 – Personnels en situations diverses | 96 734 328 |  |  |  | 96 734 328 | 96 734 328 |
-| + | 69 515 921 |  |  |  |  | 69 515 921 |
-| Total des AE prévues en LFI | 21 995 818 496 | 33 140 626 |  | 7 399 631 | 22 036 358 753 | 22 036 418 753 |
-| Total des AE consommées | 21 957 039 145 | 29 060 342 | 16 800 | 14 909 994 |  | 22 001 026 281 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI 2018 | 5 294 490 736 | 330 475 |  |  | 5 294 821 211 | 5 294 821 211 |
+| + | Consommation 2018 | 5 486 767 759 | 504 109 |  | 94 066 |  | 5 487 365 934 |
+| 02 – Enseignement élémentaire | Prévision LFI 2018 | 10 771 090 520 | 2 658 260 |  | 7 399 631 | 10 781 148 411 | 10 781 148 411 |
+| + | Consommation 2018 | 11 046 983 001 | 6 463 014 | 16 800 | 13 920 123 |  | 11 067 382 938 |
+| 03 – Besoins éducatifs particuliers | Prévision LFI 2018 | 1 864 467 285 | 3 203 592 |  |  | 1 867 670 877 | 1 867 670 877 |
+| + | Consommation 2018 | 1 624 858 234 | 3 630 707 |  | 65 853 |  | 1 628 554 794 |
+| 04 – Formation des personnels enseignants | Prévision LFI 2018 | 832 031 892 | 20 478 299 |  |  | 852 510 191 | 852 510 191 |
+| + | Consommation 2018 | 769 473 685 | 11 924 854 |  | 829 952 |  | 782 228 491 |
+| 05 – Remplacement | Prévision LFI 2018 | 1 851 045 469 |  |  |  | 1 851 045 469 | 1 851 045 469 |
+| + | Consommation 2018 | 1 757 680 871 |  |  |  |  | 1 757 680 871 |
+| 06 – Pilotage et encadrement pédagogique | Prévision LFI 2018 | 1 285 958 266 | 6 470 000 |  |  | 1 292 428 266 | 1 292 488 266 |
+| + | Consommation 2018 | 1 201 759 674 | 6 537 658 |  |  |  | 1 208 297 332 |
+| 07 – Personnels en situations diverses | Prévision LFI 2018 | 96 734 328 |  |  |  | 96 734 328 | 96 734 328 |
+| + | Consommation 2018 | 69 515 921 |  |  |  |  | 69 515 921 |
+| Total des AE prévues en LFI |  | 21 995 818 496 | 33 140 626 |  | 7 399 631 | 22 036 358 753 | 22 036 418 753 |
+| Total des AE consommées |  | 21 957 039 145 | 29 060 342 | 16 800 | 14 909 994 |  | 22 001 026 281 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p043-t650 pages=43-44 -->
+<!-- tableau id=p043-t650 pages=43-44 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 5 294 490 736 | 330 475 |  |  | 5 294 821 211 | 5 294 821 211 |
-| + | 5 486 767 759 | 467 562 |  | 93 076 |  | 5 487 328 397 |
-| 02 – Enseignement élémentaire | 10 771 090 520 | 2 658 260 |  | 7 399 631 | 10 781 148 411 | 10 781 148 411 |
-| + | 11 046 983 001 | 6 438 713 | 16 800 | 13 913 120 |  | 11 067 351 634 |
-| 03 – Besoins éducatifs particuliers | 1 864 467 285 | 3 203 592 |  |  | 1 867 670 877 | 1 867 670 877 |
-| + | 1 624 858 234 | 3 677 911 |  | 65 853 |  | 1 628 601 998 |
-| 04 – Formation des personnels enseignants | 832 031 892 | 20 478 299 |  |  | 852 510 191 | 852 510 191 |
-| + | 769 473 685 | 11 827 983 |  | 829 952 |  | 782 131 620 |
-| 05 – Remplacement | 1 851 045 469 |  |  |  | 1 851 045 469 | 1 851 045 469 |
-| + | 1 757 680 871 |  |  |  |  | 1 757 680 871 |
-| 06 – Pilotage et encadrement pédagogique | 1 285 958 266 | 6 470 000 |  |  | 1 292 428 266 | 1 292 488 266 |
-| + | 1 201 759 674 | 6 545 011 |  |  |  | 1 208 304 685 |
-| 07 – Personnels en situations diverses | 96 734 328 |  |  |  | 96 734 328 | 96 734 328 |
-| + | 69 515 921 |  |  |  |  | 69 515 921 |
-| Total des CP prévus en LFI | 21 995 818 496 | 33 140 626 |  | 7 399 631 | 22 036 358 753 | 22 036 418 753 |
-| Total des CP consommés | 21 957 039 145 | 28 957 180 | 16 800 | 14 902 001 |  | 22 000 915 126 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI 2018 | 5 294 490 736 | 330 475 |  |  | 5 294 821 211 | 5 294 821 211 |
+| + | Consommation 2018 | 5 486 767 759 | 467 562 |  | 93 076 |  | 5 487 328 397 |
+| 02 – Enseignement élémentaire | Prévision LFI 2018 | 10 771 090 520 | 2 658 260 |  | 7 399 631 | 10 781 148 411 | 10 781 148 411 |
+| + | Consommation 2018 | 11 046 983 001 | 6 438 713 | 16 800 | 13 913 120 |  | 11 067 351 634 |
+| 03 – Besoins éducatifs particuliers | Prévision LFI 2018 | 1 864 467 285 | 3 203 592 |  |  | 1 867 670 877 | 1 867 670 877 |
+| + | Consommation 2018 | 1 624 858 234 | 3 677 911 |  | 65 853 |  | 1 628 601 998 |
+| 04 – Formation des personnels enseignants | Prévision LFI 2018 | 832 031 892 | 20 478 299 |  |  | 852 510 191 | 852 510 191 |
+| + | Consommation 2018 | 769 473 685 | 11 827 983 |  | 829 952 |  | 782 131 620 |
+| 05 – Remplacement | Prévision LFI 2018 | 1 851 045 469 |  |  |  | 1 851 045 469 | 1 851 045 469 |
+| + | Consommation 2018 | 1 757 680 871 |  |  |  |  | 1 757 680 871 |
+| 06 – Pilotage et encadrement pédagogique | Prévision LFI 2018 | 1 285 958 266 | 6 470 000 |  |  | 1 292 428 266 | 1 292 488 266 |
+| + | Consommation 2018 | 1 201 759 674 | 6 545 011 |  |  |  | 1 208 304 685 |
+| 07 – Personnels en situations diverses | Prévision LFI 2018 | 96 734 328 |  |  |  | 96 734 328 | 96 734 328 |
+| + | Consommation 2018 | 69 515 921 |  |  |  |  | 69 515 921 |
+| Total des CP prévus en LFI |  | 21 995 818 496 | 33 140 626 |  | 7 399 631 | 22 036 358 753 | 22 036 418 753 |
+| Total des CP consommés |  | 21 957 039 145 | 28 957 180 | 16 800 | 14 902 001 |  | 22 000 915 126 |
 <!-- /tableau -->
 
 <!-- p. 44 -->
@@ -1551,30 +1551,30 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p048-t264 pages=48 -->
+<!-- tableau id=p048-t264 pages=48 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 5 385 324 164 | 726 202 | 5 386 050 366 | 5 385 324 164 | 726 202 | 5 386 050 366 |
-| + | 5 549 852 477 | 724 594 | 5 550 577 071 | 5 549 852 477 | 748 933 | 5 550 601 410 |
-| 02 – Enseignement élémentaire | 11 067 504 485 | 11 692 390 | 11 079 196 875 | 11 067 504 485 | 11 692 390 | 11 079 196 875 |
-| + | 11 448 749 286 | 25 160 918 | 11 473 910 204 | 11 448 749 286 | 25 272 193 | 11 474 021 478 |
-| 03 – Besoins éducatifs particuliers | 1 893 427 038 | 4 217 290 | 1 897 644 328 | 1 893 427 038 | 4 217 290 | 1 897 644 328 |
-| + | 1 674 679 551 | 4 047 288 | 1 678 726 839 | 1 674 679 551 | 4 077 629 | 1 678 757 180 |
-| 04 – Formation des personnels enseignants | 847 967 451 | 16 939 509 | 864 906 960 | 847 967 451 | 16 939 509 | 864 906 960 |
-| + | 681 297 490 | 13 197 483 | 694 494 973 | 681 297 490 | 13 256 215 | 694 553 705 |
-| 05 – Remplacement | 1 898 186 061 |  | 1 898 186 061 | 1 898 186 061 |  | 1 898 186 061 |
-| + | 1 807 620 176 |  | 1 807 620 176 | 1 807 620 176 |  | 1 807 620 176 |
-| 06 – Pilotage et encadrement pédagogique | 1 310 799 215 | 7 734 536 | 1 318 703 751 | 1 310 799 215 | 7 734 536 | 1 318 703 751 |
-| + | 1 241 296 427 | 6 993 360 | 1 248 289 787 | 1 241 296 427 | 6 994 837 | 1 248 291 264 |
-| 07 – Personnels en situations diverses | 98 124 311 |  | 98 124 311 | 98 124 311 |  | 98 124 311 |
-| + | 95 506 618 |  | 95 506 618 | 95 506 618 |  | 95 506 618 |
-| Total des crédits prévus en LFI * | 22 501 332 725 | 41 309 927 | 22 542 642 652 | 22 501 332 725 | 41 309 927 | 22 542 642 652 |
-| Ouvertures / annulations y.c. FdC et AdP | \+25 838 514 | -302 495 | \+25 536 019 | \+25 838 514 | \+201 810 | \+26 040 324 |
-| Total des crédits ouverts | 22 527 171 239 | 41 007 432 | 22 568 178 671 | 22 527 171 239 | 41 511 737 | 22 568 682 976 |
-| Total des crédits consommés | 22 499 002 024 | 50 123 644 | 22 549 125 668 | 22 499 002 024 | 50 349 806 | 22 549 351 830 |
-| Crédits ouverts - crédits consommés | \+28 169 215 | -9 116 212 | \+19 053 003 | \+28 169 215 | -8 838 069 | \+19 331 146 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI | 5 385 324 164 | 726 202 | 5 386 050 366 | 5 385 324 164 | 726 202 | 5 386 050 366 |
+| + | Consommation | 5 549 852 477 | 724 594 | 5 550 577 071 | 5 549 852 477 | 748 933 | 5 550 601 410 |
+| 02 – Enseignement élémentaire | Prévision LFI | 11 067 504 485 | 11 692 390 | 11 079 196 875 | 11 067 504 485 | 11 692 390 | 11 079 196 875 |
+| + | Consommation | 11 448 749 286 | 25 160 918 | 11 473 910 204 | 11 448 749 286 | 25 272 193 | 11 474 021 478 |
+| 03 – Besoins éducatifs particuliers | Prévision LFI | 1 893 427 038 | 4 217 290 | 1 897 644 328 | 1 893 427 038 | 4 217 290 | 1 897 644 328 |
+| + | Consommation | 1 674 679 551 | 4 047 288 | 1 678 726 839 | 1 674 679 551 | 4 077 629 | 1 678 757 180 |
+| 04 – Formation des personnels enseignants | Prévision LFI | 847 967 451 | 16 939 509 | 864 906 960 | 847 967 451 | 16 939 509 | 864 906 960 |
+| + | Consommation | 681 297 490 | 13 197 483 | 694 494 973 | 681 297 490 | 13 256 215 | 694 553 705 |
+| 05 – Remplacement | Prévision LFI | 1 898 186 061 |  | 1 898 186 061 | 1 898 186 061 |  | 1 898 186 061 |
+| + | Consommation | 1 807 620 176 |  | 1 807 620 176 | 1 807 620 176 |  | 1 807 620 176 |
+| 06 – Pilotage et encadrement pédagogique | Prévision LFI | 1 310 799 215 | 7 734 536 | 1 318 703 751 | 1 310 799 215 | 7 734 536 | 1 318 703 751 |
+| + | Consommation | 1 241 296 427 | 6 993 360 | 1 248 289 787 | 1 241 296 427 | 6 994 837 | 1 248 291 264 |
+| 07 – Personnels en situations diverses | Prévision LFI | 98 124 311 |  | 98 124 311 | 98 124 311 |  | 98 124 311 |
+| + | Consommation | 95 506 618 |  | 95 506 618 | 95 506 618 |  | 95 506 618 |
+| Total des crédits prévus en LFI * |  | 22 501 332 725 | 41 309 927 | 22 542 642 652 | 22 501 332 725 | 41 309 927 | 22 542 642 652 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+25 838 514 | -302 495 | \+25 536 019 | \+25 838 514 | \+201 810 | \+26 040 324 |
+| Total des crédits ouverts |  | 22 527 171 239 | 41 007 432 | 22 568 178 671 | 22 527 171 239 | 41 511 737 | 22 568 682 976 |
+| Total des crédits consommés |  | 22 499 002 024 | 50 123 644 | 22 549 125 668 | 22 499 002 024 | 50 349 806 | 22 549 351 830 |
+| Crédits ouverts - crédits consommés |  | \+28 169 215 | -9 116 212 | \+19 053 003 | \+28 169 215 | -8 838 069 | \+19 331 146 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3287,42 +3287,42 @@ L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devan
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p093-t262 pages=93 -->
+<!-- tableau id=p093-t262 pages=93 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement en collège | 11 689 497 670 | 8 312 214 |  | 30 230 743 | 11 728 040 627 | 11 729 040 627 |
-| + | 11 720 321 496 | 10 795 653 | 12 299 | 35 572 457 | 11 766 701 905 |  |
-| 02 – Enseignement général et technologique en lycée | 7 333 271 275 | 4 173 439 |  | 21 372 456 | 7 358 817 170 | 7 358 817 170 |
-| + | 9 157 416 986 | 6 722 446 |  | 13 565 083 | 9 177 704 515 |  |
-| 03 – Enseignement professionnel sous statut scolaire | 4 433 615 207 | 1 711 268 |  | 10 324 372 | 4 445 650 847 | 4 445 670 847 |
-| + | 3 830 361 596 | 1 674 224 |  | 8 486 154 | 3 840 521 975 |  |
-| 04 – Apprentissage | 6 466 028 |  |  | 879 713 | 7 345 741 | 7 345 741 |
-| + | 5 860 115 | 39 902 |  | 293 773 | 6 193 790 |  |
-| 05 – Enseignement post-baccalauréat en lycée | 2 137 997 302 |  |  | 1 501 562 | 2 139 498 864 | 2 139 498 864 |
-| + | 1 201 417 177 | 11 249 |  | 1 151 364 | 1 202 579 789 |  |
-| 06 – Besoins éducatifs particuliers | 1 295 171 830 |  |  | 5 710 419 | 1 300 882 249 | 1 300 882 249 |
-| + | 907 335 842 | 403 798 |  | 2 018 477 | 909 758 117 |  |
-| 07 – Aide à l'insertion professionnelle | 51 559 388 |  |  | 5 908 441 | 57 467 829 | 57 467 829 |
-| + | 44 812 278 | 136 147 |  | 3 171 471 | 48 119 896 |  |
-| 08 – Information et orientation | 326 207 586 | 1 594 710 |  |  | 327 802 296 | 327 802 296 |
-| + | 282 283 553 | 2 049 633 |  | 8 513 | 284 341 700 |  |
-| 09 – Formation continue des adultes et validation des acquis de l'expérience | 122 564 536 |  |  | 2 500 000 | 125 064 536 | 125 064 536 |
-| + | 81 057 818 | 141 466 |  | 1 406 754 | 82 606 038 |  |
-| 10 – Formation des personnels enseignants et d'orientation | 646 208 846 | 31 198 465 |  |  | 677 407 311 | 677 407 311 |
-| + | 484 640 655 | 21 672 021 |  | 2 404 444 | 508 717 121 |  |
-| 11 – Remplacement | 1 483 916 683 |  |  |  | 1 483 916 683 | 1 483 916 683 |
-| + | 1 475 943 576 |  |  |  | 1 475 943 576 |  |
-| 12 – Pilotage, administration et encadrement pédagogique | 3 438 416 098 | 7 724 134 |  |  | 3 446 140 232 | 3 448 590 232 |
-| + | 3 713 114 952 | 8 295 476 |  | 14 324 | 3 721 424 753 |  |
-| 13 – Personnels en situations diverses | 95 138 823 |  |  |  | 95 138 823 | 95 138 823 |
-| + | 178 887 229 |  |  |  | 178 887 229 |  |
-| Total des AE prévues en LFI | 33 060 031 272 | 54 714 230 |  | 78 427 706 | 33 193 173 208 | 33 196 643 208 |
-| Ouvertures / annulations par FdC et AdP | \+56 346 |  | \+1 913 856 |  | \+1 970 202 |  |
-| Ouvertures / annulations hors FdC et AdP | \+52 832 059 |  | -6 145 253 |  | \+46 686 806 |  |
-| Total des AE ouvertes | 33 112 919 677 |  | 128 910 539 |  | 33 241 830 216 |  |
-| Total des AE consommées | 33 083 453 274 | 51 942 017 | 12 299 | 68 092 815 | 33 203 500 404 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement en collège | Prévision LFI 2019 | 11 689 497 670 | 8 312 214 |  | 30 230 743 | 11 728 040 627 | 11 729 040 627 |
+| + | Consommation 2019 | 11 720 321 496 | 10 795 653 | 12 299 | 35 572 457 | 11 766 701 905 |  |
+| 02 – Enseignement général et technologique en lycée | Prévision LFI 2019 | 7 333 271 275 | 4 173 439 |  | 21 372 456 | 7 358 817 170 | 7 358 817 170 |
+| + | Consommation 2019 | 9 157 416 986 | 6 722 446 |  | 13 565 083 | 9 177 704 515 |  |
+| 03 – Enseignement professionnel sous statut scolaire | Prévision LFI 2019 | 4 433 615 207 | 1 711 268 |  | 10 324 372 | 4 445 650 847 | 4 445 670 847 |
+| + | Consommation 2019 | 3 830 361 596 | 1 674 224 |  | 8 486 154 | 3 840 521 975 |  |
+| 04 – Apprentissage | Prévision LFI 2019 | 6 466 028 |  |  | 879 713 | 7 345 741 | 7 345 741 |
+| + | Consommation 2019 | 5 860 115 | 39 902 |  | 293 773 | 6 193 790 |  |
+| 05 – Enseignement post-baccalauréat en lycée | Prévision LFI 2019 | 2 137 997 302 |  |  | 1 501 562 | 2 139 498 864 | 2 139 498 864 |
+| + | Consommation 2019 | 1 201 417 177 | 11 249 |  | 1 151 364 | 1 202 579 789 |  |
+| 06 – Besoins éducatifs particuliers | Prévision LFI 2019 | 1 295 171 830 |  |  | 5 710 419 | 1 300 882 249 | 1 300 882 249 |
+| + | Consommation 2019 | 907 335 842 | 403 798 |  | 2 018 477 | 909 758 117 |  |
+| 07 – Aide à l'insertion professionnelle | Prévision LFI 2019 | 51 559 388 |  |  | 5 908 441 | 57 467 829 | 57 467 829 |
+| + | Consommation 2019 | 44 812 278 | 136 147 |  | 3 171 471 | 48 119 896 |  |
+| 08 – Information et orientation | Prévision LFI 2019 | 326 207 586 | 1 594 710 |  |  | 327 802 296 | 327 802 296 |
+| + | Consommation 2019 | 282 283 553 | 2 049 633 |  | 8 513 | 284 341 700 |  |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | Prévision LFI 2019 | 122 564 536 |  |  | 2 500 000 | 125 064 536 | 125 064 536 |
+| + | Consommation 2019 | 81 057 818 | 141 466 |  | 1 406 754 | 82 606 038 |  |
+| 10 – Formation des personnels enseignants et d'orientation | Prévision LFI 2019 | 646 208 846 | 31 198 465 |  |  | 677 407 311 | 677 407 311 |
+| + | Consommation 2019 | 484 640 655 | 21 672 021 |  | 2 404 444 | 508 717 121 |  |
+| 11 – Remplacement | Prévision LFI 2019 | 1 483 916 683 |  |  |  | 1 483 916 683 | 1 483 916 683 |
+| + | Consommation 2019 | 1 475 943 576 |  |  |  | 1 475 943 576 |  |
+| 12 – Pilotage, administration et encadrement pédagogique | Prévision LFI 2019 | 3 438 416 098 | 7 724 134 |  |  | 3 446 140 232 | 3 448 590 232 |
+| + | Consommation 2019 | 3 713 114 952 | 8 295 476 |  | 14 324 | 3 721 424 753 |  |
+| 13 – Personnels en situations diverses | Prévision LFI 2019 | 95 138 823 |  |  |  | 95 138 823 | 95 138 823 |
+| + | Consommation 2019 | 178 887 229 |  |  |  | 178 887 229 |  |
+| Total des AE prévues en LFI |  | 33 060 031 272 | 54 714 230 |  | 78 427 706 | 33 193 173 208 | 33 196 643 208 |
+| Ouvertures / annulations par FdC et AdP |  | \+56 346 |  | \+1 913 856 |  | \+1 970 202 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+52 832 059 |  | -6 145 253 |  | \+46 686 806 |  |
+| Total des AE ouvertes |  | 33 112 919 677 |  | 128 910 539 |  | 33 241 830 216 |  |
+| Total des AE consommées |  | 33 083 453 274 | 51 942 017 | 12 299 | 68 092 815 | 33 203 500 404 |  |
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -3330,42 +3330,42 @@ L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devan
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p094-t136 pages=94 -->
+<!-- tableau id=p094-t136 pages=94 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement en collège | 11 689 497 670 | 8 312 214 |  | 30 230 743 | 11 728 040 627 | 11 729 040 627 |
-| + | 11 720 321 496 | 10 794 436 | 12 299 | 35 589 951 | 11 766 718 182 |  |
-| 02 – Enseignement général et technologique en lycée | 7 333 271 275 | 4 173 439 |  | 21 372 456 | 7 358 817 170 | 7 358 817 170 |
-| + | 9 157 416 986 | 7 006 550 |  | 13 566 916 | 9 177 990 452 |  |
-| 03 – Enseignement professionnel sous statut scolaire | 4 433 615 207 | 1 711 268 |  | 10 324 372 | 4 445 650 847 | 4 445 670 847 |
-| + | 3 830 361 596 | 1 818 397 |  | 8 486 154 | 3 840 666 148 |  |
-| 04 – Apprentissage | 6 466 028 |  |  | 879 713 | 7 345 741 | 7 345 741 |
-| + | 5 860 115 | 43 777 |  | 294 973 | 6 198 865 |  |
-| 05 – Enseignement post-baccalauréat en lycée | 2 137 997 302 |  |  | 1 501 562 | 2 139 498 864 | 2 139 498 864 |
-| + | 1 201 417 177 | 11 278 |  | 1 153 164 | 1 202 581 618 |  |
-| 06 – Besoins éducatifs particuliers | 1 295 171 830 |  |  | 5 710 419 | 1 300 882 249 | 1 300 882 249 |
-| + | 907 335 842 | 412 088 |  | 1 990 957 | 909 738 888 |  |
-| 07 – Aide à l'insertion professionnelle | 51 559 388 |  |  | 5 908 441 | 57 467 829 | 57 467 829 |
-| + | 44 812 278 | 140 764 |  | 3 171 471 | 48 124 513 |  |
-| 08 – Information et orientation | 326 207 586 | 1 594 710 |  |  | 327 802 296 | 327 802 296 |
-| + | 282 283 553 | 2 055 415 |  | 8 513 | 284 347 481 |  |
-| 09 – Formation continue des adultes et validation des acquis de l'expérience | 122 564 536 |  |  | 2 500 000 | 125 064 536 | 125 064 536 |
-| + | 81 057 818 | 144 567 |  | 1 406 754 | 82 609 139 |  |
-| 10 – Formation des personnels enseignants et d'orientation | 646 208 846 | 31 198 465 |  |  | 677 407 311 | 677 407 311 |
-| + | 484 640 655 | 21 784 321 |  | 2 372 705 | 508 797 681 |  |
-| 11 – Remplacement | 1 483 916 683 |  |  |  | 1 483 916 683 | 1 483 916 683 |
-| + | 1 475 943 576 |  |  |  | 1 475 943 576 |  |
-| 12 – Pilotage, administration et encadrement pédagogique | 3 438 416 098 | 7 724 134 |  |  | 3 446 140 232 | 3 448 590 232 |
-| + | 3 713 114 952 | 8 304 264 |  | 14 324 | 3 721 433 541 |  |
-| 13 – Personnels en situations diverses | 95 138 823 |  |  |  | 95 138 823 | 95 138 823 |
-| + | 178 887 229 |  |  |  | 178 887 229 |  |
-| Total des CP prévus en LFI | 33 060 031 272 | 54 714 230 |  | 78 427 706 | 33 193 173 208 | 33 196 643 208 |
-| Ouvertures / annulations par FdC et AdP | \+56 346 |  | \+1 913 856 |  | \+1 970 202 |  |
-| Ouvertures / annulations hors FdC et AdP | \+52 832 059 |  | -4 914 668 |  | \+47 917 391 |  |
-| Total des CP ouverts | 33 112 919 677 |  | 130 141 124 |  | 33 243 060 801 |  |
-| Total des CP consommés | 33 083 453 274 | 52 515 857 | 12 299 | 68 055 882 | 33 204 037 312 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement en collège | Prévision LFI 2019 | 11 689 497 670 | 8 312 214 |  | 30 230 743 | 11 728 040 627 | 11 729 040 627 |
+| + | Consommation 2019 | 11 720 321 496 | 10 794 436 | 12 299 | 35 589 951 | 11 766 718 182 |  |
+| 02 – Enseignement général et technologique en lycée | Prévision LFI 2019 | 7 333 271 275 | 4 173 439 |  | 21 372 456 | 7 358 817 170 | 7 358 817 170 |
+| + | Consommation 2019 | 9 157 416 986 | 7 006 550 |  | 13 566 916 | 9 177 990 452 |  |
+| 03 – Enseignement professionnel sous statut scolaire | Prévision LFI 2019 | 4 433 615 207 | 1 711 268 |  | 10 324 372 | 4 445 650 847 | 4 445 670 847 |
+| + | Consommation 2019 | 3 830 361 596 | 1 818 397 |  | 8 486 154 | 3 840 666 148 |  |
+| 04 – Apprentissage | Prévision LFI 2019 | 6 466 028 |  |  | 879 713 | 7 345 741 | 7 345 741 |
+| + | Consommation 2019 | 5 860 115 | 43 777 |  | 294 973 | 6 198 865 |  |
+| 05 – Enseignement post-baccalauréat en lycée | Prévision LFI 2019 | 2 137 997 302 |  |  | 1 501 562 | 2 139 498 864 | 2 139 498 864 |
+| + | Consommation 2019 | 1 201 417 177 | 11 278 |  | 1 153 164 | 1 202 581 618 |  |
+| 06 – Besoins éducatifs particuliers | Prévision LFI 2019 | 1 295 171 830 |  |  | 5 710 419 | 1 300 882 249 | 1 300 882 249 |
+| + | Consommation 2019 | 907 335 842 | 412 088 |  | 1 990 957 | 909 738 888 |  |
+| 07 – Aide à l'insertion professionnelle | Prévision LFI 2019 | 51 559 388 |  |  | 5 908 441 | 57 467 829 | 57 467 829 |
+| + | Consommation 2019 | 44 812 278 | 140 764 |  | 3 171 471 | 48 124 513 |  |
+| 08 – Information et orientation | Prévision LFI 2019 | 326 207 586 | 1 594 710 |  |  | 327 802 296 | 327 802 296 |
+| + | Consommation 2019 | 282 283 553 | 2 055 415 |  | 8 513 | 284 347 481 |  |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | Prévision LFI 2019 | 122 564 536 |  |  | 2 500 000 | 125 064 536 | 125 064 536 |
+| + | Consommation 2019 | 81 057 818 | 144 567 |  | 1 406 754 | 82 609 139 |  |
+| 10 – Formation des personnels enseignants et d'orientation | Prévision LFI 2019 | 646 208 846 | 31 198 465 |  |  | 677 407 311 | 677 407 311 |
+| + | Consommation 2019 | 484 640 655 | 21 784 321 |  | 2 372 705 | 508 797 681 |  |
+| 11 – Remplacement | Prévision LFI 2019 | 1 483 916 683 |  |  |  | 1 483 916 683 | 1 483 916 683 |
+| + | Consommation 2019 | 1 475 943 576 |  |  |  | 1 475 943 576 |  |
+| 12 – Pilotage, administration et encadrement pédagogique | Prévision LFI 2019 | 3 438 416 098 | 7 724 134 |  |  | 3 446 140 232 | 3 448 590 232 |
+| + | Consommation 2019 | 3 713 114 952 | 8 304 264 |  | 14 324 | 3 721 433 541 |  |
+| 13 – Personnels en situations diverses | Prévision LFI 2019 | 95 138 823 |  |  |  | 95 138 823 | 95 138 823 |
+| + | Consommation 2019 | 178 887 229 |  |  |  | 178 887 229 |  |
+| Total des CP prévus en LFI |  | 33 060 031 272 | 54 714 230 |  | 78 427 706 | 33 193 173 208 | 33 196 643 208 |
+| Ouvertures / annulations par FdC et AdP |  | \+56 346 |  | \+1 913 856 |  | \+1 970 202 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+52 832 059 |  | -4 914 668 |  | \+47 917 391 |  |
+| Total des CP ouverts |  | 33 112 919 677 |  | 130 141 124 |  | 33 243 060 801 |  |
+| Total des CP consommés |  | 33 083 453 274 | 52 515 857 | 12 299 | 68 055 882 | 33 204 037 312 |  |
 <!-- /tableau -->
 
 <!-- p. 95 -->
@@ -3375,76 +3375,76 @@ L’indicateur 3.4 « pourcentage d’heures d’enseignement délivrées devan
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p095-t189 pages=95 -->
+<!-- tableau id=p095-t189 pages=95 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement en collège | 11 553 195 785 | 7 756 000 |  | 26 017 178 | 11 586 968 963 | 11 586 968 963 |
-| + | 11 589 387 166 | 10 063 736 |  | 51 254 492 |  | 11 650 705 394 |
-| 02 – Enseignement général et technologique en lycée | 7 243 066 902 | 3 244 573 |  | 21 612 479 | 7 267 923 954 | 7 267 923 954 |
-| + | 9 035 459 183 | 4 887 481 | 37 804 | 18 284 827 |  | 9 058 669 295 |
-| 03 – Enseignement professionnel sous statut scolaire | 4 408 114 344 | 1 608 000 |  | 10 469 728 | 4 420 192 072 | 4 420 192 072 |
-| + | 3 870 351 617 | 2 037 280 |  | 10 419 983 |  | 3 882 808 880 |
-| 04 – Apprentissage | 6 393 701 |  |  | 879 713 | 7 273 414 | 7 273 414 |
-| + | 6 068 587 | 40 520 |  | 384 155 |  | 6 493 262 |
-| 05 – Enseignement post-baccalauréat en lycée | 2 122 897 371 |  |  | 1 423 915 | 2 124 321 286 | 2 124 321 286 |
-| + | 1 177 756 142 | 26 587 |  | 1 206 205 |  | 1 178 988 934 |
-| 06 – Besoins éducatifs particuliers | 1 221 177 497 |  |  | 5 710 419 | 1 226 887 916 | 1 226 887 916 |
-| + | 882 670 203 | 430 775 |  | 1 948 917 |  | 885 049 895 |
-| 07 – Aide à l'insertion professionnelle | 51 152 731 |  |  | 7 108 441 | 58 261 172 | 58 261 172 |
-| + | 44 998 909 | 290 889 |  | 3 521 318 |  | 48 811 116 |
-| 08 – Information et orientation | 322 926 779 | 1 488 000 |  |  | 324 414 779 | 324 414 779 |
-| + | 280 525 644 | 1 860 047 |  | 9 716 |  | 282 395 407 |
-| 09 – Formation continue des adultes et validation des acquis de l'expérience | 121 565 760 |  |  | 2 500 000 | 124 065 760 | 124 065 760 |
-| + | 82 003 022 | 162 109 |  | 2 271 161 |  | 84 436 292 |
-| 10 – Formation des personnels enseignants et d'orientation | 651 817 198 | 36 800 000 |  |  | 688 617 198 | 688 617 198 |
-| + | 535 390 569 | 19 865 974 |  | 960 900 |  | 556 217 443 |
-| 11 – Remplacement | 1 483 297 147 |  |  |  | 1 483 297 147 | 1 483 297 147 |
-| + | 1 417 668 992 |  |  |  |  | 1 417 668 992 |
-| 12 – Pilotage, administration et encadrement pédagogique | 3 339 176 390 | 6 666 000 |  |  | 3 345 842 390 | 3 347 143 390 |
-| + | 3 680 131 209 | 7 416 420 |  | 23 500 |  | 3 687 571 129 |
-| 13 – Personnels en situations diverses | 93 596 374 |  |  |  | 93 596 374 | 93 596 374 |
-| + | 176 569 606 |  |  |  |  | 176 569 606 |
-| Total des AE prévues en LFI | 32 618 377 979 | 57 562 573 |  | 75 721 873 | 32 751 662 425 | 32 752 963 425 |
-| Total des AE consommées | 32 778 980 849 | 47 081 818 | 37 804 | 90 285 174 |  | 32 916 385 645 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement en collège | Prévision LFI 2018 | 11 553 195 785 | 7 756 000 |  | 26 017 178 | 11 586 968 963 | 11 586 968 963 |
+| + | Consommation 2018 | 11 589 387 166 | 10 063 736 |  | 51 254 492 |  | 11 650 705 394 |
+| 02 – Enseignement général et technologique en lycée | Prévision LFI 2018 | 7 243 066 902 | 3 244 573 |  | 21 612 479 | 7 267 923 954 | 7 267 923 954 |
+| + | Consommation 2018 | 9 035 459 183 | 4 887 481 | 37 804 | 18 284 827 |  | 9 058 669 295 |
+| 03 – Enseignement professionnel sous statut scolaire | Prévision LFI 2018 | 4 408 114 344 | 1 608 000 |  | 10 469 728 | 4 420 192 072 | 4 420 192 072 |
+| + | Consommation 2018 | 3 870 351 617 | 2 037 280 |  | 10 419 983 |  | 3 882 808 880 |
+| 04 – Apprentissage | Prévision LFI 2018 | 6 393 701 |  |  | 879 713 | 7 273 414 | 7 273 414 |
+| + | Consommation 2018 | 6 068 587 | 40 520 |  | 384 155 |  | 6 493 262 |
+| 05 – Enseignement post-baccalauréat en lycée | Prévision LFI 2018 | 2 122 897 371 |  |  | 1 423 915 | 2 124 321 286 | 2 124 321 286 |
+| + | Consommation 2018 | 1 177 756 142 | 26 587 |  | 1 206 205 |  | 1 178 988 934 |
+| 06 – Besoins éducatifs particuliers | Prévision LFI 2018 | 1 221 177 497 |  |  | 5 710 419 | 1 226 887 916 | 1 226 887 916 |
+| + | Consommation 2018 | 882 670 203 | 430 775 |  | 1 948 917 |  | 885 049 895 |
+| 07 – Aide à l'insertion professionnelle | Prévision LFI 2018 | 51 152 731 |  |  | 7 108 441 | 58 261 172 | 58 261 172 |
+| + | Consommation 2018 | 44 998 909 | 290 889 |  | 3 521 318 |  | 48 811 116 |
+| 08 – Information et orientation | Prévision LFI 2018 | 322 926 779 | 1 488 000 |  |  | 324 414 779 | 324 414 779 |
+| + | Consommation 2018 | 280 525 644 | 1 860 047 |  | 9 716 |  | 282 395 407 |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | Prévision LFI 2018 | 121 565 760 |  |  | 2 500 000 | 124 065 760 | 124 065 760 |
+| + | Consommation 2018 | 82 003 022 | 162 109 |  | 2 271 161 |  | 84 436 292 |
+| 10 – Formation des personnels enseignants et d'orientation | Prévision LFI 2018 | 651 817 198 | 36 800 000 |  |  | 688 617 198 | 688 617 198 |
+| + | Consommation 2018 | 535 390 569 | 19 865 974 |  | 960 900 |  | 556 217 443 |
+| 11 – Remplacement | Prévision LFI 2018 | 1 483 297 147 |  |  |  | 1 483 297 147 | 1 483 297 147 |
+| + | Consommation 2018 | 1 417 668 992 |  |  |  |  | 1 417 668 992 |
+| 12 – Pilotage, administration et encadrement pédagogique | Prévision LFI 2018 | 3 339 176 390 | 6 666 000 |  |  | 3 345 842 390 | 3 347 143 390 |
+| + | Consommation 2018 | 3 680 131 209 | 7 416 420 |  | 23 500 |  | 3 687 571 129 |
+| 13 – Personnels en situations diverses | Prévision LFI 2018 | 93 596 374 |  |  |  | 93 596 374 | 93 596 374 |
+| + | Consommation 2018 | 176 569 606 |  |  |  |  | 176 569 606 |
+| Total des AE prévues en LFI |  | 32 618 377 979 | 57 562 573 |  | 75 721 873 | 32 751 662 425 | 32 752 963 425 |
+| Total des AE consommées |  | 32 778 980 849 | 47 081 818 | 37 804 | 90 285 174 |  | 32 916 385 645 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p095-t595 pages=95-96 -->
+<!-- tableau id=p095-t595 pages=95-96 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement en collège | 11 553 195 785 | 7 756 000 |  | 26 017 178 | 11 586 968 963 | 11 586 968 963 |
-| + | 11 589 387 166 | 10 249 601 |  | 51 890 967 |  | 11 651 527 734 |
-| 02 – Enseignement général et technologique en lycée | 7 243 066 902 | 3 244 573 |  | 21 612 479 | 7 267 923 954 | 7 267 923 954 |
-| + | 9 035 459 183 | 4 955 956 | 37 804 | 18 285 921 |  | 9 058 738 864 |
-| 03 – Enseignement professionnel sous statut scolaire | 4 408 114 344 | 1 608 000 |  | 10 469 728 | 4 420 192 072 | 4 420 192 072 |
-| + | 3 870 351 617 | 1 796 857 |  | 10 422 164 |  | 3 882 570 638 |
-| 04 – Apprentissage | 6 393 701 |  |  | 879 713 | 7 273 414 | 7 273 414 |
-| + | 6 068 587 | 38 845 |  | 384 155 |  | 6 491 587 |
-| 05 – Enseignement post-baccalauréat en lycée | 2 122 897 371 |  |  | 1 423 915 | 2 124 321 286 | 2 124 321 286 |
-| + | 1 177 756 142 | 31 426 |  | 1 204 405 |  | 1 178 991 973 |
-| 06 – Besoins éducatifs particuliers | 1 221 177 497 |  |  | 5 710 419 | 1 226 887 916 | 1 226 887 916 |
-| + | 882 670 203 | 447 101 |  | 1 947 537 |  | 885 064 841 |
-| 07 – Aide à l'insertion professionnelle | 51 152 731 |  |  | 7 108 441 | 58 261 172 | 58 261 172 |
-| + | 44 998 909 | 306 180 |  | 3 520 118 |  | 48 825 207 |
-| 08 – Information et orientation | 322 926 779 | 1 488 000 |  |  | 324 414 779 | 324 414 779 |
-| + | 280 525 644 | 1 852 971 |  | 9 716 |  | 282 388 331 |
-| 09 – Formation continue des adultes et validation des acquis de l'expérience | 121 565 760 |  |  | 2 500 000 | 124 065 760 | 124 065 760 |
-| + | 82 003 022 | 162 559 |  | 2 271 161 |  | 84 436 742 |
-| 10 – Formation des personnels enseignants et d'orientation | 651 817 198 | 36 800 000 |  |  | 688 617 198 | 688 617 198 |
-| + | 535 390 569 | 19 604 926 |  | 960 639 |  | 555 956 134 |
-| 11 – Remplacement | 1 483 297 147 |  |  |  | 1 483 297 147 | 1 483 297 147 |
-| + | 1 417 668 992 |  |  |  |  | 1 417 668 992 |
-| 12 – Pilotage, administration et encadrement pédagogique | 3 339 176 390 | 6 666 000 |  |  | 3 345 842 390 | 3 347 143 390 |
-| + | 3 680 131 209 | 7 431 070 |  | 23 500 |  | 3 687 585 779 |
-| 13 – Personnels en situations diverses | 93 596 374 |  |  |  | 93 596 374 | 93 596 374 |
-| + | 176 569 606 |  |  |  |  | 176 569 606 |
-| Total des CP prévus en LFI | 32 618 377 979 | 57 562 573 |  | 75 721 873 | 32 751 662 425 | 32 752 963 425 |
-| Total des CP consommés | 32 778 980 849 | 46 877 492 | 37 804 | 90 920 283 |  | 32 916 816 428 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement en collège | Prévision LFI 2018 | 11 553 195 785 | 7 756 000 |  | 26 017 178 | 11 586 968 963 | 11 586 968 963 |
+| + | Consommation 2018 | 11 589 387 166 | 10 249 601 |  | 51 890 967 |  | 11 651 527 734 |
+| 02 – Enseignement général et technologique en lycée | Prévision LFI 2018 | 7 243 066 902 | 3 244 573 |  | 21 612 479 | 7 267 923 954 | 7 267 923 954 |
+| + | Consommation 2018 | 9 035 459 183 | 4 955 956 | 37 804 | 18 285 921 |  | 9 058 738 864 |
+| 03 – Enseignement professionnel sous statut scolaire | Prévision LFI 2018 | 4 408 114 344 | 1 608 000 |  | 10 469 728 | 4 420 192 072 | 4 420 192 072 |
+| + | Consommation 2018 | 3 870 351 617 | 1 796 857 |  | 10 422 164 |  | 3 882 570 638 |
+| 04 – Apprentissage | Prévision LFI 2018 | 6 393 701 |  |  | 879 713 | 7 273 414 | 7 273 414 |
+| + | Consommation 2018 | 6 068 587 | 38 845 |  | 384 155 |  | 6 491 587 |
+| 05 – Enseignement post-baccalauréat en lycée | Prévision LFI 2018 | 2 122 897 371 |  |  | 1 423 915 | 2 124 321 286 | 2 124 321 286 |
+| + | Consommation 2018 | 1 177 756 142 | 31 426 |  | 1 204 405 |  | 1 178 991 973 |
+| 06 – Besoins éducatifs particuliers | Prévision LFI 2018 | 1 221 177 497 |  |  | 5 710 419 | 1 226 887 916 | 1 226 887 916 |
+| + | Consommation 2018 | 882 670 203 | 447 101 |  | 1 947 537 |  | 885 064 841 |
+| 07 – Aide à l'insertion professionnelle | Prévision LFI 2018 | 51 152 731 |  |  | 7 108 441 | 58 261 172 | 58 261 172 |
+| + | Consommation 2018 | 44 998 909 | 306 180 |  | 3 520 118 |  | 48 825 207 |
+| 08 – Information et orientation | Prévision LFI 2018 | 322 926 779 | 1 488 000 |  |  | 324 414 779 | 324 414 779 |
+| + | Consommation 2018 | 280 525 644 | 1 852 971 |  | 9 716 |  | 282 388 331 |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | Prévision LFI 2018 | 121 565 760 |  |  | 2 500 000 | 124 065 760 | 124 065 760 |
+| + | Consommation 2018 | 82 003 022 | 162 559 |  | 2 271 161 |  | 84 436 742 |
+| 10 – Formation des personnels enseignants et d'orientation | Prévision LFI 2018 | 651 817 198 | 36 800 000 |  |  | 688 617 198 | 688 617 198 |
+| + | Consommation 2018 | 535 390 569 | 19 604 926 |  | 960 639 |  | 555 956 134 |
+| 11 – Remplacement | Prévision LFI 2018 | 1 483 297 147 |  |  |  | 1 483 297 147 | 1 483 297 147 |
+| + | Consommation 2018 | 1 417 668 992 |  |  |  |  | 1 417 668 992 |
+| 12 – Pilotage, administration et encadrement pédagogique | Prévision LFI 2018 | 3 339 176 390 | 6 666 000 |  |  | 3 345 842 390 | 3 347 143 390 |
+| + | Consommation 2018 | 3 680 131 209 | 7 431 070 |  | 23 500 |  | 3 687 585 779 |
+| 13 – Personnels en situations diverses | Prévision LFI 2018 | 93 596 374 |  |  |  | 93 596 374 | 93 596 374 |
+| + | Consommation 2018 | 176 569 606 |  |  |  |  | 176 569 606 |
+| Total des CP prévus en LFI |  | 32 618 377 979 | 57 562 573 |  | 75 721 873 | 32 751 662 425 | 32 752 963 425 |
+| Total des CP consommés |  | 32 778 980 849 | 46 877 492 | 37 804 | 90 920 283 |  | 32 916 816 428 |
 <!-- /tableau -->
 
 <!-- p. 96 -->
@@ -3655,42 +3655,42 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p101-t264 pages=101 -->
+<!-- tableau id=p101-t264 pages=101 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement en collège | 11 689 497 670 | 38 542 957 | 11 729 040 627 | 11 689 497 670 | 38 542 957 | 11 729 040 627 |
-| + | 11 720 321 496 | 46 380 409 | 11 766 701 905 | 11 720 321 496 | 46 396 686 | 11 766 718 182 |
-| 02 – Enseignement général et technologique en lycée | 7 333 271 275 | 25 545 895 | 7 358 817 170 | 7 333 271 275 | 25 545 895 | 7 358 817 170 |
-| + | 9 157 416 986 | 20 287 529 | 9 177 704 515 | 9 157 416 986 | 20 573 466 | 9 177 990 452 |
-| 03 – Enseignement professionnel sous statut scolaire | 4 433 615 207 | 12 035 640 | 4 445 670 847 | 4 433 615 207 | 12 035 640 | 4 445 670 847 |
-| + | 3 830 361 596 | 10 160 379 | 3 840 521 975 | 3 830 361 596 | 10 304 552 | 3 840 666 148 |
-| 04 – Apprentissage | 6 466 028 | 879 713 | 7 345 741 | 6 466 028 | 879 713 | 7 345 741 |
-| + | 5 860 115 | 333 675 | 6 193 790 | 5 860 115 | 338 750 | 6 198 865 |
-| 05 – Enseignement post-baccalauréat en lycée | 2 137 997 302 | 1 501 562 | 2 139 498 864 | 2 137 997 302 | 1 501 562 | 2 139 498 864 |
-| + | 1 201 417 177 | 1 162 613 | 1 202 579 789 | 1 201 417 177 | 1 164 442 | 1 202 581 618 |
-| 06 – Besoins éducatifs particuliers | 1 295 171 830 | 5 710 419 | 1 300 882 249 | 1 295 171 830 | 5 710 419 | 1 300 882 249 |
-| + | 907 335 842 | 2 422 275 | 909 758 117 | 907 335 842 | 2 403 045 | 909 738 888 |
-| 07 – Aide à l'insertion professionnelle | 51 559 388 | 5 908 441 | 57 467 829 | 51 559 388 | 5 908 441 | 57 467 829 |
-| + | 44 812 278 | 3 307 618 | 48 119 896 | 44 812 278 | 3 312 235 | 48 124 513 |
-| 08 – Information et orientation | 326 207 586 | 1 594 710 | 327 802 296 | 326 207 586 | 1 594 710 | 327 802 296 |
-| + | 282 283 553 | 2 058 146 | 284 341 700 | 282 283 553 | 2 063 928 | 284 347 481 |
-| 09 – Formation continue des adultes et validation des acquis de l'expérience | 122 564 536 | 2 500 000 | 125 064 536 | 122 564 536 | 2 500 000 | 125 064 536 |
-| + | 81 057 818 | 1 548 220 | 82 606 038 | 81 057 818 | 1 551 321 | 82 609 139 |
-| 10 – Formation des personnels enseignants et d'orientation | 646 208 846 | 31 198 465 | 677 407 311 | 646 208 846 | 31 198 465 | 677 407 311 |
-| + | 484 640 655 | 24 076 466 | 508 717 121 | 484 640 655 | 24 157 026 | 508 797 681 |
-| 11 – Remplacement | 1 483 916 683 |  | 1 483 916 683 | 1 483 916 683 |  | 1 483 916 683 |
-| + | 1 475 943 576 |  | 1 475 943 576 | 1 475 943 576 |  | 1 475 943 576 |
-| 12 – Pilotage, administration et encadrement pédagogique | 3 438 416 098 | 7 724 134 | 3 448 590 232 | 3 438 416 098 | 7 724 134 | 3 448 590 232 |
-| + | 3 713 114 952 | 8 309 800 | 3 721 424 753 | 3 713 114 952 | 8 318 588 | 3 721 433 541 |
-| 13 – Personnels en situations diverses | 95 138 823 |  | 95 138 823 | 95 138 823 |  | 95 138 823 |
-| + | 178 887 229 |  | 178 887 229 | 178 887 229 |  | 178 887 229 |
-| Total des crédits prévus en LFI * | 33 060 031 272 | 133 141 936 | 33 193 173 208 | 33 060 031 272 | 133 141 936 | 33 193 173 208 |
-| Ouvertures / annulations y.c. FdC et AdP | \+52 888 405 | -4 231 397 | \+48 657 008 | \+52 888 405 | -3 000 812 | \+49 887 593 |
-| Total des crédits ouverts | 33 112 919 677 | 128 910 539 | 33 241 830 216 | 33 112 919 677 | 130 141 124 | 33 243 060 801 |
-| Total des crédits consommés | 33 083 453 274 | 120 047 131 | 33 203 500 404 | 33 083 453 274 | 120 584 038 | 33 204 037 312 |
-| Crédits ouverts - crédits consommés | \+29 466 403 | \+8 863 408 | \+38 329 812 | \+29 466 403 | \+9 557 086 | \+39 023 489 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement en collège | Prévision LFI | 11 689 497 670 | 38 542 957 | 11 729 040 627 | 11 689 497 670 | 38 542 957 | 11 729 040 627 |
+| + | Consommation | 11 720 321 496 | 46 380 409 | 11 766 701 905 | 11 720 321 496 | 46 396 686 | 11 766 718 182 |
+| 02 – Enseignement général et technologique en lycée | Prévision LFI | 7 333 271 275 | 25 545 895 | 7 358 817 170 | 7 333 271 275 | 25 545 895 | 7 358 817 170 |
+| + | Consommation | 9 157 416 986 | 20 287 529 | 9 177 704 515 | 9 157 416 986 | 20 573 466 | 9 177 990 452 |
+| 03 – Enseignement professionnel sous statut scolaire | Prévision LFI | 4 433 615 207 | 12 035 640 | 4 445 670 847 | 4 433 615 207 | 12 035 640 | 4 445 670 847 |
+| + | Consommation | 3 830 361 596 | 10 160 379 | 3 840 521 975 | 3 830 361 596 | 10 304 552 | 3 840 666 148 |
+| 04 – Apprentissage | Prévision LFI | 6 466 028 | 879 713 | 7 345 741 | 6 466 028 | 879 713 | 7 345 741 |
+| + | Consommation | 5 860 115 | 333 675 | 6 193 790 | 5 860 115 | 338 750 | 6 198 865 |
+| 05 – Enseignement post-baccalauréat en lycée | Prévision LFI | 2 137 997 302 | 1 501 562 | 2 139 498 864 | 2 137 997 302 | 1 501 562 | 2 139 498 864 |
+| + | Consommation | 1 201 417 177 | 1 162 613 | 1 202 579 789 | 1 201 417 177 | 1 164 442 | 1 202 581 618 |
+| 06 – Besoins éducatifs particuliers | Prévision LFI | 1 295 171 830 | 5 710 419 | 1 300 882 249 | 1 295 171 830 | 5 710 419 | 1 300 882 249 |
+| + | Consommation | 907 335 842 | 2 422 275 | 909 758 117 | 907 335 842 | 2 403 045 | 909 738 888 |
+| 07 – Aide à l'insertion professionnelle | Prévision LFI | 51 559 388 | 5 908 441 | 57 467 829 | 51 559 388 | 5 908 441 | 57 467 829 |
+| + | Consommation | 44 812 278 | 3 307 618 | 48 119 896 | 44 812 278 | 3 312 235 | 48 124 513 |
+| 08 – Information et orientation | Prévision LFI | 326 207 586 | 1 594 710 | 327 802 296 | 326 207 586 | 1 594 710 | 327 802 296 |
+| + | Consommation | 282 283 553 | 2 058 146 | 284 341 700 | 282 283 553 | 2 063 928 | 284 347 481 |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | Prévision LFI | 122 564 536 | 2 500 000 | 125 064 536 | 122 564 536 | 2 500 000 | 125 064 536 |
+| + | Consommation | 81 057 818 | 1 548 220 | 82 606 038 | 81 057 818 | 1 551 321 | 82 609 139 |
+| 10 – Formation des personnels enseignants et d'orientation | Prévision LFI | 646 208 846 | 31 198 465 | 677 407 311 | 646 208 846 | 31 198 465 | 677 407 311 |
+| + | Consommation | 484 640 655 | 24 076 466 | 508 717 121 | 484 640 655 | 24 157 026 | 508 797 681 |
+| 11 – Remplacement | Prévision LFI | 1 483 916 683 |  | 1 483 916 683 | 1 483 916 683 |  | 1 483 916 683 |
+| + | Consommation | 1 475 943 576 |  | 1 475 943 576 | 1 475 943 576 |  | 1 475 943 576 |
+| 12 – Pilotage, administration et encadrement pédagogique | Prévision LFI | 3 438 416 098 | 7 724 134 | 3 448 590 232 | 3 438 416 098 | 7 724 134 | 3 448 590 232 |
+| + | Consommation | 3 713 114 952 | 8 309 800 | 3 721 424 753 | 3 713 114 952 | 8 318 588 | 3 721 433 541 |
+| 13 – Personnels en situations diverses | Prévision LFI | 95 138 823 |  | 95 138 823 | 95 138 823 |  | 95 138 823 |
+| + | Consommation | 178 887 229 |  | 178 887 229 | 178 887 229 |  | 178 887 229 |
+| Total des crédits prévus en LFI * |  | 33 060 031 272 | 133 141 936 | 33 193 173 208 | 33 060 031 272 | 133 141 936 | 33 193 173 208 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+52 888 405 | -4 231 397 | \+48 657 008 | \+52 888 405 | -3 000 812 | \+49 887 593 |
+| Total des crédits ouverts |  | 33 112 919 677 | 128 910 539 | 33 241 830 216 | 33 112 919 677 | 130 141 124 | 33 243 060 801 |
+| Total des crédits consommés |  | 33 083 453 274 | 120 047 131 | 33 203 500 404 | 33 083 453 274 | 120 584 038 | 33 204 037 312 |
+| Crédits ouverts - crédits consommés |  | \+29 466 403 | \+8 863 408 | \+38 329 812 | \+29 466 403 | \+9 557 086 | \+39 023 489 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -5288,54 +5288,54 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p139-t262 pages=139 -->
+<!-- tableau id=p139-t262 pages=139 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou 2de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Vie scolaire et éducation à la responsabilité | 1 083 040 789 | 20 530 000 | 1 371 385 839 | 2 474 956 628 | 2 476 636 628 |
-| + | 993 400 603 | 19 553 632 | 1 436 018 333 | 2 448 972 568 |  |
-| 02 – Santé scolaire | 506 486 800 | 2 400 000 | 2 790 296 | 511 677 096 | 511 677 096 |
-| + | 562 241 017 | 2 197 399 | 2 548 821 | 566 987 236 |  |
-| 03 – Inclusion scolaire des élèves en situation de handicap | 864 628 706 | 27 169 408 | 660 626 698 | 1 552 424 812 | 1 552 424 812 |
-| + | 923 955 970 | 19 513 004 | 564 921 622 | 1 508 390 596 |  |
-| 04 – Action sociale | 180 865 370 | 1 873 099 | 730 502 990 | 913 241 459 | 913 241 459 |
-| + | 197 018 197 | 2 051 690 | 726 057 098 | 925 126 985 |  |
-| 05 – Politique de l'internat et établissements à la charge de l'Etat | 59 218 318 |  | 18 422 708 | 77 641 026 | 77 641 026 |
-| + | 44 742 500 | 264 005 | 19 295 009 | 64 301 515 |  |
-| 06 – Actions éducatives complémentaires aux enseignements |  |  | 150 725 754 | 150 725 754 | 150 725 754 |
-| + | -259 | 1 062 463 | 122 912 230 | 123 974 433 |  |
-| Total des AE prévues en LFI | 2 694 239 983 | 51 972 507 | 2 934 454 285 | 5 680 666 775 | 5 682 346 775 |
-| Ouvertures / annulations par FdC et AdP |  | \+2 496 838 |  | \+2 496 838 |  |
-| Ouvertures / annulations hors FdC et AdP | \+51 241 879 | -67 638 903 |  | -16 397 024 |  |
-| Total des AE ouvertes | 2 745 481 862 | 2 921 284 727 |  | 5 666 766 589 |  |
-| Total des AE consommées | 2 721 358 027 | 44 642 192 | 2 871 753 113 | 5 637 753 332 |  |
+| Numéro et intitulé de l'action ou 2de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Vie scolaire et éducation à la responsabilité | Prévision LFI 2019 | 1 083 040 789 | 20 530 000 | 1 371 385 839 | 2 474 956 628 | 2 476 636 628 |
+| + | Consommation 2019 | 993 400 603 | 19 553 632 | 1 436 018 333 | 2 448 972 568 |  |
+| 02 – Santé scolaire | Prévision LFI 2019 | 506 486 800 | 2 400 000 | 2 790 296 | 511 677 096 | 511 677 096 |
+| + | Consommation 2019 | 562 241 017 | 2 197 399 | 2 548 821 | 566 987 236 |  |
+| 03 – Inclusion scolaire des élèves en situation de handicap | Prévision LFI 2019 | 864 628 706 | 27 169 408 | 660 626 698 | 1 552 424 812 | 1 552 424 812 |
+| + | Consommation 2019 | 923 955 970 | 19 513 004 | 564 921 622 | 1 508 390 596 |  |
+| 04 – Action sociale | Prévision LFI 2019 | 180 865 370 | 1 873 099 | 730 502 990 | 913 241 459 | 913 241 459 |
+| + | Consommation 2019 | 197 018 197 | 2 051 690 | 726 057 098 | 925 126 985 |  |
+| 05 – Politique de l'internat et établissements à la charge de l'Etat | Prévision LFI 2019 | 59 218 318 |  | 18 422 708 | 77 641 026 | 77 641 026 |
+| + | Consommation 2019 | 44 742 500 | 264 005 | 19 295 009 | 64 301 515 |  |
+| 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI 2019 |  |  | 150 725 754 | 150 725 754 | 150 725 754 |
+| + | Consommation 2019 | -259 | 1 062 463 | 122 912 230 | 123 974 433 |  |
+| Total des AE prévues en LFI |  | 2 694 239 983 | 51 972 507 | 2 934 454 285 | 5 680 666 775 | 5 682 346 775 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+2 496 838 |  | \+2 496 838 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+51 241 879 | -67 638 903 |  | -16 397 024 |  |
+| Total des AE ouvertes |  | 2 745 481 862 | 2 921 284 727 |  | 5 666 766 589 |  |
+| Total des AE consommées |  | 2 721 358 027 | 44 642 192 | 2 871 753 113 | 5 637 753 332 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p139-t558 pages=139 -->
+<!-- tableau id=p139-t558 pages=139 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Vie scolaire et éducation à la responsabilité | 1 083 040 789 | 20 530 000 | 1 371 385 839 | 2 474 956 628 | 2 476 636 628 |
-| + | 993 400 603 | 19 650 833 | 1 435 977 228 | 2 449 028 665 |  |
-| 02 – Santé scolaire | 506 486 800 | 2 400 000 | 2 790 296 | 511 677 096 | 511 677 096 |
-| + | 562 241 017 | 2 198 077 | 2 548 821 | 566 987 915 |  |
-| 03 – Inclusion scolaire des élèves en situation de handicap | 864 628 706 | 27 169 408 | 660 626 698 | 1 552 424 812 | 1 552 424 812 |
-| + | 923 955 970 | 19 593 312 | 564 927 129 | 1 508 476 412 |  |
-| 04 – Action sociale | 180 865 370 | 1 873 099 | 730 502 990 | 913 241 459 | 913 241 459 |
-| + | 197 018 197 | 2 031 406 | 725 791 912 | 924 841 515 |  |
-| 05 – Politique de l'internat et établissements à la charge de l'Etat | 59 218 318 |  | 18 422 708 | 77 641 026 | 77 641 026 |
-| + | 44 742 500 | 265 165 | 19 295 009 | 64 302 674 |  |
-| 06 – Actions éducatives complémentaires aux enseignements |  |  | 150 725 754 | 150 725 754 | 150 725 754 |
-| + | -259 | 2 249 561 | 123 038 861 | 125 288 163 |  |
-| Total des CP prévus en LFI | 2 694 239 983 | 51 972 507 | 2 934 454 285 | 5 680 666 775 | 5 682 346 775 |
-| Ouvertures / annulations par FdC et AdP |  | \+2 496 838 |  | \+2 496 838 |  |
-| Ouvertures / annulations hors FdC et AdP | \+51 241 879 | -65 624 669 |  | -14 382 790 |  |
-| Total des CP ouverts | 2 745 481 862 | 2 923 298 961 |  | 5 668 780 823 |  |
-| Total des CP consommés | 2 721 358 027 | 45 988 355 | 2 871 578 961 | 5 638 925 343 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Vie scolaire et éducation à la responsabilité | Prévision LFI 2019 | 1 083 040 789 | 20 530 000 | 1 371 385 839 | 2 474 956 628 | 2 476 636 628 |
+| + | Consommation 2019 | 993 400 603 | 19 650 833 | 1 435 977 228 | 2 449 028 665 |  |
+| 02 – Santé scolaire | Prévision LFI 2019 | 506 486 800 | 2 400 000 | 2 790 296 | 511 677 096 | 511 677 096 |
+| + | Consommation 2019 | 562 241 017 | 2 198 077 | 2 548 821 | 566 987 915 |  |
+| 03 – Inclusion scolaire des élèves en situation de handicap | Prévision LFI 2019 | 864 628 706 | 27 169 408 | 660 626 698 | 1 552 424 812 | 1 552 424 812 |
+| + | Consommation 2019 | 923 955 970 | 19 593 312 | 564 927 129 | 1 508 476 412 |  |
+| 04 – Action sociale | Prévision LFI 2019 | 180 865 370 | 1 873 099 | 730 502 990 | 913 241 459 | 913 241 459 |
+| + | Consommation 2019 | 197 018 197 | 2 031 406 | 725 791 912 | 924 841 515 |  |
+| 05 – Politique de l'internat et établissements à la charge de l'Etat | Prévision LFI 2019 | 59 218 318 |  | 18 422 708 | 77 641 026 | 77 641 026 |
+| + | Consommation 2019 | 44 742 500 | 265 165 | 19 295 009 | 64 302 674 |  |
+| 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI 2019 |  |  | 150 725 754 | 150 725 754 | 150 725 754 |
+| + | Consommation 2019 | -259 | 2 249 561 | 123 038 861 | 125 288 163 |  |
+| Total des CP prévus en LFI |  | 2 694 239 983 | 51 972 507 | 2 934 454 285 | 5 680 666 775 | 5 682 346 775 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+2 496 838 |  | \+2 496 838 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+51 241 879 | -65 624 669 |  | -14 382 790 |  |
+| Total des CP ouverts |  | 2 745 481 862 | 2 923 298 961 |  | 5 668 780 823 |  |
+| Total des CP consommés |  | 2 721 358 027 | 45 988 355 | 2 871 578 961 | 5 638 925 343 |  |
 <!-- /tableau -->
 
 <!-- p. 140 -->
@@ -5345,48 +5345,48 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p140-t262 pages=140 -->
+<!-- tableau id=p140-t262 pages=140 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Vie scolaire et éducation à la responsabilité | 1 079 035 262 | 20 530 000 | 1 378 867 680 | 2 478 432 942 | 2 480 432 942 |
-| + | 971 309 561 | 18 125 485 | 1 470 976 469 |  | 2 460 411 515 |
-| 02 – Santé scolaire | 500 537 462 | 2 400 000 | 2 790 296 | 505 727 758 | 505 727 758 |
-| + | 556 820 067 | 2 113 116 | 2 664 086 |  | 561 597 269 |
-| 03 – Inclusion scolaire des élèves en situation de handicap | 707 525 117 | 30 511 006 | 431 821 591 | 1 169 857 714 | 1 169 857 714 |
-| + | 758 939 132 | 17 683 927 | 368 511 845 |  | 1 145 134 904 |
-| 04 – Action sociale | 178 246 619 | 1 400 000 | 699 155 783 | 878 802 402 | 878 802 402 |
-| + | 193 332 388 | 1 672 432 | 725 089 774 |  | 920 094 594 |
-| 05 – Politique de l'internat et établissements à la charge de l'Etat | 37 482 672 |  | 17 913 886 | 55 396 558 | 55 396 558 |
-| + | 44 679 574 | 262 877 | 18 051 878 |  | 62 994 329 |
-| 06 – Actions éducatives complémentaires aux enseignements |  |  | 324 047 586 | 324 047 586 | 324 047 586 |
-| + |  | 1 752 538 | 266 357 466 |  | 268 110 004 |
-| Total des AE prévues en LFI | 2 502 827 132 | 54 841 006 | 2 854 596 822 | 5 412 264 960 | 5 414 264 960 |
-| Total des AE consommées | 2 525 080 722 | 41 610 375 | 2 851 651 518 |  | 5 418 342 615 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Vie scolaire et éducation à la responsabilité | Prévision LFI 2018 | 1 079 035 262 | 20 530 000 | 1 378 867 680 | 2 478 432 942 | 2 480 432 942 |
+| + | Consommation 2018 | 971 309 561 | 18 125 485 | 1 470 976 469 |  | 2 460 411 515 |
+| 02 – Santé scolaire | Prévision LFI 2018 | 500 537 462 | 2 400 000 | 2 790 296 | 505 727 758 | 505 727 758 |
+| + | Consommation 2018 | 556 820 067 | 2 113 116 | 2 664 086 |  | 561 597 269 |
+| 03 – Inclusion scolaire des élèves en situation de handicap | Prévision LFI 2018 | 707 525 117 | 30 511 006 | 431 821 591 | 1 169 857 714 | 1 169 857 714 |
+| + | Consommation 2018 | 758 939 132 | 17 683 927 | 368 511 845 |  | 1 145 134 904 |
+| 04 – Action sociale | Prévision LFI 2018 | 178 246 619 | 1 400 000 | 699 155 783 | 878 802 402 | 878 802 402 |
+| + | Consommation 2018 | 193 332 388 | 1 672 432 | 725 089 774 |  | 920 094 594 |
+| 05 – Politique de l'internat et établissements à la charge de l'Etat | Prévision LFI 2018 | 37 482 672 |  | 17 913 886 | 55 396 558 | 55 396 558 |
+| + | Consommation 2018 | 44 679 574 | 262 877 | 18 051 878 |  | 62 994 329 |
+| 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI 2018 |  |  | 324 047 586 | 324 047 586 | 324 047 586 |
+| + | Consommation 2018 |  | 1 752 538 | 266 357 466 |  | 268 110 004 |
+| Total des AE prévues en LFI |  | 2 502 827 132 | 54 841 006 | 2 854 596 822 | 5 412 264 960 | 5 414 264 960 |
+| Total des AE consommées |  | 2 525 080 722 | 41 610 375 | 2 851 651 518 |  | 5 418 342 615 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p140-t517 pages=140 -->
+<!-- tableau id=p140-t517 pages=140 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Vie scolaire et éducation à la responsabilité | 1 079 035 262 | 20 530 000 | 1 378 867 680 | 2 478 432 942 | 2 480 432 942 |
-| + | 971 309 561 | 17 946 037 | 1 470 981 612 |  | 2 460 237 210 |
-| 02 – Santé scolaire | 500 537 462 | 2 400 000 | 2 790 296 | 505 727 758 | 505 727 758 |
-| + | 556 820 067 | 2 117 465 | 2 664 086 |  | 561 601 618 |
-| 03 – Inclusion scolaire des élèves en situation de handicap | 707 525 117 | 30 511 006 | 431 821 591 | 1 169 857 714 | 1 169 857 714 |
-| + | 758 939 132 | 17 759 621 | 368 497 357 |  | 1 145 196 110 |
-| 04 – Action sociale | 178 246 619 | 1 400 000 | 699 155 783 | 878 802 402 | 878 802 402 |
-| + | 193 332 388 | 1 677 777 | 726 230 902 |  | 921 241 067 |
-| 05 – Politique de l'internat et établissements à la charge de l'Etat | 37 482 672 |  | 17 913 886 | 55 396 558 | 55 396 558 |
-| + | 44 679 574 | 274 025 | 18 051 878 |  | 63 005 477 |
-| 06 – Actions éducatives complémentaires aux enseignements |  |  | 324 047 586 | 324 047 586 | 324 047 586 |
-| + |  | 548 684 | 266 197 641 |  | 266 746 325 |
-| Total des CP prévus en LFI | 2 502 827 132 | 54 841 006 | 2 854 596 822 | 5 412 264 960 | 5 414 264 960 |
-| Total des CP consommés | 2 525 080 722 | 40 323 609 | 2 852 623 476 |  | 5 418 027 807 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Vie scolaire et éducation à la responsabilité | Prévision LFI 2018 | 1 079 035 262 | 20 530 000 | 1 378 867 680 | 2 478 432 942 | 2 480 432 942 |
+| + | Consommation 2018 | 971 309 561 | 17 946 037 | 1 470 981 612 |  | 2 460 237 210 |
+| 02 – Santé scolaire | Prévision LFI 2018 | 500 537 462 | 2 400 000 | 2 790 296 | 505 727 758 | 505 727 758 |
+| + | Consommation 2018 | 556 820 067 | 2 117 465 | 2 664 086 |  | 561 601 618 |
+| 03 – Inclusion scolaire des élèves en situation de handicap | Prévision LFI 2018 | 707 525 117 | 30 511 006 | 431 821 591 | 1 169 857 714 | 1 169 857 714 |
+| + | Consommation 2018 | 758 939 132 | 17 759 621 | 368 497 357 |  | 1 145 196 110 |
+| 04 – Action sociale | Prévision LFI 2018 | 178 246 619 | 1 400 000 | 699 155 783 | 878 802 402 | 878 802 402 |
+| + | Consommation 2018 | 193 332 388 | 1 677 777 | 726 230 902 |  | 921 241 067 |
+| 05 – Politique de l'internat et établissements à la charge de l'Etat | Prévision LFI 2018 | 37 482 672 |  | 17 913 886 | 55 396 558 | 55 396 558 |
+| + | Consommation 2018 | 44 679 574 | 274 025 | 18 051 878 |  | 63 005 477 |
+| 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI 2018 |  |  | 324 047 586 | 324 047 586 | 324 047 586 |
+| + | Consommation 2018 |  | 548 684 | 266 197 641 |  | 266 746 325 |
+| Total des CP prévus en LFI |  | 2 502 827 132 | 54 841 006 | 2 854 596 822 | 5 412 264 960 | 5 414 264 960 |
+| Total des CP consommés |  | 2 525 080 722 | 40 323 609 | 2 852 623 476 |  | 5 418 027 807 |
 <!-- /tableau -->
 
 <!-- p. 141 -->
@@ -5583,28 +5583,28 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p145-t264 pages=145 -->
+<!-- tableau id=p145-t264 pages=145 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Vie scolaire et éducation à la responsabilité | 1 083 040 789 | 1 391 915 839 | 2 476 636 628 | 1 083 040 789 | 1 391 915 839 | 2 476 636 628 |
-| + | 993 400 603 | 1 455 571 965 | 2 448 972 568 | 993 400 603 | 1 455 628 062 | 2 449 028 665 |
-| 02 – Santé scolaire | 506 486 800 | 5 190 296 | 511 677 096 | 506 486 800 | 5 190 296 | 511 677 096 |
-| + | 562 241 017 | 4 746 220 | 566 987 236 | 562 241 017 | 4 746 898 | 566 987 915 |
-| 03 – Inclusion scolaire des élèves en situation de handicap | 864 628 706 | 687 796 106 | 1 552 424 812 | 864 628 706 | 687 796 106 | 1 552 424 812 |
-| + | 923 955 970 | 584 434 625 | 1 508 390 596 | 923 955 970 | 584 520 441 | 1 508 476 412 |
-| 04 – Action sociale | 180 865 370 | 732 376 089 | 913 241 459 | 180 865 370 | 732 376 089 | 913 241 459 |
-| + | 197 018 197 | 728 108 788 | 925 126 985 | 197 018 197 | 727 823 318 | 924 841 515 |
-| 05 – Politique de l'internat et établissements à la charge de l'Etat | 59 218 318 | 18 422 708 | 77 641 026 | 59 218 318 | 18 422 708 | 77 641 026 |
-| + | 44 742 500 | 19 559 015 | 64 301 515 | 44 742 500 | 19 560 174 | 64 302 674 |
-| 06 – Actions éducatives complémentaires aux enseignements |  | 150 725 754 | 150 725 754 |  | 150 725 754 | 150 725 754 |
-| + | -259 | 123 974 692 | 123 974 433 | -259 | 125 288 422 | 125 288 163 |
-| Total des crédits prévus en LFI * | 2 694 239 983 | 2 986 426 792 | 5 680 666 775 | 2 694 239 983 | 2 986 426 792 | 5 680 666 775 |
-| Ouvertures / annulations y.c. FdC et AdP | \+51 241 879 | -65 142 065 | -13 900 186 | \+51 241 879 | -63 127 831 | -11 885 952 |
-| Total des crédits ouverts | 2 745 481 862 | 2 921 284 727 | 5 666 766 589 | 2 745 481 862 | 2 923 298 961 | 5 668 780 823 |
-| Total des crédits consommés | 2 721 358 027 | 2 916 395 305 | 5 637 753 332 | 2 721 358 027 | 2 917 567 315 | 5 638 925 343 |
-| Crédits ouverts - crédits consommés | \+24 123 835 | \+4 889 422 | \+29 013 257 | \+24 123 835 | \+5 731 646 | \+29 855 480 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Vie scolaire et éducation à la responsabilité | Prévision LFI | 1 083 040 789 | 1 391 915 839 | 2 476 636 628 | 1 083 040 789 | 1 391 915 839 | 2 476 636 628 |
+| + | Consommation | 993 400 603 | 1 455 571 965 | 2 448 972 568 | 993 400 603 | 1 455 628 062 | 2 449 028 665 |
+| 02 – Santé scolaire | Prévision LFI | 506 486 800 | 5 190 296 | 511 677 096 | 506 486 800 | 5 190 296 | 511 677 096 |
+| + | Consommation | 562 241 017 | 4 746 220 | 566 987 236 | 562 241 017 | 4 746 898 | 566 987 915 |
+| 03 – Inclusion scolaire des élèves en situation de handicap | Prévision LFI | 864 628 706 | 687 796 106 | 1 552 424 812 | 864 628 706 | 687 796 106 | 1 552 424 812 |
+| + | Consommation | 923 955 970 | 584 434 625 | 1 508 390 596 | 923 955 970 | 584 520 441 | 1 508 476 412 |
+| 04 – Action sociale | Prévision LFI | 180 865 370 | 732 376 089 | 913 241 459 | 180 865 370 | 732 376 089 | 913 241 459 |
+| + | Consommation | 197 018 197 | 728 108 788 | 925 126 985 | 197 018 197 | 727 823 318 | 924 841 515 |
+| 05 – Politique de l'internat et établissements à la charge de l'Etat | Prévision LFI | 59 218 318 | 18 422 708 | 77 641 026 | 59 218 318 | 18 422 708 | 77 641 026 |
+| + | Consommation | 44 742 500 | 19 559 015 | 64 301 515 | 44 742 500 | 19 560 174 | 64 302 674 |
+| 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI |  | 150 725 754 | 150 725 754 |  | 150 725 754 | 150 725 754 |
+| + | Consommation | -259 | 123 974 692 | 123 974 433 | -259 | 125 288 422 | 125 288 163 |
+| Total des crédits prévus en LFI * |  | 2 694 239 983 | 2 986 426 792 | 5 680 666 775 | 2 694 239 983 | 2 986 426 792 | 5 680 666 775 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+51 241 879 | -65 142 065 | -13 900 186 | \+51 241 879 | -63 127 831 | -11 885 952 |
+| Total des crédits ouverts |  | 2 745 481 862 | 2 921 284 727 | 5 666 766 589 | 2 745 481 862 | 2 923 298 961 | 5 668 780 823 |
+| Total des crédits consommés |  | 2 721 358 027 | 2 916 395 305 | 5 637 753 332 | 2 721 358 027 | 2 917 567 315 | 5 638 925 343 |
+| Crédits ouverts - crédits consommés |  | \+24 123 835 | \+4 889 422 | \+29 013 257 | \+24 123 835 | \+5 731 646 | \+29 855 480 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -7468,40 +7468,40 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p189-t262 pages=189 -->
+<!-- tableau id=p189-t262 pages=189 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 485 109 659 |  |  | 485 109 659 | 485 109 659 |
-| + | 435 305 341 |  |  | 435 305 341 |  |
-| 02 – Enseignement élémentaire | 1 290 033 771 |  |  | 1 290 033 771 | 1 290 033 771 |
-| + | 1 262 711 476 |  | 325 | 1 262 711 801 |  |
-| 03 – Enseignement en collège | 1 982 872 334 |  |  | 1 982 872 334 | 1 982 872 334 |
-| + | 2 065 475 572 |  |  | 2 065 475 572 |  |
-| 04 – Enseignement général et technologique en lycée | 1 319 254 558 |  |  | 1 319 254 558 | 1 319 254 558 |
-| + | 1 567 758 822 |  |  | 1 567 758 822 |  |
-| 05 – Enseignement professionnel sous statut scolaire | 786 856 095 |  |  | 786 856 095 | 786 856 095 |
-| + | 672 844 576 |  |  | 672 844 576 |  |
-| 06 – Enseignement post-baccalauréat en lycée | 266 130 099 |  |  | 266 130 099 | 266 130 099 |
-| + | 187 846 323 |  |  | 187 846 323 |  |
-| 07 – Dispositifs spécifiques de scolarisation | 163 729 429 |  |  | 163 729 429 | 163 729 429 |
-| + | 176 645 545 |  |  | 176 645 545 |  |
-| 08 – Actions sociales en faveur des élèves |  |  | 73 927 290 | 73 927 290 | 73 927 290 |
-| + |  |  | 78 234 803 | 78 234 803 |  |
-| 09 – Fonctionnement des établissements |  |  | 680 258 759 | 680 258 759 | 680 258 759 |
-| + |  | 175 793 | 675 584 124 | 675 759 918 |  |
-| 10 – Formation initiale et continue des enseignants | 109 878 153 |  | 36 255 546 | 146 133 699 | 146 133 699 |
-| + | 83 273 939 | 2 769 | 35 928 759 | 119 205 467 |  |
-| 11 – Remplacement | 184 693 186 |  |  | 184 693 186 | 184 693 186 |
-| + | 180 486 080 |  |  | 180 486 080 |  |
-| 12 – Soutien | 217 550 097 | 3 993 091 |  | 221 543 188 | 221 543 188 |
-| + | 201 441 561 | 2 915 305 | 89 756 | 204 446 622 |  |
-| Total des AE prévues en LFI | 6 806 107 381 | 3 993 091 | 790 441 595 | 7 600 542 067 | 7 600 542 067 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+33 297 383 | -608 760 |  | \+32 688 623 |  |
-| Total des AE ouvertes | 6 839 404 764 | 793 825 926 |  | 7 633 230 690 |  |
-| Total des AE consommées | 6 833 789 235 | 3 093 868 | 789 837 767 | 7 626 720 870 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI 2019 | 485 109 659 |  |  | 485 109 659 | 485 109 659 |
+| + | Consommation 2019 | 435 305 341 |  |  | 435 305 341 |  |
+| 02 – Enseignement élémentaire | Prévision LFI 2019 | 1 290 033 771 |  |  | 1 290 033 771 | 1 290 033 771 |
+| + | Consommation 2019 | 1 262 711 476 |  | 325 | 1 262 711 801 |  |
+| 03 – Enseignement en collège | Prévision LFI 2019 | 1 982 872 334 |  |  | 1 982 872 334 | 1 982 872 334 |
+| + | Consommation 2019 | 2 065 475 572 |  |  | 2 065 475 572 |  |
+| 04 – Enseignement général et technologique en lycée | Prévision LFI 2019 | 1 319 254 558 |  |  | 1 319 254 558 | 1 319 254 558 |
+| + | Consommation 2019 | 1 567 758 822 |  |  | 1 567 758 822 |  |
+| 05 – Enseignement professionnel sous statut scolaire | Prévision LFI 2019 | 786 856 095 |  |  | 786 856 095 | 786 856 095 |
+| + | Consommation 2019 | 672 844 576 |  |  | 672 844 576 |  |
+| 06 – Enseignement post-baccalauréat en lycée | Prévision LFI 2019 | 266 130 099 |  |  | 266 130 099 | 266 130 099 |
+| + | Consommation 2019 | 187 846 323 |  |  | 187 846 323 |  |
+| 07 – Dispositifs spécifiques de scolarisation | Prévision LFI 2019 | 163 729 429 |  |  | 163 729 429 | 163 729 429 |
+| + | Consommation 2019 | 176 645 545 |  |  | 176 645 545 |  |
+| 08 – Actions sociales en faveur des élèves | Prévision LFI 2019 |  |  | 73 927 290 | 73 927 290 | 73 927 290 |
+| + | Consommation 2019 |  |  | 78 234 803 | 78 234 803 |  |
+| 09 – Fonctionnement des établissements | Prévision LFI 2019 |  |  | 680 258 759 | 680 258 759 | 680 258 759 |
+| + | Consommation 2019 |  | 175 793 | 675 584 124 | 675 759 918 |  |
+| 10 – Formation initiale et continue des enseignants | Prévision LFI 2019 | 109 878 153 |  | 36 255 546 | 146 133 699 | 146 133 699 |
+| + | Consommation 2019 | 83 273 939 | 2 769 | 35 928 759 | 119 205 467 |  |
+| 11 – Remplacement | Prévision LFI 2019 | 184 693 186 |  |  | 184 693 186 | 184 693 186 |
+| + | Consommation 2019 | 180 486 080 |  |  | 180 486 080 |  |
+| 12 – Soutien | Prévision LFI 2019 | 217 550 097 | 3 993 091 |  | 221 543 188 | 221 543 188 |
+| + | Consommation 2019 | 201 441 561 | 2 915 305 | 89 756 | 204 446 622 |  |
+| Total des AE prévues en LFI |  | 6 806 107 381 | 3 993 091 | 790 441 595 | 7 600 542 067 | 7 600 542 067 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+33 297 383 | -608 760 |  | \+32 688 623 |  |
+| Total des AE ouvertes |  | 6 839 404 764 | 793 825 926 |  | 7 633 230 690 |  |
+| Total des AE consommées |  | 6 833 789 235 | 3 093 868 | 789 837 767 | 7 626 720 870 |  |
 <!-- /tableau -->
 
 <!-- p. 190 -->
@@ -7509,77 +7509,77 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p190-t136 pages=190 -->
+<!-- tableau id=p190-t136 pages=190 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 485 109 659 |  |  | 485 109 659 | 485 109 659 |
-| + | 435 305 341 |  |  | 435 305 341 |  |
-| 02 – Enseignement élémentaire | 1 290 033 771 |  |  | 1 290 033 771 | 1 290 033 771 |
-| + | 1 262 711 476 |  | 325 | 1 262 711 801 |  |
-| 03 – Enseignement en collège | 1 982 872 334 |  |  | 1 982 872 334 | 1 982 872 334 |
-| + | 2 065 475 572 |  |  | 2 065 475 572 |  |
-| 04 – Enseignement général et technologique en lycée | 1 319 254 558 |  |  | 1 319 254 558 | 1 319 254 558 |
-| + | 1 567 758 822 |  |  | 1 567 758 822 |  |
-| 05 – Enseignement professionnel sous statut scolaire | 786 856 095 |  |  | 786 856 095 | 786 856 095 |
-| + | 672 844 576 |  |  | 672 844 576 |  |
-| 06 – Enseignement post-baccalauréat en lycée | 266 130 099 |  |  | 266 130 099 | 266 130 099 |
-| + | 187 846 323 |  |  | 187 846 323 |  |
-| 07 – Dispositifs spécifiques de scolarisation | 163 729 429 |  |  | 163 729 429 | 163 729 429 |
-| + | 176 645 545 |  |  | 176 645 545 |  |
-| 08 – Actions sociales en faveur des élèves |  |  | 73 927 290 | 73 927 290 | 73 927 290 |
-| + |  |  | 78 245 337 | 78 245 337 |  |
-| 09 – Fonctionnement des établissements |  |  | 680 258 759 | 680 258 759 | 680 258 759 |
-| + |  | 174 293 | 675 585 997 | 675 760 291 |  |
-| 10 – Formation initiale et continue des enseignants | 109 878 153 |  | 36 255 546 | 146 133 699 | 146 133 699 |
-| + | 83 273 939 | 2 769 | 35 928 759 | 119 205 467 |  |
-| 11 – Remplacement | 184 693 186 |  |  | 184 693 186 | 184 693 186 |
-| + | 180 486 080 |  |  | 180 486 080 |  |
-| 12 – Soutien | 217 550 097 | 3 993 091 |  | 221 543 188 | 221 543 188 |
-| + | 201 441 561 | 2 916 810 | 89 756 | 204 448 127 |  |
-| Total des CP prévus en LFI | 6 806 107 381 | 3 993 091 | 790 441 595 | 7 600 542 067 | 7 600 542 067 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+33 297 383 | -595 540 |  | \+32 701 843 |  |
-| Total des CP ouverts | 6 839 404 764 | 793 839 146 |  | 7 633 243 910 |  |
-| Total des CP consommés | 6 833 789 235 | 3 093 872 | 789 850 174 | 7 626 733 281 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI 2019 | 485 109 659 |  |  | 485 109 659 | 485 109 659 |
+| + | Consommation 2019 | 435 305 341 |  |  | 435 305 341 |  |
+| 02 – Enseignement élémentaire | Prévision LFI 2019 | 1 290 033 771 |  |  | 1 290 033 771 | 1 290 033 771 |
+| + | Consommation 2019 | 1 262 711 476 |  | 325 | 1 262 711 801 |  |
+| 03 – Enseignement en collège | Prévision LFI 2019 | 1 982 872 334 |  |  | 1 982 872 334 | 1 982 872 334 |
+| + | Consommation 2019 | 2 065 475 572 |  |  | 2 065 475 572 |  |
+| 04 – Enseignement général et technologique en lycée | Prévision LFI 2019 | 1 319 254 558 |  |  | 1 319 254 558 | 1 319 254 558 |
+| + | Consommation 2019 | 1 567 758 822 |  |  | 1 567 758 822 |  |
+| 05 – Enseignement professionnel sous statut scolaire | Prévision LFI 2019 | 786 856 095 |  |  | 786 856 095 | 786 856 095 |
+| + | Consommation 2019 | 672 844 576 |  |  | 672 844 576 |  |
+| 06 – Enseignement post-baccalauréat en lycée | Prévision LFI 2019 | 266 130 099 |  |  | 266 130 099 | 266 130 099 |
+| + | Consommation 2019 | 187 846 323 |  |  | 187 846 323 |  |
+| 07 – Dispositifs spécifiques de scolarisation | Prévision LFI 2019 | 163 729 429 |  |  | 163 729 429 | 163 729 429 |
+| + | Consommation 2019 | 176 645 545 |  |  | 176 645 545 |  |
+| 08 – Actions sociales en faveur des élèves | Prévision LFI 2019 |  |  | 73 927 290 | 73 927 290 | 73 927 290 |
+| + | Consommation 2019 |  |  | 78 245 337 | 78 245 337 |  |
+| 09 – Fonctionnement des établissements | Prévision LFI 2019 |  |  | 680 258 759 | 680 258 759 | 680 258 759 |
+| + | Consommation 2019 |  | 174 293 | 675 585 997 | 675 760 291 |  |
+| 10 – Formation initiale et continue des enseignants | Prévision LFI 2019 | 109 878 153 |  | 36 255 546 | 146 133 699 | 146 133 699 |
+| + | Consommation 2019 | 83 273 939 | 2 769 | 35 928 759 | 119 205 467 |  |
+| 11 – Remplacement | Prévision LFI 2019 | 184 693 186 |  |  | 184 693 186 | 184 693 186 |
+| + | Consommation 2019 | 180 486 080 |  |  | 180 486 080 |  |
+| 12 – Soutien | Prévision LFI 2019 | 217 550 097 | 3 993 091 |  | 221 543 188 | 221 543 188 |
+| + | Consommation 2019 | 201 441 561 | 2 916 810 | 89 756 | 204 448 127 |  |
+| Total des CP prévus en LFI |  | 6 806 107 381 | 3 993 091 | 790 441 595 | 7 600 542 067 | 7 600 542 067 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+33 297 383 | -595 540 |  | \+32 701 843 |  |
+| Total des CP ouverts |  | 6 839 404 764 | 793 839 146 |  | 7 633 243 910 |  |
+| Total des CP consommés |  | 6 833 789 235 | 3 093 872 | 789 850 174 | 7 626 733 281 |  |
 <!-- /tableau -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p190-t669 pages=190-191 -->
+<!-- tableau id=p190-t669 pages=190-191 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 481 570 872 |  |  | 481 570 872 | 481 570 872 |
-| + | 434 111 734 |  |  |  | 434 111 734 |
-| 02 – Enseignement élémentaire | 1 280 575 380 |  |  | 1 280 575 380 | 1 280 575 380 |
-| + | 1 260 712 994 |  |  |  | 1 260 712 994 |
-| 03 – Enseignement en collège | 1 969 346 095 |  |  | 1 969 346 095 | 1 969 346 095 |
-| + | 2 038 632 900 |  |  |  | 2 038 632 900 |
-| 04 – Enseignement général et technologique en lycée | 1 277 044 700 |  |  | 1 277 044 700 | 1 277 044 700 |
-| + | 1 549 176 476 |  |  |  | 1 549 176 476 |
-| 05 – Enseignement professionnel sous statut scolaire | 790 593 967 |  |  | 790 593 967 | 790 593 967 |
-| + | 684 739 780 |  |  |  | 684 739 780 |
-| 06 – Enseignement post-baccalauréat en lycée | 270 937 000 |  |  | 270 937 000 | 270 937 000 |
-| + | 171 556 848 |  |  |  | 171 556 848 |
-| 07 – Dispositifs spécifiques de scolarisation | 159 539 120 |  |  | 159 539 120 | 159 539 120 |
-| + | 175 130 128 |  |  |  | 175 130 128 |
-| 08 – Actions sociales en faveur des élèves |  |  | 73 850 911 | 73 850 911 | 73 850 911 |
-| + |  |  | 78 371 911 |  | 78 371 911 |
-| 09 – Fonctionnement des établissements |  |  | 677 187 666 | 677 187 666 | 677 187 666 |
-| + |  | 2 016 | 669 421 300 |  | 669 423 316 |
-| 10 – Formation initiale et continue des enseignants | 115 247 109 |  | 37 838 879 | 153 085 988 | 153 085 988 |
-| + | 89 935 093 |  | 38 092 886 |  | 128 027 979 |
-| 11 – Remplacement | 180 573 953 |  |  | 180 573 953 | 180 573 953 |
-| + | 174 288 506 |  |  |  | 174 288 506 |
-| 12 – Soutien | 233 432 878 | 5 081 961 |  | 238 514 839 | 238 514 839 |
-| + | 197 006 631 | 3 088 268 | 6 837 |  | 200 101 736 |
-| Total des AE prévues en LFI | 6 758 861 074 | 5 081 961 | 788 877 456 | 7 552 820 491 | 7 552 820 491 |
-| Total des AE consommées | 6 775 291 090 | 3 090 284 | 785 892 934 |  | 7 564 274 308 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI 2018 | 481 570 872 |  |  | 481 570 872 | 481 570 872 |
+| + | Consommation 2018 | 434 111 734 |  |  |  | 434 111 734 |
+| 02 – Enseignement élémentaire | Prévision LFI 2018 | 1 280 575 380 |  |  | 1 280 575 380 | 1 280 575 380 |
+| + | Consommation 2018 | 1 260 712 994 |  |  |  | 1 260 712 994 |
+| 03 – Enseignement en collège | Prévision LFI 2018 | 1 969 346 095 |  |  | 1 969 346 095 | 1 969 346 095 |
+| + | Consommation 2018 | 2 038 632 900 |  |  |  | 2 038 632 900 |
+| 04 – Enseignement général et technologique en lycée | Prévision LFI 2018 | 1 277 044 700 |  |  | 1 277 044 700 | 1 277 044 700 |
+| + | Consommation 2018 | 1 549 176 476 |  |  |  | 1 549 176 476 |
+| 05 – Enseignement professionnel sous statut scolaire | Prévision LFI 2018 | 790 593 967 |  |  | 790 593 967 | 790 593 967 |
+| + | Consommation 2018 | 684 739 780 |  |  |  | 684 739 780 |
+| 06 – Enseignement post-baccalauréat en lycée | Prévision LFI 2018 | 270 937 000 |  |  | 270 937 000 | 270 937 000 |
+| + | Consommation 2018 | 171 556 848 |  |  |  | 171 556 848 |
+| 07 – Dispositifs spécifiques de scolarisation | Prévision LFI 2018 | 159 539 120 |  |  | 159 539 120 | 159 539 120 |
+| + | Consommation 2018 | 175 130 128 |  |  |  | 175 130 128 |
+| 08 – Actions sociales en faveur des élèves | Prévision LFI 2018 |  |  | 73 850 911 | 73 850 911 | 73 850 911 |
+| + | Consommation 2018 |  |  | 78 371 911 |  | 78 371 911 |
+| 09 – Fonctionnement des établissements | Prévision LFI 2018 |  |  | 677 187 666 | 677 187 666 | 677 187 666 |
+| + | Consommation 2018 |  | 2 016 | 669 421 300 |  | 669 423 316 |
+| 10 – Formation initiale et continue des enseignants | Prévision LFI 2018 | 115 247 109 |  | 37 838 879 | 153 085 988 | 153 085 988 |
+| + | Consommation 2018 | 89 935 093 |  | 38 092 886 |  | 128 027 979 |
+| 11 – Remplacement | Prévision LFI 2018 | 180 573 953 |  |  | 180 573 953 | 180 573 953 |
+| + | Consommation 2018 | 174 288 506 |  |  |  | 174 288 506 |
+| 12 – Soutien | Prévision LFI 2018 | 233 432 878 | 5 081 961 |  | 238 514 839 | 238 514 839 |
+| + | Consommation 2018 | 197 006 631 | 3 088 268 | 6 837 |  | 200 101 736 |
+| Total des AE prévues en LFI |  | 6 758 861 074 | 5 081 961 | 788 877 456 | 7 552 820 491 | 7 552 820 491 |
+| Total des AE consommées |  | 6 775 291 090 | 3 090 284 | 785 892 934 |  | 7 564 274 308 |
 <!-- /tableau -->
 
 <!-- p. 191 -->
@@ -7587,37 +7587,37 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p191-t412 pages=191 -->
+<!-- tableau id=p191-t412 pages=191 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 481 570 872 |  |  | 481 570 872 | 481 570 872 |
-| + | 434 111 734 |  |  |  | 434 111 734 |
-| 02 – Enseignement élémentaire | 1 280 575 380 |  |  | 1 280 575 380 | 1 280 575 380 |
-| + | 1 260 712 994 |  |  |  | 1 260 712 994 |
-| 03 – Enseignement en collège | 1 969 346 095 |  |  | 1 969 346 095 | 1 969 346 095 |
-| + | 2 038 632 900 |  |  |  | 2 038 632 900 |
-| 04 – Enseignement général et technologique en lycée | 1 277 044 700 |  |  | 1 277 044 700 | 1 277 044 700 |
-| + | 1 549 176 476 |  |  |  | 1 549 176 476 |
-| 05 – Enseignement professionnel sous statut scolaire | 790 593 967 |  |  | 790 593 967 | 790 593 967 |
-| + | 684 739 780 |  |  |  | 684 739 780 |
-| 06 – Enseignement post-baccalauréat en lycée | 270 937 000 |  |  | 270 937 000 | 270 937 000 |
-| + | 171 556 848 |  |  |  | 171 556 848 |
-| 07 – Dispositifs spécifiques de scolarisation | 159 539 120 |  |  | 159 539 120 | 159 539 120 |
-| + | 175 130 128 |  |  |  | 175 130 128 |
-| 08 – Actions sociales en faveur des élèves |  |  | 73 850 911 | 73 850 911 | 73 850 911 |
-| + |  | 41 | 78 412 002 |  | 78 412 043 |
-| 09 – Fonctionnement des établissements |  |  | 677 187 666 | 677 187 666 | 677 187 666 |
-| + |  | 2 016 | 669 629 393 |  | 669 631 409 |
-| 10 – Formation initiale et continue des enseignants | 115 247 109 |  | 37 838 879 | 153 085 988 | 153 085 988 |
-| + | 89 935 093 |  | 38 092 886 |  | 128 027 979 |
-| 11 – Remplacement | 180 573 953 |  |  | 180 573 953 | 180 573 953 |
-| + | 174 288 506 |  |  |  | 174 288 506 |
-| 12 – Soutien | 233 432 878 | 5 081 961 |  | 238 514 839 | 238 514 839 |
-| + | 197 006 631 | 3 086 783 | 6 837 |  | 200 100 251 |
-| Total des CP prévus en LFI | 6 758 861 074 | 5 081 961 | 788 877 456 | 7 552 820 491 | 7 552 820 491 |
-| Total des CP consommés | 6 775 291 090 | 3 088 840 | 786 141 118 |  | 7 564 521 048 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI 2018 | 481 570 872 |  |  | 481 570 872 | 481 570 872 |
+| + | Consommation 2018 | 434 111 734 |  |  |  | 434 111 734 |
+| 02 – Enseignement élémentaire | Prévision LFI 2018 | 1 280 575 380 |  |  | 1 280 575 380 | 1 280 575 380 |
+| + | Consommation 2018 | 1 260 712 994 |  |  |  | 1 260 712 994 |
+| 03 – Enseignement en collège | Prévision LFI 2018 | 1 969 346 095 |  |  | 1 969 346 095 | 1 969 346 095 |
+| + | Consommation 2018 | 2 038 632 900 |  |  |  | 2 038 632 900 |
+| 04 – Enseignement général et technologique en lycée | Prévision LFI 2018 | 1 277 044 700 |  |  | 1 277 044 700 | 1 277 044 700 |
+| + | Consommation 2018 | 1 549 176 476 |  |  |  | 1 549 176 476 |
+| 05 – Enseignement professionnel sous statut scolaire | Prévision LFI 2018 | 790 593 967 |  |  | 790 593 967 | 790 593 967 |
+| + | Consommation 2018 | 684 739 780 |  |  |  | 684 739 780 |
+| 06 – Enseignement post-baccalauréat en lycée | Prévision LFI 2018 | 270 937 000 |  |  | 270 937 000 | 270 937 000 |
+| + | Consommation 2018 | 171 556 848 |  |  |  | 171 556 848 |
+| 07 – Dispositifs spécifiques de scolarisation | Prévision LFI 2018 | 159 539 120 |  |  | 159 539 120 | 159 539 120 |
+| + | Consommation 2018 | 175 130 128 |  |  |  | 175 130 128 |
+| 08 – Actions sociales en faveur des élèves | Prévision LFI 2018 |  |  | 73 850 911 | 73 850 911 | 73 850 911 |
+| + | Consommation 2018 |  | 41 | 78 412 002 |  | 78 412 043 |
+| 09 – Fonctionnement des établissements | Prévision LFI 2018 |  |  | 677 187 666 | 677 187 666 | 677 187 666 |
+| + | Consommation 2018 |  | 2 016 | 669 629 393 |  | 669 631 409 |
+| 10 – Formation initiale et continue des enseignants | Prévision LFI 2018 | 115 247 109 |  | 37 838 879 | 153 085 988 | 153 085 988 |
+| + | Consommation 2018 | 89 935 093 |  | 38 092 886 |  | 128 027 979 |
+| 11 – Remplacement | Prévision LFI 2018 | 180 573 953 |  |  | 180 573 953 | 180 573 953 |
+| + | Consommation 2018 | 174 288 506 |  |  |  | 174 288 506 |
+| 12 – Soutien | Prévision LFI 2018 | 233 432 878 | 5 081 961 |  | 238 514 839 | 238 514 839 |
+| + | Consommation 2018 | 197 006 631 | 3 086 783 | 6 837 |  | 200 100 251 |
+| Total des CP prévus en LFI |  | 6 758 861 074 | 5 081 961 | 788 877 456 | 7 552 820 491 | 7 552 820 491 |
+| Total des CP consommés |  | 6 775 291 090 | 3 088 840 | 786 141 118 |  | 7 564 521 048 |
 <!-- /tableau -->
 
 <!-- p. 192 -->
@@ -7715,40 +7715,40 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p194-t264 pages=194 -->
+<!-- tableau id=p194-t264 pages=194 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 485 109 659 |  | 485 109 659 | 485 109 659 |  | 485 109 659 |
-| + | 435 305 341 |  | 435 305 341 | 435 305 341 |  | 435 305 341 |
-| 02 – Enseignement élémentaire | 1 290 033 771 |  | 1 290 033 771 | 1 290 033 771 |  | 1 290 033 771 |
-| + | 1 262 711 476 | 325 | 1 262 711 801 | 1 262 711 476 | 325 | 1 262 711 801 |
-| 03 – Enseignement en collège | 1 982 872 334 |  | 1 982 872 334 | 1 982 872 334 |  | 1 982 872 334 |
-| + | 2 065 475 572 |  | 2 065 475 572 | 2 065 475 572 |  | 2 065 475 572 |
-| 04 – Enseignement général et technologique en lycée | 1 319 254 558 |  | 1 319 254 558 | 1 319 254 558 |  | 1 319 254 558 |
-| + | 1 567 758 822 |  | 1 567 758 822 | 1 567 758 822 |  | 1 567 758 822 |
-| 05 – Enseignement professionnel sous statut scolaire | 786 856 095 |  | 786 856 095 | 786 856 095 |  | 786 856 095 |
-| + | 672 844 576 |  | 672 844 576 | 672 844 576 |  | 672 844 576 |
-| 06 – Enseignement post-baccalauréat en lycée | 266 130 099 |  | 266 130 099 | 266 130 099 |  | 266 130 099 |
-| + | 187 846 323 |  | 187 846 323 | 187 846 323 |  | 187 846 323 |
-| 07 – Dispositifs spécifiques de scolarisation | 163 729 429 |  | 163 729 429 | 163 729 429 |  | 163 729 429 |
-| + | 176 645 545 |  | 176 645 545 | 176 645 545 |  | 176 645 545 |
-| 08 – Actions sociales en faveur des élèves |  | 73 927 290 | 73 927 290 |  | 73 927 290 | 73 927 290 |
-| + |  | 78 234 803 | 78 234 803 |  | 78 245 337 | 78 245 337 |
-| 09 – Fonctionnement des établissements |  | 680 258 759 | 680 258 759 |  | 680 258 759 | 680 258 759 |
-| + |  | 675 759 918 | 675 759 918 |  | 675 760 291 | 675 760 291 |
-| 10 – Formation initiale et continue des enseignants | 109 878 153 | 36 255 546 | 146 133 699 | 109 878 153 | 36 255 546 | 146 133 699 |
-| + | 83 273 939 | 35 931 528 | 119 205 467 | 83 273 939 | 35 931 528 | 119 205 467 |
-| 11 – Remplacement | 184 693 186 |  | 184 693 186 | 184 693 186 |  | 184 693 186 |
-| + | 180 486 080 |  | 180 486 080 | 180 486 080 |  | 180 486 080 |
-| 12 – Soutien | 217 550 097 | 3 993 091 | 221 543 188 | 217 550 097 | 3 993 091 | 221 543 188 |
-| + | 201 441 561 | 3 005 061 | 204 446 622 | 201 441 561 | 3 006 566 | 204 448 127 |
-| Total des crédits prévus en LFI * | 6 806 107 381 | 794 434 686 | 7 600 542 067 | 6 806 107 381 | 794 434 686 | 7 600 542 067 |
-| Ouvertures / annulations y.c. FdC et AdP | \+33 297 383 | -608 760 | \+32 688 623 | \+33 297 383 | -595 540 | \+32 701 843 |
-| Total des crédits ouverts | 6 839 404 764 | 793 825 926 | 7 633 230 690 | 6 839 404 764 | 793 839 146 | 7 633 243 910 |
-| Total des crédits consommés | 6 833 789 235 | 792 931 635 | 7 626 720 870 | 6 833 789 235 | 792 944 046 | 7 626 733 281 |
-| Crédits ouverts - crédits consommés | \+5 615 529 | \+894 291 | \+6 509 820 | \+5 615 529 | \+895 100 | \+6 510 629 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | Prévision LFI | 485 109 659 |  | 485 109 659 | 485 109 659 |  | 485 109 659 |
+| + | Consommation | 435 305 341 |  | 435 305 341 | 435 305 341 |  | 435 305 341 |
+| 02 – Enseignement élémentaire | Prévision LFI | 1 290 033 771 |  | 1 290 033 771 | 1 290 033 771 |  | 1 290 033 771 |
+| + | Consommation | 1 262 711 476 | 325 | 1 262 711 801 | 1 262 711 476 | 325 | 1 262 711 801 |
+| 03 – Enseignement en collège | Prévision LFI | 1 982 872 334 |  | 1 982 872 334 | 1 982 872 334 |  | 1 982 872 334 |
+| + | Consommation | 2 065 475 572 |  | 2 065 475 572 | 2 065 475 572 |  | 2 065 475 572 |
+| 04 – Enseignement général et technologique en lycée | Prévision LFI | 1 319 254 558 |  | 1 319 254 558 | 1 319 254 558 |  | 1 319 254 558 |
+| + | Consommation | 1 567 758 822 |  | 1 567 758 822 | 1 567 758 822 |  | 1 567 758 822 |
+| 05 – Enseignement professionnel sous statut scolaire | Prévision LFI | 786 856 095 |  | 786 856 095 | 786 856 095 |  | 786 856 095 |
+| + | Consommation | 672 844 576 |  | 672 844 576 | 672 844 576 |  | 672 844 576 |
+| 06 – Enseignement post-baccalauréat en lycée | Prévision LFI | 266 130 099 |  | 266 130 099 | 266 130 099 |  | 266 130 099 |
+| + | Consommation | 187 846 323 |  | 187 846 323 | 187 846 323 |  | 187 846 323 |
+| 07 – Dispositifs spécifiques de scolarisation | Prévision LFI | 163 729 429 |  | 163 729 429 | 163 729 429 |  | 163 729 429 |
+| + | Consommation | 176 645 545 |  | 176 645 545 | 176 645 545 |  | 176 645 545 |
+| 08 – Actions sociales en faveur des élèves | Prévision LFI |  | 73 927 290 | 73 927 290 |  | 73 927 290 | 73 927 290 |
+| + | Consommation |  | 78 234 803 | 78 234 803 |  | 78 245 337 | 78 245 337 |
+| 09 – Fonctionnement des établissements | Prévision LFI |  | 680 258 759 | 680 258 759 |  | 680 258 759 | 680 258 759 |
+| + | Consommation |  | 675 759 918 | 675 759 918 |  | 675 760 291 | 675 760 291 |
+| 10 – Formation initiale et continue des enseignants | Prévision LFI | 109 878 153 | 36 255 546 | 146 133 699 | 109 878 153 | 36 255 546 | 146 133 699 |
+| + | Consommation | 83 273 939 | 35 931 528 | 119 205 467 | 83 273 939 | 35 931 528 | 119 205 467 |
+| 11 – Remplacement | Prévision LFI | 184 693 186 |  | 184 693 186 | 184 693 186 |  | 184 693 186 |
+| + | Consommation | 180 486 080 |  | 180 486 080 | 180 486 080 |  | 180 486 080 |
+| 12 – Soutien | Prévision LFI | 217 550 097 | 3 993 091 | 221 543 188 | 217 550 097 | 3 993 091 | 221 543 188 |
+| + | Consommation | 201 441 561 | 3 005 061 | 204 446 622 | 201 441 561 | 3 006 566 | 204 448 127 |
+| Total des crédits prévus en LFI * |  | 6 806 107 381 | 794 434 686 | 7 600 542 067 | 6 806 107 381 | 794 434 686 | 7 600 542 067 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+33 297 383 | -608 760 | \+32 688 623 | \+33 297 383 | -595 540 | \+32 701 843 |
+| Total des crédits ouverts |  | 6 839 404 764 | 793 825 926 | 7 633 230 690 | 6 839 404 764 | 793 839 146 | 7 633 243 910 |
+| Total des crédits consommés |  | 6 833 789 235 | 792 931 635 | 7 626 720 870 | 6 833 789 235 | 792 944 046 | 7 626 733 281 |
+| Crédits ouverts - crédits consommés |  | \+5 615 529 | \+894 291 | \+6 509 820 | \+5 615 529 | \+895 100 | \+6 510 629 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -9612,70 +9612,70 @@ La prévision a été surévaluée du fait d’une estimation initiale imputant 
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p239-t262 pages=239 -->
+<!-- tableau id=p239-t262 pages=239 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et mise en oeuvre des politiques éducatives | 431 857 140 |  |  |  |  | 431 857 140 | 431 879 140 |
-| + | 493 827 289 | 688 |  |  |  | 493 827 976 |  |
-| 02 – Évaluation et contrôle | 77 600 534 | 5 762 528 |  |  |  | 83 363 062 | 83 453 062 |
-| + | 86 369 812 | 7 916 984 | 10 380 | 758 846 |  | 95 056 022 |  |
-| 03 – Communication | 9 706 526 | 4 414 171 |  |  |  | 14 120 697 | 14 120 697 |
-| + | 11 204 122 | 3 972 258 |  | 23 007 |  | 15 199 387 |  |
-| 04 – Expertise juridique | 11 151 278 | 5 979 908 |  |  |  | 17 131 186 | 17 131 186 |
-| + | 18 217 724 | 7 374 699 |  |  |  | 25 592 423 |  |
-| 05 – Action internationale | 5 134 957 | 6 181 722 |  | 2 203 543 |  | 13 520 222 | 13 520 222 |
-| + | 6 388 763 | 6 645 114 |  | 1 550 400 |  | 14 584 277 |  |
-| 06 – Politique des ressources humaines | 630 009 541 | 96 738 800 |  |  |  | 726 748 341 | 733 133 341 |
-| + | 534 472 830 | 85 134 704 |  | -751 893 |  | 618 855 641 |  |
-| 07 – Établissements d'appui de la politique éducative |  | 158 078 457 |  |  |  | 158 078 457 | 158 078 457 |
-| + |  | 156 751 487 |  |  |  | 156 751 487 |  |
-| 08 – Logistique, système d'information, immobilier | 275 685 903 | 258 841 316 | 109 036 915 | 10 000 000 |  | 653 564 134 | 693 134 784 |
-| + | 285 438 177 | 268 171 380 | 127 071 912 | 41 718 308 | -198 450 | 722 201 327 |  |
-| 09 – Certification | 174 345 862 | 30 500 000 |  |  |  | 204 845 862 | 204 845 862 |
-| + | 141 092 740 | 29 821 660 |  | 3 251 785 |  | 174 166 185 |  |
-| 10 – Transports scolaires |  |  |  | 3 322 845 |  | 3 322 845 | 3 322 845 |
-| + |  | 187 387 |  | 2 947 487 |  | 3 134 874 |  |
-| Total des AE prévues en LFI | 1 615 491 741 | 566 496 902 | 109 036 915 | 15 526 388 |  | 2 306 551 946 | 2 352 619 596 |
-| Ouvertures / annulations par FdC et AdP | \+85 786 | \+17 204 499 |  |  |  | \+17 290 285 |  |
-| Ouvertures / annulations hors FdC et AdP | -18 384 307 | \+218 458 790 |  |  |  | \+200 074 483 |  |
-| Total des AE ouvertes | 1 597 193 220 | 926 723 494 |  |  |  | 2 523 916 714 |  |
-| Total des AE consommées | 1 577 011 456 | 565 976 361 | 127 082 292 | 49 497 940 | -198 450 | 2 319 369 599 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2019 | 431 857 140 |  |  |  |  | 431 857 140 | 431 879 140 |
+| + | Consommation 2019 | 493 827 289 | 688 |  |  |  | 493 827 976 |  |
+| 02 – Évaluation et contrôle | Prévision LFI 2019 | 77 600 534 | 5 762 528 |  |  |  | 83 363 062 | 83 453 062 |
+| + | Consommation 2019 | 86 369 812 | 7 916 984 | 10 380 | 758 846 |  | 95 056 022 |  |
+| 03 – Communication | Prévision LFI 2019 | 9 706 526 | 4 414 171 |  |  |  | 14 120 697 | 14 120 697 |
+| + | Consommation 2019 | 11 204 122 | 3 972 258 |  | 23 007 |  | 15 199 387 |  |
+| 04 – Expertise juridique | Prévision LFI 2019 | 11 151 278 | 5 979 908 |  |  |  | 17 131 186 | 17 131 186 |
+| + | Consommation 2019 | 18 217 724 | 7 374 699 |  |  |  | 25 592 423 |  |
+| 05 – Action internationale | Prévision LFI 2019 | 5 134 957 | 6 181 722 |  | 2 203 543 |  | 13 520 222 | 13 520 222 |
+| + | Consommation 2019 | 6 388 763 | 6 645 114 |  | 1 550 400 |  | 14 584 277 |  |
+| 06 – Politique des ressources humaines | Prévision LFI 2019 | 630 009 541 | 96 738 800 |  |  |  | 726 748 341 | 733 133 341 |
+| + | Consommation 2019 | 534 472 830 | 85 134 704 |  | -751 893 |  | 618 855 641 |  |
+| 07 – Établissements d'appui de la politique éducative | Prévision LFI 2019 |  | 158 078 457 |  |  |  | 158 078 457 | 158 078 457 |
+| + | Consommation 2019 |  | 156 751 487 |  |  |  | 156 751 487 |  |
+| 08 – Logistique, système d'information, immobilier | Prévision LFI 2019 | 275 685 903 | 258 841 316 | 109 036 915 | 10 000 000 |  | 653 564 134 | 693 134 784 |
+| + | Consommation 2019 | 285 438 177 | 268 171 380 | 127 071 912 | 41 718 308 | -198 450 | 722 201 327 |  |
+| 09 – Certification | Prévision LFI 2019 | 174 345 862 | 30 500 000 |  |  |  | 204 845 862 | 204 845 862 |
+| + | Consommation 2019 | 141 092 740 | 29 821 660 |  | 3 251 785 |  | 174 166 185 |  |
+| 10 – Transports scolaires | Prévision LFI 2019 |  |  |  | 3 322 845 |  | 3 322 845 | 3 322 845 |
+| + | Consommation 2019 |  | 187 387 |  | 2 947 487 |  | 3 134 874 |  |
+| Total des AE prévues en LFI |  | 1 615 491 741 | 566 496 902 | 109 036 915 | 15 526 388 |  | 2 306 551 946 | 2 352 619 596 |
+| Ouvertures / annulations par FdC et AdP |  | \+85 786 | \+17 204 499 |  |  |  | \+17 290 285 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -18 384 307 | \+218 458 790 |  |  |  | \+200 074 483 |  |
+| Total des AE ouvertes |  | 1 597 193 220 | 926 723 494 |  |  |  | 2 523 916 714 |  |
+| Total des AE consommées |  | 1 577 011 456 | 565 976 361 | 127 082 292 | 49 497 940 | -198 450 | 2 319 369 599 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p239-t660 pages=239-240 -->
+<!-- tableau id=p239-t660 pages=239-240 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et mise en oeuvre des politiques éducatives | 431 857 140 |  |  |  |  | 431 857 140 | 431 879 140 |
-| + | 493 827 289 | 688 |  |  |  | 493 827 976 |  |
-| 02 – Évaluation et contrôle | 77 600 534 | 5 762 528 |  |  |  | 83 363 062 | 83 453 062 |
-| + | 86 369 812 | 8 013 093 | 10 380 | 758 846 |  | 95 152 131 |  |
-| 03 – Communication | 9 706 526 | 4 414 171 |  |  |  | 14 120 697 | 14 120 697 |
-| + | 11 204 122 | 5 026 038 |  | 23 007 |  | 16 253 167 |  |
-| 04 – Expertise juridique | 11 151 278 | 5 979 908 |  |  |  | 17 131 186 | 17 131 186 |
-| + | 18 217 724 | 7 382 261 |  |  |  | 25 599 985 |  |
-| 05 – Action internationale | 5 134 957 | 6 181 722 |  | 2 203 543 |  | 13 520 222 | 13 520 222 |
-| + | 6 388 763 | 6 648 402 |  | 1 550 343 |  | 14 587 508 |  |
-| 06 – Politique des ressources humaines | 630 009 541 | 96 738 800 |  |  |  | 726 748 341 | 733 133 341 |
-| + | 534 472 830 | 84 859 510 |  | -746 535 |  | 618 585 805 |  |
-| 07 – Établissements d'appui de la politique éducative |  | 158 078 457 |  |  |  | 158 078 457 | 158 078 457 |
-| + |  | 156 751 487 |  |  |  | 156 751 487 |  |
-| 08 – Logistique, système d'information, immobilier | 275 685 903 | 266 448 959 | 78 310 280 | 2 500 000 |  | 622 945 142 | 662 515 792 |
-| + | 285 438 177 | 249 740 513 | 104 890 033 | 26 140 755 | 1 550 | 666 211 028 |  |
-| 09 – Certification | 174 345 862 | 30 500 000 |  |  |  | 204 845 862 | 204 845 862 |
-| + | 141 092 740 | 29 492 263 |  | 3 251 785 |  | 173 836 788 |  |
-| 10 – Transports scolaires |  |  |  | 3 322 845 |  | 3 322 845 | 3 322 845 |
-| + |  | 186 239 |  | 2 947 487 |  | 3 133 726 |  |
-| Total des CP prévus en LFI | 1 615 491 741 | 574 104 545 | 78 310 280 | 8 026 388 |  | 2 275 932 954 | 2 322 000 604 |
-| Ouvertures / annulations par FdC et AdP | \+85 786 | \+17 204 499 |  |  |  | \+17 290 285 |  |
-| Ouvertures / annulations hors FdC et AdP | -18 384 307 | \+66 778 222 |  |  |  | \+48 393 915 |  |
-| Total des CP ouverts | 1 597 193 220 | 744 423 934 |  |  |  | 2 341 617 154 |  |
-| Total des CP consommés | 1 577 011 456 | 548 100 493 | 104 900 413 | 33 925 689 | 1 550 | 2 263 939 602 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2019 | 431 857 140 |  |  |  |  | 431 857 140 | 431 879 140 |
+| + | Consommation 2019 | 493 827 289 | 688 |  |  |  | 493 827 976 |  |
+| 02 – Évaluation et contrôle | Prévision LFI 2019 | 77 600 534 | 5 762 528 |  |  |  | 83 363 062 | 83 453 062 |
+| + | Consommation 2019 | 86 369 812 | 8 013 093 | 10 380 | 758 846 |  | 95 152 131 |  |
+| 03 – Communication | Prévision LFI 2019 | 9 706 526 | 4 414 171 |  |  |  | 14 120 697 | 14 120 697 |
+| + | Consommation 2019 | 11 204 122 | 5 026 038 |  | 23 007 |  | 16 253 167 |  |
+| 04 – Expertise juridique | Prévision LFI 2019 | 11 151 278 | 5 979 908 |  |  |  | 17 131 186 | 17 131 186 |
+| + | Consommation 2019 | 18 217 724 | 7 382 261 |  |  |  | 25 599 985 |  |
+| 05 – Action internationale | Prévision LFI 2019 | 5 134 957 | 6 181 722 |  | 2 203 543 |  | 13 520 222 | 13 520 222 |
+| + | Consommation 2019 | 6 388 763 | 6 648 402 |  | 1 550 343 |  | 14 587 508 |  |
+| 06 – Politique des ressources humaines | Prévision LFI 2019 | 630 009 541 | 96 738 800 |  |  |  | 726 748 341 | 733 133 341 |
+| + | Consommation 2019 | 534 472 830 | 84 859 510 |  | -746 535 |  | 618 585 805 |  |
+| 07 – Établissements d'appui de la politique éducative | Prévision LFI 2019 |  | 158 078 457 |  |  |  | 158 078 457 | 158 078 457 |
+| + | Consommation 2019 |  | 156 751 487 |  |  |  | 156 751 487 |  |
+| 08 – Logistique, système d'information, immobilier | Prévision LFI 2019 | 275 685 903 | 266 448 959 | 78 310 280 | 2 500 000 |  | 622 945 142 | 662 515 792 |
+| + | Consommation 2019 | 285 438 177 | 249 740 513 | 104 890 033 | 26 140 755 | 1 550 | 666 211 028 |  |
+| 09 – Certification | Prévision LFI 2019 | 174 345 862 | 30 500 000 |  |  |  | 204 845 862 | 204 845 862 |
+| + | Consommation 2019 | 141 092 740 | 29 492 263 |  | 3 251 785 |  | 173 836 788 |  |
+| 10 – Transports scolaires | Prévision LFI 2019 |  |  |  | 3 322 845 |  | 3 322 845 | 3 322 845 |
+| + | Consommation 2019 |  | 186 239 |  | 2 947 487 |  | 3 133 726 |  |
+| Total des CP prévus en LFI |  | 1 615 491 741 | 574 104 545 | 78 310 280 | 8 026 388 |  | 2 275 932 954 | 2 322 000 604 |
+| Ouvertures / annulations par FdC et AdP |  | \+85 786 | \+17 204 499 |  |  |  | \+17 290 285 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -18 384 307 | \+66 778 222 |  |  |  | \+48 393 915 |  |
+| Total des CP ouverts |  | 1 597 193 220 | 744 423 934 |  |  |  | 2 341 617 154 |  |
+| Total des CP consommés |  | 1 577 011 456 | 548 100 493 | 104 900 413 | 33 925 689 | 1 550 | 2 263 939 602 |  |
 <!-- /tableau -->
 
 <!-- p. 240 -->
@@ -9685,33 +9685,33 @@ La prévision a été surévaluée du fait d’une estimation initiale imputant 
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p240-t516 pages=240 -->
+<!-- tableau id=p240-t516 pages=240 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et mise en oeuvre des politiques éducatives | 427 144 996 |  |  |  | 427 144 996 | 427 154 996 |
-| + | 483 596 803 | -5 673 |  |  |  | 483 591 130 |
-| 02 – Évaluation et contrôle | 77 726 151 | 4 762 528 |  |  | 82 488 679 | 82 578 679 |
-| + | 85 912 572 | 6 658 852 |  | 304 723 |  | 92 876 147 |
-| 03 – Communication | 9 714 026 | 4 414 171 |  |  | 14 128 197 | 14 128 197 |
-| + | 11 037 954 | 4 716 533 |  | 12 993 |  | 15 767 480 |
-| 04 – Expertise juridique | 11 161 248 | 5 979 908 |  |  | 17 141 156 | 17 141 156 |
-| + | 18 784 282 | 5 912 564 |  | 703 500 |  | 25 400 346 |
-| 05 – Action internationale | 5 703 950 | 6 053 823 |  | 2 203 543 | 13 961 316 | 13 961 316 |
-| + | 6 407 988 | 6 288 886 |  | 1 792 887 |  | 14 489 761 |
-| 06 – Politique des ressources humaines | 633 720 425 | 97 538 800 |  |  | 731 259 225 | 738 809 225 |
-| + | 549 557 531 | 88 136 502 |  | 3 815 614 |  | 641 509 647 |
-| 07 – Établissements d'appui de la politique éducative |  | 156 668 611 |  |  | 156 668 611 | 156 668 611 |
-| + |  | 154 823 005 |  |  |  | 154 823 005 |
-| 08 – Logistique, système d'information, immobilier | 277 982 505 | 367 601 549 | 129 606 047 | 2 500 000 | 777 690 101 | 809 161 101 |
-| + | 283 388 756 | 315 373 896 | 94 589 085 | 31 330 234 |  | 724 681 971 |
-| 09 – Certification | 174 406 592 | 29 100 000 |  |  | 203 506 592 | 203 506 592 |
-| + | 140 600 439 | 27 480 843 | 10 886 | 2 883 374 |  | 170 975 542 |
-| 10 – Transports scolaires |  |  |  | 3 322 845 | 3 322 845 | 3 322 845 |
-| + | 18 | 228 527 |  | 2 965 572 |  | 3 194 117 |
-| Total des AE prévues en LFI | 1 617 559 893 | 672 119 390 | 129 606 047 | 8 026 388 | 2 427 311 718 | 2 466 432 718 |
-| Total des AE consommées | 1 579 286 343 | 609 613 935 | 94 599 971 | 43 808 897 |  | 2 327 309 146 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2018 | 427 144 996 |  |  |  | 427 144 996 | 427 154 996 |
+| + | Consommation 2018 | 483 596 803 | -5 673 |  |  |  | 483 591 130 |
+| 02 – Évaluation et contrôle | Prévision LFI 2018 | 77 726 151 | 4 762 528 |  |  | 82 488 679 | 82 578 679 |
+| + | Consommation 2018 | 85 912 572 | 6 658 852 |  | 304 723 |  | 92 876 147 |
+| 03 – Communication | Prévision LFI 2018 | 9 714 026 | 4 414 171 |  |  | 14 128 197 | 14 128 197 |
+| + | Consommation 2018 | 11 037 954 | 4 716 533 |  | 12 993 |  | 15 767 480 |
+| 04 – Expertise juridique | Prévision LFI 2018 | 11 161 248 | 5 979 908 |  |  | 17 141 156 | 17 141 156 |
+| + | Consommation 2018 | 18 784 282 | 5 912 564 |  | 703 500 |  | 25 400 346 |
+| 05 – Action internationale | Prévision LFI 2018 | 5 703 950 | 6 053 823 |  | 2 203 543 | 13 961 316 | 13 961 316 |
+| + | Consommation 2018 | 6 407 988 | 6 288 886 |  | 1 792 887 |  | 14 489 761 |
+| 06 – Politique des ressources humaines | Prévision LFI 2018 | 633 720 425 | 97 538 800 |  |  | 731 259 225 | 738 809 225 |
+| + | Consommation 2018 | 549 557 531 | 88 136 502 |  | 3 815 614 |  | 641 509 647 |
+| 07 – Établissements d'appui de la politique éducative | Prévision LFI 2018 |  | 156 668 611 |  |  | 156 668 611 | 156 668 611 |
+| + | Consommation 2018 |  | 154 823 005 |  |  |  | 154 823 005 |
+| 08 – Logistique, système d'information, immobilier | Prévision LFI 2018 | 277 982 505 | 367 601 549 | 129 606 047 | 2 500 000 | 777 690 101 | 809 161 101 |
+| + | Consommation 2018 | 283 388 756 | 315 373 896 | 94 589 085 | 31 330 234 |  | 724 681 971 |
+| 09 – Certification | Prévision LFI 2018 | 174 406 592 | 29 100 000 |  |  | 203 506 592 | 203 506 592 |
+| + | Consommation 2018 | 140 600 439 | 27 480 843 | 10 886 | 2 883 374 |  | 170 975 542 |
+| 10 – Transports scolaires | Prévision LFI 2018 |  |  |  | 3 322 845 | 3 322 845 | 3 322 845 |
+| + | Consommation 2018 | 18 | 228 527 |  | 2 965 572 |  | 3 194 117 |
+| Total des AE prévues en LFI |  | 1 617 559 893 | 672 119 390 | 129 606 047 | 8 026 388 | 2 427 311 718 | 2 466 432 718 |
+| Total des AE consommées |  | 1 579 286 343 | 609 613 935 | 94 599 971 | 43 808 897 |  | 2 327 309 146 |
 <!-- /tableau -->
 
 <!-- p. 241 -->
@@ -9719,33 +9719,33 @@ La prévision a été surévaluée du fait d’une estimation initiale imputant 
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p241-t164 pages=241 -->
+<!-- tableau id=p241-t164 pages=241 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et mise en oeuvre des politiques éducatives | 427 144 996 |  |  |  | 427 144 996 | 427 154 996 |
-| + | 483 596 803 | -5 673 |  |  |  | 483 591 130 |
-| 02 – Évaluation et contrôle | 77 726 151 | 4 762 528 |  |  | 82 488 679 | 82 578 679 |
-| + | 85 912 572 | 6 420 727 |  | 304 723 |  | 92 638 022 |
-| 03 – Communication | 9 714 026 | 4 414 171 |  |  | 14 128 197 | 14 128 197 |
-| + | 11 037 954 | 3 940 629 |  | 12 993 |  | 14 991 576 |
-| 04 – Expertise juridique | 11 161 248 | 5 979 908 |  |  | 17 141 156 | 17 141 156 |
-| + | 18 784 282 | 5 942 804 |  | 703 500 |  | 25 430 586 |
-| 05 – Action internationale | 5 703 950 | 6 053 823 |  | 2 203 543 | 13 961 316 | 13 961 316 |
-| + | 6 407 988 | 6 316 370 |  | 1 794 878 |  | 14 519 236 |
-| 06 – Politique des ressources humaines | 633 720 425 | 97 538 800 |  |  | 731 259 225 | 738 809 225 |
-| + | 549 557 531 | 89 311 448 |  | 3 891 986 |  | 642 760 965 |
-| 07 – Établissements d'appui de la politique éducative |  | 156 668 611 |  |  | 156 668 611 | 156 668 611 |
-| + |  | 154 823 005 |  |  |  | 154 823 005 |
-| 08 – Logistique, système d'information, immobilier | 277 982 505 | 328 434 241 | 98 296 075 | 2 500 000 | 707 212 821 | 738 683 821 |
-| + | 283 388 756 | 322 138 194 | 84 987 123 | 37 627 929 |  | 728 142 002 |
-| 09 – Certification | 174 406 592 | 29 100 000 |  |  | 203 506 592 | 203 506 592 |
-| + | 140 600 439 | 27 536 573 | 10 886 | 2 887 092 |  | 171 034 990 |
-| 10 – Transports scolaires |  |  |  | 3 322 845 | 3 322 845 | 3 322 845 |
-| + | 18 | 228 527 |  | 2 982 168 |  | 3 210 713 |
-| Total des CP prévus en LFI | 1 617 559 893 | 632 952 082 | 98 296 075 | 8 026 388 | 2 356 834 438 | 2 395 955 438 |
-| Total des CP consommés | 1 579 286 343 | 616 652 604 | 84 998 009 | 50 205 269 |  | 2 331 142 225 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2018 | 427 144 996 |  |  |  | 427 144 996 | 427 154 996 |
+| + | Consommation 2018 | 483 596 803 | -5 673 |  |  |  | 483 591 130 |
+| 02 – Évaluation et contrôle | Prévision LFI 2018 | 77 726 151 | 4 762 528 |  |  | 82 488 679 | 82 578 679 |
+| + | Consommation 2018 | 85 912 572 | 6 420 727 |  | 304 723 |  | 92 638 022 |
+| 03 – Communication | Prévision LFI 2018 | 9 714 026 | 4 414 171 |  |  | 14 128 197 | 14 128 197 |
+| + | Consommation 2018 | 11 037 954 | 3 940 629 |  | 12 993 |  | 14 991 576 |
+| 04 – Expertise juridique | Prévision LFI 2018 | 11 161 248 | 5 979 908 |  |  | 17 141 156 | 17 141 156 |
+| + | Consommation 2018 | 18 784 282 | 5 942 804 |  | 703 500 |  | 25 430 586 |
+| 05 – Action internationale | Prévision LFI 2018 | 5 703 950 | 6 053 823 |  | 2 203 543 | 13 961 316 | 13 961 316 |
+| + | Consommation 2018 | 6 407 988 | 6 316 370 |  | 1 794 878 |  | 14 519 236 |
+| 06 – Politique des ressources humaines | Prévision LFI 2018 | 633 720 425 | 97 538 800 |  |  | 731 259 225 | 738 809 225 |
+| + | Consommation 2018 | 549 557 531 | 89 311 448 |  | 3 891 986 |  | 642 760 965 |
+| 07 – Établissements d'appui de la politique éducative | Prévision LFI 2018 |  | 156 668 611 |  |  | 156 668 611 | 156 668 611 |
+| + | Consommation 2018 |  | 154 823 005 |  |  |  | 154 823 005 |
+| 08 – Logistique, système d'information, immobilier | Prévision LFI 2018 | 277 982 505 | 328 434 241 | 98 296 075 | 2 500 000 | 707 212 821 | 738 683 821 |
+| + | Consommation 2018 | 283 388 756 | 322 138 194 | 84 987 123 | 37 627 929 |  | 728 142 002 |
+| 09 – Certification | Prévision LFI 2018 | 174 406 592 | 29 100 000 |  |  | 203 506 592 | 203 506 592 |
+| + | Consommation 2018 | 140 600 439 | 27 536 573 | 10 886 | 2 887 092 |  | 171 034 990 |
+| 10 – Transports scolaires | Prévision LFI 2018 |  |  |  | 3 322 845 | 3 322 845 | 3 322 845 |
+| + | Consommation 2018 | 18 | 228 527 |  | 2 982 168 |  | 3 210 713 |
+| Total des CP prévus en LFI |  | 1 617 559 893 | 632 952 082 | 98 296 075 | 8 026 388 | 2 356 834 438 | 2 395 955 438 |
+| Total des CP consommés |  | 1 579 286 343 | 616 652 604 | 84 998 009 | 50 205 269 |  | 2 331 142 225 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9949,36 +9949,36 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p246-t264 pages=246 -->
+<!-- tableau id=p246-t264 pages=246 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et mise en oeuvre des politiques éducatives | 431 857 140 |  | 431 879 140 | 431 857 140 |  | 431 879 140 |
-| + | 493 827 289 | 688 | 493 827 976 | 493 827 289 | 688 | 493 827 976 |
-| 02 – Évaluation et contrôle | 77 600 534 | 5 762 528 | 83 453 062 | 77 600 534 | 5 762 528 | 83 453 062 |
-| + | 86 369 812 | 8 686 210 | 95 056 022 | 86 369 812 | 8 782 319 | 95 152 131 |
-| 03 – Communication | 9 706 526 | 4 414 171 | 14 120 697 | 9 706 526 | 4 414 171 | 14 120 697 |
-| + | 11 204 122 | 3 995 265 | 15 199 387 | 11 204 122 | 5 049 045 | 16 253 167 |
-| 04 – Expertise juridique | 11 151 278 | 5 979 908 | 17 131 186 | 11 151 278 | 5 979 908 | 17 131 186 |
-| + | 18 217 724 | 7 374 699 | 25 592 423 | 18 217 724 | 7 382 261 | 25 599 985 |
-| 05 – Action internationale | 5 134 957 | 8 385 265 | 13 520 222 | 5 134 957 | 8 385 265 | 13 520 222 |
-| + | 6 388 763 | 8 195 514 | 14 584 277 | 6 388 763 | 8 198 745 | 14 587 508 |
-| 06 – Politique des ressources humaines | 630 009 541 | 96 738 800 | 733 133 341 | 630 009 541 | 96 738 800 | 733 133 341 |
-| + | 534 472 830 | 84 382 811 | 618 855 641 | 534 472 830 | 84 112 975 | 618 585 805 |
-| 07 – Établissements d'appui de la politique éducative |  | 158 078 457 | 158 078 457 |  | 158 078 457 | 158 078 457 |
-| + |  | 156 751 487 | 156 751 487 |  | 156 751 487 | 156 751 487 |
-| 08 – Logistique, système d'information, immobilier | 275 685 903 | 377 878 231 | 693 134 784 | 275 685 903 | 347 259 239 | 662 515 792 |
-| + | 285 438 177 | 436 763 150 | 722 201 327 | 285 438 177 | 380 772 852 | 666 211 028 |
-| 09 – Certification | 174 345 862 | 30 500 000 | 204 845 862 | 174 345 862 | 30 500 000 | 204 845 862 |
-| + | 141 092 740 | 33 073 445 | 174 166 185 | 141 092 740 | 32 744 048 | 173 836 788 |
-| 10 – Transports scolaires |  | 3 322 845 | 3 322 845 |  | 3 322 845 | 3 322 845 |
-| + |  | 3 134 874 | 3 134 874 |  | 3 133 726 | 3 133 726 |
-| Total des crédits prévus en LFI * | 1 615 491 741 | 691 060 205 | 2 306 551 946 | 1 615 491 741 | 660 441 213 | 2 275 932 954 |
-| Ouvertures / annulations y.c. FdC et AdP | -18 298 521 | \+235 663 289 | \+217 364 768 | -18 298 521 | \+83 982 721 | \+65 684 200 |
-| Total des crédits ouverts | 1 597 193 220 | 926 723 494 | 2 523 916 714 | 1 597 193 220 | 744 423 934 | 2 341 617 154 |
-| Total des crédits consommés | 1 577 011 456 | 742 358 143 | 2 319 369 599 | 1 577 011 456 | 686 928 146 | 2 263 939 602 |
-| Crédits ouverts - crédits consommés | \+20 181 764 | \+184 365 351 | \+204 547 115 | \+20 181 764 | \+57 495 788 | \+77 677 552 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI | 431 857 140 |  | 431 879 140 | 431 857 140 |  | 431 879 140 |
+| + | Consommation | 493 827 289 | 688 | 493 827 976 | 493 827 289 | 688 | 493 827 976 |
+| 02 – Évaluation et contrôle | Prévision LFI | 77 600 534 | 5 762 528 | 83 453 062 | 77 600 534 | 5 762 528 | 83 453 062 |
+| + | Consommation | 86 369 812 | 8 686 210 | 95 056 022 | 86 369 812 | 8 782 319 | 95 152 131 |
+| 03 – Communication | Prévision LFI | 9 706 526 | 4 414 171 | 14 120 697 | 9 706 526 | 4 414 171 | 14 120 697 |
+| + | Consommation | 11 204 122 | 3 995 265 | 15 199 387 | 11 204 122 | 5 049 045 | 16 253 167 |
+| 04 – Expertise juridique | Prévision LFI | 11 151 278 | 5 979 908 | 17 131 186 | 11 151 278 | 5 979 908 | 17 131 186 |
+| + | Consommation | 18 217 724 | 7 374 699 | 25 592 423 | 18 217 724 | 7 382 261 | 25 599 985 |
+| 05 – Action internationale | Prévision LFI | 5 134 957 | 8 385 265 | 13 520 222 | 5 134 957 | 8 385 265 | 13 520 222 |
+| + | Consommation | 6 388 763 | 8 195 514 | 14 584 277 | 6 388 763 | 8 198 745 | 14 587 508 |
+| 06 – Politique des ressources humaines | Prévision LFI | 630 009 541 | 96 738 800 | 733 133 341 | 630 009 541 | 96 738 800 | 733 133 341 |
+| + | Consommation | 534 472 830 | 84 382 811 | 618 855 641 | 534 472 830 | 84 112 975 | 618 585 805 |
+| 07 – Établissements d'appui de la politique éducative | Prévision LFI |  | 158 078 457 | 158 078 457 |  | 158 078 457 | 158 078 457 |
+| + | Consommation |  | 156 751 487 | 156 751 487 |  | 156 751 487 | 156 751 487 |
+| 08 – Logistique, système d'information, immobilier | Prévision LFI | 275 685 903 | 377 878 231 | 693 134 784 | 275 685 903 | 347 259 239 | 662 515 792 |
+| + | Consommation | 285 438 177 | 436 763 150 | 722 201 327 | 285 438 177 | 380 772 852 | 666 211 028 |
+| 09 – Certification | Prévision LFI | 174 345 862 | 30 500 000 | 204 845 862 | 174 345 862 | 30 500 000 | 204 845 862 |
+| + | Consommation | 141 092 740 | 33 073 445 | 174 166 185 | 141 092 740 | 32 744 048 | 173 836 788 |
+| 10 – Transports scolaires | Prévision LFI |  | 3 322 845 | 3 322 845 |  | 3 322 845 | 3 322 845 |
+| + | Consommation |  | 3 134 874 | 3 134 874 |  | 3 133 726 | 3 133 726 |
+| Total des crédits prévus en LFI * |  | 1 615 491 741 | 691 060 205 | 2 306 551 946 | 1 615 491 741 | 660 441 213 | 2 275 932 954 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -18 298 521 | \+235 663 289 | \+217 364 768 | -18 298 521 | \+83 982 721 | \+65 684 200 |
+| Total des crédits ouverts |  | 1 597 193 220 | 926 723 494 | 2 523 916 714 | 1 597 193 220 | 744 423 934 | 2 341 617 154 |
+| Total des crédits consommés |  | 1 577 011 456 | 742 358 143 | 2 319 369 599 | 1 577 011 456 | 686 928 146 | 2 263 939 602 |
+| Crédits ouverts - crédits consommés |  | \+20 181 764 | \+184 365 351 | \+204 547 115 | \+20 181 764 | \+57 495 788 | \+77 677 552 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -12528,29 +12528,29 @@ Réseau Canopé a bénéficié de financements au titre de sa contribution au d�
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p302-t182 pages=302 -->
+<!-- tableau id=p302-t182 pages=302 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications |  | 95 | 3 | 2 | 0 | 2 |
-| + | 0 | 110 | 6 | 1 | 0 | 2 |
-| + | 4 | 96 | 3 | 0 | 3 | 2 |
-| CIEP - Centre international d'études pédagogiques |  | 228 | 3 | 0 | 0 | 0 |
-| + | 0 | 236 | 16 | 11 | 0 | 0 |
-| + | 0 | 232 | 14 | 0 | 10 | 0 |
-| CNED - Centre national d'enseignement à distance |  | 936 | 8 | 0 | 0 | 0 |
-| + | 0 | 1 021 | 16 | 16 | 0 | 0 |
-| + | 1 085 | 921 | 5 | 0 | 0 | 0 |
-| ONISEP - Office national d'information sur les enseignements et les professions |  | 448 | 12 | 11 | 0 | 0 |
-| + | 0 | 484 | 20 | 16 | 0 | 0 |
-| + | 7 | 435 | 11 | 0 | 10 | 0 |
-| Réseau Canopé |  | 1 385 | 19 | 19 | 0 | 0 |
-| + | 0 | 1 425 | 18 | 14 | 0 | 0 |
-| + | 90 | 1 347 | 9 | 9 | 0 | 0 |
-| Total |  | 3 092 | 45 | 32 | 0 | 2 |
-| + | 0 | 3 276 | 76 | 58 | 0 | 2 |
-| + | 1 186 | 3 031 | 42 | 9 | 23 | 2 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| CEREQ - Centre d'Etudes et de Recherches sur les Qualifications | Réalisation 2018 |  | 95 | 3 | 2 | 0 | 2 |
+| + | Prévision 2019 | 0 | 110 | 6 | 1 | 0 | 2 |
+| + | Réalisation 2019 | 4 | 96 | 3 | 0 | 3 | 2 |
+| CIEP - Centre international d'études pédagogiques | Réalisation 2018 |  | 228 | 3 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 236 | 16 | 11 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 232 | 14 | 0 | 10 | 0 |
+| CNED - Centre national d'enseignement à distance | Réalisation 2018 |  | 936 | 8 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 1 021 | 16 | 16 | 0 | 0 |
+| + | Réalisation 2019 | 1 085 | 921 | 5 | 0 | 0 | 0 |
+| ONISEP - Office national d'information sur les enseignements et les professions | Réalisation 2018 |  | 448 | 12 | 11 | 0 | 0 |
+| + | Prévision 2019 | 0 | 484 | 20 | 16 | 0 | 0 |
+| + | Réalisation 2019 | 7 | 435 | 11 | 0 | 10 | 0 |
+| Réseau Canopé | Réalisation 2018 |  | 1 385 | 19 | 19 | 0 | 0 |
+| + | Prévision 2019 | 0 | 1 425 | 18 | 14 | 0 | 0 |
+| + | Réalisation 2019 | 90 | 1 347 | 9 | 9 | 0 | 0 |
+| Total | Réalisation 2018 |  | 3 092 | 45 | 32 | 0 | 2 |
+| + | Prévision 2019 | 0 | 3 276 | 76 | 58 | 0 | 2 |
+| + | Réalisation 2019 | 1 186 | 3 031 | 42 | 9 | 23 | 2 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
@@ -12760,19 +12760,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p307-t568 pages=307 unite="(en milliers d'euros)" -->
+<!-- tableau id=p307-t568 pages=307 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Dissémination des connaissances | 604 | 175 | 211 | 0 | 0 | 0 | 0 | 779 | 815 |
-| + | 672 | 110 | 172 | 0 | 0 | 0 | 0 | 782 | 844 |
-| Fonction support | 1 545 | 947 | 904 | 0 | 0 | 42 | 42 | 2 534 | 2 491 |
-| + | 1 516 | 831 | 828 | 0 | 0 | 40 | 41 | 2 386 | 2 384 |
-| Production des connaissances | 5 101 | 1 641 | 806 | 0 | 0 | 0 | 0 | 6 742 | 5 907 |
-| + | 4 989 | 1 593 | 607 | 0 | 0 | 0 | 0 | 6 581 | 5 596 |
-| Total | 7 250 | 2 763 | 1 921 | 0 | 0 | 42 | 42 | 10 055 | 9 213 |
-| + | 7 177 | 2 533 | 1 607 | 0 | 0 | 40 | 41 | 9 750 | 8 824 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Dissémination des connaissances | Budget initial | 604 | 175 | 211 | 0 | 0 | 0 | 0 | 779 | 815 |
+| + | Compte financier * | 672 | 110 | 172 | 0 | 0 | 0 | 0 | 782 | 844 |
+| Fonction support | Budget initial | 1 545 | 947 | 904 | 0 | 0 | 42 | 42 | 2 534 | 2 491 |
+| + | Compte financier * | 1 516 | 831 | 828 | 0 | 0 | 40 | 41 | 2 386 | 2 384 |
+| Production des connaissances | Budget initial | 5 101 | 1 641 | 806 | 0 | 0 | 0 | 0 | 6 742 | 5 907 |
+| + | Compte financier * | 4 989 | 1 593 | 607 | 0 | 0 | 0 | 0 | 6 581 | 5 596 |
+| Total | Budget initial | 7 250 | 2 763 | 1 921 | 0 | 0 | 42 | 42 | 10 055 | 9 213 |
+| + | Compte financier * | 7 177 | 2 533 | 1 607 | 0 | 0 | 40 | 41 | 9 750 | 8 824 |
 
 * Voté
 <!-- /tableau -->
@@ -13013,24 +13013,24 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p312-t568 pages=312 unite="(en milliers d'euros)" -->
+<!-- tableau id=p312-t568 pages=312 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Contribution à la mobilité et à l'ouverture du | 1 315 | 724 | 724 | 0 | 0 | 0 | 0 | 2 039 | 2 039 |
-| + | 1 302 | 618 | 571 | 0 | 0 | 0 | 0 | 1 920 | 1 873 |
-| système éducatif |  |  |  |  |  |  |  |  |  |
-| Coopération en éducation / DCE | 2 370 | 3 505 | 3 505 | 0 | 0 | 0 | 0 | 5 875 | 5 875 |
-| + | 2 348 | 3 665 | 3 529 | 0 | 0 | 0 | 0 | 6 013 | 5 877 |
-| Fonctions support | 5 409 | 2 104 | 1 863 | 0 | 0 | 4 841 | 2 394 | 12 354 | 9 666 |
-| + | 5 633 | 2 562 | 2 339 | 0 | 0 | 745 | 797 | 8 940 | 8 769 |
-| Restauration - | 0 | 1 549 | 1 400 | 0 | 0 | 0 | 0 | 1 549 | 1 400 |
-| Hébergement | 0 | 1 194 | 1 155 | 0 | 0 | 0 | 0 | 1 194 | 1 155 |
-| Soutien à la diffusion du français | 6 054 | 2 968 | 2 968 | 0 | 0 | 0 | 0 | 9 022 | 9 022 |
-| + | 5 871 | 2 762 | 2 721 | 0 | 0 | 0 | 0 | 8 633 | 8 592 |
-| Total | 15 148 | 10 850 | 10 460 | 0 | 0 | 4 841 | 2 394 | 30 839 | 28 002 |
-| + | 15 154 | 10 800 | 10 315 | 0 | 0 | 745 | 797 | 26 699 | 26 266 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Contribution à la mobilité et à l'ouverture du | Budget initial | 1 315 | 724 | 724 | 0 | 0 | 0 | 0 | 2 039 | 2 039 |
+| + | Compte financier * | 1 302 | 618 | 571 | 0 | 0 | 0 | 0 | 1 920 | 1 873 |
+| + système éducatif |  |  |  |  |  |  |  |  |  |  |
+| Coopération en éducation / DCE | Budget initial | 2 370 | 3 505 | 3 505 | 0 | 0 | 0 | 0 | 5 875 | 5 875 |
+| + | Compte financier * | 2 348 | 3 665 | 3 529 | 0 | 0 | 0 | 0 | 6 013 | 5 877 |
+| Fonctions support | Budget initial | 5 409 | 2 104 | 1 863 | 0 | 0 | 4 841 | 2 394 | 12 354 | 9 666 |
+| + | Compte financier * | 5 633 | 2 562 | 2 339 | 0 | 0 | 745 | 797 | 8 940 | 8 769 |
+| Restauration - |  | 0 | 1 549 | 1 400 | 0 | 0 | 0 | 0 | 1 549 | 1 400 |
+| Hébergement |  | 0 | 1 194 | 1 155 | 0 | 0 | 0 | 0 | 1 194 | 1 155 |
+| Soutien à la diffusion du français | Budget initial | 6 054 | 2 968 | 2 968 | 0 | 0 | 0 | 0 | 9 022 | 9 022 |
+| + | Compte financier * | 5 871 | 2 762 | 2 721 | 0 | 0 | 0 | 0 | 8 633 | 8 592 |
+| Total | Budget initial | 15 148 | 10 850 | 10 460 | 0 | 0 | 4 841 | 2 394 | 30 839 | 28 002 |
+| + | Compte financier * | 15 154 | 10 800 | 10 315 | 0 | 0 | 745 | 797 | 26 699 | 26 266 |
 
 * Voté
 <!-- /tableau -->
@@ -13263,25 +13263,25 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p317-t568 pages=317 unite="(en milliers d'euros)" -->
+<!-- tableau id=p317-t568 pages=317 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Conception des supports pédagogiques | 11 933 | 3 930 | 3 925 | 0 | 0 | 1 581 | 1 810 | 17 444 | 17 668 |
-| + | 12 488 | 3 836 | 3 584 | 0 | 0 | 1 744 | 1 429 | 18 068 | 17 502 |
-| Fonction support | 16 070 | 6 285 | 6 899 | 0 | 0 | 4 350 | 4 589 | 26 705 | 27 558 |
-| + | 16 273 | 7 500 | 6 956 | 0 | 0 | 1 730 | 2 421 | 25 503 | 25 650 |
-| Innovations pédagogiques | 1 701 | 405 | 437 | 0 | 0 | 370 | 468 | 2 476 | 2 606 |
-| + | 1 644 | 429 | 395 | 0 | 0 | 133 | 568 | 2 205 | 2 606 |
-| Mise à disposition des supports pédagogiques | 2 477 | 5 602 | 5 602 | 0 | 0 | 0 | 0 | 8 079 | 8 079 |
-| + | 1 980 | 6 270 | 6 259 | 0 | 0 | 0 | 0 | 8 250 | 8 239 |
-| Relation client | 10 148 | 5 554 | 5 554 | 50 | 50 | 595 | 595 | 16 347 | 16 347 |
-| + | 10 297 | 5 489 | 5 187 | 2 | 2 | 1 820 | 25 | 17 608 | 15 511 |
-| Suivi pédagogique | 10 471 | 180 | 180 | 0 | 0 | 0 | 0 | 10 651 | 10 651 |
-| + | 10 607 | 147 | 222 | 0 | 0 | 0 | 0 | 10 754 | 10 830 |
-| Total | 52 800 | 21 956 | 22 597 | 50 | 50 | 6 896 | 7 462 | 81 702 | 82 909 |
-| + | 53 289 | 23 671 | 22 605 | 2 | 2 | 5 427 | 4 443 | 82 389 | 80 339 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Conception des supports pédagogiques | Budget initial | 11 933 | 3 930 | 3 925 | 0 | 0 | 1 581 | 1 810 | 17 444 | 17 668 |
+| + | Compte financier * | 12 488 | 3 836 | 3 584 | 0 | 0 | 1 744 | 1 429 | 18 068 | 17 502 |
+| Fonction support | Budget initial | 16 070 | 6 285 | 6 899 | 0 | 0 | 4 350 | 4 589 | 26 705 | 27 558 |
+| + | Compte financier * | 16 273 | 7 500 | 6 956 | 0 | 0 | 1 730 | 2 421 | 25 503 | 25 650 |
+| Innovations pédagogiques | Budget initial | 1 701 | 405 | 437 | 0 | 0 | 370 | 468 | 2 476 | 2 606 |
+| + | Compte financier * | 1 644 | 429 | 395 | 0 | 0 | 133 | 568 | 2 205 | 2 606 |
+| Mise à disposition des supports pédagogiques | Budget initial | 2 477 | 5 602 | 5 602 | 0 | 0 | 0 | 0 | 8 079 | 8 079 |
+| + | Compte financier * | 1 980 | 6 270 | 6 259 | 0 | 0 | 0 | 0 | 8 250 | 8 239 |
+| Relation client | Budget initial | 10 148 | 5 554 | 5 554 | 50 | 50 | 595 | 595 | 16 347 | 16 347 |
+| + | Compte financier * | 10 297 | 5 489 | 5 187 | 2 | 2 | 1 820 | 25 | 17 608 | 15 511 |
+| Suivi pédagogique | Budget initial | 10 471 | 180 | 180 | 0 | 0 | 0 | 0 | 10 651 | 10 651 |
+| + | Compte financier * | 10 607 | 147 | 222 | 0 | 0 | 0 | 0 | 10 754 | 10 830 |
+| Total | Budget initial | 52 800 | 21 956 | 22 597 | 50 | 50 | 6 896 | 7 462 | 81 702 | 82 909 |
+| + | Compte financier * | 53 289 | 23 671 | 22 605 | 2 | 2 | 5 427 | 4 443 | 82 389 | 80 339 |
 
 * Voté
 <!-- /tableau -->
@@ -13505,26 +13505,26 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p322-t568 pages=322 unite="(en milliers d'euros)" -->
+<!-- tableau id=p322-t568 pages=322 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Collecter la documentation relative à | 4 198 | 188 | 188 | 0 | 0 | 174 | 174 | 4 560 | 4 560 |
-| + | 4 235 | 177 | 177 | 0 | 0 | 137 | 137 | 4 549 | 4 549 |
-| l'information et à l'orientation |  |  |  |  |  |  |  |  |  |
-| Contribuer aux études et recherches | 688 | 30 | 30 | 0 | 0 | 0 | 0 | 718 | 718 |
-| + | 479 | 6 | 6 | 0 | 0 | 0 | 4 | 485 | 489 |
-| Développer des activités générant une | 1 212 | 2 440 | 2 571 | 0 | 0 | 0 | 0 | 3 652 | 3 783 |
-| + | 1 234 | 2 646 | 2 662 | 0 | 0 | 5 | 5 | 3 886 | 3 902 |
-| contrepartie financière |  |  |  |  |  |  |  |  |  |
-| Élaborer des supports d'information et | 15 017 | 5 229 | 5 329 | 0 | 0 | 682 | 718 | 20 928 | 21 064 |
-| + | 14 189 | 4 503 | 4 352 | 0 | 0 | 427 | 442 | 19 119 | 18 983 |
-| d'orientation, communiquer auprès des utilisateurs et les mettre à disposition |  |  |  |  |  |  |  |  |  |
-| Fonctions support | 7 813 | 2 397 | 2 408 | 0 | 0 | 941 | 801 | 11 151 | 11 022 |
-| + | 6 854 | 2 337 | 2 131 | 0 | 0 | 687 | 726 | 9 878 | 9 710 |
-| Total | 28 928 | 10 284 | 10 526 | 0 | 0 | 1 797 | 1 693 | 41 009 | 41 147 |
-| + | 26 991 | 9 670 | 9 327 | 0 | 0 | 1 256 | 1 314 | 37 917 | 37 633 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Collecter la documentation relative à | Budget initial | 4 198 | 188 | 188 | 0 | 0 | 174 | 174 | 4 560 | 4 560 |
+| + | Compte financier * | 4 235 | 177 | 177 | 0 | 0 | 137 | 137 | 4 549 | 4 549 |
+| + l'information et à l'orientation |  |  |  |  |  |  |  |  |  |  |
+| Contribuer aux études et recherches | Budget initial | 688 | 30 | 30 | 0 | 0 | 0 | 0 | 718 | 718 |
+| + | Compte financier * | 479 | 6 | 6 | 0 | 0 | 0 | 4 | 485 | 489 |
+| Développer des activités générant une | Budget initial | 1 212 | 2 440 | 2 571 | 0 | 0 | 0 | 0 | 3 652 | 3 783 |
+| + | Compte financier * | 1 234 | 2 646 | 2 662 | 0 | 0 | 5 | 5 | 3 886 | 3 902 |
+| + contrepartie financière |  |  |  |  |  |  |  |  |  |  |
+| Élaborer des supports d'information et | Budget initial | 15 017 | 5 229 | 5 329 | 0 | 0 | 682 | 718 | 20 928 | 21 064 |
+| + | Compte financier * | 14 189 | 4 503 | 4 352 | 0 | 0 | 427 | 442 | 19 119 | 18 983 |
+| + d'orientation, communiquer auprès des utilisateurs et les mettre à disposition |  |  |  |  |  |  |  |  |  |  |
+| Fonctions support | Budget initial | 7 813 | 2 397 | 2 408 | 0 | 0 | 941 | 801 | 11 151 | 11 022 |
+| + | Compte financier * | 6 854 | 2 337 | 2 131 | 0 | 0 | 687 | 726 | 9 878 | 9 710 |
+| Total | Budget initial | 28 928 | 10 284 | 10 526 | 0 | 0 | 1 797 | 1 693 | 41 009 | 41 147 |
+| + | Compte financier * | 26 991 | 9 670 | 9 327 | 0 | 0 | 1 256 | 1 314 | 37 917 | 37 633 |
 
 * Voté
 <!-- /tableau -->
@@ -13816,23 +13816,23 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p328-t568 pages=328 unite="(en milliers d'euros)" -->
+<!-- tableau id=p328-t568 pages=328 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fonctions support | 24 853 | 10 123 | 10 383 | 0 | 0 | 2 400 | 3 010 | 37 376 | 38 246 |
-| + | 24 250 | 10 342 | 11 757 | 0 | 0 | 2 064 | 3 256 | 36 655 | 39 264 |
-| Former et conseiller la communauté éducative | 39 130 | 1 604 | 1 461 | 0 | 0 | 267 | 267 | 41 001 | 40 858 |
-| + | 39 099 | 1 565 | 1 442 | 0 | 0 | 106 | 107 | 40 770 | 40 648 |
-| Mettre à disposition les ressources et services | 7 721 | 5 197 | 4 215 | 0 | 0 | 658 | 873 | 13 576 | 12 809 |
-| + | 8 201 | 4 446 | 4 801 | 0 | 0 | 46 | 45 | 12 693 | 13 047 |
-| éducatifs |  |  |  |  |  |  |  |  |  |
-| Produire et conserver les ressources et les | 16 880 | 7 016 | 6 053 | 0 | 0 | 1 613 | 2 071 | 25 509 | 25 004 |
-| + | 15 986 | 4 951 | 5 120 | 0 | 0 | 1 258 | 1 574 | 22 195 | 22 680 |
-| services éducatifs |  |  |  |  |  |  |  |  |  |
-| Total | 88 584 | 23 940 | 22 112 | 0 | 0 | 4 938 | 6 221 | 117 462 | 116 917 |
-| + | 87 536 | 21 303 | 23 121 | 0 | 0 | 3 473 | 4 981 | 112 313 | 115 638 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fonctions support | Budget initial | 24 853 | 10 123 | 10 383 | 0 | 0 | 2 400 | 3 010 | 37 376 | 38 246 |
+| + | Compte financier * | 24 250 | 10 342 | 11 757 | 0 | 0 | 2 064 | 3 256 | 36 655 | 39 264 |
+| Former et conseiller la communauté éducative | Budget initial | 39 130 | 1 604 | 1 461 | 0 | 0 | 267 | 267 | 41 001 | 40 858 |
+| + | Compte financier * | 39 099 | 1 565 | 1 442 | 0 | 0 | 106 | 107 | 40 770 | 40 648 |
+| Mettre à disposition les ressources et services | Budget initial | 7 721 | 5 197 | 4 215 | 0 | 0 | 658 | 873 | 13 576 | 12 809 |
+| + | Compte financier * | 8 201 | 4 446 | 4 801 | 0 | 0 | 46 | 45 | 12 693 | 13 047 |
+| + éducatifs |  |  |  |  |  |  |  |  |  |  |
+| Produire et conserver les ressources et les | Budget initial | 16 880 | 7 016 | 6 053 | 0 | 0 | 1 613 | 2 071 | 25 509 | 25 004 |
+| + | Compte financier * | 15 986 | 4 951 | 5 120 | 0 | 0 | 1 258 | 1 574 | 22 195 | 22 680 |
+| + services éducatifs |  |  |  |  |  |  |  |  |  |  |
+| Total | Budget initial | 88 584 | 23 940 | 22 112 | 0 | 0 | 4 938 | 6 221 | 117 462 | 116 917 |
+| + | Compte financier * | 87 536 | 21 303 | 23 121 | 0 | 0 | 3 473 | 4 981 | 112 313 | 115 638 |
 
 * Voté
 <!-- /tableau -->
@@ -14160,50 +14160,50 @@ Concernant le coût unitaire de formation par élève (CUFE), il est prévu une 
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p339-t262 pages=339 -->
+<!-- tableau id=p339-t262 pages=339 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de | 725 476 139 | 4 864 630 |  | 40 031 590 | 170 000 | 770 542 359 | 770 542 359 |
-| + l'enseignement dans les établissements publics | 715 616 243 | 3 988 413 | 17 714 | 42 028 442 | 989 119 | 762 639 930 |  |
-| 02 – Mise en oeuvre des | 246 657 440 |  |  | 354 800 901 |  | 601 458 341 | 601 458 341 |
-| + enseignements dans les établissements privés | 209 248 842 | 142 483 |  | 371 653 376 |  | 581 044 701 |  |
-| 03 – Aide sociale aux élèves |  |  |  | 84 935 328 |  | 84 935 328 | 84 935 328 |
-| + (enseignement public et privé) |  | 32 890 |  | 79 384 736 |  | 79 417 626 |  |
-| 04 – Évolution des compétences et |  |  |  | 3 564 218 |  | 3 564 218 | 3 564 218 |
-| + dynamique territoriale |  | 1 650 436 |  | 2 743 990 |  | 4 394 427 |  |
-| 05 – Moyens communs à |  | 6 336 579 |  |  |  | 6 336 579 | 6 336 579 |
-| + l'enseignement technique agricole, public et privé |  | 5 624 495 |  | 163 542 |  | 5 788 036 |  |
-| Total des AE prévues en LFI | 972 133 579 | 11 201 209 |  | 483 332 037 | 170 000 | 1 466 836 825 | 1 466 836 825 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -11 418 794 | -6 859 973 |  |  |  | -18 278 767 |  |
-| Total des AE ouvertes | 960 714 785 | 487 843 273 |  |  |  | 1 448 558 058 |  |
-| Total des AE consommées | 924 865 085 | 11 438 716 | 17 714 | 495 974 085 | 989 119 | 1 433 284 720 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Mise en oeuvre de | Prévision LFI 2019 | 725 476 139 | 4 864 630 |  | 40 031 590 | 170 000 | 770 542 359 | 770 542 359 |
+| + l'enseignement dans les établissements publics | Consommation 2019 | 715 616 243 | 3 988 413 | 17 714 | 42 028 442 | 989 119 | 762 639 930 |  |
+| 02 – Mise en oeuvre des | Prévision LFI 2019 | 246 657 440 |  |  | 354 800 901 |  | 601 458 341 | 601 458 341 |
+| + enseignements dans les établissements privés | Consommation 2019 | 209 248 842 | 142 483 |  | 371 653 376 |  | 581 044 701 |  |
+| 03 – Aide sociale aux élèves | Prévision LFI 2019 |  |  |  | 84 935 328 |  | 84 935 328 | 84 935 328 |
+| + (enseignement public et privé) | Consommation 2019 |  | 32 890 |  | 79 384 736 |  | 79 417 626 |  |
+| 04 – Évolution des compétences et | Prévision LFI 2019 |  |  |  | 3 564 218 |  | 3 564 218 | 3 564 218 |
+| + dynamique territoriale | Consommation 2019 |  | 1 650 436 |  | 2 743 990 |  | 4 394 427 |  |
+| 05 – Moyens communs à | Prévision LFI 2019 |  | 6 336 579 |  |  |  | 6 336 579 | 6 336 579 |
+| + l'enseignement technique agricole, public et privé | Consommation 2019 |  | 5 624 495 |  | 163 542 |  | 5 788 036 |  |
+| Total des AE prévues en LFI |  | 972 133 579 | 11 201 209 |  | 483 332 037 | 170 000 | 1 466 836 825 | 1 466 836 825 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -11 418 794 | -6 859 973 |  |  |  | -18 278 767 |  |
+| Total des AE ouvertes |  | 960 714 785 | 487 843 273 |  |  |  | 1 448 558 058 |  |
+| Total des AE consommées |  | 924 865 085 | 11 438 716 | 17 714 | 495 974 085 | 989 119 | 1 433 284 720 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p339-t577 pages=339-340 -->
+<!-- tableau id=p339-t577 pages=339-340 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de | 725 476 139 | 4 864 630 |  | 40 031 590 | 170 000 | 770 542 359 | 770 542 359 |
-| + l'enseignement dans les établissements publics | 715 616 243 | 3 343 162 | 17 714 | 42 036 158 | 989 119 | 762 002 396 |  |
-| 02 – Mise en oeuvre des | 246 657 440 |  |  | 354 800 901 |  | 601 458 341 | 601 458 341 |
-| + enseignements dans les établissements privés | 209 248 842 | 142 483 |  | 371 662 536 |  | 581 053 861 |  |
-| 03 – Aide sociale aux élèves |  |  |  | 84 935 328 |  | 84 935 328 | 84 935 328 |
-| + (enseignement public et privé) |  | 32 890 |  | 79 443 217 |  | 79 476 107 |  |
-| 04 – Évolution des compétences et |  |  |  | 3 564 218 |  | 3 564 218 | 3 564 218 |
-| + dynamique territoriale |  | 1 649 960 |  | 2 748 640 |  | 4 398 600 |  |
-| 05 – Moyens communs à |  | 6 336 579 |  |  |  | 6 336 579 | 6 336 579 |
-| + l'enseignement technique agricole, public et privé |  | 5 554 964 |  | 163 542 |  | 5 718 506 |  |
-| Total des CP prévus en LFI | 972 133 579 | 11 201 209 |  | 483 332 037 | 170 000 | 1 466 836 825 | 1 466 836 825 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -11 418 794 | -6 756 767 |  |  |  | -18 175 561 |  |
-| Total des CP ouverts | 960 714 785 | 487 946 479 |  |  |  | 1 448 661 264 |  |
-| Total des CP consommés | 924 865 085 | 10 723 459 | 17 714 | 496 054 092 | 989 119 | 1 432 649 469 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Mise en oeuvre de | Prévision LFI 2019 | 725 476 139 | 4 864 630 |  | 40 031 590 | 170 000 | 770 542 359 | 770 542 359 |
+| + l'enseignement dans les établissements publics | Consommation 2019 | 715 616 243 | 3 343 162 | 17 714 | 42 036 158 | 989 119 | 762 002 396 |  |
+| 02 – Mise en oeuvre des | Prévision LFI 2019 | 246 657 440 |  |  | 354 800 901 |  | 601 458 341 | 601 458 341 |
+| + enseignements dans les établissements privés | Consommation 2019 | 209 248 842 | 142 483 |  | 371 662 536 |  | 581 053 861 |  |
+| 03 – Aide sociale aux élèves | Prévision LFI 2019 |  |  |  | 84 935 328 |  | 84 935 328 | 84 935 328 |
+| + (enseignement public et privé) | Consommation 2019 |  | 32 890 |  | 79 443 217 |  | 79 476 107 |  |
+| 04 – Évolution des compétences et | Prévision LFI 2019 |  |  |  | 3 564 218 |  | 3 564 218 | 3 564 218 |
+| + dynamique territoriale | Consommation 2019 |  | 1 649 960 |  | 2 748 640 |  | 4 398 600 |  |
+| 05 – Moyens communs à | Prévision LFI 2019 |  | 6 336 579 |  |  |  | 6 336 579 | 6 336 579 |
+| + l'enseignement technique agricole, public et privé | Consommation 2019 |  | 5 554 964 |  | 163 542 |  | 5 718 506 |  |
+| Total des CP prévus en LFI |  | 972 133 579 | 11 201 209 |  | 483 332 037 | 170 000 | 1 466 836 825 | 1 466 836 825 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -11 418 794 | -6 756 767 |  |  |  | -18 175 561 |  |
+| Total des CP ouverts |  | 960 714 785 | 487 946 479 |  |  |  | 1 448 661 264 |  |
+| Total des CP consommés |  | 924 865 085 | 10 723 459 | 17 714 | 496 054 092 | 989 119 | 1 432 649 469 |  |
 <!-- /tableau -->
 
 <!-- p. 340 -->
@@ -14213,44 +14213,44 @@ Concernant le coût unitaire de formation par élève (CUFE), il est prévu une 
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p340-t368 pages=340 -->
+<!-- tableau id=p340-t368 pages=340 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | 709 827 073 | 3 934 500 | 41 277 128 | 170 000 | 755 208 701 | 755 208 701 |
-| + dans les établissements publics | 707 934 936 | 3 932 136 | 42 366 721 | 1 513 235 |  | 755 747 028 |
-| 02 – Mise en oeuvre des enseignements | 241 667 003 |  | 346 596 242 |  | 588 263 245 | 588 263 245 |
-| + dans les établissements privés | 211 127 100 | 187 613 | 372 944 056 |  |  | 584 258 769 |
-| 03 – Aide sociale aux élèves (enseignement |  |  | 95 969 408 |  | 95 969 408 | 95 969 408 |
-| + public et privé) |  | 532 674 | 79 511 172 |  |  | 80 043 846 |
-| 04 – Évolution des compétences et |  |  | 3 384 218 |  | 3 384 218 | 3 384 218 |
-| + dynamique territoriale |  | 2 238 758 | 2 635 253 |  |  | 4 874 011 |
-| 05 – Moyens communs à l'enseignement |  | 5 521 995 |  |  | 5 521 995 | 5 521 995 |
-| + technique agricole, public et privé |  | 5 078 796 | 174 795 |  |  | 5 253 591 |
-| Total des AE prévues en LFI | 951 494 076 | 9 456 495 | 487 226 996 | 170 000 | 1 448 347 567 | 1 448 347 567 |
-| Total des AE consommées | 919 062 036 | 11 969 977 | 497 631 997 | 1 513 235 |  | 1 430 177 245 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Mise en oeuvre de l'enseignement | Prévision LFI 2018 | 709 827 073 | 3 934 500 | 41 277 128 | 170 000 | 755 208 701 | 755 208 701 |
+| + dans les établissements publics | Consommation 2018 | 707 934 936 | 3 932 136 | 42 366 721 | 1 513 235 |  | 755 747 028 |
+| 02 – Mise en oeuvre des enseignements | Prévision LFI 2018 | 241 667 003 |  | 346 596 242 |  | 588 263 245 | 588 263 245 |
+| + dans les établissements privés | Consommation 2018 | 211 127 100 | 187 613 | 372 944 056 |  |  | 584 258 769 |
+| 03 – Aide sociale aux élèves (enseignement | Prévision LFI 2018 |  |  | 95 969 408 |  | 95 969 408 | 95 969 408 |
+| + public et privé) | Consommation 2018 |  | 532 674 | 79 511 172 |  |  | 80 043 846 |
+| 04 – Évolution des compétences et | Prévision LFI 2018 |  |  | 3 384 218 |  | 3 384 218 | 3 384 218 |
+| + dynamique territoriale | Consommation 2018 |  | 2 238 758 | 2 635 253 |  |  | 4 874 011 |
+| 05 – Moyens communs à l'enseignement | Prévision LFI 2018 |  | 5 521 995 |  |  | 5 521 995 | 5 521 995 |
+| + technique agricole, public et privé | Consommation 2018 |  | 5 078 796 | 174 795 |  |  | 5 253 591 |
+| Total des AE prévues en LFI |  | 951 494 076 | 9 456 495 | 487 226 996 | 170 000 | 1 448 347 567 | 1 448 347 567 |
+| Total des AE consommées |  | 919 062 036 | 11 969 977 | 497 631 997 | 1 513 235 |  | 1 430 177 245 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p340-t601 pages=340 -->
+<!-- tableau id=p340-t601 pages=340 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | 709 827 073 | 3 934 500 | 41 277 128 | 170 000 | 755 208 701 | 755 208 701 |
-| + dans les établissements publics | 707 934 936 | 3 925 930 | 42 346 871 | 1 513 235 |  | 755 720 972 |
-| 02 – Mise en oeuvre des enseignements | 241 667 003 |  | 346 596 242 |  | 588 263 245 | 588 263 245 |
-| + dans les établissements privés | 211 127 100 | 187 868 | 372 942 637 |  |  | 584 257 605 |
-| 03 – Aide sociale aux élèves (enseignement |  |  | 95 969 408 |  | 95 969 408 | 95 969 408 |
-| + public et privé) |  | 532 674 | 79 073 055 |  |  | 79 605 729 |
-| 04 – Évolution des compétences et |  |  | 3 384 218 |  | 3 384 218 | 3 384 218 |
-| + dynamique territoriale |  | 2 235 600 | 2 640 253 |  |  | 4 875 853 |
-| 05 – Moyens communs à l'enseignement |  | 5 521 995 |  |  | 5 521 995 | 5 521 995 |
-| + technique agricole, public et privé |  | 5 045 944 | 174 795 |  |  | 5 220 739 |
-| Total des CP prévus en LFI | 951 494 076 | 9 456 495 | 487 226 996 | 170 000 | 1 448 347 567 | 1 448 347 567 |
-| Total des CP consommés | 919 062 036 | 11 928 016 | 497 177 611 | 1 513 235 |  | 1 429 680 898 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Mise en oeuvre de l'enseignement | Prévision LFI 2018 | 709 827 073 | 3 934 500 | 41 277 128 | 170 000 | 755 208 701 | 755 208 701 |
+| + dans les établissements publics | Consommation 2018 | 707 934 936 | 3 925 930 | 42 346 871 | 1 513 235 |  | 755 720 972 |
+| 02 – Mise en oeuvre des enseignements | Prévision LFI 2018 | 241 667 003 |  | 346 596 242 |  | 588 263 245 | 588 263 245 |
+| + dans les établissements privés | Consommation 2018 | 211 127 100 | 187 868 | 372 942 637 |  |  | 584 257 605 |
+| 03 – Aide sociale aux élèves (enseignement | Prévision LFI 2018 |  |  | 95 969 408 |  | 95 969 408 | 95 969 408 |
+| + public et privé) | Consommation 2018 |  | 532 674 | 79 073 055 |  |  | 79 605 729 |
+| 04 – Évolution des compétences et | Prévision LFI 2018 |  |  | 3 384 218 |  | 3 384 218 | 3 384 218 |
+| + dynamique territoriale | Consommation 2018 |  | 2 235 600 | 2 640 253 |  |  | 4 875 853 |
+| 05 – Moyens communs à l'enseignement | Prévision LFI 2018 |  | 5 521 995 |  |  | 5 521 995 | 5 521 995 |
+| + technique agricole, public et privé | Consommation 2018 |  | 5 045 944 | 174 795 |  |  | 5 220 739 |
+| Total des CP prévus en LFI |  | 951 494 076 | 9 456 495 | 487 226 996 | 170 000 | 1 448 347 567 | 1 448 347 567 |
+| Total des CP consommés |  | 919 062 036 | 11 928 016 | 497 177 611 | 1 513 235 |  | 1 429 680 898 |
 <!-- /tableau -->
 
 <!-- p. 341 -->
@@ -14395,26 +14395,26 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p345-t264 pages=345 -->
+<!-- tableau id=p345-t264 pages=345 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement dans | 725 476 139 | 45 066 220 | 770 542 359 | 725 476 139 | 45 066 220 | 770 542 359 |
-| + les établissements publics | 715 616 243 | 47 023 688 | 762 639 930 | 715 616 243 | 46 386 153 | 762 002 396 |
-| 02 – Mise en oeuvre des enseignements | 246 657 440 | 354 800 901 | 601 458 341 | 246 657 440 | 354 800 901 | 601 458 341 |
-| + dans les établissements privés | 209 248 842 | 371 795 858 | 581 044 701 | 209 248 842 | 371 805 018 | 581 053 861 |
-| 03 – Aide sociale aux élèves (enseignement |  | 84 935 328 | 84 935 328 |  | 84 935 328 | 84 935 328 |
-| + public et privé) |  | 79 417 626 | 79 417 626 |  | 79 476 107 | 79 476 107 |
-| 04 – Évolution des compétences et |  | 3 564 218 | 3 564 218 |  | 3 564 218 | 3 564 218 |
-| + dynamique territoriale |  | 4 394 427 | 4 394 427 |  | 4 398 600 | 4 398 600 |
-| 05 – Moyens communs à l'enseignement |  | 6 336 579 | 6 336 579 |  | 6 336 579 | 6 336 579 |
-| + technique agricole, public et privé |  | 5 788 036 | 5 788 036 |  | 5 718 506 | 5 718 506 |
-| Total des crédits prévus en LFI * | 972 133 579 | 494 703 246 | 1 466 836 825 | 972 133 579 | 494 703 246 | 1 466 836 825 |
-| Ouvertures / annulations y.c. FdC et AdP | -11 418 794 | -6 859 973 | -18 278 767 | -11 418 794 | -6 756 767 | -18 175 561 |
-| Total des crédits ouverts | 960 714 785 | 487 843 273 | 1 448 558 058 | 960 714 785 | 487 946 479 | 1 448 661 264 |
-| Total des crédits consommés | 924 865 085 | 508 419 635 | 1 433 284 720 | 924 865 085 | 507 784 385 | 1 432 649 469 |
-| Crédits ouverts - crédits consommés | \+35 849 700 | -20 576 362 | \+15 273 338 | \+35 849 700 | -19 837 906 | \+16 011 795 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Mise en oeuvre de l'enseignement dans | Prévision LFI | 725 476 139 | 45 066 220 | 770 542 359 | 725 476 139 | 45 066 220 | 770 542 359 |
+| + les établissements publics | Consommation | 715 616 243 | 47 023 688 | 762 639 930 | 715 616 243 | 46 386 153 | 762 002 396 |
+| 02 – Mise en oeuvre des enseignements | Prévision LFI | 246 657 440 | 354 800 901 | 601 458 341 | 246 657 440 | 354 800 901 | 601 458 341 |
+| + dans les établissements privés | Consommation | 209 248 842 | 371 795 858 | 581 044 701 | 209 248 842 | 371 805 018 | 581 053 861 |
+| 03 – Aide sociale aux élèves (enseignement | Prévision LFI |  | 84 935 328 | 84 935 328 |  | 84 935 328 | 84 935 328 |
+| + public et privé) | Consommation |  | 79 417 626 | 79 417 626 |  | 79 476 107 | 79 476 107 |
+| 04 – Évolution des compétences et | Prévision LFI |  | 3 564 218 | 3 564 218 |  | 3 564 218 | 3 564 218 |
+| + dynamique territoriale | Consommation |  | 4 394 427 | 4 394 427 |  | 4 398 600 | 4 398 600 |
+| 05 – Moyens communs à l'enseignement | Prévision LFI |  | 6 336 579 | 6 336 579 |  | 6 336 579 | 6 336 579 |
+| + technique agricole, public et privé | Consommation |  | 5 788 036 | 5 788 036 |  | 5 718 506 | 5 718 506 |
+| Total des crédits prévus en LFI * |  | 972 133 579 | 494 703 246 | 1 466 836 825 | 972 133 579 | 494 703 246 | 1 466 836 825 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -11 418 794 | -6 859 973 | -18 278 767 | -11 418 794 | -6 756 767 | -18 175 561 |
+| Total des crédits ouverts |  | 960 714 785 | 487 843 273 | 1 448 558 058 | 960 714 785 | 487 946 479 | 1 448 661 264 |
+| Total des crédits consommés |  | 924 865 085 | 508 419 635 | 1 433 284 720 | 924 865 085 | 507 784 385 | 1 432 649 469 |
+| Crédits ouverts - crédits consommés |  | \+35 849 700 | -20 576 362 | \+15 273 338 | \+35 849 700 | -19 837 906 | \+16 011 795 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

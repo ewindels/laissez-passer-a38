@@ -241,29 +241,29 @@ cadre du contrat d'accueil et d'intégration qui obtiennent un titre attestant d
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t243 pages=13 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
-| --- | --- | --- | --- | --- |
-| 303 – Immigration et asile | 605 883 292 | 607 093 948 | 616 683 292 | 616 667 948 |
-| + | 660 470 939 | 610 788 869 | 675 662 085 | 617 892 548 |
-| › 01 – Circulation des étrangers et politique des visas | 1 495 000 | 1 432 000 | 1 495 000 | 1 432 000 |
-| + | 1 107 040 | 1 016 258 | 1 159 114 | 1 015 742 |
-| › 02 – Garantie de l'exercice du droit d'asile | 505 549 359 | 502 068 023 | 505 549 359 | 502 068 023 |
-| + | 570 396 859 | 496 561 300 | 570 171 039 | 495 899 058 |
-| › 03 – Lutte contre l'immigration irrégulière | 68 003 155 | 72 350 988 | 78 004 155 | 82 525 988 |
-| + | 63 960 912 | 85 858 689 | 77 622 087 | 93 949 874 |
-| › 04 – Soutien | 30 835 778 | 31 242 937 | 31 634 778 | 30 641 937 |
-| + | 25 006 128 | 27 352 622 | 26 709 845 | 27 027 874 |
-| 104 – Intégration et accès à la nationalité française | 68 340 642 | 71 587 194 | 68 904 142 | 72 150 194 |
-| + | 51 022 122 | 59 568 375 | 51 514 518 | 59 624 234 |
-| › 11 – Accueil des étrangers primo arrivants(libellé modifié) | 12 435 300 | 14 970 156 | 12 435 300 | 14 970 156 |
-| + |  | 7 435 438 |  | 7 435 438 |
-| › 12 – Accompagnement des étrangers primo-arrivants(libellé modifié) | 37 478 334 | 36 831 260 | 37 478 334 | 36 831 260 |
-| + | 33 105 916 | 32 413 385 | 33 150 916 | 32 346 730 |
-| › 14 – Accès à la nationalité française(libellé modifié) | 1 256 500 | 1 153 737 | 1 820 000 | 1 716 737 |
-| + | 1 112 459 | 1 135 772 | 1 560 236 | 1 674 552 |
-| › 15 – Accompagnement des réfugiés(libellé modifié) | 17 170 508 | 18 632 041 | 17 170 508 | 18 632 041 |
-| + | 16 803 747 | 18 583 780 | 16 803 366 | 18 167 514 |
+<!-- tableau id=p013-t243 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
+| --- | --- | --- | --- | --- | --- |
+| 303 – Immigration et asile | Prévision LFI y.c. FDC et ADP | 605 883 292 | 607 093 948 | 616 683 292 | 616 667 948 |
+| + | Consommation | 660 470 939 | 610 788 869 | 675 662 085 | 617 892 548 |
+| › 01 – Circulation des étrangers et politique des visas | Prévision LFI y.c. FDC et ADP | 1 495 000 | 1 432 000 | 1 495 000 | 1 432 000 |
+| + | Consommation | 1 107 040 | 1 016 258 | 1 159 114 | 1 015 742 |
+| › 02 – Garantie de l'exercice du droit d'asile | Prévision LFI y.c. FDC et ADP | 505 549 359 | 502 068 023 | 505 549 359 | 502 068 023 |
+| + | Consommation | 570 396 859 | 496 561 300 | 570 171 039 | 495 899 058 |
+| › 03 – Lutte contre l'immigration irrégulière | Prévision LFI y.c. FDC et ADP | 68 003 155 | 72 350 988 | 78 004 155 | 82 525 988 |
+| + | Consommation | 63 960 912 | 85 858 689 | 77 622 087 | 93 949 874 |
+| › 04 – Soutien | Prévision LFI y.c. FDC et ADP | 30 835 778 | 31 242 937 | 31 634 778 | 30 641 937 |
+| + | Consommation | 25 006 128 | 27 352 622 | 26 709 845 | 27 027 874 |
+| 104 – Intégration et accès à la nationalité française | Prévision LFI y.c. FDC et ADP | 68 340 642 | 71 587 194 | 68 904 142 | 72 150 194 |
+| + | Consommation | 51 022 122 | 59 568 375 | 51 514 518 | 59 624 234 |
+| › 11 – Accueil des étrangers primo arrivants(libellé modifié) | Prévision LFI y.c. FDC et ADP | 12 435 300 | 14 970 156 | 12 435 300 | 14 970 156 |
+| + | Consommation |  | 7 435 438 |  | 7 435 438 |
+| › 12 – Accompagnement des étrangers primo-arrivants(libellé modifié) | Prévision LFI y.c. FDC et ADP | 37 478 334 | 36 831 260 | 37 478 334 | 36 831 260 |
+| + | Consommation | 33 105 916 | 32 413 385 | 33 150 916 | 32 346 730 |
+| › 14 – Accès à la nationalité française(libellé modifié) | Prévision LFI y.c. FDC et ADP | 1 256 500 | 1 153 737 | 1 820 000 | 1 716 737 |
+| + | Consommation | 1 112 459 | 1 135 772 | 1 560 236 | 1 674 552 |
+| › 15 – Accompagnement des réfugiés(libellé modifié) | Prévision LFI y.c. FDC et ADP | 17 170 508 | 18 632 041 | 17 170 508 | 18 632 041 |
+| + | Consommation | 16 803 747 | 18 583 780 | 16 803 366 | 18 167 514 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -271,33 +271,33 @@ cadre du contrat d'accueil et d'intégration qui obtiennent un titre attestant d
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t243 pages=14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
-| --- | --- | --- | --- | --- |
-| 303 / Immigration et asile | 605 883 292 | 607 093 948 | 616 683 292 | 616 667 948 |
-| + | 660 470 939 | 610 788 869 | 675 662 085 | 617 892 548 |
-| › Titre 3. Dépenses de fonctionnement | 118 992 301 | 132 607 437 | 119 791 301 | 131 008 018 |
-| + | 128 071 481 | 140 251 638 | 126 479 457 | 139 393 239 |
-| › Titre 4. Charges de la dette de l’État | 46 |  | 46 |  |
-| › Titre 5. Dépenses d’investissement | 4 770 768 | 4 547 988 | 14 771 768 | 15 721 407 |
-| + | 702 110 | 3 455 673 | 17 211 193 | 11 997 769 |
-| › Titre 6. Dépenses d’intervention | 482 120 223 | 469 938 523 | 482 120 223 | 469 938 523 |
-| + | 531 697 302 | 467 081 558 | 531 971 389 | 466 501 540 |
-| 104 / Intégration et accès à la nationalité française | 68 340 642 | 71 587 194 | 68 904 142 | 72 150 194 |
-| + | 51 022 122 | 59 568 375 | 51 514 518 | 59 624 234 |
-| › Titre 3. Dépenses de fonctionnement | 14 651 300 | 11 577 893 | 15 214 800 | 12 140 893 |
-| + | 3 511 682 | 8 815 137 | 4 009 459 | 9 329 233 |
-| › Titre 6. Dépenses d’intervention | 53 689 342 | 60 009 301 | 53 689 342 | 60 009 301 |
-| + | 47 510 440 | 50 753 238 | 47 505 059 | 50 295 001 |
-| Total des crédits prévus | 674 223 934 | 678 681 142 | 685 587 434 | 688 818 142 |
-| Total des crédits consommés dont : | 711 493 061 | 670 357 244 | 727 176 603 | 677 516 782 |
-| Titre 3. Dépenses de fonctionnement | 133 643 601 | 144 185 330 | 135 006 101 | 143 148 911 |
-| + | 131 583 163 | 149 066 775 | 130 488 916 | 148 722 472 |
-| Titre 4. Charges de la dette de l’État | 46 |  | 46 |  |
-| Titre 5. Dépenses d’investissement | 4 770 768 | 4 547 988 | 14 771 768 | 15 721 407 |
-| + | 702 110 | 3 455 673 | 17 211 193 | 11 997 769 |
-| Titre 6. Dépenses d’intervention | 535 809 565 | 529 947 824 | 535 809 565 | 529 947 824 |
-| + | 579 207 742 | 517 834 796 | 579 476 448 | 516 796 541 |
+<!-- tableau id=p014-t243 pages=14 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2014 | Autorisations d’engagement › 2015 | Crédits de paiement › 2014 | Crédits de paiement › 2015 |
+| --- | --- | --- | --- | --- | --- |
+| 303 / Immigration et asile | Prévision LFI y.c. FDC et ADP | 605 883 292 | 607 093 948 | 616 683 292 | 616 667 948 |
+| + | Consommation | 660 470 939 | 610 788 869 | 675 662 085 | 617 892 548 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 118 992 301 | 132 607 437 | 119 791 301 | 131 008 018 |
+| + | Consommation | 128 071 481 | 140 251 638 | 126 479 457 | 139 393 239 |
+| › Titre 4. Charges de la dette de l’État |  | 46 |  | 46 |  |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 4 770 768 | 4 547 988 | 14 771 768 | 15 721 407 |
+| + | Consommation | 702 110 | 3 455 673 | 17 211 193 | 11 997 769 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 482 120 223 | 469 938 523 | 482 120 223 | 469 938 523 |
+| + | Consommation | 531 697 302 | 467 081 558 | 531 971 389 | 466 501 540 |
+| 104 / Intégration et accès à la nationalité française | Prévision LFI y.c. FDC et ADP | 68 340 642 | 71 587 194 | 68 904 142 | 72 150 194 |
+| + | Consommation | 51 022 122 | 59 568 375 | 51 514 518 | 59 624 234 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 14 651 300 | 11 577 893 | 15 214 800 | 12 140 893 |
+| + | Consommation | 3 511 682 | 8 815 137 | 4 009 459 | 9 329 233 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 53 689 342 | 60 009 301 | 53 689 342 | 60 009 301 |
+| + | Consommation | 47 510 440 | 50 753 238 | 47 505 059 | 50 295 001 |
+| Total des crédits prévus |  | 674 223 934 | 678 681 142 | 685 587 434 | 688 818 142 |
+| Total des crédits consommés dont : |  | 711 493 061 | 670 357 244 | 727 176 603 | 677 516 782 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 133 643 601 | 144 185 330 | 135 006 101 | 143 148 911 |
+| + | Consommation | 131 583 163 | 149 066 775 | 130 488 916 | 148 722 472 |
+| Titre 4. Charges de la dette de l’État |  | 46 |  | 46 |  |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 4 770 768 | 4 547 988 | 14 771 768 | 15 721 407 |
+| + | Consommation | 702 110 | 3 455 673 | 17 211 193 | 11 997 769 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 535 809 565 | 529 947 824 | 535 809 565 | 529 947 824 |
+| + | Consommation | 579 207 742 | 517 834 796 | 579 476 448 | 516 796 541 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -633,46 +633,46 @@ Avec une réalisation de 41 % en 2015, le sous-indicateur « Part des retours ho
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p026-t255 pages=26 -->
+<!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas | 1 420 000 |  | 12 000 | 1 432 000 | 1 432 000 |
-| + | 1 011 258 |  | 5 000 | 1 016 258 |  |
-| 02 – Garantie de l'exercice du droit d'asile | 46 000 000 |  | 450 567 568 | 496 567 568 | 502 068 023 |
-| + | 50 567 337 |  | 445 993 963 | 496 561 300 |  |
-| 03 – Lutte contre l'immigration irrégulière | 46 900 000 | 2 980 000 | 13 752 000 | 63 632 000 | 72 350 988 |
-| + | 64 641 913 | 606 981 | 20 609 795 | 85 858 689 |  |
-| 04 – Soutien | 21 605 140 | 499 000 | 106 500 | 22 210 640 | 31 242 937 |
-| + | 24 031 130 | 2 848 692 | 472 800 | 27 352 622 |  |
-| Total des AE prévues en LFI | 115 925 140 | 3 479 000 | 464 438 068 | 583 842 208 | 607 093 948 |
-| Ouvertures par voie de FDC et ADP | \+25 881 940 |  |  | \+25 881 940 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+7 669 402 |  |  | \+7 669 402 |  |
-| Total des AE ouvertes | 617 393 550 |  |  | 617 393 550 |  |
-| Total des AE consommées | 140 251 638 | 3 455 673 | 467 081 558 | 610 788 869 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI 2015 | 1 420 000 |  | 12 000 | 1 432 000 | 1 432 000 |
+| + | Consommation 2015 | 1 011 258 |  | 5 000 | 1 016 258 |  |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI 2015 | 46 000 000 |  | 450 567 568 | 496 567 568 | 502 068 023 |
+| + | Consommation 2015 | 50 567 337 |  | 445 993 963 | 496 561 300 |  |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI 2015 | 46 900 000 | 2 980 000 | 13 752 000 | 63 632 000 | 72 350 988 |
+| + | Consommation 2015 | 64 641 913 | 606 981 | 20 609 795 | 85 858 689 |  |
+| 04 – Soutien | Prévision LFI 2015 | 21 605 140 | 499 000 | 106 500 | 22 210 640 | 31 242 937 |
+| + | Consommation 2015 | 24 031 130 | 2 848 692 | 472 800 | 27 352 622 |  |
+| Total des AE prévues en LFI |  | 115 925 140 | 3 479 000 | 464 438 068 | 583 842 208 | 607 093 948 |
+| Ouvertures par voie de FDC et ADP |  | \+25 881 940 |  |  | \+25 881 940 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+7 669 402 |  |  | \+7 669 402 |  |
+| Total des AE ouvertes |  | 617 393 550 |  |  | 617 393 550 |  |
+| Total des AE consommées |  | 140 251 638 | 3 455 673 | 467 081 558 | 610 788 869 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p026-t505 pages=26 -->
+<!-- tableau id=p026-t505 pages=26 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas | 1 420 000 |  | 12 000 | 1 432 000 | 1 432 000 |
-| + | 1 010 742 |  | 5 000 | 1 015 742 |  |
-| 02 – Garantie de l'exercice du droit d'asile | 46 000 000 |  | 450 567 568 | 496 567 568 | 502 068 023 |
-| + | 50 219 345 |  | 445 679 713 | 495 899 058 |  |
-| 03 – Lutte contre l'immigration irrégulière | 46 900 000 | 13 155 000 | 13 752 000 | 73 807 000 | 82 525 988 |
-| + | 64 089 390 | 9 250 689 | 20 609 795 | 93 949 874 |  |
-| 04 – Soutien | 20 005 721 | 1 497 419 | 106 500 | 21 609 640 | 30 641 937 |
-| + | 24 073 762 | 2 747 080 | 207 032 | 27 027 874 |  |
-| Total des CP prévus en LFI | 114 325 721 | 14 652 419 | 464 438 068 | 593 416 208 | 616 667 948 |
-| Ouvertures par voie de FDC et ADP | \+25 881 940 |  |  | \+25 881 940 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+9 491 796 |  |  | \+9 491 796 |  |
-| Total des CP ouverts | 628 789 944 |  |  | 628 789 944 |  |
-| Total des CP consommés | 139 393 239 | 11 997 769 | 466 501 540 | 617 892 548 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI 2015 | 1 420 000 |  | 12 000 | 1 432 000 | 1 432 000 |
+| + | Consommation 2015 | 1 010 742 |  | 5 000 | 1 015 742 |  |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI 2015 | 46 000 000 |  | 450 567 568 | 496 567 568 | 502 068 023 |
+| + | Consommation 2015 | 50 219 345 |  | 445 679 713 | 495 899 058 |  |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI 2015 | 46 900 000 | 13 155 000 | 13 752 000 | 73 807 000 | 82 525 988 |
+| + | Consommation 2015 | 64 089 390 | 9 250 689 | 20 609 795 | 93 949 874 |  |
+| 04 – Soutien | Prévision LFI 2015 | 20 005 721 | 1 497 419 | 106 500 | 21 609 640 | 30 641 937 |
+| + | Consommation 2015 | 24 073 762 | 2 747 080 | 207 032 | 27 027 874 |  |
+| Total des CP prévus en LFI |  | 114 325 721 | 14 652 419 | 464 438 068 | 593 416 208 | 616 667 948 |
+| Ouvertures par voie de FDC et ADP |  | \+25 881 940 |  |  | \+25 881 940 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+9 491 796 |  |  | \+9 491 796 |  |
+| Total des CP ouverts |  | 628 789 944 |  |  | 628 789 944 |  |
+| Total des CP consommés |  | 139 393 239 | 11 997 769 | 466 501 540 | 617 892 548 |  |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -682,42 +682,42 @@ Avec une réalisation de 41 % en 2015, le sous-indicateur « Part des retours ho
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p027-t255 pages=27 -->
+<!-- tableau id=p027-t255 pages=27 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas | 1 490 000 |  | 5 000 | 1 495 000 | 1 495 000 |
-| + | 1 102 040 |  | 5 000 |  | 1 107 040 |
-| 02 – Garantie de l'exercice du droit d'asile | 39 300 000 |  | 459 247 000 | 498 547 000 | 505 549 359 |
-| + | 45 921 239 |  | 524 475 620 |  | 570 396 859 |
-| 03 – Lutte contre l'immigration irrégulière | 46 700 000 | 2 710 000 | 14 000 000 | 63 410 000 | 68 003 155 |
-| + | 54 741 126 | 2 211 200 | 7 008 540 |  | 63 960 912 |
-| 04 – Soutien | 21 670 000 | 1 500 000 | 35 000 | 23 205 000 | 30 835 778 |
-| + | 26 307 076 | -1 509 090 | 208 142 |  | 25 006 128 |
-| Total des AE prévues en LFI | 109 160 000 | 4 210 000 | 473 287 000 | 586 657 000 | 605 883 292 |
-| Total des AE consommées | 128 071 481 | 702 110 | 531 697 302 |  | 660 470 939 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI 2014 | 1 490 000 |  | 5 000 | 1 495 000 | 1 495 000 |
+| + | Consommation 2014 | 1 102 040 |  | 5 000 |  | 1 107 040 |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI 2014 | 39 300 000 |  | 459 247 000 | 498 547 000 | 505 549 359 |
+| + | Consommation 2014 | 45 921 239 |  | 524 475 620 |  | 570 396 859 |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI 2014 | 46 700 000 | 2 710 000 | 14 000 000 | 63 410 000 | 68 003 155 |
+| + | Consommation 2014 | 54 741 126 | 2 211 200 | 7 008 540 |  | 63 960 912 |
+| 04 – Soutien | Prévision LFI 2014 | 21 670 000 | 1 500 000 | 35 000 | 23 205 000 | 30 835 778 |
+| + | Consommation 2014 | 26 307 076 | -1 509 090 | 208 142 |  | 25 006 128 |
+| Total des AE prévues en LFI |  | 109 160 000 | 4 210 000 | 473 287 000 | 586 657 000 | 605 883 292 |
+| Total des AE consommées |  | 128 071 481 | 702 110 | 531 697 302 |  | 660 470 939 |
 <!-- /tableau -->
 
 Consommations sur le titre 4 : 46
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t483 pages=27 -->
+<!-- tableau id=p027-t483 pages=27 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas | 1 490 000 |  | 5 000 | 1 495 000 | 1 495 000 |
-| + | 1 154 114 |  | 5 000 |  | 1 159 114 |
-| 02 – Garantie de l'exercice du droit d'asile | 39 300 000 |  | 459 247 000 | 498 547 000 | 505 549 359 |
-| + | 45 695 419 |  | 524 475 620 |  | 570 171 039 |
-| 03 – Lutte contre l'immigration irrégulière | 46 700 000 | 12 711 000 | 14 000 000 | 73 411 000 | 78 004 155 |
-| + | 55 105 375 | 15 249 398 | 7 267 268 |  | 77 622 087 |
-| 04 – Soutien | 22 469 000 | 1 500 000 | 35 000 | 24 004 000 | 31 634 778 |
-| + | 24 524 549 | 1 961 795 | 223 501 |  | 26 709 845 |
-| Total des CP prévus en LFI | 109 959 000 | 14 211 000 | 473 287 000 | 597 457 000 | 616 683 292 |
-| Total des CP consommés | 126 479 457 | 17 211 193 | 531 971 389 |  | 675 662 085 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI 2014 | 1 490 000 |  | 5 000 | 1 495 000 | 1 495 000 |
+| + | Consommation 2014 | 1 154 114 |  | 5 000 |  | 1 159 114 |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI 2014 | 39 300 000 |  | 459 247 000 | 498 547 000 | 505 549 359 |
+| + | Consommation 2014 | 45 695 419 |  | 524 475 620 |  | 570 171 039 |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI 2014 | 46 700 000 | 12 711 000 | 14 000 000 | 73 411 000 | 78 004 155 |
+| + | Consommation 2014 | 55 105 375 | 15 249 398 | 7 267 268 |  | 77 622 087 |
+| 04 – Soutien | Prévision LFI 2014 | 22 469 000 | 1 500 000 | 35 000 | 24 004 000 | 31 634 778 |
+| + | Consommation 2014 | 24 524 549 | 1 961 795 | 223 501 |  | 26 709 845 |
+| Total des CP prévus en LFI |  | 109 959 000 | 14 211 000 | 473 287 000 | 597 457 000 | 616 683 292 |
+| Total des CP consommés |  | 126 479 457 | 17 211 193 | 531 971 389 |  | 675 662 085 |
 <!-- /tableau -->
 
 Consommations sur le titre 4 : 46
@@ -852,24 +852,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p031-t224 pages=31 -->
+<!-- tableau id=p031-t224 pages=31 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Circulation des étrangers et politique des visas |  | 1 432 000 | 1 432 000 |  | 1 432 000 | 1 432 000 |
-| + |  | 1 016 258 | 1 016 258 |  | 1 015 742 | 1 015 742 |
-| 02 – Garantie de l'exercice du droit d'asile |  | 496 567 568 | 502 068 023 |  | 496 567 568 | 502 068 023 |
-| + |  | 496 561 300 | 496 561 300 |  | 495 899 058 | 495 899 058 |
-| 03 – Lutte contre l'immigration irrégulière |  | 63 632 000 | 72 350 988 |  | 73 807 000 | 82 525 988 |
-| + |  | 85 858 689 | 85 858 689 |  | 93 949 874 | 93 949 874 |
-| 04 – Soutien |  | 22 210 640 | 31 242 937 |  | 21 609 640 | 30 641 937 |
-| + |  | 27 352 622 | 27 352 622 |  | 27 027 874 | 27 027 874 |
-| Total des crédits prévus en LFI |  | 583 842 208 | 607 093 948 |  | 593 416 208 | 616 667 948 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+33 551 342 | \+33 551 342 | 0 | \+35 373 736 | \+35 373 736 |
-| Total des crédits ouverts | 0 | 617 393 550 | 617 393 550 | 0 | 628 789 944 | 628 789 944 |
-| Total des crédits consommés |  | 610 788 869 | 610 788 869 |  | 617 892 548 | 617 892 548 |
-| Crédits ouverts - crédits consommés | 0 | \+6 604 681 | \+6 604 681 | 0 | \+10 897 396 | \+10 897 396 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Circulation des étrangers et politique des visas | Prévision LFI |  | 1 432 000 | 1 432 000 |  | 1 432 000 | 1 432 000 |
+| + | Consommation |  | 1 016 258 | 1 016 258 |  | 1 015 742 | 1 015 742 |
+| 02 – Garantie de l'exercice du droit d'asile | Prévision LFI |  | 496 567 568 | 502 068 023 |  | 496 567 568 | 502 068 023 |
+| + | Consommation |  | 496 561 300 | 496 561 300 |  | 495 899 058 | 495 899 058 |
+| 03 – Lutte contre l'immigration irrégulière | Prévision LFI |  | 63 632 000 | 72 350 988 |  | 73 807 000 | 82 525 988 |
+| + | Consommation |  | 85 858 689 | 85 858 689 |  | 93 949 874 | 93 949 874 |
+| 04 – Soutien | Prévision LFI |  | 22 210 640 | 31 242 937 |  | 21 609 640 | 30 641 937 |
+| + | Consommation |  | 27 352 622 | 27 352 622 |  | 27 027 874 | 27 027 874 |
+| Total des crédits prévus en LFI |  |  | 583 842 208 | 607 093 948 |  | 593 416 208 | 616 667 948 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+33 551 342 | \+33 551 342 | 0 | \+35 373 736 | \+35 373 736 |
+| Total des crédits ouverts |  | 0 | 617 393 550 | 617 393 550 | 0 | 628 789 944 | 628 789 944 |
+| Total des crédits consommés |  |  | 610 788 869 | 610 788 869 |  | 617 892 548 | 617 892 548 |
+| Crédits ouverts - crédits consommés |  | 0 | \+6 604 681 | \+6 604 681 | 0 | \+10 897 396 | \+10 897 396 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2233,46 +2233,46 @@ L’augmentation du délai d’instruction constatée en 2015 : 289 jours, pour 
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p062-t255 pages=62 -->
+<!-- tableau id=p062-t255 pages=62 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo | 10 424 156 |  | 10 424 156 | 14 970 156 |
-| + arrivants(libellé modifié) | 4 398 195 | 3 037 243 | 7 435 438 |  |
-| 12 – Accompagnement des étrangers |  | 30 954 876 | 30 954 876 | 36 831 260 |
-| + primo-arrivants(libellé modifié) | 3 219 880 | 29 193 505 | 32 413 385 |  |
-| 14 – Accès à la nationalité | 1 153 737 |  | 1 153 737 | 1 153 737 |
-| + française(libellé modifié) | 1 047 548 | 88 224 | 1 135 772 |  |
-| 15 – Accompagnement des |  | 15 481 750 | 15 481 750 | 18 632 041 |
-| + réfugiés(libellé modifié) | 149 514 | 18 434 266 | 18 583 780 |  |
-| Total des AE prévues en LFI | 11 577 893 | 46 436 626 | 58 014 519 | 71 587 194 |
-| Ouvertures par voie de FDC et ADP | \+8 575 055 |  | \+8 575 055 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -5 960 810 |  | -5 960 810 |  |
-| Total des AE ouvertes | 60 628 764 |  | 60 628 764 |  |
-| Total des AE consommées | 8 815 137 | 50 753 238 | 59 568 375 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo | Prévision LFI 2015 | 10 424 156 |  | 10 424 156 | 14 970 156 |
+| + arrivants(libellé modifié) | Consommation 2015 | 4 398 195 | 3 037 243 | 7 435 438 |  |
+| 12 – Accompagnement des étrangers | Prévision LFI 2015 |  | 30 954 876 | 30 954 876 | 36 831 260 |
+| + primo-arrivants(libellé modifié) | Consommation 2015 | 3 219 880 | 29 193 505 | 32 413 385 |  |
+| 14 – Accès à la nationalité | Prévision LFI 2015 | 1 153 737 |  | 1 153 737 | 1 153 737 |
+| + française(libellé modifié) | Consommation 2015 | 1 047 548 | 88 224 | 1 135 772 |  |
+| 15 – Accompagnement des | Prévision LFI 2015 |  | 15 481 750 | 15 481 750 | 18 632 041 |
+| + réfugiés(libellé modifié) | Consommation 2015 | 149 514 | 18 434 266 | 18 583 780 |  |
+| Total des AE prévues en LFI |  | 11 577 893 | 46 436 626 | 58 014 519 | 71 587 194 |
+| Ouvertures par voie de FDC et ADP |  | \+8 575 055 |  | \+8 575 055 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -5 960 810 |  | -5 960 810 |  |
+| Total des AE ouvertes |  | 60 628 764 |  | 60 628 764 |  |
+| Total des AE consommées |  | 8 815 137 | 50 753 238 | 59 568 375 |  |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p062-t505 pages=62 -->
+<!-- tableau id=p062-t505 pages=62 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo | 10 424 156 |  | 10 424 156 | 14 970 156 |
-| + arrivants(libellé modifié) | 4 398 195 | 3 037 243 | 7 435 438 |  |
-| 12 – Accompagnement des étrangers |  | 30 954 876 | 30 954 876 | 36 831 260 |
-| + primo-arrivants(libellé modifié) | 3 195 199 | 29 151 531 | 32 346 730 |  |
-| 14 – Accès à la nationalité | 1 716 737 |  | 1 716 737 | 1 716 737 |
-| + française(libellé modifié) | 1 586 328 | 88 224 | 1 674 552 |  |
-| 15 – Accompagnement des |  | 15 481 750 | 15 481 750 | 18 632 041 |
-| + réfugiés(libellé modifié) | 149 511 | 18 018 003 | 18 167 514 |  |
-| Total des CP prévus en LFI | 12 140 893 | 46 436 626 | 58 577 519 | 72 150 194 |
-| Ouvertures par voie de FDC et ADP | \+8 575 055 |  | \+8 575 055 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -5 701 044 |  | -5 701 044 |  |
-| Total des CP ouverts | 61 451 530 |  | 61 451 530 |  |
-| Total des CP consommés | 9 329 233 | 50 295 001 | 59 624 234 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo | Prévision LFI 2015 | 10 424 156 |  | 10 424 156 | 14 970 156 |
+| + arrivants(libellé modifié) | Consommation 2015 | 4 398 195 | 3 037 243 | 7 435 438 |  |
+| 12 – Accompagnement des étrangers | Prévision LFI 2015 |  | 30 954 876 | 30 954 876 | 36 831 260 |
+| + primo-arrivants(libellé modifié) | Consommation 2015 | 3 195 199 | 29 151 531 | 32 346 730 |  |
+| 14 – Accès à la nationalité | Prévision LFI 2015 | 1 716 737 |  | 1 716 737 | 1 716 737 |
+| + française(libellé modifié) | Consommation 2015 | 1 586 328 | 88 224 | 1 674 552 |  |
+| 15 – Accompagnement des | Prévision LFI 2015 |  | 15 481 750 | 15 481 750 | 18 632 041 |
+| + réfugiés(libellé modifié) | Consommation 2015 | 149 511 | 18 018 003 | 18 167 514 |  |
+| Total des CP prévus en LFI |  | 12 140 893 | 46 436 626 | 58 577 519 | 72 150 194 |
+| Ouvertures par voie de FDC et ADP |  | \+8 575 055 |  | \+8 575 055 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -5 701 044 |  | -5 701 044 |  |
+| Total des CP ouverts |  | 61 451 530 |  | 61 451 530 |  |
+| Total des CP consommés |  | 9 329 233 | 50 295 001 | 59 624 234 |  |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -2282,38 +2282,38 @@ L’augmentation du délai d’instruction constatée en 2015 : 289 jours, pour 
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p063-t255 pages=63 -->
+<!-- tableau id=p063-t255 pages=63 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants(libellé modifié) | 10 985 300 |  | 10 985 300 | 12 435 300 |
-| 12 – Accompagnement des étrangers | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
-| + primo-arrivants(libellé modifié) | 2 385 586 | 30 720 330 |  | 33 105 916 |
-| 14 – Accès à la nationalité | 1 256 500 |  | 1 256 500 | 1 256 500 |
-| + française(libellé modifié) | 1 112 459 |  |  | 1 112 459 |
-| 15 – Accompagnement des |  | 14 145 566 | 14 145 566 | 17 170 508 |
-| + réfugiés(libellé modifié) | 13 637 | 16 790 110 |  | 16 803 747 |
-| Total des AE prévues en LFI | 14 651 300 | 46 114 400 | 60 765 700 | 68 340 642 |
-| Total des AE consommées | 3 511 682 | 47 510 440 |  | 51 022 122 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo arrivants(libellé modifié) |  | 10 985 300 |  | 10 985 300 | 12 435 300 |
+| 12 – Accompagnement des étrangers | Prévision LFI 2014 | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
+| + primo-arrivants(libellé modifié) | Consommation 2014 | 2 385 586 | 30 720 330 |  | 33 105 916 |
+| 14 – Accès à la nationalité | Prévision LFI 2014 | 1 256 500 |  | 1 256 500 | 1 256 500 |
+| + française(libellé modifié) | Consommation 2014 | 1 112 459 |  |  | 1 112 459 |
+| 15 – Accompagnement des | Prévision LFI 2014 |  | 14 145 566 | 14 145 566 | 17 170 508 |
+| + réfugiés(libellé modifié) | Consommation 2014 | 13 637 | 16 790 110 |  | 16 803 747 |
+| Total des AE prévues en LFI |  | 14 651 300 | 46 114 400 | 60 765 700 | 68 340 642 |
+| Total des AE consommées |  | 3 511 682 | 47 510 440 |  | 51 022 122 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p063-t467 pages=63 -->
+<!-- tableau id=p063-t467 pages=63 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo arrivants(libellé modifié) | 10 985 300 |  | 10 985 300 | 12 435 300 |
-| 12 – Accompagnement des étrangers | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
-| + primo-arrivants(libellé modifié) | 2 435 586 | 30 715 330 |  | 33 150 916 |
-| 14 – Accès à la nationalité | 1 820 000 |  | 1 820 000 | 1 820 000 |
-| + française(libellé modifié) | 1 560 236 |  |  | 1 560 236 |
-| 15 – Accompagnement des |  | 14 145 566 | 14 145 566 | 17 170 508 |
-| + réfugiés(libellé modifié) | 13 637 | 16 789 729 |  | 16 803 366 |
-| Total des CP prévus en LFI | 15 214 800 | 46 114 400 | 61 329 200 | 68 904 142 |
-| Total des CP consommés | 4 009 459 | 47 505 059 |  | 51 514 518 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo arrivants(libellé modifié) |  | 10 985 300 |  | 10 985 300 | 12 435 300 |
+| 12 – Accompagnement des étrangers | Prévision LFI 2014 | 2 409 500 | 31 968 834 | 34 378 334 | 37 478 334 |
+| + primo-arrivants(libellé modifié) | Consommation 2014 | 2 435 586 | 30 715 330 |  | 33 150 916 |
+| 14 – Accès à la nationalité | Prévision LFI 2014 | 1 820 000 |  | 1 820 000 | 1 820 000 |
+| + française(libellé modifié) | Consommation 2014 | 1 560 236 |  |  | 1 560 236 |
+| 15 – Accompagnement des | Prévision LFI 2014 |  | 14 145 566 | 14 145 566 | 17 170 508 |
+| + réfugiés(libellé modifié) | Consommation 2014 | 13 637 | 16 789 729 |  | 16 803 366 |
+| Total des CP prévus en LFI |  | 15 214 800 | 46 114 400 | 61 329 200 | 68 904 142 |
+| Total des CP consommés |  | 4 009 459 | 47 505 059 |  | 51 514 518 |
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -2475,24 +2475,24 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p068-t224 pages=68 -->
+<!-- tableau id=p068-t224 pages=68 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Accueil des étrangers primo |  | 10 424 156 | 14 970 156 |  | 10 424 156 | 14 970 156 |
-| + arrivants(libellé modifié) |  | 7 435 438 | 7 435 438 |  | 7 435 438 | 7 435 438 |
-| 12 – Accompagnement des étrangers |  | 30 954 876 | 36 831 260 |  | 30 954 876 | 36 831 260 |
-| + primo-arrivants(libellé modifié) |  | 32 413 385 | 32 413 385 |  | 32 346 730 | 32 346 730 |
-| 14 – Accès à la nationalité |  | 1 153 737 | 1 153 737 |  | 1 716 737 | 1 716 737 |
-| + française(libellé modifié) |  | 1 135 772 | 1 135 772 |  | 1 674 552 | 1 674 552 |
-| 15 – Accompagnement des |  | 15 481 750 | 18 632 041 |  | 15 481 750 | 18 632 041 |
-| + réfugiés(libellé modifié) |  | 18 583 780 | 18 583 780 |  | 18 167 514 | 18 167 514 |
-| Total des crédits prévus en LFI |  | 58 014 519 | 71 587 194 |  | 58 577 519 | 72 150 194 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+2 614 245 | \+2 614 245 | 0 | \+2 874 011 | \+2 874 011 |
-| Total des crédits ouverts | 0 | 60 628 764 | 60 628 764 | 0 | 61 451 530 | 61 451 530 |
-| Total des crédits consommés |  | 59 568 375 | 59 568 375 |  | 59 624 234 | 59 624 234 |
-| Crédits ouverts - crédits consommés | 0 | \+1 060 389 | \+1 060 389 | 0 | \+1 827 296 | \+1 827 296 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Accueil des étrangers primo | Prévision LFI |  | 10 424 156 | 14 970 156 |  | 10 424 156 | 14 970 156 |
+| + arrivants(libellé modifié) | Consommation |  | 7 435 438 | 7 435 438 |  | 7 435 438 | 7 435 438 |
+| 12 – Accompagnement des étrangers | Prévision LFI |  | 30 954 876 | 36 831 260 |  | 30 954 876 | 36 831 260 |
+| + primo-arrivants(libellé modifié) | Consommation |  | 32 413 385 | 32 413 385 |  | 32 346 730 | 32 346 730 |
+| 14 – Accès à la nationalité | Prévision LFI |  | 1 153 737 | 1 153 737 |  | 1 716 737 | 1 716 737 |
+| + française(libellé modifié) | Consommation |  | 1 135 772 | 1 135 772 |  | 1 674 552 | 1 674 552 |
+| 15 – Accompagnement des | Prévision LFI |  | 15 481 750 | 18 632 041 |  | 15 481 750 | 18 632 041 |
+| + réfugiés(libellé modifié) | Consommation |  | 18 583 780 | 18 583 780 |  | 18 167 514 | 18 167 514 |
+| Total des crédits prévus en LFI |  |  | 58 014 519 | 71 587 194 |  | 58 577 519 | 72 150 194 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+2 614 245 | \+2 614 245 | 0 | \+2 874 011 | \+2 874 011 |
+| Total des crédits ouverts |  | 0 | 60 628 764 | 60 628 764 | 0 | 61 451 530 | 61 451 530 |
+| Total des crédits consommés |  |  | 59 568 375 | 59 568 375 |  | 59 624 234 | 59 624 234 |
+| Crédits ouverts - crédits consommés |  | 0 | \+1 060 389 | \+1 060 389 | 0 | \+1 827 296 | \+1 827 296 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -3277,25 +3277,25 @@ En 2015, le montant brut de l’ensemble des ressources propres de l’établiss
 
 Avertissement
 
-<!-- tableau id=p087-t280 pages=87 unite="(en milliers d’euros)" -->
+<!-- tableau id=p087-t280 pages=87 unite="(en milliers d’euros)" lignes="Prévision 2015|Consommation 2015" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision 2015 Consommation 2015 | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| 1 - Accueil et intégration | 14 594 | 8 129 | 56 625 | 3 959 | 83 307 |
-| + | 14 356 | 9 129 | 51 652 | 3 284 | 78 421 |
-| 2 - Retour et réinsertion | 5 097 | 2 252 | 14 046 | 1 067 | 22 462 |
-| + | 5 064 | 2 284 | 9 884 | 753 | 17 985 |
-| 3 - Premier accueil des demandeurs d'asile | 6 882 | 2 357 | 8 705 | 896 | 18 840 |
-| + | 7 447 | 2 917 | 9 994 | 890 | 21 248 |
-| 4 - Immigration | 10 094 | 3 685 | 319 | 704 | 14 802 |
-| + | 9 380 | 4 309 | 1 911 | 682 | 16 282 |
-| 5 - Santé publique | 10 705 | 2 476 | 3 175 | 816 | 17 172 |
-| + | 10 123 | 2 776 | 2 578 | 676 | 16 153 |
-| 6 - Lutte contre l'immigration irrégulière | 2 878 | 592 | 225 | 184 | 3 879 |
-| + | 2 814 | 4 626 | 236 | 163 | 7 839 |
-| Total des crédits prévus | 50 250 | 19 491 | 83 095 | 7 626 | 160 462 |
-| Total des crédits consommés | 49 184 | 26 041 | 76 255 | 6 448 | 157 928 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 - Accueil et intégration | Prévision 2015 | 14 594 | 8 129 | 56 625 | 3 959 | 83 307 |
+| + | Consommation 2015 | 14 356 | 9 129 | 51 652 | 3 284 | 78 421 |
+| 2 - Retour et réinsertion | Prévision 2015 | 5 097 | 2 252 | 14 046 | 1 067 | 22 462 |
+| + | Consommation 2015 | 5 064 | 2 284 | 9 884 | 753 | 17 985 |
+| 3 - Premier accueil des demandeurs d'asile | Prévision 2015 | 6 882 | 2 357 | 8 705 | 896 | 18 840 |
+| + | Consommation 2015 | 7 447 | 2 917 | 9 994 | 890 | 21 248 |
+| 4 - Immigration | Prévision 2015 | 10 094 | 3 685 | 319 | 704 | 14 802 |
+| + | Consommation 2015 | 9 380 | 4 309 | 1 911 | 682 | 16 282 |
+| 5 - Santé publique | Prévision 2015 | 10 705 | 2 476 | 3 175 | 816 | 17 172 |
+| + | Consommation 2015 | 10 123 | 2 776 | 2 578 | 676 | 16 153 |
+| 6 - Lutte contre l'immigration irrégulière | Prévision 2015 | 2 878 | 592 | 225 | 184 | 3 879 |
+| + | Consommation 2015 | 2 814 | 4 626 | 236 | 163 | 7 839 |
+| Total des crédits prévus |  | 50 250 | 19 491 | 83 095 | 7 626 | 160 462 |
+| Total des crédits consommés |  | 49 184 | 26 041 | 76 255 | 6 448 | 157 928 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

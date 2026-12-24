@@ -293,25 +293,25 @@ Les recettes correspondent :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p013-t239 pages=13 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 861 – Prêts et avances pour le logement des agents de l'État | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | 50 000 |  |  | 50 000 |  |  |
-| + | 50 000 |  |  | 50 000 |  |  |
-| 862 – Prêts pour le développement économique et social | 25 000 000 |  |  | 25 000 000 |  |  |
-| + | 75 000 000 | \+200,00 % |  | 75 000 000 | \+200,00 % |  |
-| 01 – Prêts pour le développement économique et social | 25 000 000 |  |  | 25 000 000 |  |  |
-| + | 75 000 000 | \+200,00 % |  | 75 000 000 | \+200,00 % |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- |  |  |  | 225 500 000 |  |  |
-| + |  |  |  | 150 000 000 | -33,48 % |  |
-| Charles de Gaulle |  |  |  |  |  |  |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- |  |  |  | 225 500 000 |  |  |
-| + |  |  |  | 150 000 000 | -33,48 % |  |
-| Charles de Gaulle |  |  |  |  |  |  |
-| Totaux | 25 050 000 |  |  | 250 550 000 |  |  |
-| + | 75 050 000 | \+199,60 % |  | 225 050 000 | -10,18 % |  |
+<!-- tableau id=p013-t239 pages=13 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 861 – Prêts et avances pour le logement des agents de l'État | LFI 2025 | 50 000 |  |  | 50 000 |  |  |
+| + | PLF 2026 | 50 000 |  |  | 50 000 |  |  |
+| 04 – Avances aux agents de l'État à l'étranger pour la prise en location d'un logement | LFI 2025 | 50 000 |  |  | 50 000 |  |  |
+| + | PLF 2026 | 50 000 |  |  | 50 000 |  |  |
+| 862 – Prêts pour le développement économique et social | LFI 2025 | 25 000 000 |  |  | 25 000 000 |  |  |
+| + | PLF 2026 | 75 000 000 | \+200,00 % |  | 75 000 000 | \+200,00 % |  |
+| 01 – Prêts pour le développement économique et social | LFI 2025 | 25 000 000 |  |  | 25 000 000 |  |  |
+| + | PLF 2026 | 75 000 000 | \+200,00 % |  | 75 000 000 | \+200,00 % |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2025 |  |  |  | 225 500 000 |  |  |
+| + | PLF 2026 |  |  |  | 150 000 000 | -33,48 % |  |
+| + Charles de Gaulle |  |  |  |  |  |  |  |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2025 |  |  |  | 225 500 000 |  |  |
+| + | PLF 2026 |  |  |  | 150 000 000 | -33,48 % |  |
+| + Charles de Gaulle |  |  |  |  |  |  |  |
+| Totaux | LFI 2025 | 25 050 000 |  |  | 250 550 000 |  |  |
+| + | PLF 2026 | 75 050 000 | \+199,60 % |  | 225 050 000 | -10,18 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -431,38 +431,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p020-t236 pages=20 -->
+<!-- tableau id=p020-t236 pages=20 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 50 000 |  | 50 000 |  |
-| + | 50 000 |  | 50 000 |  |
-| + | 50 000 |  | 50 000 |  |
-| + | 50 000 |  | 50 000 |  |
-| Totaux | 50 000 |  | 50 000 |  |
-| + | 50 000 |  | 50 000 |  |
-| + | 50 000 |  | 50 000 |  |
-| + | 50 000 |  | 50 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2025 | 50 000 |  | 50 000 |  |
+| + | PLF 2026 | 50 000 |  | 50 000 |  |
+| + | Prévision indicative 2027 | 50 000 |  | 50 000 |  |
+| + | Prévision indicative 2028 | 50 000 |  | 50 000 |  |
+| Totaux | LFI 2025 | 50 000 |  | 50 000 |  |
+| + | PLF 2026 | 50 000 |  | 50 000 |  |
+| + | Prévision indicative 2027 | 50 000 |  | 50 000 |  |
+| + | Prévision indicative 2028 | 50 000 |  | 50 000 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p020-t511 pages=20 -->
+<!-- tableau id=p020-t511 pages=20 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 50 000 | 0 | 50 000 | 0 |
-| + | 50 000 | 0 | 50 000 | 0 |
-| 71 – Prêts et avances | 50 000 | 0 | 50 000 | 0 |
-| + | 50 000 | 0 | 50 000 | 0 |
-| Totaux | 50 000 | 0 | 50 000 | 0 |
-| + | 50 000 | 0 | 50 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2025 | 50 000 | 0 | 50 000 | 0 |
+| + | PLF 2026 | 50 000 | 0 | 50 000 | 0 |
+| 71 – Prêts et avances | LFI 2025 | 50 000 | 0 | 50 000 | 0 |
+| + | PLF 2026 | 50 000 | 0 | 50 000 | 0 |
+| Totaux | LFI 2025 | 50 000 | 0 | 50 000 | 0 |
+| + | PLF 2026 | 50 000 | 0 | 50 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -741,38 +737,34 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p031-t236 pages=31 -->
+<!-- tableau id=p031-t236 pages=31 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 7 - Dépenses d’opérations financières | 25 000 000 |  | 25 000 000 |  |
-| + | 75 000 000 |  | 75 000 000 |  |
-| + | 75 000 000 |  | 75 000 000 |  |
-| + | 75 000 000 |  | 75 000 000 |  |
-| Totaux | 25 000 000 |  | 25 000 000 |  |
-| + | 75 000 000 |  | 75 000 000 |  |
-| + | 75 000 000 |  | 75 000 000 |  |
-| + | 75 000 000 |  | 75 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2025 | 25 000 000 |  | 25 000 000 |  |
+| + | PLF 2026 | 75 000 000 |  | 75 000 000 |  |
+| + | Prévision indicative 2027 | 75 000 000 |  | 75 000 000 |  |
+| + | Prévision indicative 2028 | 75 000 000 |  | 75 000 000 |  |
+| Totaux | LFI 2025 | 25 000 000 |  | 25 000 000 |  |
+| + | PLF 2026 | 75 000 000 |  | 75 000 000 |  |
+| + | Prévision indicative 2027 | 75 000 000 |  | 75 000 000 |  |
+| + | Prévision indicative 2028 | 75 000 000 |  | 75 000 000 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p031-t511 pages=31 -->
+<!-- tableau id=p031-t511 pages=31 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 25 000 000 | 0 | 25 000 000 | 0 |
-| + | 75 000 000 | 0 | 75 000 000 | 0 |
-| 71 – Prêts et avances | 25 000 000 | 0 | 25 000 000 | 0 |
-| + | 75 000 000 | 0 | 75 000 000 | 0 |
-| Totaux | 25 000 000 | 0 | 25 000 000 | 0 |
-| + | 75 000 000 | 0 | 75 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2025 | 25 000 000 | 0 | 25 000 000 | 0 |
+| + | PLF 2026 | 75 000 000 | 0 | 75 000 000 | 0 |
+| 71 – Prêts et avances | LFI 2025 | 25 000 000 | 0 | 25 000 000 | 0 |
+| + | PLF 2026 | 75 000 000 | 0 | 75 000 000 | 0 |
+| Totaux | LFI 2025 | 25 000 000 | 0 | 25 000 000 | 0 |
+| + | PLF 2026 | 75 000 000 | 0 | 75 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -1300,17 +1292,17 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p055-t511 pages=55 -->
+<!-- tableau id=p055-t511 pages=55 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 0 | 0 | 225 500 000 | 0 |
-| + | 0 | 0 | 150 000 000 | 0 |
-| 71 – Prêts et avances | 0 | 0 | 225 500 000 | 0 |
-| + | 0 | 0 | 150 000 000 | 0 |
-| Totaux | 0 | 0 | 225 500 000 | 0 |
-| + | 0 | 0 | 150 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2025 | 0 | 0 | 225 500 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 150 000 000 | 0 |
+| 71 – Prêts et avances | LFI 2025 | 0 | 0 | 225 500 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 150 000 000 | 0 |
+| Totaux | LFI 2025 | 0 | 0 | 225 500 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 150 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 56 -->

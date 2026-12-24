@@ -148,127 +148,127 @@ En exécution, afin de simplifier la tâche des gestionnaires, les dépenses ind
 
 Pour restituer une information fidèle à l’activité des préfectures dans le RAP 2008, les données de l’exécution budgétaires ont été retraitées sur le principe des clés de répartition utilisé en budgétisation.
 
-<!-- tableau id=p008-t327 pages=8-9 -->
+<!-- tableau id=p008-t327 pages=8-9 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 S’agissant des autres programmes de la mission, les données brutes n’ont pas été retraitées.
 
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 108 Administration territoriale | 1 627 747 026 | 1 788 975 205 | 1 590 508 562 | 1 674 503 205 |
-| + | 1 569 970 687 | 1 646 388 381 | 1 559 817 119 | 1 641 702 587 |
-| › 01 Coordination de la sécurité des personnes et des biens | 199 513 898 | 204 722 518 | 198 557 553 | 204 722 518 |
-| + | 178 429 767 | 178 053 197 | 178 354 864 | 178 759 545 |
-| › 02 Garantie de l’identité et de la nationalité, délivrance de titres | 604 507 650 | 752 477 778 | 589 809 867 | 638 712 778 |
-| + | 553 929 673 | 648 057 040 | 575 228 515 | 623 527 402 |
-| › 03 Contrôle de légalité et conseil aux collectivités territoriales | 166 397 457 | 170 996 499 | 165 902 859 | 170 996 499 |
-| + | 169 482 826 | 165 845 825 | 172 641 939 | 167 830 131 |
-| › 04 Pilotage territorial des politiques gouvernementales | 392 319 141 | 400 859 010 | 390 179 287 | 400 859 010 |
-| + | 390 329 937 | 449 895 856 | 388 985 644 | 449 895 856 |
-| › 05 Intégration des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 265 008 880 | 259 919 400 | 246 058 996 | 259 212 400 |
-| + | 277 798 484 | 203 635 563 | 244 606 157 | 203 635 563 |
-| 307 Administration territoriale : expérimentations Chorus | 105 814 502 | 106 571 665 | 103 802 036 | 106 571 665 |
-| + | 104 377 152 | 105 503 422 | 102 364 686 | 105 560 022 |
-| › 01 Coordination de la sécurité des personnes et des biens (nouveau) | 14 677 891 | 13 727 971 | 14 602 370 | 13 727 971 |
-| + | 14 677 891 | 13 280 533 | 14 602 370 | 13 265 889 |
-| › 02 Garantie de l’identité et de la nationalité, délivrance de titres (nouveau) | 39 017 101 | 39 468 485 | 38 439 884 | 39 468 485 |
-| + | 39 017 101 | 38 734 991 | 38 439 884 | 39 670 490 |
-| › 03 Contrôle de légalité et conseil aux collectivités territoriales (nouveau) | 12 216 540 | 12 844 919 | 12 175 328 | 12 844 919 |
-| + | 12 216 540 | 13 111 516 | 12 175 328 | 13 233 989 |
-| › 04 Pilotage territorial des politiques gouvernementales (nouveau) | 28 864 411 | 29 577 312 | 28 705 993 | 29 577 312 |
-| + | 27 427 061 | 29 512 617 | 27 268 643 | 29 478 338 |
-| › 05 Intégration des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) (libellé | 11 038 559 | 10 952 978 | 9 878 461 | 10 952 978 |
-| + | 11 038 559 | 10 863 766 | 9 878 461 | 10 911 314 |
-| › modifié) |  |  |  |  |
-| 232 Vie politique, cultuelle et associative | 545 810 098 | 358 397 249 | 379 318 531 | 358 397 249 |
-| + | 445 445 122 | 347 509 222 | 446 344 102 | 349 796 726 |
-| 01 Financement des partis | 80 264 408 | 80 264 408 | 73 283 613 | 80 264 408 |
-| + | 73 220 274 | 74 792 932 | 73 220 274 | 74 792 932 |
-| 02 Organisation des élections | 401 926 303 | 219 745 567 | 242 476 303 | 219 745 567 |
-| + | 314 196 949 | 211 835 226 | 315 482 520 | 214 228 702 |
-| 03 Commission nationale des comptes de campagne et des financements politiques | 4 992 774 | 4 475 448 | 4 992 774 | 4 475 448 |
-| + | 4 070 265 | 4 855 920 | 4 036 641 | 4 940 423 |
-| 04 Cultes | 55 979 835 | 53 703 326 | 55 919 063 | 53 703 326 |
-| + | 52 156 961 | 55 913 578 | 51 810 095 | 55 716 862 |
-| 05 Vie associative et soutien | 2 646 778 | 208 500 | 2 646 778 | 208 500 |
-| + | 1 800 673 | 111 566 | 1 794 572 | 117 807 |
-| 216 Conduite et pilotage des politiques de l’intérieur | 548 162 491 | 533 245 135 | 531 515 141 | 525 936 855 |
-| + | 521 044 655 | 529 640 716 | 513 074 329 | 526 558 783 |
-| 01 État-major | 33 450 974 | 31 977 015 | 33 450 974 | 31 977 015 |
-| + | 32 987 745 | 34 795 148 | 32 730 148 | 33 329 688 |
-| 02 Expertise, audit, prévision, études | 18 045 201 | 17 051 461 | 18 045 201 | 17 051 461 |
-| + | 16 055 518 | 16 511 648 | 15 914 564 | 16 512 040 |
-| 03 Système d’information et de communication | 150 499 632 | 147 931 082 | 138 802 632 | 142 720 082 |
-| + | 142 751 500 | 133 927 942 | 135 817 683 | 132 425 756 |
-| 04 Pilotage des ressources humaines (libellé modifié) | 163 979 505 | 161 547 711 | 158 953 155 | 160 950 431 |
-| + | 138 034 434 | 149 479 680 | 138 141 493 | 149 037 245 |
-| 05 Affaires financières et immobilières | 97 990 257 | 92 340 944 | 98 066 257 | 90 840 944 |
-| + | 108 218 229 | 101 166 517 | 108 040 952 | 101 080 240 |
-| 06 Conseil juridique et traitement du contentieux | 84 196 922 | 82 396 922 | 84 196 922 | 82 396 922 |
-| + | 82 997 229 | 93 759 781 | 82 429 489 | 94 173 814 |
-| 07 Libertés publiques (ancien) | 0 |  | 0 |  |
-| + | 0 |  | 0 |  |
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 108 Administration territoriale | Prévision LFI y.c. FDC et ADP | 1 627 747 026 | 1 788 975 205 | 1 590 508 562 | 1 674 503 205 |
+| + | Consommation | 1 569 970 687 | 1 646 388 381 | 1 559 817 119 | 1 641 702 587 |
+| › 01 Coordination de la sécurité des personnes et des biens | Prévision LFI y.c. FDC et ADP | 199 513 898 | 204 722 518 | 198 557 553 | 204 722 518 |
+| + | Consommation | 178 429 767 | 178 053 197 | 178 354 864 | 178 759 545 |
+| › 02 Garantie de l’identité et de la nationalité, délivrance de titres | Prévision LFI y.c. FDC et ADP | 604 507 650 | 752 477 778 | 589 809 867 | 638 712 778 |
+| + | Consommation | 553 929 673 | 648 057 040 | 575 228 515 | 623 527 402 |
+| › 03 Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI y.c. FDC et ADP | 166 397 457 | 170 996 499 | 165 902 859 | 170 996 499 |
+| + | Consommation | 169 482 826 | 165 845 825 | 172 641 939 | 167 830 131 |
+| › 04 Pilotage territorial des politiques gouvernementales | Prévision LFI y.c. FDC et ADP | 392 319 141 | 400 859 010 | 390 179 287 | 400 859 010 |
+| + | Consommation | 390 329 937 | 449 895 856 | 388 985 644 | 449 895 856 |
+| › 05 Intégration des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Prévision LFI y.c. FDC et ADP | 265 008 880 | 259 919 400 | 246 058 996 | 259 212 400 |
+| + | Consommation | 277 798 484 | 203 635 563 | 244 606 157 | 203 635 563 |
+| 307 Administration territoriale : expérimentations Chorus | Prévision LFI y.c. FDC et ADP | 105 814 502 | 106 571 665 | 103 802 036 | 106 571 665 |
+| + | Consommation | 104 377 152 | 105 503 422 | 102 364 686 | 105 560 022 |
+| › 01 Coordination de la sécurité des personnes et des biens (nouveau) | Prévision LFI y.c. FDC et ADP | 14 677 891 | 13 727 971 | 14 602 370 | 13 727 971 |
+| + | Consommation | 14 677 891 | 13 280 533 | 14 602 370 | 13 265 889 |
+| › 02 Garantie de l’identité et de la nationalité, délivrance de titres (nouveau) | Prévision LFI y.c. FDC et ADP | 39 017 101 | 39 468 485 | 38 439 884 | 39 468 485 |
+| + | Consommation | 39 017 101 | 38 734 991 | 38 439 884 | 39 670 490 |
+| › 03 Contrôle de légalité et conseil aux collectivités territoriales (nouveau) | Prévision LFI y.c. FDC et ADP | 12 216 540 | 12 844 919 | 12 175 328 | 12 844 919 |
+| + | Consommation | 12 216 540 | 13 111 516 | 12 175 328 | 13 233 989 |
+| › 04 Pilotage territorial des politiques gouvernementales (nouveau) | Prévision LFI y.c. FDC et ADP | 28 864 411 | 29 577 312 | 28 705 993 | 29 577 312 |
+| + | Consommation | 27 427 061 | 29 512 617 | 27 268 643 | 29 478 338 |
+| › 05 Intégration des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) (libellé | Prévision LFI y.c. FDC et ADP | 11 038 559 | 10 952 978 | 9 878 461 | 10 952 978 |
+| + | Consommation | 11 038 559 | 10 863 766 | 9 878 461 | 10 911 314 |
+| + modifié) |  |  |  |  |  |
+| 232 Vie politique, cultuelle et associative | Prévision LFI y.c. FDC et ADP | 545 810 098 | 358 397 249 | 379 318 531 | 358 397 249 |
+| + | Consommation | 445 445 122 | 347 509 222 | 446 344 102 | 349 796 726 |
+| 01 Financement des partis | Prévision LFI y.c. FDC et ADP | 80 264 408 | 80 264 408 | 73 283 613 | 80 264 408 |
+| + | Consommation | 73 220 274 | 74 792 932 | 73 220 274 | 74 792 932 |
+| 02 Organisation des élections | Prévision LFI y.c. FDC et ADP | 401 926 303 | 219 745 567 | 242 476 303 | 219 745 567 |
+| + | Consommation | 314 196 949 | 211 835 226 | 315 482 520 | 214 228 702 |
+| 03 Commission nationale des comptes de campagne et des financements politiques | Prévision LFI y.c. FDC et ADP | 4 992 774 | 4 475 448 | 4 992 774 | 4 475 448 |
+| + | Consommation | 4 070 265 | 4 855 920 | 4 036 641 | 4 940 423 |
+| 04 Cultes | Prévision LFI y.c. FDC et ADP | 55 979 835 | 53 703 326 | 55 919 063 | 53 703 326 |
+| + | Consommation | 52 156 961 | 55 913 578 | 51 810 095 | 55 716 862 |
+| 05 Vie associative et soutien | Prévision LFI y.c. FDC et ADP | 2 646 778 | 208 500 | 2 646 778 | 208 500 |
+| + | Consommation | 1 800 673 | 111 566 | 1 794 572 | 117 807 |
+| 216 Conduite et pilotage des politiques de l’intérieur | Prévision LFI y.c. FDC et ADP | 548 162 491 | 533 245 135 | 531 515 141 | 525 936 855 |
+| + | Consommation | 521 044 655 | 529 640 716 | 513 074 329 | 526 558 783 |
+| 01 État-major | Prévision LFI y.c. FDC et ADP | 33 450 974 | 31 977 015 | 33 450 974 | 31 977 015 |
+| + | Consommation | 32 987 745 | 34 795 148 | 32 730 148 | 33 329 688 |
+| 02 Expertise, audit, prévision, études | Prévision LFI y.c. FDC et ADP | 18 045 201 | 17 051 461 | 18 045 201 | 17 051 461 |
+| + | Consommation | 16 055 518 | 16 511 648 | 15 914 564 | 16 512 040 |
+| 03 Système d’information et de communication | Prévision LFI y.c. FDC et ADP | 150 499 632 | 147 931 082 | 138 802 632 | 142 720 082 |
+| + | Consommation | 142 751 500 | 133 927 942 | 135 817 683 | 132 425 756 |
+| 04 Pilotage des ressources humaines (libellé modifié) | Prévision LFI y.c. FDC et ADP | 163 979 505 | 161 547 711 | 158 953 155 | 160 950 431 |
+| + | Consommation | 138 034 434 | 149 479 680 | 138 141 493 | 149 037 245 |
+| 05 Affaires financières et immobilières | Prévision LFI y.c. FDC et ADP | 97 990 257 | 92 340 944 | 98 066 257 | 90 840 944 |
+| + | Consommation | 108 218 229 | 101 166 517 | 108 040 952 | 101 080 240 |
+| 06 Conseil juridique et traitement du contentieux | Prévision LFI y.c. FDC et ADP | 84 196 922 | 82 396 922 | 84 196 922 | 82 396 922 |
+| + | Consommation | 82 997 229 | 93 759 781 | 82 429 489 | 94 173 814 |
+| 07 Libertés publiques (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
+| + | Consommation | 0 |  | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 9 -->
 <!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Administration générale et territoriale de l’État 9 -->
 
-<!-- tableau id=p009-t435 pages=9-10 -->
+<!-- tableau id=p009-t435 pages=9-10 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
 Le tableau ci-dessous présente la restitution comptable brute :
 
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 108 Administration territoriale | 1 627 747 026 | 1 788 975 205 | 1 590 508 562 | 1 674 503 205 |
-| + | 1 569 970 687 | 1 646 388 381 | 1 559 817 119 | 1 641 702 587 |
-| › 01 Coordination de la sécurité des personnes et des biens | 199 513 898 | 204 722 518 | 198 557 553 | 204 722 518 |
-| + | 178 429 767 | 116 344 352 | 178 354 864 | 116 350 451 |
-| › 02 Garantie de l’identité et de la nationalité, délivrance de titres | 604 507 650 | 752 477 778 | 589 809 867 | 638 712 778 |
-| + | 553 929 673 | 411 158 300 | 575 228 515 | 413 886 808 |
-| › 03 Contrôle de légalité et conseil aux collectivités territoriales | 166 397 457 | 170 996 499 | 165 902 859 | 170 996 499 |
-| + | 169 482 826 | 114 447 951 | 172 641 939 | 116 050 126 |
-| › 04 Pilotage territorial des politiques gouvernementales | 392 319 141 | 400 859 010 | 390 179 287 | 400 859 010 |
-| + | 390 329 937 | 272 645 055 | 388 985 644 | 267 366 965 |
-| › 05 Intégration des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 265 008 880 | 259 919 400 | 246 058 996 | 259 212 400 |
-| + | 277 798 484 | 731 792 723 | 244 606 157 | 728 048 237 |
-| 307 Administration territoriale : expérimentations Chorus | 105 814 502 | 106 571 665 | 103 802 036 | 106 571 665 |
-| + | 104 377 152 | 105 503 422 | 102 364 686 | 105 560 022 |
-| › 01 Coordination de la sécurité des personnes et des biens (nouveau) | 14 677 891 | 13 727 971 | 14 602 370 | 13 727 971 |
-| + | 14 677 891 | 11 397 958 | 14 602 370 | 11 397 958 |
-| › 02 Garantie de l’identité et de la nationalité, délivrance de titres (nouveau) | 39 017 101 | 39 468 485 | 38 439 884 | 39 468 485 |
-| + | 39 017 101 | 32 981 223 | 38 439 884 | 32 981 223 |
-| › 03 Contrôle de légalité et conseil aux collectivités territoriales (nouveau) | 12 216 540 | 12 844 919 | 12 175 328 | 12 844 919 |
-| + | 12 216 540 | 11 705 991 | 12 175 328 | 11 691 717 |
-| › 04 Pilotage territorial des politiques gouvernementales (nouveau) | 28 864 411 | 29 577 312 | 28 705 993 | 29 577 312 |
-| + | 27 427 061 | 26 371 348 | 27 268 643 | 26 406 837 |
-| › 05 Intégration des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) (libellé | 11 038 559 | 10 952 978 | 9 878 461 | 10 952 978 |
-| + | 11 038 559 | 23 046 902 | 9 878 461 | 23 082 287 |
-| › modifié) |  |  |  |  |
-| 232 Vie politique, cultuelle et associative | 545 810 098 | 358 397 249 | 379 318 531 | 358 397 249 |
-| + | 445 445 122 | 347 509 222 | 446 344 102 | 349 796 726 |
-| › 01 Financement des partis | 80 264 408 | 80 264 408 | 73 283 613 | 80 264 408 |
-| + | 73 220 274 | 74 792 932 | 73 220 274 | 74 792 932 |
-| › 02 Organisation des élections | 401 926 303 | 219 745 567 | 242 476 303 | 219 745 567 |
-| + | 314 196 949 | 211 835 226 | 315 482 520 | 214 228 702 |
-| › 03 Commission nationale des comptes de campagne et des financements politiques | 4 992 774 | 4 475 448 | 4 992 774 | 4 475 448 |
-| + | 4 070 265 | 4 855 920 | 4 036 641 | 4 940 423 |
-| › 04 Cultes | 55 979 835 | 53 703 326 | 55 919 063 | 53 703 326 |
-| + | 52 156 961 | 55 913 578 | 51 810 095 | 55 716 862 |
-| › 05 Vie associative et soutien | 2 646 778 | 208 500 | 2 646 778 | 208 500 |
-| + | 1 800 673 | 111 566 | 1 794 572 | 117 807 |
-| 216 Conduite et pilotage des politiques de l’intérieur | 548 162 491 | 533 245 135 | 531 515 141 | 525 936 855 |
-| + | 521 044 655 | 529 640 716 | 513 074 329 | 526 558 783 |
-| › 01 État-major | 33 450 974 | 31 977 015 | 33 450 974 | 31 977 015 |
-| + | 32 987 745 | 34 795 148 | 32 730 148 | 33 329 688 |
-| › 02 Expertise, audit, prévision, études | 18 045 201 | 17 051 461 | 18 045 201 | 17 051 461 |
-| + | 16 055 518 | 16 511 648 | 15 914 564 | 16 512 040 |
-| › 03 Système d’information et de communication | 150 499 632 | 147 931 082 | 138 802 632 | 142 720 082 |
-| + | 142 751 500 | 133 927 942 | 135 817 683 | 132 425 756 |
-| › 04 Pilotage des ressources humaines (libellé modifié) | 163 979 505 | 161 547 711 | 158 953 155 | 160 950 431 |
-| + | 138 034 434 | 149 479 680 | 138 141 493 | 149 037 245 |
-| › 05 Affaires financières et immobilières | 97 990 257 | 92 340 944 | 98 066 257 | 90 840 944 |
-| + | 108 218 229 | 101 166 517 | 108 040 952 | 101 080 240 |
-| › 06 Conseil juridique et traitement du contentieux | 84 196 922 | 82 396 922 | 84 196 922 | 82 396 922 |
-| + | 82 997 229 | 93 759 781 | 82 429 489 | 94 173 814 |
-| › 07 Libertés publiques (ancien) | 0 |  | 0 |  |
-| + | 0 |  | 0 |  |
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 108 Administration territoriale | Prévision LFI y.c. FDC et ADP | 1 627 747 026 | 1 788 975 205 | 1 590 508 562 | 1 674 503 205 |
+| + | Consommation | 1 569 970 687 | 1 646 388 381 | 1 559 817 119 | 1 641 702 587 |
+| › 01 Coordination de la sécurité des personnes et des biens | Prévision LFI y.c. FDC et ADP | 199 513 898 | 204 722 518 | 198 557 553 | 204 722 518 |
+| + | Consommation | 178 429 767 | 116 344 352 | 178 354 864 | 116 350 451 |
+| › 02 Garantie de l’identité et de la nationalité, délivrance de titres | Prévision LFI y.c. FDC et ADP | 604 507 650 | 752 477 778 | 589 809 867 | 638 712 778 |
+| + | Consommation | 553 929 673 | 411 158 300 | 575 228 515 | 413 886 808 |
+| › 03 Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI y.c. FDC et ADP | 166 397 457 | 170 996 499 | 165 902 859 | 170 996 499 |
+| + | Consommation | 169 482 826 | 114 447 951 | 172 641 939 | 116 050 126 |
+| › 04 Pilotage territorial des politiques gouvernementales | Prévision LFI y.c. FDC et ADP | 392 319 141 | 400 859 010 | 390 179 287 | 400 859 010 |
+| + | Consommation | 390 329 937 | 272 645 055 | 388 985 644 | 267 366 965 |
+| › 05 Intégration des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Prévision LFI y.c. FDC et ADP | 265 008 880 | 259 919 400 | 246 058 996 | 259 212 400 |
+| + | Consommation | 277 798 484 | 731 792 723 | 244 606 157 | 728 048 237 |
+| 307 Administration territoriale : expérimentations Chorus | Prévision LFI y.c. FDC et ADP | 105 814 502 | 106 571 665 | 103 802 036 | 106 571 665 |
+| + | Consommation | 104 377 152 | 105 503 422 | 102 364 686 | 105 560 022 |
+| › 01 Coordination de la sécurité des personnes et des biens (nouveau) | Prévision LFI y.c. FDC et ADP | 14 677 891 | 13 727 971 | 14 602 370 | 13 727 971 |
+| + | Consommation | 14 677 891 | 11 397 958 | 14 602 370 | 11 397 958 |
+| › 02 Garantie de l’identité et de la nationalité, délivrance de titres (nouveau) | Prévision LFI y.c. FDC et ADP | 39 017 101 | 39 468 485 | 38 439 884 | 39 468 485 |
+| + | Consommation | 39 017 101 | 32 981 223 | 38 439 884 | 32 981 223 |
+| › 03 Contrôle de légalité et conseil aux collectivités territoriales (nouveau) | Prévision LFI y.c. FDC et ADP | 12 216 540 | 12 844 919 | 12 175 328 | 12 844 919 |
+| + | Consommation | 12 216 540 | 11 705 991 | 12 175 328 | 11 691 717 |
+| › 04 Pilotage territorial des politiques gouvernementales (nouveau) | Prévision LFI y.c. FDC et ADP | 28 864 411 | 29 577 312 | 28 705 993 | 29 577 312 |
+| + | Consommation | 27 427 061 | 26 371 348 | 27 268 643 | 26 406 837 |
+| › 05 Intégration des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) (libellé | Prévision LFI y.c. FDC et ADP | 11 038 559 | 10 952 978 | 9 878 461 | 10 952 978 |
+| + | Consommation | 11 038 559 | 23 046 902 | 9 878 461 | 23 082 287 |
+| + modifié) |  |  |  |  |  |
+| 232 Vie politique, cultuelle et associative | Prévision LFI y.c. FDC et ADP | 545 810 098 | 358 397 249 | 379 318 531 | 358 397 249 |
+| + | Consommation | 445 445 122 | 347 509 222 | 446 344 102 | 349 796 726 |
+| › 01 Financement des partis | Prévision LFI y.c. FDC et ADP | 80 264 408 | 80 264 408 | 73 283 613 | 80 264 408 |
+| + | Consommation | 73 220 274 | 74 792 932 | 73 220 274 | 74 792 932 |
+| › 02 Organisation des élections | Prévision LFI y.c. FDC et ADP | 401 926 303 | 219 745 567 | 242 476 303 | 219 745 567 |
+| + | Consommation | 314 196 949 | 211 835 226 | 315 482 520 | 214 228 702 |
+| › 03 Commission nationale des comptes de campagne et des financements politiques | Prévision LFI y.c. FDC et ADP | 4 992 774 | 4 475 448 | 4 992 774 | 4 475 448 |
+| + | Consommation | 4 070 265 | 4 855 920 | 4 036 641 | 4 940 423 |
+| › 04 Cultes | Prévision LFI y.c. FDC et ADP | 55 979 835 | 53 703 326 | 55 919 063 | 53 703 326 |
+| + | Consommation | 52 156 961 | 55 913 578 | 51 810 095 | 55 716 862 |
+| › 05 Vie associative et soutien | Prévision LFI y.c. FDC et ADP | 2 646 778 | 208 500 | 2 646 778 | 208 500 |
+| + | Consommation | 1 800 673 | 111 566 | 1 794 572 | 117 807 |
+| 216 Conduite et pilotage des politiques de l’intérieur | Prévision LFI y.c. FDC et ADP | 548 162 491 | 533 245 135 | 531 515 141 | 525 936 855 |
+| + | Consommation | 521 044 655 | 529 640 716 | 513 074 329 | 526 558 783 |
+| › 01 État-major | Prévision LFI y.c. FDC et ADP | 33 450 974 | 31 977 015 | 33 450 974 | 31 977 015 |
+| + | Consommation | 32 987 745 | 34 795 148 | 32 730 148 | 33 329 688 |
+| › 02 Expertise, audit, prévision, études | Prévision LFI y.c. FDC et ADP | 18 045 201 | 17 051 461 | 18 045 201 | 17 051 461 |
+| + | Consommation | 16 055 518 | 16 511 648 | 15 914 564 | 16 512 040 |
+| › 03 Système d’information et de communication | Prévision LFI y.c. FDC et ADP | 150 499 632 | 147 931 082 | 138 802 632 | 142 720 082 |
+| + | Consommation | 142 751 500 | 133 927 942 | 135 817 683 | 132 425 756 |
+| › 04 Pilotage des ressources humaines (libellé modifié) | Prévision LFI y.c. FDC et ADP | 163 979 505 | 161 547 711 | 158 953 155 | 160 950 431 |
+| + | Consommation | 138 034 434 | 149 479 680 | 138 141 493 | 149 037 245 |
+| › 05 Affaires financières et immobilières | Prévision LFI y.c. FDC et ADP | 97 990 257 | 92 340 944 | 98 066 257 | 90 840 944 |
+| + | Consommation | 108 218 229 | 101 166 517 | 108 040 952 | 101 080 240 |
+| › 06 Conseil juridique et traitement du contentieux | Prévision LFI y.c. FDC et ADP | 84 196 922 | 82 396 922 | 84 196 922 | 82 396 922 |
+| + | Consommation | 82 997 229 | 93 759 781 | 82 429 489 | 94 173 814 |
+| › 07 Libertés publiques (ancien) | Prévision LFI y.c. FDC et ADP | 0 |  | 0 |  |
+| + | Consommation | 0 |  | 0 |  |
 <!-- /tableau -->
 
 <!-- p. 10 -->
@@ -279,66 +279,66 @@ Le tableau ci-dessous présente la restitution comptable brute :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p011-t226 pages=11-12 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 108 / Administration territoriale | 1 627 747 026 | 1 788 975 205 | 1 590 508 562 | 1 674 503 205 |
-| + | 1 569 970 687 | 1 646 388 381 | 1 559 817 119 | 1 641 702 587 |
-| Titre 2. Dépenses de personnel | 1 276 921 710 | 1 308 114 604 | 1 276 921 710 | 1 308 114 604 |
-| + | 1 255 642 843 | 1 291 680 959 | 1 255 642 843 | 1 291 680 959 |
-| Autres dépenses : | 350 825 316 | 480 860 601 | 313 586 852 | 366 388 601 |
-| + | 314 327 844 | 354 707 422 | 304 174 276 | 350 021 628 |
-| Titre 3. Dépenses de fonctionnement | 284 652 155 | 421 272 447 | 250 551 725 | 305 427 447 |
-| + | 240 592 168 | 278 256 949 | 229 965 734 | 282 369 937 |
-| Titre 5. Dépenses d’investissement | 66 173 161 | 59 588 154 | 63 035 127 | 60 961 154 |
-| + | 73 735 676 | 76 450 473 | 74 208 542 | 67 651 691 |
-| 307 / Administration territoriale : expérimentations Chorus | 105 814 502 | 106 571 665 | 103 802 036 | 106 571 665 |
-| + | 104 377 152 | 105 503 422 | 102 364 686 | 105 560 022 |
-| Titre 2. Dépenses de personnel | 88 027 437 | 90 299 759 | 88 027 437 | 90 299 759 |
-| + | 87 228 085 | 89 999 261 | 87 228 085 | 89 999 261 |
-| Autres dépenses : | 17 787 065 | 16 271 906 | 15 774 599 | 16 271 906 |
-| + | 17 149 067 | 15 504 161 | 15 136 601 | 15 560 761 |
-| Titre 3. Dépenses de fonctionnement | 17 164 331 | 15 694 977 | 15 165 831 | 15 694 977 |
-| + | 16 526 333 | 13 313 789 | 14 527 833 | 13 399 604 |
-| Titre 5. Dépenses d’investissement | 622 734 | 576 929 | 608 768 | 576 929 |
-| + | 622 734 | 2 190 372 | 608 768 | 2 161 157 |
-| 232 / Vie politique, cultuelle et associative | 545 810 098 | 358 397 249 | 379 318 531 | 358 397 249 |
-| + | 445 445 122 | 347 509 222 | 446 344 102 | 349 796 726 |
-| Titre 2. Dépenses de personnel | 104 538 990 | 80 665 000 | 104 538 990 | 80 665 000 |
-| + | 117 203 913 | 69 827 526 | 117 203 913 | 69 827 526 |
-| Autres dépenses : | 441 271 108 | 277 732 249 | 274 779 541 | 277 732 249 |
-| + | 328 241 209 | 277 681 696 | 329 140 189 | 279 969 200 |
-| Titre 3. Dépenses de fonctionnement | 334 956 748 | 176 080 567 | 175 506 748 | 176 080 567 |
-| + | 235 244 379 | 189 500 040 | 225 657 462 | 183 721 731 |
-| Titre 5. Dépenses d’investissement | 595 146 | 600 000 | 534 374 | 600 000 |
-| + | 897 131 | 758 837 | 430 115 | 693 278 |
-| Titre 6. Dépenses d’intervention | 105 719 214 | 101 051 682 | 98 738 419 | 101 051 682 |
-| + | 92 099 699 | 87 422 819 | 103 052 612 | 95 554 191 |
-| 216 / Conduite et pilotage des politiques de l’intérieur | 548 162 491 | 533 245 135 | 531 515 141 | 525 936 855 |
-| + | 521 044 655 | 529 640 716 | 513 074 329 | 526 558 783 |
-| Titre 2. Dépenses de personnel | 235 803 357 | 242 109 311 | 235 803 357 | 242 109 311 |
-| + | 222 128 727 | 239 085 831 | 222 128 727 | 239 085 831 |
-| Autres dépenses : | 312 359 134 | 291 135 824 | 295 711 784 | 283 827 544 |
-| + | 298 915 928 | 290 554 885 | 290 945 602 | 287 472 952 |
-| Titre 3. Dépenses de fonctionnement | 280 026 990 | 249 903 741 | 256 119 380 | 249 903 741 |
-| + | 271 210 116 | 263 707 914 | 274 146 807 | 245 539 461 |
-| Titre 5. Dépenses d’investissement | 31 648 073 | 40 932 083 | 38 908 333 | 33 623 803 |
-| + | 26 999 086 | 26 534 379 | 16 223 667 | 41 621 491 |
-| Titre 6. Dépenses d’intervention | 684 071 | 300 000 | 684 071 | 300 000 |
-| + | 706 726 | 312 592 | 575 128 | 312 000 |
-| Total des crédits prévus | 2 827 534 117 | 2 787 189 254 | 2 605 144 270 | 2 665 408 974 |
-| Total des crédits consommés | 2 640 837 616 | 2 629 041 741 | 2 621 600 236 | 2 623 618 118 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 1 705 291 494 | 1 721 188 674 | 1 705 291 494 | 1 721 188 674 |
-| + | 1 682 203 568 | 1 690 593 577 | 1 682 203 568 | 1 690 593 577 |
-| Autres dépenses : | 1 122 242 623 | 1 066 000 580 | 899 852 776 | 944 220 300 |
-| + | 958 634 048 | 938 448 164 | 939 396 668 | 933 024 541 |
-| Titre 3. Dépenses de fonctionnement | 916 800 224 | 862 951 732 | 697 343 684 | 747 106 732 |
-| + | 763 572 996 | 744 778 692 | 744 297 836 | 725 030 733 |
-| Titre 5. Dépenses d’investissement | 99 039 114 | 101 697 166 | 103 086 602 | 95 761 886 |
-| + | 102 254 627 | 105 934 061 | 91 471 092 | 112 127 617 |
-| Titre 6. Dépenses d’intervention | 106 403 285 | 101 351 682 | 99 422 490 | 101 351 682 |
-| + | 92 806 425 | 87 735 411 | 103 627 740 | 95 866 191 |
+<!-- tableau id=p011-t226 pages=11-12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 108 / Administration territoriale | Prévision LFI y.c. FDC et ADP | 1 627 747 026 | 1 788 975 205 | 1 590 508 562 | 1 674 503 205 |
+| + | Consommation | 1 569 970 687 | 1 646 388 381 | 1 559 817 119 | 1 641 702 587 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 1 276 921 710 | 1 308 114 604 | 1 276 921 710 | 1 308 114 604 |
+| + | Consommation | 1 255 642 843 | 1 291 680 959 | 1 255 642 843 | 1 291 680 959 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 350 825 316 | 480 860 601 | 313 586 852 | 366 388 601 |
+| + | Consommation | 314 327 844 | 354 707 422 | 304 174 276 | 350 021 628 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 284 652 155 | 421 272 447 | 250 551 725 | 305 427 447 |
+| + | Consommation | 240 592 168 | 278 256 949 | 229 965 734 | 282 369 937 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 66 173 161 | 59 588 154 | 63 035 127 | 60 961 154 |
+| + | Consommation | 73 735 676 | 76 450 473 | 74 208 542 | 67 651 691 |
+| 307 / Administration territoriale : expérimentations Chorus | Prévision LFI y.c. FDC et ADP | 105 814 502 | 106 571 665 | 103 802 036 | 106 571 665 |
+| + | Consommation | 104 377 152 | 105 503 422 | 102 364 686 | 105 560 022 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 88 027 437 | 90 299 759 | 88 027 437 | 90 299 759 |
+| + | Consommation | 87 228 085 | 89 999 261 | 87 228 085 | 89 999 261 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 17 787 065 | 16 271 906 | 15 774 599 | 16 271 906 |
+| + | Consommation | 17 149 067 | 15 504 161 | 15 136 601 | 15 560 761 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 17 164 331 | 15 694 977 | 15 165 831 | 15 694 977 |
+| + | Consommation | 16 526 333 | 13 313 789 | 14 527 833 | 13 399 604 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 622 734 | 576 929 | 608 768 | 576 929 |
+| + | Consommation | 622 734 | 2 190 372 | 608 768 | 2 161 157 |
+| 232 / Vie politique, cultuelle et associative | Prévision LFI y.c. FDC et ADP | 545 810 098 | 358 397 249 | 379 318 531 | 358 397 249 |
+| + | Consommation | 445 445 122 | 347 509 222 | 446 344 102 | 349 796 726 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 104 538 990 | 80 665 000 | 104 538 990 | 80 665 000 |
+| + | Consommation | 117 203 913 | 69 827 526 | 117 203 913 | 69 827 526 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 441 271 108 | 277 732 249 | 274 779 541 | 277 732 249 |
+| + | Consommation | 328 241 209 | 277 681 696 | 329 140 189 | 279 969 200 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 334 956 748 | 176 080 567 | 175 506 748 | 176 080 567 |
+| + | Consommation | 235 244 379 | 189 500 040 | 225 657 462 | 183 721 731 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 595 146 | 600 000 | 534 374 | 600 000 |
+| + | Consommation | 897 131 | 758 837 | 430 115 | 693 278 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 105 719 214 | 101 051 682 | 98 738 419 | 101 051 682 |
+| + | Consommation | 92 099 699 | 87 422 819 | 103 052 612 | 95 554 191 |
+| 216 / Conduite et pilotage des politiques de l’intérieur | Prévision LFI y.c. FDC et ADP | 548 162 491 | 533 245 135 | 531 515 141 | 525 936 855 |
+| + | Consommation | 521 044 655 | 529 640 716 | 513 074 329 | 526 558 783 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 235 803 357 | 242 109 311 | 235 803 357 | 242 109 311 |
+| + | Consommation | 222 128 727 | 239 085 831 | 222 128 727 | 239 085 831 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 312 359 134 | 291 135 824 | 295 711 784 | 283 827 544 |
+| + | Consommation | 298 915 928 | 290 554 885 | 290 945 602 | 287 472 952 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 280 026 990 | 249 903 741 | 256 119 380 | 249 903 741 |
+| + | Consommation | 271 210 116 | 263 707 914 | 274 146 807 | 245 539 461 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 31 648 073 | 40 932 083 | 38 908 333 | 33 623 803 |
+| + | Consommation | 26 999 086 | 26 534 379 | 16 223 667 | 41 621 491 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 684 071 | 300 000 | 684 071 | 300 000 |
+| + | Consommation | 706 726 | 312 592 | 575 128 | 312 000 |
+| Total des crédits prévus |  | 2 827 534 117 | 2 787 189 254 | 2 605 144 270 | 2 665 408 974 |
+| Total des crédits consommés |  | 2 640 837 616 | 2 629 041 741 | 2 621 600 236 | 2 623 618 118 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 1 705 291 494 | 1 721 188 674 | 1 705 291 494 | 1 721 188 674 |
+| + | Consommation | 1 682 203 568 | 1 690 593 577 | 1 682 203 568 | 1 690 593 577 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 122 242 623 | 1 066 000 580 | 899 852 776 | 944 220 300 |
+| + | Consommation | 958 634 048 | 938 448 164 | 939 396 668 | 933 024 541 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 916 800 224 | 862 951 732 | 697 343 684 | 747 106 732 |
+| + | Consommation | 763 572 996 | 744 778 692 | 744 297 836 | 725 030 733 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 99 039 114 | 101 697 166 | 103 086 602 | 95 761 886 |
+| + | Consommation | 102 254 627 | 105 934 061 | 91 471 092 | 112 127 617 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 106 403 285 | 101 351 682 | 99 422 490 | 101 351 682 |
+| + | Consommation | 92 806 425 | 87 735 411 | 103 627 740 | 95 866 191 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -431,54 +431,50 @@ Le tableau ci-dessous présente la restitution comptable brute :
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT (APRES REVENTILATION)
 
-<!-- tableau id=p019-t255 pages=19 -->
+<!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT (APRES REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 197 988 919 | 6 733 599 |  | 204 722 518 | 204 722 518 |
-| + | personnes et des biens | 174 417 094 | 3 359 603 | 276 500 | 178 053 197 |  |
-| 02 | Garantie de l’identité et de la | 522 179 461 | 225 410 317 | 4 600 000 | 752 189 778 | 752 477 778 |
-| + | nationalité, délivrance de titres | 485 129 588 | 147 749 531 | 16 078 821 | 648 057 940 |  |
-| 03 | Contrôle de légalité et conseil aux | 167 301 182 | 3 674 567 |  | 170 975 749 | 170 996 499 |
-| + | collectivités territoriales | 164 289 620 | 1 382 952 | 173 253 | 165 845 825 |  |
-| 04 | Pilotage territorial des politiques | 362 612 963 | 17 739 966 |  | 380 352 929 | 400 859 010 |
-| + | gouvernementales | 420 945 970 | 28 120 968 | 828 918 | 449 895 856 |  |
-| 05 | Intégration des Hauts- | 48 480 563 | 155 624 883 | 54 988 154 | 259 093 600 | 259 919 400 |
-|  | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 46 898 687 | 97 643 894 | 59 092 982 | 203 635 563 |  |
-| Totaux des AE prévues en LFI |  | 1 298 563 088 | 409 183 332 | 59 588 154 | 1 767 334 574 | 1 788 975 205 |
-| Ouvertures par voie de FDC et ADP |  | \+9 651 978 | \+15 643 430 |  | \+25 295 408 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -9 899 705 | -86 225 042 |  | -96 124 747 |  |
-| Totaux des AE ouvertes |  | 1 298 315 361 | 398 189 874 |  | 1 696 505 235 |  |
-| Totaux des AE consommées |  | 1 291 680 959 | 278 256 949 | 76 450 473 | 1 646 388 381 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2008 | 197 988 919 | 6 733 599 |  | 204 722 518 | 204 722 518 |
+| + | personnes et des biens | Consommation 2008 | 174 417 094 | 3 359 603 | 276 500 | 178 053 197 |  |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2008 | 522 179 461 | 225 410 317 | 4 600 000 | 752 189 778 | 752 477 778 |
+| + | nationalité, délivrance de titres | Consommation 2008 | 485 129 588 | 147 749 531 | 16 078 821 | 648 057 940 |  |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2008 | 167 301 182 | 3 674 567 |  | 170 975 749 | 170 996 499 |
+| + | collectivités territoriales | Consommation 2008 | 164 289 620 | 1 382 952 | 173 253 | 165 845 825 |  |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2008 | 362 612 963 | 17 739 966 |  | 380 352 929 | 400 859 010 |
+| + | gouvernementales | Consommation 2008 | 420 945 970 | 28 120 968 | 828 918 | 449 895 856 |  |
+| 05 | Intégration des Hauts- | Prévision LFI 2008 | 48 480 563 | 155 624 883 | 54 988 154 | 259 093 600 | 259 919 400 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Consommation 2008 | 46 898 687 | 97 643 894 | 59 092 982 | 203 635 563 |  |
+| Totaux des AE prévues en LFI |  |  | 1 298 563 088 | 409 183 332 | 59 588 154 | 1 767 334 574 | 1 788 975 205 |
+| Ouvertures par voie de FDC et ADP |  |  | \+9 651 978 | \+15 643 430 |  | \+25 295 408 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -9 899 705 | -86 225 042 |  | -96 124 747 |  |
+| Totaux des AE ouvertes |  |  | 1 298 315 361 | 398 189 874 |  | 1 696 505 235 |  |
+| Totaux des AE consommées |  |  | 1 291 680 959 | 278 256 949 | 76 450 473 | 1 646 388 381 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT (APRES REVENTILATION)
 
-<!-- tableau id=p019-t547 pages=19 -->
+<!-- tableau id=p019-t547 pages=19 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT (APRES REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 197 988 919 | 6 733 599 |  | 204 722 518 | 204 722 518 |
-| + | personnes et des biens | 174 417 094 | 4 190 850 | 151 602 | 178 759 545 |  |
-| 02 | Garantie de l’identité et de la | 522 179 461 | 109 045 317 | 7 200 000 | 638 424 778 | 638 712 778 |
-| + | nationalité, délivrance de titres | 485 129 588 | 126 922 270 | 11 475 544 | 623 527 402 |  |
-| 03 | Contrôle de légalité et conseil aux | 167 301 182 | 3 674 567 |  | 170 975 749 | 170 996 499 |
-| + | collectivités territoriales | 164 289 620 | 3 467 032 | 73 478 | 167 830 131 |  |
-| 04 | Pilotage territorial des politiques | 362 612 963 | 17 739 966 |  | 380 352 929 | 400 859 010 |
-| + | gouvernementales | 420 945 970 | 24 754 746 | 761 887 | 446 462 604 |  |
-| 05 | Intégration des Hauts- | 48 480 563 | 156 144 883 | 53 761 154 | 258 386 600 | 259 212 400 |
-|  | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 46 898 687 | 123 035 039 | 55 189 180 | 225 122 904 |  |
-| Totaux des CP prévus en LFI |  | 1 298 563 088 | 293 338 332 | 60 961 154 | 1 652 862 574 | 1 674 503 205 |
-| Ouvertures par voie de FDC et ADP |  | \+9 651 978 | \+15 643 430 |  | \+25 295 408 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -9 899 705 | -8 629 727 |  | -18 529 432 |  |
-| Totaux des CP ouverts |  | 1 298 315 361 | 361 313 189 |  | 1 659 628 550 |  |
-| Totaux des CP consommés |  | 1 291 680 959 | 282 369 937 | 67 651 691 | 1 641 702 587 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2008 | 197 988 919 | 6 733 599 |  | 204 722 518 | 204 722 518 |
+| + | personnes et des biens | Consommation 2008 | 174 417 094 | 4 190 850 | 151 602 | 178 759 545 |  |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2008 | 522 179 461 | 109 045 317 | 7 200 000 | 638 424 778 | 638 712 778 |
+| + | nationalité, délivrance de titres | Consommation 2008 | 485 129 588 | 126 922 270 | 11 475 544 | 623 527 402 |  |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2008 | 167 301 182 | 3 674 567 |  | 170 975 749 | 170 996 499 |
+| + | collectivités territoriales | Consommation 2008 | 164 289 620 | 3 467 032 | 73 478 | 167 830 131 |  |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2008 | 362 612 963 | 17 739 966 |  | 380 352 929 | 400 859 010 |
+| + | gouvernementales | Consommation 2008 | 420 945 970 | 24 754 746 | 761 887 | 446 462 604 |  |
+| 05 | Intégration des Hauts- | Prévision LFI 2008 | 48 480 563 | 156 144 883 | 53 761 154 | 258 386 600 | 259 212 400 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Consommation 2008 | 46 898 687 | 123 035 039 | 55 189 180 | 225 122 904 |  |
+| Totaux des CP prévus en LFI |  |  | 1 298 563 088 | 293 338 332 | 60 961 154 | 1 652 862 574 | 1 674 503 205 |
+| Ouvertures par voie de FDC et ADP |  |  | \+9 651 978 | \+15 643 430 |  | \+25 295 408 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -9 899 705 | -8 629 727 |  | -18 529 432 |  |
+| Totaux des CP ouverts |  |  | 1 298 315 361 | 361 313 189 |  | 1 659 628 550 |  |
+| Totaux des CP consommés |  |  | 1 291 680 959 | 282 369 937 | 67 651 691 | 1 641 702 587 |  |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -494,54 +490,50 @@ Les tableaux ci-dessous présentent la restitution comptable brute :
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p020-t246 pages=20 -->
+<!-- tableau id=p020-t246 pages=20 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 197 988 919 | 6 733 599 |  | 204 722 518 | 204 722 518 |
-| + | personnes et des biens | 115 125 483 | 1 201 915 | 16 954 | 116 344 352 |  |
-| 02 | Garantie de l’identité et de la | 522 179 461 | 225 410 317 | 4 600 000 | 752 189 778 | 752 477 778 |
-| + | nationalité, délivrance de titres | 328 812 837 | 75 015 708 | 7 329 755 | 411 158 300 |  |
-| 03 | Contrôle de légalité et conseil aux | 167 301 182 | 3 674 567 |  | 170 975 749 | 170 996 499 |
-| + | collectivités territoriales | 114 210 846 | 205 488 | 31 617 | 114 447 951 |  |
-| 04 | Pilotage territorial des politiques | 362 612 963 | 17 739 966 |  | 380 352 929 | 400 859 010 |
-| + | gouvernementales | 250 063 479 | 22 436 443 | 145 133 | 272 645 055 |  |
-| 05 | Intégration des Hauts- | 48 480 563 | 155 624 883 | 54 988 154 | 259 093 600 | 259 919 400 |
-|  | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 483 468 314 | 179 397 395 | 68 927 014 | 731 792 723 |  |
-| Total des AE prévues en LFI |  | 1 298 563 088 | 409 183 332 | 59 588 154 | 1 767 334 574 | 1 788 975 205 |
-| Ouvertures par voie de FDC et ADP |  | \+9 651 978 | \+15 643 430 |  | \+25 295 408 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -9 899 705 | -86 225 042 |  | -96 124 747 |  |
-| Total des AE ouvertes |  | 1 298 315 361 | 398 189 874 |  | 1 696 505 235 |  |
-| Total des AE consommées |  | 1 291 680 959 | 278 256 949 | 76 450 473 | 1 646 388 381 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2008 | 197 988 919 | 6 733 599 |  | 204 722 518 | 204 722 518 |
+| + | personnes et des biens | Consommation 2008 | 115 125 483 | 1 201 915 | 16 954 | 116 344 352 |  |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2008 | 522 179 461 | 225 410 317 | 4 600 000 | 752 189 778 | 752 477 778 |
+| + | nationalité, délivrance de titres | Consommation 2008 | 328 812 837 | 75 015 708 | 7 329 755 | 411 158 300 |  |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2008 | 167 301 182 | 3 674 567 |  | 170 975 749 | 170 996 499 |
+| + | collectivités territoriales | Consommation 2008 | 114 210 846 | 205 488 | 31 617 | 114 447 951 |  |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2008 | 362 612 963 | 17 739 966 |  | 380 352 929 | 400 859 010 |
+| + | gouvernementales | Consommation 2008 | 250 063 479 | 22 436 443 | 145 133 | 272 645 055 |  |
+| 05 | Intégration des Hauts- | Prévision LFI 2008 | 48 480 563 | 155 624 883 | 54 988 154 | 259 093 600 | 259 919 400 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Consommation 2008 | 483 468 314 | 179 397 395 | 68 927 014 | 731 792 723 |  |
+| Total des AE prévues en LFI |  |  | 1 298 563 088 | 409 183 332 | 59 588 154 | 1 767 334 574 | 1 788 975 205 |
+| Ouvertures par voie de FDC et ADP |  |  | \+9 651 978 | \+15 643 430 |  | \+25 295 408 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -9 899 705 | -86 225 042 |  | -96 124 747 |  |
+| Total des AE ouvertes |  |  | 1 298 315 361 | 398 189 874 |  | 1 696 505 235 |  |
+| Total des AE consommées |  |  | 1 291 680 959 | 278 256 949 | 76 450 473 | 1 646 388 381 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t538 pages=20 -->
+<!-- tableau id=p020-t538 pages=20 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 197 988 919 | 6 733 599 |  | 204 722 518 | 204 722 518 |
-| + | personnes et des biens | 115 125 483 | 1 208 014 | 16 954 | 116 350 451 |  |
-| 02 | Garantie de l’identité et de la | 522 179 461 | 109 045 317 | 7 200 000 | 638 424 778 | 638 712 778 |
-| + | nationalité, délivrance de titres | 328 812 837 | 75 901 545 | 9 172 426 | 413 886 808 |  |
-| 03 | Contrôle de légalité et conseil aux | 167 301 182 | 3 674 567 |  | 170 975 749 | 170 996 499 |
-| + | collectivités territoriales | 114 210 846 | 1 839 280 | 0 | 116 050 126 |  |
-| 04 | Pilotage territorial des politiques | 362 612 963 | 17 739 966 |  | 380 352 929 | 400 859 010 |
-| + | gouvernementales | 250 063 479 | 16 896 334 | 407 152 | 267 366 965 |  |
-| 05 | Intégration des Hauts- | 48 480 563 | 156 144 883 | 53 761 154 | 258 386 600 | 259 212 400 |
-|  | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 483 468 314 | 186 524 764 | 58 055 159 | 728 048 237 |  |
-| Total des CP prévus en LFI |  | 1 298 563 088 | 293 338 332 | 60 961 154 | 1 652 862 574 | 1 674 503 205 |
-| Ouvertures par voie de FDC et ADP |  | \+9 651 978 | \+15 643 430 |  | \+25 295 408 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -9 899 705 | -8 629 727 |  | -18 529 432 |  |
-| Total des CP ouverts |  | 1 298 315 361 | 361 313 189 |  | 1 659 628 550 |  |
-| Total des CP consommés |  | 1 291 680 959 | 282 369 937 | 67 651 691 | 1 641 702 587 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2008 | 197 988 919 | 6 733 599 |  | 204 722 518 | 204 722 518 |
+| + | personnes et des biens | Consommation 2008 | 115 125 483 | 1 208 014 | 16 954 | 116 350 451 |  |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2008 | 522 179 461 | 109 045 317 | 7 200 000 | 638 424 778 | 638 712 778 |
+| + | nationalité, délivrance de titres | Consommation 2008 | 328 812 837 | 75 901 545 | 9 172 426 | 413 886 808 |  |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2008 | 167 301 182 | 3 674 567 |  | 170 975 749 | 170 996 499 |
+| + | collectivités territoriales | Consommation 2008 | 114 210 846 | 1 839 280 | 0 | 116 050 126 |  |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2008 | 362 612 963 | 17 739 966 |  | 380 352 929 | 400 859 010 |
+| + | gouvernementales | Consommation 2008 | 250 063 479 | 16 896 334 | 407 152 | 267 366 965 |  |
+| 05 | Intégration des Hauts- | Prévision LFI 2008 | 48 480 563 | 156 144 883 | 53 761 154 | 258 386 600 | 259 212 400 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Consommation 2008 | 483 468 314 | 186 524 764 | 58 055 159 | 728 048 237 |  |
+| Total des CP prévus en LFI |  |  | 1 298 563 088 | 293 338 332 | 60 961 154 | 1 652 862 574 | 1 674 503 205 |
+| Ouvertures par voie de FDC et ADP |  |  | \+9 651 978 | \+15 643 430 |  | \+25 295 408 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -9 899 705 | -8 629 727 |  | -18 529 432 |  |
+| Total des CP ouverts |  |  | 1 298 315 361 | 361 313 189 |  | 1 659 628 550 |  |
+| Total des CP consommés |  |  | 1 291 680 959 | 282 369 937 | 67 651 691 | 1 641 702 587 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -551,48 +543,44 @@ Les tableaux ci-dessous présentent la restitution comptable brute :
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p021-t255 pages=21 -->
+<!-- tableau id=p021-t255 pages=21 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 191 447 107 | 7 716 791 | 350 000 | 199 513 898 | 199 513 898 |
-| + | personnes et des biens | 175 797 733 | 2 586 210 | 45 824 |  | 178 429 767 |
-| 02 | Garantie de l’identité et de la | 508 828 322 | 82 292 433 | 13 129 895 | 604 250 650 | 604 507 650 |
-| + | nationalité, délivrance de titres | 492 540 814 | 58 122 869 | 3 265 990 |  | 553 929 673 |
-| 03 | Contrôle de légalité et conseil aux | 162 218 101 | 4 177 856 |  | 166 395 957 | 166 397 457 |
-| + | collectivités territoriales | 169 199 283 | 65 558 | 217 985 |  | 169 482 826 |
-| 04 | Pilotage territorial des politiques | 352 730 653 | 18 382 551 |  | 371 113 204 | 392 319 141 |
-| + | gouvernementales | 371 016 535 | 19 232 334 | 81 068 |  | 390 329 937 |
-| 05 | Intégration des Hauts- | 51 496 879 | 159 892 235 | 52 693 266 | 264 082 380 | 265 008 880 |
-| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 47 088 478 | 160 585 197 | 70 124 809 |  | 277 798 484 |
-| Total des AE prévues en LFI |  | 1 266 721 062 | 272 461 866 | 66 173 161 | 1 605 356 089 | 1 627 747 026 |
-| Total des AE consommées |  | 1 255 642 843 | 240 592 168 | 73 735 676 |  | 1 569 970 687 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2007 | 191 447 107 | 7 716 791 | 350 000 | 199 513 898 | 199 513 898 |
+| + | personnes et des biens | Consommation 2007 | 175 797 733 | 2 586 210 | 45 824 |  | 178 429 767 |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2007 | 508 828 322 | 82 292 433 | 13 129 895 | 604 250 650 | 604 507 650 |
+| + | nationalité, délivrance de titres | Consommation 2007 | 492 540 814 | 58 122 869 | 3 265 990 |  | 553 929 673 |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2007 | 162 218 101 | 4 177 856 |  | 166 395 957 | 166 397 457 |
+| + | collectivités territoriales | Consommation 2007 | 169 199 283 | 65 558 | 217 985 |  | 169 482 826 |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2007 | 352 730 653 | 18 382 551 |  | 371 113 204 | 392 319 141 |
+| + | gouvernementales | Consommation 2007 | 371 016 535 | 19 232 334 | 81 068 |  | 390 329 937 |
+| 05 | Intégration des Hauts- | Prévision LFI 2007 | 51 496 879 | 159 892 235 | 52 693 266 | 264 082 380 | 265 008 880 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Consommation 2007 | 47 088 478 | 160 585 197 | 70 124 809 |  | 277 798 484 |
+| Total des AE prévues en LFI |  |  | 1 266 721 062 | 272 461 866 | 66 173 161 | 1 605 356 089 | 1 627 747 026 |
+| Total des AE consommées |  |  | 1 255 642 843 | 240 592 168 | 73 735 676 |  | 1 569 970 687 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t509 pages=21 -->
+<!-- tableau id=p021-t509 pages=21 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 191 447 107 | 6 810 446 | 300 000 | 198 557 553 | 198 557 553 |
-| + | personnes et des biens | 175 797 733 | 2 371 586 | 185 545 |  | 178 354 864 |
-| 02 | Garantie de l’identité et de la | 508 828 322 | 69 644 650 | 11 079 895 | 589 552 867 | 589 809 867 |
-| + | nationalité, délivrance de titres | 492 540 814 | 64 264 610 | 18 423 091 |  | 575 228 515 |
-| 03 | Contrôle de légalité et conseil aux | 162 218 101 | 3 683 258 |  | 165 901 359 | 165 902 859 |
-| + | collectivités territoriales | 169 199 283 | 3 396 635 | 46 021 |  | 172 641 939 |
-| 04 | Pilotage territorial des politiques | 352 730 653 | 16 242 697 |  | 368 973 350 | 390 179 287 |
-| + | gouvernementales | 371 016 535 | 16 744 127 | 1 224 982 |  | 388 985 644 |
-| 05 | Intégration des Hauts- | 51 496 879 | 141 980 385 | 51 655 232 | 245 132 496 | 246 058 996 |
-| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 47 088 478 | 143 188 776 | 54 328 903 |  | 244 606 157 |
-| Total des CP prévus en LFI |  | 1 266 721 062 | 238 361 436 | 63 035 127 | 1 568 117 625 | 1 590 508 562 |
-| Total des CP consommés |  | 1 255 642 843 | 229 965 734 | 74 208 542 |  | 1 559 817 119 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2007 | 191 447 107 | 6 810 446 | 300 000 | 198 557 553 | 198 557 553 |
+| + | personnes et des biens | Consommation 2007 | 175 797 733 | 2 371 586 | 185 545 |  | 178 354 864 |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2007 | 508 828 322 | 69 644 650 | 11 079 895 | 589 552 867 | 589 809 867 |
+| + | nationalité, délivrance de titres | Consommation 2007 | 492 540 814 | 64 264 610 | 18 423 091 |  | 575 228 515 |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2007 | 162 218 101 | 3 683 258 |  | 165 901 359 | 165 902 859 |
+| + | collectivités territoriales | Consommation 2007 | 169 199 283 | 3 396 635 | 46 021 |  | 172 641 939 |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2007 | 352 730 653 | 16 242 697 |  | 368 973 350 | 390 179 287 |
+| + | gouvernementales | Consommation 2007 | 371 016 535 | 16 744 127 | 1 224 982 |  | 388 985 644 |
+| 05 | Intégration des Hauts- | Prévision LFI 2007 | 51 496 879 | 141 980 385 | 51 655 232 | 245 132 496 | 246 058 996 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Consommation 2007 | 47 088 478 | 143 188 776 | 54 328 903 |  | 244 606 157 |
+| Total des CP prévus en LFI |  |  | 1 266 721 062 | 238 361 436 | 63 035 127 | 1 568 117 625 | 1 590 508 562 |
+| Total des CP consommés |  |  | 1 255 642 843 | 229 965 734 | 74 208 542 |  | 1 559 817 119 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -1180,43 +1168,43 @@ Analyse des résultats et des écarts : Globalement, les préfectures continuent
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p038-t221 pages=38 -->
+<!-- tableau id=p038-t221 pages=38 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des | 197 988 919 | 6 733 599 | 204 722 518 | 197 988 919 | 6 733 599 | 204 722 518 |
-| + | personnes et des biens | 174 417 094 | 3 636 103 | 178 053 197 | 174 417 094 | 4 342 451 | 178 759 545 |
-| 02 | Garantie de l’identité et de la | 522 179 461 | 230 010 317 | 752 189 778 | 522 179 461 | 116 245 317 | 638 424 778 |
-| + | nationalité, délivrance de titres | 485 129 588 | 163 828 352 | 648 057 940 | 485 129 588 | 138 397 814 | 623 527 402 |
-| 03 | Contrôle de légalité et conseil | 167 301 182 | 3 674 567 | 170 975 749 | 167 301 182 | 3 674 567 | 170 975 749 |
-| + | aux collectivités territoriales | 164 289 620 | 1 556 205 | 165 845 825 | 164 289 620 | 3 540 510 | 167 830 131 |
-| 04 | Pilotage territorial des politiques | 362 612 963 | 17 739 966 | 380 352 929 | 362 612 963 | 17 739 966 | 380 352 929 |
-| + | gouvernementales | 420 945 970 | 28 949 885 | 449 895 856 | 420 945 970 | 25 516 634 | 446 462 604 |
-| 05 | Intégration des Hauts- | 48 480 563 | 210 613 037 | 259 093 600 | 48 480 563 | 209 906 037 | 258 386 600 |
-|  | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 46 898 687 | 156 736 877 | 203 635 563 | 46 898 687 | 178 224 219 | 225 122 904 |
-| Totaux des crédits prévus en LFI |  | 1 298 563 088 | 468 771 486 | 1 788 975 205 | 1 298 563 088 | 354 299 486 | 1 674 503 205 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -247 727 | -70 581 612 | -70 829 339 | -247 727 | \+7 013 703 | \+6 765 976 |
-| Totaux des crédits ouverts |  | 1 298 315 361 | 398 189 874 | 1 696 505 235 | 1 298 315 361 | 361 313 189 | 1 659 628 550 |
-| Totaux des crédits consommés |  | 1 291 680 959 | 354 707 422 | 1 646 388 381 | 1 291 680 959 | 350 021 628 | 1 641 702 587 |
-| Crédits consommés - crédits ouverts |  | -6 634 402 | -43 482 452 | -50 116 854 | -6 634 402 | -11 291 561 | -17 925 963 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI | 197 988 919 | 6 733 599 | 204 722 518 | 197 988 919 | 6 733 599 | 204 722 518 |
+| + | personnes et des biens | Consommation | 174 417 094 | 3 636 103 | 178 053 197 | 174 417 094 | 4 342 451 | 178 759 545 |
+| 02 | Garantie de l’identité et de la | Prévision LFI | 522 179 461 | 230 010 317 | 752 189 778 | 522 179 461 | 116 245 317 | 638 424 778 |
+| + | nationalité, délivrance de titres | Consommation | 485 129 588 | 163 828 352 | 648 057 940 | 485 129 588 | 138 397 814 | 623 527 402 |
+| 03 | Contrôle de légalité et conseil | Prévision LFI | 167 301 182 | 3 674 567 | 170 975 749 | 167 301 182 | 3 674 567 | 170 975 749 |
+| + | aux collectivités territoriales | Consommation | 164 289 620 | 1 556 205 | 165 845 825 | 164 289 620 | 3 540 510 | 167 830 131 |
+| 04 | Pilotage territorial des politiques | Prévision LFI | 362 612 963 | 17 739 966 | 380 352 929 | 362 612 963 | 17 739 966 | 380 352 929 |
+| + | gouvernementales | Consommation | 420 945 970 | 28 949 885 | 449 895 856 | 420 945 970 | 25 516 634 | 446 462 604 |
+| 05 | Intégration des Hauts- | Prévision LFI | 48 480 563 | 210 613 037 | 259 093 600 | 48 480 563 | 209 906 037 | 258 386 600 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Consommation | 46 898 687 | 156 736 877 | 203 635 563 | 46 898 687 | 178 224 219 | 225 122 904 |
+| Totaux des crédits prévus en LFI |  |  | 1 298 563 088 | 468 771 486 | 1 788 975 205 | 1 298 563 088 | 354 299 486 | 1 674 503 205 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -247 727 | -70 581 612 | -70 829 339 | -247 727 | \+7 013 703 | \+6 765 976 |
+| Totaux des crédits ouverts |  |  | 1 298 315 361 | 398 189 874 | 1 696 505 235 | 1 298 315 361 | 361 313 189 | 1 659 628 550 |
+| Totaux des crédits consommés |  |  | 1 291 680 959 | 354 707 422 | 1 646 388 381 | 1 291 680 959 | 350 021 628 | 1 641 702 587 |
+| Crédits consommés - crédits ouverts |  |  | -6 634 402 | -43 482 452 | -50 116 854 | -6 634 402 | -11 291 561 | -17 925 963 |
 <!-- /tableau -->
 
-<!-- tableau id=p038-t562 pages=38 -->
+<!-- tableau id=p038-t562 pages=38 lignes="Prévision LFI|Consommation" -->
 (*) hors FDC et ADP pour les montants de la LFI Le tableau ci-dessous présente la restitution comptable brute :
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des | 197 988 919 | 6 733 599 | 204 722 518 | 197 988 919 | 6 733 599 | 204 722 518 |
-| + | personnes et des biens | 115 125 483 | 1 218 869 | 116 344 352 | 115 125 483 | 1 224 968 | 116 350 451 |
-| 02 | Garantie de l’identité et de la | 522 179 461 | 230 010 317 | 752 477 778 | 522 179 461 | 116 245 317 | 638 712 778 |
-| + | nationalité, délivrance de titres | 328 812 837 | 82 345 463 | 411 158 300 | 328 812 837 | 85 073 971 | 413 886 808 |
-| 03 | Contrôle de légalité et conseil | 167 301 182 | 3 674 567 | 170 996 499 | 167 301 182 | 3 674 567 | 170 996 499 |
-| + | aux collectivités territoriales | 114 210 846 | 237 105 | 114 447 951 | 114 210 846 | 1 839 280 | 116 050 126 |
-| 04 | Pilotage territorial des politiques | 362 612 963 | 17 739 966 | 400 859 010 | 362 612 963 | 17 739 966 | 400 859 010 |
-| + | gouvernementales | 250 063 479 | 22 581 576 | 272 645 055 | 250 063 479 | 17 303 486 | 267 366 965 |
-| 05 | Intégration des Hauts- | 48 480 563 | 210 613 037 | 259 919 400 | 48 480 563 | 209 906 037 | 259 212 400 |
-| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 483 468 314 | 248 324 409 | 731 792 723 | 483 468 314 | 244 579 923 | 728 048 237 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI | 197 988 919 | 6 733 599 | 204 722 518 | 197 988 919 | 6 733 599 | 204 722 518 |
+| + | personnes et des biens | Consommation | 115 125 483 | 1 218 869 | 116 344 352 | 115 125 483 | 1 224 968 | 116 350 451 |
+| 02 | Garantie de l’identité et de la | Prévision LFI | 522 179 461 | 230 010 317 | 752 477 778 | 522 179 461 | 116 245 317 | 638 712 778 |
+| + | nationalité, délivrance de titres | Consommation | 328 812 837 | 82 345 463 | 411 158 300 | 328 812 837 | 85 073 971 | 413 886 808 |
+| 03 | Contrôle de légalité et conseil | Prévision LFI | 167 301 182 | 3 674 567 | 170 996 499 | 167 301 182 | 3 674 567 | 170 996 499 |
+| + | aux collectivités territoriales | Consommation | 114 210 846 | 237 105 | 114 447 951 | 114 210 846 | 1 839 280 | 116 050 126 |
+| 04 | Pilotage territorial des politiques | Prévision LFI | 362 612 963 | 17 739 966 | 400 859 010 | 362 612 963 | 17 739 966 | 400 859 010 |
+| + | gouvernementales | Consommation | 250 063 479 | 22 581 576 | 272 645 055 | 250 063 479 | 17 303 486 | 267 366 965 |
+| 05 | Intégration des Hauts- | Prévision LFI | 48 480 563 | 210 613 037 | 259 919 400 | 48 480 563 | 209 906 037 | 259 212 400 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Consommation | 483 468 314 | 248 324 409 | 731 792 723 | 483 468 314 | 244 579 923 | 728 048 237 |
 <!-- /tableau -->
 
 <!-- p. 39 -->
@@ -2097,58 +2085,54 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT (APRÈS REVENTILATION)
 
-<!-- tableau id=p065-t255 pages=65 -->
+<!-- tableau id=p065-t255 pages=65 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT (APRÈS REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 13 164 038 | 563 933 |  | 13 727 971 | 13 727 971 |
-| + | personnes et des biens (nouveau) | 12 720 833 | 480 628 | 79 072 | 13 280 533 |  |
-| 02 | Garantie de l’identité et de la | 36 984 677 | 2 483 808 |  | 39 468 485 | 39 468 485 |
-| + | nationalité, délivrance de titres | 36 269 829 | 2 116 892 | 348 269 | 38 734 991 |  |
-|  | (nouveau) |  |  |  |  |  |
-| 03 | Contrôle de légalité et conseil aux | 12 537 177 | 307 742 |  | 12 844 919 | 12 844 919 |
-| + | collectivités territoriales (nouveau) | 12 806 084 | 262 282 | 43 150 | 13 111 516 |  |
-| 04 | Pilotage territorial des politiques | 26 865 383 | 1 320 010 |  | 28 185 393 | 29 577 312 |
-| + | gouvernementales (nouveau) | 28 202 516 | 1 125 015 | 185 086 | 29 512 617 |  |
-| 05 | Intégration des Hauts- |  | 10 376 049 | 576 929 | 10 952 978 | 10 952 978 |
-|  | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) |  | 9 328 972 | 1 534 794 | 10 863 766 |  |
-|  | (libellé modifié) |  |  |  |  |  |
-| Totaux des AE prévues en LFI |  | 89 551 275 | 15 051 542 | 576 929 | 105 179 746 | 106 571 665 |
-| Ouvertures par voie de FDC et ADP |  | \+1 302 280 | \+534 730 |  | \+1 837 010 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -496 160 | -416 595 |  | -912 755 |  |
-| Totaux des AE ouvertes |  | 90 357 395 | 15 746 606 |  | 106 104 001 |  |
-| Totaux des AE consommées |  | 89 999 261 | 13 313 789 | 2 190 372 | 105 503 422 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2008 | 13 164 038 | 563 933 |  | 13 727 971 | 13 727 971 |
+| + | personnes et des biens (nouveau) | Consommation 2008 | 12 720 833 | 480 628 | 79 072 | 13 280 533 |  |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2008 | 36 984 677 | 2 483 808 |  | 39 468 485 | 39 468 485 |
+| + | nationalité, délivrance de titres | Consommation 2008 | 36 269 829 | 2 116 892 | 348 269 | 38 734 991 |  |
+| + | (nouveau) |  |  |  |  |  |  |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2008 | 12 537 177 | 307 742 |  | 12 844 919 | 12 844 919 |
+| + | collectivités territoriales (nouveau) | Consommation 2008 | 12 806 084 | 262 282 | 43 150 | 13 111 516 |  |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2008 | 26 865 383 | 1 320 010 |  | 28 185 393 | 29 577 312 |
+| + | gouvernementales (nouveau) | Consommation 2008 | 28 202 516 | 1 125 015 | 185 086 | 29 512 617 |  |
+| 05 | Intégration des Hauts- | Prévision LFI 2008 |  | 10 376 049 | 576 929 | 10 952 978 | 10 952 978 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) | Consommation 2008 |  | 9 328 972 | 1 534 794 | 10 863 766 |  |
+| + | (libellé modifié) |  |  |  |  |  |  |
+| Totaux des AE prévues en LFI |  |  | 89 551 275 | 15 051 542 | 576 929 | 105 179 746 | 106 571 665 |
+| Ouvertures par voie de FDC et ADP |  |  | \+1 302 280 | \+534 730 |  | \+1 837 010 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -496 160 | -416 595 |  | -912 755 |  |
+| Totaux des AE ouvertes |  |  | 90 357 395 | 15 746 606 |  | 106 104 001 |  |
+| Totaux des AE consommées |  |  | 89 999 261 | 13 313 789 | 2 190 372 | 105 503 422 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT (APRÈS REVENTILATION)
 
-<!-- tableau id=p065-t553 pages=65 -->
+<!-- tableau id=p065-t553 pages=65 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT (APRÈS REVENTILATION)
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 13 164 038 | 563 933 |  | 13 727 971 | 13 727 971 |
-| + | personnes et des biens (nouveau) | 12 720 833 | 483 726 | 61 330 | 13 265 889 |  |
-| 02 | Garantie de l’identité et de la | 36 984 677 | 2 483 808 |  | 39 468 485 | 39 468 485 |
-| + | nationalité, délivrance de titres | 36 269 829 | 2 130 537 | 270 124 | 38 670 490 |  |
-|  | (nouveau) |  |  |  |  |  |
-| 03 | Contrôle de légalité et conseil aux | 12 537 177 | 307 742 |  | 12 844 919 | 12 844 919 |
-| + | collectivités territoriales (nouveau) | 12 806 084 | 263 972 | 163 933 | 13 233 989 |  |
-| 04 | Pilotage territorial des politiques | 26 865 383 | 1 320 010 |  | 28 185 393 | 29 577 312 |
-| + | gouvernementales (nouveau) | 28 202 516 | 1 132 266 | 143 556 | 29 478 338 |  |
-| 05 | Intégration des Hauts- |  | 10 376 049 | 576 929 | 10 952 978 | 10 952 978 |
-|  | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) |  | 9 389 100 | 1 522 214 | 10 911 314 |  |
-|  | (libellé modifié) |  |  |  |  |  |
-| Totaux des CP prévus en LFI |  | 89 551 275 | 15 051 542 | 576 929 | 105 179 746 | 106 571 665 |
-| Ouvertures par voie de FDC et ADP |  | \+1 302 280 | \+534 730 |  | \+1 837 010 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -496 160 | -416 595 |  | -912 755 |  |
-| Totaux des CP ouverts |  | 90 357 395 | 15 746 606 |  | 106 104 001 |  |
-| Totaux des CP consommés |  | 89 999 261 | 13 399 604 | 2 161 157 | 105 560 022 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2008 | 13 164 038 | 563 933 |  | 13 727 971 | 13 727 971 |
+| + | personnes et des biens (nouveau) | Consommation 2008 | 12 720 833 | 483 726 | 61 330 | 13 265 889 |  |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2008 | 36 984 677 | 2 483 808 |  | 39 468 485 | 39 468 485 |
+| + | nationalité, délivrance de titres | Consommation 2008 | 36 269 829 | 2 130 537 | 270 124 | 38 670 490 |  |
+| + | (nouveau) |  |  |  |  |  |  |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2008 | 12 537 177 | 307 742 |  | 12 844 919 | 12 844 919 |
+| + | collectivités territoriales (nouveau) | Consommation 2008 | 12 806 084 | 263 972 | 163 933 | 13 233 989 |  |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2008 | 26 865 383 | 1 320 010 |  | 28 185 393 | 29 577 312 |
+| + | gouvernementales (nouveau) | Consommation 2008 | 28 202 516 | 1 132 266 | 143 556 | 29 478 338 |  |
+| 05 | Intégration des Hauts- | Prévision LFI 2008 |  | 10 376 049 | 576 929 | 10 952 978 | 10 952 978 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) | Consommation 2008 |  | 9 389 100 | 1 522 214 | 10 911 314 |  |
+| + | (libellé modifié) |  |  |  |  |  |  |
+| Totaux des CP prévus en LFI |  |  | 89 551 275 | 15 051 542 | 576 929 | 105 179 746 | 106 571 665 |
+| Ouvertures par voie de FDC et ADP |  |  | \+1 302 280 | \+534 730 |  | \+1 837 010 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -496 160 | -416 595 |  | -912 755 |  |
+| Totaux des CP ouverts |  |  | 90 357 395 | 15 746 606 |  | 106 104 001 |  |
+| Totaux des CP consommés |  |  | 89 999 261 | 13 399 604 | 2 161 157 | 105 560 022 |  |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -2160,58 +2144,54 @@ Les tableaux ci-dessous présentent la restitution comptable brute :
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p066-t238 pages=66 -->
+<!-- tableau id=p066-t238 pages=66 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 13 164 038 | 563 933 |  | 13 727 971 | 13 727 971 |
-| + | personnes et des biens (nouveau) | 11 391 681 | 6 277 |  | 11 397 958 |  |
-| 02 | Garantie de l’identité et de la | 36 984 677 | 2 483 808 |  | 39 468 485 | 39 468 485 |
-| + | nationalité, délivrance de titres | 32 535 547 | 445 676 |  | 32 981 223 |  |
-|  | (nouveau) |  |  |  |  |  |
-| 03 | Contrôle de légalité et conseil aux | 12 537 177 | 307 742 |  | 12 844 919 | 12 844 919 |
-| + | collectivités territoriales (nouveau) | 11 540 226 | 19 958 | 145 807 | 11 705 991 |  |
-| 04 | Pilotage territorial des politiques | 26 865 383 | 1 320 010 |  | 28 185 393 | 29 577 312 |
-| + | gouvernementales (nouveau) | 25 489 963 | 881 385 |  | 26 371 348 |  |
-| 05 | Intégration des Hauts- |  | 10 376 049 | 576 929 | 10 952 978 | 10 952 978 |
-|  | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) | 9 041 844 | 11 960 493 | 2 044 565 | 23 046 902 |  |
-|  | (libellé modifié) |  |  |  |  |  |
-| Total des AE prévues en LFI |  | 89 551 275 | 15 051 542 | 576 929 | 105 179 746 | 106 571 665 |
-| Ouvertures par voie de FDC et ADP |  | \+1 302 280 | \+534 730 |  | \+1 837 010 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -496 160 | -416 595 |  | -912 755 |  |
-| Total des AE ouvertes |  | 90 357 395 | 15 746 606 |  | 106 104 001 |  |
-| Total des AE consommées |  | 89 999 261 | 13 313 789 | 2 190 372 | 105 503 422 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2008 | 13 164 038 | 563 933 |  | 13 727 971 | 13 727 971 |
+| + | personnes et des biens (nouveau) | Consommation 2008 | 11 391 681 | 6 277 |  | 11 397 958 |  |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2008 | 36 984 677 | 2 483 808 |  | 39 468 485 | 39 468 485 |
+| + | nationalité, délivrance de titres | Consommation 2008 | 32 535 547 | 445 676 |  | 32 981 223 |  |
+| + | (nouveau) |  |  |  |  |  |  |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2008 | 12 537 177 | 307 742 |  | 12 844 919 | 12 844 919 |
+| + | collectivités territoriales (nouveau) | Consommation 2008 | 11 540 226 | 19 958 | 145 807 | 11 705 991 |  |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2008 | 26 865 383 | 1 320 010 |  | 28 185 393 | 29 577 312 |
+| + | gouvernementales (nouveau) | Consommation 2008 | 25 489 963 | 881 385 |  | 26 371 348 |  |
+| 05 | Intégration des Hauts- | Prévision LFI 2008 |  | 10 376 049 | 576 929 | 10 952 978 | 10 952 978 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) | Consommation 2008 | 9 041 844 | 11 960 493 | 2 044 565 | 23 046 902 |  |
+| + | (libellé modifié) |  |  |  |  |  |  |
+| Total des AE prévues en LFI |  |  | 89 551 275 | 15 051 542 | 576 929 | 105 179 746 | 106 571 665 |
+| Ouvertures par voie de FDC et ADP |  |  | \+1 302 280 | \+534 730 |  | \+1 837 010 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -496 160 | -416 595 |  | -912 755 |  |
+| Total des AE ouvertes |  |  | 90 357 395 | 15 746 606 |  | 106 104 001 |  |
+| Total des AE consommées |  |  | 89 999 261 | 13 313 789 | 2 190 372 | 105 503 422 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p066-t535 pages=66 -->
+<!-- tableau id=p066-t535 pages=66 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2008 |  |  |  |  |  |  |
-| Consommation 2008 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 13 164 038 | 563 933 |  | 13 727 971 | 13 727 971 |
-| + | personnes et des biens (nouveau) | 11 391 681 | 6 277 |  | 11 397 958 |  |
-| 02 | Garantie de l’identité et de la | 36 984 677 | 2 483 808 |  | 39 468 485 | 39 468 485 |
-| + | nationalité, délivrance de titres | 32 535 547 | 445 676 |  | 32 981 223 |  |
-|  | (nouveau) |  |  |  |  |  |
-| 03 | Contrôle de légalité et conseil aux | 12 537 177 | 307 742 |  | 12 844 919 | 12 844 919 |
-| + | collectivités territoriales (nouveau) | 11 540 226 | 21 026 | 130 465 | 11 691 717 |  |
-| 04 | Pilotage territorial des politiques | 26 865 383 | 1 320 010 |  | 28 185 393 | 29 577 312 |
-| + | gouvernementales (nouveau) | 25 489 963 | 916 874 |  | 26 406 837 |  |
-| 05 | Intégration des Hauts- |  | 10 376 049 | 576 929 | 10 952 978 | 10 952 978 |
-|  | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) | 9 041 844 | 12 009 751 | 2 030 692 | 23 082 287 |  |
-|  | (libellé modifié) |  |  |  |  |  |
-| Total des CP prévus en LFI |  | 89 551 275 | 15 051 542 | 576 929 | 105 179 746 | 106 571 665 |
-| Ouvertures par voie de FDC et ADP |  | \+1 302 280 | \+534 730 |  | \+1 837 010 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -496 160 | -416 595 |  | -912 755 |  |
-| Total des CP ouverts |  | 90 357 395 | 15 746 606 |  | 106 104 001 |  |
-| Total des CP consommés |  | 89 999 261 | 13 399 604 | 2 161 157 | 105 560 022 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2008 | 13 164 038 | 563 933 |  | 13 727 971 | 13 727 971 |
+| + | personnes et des biens (nouveau) | Consommation 2008 | 11 391 681 | 6 277 |  | 11 397 958 |  |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2008 | 36 984 677 | 2 483 808 |  | 39 468 485 | 39 468 485 |
+| + | nationalité, délivrance de titres | Consommation 2008 | 32 535 547 | 445 676 |  | 32 981 223 |  |
+| + | (nouveau) |  |  |  |  |  |  |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2008 | 12 537 177 | 307 742 |  | 12 844 919 | 12 844 919 |
+| + | collectivités territoriales (nouveau) | Consommation 2008 | 11 540 226 | 21 026 | 130 465 | 11 691 717 |  |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2008 | 26 865 383 | 1 320 010 |  | 28 185 393 | 29 577 312 |
+| + | gouvernementales (nouveau) | Consommation 2008 | 25 489 963 | 916 874 |  | 26 406 837 |  |
+| 05 | Intégration des Hauts- | Prévision LFI 2008 |  | 10 376 049 | 576 929 | 10 952 978 | 10 952 978 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) | Consommation 2008 | 9 041 844 | 12 009 751 | 2 030 692 | 23 082 287 |  |
+| + | (libellé modifié) |  |  |  |  |  |  |
+| Total des CP prévus en LFI |  |  | 89 551 275 | 15 051 542 | 576 929 | 105 179 746 | 106 571 665 |
+| Ouvertures par voie de FDC et ADP |  |  | \+1 302 280 | \+534 730 |  | \+1 837 010 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -496 160 | -416 595 |  | -912 755 |  |
+| Total des CP ouverts |  |  | 90 357 395 | 15 746 606 |  | 106 104 001 |  |
+| Total des CP consommés |  |  | 89 999 261 | 13 399 604 | 2 161 157 | 105 560 022 |  |
 <!-- /tableau -->
 
 <!-- p. 67 -->
@@ -2221,52 +2201,48 @@ Les tableaux ci-dessous présentent la restitution comptable brute :
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p067-t255 pages=67 -->
+<!-- tableau id=p067-t255 pages=67 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 14 034 890 | 643 001 |  | 14 677 891 | 14 677 891 |
-| + | personnes et des biens (nouveau) | 14 034 890 | 643 001 |  |  | 14 677 891 |
-| 02 | Garantie de l’identité et de la | 35 258 608 | 3 758 493 |  | 39 017 101 | 39 017 101 |
-| + | nationalité, délivrance de titres | 35 258 608 | 3 758 493 |  |  | 39 017 101 |
-|  | (nouveau) |  |  |  |  |  |
-| 03 | Contrôle de légalité et conseil aux | 11 868 421 | 348 119 |  | 12 216 540 | 12 216 540 |
-| + | collectivités territoriales (nouveau) | 11 868 421 | 348 119 |  |  | 12 216 540 |
-| 04 | Pilotage territorial des politiques | 26 066 166 | 1 360 895 |  | 27 427 061 | 28 864 411 |
-| + | gouvernementales (nouveau) | 26 066 166 | 1 360 895 |  |  | 27 427 061 |
-| 05 | Intégration des Hauts- |  | 10 415 825 | 622 734 | 11 038 559 | 11 038 559 |
-| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) |  | 10 415 825 | 622 734 |  | 11 038 559 |
-|  | (libellé modifié) |  |  |  |  |  |
-| Total des AE prévues en LFI |  | 87 228 085 | 16 526 333 | 622 734 | 104 377 152 | 105 814 502 |
-| Total des AE consommées |  | 87 228 085 | 16 526 333 | 622 734 |  | 104 377 152 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2007 | 14 034 890 | 643 001 |  | 14 677 891 | 14 677 891 |
+| + | personnes et des biens (nouveau) | Consommation 2007 | 14 034 890 | 643 001 |  |  | 14 677 891 |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2007 | 35 258 608 | 3 758 493 |  | 39 017 101 | 39 017 101 |
+| + | nationalité, délivrance de titres | Consommation 2007 | 35 258 608 | 3 758 493 |  |  | 39 017 101 |
+| + | (nouveau) |  |  |  |  |  |  |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2007 | 11 868 421 | 348 119 |  | 12 216 540 | 12 216 540 |
+| + | collectivités territoriales (nouveau) | Consommation 2007 | 11 868 421 | 348 119 |  |  | 12 216 540 |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2007 | 26 066 166 | 1 360 895 |  | 27 427 061 | 28 864 411 |
+| + | gouvernementales (nouveau) | Consommation 2007 | 26 066 166 | 1 360 895 |  |  | 27 427 061 |
+| 05 | Intégration des Hauts- | Prévision LFI 2007 |  | 10 415 825 | 622 734 | 11 038 559 | 11 038 559 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) | Consommation 2007 |  | 10 415 825 | 622 734 |  | 11 038 559 |
+| + | (libellé modifié) |  |  |  |  |  |  |
+| Total des AE prévues en LFI |  |  | 87 228 085 | 16 526 333 | 622 734 | 104 377 152 | 105 814 502 |
+| Total des AE consommées |  |  | 87 228 085 | 16 526 333 | 622 734 |  | 104 377 152 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p067-t515 pages=67 -->
+<!-- tableau id=p067-t515 pages=67 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |
-| 01 | Coordination de la sécurité des | 14 034 890 | 567 480 |  | 14 602 370 | 14 602 370 |
-| + | personnes et des biens (nouveau) | 14 034 890 | 567 480 |  |  | 14 602 370 |
-| 02 | Garantie de l’identité et de la | 35 258 608 | 3 181 276 |  | 38 439 884 | 38 439 884 |
-| + | nationalité, délivrance de titres | 35 258 608 | 3 181 276 |  |  | 38 439 884 |
-|  | (nouveau) |  |  |  |  |  |
-| 03 | Contrôle de légalité et conseil aux | 11 868 421 | 306 907 |  | 12 175 328 | 12 175 328 |
-| + | collectivités territoriales (nouveau) | 11 868 421 | 306 907 |  |  | 12 175 328 |
-| 04 | Pilotage territorial des politiques | 26 066 166 | 1 202 477 |  | 27 268 643 | 28 705 993 |
-| + | gouvernementales (nouveau) | 26 066 166 | 1 202 477 |  |  | 27 268 643 |
-| 05 | Intégration des Hauts- |  | 9 269 693 | 608 768 | 9 878 461 | 9 878 461 |
-| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) |  | 9 269 693 | 608 768 |  | 9 878 461 |
-|  | (libellé modifié) |  |  |  |  |  |
-| Total des CP prévus en LFI |  | 87 228 085 | 14 527 833 | 608 768 | 102 364 686 | 103 802 036 |
-| Total des CP consommés |  | 87 228 085 | 14 527 833 | 608 768 |  | 102 364 686 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI 2007 | 14 034 890 | 567 480 |  | 14 602 370 | 14 602 370 |
+| + | personnes et des biens (nouveau) | Consommation 2007 | 14 034 890 | 567 480 |  |  | 14 602 370 |
+| 02 | Garantie de l’identité et de la | Prévision LFI 2007 | 35 258 608 | 3 181 276 |  | 38 439 884 | 38 439 884 |
+| + | nationalité, délivrance de titres | Consommation 2007 | 35 258 608 | 3 181 276 |  |  | 38 439 884 |
+| + | (nouveau) |  |  |  |  |  |  |
+| 03 | Contrôle de légalité et conseil aux | Prévision LFI 2007 | 11 868 421 | 306 907 |  | 12 175 328 | 12 175 328 |
+| + | collectivités territoriales (nouveau) | Consommation 2007 | 11 868 421 | 306 907 |  |  | 12 175 328 |
+| 04 | Pilotage territorial des politiques | Prévision LFI 2007 | 26 066 166 | 1 202 477 |  | 27 268 643 | 28 705 993 |
+| + | gouvernementales (nouveau) | Consommation 2007 | 26 066 166 | 1 202 477 |  |  | 27 268 643 |
+| 05 | Intégration des Hauts- | Prévision LFI 2007 |  | 9 269 693 | 608 768 | 9 878 461 | 9 878 461 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (nouveau) | Consommation 2007 |  | 9 269 693 | 608 768 |  | 9 878 461 |
+| + | (libellé modifié) |  |  |  |  |  |  |
+| Total des CP prévus en LFI |  |  | 87 228 085 | 14 527 833 | 608 768 | 102 364 686 | 103 802 036 |
+| Total des CP consommés |  |  | 87 228 085 | 14 527 833 | 608 768 |  | 102 364 686 |
 <!-- /tableau -->
 
 <!-- p. 68 -->
@@ -2454,51 +2430,51 @@ ACTION n° 05 : Intégration des Hauts-Commissariats et représentations de l’
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p074-t221 pages=74 -->
+<!-- tableau id=p074-t221 pages=74 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des | 13 164 038 | 563 933 | 13 727 971 | 13 164 038 | 563 933 | 13 727 971 |
-| + | personnes et des biens | 12 720 833 | 559 700 | 13 280 533 | 12 720 833 | 545 056 | 13 265 889 |
-|  | (nouveau) |  |  |  |  |  |  |
-| 02 | Garantie de l’identité et de la | 36 984 677 | 2 483 808 | 39 468 485 | 36 984 677 | 2 483 808 | 39 468 485 |
-| + | nationalité, délivrance de titres | 36 269 829 | 2 465 162 | 38 734 991 | 36 269 829 | 2 400 661 | 36 670 490 |
-|  | (nouveau) |  |  |  |  |  |  |
-| 03 | Contrôle de légalité et conseil | 12 537 177 | 307 742 | 12 844 919 | 12 537 177 | 307 742 | 12 844 919 |
-| + | aux collectivités territoriales | 12 806 084 | 305 432 | 13 111 516 | 12 806 084 | 427 905 | 13 233 989 |
-|  | (nouveau) |  |  |  |  |  |  |
-| 04 | Pilotage territorial des politiques | 26 865 383 | 1 320 010 | 28 185 393 | 26 865 383 | 1 320 010 | 28 185 393 |
-| + | gouvernementales (nouveau) | 28 202 516 | 1 310 102 | 29 512 617 | 28 202 516 | 1 275 822 | 29 478 338 |
-| 05 | Intégration des Hauts- |  | 10 952 978 | 10 952 978 |  | 10 952 978 | 10 952 978 |
-|  | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) |  | 10 863 766 | 10 863 766 |  | 10 911 314 | 10 911 314 |
-|  | (nouveau) |  |  |  |  |  |  |
-| Totaux des crédits prévus en LFI |  | 89 551 275 | 15 628 471 | 106 571 665 | 89 551 275 | 15 628 471 | 106 571 665 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+806 120 | \+118 135 | \+924 255 | \+806 120 | \+118 135 | \+924 255 |
-| Totaux des crédits ouverts |  | 90 357 395 | 15 746 606 | 106 104 001 | 90 357 395 | 15 746 606 | 106 104 001 |
-| Totaux des crédits consommés |  | 89 999 261 | 15 504 161 | 105 503 422 | 89 999 261 | 15 560 761 | 105 560 022 |
-| Crédits consommés - crédits ouverts |  | -358 134 | -242 445 | -600 579 | -358 134 | -185 845 | -543 979 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI | 13 164 038 | 563 933 | 13 727 971 | 13 164 038 | 563 933 | 13 727 971 |
+| + | personnes et des biens | Consommation | 12 720 833 | 559 700 | 13 280 533 | 12 720 833 | 545 056 | 13 265 889 |
+| + | (nouveau) |  |  |  |  |  |  |  |
+| 02 | Garantie de l’identité et de la | Prévision LFI | 36 984 677 | 2 483 808 | 39 468 485 | 36 984 677 | 2 483 808 | 39 468 485 |
+| + | nationalité, délivrance de titres | Consommation | 36 269 829 | 2 465 162 | 38 734 991 | 36 269 829 | 2 400 661 | 36 670 490 |
+| + | (nouveau) |  |  |  |  |  |  |  |
+| 03 | Contrôle de légalité et conseil | Prévision LFI | 12 537 177 | 307 742 | 12 844 919 | 12 537 177 | 307 742 | 12 844 919 |
+| + | aux collectivités territoriales | Consommation | 12 806 084 | 305 432 | 13 111 516 | 12 806 084 | 427 905 | 13 233 989 |
+| + | (nouveau) |  |  |  |  |  |  |  |
+| 04 | Pilotage territorial des politiques | Prévision LFI | 26 865 383 | 1 320 010 | 28 185 393 | 26 865 383 | 1 320 010 | 28 185 393 |
+| + | gouvernementales (nouveau) | Consommation | 28 202 516 | 1 310 102 | 29 512 617 | 28 202 516 | 1 275 822 | 29 478 338 |
+| 05 | Intégration des Hauts- | Prévision LFI |  | 10 952 978 | 10 952 978 |  | 10 952 978 | 10 952 978 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Consommation |  | 10 863 766 | 10 863 766 |  | 10 911 314 | 10 911 314 |
+| + | (nouveau) |  |  |  |  |  |  |  |
+| Totaux des crédits prévus en LFI |  |  | 89 551 275 | 15 628 471 | 106 571 665 | 89 551 275 | 15 628 471 | 106 571 665 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+806 120 | \+118 135 | \+924 255 | \+806 120 | \+118 135 | \+924 255 |
+| Totaux des crédits ouverts |  |  | 90 357 395 | 15 746 606 | 106 104 001 | 90 357 395 | 15 746 606 | 106 104 001 |
+| Totaux des crédits consommés |  |  | 89 999 261 | 15 504 161 | 105 503 422 | 89 999 261 | 15 560 761 | 105 560 022 |
+| Crédits consommés - crédits ouverts |  |  | -358 134 | -242 445 | -600 579 | -358 134 | -185 845 | -543 979 |
 <!-- /tableau -->
 
-<!-- tableau id=p074-t588 pages=74 -->
+<!-- tableau id=p074-t588 pages=74 lignes="Prévision LFI|Consommation" -->
 (*) hors FDC et ADP pour les montants de la LFI Le tableau ci-dessous présente la restitution comptable brute :
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination de la sécurité des | 13 164 038 | 563 933 | 13 727 971 | 13 164 038 | 563 933 | 13 727 971 |
-| + | personnes et des biens | 11 391 681 | 6 277 | 11 397 958 | 11 391 681 | 6 277 | 11 397 958 |
-|  | (nouveau) |  |  |  |  |  |  |
-| 02 | Garantie de l’identité et de la | 36 984 677 | 2 483 808 | 39 468 485 | 36 984 677 | 2 483 808 | 39 468 485 |
-| + | nationalité, délivrance de titres | 32 535 547 | 445 676 | 32 981 223 | 32 535 547 | 445 676 | 32 981 223 |
-|  | (nouveau) |  |  |  |  |  |  |
-| 03 | Contrôle de légalité et conseil | 12 537 177 | 307 742 | 12 844 919 | 12 537 177 | 307 742 | 12 844 919 |
-| + | aux collectivités territoriales | 11 540 226 | 165 765 | 11 705 991 | 11 540 226 | 151 491 | 11 691 717 |
-|  | (nouveau) |  |  |  |  |  |  |
-| 04 | Pilotage territorial des politiques | 26 865 383 | 1 320 010 | 29 577 312 | 26 865 383 | 1 320 010 | 29 577 312 |
-| + | gouvernementales (nouveau) | 25 489 963 | 881 385 | 26 371 348 | 25 489 963 | 916 874 | 26 406 837 |
-| 05 | Intégration des Hauts- |  | 10 952 978 | 10 952 978 |  | 10 952 978 | 10 952 978 |
-| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | 9 041 844 | 14 005 058 | 23 046 902 | 9 041 844 | 14 040 443 | 23 082 287 |
-|  | (nouveau) |  |  |  |  |  |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Coordination de la sécurité des | Prévision LFI | 13 164 038 | 563 933 | 13 727 971 | 13 164 038 | 563 933 | 13 727 971 |
+| + | personnes et des biens | Consommation | 11 391 681 | 6 277 | 11 397 958 | 11 391 681 | 6 277 | 11 397 958 |
+| + | (nouveau) |  |  |  |  |  |  |  |
+| 02 | Garantie de l’identité et de la | Prévision LFI | 36 984 677 | 2 483 808 | 39 468 485 | 36 984 677 | 2 483 808 | 39 468 485 |
+| + | nationalité, délivrance de titres | Consommation | 32 535 547 | 445 676 | 32 981 223 | 32 535 547 | 445 676 | 32 981 223 |
+| + | (nouveau) |  |  |  |  |  |  |  |
+| 03 | Contrôle de légalité et conseil | Prévision LFI | 12 537 177 | 307 742 | 12 844 919 | 12 537 177 | 307 742 | 12 844 919 |
+| + | aux collectivités territoriales | Consommation | 11 540 226 | 165 765 | 11 705 991 | 11 540 226 | 151 491 | 11 691 717 |
+| + | (nouveau) |  |  |  |  |  |  |  |
+| 04 | Pilotage territorial des politiques | Prévision LFI | 26 865 383 | 1 320 010 | 29 577 312 | 26 865 383 | 1 320 010 | 29 577 312 |
+| + | gouvernementales (nouveau) | Consommation | 25 489 963 | 881 385 | 26 371 348 | 25 489 963 | 916 874 | 26 406 837 |
+| 05 | Intégration des Hauts- | Prévision LFI |  | 10 952 978 | 10 952 978 |  | 10 952 978 | 10 952 978 |
+| + | Commissariats et représentations de l’Etat à l’Outre-mer et soutien du réseau des préfectures (libellé modifié) | Consommation | 9 041 844 | 14 005 058 | 23 046 902 | 9 041 844 | 14 040 443 | 23 082 287 |
+| + | (nouveau) |  |  |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 75 -->
@@ -3228,52 +3204,52 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p096-t254 pages=96 -->
+<!-- tableau id=p096-t254 pages=96 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Financement des partis |  |  |  | 80 264 408 | 80 264 408 | 80 264 408 |
-| + |  |  |  |  | 74 792 932 | 74 792 932 |  |
-| 02 | Organisation des élections | 26 200 000 | 174 045 567 |  | 19 500 000 | 219 745 567 | 219 745 567 |
-| + |  | 12 821 478 | 187 569 779 | 78 355 | 11 365 614 | 211 835 226 |  |
-| 03 | Commission nationale des comptes de campagne et des | 2 643 948 | 1 831 500 |  |  | 4 475 448 | 4 475 448 |
-| + |  | 3 144 000 | 1 711 920 |  |  | 4 855 920 |  |
-|  | financements politiques |  |  |  |  |  |  |
-| 04 | Cultes | 51 821 052 |  | 600 000 | 1 282 274 | 53 703 326 | 53 703 326 |
-| + |  | 53 862 048 | 115 777 | 680 480 | 1 255 273 | 55 913 578 |  |
-| 05 | Vie associative et soutien |  | 203 500 |  | 5 000 | 208 500 | 208 500 |
-| + |  |  | 102 564 | 2 | 9 000 | 111 566 |  |
-| Total des AE prévues en LFI |  | 80 665 000 | 176 080 567 | 600 000 | 101 051 682 | 358 397 249 | 358 397 249 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -2 256 382 | -3 515 577 |  |  | -5 771 959 |  |
-| Total des AE ouvertes |  | 78 408 618 | 274 216 672 |  |  | 352 625 290 |  |
-| Total des AE consommées |  | 69 827 526 | 189 500 040 | 758 837 | 87 422 819 | 347 509 222 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Financement des partis | Prévision LFI 2008 |  |  |  | 80 264 408 | 80 264 408 | 80 264 408 |
+| + |  | Consommation 2008 |  |  |  | 74 792 932 | 74 792 932 |  |
+| 02 | Organisation des élections | Prévision LFI 2008 | 26 200 000 | 174 045 567 |  | 19 500 000 | 219 745 567 | 219 745 567 |
+| + |  | Consommation 2008 | 12 821 478 | 187 569 779 | 78 355 | 11 365 614 | 211 835 226 |  |
+| 03 | Commission nationale des comptes de campagne et des | Prévision LFI 2008 | 2 643 948 | 1 831 500 |  |  | 4 475 448 | 4 475 448 |
+| + |  | Consommation 2008 | 3 144 000 | 1 711 920 |  |  | 4 855 920 |  |
+| + | financements politiques |  |  |  |  |  |  |  |
+| 04 | Cultes | Prévision LFI 2008 | 51 821 052 |  | 600 000 | 1 282 274 | 53 703 326 | 53 703 326 |
+| + |  | Consommation 2008 | 53 862 048 | 115 777 | 680 480 | 1 255 273 | 55 913 578 |  |
+| 05 | Vie associative et soutien | Prévision LFI 2008 |  | 203 500 |  | 5 000 | 208 500 | 208 500 |
+| + |  | Consommation 2008 |  | 102 564 | 2 | 9 000 | 111 566 |  |
+| Total des AE prévues en LFI |  |  | 80 665 000 | 176 080 567 | 600 000 | 101 051 682 | 358 397 249 | 358 397 249 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -2 256 382 | -3 515 577 |  |  | -5 771 959 |  |
+| Total des AE ouvertes |  |  | 78 408 618 | 274 216 672 |  |  | 352 625 290 |  |
+| Total des AE consommées |  |  | 69 827 526 | 189 500 040 | 758 837 | 87 422 819 | 347 509 222 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p096-t530 pages=96 -->
+<!-- tableau id=p096-t530 pages=96 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Financement des partis |  |  |  | 80 264 408 | 80 264 408 | 80 264 408 |
-| + |  |  |  |  | 74 792 932 | 74 792 932 |  |
-| 02 | Organisation des élections | 26 200 000 | 174 045 567 |  | 19 500 000 | 219 745 567 | 219 745 567 |
-| + |  | 12 821 478 | 181 704 841 | 205 397 | 19 496 986 | 214 228 702 |  |
-| 03 | Commission nationale des comptes de campagne et des | 2 643 948 | 1 831 500 |  |  | 4 475 448 | 4 475 448 |
-| + |  | 3 144 000 | 1 796 423 |  |  | 4 940 423 |  |
-|  | financements politiques |  |  |  |  |  |  |
-| 04 | Cultes | 51 821 052 |  | 600 000 | 1 282 274 | 53 703 326 | 53 703 326 |
-| + |  | 53 862 048 | 127 354 | 472 187 | 1 255 273 | 55 716 862 |  |
-| 05 | Vie associative et soutien |  | 203 500 |  | 5 000 | 208 500 | 208 500 |
-| + |  |  | 93 113 | 15 694 | 9 000 | 117 807 |  |
-| Total des CP prévus en LFI |  | 80 665 000 | 176 080 567 | 600 000 | 101 051 682 | 358 397 249 | 358 397 249 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -2 256 382 | -4 632 924 |  |  | -6 889 306 |  |
-| Total des CP ouverts |  | 78 408 618 | 273 099 325 |  |  | 351 507 943 |  |
-| Total des CP consommés |  | 69 827 526 | 183 721 731 | 693 278 | 95 554 191 | 349 796 726 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Financement des partis | Prévision LFI 2008 |  |  |  | 80 264 408 | 80 264 408 | 80 264 408 |
+| + |  | Consommation 2008 |  |  |  | 74 792 932 | 74 792 932 |  |
+| 02 | Organisation des élections | Prévision LFI 2008 | 26 200 000 | 174 045 567 |  | 19 500 000 | 219 745 567 | 219 745 567 |
+| + |  | Consommation 2008 | 12 821 478 | 181 704 841 | 205 397 | 19 496 986 | 214 228 702 |  |
+| 03 | Commission nationale des comptes de campagne et des | Prévision LFI 2008 | 2 643 948 | 1 831 500 |  |  | 4 475 448 | 4 475 448 |
+| + |  | Consommation 2008 | 3 144 000 | 1 796 423 |  |  | 4 940 423 |  |
+| + | financements politiques |  |  |  |  |  |  |  |
+| 04 | Cultes | Prévision LFI 2008 | 51 821 052 |  | 600 000 | 1 282 274 | 53 703 326 | 53 703 326 |
+| + |  | Consommation 2008 | 53 862 048 | 127 354 | 472 187 | 1 255 273 | 55 716 862 |  |
+| 05 | Vie associative et soutien | Prévision LFI 2008 |  | 203 500 |  | 5 000 | 208 500 | 208 500 |
+| + |  | Consommation 2008 |  | 93 113 | 15 694 | 9 000 | 117 807 |  |
+| Total des CP prévus en LFI |  |  | 80 665 000 | 176 080 567 | 600 000 | 101 051 682 | 358 397 249 | 358 397 249 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -2 256 382 | -4 632 924 |  |  | -6 889 306 |  |
+| Total des CP ouverts |  |  | 78 408 618 | 273 099 325 |  |  | 351 507 943 |  |
+| Total des CP consommés |  |  | 69 827 526 | 183 721 731 | 693 278 | 95 554 191 | 349 796 726 |  |
 <!-- /tableau -->
 
 <!-- p. 97 -->
@@ -3283,50 +3259,46 @@ La comptabilité d’analyse des coûts en charges a été réalisée à partir 
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p097-t255 pages=97 -->
+<!-- tableau id=p097-t255 pages=97 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | Financement des partis |  |  |  | 80 264 408 | 80 264 408 | 80 264 408 |
-| + |  |  |  |  | 73 220 274 |  | 73 220 274 |
-| 02 | Organisation des élections | 45 440 000 | 332 256 385 |  | 24 229 918 | 401 926 303 | 401 926 303 |
-| + |  | 63 162 233 | 233 252 407 | 198 157 | 17 584 152 |  | 314 196 949 |
-| 03 | Commission nationale des comptes de campagne et des | 2 692 774 | 2 300 000 |  |  | 4 992 774 | 4 992 774 |
-| + |  | 2 113 773 | 1 956 492 | 0 |  |  | 4 070 265 |
-|  | financements politiques |  |  |  |  |  |  |
-| 04 | Cultes | 54 169 801 |  | 595 146 | 1 214 888 | 55 979 835 | 55 979 835 |
-| + |  | 50 216 476 | 12 500 | 642 712 | 1 285 273 |  | 52 156 961 |
-| 05 | Vie associative et soutien | 2 236 415 | 400 363 |  | 10 000 | 2 646 778 | 2 646 778 |
-| + |  | 1 711 431 | 22 980 | 56 262 | 10 000 |  | 1 800 673 |
-| Total des AE prévues en LFI |  | 104 538 990 | 334 956 748 | 595 146 | 105 719 214 | 545 810 098 | 545 810 098 |
-| Total des AE consommées |  | 117 203 913 | 235 244 379 | 897 131 | 92 099 699 |  | 445 445 122 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Financement des partis | Prévision LFI 2007 |  |  |  | 80 264 408 | 80 264 408 | 80 264 408 |
+| + |  | Consommation 2007 |  |  |  | 73 220 274 |  | 73 220 274 |
+| 02 | Organisation des élections | Prévision LFI 2007 | 45 440 000 | 332 256 385 |  | 24 229 918 | 401 926 303 | 401 926 303 |
+| + |  | Consommation 2007 | 63 162 233 | 233 252 407 | 198 157 | 17 584 152 |  | 314 196 949 |
+| 03 | Commission nationale des comptes de campagne et des | Prévision LFI 2007 | 2 692 774 | 2 300 000 |  |  | 4 992 774 | 4 992 774 |
+| + |  | Consommation 2007 | 2 113 773 | 1 956 492 | 0 |  |  | 4 070 265 |
+| + | financements politiques |  |  |  |  |  |  |  |
+| 04 | Cultes | Prévision LFI 2007 | 54 169 801 |  | 595 146 | 1 214 888 | 55 979 835 | 55 979 835 |
+| + |  | Consommation 2007 | 50 216 476 | 12 500 | 642 712 | 1 285 273 |  | 52 156 961 |
+| 05 | Vie associative et soutien | Prévision LFI 2007 | 2 236 415 | 400 363 |  | 10 000 | 2 646 778 | 2 646 778 |
+| + |  | Consommation 2007 | 1 711 431 | 22 980 | 56 262 | 10 000 |  | 1 800 673 |
+| Total des AE prévues en LFI |  |  | 104 538 990 | 334 956 748 | 595 146 | 105 719 214 | 545 810 098 | 545 810 098 |
+| Total des AE consommées |  |  | 117 203 913 | 235 244 379 | 897 131 | 92 099 699 |  | 445 445 122 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p097-t493 pages=97 -->
+<!-- tableau id=p097-t493 pages=97 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | Financement des partis |  |  |  | 73 283 613 | 73 283 613 | 73 283 613 |
-| + |  |  |  |  | 73 220 274 |  | 73 220 274 |
-| 02 | Organisation des élections | 45 440 000 | 172 806 385 |  | 24 229 918 | 242 476 303 | 242 476 303 |
-| + |  | 63 162 233 | 223 652 783 | 130 439 | 28 537 065 |  | 315 482 520 |
-| 03 | Commission nationale des comptes de campagne et des | 2 692 774 | 2 300 000 |  |  | 4 992 774 | 4 992 774 |
-| + |  | 2 113 773 | 1 888 568 | 34 300 |  |  | 4 036 641 |
-|  | financements politiques |  |  |  |  |  |  |
-| 04 | Cultes | 54 169 801 |  | 534 374 | 1 214 888 | 55 919 063 | 55 919 063 |
-| + |  | 50 216 476 | 87 949 | 220 397 | 1 285 273 |  | 51 810 095 |
-| 05 | Vie associative et soutien | 2 236 415 | 400 363 |  | 10 000 | 2 646 778 | 2 646 778 |
-| + |  | 1 711 431 | 28 162 | 44 979 | 10 000 |  | 1 794 572 |
-| Total des CP prévus en LFI |  | 104 538 990 | 175 506 748 | 534 374 | 98 738 419 | 379 318 531 | 379 318 531 |
-| Total des CP consommés |  | 117 203 913 | 225 657 462 | 430 115 | 103 052 612 |  | 446 344 102 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Financement des partis | Prévision LFI 2007 |  |  |  | 73 283 613 | 73 283 613 | 73 283 613 |
+| + |  | Consommation 2007 |  |  |  | 73 220 274 |  | 73 220 274 |
+| 02 | Organisation des élections | Prévision LFI 2007 | 45 440 000 | 172 806 385 |  | 24 229 918 | 242 476 303 | 242 476 303 |
+| + |  | Consommation 2007 | 63 162 233 | 223 652 783 | 130 439 | 28 537 065 |  | 315 482 520 |
+| 03 | Commission nationale des comptes de campagne et des | Prévision LFI 2007 | 2 692 774 | 2 300 000 |  |  | 4 992 774 | 4 992 774 |
+| + |  | Consommation 2007 | 2 113 773 | 1 888 568 | 34 300 |  |  | 4 036 641 |
+| + | financements politiques |  |  |  |  |  |  |  |
+| 04 | Cultes | Prévision LFI 2007 | 54 169 801 |  | 534 374 | 1 214 888 | 55 919 063 | 55 919 063 |
+| + |  | Consommation 2007 | 50 216 476 | 87 949 | 220 397 | 1 285 273 |  | 51 810 095 |
+| 05 | Vie associative et soutien | Prévision LFI 2007 | 2 236 415 | 400 363 |  | 10 000 | 2 646 778 | 2 646 778 |
+| + |  | Consommation 2007 | 1 711 431 | 28 162 | 44 979 | 10 000 |  | 1 794 572 |
+| Total des CP prévus en LFI |  |  | 104 538 990 | 175 506 748 | 534 374 | 98 738 419 | 379 318 531 | 379 318 531 |
+| Total des CP consommés |  |  | 117 203 913 | 225 657 462 | 430 115 | 103 052 612 |  | 446 344 102 |
 <!-- /tableau -->
 
 <!-- p. 98 -->
@@ -3569,27 +3541,27 @@ Cette reconnaissance constitue, pour les organismes concernés, outre l’octroi
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p106-t221 pages=106 -->
+<!-- tableau id=p106-t221 pages=106 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Financement des partis |  | 80 264 408 | 80 264 408 |  | 80 264 408 | 80 264 408 |
-| + |  |  | 74 792 932 | 74 792 932 |  | 74 792 932 | 74 792 932 |
-| 02 | Organisation des élections | 26 200 000 | 193 545 567 | 219 745 567 | 26 200 000 | 193 545 567 | 219 745 567 |
-| + |  | 12 821 478 | 199 013 748 | 211 835 226 | 12 821 478 | 201 407 224 | 214 228 702 |
-| 03 | Commission nationale des comptes de campagne et des | 2 643 948 | 1 831 500 | 4 475 448 | 2 643 948 | 1 831 500 | 4 475 448 |
-| + |  | 3 144 000 | 1 711 920 | 4 855 920 | 3 144 000 | 1 796 423 | 4 940 423 |
-|  | financements politiques |  |  |  |  |  |  |
-| 04 | Cultes | 51 821 052 | 1 882 274 | 53 703 326 | 51 821 052 | 1 882 274 | 53 703 326 |
-| + |  | 53 862 048 | 2 051 530 | 55 913 578 | 53 862 048 | 1 854 814 | 55 716 862 |
-| 05 | Vie associative et soutien |  | 208 500 | 208 500 |  | 208 500 | 208 500 |
-| + |  |  | 111 566 | 111 566 |  | 117 807 | 117 807 |
-| Total des crédits prévus en LFI |  | 80 665 000 | 277 732 249 | 358 397 249 | 80 665 000 | 277 732 249 | 358 397 249 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -2 256 382 | -3 515 577 | -5 771 959 | -2 256 382 | -4 632 924 | -6 889 306 |
-| Total des crédits ouverts |  | 78 408 618 | 274 216 672 | 352 625 290 | 78 408 618 | 273 099 325 | 351 507 943 |
-| Total des crédits consommés |  | 69 827 526 | 277 681 696 | 347 509 222 | 69 827 526 | 279 969 200 | 349 796 726 |
-| Crédits consommés - crédits ouverts |  | -8 581 092 | \+3 465 024 | -5 116 068 | -8 581 092 | \+6 869 875 | -1 711 217 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Financement des partis | Prévision LFI |  | 80 264 408 | 80 264 408 |  | 80 264 408 | 80 264 408 |
+| + |  | Consommation |  | 74 792 932 | 74 792 932 |  | 74 792 932 | 74 792 932 |
+| 02 | Organisation des élections | Prévision LFI | 26 200 000 | 193 545 567 | 219 745 567 | 26 200 000 | 193 545 567 | 219 745 567 |
+| + |  | Consommation | 12 821 478 | 199 013 748 | 211 835 226 | 12 821 478 | 201 407 224 | 214 228 702 |
+| 03 | Commission nationale des comptes de campagne et des | Prévision LFI | 2 643 948 | 1 831 500 | 4 475 448 | 2 643 948 | 1 831 500 | 4 475 448 |
+| + |  | Consommation | 3 144 000 | 1 711 920 | 4 855 920 | 3 144 000 | 1 796 423 | 4 940 423 |
+| + | financements politiques |  |  |  |  |  |  |  |
+| 04 | Cultes | Prévision LFI | 51 821 052 | 1 882 274 | 53 703 326 | 51 821 052 | 1 882 274 | 53 703 326 |
+| + |  | Consommation | 53 862 048 | 2 051 530 | 55 913 578 | 53 862 048 | 1 854 814 | 55 716 862 |
+| 05 | Vie associative et soutien | Prévision LFI |  | 208 500 | 208 500 |  | 208 500 | 208 500 |
+| + |  | Consommation |  | 111 566 | 111 566 |  | 117 807 | 117 807 |
+| Total des crédits prévus en LFI |  |  | 80 665 000 | 277 732 249 | 358 397 249 | 80 665 000 | 277 732 249 | 358 397 249 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -2 256 382 | -3 515 577 | -5 771 959 | -2 256 382 | -4 632 924 | -6 889 306 |
+| Total des crédits ouverts |  |  | 78 408 618 | 274 216 672 | 352 625 290 | 78 408 618 | 273 099 325 | 351 507 943 |
+| Total des crédits consommés |  |  | 69 827 526 | 277 681 696 | 347 509 222 | 69 827 526 | 279 969 200 | 349 796 726 |
+| Crédits consommés - crédits ouverts |  |  | -8 581 092 | \+3 465 024 | -5 116 068 | -8 581 092 | \+6 869 875 | -1 711 217 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -4271,54 +4243,54 @@ OBJECTIF 2 Améliorer la performance du ministère en systèmes d’information 
 
 ### 2008 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p124-t254 pages=124 -->
+<!-- tableau id=p124-t254 pages=124 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major | 19 807 756 | 11 919 259 |  |  | 31 727 015 | 31 977 015 |
-| + |  | 19 983 778 | 14 436 999 | 63 293 | 311 078 | 34 795 148 |  |
-| 02 | Expertise, audit, prévision, études | 9 879 954 | 7 171 507 |  |  | 17 051 461 | 17 051 461 |
-| + |  | 10 744 987 | 5 766 657 | 4 |  | 16 511 648 |  |
-| 03 | Système d’information et de communication | 73 814 248 | 44 771 834 | 29 030 000 |  | 147 616 082 | 147 931 082 |
-| + |  | 76 662 309 | 40 260 382 | 17 005 251 |  | 133 927 942 |  |
-| 04 | Pilotage des ressources humaines | 123 730 101 | 34 454 527 | 1 441 083 | 300 000 | 159 925 711 | 161 547 711 |
-| + | (libellé modifié) | 118 430 307 | 30 832 847 | 216 526 |  | 149 479 680 |  |
-| 05 | Affaires financières et immobilières | 13 527 252 | 67 567 692 | 10 286 000 |  | 91 380 944 | 92 340 944 |
-| + |  | 13 264 450 | 78 652 762 | 9 249 305 |  | 101 166 517 |  |
-| 06 | Conseil juridique et traitement du contentieux | 0 | 82 396 922 |  |  | 82 396 922 | 82 396 922 |
-| + |  |  | 93 758 267 |  | 1 514 | 93 759 781 |  |
-| Total des AE prévues en LFI |  | 240 759 311 | 248 281 741 | 40 757 083 | 300 000 | 530 098 135 | 533 245 135 |
-| Ouvertures par voie de FDC et ADP |  | \+908 800 | \+6 762 671 |  |  | \+7 671 471 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -2 234 455 | \+38 162 876 |  |  | \+35 928 421 |  |
-| Total des AE ouvertes |  | 239 433 656 | 334 264 371 |  |  | 573 698 027 |  |
-| Total des AE consommées |  | 239 085 831 | 263 707 914 | 26 534 379 | 312 592 | 529 640 716 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État-major | Prévision LFI 2008 | 19 807 756 | 11 919 259 |  |  | 31 727 015 | 31 977 015 |
+| + |  | Consommation 2008 | 19 983 778 | 14 436 999 | 63 293 | 311 078 | 34 795 148 |  |
+| 02 | Expertise, audit, prévision, études | Prévision LFI 2008 | 9 879 954 | 7 171 507 |  |  | 17 051 461 | 17 051 461 |
+| + |  | Consommation 2008 | 10 744 987 | 5 766 657 | 4 |  | 16 511 648 |  |
+| 03 | Système d’information et de communication | Prévision LFI 2008 | 73 814 248 | 44 771 834 | 29 030 000 |  | 147 616 082 | 147 931 082 |
+| + |  | Consommation 2008 | 76 662 309 | 40 260 382 | 17 005 251 |  | 133 927 942 |  |
+| 04 | Pilotage des ressources humaines | Prévision LFI 2008 | 123 730 101 | 34 454 527 | 1 441 083 | 300 000 | 159 925 711 | 161 547 711 |
+| + | (libellé modifié) | Consommation 2008 | 118 430 307 | 30 832 847 | 216 526 |  | 149 479 680 |  |
+| 05 | Affaires financières et immobilières | Prévision LFI 2008 | 13 527 252 | 67 567 692 | 10 286 000 |  | 91 380 944 | 92 340 944 |
+| + |  | Consommation 2008 | 13 264 450 | 78 652 762 | 9 249 305 |  | 101 166 517 |  |
+| 06 | Conseil juridique et traitement du contentieux | Prévision LFI 2008 | 0 | 82 396 922 |  |  | 82 396 922 | 82 396 922 |
+| + |  | Consommation 2008 |  | 93 758 267 |  | 1 514 | 93 759 781 |  |
+| Total des AE prévues en LFI |  |  | 240 759 311 | 248 281 741 | 40 757 083 | 300 000 | 530 098 135 | 533 245 135 |
+| Ouvertures par voie de FDC et ADP |  |  | \+908 800 | \+6 762 671 |  |  | \+7 671 471 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -2 234 455 | \+38 162 876 |  |  | \+35 928 421 |  |
+| Total des AE ouvertes |  |  | 239 433 656 | 334 264 371 |  |  | 573 698 027 |  |
+| Total des AE consommées |  |  | 239 085 831 | 263 707 914 | 26 534 379 | 312 592 | 529 640 716 |  |
 <!-- /tableau -->
 
 ### 2008 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p124-t525 pages=124 -->
+<!-- tableau id=p124-t525 pages=124 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2008 Consommation 2008 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major | 19 807 756 | 11 919 259 |  |  | 31 727 015 | 31 977 015 |
-| + |  | 19 983 778 | 12 932 143 | 101 767 | 312 000 | 33 329 688 |  |
-| 02 | Expertise, audit, prévision, études | 9 879 954 | 7 171 507 |  |  | 17 051 461 | 17 051 461 |
-| + |  | 10 744 987 | 5 741 567 | 25 486 |  | 16 512 040 |  |
-| 03 | Système d’information et de communication | 73 814 248 | 44 771 834 | 23 819 000 |  | 142 405 082 | 142 720 082 |
-| + |  | 76 662 309 | 37 852 428 | 17 911 019 |  | 132 425 756 |  |
-| 04 | Pilotage des ressources humaines | 123 730 101 | 34 454 527 | 843 803 | 300 000 | 159 328 431 | 160 950 431 |
-| + | (libellé modifié) | 118 430 307 | 30 374 947 | 231 991 |  | 149 037 245 |  |
-| 05 | Affaires financières et immobilières | 13 527 252 | 67 567 692 | 8 786 000 |  | 89 880 944 | 90 840 944 |
-| + |  | 13 264 450 | 64 464 562 | 23 351 228 |  | 101 080 240 |  |
-| 06 | Conseil juridique et traitement du contentieux | 0 | 82 396 922 |  |  | 82 396 922 | 82 396 922 |
-| + |  |  | 94 173 814 |  | 0 | 94 173 814 |  |
-| Total des CP prévus en LFI |  | 240 759 311 | 248 281 741 | 33 448 803 | 300 000 | 522 789 855 | 525 936 855 |
-| Ouvertures par voie de FDC et ADP |  | \+908 800 | \+6 762 671 |  |  | \+7 671 471 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -2 234 455 | \+35 030 844 |  |  | \+32 796 389 |  |
-| Total des CP ouverts |  | 239 433 656 | 323 824 059 |  |  | 563 257 715 |  |
-| Total des CP consommés |  | 239 085 831 | 245 539 461 | 41 621 491 | 312 000 | 526 558 783 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État-major | Prévision LFI 2008 | 19 807 756 | 11 919 259 |  |  | 31 727 015 | 31 977 015 |
+| + |  | Consommation 2008 | 19 983 778 | 12 932 143 | 101 767 | 312 000 | 33 329 688 |  |
+| 02 | Expertise, audit, prévision, études | Prévision LFI 2008 | 9 879 954 | 7 171 507 |  |  | 17 051 461 | 17 051 461 |
+| + |  | Consommation 2008 | 10 744 987 | 5 741 567 | 25 486 |  | 16 512 040 |  |
+| 03 | Système d’information et de communication | Prévision LFI 2008 | 73 814 248 | 44 771 834 | 23 819 000 |  | 142 405 082 | 142 720 082 |
+| + |  | Consommation 2008 | 76 662 309 | 37 852 428 | 17 911 019 |  | 132 425 756 |  |
+| 04 | Pilotage des ressources humaines | Prévision LFI 2008 | 123 730 101 | 34 454 527 | 843 803 | 300 000 | 159 328 431 | 160 950 431 |
+| + | (libellé modifié) | Consommation 2008 | 118 430 307 | 30 374 947 | 231 991 |  | 149 037 245 |  |
+| 05 | Affaires financières et immobilières | Prévision LFI 2008 | 13 527 252 | 67 567 692 | 8 786 000 |  | 89 880 944 | 90 840 944 |
+| + |  | Consommation 2008 | 13 264 450 | 64 464 562 | 23 351 228 |  | 101 080 240 |  |
+| 06 | Conseil juridique et traitement du contentieux | Prévision LFI 2008 | 0 | 82 396 922 |  |  | 82 396 922 | 82 396 922 |
+| + |  | Consommation 2008 |  | 94 173 814 |  | 0 | 94 173 814 |  |
+| Total des CP prévus en LFI |  |  | 240 759 311 | 248 281 741 | 33 448 803 | 300 000 | 522 789 855 | 525 936 855 |
+| Ouvertures par voie de FDC et ADP |  |  | \+908 800 | \+6 762 671 |  |  | \+7 671 471 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -2 234 455 | \+35 030 844 |  |  | \+32 796 389 |  |
+| Total des CP ouverts |  |  | 239 433 656 | 323 824 059 |  |  | 563 257 715 |  |
+| Total des CP consommés |  |  | 239 085 831 | 245 539 461 | 41 621 491 | 312 000 | 526 558 783 |  |
 <!-- /tableau -->
 
 <!-- p. 125 -->
@@ -4328,56 +4300,52 @@ OBJECTIF 2 Améliorer la performance du ministère en systèmes d’information 
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p125-t255 pages=125 -->
+<!-- tableau id=p125-t255 pages=125 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | État-major | 22 364 855 | 10 636 658 |  | 184 071 | 33 185 584 | 33 450 974 |
-| + |  | 19 454 139 | 12 558 527 | 289 951 | 685 128 |  | 32 987 745 |
-| 02 | Expertise, audit, prévision, études | 11 035 047 | 6 676 154 | 200 000 |  | 17 911 201 | 18 045 201 |
-| + |  | 9 847 434 | 6 205 981 | 2 103 |  |  | 16 055 518 |
-| 03 | Système d’information et de communication | 64 849 755 | 67 791 377 | 17 463 500 |  | 150 104 632 | 150 499 632 |
-| + |  | 73 350 208 | 50 811 239 | 18 584 053 | 6 000 |  | 142 751 500 |
-| 04 | Pilotage des ressources humaines | 123 047 565 | 37 454 836 | 1 911 376 | 500 000 | 162 913 777 | 163 979 505 |
-| + | (libellé modifié) | 106 288 076 | 30 720 176 | 1 026 182 |  |  | 138 034 434 |
-| 05 | Affaires financières et immobilières | 14 436 135 | 71 108 865 | 11 923 197 |  | 97 468 197 | 97 990 257 |
-| + |  | 13 188 870 | 87 932 562 | 7 096 797 |  |  | 108 218 229 |
-| 06 | Conseil juridique et traitement du contentieux |  | 84 196 922 |  |  | 84 196 922 | 84 196 922 |
-| + |  |  | 82 981 631 |  | 15 598 |  | 82 997 229 |
-| 07 | Libertés publiques | 0 | 0 |  |  | 0 | 0 |
-| + |  | 0 | 0 | 0 |  |  | 0 |
-| Total des AE prévues en LFI |  | 235 733 357 | 277 864 812 | 31 498 073 | 684 071 | 545 780 313 | 548 162 491 |
-| Total des AE consommées |  | 222 128 727 | 271 210 116 | 26 999 086 | 706 726 |  | 521 044 655 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État-major | Prévision LFI 2007 | 22 364 855 | 10 636 658 |  | 184 071 | 33 185 584 | 33 450 974 |
+| + |  | Consommation 2007 | 19 454 139 | 12 558 527 | 289 951 | 685 128 |  | 32 987 745 |
+| 02 | Expertise, audit, prévision, études | Prévision LFI 2007 | 11 035 047 | 6 676 154 | 200 000 |  | 17 911 201 | 18 045 201 |
+| + |  | Consommation 2007 | 9 847 434 | 6 205 981 | 2 103 |  |  | 16 055 518 |
+| 03 | Système d’information et de communication | Prévision LFI 2007 | 64 849 755 | 67 791 377 | 17 463 500 |  | 150 104 632 | 150 499 632 |
+| + |  | Consommation 2007 | 73 350 208 | 50 811 239 | 18 584 053 | 6 000 |  | 142 751 500 |
+| 04 | Pilotage des ressources humaines | Prévision LFI 2007 | 123 047 565 | 37 454 836 | 1 911 376 | 500 000 | 162 913 777 | 163 979 505 |
+| + | (libellé modifié) | Consommation 2007 | 106 288 076 | 30 720 176 | 1 026 182 |  |  | 138 034 434 |
+| 05 | Affaires financières et immobilières | Prévision LFI 2007 | 14 436 135 | 71 108 865 | 11 923 197 |  | 97 468 197 | 97 990 257 |
+| + |  | Consommation 2007 | 13 188 870 | 87 932 562 | 7 096 797 |  |  | 108 218 229 |
+| 06 | Conseil juridique et traitement du contentieux | Prévision LFI 2007 |  | 84 196 922 |  |  | 84 196 922 | 84 196 922 |
+| + |  | Consommation 2007 |  | 82 981 631 |  | 15 598 |  | 82 997 229 |
+| 07 | Libertés publiques | Prévision LFI 2007 | 0 | 0 |  |  | 0 | 0 |
+| + |  | Consommation 2007 | 0 | 0 | 0 |  |  | 0 |
+| Total des AE prévues en LFI |  |  | 235 733 357 | 277 864 812 | 31 498 073 | 684 071 | 545 780 313 | 548 162 491 |
+| Total des AE consommées |  |  | 222 128 727 | 271 210 116 | 26 999 086 | 706 726 |  | 521 044 655 |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p125-t511 pages=125 -->
+<!-- tableau id=p125-t511 pages=125 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2007 |  |  |  |  |  |  |  |
-| Consommation 2007 |  |  |  |  |  |  |  |
-| 01 | État-major | 22 364 855 | 10 636 658 |  | 184 071 | 33 185 584 | 33 450 974 |
-| + |  | 19 454 139 | 11 741 707 | 959 174 | 575 128 |  | 32 730 148 |
-| 02 | Expertise, audit, prévision, études | 11 035 047 | 6 676 154 | 200 000 |  | 17 911 201 | 18 045 201 |
-| + |  | 9 847 434 | 6 067 130 |  |  |  | 15 914 564 |
-| 03 | Système d’information et de communication | 64 849 755 | 48 426 377 | 25 131 500 |  | 138 407 632 | 138 802 632 |
-| + |  | 73 350 208 | 55 032 944 | 7 434 531 |  |  | 135 817 683 |
-| 04 | Pilotage des ressources humaines | 123 047 565 | 33 912 226 | 427 636 | 500 000 | 157 887 427 | 158 953 155 |
-| + | (libellé modifié) | 106 288 076 | 30 820 105 | 1 033 312 |  |  | 138 141 493 |
-| 05 | Affaires financières et immobilières | 14 436 135 | 70 108 865 | 12 999 197 |  | 97 544 197 | 98 066 257 |
-| + |  | 13 188 870 | 88 055 432 | 6 796 650 |  |  | 108 040 952 |
-| 06 | Conseil juridique et traitement du contentieux |  | 84 196 922 |  |  | 84 196 922 | 84 196 922 |
-| + |  |  | 82 429 489 |  |  |  | 82 429 489 |
-| 07 | Libertés publiques | 0 | 0 |  |  | 0 | 0 |
-| + |  | 0 | 0 |  |  |  | 0 |
-| Total des CP prévus en LFI |  | 235 733 357 | 253 957 202 | 38 758 333 | 684 071 | 529 132 963 | 531 515 141 |
-| Total des CP consommés |  | 222 128 727 | 274 146 807 | 16 223 667 | 575 128 |  | 513 074 329 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État-major | Prévision LFI 2007 | 22 364 855 | 10 636 658 |  | 184 071 | 33 185 584 | 33 450 974 |
+| + |  | Consommation 2007 | 19 454 139 | 11 741 707 | 959 174 | 575 128 |  | 32 730 148 |
+| 02 | Expertise, audit, prévision, études | Prévision LFI 2007 | 11 035 047 | 6 676 154 | 200 000 |  | 17 911 201 | 18 045 201 |
+| + |  | Consommation 2007 | 9 847 434 | 6 067 130 |  |  |  | 15 914 564 |
+| 03 | Système d’information et de communication | Prévision LFI 2007 | 64 849 755 | 48 426 377 | 25 131 500 |  | 138 407 632 | 138 802 632 |
+| + |  | Consommation 2007 | 73 350 208 | 55 032 944 | 7 434 531 |  |  | 135 817 683 |
+| 04 | Pilotage des ressources humaines | Prévision LFI 2007 | 123 047 565 | 33 912 226 | 427 636 | 500 000 | 157 887 427 | 158 953 155 |
+| + | (libellé modifié) | Consommation 2007 | 106 288 076 | 30 820 105 | 1 033 312 |  |  | 138 141 493 |
+| 05 | Affaires financières et immobilières | Prévision LFI 2007 | 14 436 135 | 70 108 865 | 12 999 197 |  | 97 544 197 | 98 066 257 |
+| + |  | Consommation 2007 | 13 188 870 | 88 055 432 | 6 796 650 |  |  | 108 040 952 |
+| 06 | Conseil juridique et traitement du contentieux | Prévision LFI 2007 |  | 84 196 922 |  |  | 84 196 922 | 84 196 922 |
+| + |  | Consommation 2007 |  | 82 429 489 |  |  |  | 82 429 489 |
+| 07 | Libertés publiques | Prévision LFI 2007 | 0 | 0 |  |  | 0 | 0 |
+| + |  | Consommation 2007 | 0 | 0 |  |  |  | 0 |
+| Total des CP prévus en LFI |  |  | 235 733 357 | 253 957 202 | 38 758 333 | 684 071 | 529 132 963 | 531 515 141 |
+| Total des CP consommés |  |  | 222 128 727 | 274 146 807 | 16 223 667 | 575 128 |  | 513 074 329 |
 <!-- /tableau -->
 
 <!-- p. 126 -->
@@ -4770,28 +4738,28 @@ Indicateur n°3 : Le coût de construction/m² SHON des livraisons 2008 concerne
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p136-t221 pages=136 -->
+<!-- tableau id=p136-t221 pages=136 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | État-major | 19 807 756 | 11 919 259 | 31 977 015 | 19 807 756 | 11 919 259 | 31 977 015 |
-| + |  | 19 983 778 | 14 811 370 | 34 795 148 | 19 983 778 | 13 345 910 | 33 329 688 |
-| 02 | Expertise, audit, prévision, études | 9 879 954 | 7 171 507 | 17 051 461 | 9 879 954 | 7 171 507 | 17 051 461 |
-| + |  | 10 744 987 | 5 766 661 | 16 511 648 | 10 744 987 | 5 767 053 | 16 512 040 |
-| 03 | Système d’information et de communication | 73 814 248 | 73 801 834 | 147 931 082 | 73 814 248 | 68 590 834 | 142 720 082 |
-| + |  | 76 662 309 | 57 265 633 | 133 927 942 | 76 662 309 | 55 763 447 | 132 425 756 |
-| 04 | Pilotage des ressources humaines (libellé modifié) | 123 730 101 | 36 195 610 | 161 547 711 | 123 730 101 | 35 598 330 | 160 950 431 |
-| + |  | 118 430 307 | 31 049 373 | 149 479 680 | 118 430 307 | 30 606 938 | 149 037 245 |
-| 05 | Affaires financières et immobilières | 13 527 252 | 77 853 692 | 92 340 944 | 13 527 252 | 76 353 692 | 90 840 944 |
-| + |  | 13 264 450 | 87 902 067 | 101 166 517 | 13 264 450 | 87 815 790 | 101 080 240 |
-| 06 | Conseil juridique et traitement du contentieux | 0 | 82 396 922 | 82 396 922 | 0 | 82 396 922 | 82 396 922 |
-| + |  |  | 93 759 781 | 93 759 781 |  | 94 173 814 | 94 173 814 |
-| Total des crédits prévus en LFI |  | 240 759 311 | 289 338 824 | 533 245 135 | 240 759 311 | 282 030 544 | 525 936 855 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -1 325 655 | \+44 925 547 | \+43 599 892 | -1 325 655 | \+41 793 515 | \+40 467 860 |
-| Total des crédits ouverts |  | 239 433 656 | 334 264 371 | 573 698 027 | 239 433 656 | 323 824 059 | 563 257 715 |
-| Total des crédits consommés |  | 239 085 831 | 290 554 885 | 529 640 716 | 239 085 831 | 287 472 952 | 526 558 783 |
-| Crédits consommés - crédits ouverts |  | -347 825 | -43 709 486 | -44 057 311 | -347 825 | -36 351 107 | -36 698 932 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | État-major | Prévision LFI | 19 807 756 | 11 919 259 | 31 977 015 | 19 807 756 | 11 919 259 | 31 977 015 |
+| + |  | Consommation | 19 983 778 | 14 811 370 | 34 795 148 | 19 983 778 | 13 345 910 | 33 329 688 |
+| 02 | Expertise, audit, prévision, études | Prévision LFI | 9 879 954 | 7 171 507 | 17 051 461 | 9 879 954 | 7 171 507 | 17 051 461 |
+| + |  | Consommation | 10 744 987 | 5 766 661 | 16 511 648 | 10 744 987 | 5 767 053 | 16 512 040 |
+| 03 | Système d’information et de communication | Prévision LFI | 73 814 248 | 73 801 834 | 147 931 082 | 73 814 248 | 68 590 834 | 142 720 082 |
+| + |  | Consommation | 76 662 309 | 57 265 633 | 133 927 942 | 76 662 309 | 55 763 447 | 132 425 756 |
+| 04 | Pilotage des ressources humaines (libellé modifié) | Prévision LFI | 123 730 101 | 36 195 610 | 161 547 711 | 123 730 101 | 35 598 330 | 160 950 431 |
+| + |  | Consommation | 118 430 307 | 31 049 373 | 149 479 680 | 118 430 307 | 30 606 938 | 149 037 245 |
+| 05 | Affaires financières et immobilières | Prévision LFI | 13 527 252 | 77 853 692 | 92 340 944 | 13 527 252 | 76 353 692 | 90 840 944 |
+| + |  | Consommation | 13 264 450 | 87 902 067 | 101 166 517 | 13 264 450 | 87 815 790 | 101 080 240 |
+| 06 | Conseil juridique et traitement du contentieux | Prévision LFI | 0 | 82 396 922 | 82 396 922 | 0 | 82 396 922 | 82 396 922 |
+| + |  | Consommation |  | 93 759 781 | 93 759 781 |  | 94 173 814 | 94 173 814 |
+| Total des crédits prévus en LFI |  |  | 240 759 311 | 289 338 824 | 533 245 135 | 240 759 311 | 282 030 544 | 525 936 855 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -1 325 655 | \+44 925 547 | \+43 599 892 | -1 325 655 | \+41 793 515 | \+40 467 860 |
+| Total des crédits ouverts |  |  | 239 433 656 | 334 264 371 | 573 698 027 | 239 433 656 | 323 824 059 | 563 257 715 |
+| Total des crédits consommés |  |  | 239 085 831 | 290 554 885 | 529 640 716 | 239 085 831 | 287 472 952 | 526 558 783 |
+| Crédits consommés - crédits ouverts |  |  | -347 825 | -43 709 486 | -44 057 311 | -347 825 | -36 351 107 | -36 698 932 |
 <!-- /tableau -->
 
 <!-- tableau id=p136-t546 pages=136 -->

@@ -285,53 +285,53 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t243 pages=13 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
-| --- | --- | --- | --- | --- |
-| 176 – Police nationale | 9 681 439 316 | 9 970 947 820 | 9 715 459 602 | 9 973 478 384 |
-| + | 9 708 997 405 | 9 927 145 779 | 9 702 566 353 | 9 957 776 497 |
-| › 01 – Ordre public et protection de la souveraineté | 1 145 224 927 | 1 168 042 923 | 1 145 224 927 | 1 168 042 923 |
-| + | 1 288 484 946 | 1 313 591 382 | 1 288 489 567 | 1 313 591 775 |
-| › 02 – Sécurité et paix publiques | 3 091 919 032 | 3 011 348 811 | 3 091 919 032 | 3 011 348 811 |
-| + | 2 880 029 236 | 2 914 593 684 | 2 880 029 236 | 2 914 593 684 |
-| › 03 – Sécurité routière | 501 077 183 | 461 958 785 | 501 077 183 | 461 958 785 |
-| + | 437 413 345 | 440 514 246 | 437 413 345 | 440 514 246 |
-| › 04 – Police des étrangers et sûreté des transports internationaux | 649 691 980 | 749 221 052 | 649 691 980 | 749 221 052 |
-| + | 737 892 495 | 745 647 514 | 737 892 644 | 745 647 748 |
-| › 05 – Missions de police judiciaire et concours à la justice | 2 463 062 869 | 2 527 606 520 | 2 463 062 869 | 2 527 606 520 |
-| + | 2 519 499 383 | 2 545 841 421 | 2 519 501 273 | 2 545 845 219 |
-| › 06 – Commandement, ressources humaines et logistique | 1 830 463 325 | 2 052 769 729 | 1 864 483 611 | 2 055 300 293 |
-| + | 1 845 678 000 | 1 966 957 532 | 1 839 240 288 | 1 997 583 825 |
-| 152 – Gendarmerie nationale | 8 111 908 850 | 8 560 722 693 | 8 095 761 450 | 8 403 294 924 |
-| + | 8 162 375 497 | 8 490 419 689 | 8 147 322 792 | 8 308 259 367 |
-| › 01 – Ordre et sécurité publics | 3 191 545 501 | 3 225 626 783 | 3 191 545 501 | 3 216 066 453 |
-| + | 3 184 755 136 | 3 226 322 106 | 3 184 786 759 | 3 226 326 885 |
-| › 02 – Sécurité routière | 767 433 128 | 745 968 710 | 767 433 128 | 745 968 710 |
-| + | 727 435 980 | 736 945 159 | 727 435 980 | 736 945 159 |
-| › 03 – Missions de police judiciaire et concours à la justice | 1 779 199 594 | 1 911 227 235 | 1 779 199 594 | 1 911 227 235 |
-| + | 1 917 032 798 | 1 942 091 940 | 1 917 032 798 | 1 942 091 940 |
-| › 04 – Commandement, ressources humaines et logistique | 2 217 090 216 | 2 544 705 219 | 2 200 942 816 | 2 396 837 780 |
-| + | 2 199 822 862 | 2 449 988 865 | 2 184 738 534 | 2 267 823 764 |
-| › 05 – Exercice des missions militaires | 156 640 411 | 133 194 746 | 156 640 411 | 133 194 746 |
-| + | 133 328 721 | 135 071 619 | 133 328 721 | 135 071 619 |
-| 207 – Sécurité et éducation routières | 41 563 446 | 39 140 025 | 41 563 446 | 39 140 025 |
-| + | 41 029 055 | 31 594 173 | 39 605 902 | 31 912 546 |
-| › 01 – Observation, prospective, réglementation et soutien au programme | 3 304 000 | 2 966 500 | 3 304 000 | 2 966 500 |
-| + | 2 809 720 | 2 592 289 | 2 611 720 | 2 477 410 |
-| › 02 – Démarches interministérielles et communication | 16 680 446 | 14 896 846 | 16 680 446 | 14 896 846 |
-| + | 20 068 515 | 11 259 787 | 19 044 859 | 12 613 560 |
-| › 03 – Éducation routière | 21 579 000 | 21 276 679 | 21 579 000 | 21 276 679 |
-| + | 18 150 820 | 17 742 097 | 17 949 323 | 16 821 576 |
-| 161 – Sécurité civile | 407 812 472 | 426 642 848 | 446 334 468 | 460 960 719 |
-| + | 641 406 869 | 418 777 841 | 423 629 597 | 454 205 392 |
-| › 11 – Prévention et gestion de crises | 27 637 068 | 29 125 062 | 32 787 823 | 34 176 174 |
-| + | 34 660 773 | 43 152 457 | 32 447 822 | 43 476 753 |
-| › 12 – Préparation et interventions spécialisées des moyens nationaux | 234 849 606 | 247 343 890 | 254 870 702 | 267 436 648 |
-| + | 465 092 084 | 231 361 352 | 244 611 074 | 259 156 750 |
-| › 13 – Soutien aux acteurs de la sécurité civile | 142 125 881 | 142 442 647 | 155 476 026 | 151 616 648 |
-| + | 135 625 324 | 136 681 137 | 140 900 744 | 144 484 634 |
-| › 14 – Fonctionnement, soutien et logistique | 3 199 917 | 7 731 249 | 3 199 917 | 7 731 249 |
-| + | 6 028 688 | 7 582 895 | 5 669 957 | 7 087 255 |
+<!-- tableau id=p013-t243 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
+| --- | --- | --- | --- | --- | --- |
+| 176 – Police nationale | Prévision LFI y.c. FDC et ADP | 9 681 439 316 | 9 970 947 820 | 9 715 459 602 | 9 973 478 384 |
+| + | Consommation | 9 708 997 405 | 9 927 145 779 | 9 702 566 353 | 9 957 776 497 |
+| › 01 – Ordre public et protection de la souveraineté | Prévision LFI y.c. FDC et ADP | 1 145 224 927 | 1 168 042 923 | 1 145 224 927 | 1 168 042 923 |
+| + | Consommation | 1 288 484 946 | 1 313 591 382 | 1 288 489 567 | 1 313 591 775 |
+| › 02 – Sécurité et paix publiques | Prévision LFI y.c. FDC et ADP | 3 091 919 032 | 3 011 348 811 | 3 091 919 032 | 3 011 348 811 |
+| + | Consommation | 2 880 029 236 | 2 914 593 684 | 2 880 029 236 | 2 914 593 684 |
+| › 03 – Sécurité routière | Prévision LFI y.c. FDC et ADP | 501 077 183 | 461 958 785 | 501 077 183 | 461 958 785 |
+| + | Consommation | 437 413 345 | 440 514 246 | 437 413 345 | 440 514 246 |
+| › 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI y.c. FDC et ADP | 649 691 980 | 749 221 052 | 649 691 980 | 749 221 052 |
+| + | Consommation | 737 892 495 | 745 647 514 | 737 892 644 | 745 647 748 |
+| › 05 – Missions de police judiciaire et concours à la justice | Prévision LFI y.c. FDC et ADP | 2 463 062 869 | 2 527 606 520 | 2 463 062 869 | 2 527 606 520 |
+| + | Consommation | 2 519 499 383 | 2 545 841 421 | 2 519 501 273 | 2 545 845 219 |
+| › 06 – Commandement, ressources humaines et logistique | Prévision LFI y.c. FDC et ADP | 1 830 463 325 | 2 052 769 729 | 1 864 483 611 | 2 055 300 293 |
+| + | Consommation | 1 845 678 000 | 1 966 957 532 | 1 839 240 288 | 1 997 583 825 |
+| 152 – Gendarmerie nationale | Prévision LFI y.c. FDC et ADP | 8 111 908 850 | 8 560 722 693 | 8 095 761 450 | 8 403 294 924 |
+| + | Consommation | 8 162 375 497 | 8 490 419 689 | 8 147 322 792 | 8 308 259 367 |
+| › 01 – Ordre et sécurité publics | Prévision LFI y.c. FDC et ADP | 3 191 545 501 | 3 225 626 783 | 3 191 545 501 | 3 216 066 453 |
+| + | Consommation | 3 184 755 136 | 3 226 322 106 | 3 184 786 759 | 3 226 326 885 |
+| › 02 – Sécurité routière | Prévision LFI y.c. FDC et ADP | 767 433 128 | 745 968 710 | 767 433 128 | 745 968 710 |
+| + | Consommation | 727 435 980 | 736 945 159 | 727 435 980 | 736 945 159 |
+| › 03 – Missions de police judiciaire et concours à la justice | Prévision LFI y.c. FDC et ADP | 1 779 199 594 | 1 911 227 235 | 1 779 199 594 | 1 911 227 235 |
+| + | Consommation | 1 917 032 798 | 1 942 091 940 | 1 917 032 798 | 1 942 091 940 |
+| › 04 – Commandement, ressources humaines et logistique | Prévision LFI y.c. FDC et ADP | 2 217 090 216 | 2 544 705 219 | 2 200 942 816 | 2 396 837 780 |
+| + | Consommation | 2 199 822 862 | 2 449 988 865 | 2 184 738 534 | 2 267 823 764 |
+| › 05 – Exercice des missions militaires | Prévision LFI y.c. FDC et ADP | 156 640 411 | 133 194 746 | 156 640 411 | 133 194 746 |
+| + | Consommation | 133 328 721 | 135 071 619 | 133 328 721 | 135 071 619 |
+| 207 – Sécurité et éducation routières | Prévision LFI y.c. FDC et ADP | 41 563 446 | 39 140 025 | 41 563 446 | 39 140 025 |
+| + | Consommation | 41 029 055 | 31 594 173 | 39 605 902 | 31 912 546 |
+| › 01 – Observation, prospective, réglementation et soutien au programme | Prévision LFI y.c. FDC et ADP | 3 304 000 | 2 966 500 | 3 304 000 | 2 966 500 |
+| + | Consommation | 2 809 720 | 2 592 289 | 2 611 720 | 2 477 410 |
+| › 02 – Démarches interministérielles et communication | Prévision LFI y.c. FDC et ADP | 16 680 446 | 14 896 846 | 16 680 446 | 14 896 846 |
+| + | Consommation | 20 068 515 | 11 259 787 | 19 044 859 | 12 613 560 |
+| › 03 – Éducation routière | Prévision LFI y.c. FDC et ADP | 21 579 000 | 21 276 679 | 21 579 000 | 21 276 679 |
+| + | Consommation | 18 150 820 | 17 742 097 | 17 949 323 | 16 821 576 |
+| 161 – Sécurité civile | Prévision LFI y.c. FDC et ADP | 407 812 472 | 426 642 848 | 446 334 468 | 460 960 719 |
+| + | Consommation | 641 406 869 | 418 777 841 | 423 629 597 | 454 205 392 |
+| › 11 – Prévention et gestion de crises | Prévision LFI y.c. FDC et ADP | 27 637 068 | 29 125 062 | 32 787 823 | 34 176 174 |
+| + | Consommation | 34 660 773 | 43 152 457 | 32 447 822 | 43 476 753 |
+| › 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI y.c. FDC et ADP | 234 849 606 | 247 343 890 | 254 870 702 | 267 436 648 |
+| + | Consommation | 465 092 084 | 231 361 352 | 244 611 074 | 259 156 750 |
+| › 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI y.c. FDC et ADP | 142 125 881 | 142 442 647 | 155 476 026 | 151 616 648 |
+| + | Consommation | 135 625 324 | 136 681 137 | 140 900 744 | 144 484 634 |
+| › 14 – Fonctionnement, soutien et logistique | Prévision LFI y.c. FDC et ADP | 3 199 917 | 7 731 249 | 3 199 917 | 7 731 249 |
+| + | Consommation | 6 028 688 | 7 582 895 | 5 669 957 | 7 087 255 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -339,72 +339,72 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t243 pages=14-15 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
-| --- | --- | --- | --- | --- |
-| 176 / Police nationale | 9 681 439 316 | 9 970 947 820 | 9 715 459 602 | 9 973 478 384 |
-| + | 9 708 997 405 | 9 927 145 779 | 9 702 566 353 | 9 957 776 497 |
-| Titre 2. Dépenses de personnel | 8 718 418 488 | 8 848 386 568 | 8 718 418 488 | 8 848 386 568 |
-| + | 8 692 715 650 | 8 837 910 996 | 8 692 715 650 | 8 837 910 996 |
-| Autres dépenses : | 963 020 828 | 1 122 561 252 | 997 041 114 | 1 125 091 816 |
-| + | 1 016 281 755 | 1 089 234 783 | 1 009 850 703 | 1 119 865 501 |
-| Titre 3. Dépenses de fonctionnement | 732 820 286 | 820 549 364 | 712 697 047 | 769 831 021 |
-| + | 774 906 656 | 897 107 500 | 786 092 416 | 841 162 200 |
-| Titre 5. Dépenses d’investissement | 188 839 825 | 262 437 220 | 242 974 172 | 315 686 127 |
-| + | 185 759 230 | 147 114 457 | 168 175 022 | 234 151 864 |
-| Titre 6. Dépenses d’intervention | 41 360 717 | 39 574 668 | 41 369 895 | 39 574 668 |
-| + | 55 615 869 | 45 012 826 | 55 585 062 | 44 549 640 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | -1 797 | 1 797 |
-| 152 / Gendarmerie nationale | 8 111 908 850 | 8 560 722 693 | 8 095 761 450 | 8 403 294 924 |
-| + | 8 162 375 497 | 8 490 419 689 | 8 147 322 792 | 8 308 259 367 |
-| Titre 2. Dépenses de personnel | 6 848 898 820 | 7 050 693 367 | 6 848 898 820 | 7 050 693 367 |
-| + | 6 908 622 728 | 6 998 157 568 | 6 908 622 728 | 6 998 157 568 |
-| Autres dépenses : | 1 263 010 030 | 1 510 029 326 | 1 246 862 630 | 1 352 601 557 |
-| + | 1 253 752 769 | 1 492 262 121 | 1 238 700 064 | 1 310 101 799 |
-| Titre 3. Dépenses de fonctionnement | 1 127 903 618 | 1 323 337 296 | 1 150 639 296 | 1 192 374 373 |
-| + | 1 143 248 352 | 1 302 477 022 | 1 128 596 640 | 1 146 750 499 |
-| Titre 4. Charges de la dette de l’État | 0 | -1 217 | -1 217 | 0 |
-| Titre 5. Dépenses d’investissement | 129 096 412 | 180 689 030 | 87 029 357 | 151 344 184 |
-| + | 102 002 104 | 183 458 911 | 101 305 552 | 156 798 356 |
-| Titre 6. Dépenses d’intervention | 6 010 000 | 6 003 000 | 9 193 977 | 8 883 000 |
-| + | 8 502 313 | 6 327 405 | 8 799 089 | 6 552 944 |
-| 207 / Sécurité et éducation routières | 41 563 446 | 39 140 025 | 41 563 446 | 39 140 025 |
-| + | 41 029 055 | 31 594 173 | 39 605 902 | 31 912 546 |
-| › Titre 3. Dépenses de fonctionnement | 27 536 000 | 26 923 400 | 27 536 000 | 26 923 400 |
-| + | 30 701 928 | 22 569 519 | 29 487 280 | 23 296 304 |
-| › Titre 5. Dépenses d’investissement | 3 300 000 | 3 194 679 | 3 300 000 | 3 194 679 |
-| + | 1 606 322 | 1 471 426 | 1 427 193 | 1 835 579 |
-| › Titre 6. Dépenses d’intervention | 10 727 446 | 9 021 946 | 10 727 446 | 9 021 946 |
-| + | 8 720 805 | 7 553 228 | 8 691 429 | 6 780 663 |
-| 161 / Sécurité civile | 407 812 472 | 426 642 848 | 446 334 468 | 460 960 719 |
-| + | 641 406 869 | 418 777 841 | 423 629 597 | 454 205 392 |
-| Titre 2. Dépenses de personnel | 166 611 496 | 168 180 055 | 166 611 496 | 168 180 055 |
-| + | 164 121 620 | 167 127 421 | 164 121 620 | 167 127 421 |
-| Autres dépenses : | 241 200 976 | 258 462 793 | 279 722 972 | 292 780 664 |
-| + | 477 285 249 | 251 650 420 | 259 507 977 | 287 077 971 |
-| Titre 3. Dépenses de fonctionnement | 102 733 286 | 123 355 585 | 130 628 728 | 138 412 952 |
-| + | 341 421 318 | 106 676 519 | 133 328 752 | 140 147 490 |
-| Titre 5. Dépenses d’investissement | 34 101 131 | 33 296 890 | 40 927 685 | 51 089 581 |
-| + | 32 948 684 | 37 426 259 | 20 002 529 | 39 273 859 |
-| Titre 6. Dépenses d’intervention | 100 797 635 | 99 340 260 | 104 597 635 | 100 808 073 |
-| + | 100 115 130 | 105 023 418 | 103 377 462 | 105 131 515 |
-| Titre 7. Dépenses d’opérations financières | 3 568 924 | 2 470 058 | 3 568 924 | 2 470 058 |
-| + | 2 800 117 | 2 524 224 | 2 799 234 | 2 525 107 |
-| Total des crédits prévus | 18 242 724 084 | 18 997 453 386 | 18 299 118 966 | 18 876 874 052 |
-| Total des crédits consommés dont : | 18 553 808 826 | 18 867 937 482 | 18 313 124 644 | 18 752 153 802 |
-| Titre 2. Dépenses de personnel | 15 733 928 804 | 16 067 259 990 | 15 733 928 804 | 16 067 259 990 |
-| + | 15 765 459 998 | 16 003 195 985 | 15 765 459 998 | 16 003 195 985 |
-| Autres dépenses : | 2 508 795 280 | 2 930 193 396 | 2 565 190 162 | 2 809 614 062 |
-| + | 2 788 348 828 | 2 864 741 497 | 2 547 664 646 | 2 748 957 817 |
-| Titre 3. Dépenses de fonctionnement | 1 990 993 190 | 2 294 165 645 | 2 021 501 071 | 2 127 541 746 |
-| + | 2 290 278 254 | 2 328 830 560 | 2 077 505 088 | 2 151 356 493 |
-| Titre 4. Charges de la dette de l’État | 0 | -1 217 | -1 217 | 0 |
-| Titre 5. Dépenses d’investissement | 355 337 368 | 479 617 819 | 374 231 214 | 521 314 571 |
-| + | 322 316 340 | 369 471 053 | 290 910 296 | 432 059 658 |
-| Titre 6. Dépenses d’intervention | 158 895 798 | 153 939 874 | 165 888 953 | 158 287 687 |
-| + | 172 954 117 | 163 916 877 | 176 453 042 | 163 014 762 |
-| Titre 7. Dépenses d’opérations financières | 3 568 924 | 2 470 058 | 3 568 924 | 2 470 058 |
-| + | 2 800 117 | 2 524 224 | 2 797 437 | 2 526 904 |
+<!-- tableau id=p014-t243 pages=14-15 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
+| --- | --- | --- | --- | --- | --- |
+| 176 / Police nationale | Prévision LFI y.c. FDC et ADP | 9 681 439 316 | 9 970 947 820 | 9 715 459 602 | 9 973 478 384 |
+| + | Consommation | 9 708 997 405 | 9 927 145 779 | 9 702 566 353 | 9 957 776 497 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 8 718 418 488 | 8 848 386 568 | 8 718 418 488 | 8 848 386 568 |
+| + | Consommation | 8 692 715 650 | 8 837 910 996 | 8 692 715 650 | 8 837 910 996 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 963 020 828 | 1 122 561 252 | 997 041 114 | 1 125 091 816 |
+| + | Consommation | 1 016 281 755 | 1 089 234 783 | 1 009 850 703 | 1 119 865 501 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 732 820 286 | 820 549 364 | 712 697 047 | 769 831 021 |
+| + | Consommation | 774 906 656 | 897 107 500 | 786 092 416 | 841 162 200 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 188 839 825 | 262 437 220 | 242 974 172 | 315 686 127 |
+| + | Consommation | 185 759 230 | 147 114 457 | 168 175 022 | 234 151 864 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 41 360 717 | 39 574 668 | 41 369 895 | 39 574 668 |
+| + | Consommation | 55 615 869 | 45 012 826 | 55 585 062 | 44 549 640 |
+| Titre 7. Dépenses d’opérations financières |  | 0 | 0 | -1 797 | 1 797 |
+| 152 / Gendarmerie nationale | Prévision LFI y.c. FDC et ADP | 8 111 908 850 | 8 560 722 693 | 8 095 761 450 | 8 403 294 924 |
+| + | Consommation | 8 162 375 497 | 8 490 419 689 | 8 147 322 792 | 8 308 259 367 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 6 848 898 820 | 7 050 693 367 | 6 848 898 820 | 7 050 693 367 |
+| + | Consommation | 6 908 622 728 | 6 998 157 568 | 6 908 622 728 | 6 998 157 568 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 263 010 030 | 1 510 029 326 | 1 246 862 630 | 1 352 601 557 |
+| + | Consommation | 1 253 752 769 | 1 492 262 121 | 1 238 700 064 | 1 310 101 799 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 127 903 618 | 1 323 337 296 | 1 150 639 296 | 1 192 374 373 |
+| + | Consommation | 1 143 248 352 | 1 302 477 022 | 1 128 596 640 | 1 146 750 499 |
+| Titre 4. Charges de la dette de l’État |  | 0 | -1 217 | -1 217 | 0 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 129 096 412 | 180 689 030 | 87 029 357 | 151 344 184 |
+| + | Consommation | 102 002 104 | 183 458 911 | 101 305 552 | 156 798 356 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 6 010 000 | 6 003 000 | 9 193 977 | 8 883 000 |
+| + | Consommation | 8 502 313 | 6 327 405 | 8 799 089 | 6 552 944 |
+| 207 / Sécurité et éducation routières | Prévision LFI y.c. FDC et ADP | 41 563 446 | 39 140 025 | 41 563 446 | 39 140 025 |
+| + | Consommation | 41 029 055 | 31 594 173 | 39 605 902 | 31 912 546 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 27 536 000 | 26 923 400 | 27 536 000 | 26 923 400 |
+| + | Consommation | 30 701 928 | 22 569 519 | 29 487 280 | 23 296 304 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 3 300 000 | 3 194 679 | 3 300 000 | 3 194 679 |
+| + | Consommation | 1 606 322 | 1 471 426 | 1 427 193 | 1 835 579 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 10 727 446 | 9 021 946 | 10 727 446 | 9 021 946 |
+| + | Consommation | 8 720 805 | 7 553 228 | 8 691 429 | 6 780 663 |
+| 161 / Sécurité civile | Prévision LFI y.c. FDC et ADP | 407 812 472 | 426 642 848 | 446 334 468 | 460 960 719 |
+| + | Consommation | 641 406 869 | 418 777 841 | 423 629 597 | 454 205 392 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 166 611 496 | 168 180 055 | 166 611 496 | 168 180 055 |
+| + | Consommation | 164 121 620 | 167 127 421 | 164 121 620 | 167 127 421 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 241 200 976 | 258 462 793 | 279 722 972 | 292 780 664 |
+| + | Consommation | 477 285 249 | 251 650 420 | 259 507 977 | 287 077 971 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 102 733 286 | 123 355 585 | 130 628 728 | 138 412 952 |
+| + | Consommation | 341 421 318 | 106 676 519 | 133 328 752 | 140 147 490 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 34 101 131 | 33 296 890 | 40 927 685 | 51 089 581 |
+| + | Consommation | 32 948 684 | 37 426 259 | 20 002 529 | 39 273 859 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 100 797 635 | 99 340 260 | 104 597 635 | 100 808 073 |
+| + | Consommation | 100 115 130 | 105 023 418 | 103 377 462 | 105 131 515 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 3 568 924 | 2 470 058 | 3 568 924 | 2 470 058 |
+| + | Consommation | 2 800 117 | 2 524 224 | 2 799 234 | 2 525 107 |
+| Total des crédits prévus |  | 18 242 724 084 | 18 997 453 386 | 18 299 118 966 | 18 876 874 052 |
+| Total des crédits consommés dont : |  | 18 553 808 826 | 18 867 937 482 | 18 313 124 644 | 18 752 153 802 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 15 733 928 804 | 16 067 259 990 | 15 733 928 804 | 16 067 259 990 |
+| + | Consommation | 15 765 459 998 | 16 003 195 985 | 15 765 459 998 | 16 003 195 985 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 2 508 795 280 | 2 930 193 396 | 2 565 190 162 | 2 809 614 062 |
+| + | Consommation | 2 788 348 828 | 2 864 741 497 | 2 547 664 646 | 2 748 957 817 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 990 993 190 | 2 294 165 645 | 2 021 501 071 | 2 127 541 746 |
+| + | Consommation | 2 290 278 254 | 2 328 830 560 | 2 077 505 088 | 2 151 356 493 |
+| Titre 4. Charges de la dette de l’État |  | 0 | -1 217 | -1 217 | 0 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 355 337 368 | 479 617 819 | 374 231 214 | 521 314 571 |
+| + | Consommation | 322 316 340 | 369 471 053 | 290 910 296 | 432 059 658 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 158 895 798 | 153 939 874 | 165 888 953 | 158 287 687 |
+| + | Consommation | 172 954 117 | 163 916 877 | 176 453 042 | 163 014 762 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 3 568 924 | 2 470 058 | 3 568 924 | 2 470 058 |
+| + | Consommation | 2 800 117 | 2 524 224 | 2 797 437 | 2 526 904 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -1232,54 +1232,54 @@ Le travail de mutualisation avec les garages de la gendarmerie nationale, engag�
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p039-t255 pages=39 -->
+<!-- tableau id=p039-t255 pages=39 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 168 040 923 |  |  | 2 000 |  | 1 168 042 923 | 1 168 042 923 |
-| + | 1 313 588 139 | 3 243 |  |  |  | 1 313 591 382 |  |
-| 02 – Sécurité et paix publiques | 3 011 348 811 |  |  |  |  | 3 011 348 811 | 3 011 348 811 |
-| + | 2 914 593 359 | 325 |  |  |  | 2 914 593 684 |  |
-| 03 – Sécurité routière | 461 953 785 |  |  | 5 000 |  | 461 958 785 | 461 958 785 |
-| + | 440 514 246 |  |  |  |  | 440 514 246 |  |
-| 04 – Police des étrangers et sûreté des transports internationaux | 749 221 052 |  |  |  |  | 749 221 052 | 749 221 052 |
-| + | 745 643 946 | 3 568 |  |  |  | 745 647 514 |  |
-| 05 – Missions de police judiciaire et concours à la justice | 2 527 606 520 |  |  |  |  | 2 527 606 520 | 2 527 606 520 |
-| + | 2 545 845 219 | -3 798 |  |  |  | 2 545 841 421 |  |
-| 06 – Commandement, ressources humaines et logistique | 930 215 477 | 802 634 364 | 257 027 220 | 39 567 668 |  | 2 029 444 729 | 2 052 769 729 |
-| + | 877 726 087 | 897 104 162 | 147 114 457 | 45 012 826 | 0 | 1 966 957 532 |  |
-| Total des AE prévues en LFI | 8 848 386 568 | 802 634 364 | 257 027 220 | 39 574 668 |  | 9 947 622 820 | 9 970 947 820 |
-| Ouvertures par voie de FDC et ADP | 0 | \+33 205 921 |  |  |  | \+33 205 921 |  |
-| Ouvertures/annulations (hors FDC et ADP) | -4 875 674 | \+27 879 816 |  |  |  | \+23 004 142 |  |
-| Total des AE ouvertes | 8 843 510 894 | 1 160 321 989 |  |  |  | 10 003 832 883 |  |
-| Total des AE consommées | 8 837 910 996 | 897 107 500 | 147 114 457 | 45 012 826 | 0 | 9 927 145 779 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI 2016 | 1 168 040 923 |  |  | 2 000 |  | 1 168 042 923 | 1 168 042 923 |
+| + | Consommation 2016 | 1 313 588 139 | 3 243 |  |  |  | 1 313 591 382 |  |
+| 02 – Sécurité et paix publiques | Prévision LFI 2016 | 3 011 348 811 |  |  |  |  | 3 011 348 811 | 3 011 348 811 |
+| + | Consommation 2016 | 2 914 593 359 | 325 |  |  |  | 2 914 593 684 |  |
+| 03 – Sécurité routière | Prévision LFI 2016 | 461 953 785 |  |  | 5 000 |  | 461 958 785 | 461 958 785 |
+| + | Consommation 2016 | 440 514 246 |  |  |  |  | 440 514 246 |  |
+| 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2016 | 749 221 052 |  |  |  |  | 749 221 052 | 749 221 052 |
+| + | Consommation 2016 | 745 643 946 | 3 568 |  |  |  | 745 647 514 |  |
+| 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2016 | 2 527 606 520 |  |  |  |  | 2 527 606 520 | 2 527 606 520 |
+| + | Consommation 2016 | 2 545 845 219 | -3 798 |  |  |  | 2 545 841 421 |  |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI 2016 | 930 215 477 | 802 634 364 | 257 027 220 | 39 567 668 |  | 2 029 444 729 | 2 052 769 729 |
+| + | Consommation 2016 | 877 726 087 | 897 104 162 | 147 114 457 | 45 012 826 | 0 | 1 966 957 532 |  |
+| Total des AE prévues en LFI |  | 8 848 386 568 | 802 634 364 | 257 027 220 | 39 574 668 |  | 9 947 622 820 | 9 970 947 820 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+33 205 921 |  |  |  | \+33 205 921 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | -4 875 674 | \+27 879 816 |  |  |  | \+23 004 142 |  |
+| Total des AE ouvertes |  | 8 843 510 894 | 1 160 321 989 |  |  |  | 10 003 832 883 |  |
+| Total des AE consommées |  | 8 837 910 996 | 897 107 500 | 147 114 457 | 45 012 826 | 0 | 9 927 145 779 |  |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p039-t525 pages=39 -->
+<!-- tableau id=p039-t525 pages=39 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 168 040 923 |  |  | 2 000 |  | 1 168 042 923 | 1 168 042 923 |
-| + | 1 313 588 139 | 3 636 |  |  |  | 1 313 591 775 |  |
-| 02 – Sécurité et paix publiques | 3 011 348 811 |  |  |  |  | 3 011 348 811 | 3 011 348 811 |
-| + | 2 914 593 359 | 325 |  |  |  | 2 914 593 684 |  |
-| 03 – Sécurité routière | 461 953 785 |  |  | 5 000 |  | 461 958 785 | 461 958 785 |
-| + | 440 514 246 |  |  |  |  | 440 514 246 |  |
-| 04 – Police des étrangers et sûreté des transports internationaux | 749 221 052 |  |  |  |  | 749 221 052 | 749 221 052 |
-| + | 745 643 946 | 3 802 |  |  |  | 745 647 748 |  |
-| 05 – Missions de police judiciaire et concours à la justice | 2 527 606 520 |  |  |  |  | 2 527 606 520 | 2 527 606 520 |
-| + | 2 545 845 219 | 0 |  |  |  | 2 545 845 219 |  |
-| 06 – Commandement, ressources humaines et logistique | 930 215 477 | 751 916 021 | 310 276 127 | 39 567 668 |  | 2 031 975 293 | 2 055 300 293 |
-| + | 877 726 087 | 841 154 437 | 234 151 864 | 44 549 640 | 1 797 | 1 997 583 825 |  |
-| Total des CP prévus en LFI | 8 848 386 568 | 751 916 021 | 310 276 127 | 39 574 668 |  | 9 950 153 384 | 9 973 478 384 |
-| Ouvertures par voie de FDC et ADP | 0 | \+33 205 921 |  |  |  | \+33 205 921 |  |
-| Ouvertures/annulations (hors FDC et ADP) | -4 875 674 | \+23 440 593 |  |  |  | \+18 564 919 |  |
-| Total des CP ouverts | 8 843 510 894 | 1 158 413 330 |  |  |  | 10 001 924 224 |  |
-| Total des CP consommés | 8 837 910 996 | 841 162 200 | 234 151 864 | 44 549 640 | 1 797 | 9 957 776 497 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI 2016 | 1 168 040 923 |  |  | 2 000 |  | 1 168 042 923 | 1 168 042 923 |
+| + | Consommation 2016 | 1 313 588 139 | 3 636 |  |  |  | 1 313 591 775 |  |
+| 02 – Sécurité et paix publiques | Prévision LFI 2016 | 3 011 348 811 |  |  |  |  | 3 011 348 811 | 3 011 348 811 |
+| + | Consommation 2016 | 2 914 593 359 | 325 |  |  |  | 2 914 593 684 |  |
+| 03 – Sécurité routière | Prévision LFI 2016 | 461 953 785 |  |  | 5 000 |  | 461 958 785 | 461 958 785 |
+| + | Consommation 2016 | 440 514 246 |  |  |  |  | 440 514 246 |  |
+| 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2016 | 749 221 052 |  |  |  |  | 749 221 052 | 749 221 052 |
+| + | Consommation 2016 | 745 643 946 | 3 802 |  |  |  | 745 647 748 |  |
+| 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2016 | 2 527 606 520 |  |  |  |  | 2 527 606 520 | 2 527 606 520 |
+| + | Consommation 2016 | 2 545 845 219 | 0 |  |  |  | 2 545 845 219 |  |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI 2016 | 930 215 477 | 751 916 021 | 310 276 127 | 39 567 668 |  | 2 031 975 293 | 2 055 300 293 |
+| + | Consommation 2016 | 877 726 087 | 841 154 437 | 234 151 864 | 44 549 640 | 1 797 | 1 997 583 825 |  |
+| Total des CP prévus en LFI |  | 8 848 386 568 | 751 916 021 | 310 276 127 | 39 574 668 |  | 9 950 153 384 | 9 973 478 384 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+33 205 921 |  |  |  | \+33 205 921 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | -4 875 674 | \+23 440 593 |  |  |  | \+18 564 919 |  |
+| Total des CP ouverts |  | 8 843 510 894 | 1 158 413 330 |  |  |  | 10 001 924 224 |  |
+| Total des CP consommés |  | 8 837 910 996 | 841 162 200 | 234 151 864 | 44 549 640 | 1 797 | 9 957 776 497 |  |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1289,48 +1289,48 @@ Le travail de mutualisation avec les garages de la gendarmerie nationale, engag�
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p040-t255 pages=40 -->
+<!-- tableau id=p040-t255 pages=40 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 145 223 427 |  |  | 1 500 |  | 1 145 224 927 | 1 145 224 927 |
-| + | 1 288 475 497 | 9 449 |  |  |  |  | 1 288 484 946 |
-| 02 – Sécurité et paix publiques | 3 091 869 032 |  |  | 50 000 |  | 3 091 919 032 | 3 091 919 032 |
-| + | 2 880 029 236 |  |  |  |  |  | 2 880 029 236 |
-| 03 – Sécurité routière | 501 076 183 |  |  | 1 000 |  | 501 077 183 | 501 077 183 |
-| + | 437 413 345 |  |  |  |  |  | 437 413 345 |
-| 04 – Police des étrangers et sûreté des transports internationaux | 649 691 980 |  |  |  |  | 649 691 980 | 649 691 980 |
-| + | 737 885 703 | 6 792 |  |  |  |  | 737 892 495 |
-| 05 – Missions de police judiciaire et concours à la justice | 2 463 062 869 |  |  |  |  | 2 463 062 869 | 2 463 062 869 |
-| + | 2 519 501 273 | -1 890 |  |  |  |  | 2 519 499 383 |
-| 06 – Commandement, ressources humaines et logistique | 867 494 997 | 714 745 286 | 181 619 825 | 41 308 217 |  | 1 805 168 325 | 1 830 463 325 |
-| + | 829 410 596 | 774 892 305 | 185 759 230 | 55 615 869 | 0 |  | 1 845 678 000 |
-| Total des AE prévues en LFI | 8 718 418 488 | 714 745 286 | 181 619 825 | 41 360 717 |  | 9 656 144 316 | 9 681 439 316 |
-| Total des AE consommées | 8 692 715 650 | 774 906 656 | 185 759 230 | 55 615 869 | 0 |  | 9 708 997 405 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI 2015 | 1 145 223 427 |  |  | 1 500 |  | 1 145 224 927 | 1 145 224 927 |
+| + | Consommation 2015 | 1 288 475 497 | 9 449 |  |  |  |  | 1 288 484 946 |
+| 02 – Sécurité et paix publiques | Prévision LFI 2015 | 3 091 869 032 |  |  | 50 000 |  | 3 091 919 032 | 3 091 919 032 |
+| + | Consommation 2015 | 2 880 029 236 |  |  |  |  |  | 2 880 029 236 |
+| 03 – Sécurité routière | Prévision LFI 2015 | 501 076 183 |  |  | 1 000 |  | 501 077 183 | 501 077 183 |
+| + | Consommation 2015 | 437 413 345 |  |  |  |  |  | 437 413 345 |
+| 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2015 | 649 691 980 |  |  |  |  | 649 691 980 | 649 691 980 |
+| + | Consommation 2015 | 737 885 703 | 6 792 |  |  |  |  | 737 892 495 |
+| 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2015 | 2 463 062 869 |  |  |  |  | 2 463 062 869 | 2 463 062 869 |
+| + | Consommation 2015 | 2 519 501 273 | -1 890 |  |  |  |  | 2 519 499 383 |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI 2015 | 867 494 997 | 714 745 286 | 181 619 825 | 41 308 217 |  | 1 805 168 325 | 1 830 463 325 |
+| + | Consommation 2015 | 829 410 596 | 774 892 305 | 185 759 230 | 55 615 869 | 0 |  | 1 845 678 000 |
+| Total des AE prévues en LFI |  | 8 718 418 488 | 714 745 286 | 181 619 825 | 41 360 717 |  | 9 656 144 316 | 9 681 439 316 |
+| Total des AE consommées |  | 8 692 715 650 | 774 906 656 | 185 759 230 | 55 615 869 | 0 |  | 9 708 997 405 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p040-t512 pages=40 -->
+<!-- tableau id=p040-t512 pages=40 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 145 223 427 |  |  | 1 500 |  | 1 145 224 927 | 1 145 224 927 |
-| + | 1 288 475 497 | 14 070 |  |  |  |  | 1 288 489 567 |
-| 02 – Sécurité et paix publiques | 3 091 869 032 |  |  | 50 000 |  | 3 091 919 032 | 3 091 919 032 |
-| + | 2 880 029 236 |  |  |  |  |  | 2 880 029 236 |
-| 03 – Sécurité routière | 501 076 183 |  |  | 1 000 |  | 501 077 183 | 501 077 183 |
-| + | 437 413 345 |  |  |  |  |  | 437 413 345 |
-| 04 – Police des étrangers et sûreté des transports internationaux | 649 691 980 |  |  |  |  | 649 691 980 | 649 691 980 |
-| + | 737 885 703 | 6 941 |  |  |  |  | 737 892 644 |
-| 05 – Missions de police judiciaire et concours à la justice | 2 463 062 869 |  |  |  |  | 2 463 062 869 | 2 463 062 869 |
-| + | 2 519 501 273 | 0 |  |  |  |  | 2 519 501 273 |
-| 06 – Commandement, ressources humaines et logistique | 867 494 997 | 694 622 047 | 235 754 172 | 41 317 395 |  | 1 839 188 611 | 1 864 483 611 |
-| + | 829 410 596 | 786 071 405 | 168 175 022 | 55 585 062 | -1 797 |  | 1 839 240 288 |
-| Total des CP prévus en LFI | 8 718 418 488 | 694 622 047 | 235 754 172 | 41 369 895 |  | 9 690 164 602 | 9 715 459 602 |
-| Total des CP consommés | 8 692 715 650 | 786 092 416 | 168 175 022 | 55 585 062 | -1 797 |  | 9 702 566 353 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI 2015 | 1 145 223 427 |  |  | 1 500 |  | 1 145 224 927 | 1 145 224 927 |
+| + | Consommation 2015 | 1 288 475 497 | 14 070 |  |  |  |  | 1 288 489 567 |
+| 02 – Sécurité et paix publiques | Prévision LFI 2015 | 3 091 869 032 |  |  | 50 000 |  | 3 091 919 032 | 3 091 919 032 |
+| + | Consommation 2015 | 2 880 029 236 |  |  |  |  |  | 2 880 029 236 |
+| 03 – Sécurité routière | Prévision LFI 2015 | 501 076 183 |  |  | 1 000 |  | 501 077 183 | 501 077 183 |
+| + | Consommation 2015 | 437 413 345 |  |  |  |  |  | 437 413 345 |
+| 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2015 | 649 691 980 |  |  |  |  | 649 691 980 | 649 691 980 |
+| + | Consommation 2015 | 737 885 703 | 6 941 |  |  |  |  | 737 892 644 |
+| 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2015 | 2 463 062 869 |  |  |  |  | 2 463 062 869 | 2 463 062 869 |
+| + | Consommation 2015 | 2 519 501 273 | 0 |  |  |  |  | 2 519 501 273 |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI 2015 | 867 494 997 | 694 622 047 | 235 754 172 | 41 317 395 |  | 1 839 188 611 | 1 864 483 611 |
+| + | Consommation 2015 | 829 410 596 | 786 071 405 | 168 175 022 | 55 585 062 | -1 797 |  | 1 839 240 288 |
+| Total des CP prévus en LFI |  | 8 718 418 488 | 694 622 047 | 235 754 172 | 41 369 895 |  | 9 690 164 602 | 9 715 459 602 |
+| Total des CP consommés |  | 8 692 715 650 | 786 092 416 | 168 175 022 | 55 585 062 | -1 797 |  | 9 702 566 353 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1556,28 +1556,28 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p046-t224 pages=46 -->
+<!-- tableau id=p046-t224 pages=46 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 168 040 923 | 2 000 | 1 168 042 923 | 1 168 040 923 | 2 000 | 1 168 042 923 |
-| + | 1 313 588 139 | 3 243 | 1 313 591 382 | 1 313 588 139 | 3 636 | 1 313 591 775 |
-| 02 – Sécurité et paix publiques | 3 011 348 811 | 0 | 3 011 348 811 | 3 011 348 811 | 0 | 3 011 348 811 |
-| + | 2 914 593 359 | 325 | 2 914 593 684 | 2 914 593 359 | 325 | 2 914 593 684 |
-| 03 – Sécurité routière | 461 953 785 | 5 000 | 461 958 785 | 461 953 785 | 5 000 | 461 958 785 |
-| + | 440 514 246 | 0 | 440 514 246 | 440 514 246 | 0 | 440 514 246 |
-| 04 – Police des étrangers et sûreté des transports internationaux | 749 221 052 | 0 | 749 221 052 | 749 221 052 | 0 | 749 221 052 |
-| + | 745 643 946 | 3 568 | 745 647 514 | 745 643 946 | 3 802 | 745 647 748 |
-| 05 – Missions de police judiciaire et concours à la justice | 2 527 606 520 | 0 | 2 527 606 520 | 2 527 606 520 | 0 | 2 527 606 520 |
-| + | 2 545 845 219 | -3 798 | 2 545 841 421 | 2 545 845 219 | 0 | 2 545 845 219 |
-| 06 – Commandement, ressources humaines et logistique | 930 215 477 | 1 099 229 252 | 2 052 769 729 | 930 215 477 | 1 101 759 816 | 2 055 300 293 |
-| + | 877 726 087 | 1 089 231 445 | 1 966 957 532 | 877 726 087 | 1 119 857 738 | 1 997 583 825 |
-| Total des crédits prévus en LFI | 8 848 386 568 | 1 099 236 252 | 9 970 947 820 | 8 848 386 568 | 1 101 766 816 | 9 973 478 384 |
-| Ouvertures / annulations y.c. FDC et ADP | -4 875 674 | \+61 085 737 | \+56 210 063 | -4 875 674 | \+56 646 514 | \+51 770 840 |
-| Total des crédits ouverts | 8 843 510 894 | 1 160 321 989 | 10 003 832 883 | 8 843 510 894 | 1 158 413 330 | 10 001 924 224 |
-| Total des crédits consommés | 8 837 910 996 | 1 089 234 783 | 9 927 145 779 | 8 837 910 996 | 1 119 865 501 | 9 957 776 497 |
-| Crédits ouverts - crédits consommés | \+5 599 898 | \+71 087 206 | \+76 687 104 | \+5 599 898 | \+38 547 829 | \+44 147 727 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI | 1 168 040 923 | 2 000 | 1 168 042 923 | 1 168 040 923 | 2 000 | 1 168 042 923 |
+| + | Consommation | 1 313 588 139 | 3 243 | 1 313 591 382 | 1 313 588 139 | 3 636 | 1 313 591 775 |
+| 02 – Sécurité et paix publiques | Prévision LFI | 3 011 348 811 | 0 | 3 011 348 811 | 3 011 348 811 | 0 | 3 011 348 811 |
+| + | Consommation | 2 914 593 359 | 325 | 2 914 593 684 | 2 914 593 359 | 325 | 2 914 593 684 |
+| 03 – Sécurité routière | Prévision LFI | 461 953 785 | 5 000 | 461 958 785 | 461 953 785 | 5 000 | 461 958 785 |
+| + | Consommation | 440 514 246 | 0 | 440 514 246 | 440 514 246 | 0 | 440 514 246 |
+| 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI | 749 221 052 | 0 | 749 221 052 | 749 221 052 | 0 | 749 221 052 |
+| + | Consommation | 745 643 946 | 3 568 | 745 647 514 | 745 643 946 | 3 802 | 745 647 748 |
+| 05 – Missions de police judiciaire et concours à la justice | Prévision LFI | 2 527 606 520 | 0 | 2 527 606 520 | 2 527 606 520 | 0 | 2 527 606 520 |
+| + | Consommation | 2 545 845 219 | -3 798 | 2 545 841 421 | 2 545 845 219 | 0 | 2 545 845 219 |
+| 06 – Commandement, ressources humaines et logistique | Prévision LFI | 930 215 477 | 1 099 229 252 | 2 052 769 729 | 930 215 477 | 1 101 759 816 | 2 055 300 293 |
+| + | Consommation | 877 726 087 | 1 089 231 445 | 1 966 957 532 | 877 726 087 | 1 119 857 738 | 1 997 583 825 |
+| Total des crédits prévus en LFI |  | 8 848 386 568 | 1 099 236 252 | 9 970 947 820 | 8 848 386 568 | 1 101 766 816 | 9 973 478 384 |
+| Ouvertures / annulations y.c. FDC et ADP |  | -4 875 674 | \+61 085 737 | \+56 210 063 | -4 875 674 | \+56 646 514 | \+51 770 840 |
+| Total des crédits ouverts |  | 8 843 510 894 | 1 160 321 989 | 10 003 832 883 | 8 843 510 894 | 1 158 413 330 | 10 001 924 224 |
+| Total des crédits consommés |  | 8 837 910 996 | 1 089 234 783 | 9 927 145 779 | 8 837 910 996 | 1 119 865 501 | 9 957 776 497 |
+| Crédits ouverts - crédits consommés |  | \+5 599 898 | \+71 087 206 | \+76 687 104 | \+5 599 898 | \+38 547 829 | \+44 147 727 |
 <!-- /tableau -->
 
 <!-- tableau id=p046-t511 pages=46 -->
@@ -3082,22 +3082,22 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p083-t196 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t196 pages=83 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-|  |  |  |  | 0 | 0 |  |  | 0 | 0 |
-| Administration | 2 361 | 105 | 75 | 0 | 0 | 0 | 0 | 2 466 | 2 436 |
-| + | 2 343 | 0 | 75 | 0 | 0 | 0 | 0 | 2 343 | 2 418 |
-| Formations | 7 693 | 1 506 | 1 506 | 0 | 0 | 0 | 0 | 9 199 | 9 199 |
-| + | 7 634 | 0 | 1 506 | 0 | 0 | 0 | 0 | 7 634 | 9 140 |
-| Recherche | 323 | 96 | 96 | 0 | 0 | 0 | 0 | 419 | 419 |
-| + | 323 | 0 | 96 | 0 | 0 | 0 | 0 | 323 | 419 |
-| Soutien et logistique | 6 332 | 6 152 | 4 299 | 0 | 0 | 850 | 988 | 13 334 | 11 619 |
-| + | 6 280 | 8 086 | 4 526 | 0 | 0 | 852 | 990 | 15 218 | 11 796 |
-| Budget initial 2016 | 16 709 | 7 859 | 5 976 | 0 | 0 | 850 | 988 | 25 418 | 23 673 |
-| Compte financier 2016 (1) | 16 580 | 8 086 | 6 203 | 0 | 0 | 852 | 990 | 25 518 | 23 773 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  | 0 | 0 |  |  | 0 | 0 |
+| Administration | Budget initial 2016 | 2 361 | 105 | 75 | 0 | 0 | 0 | 0 | 2 466 | 2 436 |
+| + | Compte de résultat 2016 (1) | 2 343 | 0 | 75 | 0 | 0 | 0 | 0 | 2 343 | 2 418 |
+| Formations | Budget initial 2016 | 7 693 | 1 506 | 1 506 | 0 | 0 | 0 | 0 | 9 199 | 9 199 |
+| + | Compte de résultat 2016 (1) | 7 634 | 0 | 1 506 | 0 | 0 | 0 | 0 | 7 634 | 9 140 |
+| Recherche | Budget initial 2016 | 323 | 96 | 96 | 0 | 0 | 0 | 0 | 419 | 419 |
+| + | Compte de résultat 2016 (1) | 323 | 0 | 96 | 0 | 0 | 0 | 0 | 323 | 419 |
+| Soutien et logistique | Budget initial 2016 | 6 332 | 6 152 | 4 299 | 0 | 0 | 850 | 988 | 13 334 | 11 619 |
+| + | Compte de résultat 2016 (1) | 6 280 | 8 086 | 4 526 | 0 | 0 | 852 | 990 | 15 218 | 11 796 |
+| Budget initial 2016 |  | 16 709 | 7 859 | 5 976 | 0 | 0 | 850 | 988 | 25 418 | 23 673 |
+| Compte financier 2016 (1) |  | 16 580 | 8 086 | 6 203 | 0 | 0 | 852 | 990 | 25 518 | 23 773 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -3291,21 +3291,21 @@ Le niveau des investissements a progressé sensiblement entre le budget initial 
 
 Avertissement
 
-<!-- tableau id=p087-t452 pages=87 unite="(en milliers d’euros)" -->
+<!-- tableau id=p087-t452 pages=87 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Activité Autres Sections |  | 1 006 | 1 006 | 0 | 0 | 420 | 420 | 1 426 | 1 426 |
-| + | 0 | 1 024 | 1 012 | 0 | 0 | 540 | 506 | 1 564 | 1 518 |
-| Activité Biologie | 0 | 6 670 | 6 670 | 0 | 0 | 428 | 428 | 7 098 | 7 098 |
-| + | 0 | 6 792 | 6 710 | 0 | 0 | 550 | 515 | 7 342 | 7 225 |
-| Fonctionnement courant |  | 4 195 | 4 195 | 0 | 0 | 790 | 316 | 4 985 | 4 511 |
-| + | 0 | 4 273 | 4 220 | 0 | 0 | 1 015 | 380 | 5 288 | 4 600 |
-| Projets européens | 37 | 60 | 60 | 0 | 0 |  |  | 97 | 97 |
-| + | 52 | 60 | 60 | 0 | 0 | 0 | 0 | 112 | 112 |
-| Budget initial 2016 | 37 | 11 931 | 11 931 | 0 | 0 | 1 638 | 1 164 | 13 606 | 13 132 |
-| Compte financier 2016 (1) | 52 | 12 149 | 12 002 | 0 | 0 | 2 105 | 1 401 | 14 306 | 13 455 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Activité Autres Sections | Budget initial 2016 |  | 1 006 | 1 006 | 0 | 0 | 420 | 420 | 1 426 | 1 426 |
+| + | Compte de résultat 2016 (1) | 0 | 1 024 | 1 012 | 0 | 0 | 540 | 506 | 1 564 | 1 518 |
+| Activité Biologie | Budget initial 2016 | 0 | 6 670 | 6 670 | 0 | 0 | 428 | 428 | 7 098 | 7 098 |
+| + | Compte de résultat 2016 (1) | 0 | 6 792 | 6 710 | 0 | 0 | 550 | 515 | 7 342 | 7 225 |
+| Fonctionnement courant | Budget initial 2016 |  | 4 195 | 4 195 | 0 | 0 | 790 | 316 | 4 985 | 4 511 |
+| + | Compte de résultat 2016 (1) | 0 | 4 273 | 4 220 | 0 | 0 | 1 015 | 380 | 5 288 | 4 600 |
+| Projets européens | Budget initial 2016 | 37 | 60 | 60 | 0 | 0 |  |  | 97 | 97 |
+| + | Compte de résultat 2016 (1) | 52 | 60 | 60 | 0 | 0 | 0 | 0 | 112 | 112 |
+| Budget initial 2016 |  | 37 | 11 931 | 11 931 | 0 | 0 | 1 638 | 1 164 | 13 606 | 13 132 |
+| Compte financier 2016 (1) |  | 52 | 12 149 | 12 002 | 0 | 0 | 2 105 | 1 401 | 14 306 | 13 455 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -4152,52 +4152,52 @@ Le maintien de cet investissement concrétise le concours apporté par la gendar
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p109-t255 pages=109 -->
+<!-- tableau id=p109-t255 pages=109 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 3 208 904 283 | 16 719 500 |  | 3 000 | 3 225 626 783 | 3 225 626 783 |
-| + | 3 226 322 106 | 0 |  |  | 3 226 322 106 |  |
-| 02 – Sécurité routière | 745 968 710 |  |  |  | 745 968 710 | 745 968 710 |
-| + | 736 945 159 |  |  |  | 736 945 159 |  |
-| 03 – Missions de police judiciaire et concours à la justice | 1 911 227 235 |  |  |  | 1 911 227 235 | 1 911 227 235 |
-| + | 1 942 091 940 |  |  |  | 1 942 091 940 |  |
-| 04 – Commandement, ressources humaines et logistique | 976 908 933 | 1 274 748 037 | 179 289 030 | 6 000 000 | 2 436 946 000 | 2 544 705 219 |
-| + | 957 726 744 | 1 302 477 022 | 183 458 911 | 6 327 405 | 2 449 988 865 |  |
-| 05 – Exercice des missions militaires | 133 194 746 |  |  |  | 133 194 746 | 133 194 746 |
-| + | 135 071 619 |  |  |  | 135 071 619 |  |
-| Total des AE prévues en LFI | 6 976 203 907 | 1 291 467 537 | 179 289 030 | 6 003 000 | 8 452 963 474 | 8 560 722 693 |
-| Ouvertures par voie de FDC et ADP | \+79 728 933 | \+40 504 875 |  |  | \+120 233 808 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -41 908 503 | \+42 602 709 |  |  | \+694 206 |  |
-| Total des AE ouvertes | 7 014 024 337 | 1 559 867 151 |  |  | 8 573 891 488 |  |
-| Total des AE consommées | 6 998 157 568 | 1 302 477 022 | 183 458 911 | 6 327 405 | 8 490 419 689 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI 2016 | 3 208 904 283 | 16 719 500 |  | 3 000 | 3 225 626 783 | 3 225 626 783 |
+| + | Consommation 2016 | 3 226 322 106 | 0 |  |  | 3 226 322 106 |  |
+| 02 – Sécurité routière | Prévision LFI 2016 | 745 968 710 |  |  |  | 745 968 710 | 745 968 710 |
+| + | Consommation 2016 | 736 945 159 |  |  |  | 736 945 159 |  |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2016 | 1 911 227 235 |  |  |  | 1 911 227 235 | 1 911 227 235 |
+| + | Consommation 2016 | 1 942 091 940 |  |  |  | 1 942 091 940 |  |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI 2016 | 976 908 933 | 1 274 748 037 | 179 289 030 | 6 000 000 | 2 436 946 000 | 2 544 705 219 |
+| + | Consommation 2016 | 957 726 744 | 1 302 477 022 | 183 458 911 | 6 327 405 | 2 449 988 865 |  |
+| 05 – Exercice des missions militaires | Prévision LFI 2016 | 133 194 746 |  |  |  | 133 194 746 | 133 194 746 |
+| + | Consommation 2016 | 135 071 619 |  |  |  | 135 071 619 |  |
+| Total des AE prévues en LFI |  | 6 976 203 907 | 1 291 467 537 | 179 289 030 | 6 003 000 | 8 452 963 474 | 8 560 722 693 |
+| Ouvertures par voie de FDC et ADP |  | \+79 728 933 | \+40 504 875 |  |  | \+120 233 808 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -41 908 503 | \+42 602 709 |  |  | \+694 206 |  |
+| Total des AE ouvertes |  | 7 014 024 337 | 1 559 867 151 |  |  | 8 573 891 488 |  |
+| Total des AE consommées |  | 6 998 157 568 | 1 302 477 022 | 183 458 911 | 6 327 405 | 8 490 419 689 |  |
 <!-- /tableau -->
 
 Consommations sur le titre 4 : -1 217
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p109-t554 pages=109 -->
+<!-- tableau id=p109-t554 pages=109 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 3 208 904 283 | 7 159 170 |  | 3 000 | 3 216 066 453 | 3 216 066 453 |
-| + | 3 226 322 106 | 4 779 |  |  | 3 226 326 885 |  |
-| 02 – Sécurité routière | 745 968 710 |  |  |  | 745 968 710 | 745 968 710 |
-| + | 736 945 159 |  |  |  | 736 945 159 |  |
-| 03 – Missions de police judiciaire et concours à la justice | 1 911 227 235 |  |  |  | 1 911 227 235 | 1 911 227 235 |
-| + | 1 942 091 940 |  |  |  | 1 942 091 940 |  |
-| 04 – Commandement, ressources humaines et logistique | 976 908 933 | 1 153 345 444 | 149 944 184 | 8 880 000 | 2 289 078 561 | 2 396 837 780 |
-| + | 957 726 744 | 1 146 745 720 | 156 798 356 | 6 552 944 | 2 267 823 764 |  |
-| 05 – Exercice des missions militaires | 133 194 746 |  |  |  | 133 194 746 | 133 194 746 |
-| + | 135 071 619 |  |  |  | 135 071 619 |  |
-| Total des CP prévus en LFI | 6 976 203 907 | 1 160 504 614 | 149 944 184 | 8 883 000 | 8 295 535 705 | 8 403 294 924 |
-| Ouvertures par voie de FDC et ADP | \+79 728 933 | \+40 504 875 |  |  | \+120 233 808 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -41 908 503 | -11 583 216 |  |  | -53 491 719 |  |
-| Total des CP ouverts | 7 014 024 337 | 1 348 253 457 |  |  | 8 362 277 794 |  |
-| Total des CP consommés | 6 998 157 568 | 1 146 750 499 | 156 798 356 | 6 552 944 | 8 308 259 367 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI 2016 | 3 208 904 283 | 7 159 170 |  | 3 000 | 3 216 066 453 | 3 216 066 453 |
+| + | Consommation 2016 | 3 226 322 106 | 4 779 |  |  | 3 226 326 885 |  |
+| 02 – Sécurité routière | Prévision LFI 2016 | 745 968 710 |  |  |  | 745 968 710 | 745 968 710 |
+| + | Consommation 2016 | 736 945 159 |  |  |  | 736 945 159 |  |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2016 | 1 911 227 235 |  |  |  | 1 911 227 235 | 1 911 227 235 |
+| + | Consommation 2016 | 1 942 091 940 |  |  |  | 1 942 091 940 |  |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI 2016 | 976 908 933 | 1 153 345 444 | 149 944 184 | 8 880 000 | 2 289 078 561 | 2 396 837 780 |
+| + | Consommation 2016 | 957 726 744 | 1 146 745 720 | 156 798 356 | 6 552 944 | 2 267 823 764 |  |
+| 05 – Exercice des missions militaires | Prévision LFI 2016 | 133 194 746 |  |  |  | 133 194 746 | 133 194 746 |
+| + | Consommation 2016 | 135 071 619 |  |  |  | 135 071 619 |  |
+| Total des CP prévus en LFI |  | 6 976 203 907 | 1 160 504 614 | 149 944 184 | 8 883 000 | 8 295 535 705 | 8 403 294 924 |
+| Ouvertures par voie de FDC et ADP |  | \+79 728 933 | \+40 504 875 |  |  | \+120 233 808 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -41 908 503 | -11 583 216 |  |  | -53 491 719 |  |
+| Total des CP ouverts |  | 7 014 024 337 | 1 348 253 457 |  |  | 8 362 277 794 |  |
+| Total des CP consommés |  | 6 998 157 568 | 1 146 750 499 | 156 798 356 | 6 552 944 | 8 308 259 367 |  |
 <!-- /tableau -->
 
 <!-- p. 110 -->
@@ -4207,44 +4207,44 @@ Consommations sur le titre 4 : -1 217
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p110-t255 pages=110 -->
+<!-- tableau id=p110-t255 pages=110 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 3 191 535 501 |  |  | 10 000 | 3 191 545 501 | 3 191 545 501 |
-| + | 3 184 691 232 | 63 904 | 0 |  |  | 3 184 755 136 |
-| 02 – Sécurité routière | 767 433 128 |  |  |  | 767 433 128 | 767 433 128 |
-| + | 727 435 980 |  |  |  |  | 727 435 980 |
-| 03 – Missions de police judiciaire et concours à la justice | 1 779 199 594 |  |  |  | 1 779 199 594 | 1 779 199 594 |
-| + | 1 917 032 141 | 657 |  |  |  | 1 917 032 798 |
-| 04 – Commandement, ressources humaines et logistique | 954 090 186 | 1 092 795 981 | 126 618 412 | 6 000 000 | 2 179 504 579 | 2 217 090 216 |
-| + | 946 134 654 | 1 143 183 791 | 102 002 104 | 8 502 313 |  | 2 199 822 862 |
-| 05 – Exercice des missions militaires | 156 640 411 |  |  |  | 156 640 411 | 156 640 411 |
-| + | 133 328 721 |  |  |  |  | 133 328 721 |
-| Total des AE prévues en LFI | 6 848 898 820 | 1 092 795 981 | 126 618 412 | 6 010 000 | 8 074 323 213 | 8 111 908 850 |
-| Total des AE consommées | 6 908 622 728 | 1 143 248 352 | 102 002 104 | 8 502 313 |  | 8 162 375 497 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI 2015 | 3 191 535 501 |  |  | 10 000 | 3 191 545 501 | 3 191 545 501 |
+| + | Consommation 2015 | 3 184 691 232 | 63 904 | 0 |  |  | 3 184 755 136 |
+| 02 – Sécurité routière | Prévision LFI 2015 | 767 433 128 |  |  |  | 767 433 128 | 767 433 128 |
+| + | Consommation 2015 | 727 435 980 |  |  |  |  | 727 435 980 |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2015 | 1 779 199 594 |  |  |  | 1 779 199 594 | 1 779 199 594 |
+| + | Consommation 2015 | 1 917 032 141 | 657 |  |  |  | 1 917 032 798 |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI 2015 | 954 090 186 | 1 092 795 981 | 126 618 412 | 6 000 000 | 2 179 504 579 | 2 217 090 216 |
+| + | Consommation 2015 | 946 134 654 | 1 143 183 791 | 102 002 104 | 8 502 313 |  | 2 199 822 862 |
+| 05 – Exercice des missions militaires | Prévision LFI 2015 | 156 640 411 |  |  |  | 156 640 411 | 156 640 411 |
+| + | Consommation 2015 | 133 328 721 |  |  |  |  | 133 328 721 |
+| Total des AE prévues en LFI |  | 6 848 898 820 | 1 092 795 981 | 126 618 412 | 6 010 000 | 8 074 323 213 | 8 111 908 850 |
+| Total des AE consommées |  | 6 908 622 728 | 1 143 248 352 | 102 002 104 | 8 502 313 |  | 8 162 375 497 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p110-t490 pages=110 -->
+<!-- tableau id=p110-t490 pages=110 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 3 191 535 501 |  |  | 10 000 | 3 191 545 501 | 3 191 545 501 |
-| + | 3 184 691 232 | 82 304 | 13 223 |  |  | 3 184 786 759 |
-| 02 – Sécurité routière | 767 433 128 |  |  |  | 767 433 128 | 767 433 128 |
-| + | 727 435 980 |  |  |  |  | 727 435 980 |
-| 03 – Missions de police judiciaire et concours à la justice | 1 779 199 594 |  |  |  | 1 779 199 594 | 1 779 199 594 |
-| + | 1 917 032 141 | 657 |  |  |  | 1 917 032 798 |
-| 04 – Commandement, ressources humaines et logistique | 954 090 186 | 1 115 531 659 | 84 551 357 | 9 183 977 | 2 163 357 179 | 2 200 942 816 |
-| + | 946 134 654 | 1 128 513 679 | 101 292 329 | 8 799 089 |  | 2 184 738 534 |
-| 05 – Exercice des missions militaires | 156 640 411 |  |  |  | 156 640 411 | 156 640 411 |
-| + | 133 328 721 |  |  |  |  | 133 328 721 |
-| Total des CP prévus en LFI | 6 848 898 820 | 1 115 531 659 | 84 551 357 | 9 193 977 | 8 058 175 813 | 8 095 761 450 |
-| Total des CP consommés | 6 908 622 728 | 1 128 596 640 | 101 305 552 | 8 799 089 |  | 8 147 322 792 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI 2015 | 3 191 535 501 |  |  | 10 000 | 3 191 545 501 | 3 191 545 501 |
+| + | Consommation 2015 | 3 184 691 232 | 82 304 | 13 223 |  |  | 3 184 786 759 |
+| 02 – Sécurité routière | Prévision LFI 2015 | 767 433 128 |  |  |  | 767 433 128 | 767 433 128 |
+| + | Consommation 2015 | 727 435 980 |  |  |  |  | 727 435 980 |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2015 | 1 779 199 594 |  |  |  | 1 779 199 594 | 1 779 199 594 |
+| + | Consommation 2015 | 1 917 032 141 | 657 |  |  |  | 1 917 032 798 |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI 2015 | 954 090 186 | 1 115 531 659 | 84 551 357 | 9 183 977 | 2 163 357 179 | 2 200 942 816 |
+| + | Consommation 2015 | 946 134 654 | 1 128 513 679 | 101 292 329 | 8 799 089 |  | 2 184 738 534 |
+| 05 – Exercice des missions militaires | Prévision LFI 2015 | 156 640 411 |  |  |  | 156 640 411 | 156 640 411 |
+| + | Consommation 2015 | 133 328 721 |  |  |  |  | 133 328 721 |
+| Total des CP prévus en LFI |  | 6 848 898 820 | 1 115 531 659 | 84 551 357 | 9 193 977 | 8 058 175 813 | 8 095 761 450 |
+| Total des CP consommés |  | 6 908 622 728 | 1 128 596 640 | 101 305 552 | 8 799 089 |  | 8 147 322 792 |
 <!-- /tableau -->
 
 Consommations sur le titre 4 : -1 217
@@ -4448,26 +4448,26 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p115-t224 pages=115 -->
+<!-- tableau id=p115-t224 pages=115 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 3 208 904 283 | 16 722 500 | 3 225 626 783 | 3 208 904 283 | 7 162 170 | 3 216 066 453 |
-| + | 3 226 322 106 | 0 | 3 226 322 106 | 3 226 322 106 | 4 779 | 3 226 326 885 |
-| 02 – Sécurité routière | 745 968 710 | 0 | 745 968 710 | 745 968 710 | 0 | 745 968 710 |
-| + | 736 945 159 | 0 | 736 945 159 | 736 945 159 | 0 | 736 945 159 |
-| 03 – Missions de police judiciaire et concours à la justice | 1 911 227 235 | 0 | 1 911 227 235 | 1 911 227 235 | 0 | 1 911 227 235 |
-| + | 1 942 091 940 | 0 | 1 942 091 940 | 1 942 091 940 | 0 | 1 942 091 940 |
-| 04 – Commandement, ressources humaines et logistique | 976 908 933 | 1 460 037 067 | 2 544 705 219 | 976 908 933 | 1 312 169 628 | 2 396 837 780 |
-| + | 957 726 744 | 1 492 262 121 | 2 449 988 865 | 957 726 744 | 1 310 097 020 | 2 267 823 764 |
-| 05 – Exercice des missions militaires | 133 194 746 | 0 | 133 194 746 | 133 194 746 | 0 | 133 194 746 |
-| + | 135 071 619 | 0 | 135 071 619 | 135 071 619 | 0 | 135 071 619 |
-| Total des crédits prévus en LFI | 6 976 203 907 | 1 476 759 567 | 8 560 722 693 | 6 976 203 907 | 1 319 331 798 | 8 403 294 924 |
-| Ouvertures / annulations y.c. FDC et ADP | \+37 820 430 | \+83 107 584 | \+120 928 014 | \+37 820 430 | \+28 921 659 | \+66 742 089 |
-| Total des crédits ouverts | 7 014 024 337 | 1 559 867 151 | 8 573 891 488 | 7 014 024 337 | 1 348 253 457 | 8 362 277 794 |
-| Total des crédits consommés | 6 998 157 568 | 1 492 262 121 | 8 490 419 689 | 6 998 157 568 | 1 310 101 799 | 8 308 259 367 |
-| Crédits ouverts - crédits consommés | \+15 866 769 | \+67 605 030 | \+83 471 799 | \+15 866 769 | \+38 151 658 | \+54 018 427 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | Prévision LFI | 3 208 904 283 | 16 722 500 | 3 225 626 783 | 3 208 904 283 | 7 162 170 | 3 216 066 453 |
+| + | Consommation | 3 226 322 106 | 0 | 3 226 322 106 | 3 226 322 106 | 4 779 | 3 226 326 885 |
+| 02 – Sécurité routière | Prévision LFI | 745 968 710 | 0 | 745 968 710 | 745 968 710 | 0 | 745 968 710 |
+| + | Consommation | 736 945 159 | 0 | 736 945 159 | 736 945 159 | 0 | 736 945 159 |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI | 1 911 227 235 | 0 | 1 911 227 235 | 1 911 227 235 | 0 | 1 911 227 235 |
+| + | Consommation | 1 942 091 940 | 0 | 1 942 091 940 | 1 942 091 940 | 0 | 1 942 091 940 |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI | 976 908 933 | 1 460 037 067 | 2 544 705 219 | 976 908 933 | 1 312 169 628 | 2 396 837 780 |
+| + | Consommation | 957 726 744 | 1 492 262 121 | 2 449 988 865 | 957 726 744 | 1 310 097 020 | 2 267 823 764 |
+| 05 – Exercice des missions militaires | Prévision LFI | 133 194 746 | 0 | 133 194 746 | 133 194 746 | 0 | 133 194 746 |
+| + | Consommation | 135 071 619 | 0 | 135 071 619 | 135 071 619 | 0 | 135 071 619 |
+| Total des crédits prévus en LFI |  | 6 976 203 907 | 1 476 759 567 | 8 560 722 693 | 6 976 203 907 | 1 319 331 798 | 8 403 294 924 |
+| Ouvertures / annulations y.c. FDC et ADP |  | \+37 820 430 | \+83 107 584 | \+120 928 014 | \+37 820 430 | \+28 921 659 | \+66 742 089 |
+| Total des crédits ouverts |  | 7 014 024 337 | 1 559 867 151 | 8 573 891 488 | 7 014 024 337 | 1 348 253 457 | 8 362 277 794 |
+| Total des crédits consommés |  | 6 998 157 568 | 1 492 262 121 | 8 490 419 689 | 6 998 157 568 | 1 310 101 799 | 8 308 259 367 |
+| Crédits ouverts - crédits consommés |  | \+15 866 769 | \+67 605 030 | \+83 471 799 | \+15 866 769 | \+38 151 658 | \+54 018 427 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -5816,42 +5816,42 @@ Les données pour 2016 ne seront connues qu’à partir de mai 2017.
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p149-t255 pages=149 -->
+<!-- tableau id=p149-t255 pages=149 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au programme | 2 294 000 |  | 672 500 | 2 966 500 | 2 966 500 |
-| + | 1 158 192 | 0 | 1 434 097 | 2 592 289 |  |
-| 02 – Démarches interministérielles et communication | 11 499 400 |  | 3 297 446 | 14 796 846 | 14 896 846 |
-| + | 8 162 216 | 87 680 | 3 009 891 | 11 259 787 |  |
-| 03 – Éducation routière | 13 130 000 | 3 194 679 | 4 952 000 | 21 276 679 | 21 276 679 |
-| + | 13 249 111 | 1 383 746 | 3 109 240 | 17 742 097 |  |
-| Total des AE prévues en LFI | 26 923 400 | 3 194 679 | 8 921 946 | 39 040 025 | 39 140 025 |
-| Ouvertures par voie de FDC et ADP | \+49 962 |  |  | \+49 962 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -6 374 729 |  |  | -6 374 729 |  |
-| Total des AE ouvertes | 32 715 258 |  |  | 32 715 258 |  |
-| Total des AE consommées | 22 569 519 | 1 471 426 | 7 553 228 | 31 594 173 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au programme | Prévision LFI 2016 | 2 294 000 |  | 672 500 | 2 966 500 | 2 966 500 |
+| + | Consommation 2016 | 1 158 192 | 0 | 1 434 097 | 2 592 289 |  |
+| 02 – Démarches interministérielles et communication | Prévision LFI 2016 | 11 499 400 |  | 3 297 446 | 14 796 846 | 14 896 846 |
+| + | Consommation 2016 | 8 162 216 | 87 680 | 3 009 891 | 11 259 787 |  |
+| 03 – Éducation routière | Prévision LFI 2016 | 13 130 000 | 3 194 679 | 4 952 000 | 21 276 679 | 21 276 679 |
+| + | Consommation 2016 | 13 249 111 | 1 383 746 | 3 109 240 | 17 742 097 |  |
+| Total des AE prévues en LFI |  | 26 923 400 | 3 194 679 | 8 921 946 | 39 040 025 | 39 140 025 |
+| Ouvertures par voie de FDC et ADP |  | \+49 962 |  |  | \+49 962 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -6 374 729 |  |  | -6 374 729 |  |
+| Total des AE ouvertes |  | 32 715 258 |  |  | 32 715 258 |  |
+| Total des AE consommées |  | 22 569 519 | 1 471 426 | 7 553 228 | 31 594 173 |  |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p149-t482 pages=149 -->
+<!-- tableau id=p149-t482 pages=149 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au programme | 2 294 000 |  | 672 500 | 2 966 500 | 2 966 500 |
-| + | 1 378 114 | 21 923 | 1 077 373 | 2 477 410 |  |
-| 02 – Démarches interministérielles et communication | 11 499 400 |  | 3 297 446 | 14 796 846 | 14 896 846 |
-| + | 9 578 455 | 87 680 | 2 947 425 | 12 613 560 |  |
-| 03 – Éducation routière | 13 130 000 | 3 194 679 | 4 952 000 | 21 276 679 | 21 276 679 |
-| + | 12 339 735 | 1 725 976 | 2 755 865 | 16 821 576 |  |
-| Total des CP prévus en LFI | 26 923 400 | 3 194 679 | 8 921 946 | 39 040 025 | 39 140 025 |
-| Ouvertures par voie de FDC et ADP | \+49 962 |  |  | \+49 962 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -7 177 407 |  |  | -7 177 407 |  |
-| Total des CP ouverts | 31 912 580 |  |  | 31 912 580 |  |
-| Total des CP consommés | 23 296 304 | 1 835 579 | 6 780 663 | 31 912 546 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au programme | Prévision LFI 2016 | 2 294 000 |  | 672 500 | 2 966 500 | 2 966 500 |
+| + | Consommation 2016 | 1 378 114 | 21 923 | 1 077 373 | 2 477 410 |  |
+| 02 – Démarches interministérielles et communication | Prévision LFI 2016 | 11 499 400 |  | 3 297 446 | 14 796 846 | 14 896 846 |
+| + | Consommation 2016 | 9 578 455 | 87 680 | 2 947 425 | 12 613 560 |  |
+| 03 – Éducation routière | Prévision LFI 2016 | 13 130 000 | 3 194 679 | 4 952 000 | 21 276 679 | 21 276 679 |
+| + | Consommation 2016 | 12 339 735 | 1 725 976 | 2 755 865 | 16 821 576 |  |
+| Total des CP prévus en LFI |  | 26 923 400 | 3 194 679 | 8 921 946 | 39 040 025 | 39 140 025 |
+| Ouvertures par voie de FDC et ADP |  | \+49 962 |  |  | \+49 962 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -7 177 407 |  |  | -7 177 407 |  |
+| Total des CP ouverts |  | 31 912 580 |  |  | 31 912 580 |  |
+| Total des CP consommés |  | 23 296 304 | 1 835 579 | 6 780 663 | 31 912 546 |  |
 <!-- /tableau -->
 
 <!-- p. 150 -->
@@ -5861,38 +5861,38 @@ Les données pour 2016 ne seront connues qu’à partir de mai 2017.
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p150-t255 pages=150 -->
+<!-- tableau id=p150-t255 pages=150 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au | 1 944 000 |  | 1 360 000 | 3 304 000 | 3 304 000 |
-| + | 1 811 656 | 21 923 | 976 141 |  | 2 809 720 |
-| programme |  |  |  |  |  |
-| 02 – Démarches interministérielles et communication | 12 370 000 |  | 4 210 446 | 16 580 446 | 16 680 446 |
-| + | 16 209 280 | 19 800 | 3 839 435 |  | 20 068 515 |
-| 03 – Éducation routière | 13 222 000 | 3 300 000 | 5 057 000 | 21 579 000 | 21 579 000 |
-| + | 12 680 992 | 1 564 599 | 3 905 229 |  | 18 150 820 |
-| Total des AE prévues en LFI | 27 536 000 | 3 300 000 | 10 627 446 | 41 463 446 | 41 563 446 |
-| Total des AE consommées | 30 701 928 | 1 606 322 | 8 720 805 |  | 41 029 055 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au | Prévision LFI 2015 | 1 944 000 |  | 1 360 000 | 3 304 000 | 3 304 000 |
+| + | Consommation 2015 | 1 811 656 | 21 923 | 976 141 |  | 2 809 720 |
+| programme |  |  |  |  |  |  |
+| 02 – Démarches interministérielles et communication | Prévision LFI 2015 | 12 370 000 |  | 4 210 446 | 16 580 446 | 16 680 446 |
+| + | Consommation 2015 | 16 209 280 | 19 800 | 3 839 435 |  | 20 068 515 |
+| 03 – Éducation routière | Prévision LFI 2015 | 13 222 000 | 3 300 000 | 5 057 000 | 21 579 000 | 21 579 000 |
+| + | Consommation 2015 | 12 680 992 | 1 564 599 | 3 905 229 |  | 18 150 820 |
+| Total des AE prévues en LFI |  | 27 536 000 | 3 300 000 | 10 627 446 | 41 463 446 | 41 563 446 |
+| Total des AE consommées |  | 30 701 928 | 1 606 322 | 8 720 805 |  | 41 029 055 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p150-t450 pages=150 -->
+<!-- tableau id=p150-t450 pages=150 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au | 1 944 000 |  | 1 360 000 | 3 304 000 | 3 304 000 |
-| + | 1 640 963 | 0 | 970 757 |  | 2 611 720 |
-| programme |  |  |  |  |  |
-| 02 – Démarches interministérielles et communication | 12 370 000 |  | 4 210 446 | 16 580 446 | 16 680 446 |
-| + | 15 214 016 | 19 800 | 3 811 043 |  | 19 044 859 |
-| 03 – Éducation routière | 13 222 000 | 3 300 000 | 5 057 000 | 21 579 000 | 21 579 000 |
-| + | 12 632 301 | 1 407 393 | 3 909 629 |  | 17 949 323 |
-| Total des CP prévus en LFI | 27 536 000 | 3 300 000 | 10 627 446 | 41 463 446 | 41 563 446 |
-| Total des CP consommés | 29 487 280 | 1 427 193 | 8 691 429 |  | 39 605 902 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au | Prévision LFI 2015 | 1 944 000 |  | 1 360 000 | 3 304 000 | 3 304 000 |
+| + | Consommation 2015 | 1 640 963 | 0 | 970 757 |  | 2 611 720 |
+| programme |  |  |  |  |  |  |
+| 02 – Démarches interministérielles et communication | Prévision LFI 2015 | 12 370 000 |  | 4 210 446 | 16 580 446 | 16 680 446 |
+| + | Consommation 2015 | 15 214 016 | 19 800 | 3 811 043 |  | 19 044 859 |
+| 03 – Éducation routière | Prévision LFI 2015 | 13 222 000 | 3 300 000 | 5 057 000 | 21 579 000 | 21 579 000 |
+| + | Consommation 2015 | 12 632 301 | 1 407 393 | 3 909 629 |  | 17 949 323 |
+| Total des CP prévus en LFI |  | 27 536 000 | 3 300 000 | 10 627 446 | 41 463 446 | 41 563 446 |
+| Total des CP consommés |  | 29 487 280 | 1 427 193 | 8 691 429 |  | 39 605 902 |
 <!-- /tableau -->
 
 <!-- p. 151 -->
@@ -6007,23 +6007,23 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p154-t224 pages=154 -->
+<!-- tableau id=p154-t224 pages=154 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au |  | 2 966 500 | 2 966 500 |  | 2 966 500 | 2 966 500 |
-| + |  | 2 592 289 | 2 592 289 |  | 2 477 410 | 2 477 410 |
-| programme |  |  |  |  |  |  |
-| 02 – Démarches interministérielles et communication |  | 14 796 846 | 14 896 846 |  | 14 796 846 | 14 896 846 |
-| + |  | 11 259 787 | 11 259 787 |  | 12 613 560 | 12 613 560 |
-| 03 – Éducation routière |  | 21 276 679 | 21 276 679 |  | 21 276 679 | 21 276 679 |
-| + |  | 17 742 097 | 17 742 097 |  | 16 821 576 | 16 821 576 |
-| Total des crédits prévus en LFI |  | 39 040 025 | 39 140 025 |  | 39 040 025 | 39 140 025 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | -6 324 767 | -6 324 767 | 0 | -7 127 445 | -7 127 445 |
-| Total des crédits ouverts | 0 | 32 715 258 | 32 715 258 | 0 | 31 912 580 | 31 912 580 |
-| Total des crédits consommés |  | 31 594 173 | 31 594 173 |  | 31 912 546 | 31 912 546 |
-| Crédits ouverts - crédits consommés | 0 | \+1 121 085 | \+1 121 085 | 0 | \+34 | \+34 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au | Prévision LFI |  | 2 966 500 | 2 966 500 |  | 2 966 500 | 2 966 500 |
+| + | Consommation |  | 2 592 289 | 2 592 289 |  | 2 477 410 | 2 477 410 |
+| programme |  |  |  |  |  |  |  |
+| 02 – Démarches interministérielles et communication | Prévision LFI |  | 14 796 846 | 14 896 846 |  | 14 796 846 | 14 896 846 |
+| + | Consommation |  | 11 259 787 | 11 259 787 |  | 12 613 560 | 12 613 560 |
+| 03 – Éducation routière | Prévision LFI |  | 21 276 679 | 21 276 679 |  | 21 276 679 | 21 276 679 |
+| + | Consommation |  | 17 742 097 | 17 742 097 |  | 16 821 576 | 16 821 576 |
+| Total des crédits prévus en LFI |  |  | 39 040 025 | 39 140 025 |  | 39 040 025 | 39 140 025 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -6 324 767 | -6 324 767 | 0 | -7 127 445 | -7 127 445 |
+| Total des crédits ouverts |  | 0 | 32 715 258 | 32 715 258 | 0 | 31 912 580 | 31 912 580 |
+| Total des crédits consommés |  |  | 31 594 173 | 31 594 173 |  | 31 912 546 | 31 912 546 |
+| Crédits ouverts - crédits consommés |  | 0 | \+1 121 085 | \+1 121 085 | 0 | \+34 | \+34 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -6943,46 +6943,46 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p179-t255 pages=179 -->
+<!-- tableau id=p179-t255 pages=179 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de crises | 8 050 178 | 14 413 778 | 2 895 531 | 3 765 575 |  | 29 125 062 | 29 125 062 |
-| + | 9 776 802 | 16 139 324 | 9 659 741 | 7 576 590 |  | 43 152 457 |  |
-| 12 – Préparation et interventions spécialisées des moyens nationaux | 156 158 107 | 67 992 177 | 22 943 606 |  |  | 247 093 890 | 247 343 890 |
-| + | 152 706 802 | 58 804 720 | 19 830 143 | 19 687 |  | 231 361 352 |  |
-| 13 – Soutien aux acteurs de la sécurité civile | 2 401 025 | 22 455 633 | 7 457 753 | 95 558 178 | 2 470 058 | 130 342 647 | 142 442 647 |
-| + | 2 356 173 | 27 749 387 | 6 638 812 | 97 412 541 | 2 524 224 | 136 681 137 |  |
-| 14 – Fonctionnement, soutien et logistique | 1 570 745 | 6 143 997 |  | 16 507 |  | 7 731 249 | 7 731 249 |
-| + | 2 287 644 | 3 983 088 | 1 297 563 | 14 600 |  | 7 582 895 |  |
-| Total des AE prévues en LFI | 168 180 055 | 111 005 585 | 33 296 890 | 99 340 260 | 2 470 058 | 414 292 848 | 426 642 848 |
-| Ouvertures par voie de FDC et ADP | 0 | \+12 470 242 |  |  |  | \+12 470 242 |  |
-| Ouvertures/annulations (hors FDC et ADP) | \+1 311 101 | \+17 620 134 |  |  |  | \+18 931 235 |  |
-| Total des AE ouvertes | 169 491 156 | 276 203 169 |  |  |  | 445 694 325 |  |
-| Total des AE consommées | 167 127 421 | 106 676 519 | 37 426 259 | 105 023 418 | 2 524 224 | 418 777 841 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de crises | Prévision LFI 2016 | 8 050 178 | 14 413 778 | 2 895 531 | 3 765 575 |  | 29 125 062 | 29 125 062 |
+| + | Consommation 2016 | 9 776 802 | 16 139 324 | 9 659 741 | 7 576 590 |  | 43 152 457 |  |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI 2016 | 156 158 107 | 67 992 177 | 22 943 606 |  |  | 247 093 890 | 247 343 890 |
+| + | Consommation 2016 | 152 706 802 | 58 804 720 | 19 830 143 | 19 687 |  | 231 361 352 |  |
+| 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI 2016 | 2 401 025 | 22 455 633 | 7 457 753 | 95 558 178 | 2 470 058 | 130 342 647 | 142 442 647 |
+| + | Consommation 2016 | 2 356 173 | 27 749 387 | 6 638 812 | 97 412 541 | 2 524 224 | 136 681 137 |  |
+| 14 – Fonctionnement, soutien et logistique | Prévision LFI 2016 | 1 570 745 | 6 143 997 |  | 16 507 |  | 7 731 249 | 7 731 249 |
+| + | Consommation 2016 | 2 287 644 | 3 983 088 | 1 297 563 | 14 600 |  | 7 582 895 |  |
+| Total des AE prévues en LFI |  | 168 180 055 | 111 005 585 | 33 296 890 | 99 340 260 | 2 470 058 | 414 292 848 | 426 642 848 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+12 470 242 |  |  |  | \+12 470 242 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | \+1 311 101 | \+17 620 134 |  |  |  | \+18 931 235 |  |
+| Total des AE ouvertes |  | 169 491 156 | 276 203 169 |  |  |  | 445 694 325 |  |
+| Total des AE consommées |  | 167 127 421 | 106 676 519 | 37 426 259 | 105 023 418 | 2 524 224 | 418 777 841 |  |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p179-t504 pages=179 -->
+<!-- tableau id=p179-t504 pages=179 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de crises | 8 050 178 | 13 415 795 | 8 944 626 | 3 765 575 |  | 34 176 174 | 34 176 174 |
-| + | 9 776 802 | 16 253 550 | 10 858 212 | 6 588 189 |  | 43 476 753 |  |
-| 12 – Préparation et interventions spécialisées des moyens nationaux | 156 158 107 | 86 875 966 | 24 152 575 |  |  | 267 186 648 | 267 436 648 |
-| + | 152 706 802 | 86 030 142 | 20 400 119 | 19 687 |  | 259 156 750 |  |
-| 13 – Soutien aux acteurs de la sécurité civile | 2 401 025 | 19 627 194 | 17 992 380 | 97 025 991 | 2 470 058 | 139 516 648 | 151 616 648 |
-| + | 2 356 173 | 34 230 007 | 6 976 967 | 98 396 380 | 2 525 107 | 144 484 634 |  |
-| 14 – Fonctionnement, soutien et logistique | 1 570 745 | 6 143 997 |  | 16 507 |  | 7 731 249 | 7 731 249 |
-| + | 2 287 644 | 3 633 791 | 1 038 561 | 127 259 |  | 7 087 255 |  |
-| Total des CP prévus en LFI | 168 180 055 | 126 062 952 | 51 089 581 | 100 808 073 | 2 470 058 | 448 610 719 | 460 960 719 |
-| Ouvertures par voie de FDC et ADP | 0 | \+12 470 242 |  |  |  | \+12 470 242 |  |
-| Ouvertures/annulations (hors FDC et ADP) | \+1 311 101 | -5 556 060 |  |  |  | -4 244 959 |  |
-| Total des CP ouverts | 169 491 156 | 287 344 846 |  |  |  | 456 836 002 |  |
-| Total des CP consommés | 167 127 421 | 140 147 490 | 39 273 859 | 105 131 515 | 2 525 107 | 454 205 392 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de crises | Prévision LFI 2016 | 8 050 178 | 13 415 795 | 8 944 626 | 3 765 575 |  | 34 176 174 | 34 176 174 |
+| + | Consommation 2016 | 9 776 802 | 16 253 550 | 10 858 212 | 6 588 189 |  | 43 476 753 |  |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI 2016 | 156 158 107 | 86 875 966 | 24 152 575 |  |  | 267 186 648 | 267 436 648 |
+| + | Consommation 2016 | 152 706 802 | 86 030 142 | 20 400 119 | 19 687 |  | 259 156 750 |  |
+| 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI 2016 | 2 401 025 | 19 627 194 | 17 992 380 | 97 025 991 | 2 470 058 | 139 516 648 | 151 616 648 |
+| + | Consommation 2016 | 2 356 173 | 34 230 007 | 6 976 967 | 98 396 380 | 2 525 107 | 144 484 634 |  |
+| 14 – Fonctionnement, soutien et logistique | Prévision LFI 2016 | 1 570 745 | 6 143 997 |  | 16 507 |  | 7 731 249 | 7 731 249 |
+| + | Consommation 2016 | 2 287 644 | 3 633 791 | 1 038 561 | 127 259 |  | 7 087 255 |  |
+| Total des CP prévus en LFI |  | 168 180 055 | 126 062 952 | 51 089 581 | 100 808 073 | 2 470 058 | 448 610 719 | 460 960 719 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+12 470 242 |  |  |  | \+12 470 242 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  | \+1 311 101 | -5 556 060 |  |  |  | -4 244 959 |  |
+| Total des CP ouverts |  | 169 491 156 | 287 344 846 |  |  |  | 456 836 002 |  |
+| Total des CP consommés |  | 167 127 421 | 140 147 490 | 39 273 859 | 105 131 515 | 2 525 107 | 454 205 392 |  |
 <!-- /tableau -->
 
 <!-- p. 180 -->
@@ -6992,40 +6992,40 @@ Le déploiement d’ANTARES évolue favorablement, les SDIS rejoignant progressi
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p180-t255 pages=180 -->
+<!-- tableau id=p180-t255 pages=180 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de crises | 7 784 505 | 15 516 654 | 1 372 141 | 2 963 768 |  | 27 637 068 | 27 637 068 |
-| + | 9 101 095 | 13 716 643 | 9 531 061 | 2 311 974 |  |  | 34 660 773 |
-| 12 – Préparation et interventions spécialisées des moyens nationaux | 154 862 740 | 54 325 085 | 25 410 781 | 1 000 |  | 234 599 606 | 234 849 606 |
-| + | 150 037 616 | 296 789 231 | 18 265 237 |  |  |  | 465 092 084 |
-| 13 – Soutien aux acteurs de la sécurité civile | 2 475 037 | 18 053 282 | 7 318 209 | 97 810 429 | 3 568 924 | 129 225 881 | 142 125 881 |
-| + | 2 231 250 | 27 879 115 | 5 152 386 | 97 562 456 | 2 800 117 |  | 135 625 324 |
-| 14 – Fonctionnement, soutien et logistique | 1 489 214 | 1 688 265 |  | 22 438 |  | 3 199 917 | 3 199 917 |
-| + | 2 751 659 | 3 036 329 |  | 240 700 |  |  | 6 028 688 |
-| Total des AE prévues en LFI | 166 611 496 | 89 583 286 | 34 101 131 | 100 797 635 | 3 568 924 | 394 662 472 | 407 812 472 |
-| Total des AE consommées | 164 121 620 | 341 421 318 | 32 948 684 | 100 115 130 | 2 800 117 |  | 641 406 869 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de crises | Prévision LFI 2015 | 7 784 505 | 15 516 654 | 1 372 141 | 2 963 768 |  | 27 637 068 | 27 637 068 |
+| + | Consommation 2015 | 9 101 095 | 13 716 643 | 9 531 061 | 2 311 974 |  |  | 34 660 773 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI 2015 | 154 862 740 | 54 325 085 | 25 410 781 | 1 000 |  | 234 599 606 | 234 849 606 |
+| + | Consommation 2015 | 150 037 616 | 296 789 231 | 18 265 237 |  |  |  | 465 092 084 |
+| 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI 2015 | 2 475 037 | 18 053 282 | 7 318 209 | 97 810 429 | 3 568 924 | 129 225 881 | 142 125 881 |
+| + | Consommation 2015 | 2 231 250 | 27 879 115 | 5 152 386 | 97 562 456 | 2 800 117 |  | 135 625 324 |
+| 14 – Fonctionnement, soutien et logistique | Prévision LFI 2015 | 1 489 214 | 1 688 265 |  | 22 438 |  | 3 199 917 | 3 199 917 |
+| + | Consommation 2015 | 2 751 659 | 3 036 329 |  | 240 700 |  |  | 6 028 688 |
+| Total des AE prévues en LFI |  | 166 611 496 | 89 583 286 | 34 101 131 | 100 797 635 | 3 568 924 | 394 662 472 | 407 812 472 |
+| Total des AE consommées |  | 164 121 620 | 341 421 318 | 32 948 684 | 100 115 130 | 2 800 117 |  | 641 406 869 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p180-t468 pages=180 -->
+<!-- tableau id=p180-t468 pages=180 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de crises | 7 784 505 | 14 967 409 | 7 072 141 | 2 963 768 |  | 32 787 823 | 32 787 823 |
-| + | 9 101 095 | 11 609 208 | 9 469 522 | 2 267 997 |  |  | 32 447 822 |
-| 12 – Préparation et interventions spécialisées des moyens nationaux | 154 862 740 | 83 410 527 | 16 346 435 | 1 000 |  | 254 620 702 | 254 870 702 |
-| + | 150 037 616 | 87 643 987 | 6 929 471 |  |  |  | 244 611 074 |
-| 13 – Soutien aux acteurs de la sécurité civile | 2 475 037 | 17 412 527 | 17 509 109 | 101 610 429 | 3 568 924 | 142 576 026 | 155 476 026 |
-| + | 2 231 250 | 31 197 959 | 3 603 536 | 101 068 765 | 2 799 234 |  | 140 900 744 |
-| 14 – Fonctionnement, soutien et logistique | 1 489 214 | 1 688 265 |  | 22 438 |  | 3 199 917 | 3 199 917 |
-| + | 2 751 659 | 2 877 598 |  | 40 700 |  |  | 5 669 957 |
-| Total des CP prévus en LFI | 166 611 496 | 117 478 728 | 40 927 685 | 104 597 635 | 3 568 924 | 433 184 468 | 446 334 468 |
-| Total des CP consommés | 164 121 620 | 133 328 752 | 20 002 529 | 103 377 462 | 2 799 234 |  | 423 629 597 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de crises | Prévision LFI 2015 | 7 784 505 | 14 967 409 | 7 072 141 | 2 963 768 |  | 32 787 823 | 32 787 823 |
+| + | Consommation 2015 | 9 101 095 | 11 609 208 | 9 469 522 | 2 267 997 |  |  | 32 447 822 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI 2015 | 154 862 740 | 83 410 527 | 16 346 435 | 1 000 |  | 254 620 702 | 254 870 702 |
+| + | Consommation 2015 | 150 037 616 | 87 643 987 | 6 929 471 |  |  |  | 244 611 074 |
+| 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI 2015 | 2 475 037 | 17 412 527 | 17 509 109 | 101 610 429 | 3 568 924 | 142 576 026 | 155 476 026 |
+| + | Consommation 2015 | 2 231 250 | 31 197 959 | 3 603 536 | 101 068 765 | 2 799 234 |  | 140 900 744 |
+| 14 – Fonctionnement, soutien et logistique | Prévision LFI 2015 | 1 489 214 | 1 688 265 |  | 22 438 |  | 3 199 917 | 3 199 917 |
+| + | Consommation 2015 | 2 751 659 | 2 877 598 |  | 40 700 |  |  | 5 669 957 |
+| Total des CP prévus en LFI |  | 166 611 496 | 117 478 728 | 40 927 685 | 104 597 635 | 3 568 924 | 433 184 468 | 446 334 468 |
+| Total des CP consommés |  | 164 121 620 | 133 328 752 | 20 002 529 | 103 377 462 | 2 799 234 |  | 423 629 597 |
 <!-- /tableau -->
 
 <!-- p. 181 -->
@@ -7233,24 +7233,24 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p186-t224 pages=186 -->
+<!-- tableau id=p186-t224 pages=186 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de crises | 8 050 178 | 21 074 884 | 29 125 062 | 8 050 178 | 26 125 996 | 34 176 174 |
-| + | 9 776 802 | 33 375 655 | 43 152 457 | 9 776 802 | 33 699 951 | 43 476 753 |
-| 12 – Préparation et interventions spécialisées des moyens nationaux | 156 158 107 | 90 935 783 | 247 343 890 | 156 158 107 | 111 028 541 | 267 436 648 |
-| + | 152 706 802 | 78 654 550 | 231 361 352 | 152 706 802 | 106 449 948 | 259 156 750 |
-| 13 – Soutien aux acteurs de la sécurité civile | 2 401 025 | 127 941 622 | 142 442 647 | 2 401 025 | 137 115 623 | 151 616 648 |
-| + | 2 356 173 | 134 324 964 | 136 681 137 | 2 356 173 | 142 128 461 | 144 484 634 |
-| 14 – Fonctionnement, soutien et logistique | 1 570 745 | 6 160 504 | 7 731 249 | 1 570 745 | 6 160 504 | 7 731 249 |
-| + | 2 287 644 | 5 295 251 | 7 582 895 | 2 287 644 | 4 799 611 | 7 087 255 |
-| Total des crédits prévus en LFI | 168 180 055 | 246 112 793 | 426 642 848 | 168 180 055 | 280 430 664 | 460 960 719 |
-| Ouvertures / annulations y.c. FDC et ADP | \+1 311 101 | \+30 090 376 | \+31 401 477 | \+1 311 101 | \+6 914 182 | \+8 225 283 |
-| Total des crédits ouverts | 169 491 156 | 276 203 169 | 445 694 325 | 169 491 156 | 287 344 846 | 456 836 002 |
-| Total des crédits consommés | 167 127 421 | 251 650 420 | 418 777 841 | 167 127 421 | 287 077 971 | 454 205 392 |
-| Crédits ouverts - crédits consommés | \+2 363 735 | \+24 552 749 | \+26 916 484 | \+2 363 735 | \+266 875 | \+2 630 610 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de crises | Prévision LFI | 8 050 178 | 21 074 884 | 29 125 062 | 8 050 178 | 26 125 996 | 34 176 174 |
+| + | Consommation | 9 776 802 | 33 375 655 | 43 152 457 | 9 776 802 | 33 699 951 | 43 476 753 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI | 156 158 107 | 90 935 783 | 247 343 890 | 156 158 107 | 111 028 541 | 267 436 648 |
+| + | Consommation | 152 706 802 | 78 654 550 | 231 361 352 | 152 706 802 | 106 449 948 | 259 156 750 |
+| 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI | 2 401 025 | 127 941 622 | 142 442 647 | 2 401 025 | 137 115 623 | 151 616 648 |
+| + | Consommation | 2 356 173 | 134 324 964 | 136 681 137 | 2 356 173 | 142 128 461 | 144 484 634 |
+| 14 – Fonctionnement, soutien et logistique | Prévision LFI | 1 570 745 | 6 160 504 | 7 731 249 | 1 570 745 | 6 160 504 | 7 731 249 |
+| + | Consommation | 2 287 644 | 5 295 251 | 7 582 895 | 2 287 644 | 4 799 611 | 7 087 255 |
+| Total des crédits prévus en LFI |  | 168 180 055 | 246 112 793 | 426 642 848 | 168 180 055 | 280 430 664 | 460 960 719 |
+| Ouvertures / annulations y.c. FDC et ADP |  | \+1 311 101 | \+30 090 376 | \+31 401 477 | \+1 311 101 | \+6 914 182 | \+8 225 283 |
+| Total des crédits ouverts |  | 169 491 156 | 276 203 169 | 445 694 325 | 169 491 156 | 287 344 846 | 456 836 002 |
+| Total des crédits consommés |  | 167 127 421 | 251 650 420 | 418 777 841 | 167 127 421 | 287 077 971 | 454 205 392 |
+| Crédits ouverts - crédits consommés |  | \+2 363 735 | \+24 552 749 | \+26 916 484 | \+2 363 735 | \+266 875 | \+2 630 610 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

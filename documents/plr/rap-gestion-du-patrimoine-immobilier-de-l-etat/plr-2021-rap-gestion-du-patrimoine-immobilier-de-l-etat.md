@@ -285,15 +285,15 @@ En PLF 2022, la direction de l’immobilier de l’État a substitué à l’ind
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 721 - Contribution des cessions immobilières au désendettement de l'État |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 723 - Opérations immobilières et entretien des bâtiments de l'État |  | 285 000 000 | 275 000 000 |  |
-| + |  | 337 372 795 | 426 922 816 |  |
-| Total et solde | 370 000 000 | 285 000 000 | 275 000 000 | \+95 000 000 |
-| + | 333 011 368 | 337 372 795 | 426 922 816 | -93 911 447 |
+<!-- tableau id=p013-t250 pages=13 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 721 - Contribution des cessions immobilières au désendettement de l'État | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 0 | 0 |  |
+| 723 - Opérations immobilières et entretien des bâtiments de l'État | Prévision LFI |  | 285 000 000 | 275 000 000 |  |
+| + | Exécution |  | 337 372 795 | 426 922 816 |  |
+| Total et solde | Prévision LFI | 370 000 000 | 285 000 000 | 275 000 000 | \+95 000 000 |
+| + | Exécution | 333 011 368 | 337 372 795 | 426 922 816 | -93 911 447 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -416,21 +416,21 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p017-t250 pages=17 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 721 – Contribution des cessions immobilières au désendettement de l'État | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 428 000 000 | 285 000 000 | 447 000 000 | 275 000 000 |
-| + | 392 456 645 | 337 372 795 | 522 025 834 | 426 922 816 |
-| 11 – Opérations structurantes et cessions | 268 000 000 | 145 000 000 | 287 000 000 | 110 000 000 |
-| + | 238 059 036 | 144 519 464 | 362 961 319 | 229 332 991 |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 22 000 000 | 18 700 000 | 22 000 000 | 20 700 000 |
-| + | 24 984 511 | 8 841 269 | 21 776 016 | 16 132 589 |
-| 13 – Maintenance à la charge du propriétaire | 45 000 000 | 41 000 000 | 42 000 000 | 46 000 000 |
-| + | 50 581 171 | 50 538 042 | 48 280 721 | 49 374 499 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 93 000 000 | 80 300 000 | 96 000 000 | 98 300 000 |
-| + | 78 831 926 | 133 474 020 | 89 007 778 | 132 082 737 |
+<!-- tableau id=p017-t250 pages=17 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 721 – Contribution des cessions immobilières au désendettement de l'État | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | Prévision LFI y.c. FdC et AdP | 428 000 000 | 285 000 000 | 447 000 000 | 275 000 000 |
+| + | Consommation | 392 456 645 | 337 372 795 | 522 025 834 | 426 922 816 |
+| 11 – Opérations structurantes et cessions | Prévision LFI y.c. FdC et AdP | 268 000 000 | 145 000 000 | 287 000 000 | 110 000 000 |
+| + | Consommation | 238 059 036 | 144 519 464 | 362 961 319 | 229 332 991 |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | Prévision LFI y.c. FdC et AdP | 22 000 000 | 18 700 000 | 22 000 000 | 20 700 000 |
+| + | Consommation | 24 984 511 | 8 841 269 | 21 776 016 | 16 132 589 |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI y.c. FdC et AdP | 45 000 000 | 41 000 000 | 42 000 000 | 46 000 000 |
+| + | Consommation | 50 581 171 | 50 538 042 | 48 280 721 | 49 374 499 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI y.c. FdC et AdP | 93 000 000 | 80 300 000 | 96 000 000 | 98 300 000 |
+| + | Consommation | 78 831 926 | 133 474 020 | 89 007 778 | 132 082 737 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -438,31 +438,31 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p018-t250 pages=18 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 721 – Contribution des cessions immobilières au désendettement de l'État | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 428 000 000 | 285 000 000 | 447 000 000 | 275 000 000 |
-| + | 392 456 645 | 337 372 795 | 522 025 834 | 426 922 816 |
-| › Titre 3. Dépenses de fonctionnement | 103 000 000 | 91 000 000 | 142 000 000 | 108 000 000 |
-| + | 136 722 161 | 182 560 744 | 126 496 525 | 182 248 990 |
-| › Titre 5. Dépenses d’investissement | 241 000 000 | 180 700 000 | 221 000 000 | 153 700 000 |
-| + | 171 001 043 | 144 880 726 | 309 364 463 | 234 022 468 |
-| › Titre 6. Dépenses d’intervention | 6 000 000 | 13 300 000 | 6 000 000 | 13 300 000 |
-| + | 8 267 872 | 6 881 124 | 8 307 177 | 6 881 124 |
-| › Titre 7. Dépenses d’opérations financières | 78 000 000 | 0 | 78 000 000 | 0 |
-| + | 76 465 568 | 3 050 201 | 77 857 669 | 3 770 234 |
-| Total | 428 000 000 | 285 000 000 | 447 000 000 | 275 000 000 |
-| + | 392 456 645 | 337 372 795 | 522 025 834 | 426 922 816 |
-| Titre 3. Dépenses de fonctionnement | 103 000 000 | 91 000 000 | 142 000 000 | 108 000 000 |
-| + | 136 722 161 | 182 560 744 | 126 496 525 | 182 248 990 |
-| Titre 5. Dépenses d’investissement | 241 000 000 | 180 700 000 | 221 000 000 | 153 700 000 |
-| + | 171 001 043 | 144 880 726 | 309 364 463 | 234 022 468 |
-| Titre 6. Dépenses d’intervention | 6 000 000 | 13 300 000 | 6 000 000 | 13 300 000 |
-| + | 8 267 872 | 6 881 124 | 8 307 177 | 6 881 124 |
-| Titre 7. Dépenses d’opérations financières | 78 000 000 | 0 | 78 000 000 | 0 |
-| + | 76 465 568 | 3 050 201 | 77 857 669 | 3 770 234 |
+<!-- tableau id=p018-t250 pages=18 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 721 – Contribution des cessions immobilières au désendettement de l'État | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | Prévision LFI y.c. FdC et AdP | 428 000 000 | 285 000 000 | 447 000 000 | 275 000 000 |
+| + | Consommation | 392 456 645 | 337 372 795 | 522 025 834 | 426 922 816 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 103 000 000 | 91 000 000 | 142 000 000 | 108 000 000 |
+| + | Consommation | 136 722 161 | 182 560 744 | 126 496 525 | 182 248 990 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 241 000 000 | 180 700 000 | 221 000 000 | 153 700 000 |
+| + | Consommation | 171 001 043 | 144 880 726 | 309 364 463 | 234 022 468 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 6 000 000 | 13 300 000 | 6 000 000 | 13 300 000 |
+| + | Consommation | 8 267 872 | 6 881 124 | 8 307 177 | 6 881 124 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 78 000 000 | 0 | 78 000 000 | 0 |
+| + | Consommation | 76 465 568 | 3 050 201 | 77 857 669 | 3 770 234 |
+| Total | Prévision LFI y.c. FdC et AdP | 428 000 000 | 285 000 000 | 447 000 000 | 275 000 000 |
+| + | Consommation | 392 456 645 | 337 372 795 | 522 025 834 | 426 922 816 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 103 000 000 | 91 000 000 | 142 000 000 | 108 000 000 |
+| + | Consommation | 136 722 161 | 182 560 744 | 126 496 525 | 182 248 990 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 241 000 000 | 180 700 000 | 221 000 000 | 153 700 000 |
+| + | Consommation | 171 001 043 | 144 880 726 | 309 364 463 | 234 022 468 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 6 000 000 | 13 300 000 | 6 000 000 | 13 300 000 |
+| + | Consommation | 8 267 872 | 6 881 124 | 8 307 177 | 6 881 124 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 78 000 000 | 0 | 78 000 000 | 0 |
+| + | Consommation | 76 465 568 | 3 050 201 | 77 857 669 | 3 770 234 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -793,46 +793,46 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p032-t263 pages=32 -->
+<!-- tableau id=p032-t263 pages=32 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 18 000 000 | 127 000 000 |  |  | 145 000 000 | 145 000 000 |
-| + | 57 452 341 | 84 326 902 |  | 2 740 221 | 144 519 464 |  |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 18 000 000 | 700 000 |  |  | 18 700 000 | 18 700 000 |
-| + | 8 203 240 | 638 030 |  |  | 8 841 269 |  |
-| 13 – Maintenance à la charge du propriétaire | 38 000 000 | 3 000 000 |  |  | 41 000 000 | 41 000 000 |
-| + | 47 431 280 | 2 796 782 |  | 309 980 | 50 538 042 |  |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 17 000 000 | 50 000 000 | 13 300 000 |  | 80 300 000 | 80 300 000 |
-| + | 69 473 884 | 57 119 012 | 6 881 124 |  | 133 474 020 |  |
-| Total des AE prévues en LFI | 91 000 000 | 180 700 000 | 13 300 000 | 0 | 285 000 000 | 285 000 000 |
-| Ouvertures / annulations par FdC et AdP +10 376 930 (hors titre 2) |  |  |  |  | \+10 376 930 |  |
-| Ouvertures / annulations +213 929 217 (hors titre 2) hors FdC et AdP |  |  |  |  | \+213 929 217 |  |
-| Total des AE ouvertes 509 306 147 (hors titre 2) |  |  |  |  | 509 306 147 |  |
-| Total des AE consommées | 182 560 744 | 144 880 726 | 6 881 124 | 3 050 201 | 337 372 795 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | Prévision LFI 2021 | 18 000 000 | 127 000 000 |  |  | 145 000 000 | 145 000 000 |
+| + | Consommation 2021 | 57 452 341 | 84 326 902 |  | 2 740 221 | 144 519 464 |  |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | Prévision LFI 2021 | 18 000 000 | 700 000 |  |  | 18 700 000 | 18 700 000 |
+| + | Consommation 2021 | 8 203 240 | 638 030 |  |  | 8 841 269 |  |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI 2021 | 38 000 000 | 3 000 000 |  |  | 41 000 000 | 41 000 000 |
+| + | Consommation 2021 | 47 431 280 | 2 796 782 |  | 309 980 | 50 538 042 |  |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI 2021 | 17 000 000 | 50 000 000 | 13 300 000 |  | 80 300 000 | 80 300 000 |
+| + | Consommation 2021 | 69 473 884 | 57 119 012 | 6 881 124 |  | 133 474 020 |  |
+| Total des AE prévues en LFI |  | 91 000 000 | 180 700 000 | 13 300 000 | 0 | 285 000 000 | 285 000 000 |
+| Ouvertures / annulations par FdC et AdP +10 376 930 (hors titre 2) |  |  |  |  |  | \+10 376 930 |  |
+| Ouvertures / annulations +213 929 217 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+213 929 217 |  |
+| Total des AE ouvertes 509 306 147 (hors titre 2) |  |  |  |  |  | 509 306 147 |  |
+| Total des AE consommées |  | 182 560 744 | 144 880 726 | 6 881 124 | 3 050 201 | 337 372 795 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p032-t523 pages=32 -->
+<!-- tableau id=p032-t523 pages=32 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 25 000 000 | 85 000 000 |  |  | 110 000 000 | 110 000 000 |
-| + | 54 620 895 | 171 396 875 |  | 3 315 221 | 229 332 991 |  |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 20 000 000 | 700 000 |  |  | 20 700 000 | 20 700 000 |
-| + | 14 589 706 | 1 542 882 |  |  | 16 132 589 |  |
-| 13 – Maintenance à la charge du propriétaire | 43 000 000 | 3 000 000 |  |  | 46 000 000 | 46 000 000 |
-| + | 45 748 853 | 3 315 667 |  | 309 980 | 49 374 499 |  |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 20 000 000 | 65 000 000 | 13 300 000 |  | 98 300 000 | 98 300 000 |
-| + | 67 289 536 | 57 767 044 | 6 881 124 | 145 033 | 132 082 737 |  |
-| Total des CP prévus en LFI | 108 000 000 | 153 700 000 | 13 300 000 | 0 | 275 000 000 | 275 000 000 |
-| Ouvertures / annulations par FdC et AdP +10 376 930 (hors titre 2) |  |  |  |  | \+10 376 930 |  |
-| Ouvertures / annulations +607 704 103 (hors titre 2) hors FdC et AdP |  |  |  |  | \+607 704 103 |  |
-| Total des CP ouverts 893 081 033 (hors titre 2) |  |  |  |  | 893 081 033 |  |
-| Total des CP consommés | 182 248 990 | 234 022 468 | 6 881 124 | 3 770 234 | 426 922 816 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | Prévision LFI 2021 | 25 000 000 | 85 000 000 |  |  | 110 000 000 | 110 000 000 |
+| + | Consommation 2021 | 54 620 895 | 171 396 875 |  | 3 315 221 | 229 332 991 |  |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | Prévision LFI 2021 | 20 000 000 | 700 000 |  |  | 20 700 000 | 20 700 000 |
+| + | Consommation 2021 | 14 589 706 | 1 542 882 |  |  | 16 132 589 |  |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI 2021 | 43 000 000 | 3 000 000 |  |  | 46 000 000 | 46 000 000 |
+| + | Consommation 2021 | 45 748 853 | 3 315 667 |  | 309 980 | 49 374 499 |  |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI 2021 | 20 000 000 | 65 000 000 | 13 300 000 |  | 98 300 000 | 98 300 000 |
+| + | Consommation 2021 | 67 289 536 | 57 767 044 | 6 881 124 | 145 033 | 132 082 737 |  |
+| Total des CP prévus en LFI |  | 108 000 000 | 153 700 000 | 13 300 000 | 0 | 275 000 000 | 275 000 000 |
+| Ouvertures / annulations par FdC et AdP +10 376 930 (hors titre 2) |  |  |  |  |  | \+10 376 930 |  |
+| Ouvertures / annulations +607 704 103 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+607 704 103 |  |
+| Total des CP ouverts 893 081 033 (hors titre 2) |  |  |  |  |  | 893 081 033 |  |
+| Total des CP consommés |  | 182 248 990 | 234 022 468 | 6 881 124 | 3 770 234 | 426 922 816 |  |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -842,40 +842,40 @@ En dernier lieu, la direction de l’immobilier de l’État, à partir de ces �
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p033-t259 pages=33 -->
+<!-- tableau id=p033-t259 pages=33 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 18 000 000 | 172 000 000 |  | 78 000 000 | 268 000 000 | 268 000 000 |
-| + | 38 148 341 | 125 121 965 | 178 350 | 74 610 380 |  | 238 059 036 |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 21 000 000 | 1 000 000 |  |  | 22 000 000 | 22 000 000 |
-| + | 22 805 660 | 2 178 851 |  |  |  | 24 984 511 |
-| 13 – Maintenance à la charge du propriétaire | 42 000 000 | 3 000 000 |  |  | 45 000 000 | 45 000 000 |
-| + | 45 736 596 | 3 255 053 | 1 589 523 |  |  | 50 581 171 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 22 000 000 | 65 000 000 | 6 000 000 |  | 93 000 000 | 93 000 000 |
-| + | 30 031 563 | 40 445 175 | 6 500 000 | 1 855 189 |  | 78 831 926 |
-| Total des AE prévues en LFI 103 000 000 241 000 000 6 000 000 78 000 000 |  |  |  |  | 428 000 000 | 428 000 000 |
-| Total des AE consommées 136 722 161 171 001 043 8 267 872 76 465 568 |  |  |  |  |  | 392 456 645 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | Prévision LFI 2020 | 18 000 000 | 172 000 000 |  | 78 000 000 | 268 000 000 | 268 000 000 |
+| + | Consommation 2020 | 38 148 341 | 125 121 965 | 178 350 | 74 610 380 |  | 238 059 036 |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | Prévision LFI 2020 | 21 000 000 | 1 000 000 |  |  | 22 000 000 | 22 000 000 |
+| + | Consommation 2020 | 22 805 660 | 2 178 851 |  |  |  | 24 984 511 |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI 2020 | 42 000 000 | 3 000 000 |  |  | 45 000 000 | 45 000 000 |
+| + | Consommation 2020 | 45 736 596 | 3 255 053 | 1 589 523 |  |  | 50 581 171 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI 2020 | 22 000 000 | 65 000 000 | 6 000 000 |  | 93 000 000 | 93 000 000 |
+| + | Consommation 2020 | 30 031 563 | 40 445 175 | 6 500 000 | 1 855 189 |  | 78 831 926 |
+| Total des AE prévues en LFI 103 000 000 241 000 000 6 000 000 78 000 000 |  |  |  |  |  | 428 000 000 | 428 000 000 |
+| Total des AE consommées 136 722 161 171 001 043 8 267 872 76 465 568 |  |  |  |  |  |  | 392 456 645 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t471 pages=33 -->
+<!-- tableau id=p033-t471 pages=33 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 42 000 000 | 167 000 000 |  | 78 000 000 | 287 000 000 | 287 000 000 |
-| + | 34 898 416 | 253 809 870 | 217 654 | 74 035 380 |  | 362 961 319 |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 21 000 000 | 1 000 000 |  |  | 22 000 000 | 22 000 000 |
-| + | 20 836 446 | 939 570 |  |  |  | 21 776 016 |
-| 13 – Maintenance à la charge du propriétaire | 39 000 000 | 3 000 000 |  |  | 42 000 000 | 42 000 000 |
-| + | 43 398 651 | 3 292 547 | 1 589 523 |  |  | 48 280 721 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 40 000 000 | 50 000 000 | 6 000 000 |  | 96 000 000 | 96 000 000 |
-| + | 27 363 012 | 51 322 477 | 6 500 000 | 3 822 290 |  | 89 007 778 |
-| Total des CP prévus en LFI 142 000 000 221 000 000 6 000 000 78 000 000 |  |  |  |  | 447 000 000 | 447 000 000 |
-| Total des CP consommés 126 496 525 309 364 463 8 307 177 77 857 669 |  |  |  |  |  | 522 025 834 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | Prévision LFI 2020 | 42 000 000 | 167 000 000 |  | 78 000 000 | 287 000 000 | 287 000 000 |
+| + | Consommation 2020 | 34 898 416 | 253 809 870 | 217 654 | 74 035 380 |  | 362 961 319 |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | Prévision LFI 2020 | 21 000 000 | 1 000 000 |  |  | 22 000 000 | 22 000 000 |
+| + | Consommation 2020 | 20 836 446 | 939 570 |  |  |  | 21 776 016 |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI 2020 | 39 000 000 | 3 000 000 |  |  | 42 000 000 | 42 000 000 |
+| + | Consommation 2020 | 43 398 651 | 3 292 547 | 1 589 523 |  |  | 48 280 721 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI 2020 | 40 000 000 | 50 000 000 | 6 000 000 |  | 96 000 000 | 96 000 000 |
+| + | Consommation 2020 | 27 363 012 | 51 322 477 | 6 500 000 | 3 822 290 |  | 89 007 778 |
+| Total des CP prévus en LFI 142 000 000 221 000 000 6 000 000 78 000 000 |  |  |  |  |  | 447 000 000 | 447 000 000 |
+| Total des CP consommés 126 496 525 309 364 463 8 307 177 77 857 669 |  |  |  |  |  |  | 522 025 834 |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -998,24 +998,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p037-t258 pages=37 -->
+<!-- tableau id=p037-t258 pages=37 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions |  | 145 000 000 | 145 000 000 |  | 110 000 000 | 110 000 000 |
-| + |  | 144 519 464 | 144 519 464 |  | 229 332 991 | 229 332 991 |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics |  | 18 700 000 | 18 700 000 |  | 20 700 000 | 20 700 000 |
-| + |  | 8 841 269 | 8 841 269 |  | 16 132 589 | 16 132 589 |
-| 13 – Maintenance à la charge du propriétaire |  | 41 000 000 | 41 000 000 |  | 46 000 000 | 46 000 000 |
-| + |  | 50 538 042 | 50 538 042 |  | 49 374 499 | 49 374 499 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état |  | 80 300 000 | 80 300 000 |  | 98 300 000 | 98 300 000 |
-| + |  | 133 474 020 | 133 474 020 |  | 132 082 737 | 132 082 737 |
-| Total des crédits prévus en LFI * | 0 | 285 000 000 | 285 000 000 | 0 | 275 000 000 | 275 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+224 306 147 | \+224 306 147 |  | \+618 081 033 | \+618 081 033 |
-| Total des crédits ouverts | 0 | 509 306 147 | 509 306 147 | 0 | 893 081 033 | 893 081 033 |
-| Total des crédits consommés | 0 | 337 372 795 | 337 372 795 | 0 | 426 922 816 | 426 922 816 |
-| Crédits ouverts - crédits consommés |  | \+171 933 352 | \+171 933 352 |  | \+466 158 217 | \+466 158 217 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | Prévision LFI |  | 145 000 000 | 145 000 000 |  | 110 000 000 | 110 000 000 |
+| + | Consommation |  | 144 519 464 | 144 519 464 |  | 229 332 991 | 229 332 991 |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | Prévision LFI |  | 18 700 000 | 18 700 000 |  | 20 700 000 | 20 700 000 |
+| + | Consommation |  | 8 841 269 | 8 841 269 |  | 16 132 589 | 16 132 589 |
+| 13 – Maintenance à la charge du propriétaire | Prévision LFI |  | 41 000 000 | 41 000 000 |  | 46 000 000 | 46 000 000 |
+| + | Consommation |  | 50 538 042 | 50 538 042 |  | 49 374 499 | 49 374 499 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | Prévision LFI |  | 80 300 000 | 80 300 000 |  | 98 300 000 | 98 300 000 |
+| + | Consommation |  | 133 474 020 | 133 474 020 |  | 132 082 737 | 132 082 737 |
+| Total des crédits prévus en LFI * |  | 0 | 285 000 000 | 285 000 000 | 0 | 275 000 000 | 275 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+224 306 147 | \+224 306 147 |  | \+618 081 033 | \+618 081 033 |
+| Total des crédits ouverts |  | 0 | 509 306 147 | 509 306 147 | 0 | 893 081 033 | 893 081 033 |
+| Total des crédits consommés |  | 0 | 337 372 795 | 337 372 795 | 0 | 426 922 816 | 426 922 816 |
+| Crédits ouverts - crédits consommés |  |  | \+171 933 352 | \+171 933 352 |  | \+466 158 217 | \+466 158 217 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

@@ -217,25 +217,25 @@ Ces trois axes renvoient à 18 mesures fortes dont la baisse de la vitesse maxim
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t249 pages=11 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Contrôle automatisé | 339 950 000 | 339 950 000 | 339 950 000 | 0 |
-| + | 282 950 000 | 326 627 097 | 294 137 811 | -11 187 811 |
-| 751 – Structures et dispositifs de sécurité routière |  | 339 950 000 | 339 950 000 |  |
-| + |  | 326 627 097 | 294 137 811 |  |
-| Section : Circulation et stationnement routiers | 956 701 553 | 956 701 553 | 956 701 553 | 0 |
-| + | 1 063 732 020 | 1 093 723 532 | 1 092 945 819 | -29 213 799 |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité |  | 478 065 823 | 478 065 823 |  |
-| + |  | 572 183 491 | 571 405 778 |  |
-| et de la circulation routières |  |  |  |  |
-| 755 – Désendettement de l'État |  | 452 435 730 | 452 435 730 |  |
-| + |  | 495 340 041 | 495 340 041 |  |
-| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers |  | 26 200 000 | 26 200 000 |  |
-| + |  | 26 200 000 | 26 200 000 |  |
-| Total | 1 296 651 553 | 1 296 651 553 | 1 296 651 553 | 0 |
-| + | 1 346 682 020 | 1 420 350 629 | 1 387 083 630 | -40 401 609 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+1 012 675 665 |
+<!-- tableau id=p011-t249 pages=11 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Contrôle automatisé | Prévision LFI | 339 950 000 | 339 950 000 | 339 950 000 | 0 |
+| + | Exécution | 282 950 000 | 326 627 097 | 294 137 811 | -11 187 811 |
+| 751 – Structures et dispositifs de sécurité routière | Prévision LFI |  | 339 950 000 | 339 950 000 |  |
+| + | Exécution |  | 326 627 097 | 294 137 811 |  |
+| Section : Circulation et stationnement routiers | Prévision LFI | 956 701 553 | 956 701 553 | 956 701 553 | 0 |
+| + | Exécution | 1 063 732 020 | 1 093 723 532 | 1 092 945 819 | -29 213 799 |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité | Prévision LFI |  | 478 065 823 | 478 065 823 |  |
+| + | Exécution |  | 572 183 491 | 571 405 778 |  |
+| + et de la circulation routières |  |  |  |  |  |
+| 755 – Désendettement de l'État | Prévision LFI |  | 452 435 730 | 452 435 730 |  |
+| + | Exécution |  | 495 340 041 | 495 340 041 |  |
+| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI |  | 26 200 000 | 26 200 000 |  |
+| + | Exécution |  | 26 200 000 | 26 200 000 |  |
+| Total | Prévision LFI | 1 296 651 553 | 1 296 651 553 | 1 296 651 553 | 0 |
+| + | Exécution | 1 346 682 020 | 1 420 350 629 | 1 387 083 630 | -40 401 609 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+1 012 675 665 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -337,33 +337,33 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p015-t249 pages=15 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 751 – Structures et dispositifs de sécurité routière | 307 833 220 | 339 950 000 | 307 833 220 | 339 950 000 |
-| + | 292 175 226 | 326 627 097 | 263 750 623 | 294 137 811 |
-| 01 – Dispositifs de contrôle | 178 153 220 | 194 320 000 | 178 153 220 | 194 320 000 |
-| + | 160 920 042 | 183 029 904 | 134 910 842 | 163 490 927 |
-| 02 – Centre national de traitement | 82 000 000 | 92 000 000 | 82 000 000 | 92 000 000 |
-| + | 76 000 000 | 82 000 000 | 76 000 000 | 82 000 000 |
-| 03 – Soutien au programme | 16 100 000 | 18 050 000 | 16 100 000 | 18 050 000 |
-| + | 28 785 118 | 29 307 042 | 25 438 566 | 19 856 715 |
-| 04 – Fichier national du permis de conduire | 31 580 000 | 35 580 000 | 31 580 000 | 35 580 000 |
-| + | 26 470 066 | 32 290 150 | 27 401 215 | 28 790 169 |
-| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| + | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| 01 – Déploiement du procès-verbal électronique | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| + | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | 516 557 675 | 478 065 823 | 516 557 675 | 478 065 823 |
-| + | 689 213 985 | 572 183 491 | 689 875 503 | 571 405 778 |
-| circulation routières |  |  |  |  |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | 516 557 675 | 478 065 823 | 516 557 675 | 478 065 823 |
-| + | 689 213 985 | 572 183 491 | 689 875 503 | 571 405 778 |
-| circulation routières |  |  |  |  |
-| 755 – Désendettement de l'État | 486 570 013 | 452 435 730 | 486 570 013 | 452 435 730 |
-| + | 486 570 013 | 495 340 041 | 486 570 013 | 495 340 041 |
-| 01 – Désendettement de l'État | 486 570 013 | 452 435 730 | 486 570 013 | 452 435 730 |
-| + | 486 570 013 | 495 340 041 | 486 570 013 | 495 340 041 |
+<!-- tableau id=p015-t249 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 751 – Structures et dispositifs de sécurité routière | Prévision LFI y.c. FdC et AdP | 307 833 220 | 339 950 000 | 307 833 220 | 339 950 000 |
+| + | Consommation | 292 175 226 | 326 627 097 | 263 750 623 | 294 137 811 |
+| 01 – Dispositifs de contrôle | Prévision LFI y.c. FdC et AdP | 178 153 220 | 194 320 000 | 178 153 220 | 194 320 000 |
+| + | Consommation | 160 920 042 | 183 029 904 | 134 910 842 | 163 490 927 |
+| 02 – Centre national de traitement | Prévision LFI y.c. FdC et AdP | 82 000 000 | 92 000 000 | 82 000 000 | 92 000 000 |
+| + | Consommation | 76 000 000 | 82 000 000 | 76 000 000 | 82 000 000 |
+| 03 – Soutien au programme | Prévision LFI y.c. FdC et AdP | 16 100 000 | 18 050 000 | 16 100 000 | 18 050 000 |
+| + | Consommation | 28 785 118 | 29 307 042 | 25 438 566 | 19 856 715 |
+| 04 – Fichier national du permis de conduire | Prévision LFI y.c. FdC et AdP | 31 580 000 | 35 580 000 | 31 580 000 | 35 580 000 |
+| + | Consommation | 26 470 066 | 32 290 150 | 27 401 215 | 28 790 169 |
+| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI y.c. FdC et AdP | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| + | Consommation | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| 01 – Déploiement du procès-verbal électronique | Prévision LFI y.c. FdC et AdP | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| + | Consommation | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 516 557 675 | 478 065 823 | 516 557 675 | 478 065 823 |
+| + | Consommation | 689 213 985 | 572 183 491 | 689 875 503 | 571 405 778 |
+| + circulation routières |  |  |  |  |  |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 516 557 675 | 478 065 823 | 516 557 675 | 478 065 823 |
+| + | Consommation | 689 213 985 | 572 183 491 | 689 875 503 | 571 405 778 |
+| + circulation routières |  |  |  |  |  |
+| 755 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 486 570 013 | 452 435 730 | 486 570 013 | 452 435 730 |
+| + | Consommation | 486 570 013 | 495 340 041 | 486 570 013 | 495 340 041 |
+| 01 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 486 570 013 | 452 435 730 | 486 570 013 | 452 435 730 |
+| + | Consommation | 486 570 013 | 495 340 041 | 486 570 013 | 495 340 041 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -371,44 +371,44 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p016-t249 pages=16 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 751 – Structures et dispositifs de sécurité routière | 307 833 220 | 339 950 000 | 307 833 220 | 339 950 000 |
-| + | 292 175 226 | 326 627 097 | 263 750 623 | 294 137 811 |
-| › Titre 3. Dépenses de fonctionnement | 219 950 100 | 242 780 000 | 219 950 100 | 242 780 000 |
-| + | 260 397 197 | 280 910 324 | 230 725 969 | 254 879 088 |
-| › Titre 5. Dépenses d’investissement | 72 883 120 | 81 920 000 | 72 883 120 | 81 920 000 |
-| + | 12 319 386 | 27 406 880 | 16 629 632 | 20 794 319 |
-| › Titre 6. Dépenses d’intervention | 0 | 250 000 | 0 | 250 000 |
-| + | 4 458 643 | 3 309 893 | 1 395 022 | 3 464 404 |
-| › Titre 7. Dépenses d’opérations financières | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| + | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| › Titre 3. Dépenses de fonctionnement | 25 200 000 | 25 200 000 | 25 200 000 | 25 200 000 |
-| + | 25 200 000 | 25 200 000 | 25 200 000 | 25 200 000 |
-| › Titre 7. Dépenses d’opérations financières | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
-| + | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | 516 557 675 | 478 065 823 | 516 557 675 | 478 065 823 |
-| + | 689 213 985 | 572 183 491 | 689 875 503 | 571 405 778 |
-| circulation routières |  |  |  |  |
-| › Titre 6. Dépenses d’intervention | 516 557 675 | 478 065 823 | 516 557 675 | 478 065 823 |
-| + | 689 213 985 | 572 183 491 | 689 875 503 | 571 405 778 |
-| 755 – Désendettement de l'État | 486 570 013 | 452 435 730 | 486 570 013 | 452 435 730 |
-| + | 486 570 013 | 495 340 041 | 486 570 013 | 495 340 041 |
-| › Titre 3. Dépenses de fonctionnement | 486 570 013 | 452 435 730 | 486 570 013 | 452 435 730 |
-| + | 486 570 013 | 495 340 041 | 486 570 013 | 495 340 041 |
-| Total | 1 337 160 908 | 1 296 651 553 | 1 337 160 908 | 1 296 651 553 |
-| + | 1 494 159 224 | 1 420 350 629 | 1 466 396 139 | 1 387 083 630 |
-| Titre 3. Dépenses de fonctionnement | 731 720 113 | 720 415 730 | 731 720 113 | 720 415 730 |
-| + | 772 167 210 | 801 450 365 | 742 495 982 | 775 419 129 |
-| Titre 5. Dépenses d’investissement | 72 883 120 | 81 920 000 | 72 883 120 | 81 920 000 |
-| + | 12 319 386 | 27 406 880 | 16 629 632 | 20 794 319 |
-| Titre 6. Dépenses d’intervention | 516 557 675 | 478 315 823 | 516 557 675 | 478 315 823 |
-| + | 693 672 628 | 575 493 384 | 691 270 525 | 574 870 182 |
-| Titre 7. Dépenses d’opérations financières | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
-| + | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
+<!-- tableau id=p016-t249 pages=16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 751 – Structures et dispositifs de sécurité routière | Prévision LFI y.c. FdC et AdP | 307 833 220 | 339 950 000 | 307 833 220 | 339 950 000 |
+| + | Consommation | 292 175 226 | 326 627 097 | 263 750 623 | 294 137 811 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 219 950 100 | 242 780 000 | 219 950 100 | 242 780 000 |
+| + | Consommation | 260 397 197 | 280 910 324 | 230 725 969 | 254 879 088 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 72 883 120 | 81 920 000 | 72 883 120 | 81 920 000 |
+| + | Consommation | 12 319 386 | 27 406 880 | 16 629 632 | 20 794 319 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 250 000 | 0 | 250 000 |
+| + | Consommation | 4 458 643 | 3 309 893 | 1 395 022 | 3 464 404 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI y.c. FdC et AdP | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| + | Consommation | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 25 200 000 | 25 200 000 | 25 200 000 | 25 200 000 |
+| + | Consommation | 25 200 000 | 25 200 000 | 25 200 000 | 25 200 000 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation | 1 000 000 | 1 000 000 | 1 000 000 | 1 000 000 |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 516 557 675 | 478 065 823 | 516 557 675 | 478 065 823 |
+| + | Consommation | 689 213 985 | 572 183 491 | 689 875 503 | 571 405 778 |
+| circulation routières |  |  |  |  |  |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 516 557 675 | 478 065 823 | 516 557 675 | 478 065 823 |
+| + | Consommation | 689 213 985 | 572 183 491 | 689 875 503 | 571 405 778 |
+| 755 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 486 570 013 | 452 435 730 | 486 570 013 | 452 435 730 |
+| + | Consommation | 486 570 013 | 495 340 041 | 486 570 013 | 495 340 041 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 486 570 013 | 452 435 730 | 486 570 013 | 452 435 730 |
+| + | Consommation | 486 570 013 | 495 340 041 | 486 570 013 | 495 340 041 |
+| Total | Prévision LFI y.c. FdC et AdP | 1 337 160 908 | 1 296 651 553 | 1 337 160 908 | 1 296 651 553 |
+| + | Consommation | 1 494 159 224 | 1 420 350 629 | 1 466 396 139 | 1 387 083 630 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 731 720 113 | 720 415 730 | 731 720 113 | 720 415 730 |
+| + | Consommation | 772 167 210 | 801 450 365 | 742 495 982 | 775 419 129 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 72 883 120 | 81 920 000 | 72 883 120 | 81 920 000 |
+| + | Consommation | 12 319 386 | 27 406 880 | 16 629 632 | 20 794 319 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 516 557 675 | 478 315 823 | 516 557 675 | 478 315 823 |
+| + | Consommation | 693 672 628 | 575 493 384 | 691 270 525 | 574 870 182 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
+| + | Consommation | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -675,46 +675,46 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p024-t262 pages=24 -->
+<!-- tableau id=p024-t262 pages=24 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 116 030 000 | 78 290 000 |  |  | 194 320 000 | 194 320 000 |
-| + | 159 165 767 | 23 864 138 |  |  | 183 029 904 |  |
-| 02 – Centre national de traitement | 77 000 000 |  |  | 15 000 000 | 92 000 000 | 92 000 000 |
-| + | 67 000 000 |  |  | 15 000 000 | 82 000 000 |  |
-| 03 – Soutien au programme | 17 800 000 |  | 250 000 |  | 18 050 000 | 18 050 000 |
-| + | 25 997 150 |  | 3 309 893 |  | 29 307 042 |  |
-| 04 – Fichier national du permis de conduire | 31 950 000 | 3 630 000 |  |  | 35 580 000 | 35 580 000 |
-| + | 28 747 407 | 3 542 743 |  |  | 32 290 150 |  |
-| Total des AE prévues en LFI | 242 780 000 | 81 920 000 | 250 000 | 15 000 000 | 339 950 000 | 339 950 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -12 914 834 |  |  |  | -12 914 834 |  |
-| Total des AE ouvertes | 327 035 166 |  |  |  | 327 035 166 |  |
-| Total des AE consommées | 280 910 324 | 27 406 880 | 3 309 893 | 15 000 000 | 326 627 097 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2019 | 116 030 000 | 78 290 000 |  |  | 194 320 000 | 194 320 000 |
+| + | Consommation 2019 | 159 165 767 | 23 864 138 |  |  | 183 029 904 |  |
+| 02 – Centre national de traitement | Prévision LFI 2019 | 77 000 000 |  |  | 15 000 000 | 92 000 000 | 92 000 000 |
+| + | Consommation 2019 | 67 000 000 |  |  | 15 000 000 | 82 000 000 |  |
+| 03 – Soutien au programme | Prévision LFI 2019 | 17 800 000 |  | 250 000 |  | 18 050 000 | 18 050 000 |
+| + | Consommation 2019 | 25 997 150 |  | 3 309 893 |  | 29 307 042 |  |
+| 04 – Fichier national du permis de conduire | Prévision LFI 2019 | 31 950 000 | 3 630 000 |  |  | 35 580 000 | 35 580 000 |
+| + | Consommation 2019 | 28 747 407 | 3 542 743 |  |  | 32 290 150 |  |
+| Total des AE prévues en LFI |  | 242 780 000 | 81 920 000 | 250 000 | 15 000 000 | 339 950 000 | 339 950 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -12 914 834 |  |  |  | -12 914 834 |  |
+| Total des AE ouvertes |  | 327 035 166 |  |  |  | 327 035 166 |  |
+| Total des AE consommées |  | 280 910 324 | 27 406 880 | 3 309 893 | 15 000 000 | 326 627 097 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p024-t515 pages=24 -->
+<!-- tableau id=p024-t515 pages=24 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 116 030 000 | 78 290 000 |  |  | 194 320 000 | 194 320 000 |
-| + | 145 694 452 | 17 796 475 |  |  | 163 490 927 |  |
-| 02 – Centre national de traitement | 77 000 000 |  |  | 15 000 000 | 92 000 000 | 92 000 000 |
-| + | 67 000 000 |  |  | 15 000 000 | 82 000 000 |  |
-| 03 – Soutien au programme | 17 800 000 |  | 250 000 |  | 18 050 000 | 18 050 000 |
-| + | 16 392 311 |  | 3 464 404 |  | 19 856 715 |  |
-| 04 – Fichier national du permis de conduire | 31 950 000 | 3 630 000 |  |  | 35 580 000 | 35 580 000 |
-| + | 25 792 325 | 2 997 844 |  |  | 28 790 169 |  |
-| Total des CP prévus en LFI | 242 780 000 | 81 920 000 | 250 000 | 15 000 000 | 339 950 000 | 339 950 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -13 000 000 |  |  |  | -13 000 000 |  |
-| Total des CP ouverts | 326 950 000 |  |  |  | 326 950 000 |  |
-| Total des CP consommés | 254 879 088 | 20 794 319 | 3 464 404 | 15 000 000 | 294 137 811 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2019 | 116 030 000 | 78 290 000 |  |  | 194 320 000 | 194 320 000 |
+| + | Consommation 2019 | 145 694 452 | 17 796 475 |  |  | 163 490 927 |  |
+| 02 – Centre national de traitement | Prévision LFI 2019 | 77 000 000 |  |  | 15 000 000 | 92 000 000 | 92 000 000 |
+| + | Consommation 2019 | 67 000 000 |  |  | 15 000 000 | 82 000 000 |  |
+| 03 – Soutien au programme | Prévision LFI 2019 | 17 800 000 |  | 250 000 |  | 18 050 000 | 18 050 000 |
+| + | Consommation 2019 | 16 392 311 |  | 3 464 404 |  | 19 856 715 |  |
+| 04 – Fichier national du permis de conduire | Prévision LFI 2019 | 31 950 000 | 3 630 000 |  |  | 35 580 000 | 35 580 000 |
+| + | Consommation 2019 | 25 792 325 | 2 997 844 |  |  | 28 790 169 |  |
+| Total des CP prévus en LFI |  | 242 780 000 | 81 920 000 | 250 000 | 15 000 000 | 339 950 000 | 339 950 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -13 000 000 |  |  |  | -13 000 000 |  |
+| Total des CP ouverts |  | 326 950 000 |  |  |  | 326 950 000 |  |
+| Total des CP consommés |  | 254 879 088 | 20 794 319 | 3 464 404 | 15 000 000 | 294 137 811 |  |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -724,40 +724,40 @@ La ventilation en deux sous-indicateurs vise à permettre des corrélations entr
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p025-t189 pages=25 -->
+<!-- tableau id=p025-t189 pages=25 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 107 270 100 | 70 883 120 |  |  | 178 153 220 | 178 153 220 |
-| + | 148 743 816 | 12 176 226 |  |  |  | 160 920 042 |
-| 02 – Centre national de traitement | 67 000 000 |  |  | 15 000 000 | 82 000 000 | 82 000 000 |
-| + | 61 000 000 |  |  | 15 000 000 |  | 76 000 000 |
-| 03 – Soutien au programme | 16 100 000 |  |  |  | 16 100 000 | 16 100 000 |
-| + | 24 326 475 |  | 4 458 643 |  |  | 28 785 118 |
-| 04 – Fichier national du permis de conduire | 29 580 000 | 2 000 000 |  |  | 31 580 000 | 31 580 000 |
-| + | 26 326 906 | 143 160 |  |  |  | 26 470 066 |
-| Total des AE prévues en LFI | 219 950 100 | 72 883 120 |  | 15 000 000 | 307 833 220 | 307 833 220 |
-| Total des AE consommées | 260 397 197 | 12 319 386 | 4 458 643 | 15 000 000 |  | 292 175 226 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2018 | 107 270 100 | 70 883 120 |  |  | 178 153 220 | 178 153 220 |
+| + | Consommation 2018 | 148 743 816 | 12 176 226 |  |  |  | 160 920 042 |
+| 02 – Centre national de traitement | Prévision LFI 2018 | 67 000 000 |  |  | 15 000 000 | 82 000 000 | 82 000 000 |
+| + | Consommation 2018 | 61 000 000 |  |  | 15 000 000 |  | 76 000 000 |
+| 03 – Soutien au programme | Prévision LFI 2018 | 16 100 000 |  |  |  | 16 100 000 | 16 100 000 |
+| + | Consommation 2018 | 24 326 475 |  | 4 458 643 |  |  | 28 785 118 |
+| 04 – Fichier national du permis de conduire | Prévision LFI 2018 | 29 580 000 | 2 000 000 |  |  | 31 580 000 | 31 580 000 |
+| + | Consommation 2018 | 26 326 906 | 143 160 |  |  |  | 26 470 066 |
+| Total des AE prévues en LFI |  | 219 950 100 | 72 883 120 |  | 15 000 000 | 307 833 220 | 307 833 220 |
+| Total des AE consommées |  | 260 397 197 | 12 319 386 | 4 458 643 | 15 000 000 |  | 292 175 226 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p025-t401 pages=25 -->
+<!-- tableau id=p025-t401 pages=25 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle | 107 270 100 | 70 883 120 |  |  | 178 153 220 | 178 153 220 |
-| + | 120 099 540 | 14 811 302 |  |  |  | 134 910 842 |
-| 02 – Centre national de traitement | 67 000 000 |  |  | 15 000 000 | 82 000 000 | 82 000 000 |
-| + | 61 000 000 |  |  | 15 000 000 |  | 76 000 000 |
-| 03 – Soutien au programme | 16 100 000 |  |  |  | 16 100 000 | 16 100 000 |
-| + | 24 043 544 |  | 1 395 022 |  |  | 25 438 566 |
-| 04 – Fichier national du permis de conduire | 29 580 000 | 2 000 000 |  |  | 31 580 000 | 31 580 000 |
-| + | 25 582 885 | 1 818 330 |  |  |  | 27 401 215 |
-| Total des CP prévus en LFI | 219 950 100 | 72 883 120 |  | 15 000 000 | 307 833 220 | 307 833 220 |
-| Total des CP consommés | 230 725 969 | 16 629 632 | 1 395 022 | 15 000 000 |  | 263 750 623 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI 2018 | 107 270 100 | 70 883 120 |  |  | 178 153 220 | 178 153 220 |
+| + | Consommation 2018 | 120 099 540 | 14 811 302 |  |  |  | 134 910 842 |
+| 02 – Centre national de traitement | Prévision LFI 2018 | 67 000 000 |  |  | 15 000 000 | 82 000 000 | 82 000 000 |
+| + | Consommation 2018 | 61 000 000 |  |  | 15 000 000 |  | 76 000 000 |
+| 03 – Soutien au programme | Prévision LFI 2018 | 16 100 000 |  |  |  | 16 100 000 | 16 100 000 |
+| + | Consommation 2018 | 24 043 544 |  | 1 395 022 |  |  | 25 438 566 |
+| 04 – Fichier national du permis de conduire | Prévision LFI 2018 | 29 580 000 | 2 000 000 |  |  | 31 580 000 | 31 580 000 |
+| + | Consommation 2018 | 25 582 885 | 1 818 330 |  |  |  | 27 401 215 |
+| Total des CP prévus en LFI |  | 219 950 100 | 72 883 120 |  | 15 000 000 | 307 833 220 | 307 833 220 |
+| Total des CP consommés |  | 230 725 969 | 16 629 632 | 1 395 022 | 15 000 000 |  | 263 750 623 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -843,24 +843,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p028-t264 pages=28 -->
+<!-- tableau id=p028-t264 pages=28 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Dispositifs de contrôle |  | 194 320 000 | 194 320 000 |  | 194 320 000 | 194 320 000 |
-| + |  | 183 029 904 | 183 029 904 |  | 163 490 927 | 163 490 927 |
-| 02 – Centre national de traitement |  | 92 000 000 | 92 000 000 |  | 92 000 000 | 92 000 000 |
-| + |  | 82 000 000 | 82 000 000 |  | 82 000 000 | 82 000 000 |
-| 03 – Soutien au programme |  | 18 050 000 | 18 050 000 |  | 18 050 000 | 18 050 000 |
-| + |  | 29 307 042 | 29 307 042 |  | 19 856 715 | 19 856 715 |
-| 04 – Fichier national du permis de conduire |  | 35 580 000 | 35 580 000 |  | 35 580 000 | 35 580 000 |
-| + |  | 32 290 150 | 32 290 150 |  | 28 790 169 | 28 790 169 |
-| Total des crédits prévus en LFI * |  | 339 950 000 | 339 950 000 |  | 339 950 000 | 339 950 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -12 914 834 | -12 914 834 |  | -13 000 000 | -13 000 000 |
-| Total des crédits ouverts |  | 327 035 166 | 327 035 166 |  | 326 950 000 | 326 950 000 |
-| Total des crédits consommés |  | 326 627 097 | 326 627 097 |  | 294 137 811 | 294 137 811 |
-| Crédits ouverts - crédits consommés |  | \+408 069 | \+408 069 |  | \+32 812 189 | \+32 812 189 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Dispositifs de contrôle | Prévision LFI |  | 194 320 000 | 194 320 000 |  | 194 320 000 | 194 320 000 |
+| + | Consommation |  | 183 029 904 | 183 029 904 |  | 163 490 927 | 163 490 927 |
+| 02 – Centre national de traitement | Prévision LFI |  | 92 000 000 | 92 000 000 |  | 92 000 000 | 92 000 000 |
+| + | Consommation |  | 82 000 000 | 82 000 000 |  | 82 000 000 | 82 000 000 |
+| 03 – Soutien au programme | Prévision LFI |  | 18 050 000 | 18 050 000 |  | 18 050 000 | 18 050 000 |
+| + | Consommation |  | 29 307 042 | 29 307 042 |  | 19 856 715 | 19 856 715 |
+| 04 – Fichier national du permis de conduire | Prévision LFI |  | 35 580 000 | 35 580 000 |  | 35 580 000 | 35 580 000 |
+| + | Consommation |  | 32 290 150 | 32 290 150 |  | 28 790 169 | 28 790 169 |
+| Total des crédits prévus en LFI * |  |  | 339 950 000 | 339 950 000 |  | 339 950 000 | 339 950 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -12 914 834 | -12 914 834 |  | -13 000 000 | -13 000 000 |
+| Total des crédits ouverts |  |  | 327 035 166 | 327 035 166 |  | 326 950 000 | 326 950 000 |
+| Total des crédits consommés |  |  | 326 627 097 | 326 627 097 |  | 294 137 811 | 294 137 811 |
+| Crédits ouverts - crédits consommés |  |  | \+408 069 | \+408 069 |  | \+32 812 189 | \+32 812 189 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1747,17 +1747,17 @@ En 2019, l’ANTAI a bénéficié du versement d’une dotation de 26,2 M€ (2
 
 ### EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-<!-- tableau id=p051-t523 pages=51 -->
+<!-- tableau id=p051-t523 pages=51 lignes="Réalisation 2018|Prévision 2019|Réalisation 2019" -->
 EMPLOIS DES OPÉRATEURS DONT CE PROGRAMME EST CHEF DE FILE
 
-| Opérateur Réalisation 2018 Prévision 2019 Réalisation 2019 | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANTAI - Agence nationale de traitement automatisé des infractions |  | 34 | 4 | 0 | 0 | 0 |
-| + | 0 | 41 | 5 | 0 | 0 | 0 |
-| + | 0 | 39 | 5 | 0 | 0 | 0 |
-| Total |  | 34 | 4 | 0 | 0 | 0 |
-| + | 0 | 41 | 5 | 0 | 0 | 0 |
-| + | 0 | 39 | 5 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANTAI - Agence nationale de traitement automatisé des infractions | Réalisation 2018 |  | 34 | 4 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 41 | 5 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 39 | 5 | 0 | 0 | 0 |
+| Total | Réalisation 2018 |  | 34 | 4 | 0 | 0 | 0 |
+| + | Prévision 2019 | 0 | 41 | 5 | 0 | 0 | 0 |
+| + | Réalisation 2019 | 0 | 39 | 5 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2019 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2019 ou, le cas échéant, en lois de finances rectificatives 2019
 <!-- /tableau -->
@@ -1933,27 +1933,27 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p056-t414 pages=56 unite="(en milliers d'euros)" -->
+<!-- tableau id=p056-t414 pages=56 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Centre d'appels | 0 | 5 031 | 5 031 | 0 | 0 | 0 | 0 | 5 031 | 5 031 |
-| + | 0 | 3 363 | 3 783 | 0 | 0 | 0 | 0 | 3 363 | 3 783 |
-| Éditique | 0 | 66 458 | 66 508 | 0 | 0 | 1 500 | 1 500 | 67 958 | 68 008 |
-| + | 0 | 57 385 | 51 017 | 0 | 0 | 257 | 473 | 57 642 | 51 490 |
-| Équipements Pve | 0 | 1 344 | 5 325 | 0 | 0 | 300 | 300 | 1 644 | 5 625 |
-| + | 0 | 1 038 | 4 853 | 0 | 0 | 329 | 245 | 1 367 | 5 098 |
-| Exploitation informatique | 0 | 16 376 | 17 326 | 0 | 0 | 12 450 | 15 766 | 28 826 | 33 092 |
-| + | 0 | 21 429 | 17 615 | 0 | 0 | 6 432 | 10 822 | 27 861 | 28 437 |
-| Forfait post stationnement | 0 | 150 | 781 | 0 | 0 | 200 | 200 | 350 | 981 |
-| + | 0 | 167 | 804 | 0 | 0 | 116 | 155 | 283 | 959 |
-| Gestion du bâtiment | 0 | 3 252 | 4 832 | 0 | 0 | 0 | 0 | 3 252 | 4 832 |
-| + | 0 | 3 160 | 4 780 | 0 | 0 | 129 | 15 | 3 289 | 4 795 |
-| Pilotage-Support | 4 084 | 6 130 | 6 130 | 0 | 0 | 413 | 413 | 10 627 | 10 627 |
-| + | 3 983 | 7 331 | 4 311 | 0 | 0 | 171 | 211 | 11 485 | 8 505 |
-| Total | 4 084 | 98 741 | 105 933 | 0 | 0 | 14 863 | 18 179 | 117 688 | 128 196 |
-| + | 3 983 | 93 873 | 87 163 | 0 | 0 | 7 434 | 11 921 | 105 290 | 103 067 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Centre d'appels | Budget initial | 0 | 5 031 | 5 031 | 0 | 0 | 0 | 0 | 5 031 | 5 031 |
+| + | Compte financier * | 0 | 3 363 | 3 783 | 0 | 0 | 0 | 0 | 3 363 | 3 783 |
+| Éditique | Budget initial | 0 | 66 458 | 66 508 | 0 | 0 | 1 500 | 1 500 | 67 958 | 68 008 |
+| + | Compte financier * | 0 | 57 385 | 51 017 | 0 | 0 | 257 | 473 | 57 642 | 51 490 |
+| Équipements Pve | Budget initial | 0 | 1 344 | 5 325 | 0 | 0 | 300 | 300 | 1 644 | 5 625 |
+| + | Compte financier * | 0 | 1 038 | 4 853 | 0 | 0 | 329 | 245 | 1 367 | 5 098 |
+| Exploitation informatique | Budget initial | 0 | 16 376 | 17 326 | 0 | 0 | 12 450 | 15 766 | 28 826 | 33 092 |
+| + | Compte financier * | 0 | 21 429 | 17 615 | 0 | 0 | 6 432 | 10 822 | 27 861 | 28 437 |
+| Forfait post stationnement | Budget initial | 0 | 150 | 781 | 0 | 0 | 200 | 200 | 350 | 981 |
+| + | Compte financier * | 0 | 167 | 804 | 0 | 0 | 116 | 155 | 283 | 959 |
+| Gestion du bâtiment | Budget initial | 0 | 3 252 | 4 832 | 0 | 0 | 0 | 0 | 3 252 | 4 832 |
+| + | Compte financier * | 0 | 3 160 | 4 780 | 0 | 0 | 129 | 15 | 3 289 | 4 795 |
+| Pilotage-Support | Budget initial | 4 084 | 6 130 | 6 130 | 0 | 0 | 413 | 413 | 10 627 | 10 627 |
+| + | Compte financier * | 3 983 | 7 331 | 4 311 | 0 | 0 | 171 | 211 | 11 485 | 8 505 |
+| Total | Budget initial | 4 084 | 98 741 | 105 933 | 0 | 0 | 14 863 | 18 179 | 117 688 | 128 196 |
+| + | Compte financier * | 3 983 | 93 873 | 87 163 | 0 | 0 | 7 434 | 11 921 | 105 290 | 103 067 |
 
 * Voté
 <!-- /tableau -->

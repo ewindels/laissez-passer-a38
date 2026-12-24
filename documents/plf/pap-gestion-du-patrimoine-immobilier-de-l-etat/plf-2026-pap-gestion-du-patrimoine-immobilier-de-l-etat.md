@@ -217,18 +217,18 @@ En outre, le dénominateur repose sur le nombre de postes de travail, notion dev
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p012-t225 pages=12 -->
-| Section / Programme 2026 2027 2028 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 721 - Contribution des cessions immobilières au désendettement de l'État |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 723 - Opérations immobilières et entretien des bâtiments de l'État |  | 210 000 000 | 321 500 000 |  |
-| + |  | 340 000 000 | 297 000 000 |  |
-| + |  | 340 000 000 | 291 300 000 |  |
-| Total | 270 000 000 | 210 000 000 | 321 500 000 | -51 500 000 |
-| + | 310 000 000 | 340 000 000 | 297 000 000 | \+13 000 000 |
-| + | 310 000 000 | 340 000 000 | 291 300 000 | \+18 700 000 |
+<!-- tableau id=p012-t225 pages=12 lignes=2026|2027|2028 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 721 - Contribution des cessions immobilières au désendettement de l'État | 2026 |  | 0 | 0 |  |
+| + | 2027 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
+| 723 - Opérations immobilières et entretien des bâtiments de l'État | 2026 |  | 210 000 000 | 321 500 000 |  |
+| + | 2027 |  | 340 000 000 | 297 000 000 |  |
+| + | 2028 |  | 340 000 000 | 291 300 000 |  |
+| Total | 2026 | 270 000 000 | 210 000 000 | 321 500 000 | -51 500 000 |
+| + | 2027 | 310 000 000 | 340 000 000 | 297 000 000 | \+13 000 000 |
+| + | 2028 | 310 000 000 | 340 000 000 | 291 300 000 | \+18 700 000 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -271,21 +271,21 @@ S’agissant des redevances domaniales, la loi de finances pour 2024 prévoyait 
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p014-t225 pages=14 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 299 700 000 |  |  | 299 700 000 |  |  |
-| + | 210 000 000 | -29,93 % |  | 321 500 000 | \+7,27 % |  |
-| 11 – Opérations structurantes et cessions | 99 700 000 |  |  | 99 700 000 |  |  |
-| + | 50 000 000 | -49,85 % |  | 161 500 000 | \+61,99 % |  |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 15 000 000 |  |  | 15 000 000 |  |  |
-| + | 7 000 000 | -53,33 % |  | 16 000 000 | \+6,67 % |  |
-| 13 – Maintenance à la charge du propriétaire | 48 000 000 |  |  | 45 000 000 |  |  |
-| + | 54 000 000 | \+12,50 % |  | 64 000 000 | \+42,22 % |  |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 137 000 000 |  |  | 140 000 000 |  |  |
-| + | 99 000 000 | -27,74 % |  | 80 000 000 | -42,86 % |  |
-| Totaux | 299 700 000 |  |  | 299 700 000 |  |  |
-| + | 210 000 000 | -29,93 % |  | 321 500 000 | \+7,27 % |  |
+<!-- tableau id=p014-t225 pages=14 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | LFI 2025 | 299 700 000 |  |  | 299 700 000 |  |  |
+| + | PLF 2026 | 210 000 000 | -29,93 % |  | 321 500 000 | \+7,27 % |  |
+| 11 – Opérations structurantes et cessions | LFI 2025 | 99 700 000 |  |  | 99 700 000 |  |  |
+| + | PLF 2026 | 50 000 000 | -49,85 % |  | 161 500 000 | \+61,99 % |  |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | LFI 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | PLF 2026 | 7 000 000 | -53,33 % |  | 16 000 000 | \+6,67 % |  |
+| 13 – Maintenance à la charge du propriétaire | LFI 2025 | 48 000 000 |  |  | 45 000 000 |  |  |
+| + | PLF 2026 | 54 000 000 | \+12,50 % |  | 64 000 000 | \+42,22 % |  |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | LFI 2025 | 137 000 000 |  |  | 140 000 000 |  |  |
+| + | PLF 2026 | 99 000 000 | -27,74 % |  | 80 000 000 | -42,86 % |  |
+| Totaux | LFI 2025 | 299 700 000 |  |  | 299 700 000 |  |  |
+| + | PLF 2026 | 210 000 000 | -29,93 % |  | 321 500 000 | \+7,27 % |  |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -293,29 +293,25 @@ S’agissant des redevances domaniales, la loi de finances pour 2024 prévoyait 
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p015-t159 pages=15 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |  |  |
-| PLF 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 299 700 000 |  |  | 299 700 000 |  |  |
-| + | 210 000 000 | -29,93 % |  | 321 500 000 | \+7,27 % |  |
-| + | 340 000 000 | \+61,90 % |  | 297 000 000 | -7,62 % |  |
-| + | 340 000 000 |  |  | 291 300 000 | -1,92 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 129 000 000 |  |  | 127 000 000 |  |  |
-| + | 99 000 000 | -23,26 % |  | 118 000 000 | -7,09 % |  |
-| + | 120 000 000 | \+21,21 % |  | 120 000 000 | \+1,69 % |  |
-| + | 120 000 000 |  |  | 117 000 000 | -2,50 % |  |
-| › Titre 5 – Dépenses d’investissement | 170 700 000 |  |  | 172 700 000 |  |  |
-| + | 111 000 000 | -34,97 % |  | 203 500 000 | \+17,83 % |  |
-| + | 220 000 000 | \+98,20 % |  | 177 000 000 | -13,02 % |  |
-| + | 220 000 000 |  |  | 174 300 000 | -1,53 % |  |
-| Totaux | 299 700 000 |  |  | 299 700 000 |  |  |
-| + | 210 000 000 | -29,93 % |  | 321 500 000 | \+7,27 % |  |
-| + | 340 000 000 | \+61,90 % |  | 297 000 000 | -7,62 % |  |
-| + | 340 000 000 |  |  | 291 300 000 | -1,92 % |  |
+<!-- tableau id=p015-t159 pages=15 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | LFI 2025 | 299 700 000 |  |  | 299 700 000 |  |  |
+| + | PLF 2026 | 210 000 000 | -29,93 % |  | 321 500 000 | \+7,27 % |  |
+| + | Prévision indicative 2027 | 340 000 000 | \+61,90 % |  | 297 000 000 | -7,62 % |  |
+| + | Prévision indicative 2028 | 340 000 000 |  |  | 291 300 000 | -1,92 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 129 000 000 |  |  | 127 000 000 |  |  |
+| + | PLF 2026 | 99 000 000 | -23,26 % |  | 118 000 000 | -7,09 % |  |
+| + | Prévision indicative 2027 | 120 000 000 | \+21,21 % |  | 120 000 000 | \+1,69 % |  |
+| + | Prévision indicative 2028 | 120 000 000 |  |  | 117 000 000 | -2,50 % |  |
+| › Titre 5 – Dépenses d’investissement | LFI 2025 | 170 700 000 |  |  | 172 700 000 |  |  |
+| + | PLF 2026 | 111 000 000 | -34,97 % |  | 203 500 000 | \+17,83 % |  |
+| + | Prévision indicative 2027 | 220 000 000 | \+98,20 % |  | 177 000 000 | -13,02 % |  |
+| + | Prévision indicative 2028 | 220 000 000 |  |  | 174 300 000 | -1,53 % |  |
+| Totaux | LFI 2025 | 299 700 000 |  |  | 299 700 000 |  |  |
+| + | PLF 2026 | 210 000 000 | -29,93 % |  | 321 500 000 | \+7,27 % |  |
+| + | Prévision indicative 2027 | 340 000 000 | \+61,90 % |  | 297 000 000 | -7,62 % |  |
+| + | Prévision indicative 2028 | 340 000 000 |  |  | 291 300 000 | -1,92 % |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -654,44 +650,44 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p031-t222 pages=31 -->
+<!-- tableau id=p031-t222 pages=31 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre LFI 2025 PLF 2026 Prévision indicative 2027 Prévision indicative 2028 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 129 000 000 |  | 127 000 000 |  |
-| + | 99 000 000 |  | 118 000 000 |  |
-| + | 120 000 000 |  | 120 000 000 |  |
-| + | 120 000 000 |  | 117 000 000 |  |
-| 5 - Dépenses d’investissement | 170 700 000 |  | 172 700 000 |  |
-| + | 111 000 000 |  | 203 500 000 |  |
-| + | 220 000 000 |  | 177 000 000 |  |
-| + | 220 000 000 |  | 174 300 000 |  |
-| Totaux | 299 700 000 |  | 299 700 000 |  |
-| + | 210 000 000 |  | 321 500 000 |  |
-| + | 340 000 000 |  | 297 000 000 |  |
-| + | 340 000 000 |  | 291 300 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 129 000 000 |  | 127 000 000 |  |
+| + | PLF 2026 | 99 000 000 |  | 118 000 000 |  |
+| + | Prévision indicative 2027 | 120 000 000 |  | 120 000 000 |  |
+| + | Prévision indicative 2028 | 120 000 000 |  | 117 000 000 |  |
+| 5 - Dépenses d’investissement | LFI 2025 | 170 700 000 |  | 172 700 000 |  |
+| + | PLF 2026 | 111 000 000 |  | 203 500 000 |  |
+| + | Prévision indicative 2027 | 220 000 000 |  | 177 000 000 |  |
+| + | Prévision indicative 2028 | 220 000 000 |  | 174 300 000 |  |
+| Totaux | LFI 2025 | 299 700 000 |  | 299 700 000 |  |
+| + | PLF 2026 | 210 000 000 |  | 321 500 000 |  |
+| + | Prévision indicative 2027 | 340 000 000 |  | 297 000 000 |  |
+| + | Prévision indicative 2028 | 340 000 000 |  | 291 300 000 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p031-t517 pages=31 -->
+<!-- tableau id=p031-t517 pages=31 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 129 000 000 | 0 | 127 000 000 | 0 |
-| + | 99 000 000 | 0 | 118 000 000 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 129 000 000 | 0 | 127 000 000 | 0 |
-| + | 99 000 000 | 0 | 118 000 000 | 0 |
-| › 5 – Dépenses d’investissement | 170 700 000 | 0 | 172 700 000 | 0 |
-| + | 111 000 000 | 0 | 203 500 000 | 0 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 167 700 000 | 0 | 169 700 000 | 0 |
-| + | 108 000 000 | 0 | 200 500 000 | 0 |
-| 53 – Subventions pour charges d'investissement | 3 000 000 | 0 | 3 000 000 | 0 |
-| + | 3 000 000 | 0 | 3 000 000 | 0 |
-| Totaux | 299 700 000 | 0 | 299 700 000 | 0 |
-| + | 210 000 000 | 0 | 321 500 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 129 000 000 | 0 | 127 000 000 | 0 |
+| + | PLF 2026 | 99 000 000 | 0 | 118 000 000 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 129 000 000 | 0 | 127 000 000 | 0 |
+| + | PLF 2026 | 99 000 000 | 0 | 118 000 000 | 0 |
+| › 5 – Dépenses d’investissement | LFI 2025 | 170 700 000 | 0 | 172 700 000 | 0 |
+| + | PLF 2026 | 111 000 000 | 0 | 203 500 000 | 0 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2025 | 167 700 000 | 0 | 169 700 000 | 0 |
+| + | PLF 2026 | 108 000 000 | 0 | 200 500 000 | 0 |
+| 53 – Subventions pour charges d'investissement | LFI 2025 | 3 000 000 | 0 | 3 000 000 | 0 |
+| + | PLF 2026 | 3 000 000 | 0 | 3 000 000 | 0 |
+| Totaux | LFI 2025 | 299 700 000 | 0 | 299 700 000 | 0 |
+| + | PLF 2026 | 210 000 000 | 0 | 321 500 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 32 -->

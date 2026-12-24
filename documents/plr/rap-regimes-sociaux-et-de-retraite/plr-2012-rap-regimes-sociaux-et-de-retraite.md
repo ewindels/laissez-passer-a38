@@ -156,38 +156,38 @@ entreprise à statut (SNCF, RATP, etc.) ou dans une profession (marins, disposit
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p010-t242 pages=10 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
-| --- | --- | --- | --- | --- |
-| 198 Régimes sociaux et de retraite des transports terrestres | 3 877 046 488 | 4 080 200 000 | 3 876 757 761 | 4 080 200 000 |
-| + | 3 935 020 699 | 4 030 663 659 | 3 934 481 534 | 4 031 002 194 |
-| › 03 Régime de retraite du personnel de la SNCF | 3 189 560 296 | 3 359 100 000 | 3 189 312 463 | 3 359 100 000 |
-| + | 3 207 515 586 | 3 307 400 000 | 3 207 515 586 | 3 307 400 000 |
-| › 04 Régime de retraite du personnel de la RATP | 526 286 192 | 552 000 000 | 526 245 298 | 552 000 000 |
-| + | 531 500 000 | 575 300 000 | 531 500 000 | 575 300 000 |
-| › 05 Autres régimes | 161 200 000 | 169 100 000 | 161 200 000 | 169 100 000 |
-| + | 196 005 113 | 147 963 659 | 195 465 948 | 148 302 194 |
-| 197 Régimes de retraite et de sécurité sociale des marins | 797 278 279 | 856 456 092 | 797 278 279 | 856 456 092 |
-| + | 817 999 991 | 856 456 092 | 817 999 991 | 856 456 092 |
-| › 01 Pensions de retraite des marins | 789 328 279 | 849 278 092 | 789 328 279 | 849 278 092 |
-| + | 817 999 991 | 849 278 092 | 817 999 991 | 849 278 092 |
-| › 03 Action sanitaire et sociale des marins | 7 950 000 | 7 178 000 | 7 950 000 | 7 178 000 |
-| + |  | 7 178 000 |  | 7 178 000 |
-| 195 Régimes de retraite des mines, de la SEITA et divers | 1 353 490 000 | 1 682 050 000 | 1 353 490 000 | 1 682 050 000 |
-| + | 1 607 035 956 | 1 823 912 188 | 1 607 024 956 | 1 823 912 188 |
-| 01 Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 1 209 000 000 | 1 371 580 000 | 1 209 000 000 | 1 371 580 000 |
-| + | 1 223 014 000 | 1 371 580 000 | 1 223 014 000 | 1 371 580 000 |
-| 02 Régime de retraite de la SEITA | 139 420 000 | 55 500 000 | 139 420 000 | 55 500 000 |
-| + | 140 091 090 | 57 360 000 | 140 091 090 | 57 360 000 |
-| 03 Caisse des retraites de l’Imprimerie nationale | 70 000 | 70 000 | 70 000 | 70 000 |
-| + | 45 015 |  | 45 015 |  |
-| 04 Caisse des retraites des régies ferroviaires d’outre-mer | 4 400 000 | 4 300 000 | 4 400 000 | 4 300 000 |
-| + | 3 934 797 | 3 567 055 | 3 934 797 | 3 567 055 |
-| 07 Versements liés à la liquidation de l’ORTF | 600 000 | 600 000 | 600 000 | 600 000 |
-| + | 532 000 | 482 000 | 521 000 | 482 000 |
-| 09 Contributions exceptionnelles au compte d’affectation spéciale |  | 250 000 000 |  | 250 000 000 |
-| + "Pensions" | 225 744 000 | 376 353 133 | 225 744 000 | 376 353 133 |
-| 10 Caisse de retraite des fonctionnaires de Mayotte (CRFM) | 13 675 054 | 14 570 000 | 13 675 054 | 14 570 000 |
+<!-- tableau id=p010-t242 pages=10 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
+| --- | --- | --- | --- | --- | --- |
+| 198 Régimes sociaux et de retraite des transports terrestres | Prévision LFI y.c. FDC et ADP | 3 877 046 488 | 4 080 200 000 | 3 876 757 761 | 4 080 200 000 |
+| + | Consommation | 3 935 020 699 | 4 030 663 659 | 3 934 481 534 | 4 031 002 194 |
+| › 03 Régime de retraite du personnel de la SNCF | Prévision LFI y.c. FDC et ADP | 3 189 560 296 | 3 359 100 000 | 3 189 312 463 | 3 359 100 000 |
+| + | Consommation | 3 207 515 586 | 3 307 400 000 | 3 207 515 586 | 3 307 400 000 |
+| › 04 Régime de retraite du personnel de la RATP | Prévision LFI y.c. FDC et ADP | 526 286 192 | 552 000 000 | 526 245 298 | 552 000 000 |
+| + | Consommation | 531 500 000 | 575 300 000 | 531 500 000 | 575 300 000 |
+| › 05 Autres régimes | Prévision LFI y.c. FDC et ADP | 161 200 000 | 169 100 000 | 161 200 000 | 169 100 000 |
+| + | Consommation | 196 005 113 | 147 963 659 | 195 465 948 | 148 302 194 |
+| 197 Régimes de retraite et de sécurité sociale des marins | Prévision LFI y.c. FDC et ADP | 797 278 279 | 856 456 092 | 797 278 279 | 856 456 092 |
+| + | Consommation | 817 999 991 | 856 456 092 | 817 999 991 | 856 456 092 |
+| › 01 Pensions de retraite des marins | Prévision LFI y.c. FDC et ADP | 789 328 279 | 849 278 092 | 789 328 279 | 849 278 092 |
+| + | Consommation | 817 999 991 | 849 278 092 | 817 999 991 | 849 278 092 |
+| › 03 Action sanitaire et sociale des marins | Prévision LFI y.c. FDC et ADP | 7 950 000 | 7 178 000 | 7 950 000 | 7 178 000 |
+| + | Consommation |  | 7 178 000 |  | 7 178 000 |
+| 195 Régimes de retraite des mines, de la SEITA et divers | Prévision LFI y.c. FDC et ADP | 1 353 490 000 | 1 682 050 000 | 1 353 490 000 | 1 682 050 000 |
+| + | Consommation | 1 607 035 956 | 1 823 912 188 | 1 607 024 956 | 1 823 912 188 |
+| 01 Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI y.c. FDC et ADP | 1 209 000 000 | 1 371 580 000 | 1 209 000 000 | 1 371 580 000 |
+| + | Consommation | 1 223 014 000 | 1 371 580 000 | 1 223 014 000 | 1 371 580 000 |
+| 02 Régime de retraite de la SEITA | Prévision LFI y.c. FDC et ADP | 139 420 000 | 55 500 000 | 139 420 000 | 55 500 000 |
+| + | Consommation | 140 091 090 | 57 360 000 | 140 091 090 | 57 360 000 |
+| 03 Caisse des retraites de l’Imprimerie nationale | Prévision LFI y.c. FDC et ADP | 70 000 | 70 000 | 70 000 | 70 000 |
+| + | Consommation | 45 015 |  | 45 015 |  |
+| 04 Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI y.c. FDC et ADP | 4 400 000 | 4 300 000 | 4 400 000 | 4 300 000 |
+| + | Consommation | 3 934 797 | 3 567 055 | 3 934 797 | 3 567 055 |
+| 07 Versements liés à la liquidation de l’ORTF | Prévision LFI y.c. FDC et ADP | 600 000 | 600 000 | 600 000 | 600 000 |
+| + | Consommation | 532 000 | 482 000 | 521 000 | 482 000 |
+| 09 Contributions exceptionnelles au compte d’affectation spéciale | Prévision LFI y.c. FDC et ADP |  | 250 000 000 |  | 250 000 000 |
+| + "Pensions" | Consommation | 225 744 000 | 376 353 133 | 225 744 000 | 376 353 133 |
+| 10 Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  | 13 675 054 | 14 570 000 | 13 675 054 | 14 570 000 |
 <!-- /tableau -->
 
 <!-- p. 11 -->
@@ -195,36 +195,36 @@ entreprise à statut (SNCF, RATP, etc.) ou dans une profession (marins, disposit
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p011-t242 pages=11 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
-| --- | --- | --- | --- | --- |
-| 198 / Régimes sociaux et de retraite des transports terrestres | 3 877 046 488 | 4 080 200 000 | 3 876 757 761 | 4 080 200 000 |
-| + | 3 935 020 699 | 4 030 663 659 | 3 934 481 534 | 4 031 002 194 |
-| › Titre 6. Dépenses d’intervention | 3 877 046 488 | 4 080 200 000 | 3 876 757 761 | 4 080 200 000 |
-| + | 3 935 020 699 | 4 030 663 659 | 3 934 481 534 | 4 031 002 194 |
-| 197 / Régimes de retraite et de sécurité sociale des marins | 797 278 279 | 856 456 092 | 797 278 279 | 856 456 092 |
-| + | 817 999 991 | 856 456 092 | 817 999 991 | 856 456 092 |
-| › Titre 3. Dépenses de fonctionnement | 10 878 279 | 13 314 000 | 10 878 279 | 13 314 000 |
-| + | 11 188 672 | 13 314 000 | 11 188 672 | 13 314 000 |
-| › Titre 6. Dépenses d’intervention | 786 400 000 | 843 142 092 | 786 400 000 | 843 142 092 |
-| + | 806 811 319 | 843 142 092 | 806 811 319 | 843 142 092 |
-| 195 / Régimes de retraite des mines, de la SEITA et divers | 1 353 490 000 | 1 682 050 000 | 1 353 490 000 | 1 682 050 000 |
-| + | 1 607 035 956 | 1 823 912 188 | 1 607 024 956 | 1 823 912 188 |
-| › Titre 2. Dépenses de personnel |  | 250 000 000 |  | 250 000 000 |
-| + | 225 744 000 | 376 353 133 | 225 744 000 | 376 353 133 |
-| › Titre 6. Dépenses d’intervention | 1 353 490 000 | 1 432 050 000 | 1 353 490 000 | 1 432 050 000 |
-| + | 1 381 291 956 | 1 447 559 055 | 1 381 280 956 | 1 447 559 055 |
-| Total des crédits prévus | 6 027 814 767 | 6 618 706 092 | 6 027 526 040 | 6 618 706 092 |
-| Total des crédits consommés | 6 360 056 646 | 6 711 031 939 | 6 359 506 481 | 6 711 370 474 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel |  | 250 000 000 |  | 250 000 000 |
-| + | 225 744 000 | 376 353 133 | 225 744 000 | 376 353 133 |
-| Autres dépenses : | 6 027 814 767 | 6 368 706 092 | 6 027 526 040 | 6 368 706 092 |
-| + | 6 134 312 646 | 6 334 678 806 | 6 133 762 481 | 6 335 017 341 |
-| Titre 3. Dépenses de fonctionnement | 10 878 279 | 13 314 000 | 10 878 279 | 13 314 000 |
-| + | 11 188 672 | 13 314 000 | 11 188 672 | 13 314 000 |
-| Titre 6. Dépenses d’intervention | 6 016 936 488 | 6 355 392 092 | 6 016 647 761 | 6 355 392 092 |
-| + | 6 123 123 974 | 6 321 364 806 | 6 122 573 809 | 6 321 703 341 |
+<!-- tableau id=p011-t242 pages=11 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
+| --- | --- | --- | --- | --- | --- |
+| 198 / Régimes sociaux et de retraite des transports terrestres | Prévision LFI y.c. FDC et ADP | 3 877 046 488 | 4 080 200 000 | 3 876 757 761 | 4 080 200 000 |
+| + | Consommation | 3 935 020 699 | 4 030 663 659 | 3 934 481 534 | 4 031 002 194 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 3 877 046 488 | 4 080 200 000 | 3 876 757 761 | 4 080 200 000 |
+| + | Consommation | 3 935 020 699 | 4 030 663 659 | 3 934 481 534 | 4 031 002 194 |
+| 197 / Régimes de retraite et de sécurité sociale des marins | Prévision LFI y.c. FDC et ADP | 797 278 279 | 856 456 092 | 797 278 279 | 856 456 092 |
+| + | Consommation | 817 999 991 | 856 456 092 | 817 999 991 | 856 456 092 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 10 878 279 | 13 314 000 | 10 878 279 | 13 314 000 |
+| + | Consommation | 11 188 672 | 13 314 000 | 11 188 672 | 13 314 000 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 786 400 000 | 843 142 092 | 786 400 000 | 843 142 092 |
+| + | Consommation | 806 811 319 | 843 142 092 | 806 811 319 | 843 142 092 |
+| 195 / Régimes de retraite des mines, de la SEITA et divers | Prévision LFI y.c. FDC et ADP | 1 353 490 000 | 1 682 050 000 | 1 353 490 000 | 1 682 050 000 |
+| + | Consommation | 1 607 035 956 | 1 823 912 188 | 1 607 024 956 | 1 823 912 188 |
+| › Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP |  | 250 000 000 |  | 250 000 000 |
+| + | Consommation | 225 744 000 | 376 353 133 | 225 744 000 | 376 353 133 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 353 490 000 | 1 432 050 000 | 1 353 490 000 | 1 432 050 000 |
+| + | Consommation | 1 381 291 956 | 1 447 559 055 | 1 381 280 956 | 1 447 559 055 |
+| Total des crédits prévus |  | 6 027 814 767 | 6 618 706 092 | 6 027 526 040 | 6 618 706 092 |
+| Total des crédits consommés |  | 6 360 056 646 | 6 711 031 939 | 6 359 506 481 | 6 711 370 474 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP |  | 250 000 000 |  | 250 000 000 |
+| + | Consommation | 225 744 000 | 376 353 133 | 225 744 000 | 376 353 133 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 6 027 814 767 | 6 368 706 092 | 6 027 526 040 | 6 368 706 092 |
+| + | Consommation | 6 134 312 646 | 6 334 678 806 | 6 133 762 481 | 6 335 017 341 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 10 878 279 | 13 314 000 | 10 878 279 | 13 314 000 |
+| + | Consommation | 11 188 672 | 13 314 000 | 11 188 672 | 13 314 000 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 6 016 936 488 | 6 355 392 092 | 6 016 647 761 | 6 355 392 092 |
+| + | Consommation | 6 123 123 974 | 6 321 364 806 | 6 122 573 809 | 6 321 703 341 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -462,42 +462,42 @@ Le montant des indus générés sur l'année 2012 (19 428 euros) est inférieur 
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p020-t254 pages=20 -->
+<!-- tableau id=p020-t254 pages=20 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 03 | Régime de retraite du personnel de la SNCF | 3 359 100 000 | 3 359 100 000 |
-| + |  | 3 307 400 000 |  |
-| 04 | Régime de retraite du personnel de la RATP | 552 000 000 | 552 000 000 |
-| + |  | 575 300 000 |  |
-| 05 | Autres régimes | 169 100 000 | 169 100 000 |
-| + |  | 147 963 659 |  |
-| Total des AE prévues en LFI |  | 4 080 200 000 | 4 080 200 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -48 609 165 |  |
-| Total des AE ouvertes |  | 4 031 590 835 |  |
-| Total des AE consommées |  | 4 030 663 659 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 03 | Régime de retraite du personnel de la SNCF | Prévision LFI 2012 | 3 359 100 000 | 3 359 100 000 |
+| + |  | Consommation 2012 | 3 307 400 000 |  |
+| 04 | Régime de retraite du personnel de la RATP | Prévision LFI 2012 | 552 000 000 | 552 000 000 |
+| + |  | Consommation 2012 | 575 300 000 |  |
+| 05 | Autres régimes | Prévision LFI 2012 | 169 100 000 | 169 100 000 |
+| + |  | Consommation 2012 | 147 963 659 |  |
+| Total des AE prévues en LFI |  |  | 4 080 200 000 | 4 080 200 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -48 609 165 |  |
+| Total des AE ouvertes |  |  | 4 031 590 835 |  |
+| Total des AE consommées |  |  | 4 030 663 659 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t486 pages=20 -->
+<!-- tableau id=p020-t486 pages=20 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 03 | Régime de retraite du personnel de la SNCF | 3 359 100 000 | 3 359 100 000 |
-| + |  | 3 307 400 000 |  |
-| 04 | Régime de retraite du personnel de la RATP | 552 000 000 | 552 000 000 |
-| + |  | 575 300 000 |  |
-| 05 | Autres régimes | 169 100 000 | 169 100 000 |
-| + |  | 148 302 194 |  |
-| Total des CP prévus en LFI |  | 4 080 200 000 | 4 080 200 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -48 070 000 |  |
-| Total des CP ouverts |  | 4 032 130 000 |  |
-| Total des CP consommés |  | 4 031 002 194 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 03 | Régime de retraite du personnel de la SNCF | Prévision LFI 2012 | 3 359 100 000 | 3 359 100 000 |
+| + |  | Consommation 2012 | 3 307 400 000 |  |
+| 04 | Régime de retraite du personnel de la RATP | Prévision LFI 2012 | 552 000 000 | 552 000 000 |
+| + |  | Consommation 2012 | 575 300 000 |  |
+| 05 | Autres régimes | Prévision LFI 2012 | 169 100 000 | 169 100 000 |
+| + |  | Consommation 2012 | 148 302 194 |  |
+| Total des CP prévus en LFI |  |  | 4 080 200 000 | 4 080 200 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -48 070 000 |  |
+| Total des CP ouverts |  |  | 4 032 130 000 |  |
+| Total des CP consommés |  |  | 4 031 002 194 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -507,40 +507,36 @@ Le montant des indus générés sur l'année 2012 (19 428 euros) est inférieur 
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p021-t255 pages=21 -->
+<!-- tableau id=p021-t255 pages=21 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 03 | Régime de retraite du personnel de la SNCF | 3 189 560 296 | 3 189 560 296 |
-| + |  | 3 207 515 586 | 3 207 515 586 |
-| 04 | Régime de retraite du personnel de la RATP | 526 286 192 | 526 286 192 |
-| + |  | 531 500 000 | 531 500 000 |
-| 05 | Autres régimes | 161 200 000 | 161 200 000 |
-| + |  | 196 005 113 | 196 005 113 |
-| Total des AE prévues en LFI |  | 3 877 046 488 | 3 877 046 488 |
-| Total des AE consommées |  | 3 935 020 699 | 3 935 020 699 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 03 | Régime de retraite du personnel de la SNCF | Prévision LFI 2011 | 3 189 560 296 | 3 189 560 296 |
+| + |  | Consommation 2011 | 3 207 515 586 | 3 207 515 586 |
+| 04 | Régime de retraite du personnel de la RATP | Prévision LFI 2011 | 526 286 192 | 526 286 192 |
+| + |  | Consommation 2011 | 531 500 000 | 531 500 000 |
+| 05 | Autres régimes | Prévision LFI 2011 | 161 200 000 | 161 200 000 |
+| + |  | Consommation 2011 | 196 005 113 | 196 005 113 |
+| Total des AE prévues en LFI |  |  | 3 877 046 488 | 3 877 046 488 |
+| Total des AE consommées |  |  | 3 935 020 699 | 3 935 020 699 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t441 pages=21 -->
+<!-- tableau id=p021-t441 pages=21 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 03 | Régime de retraite du personnel de la SNCF | 3 189 312 463 | 3 189 312 463 |
-| + |  | 3 207 515 586 | 3 207 515 586 |
-| 04 | Régime de retraite du personnel de la RATP | 526 245 298 | 526 245 298 |
-| + |  | 531 500 000 | 531 500 000 |
-| 05 | Autres régimes | 161 200 000 | 161 200 000 |
-| + |  | 195 465 948 | 195 465 948 |
-| Total des CP prévus en LFI |  | 3 876 757 761 | 3 876 757 761 |
-| Total des CP consommés |  | 3 934 481 534 | 3 934 481 534 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 03 | Régime de retraite du personnel de la SNCF | Prévision LFI 2011 | 3 189 312 463 | 3 189 312 463 |
+| + |  | Consommation 2011 | 3 207 515 586 | 3 207 515 586 |
+| 04 | Régime de retraite du personnel de la RATP | Prévision LFI 2011 | 526 245 298 | 526 245 298 |
+| + |  | Consommation 2011 | 531 500 000 | 531 500 000 |
+| 05 | Autres régimes | Prévision LFI 2011 | 161 200 000 | 161 200 000 |
+| + |  | Consommation 2011 | 195 465 948 | 195 465 948 |
+| Total des CP prévus en LFI |  |  | 3 876 757 761 | 3 876 757 761 |
+| Total des CP consommés |  |  | 3 934 481 534 | 3 934 481 534 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -615,22 +611,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p024-t221 pages=24 -->
+<!-- tableau id=p024-t221 pages=24 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 | Régime de retraite du personnel de la SNCF |  | 3 359 100 000 | 3 359 100 000 |  | 3 359 100 000 | 3 359 100 000 |
-| + |  |  | 3 307 400 000 | 3 307 400 000 |  | 3 307 400 000 | 3 307 400 000 |
-| 04 | Régime de retraite du personnel de la RATP |  | 552 000 000 | 552 000 000 |  | 552 000 000 | 552 000 000 |
-| + |  |  | 575 300 000 | 575 300 000 |  | 575 300 000 | 575 300 000 |
-| 05 | Autres régimes |  | 169 100 000 | 169 100 000 |  | 169 100 000 | 169 100 000 |
-| + |  |  | 147 963 659 | 147 963 659 |  | 148 302 194 | 148 302 194 |
-| Total des crédits prévus en LFI |  |  | 4 080 200 000 | 4 080 200 000 |  | 4 080 200 000 | 4 080 200 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -48 609 165 | -48 609 165 | 0 | -48 070 000 | -48 070 000 |
-| Total des crédits ouverts |  | 0 | 4 031 590 835 | 4 031 590 835 | 0 | 4 032 130 000 | 4 032 130 000 |
-| Total des crédits consommés |  |  | 4 030 663 659 | 4 030 663 659 |  | 4 031 002 194 | 4 031 002 194 |
-| Crédits ouverts - crédits consommés |  | 0 | \+927 176 | \+927 176 | 0 | \+1 127 806 | \+1 127 806 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 | Régime de retraite du personnel de la SNCF | Prévision LFI |  | 3 359 100 000 | 3 359 100 000 |  | 3 359 100 000 | 3 359 100 000 |
+| + |  | Consommation |  | 3 307 400 000 | 3 307 400 000 |  | 3 307 400 000 | 3 307 400 000 |
+| 04 | Régime de retraite du personnel de la RATP | Prévision LFI |  | 552 000 000 | 552 000 000 |  | 552 000 000 | 552 000 000 |
+| + |  | Consommation |  | 575 300 000 | 575 300 000 |  | 575 300 000 | 575 300 000 |
+| 05 | Autres régimes | Prévision LFI |  | 169 100 000 | 169 100 000 |  | 169 100 000 | 169 100 000 |
+| + |  | Consommation |  | 147 963 659 | 147 963 659 |  | 148 302 194 | 148 302 194 |
+| Total des crédits prévus en LFI |  |  |  | 4 080 200 000 | 4 080 200 000 |  | 4 080 200 000 | 4 080 200 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -48 609 165 | -48 609 165 | 0 | -48 070 000 | -48 070 000 |
+| Total des crédits ouverts |  |  | 0 | 4 031 590 835 | 4 031 590 835 | 0 | 4 032 130 000 | 4 032 130 000 |
+| Total des crédits consommés |  |  |  | 4 030 663 659 | 4 030 663 659 |  | 4 031 002 194 | 4 031 002 194 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+927 176 | \+927 176 | 0 | \+1 127 806 | \+1 127 806 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -974,38 +970,38 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » des indus affich
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p035-t254 pages=35 -->
+<!-- tableau id=p035-t254 pages=35 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins | 12 206 000 | 837 072 092 | 849 278 092 | 849 278 092 |
-| + |  | 12 206 000 | 837 072 092 | 849 278 092 |  |
-| 03 | Action sanitaire et sociale des marins | 1 108 000 | 6 070 000 | 7 178 000 | 7 178 000 |
-| + |  | 1 108 000 | 6 070 000 | 7 178 000 |  |
-| Total des AE prévues en LFI |  | 13 314 000 | 843 142 092 | 856 456 092 | 856 456 092 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
-| Total des AE ouvertes |  | 856 456 092 |  | 856 456 092 |  |
-| Total des AE consommées |  | 13 314 000 | 843 142 092 | 856 456 092 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2012 | 12 206 000 | 837 072 092 | 849 278 092 | 849 278 092 |
+| + |  | Consommation 2012 | 12 206 000 | 837 072 092 | 849 278 092 |  |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2012 | 1 108 000 | 6 070 000 | 7 178 000 | 7 178 000 |
+| + |  | Consommation 2012 | 1 108 000 | 6 070 000 | 7 178 000 |  |
+| Total des AE prévues en LFI |  |  | 13 314 000 | 843 142 092 | 856 456 092 | 856 456 092 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Total des AE ouvertes |  |  | 856 456 092 |  | 856 456 092 |  |
+| Total des AE consommées |  |  | 13 314 000 | 843 142 092 | 856 456 092 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t456 pages=35 -->
+<!-- tableau id=p035-t456 pages=35 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins | 12 206 000 | 837 072 092 | 849 278 092 | 849 278 092 |
-| + |  | 12 206 000 | 837 072 092 | 849 278 092 |  |
-| 03 | Action sanitaire et sociale des marins | 1 108 000 | 6 070 000 | 7 178 000 | 7 178 000 |
-| + |  | 1 108 000 | 6 070 000 | 7 178 000 |  |
-| Total des CP prévus en LFI |  | 13 314 000 | 843 142 092 | 856 456 092 | 856 456 092 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |
-| Total des CP ouverts |  | 856 456 092 |  | 856 456 092 |  |
-| Total des CP consommés |  | 13 314 000 | 843 142 092 | 856 456 092 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI 2012 | 12 206 000 | 837 072 092 | 849 278 092 | 849 278 092 |
+| + |  | Consommation 2012 | 12 206 000 | 837 072 092 | 849 278 092 |  |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI 2012 | 1 108 000 | 6 070 000 | 7 178 000 | 7 178 000 |
+| + |  | Consommation 2012 | 1 108 000 | 6 070 000 | 7 178 000 |  |
+| Total des CP prévus en LFI |  |  | 13 314 000 | 843 142 092 | 856 456 092 | 856 456 092 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Total des CP ouverts |  |  | 856 456 092 |  | 856 456 092 |  |
+| Total des CP consommés |  |  | 13 314 000 | 843 142 092 | 856 456 092 |  |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1092,20 +1088,20 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p039-t221 pages=39 -->
+<!-- tableau id=p039-t221 pages=39 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Pensions de retraite des marins |  | 849 278 092 | 849 278 092 |  | 849 278 092 | 849 278 092 |
-| + |  |  | 849 278 092 | 849 278 092 |  | 849 278 092 | 849 278 092 |
-| 03 | Action sanitaire et sociale des marins |  | 7 178 000 | 7 178 000 |  | 7 178 000 | 7 178 000 |
-| + |  |  | 7 178 000 | 7 178 000 |  | 7 178 000 | 7 178 000 |
-| Total des crédits prévus en LFI |  |  | 856 456 092 | 856 456 092 |  | 856 456 092 | 856 456 092 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 856 456 092 | 856 456 092 |  | 856 456 092 | 856 456 092 |
-| Total des crédits consommés |  |  | 856 456 092 | 856 456 092 |  | 856 456 092 | 856 456 092 |
-| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Pensions de retraite des marins | Prévision LFI |  | 849 278 092 | 849 278 092 |  | 849 278 092 | 849 278 092 |
+| + |  | Consommation |  | 849 278 092 | 849 278 092 |  | 849 278 092 | 849 278 092 |
+| 03 | Action sanitaire et sociale des marins | Prévision LFI |  | 7 178 000 | 7 178 000 |  | 7 178 000 | 7 178 000 |
+| + |  | Consommation |  | 7 178 000 | 7 178 000 |  | 7 178 000 | 7 178 000 |
+| Total des crédits prévus en LFI |  |  |  | 856 456 092 | 856 456 092 |  | 856 456 092 | 856 456 092 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 856 456 092 | 856 456 092 |  | 856 456 092 | 856 456 092 |
+| Total des crédits consommés |  |  |  | 856 456 092 | 856 456 092 |  | 856 456 092 | 856 456 092 |
+| Crédits ouverts - crédits consommés |  |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1453,19 +1449,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p048-t269 pages=48 unite="(en milliers d’euros)" -->
+<!-- tableau id=p048-t269 pages=48 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| 1 - Pensions de retraite des marins | 8 536 | 3 599 | 1 088 750 | 2 008 | 1 102 893 |
-| + | 6 766 | 2 960 | 1 096 332 | 812 | 1 106 870 |
-| 2 - Prévoyance des marins | 16 065 | 6 340 | 421 892 | 3 896 | 448 193 |
-| + | 15 587 | 6 709 | 429 700 | 1 849 | 453 845 |
-| 3 - Action sanitaire et sociale des marins | 739 | 284 | 5 820 | 0 | 6 843 |
-| + | 614 | 269 | 4 987 |  | 5 870 |
-| Total des crédits prévus | 25 340 | 10 223 | 1 516 462 | 5 904 | 1 557 929 |
-| Total des crédits consommés | 22 967 | 9 938 | 1 531 019 | 2 661 | 1 566 585 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 - Pensions de retraite des marins | Prévision | 8 536 | 3 599 | 1 088 750 | 2 008 | 1 102 893 |
+| + | Consommation | 6 766 | 2 960 | 1 096 332 | 812 | 1 106 870 |
+| 2 - Prévoyance des marins | Prévision | 16 065 | 6 340 | 421 892 | 3 896 | 448 193 |
+| + | Consommation | 15 587 | 6 709 | 429 700 | 1 849 | 453 845 |
+| 3 - Action sanitaire et sociale des marins | Prévision | 739 | 284 | 5 820 | 0 | 6 843 |
+| + | Consommation | 614 | 269 | 4 987 |  | 5 870 |
+| Total des crédits prévus |  | 25 340 | 10 223 | 1 516 462 | 5 904 | 1 557 929 |
+| Total des crédits consommés |  | 22 967 | 9 938 | 1 531 019 | 2 661 | 1 566 585 |
 <!-- /tableau -->
 
 ### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1962,30 +1958,30 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p063-t221 pages=63 -->
+<!-- tableau id=p063-t221 pages=63 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome |  | 1 371 580 000 | 1 371 580 000 |  | 1 371 580 000 | 1 371 580 000 |
-| + |  |  | 1 371 580 000 | 1 371 580 000 |  | 1 371 580 000 | 1 371 580 000 |
-|  | nationale de sécurité sociale dans les mines |  |  |  |  |  |  |
-| 02 | Régime de retraite de la SEITA |  | 55 500 000 | 55 500 000 |  | 55 500 000 | 55 500 000 |
-| + |  |  | 57 360 000 | 57 360 000 |  | 57 360 000 | 57 360 000 |
-| 03 | Caisse des retraites de l’Imprimerie nationale |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
-| 04 | Caisse des retraites des régies ferroviaires d’outre-mer |  | 4 300 000 | 4 300 000 |  | 4 300 000 | 4 300 000 |
-| + |  |  | 3 567 055 | 3 567 055 |  | 3 567 055 | 3 567 055 |
-| 07 | Versements liés à la liquidation de l’ORTF |  | 600 000 | 600 000 |  | 600 000 | 600 000 |
-| + |  |  | 482 000 | 482 000 |  | 482 000 | 482 000 |
-| 09 | Contributions exceptionnelles au compte d’affectation spéciale | 250 000 000 | 0 | 250 000 000 | 250 000 000 | 0 | 250 000 000 |
-| + |  | 376 353 133 | 0 | 376 353 133 | 376 353 133 | 0 | 376 353 133 |
-|  | "Pensions" |  |  |  |  |  |  |
-| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  | 14 570 000 | 14 570 000 |  | 14 570 000 | 14 570 000 |
-| Total des crédits prévus en LFI |  | 250 000 000 | 1 432 050 000 | 1 682 050 000 | 250 000 000 | 1 432 050 000 | 1 682 050 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+126 353 133 | \+15 659 055 | \+142 012 188 | \+126 353 133 | \+15 659 055 | \+142 012 188 |
-| Total des crédits ouverts |  | 376 353 133 | 1 447 709 055 | 1 824 062 188 | 376 353 133 | 1 447 709 055 | 1 824 062 188 |
-| Total des crédits consommés |  | 376 353 133 | 1 447 559 055 | 1 823 912 188 | 376 353 133 | 1 447 559 055 | 1 823 912 188 |
-| Crédits ouverts - crédits consommés |  | 0 | \+150 000 | \+150 000 | 0 | \+150 000 | \+150 000 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 1 371 580 000 | 1 371 580 000 |  | 1 371 580 000 | 1 371 580 000 |
+| + |  | Consommation |  | 1 371 580 000 | 1 371 580 000 |  | 1 371 580 000 | 1 371 580 000 |
+| + | nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
+| 02 | Régime de retraite de la SEITA | Prévision LFI |  | 55 500 000 | 55 500 000 |  | 55 500 000 | 55 500 000 |
+| + |  | Consommation |  | 57 360 000 | 57 360 000 |  | 57 360 000 | 57 360 000 |
+| 03 | Caisse des retraites de l’Imprimerie nationale |  |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
+| 04 | Caisse des retraites des régies ferroviaires d’outre-mer | Prévision LFI |  | 4 300 000 | 4 300 000 |  | 4 300 000 | 4 300 000 |
+| + |  | Consommation |  | 3 567 055 | 3 567 055 |  | 3 567 055 | 3 567 055 |
+| 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI |  | 600 000 | 600 000 |  | 600 000 | 600 000 |
+| + |  | Consommation |  | 482 000 | 482 000 |  | 482 000 | 482 000 |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale | Prévision LFI | 250 000 000 | 0 | 250 000 000 | 250 000 000 | 0 | 250 000 000 |
+| + |  | Consommation | 376 353 133 | 0 | 376 353 133 | 376 353 133 | 0 | 376 353 133 |
+| + | "Pensions" |  |  |  |  |  |  |  |
+| 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  | 14 570 000 | 14 570 000 |  | 14 570 000 | 14 570 000 |
+| Total des crédits prévus en LFI |  |  | 250 000 000 | 1 432 050 000 | 1 682 050 000 | 250 000 000 | 1 432 050 000 | 1 682 050 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+126 353 133 | \+15 659 055 | \+142 012 188 | \+126 353 133 | \+15 659 055 | \+142 012 188 |
+| Total des crédits ouverts |  |  | 376 353 133 | 1 447 709 055 | 1 824 062 188 | 376 353 133 | 1 447 709 055 | 1 824 062 188 |
+| Total des crédits consommés |  |  | 376 353 133 | 1 447 559 055 | 1 823 912 188 | 376 353 133 | 1 447 559 055 | 1 823 912 188 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+150 000 | \+150 000 | 0 | \+150 000 | \+150 000 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

@@ -190,16 +190,16 @@ Le deuxième objectif est de contribuer à l'injection annuelle de 8 TWh de biom
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t249 pages=10 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 764 – Soutien à la transition énergétique |  | 5 440 400 000 | 5 440 400 000 |  |
-| + |  | 4 862 440 141 | 4 862 611 412 |  |
-| 765 – Engagements financiers liés à la transition énergétique |  | 1 839 000 000 | 1 839 000 000 |  |
-| + |  | 1 841 402 432 | 1 841 402 432 |  |
-| Total | 7 279 400 000 | 7 279 400 000 | 7 279 400 000 | 0 |
-| + | 6 722 601 654 | 6 703 842 573 | 6 704 013 844 | \+18 587 809 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+66 853 383 |
+<!-- tableau id=p010-t249 pages=10 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 764 – Soutien à la transition énergétique | Prévision LFI |  | 5 440 400 000 | 5 440 400 000 |  |
+| + | Exécution |  | 4 862 440 141 | 4 862 611 412 |  |
+| 765 – Engagements financiers liés à la transition énergétique | Prévision LFI |  | 1 839 000 000 | 1 839 000 000 |  |
+| + | Exécution |  | 1 841 402 432 | 1 841 402 432 |  |
+| Total | Prévision LFI | 7 279 400 000 | 7 279 400 000 | 7 279 400 000 | 0 |
+| + | Exécution | 6 722 601 654 | 6 703 842 573 | 6 704 013 844 | \+18 587 809 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+66 853 383 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -268,25 +268,25 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 764 – Soutien à la transition énergétique | 5 542 317 223 | 5 440 400 000 | 5 542 317 223 | 5 440 400 000 |
-| + | 4 943 413 136 | 4 862 440 141 | 4 943 204 324 | 4 862 611 412 |
-| 01 – Soutien aux énergies renouvelables électriques | 5 424 947 056 | 5 261 909 997 | 5 424 947 056 | 5 261 909 997 |
-| + | 4 844 966 070 | 4 707 760 455 | 4 844 757 258 | 4 708 020 547 |
-| 02 – Soutien à l'effacement de consommation électrique | 17 900 000 | 45 000 000 | 17 900 000 | 45 000 000 |
-| + | 16 408 337 | 60 645 829 | 16 408 337 | 60 557 008 |
-| 03 – Soutien à l'injection de bio-méthane | 99 470 167 | 132 090 003 | 99 470 167 | 132 090 003 |
-| + | 82 038 729 | 94 033 857 | 82 038 729 | 94 033 857 |
-| 04 – Fonds d'interconnexion | 0 | 1 400 000 | 0 | 1 400 000 |
-| + | 0 | 0 | 0 | 0 |
-| 765 – Engagements financiers liés à la transition énergétique | 1 642 000 000 | 1 839 000 000 | 1 642 000 000 | 1 839 000 000 |
-| + | 1 627 992 004 | 1 841 402 432 | 1 627 992 004 | 1 841 402 432 |
-| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | 1 622 000 000 | 1 839 000 000 | 1 622 000 000 | 1 839 000 000 |
-| + | 1 622 000 000 | 1 839 000 000 | 1 622 000 000 | 1 839 000 000 |
-| 03 – Remboursement d'anciens plafonnements de CSPE | 20 000 000 | 0 | 20 000 000 | 0 |
-| + | 5 992 004 | 2 402 432 | 5 992 004 | 2 402 432 |
+<!-- tableau id=p013-t249 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 764 – Soutien à la transition énergétique | Prévision LFI y.c. FdC et AdP | 5 542 317 223 | 5 440 400 000 | 5 542 317 223 | 5 440 400 000 |
+| + | Consommation | 4 943 413 136 | 4 862 440 141 | 4 943 204 324 | 4 862 611 412 |
+| 01 – Soutien aux énergies renouvelables électriques | Prévision LFI y.c. FdC et AdP | 5 424 947 056 | 5 261 909 997 | 5 424 947 056 | 5 261 909 997 |
+| + | Consommation | 4 844 966 070 | 4 707 760 455 | 4 844 757 258 | 4 708 020 547 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI y.c. FdC et AdP | 17 900 000 | 45 000 000 | 17 900 000 | 45 000 000 |
+| + | Consommation | 16 408 337 | 60 645 829 | 16 408 337 | 60 557 008 |
+| 03 – Soutien à l'injection de bio-méthane | Prévision LFI y.c. FdC et AdP | 99 470 167 | 132 090 003 | 99 470 167 | 132 090 003 |
+| + | Consommation | 82 038 729 | 94 033 857 | 82 038 729 | 94 033 857 |
+| 04 – Fonds d'interconnexion | Prévision LFI y.c. FdC et AdP | 0 | 1 400 000 | 0 | 1 400 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 765 – Engagements financiers liés à la transition énergétique | Prévision LFI y.c. FdC et AdP | 1 642 000 000 | 1 839 000 000 | 1 642 000 000 | 1 839 000 000 |
+| + | Consommation | 1 627 992 004 | 1 841 402 432 | 1 627 992 004 | 1 841 402 432 |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI y.c. FdC et AdP | 1 622 000 000 | 1 839 000 000 | 1 622 000 000 | 1 839 000 000 |
+| + | Consommation | 1 622 000 000 | 1 839 000 000 | 1 622 000 000 | 1 839 000 000 |
+| 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI y.c. FdC et AdP | 20 000 000 | 0 | 20 000 000 | 0 |
+| + | Consommation | 5 992 004 | 2 402 432 | 5 992 004 | 2 402 432 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -294,25 +294,25 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t249 pages=14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 764 – Soutien à la transition énergétique | 5 542 317 223 | 5 440 400 000 | 5 542 317 223 | 5 440 400 000 |
-| + | 4 943 413 136 | 4 862 440 141 | 4 943 204 324 | 4 862 611 412 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 742 080 | 4 104 190 | 533 268 | 4 275 461 |
-| › Titre 6. Dépenses d’intervention | 5 542 317 223 | 5 440 400 000 | 5 542 317 223 | 5 440 400 000 |
-| + | 4 942 671 056 | 4 858 335 951 | 4 942 671 056 | 4 858 335 951 |
-| 765 – Engagements financiers liés à la transition énergétique | 1 642 000 000 | 1 839 000 000 | 1 642 000 000 | 1 839 000 000 |
-| + | 1 627 992 004 | 1 841 402 432 | 1 627 992 004 | 1 841 402 432 |
-| › Titre 6. Dépenses d’intervention | 1 642 000 000 | 1 839 000 000 | 1 642 000 000 | 1 839 000 000 |
-| + | 1 627 992 004 | 1 841 402 432 | 1 627 992 004 | 1 841 402 432 |
-| Total | 7 184 317 223 | 7 279 400 000 | 7 184 317 223 | 7 279 400 000 |
-| + | 6 571 405 140 | 6 703 842 573 | 6 571 196 328 | 6 704 013 844 |
-| Titre 3. Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 742 080 | 4 104 190 | 533 268 | 4 275 461 |
-| Titre 6. Dépenses d’intervention | 7 184 317 223 | 7 279 400 000 | 7 184 317 223 | 7 279 400 000 |
-| + | 6 570 663 060 | 6 699 738 383 | 6 570 663 060 | 6 699 738 383 |
+<!-- tableau id=p014-t249 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 764 – Soutien à la transition énergétique | Prévision LFI y.c. FdC et AdP | 5 542 317 223 | 5 440 400 000 | 5 542 317 223 | 5 440 400 000 |
+| + | Consommation | 4 943 413 136 | 4 862 440 141 | 4 943 204 324 | 4 862 611 412 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 742 080 | 4 104 190 | 533 268 | 4 275 461 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 5 542 317 223 | 5 440 400 000 | 5 542 317 223 | 5 440 400 000 |
+| + | Consommation | 4 942 671 056 | 4 858 335 951 | 4 942 671 056 | 4 858 335 951 |
+| 765 – Engagements financiers liés à la transition énergétique | Prévision LFI y.c. FdC et AdP | 1 642 000 000 | 1 839 000 000 | 1 642 000 000 | 1 839 000 000 |
+| + | Consommation | 1 627 992 004 | 1 841 402 432 | 1 627 992 004 | 1 841 402 432 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 642 000 000 | 1 839 000 000 | 1 642 000 000 | 1 839 000 000 |
+| + | Consommation | 1 627 992 004 | 1 841 402 432 | 1 627 992 004 | 1 841 402 432 |
+| Total | Prévision LFI y.c. FdC et AdP | 7 184 317 223 | 7 279 400 000 | 7 184 317 223 | 7 279 400 000 |
+| + | Consommation | 6 571 405 140 | 6 703 842 573 | 6 571 196 328 | 6 704 013 844 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 742 080 | 4 104 190 | 533 268 | 4 275 461 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 7 184 317 223 | 7 279 400 000 | 7 184 317 223 | 7 279 400 000 |
+| + | Consommation | 6 570 663 060 | 6 699 738 383 | 6 570 663 060 | 6 699 738 383 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -431,44 +431,44 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p019-t262 pages=19 -->
+<!-- tableau id=p019-t262 pages=19 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Soutien aux énergies renouvelables électriques |  | 5 261 909 997 | 5 261 909 997 | 5 261 909 997 |
-| + | 3 708 361 | 4 704 052 094 | 4 707 760 455 |  |
-| 02 – Soutien à l'effacement de consommation électrique |  | 45 000 000 | 45 000 000 | 45 000 000 |
-| + | 395 829 | 60 250 000 | 60 645 829 |  |
-| 03 – Soutien à l'injection de bio-méthane |  | 132 090 003 | 132 090 003 | 132 090 003 |
-| + |  | 94 033 857 | 94 033 857 |  |
-| 04 – Fonds d'interconnexion |  | 1 400 000 | 1 400 000 | 1 400 000 |
-| Total des AE prévues en LFI |  | 5 440 400 000 | 5 440 400 000 | 5 440 400 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -571 446 240 |  | -571 446 240 |  |
-| Total des AE ouvertes | 4 868 953 760 |  | 4 868 953 760 |  |
-| Total des AE consommées | 4 104 190 | 4 858 335 951 | 4 862 440 141 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux énergies renouvelables électriques | Prévision LFI 2019 |  | 5 261 909 997 | 5 261 909 997 | 5 261 909 997 |
+| + | Consommation 2019 | 3 708 361 | 4 704 052 094 | 4 707 760 455 |  |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI 2019 |  | 45 000 000 | 45 000 000 | 45 000 000 |
+| + | Consommation 2019 | 395 829 | 60 250 000 | 60 645 829 |  |
+| 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2019 |  | 132 090 003 | 132 090 003 | 132 090 003 |
+| + | Consommation 2019 |  | 94 033 857 | 94 033 857 |  |
+| 04 – Fonds d'interconnexion |  |  | 1 400 000 | 1 400 000 | 1 400 000 |
+| Total des AE prévues en LFI |  |  | 5 440 400 000 | 5 440 400 000 | 5 440 400 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -571 446 240 |  | -571 446 240 |  |
+| Total des AE ouvertes |  | 4 868 953 760 |  | 4 868 953 760 |  |
+| Total des AE consommées |  | 4 104 190 | 4 858 335 951 | 4 862 440 141 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t515 pages=19 -->
+<!-- tableau id=p019-t515 pages=19 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Soutien aux énergies renouvelables électriques |  | 5 261 909 997 | 5 261 909 997 | 5 261 909 997 |
-| + | 3 968 453 | 4 704 052 094 | 4 708 020 547 |  |
-| 02 – Soutien à l'effacement de consommation électrique |  | 45 000 000 | 45 000 000 | 45 000 000 |
-| + | 307 008 | 60 250 000 | 60 557 008 |  |
-| 03 – Soutien à l'injection de bio-méthane |  | 132 090 003 | 132 090 003 | 132 090 003 |
-| + |  | 94 033 857 | 94 033 857 |  |
-| 04 – Fonds d'interconnexion |  | 1 400 000 | 1 400 000 | 1 400 000 |
-| Total des CP prévus en LFI |  | 5 440 400 000 | 5 440 400 000 | 5 440 400 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -571 446 240 |  | -571 446 240 |  |
-| Total des CP ouverts | 4 868 953 760 |  | 4 868 953 760 |  |
-| Total des CP consommés | 4 275 461 | 4 858 335 951 | 4 862 611 412 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux énergies renouvelables électriques | Prévision LFI 2019 |  | 5 261 909 997 | 5 261 909 997 | 5 261 909 997 |
+| + | Consommation 2019 | 3 968 453 | 4 704 052 094 | 4 708 020 547 |  |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI 2019 |  | 45 000 000 | 45 000 000 | 45 000 000 |
+| + | Consommation 2019 | 307 008 | 60 250 000 | 60 557 008 |  |
+| 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2019 |  | 132 090 003 | 132 090 003 | 132 090 003 |
+| + | Consommation 2019 |  | 94 033 857 | 94 033 857 |  |
+| 04 – Fonds d'interconnexion |  |  | 1 400 000 | 1 400 000 | 1 400 000 |
+| Total des CP prévus en LFI |  |  | 5 440 400 000 | 5 440 400 000 | 5 440 400 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -571 446 240 |  | -571 446 240 |  |
+| Total des CP ouverts |  | 4 868 953 760 |  | 4 868 953 760 |  |
+| Total des CP consommés |  | 4 275 461 | 4 858 335 951 | 4 862 611 412 |  |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -478,38 +478,38 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p020-t189 pages=20 -->
+<!-- tableau id=p020-t189 pages=20 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Soutien aux énergies renouvelables électriques |  | 5 424 947 056 | 5 424 947 056 | 5 424 947 056 |
-| + | 742 080 | 4 844 223 990 |  | 4 844 966 070 |
-| 02 – Soutien à l'effacement de consommation électrique |  | 17 900 000 | 17 900 000 | 17 900 000 |
-| + |  | 16 408 337 |  | 16 408 337 |
-| 03 – Soutien à l'injection de bio-méthane |  | 99 470 167 | 99 470 167 | 99 470 167 |
-| + |  | 82 038 729 |  | 82 038 729 |
-| 04 – Fonds d'interconnexion |  |  |  |  |
-| Total des AE prévues en LFI |  | 5 542 317 223 | 5 542 317 223 | 5 542 317 223 |
-| Total des AE consommées | 742 080 | 4 942 671 056 |  | 4 943 413 136 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux énergies renouvelables électriques | Prévision LFI 2018 |  | 5 424 947 056 | 5 424 947 056 | 5 424 947 056 |
+| + | Consommation 2018 | 742 080 | 4 844 223 990 |  | 4 844 966 070 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI 2018 |  | 17 900 000 | 17 900 000 | 17 900 000 |
+| + | Consommation 2018 |  | 16 408 337 |  | 16 408 337 |
+| 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2018 |  | 99 470 167 | 99 470 167 | 99 470 167 |
+| + | Consommation 2018 |  | 82 038 729 |  | 82 038 729 |
+| 04 – Fonds d'interconnexion |  |  |  |  |  |
+| Total des AE prévues en LFI |  |  | 5 542 317 223 | 5 542 317 223 | 5 542 317 223 |
+| Total des AE consommées |  | 742 080 | 4 942 671 056 |  | 4 943 413 136 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t401 pages=20 -->
+<!-- tableau id=p020-t401 pages=20 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Soutien aux énergies renouvelables électriques |  | 5 424 947 056 | 5 424 947 056 | 5 424 947 056 |
-| + | 533 268 | 4 844 223 990 |  | 4 844 757 258 |
-| 02 – Soutien à l'effacement de consommation électrique |  | 17 900 000 | 17 900 000 | 17 900 000 |
-| + |  | 16 408 337 |  | 16 408 337 |
-| 03 – Soutien à l'injection de bio-méthane |  | 99 470 167 | 99 470 167 | 99 470 167 |
-| + |  | 82 038 729 |  | 82 038 729 |
-| 04 – Fonds d'interconnexion |  |  |  |  |
-| Total des CP prévus en LFI |  | 5 542 317 223 | 5 542 317 223 | 5 542 317 223 |
-| Total des CP consommés | 533 268 | 4 942 671 056 |  | 4 943 204 324 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux énergies renouvelables électriques | Prévision LFI 2018 |  | 5 424 947 056 | 5 424 947 056 | 5 424 947 056 |
+| + | Consommation 2018 | 533 268 | 4 844 223 990 |  | 4 844 757 258 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI 2018 |  | 17 900 000 | 17 900 000 | 17 900 000 |
+| + | Consommation 2018 |  | 16 408 337 |  | 16 408 337 |
+| 03 – Soutien à l'injection de bio-méthane | Prévision LFI 2018 |  | 99 470 167 | 99 470 167 | 99 470 167 |
+| + | Consommation 2018 |  | 82 038 729 |  | 82 038 729 |
+| 04 – Fonds d'interconnexion |  |  |  |  |  |
+| Total des CP prévus en LFI |  |  | 5 542 317 223 | 5 542 317 223 | 5 542 317 223 |
+| Total des CP consommés |  | 533 268 | 4 942 671 056 |  | 4 943 204 324 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -578,23 +578,23 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p023-t264 pages=23 -->
+<!-- tableau id=p023-t264 pages=23 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux énergies renouvelables électriques |  | 5 261 909 997 | 5 261 909 997 |  | 5 261 909 997 | 5 261 909 997 |
-| + |  | 4 707 760 455 | 4 707 760 455 |  | 4 708 020 547 | 4 708 020 547 |
-| 02 – Soutien à l'effacement de consommation électrique |  | 45 000 000 | 45 000 000 |  | 45 000 000 | 45 000 000 |
-| + |  | 60 645 829 | 60 645 829 |  | 60 557 008 | 60 557 008 |
-| 03 – Soutien à l'injection de bio-méthane |  | 132 090 003 | 132 090 003 |  | 132 090 003 | 132 090 003 |
-| + |  | 94 033 857 | 94 033 857 |  | 94 033 857 | 94 033 857 |
-| 04 – Fonds d'interconnexion |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
-| Total des crédits prévus en LFI * |  | 5 440 400 000 | 5 440 400 000 |  | 5 440 400 000 | 5 440 400 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -571 446 240 | -571 446 240 |  | -571 446 240 | -571 446 240 |
-| Total des crédits ouverts |  | 4 868 953 760 | 4 868 953 760 |  | 4 868 953 760 | 4 868 953 760 |
-| Total des crédits consommés |  | 4 862 440 141 | 4 862 440 141 |  | 4 862 611 412 | 4 862 611 412 |
-| Crédits ouverts - crédits consommés |  | \+6 513 619 | \+6 513 619 |  | \+6 342 348 | \+6 342 348 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Soutien aux énergies renouvelables électriques | Prévision LFI |  | 5 261 909 997 | 5 261 909 997 |  | 5 261 909 997 | 5 261 909 997 |
+| + | Consommation |  | 4 707 760 455 | 4 707 760 455 |  | 4 708 020 547 | 4 708 020 547 |
+| 02 – Soutien à l'effacement de consommation électrique | Prévision LFI |  | 45 000 000 | 45 000 000 |  | 45 000 000 | 45 000 000 |
+| + | Consommation |  | 60 645 829 | 60 645 829 |  | 60 557 008 | 60 557 008 |
+| 03 – Soutien à l'injection de bio-méthane | Prévision LFI |  | 132 090 003 | 132 090 003 |  | 132 090 003 | 132 090 003 |
+| + | Consommation |  | 94 033 857 | 94 033 857 |  | 94 033 857 | 94 033 857 |
+| 04 – Fonds d'interconnexion |  |  | 1 400 000 | 1 400 000 |  | 1 400 000 | 1 400 000 |
+| Total des crédits prévus en LFI * |  |  | 5 440 400 000 | 5 440 400 000 |  | 5 440 400 000 | 5 440 400 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -571 446 240 | -571 446 240 |  | -571 446 240 | -571 446 240 |
+| Total des crédits ouverts |  |  | 4 868 953 760 | 4 868 953 760 |  | 4 868 953 760 | 4 868 953 760 |
+| Total des crédits consommés |  |  | 4 862 440 141 | 4 862 440 141 |  | 4 862 611 412 | 4 862 611 412 |
+| Crédits ouverts - crédits consommés |  |  | \+6 513 619 | \+6 513 619 |  | \+6 342 348 | \+6 342 348 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -976,32 +976,32 @@ Concernant le compte d'affectation spéciale « Transition énergétique », 82
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t189 pages=35 -->
+<!-- tableau id=p035-t189 pages=35 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | 1 622 000 000 | 1 622 000 000 | 1 622 000 000 |
-| + | 1 622 000 000 |  | 1 622 000 000 |
-| 03 – Remboursement d'anciens plafonnements de CSPE | 20 000 000 | 20 000 000 | 20 000 000 |
-| + | 5 992 004 |  | 5 992 004 |
-| Total des AE prévues en LFI | 1 642 000 000 | 1 642 000 000 | 1 642 000 000 |
-| Total des AE consommées | 1 627 992 004 |  | 1 627 992 004 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2018 | 1 622 000 000 | 1 622 000 000 | 1 622 000 000 |
+| + | Consommation 2018 | 1 622 000 000 |  | 1 622 000 000 |
+| 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2018 | 20 000 000 | 20 000 000 | 20 000 000 |
+| + | Consommation 2018 | 5 992 004 |  | 5 992 004 |
+| Total des AE prévues en LFI |  | 1 642 000 000 | 1 642 000 000 | 1 642 000 000 |
+| Total des AE consommées |  | 1 627 992 004 |  | 1 627 992 004 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t358 pages=35 -->
+<!-- tableau id=p035-t358 pages=35 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- |
-| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | 1 622 000 000 | 1 622 000 000 | 1 622 000 000 |
-| + | 1 622 000 000 |  | 1 622 000 000 |
-| 03 – Remboursement d'anciens plafonnements de CSPE | 20 000 000 | 20 000 000 | 20 000 000 |
-| + | 5 992 004 |  | 5 992 004 |
-| Total des CP prévus en LFI | 1 642 000 000 | 1 642 000 000 | 1 642 000 000 |
-| Total des CP consommés | 1 627 992 004 |  | 1 627 992 004 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2018 | 1 622 000 000 | 1 622 000 000 | 1 622 000 000 |
+| + | Consommation 2018 | 1 622 000 000 |  | 1 622 000 000 |
+| 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2018 | 20 000 000 | 20 000 000 | 20 000 000 |
+| + | Consommation 2018 | 5 992 004 |  | 5 992 004 |
+| Total des CP prévus en LFI |  | 1 642 000 000 | 1 642 000 000 | 1 642 000 000 |
+| Total des CP consommés |  | 1 627 992 004 |  | 1 627 992 004 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS

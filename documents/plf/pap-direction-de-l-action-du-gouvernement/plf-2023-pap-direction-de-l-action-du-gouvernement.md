@@ -269,55 +269,55 @@ Le Défenseur des droits disposera de moyens supplémentaires pour achever la mo
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 
-<!-- tableau id=p012-t237 pages=12 -->
-| Programme / Action / Sous-action LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 129 – Coordination du travail gouvernemental | 709 190 779 |  | 21 961 469 | 739 878 067 |  | 21 961 469 |
-| + | 810 564 737 | \+14,29 % | 36 379 018 | 797 928 555 | \+7,85 % | 36 379 018 |
-| 01 – Coordination du travail gouvernemental | 101 135 930 |  |  | 101 135 930 |  |  |
-| + | 114 920 562 | \+13,63 % |  | 114 920 562 | \+13,63 % |  |
-| 02 – Coordination de la sécurité et de la défense | 375 491 146 |  |  | 380 820 044 |  |  |
-| + | 422 819 465 | \+12,60 % |  | 400 545 252 | \+5,18 % |  |
-| 03 – Coordination de la politique européenne | 17 218 690 |  |  | 17 218 690 |  |  |
-| + | 17 167 567 | -0,30 % |  | 17 167 567 | -0,30 % |  |
-| 10 – Soutien | 103 063 924 |  | 1 561 469 | 127 998 314 |  | 1 561 469 |
-| + | 127 216 358 | \+23,43 % | 1 279 018 | 142 392 389 | \+11,25 % | 1 279 018 |
-| 11 – Stratégie et prospective | 23 160 138 |  | 100 000 | 23 160 138 |  | 100 000 |
-| + | 23 580 699 | \+1,82 % | 100 000 | 23 580 699 | \+1,82 % | 100 000 |
-| 13 – Ordre de la Légion d'honneur | 27 949 089 |  |  | 27 949 089 |  |  |
-| + | 29 640 062 | \+6,05 % |  | 29 640 062 | \+6,05 % |  |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | 16 551 450 |  | 20 000 000 | 16 551 450 |  | 20 000 000 |
-| + | 16 888 242 | \+2,03 % | 35 000 000 | 16 888 242 | \+2,03 % | 35 000 000 |
-| 16 – Coordination de la politique numérique | 44 620 412 |  | 300 000 | 45 044 412 |  | 300 000 |
-| + | 58 331 782 | \+30,73 % |  | 52 793 782 | \+17,20 % |  |
-| 308 – Protection des droits et libertés | 117 054 696 |  |  | 117 514 506 |  |  |
-| + | 127 164 029 | \+8,64 % |  | 127 586 169 | \+8,57 % |  |
-| 02 – Commission nationale de l'informatique et des libertés | 24 303 403 |  |  | 24 303 403 |  |  |
-| + | 26 443 473 | \+8,81 % |  | 26 443 473 | \+8,81 % |  |
-| 03 – Autorité de régulation de la communication audiovisuelle et numérique | 46 561 622 |  |  | 46 561 622 |  |  |
-| + | 48 832 709 | \+4,88 % |  | 48 832 709 | \+4,88 % |  |
-| 05 – Contrôleur général des lieux de privation de liberté | 5 040 788 |  |  | 5 440 788 |  |  |
-| + | 5 548 646 | \+10,07 % |  | 5 970 786 | \+9,74 % |  |
-| 06 – Autres autorités indépendantes | 3 957 897 |  |  | 3 957 897 |  |  |
-| + | 5 440 447 | \+37,46 % |  | 5 440 447 | \+37,46 % |  |
-| 09 – Défenseur des droits | 24 402 534 |  |  | 24 402 534 |  |  |
-| + | 27 357 762 | \+12,11 % |  | 27 357 762 | \+12,11 % |  |
-| 10 – Haute autorité pour la transparence de la vie publique | 9 149 501 |  |  | 9 209 311 |  |  |
-| + | 9 661 426 | \+5,60 % |  | 9 661 426 | \+4,91 % |  |
-| 12 – Commission nationale de contrôle des techniques de renseignement | 3 037 159 |  |  | 3 037 159 |  |  |
-| + | 3 110 996 | \+2,43 % |  | 3 110 996 | \+2,43 % |  |
-| 13 – Commission du secret de la Défense nationale | 601 792 |  |  | 601 792 |  |  |
-| + | 768 570 | \+27,71 % |  | 768 570 | \+27,71 % |  |
-| 359 – Présidence française du Conseil de l'Union européenne en 2022 | 23 400 951 |  | 350 000 | 102 560 506 |  | 350 000 |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 01 – Activités obligatoires et traditionnelles de la | 8 761 261 |  |  | 37 715 189 |  |  |
-| Présidence |  | -100,00 % |  |  | -100,00 % |  |
-| 02 – Manifestations correspondant à l'initiative propre de la Présidence | 10 582 247 |  | 350 000 | 48 479 913 |  | 350 000 |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 03 – Fonctionnement du SGPFUE et « biens collectifs » | 4 057 443 |  |  | 16 365 404 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| Totaux | 849 646 426 |  | 22 311 469 | 959 953 079 |  | 22 311 469 |
-| + | 937 728 766 | \+10,37 % | 36 379 018 | 925 514 724 | -3,59 % | 36 379 018 |
+<!-- tableau id=p012-t237 pages=12 lignes="LFI 2022|PLF 2023" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 129 – Coordination du travail gouvernemental | LFI 2022 | 709 190 779 |  | 21 961 469 | 739 878 067 |  | 21 961 469 |
+| + | PLF 2023 | 810 564 737 | \+14,29 % | 36 379 018 | 797 928 555 | \+7,85 % | 36 379 018 |
+| 01 – Coordination du travail gouvernemental | LFI 2022 | 101 135 930 |  |  | 101 135 930 |  |  |
+| + | PLF 2023 | 114 920 562 | \+13,63 % |  | 114 920 562 | \+13,63 % |  |
+| 02 – Coordination de la sécurité et de la défense | LFI 2022 | 375 491 146 |  |  | 380 820 044 |  |  |
+| + | PLF 2023 | 422 819 465 | \+12,60 % |  | 400 545 252 | \+5,18 % |  |
+| 03 – Coordination de la politique européenne | LFI 2022 | 17 218 690 |  |  | 17 218 690 |  |  |
+| + | PLF 2023 | 17 167 567 | -0,30 % |  | 17 167 567 | -0,30 % |  |
+| 10 – Soutien | LFI 2022 | 103 063 924 |  | 1 561 469 | 127 998 314 |  | 1 561 469 |
+| + | PLF 2023 | 127 216 358 | \+23,43 % | 1 279 018 | 142 392 389 | \+11,25 % | 1 279 018 |
+| 11 – Stratégie et prospective | LFI 2022 | 23 160 138 |  | 100 000 | 23 160 138 |  | 100 000 |
+| + | PLF 2023 | 23 580 699 | \+1,82 % | 100 000 | 23 580 699 | \+1,82 % | 100 000 |
+| 13 – Ordre de la Légion d'honneur | LFI 2022 | 27 949 089 |  |  | 27 949 089 |  |  |
+| + | PLF 2023 | 29 640 062 | \+6,05 % |  | 29 640 062 | \+6,05 % |  |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | LFI 2022 | 16 551 450 |  | 20 000 000 | 16 551 450 |  | 20 000 000 |
+| + | PLF 2023 | 16 888 242 | \+2,03 % | 35 000 000 | 16 888 242 | \+2,03 % | 35 000 000 |
+| 16 – Coordination de la politique numérique | LFI 2022 | 44 620 412 |  | 300 000 | 45 044 412 |  | 300 000 |
+| + | PLF 2023 | 58 331 782 | \+30,73 % |  | 52 793 782 | \+17,20 % |  |
+| 308 – Protection des droits et libertés | LFI 2022 | 117 054 696 |  |  | 117 514 506 |  |  |
+| + | PLF 2023 | 127 164 029 | \+8,64 % |  | 127 586 169 | \+8,57 % |  |
+| 02 – Commission nationale de l'informatique et des libertés | LFI 2022 | 24 303 403 |  |  | 24 303 403 |  |  |
+| + | PLF 2023 | 26 443 473 | \+8,81 % |  | 26 443 473 | \+8,81 % |  |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | LFI 2022 | 46 561 622 |  |  | 46 561 622 |  |  |
+| + | PLF 2023 | 48 832 709 | \+4,88 % |  | 48 832 709 | \+4,88 % |  |
+| 05 – Contrôleur général des lieux de privation de liberté | LFI 2022 | 5 040 788 |  |  | 5 440 788 |  |  |
+| + | PLF 2023 | 5 548 646 | \+10,07 % |  | 5 970 786 | \+9,74 % |  |
+| 06 – Autres autorités indépendantes | LFI 2022 | 3 957 897 |  |  | 3 957 897 |  |  |
+| + | PLF 2023 | 5 440 447 | \+37,46 % |  | 5 440 447 | \+37,46 % |  |
+| 09 – Défenseur des droits | LFI 2022 | 24 402 534 |  |  | 24 402 534 |  |  |
+| + | PLF 2023 | 27 357 762 | \+12,11 % |  | 27 357 762 | \+12,11 % |  |
+| 10 – Haute autorité pour la transparence de la vie publique | LFI 2022 | 9 149 501 |  |  | 9 209 311 |  |  |
+| + | PLF 2023 | 9 661 426 | \+5,60 % |  | 9 661 426 | \+4,91 % |  |
+| 12 – Commission nationale de contrôle des techniques de renseignement | LFI 2022 | 3 037 159 |  |  | 3 037 159 |  |  |
+| + | PLF 2023 | 3 110 996 | \+2,43 % |  | 3 110 996 | \+2,43 % |  |
+| 13 – Commission du secret de la Défense nationale | LFI 2022 | 601 792 |  |  | 601 792 |  |  |
+| + | PLF 2023 | 768 570 | \+27,71 % |  | 768 570 | \+27,71 % |  |
+| 359 – Présidence française du Conseil de l'Union européenne en 2022 | LFI 2022 | 23 400 951 |  | 350 000 | 102 560 506 |  | 350 000 |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| 01 – Activités obligatoires et traditionnelles de la | PLF 2023 | 8 761 261 |  |  | 37 715 189 |  |  |
+| Présidence | LFI 2022 |  | -100,00 % |  |  | -100,00 % |  |
+| 02 – Manifestations correspondant à l'initiative propre de la Présidence | LFI 2022 | 10 582 247 |  | 350 000 | 48 479 913 |  | 350 000 |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| 03 – Fonctionnement du SGPFUE et « biens collectifs » | LFI 2022 | 4 057 443 |  |  | 16 365 404 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| Totaux | LFI 2022 | 849 646 426 |  | 22 311 469 | 959 953 079 |  | 22 311 469 |
+| + | PLF 2023 | 937 728 766 | \+10,37 % | 36 379 018 | 925 514 724 | -3,59 % | 36 379 018 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -1370,58 +1370,58 @@ La mise en place d’un réseau partagé avec la DSAF et la réduction des déla
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p040-t250 pages=40 -->
+<!-- tableau id=p040-t250 pages=40 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination du travail gouvernemental | 64 557 496 | 16 456 829 | 0 | 20 121 605 | 0 | 101 135 930 | 0 |
-| + | 77 232 085 | 17 516 880 | 0 | 20 171 597 | 0 | 114 920 562 | 0 |
-| 02 – Coordination de la sécurité et de la défense | 91 636 165 | 155 716 468 | 125 552 631 | 2 585 882 | 0 | 375 491 146 | 0 |
-| + | 101 470 598 | 175 478 204 | 141 891 539 | 3 979 124 | 0 | 422 819 465 | 0 |
-| 03 – Coordination de la politique européenne | 13 113 612 | 3 480 078 | 0 | 625 000 | 0 | 17 218 690 | 0 |
-| + | 13 540 889 | 2 996 678 | 0 | 630 000 | 0 | 17 167 567 | 0 |
-| 10 – Soutien | 47 671 556 | 40 019 640 | 5 644 360 | 9 728 368 | 0 | 103 063 924 | 1 561 469 |
-| + | 50 132 602 | 58 598 266 | 8 057 122 | 10 428 368 | 0 | 127 216 358 | 1 279 018 |
-| 11 – Stratégie et prospective | 13 986 094 | 5 259 825 | 700 000 | 3 214 219 | 0 | 23 160 138 | 100 000 |
-| + | 14 406 655 | 5 659 825 | 0 | 3 514 219 | 0 | 23 580 699 | 100 000 |
-| 13 – Ordre de la Légion d'honneur | 0 | 25 500 000 | 0 | 0 | 2 449 089 | 27 949 089 | 0 |
-| + | 0 | 26 691 062 | 2 949 000 | 0 | 0 | 29 640 062 | 0 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | 2 109 162 | 2 966 813 | 0 | 11 475 475 | 0 | 16 551 450 | 20 000 000 |
-| + | 2 164 754 | 3 348 013 | 0 | 11 375 475 | 0 | 16 888 242 | 35 000 000 |
-| conduites addictives |  |  |  |  |  |  |  |
-| 16 – Coordination de la politique numérique | 16 733 840 | 27 886 572 | 0 | 0 | 0 | 44 620 412 | 300 000 |
-| + | 19 322 541 | 32 009 241 | 7 000 000 | 0 | 0 | 58 331 782 | 0 |
-| Totaux | 249 807 925 | 277 286 225 | 131 896 991 | 47 750 549 | 2 449 089 | 709 190 779 | 21 961 469 |
-| + | 278 270 124 | 322 298 169 | 159 897 661 | 50 098 783 | 0 | 810 564 737 | 36 379 018 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination du travail gouvernemental | LFI 2022 | 64 557 496 | 16 456 829 | 0 | 20 121 605 | 0 | 101 135 930 | 0 |
+| + | PLF 2023 | 77 232 085 | 17 516 880 | 0 | 20 171 597 | 0 | 114 920 562 | 0 |
+| 02 – Coordination de la sécurité et de la défense | LFI 2022 | 91 636 165 | 155 716 468 | 125 552 631 | 2 585 882 | 0 | 375 491 146 | 0 |
+| + | PLF 2023 | 101 470 598 | 175 478 204 | 141 891 539 | 3 979 124 | 0 | 422 819 465 | 0 |
+| 03 – Coordination de la politique européenne | LFI 2022 | 13 113 612 | 3 480 078 | 0 | 625 000 | 0 | 17 218 690 | 0 |
+| + | PLF 2023 | 13 540 889 | 2 996 678 | 0 | 630 000 | 0 | 17 167 567 | 0 |
+| 10 – Soutien | LFI 2022 | 47 671 556 | 40 019 640 | 5 644 360 | 9 728 368 | 0 | 103 063 924 | 1 561 469 |
+| + | PLF 2023 | 50 132 602 | 58 598 266 | 8 057 122 | 10 428 368 | 0 | 127 216 358 | 1 279 018 |
+| 11 – Stratégie et prospective | LFI 2022 | 13 986 094 | 5 259 825 | 700 000 | 3 214 219 | 0 | 23 160 138 | 100 000 |
+| + | PLF 2023 | 14 406 655 | 5 659 825 | 0 | 3 514 219 | 0 | 23 580 699 | 100 000 |
+| 13 – Ordre de la Légion d'honneur | LFI 2022 | 0 | 25 500 000 | 0 | 0 | 2 449 089 | 27 949 089 | 0 |
+| + | PLF 2023 | 0 | 26 691 062 | 2 949 000 | 0 | 0 | 29 640 062 | 0 |
+| 15 – Mission interministérielle de lutte contre les drogues et les | LFI 2022 | 2 109 162 | 2 966 813 | 0 | 11 475 475 | 0 | 16 551 450 | 20 000 000 |
+| + | PLF 2023 | 2 164 754 | 3 348 013 | 0 | 11 375 475 | 0 | 16 888 242 | 35 000 000 |
+| + conduites addictives |  |  |  |  |  |  |  |  |
+| 16 – Coordination de la politique numérique | LFI 2022 | 16 733 840 | 27 886 572 | 0 | 0 | 0 | 44 620 412 | 300 000 |
+| + | PLF 2023 | 19 322 541 | 32 009 241 | 7 000 000 | 0 | 0 | 58 331 782 | 0 |
+| Totaux | LFI 2022 | 249 807 925 | 277 286 225 | 131 896 991 | 47 750 549 | 2 449 089 | 709 190 779 | 21 961 469 |
+| + | PLF 2023 | 278 270 124 | 322 298 169 | 159 897 661 | 50 098 783 | 0 | 810 564 737 | 36 379 018 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p040-t544 pages=40 -->
+<!-- tableau id=p040-t544 pages=40 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination du travail gouvernemental | 64 557 496 | 16 456 829 | 0 | 20 121 605 | 0 | 101 135 930 | 0 |
-| + | 77 232 085 | 17 516 880 | 0 | 20 171 597 | 0 | 114 920 562 | 0 |
-| 02 – Coordination de la sécurité et de la défense | 91 636 165 | 150 712 592 | 136 111 512 | 2 359 775 | 0 | 380 820 044 | 0 |
-| + | 101 470 598 | 174 454 957 | 120 619 193 | 4 000 504 | 0 | 400 545 252 | 0 |
-| 03 – Coordination de la politique européenne | 13 113 612 | 3 480 078 | 0 | 625 000 | 0 | 17 218 690 | 0 |
-| + | 13 540 889 | 2 996 678 | 0 | 630 000 | 0 | 17 167 567 | 0 |
-| 10 – Soutien | 47 671 556 | 66 446 110 | 4 152 280 | 9 728 368 | 0 | 127 998 314 | 1 561 469 |
-| + | 50 132 602 | 77 378 015 | 4 453 404 | 10 428 368 | 0 | 142 392 389 | 1 279 018 |
-| 11 – Stratégie et prospective | 13 986 094 | 5 259 825 | 700 000 | 3 214 219 | 0 | 23 160 138 | 100 000 |
-| + | 14 406 655 | 5 659 825 | 0 | 3 514 219 | 0 | 23 580 699 | 100 000 |
-| 13 – Ordre de la Légion d'honneur | 0 | 25 500 000 | 0 | 0 | 2 449 089 | 27 949 089 | 0 |
-| + | 0 | 26 691 062 | 2 949 000 | 0 | 0 | 29 640 062 | 0 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | 2 109 162 | 2 966 813 | 0 | 11 475 475 | 0 | 16 551 450 | 20 000 000 |
-| + | 2 164 754 | 3 348 013 | 0 | 11 375 475 | 0 | 16 888 242 | 35 000 000 |
-| conduites addictives |  |  |  |  |  |  |  |
-| 16 – Coordination de la politique numérique | 16 733 840 | 28 310 572 | 0 | 0 | 0 | 45 044 412 | 300 000 |
-| + | 19 322 541 | 30 221 241 | 3 250 000 | 0 | 0 | 52 793 782 | 0 |
-| Totaux | 249 807 925 | 299 132 819 | 140 963 792 | 47 524 442 | 2 449 089 | 739 878 067 | 21 961 469 |
-| + | 278 270 124 | 338 266 671 | 131 271 597 | 50 120 163 | 0 | 797 928 555 | 36 379 018 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination du travail gouvernemental | LFI 2022 | 64 557 496 | 16 456 829 | 0 | 20 121 605 | 0 | 101 135 930 | 0 |
+| + | PLF 2023 | 77 232 085 | 17 516 880 | 0 | 20 171 597 | 0 | 114 920 562 | 0 |
+| 02 – Coordination de la sécurité et de la défense | LFI 2022 | 91 636 165 | 150 712 592 | 136 111 512 | 2 359 775 | 0 | 380 820 044 | 0 |
+| + | PLF 2023 | 101 470 598 | 174 454 957 | 120 619 193 | 4 000 504 | 0 | 400 545 252 | 0 |
+| 03 – Coordination de la politique européenne | LFI 2022 | 13 113 612 | 3 480 078 | 0 | 625 000 | 0 | 17 218 690 | 0 |
+| + | PLF 2023 | 13 540 889 | 2 996 678 | 0 | 630 000 | 0 | 17 167 567 | 0 |
+| 10 – Soutien | LFI 2022 | 47 671 556 | 66 446 110 | 4 152 280 | 9 728 368 | 0 | 127 998 314 | 1 561 469 |
+| + | PLF 2023 | 50 132 602 | 77 378 015 | 4 453 404 | 10 428 368 | 0 | 142 392 389 | 1 279 018 |
+| 11 – Stratégie et prospective | LFI 2022 | 13 986 094 | 5 259 825 | 700 000 | 3 214 219 | 0 | 23 160 138 | 100 000 |
+| + | PLF 2023 | 14 406 655 | 5 659 825 | 0 | 3 514 219 | 0 | 23 580 699 | 100 000 |
+| 13 – Ordre de la Légion d'honneur | LFI 2022 | 0 | 25 500 000 | 0 | 0 | 2 449 089 | 27 949 089 | 0 |
+| + | PLF 2023 | 0 | 26 691 062 | 2 949 000 | 0 | 0 | 29 640 062 | 0 |
+| 15 – Mission interministérielle de lutte contre les drogues et les | LFI 2022 | 2 109 162 | 2 966 813 | 0 | 11 475 475 | 0 | 16 551 450 | 20 000 000 |
+| + | PLF 2023 | 2 164 754 | 3 348 013 | 0 | 11 375 475 | 0 | 16 888 242 | 35 000 000 |
+| + conduites addictives |  |  |  |  |  |  |  |  |
+| 16 – Coordination de la politique numérique | LFI 2022 | 16 733 840 | 28 310 572 | 0 | 0 | 0 | 45 044 412 | 300 000 |
+| + | PLF 2023 | 19 322 541 | 30 221 241 | 3 250 000 | 0 | 0 | 52 793 782 | 0 |
+| Totaux | LFI 2022 | 249 807 925 | 299 132 819 | 140 963 792 | 47 524 442 | 2 449 089 | 739 878 067 | 21 961 469 |
+| + | PLF 2023 | 278 270 124 | 338 266 671 | 131 271 597 | 50 120 163 | 0 | 797 928 555 | 36 379 018 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1429,73 +1429,73 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p041-t226 pages=41 -->
+<!-- tableau id=p041-t226 pages=41 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 249 807 925 |  | 249 807 925 |  |
-| + | 278 270 124 |  | 278 270 124 |  |
-| + | 294 563 494 |  | 294 563 494 |  |
-| + | 305 252 371 |  | 305 252 371 |  |
-| 3 - Dépenses de fonctionnement | 277 286 225 | 1 961 469 | 299 132 819 | 1 961 469 |
-| + | 322 298 169 | 36 379 018 | 338 266 671 | 36 379 018 |
-| + | 314 240 136 | 36 379 018 | 348 677 120 | 36 379 018 |
-| + | 323 362 765 | 36 379 018 | 346 863 484 | 36 379 018 |
-| 5 - Dépenses d’investissement | 131 896 991 |  | 140 963 792 |  |
-| + | 159 897 661 |  | 131 271 597 |  |
-| + | 139 931 383 |  | 138 590 631 |  |
-| + | 132 891 199 |  | 140 290 402 |  |
-| 6 - Dépenses d’intervention | 47 750 549 | 20 000 000 | 47 524 442 | 20 000 000 |
-| + | 50 098 783 |  | 50 120 163 |  |
-| + | 51 356 094 |  | 51 212 121 |  |
-| + | 51 475 257 |  | 51 327 299 |  |
-| 7 - Dépenses d’opérations financières | 2 449 089 |  | 2 449 089 |  |
-| Totaux | 709 190 779 | 21 961 469 | 739 878 067 | 21 961 469 |
-| + | 810 564 737 | 36 379 018 | 797 928 555 | 36 379 018 |
-| + | 800 091 107 | 36 379 018 | 833 043 366 | 36 379 018 |
-| + | 812 981 592 | 36 379 018 | 843 733 556 | 36 379 018 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 249 807 925 |  | 249 807 925 |  |
+| + | PLF 2023 | 278 270 124 |  | 278 270 124 |  |
+| + | Prévision indicative 2024 | 294 563 494 |  | 294 563 494 |  |
+| + | Prévision indicative 2025 | 305 252 371 |  | 305 252 371 |  |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 277 286 225 | 1 961 469 | 299 132 819 | 1 961 469 |
+| + | PLF 2023 | 322 298 169 | 36 379 018 | 338 266 671 | 36 379 018 |
+| + | Prévision indicative 2024 | 314 240 136 | 36 379 018 | 348 677 120 | 36 379 018 |
+| + | Prévision indicative 2025 | 323 362 765 | 36 379 018 | 346 863 484 | 36 379 018 |
+| 5 - Dépenses d’investissement | LFI 2022 | 131 896 991 |  | 140 963 792 |  |
+| + | PLF 2023 | 159 897 661 |  | 131 271 597 |  |
+| + | Prévision indicative 2024 | 139 931 383 |  | 138 590 631 |  |
+| + | Prévision indicative 2025 | 132 891 199 |  | 140 290 402 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 47 750 549 | 20 000 000 | 47 524 442 | 20 000 000 |
+| + | PLF 2023 | 50 098 783 |  | 50 120 163 |  |
+| + | Prévision indicative 2024 | 51 356 094 |  | 51 212 121 |  |
+| + | Prévision indicative 2025 | 51 475 257 |  | 51 327 299 |  |
+| 7 - Dépenses d’opérations financières |  | 2 449 089 |  | 2 449 089 |  |
+| Totaux | LFI 2022 | 709 190 779 | 21 961 469 | 739 878 067 | 21 961 469 |
+| + | PLF 2023 | 810 564 737 | 36 379 018 | 797 928 555 | 36 379 018 |
+| + | Prévision indicative 2024 | 800 091 107 | 36 379 018 | 833 043 366 | 36 379 018 |
+| + | Prévision indicative 2025 | 812 981 592 | 36 379 018 | 843 733 556 | 36 379 018 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p041-t620 pages=41-42 -->
+<!-- tableau id=p041-t620 pages=41-42 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 249 807 925 |  | 249 807 925 |  |
-| + | 278 270 124 |  | 278 270 124 |  |
-| 21 – Rémunérations d’activité | 165 045 646 |  | 165 045 646 |  |
-| + | 190 766 728 |  | 190 766 728 |  |
-| 22 – Cotisations et contributions sociales | 80 591 210 |  | 80 591 210 |  |
-| + | 83 527 071 |  | 83 527 071 |  |
-| 23 – Prestations sociales et allocations diverses | 4 171 069 |  | 4 171 069 |  |
-| + | 3 976 325 |  | 3 976 325 |  |
-| 3 – Dépenses de fonctionnement | 277 286 225 | 1 961 469 | 299 132 819 | 1 961 469 |
-| + | 322 298 169 | 36 379 018 | 338 266 671 | 36 379 018 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 242 185 885 | 1 961 469 | 264 032 479 | 1 961 469 |
-| + | 284 893 726 | 36 379 018 | 300 862 228 | 36 379 018 |
-| 32 – Subventions pour charges de service public | 35 100 340 |  | 35 100 340 |  |
-| + | 37 404 443 |  | 37 404 443 |  |
-| 5 – Dépenses d’investissement | 131 896 991 |  | 140 963 792 |  |
-| + | 159 897 661 |  | 131 271 597 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 124 663 833 |  | 132 857 101 |  |
-| + | 153 864 595 |  | 125 246 050 |  |
-| 52 – Dépenses pour immobilisations incorporelles de l’État | 7 233 158 |  | 8 106 691 |  |
-| + | 3 084 066 |  | 3 076 547 |  |
-| 53 – Subventions pour charges d'investissement | 2 949 000 |  | 2 949 000 |  |
-| 6 – Dépenses d’intervention | 47 750 549 | 20 000 000 | 47 524 442 | 20 000 000 |
-| + | 50 098 783 |  | 50 120 163 |  |
-| 61 – Transferts aux ménages | 12 800 008 | 20 000 000 | 12 800 008 | 20 000 000 |
-| + | 12 850 000 |  | 12 850 000 |  |
-| 62 – Transferts aux entreprises | 30 000 |  | 30 000 |  |
-| 64 – Transferts aux autres collectivités | 34 950 541 |  | 34 724 434 |  |
-| + | 37 218 783 |  | 37 240 163 |  |
-| 7 – Dépenses d’opérations financières | 2 449 089 |  | 2 449 089 |  |
-| 72 – Dotations en fonds propres | 2 449 089 |  | 2 449 089 |  |
-| Totaux | 709 190 779 | 21 961 469 | 739 878 067 | 21 961 469 |
-| + | 810 564 737 | 36 379 018 | 797 928 555 | 36 379 018 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 249 807 925 |  | 249 807 925 |  |
+| + | PLF 2023 | 278 270 124 |  | 278 270 124 |  |
+| 21 – Rémunérations d’activité | LFI 2022 | 165 045 646 |  | 165 045 646 |  |
+| + | PLF 2023 | 190 766 728 |  | 190 766 728 |  |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 80 591 210 |  | 80 591 210 |  |
+| + | PLF 2023 | 83 527 071 |  | 83 527 071 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 4 171 069 |  | 4 171 069 |  |
+| + | PLF 2023 | 3 976 325 |  | 3 976 325 |  |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 277 286 225 | 1 961 469 | 299 132 819 | 1 961 469 |
+| + | PLF 2023 | 322 298 169 | 36 379 018 | 338 266 671 | 36 379 018 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 242 185 885 | 1 961 469 | 264 032 479 | 1 961 469 |
+| + | PLF 2023 | 284 893 726 | 36 379 018 | 300 862 228 | 36 379 018 |
+| 32 – Subventions pour charges de service public | LFI 2022 | 35 100 340 |  | 35 100 340 |  |
+| + | PLF 2023 | 37 404 443 |  | 37 404 443 |  |
+| 5 – Dépenses d’investissement | LFI 2022 | 131 896 991 |  | 140 963 792 |  |
+| + | PLF 2023 | 159 897 661 |  | 131 271 597 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2022 | 124 663 833 |  | 132 857 101 |  |
+| + | PLF 2023 | 153 864 595 |  | 125 246 050 |  |
+| 52 – Dépenses pour immobilisations incorporelles de l’État | LFI 2022 | 7 233 158 |  | 8 106 691 |  |
+| + | PLF 2023 | 3 084 066 |  | 3 076 547 |  |
+| 53 – Subventions pour charges d'investissement | PLF 2023 | 2 949 000 |  | 2 949 000 |  |
+| 6 – Dépenses d’intervention | LFI 2022 | 47 750 549 | 20 000 000 | 47 524 442 | 20 000 000 |
+| + | PLF 2023 | 50 098 783 |  | 50 120 163 |  |
+| 61 – Transferts aux ménages | LFI 2022 | 12 800 008 | 20 000 000 | 12 800 008 | 20 000 000 |
+| + | PLF 2023 | 12 850 000 |  | 12 850 000 |  |
+| 62 – Transferts aux entreprises | PLF 2023 | 30 000 |  | 30 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2022 | 34 950 541 |  | 34 724 434 |  |
+| + | PLF 2023 | 37 218 783 |  | 37 240 163 |  |
+| 7 – Dépenses d’opérations financières | PLF 2023 | 2 449 089 |  | 2 449 089 |  |
+| 72 – Dotations en fonds propres | PLF 2023 | 2 449 089 |  | 2 449 089 |  |
+| Totaux | LFI 2022 | 709 190 779 | 21 961 469 | 739 878 067 | 21 961 469 |
+| + | PLF 2023 | 810 564 737 | 36 379 018 | 797 928 555 | 36 379 018 |
 <!-- /tableau -->
 
 <!-- p. 42 -->
@@ -4614,58 +4614,58 @@ Le sous indicateur n° 2 est en diminution par rapport à la réalisation 2021 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p127-t253 pages=127 -->
+<!-- tableau id=p127-t253 pages=127 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Commission nationale de l'informatique et des libertés | 20 101 164 | 4 013 239 | 180 000 | 9 000 | 24 303 403 | 0 |
-| + | 22 141 234 | 4 102 239 | 190 000 | 10 000 | 26 443 473 | 0 |
-| 03 – Autorité de régulation de la communication audiovisuelle et | 0 | 0 | 0 | 46 561 622 | 46 561 622 | 0 |
-| + | 0 | 0 | 0 | 48 832 709 | 48 832 709 | 0 |
-| numérique |  |  |  |  |  |  |
-| 05 – Contrôleur général des lieux de privation de liberté | 4 220 023 | 820 765 | 0 | 0 | 5 040 788 | 0 |
-| + | 4 587 881 | 960 765 | 0 | 0 | 5 548 646 | 0 |
-| 06 – Autres autorités indépendantes | 2 811 010 | 1 076 887 | 0 | 70 000 | 3 957 897 | 0 |
-| + | 3 883 560 | 1 486 887 | 0 | 70 000 | 5 440 447 | 0 |
-| 09 – Défenseur des droits | 17 546 239 | 6 856 295 | 0 | 0 | 24 402 534 | 0 |
-| + | 19 097 856 | 8 259 906 | 0 | 0 | 27 357 762 | 0 |
-| 10 – Haute autorité pour la transparence de la vie publique | 5 918 508 | 2 590 993 | 640 000 | 0 | 9 149 501 | 0 |
-| + | 6 123 499 | 2 687 927 | 850 000 | 0 | 9 661 426 | 0 |
-| 12 – Commission nationale de contrôle des techniques de renseignement | 2 672 572 | 364 587 | 0 | 0 | 3 037 159 | 0 |
-| + | 2 706 409 | 404 587 | 0 | 0 | 3 110 996 | 0 |
-| 13 – Commission du secret de la | 492 128 | 109 664 | 0 | 0 | 601 792 | 0 |
-| + Défense nationale | 696 876 | 71 694 | 0 | 0 | 768 570 | 0 |
-| Totaux | 53 761 644 | 15 832 430 | 820 000 | 46 640 622 | 117 054 696 | 0 |
-| + | 59 237 315 | 17 974 005 | 1 040 000 | 48 912 709 | 127 164 029 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Commission nationale de l'informatique et des libertés | LFI 2022 | 20 101 164 | 4 013 239 | 180 000 | 9 000 | 24 303 403 | 0 |
+| + | PLF 2023 | 22 141 234 | 4 102 239 | 190 000 | 10 000 | 26 443 473 | 0 |
+| 03 – Autorité de régulation de la communication audiovisuelle et | LFI 2022 | 0 | 0 | 0 | 46 561 622 | 46 561 622 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 48 832 709 | 48 832 709 | 0 |
+| + numérique |  |  |  |  |  |  |  |
+| 05 – Contrôleur général des lieux de privation de liberté | LFI 2022 | 4 220 023 | 820 765 | 0 | 0 | 5 040 788 | 0 |
+| + | PLF 2023 | 4 587 881 | 960 765 | 0 | 0 | 5 548 646 | 0 |
+| 06 – Autres autorités indépendantes | LFI 2022 | 2 811 010 | 1 076 887 | 0 | 70 000 | 3 957 897 | 0 |
+| + | PLF 2023 | 3 883 560 | 1 486 887 | 0 | 70 000 | 5 440 447 | 0 |
+| 09 – Défenseur des droits | LFI 2022 | 17 546 239 | 6 856 295 | 0 | 0 | 24 402 534 | 0 |
+| + | PLF 2023 | 19 097 856 | 8 259 906 | 0 | 0 | 27 357 762 | 0 |
+| 10 – Haute autorité pour la transparence de la vie publique | LFI 2022 | 5 918 508 | 2 590 993 | 640 000 | 0 | 9 149 501 | 0 |
+| + | PLF 2023 | 6 123 499 | 2 687 927 | 850 000 | 0 | 9 661 426 | 0 |
+| 12 – Commission nationale de contrôle des techniques de renseignement | LFI 2022 | 2 672 572 | 364 587 | 0 | 0 | 3 037 159 | 0 |
+| + | PLF 2023 | 2 706 409 | 404 587 | 0 | 0 | 3 110 996 | 0 |
+| 13 – Commission du secret de la | LFI 2022 | 492 128 | 109 664 | 0 | 0 | 601 792 | 0 |
+| + Défense nationale | PLF 2023 | 696 876 | 71 694 | 0 | 0 | 768 570 | 0 |
+| Totaux | LFI 2022 | 53 761 644 | 15 832 430 | 820 000 | 46 640 622 | 117 054 696 | 0 |
+| + | PLF 2023 | 59 237 315 | 17 974 005 | 1 040 000 | 48 912 709 | 127 164 029 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p127-t547 pages=127 -->
+<!-- tableau id=p127-t547 pages=127 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Commission nationale de l'informatique et des libertés | 20 101 164 | 4 013 239 | 180 000 | 9 000 | 24 303 403 | 0 |
-| + | 22 141 234 | 4 102 239 | 190 000 | 10 000 | 26 443 473 | 0 |
-| 03 – Autorité de régulation de la communication audiovisuelle et | 0 | 0 | 0 | 46 561 622 | 46 561 622 | 0 |
-| + | 0 | 0 | 0 | 48 832 709 | 48 832 709 | 0 |
-| numérique |  |  |  |  |  |  |
-| 05 – Contrôleur général des lieux de privation de liberté | 4 220 023 | 1 220 765 | 0 | 0 | 5 440 788 | 0 |
-| + | 4 587 881 | 1 382 905 | 0 | 0 | 5 970 786 | 0 |
-| 06 – Autres autorités indépendantes | 2 811 010 | 1 076 887 | 0 | 70 000 | 3 957 897 | 0 |
-| + | 3 883 560 | 1 486 887 | 0 | 70 000 | 5 440 447 | 0 |
-| 09 – Défenseur des droits | 17 546 239 | 6 856 295 | 0 | 0 | 24 402 534 | 0 |
-| + | 19 097 856 | 8 259 906 | 0 | 0 | 27 357 762 | 0 |
-| 10 – Haute autorité pour la transparence de la vie publique | 5 918 508 | 2 650 803 | 640 000 | 0 | 9 209 311 | 0 |
-| + | 6 123 499 | 2 687 927 | 850 000 | 0 | 9 661 426 | 0 |
-| 12 – Commission nationale de contrôle des techniques de renseignement | 2 672 572 | 364 587 | 0 | 0 | 3 037 159 | 0 |
-| + | 2 706 409 | 404 587 | 0 | 0 | 3 110 996 | 0 |
-| 13 – Commission du secret de la | 492 128 | 109 664 | 0 | 0 | 601 792 | 0 |
-| + Défense nationale | 696 876 | 71 694 | 0 | 0 | 768 570 | 0 |
-| Totaux | 53 761 644 | 16 292 240 | 820 000 | 46 640 622 | 117 514 506 | 0 |
-| + | 59 237 315 | 18 396 145 | 1 040 000 | 48 912 709 | 127 586 169 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Commission nationale de l'informatique et des libertés | LFI 2022 | 20 101 164 | 4 013 239 | 180 000 | 9 000 | 24 303 403 | 0 |
+| + | PLF 2023 | 22 141 234 | 4 102 239 | 190 000 | 10 000 | 26 443 473 | 0 |
+| 03 – Autorité de régulation de la communication audiovisuelle et | LFI 2022 | 0 | 0 | 0 | 46 561 622 | 46 561 622 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 48 832 709 | 48 832 709 | 0 |
+| + numérique |  |  |  |  |  |  |  |
+| 05 – Contrôleur général des lieux de privation de liberté | LFI 2022 | 4 220 023 | 1 220 765 | 0 | 0 | 5 440 788 | 0 |
+| + | PLF 2023 | 4 587 881 | 1 382 905 | 0 | 0 | 5 970 786 | 0 |
+| 06 – Autres autorités indépendantes | LFI 2022 | 2 811 010 | 1 076 887 | 0 | 70 000 | 3 957 897 | 0 |
+| + | PLF 2023 | 3 883 560 | 1 486 887 | 0 | 70 000 | 5 440 447 | 0 |
+| 09 – Défenseur des droits | LFI 2022 | 17 546 239 | 6 856 295 | 0 | 0 | 24 402 534 | 0 |
+| + | PLF 2023 | 19 097 856 | 8 259 906 | 0 | 0 | 27 357 762 | 0 |
+| 10 – Haute autorité pour la transparence de la vie publique | LFI 2022 | 5 918 508 | 2 650 803 | 640 000 | 0 | 9 209 311 | 0 |
+| + | PLF 2023 | 6 123 499 | 2 687 927 | 850 000 | 0 | 9 661 426 | 0 |
+| 12 – Commission nationale de contrôle des techniques de renseignement | LFI 2022 | 2 672 572 | 364 587 | 0 | 0 | 3 037 159 | 0 |
+| + | PLF 2023 | 2 706 409 | 404 587 | 0 | 0 | 3 110 996 | 0 |
+| 13 – Commission du secret de la | LFI 2022 | 492 128 | 109 664 | 0 | 0 | 601 792 | 0 |
+| + Défense nationale | PLF 2023 | 696 876 | 71 694 | 0 | 0 | 768 570 | 0 |
+| Totaux | LFI 2022 | 53 761 644 | 16 292 240 | 820 000 | 46 640 622 | 117 514 506 | 0 |
+| + | PLF 2023 | 59 237 315 | 18 396 145 | 1 040 000 | 48 912 709 | 127 586 169 | 0 |
 <!-- /tableau -->
 
 <!-- p. 128 -->
@@ -4673,65 +4673,65 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p128-t226 pages=128 -->
+<!-- tableau id=p128-t226 pages=128 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 53 761 644 |  | 53 761 644 |  |
-| + | 59 237 315 |  | 59 237 315 |  |
-| + | 63 192 332 |  | 63 192 332 |  |
-| + | 65 753 706 |  | 65 753 706 |  |
-| 3 - Dépenses de fonctionnement | 15 832 430 |  | 16 292 240 |  |
-| + | 17 974 005 |  | 18 396 145 |  |
-| + | 21 061 132 |  | 18 478 681 |  |
-| + | 18 337 718 |  | 18 774 601 |  |
-| 5 - Dépenses d’investissement | 820 000 |  | 820 000 |  |
-| + | 1 040 000 |  | 1 040 000 |  |
-| + | 495 000 |  | 495 000 |  |
-| + | 200 000 |  | 200 000 |  |
-| 6 - Dépenses d’intervention | 46 640 622 |  | 46 640 622 |  |
-| + | 48 912 709 |  | 48 912 709 |  |
-| + | 50 521 600 |  | 50 521 600 |  |
-| + | 51 416 333 |  | 51 416 333 |  |
-| Totaux | 117 054 696 |  | 117 514 506 |  |
-| + | 127 164 029 |  | 127 586 169 |  |
-| + | 135 270 064 |  | 132 687 613 |  |
-| + | 135 707 757 |  | 136 144 640 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 53 761 644 |  | 53 761 644 |  |
+| + | PLF 2023 | 59 237 315 |  | 59 237 315 |  |
+| + | Prévision indicative 2024 | 63 192 332 |  | 63 192 332 |  |
+| + | Prévision indicative 2025 | 65 753 706 |  | 65 753 706 |  |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 15 832 430 |  | 16 292 240 |  |
+| + | PLF 2023 | 17 974 005 |  | 18 396 145 |  |
+| + | Prévision indicative 2024 | 21 061 132 |  | 18 478 681 |  |
+| + | Prévision indicative 2025 | 18 337 718 |  | 18 774 601 |  |
+| 5 - Dépenses d’investissement | LFI 2022 | 820 000 |  | 820 000 |  |
+| + | PLF 2023 | 1 040 000 |  | 1 040 000 |  |
+| + | Prévision indicative 2024 | 495 000 |  | 495 000 |  |
+| + | Prévision indicative 2025 | 200 000 |  | 200 000 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 46 640 622 |  | 46 640 622 |  |
+| + | PLF 2023 | 48 912 709 |  | 48 912 709 |  |
+| + | Prévision indicative 2024 | 50 521 600 |  | 50 521 600 |  |
+| + | Prévision indicative 2025 | 51 416 333 |  | 51 416 333 |  |
+| Totaux | LFI 2022 | 117 054 696 |  | 117 514 506 |  |
+| + | PLF 2023 | 127 164 029 |  | 127 586 169 |  |
+| + | Prévision indicative 2024 | 135 270 064 |  | 132 687 613 |  |
+| + | Prévision indicative 2025 | 135 707 757 |  | 136 144 640 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p128-t592 pages=128-129 -->
+<!-- tableau id=p128-t592 pages=128-129 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 53 761 644 |  | 53 761 644 |  |
-| + | 59 237 315 |  | 59 237 315 |  |
-| 21 – Rémunérations d’activité | 37 384 116 |  | 37 384 116 |  |
-| + | 41 491 599 |  | 41 491 599 |  |
-| 22 – Cotisations et contributions sociales | 15 405 804 |  | 15 405 804 |  |
-| + | 17 092 046 |  | 17 092 046 |  |
-| 23 – Prestations sociales et allocations diverses | 971 724 |  | 971 724 |  |
-| + | 653 670 |  | 653 670 |  |
-| 3 – Dépenses de fonctionnement | 15 832 430 |  | 16 292 240 |  |
-| + | 17 974 005 |  | 18 396 145 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 15 832 430 |  | 16 292 240 |  |
-| + | 17 974 005 |  | 18 396 145 |  |
-| 5 – Dépenses d’investissement | 820 000 |  | 820 000 |  |
-| + | 1 040 000 |  | 1 040 000 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 70 000 |  | 70 000 |  |
-| + | 190 000 |  | 190 000 |  |
-| 52 – Dépenses pour immobilisations incorporelles de l’État | 750 000 |  | 750 000 |  |
-| + | 850 000 |  | 850 000 |  |
-| 6 – Dépenses d’intervention | 46 640 622 |  | 46 640 622 |  |
-| + | 48 912 709 |  | 48 912 709 |  |
-| 62 – Transferts aux entreprises | 10 000 |  | 10 000 |  |
-| 64 – Transferts aux autres collectivités | 46 640 622 |  | 46 640 622 |  |
-| + | 48 902 709 |  | 48 902 709 |  |
-| Totaux | 117 054 696 |  | 117 514 506 |  |
-| + | 127 164 029 |  | 127 586 169 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 53 761 644 |  | 53 761 644 |  |
+| + | PLF 2023 | 59 237 315 |  | 59 237 315 |  |
+| 21 – Rémunérations d’activité | LFI 2022 | 37 384 116 |  | 37 384 116 |  |
+| + | PLF 2023 | 41 491 599 |  | 41 491 599 |  |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 15 405 804 |  | 15 405 804 |  |
+| + | PLF 2023 | 17 092 046 |  | 17 092 046 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 971 724 |  | 971 724 |  |
+| + | PLF 2023 | 653 670 |  | 653 670 |  |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 15 832 430 |  | 16 292 240 |  |
+| + | PLF 2023 | 17 974 005 |  | 18 396 145 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 15 832 430 |  | 16 292 240 |  |
+| + | PLF 2023 | 17 974 005 |  | 18 396 145 |  |
+| 5 – Dépenses d’investissement | LFI 2022 | 820 000 |  | 820 000 |  |
+| + | PLF 2023 | 1 040 000 |  | 1 040 000 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2022 | 70 000 |  | 70 000 |  |
+| + | PLF 2023 | 190 000 |  | 190 000 |  |
+| 52 – Dépenses pour immobilisations incorporelles de l’État | LFI 2022 | 750 000 |  | 750 000 |  |
+| + | PLF 2023 | 850 000 |  | 850 000 |  |
+| 6 – Dépenses d’intervention | LFI 2022 | 46 640 622 |  | 46 640 622 |  |
+| + | PLF 2023 | 48 912 709 |  | 48 912 709 |  |
+| 62 – Transferts aux entreprises | PLF 2023 | 10 000 |  | 10 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2022 | 46 640 622 |  | 46 640 622 |  |
+| + | PLF 2023 | 48 902 709 |  | 48 902 709 |  |
+| Totaux | LFI 2022 | 117 054 696 |  | 117 514 506 |  |
+| + | PLF 2023 | 127 164 029 |  | 127 586 169 |  |
 <!-- /tableau -->
 
 <!-- p. 129 -->
