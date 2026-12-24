@@ -141,24 +141,22 @@ La première section ne comporte plus, à partir de 2012, que deux subdivisions 
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t242 pages=9 -->
-| Section / Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Section : Prêts et avances pour le logement des agents de l’État | 500 000 | 500 000 | 500 000 | 0 |
-| + | 451 300 | 491 522 | 491 022 | -39 722 |
-| › Prêts et avances pour le logement des agents de l’État |  | 500 000 | 500 000 |  |
-| + |  | 491 522 | 491 022 |  |
-| › Section : Prêts pour le développement économique et social | 15 000 000 | 10 000 000 | 10 000 000 | \+5 000 000 |
-| + | 7 465 166 | 22 233 333 | 21 733 333 | -14 268 167 |
-| › Prêts pour le développement économique et social |  | 10 000 000 | 10 000 000 |  |
-| + |  | 21 933 333 | 11 933 333 |  |
-| › Prêts à la filière automobile |  | 0 | 0 |  |
-| + |  | 300 000 | 9 800 000 |  |
-| › Prêts et avances au Fonds de prévention des risques naturels majeurs |  | 0 | 0 |  |
-| Total | 15 500 000 7 916 466 | 10 500 000 | 10 500 000 22 224 355 | \+5 000 000 -14 307 889 |
-| + |  | 22 724 855 |  |  |
+<!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts et avances pour le logement des agents de l’État | Prévision LFI | 500 000 | 500 000 | 500 000 | 0 |
+| + | Exécution | 451 300 | 491 522 | 491 022 | -39 722 |
+| › Prêts et avances pour le logement des agents de l’État | Prévision LFI |  | 500 000 | 500 000 |  |
+| + | Exécution |  | 491 522 | 491 022 |  |
+| › Section : Prêts pour le développement économique et social | Prévision LFI | 15 000 000 | 10 000 000 | 10 000 000 | \+5 000 000 |
+| + | Exécution | 7 465 166 | 22 233 333 | 21 733 333 | -14 268 167 |
+| › Prêts pour le développement économique et social | Prévision LFI |  | 10 000 000 | 10 000 000 |  |
+| + | Exécution |  | 21 933 333 | 11 933 333 |  |
+| › Prêts à la filière automobile | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 300 000 | 9 800 000 |  |
+| › Prêts et avances au Fonds de prévention des risques naturels majeurs |  |  | 0 | 0 |  |
+| Total | Prévision LFI | 15 500 000 7 916 466 | 10 500 000 | 10 500 000 22 224 355 | \+5 000 000 -14 307 889 |
+| + | Exécution |  | 22 724 855 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
@@ -337,38 +335,38 @@ Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t254 pages=18 -->
+<!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État pour | 50 000 | 50 000 |
-| + | l’amélioration de l’habitat | 20 122 |  |
-| 04 | Avances aux agents de l’État à | 450 000 | 450 000 |
-| + | l’étranger pour la prise en location d’un logement | 471 400 |  |
-| Total des AE prévues en LFI |  | 500 000 | 500 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des AE ouvertes |  | 500 000 |  |
-| Total des AE consommées |  | 491 522 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 02 | Avances aux agents de l’État pour | Prévision LFI 2012 | 50 000 | 50 000 |
+| + | l’amélioration de l’habitat | Consommation 2012 | 20 122 |  |
+| 04 | Avances aux agents de l’État à | Prévision LFI 2012 | 450 000 | 450 000 |
+| + | l’étranger pour la prise en location d’un logement | Consommation 2012 | 471 400 |  |
+| Total des AE prévues en LFI |  |  | 500 000 | 500 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des AE ouvertes |  |  | 500 000 |  |
+| Total des AE consommées |  |  | 491 522 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t468 pages=18 -->
+<!-- tableau id=p018-t468 pages=18 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État pour | 50 000 | 50 000 |
-| + | l’amélioration de l’habitat | 19 622 |  |
-| 04 | Avances aux agents de l’État à | 450 000 | 450 000 |
-| + | l’étranger pour la prise en location d’un logement | 471 400 |  |
-| Total des CP prévus en LFI |  | 500 000 | 500 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |  |
-| Total des CP ouverts |  | 500 000 |  |
-| Total des CP consommés |  | 491 022 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- |
+| 02 | Avances aux agents de l’État pour | Prévision LFI 2012 | 50 000 | 50 000 |
+| + | l’amélioration de l’habitat | Consommation 2012 | 19 622 |  |
+| 04 | Avances aux agents de l’État à | Prévision LFI 2012 | 450 000 | 450 000 |
+| + | l’étranger pour la prise en location d’un logement | Consommation 2012 | 471 400 |  |
+| Total des CP prévus en LFI |  |  | 500 000 | 500 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Total des CP ouverts |  |  | 500 000 |  |
+| Total des CP consommés |  |  | 491 022 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -378,40 +376,36 @@ Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p019-t255 pages=19 -->
+<!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Avances aux fonctionnaires de | 0 | 0 |
-| + | l’État pour l’acquisition de moyens de transport | -534 | -534 |
-| 02 | Avances aux agents de l’État pour | 70 000 | 70 000 |
-| + | l’amélioration de l’habitat | 18 602 | 18 602 |
-| 04 | Avances aux agents de l’État à | 700 000 | 700 000 |
-| + | l’étranger pour la prise en location d’un logement | 402 000 | 402 000 |
-| Total des AE prévues en LFI |  | 770 000 | 770 000 |
-| Total des AE consommées |  | 420 068 | 420 068 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances aux fonctionnaires de | Prévision LFI 2011 | 0 | 0 |
+| + | l’État pour l’acquisition de moyens de transport | Consommation 2011 | -534 | -534 |
+| 02 | Avances aux agents de l’État pour | Prévision LFI 2011 | 70 000 | 70 000 |
+| + | l’amélioration de l’habitat | Consommation 2011 | 18 602 | 18 602 |
+| 04 | Avances aux agents de l’État à | Prévision LFI 2011 | 700 000 | 700 000 |
+| + | l’étranger pour la prise en location d’un logement | Consommation 2011 | 402 000 | 402 000 |
+| Total des AE prévues en LFI |  |  | 770 000 | 770 000 |
+| Total des AE consommées |  |  | 420 068 | 420 068 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t459 pages=19 -->
+<!-- tableau id=p019-t459 pages=19 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |
-| Consommation 2011 |  |  |  |
-| 01 | Avances aux fonctionnaires de | 0 | 0 |
-| + | l’État pour l’acquisition de moyens de transport | 0 | 0 |
-| 02 | Avances aux agents de l’État pour | 70 000 | 70 000 |
-| + | l’amélioration de l’habitat | 22 622 | 22 622 |
-| 04 | Avances aux agents de l’État à | 700 000 | 700 000 |
-| + | l’étranger pour la prise en location d’un logement | 402 000 | 402 000 |
-| Total des CP prévus en LFI |  | 770 000 | 770 000 |
-| Total des CP consommés |  | 424 622 | 424 622 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- |
+| 01 | Avances aux fonctionnaires de | Prévision LFI 2011 | 0 | 0 |
+| + | l’État pour l’acquisition de moyens de transport | Consommation 2011 | 0 | 0 |
+| 02 | Avances aux agents de l’État pour | Prévision LFI 2011 | 70 000 | 70 000 |
+| + | l’amélioration de l’habitat | Consommation 2011 | 22 622 | 22 622 |
+| 04 | Avances aux agents de l’État à | Prévision LFI 2011 | 700 000 | 700 000 |
+| + | l’étranger pour la prise en location d’un logement | Consommation 2011 | 402 000 | 402 000 |
+| Total des CP prévus en LFI |  |  | 770 000 | 770 000 |
+| Total des CP consommés |  |  | 424 622 | 424 622 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -441,20 +435,20 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p021-t221 pages=21 -->
+<!-- tableau id=p021-t221 pages=21 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | pour l’amélioration de l’habitat |  | 20 122 | 20 122 |  | 19 622 | 19 622 |
-| 04 | Avances aux agents de l’État à |  | 450 000 | 450 000 |  | 450 000 | 450 000 |
-| + | l’étranger pour la prise en location d’un logement |  | 471 400 | 471 400 |  | 471 400 | 471 400 |
-| Total des crédits prévus en LFI |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
-| Total des crédits ouverts |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
-| Total des crédits consommés |  |  | 491 522 | 491 522 |  | 491 022 | 491 022 |
-| Crédits ouverts - crédits consommés |  |  | \+8 478 | \+8 478 |  | \+8 978 | \+8 978 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Avances aux agents de l’État | Prévision LFI |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | pour l’amélioration de l’habitat | Consommation |  | 20 122 | 20 122 |  | 19 622 | 19 622 |
+| 04 | Avances aux agents de l’État à | Prévision LFI |  | 450 000 | 450 000 |  | 450 000 | 450 000 |
+| + | l’étranger pour la prise en location d’un logement | Consommation |  | 471 400 | 471 400 |  | 471 400 | 471 400 |
+| Total des crédits prévus en LFI |  |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
+| Total des crédits consommés |  |  |  | 491 522 | 491 522 |  | 491 022 | 491 022 |
+| Crédits ouverts - crédits consommés |  |  |  | \+8 478 | \+8 478 |  | \+8 978 | \+8 978 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

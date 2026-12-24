@@ -158,74 +158,74 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p008-t226 pages=8-9 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 144 Environnement et prospective de la politique de défense | 1 708 993 464 | 1 701 937 347 | 1 673 962 814 | 1 669 838 754 |
-| + | 1 730 230 926 | 1 662 248 336 | 1 649 055 343 | 1 664 900 827 |
-| › 01 Analyse stratégique | 3 842 379 | 5 098 593 | 3 742 379 | 3 700 000 |
-| + | 3 497 599 | 3 545 956 | 3 242 332 | 3 154 972 |
-| › 02 Prospective des systèmes de forces | 36 508 593 | 38 527 530 | 39 899 593 | 38 527 530 |
-| + | 44 447 007 | 38 702 279 | 40 842 595 | 39 300 410 |
-| › 03 Recherche et exploitation du renseignement intéressant la sécurité de la | 521 222 946 | 519 584 294 | 538 005 006 | 534 084 294 |
-| + France | 523 788 416 | 566 298 758 | 535 481 628 | 528 517 736 |
-| › 04 Maintien des capacités technologiques et industrielles | 1 032 635 159 | 1 031 528 870 | 977 531 449 | 986 328 870 |
-| + | 1 049 451 123 | 945 566 895 | 960 914 104 | 984 542 862 |
-| › 05 Soutien aux exportations | 17 832 798 | 17 004 888 | 17 832 798 | 17 004 888 |
-| + | 19 533 997 | 19 010 481 | 19 157 392 | 18 649 201 |
-| › 06 Diplomatie de défense | 96 951 589 | 90 193 172 | 96 951 589 | 90 193 172 |
-| + | 89 512 784 | 89 123 967 | 89 417 292 | 90 735 646 |
-| 178 Préparation et emploi des forces | 21 367 553 437 | 21 582 473 162 | 21 536 279 270 | 21 859 755 725 |
-| + | 22 049 465 950 | 22 200 702 271 | 21 903 675 407 | 22 238 943 883 |
-| › 01 Planification des moyens et conduite des opérations | 935 434 008 | 907 097 497 | 930 733 448 | 962 699 257 |
-| + | 949 689 514 | 1 007 055 672 | 923 871 375 | 986 499 599 |
-| › 02 Préparation des forces terrestres | 9 094 196 284 | 9 151 250 680 | 9 040 883 954 | 9 164 091 196 |
-| + | 9 221 652 391 | 9 183 445 462 | 8 918 622 067 | 9 093 458 435 |
-| › 03 Préparation des forces navales | 4 352 310 050 | 4 453 900 097 | 4 500 163 636 | 4 523 854 302 |
-| + | 4 539 781 529 | 4 509 756 382 | 4 367 827 990 | 4 521 276 056 |
-| › 04 Préparation des forces aériennes | 5 034 680 310 | 4 980 277 286 | 5 132 232 387 | 5 107 027 920 |
-| + | 5 188 392 773 | 5 240 823 250 | 5 606 263 534 | 5 359 700 586 |
-| › 05 Logistique interarmées | 1 590 842 785 | 1 637 587 602 | 1 572 175 845 | 1 641 723 050 |
-| + | 1 603 157 080 | 1 578 697 650 | 1 574 712 647 | 1 588 818 572 |
-| › 06 Surcoûts liés aux opérations extérieures | 360 000 000 | 452 000 000 | 360 000 000 | 460 000 000 |
-| + | 545 270 223 | 680 622 892 | 511 095 162 | 688 889 672 |
-| › 07 Surcoûts liés aux opérations intérieures | 90 000 | 360 000 | 90 000 | 360 000 |
-| + | 1 522 440 | 300 963 | 1 282 632 | 300 963 |
-| 212 Soutien de la politique de la défense | 3 163 165 999 | 3 468 418 068 | 3 213 971 910 | 3 446 156 940 |
-| + | 3 135 960 819 | 3 294 316 274 | 3 099 338 765 | 3 364 720 664 |
-| 01 Direction et pilotage | 52 239 615 | 59 219 358 | 51 560 557 | 59 619 358 |
-| + | 59 883 957 | 64 112 878 | 57 436 768 | 62 491 969 |
-| 02 Fonction de contrôle | 25 760 385 | 23 133 826 | 25 760 112 | 23 133 826 |
-| + | 23 864 068 | 22 113 922 | 23 868 512 | 21 980 677 |
-| 03 Gestion centrale | 329 172 086 | 300 864 564 | 302 696 468 | 368 809 397 |
-| + | 267 928 959 | 1 278 057 887 | 266 720 008 | 1 338 026 775 |
-| 04 Politique immobilière | 1 312 674 420 | 1 578 452 891 | 1 382 062 743 | 1 491 207 930 |
-| + | 1 406 218 501 | 1 469 680 896 | 1 404 970 150 | 1 487 778 860 |
-| 05 Systèmes d’information, d’administration et de gestion | 115 560 712 | 119 850 172 | 125 488 248 | 125 314 172 |
-| + | 109 128 813 | 109 945 759 | 83 050 341 | 105 433 275 |
-| 06 Accompagnement de la politique des ressources humaines (libellé modifié) | 1 327 758 781 | 1 386 897 257 | 1 326 403 782 | 1 378 072 257 |
-| + | 1 268 936 521 | 350 404 932 | 1 263 292 986 | 349 009 108 |
-| 146 Équipement des forces | 10 274 722 137 | 9 987 139 996 | 10 505 716 374 | 10 553 433 244 |
-| + | 9 191 352 325 | 9 938 667 095 | 10 195 769 380 | 10 346 113 166 |
-| 01 Équipement de la composante interarmées (ancien) |  |  |  |  |
-| 02 Équipement des forces terrestres (ancien) |  |  |  |  |
-| 03 Équipement des forces navales (ancien) |  |  |  |  |
-| 04 Équipement des forces aériennes (ancien) |  |  |  |  |
-| 05 Préparation et conduite des opérations d’armement (ancien) |  |  |  |  |
-| 06 Dissuasion (nouveau) | 2 891 217 841 | 1 814 228 273 | 2 776 210 001 | 2 893 350 435 |
-| + | 2 970 433 612 | 1 134 120 670 | 2 816 536 047 | 2 775 322 505 |
-| 07 Commandement et maîtrise de l’information (nouveau) | 1 526 794 400 | 679 541 486 | 1 437 130 000 | 1 331 580 743 |
-| + | 845 606 837 | 1 003 740 298 | 1 382 300 582 | 1 193 908 778 |
-| 08 Projection - mobilité - soutien (nouveau) | 1 058 826 960 | 800 580 000 | 865 830 000 | 881 721 702 |
-| + | 662 530 376 | 1 200 967 366 | 610 219 489 | 885 199 297 |
-| 09 Engagement et combat (nouveau) | 2 940 497 351 | 5 223 521 235 | 3 416 979 818 | 3 471 291 719 |
-| + | 2 849 369 062 | 4 992 809 067 | 3 346 949 980 | 3 555 978 133 |
-| 10 Protection et sauvegarde (nouveau) | 569 005 980 | 299 710 291 | 776 250 000 | 725 906 461 |
-| + | 540 605 672 | 329 703 745 | 746 327 863 | 688 962 065 |
-| 11 Préparation et conduite des opérations d’armement (nouveau) | 1 282 125 280 | 1 167 983 711 | 1 227 062 230 | 1 248 007 184 |
-| + | 1 298 093 017 | 1 197 161 611 | 1 224 425 605 | 1 230 123 784 |
-| 12 Parts étrangères et programmes civils (nouveau) | 6 254 325 | 1 575 000 | 6 254 325 | 1 575 000 |
-| + | 24 713 749 | 80 164 338 | 69 009 814 | 16 618 604 |
+<!-- tableau id=p008-t226 pages=8-9 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 144 Environnement et prospective de la politique de défense | Prévision LFI y.c. FDC et ADP | 1 708 993 464 | 1 701 937 347 | 1 673 962 814 | 1 669 838 754 |
+| + | Consommation | 1 730 230 926 | 1 662 248 336 | 1 649 055 343 | 1 664 900 827 |
+| › 01 Analyse stratégique | Prévision LFI y.c. FDC et ADP | 3 842 379 | 5 098 593 | 3 742 379 | 3 700 000 |
+| + | Consommation | 3 497 599 | 3 545 956 | 3 242 332 | 3 154 972 |
+| › 02 Prospective des systèmes de forces | Prévision LFI y.c. FDC et ADP | 36 508 593 | 38 527 530 | 39 899 593 | 38 527 530 |
+| + | Consommation | 44 447 007 | 38 702 279 | 40 842 595 | 39 300 410 |
+| › 03 Recherche et exploitation du renseignement intéressant la sécurité de la | Prévision LFI y.c. FDC et ADP | 521 222 946 | 519 584 294 | 538 005 006 | 534 084 294 |
+| + France | Consommation | 523 788 416 | 566 298 758 | 535 481 628 | 528 517 736 |
+| › 04 Maintien des capacités technologiques et industrielles | Prévision LFI y.c. FDC et ADP | 1 032 635 159 | 1 031 528 870 | 977 531 449 | 986 328 870 |
+| + | Consommation | 1 049 451 123 | 945 566 895 | 960 914 104 | 984 542 862 |
+| › 05 Soutien aux exportations | Prévision LFI y.c. FDC et ADP | 17 832 798 | 17 004 888 | 17 832 798 | 17 004 888 |
+| + | Consommation | 19 533 997 | 19 010 481 | 19 157 392 | 18 649 201 |
+| › 06 Diplomatie de défense | Prévision LFI y.c. FDC et ADP | 96 951 589 | 90 193 172 | 96 951 589 | 90 193 172 |
+| + | Consommation | 89 512 784 | 89 123 967 | 89 417 292 | 90 735 646 |
+| 178 Préparation et emploi des forces | Prévision LFI y.c. FDC et ADP | 21 367 553 437 | 21 582 473 162 | 21 536 279 270 | 21 859 755 725 |
+| + | Consommation | 22 049 465 950 | 22 200 702 271 | 21 903 675 407 | 22 238 943 883 |
+| › 01 Planification des moyens et conduite des opérations | Prévision LFI y.c. FDC et ADP | 935 434 008 | 907 097 497 | 930 733 448 | 962 699 257 |
+| + | Consommation | 949 689 514 | 1 007 055 672 | 923 871 375 | 986 499 599 |
+| › 02 Préparation des forces terrestres | Prévision LFI y.c. FDC et ADP | 9 094 196 284 | 9 151 250 680 | 9 040 883 954 | 9 164 091 196 |
+| + | Consommation | 9 221 652 391 | 9 183 445 462 | 8 918 622 067 | 9 093 458 435 |
+| › 03 Préparation des forces navales | Prévision LFI y.c. FDC et ADP | 4 352 310 050 | 4 453 900 097 | 4 500 163 636 | 4 523 854 302 |
+| + | Consommation | 4 539 781 529 | 4 509 756 382 | 4 367 827 990 | 4 521 276 056 |
+| › 04 Préparation des forces aériennes | Prévision LFI y.c. FDC et ADP | 5 034 680 310 | 4 980 277 286 | 5 132 232 387 | 5 107 027 920 |
+| + | Consommation | 5 188 392 773 | 5 240 823 250 | 5 606 263 534 | 5 359 700 586 |
+| › 05 Logistique interarmées | Prévision LFI y.c. FDC et ADP | 1 590 842 785 | 1 637 587 602 | 1 572 175 845 | 1 641 723 050 |
+| + | Consommation | 1 603 157 080 | 1 578 697 650 | 1 574 712 647 | 1 588 818 572 |
+| › 06 Surcoûts liés aux opérations extérieures | Prévision LFI y.c. FDC et ADP | 360 000 000 | 452 000 000 | 360 000 000 | 460 000 000 |
+| + | Consommation | 545 270 223 | 680 622 892 | 511 095 162 | 688 889 672 |
+| › 07 Surcoûts liés aux opérations intérieures | Prévision LFI y.c. FDC et ADP | 90 000 | 360 000 | 90 000 | 360 000 |
+| + | Consommation | 1 522 440 | 300 963 | 1 282 632 | 300 963 |
+| 212 Soutien de la politique de la défense | Prévision LFI y.c. FDC et ADP | 3 163 165 999 | 3 468 418 068 | 3 213 971 910 | 3 446 156 940 |
+| + | Consommation | 3 135 960 819 | 3 294 316 274 | 3 099 338 765 | 3 364 720 664 |
+| 01 Direction et pilotage | Prévision LFI y.c. FDC et ADP | 52 239 615 | 59 219 358 | 51 560 557 | 59 619 358 |
+| + | Consommation | 59 883 957 | 64 112 878 | 57 436 768 | 62 491 969 |
+| 02 Fonction de contrôle | Prévision LFI y.c. FDC et ADP | 25 760 385 | 23 133 826 | 25 760 112 | 23 133 826 |
+| + | Consommation | 23 864 068 | 22 113 922 | 23 868 512 | 21 980 677 |
+| 03 Gestion centrale | Prévision LFI y.c. FDC et ADP | 329 172 086 | 300 864 564 | 302 696 468 | 368 809 397 |
+| + | Consommation | 267 928 959 | 1 278 057 887 | 266 720 008 | 1 338 026 775 |
+| 04 Politique immobilière | Prévision LFI y.c. FDC et ADP | 1 312 674 420 | 1 578 452 891 | 1 382 062 743 | 1 491 207 930 |
+| + | Consommation | 1 406 218 501 | 1 469 680 896 | 1 404 970 150 | 1 487 778 860 |
+| 05 Systèmes d’information, d’administration et de gestion | Prévision LFI y.c. FDC et ADP | 115 560 712 | 119 850 172 | 125 488 248 | 125 314 172 |
+| + | Consommation | 109 128 813 | 109 945 759 | 83 050 341 | 105 433 275 |
+| 06 Accompagnement de la politique des ressources humaines (libellé modifié) | Prévision LFI y.c. FDC et ADP | 1 327 758 781 | 1 386 897 257 | 1 326 403 782 | 1 378 072 257 |
+| + | Consommation | 1 268 936 521 | 350 404 932 | 1 263 292 986 | 349 009 108 |
+| 146 Équipement des forces | Prévision LFI y.c. FDC et ADP | 10 274 722 137 | 9 987 139 996 | 10 505 716 374 | 10 553 433 244 |
+| + | Consommation | 9 191 352 325 | 9 938 667 095 | 10 195 769 380 | 10 346 113 166 |
+| 01 Équipement de la composante interarmées (ancien) |  |  |  |  |  |
+| 02 Équipement des forces terrestres (ancien) |  |  |  |  |  |
+| 03 Équipement des forces navales (ancien) |  |  |  |  |  |
+| 04 Équipement des forces aériennes (ancien) |  |  |  |  |  |
+| 05 Préparation et conduite des opérations d’armement (ancien) |  |  |  |  |  |
+| 06 Dissuasion (nouveau) | Prévision LFI y.c. FDC et ADP | 2 891 217 841 | 1 814 228 273 | 2 776 210 001 | 2 893 350 435 |
+| + | Consommation | 2 970 433 612 | 1 134 120 670 | 2 816 536 047 | 2 775 322 505 |
+| 07 Commandement et maîtrise de l’information (nouveau) | Prévision LFI y.c. FDC et ADP | 1 526 794 400 | 679 541 486 | 1 437 130 000 | 1 331 580 743 |
+| + | Consommation | 845 606 837 | 1 003 740 298 | 1 382 300 582 | 1 193 908 778 |
+| 08 Projection - mobilité - soutien (nouveau) | Prévision LFI y.c. FDC et ADP | 1 058 826 960 | 800 580 000 | 865 830 000 | 881 721 702 |
+| + | Consommation | 662 530 376 | 1 200 967 366 | 610 219 489 | 885 199 297 |
+| 09 Engagement et combat (nouveau) | Prévision LFI y.c. FDC et ADP | 2 940 497 351 | 5 223 521 235 | 3 416 979 818 | 3 471 291 719 |
+| + | Consommation | 2 849 369 062 | 4 992 809 067 | 3 346 949 980 | 3 555 978 133 |
+| 10 Protection et sauvegarde (nouveau) | Prévision LFI y.c. FDC et ADP | 569 005 980 | 299 710 291 | 776 250 000 | 725 906 461 |
+| + | Consommation | 540 605 672 | 329 703 745 | 746 327 863 | 688 962 065 |
+| 11 Préparation et conduite des opérations d’armement (nouveau) | Prévision LFI y.c. FDC et ADP | 1 282 125 280 | 1 167 983 711 | 1 227 062 230 | 1 248 007 184 |
+| + | Consommation | 1 298 093 017 | 1 197 161 611 | 1 224 425 605 | 1 230 123 784 |
+| 12 Parts étrangères et programmes civils (nouveau) | Prévision LFI y.c. FDC et ADP | 6 254 325 | 1 575 000 | 6 254 325 | 1 575 000 |
+| + | Consommation | 24 713 749 | 80 164 338 | 69 009 814 | 16 618 604 |
 <!-- /tableau -->
 
 <!-- p. 9 -->
@@ -236,75 +236,75 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p010-t226 pages=10-11 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
-| --- | --- | --- | --- | --- |
-| 144 / Environnement et prospective de la politique de défense | 1 708 993 464 | 1 701 937 347 | 1 673 962 814 | 1 669 838 754 |
-| + | 1 730 230 926 | 1 662 248 336 | 1 649 055 343 | 1 664 900 827 |
-| Titre 2. Dépenses de personnel | 536 797 234 | 498 321 666 | 536 797 234 | 498 321 666 |
-| + | 513 176 595 | 506 637 915 | 513 176 595 | 506 637 915 |
-| Autres dépenses : | 1 172 196 230 | 1 203 615 681 | 1 137 165 580 | 1 171 517 088 |
-| + | 1 217 054 331 | 1 155 610 421 | 1 135 878 748 | 1 158 262 912 |
-| Titre 3. Dépenses de fonctionnement | 1 025 319 730 | 1 045 504 181 | 970 860 430 | 998 905 588 |
-| + | 1 055 332 304 | 929 606 149 | 890 912 536 | 889 305 050 |
-| Titre 5. Dépenses d’investissement | 104 917 000 | 116 662 000 | 124 341 060 | 131 162 000 |
-| + | 126 738 096 | 172 873 227 | 222 265 686 | 224 180 927 |
-| Titre 6. Dépenses d’intervention | 41 959 500 | 41 449 500 | 41 964 090 | 41 449 500 |
-| + | 34 613 931 | 52 801 045 | 22 330 526 | 44 446 935 |
-| Titre 7. Dépenses d’opérations financières | 370 000 | 330 000 | 370 000 | 330 000 |
-| 178 / Préparation et emploi des forces | 21 367 553 437 | 21 582 473 162 | 21 536 279 270 | 21 859 755 725 |
-| + | 22 049 465 950 | 22 200 702 271 | 21 903 675 407 | 22 238 943 883 |
-| Titre 2. Dépenses de personnel | 15 226 597 524 | 15 532 481 280 | 15 226 597 524 | 15 532 481 280 |
-| + | 15 466 279 356 | 15 570 488 812 | 15 466 279 356 | 15 570 488 812 |
-| Autres dépenses : | 6 140 955 913 | 6 049 991 882 | 6 309 681 746 | 6 327 274 445 |
-| + | 6 583 186 594 | 6 630 213 459 | 6 437 396 051 | 6 668 455 071 |
-| Titre 3. Dépenses de fonctionnement | 5 548 479 204 | 5 532 354 611 | 5 676 777 582 | 5 656 516 336 |
-| + | 4 210 895 383 | 5 399 833 385 | 5 770 455 424 | 5 714 618 853 |
-| Titre 5. Dépenses d’investissement | 478 589 114 | 413 316 517 | 519 016 569 | 566 297 649 |
-| + | 2 201 869 168 | 1 014 202 000 | 476 329 210 | 715 444 321 |
-| Titre 6. Dépenses d’intervention | 113 887 595 | 104 320 754 | 113 887 595 | 104 460 460 |
-| + | 167 272 043 | 213 428 074 | 187 461 417 | 235 641 897 |
-| Titre 7. Dépenses d’opérations financières | 3 150 000 | 2 750 000 | 3 150 000 | 2 750 000 |
-| 212 / Soutien de la politique de la défense | 3 163 165 999 | 3 468 418 068 | 3 213 971 910 | 3 446 156 940 |
-| + | 3 135 960 819 | 3 294 316 274 | 3 099 338 765 | 3 364 720 664 |
-| Titre 2. Dépenses de personnel | 1 726 249 504 | 1 757 069 385 | 1 726 249 504 | 1 757 069 385 |
-| + | 1 639 064 442 | 1 718 507 992 | 1 639 064 442 | 1 718 507 992 |
-| Autres dépenses : | 1 436 916 495 | 1 711 348 683 | 1 487 722 406 | 1 689 087 555 |
-| + | 1 496 896 377 | 1 575 808 282 | 1 460 274 323 | 1 646 212 672 |
-| Titre 3. Dépenses de fonctionnement | 496 919 062 | 668 847 153 | 438 993 232 | 592 336 024 |
-| + | 540 230 283 | 602 425 738 | 587 896 758 | 802 467 328 |
-| Titre 5. Dépenses d’investissement | 924 236 383 | 1 028 663 090 | 1 046 379 479 | 1 074 018 529 |
-| + | 940 143 129 | 959 727 460 | 850 583 259 | 820 211 919 |
-| Titre 6. Dépenses d’intervention | 15 761 050 | 13 838 440 | 2 349 695 | 22 733 002 |
-| + | 16 472 965 | 13 605 084 | 21 744 306 | 23 483 425 |
-| Titre 7. Dépenses d’opérations financières | 50 000 | 50 000 | 50 000 | 50 000 |
-| 146 / Équipement des forces | 10 274 722 137 | 9 987 139 996 | 10 505 716 374 | 10 553 433 244 |
-| + | 9 191 352 325 | 9 938 667 095 | 10 195 769 380 | 10 346 113 166 |
-| Titre 2. Dépenses de personnel | 877 070 224 | 892 358 182 | 877 070 224 | 892 358 182 |
-| + | 890 355 021 | 889 456 470 | 890 355 021 | 889 456 470 |
-| Autres dépenses : | 9 397 651 913 | 9 094 781 814 | 9 628 646 150 | 9 661 075 062 |
-| + | 8 300 997 304 | 9 049 210 625 | 9 305 414 359 | 9 456 656 696 |
-| Titre 3. Dépenses de fonctionnement | 1 677 044 494 | 571 120 977 | 844 090 244 | 805 630 017 |
-| + | 249 777 715 | -713 841 020 | 1 777 123 127 | 1 366 275 075 |
-| Titre 5. Dépenses d’investissement | 7 720 607 419 | 8 522 160 837 | 8 784 555 906 | 8 853 945 045 |
-| + | 7 996 769 286 | 9 714 267 367 | 7 515 717 711 | 8 071 782 904 |
-| Titre 6. Dépenses d’intervention |  | 1 500 000 |  | 1 500 000 |
-| + | 54 020 303 | 48 414 278 | 12 143 521 | 18 228 717 |
-| Titre 7. Dépenses d’opérations financières | 430 000 | 370 000 | 430 000 | 370 000 |
-| Total des crédits prévus | 36 514 435 037 | 36 739 968 573 | 36 929 930 368 | 37 529 184 663 |
-| Total des crédits consommés | 36 107 010 020 | 37 095 933 976 | 36 847 838 895 | 37 614 678 540 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 18 366 714 486 | 18 680 230 513 | 18 366 714 486 | 18 680 230 513 |
-| + | 18 508 875 414 | 18 685 091 189 | 18 508 875 414 | 18 685 091 189 |
-| Autres dépenses : | 18 147 720 551 | 18 059 738 060 | 18 563 215 882 | 18 848 954 150 |
-| + | 17 598 134 606 | 18 410 842 787 | 18 338 963 481 | 18 929 587 351 |
-| Titre 3. Dépenses de fonctionnement | 8 747 762 490 | 7 817 826 922 | 7 930 721 488 | 8 053 387 965 |
-| + | 6 056 235 685 | 6 218 024 252 | 9 026 387 845 | 8 772 666 306 |
-| Titre 5. Dépenses d’investissement | 9 228 349 916 | 10 080 802 444 | 10 474 293 014 | 10 625 423 223 |
-| + | 11 265 519 679 | 11 861 070 054 | 9 064 895 866 | 9 831 620 071 |
-| Titre 6. Dépenses d’intervention | 171 608 145 | 161 108 694 | 158 201 380 | 170 142 962 |
-| + | 272 379 242 | 328 248 481 | 243 679 770 | 321 800 974 |
-| Titre 7. Dépenses d’opérations financières | 4 000 000 | 3 500 000 | 4 000 000 | 3 500 000 |
+<!-- tableau id=p010-t226 pages=10-11 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2007 | Autorisations d’engagement › 2008 | Crédits de paiement › 2007 | Crédits de paiement › 2008 |
+| --- | --- | --- | --- | --- | --- |
+| 144 / Environnement et prospective de la politique de défense | Prévision LFI y.c. FDC et ADP | 1 708 993 464 | 1 701 937 347 | 1 673 962 814 | 1 669 838 754 |
+| + | Consommation | 1 730 230 926 | 1 662 248 336 | 1 649 055 343 | 1 664 900 827 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 536 797 234 | 498 321 666 | 536 797 234 | 498 321 666 |
+| + | Consommation | 513 176 595 | 506 637 915 | 513 176 595 | 506 637 915 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 172 196 230 | 1 203 615 681 | 1 137 165 580 | 1 171 517 088 |
+| + | Consommation | 1 217 054 331 | 1 155 610 421 | 1 135 878 748 | 1 158 262 912 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 025 319 730 | 1 045 504 181 | 970 860 430 | 998 905 588 |
+| + | Consommation | 1 055 332 304 | 929 606 149 | 890 912 536 | 889 305 050 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 104 917 000 | 116 662 000 | 124 341 060 | 131 162 000 |
+| + | Consommation | 126 738 096 | 172 873 227 | 222 265 686 | 224 180 927 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 41 959 500 | 41 449 500 | 41 964 090 | 41 449 500 |
+| + | Consommation | 34 613 931 | 52 801 045 | 22 330 526 | 44 446 935 |
+| Titre 7. Dépenses d’opérations financières |  | 370 000 | 330 000 | 370 000 | 330 000 |
+| 178 / Préparation et emploi des forces | Prévision LFI y.c. FDC et ADP | 21 367 553 437 | 21 582 473 162 | 21 536 279 270 | 21 859 755 725 |
+| + | Consommation | 22 049 465 950 | 22 200 702 271 | 21 903 675 407 | 22 238 943 883 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 15 226 597 524 | 15 532 481 280 | 15 226 597 524 | 15 532 481 280 |
+| + | Consommation | 15 466 279 356 | 15 570 488 812 | 15 466 279 356 | 15 570 488 812 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 6 140 955 913 | 6 049 991 882 | 6 309 681 746 | 6 327 274 445 |
+| + | Consommation | 6 583 186 594 | 6 630 213 459 | 6 437 396 051 | 6 668 455 071 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 5 548 479 204 | 5 532 354 611 | 5 676 777 582 | 5 656 516 336 |
+| + | Consommation | 4 210 895 383 | 5 399 833 385 | 5 770 455 424 | 5 714 618 853 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 478 589 114 | 413 316 517 | 519 016 569 | 566 297 649 |
+| + | Consommation | 2 201 869 168 | 1 014 202 000 | 476 329 210 | 715 444 321 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 113 887 595 | 104 320 754 | 113 887 595 | 104 460 460 |
+| + | Consommation | 167 272 043 | 213 428 074 | 187 461 417 | 235 641 897 |
+| Titre 7. Dépenses d’opérations financières |  | 3 150 000 | 2 750 000 | 3 150 000 | 2 750 000 |
+| 212 / Soutien de la politique de la défense | Prévision LFI y.c. FDC et ADP | 3 163 165 999 | 3 468 418 068 | 3 213 971 910 | 3 446 156 940 |
+| + | Consommation | 3 135 960 819 | 3 294 316 274 | 3 099 338 765 | 3 364 720 664 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 1 726 249 504 | 1 757 069 385 | 1 726 249 504 | 1 757 069 385 |
+| + | Consommation | 1 639 064 442 | 1 718 507 992 | 1 639 064 442 | 1 718 507 992 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 436 916 495 | 1 711 348 683 | 1 487 722 406 | 1 689 087 555 |
+| + | Consommation | 1 496 896 377 | 1 575 808 282 | 1 460 274 323 | 1 646 212 672 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 496 919 062 | 668 847 153 | 438 993 232 | 592 336 024 |
+| + | Consommation | 540 230 283 | 602 425 738 | 587 896 758 | 802 467 328 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 924 236 383 | 1 028 663 090 | 1 046 379 479 | 1 074 018 529 |
+| + | Consommation | 940 143 129 | 959 727 460 | 850 583 259 | 820 211 919 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 15 761 050 | 13 838 440 | 2 349 695 | 22 733 002 |
+| + | Consommation | 16 472 965 | 13 605 084 | 21 744 306 | 23 483 425 |
+| Titre 7. Dépenses d’opérations financières |  | 50 000 | 50 000 | 50 000 | 50 000 |
+| 146 / Équipement des forces | Prévision LFI y.c. FDC et ADP | 10 274 722 137 | 9 987 139 996 | 10 505 716 374 | 10 553 433 244 |
+| + | Consommation | 9 191 352 325 | 9 938 667 095 | 10 195 769 380 | 10 346 113 166 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 877 070 224 | 892 358 182 | 877 070 224 | 892 358 182 |
+| + | Consommation | 890 355 021 | 889 456 470 | 890 355 021 | 889 456 470 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 9 397 651 913 | 9 094 781 814 | 9 628 646 150 | 9 661 075 062 |
+| + | Consommation | 8 300 997 304 | 9 049 210 625 | 9 305 414 359 | 9 456 656 696 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 677 044 494 | 571 120 977 | 844 090 244 | 805 630 017 |
+| + | Consommation | 249 777 715 | -713 841 020 | 1 777 123 127 | 1 366 275 075 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 7 720 607 419 | 8 522 160 837 | 8 784 555 906 | 8 853 945 045 |
+| + | Consommation | 7 996 769 286 | 9 714 267 367 | 7 515 717 711 | 8 071 782 904 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP |  | 1 500 000 |  | 1 500 000 |
+| + | Consommation | 54 020 303 | 48 414 278 | 12 143 521 | 18 228 717 |
+| Titre 7. Dépenses d’opérations financières |  | 430 000 | 370 000 | 430 000 | 370 000 |
+| Total des crédits prévus |  | 36 514 435 037 | 36 739 968 573 | 36 929 930 368 | 37 529 184 663 |
+| Total des crédits consommés |  | 36 107 010 020 | 37 095 933 976 | 36 847 838 895 | 37 614 678 540 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 18 366 714 486 | 18 680 230 513 | 18 366 714 486 | 18 680 230 513 |
+| + | Consommation | 18 508 875 414 | 18 685 091 189 | 18 508 875 414 | 18 685 091 189 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 18 147 720 551 | 18 059 738 060 | 18 563 215 882 | 18 848 954 150 |
+| + | Consommation | 17 598 134 606 | 18 410 842 787 | 18 338 963 481 | 18 929 587 351 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 8 747 762 490 | 7 817 826 922 | 7 930 721 488 | 8 053 387 965 |
+| + | Consommation | 6 056 235 685 | 6 218 024 252 | 9 026 387 845 | 8 772 666 306 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 9 228 349 916 | 10 080 802 444 | 10 474 293 014 | 10 625 423 223 |
+| + | Consommation | 11 265 519 679 | 11 861 070 054 | 9 064 895 866 | 9 831 620 071 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 171 608 145 | 161 108 694 | 158 201 380 | 170 142 962 |
+| + | Consommation | 272 379 242 | 328 248 481 | 243 679 770 | 321 800 974 |
+| Titre 7. Dépenses d’opérations financières |  | 4 000 000 | 3 500 000 | 4 000 000 | 3 500 000 |
 <!-- /tableau -->
 
 <!-- p. 11 -->

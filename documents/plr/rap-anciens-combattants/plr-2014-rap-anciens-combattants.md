@@ -213,34 +213,34 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p011-t244 pages=11 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2013 | Autorisations d’engagement › 2014 | Crédits de paiement › 2013 | Crédits de paiement › 2014 |
-| --- | --- | --- | --- | --- |
-| 167 – Liens entre la Nation et son armée | 114 165 626 | 113 537 921 | 119 665 626 | 117 537 921 |
-| + | 105 727 716 | 111 816 513 | 112 924 876 | 116 109 369 |
-| › 01 – Journée défense et citoyenneté | 96 668 200 | 89 891 695 | 102 168 200 | 93 891 695 |
-| + | 87 158 876 | 88 106 662 | 94 634 078 | 92 271 171 |
-| › 02 – Politique de mémoire | 17 497 426 | 23 646 226 | 17 497 426 | 23 646 226 |
-| + | 18 568 840 | 23 709 851 | 18 290 798 | 23 838 198 |
-| 169 – Reconnaissance et réparation en faveur du monde combattant | 2 838 699 480 | 2 747 517 290 | 2 838 699 480 | 2 747 517 290 |
-| + | 2 802 629 842 | 2 716 221 265 | 2 802 629 841 | 2 733 274 621 |
-| › 01 – Administration de la dette viagère | 2 312 000 000 | 2 230 384 700 | 2 312 000 000 | 2 230 384 700 |
-| + | 2 298 652 013 | 2 199 436 760 | 2 298 652 013 | 2 199 436 760 |
-| › 02 – Gestion des droits liés aux pensions militaires d'invalidité | 162 618 953 | 151 988 953 | 162 618 953 | 151 988 953 |
-| + | 159 397 354 | 157 594 954 | 159 397 353 | 157 594 954 |
-| › 03 – Solidarité | 354 080 527 | 347 341 637 | 354 080 527 | 347 341 637 |
-| + | 343 903 662 | 341 363 546 | 343 903 662 | 341 362 346 |
-| › 06 – Réparation des conséquences sanitaires des essais nucléaires français | 10 000 000 | 2 000 | 10 000 000 | 2 000 |
-| + | 676 813 | 2 600 | 676 813 | 2 600 |
-| › 07 – Actions en faveur des rapatriés(nouveau) |  | 17 800 000 |  | 17 800 000 |
-| + |  | 17 823 405 |  | 34 877 961 |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 109 708 040 | 104 615 997 | 110 008 040 | 104 015 997 |
-| + | 94 542 138 | 96 337 083 | 98 424 278 | 96 487 216 |
-| › 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant | 55 824 214 | 51 326 890 | 56 124 214 | 50 726 890 |
-| + | 45 171 265 | 45 988 917 | 46 853 405 | 46 139 050 |
-| › l'Occupation |  |  |  |  |
-| › 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | 53 883 826 | 53 289 107 | 53 883 826 | 53 289 107 |
-| + | 49 370 873 | 50 348 166 | 51 570 873 | 50 348 166 |
+<!-- tableau id=p011-t244 pages=11 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2013 | Autorisations d’engagement › 2014 | Crédits de paiement › 2013 | Crédits de paiement › 2014 |
+| --- | --- | --- | --- | --- | --- |
+| 167 – Liens entre la Nation et son armée | Prévision LFI y.c. FDC et ADP | 114 165 626 | 113 537 921 | 119 665 626 | 117 537 921 |
+| + | Consommation | 105 727 716 | 111 816 513 | 112 924 876 | 116 109 369 |
+| › 01 – Journée défense et citoyenneté | Prévision LFI y.c. FDC et ADP | 96 668 200 | 89 891 695 | 102 168 200 | 93 891 695 |
+| + | Consommation | 87 158 876 | 88 106 662 | 94 634 078 | 92 271 171 |
+| › 02 – Politique de mémoire | Prévision LFI y.c. FDC et ADP | 17 497 426 | 23 646 226 | 17 497 426 | 23 646 226 |
+| + | Consommation | 18 568 840 | 23 709 851 | 18 290 798 | 23 838 198 |
+| 169 – Reconnaissance et réparation en faveur du monde combattant | Prévision LFI y.c. FDC et ADP | 2 838 699 480 | 2 747 517 290 | 2 838 699 480 | 2 747 517 290 |
+| + | Consommation | 2 802 629 842 | 2 716 221 265 | 2 802 629 841 | 2 733 274 621 |
+| › 01 – Administration de la dette viagère | Prévision LFI y.c. FDC et ADP | 2 312 000 000 | 2 230 384 700 | 2 312 000 000 | 2 230 384 700 |
+| + | Consommation | 2 298 652 013 | 2 199 436 760 | 2 298 652 013 | 2 199 436 760 |
+| › 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI y.c. FDC et ADP | 162 618 953 | 151 988 953 | 162 618 953 | 151 988 953 |
+| + | Consommation | 159 397 354 | 157 594 954 | 159 397 353 | 157 594 954 |
+| › 03 – Solidarité | Prévision LFI y.c. FDC et ADP | 354 080 527 | 347 341 637 | 354 080 527 | 347 341 637 |
+| + | Consommation | 343 903 662 | 341 363 546 | 343 903 662 | 341 362 346 |
+| › 06 – Réparation des conséquences sanitaires des essais nucléaires français | Prévision LFI y.c. FDC et ADP | 10 000 000 | 2 000 | 10 000 000 | 2 000 |
+| + | Consommation | 676 813 | 2 600 | 676 813 | 2 600 |
+| › 07 – Actions en faveur des rapatriés(nouveau) | Prévision LFI y.c. FDC et ADP |  | 17 800 000 |  | 17 800 000 |
+| + | Consommation |  | 17 823 405 |  | 34 877 961 |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | Prévision LFI y.c. FDC et ADP | 109 708 040 | 104 615 997 | 110 008 040 | 104 015 997 |
+| + | Consommation | 94 542 138 | 96 337 083 | 98 424 278 | 96 487 216 |
+| › 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant | Prévision LFI y.c. FDC et ADP | 55 824 214 | 51 326 890 | 56 124 214 | 50 726 890 |
+| + | Consommation | 45 171 265 | 45 988 917 | 46 853 405 | 46 139 050 |
+| + l'Occupation |  |  |  |  |  |
+| › 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | Prévision LFI y.c. FDC et ADP | 53 883 826 | 53 289 107 | 53 883 826 | 53 289 107 |
+| + | Consommation | 49 370 873 | 50 348 166 | 51 570 873 | 50 348 166 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -248,49 +248,49 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p012-t243 pages=12 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2013 | Autorisations d’engagement › 2014 | Crédits de paiement › 2013 | Crédits de paiement › 2014 |
-| --- | --- | --- | --- | --- |
-| 167 / Liens entre la Nation et son armée | 114 165 626 | 113 537 921 | 119 665 626 | 117 537 921 |
-| + | 105 727 716 | 111 816 513 | 112 924 876 | 116 109 369 |
-| Titre 2. Dépenses de personnel | 82 222 845 | 75 149 340 | 82 222 845 | 75 149 340 |
-| + | 76 512 536 | 73 670 892 | 76 512 536 | 73 670 892 |
-| Autres dépenses : | 31 942 781 | 38 388 581 | 37 442 781 | 42 388 581 |
-| + | 29 215 180 | 38 145 621 | 36 412 340 | 42 438 477 |
-| Titre 3. Dépenses de fonctionnement | 21 533 569 | 24 845 569 | 27 033 569 | 28 845 569 |
-| + | 13 761 465 | 25 367 802 | 20 929 779 | 29 580 385 |
-| Titre 5. Dépenses d’investissement | 118 000 | 106 000 | 118 000 | 106 000 |
-| + | 69 234 | 0 | 0 | 69 234 |
-| Titre 6. Dépenses d’intervention | 10 291 212 | 13 437 012 | 10 291 212 | 13 437 012 |
-| + | 15 384 481 | 12 777 819 | 15 482 561 | 12 788 858 |
-| 169 / Reconnaissance et réparation en faveur du monde combattant | 2 838 699 480 | 2 747 517 290 | 2 838 699 480 | 2 747 517 290 |
-| + | 2 802 629 842 | 2 716 221 265 | 2 802 629 841 | 2 733 274 621 |
-| › Titre 3. Dépenses de fonctionnement | 74 554 180 | 74 281 590 | 74 554 180 | 74 281 590 |
-| + | 73 614 990 | 72 933 538 | 73 614 990 | 72 930 115 |
-| › Titre 6. Dépenses d’intervention | 2 764 145 300 | 2 673 235 700 | 2 764 145 300 | 2 673 235 700 |
-| + | 2 729 014 852 | 2 643 287 727 | 2 729 014 851 | 2 660 344 506 |
-| 158 / Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 109 708 040 | 104 615 997 | 110 008 040 | 104 015 997 |
-| + | 94 542 138 | 96 337 083 | 98 424 278 | 96 487 216 |
-| Titre 2. Dépenses de personnel | 1 883 503 | 1 625 236 | 1 883 503 | 1 625 236 |
-| + | 1 480 216 | 1 479 034 | 1 480 216 | 1 479 034 |
-| Autres dépenses : | 107 824 537 | 102 990 761 | 108 124 537 | 102 390 761 |
-| + | 93 061 922 | 94 858 049 | 96 944 062 | 95 008 182 |
-| Titre 3. Dépenses de fonctionnement | 825 636 | 1 714 895 | 1 125 636 | 1 114 895 |
-| + | 713 922 | 858 049 | 996 062 | 1 008 182 |
-| Titre 6. Dépenses d’intervention | 106 998 901 | 101 275 866 | 106 998 901 | 101 275 866 |
-| + | 92 348 000 | 94 000 000 | 95 948 000 | 94 000 000 |
-| Total des crédits prévus | 3 062 573 146 | 2 965 671 208 | 3 068 373 146 | 2 969 071 208 |
-| Total des crédits consommés dont : | 3 002 899 696 | 2 924 374 861 | 3 013 978 995 | 2 945 871 206 |
-| Titre 2. Dépenses de personnel | 84 106 348 | 76 774 576 | 84 106 348 | 76 774 576 |
-| + | 77 992 752 | 75 149 926 | 77 992 752 | 75 149 926 |
-| Autres dépenses : | 2 978 466 798 | 2 888 896 632 | 2 984 266 798 | 2 892 296 632 |
-| + | 2 924 906 944 | 2 849 224 935 | 2 935 986 243 | 2 870 721 280 |
-| Titre 3. Dépenses de fonctionnement | 96 913 385 | 100 842 054 | 102 713 385 | 104 242 054 |
-| + | 88 090 377 | 99 159 389 | 95 540 831 | 103 518 682 |
-| Titre 5. Dépenses d’investissement | 118 000 | 106 000 | 118 000 | 106 000 |
-| + | 69 234 | 0 | 0 | 69 234 |
-| Titre 6. Dépenses d’intervention | 2 881 435 413 | 2 787 948 578 | 2 881 435 413 | 2 787 948 578 |
-| + | 2 836 747 333 | 2 750 065 546 | 2 840 445 412 | 2 767 133 364 |
+<!-- tableau id=p012-t243 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2013 | Autorisations d’engagement › 2014 | Crédits de paiement › 2013 | Crédits de paiement › 2014 |
+| --- | --- | --- | --- | --- | --- |
+| 167 / Liens entre la Nation et son armée | Prévision LFI y.c. FDC et ADP | 114 165 626 | 113 537 921 | 119 665 626 | 117 537 921 |
+| + | Consommation | 105 727 716 | 111 816 513 | 112 924 876 | 116 109 369 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 82 222 845 | 75 149 340 | 82 222 845 | 75 149 340 |
+| + | Consommation | 76 512 536 | 73 670 892 | 76 512 536 | 73 670 892 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 31 942 781 | 38 388 581 | 37 442 781 | 42 388 581 |
+| + | Consommation | 29 215 180 | 38 145 621 | 36 412 340 | 42 438 477 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 21 533 569 | 24 845 569 | 27 033 569 | 28 845 569 |
+| + | Consommation | 13 761 465 | 25 367 802 | 20 929 779 | 29 580 385 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 118 000 | 106 000 | 118 000 | 106 000 |
+| + | Consommation | 69 234 | 0 | 0 | 69 234 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 10 291 212 | 13 437 012 | 10 291 212 | 13 437 012 |
+| + | Consommation | 15 384 481 | 12 777 819 | 15 482 561 | 12 788 858 |
+| 169 / Reconnaissance et réparation en faveur du monde combattant | Prévision LFI y.c. FDC et ADP | 2 838 699 480 | 2 747 517 290 | 2 838 699 480 | 2 747 517 290 |
+| + | Consommation | 2 802 629 842 | 2 716 221 265 | 2 802 629 841 | 2 733 274 621 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 74 554 180 | 74 281 590 | 74 554 180 | 74 281 590 |
+| + | Consommation | 73 614 990 | 72 933 538 | 73 614 990 | 72 930 115 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 2 764 145 300 | 2 673 235 700 | 2 764 145 300 | 2 673 235 700 |
+| + | Consommation | 2 729 014 852 | 2 643 287 727 | 2 729 014 851 | 2 660 344 506 |
+| 158 / Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | Prévision LFI y.c. FDC et ADP | 109 708 040 | 104 615 997 | 110 008 040 | 104 015 997 |
+| + | Consommation | 94 542 138 | 96 337 083 | 98 424 278 | 96 487 216 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 1 883 503 | 1 625 236 | 1 883 503 | 1 625 236 |
+| + | Consommation | 1 480 216 | 1 479 034 | 1 480 216 | 1 479 034 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 107 824 537 | 102 990 761 | 108 124 537 | 102 390 761 |
+| + | Consommation | 93 061 922 | 94 858 049 | 96 944 062 | 95 008 182 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 825 636 | 1 714 895 | 1 125 636 | 1 114 895 |
+| + | Consommation | 713 922 | 858 049 | 996 062 | 1 008 182 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 106 998 901 | 101 275 866 | 106 998 901 | 101 275 866 |
+| + | Consommation | 92 348 000 | 94 000 000 | 95 948 000 | 94 000 000 |
+| Total des crédits prévus |  | 3 062 573 146 | 2 965 671 208 | 3 068 373 146 | 2 969 071 208 |
+| Total des crédits consommés dont : |  | 3 002 899 696 | 2 924 374 861 | 3 013 978 995 | 2 945 871 206 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 84 106 348 | 76 774 576 | 84 106 348 | 76 774 576 |
+| + | Consommation | 77 992 752 | 75 149 926 | 77 992 752 | 75 149 926 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 2 978 466 798 | 2 888 896 632 | 2 984 266 798 | 2 892 296 632 |
+| + | Consommation | 2 924 906 944 | 2 849 224 935 | 2 935 986 243 | 2 870 721 280 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 96 913 385 | 100 842 054 | 102 713 385 | 104 242 054 |
+| + | Consommation | 88 090 377 | 99 159 389 | 95 540 831 | 103 518 682 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 118 000 | 106 000 | 118 000 | 106 000 |
+| + | Consommation | 69 234 | 0 | 0 | 69 234 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 2 881 435 413 | 2 787 948 578 | 2 881 435 413 | 2 787 948 578 |
+| + | Consommation | 2 836 747 333 | 2 750 065 546 | 2 840 445 412 | 2 767 133 364 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -458,38 +458,38 @@ Ainsi, le coût de la prestation par participant a diminué en 2014 tout en veil
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t255 pages=18 -->
+<!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Journée défense et citoyenneté | 75 149 340 | 14 712 355 | 0 | 30 000 | 89 891 695 | 89 891 695 |
-| + | 73 670 892 | 14 405 770 |  | 30 000 | 88 106 662 |  |
-| 02 – Politique de mémoire |  | 10 133 214 | 0 | 13 407 012 | 23 540 226 | 23 646 226 |
-| + |  | 10 962 032 | 0 | 12 747 819 | 23 709 851 |  |
-| Total des AE prévues en LFI | 75 149 340 | 24 845 569 | 0 | 13 437 012 | 113 431 921 | 113 537 921 |
-| Ouvertures par voie de FDC et ADP | 0 | \+61 309 |  |  | \+61 309 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -1 415 016 | \+290 517 |  |  | -1 124 499 |  |
-| Total des AE ouvertes | 73 734 324 | 38 634 407 |  |  | 112 368 731 |  |
-| Total des AE consommées | 73 670 892 | 25 367 802 | 0 | 12 777 819 | 111 816 513 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Journée défense et citoyenneté | Prévision LFI 2014 | 75 149 340 | 14 712 355 | 0 | 30 000 | 89 891 695 | 89 891 695 |
+| + | Consommation 2014 | 73 670 892 | 14 405 770 |  | 30 000 | 88 106 662 |  |
+| 02 – Politique de mémoire | Prévision LFI 2014 |  | 10 133 214 | 0 | 13 407 012 | 23 540 226 | 23 646 226 |
+| + | Consommation 2014 |  | 10 962 032 | 0 | 12 747 819 | 23 709 851 |  |
+| Total des AE prévues en LFI |  | 75 149 340 | 24 845 569 | 0 | 13 437 012 | 113 431 921 | 113 537 921 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+61 309 |  |  | \+61 309 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -1 415 016 | \+290 517 |  |  | -1 124 499 |  |
+| Total des AE ouvertes |  | 73 734 324 | 38 634 407 |  |  | 112 368 731 |  |
+| Total des AE consommées |  | 73 670 892 | 25 367 802 | 0 | 12 777 819 | 111 816 513 |  |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t463 pages=18 -->
+<!-- tableau id=p018-t463 pages=18 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Journée défense et citoyenneté | 75 149 340 | 18 712 355 | 0 | 30 000 | 93 891 695 | 93 891 695 |
-| + | 73 670 892 | 18 570 279 |  | 30 000 | 92 271 171 |  |
-| 02 – Politique de mémoire |  | 10 133 214 | 0 | 13 407 012 | 23 540 226 | 23 646 226 |
-| + |  | 11 010 106 | 69 234 | 12 758 858 | 23 838 198 |  |
-| Total des CP prévus en LFI | 75 149 340 | 28 845 569 | 0 | 13 437 012 | 117 431 921 | 117 537 921 |
-| Ouvertures par voie de FDC et ADP | 0 | \+61 309 |  |  | \+61 309 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -1 415 016 | \+1 270 617 |  |  | -144 399 |  |
-| Total des CP ouverts | 73 734 324 | 43 614 507 |  |  | 117 348 831 |  |
-| Total des CP consommés | 73 670 892 | 29 580 385 | 69 234 | 12 788 858 | 116 109 369 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Journée défense et citoyenneté | Prévision LFI 2014 | 75 149 340 | 18 712 355 | 0 | 30 000 | 93 891 695 | 93 891 695 |
+| + | Consommation 2014 | 73 670 892 | 18 570 279 |  | 30 000 | 92 271 171 |  |
+| 02 – Politique de mémoire | Prévision LFI 2014 |  | 10 133 214 | 0 | 13 407 012 | 23 540 226 | 23 646 226 |
+| + | Consommation 2014 |  | 11 010 106 | 69 234 | 12 758 858 | 23 838 198 |  |
+| Total des CP prévus en LFI |  | 75 149 340 | 28 845 569 | 0 | 13 437 012 | 117 431 921 | 117 537 921 |
+| Ouvertures par voie de FDC et ADP |  | 0 | \+61 309 |  |  | \+61 309 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -1 415 016 | \+1 270 617 |  |  | -144 399 |  |
+| Total des CP ouverts |  | 73 734 324 | 43 614 507 |  |  | 117 348 831 |  |
+| Total des CP consommés |  | 73 670 892 | 29 580 385 | 69 234 | 12 788 858 | 116 109 369 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -499,32 +499,32 @@ Ainsi, le coût de la prestation par participant a diminué en 2014 tout en veil
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p019-t255 pages=19 -->
+<!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Journée défense et citoyenneté | 82 222 845 | 14 344 355 | 68 000 | 33 000 | 96 668 200 | 96 668 200 |
-| + | 76 512 536 | 10 613 340 |  | 33 000 |  | 87 158 876 |
-| 02 – Politique de mémoire |  | 7 133 214 |  | 10 258 212 | 17 391 426 | 17 497 426 |
-| + |  | 3 148 125 | 69 234 | 15 351 481 |  | 18 568 840 |
-| Total des AE prévues en LFI | 82 222 845 | 21 477 569 | 68 000 | 10 291 212 | 114 059 626 | 114 165 626 |
-| Total des AE consommées | 76 512 536 | 13 761 465 | 69 234 | 15 384 481 |  | 105 727 716 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Journée défense et citoyenneté | Prévision LFI 2013 | 82 222 845 | 14 344 355 | 68 000 | 33 000 | 96 668 200 | 96 668 200 |
+| + | Consommation 2013 | 76 512 536 | 10 613 340 |  | 33 000 |  | 87 158 876 |
+| 02 – Politique de mémoire | Prévision LFI 2013 |  | 7 133 214 |  | 10 258 212 | 17 391 426 | 17 497 426 |
+| + | Consommation 2013 |  | 3 148 125 | 69 234 | 15 351 481 |  | 18 568 840 |
+| Total des AE prévues en LFI |  | 82 222 845 | 21 477 569 | 68 000 | 10 291 212 | 114 059 626 | 114 165 626 |
+| Total des AE consommées |  | 76 512 536 | 13 761 465 | 69 234 | 15 384 481 |  | 105 727 716 |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t421 pages=19 -->
+<!-- tableau id=p019-t421 pages=19 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Journée défense et citoyenneté | 82 222 845 | 19 844 355 | 68 000 | 33 000 | 102 168 200 | 102 168 200 |
-| + | 76 512 536 | 18 088 542 |  | 33 000 |  | 94 634 078 |
-| 02 – Politique de mémoire |  | 7 133 214 |  | 10 258 212 | 17 391 426 | 17 497 426 |
-| + |  | 2 841 237 | 0 | 15 449 561 |  | 18 290 798 |
-| Total des CP prévus en LFI | 82 222 845 | 26 977 569 | 68 000 | 10 291 212 | 119 559 626 | 119 665 626 |
-| Total des CP consommés | 76 512 536 | 20 929 779 | 0 | 15 482 561 |  | 112 924 876 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Journée défense et citoyenneté | Prévision LFI 2013 | 82 222 845 | 19 844 355 | 68 000 | 33 000 | 102 168 200 | 102 168 200 |
+| + | Consommation 2013 | 76 512 536 | 18 088 542 |  | 33 000 |  | 94 634 078 |
+| 02 – Politique de mémoire | Prévision LFI 2013 |  | 7 133 214 |  | 10 258 212 | 17 391 426 | 17 497 426 |
+| + | Consommation 2013 |  | 2 841 237 | 0 | 15 449 561 |  | 18 290 798 |
+| Total des CP prévus en LFI |  | 82 222 845 | 26 977 569 | 68 000 | 10 291 212 | 119 559 626 | 119 665 626 |
+| Total des CP consommés |  | 76 512 536 | 20 929 779 | 0 | 15 482 561 |  | 112 924 876 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -682,20 +682,20 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p023-t224 pages=23 -->
+<!-- tableau id=p023-t224 pages=23 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Journée défense et citoyenneté | 75 149 340 | 14 742 355 | 89 891 695 | 75 149 340 | 18 742 355 | 93 891 695 |
-| + | 73 670 892 | 14 435 770 | 88 106 662 | 73 670 892 | 18 600 279 | 92 271 171 |
-| 02 – Politique de mémoire |  | 23 540 226 | 23 646 226 |  | 23 540 226 | 23 646 226 |
-| + |  | 23 709 851 | 23 709 851 |  | 23 838 198 | 23 838 198 |
-| Total des crédits prévus en LFI | 75 149 340 | 38 282 581 | 113 537 921 | 75 149 340 | 42 282 581 | 117 537 921 |
-| Ouvertures / annulations y.c. FDC et ADP | -1 415 016 | \+351 826 | -1 063 190 | -1 415 016 | \+1 331 926 | -83 090 |
-| Total des crédits ouverts | 73 734 324 | 38 634 407 | 112 368 731 | 73 734 324 | 43 614 507 | 117 348 831 |
-| Total des crédits consommés | 73 670 892 | 38 145 621 | 111 816 513 | 73 670 892 | 42 438 477 | 116 109 369 |
-| Crédits ouverts - crédits consommés | \+63 432 | \+488 786 | \+552 218 | \+63 432 | \+1 176 030 | \+1 239 462 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Journée défense et citoyenneté | Prévision LFI | 75 149 340 | 14 742 355 | 89 891 695 | 75 149 340 | 18 742 355 | 93 891 695 |
+| + | Consommation | 73 670 892 | 14 435 770 | 88 106 662 | 73 670 892 | 18 600 279 | 92 271 171 |
+| 02 – Politique de mémoire | Prévision LFI |  | 23 540 226 | 23 646 226 |  | 23 540 226 | 23 646 226 |
+| + | Consommation |  | 23 709 851 | 23 709 851 |  | 23 838 198 | 23 838 198 |
+| Total des crédits prévus en LFI |  | 75 149 340 | 38 282 581 | 113 537 921 | 75 149 340 | 42 282 581 | 117 537 921 |
+| Ouvertures / annulations y.c. FDC et ADP |  | -1 415 016 | \+351 826 | -1 063 190 | -1 415 016 | \+1 331 926 | -83 090 |
+| Total des crédits ouverts |  | 73 734 324 | 38 634 407 | 112 368 731 | 73 734 324 | 43 614 507 | 117 348 831 |
+| Total des crédits consommés |  | 73 670 892 | 38 145 621 | 111 816 513 | 73 670 892 | 42 438 477 | 116 109 369 |
+| Crédits ouverts - crédits consommés |  | \+63 432 | \+488 786 | \+552 218 | \+63 432 | \+1 176 030 | \+1 239 462 |
 <!-- /tableau -->
 
 <!-- tableau id=p023-t418 pages=23 -->
@@ -1973,52 +1973,52 @@ Le taux d’occupation du centre des pensionnaires de l’INI s’est ainsi accr
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p054-t232 pages=54 -->
+<!-- tableau id=p054-t232 pages=54 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Administration de la dette viagère |  |  | 2 230 384 700 |  | 2 230 384 700 | 2 230 384 700 |
-| + |  |  | 2 199 436 760 |  | 2 199 436 760 |  |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations |  |  | 1 422 444 700 |  | 1 422 444 700 | 1 422 444 700 |
-| + |  |  | 1 374 536 760 |  | 1 374 536 760 |  |
-| › rattachées |  |  |  |  |  |  |
-| › 01.11 – Retraite du combattant |  |  | 807 940 000 |  | 807 940 000 | 807 940 000 |
-| + |  |  | 824 900 000 |  | 824 900 000 |  |
-| 02 – Gestion des droits liés aux pensions militaires d'invalidité | 4 718 953 |  | 147 020 000 |  | 151 738 953 | 151 988 953 |
-| + | 4 616 392 |  | 152 978 562 |  | 157 594 954 |  |
-| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | 4 718 953 |  | 47 120 000 |  | 51 838 953 | 52 088 953 |
-| + | 4 616 392 |  | 45 020 051 |  | 49 636 443 |  |
-| › 02.22 – Remboursement des réductions de transport accordées aux invalides |  |  | 3 400 000 |  | 3 400 000 | 3 400 000 |
-| + |  |  | 3 461 823 |  | 3 461 823 |  |
-| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides |  |  | 96 500 000 |  | 96 500 000 | 96 500 000 |
-| + |  |  | 104 496 688 |  | 104 496 688 |  |
-| 03 – Solidarité | 69 562 637 |  | 277 779 000 |  | 347 341 637 | 347 341 637 |
-| + | 68 271 178 |  | 273 092 368 |  | 341 363 546 |  |
-| › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine |  |  |  |  |  |  |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes |  |  | 255 000 000 |  | 255 000 000 | 255 000 000 |
-| + |  |  | 250 543 960 |  | 250 543 960 |  |
-| › de guerre |  |  |  |  |  |  |
-| › 03.32 – Subventions aux associations et oeuvres diverses |  |  | 769 000 |  | 769 000 | 769 000 |
-| + |  |  | 538 408 |  | 538 408 |  |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 110 000 |  | 110 000 | 110 000 |
-| + |  |  | 110 000 |  | 110 000 |  |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national des |  |  | 21 900 000 |  | 21 900 000 | 21 900 000 |
-| + |  |  | 21 900 000 |  | 21 900 000 |  |
-| › anciens combattants (ONAC) |  |  |  |  |  |  |
-| › 03.35 – Office national des anciens combattants (ONAC) : subventions | 57 473 494 |  |  |  | 57 473 494 | 57 473 494 |
-| + | 56 432 035 |  |  |  | 56 432 035 |  |
-| › 03.36 – Institution nationale des invalides : | 12 089 143 |  |  |  | 12 089 143 | 12 089 143 |
-| + subventions | 11 839 143 |  |  |  | 11 839 143 |  |
-| 06 – Réparation des conséquences sanitaires des essais nucléaires français |  |  | 2 000 |  | 2 000 | 2 000 |
-| + |  |  | 2 600 |  | 2 600 |  |
-| 07 – Actions en faveur des rapatriés | 0 | 0 | 17 800 000 | 0 | 17 800 000 | 17 800 000 |
-| + (nouveau) | 45 968 |  | 17 777 437 |  | 17 823 405 |  |
-| Total des AE prévues en LFI | 74 281 590 | 0 | 2 672 985 700 | 0 | 2 747 267 290 | 2 747 517 290 |
-| Ouvertures par voie de FDC et ADP | \+190 265 |  |  |  | \+190 265 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -28 604 050 |  |  |  | -28 604 050 |  |
-| Total des AE ouvertes | 2 718 853 505 |  |  |  | 2 718 853 505 |  |
-| Total des AE consommées | 72 933 538 |  | 2 643 287 727 |  | 2 716 221 265 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Administration de la dette viagère | Prévision LFI 2014 |  |  | 2 230 384 700 |  | 2 230 384 700 | 2 230 384 700 |
+| + | Consommation 2014 |  |  | 2 199 436 760 |  | 2 199 436 760 |  |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | Prévision LFI 2014 |  |  | 1 422 444 700 |  | 1 422 444 700 | 1 422 444 700 |
+| + | Consommation 2014 |  |  | 1 374 536 760 |  | 1 374 536 760 |  |
+| + rattachées |  |  |  |  |  |  |  |
+| › 01.11 – Retraite du combattant | Prévision LFI 2014 |  |  | 807 940 000 |  | 807 940 000 | 807 940 000 |
+| + | Consommation 2014 |  |  | 824 900 000 |  | 824 900 000 |  |
+| 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI 2014 | 4 718 953 |  | 147 020 000 |  | 151 738 953 | 151 988 953 |
+| + | Consommation 2014 | 4 616 392 |  | 152 978 562 |  | 157 594 954 |  |
+| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | Prévision LFI 2014 | 4 718 953 |  | 47 120 000 |  | 51 838 953 | 52 088 953 |
+| + | Consommation 2014 | 4 616 392 |  | 45 020 051 |  | 49 636 443 |  |
+| › 02.22 – Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2014 |  |  | 3 400 000 |  | 3 400 000 | 3 400 000 |
+| + | Consommation 2014 |  |  | 3 461 823 |  | 3 461 823 |  |
+| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI 2014 |  |  | 96 500 000 |  | 96 500 000 | 96 500 000 |
+| + | Consommation 2014 |  |  | 104 496 688 |  | 104 496 688 |  |
+| 03 – Solidarité | Prévision LFI 2014 | 69 562 637 |  | 277 779 000 |  | 347 341 637 | 347 341 637 |
+| + | Consommation 2014 | 68 271 178 |  | 273 092 368 |  | 341 363 546 |  |
+| › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine |  |  |  |  |  |  |  |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes | Prévision LFI 2014 |  |  | 255 000 000 |  | 255 000 000 | 255 000 000 |
+| + | Consommation 2014 |  |  | 250 543 960 |  | 250 543 960 |  |
+| + de guerre |  |  |  |  |  |  |  |
+| › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2014 |  |  | 769 000 |  | 769 000 | 769 000 |
+| + | Consommation 2014 |  |  | 538 408 |  | 538 408 |  |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2014 |  |  | 110 000 |  | 110 000 | 110 000 |
+| + | Consommation 2014 |  |  | 110 000 |  | 110 000 |  |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des | Prévision LFI 2014 |  |  | 21 900 000 |  | 21 900 000 | 21 900 000 |
+| + | Consommation 2014 |  |  | 21 900 000 |  | 21 900 000 |  |
+| + anciens combattants (ONAC) |  |  |  |  |  |  |  |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2014 | 57 473 494 |  |  |  | 57 473 494 | 57 473 494 |
+| + | Consommation 2014 | 56 432 035 |  |  |  | 56 432 035 |  |
+| › 03.36 – Institution nationale des invalides : | Prévision LFI 2014 | 12 089 143 |  |  |  | 12 089 143 | 12 089 143 |
+| + subventions | Consommation 2014 | 11 839 143 |  |  |  | 11 839 143 |  |
+| 06 – Réparation des conséquences sanitaires des essais nucléaires français | Prévision LFI 2014 |  |  | 2 000 |  | 2 000 | 2 000 |
+| + | Consommation 2014 |  |  | 2 600 |  | 2 600 |  |
+| 07 – Actions en faveur des rapatriés | Prévision LFI 2014 | 0 | 0 | 17 800 000 | 0 | 17 800 000 | 17 800 000 |
+| + (nouveau) | Consommation 2014 | 45 968 |  | 17 777 437 |  | 17 823 405 |  |
+| Total des AE prévues en LFI |  | 74 281 590 | 0 | 2 672 985 700 | 0 | 2 747 267 290 | 2 747 517 290 |
+| Ouvertures par voie de FDC et ADP |  | \+190 265 |  |  |  | \+190 265 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -28 604 050 |  |  |  | -28 604 050 |  |
+| Total des AE ouvertes |  | 2 718 853 505 |  |  |  | 2 718 853 505 |  |
+| Total des AE consommées |  | 72 933 538 |  | 2 643 287 727 |  | 2 716 221 265 |  |
 <!-- /tableau -->
 
 <!-- p. 55 -->
@@ -2026,52 +2026,52 @@ Le taux d’occupation du centre des pensionnaires de l’INI s’est ainsi accr
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p055-t232 pages=55 -->
+<!-- tableau id=p055-t232 pages=55 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Administration de la dette viagère |  |  | 2 230 384 700 |  | 2 230 384 700 | 2 230 384 700 |
-| + |  |  | 2 199 436 760 |  | 2 199 436 760 |  |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations |  |  | 1 422 444 700 |  | 1 422 444 700 | 1 422 444 700 |
-| + |  |  | 1 374 536 760 |  | 1 374 536 760 |  |
-| › rattachées |  |  |  |  |  |  |
-| › 01.11 – Retraite du combattant |  |  | 807 940 000 |  | 807 940 000 | 807 940 000 |
-| + |  |  | 824 900 000 |  | 824 900 000 |  |
-| 02 – Gestion des droits liés aux pensions militaires d'invalidité | 4 718 953 |  | 147 020 000 |  | 151 738 953 | 151 988 953 |
-| + | 4 616 392 |  | 152 978 562 |  | 157 594 954 |  |
-| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | 4 718 953 |  | 47 120 000 |  | 51 838 953 | 52 088 953 |
-| + | 4 616 392 |  | 45 020 051 |  | 49 636 443 |  |
-| › 02.22 – Remboursement des réductions de transport accordées aux invalides |  |  | 3 400 000 |  | 3 400 000 | 3 400 000 |
-| + |  |  | 3 461 823 |  | 3 461 823 |  |
-| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides |  |  | 96 500 000 |  | 96 500 000 | 96 500 000 |
-| + |  |  | 104 496 688 |  | 104 496 688 |  |
-| 03 – Solidarité | 69 562 637 |  | 277 779 000 |  | 347 341 637 | 347 341 637 |
-| + | 68 271 178 |  | 273 091 168 |  | 341 362 346 |  |
-| › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine |  |  |  |  |  |  |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes |  |  | 255 000 000 |  | 255 000 000 | 255 000 000 |
-| + |  |  | 250 543 960 |  | 250 543 960 |  |
-| › de guerre |  |  |  |  |  |  |
-| › 03.32 – Subventions aux associations et oeuvres diverses |  |  | 769 000 |  | 769 000 | 769 000 |
-| + |  |  | 537 208 |  | 537 208 |  |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  |  | 110 000 |  | 110 000 | 110 000 |
-| + |  |  | 110 000 |  | 110 000 |  |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national des |  |  | 21 900 000 |  | 21 900 000 | 21 900 000 |
-| + |  |  | 21 900 000 |  | 21 900 000 |  |
-| › anciens combattants (ONAC) |  |  |  |  |  |  |
-| › 03.35 – Office national des anciens combattants (ONAC) : subventions | 57 473 494 |  |  |  | 57 473 494 | 57 473 494 |
-| + | 56 432 035 |  |  |  | 56 432 035 |  |
-| › 03.36 – Institution nationale des invalides : | 12 089 143 |  |  |  | 12 089 143 | 12 089 143 |
-| + subventions | 11 839 143 |  |  |  | 11 839 143 |  |
-| 06 – Réparation des conséquences sanitaires des essais nucléaires français |  |  | 2 000 |  | 2 000 | 2 000 |
-| + |  |  | 2 600 |  | 2 600 |  |
-| 07 – Actions en faveur des rapatriés | 0 | 0 | 17 800 000 | 0 | 17 800 000 | 17 800 000 |
-| + (nouveau) | 42 545 |  | 34 835 416 |  | 34 877 961 |  |
-| Total des CP prévus en LFI | 74 281 590 | 0 | 2 672 985 700 | 0 | 2 747 267 290 | 2 747 517 290 |
-| Ouvertures par voie de FDC et ADP | \+190 265 |  |  |  | \+190 265 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -11 553 624 |  |  |  | -11 553 624 |  |
-| Total des CP ouverts | 2 735 903 931 |  |  |  | 2 735 903 931 |  |
-| Total des CP consommés | 72 930 115 |  | 2 660 344 506 |  | 2 733 274 621 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Administration de la dette viagère | Prévision LFI 2014 |  |  | 2 230 384 700 |  | 2 230 384 700 | 2 230 384 700 |
+| + | Consommation 2014 |  |  | 2 199 436 760 |  | 2 199 436 760 |  |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | Prévision LFI 2014 |  |  | 1 422 444 700 |  | 1 422 444 700 | 1 422 444 700 |
+| + | Consommation 2014 |  |  | 1 374 536 760 |  | 1 374 536 760 |  |
+| + rattachées |  |  |  |  |  |  |  |
+| › 01.11 – Retraite du combattant | Prévision LFI 2014 |  |  | 807 940 000 |  | 807 940 000 | 807 940 000 |
+| + | Consommation 2014 |  |  | 824 900 000 |  | 824 900 000 |  |
+| 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI 2014 | 4 718 953 |  | 147 020 000 |  | 151 738 953 | 151 988 953 |
+| + | Consommation 2014 | 4 616 392 |  | 152 978 562 |  | 157 594 954 |  |
+| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | Prévision LFI 2014 | 4 718 953 |  | 47 120 000 |  | 51 838 953 | 52 088 953 |
+| + | Consommation 2014 | 4 616 392 |  | 45 020 051 |  | 49 636 443 |  |
+| › 02.22 – Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2014 |  |  | 3 400 000 |  | 3 400 000 | 3 400 000 |
+| + | Consommation 2014 |  |  | 3 461 823 |  | 3 461 823 |  |
+| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI 2014 |  |  | 96 500 000 |  | 96 500 000 | 96 500 000 |
+| + | Consommation 2014 |  |  | 104 496 688 |  | 104 496 688 |  |
+| 03 – Solidarité | Prévision LFI 2014 | 69 562 637 |  | 277 779 000 |  | 347 341 637 | 347 341 637 |
+| + | Consommation 2014 | 68 271 178 |  | 273 091 168 |  | 341 362 346 |  |
+| › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine |  |  |  |  |  |  |  |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes | Prévision LFI 2014 |  |  | 255 000 000 |  | 255 000 000 | 255 000 000 |
+| + | Consommation 2014 |  |  | 250 543 960 |  | 250 543 960 |  |
+| + de guerre |  |  |  |  |  |  |  |
+| › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2014 |  |  | 769 000 |  | 769 000 | 769 000 |
+| + | Consommation 2014 |  |  | 537 208 |  | 537 208 |  |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2014 |  |  | 110 000 |  | 110 000 | 110 000 |
+| + | Consommation 2014 |  |  | 110 000 |  | 110 000 |  |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des | Prévision LFI 2014 |  |  | 21 900 000 |  | 21 900 000 | 21 900 000 |
+| + | Consommation 2014 |  |  | 21 900 000 |  | 21 900 000 |  |
+| + anciens combattants (ONAC) |  |  |  |  |  |  |  |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2014 | 57 473 494 |  |  |  | 57 473 494 | 57 473 494 |
+| + | Consommation 2014 | 56 432 035 |  |  |  | 56 432 035 |  |
+| › 03.36 – Institution nationale des invalides : | Prévision LFI 2014 | 12 089 143 |  |  |  | 12 089 143 | 12 089 143 |
+| + subventions | Consommation 2014 | 11 839 143 |  |  |  | 11 839 143 |  |
+| 06 – Réparation des conséquences sanitaires des essais nucléaires français | Prévision LFI 2014 |  |  | 2 000 |  | 2 000 | 2 000 |
+| + | Consommation 2014 |  |  | 2 600 |  | 2 600 |  |
+| 07 – Actions en faveur des rapatriés | Prévision LFI 2014 | 0 | 0 | 17 800 000 | 0 | 17 800 000 | 17 800 000 |
+| + (nouveau) | Consommation 2014 | 42 545 |  | 34 835 416 |  | 34 877 961 |  |
+| Total des CP prévus en LFI |  | 74 281 590 | 0 | 2 672 985 700 | 0 | 2 747 267 290 | 2 747 517 290 |
+| Ouvertures par voie de FDC et ADP |  | \+190 265 |  |  |  | \+190 265 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -11 553 624 |  |  |  | -11 553 624 |  |
+| Total des CP ouverts |  | 2 735 903 931 |  |  |  | 2 735 903 931 |  |
+| Total des CP consommés |  | 72 930 115 |  | 2 660 344 506 |  | 2 733 274 621 |  |
 <!-- /tableau -->
 
 <!-- p. 56 -->
@@ -2081,47 +2081,47 @@ Le taux d’occupation du centre des pensionnaires de l’INI s’est ainsi accr
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p056-t232 pages=56 -->
+<!-- tableau id=p056-t232 pages=56 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Administration de la dette viagère |  | 2 312 000 000 | 2 312 000 000 | 2 312 000 000 |
-| + |  | 2 298 652 013 |  | 2 298 652 013 |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations |  | 1 490 700 000 | 1 490 700 000 | 1 490 700 000 |
-| + |  | 1 475 134 346 |  | 1 475 134 346 |
-| › rattachées |  |  |  |  |
-| › 01.11 – Retraite du combattant |  | 821 300 000 | 821 300 000 | 821 300 000 |
-| + |  | 823 517 667 |  | 823 517 667 |
-| 02 – Gestion des droits liés aux pensions militaires d'invalidité | 4 718 953 | 157 700 000 | 162 418 953 | 162 618 953 |
-| + | 4 589 147 | 154 808 207 |  | 159 397 354 |
-| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | 4 718 953 | 51 400 000 | 56 118 953 | 56 318 953 |
-| + | 4 589 147 | 48 098 354 |  | 52 687 501 |
-| › 02.22 – Remboursement des réductions de transport accordées aux invalides |  | 3 300 000 | 3 300 000 | 3 300 000 |
-| + |  | 3 986 045 |  | 3 986 045 |
-| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides |  | 103 000 000 | 103 000 000 | 103 000 000 |
-| + |  | 102 723 808 |  | 102 723 808 |
-| 03 – Solidarité | 69 835 227 | 284 245 300 | 354 080 527 | 354 080 527 |
-| + | 69 024 798 | 274 878 864 |  | 343 903 662 |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes |  | 263 100 000 | 263 100 000 | 263 100 000 |
-| + |  | 253 773 498 |  | 253 773 498 |
-| › de guerre |  |  |  |  |
-| › 03.32 – Subventions aux associations et oeuvres diverses |  | 435 300 | 435 300 | 435 300 |
-| + |  | 395 366 |  | 395 366 |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  | 110 000 | 110 000 | 110 000 |
-| + |  | 110 000 |  | 110 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national des |  | 20 600 000 | 20 600 000 | 20 600 000 |
-| + |  | 20 600 000 |  | 20 600 000 |
-| › anciens combattants (ONAC) |  |  |  |  |
-| › 03.35 – Office national des anciens combattants (ONAC) : subventions | 57 473 494 |  | 57 473 494 | 57 473 494 |
-| + | 56 871 011 |  |  | 56 871 011 |
-| › 03.36 – Institution nationale des invalides : | 12 361 733 |  | 12 361 733 | 12 361 733 |
-| + subventions | 12 153 787 |  |  | 12 153 787 |
-| 06 – Réparation des conséquences sanitaires des essais nucléaires |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + | 1 045 | 675 768 |  | 676 813 |
-| français |  |  |  |  |
-| Total des AE prévues en LFI | 74 554 180 | 2 763 945 300 | 2 838 499 480 | 2 838 699 480 |
-| Total des AE consommées | 73 614 990 | 2 729 014 852 |  | 2 802 629 842 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Administration de la dette viagère | Prévision LFI 2013 |  | 2 312 000 000 | 2 312 000 000 | 2 312 000 000 |
+| + | Consommation 2013 |  | 2 298 652 013 |  | 2 298 652 013 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | Prévision LFI 2013 |  | 1 490 700 000 | 1 490 700 000 | 1 490 700 000 |
+| + | Consommation 2013 |  | 1 475 134 346 |  | 1 475 134 346 |
+| + rattachées |  |  |  |  |  |
+| › 01.11 – Retraite du combattant | Prévision LFI 2013 |  | 821 300 000 | 821 300 000 | 821 300 000 |
+| + | Consommation 2013 |  | 823 517 667 |  | 823 517 667 |
+| 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI 2013 | 4 718 953 | 157 700 000 | 162 418 953 | 162 618 953 |
+| + | Consommation 2013 | 4 589 147 | 154 808 207 |  | 159 397 354 |
+| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | Prévision LFI 2013 | 4 718 953 | 51 400 000 | 56 118 953 | 56 318 953 |
+| + | Consommation 2013 | 4 589 147 | 48 098 354 |  | 52 687 501 |
+| › 02.22 – Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2013 |  | 3 300 000 | 3 300 000 | 3 300 000 |
+| + | Consommation 2013 |  | 3 986 045 |  | 3 986 045 |
+| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI 2013 |  | 103 000 000 | 103 000 000 | 103 000 000 |
+| + | Consommation 2013 |  | 102 723 808 |  | 102 723 808 |
+| 03 – Solidarité | Prévision LFI 2013 | 69 835 227 | 284 245 300 | 354 080 527 | 354 080 527 |
+| + | Consommation 2013 | 69 024 798 | 274 878 864 |  | 343 903 662 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes | Prévision LFI 2013 |  | 263 100 000 | 263 100 000 | 263 100 000 |
+| + | Consommation 2013 |  | 253 773 498 |  | 253 773 498 |
+| + de guerre |  |  |  |  |  |
+| › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2013 |  | 435 300 | 435 300 | 435 300 |
+| + | Consommation 2013 |  | 395 366 |  | 395 366 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2013 |  | 110 000 | 110 000 | 110 000 |
+| + | Consommation 2013 |  | 110 000 |  | 110 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des | Prévision LFI 2013 |  | 20 600 000 | 20 600 000 | 20 600 000 |
+| + | Consommation 2013 |  | 20 600 000 |  | 20 600 000 |
+| + anciens combattants (ONAC) |  |  |  |  |  |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2013 | 57 473 494 |  | 57 473 494 | 57 473 494 |
+| + | Consommation 2013 | 56 871 011 |  |  | 56 871 011 |
+| › 03.36 – Institution nationale des invalides : | Prévision LFI 2013 | 12 361 733 |  | 12 361 733 | 12 361 733 |
+| + subventions | Consommation 2013 | 12 153 787 |  |  | 12 153 787 |
+| 06 – Réparation des conséquences sanitaires des essais nucléaires | Prévision LFI 2013 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2013 | 1 045 | 675 768 |  | 676 813 |
+| + français |  |  |  |  |  |
+| Total des AE prévues en LFI |  | 74 554 180 | 2 763 945 300 | 2 838 499 480 | 2 838 699 480 |
+| Total des AE consommées |  | 73 614 990 | 2 729 014 852 |  | 2 802 629 842 |
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -2129,47 +2129,47 @@ Le taux d’occupation du centre des pensionnaires de l’INI s’est ainsi accr
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p057-t232 pages=57 -->
+<!-- tableau id=p057-t232 pages=57 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Administration de la dette viagère |  | 2 312 000 000 | 2 312 000 000 | 2 312 000 000 |
-| + |  | 2 298 652 013 |  | 2 298 652 013 |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations |  | 1 490 700 000 | 1 490 700 000 | 1 490 700 000 |
-| + |  | 1 475 134 346 |  | 1 475 134 346 |
-| › rattachées |  |  |  |  |
-| › 01.11 – Retraite du combattant |  | 821 300 000 | 821 300 000 | 821 300 000 |
-| + |  | 823 517 667 |  | 823 517 667 |
-| 02 – Gestion des droits liés aux pensions militaires d'invalidité | 4 718 953 | 157 700 000 | 162 418 953 | 162 618 953 |
-| + | 4 589 147 | 154 808 206 |  | 159 397 353 |
-| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | 4 718 953 | 51 400 000 | 56 118 953 | 56 318 953 |
-| + | 4 589 147 | 48 098 353 |  | 52 687 500 |
-| › 02.22 – Remboursement des réductions de transport accordées aux invalides |  | 3 300 000 | 3 300 000 | 3 300 000 |
-| + |  | 3 986 045 |  | 3 986 045 |
-| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides |  | 103 000 000 | 103 000 000 | 103 000 000 |
-| + |  | 102 723 808 |  | 102 723 808 |
-| 03 – Solidarité | 69 835 227 | 284 245 300 | 354 080 527 | 354 080 527 |
-| + | 69 024 798 | 274 878 864 |  | 343 903 662 |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes |  | 263 100 000 | 263 100 000 | 263 100 000 |
-| + |  | 253 773 498 |  | 253 773 498 |
-| › de guerre |  |  |  |  |
-| › 03.32 – Subventions aux associations et oeuvres diverses |  | 435 300 | 435 300 | 435 300 |
-| + |  | 395 366 |  | 395 366 |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  | 110 000 | 110 000 | 110 000 |
-| + |  | 110 000 |  | 110 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national des |  | 20 600 000 | 20 600 000 | 20 600 000 |
-| + |  | 20 600 000 |  | 20 600 000 |
-| › anciens combattants (ONAC) |  |  |  |  |
-| › 03.35 – Office national des anciens combattants (ONAC) : subventions | 57 473 494 |  | 57 473 494 | 57 473 494 |
-| + | 56 871 011 |  |  | 56 871 011 |
-| › 03.36 – Institution nationale des invalides : | 12 361 733 |  | 12 361 733 | 12 361 733 |
-| + subventions | 12 153 787 |  |  | 12 153 787 |
-| 06 – Réparation des conséquences sanitaires des essais nucléaires |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + | 1 045 | 675 768 |  | 676 813 |
-| français |  |  |  |  |
-| Total des CP prévus en LFI | 74 554 180 | 2 763 945 300 | 2 838 499 480 | 2 838 699 480 |
-| Total des CP consommés | 73 614 990 | 2 729 014 851 |  | 2 802 629 841 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Administration de la dette viagère | Prévision LFI 2013 |  | 2 312 000 000 | 2 312 000 000 | 2 312 000 000 |
+| + | Consommation 2013 |  | 2 298 652 013 |  | 2 298 652 013 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | Prévision LFI 2013 |  | 1 490 700 000 | 1 490 700 000 | 1 490 700 000 |
+| + | Consommation 2013 |  | 1 475 134 346 |  | 1 475 134 346 |
+| + rattachées |  |  |  |  |  |
+| › 01.11 – Retraite du combattant | Prévision LFI 2013 |  | 821 300 000 | 821 300 000 | 821 300 000 |
+| + | Consommation 2013 |  | 823 517 667 |  | 823 517 667 |
+| 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI 2013 | 4 718 953 | 157 700 000 | 162 418 953 | 162 618 953 |
+| + | Consommation 2013 | 4 589 147 | 154 808 206 |  | 159 397 353 |
+| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | Prévision LFI 2013 | 4 718 953 | 51 400 000 | 56 118 953 | 56 318 953 |
+| + | Consommation 2013 | 4 589 147 | 48 098 353 |  | 52 687 500 |
+| › 02.22 – Remboursement des réductions de transport accordées aux invalides | Prévision LFI 2013 |  | 3 300 000 | 3 300 000 | 3 300 000 |
+| + | Consommation 2013 |  | 3 986 045 |  | 3 986 045 |
+| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI 2013 |  | 103 000 000 | 103 000 000 | 103 000 000 |
+| + | Consommation 2013 |  | 102 723 808 |  | 102 723 808 |
+| 03 – Solidarité | Prévision LFI 2013 | 69 835 227 | 284 245 300 | 354 080 527 | 354 080 527 |
+| + | Consommation 2013 | 69 024 798 | 274 878 864 |  | 343 903 662 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes | Prévision LFI 2013 |  | 263 100 000 | 263 100 000 | 263 100 000 |
+| + | Consommation 2013 |  | 253 773 498 |  | 253 773 498 |
+| + de guerre |  |  |  |  |  |
+| › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2013 |  | 435 300 | 435 300 | 435 300 |
+| + | Consommation 2013 |  | 395 366 |  | 395 366 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2013 |  | 110 000 | 110 000 | 110 000 |
+| + | Consommation 2013 |  | 110 000 |  | 110 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des | Prévision LFI 2013 |  | 20 600 000 | 20 600 000 | 20 600 000 |
+| + | Consommation 2013 |  | 20 600 000 |  | 20 600 000 |
+| + anciens combattants (ONAC) |  |  |  |  |  |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2013 | 57 473 494 |  | 57 473 494 | 57 473 494 |
+| + | Consommation 2013 | 56 871 011 |  |  | 56 871 011 |
+| › 03.36 – Institution nationale des invalides : | Prévision LFI 2013 | 12 361 733 |  | 12 361 733 | 12 361 733 |
+| + subventions | Consommation 2013 | 12 153 787 |  |  | 12 153 787 |
+| 06 – Réparation des conséquences sanitaires des essais nucléaires | Prévision LFI 2013 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2013 | 1 045 | 675 768 |  | 676 813 |
+| + français |  |  |  |  |  |
+| Total des CP prévus en LFI |  | 74 554 180 | 2 763 945 300 | 2 838 499 480 | 2 838 699 480 |
+| Total des CP consommés |  | 73 614 990 | 2 729 014 851 |  | 2 802 629 841 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -2318,53 +2318,53 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (6)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p062-t224 pages=62 -->
+<!-- tableau id=p062-t224 pages=62 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Administration de la dette viagère |  | 2 230 384 700 | 2 230 384 700 |  | 2 230 384 700 | 2 230 384 700 |
-| + |  | 2 199 436 760 | 2 199 436 760 |  | 2 199 436 760 | 2 199 436 760 |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations |  | 1 422 444 700 | 1 422 444 700 |  | 1 422 444 700 | 1 422 444 700 |
-| + |  | 1 374 536 760 | 1 374 536 760 |  | 1 374 536 760 | 1 374 536 760 |
-| › rattachées |  |  |  |  |  |  |
-| › 01.11 – Retraite du combattant |  | 807 940 000 | 807 940 000 |  | 807 940 000 | 807 940 000 |
-| + |  | 824 900 000 | 824 900 000 |  | 824 900 000 | 824 900 000 |
-| 02 – Gestion des droits liés aux pensions militaires d'invalidité |  | 151 738 953 | 151 988 953 |  | 151 738 953 | 151 988 953 |
-| + |  | 157 594 954 | 157 594 954 |  | 157 594 954 | 157 594 954 |
-| › 02.21 – Soins médicaux gratuits et appareillage des mutilés |  | 51 838 953 | 52 088 953 |  | 51 838 953 | 52 088 953 |
-| + |  | 49 636 443 | 49 636 443 |  | 49 636 443 | 49 636 443 |
-| › 02.22 – Remboursement des réductions de transport accordées aux invalides |  | 3 400 000 | 3 400 000 |  | 3 400 000 | 3 400 000 |
-| + |  | 3 461 823 | 3 461 823 |  | 3 461 823 | 3 461 823 |
-| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides |  | 96 500 000 | 96 500 000 |  | 96 500 000 | 96 500 000 |
-| + |  | 104 496 688 | 104 496 688 |  | 104 496 688 | 104 496 688 |
-| 03 – Solidarité |  | 347 341 637 | 347 341 637 |  | 347 341 637 | 347 341 637 |
-| + |  | 341 363 546 | 341 363 546 |  | 341 362 346 | 341 362 346 |
-| › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine |  |  |  |  |  |  |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes |  | 255 000 000 | 255 000 000 |  | 255 000 000 | 255 000 000 |
-| + |  | 250 543 960 | 250 543 960 |  | 250 543 960 | 250 543 960 |
-| › de guerre |  |  |  |  |  |  |
-| › 03.32 – Subventions aux associations et oeuvres diverses |  | 769 000 | 769 000 |  | 769 000 | 769 000 |
-| + |  | 538 408 | 538 408 |  | 537 208 | 537 208 |
-| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
-| + |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national |  | 21 900 000 | 21 900 000 |  | 21 900 000 | 21 900 000 |
-| + |  | 21 900 000 | 21 900 000 |  | 21 900 000 | 21 900 000 |
-| › des anciens combattants (ONAC) |  |  |  |  |  |  |
-| › 03.35 – Office national des anciens combattants (ONAC) : subventions |  | 57 473 494 | 57 473 494 |  | 57 473 494 | 57 473 494 |
-| + |  | 56 432 035 | 56 432 035 |  | 56 432 035 | 56 432 035 |
-| › 03.36 – Institution nationale des invalides : |  | 12 089 143 | 12 089 143 |  | 12 089 143 | 12 089 143 |
-| + subventions |  | 11 839 143 | 11 839 143 |  | 11 839 143 | 11 839 143 |
-| 06 – Réparation des conséquences sanitaires des essais nucléaires |  | 2 000 | 2 000 |  | 2 000 | 2 000 |
-| + |  | 2 600 | 2 600 |  | 2 600 | 2 600 |
-| français |  |  |  |  |  |  |
-| 07 – Actions en faveur des rapatriés(nouveau) |  | 17 800 000 | 17 800 000 |  | 17 800 000 | 17 800 000 |
-| + |  | 17 823 405 | 17 823 405 |  | 34 877 961 | 34 877 961 |
-| Total des crédits prévus en LFI |  | 2 747 267 290 | 2 747 517 290 |  | 2 747 267 290 | 2 747 517 290 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | -28 413 785 | -28 413 785 | 0 | -11 363 359 | -11 363 359 |
-| Total des crédits ouverts | 0 | 2 718 853 505 | 2 718 853 505 | 0 | 2 735 903 931 | 2 735 903 931 |
-| Total des crédits consommés |  | 2 716 221 265 | 2 716 221 265 |  | 2 733 274 621 | 2 733 274 621 |
-| Crédits ouverts - crédits consommés | 0 | \+2 632 240 | \+2 632 240 | 0 | \+2 629 310 | \+2 629 310 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Administration de la dette viagère | Prévision LFI |  | 2 230 384 700 | 2 230 384 700 |  | 2 230 384 700 | 2 230 384 700 |
+| + | Consommation |  | 2 199 436 760 | 2 199 436 760 |  | 2 199 436 760 | 2 199 436 760 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | Prévision LFI |  | 1 422 444 700 | 1 422 444 700 |  | 1 422 444 700 | 1 422 444 700 |
+| + | Consommation |  | 1 374 536 760 | 1 374 536 760 |  | 1 374 536 760 | 1 374 536 760 |
+| + rattachées |  |  |  |  |  |  |  |
+| › 01.11 – Retraite du combattant | Prévision LFI |  | 807 940 000 | 807 940 000 |  | 807 940 000 | 807 940 000 |
+| + | Consommation |  | 824 900 000 | 824 900 000 |  | 824 900 000 | 824 900 000 |
+| 02 – Gestion des droits liés aux pensions militaires d'invalidité | Prévision LFI |  | 151 738 953 | 151 988 953 |  | 151 738 953 | 151 988 953 |
+| + | Consommation |  | 157 594 954 | 157 594 954 |  | 157 594 954 | 157 594 954 |
+| › 02.21 – Soins médicaux gratuits et appareillage des mutilés | Prévision LFI |  | 51 838 953 | 52 088 953 |  | 51 838 953 | 52 088 953 |
+| + | Consommation |  | 49 636 443 | 49 636 443 |  | 49 636 443 | 49 636 443 |
+| › 02.22 – Remboursement des réductions de transport accordées aux invalides | Prévision LFI |  | 3 400 000 | 3 400 000 |  | 3 400 000 | 3 400 000 |
+| + | Consommation |  | 3 461 823 | 3 461 823 |  | 3 461 823 | 3 461 823 |
+| › 02.23 – Remboursement des prestations de sécurité sociale aux invalides | Prévision LFI |  | 96 500 000 | 96 500 000 |  | 96 500 000 | 96 500 000 |
+| + | Consommation |  | 104 496 688 | 104 496 688 |  | 104 496 688 | 104 496 688 |
+| 03 – Solidarité | Prévision LFI |  | 347 341 637 | 347 341 637 |  | 347 341 637 | 347 341 637 |
+| + | Consommation |  | 341 363 546 | 341 363 546 |  | 341 362 346 | 341 362 346 |
+| › 03.30 – Fonds de solidarité pour les anciens combattants d'Afrique du Nord et d'Indochine |  |  |  |  |  |  |  |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes | Prévision LFI |  | 255 000 000 | 255 000 000 |  | 255 000 000 | 255 000 000 |
+| + | Consommation |  | 250 543 960 | 250 543 960 |  | 250 543 960 | 250 543 960 |
+| + de guerre |  |  |  |  |  |  |  |
+| › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI |  | 769 000 | 769 000 |  | 769 000 | 769 000 |
+| + | Consommation |  | 538 408 | 538 408 |  | 537 208 | 537 208 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
+| + | Consommation |  | 110 000 | 110 000 |  | 110 000 | 110 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national | Prévision LFI |  | 21 900 000 | 21 900 000 |  | 21 900 000 | 21 900 000 |
+| + | Consommation |  | 21 900 000 | 21 900 000 |  | 21 900 000 | 21 900 000 |
+| + des anciens combattants (ONAC) |  |  |  |  |  |  |  |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI |  | 57 473 494 | 57 473 494 |  | 57 473 494 | 57 473 494 |
+| + | Consommation |  | 56 432 035 | 56 432 035 |  | 56 432 035 | 56 432 035 |
+| › 03.36 – Institution nationale des invalides : | Prévision LFI |  | 12 089 143 | 12 089 143 |  | 12 089 143 | 12 089 143 |
+| + subventions | Consommation |  | 11 839 143 | 11 839 143 |  | 11 839 143 | 11 839 143 |
+| 06 – Réparation des conséquences sanitaires des essais nucléaires | Prévision LFI |  | 2 000 | 2 000 |  | 2 000 | 2 000 |
+| + | Consommation |  | 2 600 | 2 600 |  | 2 600 | 2 600 |
+| + français |  |  |  |  |  |  |  |
+| 07 – Actions en faveur des rapatriés(nouveau) | Prévision LFI |  | 17 800 000 | 17 800 000 |  | 17 800 000 | 17 800 000 |
+| + | Consommation |  | 17 823 405 | 17 823 405 |  | 34 877 961 | 34 877 961 |
+| Total des crédits prévus en LFI |  |  | 2 747 267 290 | 2 747 517 290 |  | 2 747 267 290 | 2 747 517 290 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -28 413 785 | -28 413 785 | 0 | -11 363 359 | -11 363 359 |
+| Total des crédits ouverts |  | 0 | 2 718 853 505 | 2 718 853 505 | 0 | 2 735 903 931 | 2 735 903 931 |
+| Total des crédits consommés |  |  | 2 716 221 265 | 2 716 221 265 |  | 2 733 274 621 | 2 733 274 621 |
+| Crédits ouverts - crédits consommés |  | 0 | \+2 632 240 | \+2 632 240 | 0 | \+2 629 310 | \+2 629 310 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -3322,21 +3322,21 @@ Enfin, le programme 158 verse à l’ONAC-VG, sur le titre 3, des frais de gesti
 
 Avertissement
 
-<!-- tableau id=p090-t352 pages=90 unite="(en milliers d’euros)" -->
+<!-- tableau id=p090-t352 pages=90 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Ecoles de reconversion professionnelle | 23 410 | 8 235 |  | 1 767 | 33 412 |
-| + | 23 453 | 8 857 |  | 1 172 | 33 482 |
-| Indemnisations | 302 | 224 |  |  | 526 |
-| + | 286 | 211 |  |  | 497 |
-| Maisons de retraite | 14 435 | 8 451 |  | 1 377 | 24 263 |
-| + | 14 770 | 7 984 |  | 531 | 23 285 |
-| Reconnaissance et réparation en faveur du monde combattant | 52 305 | 9 140 | 26 172 | 5 950 | 93 567 |
-| + | 51 530 | 8 702 | 25 701 | 4 753 | 90 686 |
-| Total des crédits prévus | 90 452 | 26 050 | 26 172 | 9 094 | 151 768 |
-| Total des crédits consommés | 90 039 | 25 754 | 25 701 | 6 456 | 147 950 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Ecoles de reconversion professionnelle | Prévision | 23 410 | 8 235 |  | 1 767 | 33 412 |
+| + | Consommation | 23 453 | 8 857 |  | 1 172 | 33 482 |
+| Indemnisations | Prévision | 302 | 224 |  |  | 526 |
+| + | Consommation | 286 | 211 |  |  | 497 |
+| Maisons de retraite | Prévision | 14 435 | 8 451 |  | 1 377 | 24 263 |
+| + | Consommation | 14 770 | 7 984 |  | 531 | 23 285 |
+| Reconnaissance et réparation en faveur du monde combattant | Prévision | 52 305 | 9 140 | 26 172 | 5 950 | 93 567 |
+| + | Consommation | 51 530 | 8 702 | 25 701 | 4 753 | 90 686 |
+| Total des crédits prévus |  | 90 452 | 26 050 | 26 172 | 9 094 | 151 768 |
+| Total des crédits consommés |  | 90 039 | 25 754 | 25 701 | 6 456 | 147 950 |
 <!-- /tableau -->
 
 Les dépenses 2014 présentées par destination n’incluent pas les charges non décaissables comme les amortissements, les provisions et les dépréciations d’actifs. Par ailleurs, les dépenses liées aux travaux de rénovation des nécropoles nationales et des hauts lieux de la mémoire nationale, comptabilisées en charges de fonctionnement dans le compte de résultat, figurent désormais en investissement dans la présentation des dépenses par destination, de façon à mieux refléter la nature de ces dépenses.
@@ -3597,38 +3597,38 @@ Avant que le programme n’ait été doté d’indicateur de performance, le dé
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p100-t255 pages=100 -->
+<!-- tableau id=p100-t255 pages=100 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | 1 625 236 | 1 412 457 | 48 289 197 | 51 326 890 | 51 326 890 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | 1 479 034 | 409 883 | 44 100 000 | 45 988 917 |  |
-| 02 – Indemnisation des victimes d'actes |  | 302 438 | 52 986 669 | 53 289 107 | 53 289 107 |
-| + de barbarie durant la seconde guerre mondiale |  | 448 166 | 49 900 000 | 50 348 166 |  |
-| Total des AE prévues en LFI | 1 625 236 | 1 714 895 | 101 275 866 | 104 615 997 | 104 615 997 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -146 201 | -7 395 909 |  | -7 542 110 |  |
-| Total des AE ouvertes | 1 479 035 | 95 594 852 |  | 97 073 887 |  |
-| Total des AE consommées | 1 479 034 | 858 049 | 94 000 000 | 96 337 083 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des orphelins de la | Prévision LFI 2014 | 1 625 236 | 1 412 457 | 48 289 197 | 51 326 890 | 51 326 890 |
+| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation 2014 | 1 479 034 | 409 883 | 44 100 000 | 45 988 917 |  |
+| 02 – Indemnisation des victimes d'actes | Prévision LFI 2014 |  | 302 438 | 52 986 669 | 53 289 107 | 53 289 107 |
+| + de barbarie durant la seconde guerre mondiale | Consommation 2014 |  | 448 166 | 49 900 000 | 50 348 166 |  |
+| Total des AE prévues en LFI |  | 1 625 236 | 1 714 895 | 101 275 866 | 104 615 997 | 104 615 997 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -146 201 | -7 395 909 |  | -7 542 110 |  |
+| Total des AE ouvertes |  | 1 479 035 | 95 594 852 |  | 97 073 887 |  |
+| Total des AE consommées |  | 1 479 034 | 858 049 | 94 000 000 | 96 337 083 |  |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p100-t485 pages=100 -->
+<!-- tableau id=p100-t485 pages=100 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | 1 625 236 | 812 457 | 48 289 197 | 50 726 890 | 50 726 890 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | 1 479 034 | 560 016 | 44 100 000 | 46 139 050 |  |
-| 02 – Indemnisation des victimes d'actes |  | 302 438 | 52 986 669 | 53 289 107 | 53 289 107 |
-| + de barbarie durant la seconde guerre mondiale |  | 448 166 | 49 900 000 | 50 348 166 |  |
-| Total des CP prévus en LFI | 1 625 236 | 1 114 895 | 101 275 866 | 104 015 997 | 104 015 997 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -146 201 | -7 353 909 |  | -7 500 110 |  |
-| Total des CP ouverts | 1 479 035 | 95 036 852 |  | 96 515 887 |  |
-| Total des CP consommés | 1 479 034 | 1 008 182 | 94 000 000 | 96 487 216 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des orphelins de la | Prévision LFI 2014 | 1 625 236 | 812 457 | 48 289 197 | 50 726 890 | 50 726 890 |
+| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation 2014 | 1 479 034 | 560 016 | 44 100 000 | 46 139 050 |  |
+| 02 – Indemnisation des victimes d'actes | Prévision LFI 2014 |  | 302 438 | 52 986 669 | 53 289 107 | 53 289 107 |
+| + de barbarie durant la seconde guerre mondiale | Consommation 2014 |  | 448 166 | 49 900 000 | 50 348 166 |  |
+| Total des CP prévus en LFI |  | 1 625 236 | 1 114 895 | 101 275 866 | 104 015 997 | 104 015 997 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -146 201 | -7 353 909 |  | -7 500 110 |  |
+| Total des CP ouverts |  | 1 479 035 | 95 036 852 |  | 96 515 887 |  |
+| Total des CP consommés |  | 1 479 034 | 1 008 182 | 94 000 000 | 96 487 216 |  |
 <!-- /tableau -->
 
 <!-- p. 101 -->
@@ -3638,32 +3638,32 @@ Avant que le programme n’ait été doté d’indicateur de performance, le dé
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p101-t255 pages=101 -->
+<!-- tableau id=p101-t255 pages=101 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | 1 883 503 | 523 124 | 53 417 587 | 55 824 214 | 55 824 214 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | 1 480 216 | 398 049 | 43 293 000 |  | 45 171 265 |
-| 02 – Indemnisation des victimes d'actes |  | 302 512 | 53 581 314 | 53 883 826 | 53 883 826 |
-| + de barbarie durant la seconde guerre mondiale |  | 315 873 | 49 055 000 |  | 49 370 873 |
-| Total des AE prévues en LFI | 1 883 503 | 825 636 | 106 998 901 | 109 708 040 | 109 708 040 |
-| Total des AE consommées | 1 480 216 | 713 922 | 92 348 000 |  | 94 542 138 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des orphelins de la | Prévision LFI 2013 | 1 883 503 | 523 124 | 53 417 587 | 55 824 214 | 55 824 214 |
+| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation 2013 | 1 480 216 | 398 049 | 43 293 000 |  | 45 171 265 |
+| 02 – Indemnisation des victimes d'actes | Prévision LFI 2013 |  | 302 512 | 53 581 314 | 53 883 826 | 53 883 826 |
+| + de barbarie durant la seconde guerre mondiale | Consommation 2013 |  | 315 873 | 49 055 000 |  | 49 370 873 |
+| Total des AE prévues en LFI |  | 1 883 503 | 825 636 | 106 998 901 | 109 708 040 | 109 708 040 |
+| Total des AE consommées |  | 1 480 216 | 713 922 | 92 348 000 |  | 94 542 138 |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p101-t448 pages=101 -->
+<!-- tableau id=p101-t448 pages=101 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2013 Consommation 2013 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | 1 883 503 | 823 124 | 53 417 587 | 56 124 214 | 56 124 214 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | 1 480 216 | 680 189 | 44 693 000 |  | 46 853 405 |
-| 02 – Indemnisation des victimes d'actes |  | 302 512 | 53 581 314 | 53 883 826 | 53 883 826 |
-| + de barbarie durant la seconde guerre mondiale |  | 315 873 | 51 255 000 |  | 51 570 873 |
-| Total des CP prévus en LFI | 1 883 503 | 1 125 636 | 106 998 901 | 110 008 040 | 110 008 040 |
-| Total des CP consommés | 1 480 216 | 996 062 | 95 948 000 |  | 98 424 278 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des orphelins de la | Prévision LFI 2013 | 1 883 503 | 823 124 | 53 417 587 | 56 124 214 | 56 124 214 |
+| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation 2013 | 1 480 216 | 680 189 | 44 693 000 |  | 46 853 405 |
+| 02 – Indemnisation des victimes d'actes | Prévision LFI 2013 |  | 302 512 | 53 581 314 | 53 883 826 | 53 883 826 |
+| + de barbarie durant la seconde guerre mondiale | Consommation 2013 |  | 315 873 | 51 255 000 |  | 51 570 873 |
+| Total des CP prévus en LFI |  | 1 883 503 | 1 125 636 | 106 998 901 | 110 008 040 | 110 008 040 |
+| Total des CP consommés |  | 1 480 216 | 996 062 | 95 948 000 |  | 98 424 278 |
 <!-- /tableau -->
 
 <!-- p. 102 -->
@@ -3758,20 +3758,20 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p105-t224 pages=105 -->
+<!-- tableau id=p105-t224 pages=105 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | 1 625 236 | 49 701 654 | 51 326 890 | 1 625 236 | 49 101 654 | 50 726 890 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | 1 479 034 | 44 509 883 | 45 988 917 | 1 479 034 | 44 660 016 | 46 139 050 |
-| 02 – Indemnisation des victimes |  | 53 289 107 | 53 289 107 |  | 53 289 107 | 53 289 107 |
-| + d'actes de barbarie durant la seconde guerre mondiale |  | 50 348 166 | 50 348 166 |  | 50 348 166 | 50 348 166 |
-| Total des crédits prévus en LFI | 1 625 236 | 102 990 761 | 104 615 997 | 1 625 236 | 102 390 761 | 104 015 997 |
-| Ouvertures / annulations y.c. FDC et ADP | -146 201 | -7 395 909 | -7 542 110 | -146 201 | -7 353 909 | -7 500 110 |
-| Total des crédits ouverts | 1 479 035 | 95 594 852 | 97 073 887 | 1 479 035 | 95 036 852 | 96 515 887 |
-| Total des crédits consommés | 1 479 034 | 94 858 049 | 96 337 083 | 1 479 034 | 95 008 182 | 96 487 216 |
-| Crédits ouverts - crédits consommés | \+1 | \+736 803 | \+736 804 | \+1 | \+28 670 | \+28 671 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Indemnisation des orphelins de la | Prévision LFI | 1 625 236 | 49 701 654 | 51 326 890 | 1 625 236 | 49 101 654 | 50 726 890 |
+| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation | 1 479 034 | 44 509 883 | 45 988 917 | 1 479 034 | 44 660 016 | 46 139 050 |
+| 02 – Indemnisation des victimes | Prévision LFI |  | 53 289 107 | 53 289 107 |  | 53 289 107 | 53 289 107 |
+| + d'actes de barbarie durant la seconde guerre mondiale | Consommation |  | 50 348 166 | 50 348 166 |  | 50 348 166 | 50 348 166 |
+| Total des crédits prévus en LFI |  | 1 625 236 | 102 990 761 | 104 615 997 | 1 625 236 | 102 390 761 | 104 015 997 |
+| Ouvertures / annulations y.c. FDC et ADP |  | -146 201 | -7 395 909 | -7 542 110 | -146 201 | -7 353 909 | -7 500 110 |
+| Total des crédits ouverts |  | 1 479 035 | 95 594 852 | 97 073 887 | 1 479 035 | 95 036 852 | 96 515 887 |
+| Total des crédits consommés |  | 1 479 034 | 94 858 049 | 96 337 083 | 1 479 034 | 95 008 182 | 96 487 216 |
+| Crédits ouverts - crédits consommés |  | \+1 | \+736 803 | \+736 804 | \+1 | \+28 670 | \+28 671 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

@@ -173,16 +173,16 @@ Le Commissaire aux participations de l’État, directeur général du service �
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t249 pages=10 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 731 – Opérations en capital intéressant les participations financières de l'État |  | 8 000 000 000 | 8 000 000 000 |  |
-| + |  | 1 122 121 394 | 1 122 121 394 |  |
-| 732 – Désendettement de l'État et d'établissements publics de l'État |  | 2 000 000 000 | 2 000 000 000 |  |
-| + |  | 0 | 0 |  |
-| Total | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 0 |
-| + | 2 815 111 160 | 1 122 121 394 | 1 122 121 394 | \+1 692 989 766 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+3 236 608 267 |
+<!-- tableau id=p010-t249 pages=10 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | Prévision LFI |  | 8 000 000 000 | 8 000 000 000 |  |
+| + | Exécution |  | 1 122 121 394 | 1 122 121 394 |  |
+| 732 – Désendettement de l'État et d'établissements publics de l'État | Prévision LFI |  | 2 000 000 000 | 2 000 000 000 |  |
+| + | Exécution |  | 0 | 0 |  |
+| Total | Prévision LFI | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 0 |
+| + | Exécution | 2 815 111 160 | 1 122 121 394 | 1 122 121 394 | \+1 692 989 766 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+3 236 608 267 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -415,24 +415,24 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p016-t249 pages=16 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 731 – Opérations en capital intéressant les participations financières de l'État | 4 000 000 000 | 8 000 000 000 | 4 000 000 000 | 8 000 000 000 |
-| + | 3 891 964 443 | 1 122 121 394 | 3 891 964 443 | 1 122 121 394 |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | 3 900 000 000 | 7 790 000 000 | 3 900 000 000 | 7 790 000 000 |
-| + | 2 760 853 129 | 704 672 178 | 2 760 853 129 | 704 672 178 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société | 0 | 0 | 0 | 0 |
-| + | 467 625 119 | 192 499 295 | 467 625 119 | 192 499 295 |
-| 04 – Autres investissements financiers de nature patrimoniale | 0 | 10 000 000 | 0 | 10 000 000 |
-| + | 660 100 000 | 210 000 000 | 660 100 000 | 210 000 000 |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières | 100 000 000 | 200 000 000 | 100 000 000 | 200 000 000 |
-| + | 3 386 195 | 14 949 921 | 3 386 195 | 14 949 921 |
-| de l'État |  |  |  |  |
-| 732 – Désendettement de l'État et d'établissements publics de l'État | 1 000 000 000 | 2 000 000 000 | 1 000 000 000 | 2 000 000 000 |
-| + | 100 000 000 | 0 | 100 000 000 | 0 |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 1 000 000 000 | 2 000 000 000 | 1 000 000 000 | 2 000 000 000 |
-| + | 100 000 000 | 0 | 100 000 000 | 0 |
+<!-- tableau id=p016-t249 pages=16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | Prévision LFI y.c. FdC et AdP | 4 000 000 000 | 8 000 000 000 | 4 000 000 000 | 8 000 000 000 |
+| + | Consommation | 3 891 964 443 | 1 122 121 394 | 3 891 964 443 | 1 122 121 394 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI y.c. FdC et AdP | 3 900 000 000 | 7 790 000 000 | 3 900 000 000 | 7 790 000 000 |
+| + | Consommation | 2 760 853 129 | 704 672 178 | 2 760 853 129 | 704 672 178 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 467 625 119 | 192 499 295 | 467 625 119 | 192 499 295 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI y.c. FdC et AdP | 0 | 10 000 000 | 0 | 10 000 000 |
+| + | Consommation | 660 100 000 | 210 000 000 | 660 100 000 | 210 000 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières | Prévision LFI y.c. FdC et AdP | 100 000 000 | 200 000 000 | 100 000 000 | 200 000 000 |
+| + | Consommation | 3 386 195 | 14 949 921 | 3 386 195 | 14 949 921 |
+| + de l'État |  |  |  |  |  |
+| 732 – Désendettement de l'État et d'établissements publics de l'État | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 2 000 000 000 | 1 000 000 000 | 2 000 000 000 |
+| + | Consommation | 100 000 000 | 0 | 100 000 000 | 0 |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 2 000 000 000 | 1 000 000 000 | 2 000 000 000 |
+| + | Consommation | 100 000 000 | 0 | 100 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -440,25 +440,25 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p017-t249 pages=17 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 731 – Opérations en capital intéressant les participations financières de l'État | 4 000 000 000 | 8 000 000 000 | 4 000 000 000 | 8 000 000 000 |
-| + | 3 891 964 443 | 1 122 121 394 | 3 891 964 443 | 1 122 121 394 |
-| › Titre 3. Dépenses de fonctionnement | 100 000 000 | 200 000 000 | 100 000 000 | 200 000 000 |
-| + | 3 386 195 | 14 949 921 | 3 386 195 | 14 949 921 |
-| › Titre 7. Dépenses d’opérations financières | 3 900 000 000 | 7 800 000 000 | 3 900 000 000 | 7 800 000 000 |
-| + | 3 888 578 248 | 1 107 171 473 | 3 888 578 248 | 1 107 171 473 |
-| 732 – Désendettement de l'État et d'établissements publics de l'État | 1 000 000 000 | 2 000 000 000 | 1 000 000 000 | 2 000 000 000 |
-| + | 100 000 000 | 0 | 100 000 000 | 0 |
-| › Titre 7. Dépenses d’opérations financières | 1 000 000 000 | 2 000 000 000 | 1 000 000 000 | 2 000 000 000 |
-| + | 100 000 000 | 0 | 100 000 000 | 0 |
-| Total | 5 000 000 000 | 10 000 000 000 | 5 000 000 000 | 10 000 000 000 |
-| + | 3 991 964 443 | 1 122 121 394 | 3 991 964 443 | 1 122 121 394 |
-| Titre 3. Dépenses de fonctionnement | 100 000 000 | 200 000 000 | 100 000 000 | 200 000 000 |
-| + | 3 386 195 | 14 949 921 | 3 386 195 | 14 949 921 |
-| Titre 7. Dépenses d’opérations financières | 4 900 000 000 | 9 800 000 000 | 4 900 000 000 | 9 800 000 000 |
-| + | 3 988 578 248 | 1 107 171 473 | 3 988 578 248 | 1 107 171 473 |
+<!-- tableau id=p017-t249 pages=17 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | Prévision LFI y.c. FdC et AdP | 4 000 000 000 | 8 000 000 000 | 4 000 000 000 | 8 000 000 000 |
+| + | Consommation | 3 891 964 443 | 1 122 121 394 | 3 891 964 443 | 1 122 121 394 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 100 000 000 | 200 000 000 | 100 000 000 | 200 000 000 |
+| + | Consommation | 3 386 195 | 14 949 921 | 3 386 195 | 14 949 921 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 3 900 000 000 | 7 800 000 000 | 3 900 000 000 | 7 800 000 000 |
+| + | Consommation | 3 888 578 248 | 1 107 171 473 | 3 888 578 248 | 1 107 171 473 |
+| 732 – Désendettement de l'État et d'établissements publics de l'État | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 2 000 000 000 | 1 000 000 000 | 2 000 000 000 |
+| + | Consommation | 100 000 000 | 0 | 100 000 000 | 0 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 1 000 000 000 | 2 000 000 000 | 1 000 000 000 | 2 000 000 000 |
+| + | Consommation | 100 000 000 | 0 | 100 000 000 | 0 |
+| Total | Prévision LFI y.c. FdC et AdP | 5 000 000 000 | 10 000 000 000 | 5 000 000 000 | 10 000 000 000 |
+| + | Consommation | 3 991 964 443 | 1 122 121 394 | 3 991 964 443 | 1 122 121 394 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 100 000 000 | 200 000 000 | 100 000 000 | 200 000 000 |
+| + | Consommation | 3 386 195 | 14 949 921 | 3 386 195 | 14 949 921 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 4 900 000 000 | 9 800 000 000 | 4 900 000 000 | 9 800 000 000 |
+| + | Consommation | 3 988 578 248 | 1 107 171 473 | 3 988 578 248 | 1 107 171 473 |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -758,46 +758,46 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p027-t262 pages=27 -->
+<!-- tableau id=p027-t262 pages=27 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés |  | 7 790 000 000 | 7 790 000 000 | 7 790 000 000 |
-| + |  | 704 672 178 | 704 672 178 |  |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société |  | 192 499 295 | 192 499 295 |  |
-| 04 – Autres investissements financiers de nature patrimoniale |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + |  | 210 000 000 | 210 000 000 |  |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| + | 14 949 921 |  | 14 949 921 |  |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |
-| Total des AE prévues en LFI | 200 000 000 | 7 800 000 000 | 8 000 000 000 | 8 000 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+1 543 618 500 |  | \+1 543 618 500 |  |
-| Total des AE ouvertes | 9 543 618 500 |  | 9 543 618 500 |  |
-| Total des AE consommées | 14 949 921 | 1 107 171 473 | 1 122 121 394 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2019 |  | 7 790 000 000 | 7 790 000 000 | 7 790 000 000 |
+| + | Consommation 2019 |  | 704 672 178 | 704 672 178 |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société |  |  | 192 499 295 | 192 499 295 |  |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2019 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2019 |  | 210 000 000 | 210 000 000 |  |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2019 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| + | Consommation 2019 | 14 949 921 |  | 14 949 921 |  |
+| 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |
+| Total des AE prévues en LFI |  | 200 000 000 | 7 800 000 000 | 8 000 000 000 | 8 000 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+1 543 618 500 |  | \+1 543 618 500 |  |
+| Total des AE ouvertes |  | 9 543 618 500 |  | 9 543 618 500 |  |
+| Total des AE consommées |  | 14 949 921 | 1 107 171 473 | 1 122 121 394 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t537 pages=27 -->
+<!-- tableau id=p027-t537 pages=27 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés |  | 7 790 000 000 | 7 790 000 000 | 7 790 000 000 |
-| + |  | 704 672 178 | 704 672 178 |  |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société |  | 192 499 295 | 192 499 295 |  |
-| 04 – Autres investissements financiers de nature patrimoniale |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + |  | 210 000 000 | 210 000 000 |  |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| + | 14 949 921 |  | 14 949 921 |  |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |
-| Total des CP prévus en LFI | 200 000 000 | 7 800 000 000 | 8 000 000 000 | 8 000 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+1 543 618 500 |  | \+1 543 618 500 |  |
-| Total des CP ouverts | 9 543 618 500 |  | 9 543 618 500 |  |
-| Total des CP consommés | 14 949 921 | 1 107 171 473 | 1 122 121 394 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2019 |  | 7 790 000 000 | 7 790 000 000 | 7 790 000 000 |
+| + | Consommation 2019 |  | 704 672 178 | 704 672 178 |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société |  |  | 192 499 295 | 192 499 295 |  |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2019 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2019 |  | 210 000 000 | 210 000 000 |  |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2019 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| + | Consommation 2019 | 14 949 921 |  | 14 949 921 |  |
+| 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |
+| Total des CP prévus en LFI |  | 200 000 000 | 7 800 000 000 | 8 000 000 000 | 8 000 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+1 543 618 500 |  | \+1 543 618 500 |  |
+| Total des CP ouverts |  | 9 543 618 500 |  | 9 543 618 500 |  |
+| Total des CP consommés |  | 14 949 921 | 1 107 171 473 | 1 122 121 394 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -807,38 +807,38 @@ Bien qu’en hausse par rapport à 2018 du fait du versement des commissions et 
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t189 pages=28 -->
+<!-- tableau id=p028-t189 pages=28 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire |  | 3 900 000 000 | 3 900 000 000 | 3 900 000 000 |
-| + et prêts assimilés |  | 2 760 853 129 |  | 2 760 853 129 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société |  | 467 625 119 |  | 467 625 119 |
-| 04 – Autres investissements financiers de nature patrimoniale |  | 660 100 000 |  | 660 100 000 |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + aux opérations de gestion des participations financières de l'État | 3 386 195 |  |  | 3 386 195 |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |
-| Total des AE prévues en LFI | 100 000 000 | 3 900 000 000 | 4 000 000 000 | 4 000 000 000 |
-| Total des AE consommées | 3 386 195 | 3 888 578 248 |  | 3 891 964 443 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire | Prévision LFI 2018 |  | 3 900 000 000 | 3 900 000 000 | 3 900 000 000 |
+| + et prêts assimilés | Consommation 2018 |  | 2 760 853 129 |  | 2 760 853 129 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société |  |  | 467 625 119 |  | 467 625 119 |
+| 04 – Autres investissements financiers de nature patrimoniale |  |  | 660 100 000 |  | 660 100 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés | Prévision LFI 2018 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + aux opérations de gestion des participations financières de l'État | Consommation 2018 | 3 386 195 |  |  | 3 386 195 |
+| 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |
+| Total des AE prévues en LFI |  | 100 000 000 | 3 900 000 000 | 4 000 000 000 | 4 000 000 000 |
+| Total des AE consommées |  | 3 386 195 | 3 888 578 248 |  | 3 891 964 443 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t423 pages=28 -->
+<!-- tableau id=p028-t423 pages=28 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire |  | 3 900 000 000 | 3 900 000 000 | 3 900 000 000 |
-| + et prêts assimilés |  | 2 760 853 129 |  | 2 760 853 129 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société |  | 467 625 119 |  | 467 625 119 |
-| 04 – Autres investissements financiers de nature patrimoniale |  | 660 100 000 |  | 660 100 000 |
-| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + aux opérations de gestion des participations financières de l'État | 3 386 195 |  |  | 3 386 195 |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |
-| Total des CP prévus en LFI | 100 000 000 | 3 900 000 000 | 4 000 000 000 | 4 000 000 000 |
-| Total des CP consommés | 3 386 195 | 3 888 578 248 |  | 3 891 964 443 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire | Prévision LFI 2018 |  | 3 900 000 000 | 3 900 000 000 | 3 900 000 000 |
+| + et prêts assimilés | Consommation 2018 |  | 2 760 853 129 |  | 2 760 853 129 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société |  |  | 467 625 119 |  | 467 625 119 |
+| 04 – Autres investissements financiers de nature patrimoniale |  |  | 660 100 000 |  | 660 100 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés | Prévision LFI 2018 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + aux opérations de gestion des participations financières de l'État | Consommation 2018 | 3 386 195 |  |  | 3 386 195 |
+| 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |
+| Total des CP prévus en LFI |  | 100 000 000 | 3 900 000 000 | 4 000 000 000 | 4 000 000 000 |
+| Total des CP consommés |  | 3 386 195 | 3 888 578 248 |  | 3 891 964 443 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -894,24 +894,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p030-t264 pages=30 -->
+<!-- tableau id=p030-t264 pages=30 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations en |  | 7 790 000 000 | 7 790 000 000 |  | 7 790 000 000 | 7 790 000 000 |
-| + fonds propres, avances d'actionnaire et prêts assimilés |  | 704 672 178 | 704 672 178 |  | 704 672 178 | 704 672 178 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société |  | 192 499 295 | 192 499 295 |  | 192 499 295 | 192 499 295 |
-| 04 – Autres investissements financiers de |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| + nature patrimoniale |  | 210 000 000 | 210 000 000 |  | 210 000 000 | 210 000 000 |
-| 05 – Prestations de services : commissions |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| + bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État |  | 14 949 921 | 14 949 921 |  | 14 949 921 | 14 949 921 |
-| 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |  |
-| Total des crédits prévus en LFI * |  | 8 000 000 000 | 8 000 000 000 |  | 8 000 000 000 | 8 000 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+1 543 618 500 | \+1 543 618 500 |  | \+1 543 618 500 | \+1 543 618 500 |
-| Total des crédits ouverts |  | 9 543 618 500 | 9 543 618 500 |  | 9 543 618 500 | 9 543 618 500 |
-| Total des crédits consommés |  | 1 122 121 394 | 1 122 121 394 |  | 1 122 121 394 | 1 122 121 394 |
-| Crédits ouverts - crédits consommés |  | \+8 421 497 106 | \+8 421 497 106 |  | \+8 421 497 106 | \+8 421 497 106 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en | Prévision LFI |  | 7 790 000 000 | 7 790 000 000 |  | 7 790 000 000 | 7 790 000 000 |
+| + fonds propres, avances d'actionnaire et prêts assimilés | Consommation |  | 704 672 178 | 704 672 178 |  | 704 672 178 | 704 672 178 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société |  |  | 192 499 295 | 192 499 295 |  | 192 499 295 | 192 499 295 |
+| 04 – Autres investissements financiers de | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + nature patrimoniale | Consommation |  | 210 000 000 | 210 000 000 |  | 210 000 000 | 210 000 000 |
+| 05 – Prestations de services : commissions | Prévision LFI |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| + bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation |  | 14 949 921 | 14 949 921 |  | 14 949 921 | 14 949 921 |
+| 06 – Versements au profit du Mécanisme européen de stabilité |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI * |  |  | 8 000 000 000 | 8 000 000 000 |  | 8 000 000 000 | 8 000 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+1 543 618 500 | \+1 543 618 500 |  | \+1 543 618 500 | \+1 543 618 500 |
+| Total des crédits ouverts |  |  | 9 543 618 500 | 9 543 618 500 |  | 9 543 618 500 | 9 543 618 500 |
+| Total des crédits consommés |  |  | 1 122 121 394 | 1 122 121 394 |  | 1 122 121 394 | 1 122 121 394 |
+| Crédits ouverts - crédits consommés |  |  | \+8 421 497 106 | \+8 421 497 106 |  | \+8 421 497 106 | \+8 421 497 106 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

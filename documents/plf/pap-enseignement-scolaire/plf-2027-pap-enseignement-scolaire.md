@@ -565,133 +565,133 @@ En 2024, le réalisé (78,8 %) est inférieur de 4,2 points par rapport à la ci
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p022-t169 pages=22-24 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 140 – Enseignement scolaire public du premier degré | 27 909 698 125 |  | 590 000 | 27 912 141 280 |  | 590 000 |
-| + | 28 524 973 930 | \+2,20 % | 640 000 | 28 524 973 930 | \+2,20 % | 640 000 |
-| 01 – Enseignement pré-élémentaire | 6 947 873 324 |  |  | 6 947 873 324 |  |  |
-| + | 6 967 541 177 | \+0,28 % |  | 6 967 541 177 | \+0,28 % |  |
-| 02 – Enseignement élémentaire | 14 122 163 997 |  |  | 14 122 163 997 |  |  |
-| + | 14 740 923 068 | \+4,38 % |  | 14 740 923 068 | \+4,38 % |  |
-| 03 – Besoins éducatifs particuliers | 2 348 151 894 |  |  | 2 348 151 894 |  |  |
-| + | 2 190 302 481 | -6,72 % |  | 2 190 302 481 | -6,72 % |  |
-| 04 – Formation des personnels enseignants | 417 976 968 |  |  | 417 976 968 |  |  |
-| + | 449 389 736 | \+7,52 % |  | 449 389 736 | \+7,52 % |  |
-| 05 – Remplacement | 2 301 116 111 |  |  | 2 301 116 111 |  |  |
-| + | 2 260 211 479 | -1,78 % |  | 2 260 211 479 | -1,78 % |  |
-| 06 – Pilotage et encadrement pédagogique | 1 652 625 255 |  | 590 000 | 1 652 625 255 |  | 590 000 |
-| + | 1 765 944 452 | \+6,86 % | 640 000 | 1 765 944 452 | \+6,86 % | 640 000 |
-| 07 – Personnels en situations diverses | 119 790 576 |  |  | 122 233 731 |  |  |
-| + | 150 661 537 | \+25,77 % |  | 150 661 537 | \+23,26 % |  |
-| 141 – Enseignement scolaire public du second degré | 40 001 674 964 |  | 4 865 000 | 40 001 618 399 |  | 4 865 000 |
-| + | 40 283 734 388 | \+0,71 % | 6 350 000 | 40 283 677 823 | \+0,71 % | 4 550 000 |
-| 01 – Enseignement en collège | 14 061 974 553 |  | 1 050 000 | 14 061 942 467 |  | 1 050 000 |
-| + | 14 495 949 525 | \+3,09 % | 1 950 000 | 14 495 892 960 | \+3,09 % | 150 000 |
-| 02 – Enseignement général et technologique en lycée | 9 312 807 568 |  |  | 9 312 792 384 |  |  |
-| + | 10 690 047 668 | \+14,79 % |  | 10 690 047 668 | \+14,79 % |  |
-| 03 – Enseignement professionnel sous statut scolaire | 5 547 226 539 |  | 90 000 | 5 547 219 384 |  | 90 000 |
-| + | 4 629 212 669 | -16,55 % | 10 000 | 4 629 212 669 | -16,55 % | 10 000 |
-| 04 – Apprentissage | 8 315 198 |  |  | 8 315 198 |  |  |
-| + | 3 351 185 | -59,70 % |  | 3 351 185 | -59,70 % |  |
-| 05 – Enseignement post-baccalauréat en lycée | 2 562 955 183 |  |  | 2 562 953 043 |  |  |
-| + | 1 454 574 499 | -43,25 % |  | 1 454 574 499 | -43,25 % |  |
-| 06 – Besoins éducatifs particuliers | 1 544 276 540 |  |  | 1 544 276 540 |  |  |
-| + | 1 162 483 852 | -24,72 % |  | 1 162 483 852 | -24,72 % |  |
-| 07 – Aide à l'insertion professionnelle | 64 927 377 |  |  | 64 927 377 |  |  |
-| + | 54 866 186 | -15,50 % |  | 54 866 186 | -15,50 % |  |
-| 08 – Information et orientation | 390 495 329 |  |  | 390 495 329 |  |  |
-| + | 315 420 254 | -19,23 % |  | 315 420 254 | -19,23 % |  |
-| 09 – Formation continue des adultes et validation des acquis de l'expérience | 150 276 680 |  |  | 150 276 680 |  |  |
-| + | 95 513 876 | -36,44 % |  | 95 513 876 | -36,44 % |  |
-| 10 – Formation des personnels enseignants et d'orientation | 289 450 801 |  |  | 289 450 801 |  |  |
-| + | 322 373 590 | \+11,37 % |  | 322 373 590 | \+11,37 % |  |
-| 11 – Remplacement | 1 751 026 131 |  |  | 1 751 026 131 |  |  |
-| + | 2 281 124 664 | \+30,27 % |  | 2 281 124 664 | \+30,27 % |  |
-| 12 – Pilotage, administration et encadrement pédagogique | 4 204 761 884 |  | 3 725 000 | 4 204 761 884 |  | 3 725 000 |
-| + | 4 563 976 885 | \+8,54 % | 4 390 000 | 4 563 976 885 | \+8,54 % | 4 390 000 |
-| 13 – Personnels en situations diverses | 113 181 181 |  |  | 113 181 181 |  |  |
-| + | 214 839 535 | \+89,82 % |  | 214 839 535 | \+89,82 % |  |
-| 230 – Vie de l'élève | 8 056 791 414 |  | 1 000 000 | 8 060 719 293 |  | 1 000 000 |
-| + | 8 245 177 340 | \+2,34 % | 990 000 | 8 252 517 134 | \+2,38 % | 990 000 |
-| 01 – Vie scolaire et éducation à la responsabilité | 2 858 258 424 |  | 950 000 | 2 858 258 424 |  | 950 000 |
-| + | 2 908 364 171 | \+1,75 % | 950 000 | 2 908 364 171 | \+1,75 % | 950 000 |
-| 02 – Santé scolaire | 748 193 274 |  |  | 748 193 274 |  |  |
-| + | 762 042 576 | \+1,85 % |  | 762 042 576 | \+1,85 % |  |
-| 03 – Inclusion scolaire des élèves en situation de handicap | 3 110 815 608 |  |  | 3 110 815 608 |  |  |
-| + | 3 238 870 799 | \+4,12 % |  | 3 238 870 799 | \+4,12 % |  |
-| 04 – Action sociale | 1 100 691 638 |  |  | 1 100 691 638 |  |  |
-| + | 1 100 628 560 | -0,01 % |  | 1 100 628 560 | -0,01 % |  |
-| 05 – Politique de l'internat et établissements à la charge de l'État | 79 162 313 |  |  | 83 090 192 |  |  |
-| + | 80 714 448 | \+1,96 % |  | 88 054 242 | \+5,97 % |  |
-| 06 – Actions éducatives complémentaires aux enseignements | 159 670 157 |  | 50 000 | 159 670 157 |  | 50 000 |
-| + | 154 556 786 | -3,20 % | 40 000 | 154 556 786 | -3,20 % | 40 000 |
-| 139 – Enseignement privé du premier et du second degrés | 8 870 663 738 |  | 5 000 | 8 870 628 702 |  | 5 000 |
-| + | 8 939 683 705 | \+0,78 % |  | 8 939 648 669 | \+0,78 % |  |
-| 01 – Enseignement pré-élémentaire | 608 122 438 |  |  | 608 122 438 |  |  |
-| + | 510 295 711 | -16,09 % |  | 510 295 711 | -16,09 % |  |
-| 02 – Enseignement élémentaire | 1 616 053 613 |  |  | 1 616 053 613 |  |  |
-| + | 1 548 180 847 | -4,20 % |  | 1 548 180 847 | -4,20 % |  |
-| 03 – Enseignement en collège | 2 278 544 499 |  |  | 2 278 544 499 |  |  |
-| + | 2 559 814 744 | \+12,34 % |  | 2 559 814 744 | \+12,34 % |  |
-| 04 – Enseignement général et technologique en lycée | 1 518 613 933 |  |  | 1 518 613 933 |  |  |
-| + | 1 876 893 277 | \+23,59 % |  | 1 876 893 277 | \+23,59 % |  |
-| 05 – Enseignement professionnel sous statut scolaire | 983 347 536 |  |  | 983 347 536 |  |  |
-| + | 826 125 317 | -15,99 % |  | 826 125 317 | -15,99 % |  |
-| 06 – Enseignement post-baccalauréat en lycée | 306 086 677 |  |  | 306 086 677 |  |  |
-| + | 215 719 116 | -29,52 % |  | 215 719 116 | -29,52 % |  |
-| 07 – Dispositifs spécifiques de scolarisation | 197 467 611 |  |  | 197 467 611 |  |  |
-| + | 219 913 093 | \+11,37 % |  | 219 913 093 | \+11,37 % |  |
-| 08 – Actions sociales en faveur des élèves | 83 718 870 |  |  | 83 718 870 |  |  |
-| + | 81 624 944 | -2,50 % |  | 81 624 944 | -2,50 % |  |
-| 09 – Fonctionnement des établissements | 710 932 384 |  | 5 000 | 710 897 348 |  | 5 000 |
-| + | 706 009 783 | -0,69 % |  | 705 974 747 | -0,69 % |  |
-| 10 – Formation des personnels enseignants | 99 101 317 |  |  | 99 101 317 |  |  |
-| + | 108 207 467 | \+9,19 % |  | 108 207 467 | \+9,19 % |  |
-| 11 – Remplacement | 224 711 913 |  |  | 224 711 913 |  |  |
-| + | 217 633 469 | -3,15 % |  | 217 633 469 | -3,15 % |  |
-| 12 – Soutien | 243 962 947 |  |  | 243 962 947 |  |  |
-| + | 69 265 937 | -71,61 % |  | 69 265 937 | -71,61 % |  |
-| 214 – Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, | 3 012 678 543 |  | 13 640 000 | 3 045 962 854 |  | 13 640 000 |
-| + | 2 984 463 261 | -0,94 % | 14 975 000 | 3 087 222 108 | \+1,35 % | 14 975 000 |
-| de la vie associative et des sports |  |  |  |  |  |  |
-| 01 – Pilotage et mise en œuvre des politiques éducatives | 534 071 793 |  | 410 000 | 534 071 793 |  | 410 000 |
-| + | 546 494 901 | \+2,33 % | 400 000 | 546 494 901 | \+2,33 % | 400 000 |
-| 02 – Évaluation et contrôle | 101 442 116 |  | 85 000 | 101 442 109 |  | 85 000 |
-| + | 103 639 155 | \+2,17 % | 100 000 | 103 639 148 | \+2,17 % | 100 000 |
-| 03 – Communication | 16 801 035 |  |  | 16 801 035 |  |  |
-| + | 17 068 600 | \+1,59 % |  | 17 068 600 | \+1,59 % |  |
-| 04 – Expertise juridique | 21 370 972 |  |  | 21 370 972 |  |  |
-| + | 21 684 322 | \+1,47 % |  | 21 684 322 | \+1,47 % |  |
-| 05 – Action internationale | 10 237 519 |  |  | 10 237 519 |  |  |
-| + | 9 382 822 | -8,35 % |  | 9 382 822 | -8,35 % |  |
-| 06 – Politique des ressources humaines | 888 963 710 |  | 7 560 000 | 875 903 890 |  | 7 560 000 |
-| + | 916 676 586 | \+3,12 % | 7 750 000 | 890 282 699 | \+1,64 % | 7 750 000 |
-| 07 – Établissements d'appui de la politique éducative | 139 194 142 |  |  | 139 194 142 |  |  |
-| + | 130 791 984 | -6,04 % |  | 130 791 984 | -6,04 % |  |
-| 08 – Logistique, système d'information, immobilier | 818 915 915 |  | 5 585 000 | 864 843 971 |  | 5 585 000 |
-| + | 746 536 090 | -8,84 % | 6 725 000 | 875 272 749 | \+1,21 % | 6 725 000 |
-| 09 – Certification | 240 069 695 |  |  | 240 485 777 |  |  |
-| + | 245 034 289 | \+2,07 % |  | 245 450 371 | \+2,06 % |  |
-| 10 – Transports scolaires | 3 322 845 |  |  | 3 322 845 |  |  |
-| + | 3 322 845 |  |  | 3 322 845 |  |  |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et | 238 288 801 |  |  | 238 288 801 |  |  |
-| + | 243 831 667 | \+2,33 % |  | 243 831 667 | \+2,33 % |  |
-| de la vie associative |  |  |  |  |  |  |
-| 143 – Enseignement technique agricole | 1 748 676 205 |  |  | 1 729 932 604 |  |  |
-| + | 1 772 643 788 | \+1,37 % |  | 1 771 859 532 | \+2,42 % |  |
-| 01 – Enseignement public | 933 900 551 |  |  | 920 709 718 |  |  |
-| + | 922 733 035 | -1,20 % |  | 925 479 202 | \+0,52 % |  |
-| 02 – Enseignement privé | 679 714 532 |  |  | 679 714 532 |  |  |
-| + | 711 429 320 | \+4,67 % |  | 711 429 320 | \+4,67 % |  |
-| 03 – Aide sociale aux élèves et santé scolaire | 74 100 573 |  |  | 74 417 730 |  |  |
-| + | 78 367 871 | \+5,76 % |  | 78 067 871 | \+4,90 % |  |
-| 04 – Actions pédagogiques et éducatives | 6 112 828 |  |  | 5 312 828 |  |  |
-| + | 5 312 828 | -13,09 % |  | 5 312 828 |  |  |
-| 05 – Moyens communs à l'enseignement technique agricole | 54 847 721 |  |  | 49 777 796 |  |  |
-| + | 54 800 734 | -0,09 % |  | 51 570 311 | \+3,60 % |  |
-| Totaux | 89 600 182 989 |  | 20 100 000 | 89 621 003 132 |  | 20 100 000 |
-| + | 90 750 676 412 | \+1,28 % | 22 955 000 | 90 859 899 196 | \+1,38 % | 21 155 000 |
+<!-- tableau id=p022-t169 pages=22-24 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 140 – Enseignement scolaire public du premier degré | LFI 2026 | 27 909 698 125 |  | 590 000 | 27 912 141 280 |  | 590 000 |
+| + | PLF 2027 | 28 524 973 930 | \+2,20 % | 640 000 | 28 524 973 930 | \+2,20 % | 640 000 |
+| 01 – Enseignement pré-élémentaire | LFI 2026 | 6 947 873 324 |  |  | 6 947 873 324 |  |  |
+| + | PLF 2027 | 6 967 541 177 | \+0,28 % |  | 6 967 541 177 | \+0,28 % |  |
+| 02 – Enseignement élémentaire | LFI 2026 | 14 122 163 997 |  |  | 14 122 163 997 |  |  |
+| + | PLF 2027 | 14 740 923 068 | \+4,38 % |  | 14 740 923 068 | \+4,38 % |  |
+| 03 – Besoins éducatifs particuliers | LFI 2026 | 2 348 151 894 |  |  | 2 348 151 894 |  |  |
+| + | PLF 2027 | 2 190 302 481 | -6,72 % |  | 2 190 302 481 | -6,72 % |  |
+| 04 – Formation des personnels enseignants | LFI 2026 | 417 976 968 |  |  | 417 976 968 |  |  |
+| + | PLF 2027 | 449 389 736 | \+7,52 % |  | 449 389 736 | \+7,52 % |  |
+| 05 – Remplacement | LFI 2026 | 2 301 116 111 |  |  | 2 301 116 111 |  |  |
+| + | PLF 2027 | 2 260 211 479 | -1,78 % |  | 2 260 211 479 | -1,78 % |  |
+| 06 – Pilotage et encadrement pédagogique | LFI 2026 | 1 652 625 255 |  | 590 000 | 1 652 625 255 |  | 590 000 |
+| + | PLF 2027 | 1 765 944 452 | \+6,86 % | 640 000 | 1 765 944 452 | \+6,86 % | 640 000 |
+| 07 – Personnels en situations diverses | LFI 2026 | 119 790 576 |  |  | 122 233 731 |  |  |
+| + | PLF 2027 | 150 661 537 | \+25,77 % |  | 150 661 537 | \+23,26 % |  |
+| 141 – Enseignement scolaire public du second degré | LFI 2026 | 40 001 674 964 |  | 4 865 000 | 40 001 618 399 |  | 4 865 000 |
+| + | PLF 2027 | 40 283 734 388 | \+0,71 % | 6 350 000 | 40 283 677 823 | \+0,71 % | 4 550 000 |
+| 01 – Enseignement en collège | LFI 2026 | 14 061 974 553 |  | 1 050 000 | 14 061 942 467 |  | 1 050 000 |
+| + | PLF 2027 | 14 495 949 525 | \+3,09 % | 1 950 000 | 14 495 892 960 | \+3,09 % | 150 000 |
+| 02 – Enseignement général et technologique en lycée | LFI 2026 | 9 312 807 568 |  |  | 9 312 792 384 |  |  |
+| + | PLF 2027 | 10 690 047 668 | \+14,79 % |  | 10 690 047 668 | \+14,79 % |  |
+| 03 – Enseignement professionnel sous statut scolaire | LFI 2026 | 5 547 226 539 |  | 90 000 | 5 547 219 384 |  | 90 000 |
+| + | PLF 2027 | 4 629 212 669 | -16,55 % | 10 000 | 4 629 212 669 | -16,55 % | 10 000 |
+| 04 – Apprentissage | LFI 2026 | 8 315 198 |  |  | 8 315 198 |  |  |
+| + | PLF 2027 | 3 351 185 | -59,70 % |  | 3 351 185 | -59,70 % |  |
+| 05 – Enseignement post-baccalauréat en lycée | LFI 2026 | 2 562 955 183 |  |  | 2 562 953 043 |  |  |
+| + | PLF 2027 | 1 454 574 499 | -43,25 % |  | 1 454 574 499 | -43,25 % |  |
+| 06 – Besoins éducatifs particuliers | LFI 2026 | 1 544 276 540 |  |  | 1 544 276 540 |  |  |
+| + | PLF 2027 | 1 162 483 852 | -24,72 % |  | 1 162 483 852 | -24,72 % |  |
+| 07 – Aide à l'insertion professionnelle | LFI 2026 | 64 927 377 |  |  | 64 927 377 |  |  |
+| + | PLF 2027 | 54 866 186 | -15,50 % |  | 54 866 186 | -15,50 % |  |
+| 08 – Information et orientation | LFI 2026 | 390 495 329 |  |  | 390 495 329 |  |  |
+| + | PLF 2027 | 315 420 254 | -19,23 % |  | 315 420 254 | -19,23 % |  |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | LFI 2026 | 150 276 680 |  |  | 150 276 680 |  |  |
+| + | PLF 2027 | 95 513 876 | -36,44 % |  | 95 513 876 | -36,44 % |  |
+| 10 – Formation des personnels enseignants et d'orientation | LFI 2026 | 289 450 801 |  |  | 289 450 801 |  |  |
+| + | PLF 2027 | 322 373 590 | \+11,37 % |  | 322 373 590 | \+11,37 % |  |
+| 11 – Remplacement | LFI 2026 | 1 751 026 131 |  |  | 1 751 026 131 |  |  |
+| + | PLF 2027 | 2 281 124 664 | \+30,27 % |  | 2 281 124 664 | \+30,27 % |  |
+| 12 – Pilotage, administration et encadrement pédagogique | LFI 2026 | 4 204 761 884 |  | 3 725 000 | 4 204 761 884 |  | 3 725 000 |
+| + | PLF 2027 | 4 563 976 885 | \+8,54 % | 4 390 000 | 4 563 976 885 | \+8,54 % | 4 390 000 |
+| 13 – Personnels en situations diverses | LFI 2026 | 113 181 181 |  |  | 113 181 181 |  |  |
+| + | PLF 2027 | 214 839 535 | \+89,82 % |  | 214 839 535 | \+89,82 % |  |
+| 230 – Vie de l'élève | LFI 2026 | 8 056 791 414 |  | 1 000 000 | 8 060 719 293 |  | 1 000 000 |
+| + | PLF 2027 | 8 245 177 340 | \+2,34 % | 990 000 | 8 252 517 134 | \+2,38 % | 990 000 |
+| 01 – Vie scolaire et éducation à la responsabilité | LFI 2026 | 2 858 258 424 |  | 950 000 | 2 858 258 424 |  | 950 000 |
+| + | PLF 2027 | 2 908 364 171 | \+1,75 % | 950 000 | 2 908 364 171 | \+1,75 % | 950 000 |
+| 02 – Santé scolaire | LFI 2026 | 748 193 274 |  |  | 748 193 274 |  |  |
+| + | PLF 2027 | 762 042 576 | \+1,85 % |  | 762 042 576 | \+1,85 % |  |
+| 03 – Inclusion scolaire des élèves en situation de handicap | LFI 2026 | 3 110 815 608 |  |  | 3 110 815 608 |  |  |
+| + | PLF 2027 | 3 238 870 799 | \+4,12 % |  | 3 238 870 799 | \+4,12 % |  |
+| 04 – Action sociale | LFI 2026 | 1 100 691 638 |  |  | 1 100 691 638 |  |  |
+| + | PLF 2027 | 1 100 628 560 | -0,01 % |  | 1 100 628 560 | -0,01 % |  |
+| 05 – Politique de l'internat et établissements à la charge de l'État | LFI 2026 | 79 162 313 |  |  | 83 090 192 |  |  |
+| + | PLF 2027 | 80 714 448 | \+1,96 % |  | 88 054 242 | \+5,97 % |  |
+| 06 – Actions éducatives complémentaires aux enseignements | LFI 2026 | 159 670 157 |  | 50 000 | 159 670 157 |  | 50 000 |
+| + | PLF 2027 | 154 556 786 | -3,20 % | 40 000 | 154 556 786 | -3,20 % | 40 000 |
+| 139 – Enseignement privé du premier et du second degrés | LFI 2026 | 8 870 663 738 |  | 5 000 | 8 870 628 702 |  | 5 000 |
+| + | PLF 2027 | 8 939 683 705 | \+0,78 % |  | 8 939 648 669 | \+0,78 % |  |
+| 01 – Enseignement pré-élémentaire | LFI 2026 | 608 122 438 |  |  | 608 122 438 |  |  |
+| + | PLF 2027 | 510 295 711 | -16,09 % |  | 510 295 711 | -16,09 % |  |
+| 02 – Enseignement élémentaire | LFI 2026 | 1 616 053 613 |  |  | 1 616 053 613 |  |  |
+| + | PLF 2027 | 1 548 180 847 | -4,20 % |  | 1 548 180 847 | -4,20 % |  |
+| 03 – Enseignement en collège | LFI 2026 | 2 278 544 499 |  |  | 2 278 544 499 |  |  |
+| + | PLF 2027 | 2 559 814 744 | \+12,34 % |  | 2 559 814 744 | \+12,34 % |  |
+| 04 – Enseignement général et technologique en lycée | LFI 2026 | 1 518 613 933 |  |  | 1 518 613 933 |  |  |
+| + | PLF 2027 | 1 876 893 277 | \+23,59 % |  | 1 876 893 277 | \+23,59 % |  |
+| 05 – Enseignement professionnel sous statut scolaire | LFI 2026 | 983 347 536 |  |  | 983 347 536 |  |  |
+| + | PLF 2027 | 826 125 317 | -15,99 % |  | 826 125 317 | -15,99 % |  |
+| 06 – Enseignement post-baccalauréat en lycée | LFI 2026 | 306 086 677 |  |  | 306 086 677 |  |  |
+| + | PLF 2027 | 215 719 116 | -29,52 % |  | 215 719 116 | -29,52 % |  |
+| 07 – Dispositifs spécifiques de scolarisation | LFI 2026 | 197 467 611 |  |  | 197 467 611 |  |  |
+| + | PLF 2027 | 219 913 093 | \+11,37 % |  | 219 913 093 | \+11,37 % |  |
+| 08 – Actions sociales en faveur des élèves | LFI 2026 | 83 718 870 |  |  | 83 718 870 |  |  |
+| + | PLF 2027 | 81 624 944 | -2,50 % |  | 81 624 944 | -2,50 % |  |
+| 09 – Fonctionnement des établissements | LFI 2026 | 710 932 384 |  | 5 000 | 710 897 348 |  | 5 000 |
+| + | PLF 2027 | 706 009 783 | -0,69 % |  | 705 974 747 | -0,69 % |  |
+| 10 – Formation des personnels enseignants | LFI 2026 | 99 101 317 |  |  | 99 101 317 |  |  |
+| + | PLF 2027 | 108 207 467 | \+9,19 % |  | 108 207 467 | \+9,19 % |  |
+| 11 – Remplacement | LFI 2026 | 224 711 913 |  |  | 224 711 913 |  |  |
+| + | PLF 2027 | 217 633 469 | -3,15 % |  | 217 633 469 | -3,15 % |  |
+| 12 – Soutien | LFI 2026 | 243 962 947 |  |  | 243 962 947 |  |  |
+| + | PLF 2027 | 69 265 937 | -71,61 % |  | 69 265 937 | -71,61 % |  |
+| 214 – Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, | LFI 2026 | 3 012 678 543 |  | 13 640 000 | 3 045 962 854 |  | 13 640 000 |
+| + | PLF 2027 | 2 984 463 261 | -0,94 % | 14 975 000 | 3 087 222 108 | \+1,35 % | 14 975 000 |
+| + de la vie associative et des sports |  |  |  |  |  |  |  |
+| 01 – Pilotage et mise en œuvre des politiques éducatives | LFI 2026 | 534 071 793 |  | 410 000 | 534 071 793 |  | 410 000 |
+| + | PLF 2027 | 546 494 901 | \+2,33 % | 400 000 | 546 494 901 | \+2,33 % | 400 000 |
+| 02 – Évaluation et contrôle | LFI 2026 | 101 442 116 |  | 85 000 | 101 442 109 |  | 85 000 |
+| + | PLF 2027 | 103 639 155 | \+2,17 % | 100 000 | 103 639 148 | \+2,17 % | 100 000 |
+| 03 – Communication | LFI 2026 | 16 801 035 |  |  | 16 801 035 |  |  |
+| + | PLF 2027 | 17 068 600 | \+1,59 % |  | 17 068 600 | \+1,59 % |  |
+| 04 – Expertise juridique | LFI 2026 | 21 370 972 |  |  | 21 370 972 |  |  |
+| + | PLF 2027 | 21 684 322 | \+1,47 % |  | 21 684 322 | \+1,47 % |  |
+| 05 – Action internationale | LFI 2026 | 10 237 519 |  |  | 10 237 519 |  |  |
+| + | PLF 2027 | 9 382 822 | -8,35 % |  | 9 382 822 | -8,35 % |  |
+| 06 – Politique des ressources humaines | LFI 2026 | 888 963 710 |  | 7 560 000 | 875 903 890 |  | 7 560 000 |
+| + | PLF 2027 | 916 676 586 | \+3,12 % | 7 750 000 | 890 282 699 | \+1,64 % | 7 750 000 |
+| 07 – Établissements d'appui de la politique éducative | LFI 2026 | 139 194 142 |  |  | 139 194 142 |  |  |
+| + | PLF 2027 | 130 791 984 | -6,04 % |  | 130 791 984 | -6,04 % |  |
+| 08 – Logistique, système d'information, immobilier | LFI 2026 | 818 915 915 |  | 5 585 000 | 864 843 971 |  | 5 585 000 |
+| + | PLF 2027 | 746 536 090 | -8,84 % | 6 725 000 | 875 272 749 | \+1,21 % | 6 725 000 |
+| 09 – Certification | LFI 2026 | 240 069 695 |  |  | 240 485 777 |  |  |
+| + | PLF 2027 | 245 034 289 | \+2,07 % |  | 245 450 371 | \+2,06 % |  |
+| 10 – Transports scolaires | LFI 2026 | 3 322 845 |  |  | 3 322 845 |  |  |
+| + | PLF 2027 | 3 322 845 |  |  | 3 322 845 |  |  |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et | LFI 2026 | 238 288 801 |  |  | 238 288 801 |  |  |
+| + | PLF 2027 | 243 831 667 | \+2,33 % |  | 243 831 667 | \+2,33 % |  |
+| + de la vie associative |  |  |  |  |  |  |  |
+| 143 – Enseignement technique agricole | LFI 2026 | 1 748 676 205 |  |  | 1 729 932 604 |  |  |
+| + | PLF 2027 | 1 772 643 788 | \+1,37 % |  | 1 771 859 532 | \+2,42 % |  |
+| 01 – Enseignement public | LFI 2026 | 933 900 551 |  |  | 920 709 718 |  |  |
+| + | PLF 2027 | 922 733 035 | -1,20 % |  | 925 479 202 | \+0,52 % |  |
+| 02 – Enseignement privé | LFI 2026 | 679 714 532 |  |  | 679 714 532 |  |  |
+| + | PLF 2027 | 711 429 320 | \+4,67 % |  | 711 429 320 | \+4,67 % |  |
+| 03 – Aide sociale aux élèves et santé scolaire | LFI 2026 | 74 100 573 |  |  | 74 417 730 |  |  |
+| + | PLF 2027 | 78 367 871 | \+5,76 % |  | 78 067 871 | \+4,90 % |  |
+| 04 – Actions pédagogiques et éducatives | LFI 2026 | 6 112 828 |  |  | 5 312 828 |  |  |
+| + | PLF 2027 | 5 312 828 | -13,09 % |  | 5 312 828 |  |  |
+| 05 – Moyens communs à l'enseignement technique agricole | LFI 2026 | 54 847 721 |  |  | 49 777 796 |  |  |
+| + | PLF 2027 | 54 800 734 | -0,09 % |  | 51 570 311 | \+3,60 % |  |
+| Totaux | LFI 2026 | 89 600 182 989 |  | 20 100 000 | 89 621 003 132 |  | 20 100 000 |
+| + | PLF 2027 | 90 750 676 412 | \+1,28 % | 22 955 000 | 90 859 899 196 | \+1,38 % | 21 155 000 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -1315,52 +1315,52 @@ Le maintien de la cible au niveau fixé l’an passé traduit une ambition stabi
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p044-t267 pages=44 -->
+<!-- tableau id=p044-t267 pages=44 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 6 947 277 261 | 596 063 | 0 | 6 947 873 324 | 0 |
-| + | 6 966 945 114 | 596 063 | 0 | 6 967 541 177 | 0 |
-| 02 – Enseignement élémentaire | 14 105 207 136 | 8 318 217 | 8 638 644 | 14 122 163 997 | 0 |
-| + | 14 723 456 314 | 8 318 217 | 9 148 537 | 14 740 923 068 | 0 |
-| 03 – Besoins éducatifs particuliers | 2 342 255 514 | 5 896 380 | 0 | 2 348 151 894 | 0 |
-| + | 2 184 406 101 | 5 896 380 | 0 | 2 190 302 481 | 0 |
-| 04 – Formation des personnels enseignants | 396 140 416 | 21 836 552 | 0 | 417 976 968 | 0 |
-| + | 427 553 184 | 21 836 552 | 0 | 449 389 736 | 0 |
-| 05 – Remplacement | 2 301 116 111 | 0 | 0 | 2 301 116 111 | 0 |
-| + | 2 260 211 479 | 0 | 0 | 2 260 211 479 | 0 |
-| 06 – Pilotage et encadrement pédagogique | 1 643 187 115 | 9 438 140 | 0 | 1 652 625 255 | 590 000 |
-| + | 1 756 506 312 | 9 438 140 | 0 | 1 765 944 452 | 640 000 |
-| 07 – Personnels en situations diverses | 119 790 576 | 0 | 0 | 119 790 576 | 0 |
-| + | 150 661 537 | 0 | 0 | 150 661 537 | 0 |
-| Totaux | 27 854 974 129 | 46 085 352 | 8 638 644 | 27 909 698 125 | 590 000 |
-| + | 28 469 740 041 | 46 085 352 | 9 148 537 | 28 524 973 930 | 640 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | LFI 2026 | 6 947 277 261 | 596 063 | 0 | 6 947 873 324 | 0 |
+| + | PLF 2027 | 6 966 945 114 | 596 063 | 0 | 6 967 541 177 | 0 |
+| 02 – Enseignement élémentaire | LFI 2026 | 14 105 207 136 | 8 318 217 | 8 638 644 | 14 122 163 997 | 0 |
+| + | PLF 2027 | 14 723 456 314 | 8 318 217 | 9 148 537 | 14 740 923 068 | 0 |
+| 03 – Besoins éducatifs particuliers | LFI 2026 | 2 342 255 514 | 5 896 380 | 0 | 2 348 151 894 | 0 |
+| + | PLF 2027 | 2 184 406 101 | 5 896 380 | 0 | 2 190 302 481 | 0 |
+| 04 – Formation des personnels enseignants | LFI 2026 | 396 140 416 | 21 836 552 | 0 | 417 976 968 | 0 |
+| + | PLF 2027 | 427 553 184 | 21 836 552 | 0 | 449 389 736 | 0 |
+| 05 – Remplacement | LFI 2026 | 2 301 116 111 | 0 | 0 | 2 301 116 111 | 0 |
+| + | PLF 2027 | 2 260 211 479 | 0 | 0 | 2 260 211 479 | 0 |
+| 06 – Pilotage et encadrement pédagogique | LFI 2026 | 1 643 187 115 | 9 438 140 | 0 | 1 652 625 255 | 590 000 |
+| + | PLF 2027 | 1 756 506 312 | 9 438 140 | 0 | 1 765 944 452 | 640 000 |
+| 07 – Personnels en situations diverses | LFI 2026 | 119 790 576 | 0 | 0 | 119 790 576 | 0 |
+| + | PLF 2027 | 150 661 537 | 0 | 0 | 150 661 537 | 0 |
+| Totaux | LFI 2026 | 27 854 974 129 | 46 085 352 | 8 638 644 | 27 909 698 125 | 590 000 |
+| + | PLF 2027 | 28 469 740 041 | 46 085 352 | 9 148 537 | 28 524 973 930 | 640 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p044-t528 pages=44 -->
+<!-- tableau id=p044-t528 pages=44 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 6 947 277 261 | 596 063 | 0 | 6 947 873 324 | 0 |
-| + | 6 966 945 114 | 596 063 | 0 | 6 967 541 177 | 0 |
-| 02 – Enseignement élémentaire | 14 105 207 136 | 8 318 217 | 8 638 644 | 14 122 163 997 | 0 |
-| + | 14 723 456 314 | 8 318 217 | 9 148 537 | 14 740 923 068 | 0 |
-| 03 – Besoins éducatifs particuliers | 2 342 255 514 | 5 896 380 | 0 | 2 348 151 894 | 0 |
-| + | 2 184 406 101 | 5 896 380 | 0 | 2 190 302 481 | 0 |
-| 04 – Formation des personnels enseignants | 396 140 416 | 21 836 552 | 0 | 417 976 968 | 0 |
-| + | 427 553 184 | 21 836 552 | 0 | 449 389 736 | 0 |
-| 05 – Remplacement | 2 301 116 111 | 0 | 0 | 2 301 116 111 | 0 |
-| + | 2 260 211 479 | 0 | 0 | 2 260 211 479 | 0 |
-| 06 – Pilotage et encadrement pédagogique | 1 643 187 115 | 9 438 140 | 0 | 1 652 625 255 | 590 000 |
-| + | 1 756 506 312 | 9 438 140 | 0 | 1 765 944 452 | 640 000 |
-| 07 – Personnels en situations diverses | 119 790 576 | 2 443 155 | 0 | 122 233 731 | 0 |
-| + | 150 661 537 | 0 | 0 | 150 661 537 | 0 |
-| Totaux | 27 854 974 129 | 48 528 507 | 8 638 644 | 27 912 141 280 | 590 000 |
-| + | 28 469 740 041 | 46 085 352 | 9 148 537 | 28 524 973 930 | 640 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | LFI 2026 | 6 947 277 261 | 596 063 | 0 | 6 947 873 324 | 0 |
+| + | PLF 2027 | 6 966 945 114 | 596 063 | 0 | 6 967 541 177 | 0 |
+| 02 – Enseignement élémentaire | LFI 2026 | 14 105 207 136 | 8 318 217 | 8 638 644 | 14 122 163 997 | 0 |
+| + | PLF 2027 | 14 723 456 314 | 8 318 217 | 9 148 537 | 14 740 923 068 | 0 |
+| 03 – Besoins éducatifs particuliers | LFI 2026 | 2 342 255 514 | 5 896 380 | 0 | 2 348 151 894 | 0 |
+| + | PLF 2027 | 2 184 406 101 | 5 896 380 | 0 | 2 190 302 481 | 0 |
+| 04 – Formation des personnels enseignants | LFI 2026 | 396 140 416 | 21 836 552 | 0 | 417 976 968 | 0 |
+| + | PLF 2027 | 427 553 184 | 21 836 552 | 0 | 449 389 736 | 0 |
+| 05 – Remplacement | LFI 2026 | 2 301 116 111 | 0 | 0 | 2 301 116 111 | 0 |
+| + | PLF 2027 | 2 260 211 479 | 0 | 0 | 2 260 211 479 | 0 |
+| 06 – Pilotage et encadrement pédagogique | LFI 2026 | 1 643 187 115 | 9 438 140 | 0 | 1 652 625 255 | 590 000 |
+| + | PLF 2027 | 1 756 506 312 | 9 438 140 | 0 | 1 765 944 452 | 640 000 |
+| 07 – Personnels en situations diverses | LFI 2026 | 119 790 576 | 2 443 155 | 0 | 122 233 731 | 0 |
+| + | PLF 2027 | 150 661 537 | 0 | 0 | 150 661 537 | 0 |
+| Totaux | LFI 2026 | 27 854 974 129 | 48 528 507 | 8 638 644 | 27 912 141 280 | 590 000 |
+| + | PLF 2027 | 28 469 740 041 | 46 085 352 | 9 148 537 | 28 524 973 930 | 640 000 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1368,31 +1368,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p045-t236 pages=45 -->
+<!-- tableau id=p045-t236 pages=45 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 2 - Dépenses de personnel | 27 854 974 129 | 30 000 | 27 854 974 129 | 30 000 |
-| + | 28 469 740 041 | 20 000 | 28 469 740 041 | 20 000 |
-| + | 28 715 452 605 |  | 28 715 452 605 |  |
-| + | 28 875 924 667 |  | 28 875 924 667 |  |
-| 3 - Dépenses de fonctionnement | 46 085 352 | 60 000 | 48 528 507 | 60 000 |
-| + | 46 085 352 | 120 000 | 46 085 352 | 120 000 |
-| + | 46 085 352 | 120 000 | 46 085 352 | 120 000 |
-| + | 46 085 352 | 120 000 | 46 085 352 | 120 000 |
-| 6 - Dépenses d’intervention | 8 638 644 | 500 000 | 8 638 644 | 500 000 |
-| + | 9 148 537 | 500 000 | 9 148 537 | 500 000 |
-| + | 9 304 613 |  | 9 304 613 |  |
-| + | 9 463 498 |  | 9 463 498 |  |
-| Totaux | 27 909 698 125 | 590 000 | 27 912 141 280 | 590 000 |
-| + | 28 524 973 930 | 640 000 | 28 524 973 930 | 640 000 |
-| + | 28 770 842 570 | 120 000 | 28 770 842 570 | 120 000 |
-| + | 28 931 473 517 | 120 000 | 28 931 473 517 | 120 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2026 | 27 854 974 129 | 30 000 | 27 854 974 129 | 30 000 |
+| + | PLF 2027 | 28 469 740 041 | 20 000 | 28 469 740 041 | 20 000 |
+| + | Prévision indicative 2028 | 28 715 452 605 |  | 28 715 452 605 |  |
+| + | Prévision indicative 2029 | 28 875 924 667 |  | 28 875 924 667 |  |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 46 085 352 | 60 000 | 48 528 507 | 60 000 |
+| + | PLF 2027 | 46 085 352 | 120 000 | 46 085 352 | 120 000 |
+| + | Prévision indicative 2028 | 46 085 352 | 120 000 | 46 085 352 | 120 000 |
+| + | Prévision indicative 2029 | 46 085 352 | 120 000 | 46 085 352 | 120 000 |
+| 6 - Dépenses d’intervention | LFI 2026 | 8 638 644 | 500 000 | 8 638 644 | 500 000 |
+| + | PLF 2027 | 9 148 537 | 500 000 | 9 148 537 | 500 000 |
+| + | Prévision indicative 2028 | 9 304 613 |  | 9 304 613 |  |
+| + | Prévision indicative 2029 | 9 463 498 |  | 9 463 498 |  |
+| Totaux | LFI 2026 | 27 909 698 125 | 590 000 | 27 912 141 280 | 590 000 |
+| + | PLF 2027 | 28 524 973 930 | 640 000 | 28 524 973 930 | 640 000 |
+| + | Prévision indicative 2028 | 28 770 842 570 | 120 000 | 28 770 842 570 | 120 000 |
+| + | Prévision indicative 2029 | 28 931 473 517 | 120 000 | 28 931 473 517 | 120 000 |
 <!-- /tableau -->
 
 <!-- p. 46 -->
@@ -1400,31 +1396,31 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p046-t152 pages=46 -->
+<!-- tableau id=p046-t152 pages=46 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 27 854 974 129 | 30 000 | 27 854 974 129 | 30 000 |
-| + | 28 469 740 041 | 20 000 | 28 469 740 041 | 20 000 |
-| 21 – Rémunérations d’activité | 15 107 218 311 | 30 000 | 15 107 218 311 | 30 000 |
-| + | 15 443 841 590 | 20 000 | 15 443 841 590 | 20 000 |
-| 22 – Cotisations et contributions sociales | 12 532 384 396 | 0 | 12 532 384 396 | 0 |
-| + | 12 911 983 978 | 0 | 12 911 983 978 | 0 |
-| 23 – Prestations sociales et allocations diverses | 215 371 422 | 0 | 215 371 422 | 0 |
-| + | 113 914 473 | 0 | 113 914 473 | 0 |
-| 3 – Dépenses de fonctionnement | 46 085 352 | 60 000 | 48 528 507 | 60 000 |
-| + | 46 085 352 | 120 000 | 46 085 352 | 120 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 46 085 352 | 60 000 | 48 528 507 | 60 000 |
-| + | 46 085 352 | 120 000 | 46 085 352 | 120 000 |
-| 6 – Dépenses d’intervention | 8 638 644 | 500 000 | 8 638 644 | 500 000 |
-| + | 9 148 537 | 500 000 | 9 148 537 | 500 000 |
-| 63 – Transferts aux collectivités territoriales | 0 | 500 000 | 0 | 500 000 |
-| + | 0 | 500 000 | 0 | 500 000 |
-| 64 – Transferts aux autres collectivités | 8 638 644 | 0 | 8 638 644 | 0 |
-| + | 9 148 537 | 0 | 9 148 537 | 0 |
-| Totaux | 27 909 698 125 | 590 000 | 27 912 141 280 | 590 000 |
-| + | 28 524 973 930 | 640 000 | 28 524 973 930 | 640 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2026 | 27 854 974 129 | 30 000 | 27 854 974 129 | 30 000 |
+| + | PLF 2027 | 28 469 740 041 | 20 000 | 28 469 740 041 | 20 000 |
+| 21 – Rémunérations d’activité | LFI 2026 | 15 107 218 311 | 30 000 | 15 107 218 311 | 30 000 |
+| + | PLF 2027 | 15 443 841 590 | 20 000 | 15 443 841 590 | 20 000 |
+| 22 – Cotisations et contributions sociales | LFI 2026 | 12 532 384 396 | 0 | 12 532 384 396 | 0 |
+| + | PLF 2027 | 12 911 983 978 | 0 | 12 911 983 978 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2026 | 215 371 422 | 0 | 215 371 422 | 0 |
+| + | PLF 2027 | 113 914 473 | 0 | 113 914 473 | 0 |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 46 085 352 | 60 000 | 48 528 507 | 60 000 |
+| + | PLF 2027 | 46 085 352 | 120 000 | 46 085 352 | 120 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 46 085 352 | 60 000 | 48 528 507 | 60 000 |
+| + | PLF 2027 | 46 085 352 | 120 000 | 46 085 352 | 120 000 |
+| 6 – Dépenses d’intervention | LFI 2026 | 8 638 644 | 500 000 | 8 638 644 | 500 000 |
+| + | PLF 2027 | 9 148 537 | 500 000 | 9 148 537 | 500 000 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 0 | 500 000 | 0 | 500 000 |
+| + | PLF 2027 | 0 | 500 000 | 0 | 500 000 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 8 638 644 | 0 | 8 638 644 | 0 |
+| + | PLF 2027 | 9 148 537 | 0 | 9 148 537 | 0 |
+| Totaux | LFI 2026 | 27 909 698 125 | 590 000 | 27 912 141 280 | 590 000 |
+| + | PLF 2027 | 28 524 973 930 | 640 000 | 28 524 973 930 | 640 000 |
 <!-- /tableau -->
 
 <!-- p. 47 -->
@@ -2915,39 +2911,39 @@ Face à ces mouvements contrastés, le taux global, apprécié en moyenne pour l
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p090-t267 pages=90 -->
+<!-- tableau id=p090-t267 pages=90 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement en collège | 14 009 854 045 | 10 749 053 | 41 371 455 | 14 061 974 553 | 1 050 000 |
-| + | 14 455 442 763 | 11 499 366 | 29 007 396 | 14 495 949 525 | 1 950 000 |
-| 02 – Enseignement général et technologique en lycée | 9 295 724 928 | 5 288 919 | 11 793 721 | 9 312 807 568 | 0 |
-| + | 10 672 172 981 | 5 985 654 | 11 889 033 | 10 690 047 668 | 0 |
-| 03 – Enseignement professionnel sous statut scolaire | 5 316 295 363 | 1 865 215 | 229 065 961 | 5 547 226 539 | 90 000 |
-| + | 4 402 466 539 | 1 307 016 | 225 439 114 | 4 629 212 669 | 10 000 |
-| 04 – Apprentissage | 7 691 685 | 0 | 623 513 | 8 315 198 | 0 |
-| + | 2 727 672 | 0 | 623 513 | 3 351 185 | 0 |
-| 05 – Enseignement post-baccalauréat en lycée | 2 560 718 889 | 400 000 | 1 836 294 | 2 562 955 183 | 0 |
-| + | 1 452 024 159 | 800 000 | 1 750 340 | 1 454 574 499 | 0 |
-| 06 – Besoins éducatifs particuliers | 1 538 291 121 | 0 | 5 985 419 | 1 544 276 540 | 0 |
-| + | 1 156 498 433 | 0 | 5 985 419 | 1 162 483 852 | 0 |
-| 07 – Aide à l'insertion professionnelle | 61 332 547 | 0 | 3 594 830 | 64 927 377 | 0 |
-| + | 51 271 356 | 0 | 3 594 830 | 54 866 186 | 0 |
-| 08 – Information et orientation | 388 038 691 | 2 456 638 | 0 | 390 495 329 | 0 |
-| + | 312 792 136 | 2 628 118 | 0 | 315 420 254 | 0 |
-| 09 – Formation continue des adultes et validation des acquis de l'expérience | 147 626 680 | 0 | 2 650 000 | 150 276 680 | 0 |
-| + | 92 663 876 | 0 | 2 850 000 | 95 513 876 | 0 |
-| 10 – Formation des personnels enseignants et d'orientation | 263 452 762 | 25 345 039 | 653 000 | 289 450 801 | 0 |
-| + | 296 375 551 | 25 345 039 | 653 000 | 322 373 590 | 0 |
-| 11 – Remplacement | 1 751 026 131 | 0 | 0 | 1 751 026 131 | 0 |
-| + | 2 281 124 664 | 0 | 0 | 2 281 124 664 | 0 |
-| 12 – Pilotage, administration et encadrement pédagogique | 4 193 250 205 | 11 511 679 | 0 | 4 204 761 884 | 3 725 000 |
-| + | 4 551 661 661 | 12 315 224 | 0 | 4 563 976 885 | 4 390 000 |
-| 13 – Personnels en situations diverses | 113 181 181 | 0 | 0 | 113 181 181 | 0 |
-| + | 214 839 535 | 0 | 0 | 214 839 535 | 0 |
-| Totaux | 39 646 484 228 | 57 616 543 | 297 574 193 | 40 001 674 964 | 4 865 000 |
-| + | 39 942 061 326 | 59 880 417 | 281 792 645 | 40 283 734 388 | 6 350 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement en collège | LFI 2026 | 14 009 854 045 | 10 749 053 | 41 371 455 | 14 061 974 553 | 1 050 000 |
+| + | PLF 2027 | 14 455 442 763 | 11 499 366 | 29 007 396 | 14 495 949 525 | 1 950 000 |
+| 02 – Enseignement général et technologique en lycée | LFI 2026 | 9 295 724 928 | 5 288 919 | 11 793 721 | 9 312 807 568 | 0 |
+| + | PLF 2027 | 10 672 172 981 | 5 985 654 | 11 889 033 | 10 690 047 668 | 0 |
+| 03 – Enseignement professionnel sous statut scolaire | LFI 2026 | 5 316 295 363 | 1 865 215 | 229 065 961 | 5 547 226 539 | 90 000 |
+| + | PLF 2027 | 4 402 466 539 | 1 307 016 | 225 439 114 | 4 629 212 669 | 10 000 |
+| 04 – Apprentissage | LFI 2026 | 7 691 685 | 0 | 623 513 | 8 315 198 | 0 |
+| + | PLF 2027 | 2 727 672 | 0 | 623 513 | 3 351 185 | 0 |
+| 05 – Enseignement post-baccalauréat en lycée | LFI 2026 | 2 560 718 889 | 400 000 | 1 836 294 | 2 562 955 183 | 0 |
+| + | PLF 2027 | 1 452 024 159 | 800 000 | 1 750 340 | 1 454 574 499 | 0 |
+| 06 – Besoins éducatifs particuliers | LFI 2026 | 1 538 291 121 | 0 | 5 985 419 | 1 544 276 540 | 0 |
+| + | PLF 2027 | 1 156 498 433 | 0 | 5 985 419 | 1 162 483 852 | 0 |
+| 07 – Aide à l'insertion professionnelle | LFI 2026 | 61 332 547 | 0 | 3 594 830 | 64 927 377 | 0 |
+| + | PLF 2027 | 51 271 356 | 0 | 3 594 830 | 54 866 186 | 0 |
+| 08 – Information et orientation | LFI 2026 | 388 038 691 | 2 456 638 | 0 | 390 495 329 | 0 |
+| + | PLF 2027 | 312 792 136 | 2 628 118 | 0 | 315 420 254 | 0 |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | LFI 2026 | 147 626 680 | 0 | 2 650 000 | 150 276 680 | 0 |
+| + | PLF 2027 | 92 663 876 | 0 | 2 850 000 | 95 513 876 | 0 |
+| 10 – Formation des personnels enseignants et d'orientation | LFI 2026 | 263 452 762 | 25 345 039 | 653 000 | 289 450 801 | 0 |
+| + | PLF 2027 | 296 375 551 | 25 345 039 | 653 000 | 322 373 590 | 0 |
+| 11 – Remplacement | LFI 2026 | 1 751 026 131 | 0 | 0 | 1 751 026 131 | 0 |
+| + | PLF 2027 | 2 281 124 664 | 0 | 0 | 2 281 124 664 | 0 |
+| 12 – Pilotage, administration et encadrement pédagogique | LFI 2026 | 4 193 250 205 | 11 511 679 | 0 | 4 204 761 884 | 3 725 000 |
+| + | PLF 2027 | 4 551 661 661 | 12 315 224 | 0 | 4 563 976 885 | 4 390 000 |
+| 13 – Personnels en situations diverses | LFI 2026 | 113 181 181 | 0 | 0 | 113 181 181 | 0 |
+| + | PLF 2027 | 214 839 535 | 0 | 0 | 214 839 535 | 0 |
+| Totaux | LFI 2026 | 39 646 484 228 | 57 616 543 | 297 574 193 | 40 001 674 964 | 4 865 000 |
+| + | PLF 2027 | 39 942 061 326 | 59 880 417 | 281 792 645 | 40 283 734 388 | 6 350 000 |
 <!-- /tableau -->
 
 <!-- p. 91 -->
@@ -2955,39 +2951,39 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p091-t136 pages=91 -->
+<!-- tableau id=p091-t136 pages=91 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement en collège | 14 009 854 045 | 10 749 053 | 41 339 369 | 14 061 942 467 | 1 050 000 |
-| + | 14 455 442 763 | 11 499 366 | 28 950 831 | 14 495 892 960 | 150 000 |
-| 02 – Enseignement général et technologique en lycée | 9 295 724 928 | 5 288 919 | 11 778 537 | 9 312 792 384 | 0 |
-| + | 10 672 172 981 | 5 985 654 | 11 889 033 | 10 690 047 668 | 0 |
-| 03 – Enseignement professionnel sous statut scolaire | 5 316 295 363 | 1 865 215 | 229 058 806 | 5 547 219 384 | 90 000 |
-| + | 4 402 466 539 | 1 307 016 | 225 439 114 | 4 629 212 669 | 10 000 |
-| 04 – Apprentissage | 7 691 685 | 0 | 623 513 | 8 315 198 | 0 |
-| + | 2 727 672 | 0 | 623 513 | 3 351 185 | 0 |
-| 05 – Enseignement post-baccalauréat en lycée | 2 560 718 889 | 400 000 | 1 834 154 | 2 562 953 043 | 0 |
-| + | 1 452 024 159 | 800 000 | 1 750 340 | 1 454 574 499 | 0 |
-| 06 – Besoins éducatifs particuliers | 1 538 291 121 | 0 | 5 985 419 | 1 544 276 540 | 0 |
-| + | 1 156 498 433 | 0 | 5 985 419 | 1 162 483 852 | 0 |
-| 07 – Aide à l'insertion professionnelle | 61 332 547 | 0 | 3 594 830 | 64 927 377 | 0 |
-| + | 51 271 356 | 0 | 3 594 830 | 54 866 186 | 0 |
-| 08 – Information et orientation | 388 038 691 | 2 456 638 | 0 | 390 495 329 | 0 |
-| + | 312 792 136 | 2 628 118 | 0 | 315 420 254 | 0 |
-| 09 – Formation continue des adultes et validation des acquis de l'expérience | 147 626 680 | 0 | 2 650 000 | 150 276 680 | 0 |
-| + | 92 663 876 | 0 | 2 850 000 | 95 513 876 | 0 |
-| 10 – Formation des personnels enseignants et d'orientation | 263 452 762 | 25 345 039 | 653 000 | 289 450 801 | 0 |
-| + | 296 375 551 | 25 345 039 | 653 000 | 322 373 590 | 0 |
-| 11 – Remplacement | 1 751 026 131 | 0 | 0 | 1 751 026 131 | 0 |
-| + | 2 281 124 664 | 0 | 0 | 2 281 124 664 | 0 |
-| 12 – Pilotage, administration et encadrement pédagogique | 4 193 250 205 | 11 511 679 | 0 | 4 204 761 884 | 3 725 000 |
-| + | 4 551 661 661 | 12 315 224 | 0 | 4 563 976 885 | 4 390 000 |
-| 13 – Personnels en situations diverses | 113 181 181 | 0 | 0 | 113 181 181 | 0 |
-| + | 214 839 535 | 0 | 0 | 214 839 535 | 0 |
-| Totaux | 39 646 484 228 | 57 616 543 | 297 517 628 | 40 001 618 399 | 4 865 000 |
-| + | 39 942 061 326 | 59 880 417 | 281 736 080 | 40 283 677 823 | 4 550 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement en collège | LFI 2026 | 14 009 854 045 | 10 749 053 | 41 339 369 | 14 061 942 467 | 1 050 000 |
+| + | PLF 2027 | 14 455 442 763 | 11 499 366 | 28 950 831 | 14 495 892 960 | 150 000 |
+| 02 – Enseignement général et technologique en lycée | LFI 2026 | 9 295 724 928 | 5 288 919 | 11 778 537 | 9 312 792 384 | 0 |
+| + | PLF 2027 | 10 672 172 981 | 5 985 654 | 11 889 033 | 10 690 047 668 | 0 |
+| 03 – Enseignement professionnel sous statut scolaire | LFI 2026 | 5 316 295 363 | 1 865 215 | 229 058 806 | 5 547 219 384 | 90 000 |
+| + | PLF 2027 | 4 402 466 539 | 1 307 016 | 225 439 114 | 4 629 212 669 | 10 000 |
+| 04 – Apprentissage | LFI 2026 | 7 691 685 | 0 | 623 513 | 8 315 198 | 0 |
+| + | PLF 2027 | 2 727 672 | 0 | 623 513 | 3 351 185 | 0 |
+| 05 – Enseignement post-baccalauréat en lycée | LFI 2026 | 2 560 718 889 | 400 000 | 1 834 154 | 2 562 953 043 | 0 |
+| + | PLF 2027 | 1 452 024 159 | 800 000 | 1 750 340 | 1 454 574 499 | 0 |
+| 06 – Besoins éducatifs particuliers | LFI 2026 | 1 538 291 121 | 0 | 5 985 419 | 1 544 276 540 | 0 |
+| + | PLF 2027 | 1 156 498 433 | 0 | 5 985 419 | 1 162 483 852 | 0 |
+| 07 – Aide à l'insertion professionnelle | LFI 2026 | 61 332 547 | 0 | 3 594 830 | 64 927 377 | 0 |
+| + | PLF 2027 | 51 271 356 | 0 | 3 594 830 | 54 866 186 | 0 |
+| 08 – Information et orientation | LFI 2026 | 388 038 691 | 2 456 638 | 0 | 390 495 329 | 0 |
+| + | PLF 2027 | 312 792 136 | 2 628 118 | 0 | 315 420 254 | 0 |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | LFI 2026 | 147 626 680 | 0 | 2 650 000 | 150 276 680 | 0 |
+| + | PLF 2027 | 92 663 876 | 0 | 2 850 000 | 95 513 876 | 0 |
+| 10 – Formation des personnels enseignants et d'orientation | LFI 2026 | 263 452 762 | 25 345 039 | 653 000 | 289 450 801 | 0 |
+| + | PLF 2027 | 296 375 551 | 25 345 039 | 653 000 | 322 373 590 | 0 |
+| 11 – Remplacement | LFI 2026 | 1 751 026 131 | 0 | 0 | 1 751 026 131 | 0 |
+| + | PLF 2027 | 2 281 124 664 | 0 | 0 | 2 281 124 664 | 0 |
+| 12 – Pilotage, administration et encadrement pédagogique | LFI 2026 | 4 193 250 205 | 11 511 679 | 0 | 4 204 761 884 | 3 725 000 |
+| + | PLF 2027 | 4 551 661 661 | 12 315 224 | 0 | 4 563 976 885 | 4 390 000 |
+| 13 – Personnels en situations diverses | LFI 2026 | 113 181 181 | 0 | 0 | 113 181 181 | 0 |
+| + | PLF 2027 | 214 839 535 | 0 | 0 | 214 839 535 | 0 |
+| Totaux | LFI 2026 | 39 646 484 228 | 57 616 543 | 297 517 628 | 40 001 618 399 | 4 865 000 |
+| + | PLF 2027 | 39 942 061 326 | 59 880 417 | 281 736 080 | 40 283 677 823 | 4 550 000 |
 <!-- /tableau -->
 
 <!-- p. 92 -->
@@ -2995,31 +2991,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p092-t236 pages=92 -->
+<!-- tableau id=p092-t236 pages=92 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 2 - Dépenses de personnel | 39 646 484 228 | 665 000 | 39 646 484 228 | 665 000 |
-| + | 39 942 061 326 | 600 000 | 39 942 061 326 | 600 000 |
-| + | 40 166 550 333 | 450 000 | 40 166 550 333 | 450 000 |
-| + | 40 317 757 847 | 450 000 | 40 317 757 847 | 450 000 |
-| 3 - Dépenses de fonctionnement | 57 616 543 | 1 550 000 | 57 616 543 | 1 550 000 |
-| + | 59 880 417 | 2 600 000 | 59 880 417 | 800 000 |
-| + | 57 366 543 | 2 600 000 | 57 366 543 | 2 600 000 |
-| + | 57 366 543 | 2 600 000 | 57 366 543 | 2 600 000 |
-| 6 - Dépenses d’intervention | 297 574 193 | 2 650 000 | 297 517 628 | 2 650 000 |
-| + | 281 792 645 | 3 150 000 | 281 736 080 | 3 150 000 |
-| + | 65 301 707 | 150 000 | 65 245 142 | 150 000 |
-| + | 62 616 919 | 150 000 | 62 560 354 | 150 000 |
-| Totaux | 40 001 674 964 | 4 865 000 | 40 001 618 399 | 4 865 000 |
-| + | 40 283 734 388 | 6 350 000 | 40 283 677 823 | 4 550 000 |
-| + | 40 289 218 583 | 3 200 000 | 40 289 162 018 | 3 200 000 |
-| + | 40 437 741 309 | 3 200 000 | 40 437 684 744 | 3 200 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2026 | 39 646 484 228 | 665 000 | 39 646 484 228 | 665 000 |
+| + | PLF 2027 | 39 942 061 326 | 600 000 | 39 942 061 326 | 600 000 |
+| + | Prévision indicative 2028 | 40 166 550 333 | 450 000 | 40 166 550 333 | 450 000 |
+| + | Prévision indicative 2029 | 40 317 757 847 | 450 000 | 40 317 757 847 | 450 000 |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 57 616 543 | 1 550 000 | 57 616 543 | 1 550 000 |
+| + | PLF 2027 | 59 880 417 | 2 600 000 | 59 880 417 | 800 000 |
+| + | Prévision indicative 2028 | 57 366 543 | 2 600 000 | 57 366 543 | 2 600 000 |
+| + | Prévision indicative 2029 | 57 366 543 | 2 600 000 | 57 366 543 | 2 600 000 |
+| 6 - Dépenses d’intervention | LFI 2026 | 297 574 193 | 2 650 000 | 297 517 628 | 2 650 000 |
+| + | PLF 2027 | 281 792 645 | 3 150 000 | 281 736 080 | 3 150 000 |
+| + | Prévision indicative 2028 | 65 301 707 | 150 000 | 65 245 142 | 150 000 |
+| + | Prévision indicative 2029 | 62 616 919 | 150 000 | 62 560 354 | 150 000 |
+| Totaux | LFI 2026 | 40 001 674 964 | 4 865 000 | 40 001 618 399 | 4 865 000 |
+| + | PLF 2027 | 40 283 734 388 | 6 350 000 | 40 283 677 823 | 4 550 000 |
+| + | Prévision indicative 2028 | 40 289 218 583 | 3 200 000 | 40 289 162 018 | 3 200 000 |
+| + | Prévision indicative 2029 | 40 437 741 309 | 3 200 000 | 40 437 684 744 | 3 200 000 |
 <!-- /tableau -->
 
 <!-- p. 93 -->
@@ -3027,33 +3019,33 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p093-t152 pages=93 -->
+<!-- tableau id=p093-t152 pages=93 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 39 646 484 228 | 665 000 | 39 646 484 228 | 665 000 |
-| + | 39 942 061 326 | 600 000 | 39 942 061 326 | 600 000 |
-| 21 – Rémunérations d’activité | 22 425 488 663 | 665 000 | 22 425 488 663 | 665 000 |
-| + | 22 562 301 548 | 600 000 | 22 562 301 548 | 600 000 |
-| 22 – Cotisations et contributions sociales | 16 880 920 288 | 0 | 16 880 920 288 | 0 |
-| + | 17 174 329 097 | 0 | 17 174 329 097 | 0 |
-| 23 – Prestations sociales et allocations diverses | 340 075 277 | 0 | 340 075 277 | 0 |
-| + | 205 430 681 | 0 | 205 430 681 | 0 |
-| 3 – Dépenses de fonctionnement | 57 616 543 | 1 550 000 | 57 616 543 | 1 550 000 |
-| + | 59 880 417 | 2 600 000 | 59 880 417 | 800 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 57 616 543 | 1 550 000 | 57 616 543 | 1 550 000 |
-| + | 59 880 417 | 2 600 000 | 59 880 417 | 800 000 |
-| 6 – Dépenses d’intervention | 297 574 193 | 2 650 000 | 297 517 628 | 2 650 000 |
-| + | 281 792 645 | 3 150 000 | 281 736 080 | 3 150 000 |
-| 61 – Transferts aux ménages | 223 723 000 | 0 | 223 723 000 | 0 |
-| + | 219 839 600 | 0 | 219 839 600 | 0 |
-| 63 – Transferts aux collectivités territoriales | 60 511 303 | 2 650 000 | 60 454 738 | 2 650 000 |
-| + | 48 670 893 | 3 150 000 | 48 614 328 | 3 150 000 |
-| 64 – Transferts aux autres collectivités | 13 339 890 | 0 | 13 339 890 | 0 |
-| + | 13 282 152 | 0 | 13 282 152 | 0 |
-| Totaux | 40 001 674 964 | 4 865 000 | 40 001 618 399 | 4 865 000 |
-| + | 40 283 734 388 | 6 350 000 | 40 283 677 823 | 4 550 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2026 | 39 646 484 228 | 665 000 | 39 646 484 228 | 665 000 |
+| + | PLF 2027 | 39 942 061 326 | 600 000 | 39 942 061 326 | 600 000 |
+| 21 – Rémunérations d’activité | LFI 2026 | 22 425 488 663 | 665 000 | 22 425 488 663 | 665 000 |
+| + | PLF 2027 | 22 562 301 548 | 600 000 | 22 562 301 548 | 600 000 |
+| 22 – Cotisations et contributions sociales | LFI 2026 | 16 880 920 288 | 0 | 16 880 920 288 | 0 |
+| + | PLF 2027 | 17 174 329 097 | 0 | 17 174 329 097 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2026 | 340 075 277 | 0 | 340 075 277 | 0 |
+| + | PLF 2027 | 205 430 681 | 0 | 205 430 681 | 0 |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 57 616 543 | 1 550 000 | 57 616 543 | 1 550 000 |
+| + | PLF 2027 | 59 880 417 | 2 600 000 | 59 880 417 | 800 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 57 616 543 | 1 550 000 | 57 616 543 | 1 550 000 |
+| + | PLF 2027 | 59 880 417 | 2 600 000 | 59 880 417 | 800 000 |
+| 6 – Dépenses d’intervention | LFI 2026 | 297 574 193 | 2 650 000 | 297 517 628 | 2 650 000 |
+| + | PLF 2027 | 281 792 645 | 3 150 000 | 281 736 080 | 3 150 000 |
+| 61 – Transferts aux ménages | LFI 2026 | 223 723 000 | 0 | 223 723 000 | 0 |
+| + | PLF 2027 | 219 839 600 | 0 | 219 839 600 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 60 511 303 | 2 650 000 | 60 454 738 | 2 650 000 |
+| + | PLF 2027 | 48 670 893 | 3 150 000 | 48 614 328 | 3 150 000 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 13 339 890 | 0 | 13 339 890 | 0 |
+| + | PLF 2027 | 13 282 152 | 0 | 13 282 152 | 0 |
+| Totaux | LFI 2026 | 40 001 674 964 | 4 865 000 | 40 001 618 399 | 4 865 000 |
+| + | PLF 2027 | 40 283 734 388 | 6 350 000 | 40 283 677 823 | 4 550 000 |
 <!-- /tableau -->
 
 <!-- p. 94 -->
@@ -4414,48 +4406,48 @@ Cette même logique justifie la progression attendue de la couverture des prescr
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p129-t267 pages=129 -->
+<!-- tableau id=p129-t267 pages=129 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Vie scolaire et éducation à la responsabilité | 1 483 872 530 | 18 430 824 | 1 355 955 070 | 2 858 258 424 | 950 000 |
-| + | 1 582 065 540 | 18 430 824 | 1 307 867 807 | 2 908 364 171 | 950 000 |
-| 02 – Santé scolaire | 742 358 394 | 2 652 363 | 3 182 517 | 748 193 274 | 0 |
-| + | 756 207 696 | 2 652 363 | 3 182 517 | 762 042 576 | 0 |
-| 03 – Inclusion scolaire des élèves en situation de handicap | 3 081 861 808 | 28 953 800 | 0 | 3 110 815 608 | 0 |
-| + | 3 209 416 999 | 29 453 800 | 0 | 3 238 870 799 | 0 |
-| 04 – Action sociale | 264 857 474 | 1 304 996 | 834 529 168 | 1 100 691 638 | 0 |
-| + | 266 901 771 | 1 304 996 | 832 421 793 | 1 100 628 560 | 0 |
-| 05 – Politique de l'internat et établissements à la charge de l'État | 58 578 188 | 0 | 20 584 125 | 79 162 313 | 0 |
-| + | 59 030 323 | 0 | 21 684 125 | 80 714 448 | 0 |
-| 06 – Actions éducatives complémentaires aux enseignements | 0 | 0 | 159 670 157 | 159 670 157 | 50 000 |
-| + | 0 | 0 | 154 556 786 | 154 556 786 | 40 000 |
-| Totaux | 5 631 528 394 | 51 341 983 | 2 373 921 037 | 8 056 791 414 | 1 000 000 |
-| + | 5 873 622 329 | 51 841 983 | 2 319 713 028 | 8 245 177 340 | 990 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Vie scolaire et éducation à la responsabilité | LFI 2026 | 1 483 872 530 | 18 430 824 | 1 355 955 070 | 2 858 258 424 | 950 000 |
+| + | PLF 2027 | 1 582 065 540 | 18 430 824 | 1 307 867 807 | 2 908 364 171 | 950 000 |
+| 02 – Santé scolaire | LFI 2026 | 742 358 394 | 2 652 363 | 3 182 517 | 748 193 274 | 0 |
+| + | PLF 2027 | 756 207 696 | 2 652 363 | 3 182 517 | 762 042 576 | 0 |
+| 03 – Inclusion scolaire des élèves en situation de handicap | LFI 2026 | 3 081 861 808 | 28 953 800 | 0 | 3 110 815 608 | 0 |
+| + | PLF 2027 | 3 209 416 999 | 29 453 800 | 0 | 3 238 870 799 | 0 |
+| 04 – Action sociale | LFI 2026 | 264 857 474 | 1 304 996 | 834 529 168 | 1 100 691 638 | 0 |
+| + | PLF 2027 | 266 901 771 | 1 304 996 | 832 421 793 | 1 100 628 560 | 0 |
+| 05 – Politique de l'internat et établissements à la charge de l'État | LFI 2026 | 58 578 188 | 0 | 20 584 125 | 79 162 313 | 0 |
+| + | PLF 2027 | 59 030 323 | 0 | 21 684 125 | 80 714 448 | 0 |
+| 06 – Actions éducatives complémentaires aux enseignements | LFI 2026 | 0 | 0 | 159 670 157 | 159 670 157 | 50 000 |
+| + | PLF 2027 | 0 | 0 | 154 556 786 | 154 556 786 | 40 000 |
+| Totaux | LFI 2026 | 5 631 528 394 | 51 341 983 | 2 373 921 037 | 8 056 791 414 | 1 000 000 |
+| + | PLF 2027 | 5 873 622 329 | 51 841 983 | 2 319 713 028 | 8 245 177 340 | 990 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p129-t507 pages=129 -->
+<!-- tableau id=p129-t507 pages=129 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Vie scolaire et éducation à la responsabilité | 1 483 872 530 | 18 430 824 | 1 355 955 070 | 2 858 258 424 | 950 000 |
-| + | 1 582 065 540 | 18 430 824 | 1 307 867 807 | 2 908 364 171 | 950 000 |
-| 02 – Santé scolaire | 742 358 394 | 2 652 363 | 3 182 517 | 748 193 274 | 0 |
-| + | 756 207 696 | 2 652 363 | 3 182 517 | 762 042 576 | 0 |
-| 03 – Inclusion scolaire des élèves en situation de handicap | 3 081 861 808 | 28 953 800 | 0 | 3 110 815 608 | 0 |
-| + | 3 209 416 999 | 29 453 800 | 0 | 3 238 870 799 | 0 |
-| 04 – Action sociale | 264 857 474 | 1 304 996 | 834 529 168 | 1 100 691 638 | 0 |
-| + | 266 901 771 | 1 304 996 | 832 421 793 | 1 100 628 560 | 0 |
-| 05 – Politique de l'internat et établissements à la charge de l'État | 58 578 188 | 0 | 24 512 004 | 83 090 192 | 0 |
-| + | 59 030 323 | 0 | 29 023 919 | 88 054 242 | 0 |
-| 06 – Actions éducatives complémentaires aux enseignements | 0 | 0 | 159 670 157 | 159 670 157 | 50 000 |
-| + | 0 | 0 | 154 556 786 | 154 556 786 | 40 000 |
-| Totaux | 5 631 528 394 | 51 341 983 | 2 377 848 916 | 8 060 719 293 | 1 000 000 |
-| + | 5 873 622 329 | 51 841 983 | 2 327 052 822 | 8 252 517 134 | 990 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Vie scolaire et éducation à la responsabilité | LFI 2026 | 1 483 872 530 | 18 430 824 | 1 355 955 070 | 2 858 258 424 | 950 000 |
+| + | PLF 2027 | 1 582 065 540 | 18 430 824 | 1 307 867 807 | 2 908 364 171 | 950 000 |
+| 02 – Santé scolaire | LFI 2026 | 742 358 394 | 2 652 363 | 3 182 517 | 748 193 274 | 0 |
+| + | PLF 2027 | 756 207 696 | 2 652 363 | 3 182 517 | 762 042 576 | 0 |
+| 03 – Inclusion scolaire des élèves en situation de handicap | LFI 2026 | 3 081 861 808 | 28 953 800 | 0 | 3 110 815 608 | 0 |
+| + | PLF 2027 | 3 209 416 999 | 29 453 800 | 0 | 3 238 870 799 | 0 |
+| 04 – Action sociale | LFI 2026 | 264 857 474 | 1 304 996 | 834 529 168 | 1 100 691 638 | 0 |
+| + | PLF 2027 | 266 901 771 | 1 304 996 | 832 421 793 | 1 100 628 560 | 0 |
+| 05 – Politique de l'internat et établissements à la charge de l'État | LFI 2026 | 58 578 188 | 0 | 24 512 004 | 83 090 192 | 0 |
+| + | PLF 2027 | 59 030 323 | 0 | 29 023 919 | 88 054 242 | 0 |
+| 06 – Actions éducatives complémentaires aux enseignements | LFI 2026 | 0 | 0 | 159 670 157 | 159 670 157 | 50 000 |
+| + | PLF 2027 | 0 | 0 | 154 556 786 | 154 556 786 | 40 000 |
+| Totaux | LFI 2026 | 5 631 528 394 | 51 341 983 | 2 377 848 916 | 8 060 719 293 | 1 000 000 |
+| + | PLF 2027 | 5 873 622 329 | 51 841 983 | 2 327 052 822 | 8 252 517 134 | 990 000 |
 <!-- /tableau -->
 
 <!-- p. 130 -->
@@ -4463,31 +4455,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p130-t236 pages=130 -->
+<!-- tableau id=p130-t236 pages=130 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 2 - Dépenses de personnel | 5 631 528 394 |  | 5 631 528 394 |  |
-| + | 5 873 622 329 |  | 5 873 622 329 |  |
-| + | 6 036 107 483 |  | 6 036 107 483 |  |
-| + | 6 183 788 934 |  | 6 183 788 934 |  |
-| 3 - Dépenses de fonctionnement | 51 341 983 | 950 000 | 51 341 983 | 950 000 |
-| + | 51 841 983 | 950 000 | 51 841 983 | 950 000 |
-| + | 51 341 983 | 950 000 | 51 341 983 | 950 000 |
-| + | 51 341 983 | 950 000 | 51 341 983 | 950 000 |
-| 6 - Dépenses d’intervention | 2 373 921 037 | 50 000 | 2 377 848 916 | 50 000 |
-| + | 2 319 713 028 | 40 000 | 2 327 052 822 | 40 000 |
-| + | 2 185 830 928 |  | 2 192 675 053 |  |
-| + | 2 085 524 599 |  | 2 087 617 459 |  |
-| Totaux | 8 056 791 414 | 1 000 000 | 8 060 719 293 | 1 000 000 |
-| + | 8 245 177 340 | 990 000 | 8 252 517 134 | 990 000 |
-| + | 8 273 280 394 | 950 000 | 8 280 124 519 | 950 000 |
-| + | 8 320 655 516 | 950 000 | 8 322 748 376 | 950 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2026 | 5 631 528 394 |  | 5 631 528 394 |  |
+| + | PLF 2027 | 5 873 622 329 |  | 5 873 622 329 |  |
+| + | Prévision indicative 2028 | 6 036 107 483 |  | 6 036 107 483 |  |
+| + | Prévision indicative 2029 | 6 183 788 934 |  | 6 183 788 934 |  |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 51 341 983 | 950 000 | 51 341 983 | 950 000 |
+| + | PLF 2027 | 51 841 983 | 950 000 | 51 841 983 | 950 000 |
+| + | Prévision indicative 2028 | 51 341 983 | 950 000 | 51 341 983 | 950 000 |
+| + | Prévision indicative 2029 | 51 341 983 | 950 000 | 51 341 983 | 950 000 |
+| 6 - Dépenses d’intervention | LFI 2026 | 2 373 921 037 | 50 000 | 2 377 848 916 | 50 000 |
+| + | PLF 2027 | 2 319 713 028 | 40 000 | 2 327 052 822 | 40 000 |
+| + | Prévision indicative 2028 | 2 185 830 928 |  | 2 192 675 053 |  |
+| + | Prévision indicative 2029 | 2 085 524 599 |  | 2 087 617 459 |  |
+| Totaux | LFI 2026 | 8 056 791 414 | 1 000 000 | 8 060 719 293 | 1 000 000 |
+| + | PLF 2027 | 8 245 177 340 | 990 000 | 8 252 517 134 | 990 000 |
+| + | Prévision indicative 2028 | 8 273 280 394 | 950 000 | 8 280 124 519 | 950 000 |
+| + | Prévision indicative 2029 | 8 320 655 516 | 950 000 | 8 322 748 376 | 950 000 |
 <!-- /tableau -->
 
 <!-- p. 131 -->
@@ -4495,35 +4483,35 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p131-t152 pages=131 -->
+<!-- tableau id=p131-t152 pages=131 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 5 631 528 394 | 0 | 5 631 528 394 | 0 |
-| + | 5 873 622 329 | 0 | 5 873 622 329 | 0 |
-| 21 – Rémunérations d’activité | 3 759 415 651 | 0 | 3 759 415 651 | 0 |
-| + | 3 949 496 793 | 0 | 3 949 496 793 | 0 |
-| 22 – Cotisations et contributions sociales | 1 786 607 042 | 0 | 1 786 607 042 | 0 |
-| + | 1 884 600 811 | 0 | 1 884 600 811 | 0 |
-| 23 – Prestations sociales et allocations diverses | 85 505 701 | 0 | 85 505 701 | 0 |
-| + | 39 524 725 | 0 | 39 524 725 | 0 |
-| 3 – Dépenses de fonctionnement | 51 341 983 | 950 000 | 51 341 983 | 950 000 |
-| + | 51 841 983 | 950 000 | 51 841 983 | 950 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 51 341 983 | 950 000 | 51 341 983 | 950 000 |
-| + | 51 841 983 | 950 000 | 51 841 983 | 950 000 |
-| 6 – Dépenses d’intervention | 2 373 921 037 | 50 000 | 2 377 848 916 | 50 000 |
-| + | 2 319 713 028 | 40 000 | 2 327 052 822 | 40 000 |
-| 61 – Transferts aux ménages | 841 317 218 | 0 | 841 317 218 | 0 |
-| + | 839 209 843 | 0 | 839 209 843 | 0 |
-| 62 – Transferts aux entreprises | 61 797 025 | 0 | 61 797 025 | 0 |
-| + | 55 266 057 | 0 | 55 266 057 | 0 |
-| 63 – Transferts aux collectivités territoriales | 1 406 570 663 | 50 000 | 1 410 498 542 | 50 000 |
-| + | 1 361 000 997 | 40 000 | 1 368 340 791 | 40 000 |
-| 64 – Transferts aux autres collectivités | 64 236 131 | 0 | 64 236 131 | 0 |
-| + | 64 236 131 | 0 | 64 236 131 | 0 |
-| Totaux | 8 056 791 414 | 1 000 000 | 8 060 719 293 | 1 000 000 |
-| + | 8 245 177 340 | 990 000 | 8 252 517 134 | 990 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2026 | 5 631 528 394 | 0 | 5 631 528 394 | 0 |
+| + | PLF 2027 | 5 873 622 329 | 0 | 5 873 622 329 | 0 |
+| 21 – Rémunérations d’activité | LFI 2026 | 3 759 415 651 | 0 | 3 759 415 651 | 0 |
+| + | PLF 2027 | 3 949 496 793 | 0 | 3 949 496 793 | 0 |
+| 22 – Cotisations et contributions sociales | LFI 2026 | 1 786 607 042 | 0 | 1 786 607 042 | 0 |
+| + | PLF 2027 | 1 884 600 811 | 0 | 1 884 600 811 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2026 | 85 505 701 | 0 | 85 505 701 | 0 |
+| + | PLF 2027 | 39 524 725 | 0 | 39 524 725 | 0 |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 51 341 983 | 950 000 | 51 341 983 | 950 000 |
+| + | PLF 2027 | 51 841 983 | 950 000 | 51 841 983 | 950 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 51 341 983 | 950 000 | 51 341 983 | 950 000 |
+| + | PLF 2027 | 51 841 983 | 950 000 | 51 841 983 | 950 000 |
+| 6 – Dépenses d’intervention | LFI 2026 | 2 373 921 037 | 50 000 | 2 377 848 916 | 50 000 |
+| + | PLF 2027 | 2 319 713 028 | 40 000 | 2 327 052 822 | 40 000 |
+| 61 – Transferts aux ménages | LFI 2026 | 841 317 218 | 0 | 841 317 218 | 0 |
+| + | PLF 2027 | 839 209 843 | 0 | 839 209 843 | 0 |
+| 62 – Transferts aux entreprises | LFI 2026 | 61 797 025 | 0 | 61 797 025 | 0 |
+| + | PLF 2027 | 55 266 057 | 0 | 55 266 057 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 1 406 570 663 | 50 000 | 1 410 498 542 | 50 000 |
+| + | PLF 2027 | 1 361 000 997 | 40 000 | 1 368 340 791 | 40 000 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 64 236 131 | 0 | 64 236 131 | 0 |
+| + | PLF 2027 | 64 236 131 | 0 | 64 236 131 | 0 |
+| Totaux | LFI 2026 | 8 056 791 414 | 1 000 000 | 8 060 719 293 | 1 000 000 |
+| + | PLF 2027 | 8 245 177 340 | 990 000 | 8 252 517 134 | 990 000 |
 <!-- /tableau -->
 
 <!-- p. 132 -->
@@ -6274,37 +6262,37 @@ Au moment où elle est effectuée, cette répartition s’appuie très largement
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p183-t267 pages=183 -->
+<!-- tableau id=p183-t267 pages=183 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 608 122 438 | 0 | 0 | 608 122 438 | 0 |
-| + | 510 295 711 | 0 | 0 | 510 295 711 | 0 |
-| 02 – Enseignement élémentaire | 1 616 053 613 | 0 | 0 | 1 616 053 613 | 0 |
-| + | 1 548 180 847 | 0 | 0 | 1 548 180 847 | 0 |
-| 03 – Enseignement en collège | 2 278 544 499 | 0 | 0 | 2 278 544 499 | 0 |
-| + | 2 559 814 744 | 0 | 0 | 2 559 814 744 | 0 |
-| 04 – Enseignement général et technologique en lycée | 1 518 613 933 | 0 | 0 | 1 518 613 933 | 0 |
-| + | 1 876 893 277 | 0 | 0 | 1 876 893 277 | 0 |
-| 05 – Enseignement professionnel sous statut scolaire | 918 990 042 | 0 | 64 357 494 | 983 347 536 | 0 |
-| + | 772 558 070 | 0 | 53 567 247 | 826 125 317 | 0 |
-| 06 – Enseignement post-baccalauréat en lycée | 306 086 677 | 0 | 0 | 306 086 677 | 0 |
-| + | 215 719 116 | 0 | 0 | 215 719 116 | 0 |
-| 07 – Dispositifs spécifiques de scolarisation | 197 467 611 | 0 | 0 | 197 467 611 | 0 |
-| + | 219 913 093 | 0 | 0 | 219 913 093 | 0 |
-| 08 – Actions sociales en faveur des élèves | 0 | 0 | 83 718 870 | 83 718 870 | 0 |
-| + | 0 | 0 | 81 624 944 | 81 624 944 | 0 |
-| 09 – Fonctionnement des établissements | 0 | 0 | 710 932 384 | 710 932 384 | 5 000 |
-| + | 0 | 0 | 706 009 783 | 706 009 783 | 0 |
-| 10 – Formation des personnels enseignants | 64 162 522 | 600 000 | 34 338 795 | 99 101 317 | 0 |
-| + | 73 268 672 | 600 000 | 34 338 795 | 108 207 467 | 0 |
-| 11 – Remplacement | 224 711 913 | 0 | 0 | 224 711 913 | 0 |
-| + | 217 633 469 | 0 | 0 | 217 633 469 | 0 |
-| 12 – Soutien | 241 367 431 | 2 595 516 | 0 | 243 962 947 | 0 |
-| + | 66 370 421 | 2 895 516 | 0 | 69 265 937 | 0 |
-| Totaux | 7 974 120 679 | 3 195 516 | 893 347 543 | 8 870 663 738 | 5 000 |
-| + | 8 060 647 420 | 3 495 516 | 875 540 769 | 8 939 683 705 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | LFI 2026 | 608 122 438 | 0 | 0 | 608 122 438 | 0 |
+| + | PLF 2027 | 510 295 711 | 0 | 0 | 510 295 711 | 0 |
+| 02 – Enseignement élémentaire | LFI 2026 | 1 616 053 613 | 0 | 0 | 1 616 053 613 | 0 |
+| + | PLF 2027 | 1 548 180 847 | 0 | 0 | 1 548 180 847 | 0 |
+| 03 – Enseignement en collège | LFI 2026 | 2 278 544 499 | 0 | 0 | 2 278 544 499 | 0 |
+| + | PLF 2027 | 2 559 814 744 | 0 | 0 | 2 559 814 744 | 0 |
+| 04 – Enseignement général et technologique en lycée | LFI 2026 | 1 518 613 933 | 0 | 0 | 1 518 613 933 | 0 |
+| + | PLF 2027 | 1 876 893 277 | 0 | 0 | 1 876 893 277 | 0 |
+| 05 – Enseignement professionnel sous statut scolaire | LFI 2026 | 918 990 042 | 0 | 64 357 494 | 983 347 536 | 0 |
+| + | PLF 2027 | 772 558 070 | 0 | 53 567 247 | 826 125 317 | 0 |
+| 06 – Enseignement post-baccalauréat en lycée | LFI 2026 | 306 086 677 | 0 | 0 | 306 086 677 | 0 |
+| + | PLF 2027 | 215 719 116 | 0 | 0 | 215 719 116 | 0 |
+| 07 – Dispositifs spécifiques de scolarisation | LFI 2026 | 197 467 611 | 0 | 0 | 197 467 611 | 0 |
+| + | PLF 2027 | 219 913 093 | 0 | 0 | 219 913 093 | 0 |
+| 08 – Actions sociales en faveur des élèves | LFI 2026 | 0 | 0 | 83 718 870 | 83 718 870 | 0 |
+| + | PLF 2027 | 0 | 0 | 81 624 944 | 81 624 944 | 0 |
+| 09 – Fonctionnement des établissements | LFI 2026 | 0 | 0 | 710 932 384 | 710 932 384 | 5 000 |
+| + | PLF 2027 | 0 | 0 | 706 009 783 | 706 009 783 | 0 |
+| 10 – Formation des personnels enseignants | LFI 2026 | 64 162 522 | 600 000 | 34 338 795 | 99 101 317 | 0 |
+| + | PLF 2027 | 73 268 672 | 600 000 | 34 338 795 | 108 207 467 | 0 |
+| 11 – Remplacement | LFI 2026 | 224 711 913 | 0 | 0 | 224 711 913 | 0 |
+| + | PLF 2027 | 217 633 469 | 0 | 0 | 217 633 469 | 0 |
+| 12 – Soutien | LFI 2026 | 241 367 431 | 2 595 516 | 0 | 243 962 947 | 0 |
+| + | PLF 2027 | 66 370 421 | 2 895 516 | 0 | 69 265 937 | 0 |
+| Totaux | LFI 2026 | 7 974 120 679 | 3 195 516 | 893 347 543 | 8 870 663 738 | 5 000 |
+| + | PLF 2027 | 8 060 647 420 | 3 495 516 | 875 540 769 | 8 939 683 705 | 0 |
 <!-- /tableau -->
 
 <!-- p. 184 -->
@@ -6312,37 +6300,37 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p184-t136 pages=184 -->
+<!-- tableau id=p184-t136 pages=184 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement pré-élémentaire | 608 122 438 | 0 | 0 | 608 122 438 | 0 |
-| + | 510 295 711 | 0 | 0 | 510 295 711 | 0 |
-| 02 – Enseignement élémentaire | 1 616 053 613 | 0 | 0 | 1 616 053 613 | 0 |
-| + | 1 548 180 847 | 0 | 0 | 1 548 180 847 | 0 |
-| 03 – Enseignement en collège | 2 278 544 499 | 0 | 0 | 2 278 544 499 | 0 |
-| + | 2 559 814 744 | 0 | 0 | 2 559 814 744 | 0 |
-| 04 – Enseignement général et technologique en lycée | 1 518 613 933 | 0 | 0 | 1 518 613 933 | 0 |
-| + | 1 876 893 277 | 0 | 0 | 1 876 893 277 | 0 |
-| 05 – Enseignement professionnel sous statut scolaire | 918 990 042 | 0 | 64 357 494 | 983 347 536 | 0 |
-| + | 772 558 070 | 0 | 53 567 247 | 826 125 317 | 0 |
-| 06 – Enseignement post-baccalauréat en lycée | 306 086 677 | 0 | 0 | 306 086 677 | 0 |
-| + | 215 719 116 | 0 | 0 | 215 719 116 | 0 |
-| 07 – Dispositifs spécifiques de scolarisation | 197 467 611 | 0 | 0 | 197 467 611 | 0 |
-| + | 219 913 093 | 0 | 0 | 219 913 093 | 0 |
-| 08 – Actions sociales en faveur des élèves | 0 | 0 | 83 718 870 | 83 718 870 | 0 |
-| + | 0 | 0 | 81 624 944 | 81 624 944 | 0 |
-| 09 – Fonctionnement des établissements | 0 | 0 | 710 897 348 | 710 897 348 | 5 000 |
-| + | 0 | 0 | 705 974 747 | 705 974 747 | 0 |
-| 10 – Formation des personnels enseignants | 64 162 522 | 600 000 | 34 338 795 | 99 101 317 | 0 |
-| + | 73 268 672 | 600 000 | 34 338 795 | 108 207 467 | 0 |
-| 11 – Remplacement | 224 711 913 | 0 | 0 | 224 711 913 | 0 |
-| + | 217 633 469 | 0 | 0 | 217 633 469 | 0 |
-| 12 – Soutien | 241 367 431 | 2 595 516 | 0 | 243 962 947 | 0 |
-| + | 66 370 421 | 2 895 516 | 0 | 69 265 937 | 0 |
-| Totaux | 7 974 120 679 | 3 195 516 | 893 312 507 | 8 870 628 702 | 5 000 |
-| + | 8 060 647 420 | 3 495 516 | 875 505 733 | 8 939 648 669 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement pré-élémentaire | LFI 2026 | 608 122 438 | 0 | 0 | 608 122 438 | 0 |
+| + | PLF 2027 | 510 295 711 | 0 | 0 | 510 295 711 | 0 |
+| 02 – Enseignement élémentaire | LFI 2026 | 1 616 053 613 | 0 | 0 | 1 616 053 613 | 0 |
+| + | PLF 2027 | 1 548 180 847 | 0 | 0 | 1 548 180 847 | 0 |
+| 03 – Enseignement en collège | LFI 2026 | 2 278 544 499 | 0 | 0 | 2 278 544 499 | 0 |
+| + | PLF 2027 | 2 559 814 744 | 0 | 0 | 2 559 814 744 | 0 |
+| 04 – Enseignement général et technologique en lycée | LFI 2026 | 1 518 613 933 | 0 | 0 | 1 518 613 933 | 0 |
+| + | PLF 2027 | 1 876 893 277 | 0 | 0 | 1 876 893 277 | 0 |
+| 05 – Enseignement professionnel sous statut scolaire | LFI 2026 | 918 990 042 | 0 | 64 357 494 | 983 347 536 | 0 |
+| + | PLF 2027 | 772 558 070 | 0 | 53 567 247 | 826 125 317 | 0 |
+| 06 – Enseignement post-baccalauréat en lycée | LFI 2026 | 306 086 677 | 0 | 0 | 306 086 677 | 0 |
+| + | PLF 2027 | 215 719 116 | 0 | 0 | 215 719 116 | 0 |
+| 07 – Dispositifs spécifiques de scolarisation | LFI 2026 | 197 467 611 | 0 | 0 | 197 467 611 | 0 |
+| + | PLF 2027 | 219 913 093 | 0 | 0 | 219 913 093 | 0 |
+| 08 – Actions sociales en faveur des élèves | LFI 2026 | 0 | 0 | 83 718 870 | 83 718 870 | 0 |
+| + | PLF 2027 | 0 | 0 | 81 624 944 | 81 624 944 | 0 |
+| 09 – Fonctionnement des établissements | LFI 2026 | 0 | 0 | 710 897 348 | 710 897 348 | 5 000 |
+| + | PLF 2027 | 0 | 0 | 705 974 747 | 705 974 747 | 0 |
+| 10 – Formation des personnels enseignants | LFI 2026 | 64 162 522 | 600 000 | 34 338 795 | 99 101 317 | 0 |
+| + | PLF 2027 | 73 268 672 | 600 000 | 34 338 795 | 108 207 467 | 0 |
+| 11 – Remplacement | LFI 2026 | 224 711 913 | 0 | 0 | 224 711 913 | 0 |
+| + | PLF 2027 | 217 633 469 | 0 | 0 | 217 633 469 | 0 |
+| 12 – Soutien | LFI 2026 | 241 367 431 | 2 595 516 | 0 | 243 962 947 | 0 |
+| + | PLF 2027 | 66 370 421 | 2 895 516 | 0 | 69 265 937 | 0 |
+| Totaux | LFI 2026 | 7 974 120 679 | 3 195 516 | 893 312 507 | 8 870 628 702 | 5 000 |
+| + | PLF 2027 | 8 060 647 420 | 3 495 516 | 875 505 733 | 8 939 648 669 | 0 |
 <!-- /tableau -->
 
 <!-- p. 185 -->
@@ -6350,31 +6338,27 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p185-t236 pages=185 -->
+<!-- tableau id=p185-t236 pages=185 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 2 - Dépenses de personnel | 7 974 120 679 |  | 7 974 120 679 |  |
-| + | 8 060 647 420 |  | 8 060 647 420 |  |
-| + | 8 091 021 934 |  | 8 091 021 934 |  |
-| + | 8 101 036 351 |  | 8 101 036 351 |  |
-| 3 - Dépenses de fonctionnement | 3 195 516 |  | 3 195 516 |  |
-| + | 3 495 516 |  | 3 495 516 |  |
-| + | 3 195 516 |  | 3 195 516 |  |
-| + | 3 195 516 |  | 3 195 516 |  |
-| 6 - Dépenses d’intervention | 893 347 543 | 5 000 | 893 312 507 | 5 000 |
-| + | 875 540 769 |  | 875 505 733 |  |
-| + | 812 507 194 |  | 812 472 158 |  |
-| + | 804 082 010 |  | 804 046 974 |  |
-| Totaux | 8 870 663 738 | 5 000 | 8 870 628 702 | 5 000 |
-| + | 8 939 683 705 |  | 8 939 648 669 |  |
-| + | 8 906 724 644 |  | 8 906 689 608 |  |
-| + | 8 908 313 877 |  | 8 908 278 841 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2026 | 7 974 120 679 |  | 7 974 120 679 |  |
+| + | PLF 2027 | 8 060 647 420 |  | 8 060 647 420 |  |
+| + | Prévision indicative 2028 | 8 091 021 934 |  | 8 091 021 934 |  |
+| + | Prévision indicative 2029 | 8 101 036 351 |  | 8 101 036 351 |  |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 3 195 516 |  | 3 195 516 |  |
+| + | PLF 2027 | 3 495 516 |  | 3 495 516 |  |
+| + | Prévision indicative 2028 | 3 195 516 |  | 3 195 516 |  |
+| + | Prévision indicative 2029 | 3 195 516 |  | 3 195 516 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 893 347 543 | 5 000 | 893 312 507 | 5 000 |
+| + | PLF 2027 | 875 540 769 |  | 875 505 733 |  |
+| + | Prévision indicative 2028 | 812 507 194 |  | 812 472 158 |  |
+| + | Prévision indicative 2029 | 804 082 010 |  | 804 046 974 |  |
+| Totaux | LFI 2026 | 8 870 663 738 | 5 000 | 8 870 628 702 | 5 000 |
+| + | PLF 2027 | 8 939 683 705 |  | 8 939 648 669 |  |
+| + | Prévision indicative 2028 | 8 906 724 644 |  | 8 906 689 608 |  |
+| + | Prévision indicative 2029 | 8 908 313 877 |  | 8 908 278 841 |  |
 <!-- /tableau -->
 
 <!-- p. 186 -->
@@ -6382,33 +6366,33 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p186-t152 pages=186 -->
+<!-- tableau id=p186-t152 pages=186 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 7 974 120 679 | 0 | 7 974 120 679 | 0 |
-| + | 8 060 647 420 | 0 | 8 060 647 420 | 0 |
-| 21 – Rémunérations d’activité | 5 750 482 025 | 0 | 5 750 482 025 | 0 |
-| + | 5 814 576 148 | 0 | 5 814 576 148 | 0 |
-| 22 – Cotisations et contributions sociales | 2 116 788 682 | 0 | 2 116 788 682 | 0 |
-| + | 2 181 226 367 | 0 | 2 181 226 367 | 0 |
-| 23 – Prestations sociales et allocations diverses | 106 849 972 | 0 | 106 849 972 | 0 |
-| + | 64 844 905 | 0 | 64 844 905 | 0 |
-| › 3 – Dépenses de fonctionnement | 3 195 516 | 0 | 3 195 516 | 0 |
-| + | 3 495 516 | 0 | 3 495 516 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 3 195 516 | 0 | 3 195 516 | 0 |
-| + | 3 495 516 | 0 | 3 495 516 | 0 |
-| 6 – Dépenses d’intervention | 893 347 543 | 5 000 | 893 312 507 | 5 000 |
-| + | 875 540 769 | 0 | 875 505 733 | 0 |
-| 61 – Transferts aux ménages | 148 076 364 | 0 | 148 076 364 | 0 |
-| + | 135 192 191 | 0 | 135 192 191 | 0 |
-| 63 – Transferts aux collectivités territoriales | 1 000 000 | 0 | 1 000 000 | 0 |
-| + | 1 000 000 | 0 | 1 000 000 | 0 |
-| 64 – Transferts aux autres collectivités | 744 271 179 | 5 000 | 744 236 143 | 5 000 |
-| + | 739 348 578 | 0 | 739 313 542 | 0 |
-| Totaux | 8 870 663 738 | 5 000 | 8 870 628 702 | 5 000 |
-| + | 8 939 683 705 | 0 | 8 939 648 669 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2026 | 7 974 120 679 | 0 | 7 974 120 679 | 0 |
+| + | PLF 2027 | 8 060 647 420 | 0 | 8 060 647 420 | 0 |
+| 21 – Rémunérations d’activité | LFI 2026 | 5 750 482 025 | 0 | 5 750 482 025 | 0 |
+| + | PLF 2027 | 5 814 576 148 | 0 | 5 814 576 148 | 0 |
+| 22 – Cotisations et contributions sociales | LFI 2026 | 2 116 788 682 | 0 | 2 116 788 682 | 0 |
+| + | PLF 2027 | 2 181 226 367 | 0 | 2 181 226 367 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2026 | 106 849 972 | 0 | 106 849 972 | 0 |
+| + | PLF 2027 | 64 844 905 | 0 | 64 844 905 | 0 |
+| › 3 – Dépenses de fonctionnement | LFI 2026 | 3 195 516 | 0 | 3 195 516 | 0 |
+| + | PLF 2027 | 3 495 516 | 0 | 3 495 516 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 3 195 516 | 0 | 3 195 516 | 0 |
+| + | PLF 2027 | 3 495 516 | 0 | 3 495 516 | 0 |
+| 6 – Dépenses d’intervention | LFI 2026 | 893 347 543 | 5 000 | 893 312 507 | 5 000 |
+| + | PLF 2027 | 875 540 769 | 0 | 875 505 733 | 0 |
+| 61 – Transferts aux ménages | LFI 2026 | 148 076 364 | 0 | 148 076 364 | 0 |
+| + | PLF 2027 | 135 192 191 | 0 | 135 192 191 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 1 000 000 | 0 | 1 000 000 | 0 |
+| + | PLF 2027 | 1 000 000 | 0 | 1 000 000 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 744 271 179 | 5 000 | 744 236 143 | 5 000 |
+| + | PLF 2027 | 739 348 578 | 0 | 739 313 542 | 0 |
+| Totaux | LFI 2026 | 8 870 663 738 | 5 000 | 8 870 628 702 | 5 000 |
+| + | PLF 2027 | 8 939 683 705 | 0 | 8 939 648 669 | 0 |
 <!-- /tableau -->
 
 <!-- p. 187 -->
@@ -8150,36 +8134,36 @@ Le contexte économique et la volatilité des prix sur certains segments achats 
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p235-t267 pages=235 -->
+<!-- tableau id=p235-t267 pages=235 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et mise en œuvre des politiques éducatives | 534 071 793 | 0 | 0 | 0 | 534 071 793 | 410 000 |
-| + | 546 494 901 | 0 | 0 | 0 | 546 494 901 | 400 000 |
-| 02 – Évaluation et contrôle | 94 451 135 | 6 990 981 | 0 | 0 | 101 442 116 | 85 000 |
-| + | 96 648 174 | 6 990 981 | 0 | 0 | 103 639 155 | 100 000 |
-| 03 – Communication | 11 760 570 | 5 040 465 | 0 | 0 | 16 801 035 | 0 |
-| + | 12 034 135 | 5 034 465 | 0 | 0 | 17 068 600 | 0 |
-| 04 – Expertise juridique | 13 470 972 | 7 900 000 | 0 | 0 | 21 370 972 | 0 |
-| + | 13 784 322 | 7 900 000 | 0 | 0 | 21 684 322 | 0 |
-| 05 – Action internationale | 6 246 629 | 1 390 000 | 0 | 2 600 890 | 10 237 519 | 0 |
-| + | 6 391 932 | 390 000 | 0 | 2 600 890 | 9 382 822 | 0 |
-| 06 – Politique des ressources humaines | 751 139 776 | 137 823 934 | 0 | 0 | 888 963 710 | 7 560 000 |
-| + | 768 612 128 | 148 064 458 | 0 | 0 | 916 676 586 | 7 750 000 |
-| 07 – Établissements d'appui de la politique éducative | 0 | 138 235 738 | 958 404 | 0 | 139 194 142 | 0 |
-| + | 0 | 129 833 580 | 958 404 | 0 | 130 791 984 | 0 |
-| 08 – Logistique, système d'information, immobilier | 336 885 151 | 321 023 475 | 158 507 289 | 2 500 000 | 818 915 915 | 5 585 000 |
-| + | 346 571 477 | 351 978 984 | 45 485 629 | 2 500 000 | 746 536 090 | 6 725 000 |
-| 09 – Certification | 213 428 789 | 26 640 906 | 0 | 0 | 240 069 695 | 0 |
-| + | 218 393 382 | 26 640 907 | 0 | 0 | 245 034 289 | 0 |
-| 10 – Transports scolaires | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
-| + | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | 238 288 801 | 0 | 0 | 0 | 238 288 801 | 0 |
-| + | 243 831 667 | 0 | 0 | 0 | 243 831 667 | 0 |
-| l'éducation populaire et de la vie associative |  |  |  |  |  |  |
-| Totaux | 2 199 743 616 | 645 045 499 | 159 465 693 | 8 423 735 | 3 012 678 543 | 13 640 000 |
-| + | 2 252 762 118 | 676 833 375 | 46 444 033 | 8 423 735 | 2 984 463 261 | 14 975 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et mise en œuvre des politiques éducatives | LFI 2026 | 534 071 793 | 0 | 0 | 0 | 534 071 793 | 410 000 |
+| + | PLF 2027 | 546 494 901 | 0 | 0 | 0 | 546 494 901 | 400 000 |
+| 02 – Évaluation et contrôle | LFI 2026 | 94 451 135 | 6 990 981 | 0 | 0 | 101 442 116 | 85 000 |
+| + | PLF 2027 | 96 648 174 | 6 990 981 | 0 | 0 | 103 639 155 | 100 000 |
+| 03 – Communication | LFI 2026 | 11 760 570 | 5 040 465 | 0 | 0 | 16 801 035 | 0 |
+| + | PLF 2027 | 12 034 135 | 5 034 465 | 0 | 0 | 17 068 600 | 0 |
+| 04 – Expertise juridique | LFI 2026 | 13 470 972 | 7 900 000 | 0 | 0 | 21 370 972 | 0 |
+| + | PLF 2027 | 13 784 322 | 7 900 000 | 0 | 0 | 21 684 322 | 0 |
+| 05 – Action internationale | LFI 2026 | 6 246 629 | 1 390 000 | 0 | 2 600 890 | 10 237 519 | 0 |
+| + | PLF 2027 | 6 391 932 | 390 000 | 0 | 2 600 890 | 9 382 822 | 0 |
+| 06 – Politique des ressources humaines | LFI 2026 | 751 139 776 | 137 823 934 | 0 | 0 | 888 963 710 | 7 560 000 |
+| + | PLF 2027 | 768 612 128 | 148 064 458 | 0 | 0 | 916 676 586 | 7 750 000 |
+| 07 – Établissements d'appui de la politique éducative | LFI 2026 | 0 | 138 235 738 | 958 404 | 0 | 139 194 142 | 0 |
+| + | PLF 2027 | 0 | 129 833 580 | 958 404 | 0 | 130 791 984 | 0 |
+| 08 – Logistique, système d'information, immobilier | LFI 2026 | 336 885 151 | 321 023 475 | 158 507 289 | 2 500 000 | 818 915 915 | 5 585 000 |
+| + | PLF 2027 | 346 571 477 | 351 978 984 | 45 485 629 | 2 500 000 | 746 536 090 | 6 725 000 |
+| 09 – Certification | LFI 2026 | 213 428 789 | 26 640 906 | 0 | 0 | 240 069 695 | 0 |
+| + | PLF 2027 | 218 393 382 | 26 640 907 | 0 | 0 | 245 034 289 | 0 |
+| 10 – Transports scolaires | LFI 2026 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | LFI 2026 | 238 288 801 | 0 | 0 | 0 | 238 288 801 | 0 |
+| + | PLF 2027 | 243 831 667 | 0 | 0 | 0 | 243 831 667 | 0 |
+| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
+| Totaux | LFI 2026 | 2 199 743 616 | 645 045 499 | 159 465 693 | 8 423 735 | 3 012 678 543 | 13 640 000 |
+| + | PLF 2027 | 2 252 762 118 | 676 833 375 | 46 444 033 | 8 423 735 | 2 984 463 261 | 14 975 000 |
 <!-- /tableau -->
 
 <!-- p. 236 -->
@@ -8187,36 +8171,36 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p236-t136 pages=236 -->
+<!-- tableau id=p236-t136 pages=236 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage et mise en œuvre des politiques éducatives | 534 071 793 | 0 | 0 | 0 | 534 071 793 | 410 000 |
-| + | 546 494 901 | 0 | 0 | 0 | 546 494 901 | 400 000 |
-| 02 – Évaluation et contrôle | 94 451 135 | 6 990 974 | 0 | 0 | 101 442 109 | 85 000 |
-| + | 96 648 174 | 6 990 974 | 0 | 0 | 103 639 148 | 100 000 |
-| 03 – Communication | 11 760 570 | 5 040 465 | 0 | 0 | 16 801 035 | 0 |
-| + | 12 034 135 | 5 034 465 | 0 | 0 | 17 068 600 | 0 |
-| 04 – Expertise juridique | 13 470 972 | 7 900 000 | 0 | 0 | 21 370 972 | 0 |
-| + | 13 784 322 | 7 900 000 | 0 | 0 | 21 684 322 | 0 |
-| 05 – Action internationale | 6 246 629 | 1 390 000 | 0 | 2 600 890 | 10 237 519 | 0 |
-| + | 6 391 932 | 390 000 | 0 | 2 600 890 | 9 382 822 | 0 |
-| 06 – Politique des ressources humaines | 751 139 776 | 124 764 114 | 0 | 0 | 875 903 890 | 7 560 000 |
-| + | 768 612 128 | 121 670 571 | 0 | 0 | 890 282 699 | 7 750 000 |
-| 07 – Établissements d'appui de la politique éducative | 0 | 138 235 738 | 958 404 | 0 | 139 194 142 | 0 |
-| + | 0 | 129 833 580 | 958 404 | 0 | 130 791 984 | 0 |
-| 08 – Logistique, système d'information, immobilier | 336 885 151 | 352 392 348 | 171 039 663 | 4 526 809 | 864 843 971 | 5 585 000 |
-| + | 346 571 477 | 347 416 423 | 178 784 849 | 2 500 000 | 875 272 749 | 6 725 000 |
-| 09 – Certification | 213 428 789 | 27 056 988 | 0 | 0 | 240 485 777 | 0 |
-| + | 218 393 382 | 27 056 989 | 0 | 0 | 245 450 371 | 0 |
-| 10 – Transports scolaires | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
-| + | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | 238 288 801 | 0 | 0 | 0 | 238 288 801 | 0 |
-| + | 243 831 667 | 0 | 0 | 0 | 243 831 667 | 0 |
-| l'éducation populaire et de la vie associative |  |  |  |  |  |  |
-| Totaux | 2 199 743 616 | 663 770 627 | 171 998 067 | 10 450 544 | 3 045 962 854 | 13 640 000 |
-| + | 2 252 762 118 | 646 293 002 | 179 743 253 | 8 423 735 | 3 087 222 108 | 14 975 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage et mise en œuvre des politiques éducatives | LFI 2026 | 534 071 793 | 0 | 0 | 0 | 534 071 793 | 410 000 |
+| + | PLF 2027 | 546 494 901 | 0 | 0 | 0 | 546 494 901 | 400 000 |
+| 02 – Évaluation et contrôle | LFI 2026 | 94 451 135 | 6 990 974 | 0 | 0 | 101 442 109 | 85 000 |
+| + | PLF 2027 | 96 648 174 | 6 990 974 | 0 | 0 | 103 639 148 | 100 000 |
+| 03 – Communication | LFI 2026 | 11 760 570 | 5 040 465 | 0 | 0 | 16 801 035 | 0 |
+| + | PLF 2027 | 12 034 135 | 5 034 465 | 0 | 0 | 17 068 600 | 0 |
+| 04 – Expertise juridique | LFI 2026 | 13 470 972 | 7 900 000 | 0 | 0 | 21 370 972 | 0 |
+| + | PLF 2027 | 13 784 322 | 7 900 000 | 0 | 0 | 21 684 322 | 0 |
+| 05 – Action internationale | LFI 2026 | 6 246 629 | 1 390 000 | 0 | 2 600 890 | 10 237 519 | 0 |
+| + | PLF 2027 | 6 391 932 | 390 000 | 0 | 2 600 890 | 9 382 822 | 0 |
+| 06 – Politique des ressources humaines | LFI 2026 | 751 139 776 | 124 764 114 | 0 | 0 | 875 903 890 | 7 560 000 |
+| + | PLF 2027 | 768 612 128 | 121 670 571 | 0 | 0 | 890 282 699 | 7 750 000 |
+| 07 – Établissements d'appui de la politique éducative | LFI 2026 | 0 | 138 235 738 | 958 404 | 0 | 139 194 142 | 0 |
+| + | PLF 2027 | 0 | 129 833 580 | 958 404 | 0 | 130 791 984 | 0 |
+| 08 – Logistique, système d'information, immobilier | LFI 2026 | 336 885 151 | 352 392 348 | 171 039 663 | 4 526 809 | 864 843 971 | 5 585 000 |
+| + | PLF 2027 | 346 571 477 | 347 416 423 | 178 784 849 | 2 500 000 | 875 272 749 | 6 725 000 |
+| 09 – Certification | LFI 2026 | 213 428 789 | 27 056 988 | 0 | 0 | 240 485 777 | 0 |
+| + | PLF 2027 | 218 393 382 | 27 056 989 | 0 | 0 | 245 450 371 | 0 |
+| 10 – Transports scolaires | LFI 2026 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | LFI 2026 | 238 288 801 | 0 | 0 | 0 | 238 288 801 | 0 |
+| + | PLF 2027 | 243 831 667 | 0 | 0 | 0 | 243 831 667 | 0 |
+| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
+| Totaux | LFI 2026 | 2 199 743 616 | 663 770 627 | 171 998 067 | 10 450 544 | 3 045 962 854 | 13 640 000 |
+| + | PLF 2027 | 2 252 762 118 | 646 293 002 | 179 743 253 | 8 423 735 | 3 087 222 108 | 14 975 000 |
 <!-- /tableau -->
 
 <!-- p. 237 -->
@@ -8224,35 +8208,31 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p237-t236 pages=237 -->
+<!-- tableau id=p237-t236 pages=237 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 2 - Dépenses de personnel | 2 199 743 616 | 447 500 | 2 199 743 616 | 447 500 |
-| + | 2 252 762 118 | 462 500 | 2 252 762 118 | 462 500 |
-| + | 2 268 282 096 | 162 500 | 2 268 282 096 | 162 500 |
-| + | 2 287 085 813 | 162 500 | 2 287 085 813 | 162 500 |
-| 3 - Dépenses de fonctionnement | 645 045 499 | 9 737 500 | 663 770 627 | 9 737 500 |
-| + | 676 833 375 | 11 807 500 | 646 293 002 | 11 807 500 |
-| + | 624 056 608 | 11 807 500 | 639 815 892 | 11 807 500 |
-| + | 648 085 183 | 11 807 500 | 631 408 546 | 11 807 500 |
-| 5 - Dépenses d’investissement | 159 465 693 | 5 000 | 171 998 067 | 5 000 |
-| + | 46 444 033 | 5 000 | 179 743 253 | 5 000 |
-| + | 49 761 898 | 5 000 | 114 168 425 | 5 000 |
-| + | 51 821 709 | 5 000 | 114 019 991 | 5 000 |
-| 6 - Dépenses d’intervention | 8 423 735 | 3 450 000 | 10 450 544 | 3 450 000 |
-| + | 8 423 735 | 2 700 000 | 8 423 735 | 2 700 000 |
-| + | 8 423 735 | 1 200 000 | 8 423 735 | 1 200 000 |
-| + | 8 423 735 | 1 200 000 | 8 423 735 | 1 200 000 |
-| Totaux | 3 012 678 543 | 13 640 000 | 3 045 962 854 | 13 640 000 |
-| + | 2 984 463 261 | 14 975 000 | 3 087 222 108 | 14 975 000 |
-| + | 2 950 524 337 | 13 175 000 | 3 030 690 148 | 13 175 000 |
-| + | 2 995 416 440 | 13 175 000 | 3 040 938 085 | 13 175 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2026 | 2 199 743 616 | 447 500 | 2 199 743 616 | 447 500 |
+| + | PLF 2027 | 2 252 762 118 | 462 500 | 2 252 762 118 | 462 500 |
+| + | Prévision indicative 2028 | 2 268 282 096 | 162 500 | 2 268 282 096 | 162 500 |
+| + | Prévision indicative 2029 | 2 287 085 813 | 162 500 | 2 287 085 813 | 162 500 |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 645 045 499 | 9 737 500 | 663 770 627 | 9 737 500 |
+| + | PLF 2027 | 676 833 375 | 11 807 500 | 646 293 002 | 11 807 500 |
+| + | Prévision indicative 2028 | 624 056 608 | 11 807 500 | 639 815 892 | 11 807 500 |
+| + | Prévision indicative 2029 | 648 085 183 | 11 807 500 | 631 408 546 | 11 807 500 |
+| 5 - Dépenses d’investissement | LFI 2026 | 159 465 693 | 5 000 | 171 998 067 | 5 000 |
+| + | PLF 2027 | 46 444 033 | 5 000 | 179 743 253 | 5 000 |
+| + | Prévision indicative 2028 | 49 761 898 | 5 000 | 114 168 425 | 5 000 |
+| + | Prévision indicative 2029 | 51 821 709 | 5 000 | 114 019 991 | 5 000 |
+| 6 - Dépenses d’intervention | LFI 2026 | 8 423 735 | 3 450 000 | 10 450 544 | 3 450 000 |
+| + | PLF 2027 | 8 423 735 | 2 700 000 | 8 423 735 | 2 700 000 |
+| + | Prévision indicative 2028 | 8 423 735 | 1 200 000 | 8 423 735 | 1 200 000 |
+| + | Prévision indicative 2029 | 8 423 735 | 1 200 000 | 8 423 735 | 1 200 000 |
+| Totaux | LFI 2026 | 3 012 678 543 | 13 640 000 | 3 045 962 854 | 13 640 000 |
+| + | PLF 2027 | 2 984 463 261 | 14 975 000 | 3 087 222 108 | 14 975 000 |
+| + | Prévision indicative 2028 | 2 950 524 337 | 13 175 000 | 3 030 690 148 | 13 175 000 |
+| + | Prévision indicative 2029 | 2 995 416 440 | 13 175 000 | 3 040 938 085 | 13 175 000 |
 <!-- /tableau -->
 
 <!-- p. 238 -->
@@ -8260,41 +8240,41 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p238-t152 pages=238 -->
+<!-- tableau id=p238-t152 pages=238 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 2 199 743 616 | 447 500 | 2 199 743 616 | 447 500 |
-| + | 2 252 762 118 | 462 500 | 2 252 762 118 | 462 500 |
-| 21 – Rémunérations d’activité | 1 332 896 900 | 447 500 | 1 332 896 900 | 447 500 |
-| + | 1 358 491 528 | 462 500 | 1 358 491 528 | 462 500 |
-| 22 – Cotisations et contributions sociales | 809 555 567 | 0 | 809 555 567 | 0 |
-| + | 842 753 499 | 0 | 842 753 499 | 0 |
-| 23 – Prestations sociales et allocations diverses | 57 291 149 | 0 | 57 291 149 | 0 |
-| + | 51 517 091 | 0 | 51 517 091 | 0 |
-| 3 – Dépenses de fonctionnement | 645 045 499 | 9 737 500 | 663 770 627 | 9 737 500 |
-| + | 676 833 375 | 11 807 500 | 646 293 002 | 11 807 500 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 505 419 761 | 9 737 500 | 524 144 889 | 9 737 500 |
-| + | 546 609 795 | 11 807 500 | 516 069 422 | 11 807 500 |
-| 32 – Subventions pour charges de service public | 139 625 738 | 0 | 139 625 738 | 0 |
-| + | 130 223 580 | 0 | 130 223 580 | 0 |
-| 5 – Dépenses d’investissement | 159 465 693 | 5 000 | 171 998 067 | 5 000 |
-| + | 46 444 033 | 5 000 | 179 743 253 | 5 000 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 158 507 289 | 5 000 | 171 039 663 | 5 000 |
-| + | 45 485 629 | 5 000 | 178 784 849 | 5 000 |
-| 53 – Subventions pour charges d'investissement | 958 404 | 0 | 958 404 | 0 |
-| + | 958 404 | 0 | 958 404 | 0 |
-| 6 – Dépenses d’intervention | 8 423 735 | 3 450 000 | 10 450 544 | 3 450 000 |
-| + | 8 423 735 | 2 700 000 | 8 423 735 | 2 700 000 |
-| 61 – Transferts aux ménages | 0 | 3 450 000 | 0 | 3 450 000 |
-| + | 0 | 2 700 000 | 0 | 2 700 000 |
-| 63 – Transferts aux collectivités territoriales | 5 822 845 | 0 | 7 849 654 | 0 |
-| + | 5 822 845 | 0 | 5 822 845 | 0 |
-| 64 – Transferts aux autres collectivités | 2 600 890 | 0 | 2 600 890 | 0 |
-| + | 2 600 890 | 0 | 2 600 890 | 0 |
-| Totaux | 3 012 678 543 | 13 640 000 | 3 045 962 854 | 13 640 000 |
-| + | 2 984 463 261 | 14 975 000 | 3 087 222 108 | 14 975 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2026 | 2 199 743 616 | 447 500 | 2 199 743 616 | 447 500 |
+| + | PLF 2027 | 2 252 762 118 | 462 500 | 2 252 762 118 | 462 500 |
+| 21 – Rémunérations d’activité | LFI 2026 | 1 332 896 900 | 447 500 | 1 332 896 900 | 447 500 |
+| + | PLF 2027 | 1 358 491 528 | 462 500 | 1 358 491 528 | 462 500 |
+| 22 – Cotisations et contributions sociales | LFI 2026 | 809 555 567 | 0 | 809 555 567 | 0 |
+| + | PLF 2027 | 842 753 499 | 0 | 842 753 499 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2026 | 57 291 149 | 0 | 57 291 149 | 0 |
+| + | PLF 2027 | 51 517 091 | 0 | 51 517 091 | 0 |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 645 045 499 | 9 737 500 | 663 770 627 | 9 737 500 |
+| + | PLF 2027 | 676 833 375 | 11 807 500 | 646 293 002 | 11 807 500 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 505 419 761 | 9 737 500 | 524 144 889 | 9 737 500 |
+| + | PLF 2027 | 546 609 795 | 11 807 500 | 516 069 422 | 11 807 500 |
+| 32 – Subventions pour charges de service public | LFI 2026 | 139 625 738 | 0 | 139 625 738 | 0 |
+| + | PLF 2027 | 130 223 580 | 0 | 130 223 580 | 0 |
+| 5 – Dépenses d’investissement | LFI 2026 | 159 465 693 | 5 000 | 171 998 067 | 5 000 |
+| + | PLF 2027 | 46 444 033 | 5 000 | 179 743 253 | 5 000 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2026 | 158 507 289 | 5 000 | 171 039 663 | 5 000 |
+| + | PLF 2027 | 45 485 629 | 5 000 | 178 784 849 | 5 000 |
+| 53 – Subventions pour charges d'investissement | LFI 2026 | 958 404 | 0 | 958 404 | 0 |
+| + | PLF 2027 | 958 404 | 0 | 958 404 | 0 |
+| 6 – Dépenses d’intervention | LFI 2026 | 8 423 735 | 3 450 000 | 10 450 544 | 3 450 000 |
+| + | PLF 2027 | 8 423 735 | 2 700 000 | 8 423 735 | 2 700 000 |
+| 61 – Transferts aux ménages | LFI 2026 | 0 | 3 450 000 | 0 | 3 450 000 |
+| + | PLF 2027 | 0 | 2 700 000 | 0 | 2 700 000 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 5 822 845 | 0 | 7 849 654 | 0 |
+| + | PLF 2027 | 5 822 845 | 0 | 5 822 845 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 2 600 890 | 0 | 2 600 890 | 0 |
+| + | PLF 2027 | 2 600 890 | 0 | 2 600 890 | 0 |
+| Totaux | LFI 2026 | 3 012 678 543 | 13 640 000 | 3 045 962 854 | 13 640 000 |
+| + | PLF 2027 | 2 984 463 261 | 14 975 000 | 3 087 222 108 | 14 975 000 |
 <!-- /tableau -->
 
 <!-- p. 239 -->
@@ -10588,44 +10568,44 @@ Pour mémoire, les crédits destinés à la rémunération des enseignants des �
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p305-t267 pages=305 -->
+<!-- tableau id=p305-t267 pages=305 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement public | 876 443 049 | 0 | 40 980 502 | 16 477 000 | 933 900 551 | 0 |
-| + | 882 509 697 | 0 | 39 490 338 | 733 000 | 922 733 035 | 0 |
-| 02 – Enseignement privé | 273 421 467 | 0 | 406 293 065 | 0 | 679 714 532 | 0 |
-| + | 276 574 750 | 0 | 434 854 570 | 0 | 711 429 320 | 0 |
-| 03 – Aide sociale aux élèves et santé scolaire | 0 | 0 | 74 100 573 | 0 | 74 100 573 | 0 |
-| + | 0 | 0 | 78 367 871 | 0 | 78 367 871 | 0 |
-| 04 – Actions pédagogiques et éducatives | 0 | 0 | 6 112 828 | 0 | 6 112 828 | 0 |
-| + | 0 | 0 | 5 312 828 | 0 | 5 312 828 | 0 |
-| 05 – Moyens communs à l'enseignement technique agricole | 0 | 18 868 954 | 35 978 767 | 0 | 54 847 721 | 0 |
-| + | 0 | 24 392 936 | 30 407 798 | 0 | 54 800 734 | 0 |
-| Totaux | 1 149 864 516 | 18 868 954 | 563 465 735 | 16 477 000 | 1 748 676 205 | 0 |
-| + | 1 159 084 447 | 24 392 936 | 588 433 405 | 733 000 | 1 772 643 788 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement public | LFI 2026 | 876 443 049 | 0 | 40 980 502 | 16 477 000 | 933 900 551 | 0 |
+| + | PLF 2027 | 882 509 697 | 0 | 39 490 338 | 733 000 | 922 733 035 | 0 |
+| 02 – Enseignement privé | LFI 2026 | 273 421 467 | 0 | 406 293 065 | 0 | 679 714 532 | 0 |
+| + | PLF 2027 | 276 574 750 | 0 | 434 854 570 | 0 | 711 429 320 | 0 |
+| 03 – Aide sociale aux élèves et santé scolaire | LFI 2026 | 0 | 0 | 74 100 573 | 0 | 74 100 573 | 0 |
+| + | PLF 2027 | 0 | 0 | 78 367 871 | 0 | 78 367 871 | 0 |
+| 04 – Actions pédagogiques et éducatives | LFI 2026 | 0 | 0 | 6 112 828 | 0 | 6 112 828 | 0 |
+| + | PLF 2027 | 0 | 0 | 5 312 828 | 0 | 5 312 828 | 0 |
+| 05 – Moyens communs à l'enseignement technique agricole | LFI 2026 | 0 | 18 868 954 | 35 978 767 | 0 | 54 847 721 | 0 |
+| + | PLF 2027 | 0 | 24 392 936 | 30 407 798 | 0 | 54 800 734 | 0 |
+| Totaux | LFI 2026 | 1 149 864 516 | 18 868 954 | 563 465 735 | 16 477 000 | 1 748 676 205 | 0 |
+| + | PLF 2027 | 1 159 084 447 | 24 392 936 | 588 433 405 | 733 000 | 1 772 643 788 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p305-t487 pages=305 -->
+<!-- tableau id=p305-t487 pages=305 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Enseignement public | 876 443 049 | 0 | 40 980 502 | 3 286 167 | 920 709 718 | 0 |
-| + | 882 509 697 | 0 | 39 490 338 | 3 479 167 | 925 479 202 | 0 |
-| 02 – Enseignement privé | 273 421 467 | 0 | 406 293 065 | 0 | 679 714 532 | 0 |
-| + | 276 574 750 | 0 | 434 854 570 | 0 | 711 429 320 | 0 |
-| 03 – Aide sociale aux élèves et santé scolaire | 0 | 0 | 74 417 730 | 0 | 74 417 730 | 0 |
-| + | 0 | 0 | 78 067 871 | 0 | 78 067 871 | 0 |
-| 04 – Actions pédagogiques et éducatives | 0 | 0 | 5 312 828 | 0 | 5 312 828 | 0 |
-| + | 0 | 0 | 5 312 828 | 0 | 5 312 828 | 0 |
-| 05 – Moyens communs à l'enseignement technique agricole | 0 | 13 798 979 | 35 978 817 | 0 | 49 777 796 | 0 |
-| + | 0 | 21 162 513 | 30 407 798 | 0 | 51 570 311 | 0 |
-| Totaux | 1 149 864 516 | 13 798 979 | 562 982 942 | 3 286 167 | 1 729 932 604 | 0 |
-| + | 1 159 084 447 | 21 162 513 | 588 133 405 | 3 479 167 | 1 771 859 532 | 0 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Enseignement public | LFI 2026 | 876 443 049 | 0 | 40 980 502 | 3 286 167 | 920 709 718 | 0 |
+| + | PLF 2027 | 882 509 697 | 0 | 39 490 338 | 3 479 167 | 925 479 202 | 0 |
+| 02 – Enseignement privé | LFI 2026 | 273 421 467 | 0 | 406 293 065 | 0 | 679 714 532 | 0 |
+| + | PLF 2027 | 276 574 750 | 0 | 434 854 570 | 0 | 711 429 320 | 0 |
+| 03 – Aide sociale aux élèves et santé scolaire | LFI 2026 | 0 | 0 | 74 417 730 | 0 | 74 417 730 | 0 |
+| + | PLF 2027 | 0 | 0 | 78 067 871 | 0 | 78 067 871 | 0 |
+| 04 – Actions pédagogiques et éducatives | LFI 2026 | 0 | 0 | 5 312 828 | 0 | 5 312 828 | 0 |
+| + | PLF 2027 | 0 | 0 | 5 312 828 | 0 | 5 312 828 | 0 |
+| 05 – Moyens communs à l'enseignement technique agricole | LFI 2026 | 0 | 13 798 979 | 35 978 817 | 0 | 49 777 796 | 0 |
+| + | PLF 2027 | 0 | 21 162 513 | 30 407 798 | 0 | 51 570 311 | 0 |
+| Totaux | LFI 2026 | 1 149 864 516 | 13 798 979 | 562 982 942 | 3 286 167 | 1 729 932 604 | 0 |
+| + | PLF 2027 | 1 159 084 447 | 21 162 513 | 588 133 405 | 3 479 167 | 1 771 859 532 | 0 |
 <!-- /tableau -->
 
 <!-- p. 306 -->
@@ -10633,70 +10613,66 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p306-t236 pages=306 -->
+<!-- tableau id=p306-t236 pages=306 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 2 - Dépenses de personnel | 1 149 864 516 |  | 1 149 864 516 |  |
-| + | 1 159 084 447 |  | 1 159 084 447 |  |
-| + | 1 169 380 532 |  | 1 169 380 532 |  |
-| + | 1 179 297 413 |  | 1 179 297 413 |  |
-| 3 - Dépenses de fonctionnement | 18 868 954 |  | 13 798 979 |  |
-| + | 24 392 936 |  | 21 162 513 |  |
-| + | 17 817 524 |  | 16 970 601 |  |
-| + | 17 252 524 |  | 15 945 503 |  |
-| 6 - Dépenses d’intervention | 563 465 735 |  | 562 982 942 |  |
-| + | 588 433 405 |  | 588 133 405 |  |
-| + | 576 690 570 |  | 576 690 570 |  |
-| + | 584 780 280 |  | 584 880 378 |  |
-| 7 - Dépenses d’opérations financières | 16 477 000 |  | 3 286 167 |  |
-| + | 733 000 |  | 3 479 167 |  |
-| + | 733 000 |  | 4 109 946 |  |
-| + | 733 000 |  | 6 828 416 |  |
-| Totaux | 1 748 676 205 |  | 1 729 932 604 |  |
-| + | 1 772 643 788 |  | 1 771 859 532 |  |
-| + | 1 764 621 626 |  | 1 767 151 649 |  |
-| + | 1 782 063 217 |  | 1 786 951 710 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2026 | 1 149 864 516 |  | 1 149 864 516 |  |
+| + | PLF 2027 | 1 159 084 447 |  | 1 159 084 447 |  |
+| + | Prévision indicative 2028 | 1 169 380 532 |  | 1 169 380 532 |  |
+| + | Prévision indicative 2029 | 1 179 297 413 |  | 1 179 297 413 |  |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 18 868 954 |  | 13 798 979 |  |
+| + | PLF 2027 | 24 392 936 |  | 21 162 513 |  |
+| + | Prévision indicative 2028 | 17 817 524 |  | 16 970 601 |  |
+| + | Prévision indicative 2029 | 17 252 524 |  | 15 945 503 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 563 465 735 |  | 562 982 942 |  |
+| + | PLF 2027 | 588 433 405 |  | 588 133 405 |  |
+| + | Prévision indicative 2028 | 576 690 570 |  | 576 690 570 |  |
+| + | Prévision indicative 2029 | 584 780 280 |  | 584 880 378 |  |
+| 7 - Dépenses d’opérations financières | LFI 2026 | 16 477 000 |  | 3 286 167 |  |
+| + | PLF 2027 | 733 000 |  | 3 479 167 |  |
+| + | Prévision indicative 2028 | 733 000 |  | 4 109 946 |  |
+| + | Prévision indicative 2029 | 733 000 |  | 6 828 416 |  |
+| Totaux | LFI 2026 | 1 748 676 205 |  | 1 729 932 604 |  |
+| + | PLF 2027 | 1 772 643 788 |  | 1 771 859 532 |  |
+| + | Prévision indicative 2028 | 1 764 621 626 |  | 1 767 151 649 |  |
+| + | Prévision indicative 2029 | 1 782 063 217 |  | 1 786 951 710 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p306-t625 pages=306-307 -->
+<!-- tableau id=p306-t625 pages=306-307 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 1 149 864 516 | 0 | 1 149 864 516 | 0 |
-| + | 1 159 084 447 | 0 | 1 159 084 447 | 0 |
-| 21 – Rémunérations d’activité | 727 147 159 | 0 | 727 147 159 | 0 |
-| + | 724 651 385 | 0 | 724 651 385 | 0 |
-| 22 – Cotisations et contributions sociales | 410 369 299 | 0 | 410 369 299 | 0 |
-| + | 425 841 471 | 0 | 425 841 471 | 0 |
-| 23 – Prestations sociales et allocations diverses | 12 348 058 | 0 | 12 348 058 | 0 |
-| + | 8 591 591 | 0 | 8 591 591 | 0 |
-| › 3 – Dépenses de fonctionnement | 18 868 954 | 0 | 13 798 979 | 0 |
-| + | 24 392 936 | 0 | 21 162 513 | 0 |
-| › 31 – Dépenses de fonctionnement autres que celles de personnel | 18 868 954 | 0 | 13 798 979 | 0 |
-| + | 24 392 936 | 0 | 21 162 513 | 0 |
-| › 6 – Dépenses d’intervention | 563 465 735 | 0 | 562 982 942 | 0 |
-| + | 588 433 405 | 0 | 588 133 405 | 0 |
-| › 61 – Transferts aux ménages | 71 236 028 | 0 | 71 553 235 | 0 |
-| + | 69 226 971 | 0 | 68 926 971 | 0 |
-| › 63 – Transferts aux collectivités territoriales | 51 503 280 | 0 | 50 703 230 | 0 |
-| + | 51 029 231 | 0 | 51 029 231 | 0 |
-| › 64 – Transferts aux autres collectivités | 440 726 427 | 0 | 440 726 477 | 0 |
-| + | 468 177 203 | 0 | 468 177 203 | 0 |
-| › 7 – Dépenses d’opérations financières | 16 477 000 | 0 | 3 286 167 | 0 |
-| + | 733 000 | 0 | 3 479 167 | 0 |
-| › 72 – Dotations en fonds propres | 16 477 000 | 0 | 3 286 167 | 0 |
-| + | 733 000 | 0 | 3 479 167 | 0 |
-| Totaux | 1 748 676 205 | 0 | 1 729 932 604 | 0 |
-| + | 1 772 643 788 | 0 | 1 771 859 532 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2026 | 1 149 864 516 | 0 | 1 149 864 516 | 0 |
+| + | PLF 2027 | 1 159 084 447 | 0 | 1 159 084 447 | 0 |
+| 21 – Rémunérations d’activité | LFI 2026 | 727 147 159 | 0 | 727 147 159 | 0 |
+| + | PLF 2027 | 724 651 385 | 0 | 724 651 385 | 0 |
+| 22 – Cotisations et contributions sociales | LFI 2026 | 410 369 299 | 0 | 410 369 299 | 0 |
+| + | PLF 2027 | 425 841 471 | 0 | 425 841 471 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2026 | 12 348 058 | 0 | 12 348 058 | 0 |
+| + | PLF 2027 | 8 591 591 | 0 | 8 591 591 | 0 |
+| › 3 – Dépenses de fonctionnement | LFI 2026 | 18 868 954 | 0 | 13 798 979 | 0 |
+| + | PLF 2027 | 24 392 936 | 0 | 21 162 513 | 0 |
+| › 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 18 868 954 | 0 | 13 798 979 | 0 |
+| + | PLF 2027 | 24 392 936 | 0 | 21 162 513 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2026 | 563 465 735 | 0 | 562 982 942 | 0 |
+| + | PLF 2027 | 588 433 405 | 0 | 588 133 405 | 0 |
+| › 61 – Transferts aux ménages | LFI 2026 | 71 236 028 | 0 | 71 553 235 | 0 |
+| + | PLF 2027 | 69 226 971 | 0 | 68 926 971 | 0 |
+| › 63 – Transferts aux collectivités territoriales | LFI 2026 | 51 503 280 | 0 | 50 703 230 | 0 |
+| + | PLF 2027 | 51 029 231 | 0 | 51 029 231 | 0 |
+| › 64 – Transferts aux autres collectivités | LFI 2026 | 440 726 427 | 0 | 440 726 477 | 0 |
+| + | PLF 2027 | 468 177 203 | 0 | 468 177 203 | 0 |
+| › 7 – Dépenses d’opérations financières | LFI 2026 | 16 477 000 | 0 | 3 286 167 | 0 |
+| + | PLF 2027 | 733 000 | 0 | 3 479 167 | 0 |
+| › 72 – Dotations en fonds propres | LFI 2026 | 16 477 000 | 0 | 3 286 167 | 0 |
+| + | PLF 2027 | 733 000 | 0 | 3 479 167 | 0 |
+| Totaux | LFI 2026 | 1 748 676 205 | 0 | 1 729 932 604 | 0 |
+| + | PLF 2027 | 1 772 643 788 | 0 | 1 771 859 532 | 0 |
 <!-- /tableau -->
 
 <!-- p. 307 -->

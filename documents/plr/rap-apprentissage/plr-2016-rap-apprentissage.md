@@ -129,16 +129,16 @@ Par ailleurs, jusqu’au 31 décembre 2016, le CAS assure les restes à payer du
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Répartition régionale de la ressource consacrée au développement de l'apprentissage |  | 1 395 775 620 | 1 395 775 620 |  |
-| + |  | 1 395 775 400 | 1 395 775 400 |  |
-| Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage |  | 95 077 114 | 95 077 114 |  |
-| + |  | 106 417 258 | 106 417 258 |  |
-| Total | 1 490 852 734 | 1 490 852 734 | 1 490 852 734 | 0 |
-| + | 1 545 024 342 | 1 502 192 658 | 1 502 192 658 | \+42 831 684 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+55 208 539 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Répartition régionale de la ressource consacrée au développement de l'apprentissage | Prévision LFI |  | 1 395 775 620 | 1 395 775 620 |  |
+| + | Exécution |  | 1 395 775 400 | 1 395 775 400 |  |
+| Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage | Prévision LFI |  | 95 077 114 | 95 077 114 |  |
+| + | Exécution |  | 106 417 258 | 106 417 258 |  |
+| Total | Prévision LFI | 1 490 852 734 | 1 490 852 734 | 1 490 852 734 | 0 |
+| + | Exécution | 1 545 024 342 | 1 502 192 658 | 1 502 192 658 | \+42 831 684 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+55 208 539 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

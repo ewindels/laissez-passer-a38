@@ -182,18 +182,18 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t225 pages=10 -->
-| Section / Programme 2026 2027 2028 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 775 - Développement et transfert en agriculture |  | 67 930 000 | 67 930 000 |  |
-| + |  | 67 930 000 | 67 930 000 |  |
-| + |  | 67 930 000 | 67 930 000 |  |
-| 776 - Recherche appliquée et innovation en agriculture |  | 103 070 000 | 103 070 000 |  |
-| + |  | 78 070 000 | 78 070 000 |  |
-| + |  | 78 070 000 | 78 070 000 |  |
-| Total | 146 000 000 | 171 000 000 | 171 000 000 | -25 000 000 |
-| + | 146 000 000 | 146 000 000 | 146 000 000 |  |
-| + | 146 000 000 | 146 000 000 | 146 000 000 |  |
+<!-- tableau id=p010-t225 pages=10 lignes=2026|2027|2028 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 775 - Développement et transfert en agriculture | 2026 |  | 67 930 000 | 67 930 000 |  |
+| + | 2027 |  | 67 930 000 | 67 930 000 |  |
+| + | 2028 |  | 67 930 000 | 67 930 000 |  |
+| 776 - Recherche appliquée et innovation en agriculture | 2026 |  | 103 070 000 | 103 070 000 |  |
+| + | 2027 |  | 78 070 000 | 78 070 000 |  |
+| + | 2028 |  | 78 070 000 | 78 070 000 |  |
+| Total | 2026 | 146 000 000 | 171 000 000 | 171 000 000 | -25 000 000 |
+| + | 2027 | 146 000 000 | 146 000 000 | 146 000 000 |  |
+| + | 2028 | 146 000 000 | 146 000 000 | 146 000 000 |  |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -218,23 +218,23 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p012-t225 pages=12 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 775 – Développement et transfert en agriculture | 67 930 000 |  |  | 67 930 000 |  |  |
-| + | 67 930 000 |  |  | 67 930 000 |  |  |
-| 01 – Développement et transfert | 67 855 600 |  |  | 67 855 600 |  |  |
-| + | 67 900 000 | \+0,07 % |  | 67 900 000 | \+0,07 % |  |
-| 02 – Fonction support | 74 400 |  |  | 74 400 |  |  |
-| + | 30 000 | -59,68 % |  | 30 000 | -59,68 % |  |
-| 776 – Recherche appliquée et innovation en agriculture | 78 070 000 |  |  | 78 070 000 |  |  |
-| + | 103 070 000 | \+32,02 % |  | 103 070 000 | \+32,02 % |  |
-| 01 – Recherche appliquée et innovation | 77 570 000 |  |  | 77 570 000 |  |  |
-| + | 102 570 000 | \+32,23 % |  | 102 570 000 | \+32,23 % |  |
-| 02 – Fonction support | 500 000 |  |  | 500 000 |  |  |
-| + | 500 000 |  |  | 500 000 |  |  |
-| Totaux | 146 000 000 |  |  | 146 000 000 |  |  |
-| + | 171 000 000 | \+17,12 % |  | 171 000 000 | \+17,12 % |  |
+<!-- tableau id=p012-t225 pages=12 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | LFI 2025 | 67 930 000 |  |  | 67 930 000 |  |  |
+| + | PLF 2026 | 67 930 000 |  |  | 67 930 000 |  |  |
+| 01 – Développement et transfert | LFI 2025 | 67 855 600 |  |  | 67 855 600 |  |  |
+| + | PLF 2026 | 67 900 000 | \+0,07 % |  | 67 900 000 | \+0,07 % |  |
+| 02 – Fonction support | LFI 2025 | 74 400 |  |  | 74 400 |  |  |
+| + | PLF 2026 | 30 000 | -59,68 % |  | 30 000 | -59,68 % |  |
+| 776 – Recherche appliquée et innovation en agriculture | LFI 2025 | 78 070 000 |  |  | 78 070 000 |  |  |
+| + | PLF 2026 | 103 070 000 | \+32,02 % |  | 103 070 000 | \+32,02 % |  |
+| 01 – Recherche appliquée et innovation | LFI 2025 | 77 570 000 |  |  | 77 570 000 |  |  |
+| + | PLF 2026 | 102 570 000 | \+32,23 % |  | 102 570 000 | \+32,23 % |  |
+| 02 – Fonction support | LFI 2025 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2026 | 500 000 |  |  | 500 000 |  |  |
+| Totaux | LFI 2025 | 146 000 000 |  |  | 146 000 000 |  |  |
+| + | PLF 2026 | 171 000 000 | \+17,12 % |  | 171 000 000 | \+17,12 % |  |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -242,41 +242,37 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p013-t159 pages=13 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |  |  |
-| PLF 2026 |  |  |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| 775 – Développement et transfert en agriculture | 67 930 000 |  |  | 67 930 000 |  |  |
-| + | 67 930 000 |  |  | 67 930 000 |  |  |
-| + | 67 930 000 |  |  | 67 930 000 |  |  |
-| + | 67 930 000 |  |  | 67 930 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 74 400 |  |  | 74 400 |  |  |
-| + | 30 000 | -59,68 % |  | 30 000 | -59,68 % |  |
-| + | 30 000 |  |  | 30 000 |  |  |
-| + | 30 000 |  |  | 30 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 67 855 600 |  |  | 67 855 600 |  |  |
-| + | 67 900 000 | \+0,07 % |  | 67 900 000 | \+0,07 % |  |
-| + | 67 900 000 |  |  | 67 900 000 |  |  |
-| + | 67 900 000 |  |  | 67 900 000 |  |  |
-| 776 – Recherche appliquée et innovation en agriculture | 78 070 000 |  |  | 78 070 000 |  |  |
-| + | 103 070 000 | \+32,02 % |  | 103 070 000 | \+32,02 % |  |
-| + | 78 070 000 | -24,26 % |  | 78 070 000 | -24,26 % |  |
-| + | 78 070 000 |  |  | 78 070 000 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 500 000 |  |  | 500 000 |  |  |
-| + | 500 000 |  |  | 500 000 |  |  |
-| + | 500 000 |  |  | 500 000 |  |  |
-| + | 500 000 |  |  | 500 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | 77 570 000 |  |  | 77 570 000 |  |  |
-| + | 102 570 000 | \+32,23 % |  | 102 570 000 | \+32,23 % |  |
-| + | 77 570 000 | -24,37 % |  | 77 570 000 | -24,37 % |  |
-| + | 77 570 000 |  |  | 77 570 000 |  |  |
-| Totaux | 146 000 000 |  |  | 146 000 000 |  |  |
-| + | 171 000 000 | \+17,12 % |  | 171 000 000 | \+17,12 % |  |
-| + | 146 000 000 | -14,62 % |  | 146 000 000 | -14,62 % |  |
-| + | 146 000 000 |  |  | 146 000 000 |  |  |
+<!-- tableau id=p013-t159 pages=13 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 775 – Développement et transfert en agriculture | LFI 2025 | 67 930 000 |  |  | 67 930 000 |  |  |
+| + | PLF 2026 | 67 930 000 |  |  | 67 930 000 |  |  |
+| + | Prévision indicative 2027 | 67 930 000 |  |  | 67 930 000 |  |  |
+| + | Prévision indicative 2028 | 67 930 000 |  |  | 67 930 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 74 400 |  |  | 74 400 |  |  |
+| + | PLF 2026 | 30 000 | -59,68 % |  | 30 000 | -59,68 % |  |
+| + | Prévision indicative 2027 | 30 000 |  |  | 30 000 |  |  |
+| + | Prévision indicative 2028 | 30 000 |  |  | 30 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 67 855 600 |  |  | 67 855 600 |  |  |
+| + | PLF 2026 | 67 900 000 | \+0,07 % |  | 67 900 000 | \+0,07 % |  |
+| + | Prévision indicative 2027 | 67 900 000 |  |  | 67 900 000 |  |  |
+| + | Prévision indicative 2028 | 67 900 000 |  |  | 67 900 000 |  |  |
+| 776 – Recherche appliquée et innovation en agriculture | LFI 2025 | 78 070 000 |  |  | 78 070 000 |  |  |
+| + | PLF 2026 | 103 070 000 | \+32,02 % |  | 103 070 000 | \+32,02 % |  |
+| + | Prévision indicative 2027 | 78 070 000 | -24,26 % |  | 78 070 000 | -24,26 % |  |
+| + | Prévision indicative 2028 | 78 070 000 |  |  | 78 070 000 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2025 | 500 000 |  |  | 500 000 |  |  |
+| + | PLF 2026 | 500 000 |  |  | 500 000 |  |  |
+| + | Prévision indicative 2027 | 500 000 |  |  | 500 000 |  |  |
+| + | Prévision indicative 2028 | 500 000 |  |  | 500 000 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2025 | 77 570 000 |  |  | 77 570 000 |  |  |
+| + | PLF 2026 | 102 570 000 | \+32,23 % |  | 102 570 000 | \+32,23 % |  |
+| + | Prévision indicative 2027 | 77 570 000 | -24,37 % |  | 77 570 000 | -24,37 % |  |
+| + | Prévision indicative 2028 | 77 570 000 |  |  | 77 570 000 |  |  |
+| Totaux | LFI 2025 | 146 000 000 |  |  | 146 000 000 |  |  |
+| + | PLF 2026 | 171 000 000 | \+17,12 % |  | 171 000 000 | \+17,12 % |  |
+| + | Prévision indicative 2027 | 146 000 000 | -14,62 % |  | 146 000 000 | -14,62 % |  |
+| + | Prévision indicative 2028 | 146 000 000 |  |  | 146 000 000 |  |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -451,44 +447,44 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p021-t222 pages=21 -->
+<!-- tableau id=p021-t222 pages=21 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre LFI 2025 PLF 2026 Prévision indicative 2027 Prévision indicative 2028 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 74 400 |  | 74 400 |  |
-| + | 30 000 |  | 30 000 |  |
-| + | 30 000 |  | 30 000 |  |
-| + | 30 000 |  | 30 000 |  |
-| 6 - Dépenses d’intervention | 67 855 600 |  | 67 855 600 |  |
-| + | 67 900 000 |  | 67 900 000 |  |
-| + | 67 900 000 |  | 67 900 000 |  |
-| + | 67 900 000 |  | 67 900 000 |  |
-| Totaux | 67 930 000 |  | 67 930 000 |  |
-| + | 67 930 000 |  | 67 930 000 |  |
-| + | 67 930 000 |  | 67 930 000 |  |
-| + | 67 930 000 |  | 67 930 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 74 400 |  | 74 400 |  |
+| + | PLF 2026 | 30 000 |  | 30 000 |  |
+| + | Prévision indicative 2027 | 30 000 |  | 30 000 |  |
+| + | Prévision indicative 2028 | 30 000 |  | 30 000 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 67 855 600 |  | 67 855 600 |  |
+| + | PLF 2026 | 67 900 000 |  | 67 900 000 |  |
+| + | Prévision indicative 2027 | 67 900 000 |  | 67 900 000 |  |
+| + | Prévision indicative 2028 | 67 900 000 |  | 67 900 000 |  |
+| Totaux | LFI 2025 | 67 930 000 |  | 67 930 000 |  |
+| + | PLF 2026 | 67 930 000 |  | 67 930 000 |  |
+| + | Prévision indicative 2027 | 67 930 000 |  | 67 930 000 |  |
+| + | Prévision indicative 2028 | 67 930 000 |  | 67 930 000 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p021-t517 pages=21 -->
+<!-- tableau id=p021-t517 pages=21 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 74 400 | 0 | 74 400 | 0 |
-| + | 30 000 | 0 | 30 000 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 74 400 | 0 | 74 400 | 0 |
-| + | 30 000 | 0 | 30 000 | 0 |
-| › 6 – Dépenses d’intervention | 67 855 600 | 0 | 67 855 600 | 0 |
-| + | 67 900 000 | 0 | 67 900 000 | 0 |
-| 62 – Transferts aux entreprises | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 64 – Transferts aux autres collectivités | 67 855 600 | 0 | 67 855 600 | 0 |
-| + | 67 900 000 | 0 | 67 900 000 | 0 |
-| Totaux | 67 930 000 | 0 | 67 930 000 | 0 |
-| + | 67 930 000 | 0 | 67 930 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 74 400 | 0 | 74 400 | 0 |
+| + | PLF 2026 | 30 000 | 0 | 30 000 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 74 400 | 0 | 74 400 | 0 |
+| + | PLF 2026 | 30 000 | 0 | 30 000 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 67 855 600 | 0 | 67 855 600 | 0 |
+| + | PLF 2026 | 67 900 000 | 0 | 67 900 000 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 67 855 600 | 0 | 67 855 600 | 0 |
+| + | PLF 2026 | 67 900 000 | 0 | 67 900 000 | 0 |
+| Totaux | LFI 2025 | 67 930 000 | 0 | 67 930 000 | 0 |
+| + | PLF 2026 | 67 930 000 | 0 | 67 930 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -863,44 +859,44 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p037-t222 pages=37 -->
+<!-- tableau id=p037-t222 pages=37 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre LFI 2025 PLF 2026 Prévision indicative 2027 Prévision indicative 2028 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 500 000 |  | 500 000 |  |
-| + | 500 000 |  | 500 000 |  |
-| + | 500 000 |  | 500 000 |  |
-| + | 500 000 |  | 500 000 |  |
-| 6 - Dépenses d’intervention | 77 570 000 |  | 77 570 000 |  |
-| + | 102 570 000 |  | 102 570 000 |  |
-| + | 77 570 000 |  | 77 570 000 |  |
-| + | 77 570 000 |  | 77 570 000 |  |
-| Totaux | 78 070 000 |  | 78 070 000 |  |
-| + | 103 070 000 |  | 103 070 000 |  |
-| + | 78 070 000 |  | 78 070 000 |  |
-| + | 78 070 000 |  | 78 070 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 500 000 |  | 500 000 |  |
+| + | PLF 2026 | 500 000 |  | 500 000 |  |
+| + | Prévision indicative 2027 | 500 000 |  | 500 000 |  |
+| + | Prévision indicative 2028 | 500 000 |  | 500 000 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 77 570 000 |  | 77 570 000 |  |
+| + | PLF 2026 | 102 570 000 |  | 102 570 000 |  |
+| + | Prévision indicative 2027 | 77 570 000 |  | 77 570 000 |  |
+| + | Prévision indicative 2028 | 77 570 000 |  | 77 570 000 |  |
+| Totaux | LFI 2025 | 78 070 000 |  | 78 070 000 |  |
+| + | PLF 2026 | 103 070 000 |  | 103 070 000 |  |
+| + | Prévision indicative 2027 | 78 070 000 |  | 78 070 000 |  |
+| + | Prévision indicative 2028 | 78 070 000 |  | 78 070 000 |  |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p037-t517 pages=37 -->
+<!-- tableau id=p037-t517 pages=37 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 500 000 | 0 | 500 000 | 0 |
-| + | 500 000 | 0 | 500 000 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 500 000 | 0 | 500 000 | 0 |
-| + | 500 000 | 0 | 500 000 | 0 |
-| › 6 – Dépenses d’intervention | 77 570 000 | 0 | 77 570 000 | 0 |
-| + | 102 570 000 | 0 | 102 570 000 | 0 |
-| 62 – Transferts aux entreprises | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 64 – Transferts aux autres collectivités | 77 570 000 | 0 | 77 570 000 | 0 |
-| + | 102 570 000 | 0 | 102 570 000 | 0 |
-| Totaux | 78 070 000 | 0 | 78 070 000 | 0 |
-| + | 103 070 000 | 0 | 103 070 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 500 000 | 0 | 500 000 | 0 |
+| + | PLF 2026 | 500 000 | 0 | 500 000 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 500 000 | 0 | 500 000 | 0 |
+| + | PLF 2026 | 500 000 | 0 | 500 000 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 77 570 000 | 0 | 77 570 000 | 0 |
+| + | PLF 2026 | 102 570 000 | 0 | 102 570 000 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 77 570 000 | 0 | 77 570 000 | 0 |
+| + | PLF 2026 | 102 570 000 | 0 | 102 570 000 | 0 |
+| Totaux | LFI 2025 | 78 070 000 | 0 | 78 070 000 | 0 |
+| + | PLF 2026 | 103 070 000 | 0 | 103 070 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 38 -->

@@ -261,55 +261,55 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t229 pages=12 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 129 – Coordination du travail gouvernemental | 699 103 912 | 698 578 361 | 727 218 615 | 706 348 572 |
-| + | 615 198 828 | 603 694 664 | 635 356 025 | 612 147 484 |
-| 01 – Coordination du travail gouvernemental | 93 549 241 | 97 930 376 | 93 613 744 | 97 994 905 |
-| + | 84 745 626 | 84 850 114 | 83 371 960 | 81 648 735 |
-| 02 – Coordination de la sécurité et de la défense | 351 346 418 | 377 058 590 | 353 070 365 | 360 694 411 |
-| + | 267 110 792 | 290 479 230 | 263 507 613 | 271 473 292 |
-| 03 – Coordination de la politique européenne | 16 645 720 | 15 154 032 | 16 645 720 | 15 154 032 |
-| + | 17 380 857 | 13 948 767 | 17 249 380 | 14 107 328 |
-| 10 – Soutien | 100 146 989 | 88 898 261 | 126 473 242 | 112 918 122 |
-| + | 112 964 013 | 98 613 707 | 138 641 842 | 128 110 243 |
-| 11 – Stratégie et prospective | 23 121 809 | 22 940 180 | 23 121 809 | 22 940 180 |
-| + | 20 766 746 | 20 575 608 | 20 684 799 | 20 086 270 |
-| 13 – Ordre de la Légion d'honneur | 27 075 166 | 27 532 425 | 27 075 166 | 27 532 425 |
-| + | 26 455 988 | 26 886 789 | 26 455 988 | 26 886 789 |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | 30 547 429 | 30 419 341 | 30 547 429 | 30 419 341 |
-| + | 29 168 506 | 29 468 650 | 30 789 753 | 28 829 086 |
-| 16 – Coordination de la politique numérique | 56 671 140 | 38 645 156 | 56 671 140 | 38 695 156 |
-| + | 56 606 300 | 38 871 800 | 54 654 690 | 41 005 741 |
-| 308 – Protection des droits et libertés | 96 515 815 | 97 085 917 | 97 416 805 | 98 299 331 |
-| + | 91 873 368 | 94 679 967 | 92 798 035 | 94 442 999 |
-| 02 – Commission nationale de l'informatique et des libertés | 17 658 988 | 18 791 573 | 17 658 988 | 18 791 573 |
-| + | 16 687 381 | 17 943 854 | 16 850 000 | 17 751 930 |
-| 03 – Conseil supérieur de l'audiovisuel | 37 461 278 | 37 436 931 | 37 461 278 | 37 436 931 |
-| + | 37 011 278 | 38 198 073 | 37 011 278 | 38 198 073 |
-| 05 – Contrôleur général des lieux de privation de liberté | 5 203 256 | 4 952 616 | 5 283 106 | 5 352 616 |
-| + | 4 771 373 | 4 600 163 | 5 104 700 | 5 035 164 |
-| 06 – Autres autorités indépendantes | 4 411 022 | 4 086 447 | 4 411 022 | 4 086 447 |
-| + | 3 761 033 | 3 479 708 | 3 729 715 | 3 489 070 |
-| 09 – Défenseur des droits | 22 438 059 | 22 337 980 | 22 438 059 | 22 337 980 |
-| + | 21 437 594 | 21 320 899 | 21 716 635 | 20 833 343 |
-| 10 – Haute autorité pour la transparence de la vie publique | 5 584 069 | 5 645 583 | 6 405 209 | 6 458 997 |
-| + | 5 454 261 | 6 050 153 | 5 533 116 | 6 022 856 |
-| 11 – Régulation de la distribution de la presse | 288 874 | 296 958 | 288 874 | 296 958 |
-| + | 108 101 | 124 990 | 213 282 | 146 469 |
-| 12 – Commission nationale de contrôle des techniques de renseignement | 2 898 155 | 2 925 241 | 2 898 155 | 2 925 241 |
-| + | 2 391 748 | 2 471 755 | 2 388 710 | 2 474 821 |
-| 13 – Commission du secret de la Défense nationale | 572 114 | 612 588 | 572 114 | 612 588 |
-| + | 250 599 | 490 373 | 250 599 | 491 273 |
-| 333 – Moyens mutualisés des administrations déconcentrées | 830 377 919 | 655 933 161 | 674 836 851 | 541 457 729 |
-| + | 630 141 986 | 591 433 307 | 658 179 232 | 536 359 071 |
-| 01 – Fonctionnement courant des directions départementales interministérielles | 165 462 052 | 165 204 222 | 165 462 052 | 165 204 222 |
-| + | 160 056 083 | 188 600 088 | 158 340 545 | 173 103 519 |
-| 02 – Loyers et charges immobilières des administrations déconcentrées | 482 416 114 | 308 038 874 | 326 875 046 | 193 563 442 |
-| + | 292 420 405 | 225 192 940 | 322 196 707 | 185 606 841 |
-| 03 – Emplois déconcentrés des services du Premier ministre | 182 499 753 | 182 690 065 | 182 499 753 | 182 690 065 |
-| + | 177 665 498 | 177 640 279 | 177 641 980 | 177 648 711 |
+<!-- tableau id=p012-t229 pages=12 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 129 – Coordination du travail gouvernemental | Prévision LFI y.c. FdC et AdP | 699 103 912 | 698 578 361 | 727 218 615 | 706 348 572 |
+| + | Consommation | 615 198 828 | 603 694 664 | 635 356 025 | 612 147 484 |
+| 01 – Coordination du travail gouvernemental | Prévision LFI y.c. FdC et AdP | 93 549 241 | 97 930 376 | 93 613 744 | 97 994 905 |
+| + | Consommation | 84 745 626 | 84 850 114 | 83 371 960 | 81 648 735 |
+| 02 – Coordination de la sécurité et de la défense | Prévision LFI y.c. FdC et AdP | 351 346 418 | 377 058 590 | 353 070 365 | 360 694 411 |
+| + | Consommation | 267 110 792 | 290 479 230 | 263 507 613 | 271 473 292 |
+| 03 – Coordination de la politique européenne | Prévision LFI y.c. FdC et AdP | 16 645 720 | 15 154 032 | 16 645 720 | 15 154 032 |
+| + | Consommation | 17 380 857 | 13 948 767 | 17 249 380 | 14 107 328 |
+| 10 – Soutien | Prévision LFI y.c. FdC et AdP | 100 146 989 | 88 898 261 | 126 473 242 | 112 918 122 |
+| + | Consommation | 112 964 013 | 98 613 707 | 138 641 842 | 128 110 243 |
+| 11 – Stratégie et prospective | Prévision LFI y.c. FdC et AdP | 23 121 809 | 22 940 180 | 23 121 809 | 22 940 180 |
+| + | Consommation | 20 766 746 | 20 575 608 | 20 684 799 | 20 086 270 |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI y.c. FdC et AdP | 27 075 166 | 27 532 425 | 27 075 166 | 27 532 425 |
+| + | Consommation | 26 455 988 | 26 886 789 | 26 455 988 | 26 886 789 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI y.c. FdC et AdP | 30 547 429 | 30 419 341 | 30 547 429 | 30 419 341 |
+| + | Consommation | 29 168 506 | 29 468 650 | 30 789 753 | 28 829 086 |
+| 16 – Coordination de la politique numérique | Prévision LFI y.c. FdC et AdP | 56 671 140 | 38 645 156 | 56 671 140 | 38 695 156 |
+| + | Consommation | 56 606 300 | 38 871 800 | 54 654 690 | 41 005 741 |
+| 308 – Protection des droits et libertés | Prévision LFI y.c. FdC et AdP | 96 515 815 | 97 085 917 | 97 416 805 | 98 299 331 |
+| + | Consommation | 91 873 368 | 94 679 967 | 92 798 035 | 94 442 999 |
+| 02 – Commission nationale de l'informatique et des libertés | Prévision LFI y.c. FdC et AdP | 17 658 988 | 18 791 573 | 17 658 988 | 18 791 573 |
+| + | Consommation | 16 687 381 | 17 943 854 | 16 850 000 | 17 751 930 |
+| 03 – Conseil supérieur de l'audiovisuel | Prévision LFI y.c. FdC et AdP | 37 461 278 | 37 436 931 | 37 461 278 | 37 436 931 |
+| + | Consommation | 37 011 278 | 38 198 073 | 37 011 278 | 38 198 073 |
+| 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI y.c. FdC et AdP | 5 203 256 | 4 952 616 | 5 283 106 | 5 352 616 |
+| + | Consommation | 4 771 373 | 4 600 163 | 5 104 700 | 5 035 164 |
+| 06 – Autres autorités indépendantes | Prévision LFI y.c. FdC et AdP | 4 411 022 | 4 086 447 | 4 411 022 | 4 086 447 |
+| + | Consommation | 3 761 033 | 3 479 708 | 3 729 715 | 3 489 070 |
+| 09 – Défenseur des droits | Prévision LFI y.c. FdC et AdP | 22 438 059 | 22 337 980 | 22 438 059 | 22 337 980 |
+| + | Consommation | 21 437 594 | 21 320 899 | 21 716 635 | 20 833 343 |
+| 10 – Haute autorité pour la transparence de la vie publique | Prévision LFI y.c. FdC et AdP | 5 584 069 | 5 645 583 | 6 405 209 | 6 458 997 |
+| + | Consommation | 5 454 261 | 6 050 153 | 5 533 116 | 6 022 856 |
+| 11 – Régulation de la distribution de la presse | Prévision LFI y.c. FdC et AdP | 288 874 | 296 958 | 288 874 | 296 958 |
+| + | Consommation | 108 101 | 124 990 | 213 282 | 146 469 |
+| 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI y.c. FdC et AdP | 2 898 155 | 2 925 241 | 2 898 155 | 2 925 241 |
+| + | Consommation | 2 391 748 | 2 471 755 | 2 388 710 | 2 474 821 |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI y.c. FdC et AdP | 572 114 | 612 588 | 572 114 | 612 588 |
+| + | Consommation | 250 599 | 490 373 | 250 599 | 491 273 |
+| 333 – Moyens mutualisés des administrations déconcentrées | Prévision LFI y.c. FdC et AdP | 830 377 919 | 655 933 161 | 674 836 851 | 541 457 729 |
+| + | Consommation | 630 141 986 | 591 433 307 | 658 179 232 | 536 359 071 |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI y.c. FdC et AdP | 165 462 052 | 165 204 222 | 165 462 052 | 165 204 222 |
+| + | Consommation | 160 056 083 | 188 600 088 | 158 340 545 | 173 103 519 |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI y.c. FdC et AdP | 482 416 114 | 308 038 874 | 326 875 046 | 193 563 442 |
+| + | Consommation | 292 420 405 | 225 192 940 | 322 196 707 | 185 606 841 |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI y.c. FdC et AdP | 182 499 753 | 182 690 065 | 182 499 753 | 182 690 065 |
+| + | Consommation | 177 665 498 | 177 640 279 | 177 641 980 | 177 648 711 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -317,63 +317,63 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t267 pages=13-14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
-| --- | --- | --- | --- | --- |
-| 129 – Coordination du travail gouvernemental | 699 103 912 | 698 578 361 | 727 218 615 | 706 348 572 |
-| + | 615 198 828 | 603 694 664 | 635 356 025 | 612 147 484 |
-| Titre 2. Dépenses de personnel | 239 959 654 | 245 462 193 | 239 959 654 | 245 462 193 |
-| + | 222 198 329 | 222 209 809 | 222 198 329 | 222 209 809 |
-| Autres dépenses : | 459 144 258 | 453 116 168 | 487 258 961 | 460 886 379 |
-| + | 393 000 499 | 381 484 855 | 413 157 696 | 389 937 675 |
-| Titre 3. Dépenses de fonctionnement | 287 416 434 | 282 393 558 | 314 424 224 | 291 933 952 |
-| + | 305 032 412 | 305 214 793 | 329 128 844 | 311 574 371 |
-| Titre 5. Dépenses d’investissement | 112 479 867 | 118 641 187 | 113 391 566 | 116 802 394 |
-| + | 30 379 004 | 26 447 135 | 27 378 480 | 29 500 427 |
-| Titre 6. Dépenses d’intervention | 56 700 613 | 49 276 820 | 56 895 827 | 49 345 430 |
-| + | 55 474 748 | 47 425 279 | 54 489 037 | 46 561 230 |
-| Titre 7. Dépenses d’opérations financières | 2 547 344 | 2 804 603 | 2 547 344 | 2 804 603 |
-| + | 2 114 335 | 2 397 647 | 2 161 335 | 2 301 647 |
-| 308 – Protection des droits et libertés | 96 515 815 | 97 085 917 | 97 416 805 | 98 299 331 |
-| + | 91 873 368 | 94 679 967 | 92 798 035 | 94 442 999 |
-| Titre 2. Dépenses de personnel | 44 655 968 | 45 927 230 | 44 655 968 | 45 927 230 |
-| + | 42 266 235 | 43 224 309 | 42 266 235 | 43 224 309 |
-| Autres dépenses : | 51 859 847 | 51 158 687 | 52 760 837 | 52 372 101 |
-| + | 49 607 133 | 51 455 658 | 50 531 800 | 51 218 690 |
-| Titre 3. Dépenses de fonctionnement | 14 319 569 | 13 504 756 | 15 220 559 | 14 718 170 |
-| + | 12 349 468 | 13 022 055 | 13 335 273 | 12 725 790 |
-| Titre 5. Dépenses d’investissement | 0 | 138 000 | 0 | 138 000 |
-| + | 163 637 | 155 030 | 100 999 | 214 327 |
-| Titre 6. Dépenses d’intervention | 37 540 278 | 37 515 931 | 37 540 278 | 37 515 931 |
-| + | 37 094 028 | 38 278 573 | 37 095 528 | 38 278 573 |
-| 333 – Moyens mutualisés des administrations déconcentrées | 830 377 919 | 655 933 161 | 674 836 851 | 541 457 729 |
-| + | 630 141 986 | 591 433 307 | 658 179 232 | 536 359 071 |
-| Titre 2. Dépenses de personnel | 182 499 753 | 182 690 065 | 182 499 753 | 182 690 065 |
-| + | 177 612 817 | 178 033 325 | 177 612 817 | 178 033 325 |
-| Autres dépenses : | 647 878 166 | 473 243 096 | 492 337 098 | 358 767 664 |
-| + | 452 529 169 | 413 399 982 | 480 566 415 | 358 325 746 |
-| Titre 3. Dépenses de fonctionnement | 632 147 418 | 457 980 044 | 476 606 350 | 343 504 612 |
-| + | 439 826 937 | 400 414 608 | 469 024 247 | 344 631 641 |
-| Titre 5. Dépenses d’investissement | 15 730 748 | 15 263 052 | 15 730 748 | 15 263 052 |
-| + | 12 035 518 | 12 631 522 | 10 878 095 | 13 251 753 |
-| Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 664 374 | 353 852 | 661 733 | 442 352 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 2 340 | 0 | 2 340 | 0 |
-| Total | 1 625 997 646 | 1 451 597 439 | 1 499 472 271 | 1 346 105 632 |
-| + | 1 337 214 182 | 1 289 807 938 | 1 386 333 292 | 1 242 949 554 |
-| Titre 2. Dépenses de personnel | 467 115 375 | 474 079 488 | 467 115 375 | 474 079 488 |
-| + | 442 077 381 | 443 467 443 | 442 077 381 | 443 467 443 |
-| Autres dépenses : | 1 158 882 271 | 977 517 951 | 1 032 356 896 | 872 026 144 |
-| + | 895 136 801 | 846 340 495 | 944 255 911 | 799 482 111 |
-| › Titre 3. Dépenses de fonctionnement | 933 883 421 | 753 878 358 | 806 251 133 | 650 156 734 |
-| + | 757 208 817 | 718 651 457 | 811 488 364 | 668 931 802 |
-| › Titre 5. Dépenses d’investissement | 128 210 615 | 134 042 239 | 129 122 314 | 132 203 446 |
-| + | 42 578 159 | 39 233 687 | 38 357 574 | 42 966 507 |
-| › Titre 6. Dépenses d’intervention | 94 240 891 | 86 792 751 | 94 436 105 | 86 861 361 |
-| + | 93 233 150 | 86 057 705 | 92 246 298 | 85 282 156 |
-| › Titre 7. Dépenses d’opérations financières | 2 547 344 | 2 804 603 | 2 547 344 | 2 804 603 |
-| + | 2 116 675 | 2 397 647 | 2 163 675 | 2 301 647 |
+<!-- tableau id=p013-t267 pages=13-14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2018 | Autorisations d'engagement › 2019 | Crédits de paiement › 2018 | Crédits de paiement › 2019 |
+| --- | --- | --- | --- | --- | --- |
+| 129 – Coordination du travail gouvernemental | Prévision LFI y.c. FdC et AdP | 699 103 912 | 698 578 361 | 727 218 615 | 706 348 572 |
+| + | Consommation | 615 198 828 | 603 694 664 | 635 356 025 | 612 147 484 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 239 959 654 | 245 462 193 | 239 959 654 | 245 462 193 |
+| + | Consommation | 222 198 329 | 222 209 809 | 222 198 329 | 222 209 809 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 459 144 258 | 453 116 168 | 487 258 961 | 460 886 379 |
+| + | Consommation | 393 000 499 | 381 484 855 | 413 157 696 | 389 937 675 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 287 416 434 | 282 393 558 | 314 424 224 | 291 933 952 |
+| + | Consommation | 305 032 412 | 305 214 793 | 329 128 844 | 311 574 371 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 112 479 867 | 118 641 187 | 113 391 566 | 116 802 394 |
+| + | Consommation | 30 379 004 | 26 447 135 | 27 378 480 | 29 500 427 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 56 700 613 | 49 276 820 | 56 895 827 | 49 345 430 |
+| + | Consommation | 55 474 748 | 47 425 279 | 54 489 037 | 46 561 230 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 2 547 344 | 2 804 603 | 2 547 344 | 2 804 603 |
+| + | Consommation | 2 114 335 | 2 397 647 | 2 161 335 | 2 301 647 |
+| 308 – Protection des droits et libertés | Prévision LFI y.c. FdC et AdP | 96 515 815 | 97 085 917 | 97 416 805 | 98 299 331 |
+| + | Consommation | 91 873 368 | 94 679 967 | 92 798 035 | 94 442 999 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 44 655 968 | 45 927 230 | 44 655 968 | 45 927 230 |
+| + | Consommation | 42 266 235 | 43 224 309 | 42 266 235 | 43 224 309 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 51 859 847 | 51 158 687 | 52 760 837 | 52 372 101 |
+| + | Consommation | 49 607 133 | 51 455 658 | 50 531 800 | 51 218 690 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 14 319 569 | 13 504 756 | 15 220 559 | 14 718 170 |
+| + | Consommation | 12 349 468 | 13 022 055 | 13 335 273 | 12 725 790 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 138 000 | 0 | 138 000 |
+| + | Consommation | 163 637 | 155 030 | 100 999 | 214 327 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 37 540 278 | 37 515 931 | 37 540 278 | 37 515 931 |
+| + | Consommation | 37 094 028 | 38 278 573 | 37 095 528 | 38 278 573 |
+| 333 – Moyens mutualisés des administrations déconcentrées | Prévision LFI y.c. FdC et AdP | 830 377 919 | 655 933 161 | 674 836 851 | 541 457 729 |
+| + | Consommation | 630 141 986 | 591 433 307 | 658 179 232 | 536 359 071 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 182 499 753 | 182 690 065 | 182 499 753 | 182 690 065 |
+| + | Consommation | 177 612 817 | 178 033 325 | 177 612 817 | 178 033 325 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 647 878 166 | 473 243 096 | 492 337 098 | 358 767 664 |
+| + | Consommation | 452 529 169 | 413 399 982 | 480 566 415 | 358 325 746 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 632 147 418 | 457 980 044 | 476 606 350 | 343 504 612 |
+| + | Consommation | 439 826 937 | 400 414 608 | 469 024 247 | 344 631 641 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 15 730 748 | 15 263 052 | 15 730 748 | 15 263 052 |
+| + | Consommation | 12 035 518 | 12 631 522 | 10 878 095 | 13 251 753 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 664 374 | 353 852 | 661 733 | 442 352 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 2 340 | 0 | 2 340 | 0 |
+| Total | Prévision LFI y.c. FdC et AdP | 1 625 997 646 | 1 451 597 439 | 1 499 472 271 | 1 346 105 632 |
+| + | Consommation | 1 337 214 182 | 1 289 807 938 | 1 386 333 292 | 1 242 949 554 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 467 115 375 | 474 079 488 | 467 115 375 | 474 079 488 |
+| + | Consommation | 442 077 381 | 443 467 443 | 442 077 381 | 443 467 443 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 1 158 882 271 | 977 517 951 | 1 032 356 896 | 872 026 144 |
+| + | Consommation | 895 136 801 | 846 340 495 | 944 255 911 | 799 482 111 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 933 883 421 | 753 878 358 | 806 251 133 | 650 156 734 |
+| + | Consommation | 757 208 817 | 718 651 457 | 811 488 364 | 668 931 802 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 128 210 615 | 134 042 239 | 129 122 314 | 132 203 446 |
+| + | Consommation | 42 578 159 | 39 233 687 | 38 357 574 | 42 966 507 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 94 240 891 | 86 792 751 | 94 436 105 | 86 861 361 |
+| + | Consommation | 93 233 150 | 86 057 705 | 92 246 298 | 85 282 156 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 2 547 344 | 2 804 603 | 2 547 344 | 2 804 603 |
+| + | Consommation | 2 116 675 | 2 397 647 | 2 163 675 | 2 301 647 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -1441,63 +1441,63 @@ Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par 
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t262 pages=35 -->
+<!-- tableau id=p035-t262 pages=35 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination du travail gouvernemental | 62 825 675 | 15 518 628 |  | 19 586 073 |  | 97 930 376 | 97 930 376 |
-| + | 50 422 165 | 17 162 871 |  | 17 265 078 |  | 84 850 114 |  |
-| 02 – Coordination de la sécurité et de la défense | 97 206 797 | 168 022 470 | 107 816 187 | 4 013 136 |  | 377 058 590 | 377 058 590 |
-| + | 85 958 574 | 180 722 487 | 19 228 628 | 4 569 541 |  | 290 479 230 |  |
-| 03 – Coordination de la politique européenne | 11 449 333 | 2 846 699 |  | 658 000 |  | 14 954 032 | 15 154 032 |
-| + | 11 008 030 | 2 315 737 |  | 625 000 |  | 13 948 767 |  |
-| 10 – Soutien | 42 938 080 | 36 334 380 | 1 725 000 | 7 670 801 |  | 88 668 261 | 88 898 261 |
-| + | 46 803 948 | 41 521 310 | 2 362 503 | 7 925 946 |  | 98 613 707 |  |
-| 11 – Stratégie et prospective | 14 509 561 | 5 443 152 |  | 2 887 467 |  | 22 840 180 | 22 940 180 |
-| + | 13 446 989 | 3 710 941 |  | 3 417 678 |  | 20 575 608 |  |
-| 13 – Ordre de la Légion d'honneur |  | 24 727 822 |  |  | 2 804 603 | 27 532 425 | 27 532 425 |
-| + |  | 24 489 142 |  |  | 2 397 647 | 26 886 789 |  |
-| 15 – Mission interministérielle de lutte contre les drogues et les | 2 195 671 | 3 662 327 |  | 11 561 343 |  | 17 419 341 | 30 419 341 |
-| + | 2 022 029 | 10 525 134 | 3 598 650 | 13 322 837 |  | 29 468 650 |  |
-| conduites addictives |  |  |  |  |  |  |  |
-| 16 – Coordination de la politique numérique | 14 337 076 | 21 469 794 |  | 300 000 |  | 36 106 870 | 38 645 156 |
-| + | 12 548 074 | 24 767 171 | 1 257 355 | 299 200 |  | 38 871 800 |  |
-| Total des AE prévues en LFI | 245 462 193 | 278 025 272 | 109 541 187 | 46 676 820 | 2 804 603 | 682 510 075 | 698 578 361 |
-| Ouvertures / annulations par FdC et AdP | \+1 708 908 | \+34 935 979 |  |  |  | \+36 644 887 |  |
-| Ouvertures / annulations hors FdC et AdP | -10 757 449 | -39 907 651 |  |  |  | -50 665 100 |  |
-| Total des AE ouvertes | 236 413 652 | 432 076 210 |  |  |  | 668 489 862 |  |
-| Total des AE consommées | 222 209 809 | 305 214 793 | 26 447 135 | 47 425 279 | 2 397 647 | 603 694 664 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination du travail gouvernemental | Prévision LFI 2019 | 62 825 675 | 15 518 628 |  | 19 586 073 |  | 97 930 376 | 97 930 376 |
+| + | Consommation 2019 | 50 422 165 | 17 162 871 |  | 17 265 078 |  | 84 850 114 |  |
+| 02 – Coordination de la sécurité et de la défense | Prévision LFI 2019 | 97 206 797 | 168 022 470 | 107 816 187 | 4 013 136 |  | 377 058 590 | 377 058 590 |
+| + | Consommation 2019 | 85 958 574 | 180 722 487 | 19 228 628 | 4 569 541 |  | 290 479 230 |  |
+| 03 – Coordination de la politique européenne | Prévision LFI 2019 | 11 449 333 | 2 846 699 |  | 658 000 |  | 14 954 032 | 15 154 032 |
+| + | Consommation 2019 | 11 008 030 | 2 315 737 |  | 625 000 |  | 13 948 767 |  |
+| 10 – Soutien | Prévision LFI 2019 | 42 938 080 | 36 334 380 | 1 725 000 | 7 670 801 |  | 88 668 261 | 88 898 261 |
+| + | Consommation 2019 | 46 803 948 | 41 521 310 | 2 362 503 | 7 925 946 |  | 98 613 707 |  |
+| 11 – Stratégie et prospective | Prévision LFI 2019 | 14 509 561 | 5 443 152 |  | 2 887 467 |  | 22 840 180 | 22 940 180 |
+| + | Consommation 2019 | 13 446 989 | 3 710 941 |  | 3 417 678 |  | 20 575 608 |  |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI 2019 |  | 24 727 822 |  |  | 2 804 603 | 27 532 425 | 27 532 425 |
+| + | Consommation 2019 |  | 24 489 142 |  |  | 2 397 647 | 26 886 789 |  |
+| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2019 | 2 195 671 | 3 662 327 |  | 11 561 343 |  | 17 419 341 | 30 419 341 |
+| + | Consommation 2019 | 2 022 029 | 10 525 134 | 3 598 650 | 13 322 837 |  | 29 468 650 |  |
+| + conduites addictives |  |  |  |  |  |  |  |  |
+| 16 – Coordination de la politique numérique | Prévision LFI 2019 | 14 337 076 | 21 469 794 |  | 300 000 |  | 36 106 870 | 38 645 156 |
+| + | Consommation 2019 | 12 548 074 | 24 767 171 | 1 257 355 | 299 200 |  | 38 871 800 |  |
+| Total des AE prévues en LFI |  | 245 462 193 | 278 025 272 | 109 541 187 | 46 676 820 | 2 804 603 | 682 510 075 | 698 578 361 |
+| Ouvertures / annulations par FdC et AdP |  | \+1 708 908 | \+34 935 979 |  |  |  | \+36 644 887 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -10 757 449 | -39 907 651 |  |  |  | -50 665 100 |  |
+| Total des AE ouvertes |  | 236 413 652 | 432 076 210 |  |  |  | 668 489 862 |  |
+| Total des AE consommées |  | 222 209 809 | 305 214 793 | 26 447 135 | 47 425 279 | 2 397 647 | 603 694 664 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t625 pages=35-36 -->
+<!-- tableau id=p035-t625 pages=35-36 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination du travail gouvernemental | 62 825 675 | 15 583 157 |  | 19 586 073 |  | 97 994 905 | 97 994 905 |
-| + | 50 422 165 | 13 960 492 |  | 17 266 078 |  | 81 648 735 |  |
-| 02 – Coordination de la sécurité et de la défense | 97 206 797 | 153 645 487 | 105 760 381 | 4 081 746 |  | 360 694 411 | 360 694 411 |
-| + | 85 958 574 | 157 416 938 | 23 854 239 | 4 339 541 | -96 000 | 271 473 292 |  |
-| 03 – Coordination de la politique européenne | 11 449 333 | 2 846 699 |  | 658 000 |  | 14 954 032 | 15 154 032 |
-| + | 11 008 030 | 2 474 298 |  | 625 000 |  | 14 107 328 |  |
-| 10 – Soutien | 42 938 080 | 60 137 228 | 1 942 013 | 7 670 801 |  | 112 688 122 | 112 918 122 |
-| + | 46 803 948 | 71 126 201 | 2 241 149 | 7 938 946 |  | 128 110 243 |  |
-| 11 – Stratégie et prospective | 14 509 561 | 5 443 152 |  | 2 887 467 |  | 22 840 180 | 22 940 180 |
-| + | 13 446 989 | 3 676 621 |  | 2 962 660 |  | 20 086 270 |  |
-| 13 – Ordre de la Légion d'honneur |  | 24 727 822 |  |  | 2 804 603 | 27 532 425 | 27 532 425 |
-| + |  | 24 489 142 |  |  | 2 397 647 | 26 886 789 |  |
-| 15 – Mission interministérielle de | 2 195 671 | 3 662 327 |  | 11 561 343 |  | 17 419 341 | 30 419 341 |
-| + lutte contre les drogues et les conduites addictives | 2 022 029 | 11 111 385 | 2 585 867 | 13 109 806 |  | 28 829 086 |  |
-| 16 – Coordination de la politique | 14 337 076 | 21 519 794 |  | 300 000 |  | 36 156 870 | 38 695 156 |
-| + numérique | 12 548 074 | 27 319 294 | 819 173 | 319 200 |  | 41 005 741 |  |
-| Total des CP prévus en LFI | 245 462 193 | 287 565 666 | 107 702 394 | 46 745 430 | 2 804 603 | 690 280 286 | 706 348 572 |
-| Ouvertures / annulations par FdC et AdP | \+1 708 908 | \+34 935 979 |  |  |  | \+36 644 887 |  |
-| Ouvertures / annulations hors FdC et AdP | -10 757 449 | -32 621 355 |  |  |  | -43 378 804 |  |
-| Total des CP ouverts | 236 413 652 | 447 132 717 |  |  |  | 683 546 369 |  |
-| Total des CP consommés | 222 209 809 | 311 574 371 | 29 500 427 | 46 561 230 | 2 301 647 | 612 147 484 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination du travail gouvernemental | Prévision LFI 2019 | 62 825 675 | 15 583 157 |  | 19 586 073 |  | 97 994 905 | 97 994 905 |
+| + | Consommation 2019 | 50 422 165 | 13 960 492 |  | 17 266 078 |  | 81 648 735 |  |
+| 02 – Coordination de la sécurité et de la défense | Prévision LFI 2019 | 97 206 797 | 153 645 487 | 105 760 381 | 4 081 746 |  | 360 694 411 | 360 694 411 |
+| + | Consommation 2019 | 85 958 574 | 157 416 938 | 23 854 239 | 4 339 541 | -96 000 | 271 473 292 |  |
+| 03 – Coordination de la politique européenne | Prévision LFI 2019 | 11 449 333 | 2 846 699 |  | 658 000 |  | 14 954 032 | 15 154 032 |
+| + | Consommation 2019 | 11 008 030 | 2 474 298 |  | 625 000 |  | 14 107 328 |  |
+| 10 – Soutien | Prévision LFI 2019 | 42 938 080 | 60 137 228 | 1 942 013 | 7 670 801 |  | 112 688 122 | 112 918 122 |
+| + | Consommation 2019 | 46 803 948 | 71 126 201 | 2 241 149 | 7 938 946 |  | 128 110 243 |  |
+| 11 – Stratégie et prospective | Prévision LFI 2019 | 14 509 561 | 5 443 152 |  | 2 887 467 |  | 22 840 180 | 22 940 180 |
+| + | Consommation 2019 | 13 446 989 | 3 676 621 |  | 2 962 660 |  | 20 086 270 |  |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI 2019 |  | 24 727 822 |  |  | 2 804 603 | 27 532 425 | 27 532 425 |
+| + | Consommation 2019 |  | 24 489 142 |  |  | 2 397 647 | 26 886 789 |  |
+| 15 – Mission interministérielle de | Prévision LFI 2019 | 2 195 671 | 3 662 327 |  | 11 561 343 |  | 17 419 341 | 30 419 341 |
+| + lutte contre les drogues et les conduites addictives | Consommation 2019 | 2 022 029 | 11 111 385 | 2 585 867 | 13 109 806 |  | 28 829 086 |  |
+| 16 – Coordination de la politique | Prévision LFI 2019 | 14 337 076 | 21 519 794 |  | 300 000 |  | 36 156 870 | 38 695 156 |
+| + numérique | Consommation 2019 | 12 548 074 | 27 319 294 | 819 173 | 319 200 |  | 41 005 741 |  |
+| Total des CP prévus en LFI |  | 245 462 193 | 287 565 666 | 107 702 394 | 46 745 430 | 2 804 603 | 690 280 286 | 706 348 572 |
+| Ouvertures / annulations par FdC et AdP |  | \+1 708 908 | \+34 935 979 |  |  |  | \+36 644 887 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -10 757 449 | -32 621 355 |  |  |  | -43 378 804 |  |
+| Total des CP ouverts |  | 236 413 652 | 447 132 717 |  |  |  | 683 546 369 |  |
+| Total des CP consommés |  | 222 209 809 | 311 574 371 | 29 500 427 | 46 561 230 | 2 301 647 | 612 147 484 |  |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1507,30 +1507,30 @@ Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par 
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p036-t456 pages=36 -->
+<!-- tableau id=p036-t456 pages=36 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination du travail gouvernemental | 61 052 177 | 15 612 070 |  | 16 884 994 |  | 93 549 241 | 93 549 241 |
-| + | 55 246 172 | 13 410 861 |  | 16 088 593 |  |  | 84 745 626 |
-| 02 – Coordination de la sécurité et de la défense | 89 674 675 | 147 649 355 | 110 754 867 | 3 267 521 |  | 351 346 418 | 351 346 418 |
-| + | 84 569 545 | 154 817 681 | 24 573 507 | 3 197 059 | -47 000 |  | 267 110 792 |
-| 03 – Coordination de la politique européenne | 10 928 946 | 4 818 774 |  | 700 000 |  | 16 447 720 | 16 645 720 |
-| + | 10 821 438 | 5 701 419 |  | 858 000 |  |  | 17 380 857 |
-| 10 – Soutien | 41 965 405 | 48 498 448 | 1 725 000 | 7 728 136 |  | 99 916 989 | 100 146 989 |
-| + | 43 990 205 | 59 362 315 | 1 996 328 | 7 615 165 |  |  | 112 964 013 |
-| 11 – Stratégie et prospective | 14 893 114 | 5 249 438 |  | 2 879 257 |  | 23 021 809 | 23 121 809 |
-| + | 13 950 310 | 3 614 790 |  | 3 201 646 |  |  | 20 766 746 |
-| 13 – Ordre de la Légion d'honneur |  | 24 527 822 |  |  | 2 547 344 | 27 075 166 | 27 075 166 |
-| + |  | 24 294 653 |  |  | 2 161 335 |  | 26 455 988 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | 2 246 376 | 3 570 348 |  | 11 730 705 |  | 17 547 429 | 30 547 429 |
-| + | 2 028 395 | 11 412 747 | 2 562 079 | 13 165 285 |  |  | 29 168 506 |
-| conduites addictives |  |  |  |  |  |  |  |
-| 16 – Coordination de la politique numérique | 19 198 961 | 35 462 179 |  | 510 000 |  | 55 171 140 | 56 671 140 |
-| + | 11 592 264 | 32 417 946 | 1 247 090 | 11 349 000 |  |  | 56 606 300 |
-| Total des AE prévues en LFI | 239 959 654 | 285 388 434 | 112 479 867 | 43 700 613 | 2 547 344 | 684 075 912 | 699 103 912 |
-| Total des AE consommées | 222 198 329 | 305 032 412 | 30 379 004 | 55 474 748 | 2 114 335 |  | 615 198 828 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination du travail gouvernemental | Prévision LFI 2018 | 61 052 177 | 15 612 070 |  | 16 884 994 |  | 93 549 241 | 93 549 241 |
+| + | Consommation 2018 | 55 246 172 | 13 410 861 |  | 16 088 593 |  |  | 84 745 626 |
+| 02 – Coordination de la sécurité et de la défense | Prévision LFI 2018 | 89 674 675 | 147 649 355 | 110 754 867 | 3 267 521 |  | 351 346 418 | 351 346 418 |
+| + | Consommation 2018 | 84 569 545 | 154 817 681 | 24 573 507 | 3 197 059 | -47 000 |  | 267 110 792 |
+| 03 – Coordination de la politique européenne | Prévision LFI 2018 | 10 928 946 | 4 818 774 |  | 700 000 |  | 16 447 720 | 16 645 720 |
+| + | Consommation 2018 | 10 821 438 | 5 701 419 |  | 858 000 |  |  | 17 380 857 |
+| 10 – Soutien | Prévision LFI 2018 | 41 965 405 | 48 498 448 | 1 725 000 | 7 728 136 |  | 99 916 989 | 100 146 989 |
+| + | Consommation 2018 | 43 990 205 | 59 362 315 | 1 996 328 | 7 615 165 |  |  | 112 964 013 |
+| 11 – Stratégie et prospective | Prévision LFI 2018 | 14 893 114 | 5 249 438 |  | 2 879 257 |  | 23 021 809 | 23 121 809 |
+| + | Consommation 2018 | 13 950 310 | 3 614 790 |  | 3 201 646 |  |  | 20 766 746 |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI 2018 |  | 24 527 822 |  |  | 2 547 344 | 27 075 166 | 27 075 166 |
+| + | Consommation 2018 |  | 24 294 653 |  |  | 2 161 335 |  | 26 455 988 |
+| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2018 | 2 246 376 | 3 570 348 |  | 11 730 705 |  | 17 547 429 | 30 547 429 |
+| + | Consommation 2018 | 2 028 395 | 11 412 747 | 2 562 079 | 13 165 285 |  |  | 29 168 506 |
+| + conduites addictives |  |  |  |  |  |  |  |  |
+| 16 – Coordination de la politique numérique | Prévision LFI 2018 | 19 198 961 | 35 462 179 |  | 510 000 |  | 55 171 140 | 56 671 140 |
+| + | Consommation 2018 | 11 592 264 | 32 417 946 | 1 247 090 | 11 349 000 |  |  | 56 606 300 |
+| Total des AE prévues en LFI |  | 239 959 654 | 285 388 434 | 112 479 867 | 43 700 613 | 2 547 344 | 684 075 912 | 699 103 912 |
+| Total des AE consommées |  | 222 198 329 | 305 032 412 | 30 379 004 | 55 474 748 | 2 114 335 |  | 615 198 828 |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -1538,30 +1538,30 @@ Si ce taux reste inférieur au taux légal de 6 %, il a fortement augmenté par 
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p037-t136 pages=37 -->
+<!-- tableau id=p037-t136 pages=37 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination du travail gouvernemental | 61 052 177 | 15 676 573 |  | 16 884 994 |  | 93 613 744 | 93 613 744 |
-| + | 55 246 172 | 12 038 195 |  | 16 087 593 |  |  | 83 371 960 |
-| 02 – Coordination de la sécurité et de la défense | 89 674 675 | 148 608 215 | 111 374 740 | 3 412 735 |  | 353 070 365 | 353 070 365 |
-| + | 84 569 545 | 157 323 617 | 18 457 392 | 3 157 059 |  |  | 263 507 613 |
-| 03 – Coordination de la politique européenne | 10 928 946 | 4 818 774 |  | 700 000 |  | 16 447 720 | 16 645 720 |
-| + | 10 821 438 | 5 569 942 |  | 858 000 |  |  | 17 249 380 |
-| 10 – Soutien | 41 965 405 | 74 532 875 | 2 016 826 | 7 728 136 |  | 126 243 242 | 126 473 242 |
-| + | 43 990 205 | 82 997 600 | 4 014 872 | 7 639 165 |  |  | 138 641 842 |
-| 11 – Stratégie et prospective | 14 893 114 | 5 249 438 |  | 2 879 257 |  | 23 021 809 | 23 121 809 |
-| + | 13 950 310 | 3 562 882 |  | 3 171 607 |  |  | 20 684 799 |
-| 13 – Ordre de la Légion d'honneur |  | 24 527 822 |  |  | 2 547 344 | 27 075 166 | 27 075 166 |
-| + |  | 24 294 653 |  |  | 2 161 335 |  | 26 455 988 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | 2 246 376 | 3 570 348 |  | 11 730 705 |  | 17 547 429 | 30 547 429 |
-| + | 2 028 395 | 13 014 787 | 3 499 958 | 12 246 613 |  |  | 30 789 753 |
-| conduites addictives |  |  |  |  |  |  |  |
-| 16 – Coordination de la politique numérique | 19 198 961 | 35 412 179 |  | 560 000 |  | 55 171 140 | 56 671 140 |
-| + | 11 592 264 | 30 327 168 | 1 406 258 | 11 329 000 |  |  | 54 654 690 |
-| Total des CP prévus en LFI | 239 959 654 | 312 396 224 | 113 391 566 | 43 895 827 | 2 547 344 | 712 190 615 | 727 218 615 |
-| Total des CP consommés | 222 198 329 | 329 128 844 | 27 378 480 | 54 489 037 | 2 161 335 |  | 635 356 025 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination du travail gouvernemental | Prévision LFI 2018 | 61 052 177 | 15 676 573 |  | 16 884 994 |  | 93 613 744 | 93 613 744 |
+| + | Consommation 2018 | 55 246 172 | 12 038 195 |  | 16 087 593 |  |  | 83 371 960 |
+| 02 – Coordination de la sécurité et de la défense | Prévision LFI 2018 | 89 674 675 | 148 608 215 | 111 374 740 | 3 412 735 |  | 353 070 365 | 353 070 365 |
+| + | Consommation 2018 | 84 569 545 | 157 323 617 | 18 457 392 | 3 157 059 |  |  | 263 507 613 |
+| 03 – Coordination de la politique européenne | Prévision LFI 2018 | 10 928 946 | 4 818 774 |  | 700 000 |  | 16 447 720 | 16 645 720 |
+| + | Consommation 2018 | 10 821 438 | 5 569 942 |  | 858 000 |  |  | 17 249 380 |
+| 10 – Soutien | Prévision LFI 2018 | 41 965 405 | 74 532 875 | 2 016 826 | 7 728 136 |  | 126 243 242 | 126 473 242 |
+| + | Consommation 2018 | 43 990 205 | 82 997 600 | 4 014 872 | 7 639 165 |  |  | 138 641 842 |
+| 11 – Stratégie et prospective | Prévision LFI 2018 | 14 893 114 | 5 249 438 |  | 2 879 257 |  | 23 021 809 | 23 121 809 |
+| + | Consommation 2018 | 13 950 310 | 3 562 882 |  | 3 171 607 |  |  | 20 684 799 |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI 2018 |  | 24 527 822 |  |  | 2 547 344 | 27 075 166 | 27 075 166 |
+| + | Consommation 2018 |  | 24 294 653 |  |  | 2 161 335 |  | 26 455 988 |
+| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2018 | 2 246 376 | 3 570 348 |  | 11 730 705 |  | 17 547 429 | 30 547 429 |
+| + | Consommation 2018 | 2 028 395 | 13 014 787 | 3 499 958 | 12 246 613 |  |  | 30 789 753 |
+| + conduites addictives |  |  |  |  |  |  |  |  |
+| 16 – Coordination de la politique numérique | Prévision LFI 2018 | 19 198 961 | 35 412 179 |  | 560 000 |  | 55 171 140 | 56 671 140 |
+| + | Consommation 2018 | 11 592 264 | 30 327 168 | 1 406 258 | 11 329 000 |  |  | 54 654 690 |
+| Total des CP prévus en LFI |  | 239 959 654 | 312 396 224 | 113 391 566 | 43 895 827 | 2 547 344 | 712 190 615 | 727 218 615 |
+| Total des CP consommés |  | 222 198 329 | 329 128 844 | 27 378 480 | 54 489 037 | 2 161 335 |  | 635 356 025 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1805,32 +1805,32 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p043-t264 pages=43 -->
+<!-- tableau id=p043-t264 pages=43 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination du travail gouvernemental | 62 825 675 | 35 104 701 | 97 930 376 | 62 825 675 | 35 169 230 | 97 994 905 |
-| + | 50 422 165 | 34 427 948 | 84 850 114 | 50 422 165 | 31 226 570 | 81 648 735 |
-| 02 – Coordination de la sécurité et de la défense | 97 206 797 | 279 851 793 | 377 058 590 | 97 206 797 | 263 487 614 | 360 694 411 |
-| + | 85 958 574 | 204 520 656 | 290 479 230 | 85 958 574 | 185 514 718 | 271 473 292 |
-| 03 – Coordination de la politique européenne | 11 449 333 | 3 504 699 | 15 154 032 | 11 449 333 | 3 504 699 | 15 154 032 |
-| + | 11 008 030 | 2 940 737 | 13 948 767 | 11 008 030 | 3 099 298 | 14 107 328 |
-| 10 – Soutien | 42 938 080 | 45 730 181 | 88 898 261 | 42 938 080 | 69 750 042 | 112 918 122 |
-| + | 46 803 948 | 51 809 759 | 98 613 707 | 46 803 948 | 81 306 295 | 128 110 243 |
-| 11 – Stratégie et prospective | 14 509 561 | 8 330 619 | 22 940 180 | 14 509 561 | 8 330 619 | 22 940 180 |
-| + | 13 446 989 | 7 128 619 | 20 575 608 | 13 446 989 | 6 639 281 | 20 086 270 |
-| 13 – Ordre de la Légion d'honneur |  | 27 532 425 | 27 532 425 |  | 27 532 425 | 27 532 425 |
-| + |  | 26 886 789 | 26 886 789 |  | 26 886 789 | 26 886 789 |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | 2 195 671 | 15 223 670 | 30 419 341 | 2 195 671 | 15 223 670 | 30 419 341 |
-| + | 2 022 029 | 27 446 621 | 29 468 650 | 2 022 029 | 26 807 057 | 28 829 086 |
-| 16 – Coordination de la politique numérique | 14 337 076 | 21 769 794 | 38 645 156 | 14 337 076 | 21 819 794 | 38 695 156 |
-| + | 12 548 074 | 26 323 726 | 38 871 800 | 12 548 074 | 28 457 667 | 41 005 741 |
-| Total des crédits prévus en LFI * | 245 462 193 | 437 047 882 | 682 510 075 | 245 462 193 | 444 818 093 | 690 280 286 |
-| Ouvertures / annulations y.c. FdC et AdP | -9 048 541 | -4 971 672 | -14 020 213 | -9 048 541 | \+2 314 624 | -6 733 917 |
-| Total des crédits ouverts | 236 413 652 | 432 076 210 | 668 489 862 | 236 413 652 | 447 132 717 | 683 546 369 |
-| Total des crédits consommés | 222 209 809 | 381 484 855 | 603 694 664 | 222 209 809 | 389 937 675 | 612 147 484 |
-| Crédits ouverts - crédits consommés | \+14 203 843 | \+50 591 355 | \+64 795 198 | \+14 203 843 | \+57 195 042 | \+71 398 885 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Coordination du travail gouvernemental | Prévision LFI | 62 825 675 | 35 104 701 | 97 930 376 | 62 825 675 | 35 169 230 | 97 994 905 |
+| + | Consommation | 50 422 165 | 34 427 948 | 84 850 114 | 50 422 165 | 31 226 570 | 81 648 735 |
+| 02 – Coordination de la sécurité et de la défense | Prévision LFI | 97 206 797 | 279 851 793 | 377 058 590 | 97 206 797 | 263 487 614 | 360 694 411 |
+| + | Consommation | 85 958 574 | 204 520 656 | 290 479 230 | 85 958 574 | 185 514 718 | 271 473 292 |
+| 03 – Coordination de la politique européenne | Prévision LFI | 11 449 333 | 3 504 699 | 15 154 032 | 11 449 333 | 3 504 699 | 15 154 032 |
+| + | Consommation | 11 008 030 | 2 940 737 | 13 948 767 | 11 008 030 | 3 099 298 | 14 107 328 |
+| 10 – Soutien | Prévision LFI | 42 938 080 | 45 730 181 | 88 898 261 | 42 938 080 | 69 750 042 | 112 918 122 |
+| + | Consommation | 46 803 948 | 51 809 759 | 98 613 707 | 46 803 948 | 81 306 295 | 128 110 243 |
+| 11 – Stratégie et prospective | Prévision LFI | 14 509 561 | 8 330 619 | 22 940 180 | 14 509 561 | 8 330 619 | 22 940 180 |
+| + | Consommation | 13 446 989 | 7 128 619 | 20 575 608 | 13 446 989 | 6 639 281 | 20 086 270 |
+| 13 – Ordre de la Légion d'honneur | Prévision LFI |  | 27 532 425 | 27 532 425 |  | 27 532 425 | 27 532 425 |
+| + | Consommation |  | 26 886 789 | 26 886 789 |  | 26 886 789 | 26 886 789 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI | 2 195 671 | 15 223 670 | 30 419 341 | 2 195 671 | 15 223 670 | 30 419 341 |
+| + | Consommation | 2 022 029 | 27 446 621 | 29 468 650 | 2 022 029 | 26 807 057 | 28 829 086 |
+| 16 – Coordination de la politique numérique | Prévision LFI | 14 337 076 | 21 769 794 | 38 645 156 | 14 337 076 | 21 819 794 | 38 695 156 |
+| + | Consommation | 12 548 074 | 26 323 726 | 38 871 800 | 12 548 074 | 28 457 667 | 41 005 741 |
+| Total des crédits prévus en LFI * |  | 245 462 193 | 437 047 882 | 682 510 075 | 245 462 193 | 444 818 093 | 690 280 286 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -9 048 541 | -4 971 672 | -14 020 213 | -9 048 541 | \+2 314 624 | -6 733 917 |
+| Total des crédits ouverts |  | 236 413 652 | 432 076 210 | 668 489 862 | 236 413 652 | 447 132 717 | 683 546 369 |
+| Total des crédits consommés |  | 222 209 809 | 381 484 855 | 603 694 664 | 222 209 809 | 389 937 675 | 612 147 484 |
+| Crédits ouverts - crédits consommés |  | \+14 203 843 | \+50 591 355 | \+64 795 198 | \+14 203 843 | \+57 195 042 | \+71 398 885 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -4191,21 +4191,21 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p100-t568 pages=100 unite="(en milliers d'euros)" -->
+<!-- tableau id=p100-t568 pages=100 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Fédérer la communauté | 0 | 6 | 6 | 34 | 34 | 0 | 0 | 40 | 40 |
-| + | 0 | 7 | 9 | 30 | 30 | 0 | 0 | 37 | 39 |
-| Former | 0 | 2 661 | 2 417 | 0 | 0 | 0 | 0 | 2 661 | 2 417 |
-| + | 0 | 2 160 | 2 141 | 0 | 0 | 0 | 0 | 2 160 | 2 141 |
-| Gérer | 6 850 | 708 | 708 | 0 | 0 | 265 | 265 | 7 823 | 7 823 |
-| + | 6 424 | 808 | 751 | 0 | 0 | 97 | 66 | 7 329 | 7 240 |
-| Informer | 0 | 165 | 165 | 46 | 46 | 0 | 0 | 211 | 211 |
-| + | 0 | 121 | 100 | 29 | 29 | 0 | 0 | 150 | 129 |
-| Total | 6 850 | 3 540 | 3 296 | 80 | 80 | 265 | 265 | 10 735 | 10 491 |
-| + | 6 424 | 3 097 | 3 001 | 59 | 59 | 97 | 66 | 9 676 | 9 549 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Fédérer la communauté | Budget initial | 0 | 6 | 6 | 34 | 34 | 0 | 0 | 40 | 40 |
+| + | Compte financier * | 0 | 7 | 9 | 30 | 30 | 0 | 0 | 37 | 39 |
+| Former | Budget initial | 0 | 2 661 | 2 417 | 0 | 0 | 0 | 0 | 2 661 | 2 417 |
+| + | Compte financier * | 0 | 2 160 | 2 141 | 0 | 0 | 0 | 0 | 2 160 | 2 141 |
+| Gérer | Budget initial | 6 850 | 708 | 708 | 0 | 0 | 265 | 265 | 7 823 | 7 823 |
+| + | Compte financier * | 6 424 | 808 | 751 | 0 | 0 | 97 | 66 | 7 329 | 7 240 |
+| Informer | Budget initial | 0 | 165 | 165 | 46 | 46 | 0 | 0 | 211 | 211 |
+| + | Compte financier * | 0 | 121 | 100 | 29 | 29 | 0 | 0 | 150 | 129 |
+| Total | Budget initial | 6 850 | 3 540 | 3 296 | 80 | 80 | 265 | 265 | 10 735 | 10 491 |
+| + | Compte financier * | 6 424 | 3 097 | 3 001 | 59 | 59 | 97 | 66 | 9 676 | 9 549 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4397,24 +4397,24 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p104-t568 pages=104 unite="(en milliers d'euros)" -->
+<!-- tableau id=p104-t568 pages=104 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Actions de formation | 1 880 | 425 | 425 | 0 | 0 | 0 | 0 | 2 305 | 2 305 |
-| + | 0 | 459 | 394 | 0 | 0 | 0 | 0 | 459 | 394 |
-| Conseil scientifique des processus de | 36 | 150 | 150 | 0 | 0 | 0 | 0 | 186 | 186 |
-| + | 0 | 52 | 16 | 0 | 0 | 0 | 0 | 52 | 16 |
-| radicalisation |  |  |  |  |  |  |  |  |  |
-| Département ONDRP | 950 | 1 091 | 1 091 | 0 | 0 | 0 | 0 | 2 041 | 2 041 |
-| + | 0 | 1 240 | 73 | 0 | 0 | 0 | 0 | 1 240 | 73 |
-| Études et recherches | 300 | 135 | 135 | 0 | 0 | 0 | 0 | 435 | 435 |
-| + | 0 | 55 | 54 | 0 | 0 | 0 | 0 | 55 | 54 |
-| Fonctions supports | 2 134 | 819 | 819 | 0 | 0 | 250 | 250 | 3 203 | 3 203 |
-| + | 5 024 | 775 | 675 | 0 | 0 | 108 | 69 | 5 908 | 5 768 |
-| Total | 5 300 | 2 620 | 2 620 | 0 | 0 | 250 | 250 | 8 170 | 8 170 |
-| + | 5 024 | 2 581 | 1 212 | 0 | 0 | 108 | 69 | 7 714 | 6 305 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Actions de formation | Budget initial | 1 880 | 425 | 425 | 0 | 0 | 0 | 0 | 2 305 | 2 305 |
+| + | Compte financier * | 0 | 459 | 394 | 0 | 0 | 0 | 0 | 459 | 394 |
+| Conseil scientifique des processus de | Budget initial | 36 | 150 | 150 | 0 | 0 | 0 | 0 | 186 | 186 |
+| + | Compte financier * | 0 | 52 | 16 | 0 | 0 | 0 | 0 | 52 | 16 |
+| + radicalisation |  |  |  |  |  |  |  |  |  |  |
+| Département ONDRP | Budget initial | 950 | 1 091 | 1 091 | 0 | 0 | 0 | 0 | 2 041 | 2 041 |
+| + | Compte financier * | 0 | 1 240 | 73 | 0 | 0 | 0 | 0 | 1 240 | 73 |
+| Études et recherches | Budget initial | 300 | 135 | 135 | 0 | 0 | 0 | 0 | 435 | 435 |
+| + | Compte financier * | 0 | 55 | 54 | 0 | 0 | 0 | 0 | 55 | 54 |
+| Fonctions supports | Budget initial | 2 134 | 819 | 819 | 0 | 0 | 250 | 250 | 3 203 | 3 203 |
+| + | Compte financier * | 5 024 | 775 | 675 | 0 | 0 | 108 | 69 | 5 908 | 5 768 |
+| Total | Budget initial | 5 300 | 2 620 | 2 620 | 0 | 0 | 250 | 250 | 8 170 | 8 170 |
+| + | Compte financier * | 5 024 | 2 581 | 1 212 | 0 | 0 | 108 | 69 | 7 714 | 6 305 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -4621,19 +4621,19 @@ AUTORISATIONS BUDGÉTAIRES
 
 ### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p109-t141 pages=109 unite="(en milliers d'euros)" -->
+<!-- tableau id=p109-t141 pages=109 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Observation | 1 279 | 758 | 709 | 0 | 0 | 0 | 0 | 2 037 | 1 988 |
-| + | 1 525 | 452 | 495 | 0 | 0 | 0 | 0 | 1 977 | 2 020 |
-| Support | 472 | 310 | 310 | 0 | 0 | 94 | 94 | 876 | 876 |
-| + | 185 | 219 | 243 | 0 | 0 | 62 | 62 | 466 | 490 |
-| Valorisation | 383 | 83 | 83 | 0 | 0 | 0 | 0 | 466 | 466 |
-| + | 295 | 76 | 76 | 0 | 0 | 0 | 0 | 371 | 371 |
-| Total | 2 134 | 1 151 | 1 102 | 0 | 0 | 94 | 94 | 3 379 | 3 330 |
-| + | 2 005 | 747 | 814 | 0 | 0 | 62 | 62 | 2 814 | 2 881 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Observation | Budget initial | 1 279 | 758 | 709 | 0 | 0 | 0 | 0 | 2 037 | 1 988 |
+| + | Compte financier * | 1 525 | 452 | 495 | 0 | 0 | 0 | 0 | 1 977 | 2 020 |
+| Support | Budget initial | 472 | 310 | 310 | 0 | 0 | 94 | 94 | 876 | 876 |
+| + | Compte financier * | 185 | 219 | 243 | 0 | 0 | 62 | 62 | 466 | 490 |
+| Valorisation | Budget initial | 383 | 83 | 83 | 0 | 0 | 0 | 0 | 466 | 466 |
+| + | Compte financier * | 295 | 76 | 76 | 0 | 0 | 0 | 0 | 371 | 371 |
+| Total | Budget initial | 2 134 | 1 151 | 1 102 | 0 | 0 | 94 | 94 | 3 379 | 3 330 |
+| + | Compte financier * | 2 005 | 747 | 814 | 0 | 0 | 62 | 62 | 2 814 | 2 881 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5746,66 +5746,66 @@ Le ratio consacré à la part des bénéficiaires de l’obligation d’emploi p
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p135-t262 pages=135 -->
+<!-- tableau id=p135-t262 pages=135 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Commission nationale de l'informatique et des libertés | 15 239 165 | 3 405 408 | 138 000 | 9 000 | 18 791 573 | 18 791 573 |
-| + | 14 459 349 | 3 323 476 | 155 030 | 6 000 | 17 943 854 |  |
-| 03 – Conseil supérieur de l'audiovisuel |  |  |  | 37 436 931 | 37 436 931 | 37 436 931 |
-| + |  |  |  | 38 198 073 | 38 198 073 |  |
-| 05 – Contrôleur général des lieux de privation de liberté | 4 211 846 | 740 770 |  |  | 4 952 616 | 4 952 616 |
-| + | 3 895 572 | 704 591 |  |  | 4 600 163 |  |
-| 06 – Autres autorités indépendantes | 2 972 051 | 1 044 396 |  | 70 000 | 4 086 447 | 4 086 447 |
-| + | 2 491 757 | 917 950 |  | 70 000 | 3 479 708 |  |
-| 09 – Défenseur des droits | 15 997 739 | 6 340 241 |  |  | 22 337 980 | 22 337 980 |
-| + | 15 648 019 | 5 671 381 |  | 1 500 | 21 320 899 |  |
-| 10 – Haute autorité pour la transparence de la vie publique | 4 289 638 | 1 355 945 |  |  | 5 645 583 | 5 645 583 |
-| + | 4 061 755 | 1 985 398 |  | 3 000 | 6 050 153 |  |
-| 11 – Régulation de la distribution de la presse | 120 000 | 176 958 |  |  | 296 958 | 296 958 |
-| + | 81 043 | 43 946 |  |  | 124 990 |  |
-| 12 – Commission nationale de contrôle des techniques de renseignement | 2 556 679 | 368 562 |  |  | 2 925 241 | 2 925 241 |
-| + | 2 145 459 | 326 296 |  |  | 2 471 755 |  |
-| 13 – Commission du secret de la Défense nationale | 540 112 | 72 476 |  |  | 612 588 | 612 588 |
-| + | 441 355 | 49 018 |  |  | 490 373 |  |
-| Total des AE prévues en LFI | 45 927 230 | 13 504 756 | 138 000 | 37 515 931 | 97 085 917 | 97 085 917 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -600 000 |  | \+1 413 751 |  | \+813 751 |  |
-| Total des AE ouvertes | 45 327 230 |  | 52 572 438 |  | 97 899 668 |  |
-| Total des AE consommées | 43 224 309 | 13 022 055 | 155 030 | 38 278 573 | 94 679 967 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Commission nationale de l'informatique et des libertés | Prévision LFI 2019 | 15 239 165 | 3 405 408 | 138 000 | 9 000 | 18 791 573 | 18 791 573 |
+| + | Consommation 2019 | 14 459 349 | 3 323 476 | 155 030 | 6 000 | 17 943 854 |  |
+| 03 – Conseil supérieur de l'audiovisuel | Prévision LFI 2019 |  |  |  | 37 436 931 | 37 436 931 | 37 436 931 |
+| + | Consommation 2019 |  |  |  | 38 198 073 | 38 198 073 |  |
+| 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI 2019 | 4 211 846 | 740 770 |  |  | 4 952 616 | 4 952 616 |
+| + | Consommation 2019 | 3 895 572 | 704 591 |  |  | 4 600 163 |  |
+| 06 – Autres autorités indépendantes | Prévision LFI 2019 | 2 972 051 | 1 044 396 |  | 70 000 | 4 086 447 | 4 086 447 |
+| + | Consommation 2019 | 2 491 757 | 917 950 |  | 70 000 | 3 479 708 |  |
+| 09 – Défenseur des droits | Prévision LFI 2019 | 15 997 739 | 6 340 241 |  |  | 22 337 980 | 22 337 980 |
+| + | Consommation 2019 | 15 648 019 | 5 671 381 |  | 1 500 | 21 320 899 |  |
+| 10 – Haute autorité pour la transparence de la vie publique | Prévision LFI 2019 | 4 289 638 | 1 355 945 |  |  | 5 645 583 | 5 645 583 |
+| + | Consommation 2019 | 4 061 755 | 1 985 398 |  | 3 000 | 6 050 153 |  |
+| 11 – Régulation de la distribution de la presse | Prévision LFI 2019 | 120 000 | 176 958 |  |  | 296 958 | 296 958 |
+| + | Consommation 2019 | 81 043 | 43 946 |  |  | 124 990 |  |
+| 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2019 | 2 556 679 | 368 562 |  |  | 2 925 241 | 2 925 241 |
+| + | Consommation 2019 | 2 145 459 | 326 296 |  |  | 2 471 755 |  |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2019 | 540 112 | 72 476 |  |  | 612 588 | 612 588 |
+| + | Consommation 2019 | 441 355 | 49 018 |  |  | 490 373 |  |
+| Total des AE prévues en LFI |  | 45 927 230 | 13 504 756 | 138 000 | 37 515 931 | 97 085 917 | 97 085 917 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -600 000 |  | \+1 413 751 |  | \+813 751 |  |
+| Total des AE ouvertes |  | 45 327 230 |  | 52 572 438 |  | 97 899 668 |  |
+| Total des AE consommées |  | 43 224 309 | 13 022 055 | 155 030 | 38 278 573 | 94 679 967 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p135-t623 pages=135-136 -->
+<!-- tableau id=p135-t623 pages=135-136 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Commission nationale de l'informatique et des libertés | 15 239 165 | 3 405 408 | 138 000 | 9 000 | 18 791 573 | 18 791 573 |
-| + | 14 459 349 | 3 083 004 | 203 577 | 6 000 | 17 751 930 |  |
-| 03 – Conseil supérieur de l'audiovisuel |  |  |  | 37 436 931 | 37 436 931 | 37 436 931 |
-| + |  |  |  | 38 198 073 | 38 198 073 |  |
-| 05 – Contrôleur général des lieux de privation de liberté | 4 211 846 | 1 140 770 |  |  | 5 352 616 | 5 352 616 |
-| + | 3 895 572 | 1 139 592 |  |  | 5 035 164 |  |
-| 06 – Autres autorités indépendantes | 2 972 051 | 1 044 396 |  | 70 000 | 4 086 447 | 4 086 447 |
-| + | 2 491 757 | 927 313 |  | 70 000 | 3 489 070 |  |
-| 09 – Défenseur des droits | 15 997 739 | 6 340 241 |  |  | 22 337 980 | 22 337 980 |
-| + | 15 648 019 | 5 173 074 | 10 750 | 1 500 | 20 833 343 |  |
-| 10 – Haute autorité pour la transparence de la vie publique | 4 289 638 | 2 169 359 |  |  | 6 458 997 | 6 458 997 |
-| + | 4 061 755 | 1 958 101 |  | 3 000 | 6 022 856 |  |
-| 11 – Régulation de la distribution de la | 120 000 | 176 958 |  |  | 296 958 | 296 958 |
-| + presse | 81 043 | 65 426 |  |  | 146 469 |  |
-| 12 – Commission nationale de contrôle des | 2 556 679 | 368 562 |  |  | 2 925 241 | 2 925 241 |
-| + techniques de renseignement | 2 145 459 | 329 363 |  |  | 2 474 821 |  |
-| 13 – Commission du secret de la Défense | 540 112 | 72 476 |  |  | 612 588 | 612 588 |
-| + nationale | 441 355 | 49 918 |  |  | 491 273 |  |
-| Total des CP prévus en LFI | 45 927 230 | 14 718 170 | 138 000 | 37 515 931 | 98 299 331 | 98 299 331 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -600 000 | \+597 412 |  |  | -2 588 |  |
-| Total des CP ouverts | 45 327 230 | 52 969 513 |  |  | 98 296 743 |  |
-| Total des CP consommés | 43 224 309 | 12 725 790 | 214 327 | 38 278 573 | 94 442 999 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Commission nationale de l'informatique et des libertés | Prévision LFI 2019 | 15 239 165 | 3 405 408 | 138 000 | 9 000 | 18 791 573 | 18 791 573 |
+| + | Consommation 2019 | 14 459 349 | 3 083 004 | 203 577 | 6 000 | 17 751 930 |  |
+| 03 – Conseil supérieur de l'audiovisuel | Prévision LFI 2019 |  |  |  | 37 436 931 | 37 436 931 | 37 436 931 |
+| + | Consommation 2019 |  |  |  | 38 198 073 | 38 198 073 |  |
+| 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI 2019 | 4 211 846 | 1 140 770 |  |  | 5 352 616 | 5 352 616 |
+| + | Consommation 2019 | 3 895 572 | 1 139 592 |  |  | 5 035 164 |  |
+| 06 – Autres autorités indépendantes | Prévision LFI 2019 | 2 972 051 | 1 044 396 |  | 70 000 | 4 086 447 | 4 086 447 |
+| + | Consommation 2019 | 2 491 757 | 927 313 |  | 70 000 | 3 489 070 |  |
+| 09 – Défenseur des droits | Prévision LFI 2019 | 15 997 739 | 6 340 241 |  |  | 22 337 980 | 22 337 980 |
+| + | Consommation 2019 | 15 648 019 | 5 173 074 | 10 750 | 1 500 | 20 833 343 |  |
+| 10 – Haute autorité pour la transparence de la vie publique | Prévision LFI 2019 | 4 289 638 | 2 169 359 |  |  | 6 458 997 | 6 458 997 |
+| + | Consommation 2019 | 4 061 755 | 1 958 101 |  | 3 000 | 6 022 856 |  |
+| 11 – Régulation de la distribution de la | Prévision LFI 2019 | 120 000 | 176 958 |  |  | 296 958 | 296 958 |
+| + presse | Consommation 2019 | 81 043 | 65 426 |  |  | 146 469 |  |
+| 12 – Commission nationale de contrôle des | Prévision LFI 2019 | 2 556 679 | 368 562 |  |  | 2 925 241 | 2 925 241 |
+| + techniques de renseignement | Consommation 2019 | 2 145 459 | 329 363 |  |  | 2 474 821 |  |
+| 13 – Commission du secret de la Défense | Prévision LFI 2019 | 540 112 | 72 476 |  |  | 612 588 | 612 588 |
+| + nationale | Consommation 2019 | 441 355 | 49 918 |  |  | 491 273 |  |
+| Total des CP prévus en LFI |  | 45 927 230 | 14 718 170 | 138 000 | 37 515 931 | 98 299 331 | 98 299 331 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -600 000 | \+597 412 |  |  | -2 588 |  |
+| Total des CP ouverts |  | 45 327 230 | 52 969 513 |  |  | 98 296 743 |  |
+| Total des CP consommés |  | 43 224 309 | 12 725 790 | 214 327 | 38 278 573 | 94 442 999 |  |
 <!-- /tableau -->
 
 <!-- p. 136 -->
@@ -5815,31 +5815,31 @@ Le ratio consacré à la part des bénéficiaires de l’obligation d’emploi p
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p136-t453 pages=136 -->
+<!-- tableau id=p136-t453 pages=136 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Commission nationale de l'informatique et des libertés | 14 474 800 | 3 175 188 |  | 9 000 | 17 658 988 | 17 658 988 |
-| + | 13 762 634 | 2 807 426 | 111 321 | 6 000 |  | 16 687 381 |
-| 03 – Conseil supérieur de l'audiovisuel |  |  |  | 37 461 278 | 37 461 278 | 37 461 278 |
-| + |  |  |  | 37 011 278 |  | 37 011 278 |
-| 05 – Contrôleur général des lieux de privation de liberté | 4 184 976 | 1 018 280 |  |  | 5 203 256 | 5 203 256 |
-| + | 4 047 509 | 723 864 |  |  |  | 4 771 373 |
-| 06 – Autres autorités indépendantes | 2 585 864 | 1 755 158 |  | 70 000 | 4 411 022 | 4 411 022 |
-| + | 2 342 361 | 1 362 672 |  | 56 000 |  | 3 761 033 |
-| 09 – Défenseur des droits | 16 036 591 | 6 401 468 |  |  | 22 438 059 | 22 438 059 |
-| + | 15 920 133 | 5 475 211 | 21 500 | 20 750 |  | 21 437 594 |
-| 10 – Haute autorité pour la transparence de la vie publique | 4 238 558 | 1 345 511 |  |  | 5 584 069 | 5 584 069 |
-| + | 3 827 326 | 1 596 119 | 30 816 |  |  | 5 454 261 |
-| 11 – Régulation de la distribution de la presse | 110 207 | 178 667 |  |  | 288 874 | 288 874 |
-| + | 101 599 | 6 502 |  |  |  | 108 101 |
-| 12 – Commission nationale de contrôle des techniques de renseignement | 2 526 034 | 372 121 |  |  | 2 898 155 | 2 898 155 |
-| + | 2 062 269 | 329 479 |  |  |  | 2 391 748 |
-| 13 – Commission du secret de la Défense nationale | 498 938 | 73 176 |  |  | 572 114 | 572 114 |
-| + | 202 404 | 48 195 |  |  |  | 250 599 |
-| Total des AE prévues en LFI | 44 655 968 | 14 319 569 |  | 37 540 278 | 96 515 815 | 96 515 815 |
-| Total des AE consommées | 42 266 235 | 12 349 468 | 163 637 | 37 094 028 |  | 91 873 368 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Commission nationale de l'informatique et des libertés | Prévision LFI 2018 | 14 474 800 | 3 175 188 |  | 9 000 | 17 658 988 | 17 658 988 |
+| + | Consommation 2018 | 13 762 634 | 2 807 426 | 111 321 | 6 000 |  | 16 687 381 |
+| 03 – Conseil supérieur de l'audiovisuel | Prévision LFI 2018 |  |  |  | 37 461 278 | 37 461 278 | 37 461 278 |
+| + | Consommation 2018 |  |  |  | 37 011 278 |  | 37 011 278 |
+| 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI 2018 | 4 184 976 | 1 018 280 |  |  | 5 203 256 | 5 203 256 |
+| + | Consommation 2018 | 4 047 509 | 723 864 |  |  |  | 4 771 373 |
+| 06 – Autres autorités indépendantes | Prévision LFI 2018 | 2 585 864 | 1 755 158 |  | 70 000 | 4 411 022 | 4 411 022 |
+| + | Consommation 2018 | 2 342 361 | 1 362 672 |  | 56 000 |  | 3 761 033 |
+| 09 – Défenseur des droits | Prévision LFI 2018 | 16 036 591 | 6 401 468 |  |  | 22 438 059 | 22 438 059 |
+| + | Consommation 2018 | 15 920 133 | 5 475 211 | 21 500 | 20 750 |  | 21 437 594 |
+| 10 – Haute autorité pour la transparence de la vie publique | Prévision LFI 2018 | 4 238 558 | 1 345 511 |  |  | 5 584 069 | 5 584 069 |
+| + | Consommation 2018 | 3 827 326 | 1 596 119 | 30 816 |  |  | 5 454 261 |
+| 11 – Régulation de la distribution de la presse | Prévision LFI 2018 | 110 207 | 178 667 |  |  | 288 874 | 288 874 |
+| + | Consommation 2018 | 101 599 | 6 502 |  |  |  | 108 101 |
+| 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2018 | 2 526 034 | 372 121 |  |  | 2 898 155 | 2 898 155 |
+| + | Consommation 2018 | 2 062 269 | 329 479 |  |  |  | 2 391 748 |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2018 | 498 938 | 73 176 |  |  | 572 114 | 572 114 |
+| + | Consommation 2018 | 202 404 | 48 195 |  |  |  | 250 599 |
+| Total des AE prévues en LFI |  | 44 655 968 | 14 319 569 |  | 37 540 278 | 96 515 815 | 96 515 815 |
+| Total des AE consommées |  | 42 266 235 | 12 349 468 | 163 637 | 37 094 028 |  | 91 873 368 |
 <!-- /tableau -->
 
 <!-- p. 137 -->
@@ -5847,31 +5847,31 @@ Le ratio consacré à la part des bénéficiaires de l’obligation d’emploi p
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p137-t136 pages=137 -->
+<!-- tableau id=p137-t136 pages=137 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Commission nationale de l'informatique et des libertés | 14 474 800 | 3 175 188 |  | 9 000 | 17 658 988 | 17 658 988 |
-| + | 13 762 634 | 3 021 933 | 59 433 | 6 000 |  | 16 850 000 |
-| 03 – Conseil supérieur de l'audiovisuel |  |  |  | 37 461 278 | 37 461 278 | 37 461 278 |
-| + |  |  |  | 37 011 278 |  | 37 011 278 |
-| 05 – Contrôleur général des lieux de privation de liberté | 4 184 976 | 1 098 130 |  |  | 5 283 106 | 5 283 106 |
-| + | 4 047 509 | 1 057 191 |  |  |  | 5 104 700 |
-| 06 – Autres autorités indépendantes | 2 585 864 | 1 755 158 |  | 70 000 | 4 411 022 | 4 411 022 |
-| + | 2 342 361 | 1 331 354 |  | 56 000 |  | 3 729 715 |
-| 09 – Défenseur des droits | 16 036 591 | 6 401 468 |  |  | 22 438 059 | 22 438 059 |
-| + | 15 920 133 | 5 766 502 | 10 750 | 19 250 |  | 21 716 635 |
-| 10 – Haute autorité pour la transparence de la vie publique | 4 238 558 | 2 166 651 |  |  | 6 405 209 | 6 405 209 |
-| + | 3 827 326 | 1 671 974 | 30 816 | 3 000 |  | 5 533 116 |
-| 11 – Régulation de la distribution de la presse | 110 207 | 178 667 |  |  | 288 874 | 288 874 |
-| + | 101 599 | 111 683 |  |  |  | 213 282 |
-| 12 – Commission nationale de contrôle des techniques de renseignement | 2 526 034 | 372 121 |  |  | 2 898 155 | 2 898 155 |
-| + | 2 062 269 | 326 441 |  |  |  | 2 388 710 |
-| 13 – Commission du secret de la Défense nationale | 498 938 | 73 176 |  |  | 572 114 | 572 114 |
-| + | 202 404 | 48 195 |  |  |  | 250 599 |
-| Total des CP prévus en LFI | 44 655 968 | 15 220 559 |  | 37 540 278 | 97 416 805 | 97 416 805 |
-| Total des CP consommés | 42 266 235 | 13 335 273 | 100 999 | 37 095 528 |  | 92 798 035 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Commission nationale de l'informatique et des libertés | Prévision LFI 2018 | 14 474 800 | 3 175 188 |  | 9 000 | 17 658 988 | 17 658 988 |
+| + | Consommation 2018 | 13 762 634 | 3 021 933 | 59 433 | 6 000 |  | 16 850 000 |
+| 03 – Conseil supérieur de l'audiovisuel | Prévision LFI 2018 |  |  |  | 37 461 278 | 37 461 278 | 37 461 278 |
+| + | Consommation 2018 |  |  |  | 37 011 278 |  | 37 011 278 |
+| 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI 2018 | 4 184 976 | 1 098 130 |  |  | 5 283 106 | 5 283 106 |
+| + | Consommation 2018 | 4 047 509 | 1 057 191 |  |  |  | 5 104 700 |
+| 06 – Autres autorités indépendantes | Prévision LFI 2018 | 2 585 864 | 1 755 158 |  | 70 000 | 4 411 022 | 4 411 022 |
+| + | Consommation 2018 | 2 342 361 | 1 331 354 |  | 56 000 |  | 3 729 715 |
+| 09 – Défenseur des droits | Prévision LFI 2018 | 16 036 591 | 6 401 468 |  |  | 22 438 059 | 22 438 059 |
+| + | Consommation 2018 | 15 920 133 | 5 766 502 | 10 750 | 19 250 |  | 21 716 635 |
+| 10 – Haute autorité pour la transparence de la vie publique | Prévision LFI 2018 | 4 238 558 | 2 166 651 |  |  | 6 405 209 | 6 405 209 |
+| + | Consommation 2018 | 3 827 326 | 1 671 974 | 30 816 | 3 000 |  | 5 533 116 |
+| 11 – Régulation de la distribution de la presse | Prévision LFI 2018 | 110 207 | 178 667 |  |  | 288 874 | 288 874 |
+| + | Consommation 2018 | 101 599 | 111 683 |  |  |  | 213 282 |
+| 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2018 | 2 526 034 | 372 121 |  |  | 2 898 155 | 2 898 155 |
+| + | Consommation 2018 | 2 062 269 | 326 441 |  |  |  | 2 388 710 |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2018 | 498 938 | 73 176 |  |  | 572 114 | 572 114 |
+| + | Consommation 2018 | 202 404 | 48 195 |  |  |  | 250 599 |
+| Total des CP prévus en LFI |  | 44 655 968 | 15 220 559 |  | 37 540 278 | 97 416 805 | 97 416 805 |
+| Total des CP consommés |  | 42 266 235 | 13 335 273 | 100 999 | 37 095 528 |  | 92 798 035 |
 <!-- /tableau -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5960,34 +5960,34 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p140-t264 pages=140 -->
+<!-- tableau id=p140-t264 pages=140 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Commission nationale de l'informatique et des libertés | 15 239 165 | 3 552 408 | 18 791 573 | 15 239 165 | 3 552 408 | 18 791 573 |
-| + | 14 459 349 | 3 484 506 | 17 943 854 | 14 459 349 | 3 292 581 | 17 751 930 |
-| 03 – Conseil supérieur de l'audiovisuel |  | 37 436 931 | 37 436 931 |  | 37 436 931 | 37 436 931 |
-| + |  | 38 198 073 | 38 198 073 |  | 38 198 073 | 38 198 073 |
-| 05 – Contrôleur général des lieux de privation de liberté | 4 211 846 | 740 770 | 4 952 616 | 4 211 846 | 1 140 770 | 5 352 616 |
-| + | 3 895 572 | 704 591 | 4 600 163 | 3 895 572 | 1 139 592 | 5 035 164 |
-| 06 – Autres autorités indépendantes | 2 972 051 | 1 114 396 | 4 086 447 | 2 972 051 | 1 114 396 | 4 086 447 |
-| + | 2 491 757 | 987 950 | 3 479 708 | 2 491 757 | 997 313 | 3 489 070 |
-| 09 – Défenseur des droits | 15 997 739 | 6 340 241 | 22 337 980 | 15 997 739 | 6 340 241 | 22 337 980 |
-| + | 15 648 019 | 5 672 881 | 21 320 899 | 15 648 019 | 5 185 324 | 20 833 343 |
-| 10 – Haute autorité pour la transparence de la vie publique | 4 289 638 | 1 355 945 | 5 645 583 | 4 289 638 | 2 169 359 | 6 458 997 |
-| + | 4 061 755 | 1 988 398 | 6 050 153 | 4 061 755 | 1 961 101 | 6 022 856 |
-| 11 – Régulation de la distribution de la presse | 120 000 | 176 958 | 296 958 | 120 000 | 176 958 | 296 958 |
-| + | 81 043 | 43 946 | 124 990 | 81 043 | 65 426 | 146 469 |
-| 12 – Commission nationale de contrôle des techniques de renseignement | 2 556 679 | 368 562 | 2 925 241 | 2 556 679 | 368 562 | 2 925 241 |
-| + | 2 145 459 | 326 296 | 2 471 755 | 2 145 459 | 329 363 | 2 474 821 |
-| 13 – Commission du secret de la Défense nationale | 540 112 | 72 476 | 612 588 | 540 112 | 72 476 | 612 588 |
-| + | 441 355 | 49 018 | 490 373 | 441 355 | 49 918 | 491 273 |
-| Total des crédits prévus en LFI * | 45 927 230 | 51 158 687 | 97 085 917 | 45 927 230 | 52 372 101 | 98 299 331 |
-| Ouvertures / annulations y.c. FdC et AdP | -600 000 | \+1 413 751 | \+813 751 | -600 000 | \+597 412 | -2 588 |
-| Total des crédits ouverts | 45 327 230 | 52 572 438 | 97 899 668 | 45 327 230 | 52 969 513 | 98 296 743 |
-| Total des crédits consommés | 43 224 309 | 51 455 658 | 94 679 967 | 43 224 309 | 51 218 690 | 94 442 999 |
-| Crédits ouverts - crédits consommés | \+2 102 921 | \+1 116 780 | \+3 219 701 | \+2 102 921 | \+1 750 823 | \+3 853 744 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Commission nationale de l'informatique et des libertés | Prévision LFI | 15 239 165 | 3 552 408 | 18 791 573 | 15 239 165 | 3 552 408 | 18 791 573 |
+| + | Consommation | 14 459 349 | 3 484 506 | 17 943 854 | 14 459 349 | 3 292 581 | 17 751 930 |
+| 03 – Conseil supérieur de l'audiovisuel | Prévision LFI |  | 37 436 931 | 37 436 931 |  | 37 436 931 | 37 436 931 |
+| + | Consommation |  | 38 198 073 | 38 198 073 |  | 38 198 073 | 38 198 073 |
+| 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI | 4 211 846 | 740 770 | 4 952 616 | 4 211 846 | 1 140 770 | 5 352 616 |
+| + | Consommation | 3 895 572 | 704 591 | 4 600 163 | 3 895 572 | 1 139 592 | 5 035 164 |
+| 06 – Autres autorités indépendantes | Prévision LFI | 2 972 051 | 1 114 396 | 4 086 447 | 2 972 051 | 1 114 396 | 4 086 447 |
+| + | Consommation | 2 491 757 | 987 950 | 3 479 708 | 2 491 757 | 997 313 | 3 489 070 |
+| 09 – Défenseur des droits | Prévision LFI | 15 997 739 | 6 340 241 | 22 337 980 | 15 997 739 | 6 340 241 | 22 337 980 |
+| + | Consommation | 15 648 019 | 5 672 881 | 21 320 899 | 15 648 019 | 5 185 324 | 20 833 343 |
+| 10 – Haute autorité pour la transparence de la vie publique | Prévision LFI | 4 289 638 | 1 355 945 | 5 645 583 | 4 289 638 | 2 169 359 | 6 458 997 |
+| + | Consommation | 4 061 755 | 1 988 398 | 6 050 153 | 4 061 755 | 1 961 101 | 6 022 856 |
+| 11 – Régulation de la distribution de la presse | Prévision LFI | 120 000 | 176 958 | 296 958 | 120 000 | 176 958 | 296 958 |
+| + | Consommation | 81 043 | 43 946 | 124 990 | 81 043 | 65 426 | 146 469 |
+| 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI | 2 556 679 | 368 562 | 2 925 241 | 2 556 679 | 368 562 | 2 925 241 |
+| + | Consommation | 2 145 459 | 326 296 | 2 471 755 | 2 145 459 | 329 363 | 2 474 821 |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI | 540 112 | 72 476 | 612 588 | 540 112 | 72 476 | 612 588 |
+| + | Consommation | 441 355 | 49 018 | 490 373 | 441 355 | 49 918 | 491 273 |
+| Total des crédits prévus en LFI * |  | 45 927 230 | 51 158 687 | 97 085 917 | 45 927 230 | 52 372 101 | 98 299 331 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -600 000 | \+1 413 751 | \+813 751 | -600 000 | \+597 412 | -2 588 |
+| Total des crédits ouverts |  | 45 327 230 | 52 572 438 | 97 899 668 | 45 327 230 | 52 969 513 | 98 296 743 |
+| Total des crédits consommés |  | 43 224 309 | 51 455 658 | 94 679 967 | 43 224 309 | 51 218 690 | 94 442 999 |
+| Crédits ouverts - crédits consommés |  | \+2 102 921 | \+1 116 780 | \+3 219 701 | \+2 102 921 | \+1 750 823 | \+3 853 744 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -7277,42 +7277,42 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p175-t262 pages=175 -->
+<!-- tableau id=p175-t262 pages=175 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des directions |  | 149 641 170 | 11 563 052 |  | 161 204 222 | 165 204 222 |
-| + départementales interministérielles | 462 021 | 178 378 255 | 9 619 295 | 140 516 | 188 600 088 |  |
-| 02 – Loyers et charges immobilières des |  | 304 338 874 | 3 700 000 |  | 308 038 874 | 308 038 874 |
-| + administrations déconcentrées |  | 221 979 453 | 3 000 152 | 213 336 | 225 192 940 |  |
-| 03 – Emplois déconcentrés des services du | 182 690 065 |  |  |  | 182 690 065 | 182 690 065 |
-| Premier ministre | 177 571 304 | 56 900 | 12 075 |  | 177 640 279 |  |
-| Total des AE prévues en LFI | 182 690 065 | 453 980 044 | 15 263 052 |  | 651 933 161 | 655 933 161 |
-| Ouvertures / annulations par FdC et AdP |  |  | \+4 934 599 |  | \+4 934 599 |  |
-| Ouvertures / annulations hors FdC et AdP | -1 588 929 |  | -3 408 079 |  | -4 997 008 |  |
-| Total des AE ouvertes | 181 101 136 |  | 470 769 616 |  | 651 870 752 |  |
-| Total des AE consommées | 178 033 325 | 400 414 608 | 12 631 522 | 353 852 | 591 433 307 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnement courant des directions | Prévision LFI 2019 |  | 149 641 170 | 11 563 052 |  | 161 204 222 | 165 204 222 |
+| + départementales interministérielles | Consommation 2019 | 462 021 | 178 378 255 | 9 619 295 | 140 516 | 188 600 088 |  |
+| 02 – Loyers et charges immobilières des | Prévision LFI 2019 |  | 304 338 874 | 3 700 000 |  | 308 038 874 | 308 038 874 |
+| + administrations déconcentrées | Consommation 2019 |  | 221 979 453 | 3 000 152 | 213 336 | 225 192 940 |  |
+| 03 – Emplois déconcentrés des services du |  | 182 690 065 |  |  |  | 182 690 065 | 182 690 065 |
+| Premier ministre |  | 177 571 304 | 56 900 | 12 075 |  | 177 640 279 |  |
+| Total des AE prévues en LFI |  | 182 690 065 | 453 980 044 | 15 263 052 |  | 651 933 161 | 655 933 161 |
+| Ouvertures / annulations par FdC et AdP |  |  |  | \+4 934 599 |  | \+4 934 599 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -1 588 929 |  | -3 408 079 |  | -4 997 008 |  |
+| Total des AE ouvertes |  | 181 101 136 |  | 470 769 616 |  | 651 870 752 |  |
+| Total des AE consommées |  | 178 033 325 | 400 414 608 | 12 631 522 | 353 852 | 591 433 307 |  |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p175-t494 pages=175 -->
+<!-- tableau id=p175-t494 pages=175 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des directions |  | 149 641 170 | 11 563 052 |  | 161 204 222 | 165 204 222 |
-| + départementales interministérielles | 462 021 | 162 952 445 | 9 460 037 | 229 016 | 173 103 519 |  |
-| 02 – Loyers et charges immobilières des |  | 189 863 442 | 3 700 000 |  | 193 563 442 | 193 563 442 |
-| + administrations déconcentrées |  | 181 613 864 | 3 779 640 | 213 336 | 185 606 841 |  |
-| 03 – Emplois déconcentrés des services du | 182 690 065 |  |  |  | 182 690 065 | 182 690 065 |
-| Premier ministre | 177 571 304 | 65 332 | 12 075 |  | 177 648 711 |  |
-| Total des CP prévus en LFI | 182 690 065 | 339 504 612 | 15 263 052 |  | 537 457 729 | 541 457 729 |
-| Ouvertures / annulations par FdC et AdP |  |  | \+4 934 599 |  | \+4 934 599 |  |
-| Ouvertures / annulations hors FdC et AdP | -1 588 929 |  | \+2 347 229 |  | \+758 300 |  |
-| Total des CP ouverts | 181 101 136 |  | 362 049 492 |  | 543 150 628 |  |
-| Total des CP consommés | 178 033 325 | 344 631 641 | 13 251 753 | 442 352 | 536 359 071 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnement courant des directions | Prévision LFI 2019 |  | 149 641 170 | 11 563 052 |  | 161 204 222 | 165 204 222 |
+| + départementales interministérielles | Consommation 2019 | 462 021 | 162 952 445 | 9 460 037 | 229 016 | 173 103 519 |  |
+| 02 – Loyers et charges immobilières des | Prévision LFI 2019 |  | 189 863 442 | 3 700 000 |  | 193 563 442 | 193 563 442 |
+| + administrations déconcentrées | Consommation 2019 |  | 181 613 864 | 3 779 640 | 213 336 | 185 606 841 |  |
+| 03 – Emplois déconcentrés des services du |  | 182 690 065 |  |  |  | 182 690 065 | 182 690 065 |
+| Premier ministre |  | 177 571 304 | 65 332 | 12 075 |  | 177 648 711 |  |
+| Total des CP prévus en LFI |  | 182 690 065 | 339 504 612 | 15 263 052 |  | 537 457 729 | 541 457 729 |
+| Ouvertures / annulations par FdC et AdP |  |  |  | \+4 934 599 |  | \+4 934 599 |  |
+| Ouvertures / annulations hors FdC et AdP |  | -1 588 929 |  | \+2 347 229 |  | \+758 300 |  |
+| Total des CP ouverts |  | 181 101 136 |  | 362 049 492 |  | 543 150 628 |  |
+| Total des CP consommés |  | 178 033 325 | 344 631 641 | 13 251 753 | 442 352 | 536 359 071 |  |
 <!-- /tableau -->
 
 <!-- p. 176 -->
@@ -7322,36 +7322,36 @@ Le pilotage de cet indicateur reste cependant tributaire des actes de candidatur
 
 ### 2018 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p176-t189 pages=176 -->
+<!-- tableau id=p176-t189 pages=176 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des |  | 149 431 304 | 12 030 748 |  |  | 161 462 052 | 165 462 052 |
-| + directions départementales interministérielles | 387 | 151 353 998 | 8 248 834 | 452 864 |  |  | 160 056 083 |
-| 02 – Loyers et charges immobilières |  | 478 716 114 | 3 700 000 |  |  | 482 416 114 | 482 416 114 |
-| + des administrations déconcentrées |  | 288 419 871 | 3 786 684 | 211 510 | 2 340 |  | 292 420 405 |
-| 03 – Emplois déconcentrés des | 182 499 753 |  |  |  |  | 182 499 753 | 182 499 753 |
-| + services du Premier ministre | 177 612 430 | 53 068 |  |  |  |  | 177 665 498 |
-| Total des AE prévues en LFI | 182 499 753 | 628 147 418 | 15 730 748 |  |  | 826 377 919 | 830 377 919 |
-| Total des AE consommées | 177 612 817 | 439 826 937 | 12 035 518 | 664 374 | 2 340 |  | 630 141 986 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnement courant des | Prévision LFI 2018 |  | 149 431 304 | 12 030 748 |  |  | 161 462 052 | 165 462 052 |
+| + directions départementales interministérielles | Consommation 2018 | 387 | 151 353 998 | 8 248 834 | 452 864 |  |  | 160 056 083 |
+| 02 – Loyers et charges immobilières | Prévision LFI 2018 |  | 478 716 114 | 3 700 000 |  |  | 482 416 114 | 482 416 114 |
+| + des administrations déconcentrées | Consommation 2018 |  | 288 419 871 | 3 786 684 | 211 510 | 2 340 |  | 292 420 405 |
+| 03 – Emplois déconcentrés des | Prévision LFI 2018 | 182 499 753 |  |  |  |  | 182 499 753 | 182 499 753 |
+| + services du Premier ministre | Consommation 2018 | 177 612 430 | 53 068 |  |  |  |  | 177 665 498 |
+| Total des AE prévues en LFI |  | 182 499 753 | 628 147 418 | 15 730 748 |  |  | 826 377 919 | 830 377 919 |
+| Total des AE consommées |  | 177 612 817 | 439 826 937 | 12 035 518 | 664 374 | 2 340 |  | 630 141 986 |
 <!-- /tableau -->
 
 ### 2018 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p176-t396 pages=176 -->
+<!-- tableau id=p176-t396 pages=176 lignes="Prévision LFI 2018|Consommation 2018" -->
 2018 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2018 Consommation 2018 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des |  | 149 431 304 | 12 030 748 |  |  | 161 462 052 | 165 462 052 |
-| + directions départementales interministérielles | 387 | 149 562 423 | 8 327 512 | 450 223 |  |  | 158 340 545 |
-| 02 – Loyers et charges immobilières |  | 323 175 046 | 3 700 000 |  |  | 326 875 046 | 326 875 046 |
-| + des administrations déconcentrées |  | 319 432 274 | 2 550 583 | 211 510 | 2 340 |  | 322 196 707 |
-| 03 – Emplois déconcentrés des | 182 499 753 |  |  |  |  | 182 499 753 | 182 499 753 |
-| + services du Premier ministre | 177 612 430 | 29 550 |  |  |  |  | 177 641 980 |
-| Total des CP prévus en LFI | 182 499 753 | 472 606 350 | 15 730 748 |  |  | 670 836 851 | 674 836 851 |
-| Total des CP consommés | 177 612 817 | 469 024 247 | 10 878 095 | 661 733 | 2 340 |  | 658 179 232 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnement courant des | Prévision LFI 2018 |  | 149 431 304 | 12 030 748 |  |  | 161 462 052 | 165 462 052 |
+| + directions départementales interministérielles | Consommation 2018 | 387 | 149 562 423 | 8 327 512 | 450 223 |  |  | 158 340 545 |
+| 02 – Loyers et charges immobilières | Prévision LFI 2018 |  | 323 175 046 | 3 700 000 |  |  | 326 875 046 | 326 875 046 |
+| + des administrations déconcentrées | Consommation 2018 |  | 319 432 274 | 2 550 583 | 211 510 | 2 340 |  | 322 196 707 |
+| 03 – Emplois déconcentrés des | Prévision LFI 2018 | 182 499 753 |  |  |  |  | 182 499 753 | 182 499 753 |
+| + services du Premier ministre | Consommation 2018 | 177 612 430 | 29 550 |  |  |  |  | 177 641 980 |
+| Total des CP prévus en LFI |  | 182 499 753 | 472 606 350 | 15 730 748 |  |  | 670 836 851 | 674 836 851 |
+| Total des CP consommés |  | 177 612 817 | 469 024 247 | 10 878 095 | 661 733 | 2 340 |  | 658 179 232 |
 <!-- /tableau -->
 
 <!-- p. 177 -->
@@ -7537,22 +7537,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p181-t264 pages=181 -->
+<!-- tableau id=p181-t264 pages=181 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des directions |  | 161 204 222 | 165 204 222 |  | 161 204 222 | 165 204 222 |
-| + départementales interministérielles | 462 021 | 188 138 067 | 188 600 088 | 462 021 | 172 641 498 | 173 103 519 |
-| 02 – Loyers et charges immobilières des |  | 308 038 874 | 308 038 874 |  | 193 563 442 | 193 563 442 |
-| + administrations déconcentrées |  | 225 192 940 | 225 192 940 |  | 185 606 841 | 185 606 841 |
-| 03 – Emplois déconcentrés des services du | 182 690 065 |  | 182 690 065 | 182 690 065 |  | 182 690 065 |
-| Premier ministre | 177 571 304 | 68 975 | 177 640 279 | 177 571 304 | 77 407 | 177 648 711 |
-| Total des crédits prévus en LFI * | 182 690 065 | 469 243 096 | 651 933 161 | 182 690 065 | 354 767 664 | 537 457 729 |
-| Ouvertures / annulations y.c. FdC et AdP | -1 588 929 | \+1 526 520 | -62 409 | -1 588 929 | \+7 281 828 | \+5 692 899 |
-| Total des crédits ouverts | 181 101 136 | 470 769 616 | 651 870 752 | 181 101 136 | 362 049 492 | 543 150 628 |
-| Total des crédits consommés | 178 033 325 | 413 399 982 | 591 433 307 | 178 033 325 | 358 325 746 | 536 359 071 |
-| Crédits ouverts - crédits consommés | \+3 067 811 | \+57 369 633 | \+60 437 444 | \+3 067 811 | \+3 723 746 | \+6 791 557 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnement courant des directions | Prévision LFI |  | 161 204 222 | 165 204 222 |  | 161 204 222 | 165 204 222 |
+| + départementales interministérielles | Consommation | 462 021 | 188 138 067 | 188 600 088 | 462 021 | 172 641 498 | 173 103 519 |
+| 02 – Loyers et charges immobilières des | Prévision LFI |  | 308 038 874 | 308 038 874 |  | 193 563 442 | 193 563 442 |
+| + administrations déconcentrées | Consommation |  | 225 192 940 | 225 192 940 |  | 185 606 841 | 185 606 841 |
+| 03 – Emplois déconcentrés des services du |  | 182 690 065 |  | 182 690 065 | 182 690 065 |  | 182 690 065 |
+| Premier ministre |  | 177 571 304 | 68 975 | 177 640 279 | 177 571 304 | 77 407 | 177 648 711 |
+| Total des crédits prévus en LFI * |  | 182 690 065 | 469 243 096 | 651 933 161 | 182 690 065 | 354 767 664 | 537 457 729 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -1 588 929 | \+1 526 520 | -62 409 | -1 588 929 | \+7 281 828 | \+5 692 899 |
+| Total des crédits ouverts |  | 181 101 136 | 470 769 616 | 651 870 752 | 181 101 136 | 362 049 492 | 543 150 628 |
+| Total des crédits consommés |  | 178 033 325 | 413 399 982 | 591 433 307 | 178 033 325 | 358 325 746 | 536 359 071 |
+| Crédits ouverts - crédits consommés |  | \+3 067 811 | \+57 369 633 | \+60 437 444 | \+3 067 811 | \+3 723 746 | \+6 791 557 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

@@ -130,84 +130,84 @@ La performance de la mission est mesurée par cinq indicateurs : trois pour le p
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p011-t193 pages=11-12 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 141 174 362 742 |  |  | 141 174 362 742 |  |  |
-| + | 140 193 417 535 | -0,69 % |  | 140 193 417 535 | -0,69 % |  |
-| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | 107 911 840 416 |  |  | 107 911 840 416 |  |  |
-| + | 107 259 426 107 | -0,60 % |  | 107 259 426 107 | -0,60 % |  |
-| › 11-01 – Impôts sur les sociétés | 17 679 804 533 |  |  | 17 679 804 533 |  |  |
-| + | 17 512 042 532 | -0,95 % |  | 17 512 042 532 | -0,95 % |  |
-| › 11-02 – Taxe sur la valeur ajoutée | 76 929 492 494 |  |  | 76 929 492 494 |  |  |
-| + | 76 830 018 779 | -0,13 % |  | 76 830 018 779 | -0,13 % |  |
-| › 11-04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | 496 000 000 |  |  | 496 000 000 |  |  |
-| + | 503 000 000 | \+1,41 % |  | 503 000 000 | \+1,41 % |  |
-| › 11-05 – Impôt sur le revenu | 12 256 543 389 |  |  | 12 256 543 389 |  |  |
-| + | 11 895 727 209 | -2,94 % |  | 11 895 727 209 | -2,94 % |  |
-| › 11-06 – Restitutions de prélèvement de solidarité | 550 000 000 |  |  | 550 000 000 |  |  |
-| + | 518 637 587 | -5,70 % |  | 518 637 587 | -5,70 % |  |
-| 12 – Remboursements et dégrèvements liées à des politiques publiques | 18 718 044 513 |  |  | 18 718 044 513 |  |  |
-| + | 18 942 689 245 | \+1,20 % |  | 18 942 689 245 | \+1,20 % |  |
-| › 12-02 – Impôt sur le revenu | 2 092 085 394 |  |  | 2 092 085 394 |  |  |
-| + | 2 195 108 273 | \+4,92 % |  | 2 195 108 273 | \+4,92 % |  |
-| › 12-03 – Impôt sur les sociétés | 6 217 904 392 |  |  | 6 217 904 392 |  |  |
-| + | 6 716 774 091 | \+8,02 % |  | 6 716 774 091 | \+8,02 % |  |
-| › 12-04 – Accise sur les carburants | 1 502 109 884 |  |  | 1 502 109 884 |  |  |
-| + | 1 472 000 000 | -2,00 % |  | 1 472 000 000 | -2,00 % |  |
-| › 12-05 – Accise sur le gaz | 113 000 000 |  |  | 113 000 000 |  |  |
-| + | 113 000 000 |  |  | 113 000 000 |  |  |
-| › 12-08 – Acomptes de crédits et de réductions d'impôts sur le revenu | 6 248 003 245 |  |  | 6 248 003 245 |  |  |
-| + | 5 946 134 712 | -4,83 % |  | 5 946 134 712 | -4,83 % |  |
-| › 12-09 – Accise sur l’électricité | 200 000 000 |  |  | 200 000 000 |  |  |
-| + | 200 000 000 |  |  | 200 000 000 |  |  |
-| › 12-10 – Crédit d'impôt contemporain - Services aux particuliers | 2 344 941 598 |  |  | 2 344 941 598 |  |  |
-| + | 2 299 672 169 | -1,93 % |  | 2 299 672 169 | -1,93 % |  |
-| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | 14 544 477 813 |  |  | 14 544 477 813 |  |  |
-| + | 13 991 302 183 | -3,80 % |  | 13 991 302 183 | -3,80 % |  |
-| › 13-01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | 2 400 000 000 |  |  | 2 400 000 000 |  |  |
-| + | 2 675 000 000 | \+11,46 % |  | 2 675 000 000 | \+11,46 % |  |
-| › 13-02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | 1 300 000 000 |  |  | 1 300 000 000 |  |  |
-| + | 1 145 144 079 | -11,91 % |  | 1 145 144 079 | -11,91 % |  |
-| › 13-03 – Autres impôts directs et taxes assimilées - | 2 948 600 000 |  |  | 2 948 600 000 |  |  |
-| + Dégrèvements et restitution de sommes indûment perçues | 1 838 216 047 | -37,66 % |  | 1 838 216 047 | -37,66 % |  |
-| › 13-04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | 3 143 877 813 |  |  | 3 143 877 813 |  |  |
-| + | 3 220 264 230 | \+2,43 % |  | 3 220 264 230 | \+2,43 % |  |
-| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements | 500 000 000 |  |  | 500 000 000 |  |  |
-| + | 513 700 000 | \+2,74 % |  | 513 700 000 | \+2,74 % |  |
-| › et restitution de sommes indûment perçues |  |  |  |  |  |  |
-| › 13-06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | 1 189 000 000 |  |  | 1 189 000 000 |  |  |
-| + | 1 067 977 827 | -10,18 % |  | 1 067 977 827 | -10,18 % |  |
-| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - | 2 526 000 000 |  |  | 2 526 000 000 |  |  |
-| + | 3 071 000 000 | \+21,58 % |  | 3 071 000 000 | \+21,58 % |  |
-| › Admissions en non-valeur - Créances liées aux impôts |  |  |  |  |  |  |
-| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations | 387 000 000 |  |  | 387 000 000 |  |  |
-| + en paiement, intérêts moratoires, remises de débets | 310 000 000 | -19,90 % |  | 310 000 000 | -19,90 % |  |
-| › 13-09 – Prélèvement à la source (PAS) : | 100 000 000 |  |  | 100 000 000 |  |  |
-| + dégrèvements et restitutions | 100 000 000 |  |  | 100 000 000 |  |  |
-| › 13-10 – Apurement comptable relatif à la mise en œuvre de l'article 148 du GBCP | 50 000 000 |  |  | 50 000 000 |  |  |
-| + | 50 000 000 |  |  | 50 000 000 |  |  |
-| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 4 426 000 000 |  |  | 4 426 000 000 |  |  |
-| + | 4 312 420 666 | -2,57 % |  | 4 312 420 666 | -2,57 % |  |
-| 01 – Contribution économique territoriale et autres impôts économiques | 1 272 000 000 |  |  | 1 272 000 000 |  |  |
-| + | 1 277 420 666 | \+0,43 % |  | 1 277 420 666 | \+0,43 % |  |
-| › 01-01 – Taxe professionnelle et contribution économique territoriale et autres impôts | 1 272 000 000 |  |  | 1 272 000 000 |  |  |
-| + | 1 277 420 666 | \+0,43 % |  | 1 277 420 666 | \+0,43 % |  |
-| › économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |
-| 02 – Taxes foncières | 2 111 000 000 |  |  | 2 111 000 000 |  |  |
-| + | 1 895 000 000 | -10,23 % |  | 1 895 000 000 | -10,23 % |  |
-| › 02-01 – Taxes foncières | 2 111 000 000 |  |  | 2 111 000 000 |  |  |
-| + | 1 895 000 000 | -10,23 % |  | 1 895 000 000 | -10,23 % |  |
-| 03 – Taxe d'habitation | 553 000 000 |  |  | 553 000 000 |  |  |
-| + | 440 000 000 | -20,43 % |  | 440 000 000 | -20,43 % |  |
-| › 03-01 – Taxe d'habitation | 553 000 000 |  |  | 553 000 000 |  |  |
-| + | 440 000 000 | -20,43 % |  | 440 000 000 | -20,43 % |  |
-| 04 – Admission en non-valeur d'impôts locaux | 490 000 000 |  |  | 490 000 000 |  |  |
-| + | 700 000 000 | \+42,86 % |  | 700 000 000 | \+42,86 % |  |
-| › 04-01 – Admission en non-valeur d'impôts locaux | 490 000 000 |  |  | 490 000 000 |  |  |
-| + | 700 000 000 | \+42,86 % |  | 700 000 000 | \+42,86 % |  |
-| Totaux | 145 600 362 742 |  |  | 145 600 362 742 |  |  |
-| + | 144 505 838 201 | -0,75 % |  | 144 505 838 201 | -0,75 % |  |
+<!-- tableau id=p011-t193 pages=11-12 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | LFI 2026 | 141 174 362 742 |  |  | 141 174 362 742 |  |  |
+| + | PLF 2027 | 140 193 417 535 | -0,69 % |  | 140 193 417 535 | -0,69 % |  |
+| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | LFI 2026 | 107 911 840 416 |  |  | 107 911 840 416 |  |  |
+| + | PLF 2027 | 107 259 426 107 | -0,60 % |  | 107 259 426 107 | -0,60 % |  |
+| › 11-01 – Impôts sur les sociétés | LFI 2026 | 17 679 804 533 |  |  | 17 679 804 533 |  |  |
+| + | PLF 2027 | 17 512 042 532 | -0,95 % |  | 17 512 042 532 | -0,95 % |  |
+| › 11-02 – Taxe sur la valeur ajoutée | LFI 2026 | 76 929 492 494 |  |  | 76 929 492 494 |  |  |
+| + | PLF 2027 | 76 830 018 779 | -0,13 % |  | 76 830 018 779 | -0,13 % |  |
+| › 11-04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | LFI 2026 | 496 000 000 |  |  | 496 000 000 |  |  |
+| + | PLF 2027 | 503 000 000 | \+1,41 % |  | 503 000 000 | \+1,41 % |  |
+| › 11-05 – Impôt sur le revenu | LFI 2026 | 12 256 543 389 |  |  | 12 256 543 389 |  |  |
+| + | PLF 2027 | 11 895 727 209 | -2,94 % |  | 11 895 727 209 | -2,94 % |  |
+| › 11-06 – Restitutions de prélèvement de solidarité | LFI 2026 | 550 000 000 |  |  | 550 000 000 |  |  |
+| + | PLF 2027 | 518 637 587 | -5,70 % |  | 518 637 587 | -5,70 % |  |
+| 12 – Remboursements et dégrèvements liées à des politiques publiques | LFI 2026 | 18 718 044 513 |  |  | 18 718 044 513 |  |  |
+| + | PLF 2027 | 18 942 689 245 | \+1,20 % |  | 18 942 689 245 | \+1,20 % |  |
+| › 12-02 – Impôt sur le revenu | LFI 2026 | 2 092 085 394 |  |  | 2 092 085 394 |  |  |
+| + | PLF 2027 | 2 195 108 273 | \+4,92 % |  | 2 195 108 273 | \+4,92 % |  |
+| › 12-03 – Impôt sur les sociétés | LFI 2026 | 6 217 904 392 |  |  | 6 217 904 392 |  |  |
+| + | PLF 2027 | 6 716 774 091 | \+8,02 % |  | 6 716 774 091 | \+8,02 % |  |
+| › 12-04 – Accise sur les carburants | LFI 2026 | 1 502 109 884 |  |  | 1 502 109 884 |  |  |
+| + | PLF 2027 | 1 472 000 000 | -2,00 % |  | 1 472 000 000 | -2,00 % |  |
+| › 12-05 – Accise sur le gaz | LFI 2026 | 113 000 000 |  |  | 113 000 000 |  |  |
+| + | PLF 2027 | 113 000 000 |  |  | 113 000 000 |  |  |
+| › 12-08 – Acomptes de crédits et de réductions d'impôts sur le revenu | LFI 2026 | 6 248 003 245 |  |  | 6 248 003 245 |  |  |
+| + | PLF 2027 | 5 946 134 712 | -4,83 % |  | 5 946 134 712 | -4,83 % |  |
+| › 12-09 – Accise sur l’électricité | LFI 2026 | 200 000 000 |  |  | 200 000 000 |  |  |
+| + | PLF 2027 | 200 000 000 |  |  | 200 000 000 |  |  |
+| › 12-10 – Crédit d'impôt contemporain - Services aux particuliers | LFI 2026 | 2 344 941 598 |  |  | 2 344 941 598 |  |  |
+| + | PLF 2027 | 2 299 672 169 | -1,93 % |  | 2 299 672 169 | -1,93 % |  |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | LFI 2026 | 14 544 477 813 |  |  | 14 544 477 813 |  |  |
+| + | PLF 2027 | 13 991 302 183 | -3,80 % |  | 13 991 302 183 | -3,80 % |  |
+| › 13-01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 2 400 000 000 |  |  | 2 400 000 000 |  |  |
+| + | PLF 2027 | 2 675 000 000 | \+11,46 % |  | 2 675 000 000 | \+11,46 % |  |
+| › 13-02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 1 300 000 000 |  |  | 1 300 000 000 |  |  |
+| + | PLF 2027 | 1 145 144 079 | -11,91 % |  | 1 145 144 079 | -11,91 % |  |
+| › 13-03 – Autres impôts directs et taxes assimilées - | LFI 2026 | 2 948 600 000 |  |  | 2 948 600 000 |  |  |
+| + Dégrèvements et restitution de sommes indûment perçues | PLF 2027 | 1 838 216 047 | -37,66 % |  | 1 838 216 047 | -37,66 % |  |
+| › 13-04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 3 143 877 813 |  |  | 3 143 877 813 |  |  |
+| + | PLF 2027 | 3 220 264 230 | \+2,43 % |  | 3 220 264 230 | \+2,43 % |  |
+| › 13-05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements | LFI 2026 | 500 000 000 |  |  | 500 000 000 |  |  |
+| + | PLF 2027 | 513 700 000 | \+2,74 % |  | 513 700 000 | \+2,74 % |  |
+| + et restitution de sommes indûment perçues |  |  |  |  |  |  |  |
+| › 13-06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | LFI 2026 | 1 189 000 000 |  |  | 1 189 000 000 |  |  |
+| + | PLF 2027 | 1 067 977 827 | -10,18 % |  | 1 067 977 827 | -10,18 % |  |
+| › 13-07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - | LFI 2026 | 2 526 000 000 |  |  | 2 526 000 000 |  |  |
+| + | PLF 2027 | 3 071 000 000 | \+21,58 % |  | 3 071 000 000 | \+21,58 % |  |
+| + Admissions en non-valeur - Créances liées aux impôts |  |  |  |  |  |  |  |
+| › 13-08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations | LFI 2026 | 387 000 000 |  |  | 387 000 000 |  |  |
+| + en paiement, intérêts moratoires, remises de débets | PLF 2027 | 310 000 000 | -19,90 % |  | 310 000 000 | -19,90 % |  |
+| › 13-09 – Prélèvement à la source (PAS) : | LFI 2026 | 100 000 000 |  |  | 100 000 000 |  |  |
+| + dégrèvements et restitutions | PLF 2027 | 100 000 000 |  |  | 100 000 000 |  |  |
+| › 13-10 – Apurement comptable relatif à la mise en œuvre de l'article 148 du GBCP | LFI 2026 | 50 000 000 |  |  | 50 000 000 |  |  |
+| + | PLF 2027 | 50 000 000 |  |  | 50 000 000 |  |  |
+| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | LFI 2026 | 4 426 000 000 |  |  | 4 426 000 000 |  |  |
+| + | PLF 2027 | 4 312 420 666 | -2,57 % |  | 4 312 420 666 | -2,57 % |  |
+| 01 – Contribution économique territoriale et autres impôts économiques | LFI 2026 | 1 272 000 000 |  |  | 1 272 000 000 |  |  |
+| + | PLF 2027 | 1 277 420 666 | \+0,43 % |  | 1 277 420 666 | \+0,43 % |  |
+| › 01-01 – Taxe professionnelle et contribution économique territoriale et autres impôts | LFI 2026 | 1 272 000 000 |  |  | 1 272 000 000 |  |  |
+| + | PLF 2027 | 1 277 420 666 | \+0,43 % |  | 1 277 420 666 | \+0,43 % |  |
+| + économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |  |
+| 02 – Taxes foncières | LFI 2026 | 2 111 000 000 |  |  | 2 111 000 000 |  |  |
+| + | PLF 2027 | 1 895 000 000 | -10,23 % |  | 1 895 000 000 | -10,23 % |  |
+| › 02-01 – Taxes foncières | LFI 2026 | 2 111 000 000 |  |  | 2 111 000 000 |  |  |
+| + | PLF 2027 | 1 895 000 000 | -10,23 % |  | 1 895 000 000 | -10,23 % |  |
+| 03 – Taxe d'habitation | LFI 2026 | 553 000 000 |  |  | 553 000 000 |  |  |
+| + | PLF 2027 | 440 000 000 | -20,43 % |  | 440 000 000 | -20,43 % |  |
+| › 03-01 – Taxe d'habitation | LFI 2026 | 553 000 000 |  |  | 553 000 000 |  |  |
+| + | PLF 2027 | 440 000 000 | -20,43 % |  | 440 000 000 | -20,43 % |  |
+| 04 – Admission en non-valeur d'impôts locaux | LFI 2026 | 490 000 000 |  |  | 490 000 000 |  |  |
+| + | PLF 2027 | 700 000 000 | \+42,86 % |  | 700 000 000 | \+42,86 % |  |
+| › 04-01 – Admission en non-valeur d'impôts locaux | LFI 2026 | 490 000 000 |  |  | 490 000 000 |  |  |
+| + | PLF 2027 | 700 000 000 | \+42,86 % |  | 700 000 000 | \+42,86 % |  |
+| Totaux | LFI 2026 | 145 600 362 742 |  |  | 145 600 362 742 |  |  |
+| + | PLF 2027 | 144 505 838 201 | -0,75 % |  | 144 505 838 201 | -0,75 % |  |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -218,37 +218,33 @@ La performance de la mission est mesurée par cinq indicateurs : trois pour le p
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p013-t169 pages=13 -->
-| Programme / Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |  |  |
-| PLF 2027 |  |  |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |  |  |
-| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | 141 174 362 742 |  |  | 141 174 362 742 |  |  |
-| + | 140 193 417 535 | -0,69 % |  | 140 193 417 535 | -0,69 % |  |
-| + | 140 193 417 535 |  |  | 140 193 417 535 |  |  |
-| + | 140 193 417 535 |  |  | 140 193 417 535 |  |  |
-| › Titre 3 – Dépenses de fonctionnement | 4 152 000 000 |  |  | 4 152 000 000 |  |  |
-| + | 4 498 977 827 | \+8,36 % |  | 4 498 977 827 | \+8,36 % |  |
-| + | 4 498 977 827 |  |  | 4 498 977 827 |  |  |
-| + | 4 498 977 827 |  |  | 4 498 977 827 |  |  |
-| › Titre 6 – Dépenses d’intervention | 137 022 362 742 |  |  | 137 022 362 742 |  |  |
-| + | 135 694 439 708 | -0,97 % |  | 135 694 439 708 | -0,97 % |  |
-| + | 135 694 439 708 |  |  | 135 694 439 708 |  |  |
-| + | 135 694 439 708 |  |  | 135 694 439 708 |  |  |
-| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | 4 426 000 000 |  |  | 4 426 000 000 |  |  |
-| + | 4 312 420 666 | -2,57 % |  | 4 312 420 666 | -2,57 % |  |
-| + | 4 312 420 666 |  |  | 4 312 420 666 |  |  |
-| + | 4 312 420 666 |  |  | 4 312 420 666 |  |  |
-| › Titre 6 – Dépenses d’intervention | 4 426 000 000 |  |  | 4 426 000 000 |  |  |
-| + | 4 312 420 666 | -2,57 % |  | 4 312 420 666 | -2,57 % |  |
-| + | 4 312 420 666 |  |  | 4 312 420 666 |  |  |
-| + | 4 312 420 666 |  |  | 4 312 420 666 |  |  |
-| Totaux | 145 600 362 742 |  |  | 145 600 362 742 |  |  |
-| + | 144 505 838 201 | -0,75 % |  | 144 505 838 201 | -0,75 % |  |
-| + | 144 505 838 201 |  |  | 144 505 838 201 |  |  |
-| + | 144 505 838 201 |  |  | 144 505 838 201 |  |  |
+<!-- tableau id=p013-t169 pages=13 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 200 – Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | LFI 2026 | 141 174 362 742 |  |  | 141 174 362 742 |  |  |
+| + | PLF 2027 | 140 193 417 535 | -0,69 % |  | 140 193 417 535 | -0,69 % |  |
+| + | Prévision indicative 2028 | 140 193 417 535 |  |  | 140 193 417 535 |  |  |
+| + | Prévision indicative 2029 | 140 193 417 535 |  |  | 140 193 417 535 |  |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2026 | 4 152 000 000 |  |  | 4 152 000 000 |  |  |
+| + | PLF 2027 | 4 498 977 827 | \+8,36 % |  | 4 498 977 827 | \+8,36 % |  |
+| + | Prévision indicative 2028 | 4 498 977 827 |  |  | 4 498 977 827 |  |  |
+| + | Prévision indicative 2029 | 4 498 977 827 |  |  | 4 498 977 827 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 137 022 362 742 |  |  | 137 022 362 742 |  |  |
+| + | PLF 2027 | 135 694 439 708 | -0,97 % |  | 135 694 439 708 | -0,97 % |  |
+| + | Prévision indicative 2028 | 135 694 439 708 |  |  | 135 694 439 708 |  |  |
+| + | Prévision indicative 2029 | 135 694 439 708 |  |  | 135 694 439 708 |  |  |
+| 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | LFI 2026 | 4 426 000 000 |  |  | 4 426 000 000 |  |  |
+| + | PLF 2027 | 4 312 420 666 | -2,57 % |  | 4 312 420 666 | -2,57 % |  |
+| + | Prévision indicative 2028 | 4 312 420 666 |  |  | 4 312 420 666 |  |  |
+| + | Prévision indicative 2029 | 4 312 420 666 |  |  | 4 312 420 666 |  |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2026 | 4 426 000 000 |  |  | 4 426 000 000 |  |  |
+| + | PLF 2027 | 4 312 420 666 | -2,57 % |  | 4 312 420 666 | -2,57 % |  |
+| + | Prévision indicative 2028 | 4 312 420 666 |  |  | 4 312 420 666 |  |  |
+| + | Prévision indicative 2029 | 4 312 420 666 |  |  | 4 312 420 666 |  |  |
+| Totaux | LFI 2026 | 145 600 362 742 |  |  | 145 600 362 742 |  |  |
+| + | PLF 2027 | 144 505 838 201 | -0,75 % |  | 144 505 838 201 | -0,75 % |  |
+| + | Prévision indicative 2028 | 144 505 838 201 |  |  | 144 505 838 201 |  |  |
+| + | Prévision indicative 2029 | 144 505 838 201 |  |  | 144 505 838 201 |  |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -447,64 +443,64 @@ Au terme du premier semestre 2026, l’indicateur s’établit à 96,2 %, en hau
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p021-t267 pages=21-22 -->
+<!-- tableau id=p021-t267 pages=21-22 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | 0 | 107 911 840 416 | 107 911 840 416 | 0 |
-| + | 0 | 107 259 426 107 | 107 259 426 107 | 0 |
-| › 11.01 – Impôts sur les sociétés | 0 | 17 679 804 533 | 17 679 804 533 | 0 |
-| + | 0 | 17 512 042 532 | 17 512 042 532 | 0 |
-| › 11.02 – Taxe sur la valeur ajoutée | 0 | 76 929 492 494 | 76 929 492 494 | 0 |
-| + | 0 | 76 830 018 779 | 76 830 018 779 | 0 |
-| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | 0 | 496 000 000 | 496 000 000 | 0 |
-| + | 0 | 503 000 000 | 503 000 000 | 0 |
-| › 11.05 – Impôt sur le revenu | 0 | 12 256 543 389 | 12 256 543 389 | 0 |
-| + | 0 | 11 895 727 209 | 11 895 727 209 | 0 |
-| › 11.06 – Restitutions de prélèvement de solidarité | 0 | 550 000 000 | 550 000 000 | 0 |
-| + | 0 | 518 637 587 | 518 637 587 | 0 |
-| 12 – Remboursements et dégrèvements liées à des politiques publiques | 0 | 18 718 044 513 | 18 718 044 513 | 0 |
-| + | 0 | 18 942 689 245 | 18 942 689 245 | 0 |
-| › 12.02 – Impôt sur le revenu | 0 | 2 092 085 394 | 2 092 085 394 | 0 |
-| + | 0 | 2 195 108 273 | 2 195 108 273 | 0 |
-| › 12.03 – Impôt sur les sociétés | 0 | 6 217 904 392 | 6 217 904 392 | 0 |
-| + | 0 | 6 716 774 091 | 6 716 774 091 | 0 |
-| › 12.04 – Accise sur les carburants | 0 | 1 502 109 884 | 1 502 109 884 | 0 |
-| + | 0 | 1 472 000 000 | 1 472 000 000 | 0 |
-| › 12.05 – Accise sur le gaz | 0 | 113 000 000 | 113 000 000 | 0 |
-| + | 0 | 113 000 000 | 113 000 000 | 0 |
-| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | 0 | 6 248 003 245 | 6 248 003 245 | 0 |
-| + | 0 | 5 946 134 712 | 5 946 134 712 | 0 |
-| › 12.09 – Accise sur l’électricité | 0 | 200 000 000 | 200 000 000 | 0 |
-| + | 0 | 200 000 000 | 200 000 000 | 0 |
-| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | 0 | 2 344 941 598 | 2 344 941 598 | 0 |
-| + | 0 | 2 299 672 169 | 2 299 672 169 | 0 |
-| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | 4 152 000 000 | 10 392 477 813 | 14 544 477 813 | 0 |
-| + | 4 498 977 827 | 9 492 324 356 | 13 991 302 183 | 0 |
-| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | 0 | 2 400 000 000 | 2 400 000 000 | 0 |
-| + | 0 | 2 675 000 000 | 2 675 000 000 | 0 |
-| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | 0 | 1 300 000 000 | 1 300 000 000 | 0 |
-| + | 0 | 1 145 144 079 | 1 145 144 079 | 0 |
-| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | 0 | 2 948 600 000 | 2 948 600 000 | 0 |
-| + | 0 | 1 838 216 047 | 1 838 216 047 | 0 |
-| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | 0 | 3 143 877 813 | 3 143 877 813 | 0 |
-| + | 0 | 3 220 264 230 | 3 220 264 230 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | 0 | 500 000 000 | 500 000 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | 0 | 513 700 000 | 513 700 000 | 0 |
-| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | 1 189 000 000 | 0 | 1 189 000 000 | 0 |
-| + | 1 067 977 827 | 0 | 1 067 977 827 | 0 |
-| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non-valeur - Créances liées aux impôts | 2 526 000 000 | 0 | 2 526 000 000 | 0 |
-| + | 3 071 000 000 | 0 | 3 071 000 000 | 0 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | 387 000 000 | 0 | 387 000 000 | 0 |
-| + | 310 000 000 | 0 | 310 000 000 | 0 |
-| › débets |  |  |  |  |
-| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | 0 | 100 000 000 | 100 000 000 | 0 |
-| + | 0 | 100 000 000 | 100 000 000 | 0 |
-| › 13.10 – Apurement comptable relatif à la mise en œuvre de l'article 148 du | 50 000 000 | 0 | 50 000 000 | 0 |
-| + GBCP | 50 000 000 | 0 | 50 000 000 | 0 |
-| Totaux | 4 152 000 000 | 137 022 362 742 | 141 174 362 742 | 0 |
-| + | 4 498 977 827 | 135 694 439 708 | 140 193 417 535 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | LFI 2026 | 0 | 107 911 840 416 | 107 911 840 416 | 0 |
+| + | PLF 2027 | 0 | 107 259 426 107 | 107 259 426 107 | 0 |
+| › 11.01 – Impôts sur les sociétés | LFI 2026 | 0 | 17 679 804 533 | 17 679 804 533 | 0 |
+| + | PLF 2027 | 0 | 17 512 042 532 | 17 512 042 532 | 0 |
+| › 11.02 – Taxe sur la valeur ajoutée | LFI 2026 | 0 | 76 929 492 494 | 76 929 492 494 | 0 |
+| + | PLF 2027 | 0 | 76 830 018 779 | 76 830 018 779 | 0 |
+| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | LFI 2026 | 0 | 496 000 000 | 496 000 000 | 0 |
+| + | PLF 2027 | 0 | 503 000 000 | 503 000 000 | 0 |
+| › 11.05 – Impôt sur le revenu | LFI 2026 | 0 | 12 256 543 389 | 12 256 543 389 | 0 |
+| + | PLF 2027 | 0 | 11 895 727 209 | 11 895 727 209 | 0 |
+| › 11.06 – Restitutions de prélèvement de solidarité | LFI 2026 | 0 | 550 000 000 | 550 000 000 | 0 |
+| + | PLF 2027 | 0 | 518 637 587 | 518 637 587 | 0 |
+| 12 – Remboursements et dégrèvements liées à des politiques publiques | LFI 2026 | 0 | 18 718 044 513 | 18 718 044 513 | 0 |
+| + | PLF 2027 | 0 | 18 942 689 245 | 18 942 689 245 | 0 |
+| › 12.02 – Impôt sur le revenu | LFI 2026 | 0 | 2 092 085 394 | 2 092 085 394 | 0 |
+| + | PLF 2027 | 0 | 2 195 108 273 | 2 195 108 273 | 0 |
+| › 12.03 – Impôt sur les sociétés | LFI 2026 | 0 | 6 217 904 392 | 6 217 904 392 | 0 |
+| + | PLF 2027 | 0 | 6 716 774 091 | 6 716 774 091 | 0 |
+| › 12.04 – Accise sur les carburants | LFI 2026 | 0 | 1 502 109 884 | 1 502 109 884 | 0 |
+| + | PLF 2027 | 0 | 1 472 000 000 | 1 472 000 000 | 0 |
+| › 12.05 – Accise sur le gaz | LFI 2026 | 0 | 113 000 000 | 113 000 000 | 0 |
+| + | PLF 2027 | 0 | 113 000 000 | 113 000 000 | 0 |
+| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | LFI 2026 | 0 | 6 248 003 245 | 6 248 003 245 | 0 |
+| + | PLF 2027 | 0 | 5 946 134 712 | 5 946 134 712 | 0 |
+| › 12.09 – Accise sur l’électricité | LFI 2026 | 0 | 200 000 000 | 200 000 000 | 0 |
+| + | PLF 2027 | 0 | 200 000 000 | 200 000 000 | 0 |
+| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | LFI 2026 | 0 | 2 344 941 598 | 2 344 941 598 | 0 |
+| + | PLF 2027 | 0 | 2 299 672 169 | 2 299 672 169 | 0 |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | LFI 2026 | 4 152 000 000 | 10 392 477 813 | 14 544 477 813 | 0 |
+| + | PLF 2027 | 4 498 977 827 | 9 492 324 356 | 13 991 302 183 | 0 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 0 | 2 400 000 000 | 2 400 000 000 | 0 |
+| + | PLF 2027 | 0 | 2 675 000 000 | 2 675 000 000 | 0 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 0 | 1 300 000 000 | 1 300 000 000 | 0 |
+| + | PLF 2027 | 0 | 1 145 144 079 | 1 145 144 079 | 0 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 0 | 2 948 600 000 | 2 948 600 000 | 0 |
+| + | PLF 2027 | 0 | 1 838 216 047 | 1 838 216 047 | 0 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 0 | 3 143 877 813 | 3 143 877 813 | 0 |
+| + | PLF 2027 | 0 | 3 220 264 230 | 3 220 264 230 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2026 | 0 | 500 000 000 | 500 000 000 | 0 |
+| + Dégrèvements et restitution de sommes indûment perçues | PLF 2027 | 0 | 513 700 000 | 513 700 000 | 0 |
+| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | LFI 2026 | 1 189 000 000 | 0 | 1 189 000 000 | 0 |
+| + | PLF 2027 | 1 067 977 827 | 0 | 1 067 977 827 | 0 |
+| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non-valeur - Créances liées aux impôts | LFI 2026 | 2 526 000 000 | 0 | 2 526 000 000 | 0 |
+| + | PLF 2027 | 3 071 000 000 | 0 | 3 071 000 000 | 0 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | LFI 2026 | 387 000 000 | 0 | 387 000 000 | 0 |
+| + | PLF 2027 | 310 000 000 | 0 | 310 000 000 | 0 |
+| + débets |  |  |  |  |  |
+| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2026 | 0 | 100 000 000 | 100 000 000 | 0 |
+| + | PLF 2027 | 0 | 100 000 000 | 100 000 000 | 0 |
+| › 13.10 – Apurement comptable relatif à la mise en œuvre de l'article 148 du | LFI 2026 | 50 000 000 | 0 | 50 000 000 | 0 |
+| + GBCP | PLF 2027 | 50 000 000 | 0 | 50 000 000 | 0 |
+| Totaux | LFI 2026 | 4 152 000 000 | 137 022 362 742 | 141 174 362 742 | 0 |
+| + | PLF 2027 | 4 498 977 827 | 135 694 439 708 | 140 193 417 535 | 0 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -515,64 +511,64 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p023-t136 pages=23 -->
+<!-- tableau id=p023-t136 pages=23 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | 0 | 107 911 840 416 | 107 911 840 416 | 0 |
-| + | 0 | 107 259 426 107 | 107 259 426 107 | 0 |
-| › 11.01 – Impôts sur les sociétés | 0 | 17 679 804 533 | 17 679 804 533 | 0 |
-| + | 0 | 17 512 042 532 | 17 512 042 532 | 0 |
-| › 11.02 – Taxe sur la valeur ajoutée | 0 | 76 929 492 494 | 76 929 492 494 | 0 |
-| + | 0 | 76 830 018 779 | 76 830 018 779 | 0 |
-| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | 0 | 496 000 000 | 496 000 000 | 0 |
-| + | 0 | 503 000 000 | 503 000 000 | 0 |
-| › 11.05 – Impôt sur le revenu | 0 | 12 256 543 389 | 12 256 543 389 | 0 |
-| + | 0 | 11 895 727 209 | 11 895 727 209 | 0 |
-| › 11.06 – Restitutions de prélèvement de solidarité | 0 | 550 000 000 | 550 000 000 | 0 |
-| + | 0 | 518 637 587 | 518 637 587 | 0 |
-| 12 – Remboursements et dégrèvements liées à des politiques publiques | 0 | 18 718 044 513 | 18 718 044 513 | 0 |
-| + | 0 | 18 942 689 245 | 18 942 689 245 | 0 |
-| › 12.02 – Impôt sur le revenu | 0 | 2 092 085 394 | 2 092 085 394 | 0 |
-| + | 0 | 2 195 108 273 | 2 195 108 273 | 0 |
-| › 12.03 – Impôt sur les sociétés | 0 | 6 217 904 392 | 6 217 904 392 | 0 |
-| + | 0 | 6 716 774 091 | 6 716 774 091 | 0 |
-| › 12.04 – Accise sur les carburants | 0 | 1 502 109 884 | 1 502 109 884 | 0 |
-| + | 0 | 1 472 000 000 | 1 472 000 000 | 0 |
-| › 12.05 – Accise sur le gaz | 0 | 113 000 000 | 113 000 000 | 0 |
-| + | 0 | 113 000 000 | 113 000 000 | 0 |
-| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | 0 | 6 248 003 245 | 6 248 003 245 | 0 |
-| + | 0 | 5 946 134 712 | 5 946 134 712 | 0 |
-| › 12.09 – Accise sur l’électricité | 0 | 200 000 000 | 200 000 000 | 0 |
-| + | 0 | 200 000 000 | 200 000 000 | 0 |
-| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | 0 | 2 344 941 598 | 2 344 941 598 | 0 |
-| + | 0 | 2 299 672 169 | 2 299 672 169 | 0 |
-| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | 4 152 000 000 | 10 392 477 813 | 14 544 477 813 | 0 |
-| + | 4 498 977 827 | 9 492 324 356 | 13 991 302 183 | 0 |
-| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | 0 | 2 400 000 000 | 2 400 000 000 | 0 |
-| + | 0 | 2 675 000 000 | 2 675 000 000 | 0 |
-| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | 0 | 1 300 000 000 | 1 300 000 000 | 0 |
-| + | 0 | 1 145 144 079 | 1 145 144 079 | 0 |
-| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | 0 | 2 948 600 000 | 2 948 600 000 | 0 |
-| + | 0 | 1 838 216 047 | 1 838 216 047 | 0 |
-| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | 0 | 3 143 877 813 | 3 143 877 813 | 0 |
-| + | 0 | 3 220 264 230 | 3 220 264 230 | 0 |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | 0 | 500 000 000 | 500 000 000 | 0 |
-| + Dégrèvements et restitution de sommes indûment perçues | 0 | 513 700 000 | 513 700 000 | 0 |
-| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | 1 189 000 000 | 0 | 1 189 000 000 | 0 |
-| + | 1 067 977 827 | 0 | 1 067 977 827 | 0 |
-| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non-valeur - Créances liées aux impôts | 2 526 000 000 | 0 | 2 526 000 000 | 0 |
-| + | 3 071 000 000 | 0 | 3 071 000 000 | 0 |
-| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | 387 000 000 | 0 | 387 000 000 | 0 |
-| + | 310 000 000 | 0 | 310 000 000 | 0 |
-| › débets |  |  |  |  |
-| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | 0 | 100 000 000 | 100 000 000 | 0 |
-| + | 0 | 100 000 000 | 100 000 000 | 0 |
-| › 13.10 – Apurement comptable relatif à la mise en œuvre de l'article 148 du | 50 000 000 | 0 | 50 000 000 | 0 |
-| + GBCP | 50 000 000 | 0 | 50 000 000 | 0 |
-| Totaux | 4 152 000 000 | 137 022 362 742 | 141 174 362 742 | 0 |
-| + | 4 498 977 827 | 135 694 439 708 | 140 193 417 535 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Remboursements et restitutions liés à la mécanique de l'impôt | LFI 2026 | 0 | 107 911 840 416 | 107 911 840 416 | 0 |
+| + | PLF 2027 | 0 | 107 259 426 107 | 107 259 426 107 | 0 |
+| › 11.01 – Impôts sur les sociétés | LFI 2026 | 0 | 17 679 804 533 | 17 679 804 533 | 0 |
+| + | PLF 2027 | 0 | 17 512 042 532 | 17 512 042 532 | 0 |
+| › 11.02 – Taxe sur la valeur ajoutée | LFI 2026 | 0 | 76 929 492 494 | 76 929 492 494 | 0 |
+| + | PLF 2027 | 0 | 76 830 018 779 | 76 830 018 779 | 0 |
+| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | LFI 2026 | 0 | 496 000 000 | 496 000 000 | 0 |
+| + | PLF 2027 | 0 | 503 000 000 | 503 000 000 | 0 |
+| › 11.05 – Impôt sur le revenu | LFI 2026 | 0 | 12 256 543 389 | 12 256 543 389 | 0 |
+| + | PLF 2027 | 0 | 11 895 727 209 | 11 895 727 209 | 0 |
+| › 11.06 – Restitutions de prélèvement de solidarité | LFI 2026 | 0 | 550 000 000 | 550 000 000 | 0 |
+| + | PLF 2027 | 0 | 518 637 587 | 518 637 587 | 0 |
+| 12 – Remboursements et dégrèvements liées à des politiques publiques | LFI 2026 | 0 | 18 718 044 513 | 18 718 044 513 | 0 |
+| + | PLF 2027 | 0 | 18 942 689 245 | 18 942 689 245 | 0 |
+| › 12.02 – Impôt sur le revenu | LFI 2026 | 0 | 2 092 085 394 | 2 092 085 394 | 0 |
+| + | PLF 2027 | 0 | 2 195 108 273 | 2 195 108 273 | 0 |
+| › 12.03 – Impôt sur les sociétés | LFI 2026 | 0 | 6 217 904 392 | 6 217 904 392 | 0 |
+| + | PLF 2027 | 0 | 6 716 774 091 | 6 716 774 091 | 0 |
+| › 12.04 – Accise sur les carburants | LFI 2026 | 0 | 1 502 109 884 | 1 502 109 884 | 0 |
+| + | PLF 2027 | 0 | 1 472 000 000 | 1 472 000 000 | 0 |
+| › 12.05 – Accise sur le gaz | LFI 2026 | 0 | 113 000 000 | 113 000 000 | 0 |
+| + | PLF 2027 | 0 | 113 000 000 | 113 000 000 | 0 |
+| › 12.08 – Acomptes de crédits et de réductions d'impôts sur le revenu | LFI 2026 | 0 | 6 248 003 245 | 6 248 003 245 | 0 |
+| + | PLF 2027 | 0 | 5 946 134 712 | 5 946 134 712 | 0 |
+| › 12.09 – Accise sur l’électricité | LFI 2026 | 0 | 200 000 000 | 200 000 000 | 0 |
+| + | PLF 2027 | 0 | 200 000 000 | 200 000 000 | 0 |
+| › 12.10 – Crédit d'impôt contemporain - Services aux particuliers | LFI 2026 | 0 | 2 344 941 598 | 2 344 941 598 | 0 |
+| + | PLF 2027 | 0 | 2 299 672 169 | 2 299 672 169 | 0 |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2026 | 4 152 000 000 | 10 392 477 813 | 14 544 477 813 | 0 |
+| + | PLF 2027 | 4 498 977 827 | 9 492 324 356 | 13 991 302 183 | 0 |
+| › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 0 | 2 400 000 000 | 2 400 000 000 | 0 |
+| + | PLF 2027 | 0 | 2 675 000 000 | 2 675 000 000 | 0 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 0 | 1 300 000 000 | 1 300 000 000 | 0 |
+| + | PLF 2027 | 0 | 1 145 144 079 | 1 145 144 079 | 0 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 0 | 2 948 600 000 | 2 948 600 000 | 0 |
+| + | PLF 2027 | 0 | 1 838 216 047 | 1 838 216 047 | 0 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | LFI 2026 | 0 | 3 143 877 813 | 3 143 877 813 | 0 |
+| + | PLF 2027 | 0 | 3 220 264 230 | 3 220 264 230 | 0 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | LFI 2026 | 0 | 500 000 000 | 500 000 000 | 0 |
+| + Dégrèvements et restitution de sommes indûment perçues | PLF 2027 | 0 | 513 700 000 | 513 700 000 | 0 |
+| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat | LFI 2026 | 1 189 000 000 | 0 | 1 189 000 000 | 0 |
+| + | PLF 2027 | 1 067 977 827 | 0 | 1 067 977 827 | 0 |
+| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Admissions en non-valeur - Créances liées aux impôts | LFI 2026 | 2 526 000 000 | 0 | 2 526 000 000 | 0 |
+| + | PLF 2027 | 3 071 000 000 | 0 | 3 071 000 000 | 0 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de | LFI 2026 | 387 000 000 | 0 | 387 000 000 | 0 |
+| + | PLF 2027 | 310 000 000 | 0 | 310 000 000 | 0 |
+| + débets |  |  |  |  |  |
+| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | LFI 2026 | 0 | 100 000 000 | 100 000 000 | 0 |
+| + | PLF 2027 | 0 | 100 000 000 | 100 000 000 | 0 |
+| › 13.10 – Apurement comptable relatif à la mise en œuvre de l'article 148 du | LFI 2026 | 50 000 000 | 0 | 50 000 000 | 0 |
+| + GBCP | PLF 2027 | 50 000 000 | 0 | 50 000 000 | 0 |
+| Totaux | LFI 2026 | 4 152 000 000 | 137 022 362 742 | 141 174 362 742 | 0 |
+| + | PLF 2027 | 4 498 977 827 | 135 694 439 708 | 140 193 417 535 | 0 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -580,50 +576,46 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p024-t236 pages=24 -->
+<!-- tableau id=p024-t236 pages=24 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 3 - Dépenses de fonctionnement | 4 152 000 000 |  | 4 152 000 000 |  |
-| + | 4 498 977 827 |  | 4 498 977 827 |  |
-| + | 4 498 977 827 |  | 4 498 977 827 |  |
-| + | 4 498 977 827 |  | 4 498 977 827 |  |
-| 6 - Dépenses d’intervention | 137 022 362 742 |  | 137 022 362 742 |  |
-| + | 135 694 439 708 |  | 135 694 439 708 |  |
-| + | 135 694 439 708 |  | 135 694 439 708 |  |
-| + | 135 694 439 708 |  | 135 694 439 708 |  |
-| Totaux | 141 174 362 742 |  | 141 174 362 742 |  |
-| + | 140 193 417 535 |  | 140 193 417 535 |  |
-| + | 140 193 417 535 |  | 140 193 417 535 |  |
-| + | 140 193 417 535 |  | 140 193 417 535 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2026 | 4 152 000 000 |  | 4 152 000 000 |  |
+| + | PLF 2027 | 4 498 977 827 |  | 4 498 977 827 |  |
+| + | Prévision indicative 2028 | 4 498 977 827 |  | 4 498 977 827 |  |
+| + | Prévision indicative 2029 | 4 498 977 827 |  | 4 498 977 827 |  |
+| 6 - Dépenses d’intervention | LFI 2026 | 137 022 362 742 |  | 137 022 362 742 |  |
+| + | PLF 2027 | 135 694 439 708 |  | 135 694 439 708 |  |
+| + | Prévision indicative 2028 | 135 694 439 708 |  | 135 694 439 708 |  |
+| + | Prévision indicative 2029 | 135 694 439 708 |  | 135 694 439 708 |  |
+| Totaux | LFI 2026 | 141 174 362 742 |  | 141 174 362 742 |  |
+| + | PLF 2027 | 140 193 417 535 |  | 140 193 417 535 |  |
+| + | Prévision indicative 2028 | 140 193 417 535 |  | 140 193 417 535 |  |
+| + | Prévision indicative 2029 | 140 193 417 535 |  | 140 193 417 535 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p024-t549 pages=24 -->
+<!-- tableau id=p024-t549 pages=24 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 4 152 000 000 | 0 | 4 152 000 000 | 0 |
-| + | 4 498 977 827 | 0 | 4 498 977 827 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 4 152 000 000 | 0 | 4 152 000 000 | 0 |
-| + | 4 498 977 827 | 0 | 4 498 977 827 | 0 |
-| › 6 – Dépenses d’intervention | 137 022 362 742 | 0 | 137 022 362 742 | 0 |
-| + | 135 694 439 708 | 0 | 135 694 439 708 | 0 |
-| 61 – Transferts aux ménages | 24 146 632 028 | 0 | 24 146 632 028 | 0 |
-| + | 23 844 307 781 | 0 | 23 844 307 781 | 0 |
-| 62 – Transferts aux entreprises | 110 530 789 116 | 0 | 110 530 789 116 | 0 |
-| + | 109 550 459 758 | 0 | 109 550 459 758 | 0 |
-| 64 – Transferts aux autres collectivités | 2 344 941 598 | 0 | 2 344 941 598 | 0 |
-| + | 2 299 672 169 | 0 | 2 299 672 169 | 0 |
-| Totaux | 141 174 362 742 | 0 | 141 174 362 742 | 0 |
-| + | 140 193 417 535 | 0 | 140 193 417 535 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 4 152 000 000 | 0 | 4 152 000 000 | 0 |
+| + | PLF 2027 | 4 498 977 827 | 0 | 4 498 977 827 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 4 152 000 000 | 0 | 4 152 000 000 | 0 |
+| + | PLF 2027 | 4 498 977 827 | 0 | 4 498 977 827 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2026 | 137 022 362 742 | 0 | 137 022 362 742 | 0 |
+| + | PLF 2027 | 135 694 439 708 | 0 | 135 694 439 708 | 0 |
+| 61 – Transferts aux ménages | LFI 2026 | 24 146 632 028 | 0 | 24 146 632 028 | 0 |
+| + | PLF 2027 | 23 844 307 781 | 0 | 23 844 307 781 | 0 |
+| 62 – Transferts aux entreprises | LFI 2026 | 110 530 789 116 | 0 | 110 530 789 116 | 0 |
+| + | PLF 2027 | 109 550 459 758 | 0 | 109 550 459 758 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2026 | 2 344 941 598 | 0 | 2 344 941 598 | 0 |
+| + | PLF 2027 | 2 299 672 169 | 0 | 2 299 672 169 | 0 |
+| Totaux | LFI 2026 | 141 174 362 742 | 0 | 141 174 362 742 | 0 |
+| + | PLF 2027 | 140 193 417 535 | 0 | 140 193 417 535 | 0 |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -1163,56 +1155,56 @@ Ainsi la cible de 350 M€ est donc maintenue pour les exercices 2027 et suivant
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p044-t267 pages=44 -->
+<!-- tableau id=p044-t267 pages=44 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution économique territoriale et autres impôts économiques | 1 272 000 000 | 0 |
-| + | 1 277 420 666 | 0 |
-| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 1 272 000 000 | 0 |
-| + | 1 277 420 666 | 0 |
-| 02 – Taxes foncières | 2 111 000 000 | 0 |
-| + | 1 895 000 000 | 0 |
-| › 02.01 – Taxes foncières | 2 111 000 000 | 0 |
-| + | 1 895 000 000 | 0 |
-| 03 – Taxe d'habitation | 553 000 000 | 0 |
-| + | 440 000 000 | 0 |
-| › 03.01 – Taxe d'habitation | 553 000 000 | 0 |
-| + | 440 000 000 | 0 |
-| 04 – Admission en non-valeur d'impôts locaux | 490 000 000 | 0 |
-| + | 700 000 000 | 0 |
-| › 04.01 – Admission en non-valeur d'impôts locaux | 490 000 000 | 0 |
-| + | 700 000 000 | 0 |
-| Totaux | 4 426 000 000 | 0 |
-| + | 4 312 420 666 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution économique territoriale et autres impôts économiques | LFI 2026 | 1 272 000 000 | 0 |
+| + | PLF 2027 | 1 277 420 666 | 0 |
+| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | LFI 2026 | 1 272 000 000 | 0 |
+| + | PLF 2027 | 1 277 420 666 | 0 |
+| 02 – Taxes foncières | LFI 2026 | 2 111 000 000 | 0 |
+| + | PLF 2027 | 1 895 000 000 | 0 |
+| › 02.01 – Taxes foncières | LFI 2026 | 2 111 000 000 | 0 |
+| + | PLF 2027 | 1 895 000 000 | 0 |
+| 03 – Taxe d'habitation | LFI 2026 | 553 000 000 | 0 |
+| + | PLF 2027 | 440 000 000 | 0 |
+| › 03.01 – Taxe d'habitation | LFI 2026 | 553 000 000 | 0 |
+| + | PLF 2027 | 440 000 000 | 0 |
+| 04 – Admission en non-valeur d'impôts locaux | LFI 2026 | 490 000 000 | 0 |
+| + | PLF 2027 | 700 000 000 | 0 |
+| › 04.01 – Admission en non-valeur d'impôts locaux | LFI 2026 | 490 000 000 | 0 |
+| + | PLF 2027 | 700 000 000 | 0 |
+| Totaux | LFI 2026 | 4 426 000 000 | 0 |
+| + | PLF 2027 | 4 312 420 666 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p044-t550 pages=44 -->
+<!-- tableau id=p044-t550 pages=44 lignes="LFI 2026|PLF 2027" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Contribution économique territoriale et autres impôts économiques | 1 272 000 000 | 0 |
-| + | 1 277 420 666 | 0 |
-| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | 1 272 000 000 | 0 |
-| + | 1 277 420 666 | 0 |
-| 02 – Taxes foncières | 2 111 000 000 | 0 |
-| + | 1 895 000 000 | 0 |
-| › 02.01 – Taxes foncières | 2 111 000 000 | 0 |
-| + | 1 895 000 000 | 0 |
-| 03 – Taxe d'habitation | 553 000 000 | 0 |
-| + | 440 000 000 | 0 |
-| › 03.01 – Taxe d'habitation | 553 000 000 | 0 |
-| + | 440 000 000 | 0 |
-| 04 – Admission en non-valeur d'impôts locaux | 490 000 000 | 0 |
-| + | 700 000 000 | 0 |
-| › 04.01 – Admission en non-valeur d'impôts locaux | 490 000 000 | 0 |
-| + | 700 000 000 | 0 |
-| Totaux | 4 426 000 000 | 0 |
-| + | 4 312 420 666 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Contribution économique territoriale et autres impôts économiques | LFI 2026 | 1 272 000 000 | 0 |
+| + | PLF 2027 | 1 277 420 666 | 0 |
+| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | LFI 2026 | 1 272 000 000 | 0 |
+| + | PLF 2027 | 1 277 420 666 | 0 |
+| 02 – Taxes foncières | LFI 2026 | 2 111 000 000 | 0 |
+| + | PLF 2027 | 1 895 000 000 | 0 |
+| › 02.01 – Taxes foncières | LFI 2026 | 2 111 000 000 | 0 |
+| + | PLF 2027 | 1 895 000 000 | 0 |
+| 03 – Taxe d'habitation | LFI 2026 | 553 000 000 | 0 |
+| + | PLF 2027 | 440 000 000 | 0 |
+| › 03.01 – Taxe d'habitation | LFI 2026 | 553 000 000 | 0 |
+| + | PLF 2027 | 440 000 000 | 0 |
+| 04 – Admission en non-valeur d'impôts locaux | LFI 2026 | 490 000 000 | 0 |
+| + | PLF 2027 | 700 000 000 | 0 |
+| › 04.01 – Admission en non-valeur d'impôts locaux | LFI 2026 | 490 000 000 | 0 |
+| + | PLF 2027 | 700 000 000 | 0 |
+| Totaux | LFI 2026 | 4 426 000 000 | 0 |
+| + | PLF 2027 | 4 312 420 666 | 0 |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1220,40 +1212,36 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-<!-- tableau id=p045-t236 pages=45 -->
+<!-- tableau id=p045-t236 pages=45 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2026 |  |  |  |  |
-| PLF 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| Prévision indicative 2029 |  |  |  |  |
-| 6 - Dépenses d’intervention | 4 426 000 000 |  | 4 426 000 000 |  |
-| + | 4 312 420 666 |  | 4 312 420 666 |  |
-| + | 4 312 420 666 |  | 4 312 420 666 |  |
-| + | 4 312 420 666 |  | 4 312 420 666 |  |
-| Totaux | 4 426 000 000 |  | 4 426 000 000 |  |
-| + | 4 312 420 666 |  | 4 312 420 666 |  |
-| + | 4 312 420 666 |  | 4 312 420 666 |  |
-| + | 4 312 420 666 |  | 4 312 420 666 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2026 | 4 426 000 000 |  | 4 426 000 000 |  |
+| + | PLF 2027 | 4 312 420 666 |  | 4 312 420 666 |  |
+| + | Prévision indicative 2028 | 4 312 420 666 |  | 4 312 420 666 |  |
+| + | Prévision indicative 2029 | 4 312 420 666 |  | 4 312 420 666 |  |
+| Totaux | LFI 2026 | 4 426 000 000 |  | 4 426 000 000 |  |
+| + | PLF 2027 | 4 312 420 666 |  | 4 312 420 666 |  |
+| + | Prévision indicative 2028 | 4 312 420 666 |  | 4 312 420 666 |  |
+| + | Prévision indicative 2029 | 4 312 420 666 |  | 4 312 420 666 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p045-t511 pages=45 -->
+<!-- tableau id=p045-t511 pages=45 lignes="LFI 2026|PLF 2027" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 4 426 000 000 | 0 | 4 426 000 000 | 0 |
-| + | 4 312 420 666 | 0 | 4 312 420 666 | 0 |
-| 62 – Transferts aux entreprises | 1 272 000 000 | 0 | 1 272 000 000 | 0 |
-| + | 1 277 420 666 | 0 | 1 277 420 666 | 0 |
-| 63 – Transferts aux collectivités territoriales | 3 154 000 000 | 0 | 3 154 000 000 | 0 |
-| + | 3 035 000 000 | 0 | 3 035 000 000 | 0 |
-| Totaux | 4 426 000 000 | 0 | 4 426 000 000 | 0 |
-| + | 4 312 420 666 | 0 | 4 312 420 666 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2026 | 4 426 000 000 | 0 | 4 426 000 000 | 0 |
+| + | PLF 2027 | 4 312 420 666 | 0 | 4 312 420 666 | 0 |
+| 62 – Transferts aux entreprises | LFI 2026 | 1 272 000 000 | 0 | 1 272 000 000 | 0 |
+| + | PLF 2027 | 1 277 420 666 | 0 | 1 277 420 666 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2026 | 3 154 000 000 | 0 | 3 154 000 000 | 0 |
+| + | PLF 2027 | 3 035 000 000 | 0 | 3 035 000 000 | 0 |
+| Totaux | LFI 2026 | 4 426 000 000 | 0 | 4 426 000 000 | 0 |
+| + | PLF 2027 | 4 312 420 666 | 0 | 4 312 420 666 | 0 |
 <!-- /tableau -->
 
 <!-- p. 46 -->

@@ -212,29 +212,29 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t242 pages=12 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
-| --- | --- | --- | --- | --- |
-| 161 Intervention des services opérationnels | 261 519 891 | 274 794 306 | 241 488 411 | 266 656 299 |
-| + | 237 076 376 | 234 981 882 | 236 014 674 | 229 834 224 |
-| › 01 Participation de l’État à la lutte contre les feux de forêts | 103 449 717 | 90 993 339 | 107 783 317 | 91 073 177 |
-| + | 95 628 477 | 89 593 338 | 106 596 259 | 84 117 967 |
-| › 02 Interventions spécialisées sur les autres catastrophes naturelles et technologiques | 31 684 702 | 57 305 815 | 32 907 102 | 56 747 554 |
-| + | 35 730 302 | 56 227 896 | 36 381 374 | 56 761 563 |
-| › 03 Secours à personne par hélicoptère | 93 245 121 | 74 180 891 | 66 801 641 | 66 846 666 |
-| + | 77 321 807 | 35 619 668 | 57 832 618 | 35 554 153 |
-| › 04 Neutralisation des engins explosifs | 33 140 351 | 35 205 476 | 33 996 351 | 34 880 117 |
-| + | 28 395 790 | 37 632 060 | 35 204 423 | 37 491 621 |
-| › 05 Pilotage de la politique de sécurité civile (nouveau) |  | 17 108 785 |  | 17 108 785 |
-| + |  | 15 908 920 |  | 15 908 920 |
-| 128 Coordination des moyens de secours | 187 015 228 | 180 558 391 | 179 805 677 | 195 945 086 |
-| + | 192 110 142 | 218 471 533 | 183 351 203 | 231 592 644 |
-| › 01 Préparation et gestion des crises | 21 105 163 | 104 605 495 | 18 425 163 | 106 710 495 |
-| + | 32 180 585 | 72 477 023 | 23 703 022 | 78 495 292 |
-| › 02 Coordination des acteurs de la sécurité civile | 138 608 430 | 62 245 076 | 134 428 879 | 75 326 771 |
-| + | 127 171 416 | 134 522 292 | 126 791 847 | 140 091 433 |
-| › 03 Soutien à la politique de sécurité civile | 27 301 635 | 13 707 820 | 26 951 635 | 13 907 820 |
-| + | 32 758 141 | 11 472 218 | 32 856 334 | 13 005 919 |
+<!-- tableau id=p012-t242 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
+| --- | --- | --- | --- | --- | --- |
+| 161 Intervention des services opérationnels | Prévision LFI y.c. FDC et ADP | 261 519 891 | 274 794 306 | 241 488 411 | 266 656 299 |
+| + | Consommation | 237 076 376 | 234 981 882 | 236 014 674 | 229 834 224 |
+| › 01 Participation de l’État à la lutte contre les feux de forêts | Prévision LFI y.c. FDC et ADP | 103 449 717 | 90 993 339 | 107 783 317 | 91 073 177 |
+| + | Consommation | 95 628 477 | 89 593 338 | 106 596 259 | 84 117 967 |
+| › 02 Interventions spécialisées sur les autres catastrophes naturelles et technologiques | Prévision LFI y.c. FDC et ADP | 31 684 702 | 57 305 815 | 32 907 102 | 56 747 554 |
+| + | Consommation | 35 730 302 | 56 227 896 | 36 381 374 | 56 761 563 |
+| › 03 Secours à personne par hélicoptère | Prévision LFI y.c. FDC et ADP | 93 245 121 | 74 180 891 | 66 801 641 | 66 846 666 |
+| + | Consommation | 77 321 807 | 35 619 668 | 57 832 618 | 35 554 153 |
+| › 04 Neutralisation des engins explosifs | Prévision LFI y.c. FDC et ADP | 33 140 351 | 35 205 476 | 33 996 351 | 34 880 117 |
+| + | Consommation | 28 395 790 | 37 632 060 | 35 204 423 | 37 491 621 |
+| › 05 Pilotage de la politique de sécurité civile (nouveau) | Prévision LFI y.c. FDC et ADP |  | 17 108 785 |  | 17 108 785 |
+| + | Consommation |  | 15 908 920 |  | 15 908 920 |
+| 128 Coordination des moyens de secours | Prévision LFI y.c. FDC et ADP | 187 015 228 | 180 558 391 | 179 805 677 | 195 945 086 |
+| + | Consommation | 192 110 142 | 218 471 533 | 183 351 203 | 231 592 644 |
+| › 01 Préparation et gestion des crises | Prévision LFI y.c. FDC et ADP | 21 105 163 | 104 605 495 | 18 425 163 | 106 710 495 |
+| + | Consommation | 32 180 585 | 72 477 023 | 23 703 022 | 78 495 292 |
+| › 02 Coordination des acteurs de la sécurité civile | Prévision LFI y.c. FDC et ADP | 138 608 430 | 62 245 076 | 134 428 879 | 75 326 771 |
+| + | Consommation | 127 171 416 | 134 522 292 | 126 791 847 | 140 091 433 |
+| › 03 Soutien à la politique de sécurité civile | Prévision LFI y.c. FDC et ADP | 27 301 635 | 13 707 820 | 26 951 635 | 13 907 820 |
+| + | Consommation | 32 758 141 | 11 472 218 | 32 856 334 | 13 005 919 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -242,49 +242,49 @@ Avertissement Le présent document contient des données relatives aux autorisat
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t242 pages=13 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
-| --- | --- | --- | --- | --- |
-| 161 / Intervention des services opérationnels | 261 519 891 | 274 794 306 | 241 488 411 | 266 656 299 |
-| + | 237 076 376 | 234 981 882 | 236 014 674 | 229 834 224 |
-| Titre 2. Dépenses de personnel | 127 634 903 | 154 772 124 | 127 634 903 | 154 772 124 |
-| + | 126 742 463 | 154 665 069 | 126 742 463 | 154 665 069 |
-| Autres dépenses : | 133 884 988 | 120 022 182 | 113 853 508 | 111 884 175 |
-| + | 110 333 913 | 80 316 813 | 109 272 211 | 75 169 155 |
-| Titre 3. Dépenses de fonctionnement | 84 145 508 | 87 742 182 | 85 715 508 | 88 047 175 |
-| + | 82 522 548 | 67 387 163 | 84 882 644 | 61 512 541 |
-| Titre 5. Dépenses d’investissement | 49 739 480 | 32 280 000 | 28 138 000 | 23 837 000 |
-| + | 27 811 365 | 12 929 580 | 24 389 567 | 13 656 544 |
-| Titre 6. Dépenses d’intervention |  | 70 |  | 70 |
-| 128 / Coordination des moyens de secours | 187 015 228 | 180 558 391 | 179 805 677 | 195 945 086 |
-| + | 192 110 142 | 218 471 533 | 183 351 203 | 231 592 644 |
-| Titre 2. Dépenses de personnel | 23 744 759 | 90 000 000 | 23 744 759 | 90 000 000 |
-| + | 23 329 526 | 24 443 269 | 23 329 526 | 24 443 269 |
-| Autres dépenses : | 163 270 469 | 90 558 391 | 156 060 918 | 105 945 086 |
-| + | 168 780 616 | 194 028 264 | 160 021 677 | 207 149 375 |
-| Titre 3. Dépenses de fonctionnement | 23 192 533 | 25 797 300 | 23 285 732 | 29 054 732 |
-| + | 38 857 547 | 41 912 705 | 32 007 755 | 44 176 719 |
-| Titre 5. Dépenses d’investissement | 18 482 220 | 2 370 000 | 11 179 470 | 14 354 750 |
-| + | 12 907 948 | 10 151 229 | 12 552 847 | 14 009 451 |
-| Titre 6. Dépenses d’intervention | 119 127 168 | 59 288 314 | 119 127 168 | 59 432 827 |
-| + | 114 633 695 | 138 992 276 | 113 079 649 | 145 991 151 |
-| Titre 7. Dépenses d’opérations financières | 2 468 548 | 3 102 777 | 2 468 548 | 3 102 777 |
-| + | 2 381 426 | 2 972 054 | 2 381 426 | 2 972 054 |
-| Total des crédits prévus | 448 535 119 | 455 352 697 | 421 294 088 | 462 601 385 |
-| Total des crédits consommés | 429 186 518 | 453 453 415 | 419 365 877 | 461 426 868 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 151 379 662 | 244 772 124 | 151 379 662 | 244 772 124 |
-| + | 150 071 989 | 179 108 338 | 150 071 989 | 179 108 338 |
-| Autres dépenses : | 297 155 457 | 210 580 573 | 269 914 426 | 217 829 261 |
-| + | 279 114 529 | 274 345 077 | 269 293 888 | 282 318 530 |
-| Titre 3. Dépenses de fonctionnement | 107 338 041 | 113 539 482 | 109 001 240 | 117 101 907 |
-| + | 121 380 095 | 109 299 868 | 116 890 399 | 105 689 260 |
-| Titre 5. Dépenses d’investissement | 68 221 700 | 34 650 000 | 39 317 470 | 38 191 750 |
-| + | 40 719 313 | 23 080 809 | 36 942 414 | 27 665 995 |
-| Titre 6. Dépenses d’intervention | 119 127 168 | 59 288 314 | 119 127 168 | 59 432 827 |
-| + | 114 633 695 | 138 992 346 | 113 079 649 | 145 991 221 |
-| Titre 7. Dépenses d’opérations financières | 2 468 548 | 3 102 777 | 2 468 548 | 3 102 777 |
-| + | 2 381 426 | 2 972 054 | 2 381 426 | 2 972 054 |
+<!-- tableau id=p013-t242 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2009 | Autorisations d’engagement › 2010 | Crédits de paiement › 2009 | Crédits de paiement › 2010 |
+| --- | --- | --- | --- | --- | --- |
+| 161 / Intervention des services opérationnels | Prévision LFI y.c. FDC et ADP | 261 519 891 | 274 794 306 | 241 488 411 | 266 656 299 |
+| + | Consommation | 237 076 376 | 234 981 882 | 236 014 674 | 229 834 224 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 127 634 903 | 154 772 124 | 127 634 903 | 154 772 124 |
+| + | Consommation | 126 742 463 | 154 665 069 | 126 742 463 | 154 665 069 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 133 884 988 | 120 022 182 | 113 853 508 | 111 884 175 |
+| + | Consommation | 110 333 913 | 80 316 813 | 109 272 211 | 75 169 155 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 84 145 508 | 87 742 182 | 85 715 508 | 88 047 175 |
+| + | Consommation | 82 522 548 | 67 387 163 | 84 882 644 | 61 512 541 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 49 739 480 | 32 280 000 | 28 138 000 | 23 837 000 |
+| + | Consommation | 27 811 365 | 12 929 580 | 24 389 567 | 13 656 544 |
+| Titre 6. Dépenses d’intervention |  |  | 70 |  | 70 |
+| 128 / Coordination des moyens de secours | Prévision LFI y.c. FDC et ADP | 187 015 228 | 180 558 391 | 179 805 677 | 195 945 086 |
+| + | Consommation | 192 110 142 | 218 471 533 | 183 351 203 | 231 592 644 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 23 744 759 | 90 000 000 | 23 744 759 | 90 000 000 |
+| + | Consommation | 23 329 526 | 24 443 269 | 23 329 526 | 24 443 269 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 163 270 469 | 90 558 391 | 156 060 918 | 105 945 086 |
+| + | Consommation | 168 780 616 | 194 028 264 | 160 021 677 | 207 149 375 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 23 192 533 | 25 797 300 | 23 285 732 | 29 054 732 |
+| + | Consommation | 38 857 547 | 41 912 705 | 32 007 755 | 44 176 719 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 18 482 220 | 2 370 000 | 11 179 470 | 14 354 750 |
+| + | Consommation | 12 907 948 | 10 151 229 | 12 552 847 | 14 009 451 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 119 127 168 | 59 288 314 | 119 127 168 | 59 432 827 |
+| + | Consommation | 114 633 695 | 138 992 276 | 113 079 649 | 145 991 151 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 2 468 548 | 3 102 777 | 2 468 548 | 3 102 777 |
+| + | Consommation | 2 381 426 | 2 972 054 | 2 381 426 | 2 972 054 |
+| Total des crédits prévus |  | 448 535 119 | 455 352 697 | 421 294 088 | 462 601 385 |
+| Total des crédits consommés |  | 429 186 518 | 453 453 415 | 419 365 877 | 461 426 868 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 151 379 662 | 244 772 124 | 151 379 662 | 244 772 124 |
+| + | Consommation | 150 071 989 | 179 108 338 | 150 071 989 | 179 108 338 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 297 155 457 | 210 580 573 | 269 914 426 | 217 829 261 |
+| + | Consommation | 279 114 529 | 274 345 077 | 269 293 888 | 282 318 530 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 107 338 041 | 113 539 482 | 109 001 240 | 117 101 907 |
+| + | Consommation | 121 380 095 | 109 299 868 | 116 890 399 | 105 689 260 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 68 221 700 | 34 650 000 | 39 317 470 | 38 191 750 |
+| + | Consommation | 40 719 313 | 23 080 809 | 36 942 414 | 27 665 995 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 119 127 168 | 59 288 314 | 119 127 168 | 59 432 827 |
+| + | Consommation | 114 633 695 | 138 992 346 | 113 079 649 | 145 991 221 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP | 2 468 548 | 3 102 777 | 2 468 548 | 3 102 777 |
+| + | Consommation | 2 381 426 | 2 972 054 | 2 381 426 | 2 972 054 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -355,52 +355,52 @@ Le nombre de personnes secourues par les hélicoptères de la sécurité civile 
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t254 pages=18 -->
+<!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’État à la lutte contre les feux de forêts | 40 601 579 | 48 946 403 | 1 427 700 |  | 90 975 682 | 90 993 339 |
-| + |  | 39 589 840 | 49 545 872 | 457 626 |  | 89 593 338 |  |
-| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | 48 336 541 | 4 757 298 | 4 194 319 |  | 57 288 158 | 57 305 815 |
-| + |  | 46 735 875 | 4 623 447 | 4 868 574 |  | 56 227 896 |  |
-|  | technologiques |  |  |  |  |  |  |
-| 03 | Secours à personne par hélicoptère | 23 106 767 | 30 313 475 | 19 178 926 |  | 72 599 168 | 74 180 891 |
-| + |  | 26 183 730 | 7 853 286 | 1 582 652 |  | 35 619 668 |  |
-| 04 | Neutralisation des engins explosifs | 25 618 452 | 3 490 312 | 6 079 055 |  | 35 187 819 | 35 205 476 |
-| + |  | 26 246 704 | 5 364 558 | 6 020 728 | 70 | 37 632 060 |  |
-| 05 | Pilotage de la politique de sécurité civile (nouveau) | 16 895 127 |  |  |  | 16 895 127 | 17 108 785 |
-| + |  | 15 908 920 |  |  |  | 15 908 920 |  |
-| Total des AE prévues en LFI |  | 154 558 466 | 87 507 488 | 30 880 000 |  | 272 945 954 | 274 794 306 |
-| Ouvertures par voie de FDC et ADP |  | \+179 396 | \+5 072 696 |  |  | \+5 252 092 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+5 205 | -5 908 598 |  |  | -5 903 393 |  |
-| Total des AE ouvertes |  | 154 743 067 | 117 551 586 |  |  | 272 294 653 |  |
-| Total des AE consommées |  | 154 665 069 | 67 387 163 | 12 929 580 | 70 | 234 981 882 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Participation de l’État à la lutte contre les feux de forêts | Prévision LFI 2010 | 40 601 579 | 48 946 403 | 1 427 700 |  | 90 975 682 | 90 993 339 |
+| + |  | Consommation 2010 | 39 589 840 | 49 545 872 | 457 626 |  | 89 593 338 |  |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | Prévision LFI 2010 | 48 336 541 | 4 757 298 | 4 194 319 |  | 57 288 158 | 57 305 815 |
+| + |  | Consommation 2010 | 46 735 875 | 4 623 447 | 4 868 574 |  | 56 227 896 |  |
+| + | technologiques |  |  |  |  |  |  |  |
+| 03 | Secours à personne par hélicoptère | Prévision LFI 2010 | 23 106 767 | 30 313 475 | 19 178 926 |  | 72 599 168 | 74 180 891 |
+| + |  | Consommation 2010 | 26 183 730 | 7 853 286 | 1 582 652 |  | 35 619 668 |  |
+| 04 | Neutralisation des engins explosifs | Prévision LFI 2010 | 25 618 452 | 3 490 312 | 6 079 055 |  | 35 187 819 | 35 205 476 |
+| + |  | Consommation 2010 | 26 246 704 | 5 364 558 | 6 020 728 | 70 | 37 632 060 |  |
+| 05 | Pilotage de la politique de sécurité civile (nouveau) | Prévision LFI 2010 | 16 895 127 |  |  |  | 16 895 127 | 17 108 785 |
+| + |  | Consommation 2010 | 15 908 920 |  |  |  | 15 908 920 |  |
+| Total des AE prévues en LFI |  |  | 154 558 466 | 87 507 488 | 30 880 000 |  | 272 945 954 | 274 794 306 |
+| Ouvertures par voie de FDC et ADP |  |  | \+179 396 | \+5 072 696 |  |  | \+5 252 092 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+5 205 | -5 908 598 |  |  | -5 903 393 |  |
+| Total des AE ouvertes |  |  | 154 743 067 | 117 551 586 |  |  | 272 294 653 |  |
+| Total des AE consommées |  |  | 154 665 069 | 67 387 163 | 12 929 580 | 70 | 234 981 882 |  |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t530 pages=18 -->
+<!-- tableau id=p018-t530 pages=18 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’État à la lutte contre les feux de forêts | 40 601 579 | 49 026 241 | 1 427 700 |  | 91 055 520 | 91 073 177 |
-| + |  | 39 589 840 | 44 008 801 | 519 326 |  | 84 117 967 |  |
-| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | 48 336 541 | 4 774 742 | 3 618 614 |  | 56 729 897 | 56 747 554 |
-| + |  | 46 735 875 | 4 437 946 | 5 587 742 |  | 56 761 563 |  |
-|  | technologiques |  |  |  |  |  |  |
-| 03 | Secours à personne par hélicoptère | 23 106 767 | 30 504 082 | 11 654 094 |  | 65 264 943 | 66 846 666 |
-| + |  | 26 183 730 | 7 733 483 | 1 636 940 |  | 35 554 153 |  |
-| 04 | Neutralisation des engins explosifs | 25 618 452 | 3 507 416 | 5 736 592 |  | 34 862 460 | 34 880 117 |
-| + |  | 26 246 704 | 5 332 311 | 5 912 536 | 70 | 37 491 621 |  |
-| 05 | Pilotage de la politique de sécurité civile (nouveau) | 16 895 127 |  |  |  | 16 895 127 | 17 108 785 |
-| + |  | 15 908 920 |  |  |  | 15 908 920 |  |
-| Total des CP prévus en LFI |  | 154 558 466 | 87 812 481 | 22 437 000 |  | 264 807 947 | 266 656 299 |
-| Ouvertures par voie de FDC et ADP |  | \+179 396 | \+5 072 696 |  |  | \+5 252 092 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+5 205 | -18 588 977 |  |  | -18 583 772 |  |
-| Total des CP ouverts |  | 154 743 067 | 96 733 200 |  |  | 251 476 267 |  |
-| Total des CP consommés |  | 154 665 069 | 61 512 541 | 13 656 544 | 70 | 229 834 224 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Participation de l’État à la lutte contre les feux de forêts | Prévision LFI 2010 | 40 601 579 | 49 026 241 | 1 427 700 |  | 91 055 520 | 91 073 177 |
+| + |  | Consommation 2010 | 39 589 840 | 44 008 801 | 519 326 |  | 84 117 967 |  |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | Prévision LFI 2010 | 48 336 541 | 4 774 742 | 3 618 614 |  | 56 729 897 | 56 747 554 |
+| + |  | Consommation 2010 | 46 735 875 | 4 437 946 | 5 587 742 |  | 56 761 563 |  |
+| + | technologiques |  |  |  |  |  |  |  |
+| 03 | Secours à personne par hélicoptère | Prévision LFI 2010 | 23 106 767 | 30 504 082 | 11 654 094 |  | 65 264 943 | 66 846 666 |
+| + |  | Consommation 2010 | 26 183 730 | 7 733 483 | 1 636 940 |  | 35 554 153 |  |
+| 04 | Neutralisation des engins explosifs | Prévision LFI 2010 | 25 618 452 | 3 507 416 | 5 736 592 |  | 34 862 460 | 34 880 117 |
+| + |  | Consommation 2010 | 26 246 704 | 5 332 311 | 5 912 536 | 70 | 37 491 621 |  |
+| 05 | Pilotage de la politique de sécurité civile (nouveau) | Prévision LFI 2010 | 16 895 127 |  |  |  | 16 895 127 | 17 108 785 |
+| + |  | Consommation 2010 | 15 908 920 |  |  |  | 15 908 920 |  |
+| Total des CP prévus en LFI |  |  | 154 558 466 | 87 812 481 | 22 437 000 |  | 264 807 947 | 266 656 299 |
+| Ouvertures par voie de FDC et ADP |  |  | \+179 396 | \+5 072 696 |  |  | \+5 252 092 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+5 205 | -18 588 977 |  |  | -18 583 772 |  |
+| Total des CP ouverts |  |  | 154 743 067 | 96 733 200 |  |  | 251 476 267 |  |
+| Total des CP consommés |  |  | 154 665 069 | 61 512 541 | 13 656 544 | 70 | 229 834 224 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -410,46 +410,42 @@ Le nombre de personnes secourues par les hélicoptères de la sécurité civile 
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p019-t255 pages=19 -->
+<!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |
-| 01 | Participation de l’État à la lutte contre les feux de forêts | 51 958 191 | 48 226 926 | 3 264 600 | 103 449 717 | 103 449 717 |
-| + |  | 50 217 626 | 45 135 394 | 275 457 |  | 95 628 477 |
-| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | 26 651 690 | 3 015 804 | 1 806 400 | 31 473 894 | 31 684 702 |
-| + |  | 26 690 593 | 3 757 517 | 5 282 192 |  | 35 730 302 |
-|  | technologiques |  |  |  |  |  |
-| 03 | Secours à personne par hélicoptère | 24 477 432 | 29 134 113 | 39 469 480 | 93 081 025 | 93 245 121 |
-| + |  | 24 824 952 | 28 078 524 | 24 418 331 |  | 77 321 807 |
-| 04 | Neutralisation des engins explosifs | 24 336 782 | 3 534 300 | 5 199 000 | 33 070 082 | 33 140 351 |
-| + |  | 25 009 292 | 5 551 113 | -2 164 615 |  | 28 395 790 |
-| Total des AE prévues en LFI |  | 127 424 095 | 83 911 143 | 49 739 480 | 261 074 718 | 261 519 891 |
-| Total des AE consommées |  | 126 742 463 | 82 522 548 | 27 811 365 |  | 237 076 376 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Participation de l’État à la lutte contre les feux de forêts | Prévision LFI 2009 | 51 958 191 | 48 226 926 | 3 264 600 | 103 449 717 | 103 449 717 |
+| + |  | Consommation 2009 | 50 217 626 | 45 135 394 | 275 457 |  | 95 628 477 |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | Prévision LFI 2009 | 26 651 690 | 3 015 804 | 1 806 400 | 31 473 894 | 31 684 702 |
+| + |  | Consommation 2009 | 26 690 593 | 3 757 517 | 5 282 192 |  | 35 730 302 |
+| + | technologiques |  |  |  |  |  |  |
+| 03 | Secours à personne par hélicoptère | Prévision LFI 2009 | 24 477 432 | 29 134 113 | 39 469 480 | 93 081 025 | 93 245 121 |
+| + |  | Consommation 2009 | 24 824 952 | 28 078 524 | 24 418 331 |  | 77 321 807 |
+| 04 | Neutralisation des engins explosifs | Prévision LFI 2009 | 24 336 782 | 3 534 300 | 5 199 000 | 33 070 082 | 33 140 351 |
+| + |  | Consommation 2009 | 25 009 292 | 5 551 113 | -2 164 615 |  | 28 395 790 |
+| Total des AE prévues en LFI |  |  | 127 424 095 | 83 911 143 | 49 739 480 | 261 074 718 | 261 519 891 |
+| Total des AE consommées |  |  | 126 742 463 | 82 522 548 | 27 811 365 |  | 237 076 376 |
 <!-- /tableau -->
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t470 pages=19 -->
+<!-- tableau id=p019-t470 pages=19 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |
-| 01 | Participation de l’État à la lutte contre les feux de forêts | 51 958 191 | 49 726 926 | 6 098 200 | 107 783 317 | 107 783 317 |
-| + |  | 50 217 626 | 54 173 863 | 2 204 770 |  | 106 596 259 |
-| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | 26 651 690 | 3 015 804 | 3 028 800 | 32 696 294 | 32 907 102 |
-| + |  | 26 690 593 | 3 904 938 | 5 785 843 |  | 36 381 374 |
-|  | technologiques |  |  |  |  |  |
-| 03 | Secours à personne par hélicoptère | 24 477 432 | 29 204 113 | 12 956 000 | 66 637 545 | 66 801 641 |
-| + |  | 24 824 952 | 20 772 794 | 12 234 872 |  | 57 832 618 |
-| 04 | Neutralisation des engins explosifs | 24 336 782 | 3 534 300 | 6 055 000 | 33 926 082 | 33 996 351 |
-| + |  | 25 009 292 | 6 031 049 | 4 164 082 |  | 35 204 423 |
-| Total des CP prévus en LFI |  | 127 424 095 | 85 481 143 | 28 138 000 | 241 043 238 | 241 488 411 |
-| Total des CP consommés |  | 126 742 463 | 84 882 644 | 24 389 567 |  | 236 014 674 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Participation de l’État à la lutte contre les feux de forêts | Prévision LFI 2009 | 51 958 191 | 49 726 926 | 6 098 200 | 107 783 317 | 107 783 317 |
+| + |  | Consommation 2009 | 50 217 626 | 54 173 863 | 2 204 770 |  | 106 596 259 |
+| 02 | Interventions spécialisées sur les autres catastrophes naturelles et | Prévision LFI 2009 | 26 651 690 | 3 015 804 | 3 028 800 | 32 696 294 | 32 907 102 |
+| + |  | Consommation 2009 | 26 690 593 | 3 904 938 | 5 785 843 |  | 36 381 374 |
+| + | technologiques |  |  |  |  |  |  |
+| 03 | Secours à personne par hélicoptère | Prévision LFI 2009 | 24 477 432 | 29 204 113 | 12 956 000 | 66 637 545 | 66 801 641 |
+| + |  | Consommation 2009 | 24 824 952 | 20 772 794 | 12 234 872 |  | 57 832 618 |
+| 04 | Neutralisation des engins explosifs | Prévision LFI 2009 | 24 336 782 | 3 534 300 | 6 055 000 | 33 926 082 | 33 996 351 |
+| + |  | Consommation 2009 | 25 009 292 | 6 031 049 | 4 164 082 |  | 35 204 423 |
+| Total des CP prévus en LFI |  |  | 127 424 095 | 85 481 143 | 28 138 000 | 241 043 238 | 241 488 411 |
+| Total des CP consommés |  |  | 126 742 463 | 84 882 644 | 24 389 567 |  | 236 014 674 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -967,26 +963,26 @@ Le délai moyen de satisfaction des demandes d’intervention sur engins de guer
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p034-t221 pages=34 -->
+<!-- tableau id=p034-t221 pages=34 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Participation de l’État à la lutte | 40 601 579 | 50 374 103 | 90 993 339 | 40 601 579 | 50 453 941 | 91 073 177 |
-| + | contre les feux de forêts | 39 589 840 | 50 003 498 | 89 593 338 | 39 589 840 | 44 528 127 | 84 117 967 |
-| 02 | Interventions spécialisées sur | 48 336 541 | 8 951 617 | 57 305 815 | 48 336 541 | 8 393 356 | 56 747 554 |
-| + | les autres catastrophes naturelles et technologiques | 46 735 875 | 9 492 021 | 56 227 896 | 46 735 875 | 10 025 688 | 56 761 563 |
-| 03 | Secours à personne par | 23 106 767 | 49 492 401 | 74 180 891 | 23 106 767 | 42 158 176 | 66 846 666 |
-| + | hélicoptère | 26 183 730 | 9 435 938 | 35 619 668 | 26 183 730 | 9 370 423 | 35 554 153 |
-| 04 | Neutralisation des engins | 25 618 452 | 9 569 367 | 35 205 476 | 25 618 452 | 9 244 008 | 34 880 117 |
-| + | explosifs | 26 246 704 | 11 385 356 | 37 632 060 | 26 246 704 | 11 244 917 | 37 491 621 |
-| 05 | Pilotage de la politique de | 16 895 127 | 0 | 17 108 785 | 16 895 127 | 0 | 17 108 785 |
-| + | sécurité civile (nouveau) | 15 908 920 | 0 | 15 908 920 | 15 908 920 | 0 | 15 908 920 |
-| Total des crédits prévus en LFI |  | 154 558 466 | 118 387 488 | 274 794 306 | 154 558 466 | 110 249 481 | 266 656 299 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+184 601 | -835 902 | -651 301 | \+184 601 | -13 516 281 | -13 331 680 |
-| Total des crédits ouverts |  | 154 743 067 | 117 551 586 | 272 294 653 | 154 743 067 | 96 733 200 | 251 476 267 |
-| Total des crédits consommés |  | 154 665 069 | 80 316 813 | 234 981 882 | 154 665 069 | 75 169 155 | 229 834 224 |
-| Crédits consommés - crédits ouverts |  | -77 998 | -37 234 773 | -37 312 771 | -77 998 | -21 564 045 | -21 642 043 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Participation de l’État à la lutte | Prévision LFI | 40 601 579 | 50 374 103 | 90 993 339 | 40 601 579 | 50 453 941 | 91 073 177 |
+| + | contre les feux de forêts | Consommation | 39 589 840 | 50 003 498 | 89 593 338 | 39 589 840 | 44 528 127 | 84 117 967 |
+| 02 | Interventions spécialisées sur | Prévision LFI | 48 336 541 | 8 951 617 | 57 305 815 | 48 336 541 | 8 393 356 | 56 747 554 |
+| + | les autres catastrophes naturelles et technologiques | Consommation | 46 735 875 | 9 492 021 | 56 227 896 | 46 735 875 | 10 025 688 | 56 761 563 |
+| 03 | Secours à personne par | Prévision LFI | 23 106 767 | 49 492 401 | 74 180 891 | 23 106 767 | 42 158 176 | 66 846 666 |
+| + | hélicoptère | Consommation | 26 183 730 | 9 435 938 | 35 619 668 | 26 183 730 | 9 370 423 | 35 554 153 |
+| 04 | Neutralisation des engins | Prévision LFI | 25 618 452 | 9 569 367 | 35 205 476 | 25 618 452 | 9 244 008 | 34 880 117 |
+| + | explosifs | Consommation | 26 246 704 | 11 385 356 | 37 632 060 | 26 246 704 | 11 244 917 | 37 491 621 |
+| 05 | Pilotage de la politique de | Prévision LFI | 16 895 127 | 0 | 17 108 785 | 16 895 127 | 0 | 17 108 785 |
+| + | sécurité civile (nouveau) | Consommation | 15 908 920 | 0 | 15 908 920 | 15 908 920 | 0 | 15 908 920 |
+| Total des crédits prévus en LFI |  |  | 154 558 466 | 118 387 488 | 274 794 306 | 154 558 466 | 110 249 481 | 266 656 299 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+184 601 | -835 902 | -651 301 | \+184 601 | -13 516 281 | -13 331 680 |
+| Total des crédits ouverts |  |  | 154 743 067 | 117 551 586 | 272 294 653 | 154 743 067 | 96 733 200 | 251 476 267 |
+| Total des crédits consommés |  |  | 154 665 069 | 80 316 813 | 234 981 882 | 154 665 069 | 75 169 155 | 229 834 224 |
+| Crédits consommés - crédits ouverts |  |  | -77 998 | -37 234 773 | -37 312 771 | -77 998 | -21 564 045 | -21 642 043 |
 <!-- /tableau -->
 
 <!-- tableau id=p034-t530 pages=34 -->
@@ -2118,42 +2114,42 @@ Ceci aura pour conséquence d’améliorer la connaissance fine des évènements
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p062-t254 pages=62 -->
+<!-- tableau id=p062-t254 pages=62 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préparation et gestion des crises | 90 000 000 | 2 675 638 | 2 370 000 | 4 789 857 |  | 99 835 495 | 104 605 495 |
-| + |  | 24 443 269 | 14 409 225 | 7 905 890 | 25 718 639 |  | 72 477 023 |  |
-| 02 | Coordination des acteurs de la sécurité civile |  | 4 668 842 |  | 54 473 457 | 3 102 777 | 62 245 076 | 62 245 076 |
-| + |  |  | 12 770 059 | 5 504 144 | 113 276 035 | 2 972 054 | 134 522 292 |  |
-| 03 | Soutien à la politique de sécurité civile |  | 13 668 269 |  | 25 000 |  | 13 693 269 | 13 707 820 |
-| + |  |  | 14 733 421 | -3 258 805 | -2 398 |  | 11 472 218 |  |
-| Total des AE prévues en LFI |  | 90 000 000 | 21 012 749 | 2 370 000 | 59 288 314 | 3 102 777 | 175 773 840 | 180 558 391 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+8 623 497 |  |  |  | \+8 623 497 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | -19 000 000 | \+69 173 767 |  |  |  | \+50 173 767 |  |
-| Total des AE ouvertes |  | 71 000 000 | 163 571 104 |  |  |  | 234 571 104 |  |
-| Total des AE consommées |  | 24 443 269 | 41 912 705 | 10 151 229 | 138 992 276 | 2 972 054 | 218 471 533 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Préparation et gestion des crises | Prévision LFI 2010 | 90 000 000 | 2 675 638 | 2 370 000 | 4 789 857 |  | 99 835 495 | 104 605 495 |
+| + |  | Consommation 2010 | 24 443 269 | 14 409 225 | 7 905 890 | 25 718 639 |  | 72 477 023 |  |
+| 02 | Coordination des acteurs de la sécurité civile | Prévision LFI 2010 |  | 4 668 842 |  | 54 473 457 | 3 102 777 | 62 245 076 | 62 245 076 |
+| + |  | Consommation 2010 |  | 12 770 059 | 5 504 144 | 113 276 035 | 2 972 054 | 134 522 292 |  |
+| 03 | Soutien à la politique de sécurité civile | Prévision LFI 2010 |  | 13 668 269 |  | 25 000 |  | 13 693 269 | 13 707 820 |
+| + |  | Consommation 2010 |  | 14 733 421 | -3 258 805 | -2 398 |  | 11 472 218 |  |
+| Total des AE prévues en LFI |  |  | 90 000 000 | 21 012 749 | 2 370 000 | 59 288 314 | 3 102 777 | 175 773 840 | 180 558 391 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+8 623 497 |  |  |  | \+8 623 497 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | -19 000 000 | \+69 173 767 |  |  |  | \+50 173 767 |  |
+| Total des AE ouvertes |  |  | 71 000 000 | 163 571 104 |  |  |  | 234 571 104 |  |
+| Total des AE consommées |  |  | 24 443 269 | 41 912 705 | 10 151 229 | 138 992 276 | 2 972 054 | 218 471 533 |  |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p062-t479 pages=62 -->
+<!-- tableau id=p062-t479 pages=62 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2010 Consommation 2010 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préparation et gestion des crises | 90 000 000 | 3 455 638 | 3 695 000 | 4 789 857 |  | 101 940 495 | 106 710 495 |
-| + |  | 24 443 269 | 15 438 827 | 7 007 833 | 31 605 363 |  | 78 495 292 |  |
-| 02 | Coordination des acteurs de la sécurité civile |  | 7 146 274 | 10 459 750 | 54 617 970 | 3 102 777 | 75 326 771 | 75 326 771 |
-| + |  |  | 13 767 988 | 9 075 779 | 114 275 612 | 2 972 054 | 140 091 433 |  |
-| 03 | Soutien à la politique de sécurité civile |  | 13 668 269 | 200 000 | 25 000 |  | 13 893 269 | 13 907 820 |
-| + |  |  | 14 969 904 | -2 074 161 | 110 176 |  | 13 005 919 |  |
-| Total des CP prévus en LFI |  | 90 000 000 | 24 270 181 | 14 354 750 | 59 432 827 | 3 102 777 | 191 160 535 | 195 945 086 |
-| Ouvertures par voie de FDC et ADP |  | 0 | \+8 623 497 |  |  |  | \+8 623 497 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | -19 000 000 | \+63 421 425 |  |  |  | \+44 421 425 |  |
-| Total des CP ouverts |  | 71 000 000 | 173 205 457 |  |  |  | 244 205 457 |  |
-| Total des CP consommés |  | 24 443 269 | 44 176 719 | 14 009 451 | 145 991 151 | 2 972 054 | 231 592 644 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Préparation et gestion des crises | Prévision LFI 2010 | 90 000 000 | 3 455 638 | 3 695 000 | 4 789 857 |  | 101 940 495 | 106 710 495 |
+| + |  | Consommation 2010 | 24 443 269 | 15 438 827 | 7 007 833 | 31 605 363 |  | 78 495 292 |  |
+| 02 | Coordination des acteurs de la sécurité civile | Prévision LFI 2010 |  | 7 146 274 | 10 459 750 | 54 617 970 | 3 102 777 | 75 326 771 | 75 326 771 |
+| + |  | Consommation 2010 |  | 13 767 988 | 9 075 779 | 114 275 612 | 2 972 054 | 140 091 433 |  |
+| 03 | Soutien à la politique de sécurité civile | Prévision LFI 2010 |  | 13 668 269 | 200 000 | 25 000 |  | 13 893 269 | 13 907 820 |
+| + |  | Consommation 2010 |  | 14 969 904 | -2 074 161 | 110 176 |  | 13 005 919 |  |
+| Total des CP prévus en LFI |  |  | 90 000 000 | 24 270 181 | 14 354 750 | 59 432 827 | 3 102 777 | 191 160 535 | 195 945 086 |
+| Ouvertures par voie de FDC et ADP |  |  | 0 | \+8 623 497 |  |  |  | \+8 623 497 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | -19 000 000 | \+63 421 425 |  |  |  | \+44 421 425 |  |
+| Total des CP ouverts |  |  | 71 000 000 | 173 205 457 |  |  |  | 244 205 457 |  |
+| Total des CP consommés |  |  | 24 443 269 | 44 176 719 | 14 009 451 | 145 991 151 | 2 972 054 | 231 592 644 |  |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -2163,40 +2159,36 @@ Ceci aura pour conséquence d’améliorer la connaissance fine des évènements
 
 ### 2009 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p063-t255 pages=63 -->
+<!-- tableau id=p063-t255 pages=63 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |  |  |
-| 01 | Préparation et gestion des crises | 8 548 675 | 3 875 639 | 3 895 000 | 4 785 849 |  | 21 105 163 | 21 105 163 |
-| + |  | 6 374 447 | 14 641 704 | 666 256 | 10 498 178 |  |  | 32 180 585 |
-| 02 | Coordination des acteurs de la sécurité civile | 1 997 468 | 4 785 843 | 14 000 000 | 114 316 571 | 2 468 548 | 137 568 430 | 138 608 430 |
-| + |  | 317 240 | 9 626 445 | 10 712 391 | 104 133 914 | 2 381 426 |  | 127 171 416 |
-| 03 | Soutien à la politique de sécurité civile | 13 195 766 | 13 482 500 | 550 000 | 24 748 |  | 27 253 014 | 27 301 635 |
-| + |  | 16 637 839 | 14 589 398 | 1 529 301 | 1 603 |  |  | 32 758 141 |
-| Total des AE prévues en LFI |  | 23 741 909 | 22 143 982 | 18 445 000 | 119 127 168 | 2 468 548 | 185 926 607 | 187 015 228 |
-| Total des AE consommées |  | 23 329 526 | 38 857 547 | 12 907 948 | 114 633 695 | 2 381 426 |  | 192 110 142 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Préparation et gestion des crises | Prévision LFI 2009 | 8 548 675 | 3 875 639 | 3 895 000 | 4 785 849 |  | 21 105 163 | 21 105 163 |
+| + |  | Consommation 2009 | 6 374 447 | 14 641 704 | 666 256 | 10 498 178 |  |  | 32 180 585 |
+| 02 | Coordination des acteurs de la sécurité civile | Prévision LFI 2009 | 1 997 468 | 4 785 843 | 14 000 000 | 114 316 571 | 2 468 548 | 137 568 430 | 138 608 430 |
+| + |  | Consommation 2009 | 317 240 | 9 626 445 | 10 712 391 | 104 133 914 | 2 381 426 |  | 127 171 416 |
+| 03 | Soutien à la politique de sécurité civile | Prévision LFI 2009 | 13 195 766 | 13 482 500 | 550 000 | 24 748 |  | 27 253 014 | 27 301 635 |
+| + |  | Consommation 2009 | 16 637 839 | 14 589 398 | 1 529 301 | 1 603 |  |  | 32 758 141 |
+| Total des AE prévues en LFI |  |  | 23 741 909 | 22 143 982 | 18 445 000 | 119 127 168 | 2 468 548 | 185 926 607 | 187 015 228 |
+| Total des AE consommées |  |  | 23 329 526 | 38 857 547 | 12 907 948 | 114 633 695 | 2 381 426 |  | 192 110 142 |
 <!-- /tableau -->
 
 ### 2009 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p063-t444 pages=63 -->
+<!-- tableau id=p063-t444 pages=63 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2009 |  |  |  |  |  |  |  |  |
-| Consommation 2009 |  |  |  |  |  |  |  |  |
-| 01 | Préparation et gestion des crises | 8 548 675 | 2 645 639 | 2 445 000 | 4 785 849 |  | 18 425 163 | 18 425 163 |
-| + |  | 6 374 447 | 6 657 476 | 420 100 | 10 250 999 |  |  | 23 703 022 |
-| 02 | Coordination des acteurs de la sécurité civile | 1 997 468 | 6 109 042 | 8 497 250 | 114 316 571 | 2 468 548 | 133 388 879 | 134 428 879 |
-| + |  | 317 240 | 10 780 042 | 10 509 489 | 102 803 650 | 2 381 426 |  | 126 791 847 |
-| 03 | Soutien à la politique de sécurité civile | 13 195 766 | 13 482 500 | 200 000 | 24 748 |  | 26 903 014 | 26 951 635 |
-| + |  | 16 637 839 | 14 570 237 | 1 623 258 | 25 000 |  |  | 32 856 334 |
-| Total des CP prévus en LFI |  | 23 741 909 | 22 237 181 | 11 142 250 | 119 127 168 | 2 468 548 | 178 717 056 | 179 805 677 |
-| Total des CP consommés |  | 23 329 526 | 32 007 755 | 12 552 847 | 113 079 649 | 2 381 426 |  | 183 351 203 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Préparation et gestion des crises | Prévision LFI 2009 | 8 548 675 | 2 645 639 | 2 445 000 | 4 785 849 |  | 18 425 163 | 18 425 163 |
+| + |  | Consommation 2009 | 6 374 447 | 6 657 476 | 420 100 | 10 250 999 |  |  | 23 703 022 |
+| 02 | Coordination des acteurs de la sécurité civile | Prévision LFI 2009 | 1 997 468 | 6 109 042 | 8 497 250 | 114 316 571 | 2 468 548 | 133 388 879 | 134 428 879 |
+| + |  | Consommation 2009 | 317 240 | 10 780 042 | 10 509 489 | 102 803 650 | 2 381 426 |  | 126 791 847 |
+| 03 | Soutien à la politique de sécurité civile | Prévision LFI 2009 | 13 195 766 | 13 482 500 | 200 000 | 24 748 |  | 26 903 014 | 26 951 635 |
+| + |  | Consommation 2009 | 16 637 839 | 14 570 237 | 1 623 258 | 25 000 |  |  | 32 856 334 |
+| Total des CP prévus en LFI |  |  | 23 741 909 | 22 237 181 | 11 142 250 | 119 127 168 | 2 468 548 | 178 717 056 | 179 805 677 |
+| Total des CP consommés |  |  | 23 329 526 | 32 007 755 | 12 552 847 | 113 079 649 | 2 381 426 |  | 183 351 203 |
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -2600,22 +2592,22 @@ Le projet ANTARES répond au décret n°2006-106 du 3 février 2006 relatif à l
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p076-t221 pages=76 -->
+<!-- tableau id=p076-t221 pages=76 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Préparation et gestion des | 90 000 000 | 9 835 495 | 104 605 495 | 90 000 000 | 11 940 495 | 106 710 495 |
-| + | crises | 24 443 269 | 48 033 754 | 72 477 023 | 24 443 269 | 54 052 023 | 78 495 292 |
-| 02 | Coordination des acteurs de la |  | 62 245 076 | 62 245 076 |  | 75 326 771 | 75 326 771 |
-| + | sécurité civile |  | 134 522 292 | 134 522 292 |  | 140 091 433 | 140 091 433 |
-| 03 | Soutien à la politique de |  | 13 693 269 | 13 707 820 |  | 13 893 269 | 13 907 820 |
-| + | sécurité civile |  | 11 472 218 | 11 472 218 |  | 13 005 919 | 13 005 919 |
-| Total des crédits prévus en LFI |  | 90 000 000 | 85 773 840 | 180 558 391 | 90 000 000 | 101 160 535 | 195 945 086 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -19 000 000 | \+77 797 264 | \+58 797 264 | -19 000 000 | \+72 044 922 | \+53 044 922 |
-| Total des crédits ouverts |  | 71 000 000 | 163 571 104 | 234 571 104 | 71 000 000 | 173 205 457 | 244 205 457 |
-| Total des crédits consommés |  | 24 443 269 | 194 028 264 | 218 471 533 | 24 443 269 | 207 149 375 | 231 592 644 |
-| Crédits consommés - crédits ouverts |  | -46 556 731 | \+30 457 160 | -16 099 571 | -46 556 731 | \+33 943 918 | -12 612 813 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Préparation et gestion des | Prévision LFI | 90 000 000 | 9 835 495 | 104 605 495 | 90 000 000 | 11 940 495 | 106 710 495 |
+| + | crises | Consommation | 24 443 269 | 48 033 754 | 72 477 023 | 24 443 269 | 54 052 023 | 78 495 292 |
+| 02 | Coordination des acteurs de la | Prévision LFI |  | 62 245 076 | 62 245 076 |  | 75 326 771 | 75 326 771 |
+| + | sécurité civile | Consommation |  | 134 522 292 | 134 522 292 |  | 140 091 433 | 140 091 433 |
+| 03 | Soutien à la politique de | Prévision LFI |  | 13 693 269 | 13 707 820 |  | 13 893 269 | 13 907 820 |
+| + | sécurité civile | Consommation |  | 11 472 218 | 11 472 218 |  | 13 005 919 | 13 005 919 |
+| Total des crédits prévus en LFI |  |  | 90 000 000 | 85 773 840 | 180 558 391 | 90 000 000 | 101 160 535 | 195 945 086 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -19 000 000 | \+77 797 264 | \+58 797 264 | -19 000 000 | \+72 044 922 | \+53 044 922 |
+| Total des crédits ouverts |  |  | 71 000 000 | 163 571 104 | 234 571 104 | 71 000 000 | 173 205 457 | 244 205 457 |
+| Total des crédits consommés |  |  | 24 443 269 | 194 028 264 | 218 471 533 | 24 443 269 | 207 149 375 | 231 592 644 |
+| Crédits consommés - crédits ouverts |  |  | -46 556 731 | \+30 457 160 | -16 099 571 | -46 556 731 | \+33 943 918 | -12 612 813 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

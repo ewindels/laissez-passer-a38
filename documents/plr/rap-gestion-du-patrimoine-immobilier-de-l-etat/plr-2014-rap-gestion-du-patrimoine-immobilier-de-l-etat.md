@@ -167,15 +167,15 @@ Par ailleurs, France Domaine va élaborer, en concertation avec les tutelles, un
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p011-t243 pages=11 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Contribution au désendettement de l'État |  | 80 000 000 | 80 000 000 |  |
-| + |  | 76 553 449 | 76 553 449 |  |
-| Contribution aux dépenses immobilières |  | 485 000 000 | 470 000 000 |  |
-| + |  | 542 615 404 | 499 298 835 |  |
-| Total | 470 000 000 | 565 000 000 | 550 000 000 | -80 000 000 |
-| + | 532 515 568 | 619 168 853 | 575 852 284 | -43 336 716 |
+<!-- tableau id=p011-t243 pages=11 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Contribution au désendettement de l'État | Prévision LFI |  | 80 000 000 | 80 000 000 |  |
+| + | Exécution |  | 76 553 449 | 76 553 449 |  |
+| Contribution aux dépenses immobilières | Prévision LFI |  | 485 000 000 | 470 000 000 |  |
+| + | Exécution |  | 542 615 404 | 499 298 835 |  |
+| Total | Prévision LFI | 470 000 000 | 565 000 000 | 550 000 000 | -80 000 000 |
+| + | Exécution | 532 515 568 | 619 168 853 | 575 852 284 | -43 336 716 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

@@ -688,46 +688,46 @@ L'action de la DGFiP en termes de contrôle des versements au CAS pensions s'est
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p025-t254 pages=25 -->
+<!-- tableau id=p025-t254 pages=25 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnaires civils relevant du code des pensions civiles et | 38 554 600 000 | 400 000 | 38 555 000 000 | 38 555 000 000 |
-| + |  | 38 803 651 619 | 239 303 | 38 803 890 922 |  |
-|  | militaires de retraite |  |  |  |  |
-| 02 | Militaires relevant du code des pensions civiles et militaires de | 9 523 900 000 | 100 000 | 9 524 000 000 | 9 524 000 000 |
-| + |  | 9 495 946 294 | 50 820 | 9 495 997 114 |  |
-|  | retraite |  |  |  |  |
-| 03 | Allocations temporaires d’invalidité | 143 000 000 |  | 143 000 000 | 143 000 000 |
-| + |  | 140 987 800 |  | 140 987 800 |  |
-| Total des AE prévues en LFI |  | 48 221 500 000 | 500 000 | 48 222 000 000 | 48 222 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 085 483 407 | \+905 898 | \+1 086 389 305 |  |
-| Total des AE ouvertes |  | 49 306 983 407 | 1 405 898 | 49 308 389 305 |  |
-| Total des AE consommées |  | 48 440 585 713 | 290 123 | 48 440 875 836 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et | Prévision LFI 2011 | 38 554 600 000 | 400 000 | 38 555 000 000 | 38 555 000 000 |
+| + |  | Consommation 2011 | 38 803 651 619 | 239 303 | 38 803 890 922 |  |
+| + | militaires de retraite |  |  |  |  |  |
+| 02 | Militaires relevant du code des pensions civiles et militaires de | Prévision LFI 2011 | 9 523 900 000 | 100 000 | 9 524 000 000 | 9 524 000 000 |
+| + |  | Consommation 2011 | 9 495 946 294 | 50 820 | 9 495 997 114 |  |
+| + | retraite |  |  |  |  |  |
+| 03 | Allocations temporaires d’invalidité | Prévision LFI 2011 | 143 000 000 |  | 143 000 000 | 143 000 000 |
+| + |  | Consommation 2011 | 140 987 800 |  | 140 987 800 |  |
+| Total des AE prévues en LFI |  |  | 48 221 500 000 | 500 000 | 48 222 000 000 | 48 222 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 085 483 407 | \+905 898 | \+1 086 389 305 |  |
+| Total des AE ouvertes |  |  | 49 306 983 407 | 1 405 898 | 49 308 389 305 |  |
+| Total des AE consommées |  |  | 48 440 585 713 | 290 123 | 48 440 875 836 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p025-t490 pages=25 -->
+<!-- tableau id=p025-t490 pages=25 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnaires civils relevant du code des pensions civiles et | 38 554 600 000 | 400 000 | 38 555 000 000 | 38 555 000 000 |
-| + |  | 38 803 651 619 | 239 303 | 38 803 890 922 |  |
-|  | militaires de retraite |  |  |  |  |
-| 02 | Militaires relevant du code des pensions civiles et militaires de | 9 523 900 000 | 100 000 | 9 524 000 000 | 9 524 000 000 |
-| + |  | 9 495 946 294 | 50 820 | 9 495 997 114 |  |
-|  | retraite |  |  |  |  |
-| 03 | Allocations temporaires d’invalidité | 143 000 000 |  | 143 000 000 | 143 000 000 |
-| + |  | 140 987 800 |  | 140 987 800 |  |
-| Total des CP prévus en LFI |  | 48 221 500 000 | 500 000 | 48 222 000 000 | 48 222 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 085 483 407 | \+905 898 | \+1 086 389 305 |  |
-| Total des CP ouverts |  | 49 306 983 407 | 1 405 898 | 49 308 389 305 |  |
-| Total des CP consommés |  | 48 440 585 713 | 290 123 | 48 440 875 836 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et | Prévision LFI 2011 | 38 554 600 000 | 400 000 | 38 555 000 000 | 38 555 000 000 |
+| + |  | Consommation 2011 | 38 803 651 619 | 239 303 | 38 803 890 922 |  |
+| + | militaires de retraite |  |  |  |  |  |
+| 02 | Militaires relevant du code des pensions civiles et militaires de | Prévision LFI 2011 | 9 523 900 000 | 100 000 | 9 524 000 000 | 9 524 000 000 |
+| + |  | Consommation 2011 | 9 495 946 294 | 50 820 | 9 495 997 114 |  |
+| + | retraite |  |  |  |  |  |
+| 03 | Allocations temporaires d’invalidité | Prévision LFI 2011 | 143 000 000 |  | 143 000 000 | 143 000 000 |
+| + |  | Consommation 2011 | 140 987 800 |  | 140 987 800 |  |
+| Total des CP prévus en LFI |  |  | 48 221 500 000 | 500 000 | 48 222 000 000 | 48 222 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 085 483 407 | \+905 898 | \+1 086 389 305 |  |
+| Total des CP ouverts |  |  | 49 306 983 407 | 1 405 898 | 49 308 389 305 |  |
+| Total des CP consommés |  |  | 48 440 585 713 | 290 123 | 48 440 875 836 |  |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -737,44 +737,40 @@ L'action de la DGFiP en termes de contrôle des versements au CAS pensions s'est
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p026-t255 pages=26 -->
+<!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |
-| 01 | Fonctionnaires civils relevant du code des pensions civiles et | 37 307 600 000 | 400 000 | 37 308 000 000 | 37 308 000 000 |
-| + |  | 37 120 210 849 | 146 647 |  | 37 120 357 496 |
-|  | militaires de retraite |  |  |  |  |
-| 02 | Militaires relevant du code des pensions civiles et militaires de | 9 232 900 000 | 100 000 | 9 233 000 000 | 9 233 000 000 |
-| + |  | 9 342 811 570 | 100 544 |  | 9 342 912 114 |
-|  | retraite |  |  |  |  |
-| 03 | Allocations temporaires d’invalidité | 141 000 000 |  | 141 000 000 | 141 000 000 |
-| + |  | 139 882 406 |  |  | 139 882 406 |
-| Total des AE prévues en LFI |  | 46 681 500 000 | 500 000 | 46 682 000 000 | 46 682 000 000 |
-| Total des AE consommées |  | 46 602 904 825 | 247 191 |  | 46 603 152 016 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et | Prévision LFI 2010 | 37 307 600 000 | 400 000 | 37 308 000 000 | 37 308 000 000 |
+| + |  | Consommation 2010 | 37 120 210 849 | 146 647 |  | 37 120 357 496 |
+| + | militaires de retraite |  |  |  |  |  |
+| 02 | Militaires relevant du code des pensions civiles et militaires de | Prévision LFI 2010 | 9 232 900 000 | 100 000 | 9 233 000 000 | 9 233 000 000 |
+| + |  | Consommation 2010 | 9 342 811 570 | 100 544 |  | 9 342 912 114 |
+| + | retraite |  |  |  |  |  |
+| 03 | Allocations temporaires d’invalidité | Prévision LFI 2010 | 141 000 000 |  | 141 000 000 | 141 000 000 |
+| + |  | Consommation 2010 | 139 882 406 |  |  | 139 882 406 |
+| Total des AE prévues en LFI |  |  | 46 681 500 000 | 500 000 | 46 682 000 000 | 46 682 000 000 |
+| Total des AE consommées |  |  | 46 602 904 825 | 247 191 |  | 46 603 152 016 |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p026-t452 pages=26 -->
+<!-- tableau id=p026-t452 pages=26 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |
-| 01 | Fonctionnaires civils relevant du code des pensions civiles et | 37 307 600 000 | 400 000 | 37 308 000 000 | 37 308 000 000 |
-| + |  | 37 120 210 849 | 146 647 |  | 37 120 357 496 |
-|  | militaires de retraite |  |  |  |  |
-| 02 | Militaires relevant du code des pensions civiles et militaires de | 9 232 900 000 | 100 000 | 9 233 000 000 | 9 233 000 000 |
-| + |  | 9 342 811 570 | 100 544 |  | 9 342 912 114 |
-|  | retraite |  |  |  |  |
-| 03 | Allocations temporaires d’invalidité | 141 000 000 |  | 141 000 000 | 141 000 000 |
-| + |  | 139 882 406 |  |  | 139 882 406 |
-| Total des CP prévus en LFI |  | 46 681 500 000 | 500 000 | 46 682 000 000 | 46 682 000 000 |
-| Total des CP consommés |  | 46 602 904 825 | 247 191 |  | 46 603 152 016 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fonctionnaires civils relevant du code des pensions civiles et | Prévision LFI 2010 | 37 307 600 000 | 400 000 | 37 308 000 000 | 37 308 000 000 |
+| + |  | Consommation 2010 | 37 120 210 849 | 146 647 |  | 37 120 357 496 |
+| + | militaires de retraite |  |  |  |  |  |
+| 02 | Militaires relevant du code des pensions civiles et militaires de | Prévision LFI 2010 | 9 232 900 000 | 100 000 | 9 233 000 000 | 9 233 000 000 |
+| + |  | Consommation 2010 | 9 342 811 570 | 100 544 |  | 9 342 912 114 |
+| + | retraite |  |  |  |  |  |
+| 03 | Allocations temporaires d’invalidité | Prévision LFI 2010 | 141 000 000 |  | 141 000 000 | 141 000 000 |
+| + |  | Consommation 2010 | 139 882 406 |  |  | 139 882 406 |
+| Total des CP prévus en LFI |  |  | 46 681 500 000 | 500 000 | 46 682 000 000 | 46 682 000 000 |
+| Total des CP consommés |  |  | 46 602 904 825 | 247 191 |  | 46 603 152 016 |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -1220,22 +1216,22 @@ Ce niveau d’écart très bas lorsqu’on neutralise l’effet du changement de
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p039-t221 pages=39 -->
+<!-- tableau id=p039-t221 pages=39 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnaires civils relevant du | 38 554 600 000 | 400 000 | 38 555 000 000 | 38 554 600 000 | 400 000 | 38 555 000 000 |
-| + | code des pensions civiles et militaires de retraite | 38 803 651 619 | 239 303 | 38 803 890 922 | 38 803 651 619 | 239 303 | 38 803 890 922 |
-| 02 | Militaires relevant du code des | 9 523 900 000 | 100 000 | 9 524 000 000 | 9 523 900 000 | 100 000 | 9 524 000 000 |
-| + | pensions civiles et militaires de retraite | 9 495 946 294 | 50 820 | 9 495 997 114 | 9 495 946 294 | 50 820 | 9 495 997 114 |
-| 03 | Allocations temporaires | 143 000 000 | 0 | 143 000 000 | 143 000 000 | 0 | 143 000 000 |
-| + | d’invalidité | 140 987 800 | 0 | 140 987 800 | 140 987 800 | 0 | 140 987 800 |
-| Total des crédits prévus en LFI |  | 48 221 500 000 | 500 000 | 48 222 000 000 | 48 221 500 000 | 500 000 | 48 222 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+1 085 483 407 | \+905 898 | \+1 086 389 305 | \+1 085 483 407 | \+905 898 | \+1 086 389 305 |
-| Total des crédits ouverts |  | 49 306 983 407 | 1 405 898 | 49 308 389 305 | 49 306 983 407 | 1 405 898 | 49 308 389 305 |
-| Total des crédits consommés |  | 48 440 585 713 | 290 123 | 48 440 875 836 | 48 440 585 713 | 290 123 | 48 440 875 836 |
-| Crédits consommés - crédits ouverts |  | -866 397 694 | -1 115 775 | -867 513 469 | -866 397 694 | -1 115 775 | -867 513 469 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Fonctionnaires civils relevant du | Prévision LFI | 38 554 600 000 | 400 000 | 38 555 000 000 | 38 554 600 000 | 400 000 | 38 555 000 000 |
+| + | code des pensions civiles et militaires de retraite | Consommation | 38 803 651 619 | 239 303 | 38 803 890 922 | 38 803 651 619 | 239 303 | 38 803 890 922 |
+| 02 | Militaires relevant du code des | Prévision LFI | 9 523 900 000 | 100 000 | 9 524 000 000 | 9 523 900 000 | 100 000 | 9 524 000 000 |
+| + | pensions civiles et militaires de retraite | Consommation | 9 495 946 294 | 50 820 | 9 495 997 114 | 9 495 946 294 | 50 820 | 9 495 997 114 |
+| 03 | Allocations temporaires | Prévision LFI | 143 000 000 | 0 | 143 000 000 | 143 000 000 | 0 | 143 000 000 |
+| + | d’invalidité | Consommation | 140 987 800 | 0 | 140 987 800 | 140 987 800 | 0 | 140 987 800 |
+| Total des crédits prévus en LFI |  |  | 48 221 500 000 | 500 000 | 48 222 000 000 | 48 221 500 000 | 500 000 | 48 222 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+1 085 483 407 | \+905 898 | \+1 086 389 305 | \+1 085 483 407 | \+905 898 | \+1 086 389 305 |
+| Total des crédits ouverts |  |  | 49 306 983 407 | 1 405 898 | 49 308 389 305 | 49 306 983 407 | 1 405 898 | 49 308 389 305 |
+| Total des crédits consommés |  |  | 48 440 585 713 | 290 123 | 48 440 875 836 | 48 440 585 713 | 290 123 | 48 440 875 836 |
+| Crédits consommés - crédits ouverts |  |  | -866 397 694 | -1 115 775 | -867 513 469 | -866 397 694 | -1 115 775 | -867 513 469 |
 <!-- /tableau -->
 
 <!-- tableau id=p039-t447 pages=39 -->
@@ -1588,50 +1584,50 @@ Les indicateurs relatifs à l’âge moyen à la radiation des cadres et la dur�
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p050-t254 pages=50 -->
+<!-- tableau id=p050-t254 pages=50 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Prestations vieillesse et invalidité | 1 768 891 070 |  | 1 768 891 070 | 1 768 891 070 |
-| + |  | 1 772 589 589 |  | 1 772 589 589 |  |
-| 02 | Cessations anticipées d’activité | 0 |  | 0 | 0 |
-| 03 | Autres dépenses spécifiques | 904 293 |  | 904 293 | 904 293 |
-| + |  | 1 252 181 | 16 397 | 1 268 578 |  |
-| 04 | Gestion du régime |  | 8 030 000 | 8 030 000 | 8 030 000 |
-| + |  |  | 7 974 938 | 7 974 938 |  |
-| 05 | Rentes accidents du travail des ouvriers civils des établissements | 57 401 529 | 684 400 | 58 085 929 | 58 085 929 |
-| + |  | 60 308 731 | 898 215 | 61 206 946 |  |
-|  | militaires (RATOCEM) |  |  |  |  |
-| Total des AE prévues en LFI |  | 1 827 196 892 | 8 714 400 | 1 835 911 292 | 1 835 911 292 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+22 089 217 | \+1 454 558 | \+23 543 775 |  |
-| Total des AE ouvertes |  | 1 849 286 109 | 10 168 958 | 1 859 455 067 |  |
-| Total des AE consommées |  | 1 834 150 501 | 8 889 550 | 1 843 040 051 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prestations vieillesse et invalidité | Prévision LFI 2011 | 1 768 891 070 |  | 1 768 891 070 | 1 768 891 070 |
+| + |  | Consommation 2011 | 1 772 589 589 |  | 1 772 589 589 |  |
+| 02 | Cessations anticipées d’activité |  | 0 |  | 0 | 0 |
+| 03 | Autres dépenses spécifiques | Prévision LFI 2011 | 904 293 |  | 904 293 | 904 293 |
+| + |  | Consommation 2011 | 1 252 181 | 16 397 | 1 268 578 |  |
+| 04 | Gestion du régime | Prévision LFI 2011 |  | 8 030 000 | 8 030 000 | 8 030 000 |
+| + |  | Consommation 2011 |  | 7 974 938 | 7 974 938 |  |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2011 | 57 401 529 | 684 400 | 58 085 929 | 58 085 929 |
+| + |  | Consommation 2011 | 60 308 731 | 898 215 | 61 206 946 |  |
+| + | militaires (RATOCEM) |  |  |  |  |  |
+| Total des AE prévues en LFI |  |  | 1 827 196 892 | 8 714 400 | 1 835 911 292 | 1 835 911 292 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+22 089 217 | \+1 454 558 | \+23 543 775 |  |
+| Total des AE ouvertes |  |  | 1 849 286 109 | 10 168 958 | 1 859 455 067 |  |
+| Total des AE consommées |  |  | 1 834 150 501 | 8 889 550 | 1 843 040 051 |  |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p050-t530 pages=50 -->
+<!-- tableau id=p050-t530 pages=50 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Prestations vieillesse et invalidité | 1 768 891 070 |  | 1 768 891 070 | 1 768 891 070 |
-| + |  | 1 772 589 589 |  | 1 772 589 589 |  |
-| 02 | Cessations anticipées d’activité | 0 |  | 0 | 0 |
-| 03 | Autres dépenses spécifiques | 904 293 |  | 904 293 | 904 293 |
-| + |  | 1 252 181 | 16 397 | 1 268 578 |  |
-| 04 | Gestion du régime |  | 8 030 000 | 8 030 000 | 8 030 000 |
-| + |  |  | 7 974 938 | 7 974 938 |  |
-| 05 | Rentes accidents du travail des ouvriers civils des établissements | 57 401 529 | 684 400 | 58 085 929 | 58 085 929 |
-| + |  | 60 308 731 | 898 215 | 61 206 946 |  |
-|  | militaires (RATOCEM) |  |  |  |  |
-| Total des CP prévus en LFI |  | 1 827 196 892 | 8 714 400 | 1 835 911 292 | 1 835 911 292 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+10 000 000 | 0 | \+10 000 000 |  |
-| Total des CP ouverts |  | 1 837 196 892 | 8 714 400 | 1 845 911 292 |  |
-| Total des CP consommés |  | 1 834 150 501 | 8 889 550 | 1 843 040 051 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prestations vieillesse et invalidité | Prévision LFI 2011 | 1 768 891 070 |  | 1 768 891 070 | 1 768 891 070 |
+| + |  | Consommation 2011 | 1 772 589 589 |  | 1 772 589 589 |  |
+| 02 | Cessations anticipées d’activité |  | 0 |  | 0 | 0 |
+| 03 | Autres dépenses spécifiques | Prévision LFI 2011 | 904 293 |  | 904 293 | 904 293 |
+| + |  | Consommation 2011 | 1 252 181 | 16 397 | 1 268 578 |  |
+| 04 | Gestion du régime | Prévision LFI 2011 |  | 8 030 000 | 8 030 000 | 8 030 000 |
+| + |  | Consommation 2011 |  | 7 974 938 | 7 974 938 |  |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2011 | 57 401 529 | 684 400 | 58 085 929 | 58 085 929 |
+| + |  | Consommation 2011 | 60 308 731 | 898 215 | 61 206 946 |  |
+| + | militaires (RATOCEM) |  |  |  |  |  |
+| Total des CP prévus en LFI |  |  | 1 827 196 892 | 8 714 400 | 1 835 911 292 | 1 835 911 292 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+10 000 000 | 0 | \+10 000 000 |  |
+| Total des CP ouverts |  |  | 1 837 196 892 | 8 714 400 | 1 845 911 292 |  |
+| Total des CP consommés |  |  | 1 834 150 501 | 8 889 550 | 1 843 040 051 |  |
 <!-- /tableau -->
 
 <!-- p. 51 -->
@@ -1641,48 +1637,44 @@ Les indicateurs relatifs à l’âge moyen à la radiation des cadres et la dur�
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p051-t255 pages=51 -->
+<!-- tableau id=p051-t255 pages=51 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |
-| 01 | Prestations vieillesse et invalidité | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
-| + |  | 1 736 261 332 |  |  | 1 736 261 332 |
-| 02 | Cessations anticipées d’activité | 17 440 000 |  | 17 440 000 | 17 440 000 |
-| 03 | Autres dépenses spécifiques | 1 490 000 | 20 000 | 1 510 000 | 1 510 000 |
-| + |  | 724 160 | 15 975 |  | 740 135 |
-| 04 | Gestion du régime |  | 8 510 000 | 8 510 000 | 8 510 000 |
-| + |  |  | 9 433 405 |  | 9 433 405 |
-| 05 | Rentes accidents du travail des ouvriers civils des établissements | 57 737 589 | 348 340 | 58 085 929 | 58 085 929 |
-| + |  | 57 030 879 |  |  | 57 030 879 |
-|  | militaires (RATOCEM) |  |  |  |  |
-| Total des AE prévues en LFI |  | 1 801 907 589 | 8 878 340 | 1 810 785 929 | 1 810 785 929 |
-| Total des AE consommées |  | 1 794 016 371 | 9 449 380 |  | 1 803 465 751 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prestations vieillesse et invalidité | Prévision LFI 2010 | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
+| + |  | Consommation 2010 | 1 736 261 332 |  |  | 1 736 261 332 |
+| 02 | Cessations anticipées d’activité |  | 17 440 000 |  | 17 440 000 | 17 440 000 |
+| 03 | Autres dépenses spécifiques | Prévision LFI 2010 | 1 490 000 | 20 000 | 1 510 000 | 1 510 000 |
+| + |  | Consommation 2010 | 724 160 | 15 975 |  | 740 135 |
+| 04 | Gestion du régime | Prévision LFI 2010 |  | 8 510 000 | 8 510 000 | 8 510 000 |
+| + |  | Consommation 2010 |  | 9 433 405 |  | 9 433 405 |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2010 | 57 737 589 | 348 340 | 58 085 929 | 58 085 929 |
+| + |  | Consommation 2010 | 57 030 879 |  |  | 57 030 879 |
+| + | militaires (RATOCEM) |  |  |  |  |  |
+| Total des AE prévues en LFI |  |  | 1 801 907 589 | 8 878 340 | 1 810 785 929 | 1 810 785 929 |
+| Total des AE consommées |  |  | 1 794 016 371 | 9 449 380 |  | 1 803 465 751 |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p051-t493 pages=51 -->
+<!-- tableau id=p051-t493 pages=51 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |
-| 01 | Prestations vieillesse et invalidité | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
-| + |  | 1 736 261 332 |  |  | 1 736 261 332 |
-| 02 | Cessations anticipées d’activité | 17 440 000 |  | 17 440 000 | 17 440 000 |
-| 03 | Autres dépenses spécifiques | 1 490 000 | 20 000 | 1 510 000 | 1 510 000 |
-| + |  | 724 160 | 15 975 |  | 740 135 |
-| 04 | Gestion du régime |  | 8 510 000 | 8 510 000 | 8 510 000 |
-| + |  |  | 9 433 405 |  | 9 433 405 |
-| 05 | Rentes accidents du travail des ouvriers civils des établissements | 57 737 589 | 348 340 | 58 085 929 | 58 085 929 |
-| + |  | 57 030 879 |  |  | 57 030 879 |
-|  | militaires (RATOCEM) |  |  |  |  |
-| Total des CP prévus en LFI |  | 1 801 907 589 | 8 878 340 | 1 810 785 929 | 1 810 785 929 |
-| Total des CP consommés |  | 1 794 016 371 | 9 449 380 |  | 1 803 465 751 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prestations vieillesse et invalidité | Prévision LFI 2010 | 1 725 240 000 |  | 1 725 240 000 | 1 725 240 000 |
+| + |  | Consommation 2010 | 1 736 261 332 |  |  | 1 736 261 332 |
+| 02 | Cessations anticipées d’activité |  | 17 440 000 |  | 17 440 000 | 17 440 000 |
+| 03 | Autres dépenses spécifiques | Prévision LFI 2010 | 1 490 000 | 20 000 | 1 510 000 | 1 510 000 |
+| + |  | Consommation 2010 | 724 160 | 15 975 |  | 740 135 |
+| 04 | Gestion du régime | Prévision LFI 2010 |  | 8 510 000 | 8 510 000 | 8 510 000 |
+| + |  | Consommation 2010 |  | 9 433 405 |  | 9 433 405 |
+| 05 | Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI 2010 | 57 737 589 | 348 340 | 58 085 929 | 58 085 929 |
+| + |  | Consommation 2010 | 57 030 879 |  |  | 57 030 879 |
+| + | militaires (RATOCEM) |  |  |  |  |  |
+| Total des CP prévus en LFI |  |  | 1 801 907 589 | 8 878 340 | 1 810 785 929 | 1 810 785 929 |
+| Total des CP consommés |  |  | 1 794 016 371 | 9 449 380 |  | 1 803 465 751 |
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1945,27 +1937,27 @@ Malgré une baisse de près de 5 % du montant recouvré (503 k€ en 2011), le t
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p060-t221 pages=60 -->
+<!-- tableau id=p060-t221 pages=60 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Prestations vieillesse et invalidité | 1 768 891 070 | 0 | 1 768 891 070 | 1 768 891 070 | 0 | 1 768 891 070 |
-| + |  | 1 772 589 589 | 0 | 1 772 589 589 | 1 772 589 589 | 0 | 1 772 589 589 |
-| 02 | Cessations anticipées d’activité | 0 | 0 | 0 | 0 | 0 | 0 |
-| 03 | Autres dépenses spécifiques | 904 293 | 0 | 904 293 | 904 293 | 0 | 904 293 |
-| + |  | 1 252 181 | 16 397 | 1 268 578 | 1 252 181 | 16 397 | 1 268 578 |
-| 04 | Gestion du régime |  | 8 030 000 | 8 030 000 |  | 8 030 000 | 8 030 000 |
-| + |  |  | 7 974 938 | 7 974 938 |  | 7 974 938 | 7 974 938 |
-| 05 | Rentes accidents du travail des ouvriers civils des | 57 401 529 | 684 400 | 58 085 929 | 57 401 529 | 684 400 | 58 085 929 |
-| + |  | 60 308 731 | 898 215 | 61 206 946 | 60 308 731 | 898 215 | 61 206 946 |
-|  | établissements militaires |  |  |  |  |  |  |
-|  | (RATOCEM) |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  | 1 827 196 892 | 8 714 400 | 1 835 911 292 | 1 827 196 892 | 8 714 400 | 1 835 911 292 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+22 089 217 | \+1 454 558 | \+23 543 775 | \+10 000 000 | 0 | \+10 000 000 |
-| Total des crédits ouverts |  | 1 849 286 109 | 10 168 958 | 1 859 455 067 | 1 837 196 892 | 8 714 400 | 1 845 911 292 |
-| Total des crédits consommés |  | 1 834 150 501 | 8 889 550 | 1 843 040 051 | 1 834 150 501 | 8 889 550 | 1 843 040 051 |
-| Crédits consommés - crédits ouverts |  | -15 135 608 | -1 279 408 | -16 415 016 | -3 046 391 | \+175 150 | -2 871 241 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Prestations vieillesse et invalidité | Prévision LFI | 1 768 891 070 | 0 | 1 768 891 070 | 1 768 891 070 | 0 | 1 768 891 070 |
+| + |  | Consommation | 1 772 589 589 | 0 | 1 772 589 589 | 1 772 589 589 | 0 | 1 772 589 589 |
+| 02 | Cessations anticipées d’activité |  | 0 | 0 | 0 | 0 | 0 | 0 |
+| 03 | Autres dépenses spécifiques | Prévision LFI | 904 293 | 0 | 904 293 | 904 293 | 0 | 904 293 |
+| + |  | Consommation | 1 252 181 | 16 397 | 1 268 578 | 1 252 181 | 16 397 | 1 268 578 |
+| 04 | Gestion du régime | Prévision LFI |  | 8 030 000 | 8 030 000 |  | 8 030 000 | 8 030 000 |
+| + |  | Consommation |  | 7 974 938 | 7 974 938 |  | 7 974 938 | 7 974 938 |
+| 05 | Rentes accidents du travail des ouvriers civils des | Prévision LFI | 57 401 529 | 684 400 | 58 085 929 | 57 401 529 | 684 400 | 58 085 929 |
+| + |  | Consommation | 60 308 731 | 898 215 | 61 206 946 | 60 308 731 | 898 215 | 61 206 946 |
+| + | établissements militaires |  |  |  |  |  |  |  |
+| + | (RATOCEM) |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  | 1 827 196 892 | 8 714 400 | 1 835 911 292 | 1 827 196 892 | 8 714 400 | 1 835 911 292 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+22 089 217 | \+1 454 558 | \+23 543 775 | \+10 000 000 | 0 | \+10 000 000 |
+| Total des crédits ouverts |  |  | 1 849 286 109 | 10 168 958 | 1 859 455 067 | 1 837 196 892 | 8 714 400 | 1 845 911 292 |
+| Total des crédits consommés |  |  | 1 834 150 501 | 8 889 550 | 1 843 040 051 | 1 834 150 501 | 8 889 550 | 1 843 040 051 |
+| Crédits consommés - crédits ouverts |  |  | -15 135 608 | -1 279 408 | -16 415 016 | -3 046 391 | \+175 150 | -2 871 241 |
 <!-- /tableau -->
 
 <!-- tableau id=p060-t494 pages=60 -->
@@ -2175,31 +2167,31 @@ MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p068-t254 pages=68 -->
+<!-- tableau id=p068-t254 pages=68 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Reconnaissance de la Nation |  |  | 793 763 500 | 793 763 500 | 793 763 500 |
-| + |  |  |  | 799 467 072 | 799 467 072 |  |
-| 02 | Réparation |  |  | 1 709 000 000 | 1 709 000 000 | 1 709 000 000 |
-| + |  |  | 25 121 | 1 679 150 973 | 1 679 176 094 |  |
-| 03 | Pensions d’Alsace-Lorraine | 15 800 000 |  |  | 15 800 000 | 15 800 000 |
-| + |  | 15 051 691 |  | 515 | 15 052 206 |  |
-| 04 | Allocations de reconnaissance des anciens supplétifs |  |  | 13 150 000 | 13 150 000 | 13 150 000 |
-| + |  |  | -6 617 | 19 917 813 | 19 911 196 |  |
-| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien |  |  | 87 600 | 87 600 | 87 600 |
-| + |  |  | 7 778 | 62 019 | 69 797 |  |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense |  |  | 13 460 000 | 13 460 000 | 13 460 000 |
-| + |  |  | 327 452 | 12 211 518 | 12 538 970 |  |
-|  | passive victimes d’accident |  |  |  |  |  |
-| 07 | Pensions de l’ORTF |  |  | 532 000 | 532 000 | 532 000 |
-| + |  |  | 17 312 | 496 058 | 513 370 |  |
-| Total des AE prévues en LFI |  | 15 800 000 |  | 2 529 993 100 | 2 545 793 100 | 2 545 793 100 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+48 628 583 |  | \+48 628 583 |  |
-| Total des AE ouvertes |  | 15 800 000 | 2 578 621 683 |  | 2 594 421 683 |  |
-| Total des AE consommées |  | 15 051 691 | 371 046 | 2 511 305 968 | 2 526 728 705 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Reconnaissance de la Nation | Prévision LFI 2011 |  |  | 793 763 500 | 793 763 500 | 793 763 500 |
+| + |  | Consommation 2011 |  |  | 799 467 072 | 799 467 072 |  |
+| 02 | Réparation | Prévision LFI 2011 |  |  | 1 709 000 000 | 1 709 000 000 | 1 709 000 000 |
+| + |  | Consommation 2011 |  | 25 121 | 1 679 150 973 | 1 679 176 094 |  |
+| 03 | Pensions d’Alsace-Lorraine | Prévision LFI 2011 | 15 800 000 |  |  | 15 800 000 | 15 800 000 |
+| + |  | Consommation 2011 | 15 051 691 |  | 515 | 15 052 206 |  |
+| 04 | Allocations de reconnaissance des anciens supplétifs | Prévision LFI 2011 |  |  | 13 150 000 | 13 150 000 | 13 150 000 |
+| + |  | Consommation 2011 |  | -6 617 | 19 917 813 | 19 911 196 |  |
+| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2011 |  |  | 87 600 | 87 600 | 87 600 |
+| + |  | Consommation 2011 |  | 7 778 | 62 019 | 69 797 |  |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI 2011 |  |  | 13 460 000 | 13 460 000 | 13 460 000 |
+| + |  | Consommation 2011 |  | 327 452 | 12 211 518 | 12 538 970 |  |
+| + | passive victimes d’accident |  |  |  |  |  |  |
+| 07 | Pensions de l’ORTF | Prévision LFI 2011 |  |  | 532 000 | 532 000 | 532 000 |
+| + |  | Consommation 2011 |  | 17 312 | 496 058 | 513 370 |  |
+| Total des AE prévues en LFI |  |  | 15 800 000 |  | 2 529 993 100 | 2 545 793 100 | 2 545 793 100 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+48 628 583 |  | \+48 628 583 |  |
+| Total des AE ouvertes |  |  | 15 800 000 | 2 578 621 683 |  | 2 594 421 683 |  |
+| Total des AE consommées |  |  | 15 051 691 | 371 046 | 2 511 305 968 | 2 526 728 705 |  |
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -2207,31 +2199,31 @@ MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p069-t254 pages=69 -->
+<!-- tableau id=p069-t254 pages=69 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2011 Consommation 2011 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Reconnaissance de la Nation |  |  | 793 763 500 | 793 763 500 | 793 763 500 |
-| + |  |  |  | 799 467 072 | 799 467 072 |  |
-| 02 | Réparation |  |  | 1 709 000 000 | 1 709 000 000 | 1 709 000 000 |
-| + |  |  | 25 121 | 1 679 150 973 | 1 679 176 094 |  |
-| 03 | Pensions d’Alsace-Lorraine | 15 800 000 |  |  | 15 800 000 | 15 800 000 |
-| + |  | 15 051 691 |  | 515 | 15 052 206 |  |
-| 04 | Allocations de reconnaissance des anciens supplétifs |  |  | 13 150 000 | 13 150 000 | 13 150 000 |
-| + |  |  | 6 | 20 224 787 | 20 224 793 |  |
-| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien |  |  | 87 600 | 87 600 | 87 600 |
-| + |  |  | 7 778 | 62 019 | 69 797 |  |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense |  |  | 13 460 000 | 13 460 000 | 13 460 000 |
-| + |  |  | 327 452 | 12 211 518 | 12 538 970 |  |
-|  | passive victimes d’accident |  |  |  |  |  |
-| 07 | Pensions de l’ORTF |  |  | 532 000 | 532 000 | 532 000 |
-| + |  |  | 17 312 | 496 058 | 513 370 |  |
-| Total des CP prévus en LFI |  | 15 800 000 |  | 2 529 993 100 | 2 545 793 100 | 2 545 793 100 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | 0 | \+48 741 676 |  | \+48 741 676 |  |
-| Total des CP ouverts |  | 15 800 000 | 2 578 734 776 |  | 2 594 534 776 |  |
-| Total des CP consommés |  | 15 051 691 | 377 669 | 2 511 612 942 | 2 527 042 302 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Reconnaissance de la Nation | Prévision LFI 2011 |  |  | 793 763 500 | 793 763 500 | 793 763 500 |
+| + |  | Consommation 2011 |  |  | 799 467 072 | 799 467 072 |  |
+| 02 | Réparation | Prévision LFI 2011 |  |  | 1 709 000 000 | 1 709 000 000 | 1 709 000 000 |
+| + |  | Consommation 2011 |  | 25 121 | 1 679 150 973 | 1 679 176 094 |  |
+| 03 | Pensions d’Alsace-Lorraine | Prévision LFI 2011 | 15 800 000 |  |  | 15 800 000 | 15 800 000 |
+| + |  | Consommation 2011 | 15 051 691 |  | 515 | 15 052 206 |  |
+| 04 | Allocations de reconnaissance des anciens supplétifs | Prévision LFI 2011 |  |  | 13 150 000 | 13 150 000 | 13 150 000 |
+| + |  | Consommation 2011 |  | 6 | 20 224 787 | 20 224 793 |  |
+| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2011 |  |  | 87 600 | 87 600 | 87 600 |
+| + |  | Consommation 2011 |  | 7 778 | 62 019 | 69 797 |  |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI 2011 |  |  | 13 460 000 | 13 460 000 | 13 460 000 |
+| + |  | Consommation 2011 |  | 327 452 | 12 211 518 | 12 538 970 |  |
+| + | passive victimes d’accident |  |  |  |  |  |  |
+| 07 | Pensions de l’ORTF | Prévision LFI 2011 |  |  | 532 000 | 532 000 | 532 000 |
+| + |  | Consommation 2011 |  | 17 312 | 496 058 | 513 370 |  |
+| Total des CP prévus en LFI |  |  | 15 800 000 |  | 2 529 993 100 | 2 545 793 100 | 2 545 793 100 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | 0 | \+48 741 676 |  | \+48 741 676 |  |
+| Total des CP ouverts |  |  | 15 800 000 | 2 578 734 776 |  | 2 594 534 776 |  |
+| Total des CP consommés |  |  | 15 051 691 | 377 669 | 2 511 612 942 | 2 527 042 302 |  |
 <!-- /tableau -->
 
 <!-- p. 70 -->
@@ -2241,58 +2233,54 @@ MINISTRE CONCERNÉ : VALÉRIE PÉCRESSE, MINISTRE DU BUDGET, DES COMPTES PUBLICS
 
 ### 2010 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p070-t255 pages=70 -->
+<!-- tableau id=p070-t255 pages=70 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |
-| 01 | Reconnaissance de la Nation |  |  | 799 763 500 | 799 763 500 | 799 763 500 |
-| + |  |  | 11 086 | 799 227 574 |  | 799 238 660 |
-| 02 | Réparation |  |  | 1 790 000 000 | 1 790 000 000 | 1 790 000 000 |
-| + |  |  | 269 995 | 1 766 371 884 |  | 1 766 641 879 |
-| 03 | Pensions d’Alsace-Lorraine | 15 100 000 |  |  | 15 100 000 | 15 100 000 |
-| + |  | 14 915 186 |  |  |  | 14 915 186 |
-| 04 | Allocations de reconnaissance des anciens supplétifs |  |  | 13 200 000 | 13 200 000 | 13 200 000 |
-| + |  |  | -1 005 | 21 779 390 |  | 21 778 385 |
-| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien |  |  | 82 600 | 82 600 | 82 600 |
-| + |  |  | 7 665 | 67 415 |  | 75 080 |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense |  |  | 12 440 000 | 12 440 000 | 12 440 000 |
-| + |  |  | 317 108 | 11 964 981 |  | 12 282 089 |
-|  | passive victimes d’accident |  |  |  |  |  |
-| 07 | Pensions de l’ORTF |  |  | 621 500 | 621 500 | 621 500 |
-| + |  |  | 15 074 | 538 779 |  | 553 853 |
-| Total des AE prévues en LFI |  | 15 100 000 |  | 2 616 107 600 | 2 631 207 600 | 2 631 207 600 |
-| Total des AE consommées |  | 14 915 186 | 619 923 | 2 599 950 023 |  | 2 615 485 132 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Reconnaissance de la Nation | Prévision LFI 2010 |  |  | 799 763 500 | 799 763 500 | 799 763 500 |
+| + |  | Consommation 2010 |  | 11 086 | 799 227 574 |  | 799 238 660 |
+| 02 | Réparation | Prévision LFI 2010 |  |  | 1 790 000 000 | 1 790 000 000 | 1 790 000 000 |
+| + |  | Consommation 2010 |  | 269 995 | 1 766 371 884 |  | 1 766 641 879 |
+| 03 | Pensions d’Alsace-Lorraine | Prévision LFI 2010 | 15 100 000 |  |  | 15 100 000 | 15 100 000 |
+| + |  | Consommation 2010 | 14 915 186 |  |  |  | 14 915 186 |
+| 04 | Allocations de reconnaissance des anciens supplétifs | Prévision LFI 2010 |  |  | 13 200 000 | 13 200 000 | 13 200 000 |
+| + |  | Consommation 2010 |  | -1 005 | 21 779 390 |  | 21 778 385 |
+| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2010 |  |  | 82 600 | 82 600 | 82 600 |
+| + |  | Consommation 2010 |  | 7 665 | 67 415 |  | 75 080 |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI 2010 |  |  | 12 440 000 | 12 440 000 | 12 440 000 |
+| + |  | Consommation 2010 |  | 317 108 | 11 964 981 |  | 12 282 089 |
+| + | passive victimes d’accident |  |  |  |  |  |  |
+| 07 | Pensions de l’ORTF | Prévision LFI 2010 |  |  | 621 500 | 621 500 | 621 500 |
+| + |  | Consommation 2010 |  | 15 074 | 538 779 |  | 553 853 |
+| Total des AE prévues en LFI |  |  | 15 100 000 |  | 2 616 107 600 | 2 631 207 600 | 2 631 207 600 |
+| Total des AE consommées |  |  | 14 915 186 | 619 923 | 2 599 950 023 |  | 2 615 485 132 |
 <!-- /tableau -->
 
 ### 2010 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p070-t539 pages=70 -->
+<!-- tableau id=p070-t539 pages=70 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2010 |  |  |  |  |  |  |
-| Consommation 2010 |  |  |  |  |  |  |
-| 01 | Reconnaissance de la Nation |  |  | 799 763 500 | 799 763 500 | 799 763 500 |
-| + |  |  | 11 086 | 799 227 574 |  | 799 238 660 |
-| 02 | Réparation |  |  | 1 790 000 000 | 1 790 000 000 | 1 790 000 000 |
-| + |  |  | 269 995 | 1 766 371 884 |  | 1 766 641 879 |
-| 03 | Pensions d’Alsace-Lorraine | 15 100 000 |  |  | 15 100 000 | 15 100 000 |
-| + |  | 14 915 186 |  |  |  | 14 915 186 |
-| 04 | Allocations de reconnaissance des anciens supplétifs |  |  | 13 200 000 | 13 200 000 | 13 200 000 |
-| + |  |  | 0 | 21 665 292 |  | 21 665 292 |
-| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien |  |  | 82 600 | 82 600 | 82 600 |
-| + |  |  | 7 665 | 67 415 |  | 75 080 |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense |  |  | 12 440 000 | 12 440 000 | 12 440 000 |
-| + |  |  | 317 108 | 11 964 981 |  | 12 282 089 |
-|  | passive victimes d’accident |  |  |  |  |  |
-| 07 | Pensions de l’ORTF |  |  | 621 500 | 621 500 | 621 500 |
-| + |  |  | 15 074 | 538 779 |  | 553 853 |
-| Total des CP prévus en LFI |  | 15 100 000 |  | 2 616 107 600 | 2 631 207 600 | 2 631 207 600 |
-| Total des CP consommés |  | 14 915 186 | 620 928 | 2 599 835 925 |  | 2 615 372 039 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Reconnaissance de la Nation | Prévision LFI 2010 |  |  | 799 763 500 | 799 763 500 | 799 763 500 |
+| + |  | Consommation 2010 |  | 11 086 | 799 227 574 |  | 799 238 660 |
+| 02 | Réparation | Prévision LFI 2010 |  |  | 1 790 000 000 | 1 790 000 000 | 1 790 000 000 |
+| + |  | Consommation 2010 |  | 269 995 | 1 766 371 884 |  | 1 766 641 879 |
+| 03 | Pensions d’Alsace-Lorraine | Prévision LFI 2010 | 15 100 000 |  |  | 15 100 000 | 15 100 000 |
+| + |  | Consommation 2010 | 14 915 186 |  |  |  | 14 915 186 |
+| 04 | Allocations de reconnaissance des anciens supplétifs | Prévision LFI 2010 |  |  | 13 200 000 | 13 200 000 | 13 200 000 |
+| + |  | Consommation 2010 |  | 0 | 21 665 292 |  | 21 665 292 |
+| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2010 |  |  | 82 600 | 82 600 | 82 600 |
+| + |  | Consommation 2010 |  | 7 665 | 67 415 |  | 75 080 |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI 2010 |  |  | 12 440 000 | 12 440 000 | 12 440 000 |
+| + |  | Consommation 2010 |  | 317 108 | 11 964 981 |  | 12 282 089 |
+| + | passive victimes d’accident |  |  |  |  |  |  |
+| 07 | Pensions de l’ORTF | Prévision LFI 2010 |  |  | 621 500 | 621 500 | 621 500 |
+| + |  | Consommation 2010 |  | 15 074 | 538 779 |  | 553 853 |
+| Total des CP prévus en LFI |  |  | 15 100 000 |  | 2 616 107 600 | 2 631 207 600 | 2 631 207 600 |
+| Total des CP consommés |  |  | 14 915 186 | 620 928 | 2 599 835 925 |  | 2 615 372 039 |
 <!-- /tableau -->
 
 <!-- p. 71 -->
@@ -2451,31 +2439,31 @@ ACTION n° 07 : Pensions de l’ORTF
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p076-t221 pages=76 -->
+<!-- tableau id=p076-t221 pages=76 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Reconnaissance de la Nation |  | 793 763 500 | 793 763 500 |  | 793 763 500 | 793 763 500 |
-| + |  |  | 799 467 072 | 799 467 072 |  | 799 467 072 | 799 467 072 |
-| 02 | Réparation |  | 1 709 000 000 | 1 709 000 000 |  | 1 709 000 000 | 1 709 000 000 |
-| + |  |  | 1 679 176 094 | 1 679 176 094 |  | 1 679 176 094 | 1 679 176 094 |
-| 03 | Pensions d’Alsace-Lorraine | 15 800 000 | 0 | 15 800 000 | 15 800 000 | 0 | 15 800 000 |
-| + |  | 15 051 691 | 515 | 15 052 206 | 15 051 691 | 515 | 15 052 206 |
-| 04 | Allocations de reconnaissance des anciens supplétifs |  | 13 150 000 | 13 150 000 |  | 13 150 000 | 13 150 000 |
-| + |  |  | 19 911 196 | 19 911 196 |  | 20 224 793 | 20 224 793 |
-| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien |  | 87 600 | 87 600 |  | 87 600 | 87 600 |
-| + |  |  | 69 797 | 69 797 |  | 69 797 | 69 797 |
-| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense |  | 13 460 000 | 13 460 000 |  | 13 460 000 | 13 460 000 |
-| + |  |  | 12 538 970 | 12 538 970 |  | 12 538 970 | 12 538 970 |
-|  | passive victimes d’accident |  |  |  |  |  |  |
-| 07 | Pensions de l’ORTF |  | 532 000 | 532 000 |  | 532 000 | 532 000 |
-| + |  |  | 513 370 | 513 370 |  | 513 370 | 513 370 |
-| Total des crédits prévus en LFI |  | 15 800 000 | 2 529 993 100 | 2 545 793 100 | 15 800 000 | 2 529 993 100 | 2 545 793 100 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+48 628 583 | \+48 628 583 | 0 | \+48 741 676 | \+48 741 676 |
-| Total des crédits ouverts |  | 15 800 000 | 2 578 621 683 | 2 594 421 683 | 15 800 000 | 2 578 734 776 | 2 594 534 776 |
-| Total des crédits consommés |  | 15 051 691 | 2 511 677 014 | 2 526 728 705 | 15 051 691 | 2 511 990 611 | 2 527 042 302 |
-| Crédits consommés - crédits ouverts |  | -748 309 | -66 944 669 | -67 692 978 | -748 309 | -66 744 165 | -67 492 474 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Reconnaissance de la Nation | Prévision LFI |  | 793 763 500 | 793 763 500 |  | 793 763 500 | 793 763 500 |
+| + |  | Consommation |  | 799 467 072 | 799 467 072 |  | 799 467 072 | 799 467 072 |
+| 02 | Réparation | Prévision LFI |  | 1 709 000 000 | 1 709 000 000 |  | 1 709 000 000 | 1 709 000 000 |
+| + |  | Consommation |  | 1 679 176 094 | 1 679 176 094 |  | 1 679 176 094 | 1 679 176 094 |
+| 03 | Pensions d’Alsace-Lorraine | Prévision LFI | 15 800 000 | 0 | 15 800 000 | 15 800 000 | 0 | 15 800 000 |
+| + |  | Consommation | 15 051 691 | 515 | 15 052 206 | 15 051 691 | 515 | 15 052 206 |
+| 04 | Allocations de reconnaissance des anciens supplétifs | Prévision LFI |  | 13 150 000 | 13 150 000 |  | 13 150 000 | 13 150 000 |
+| + |  | Consommation |  | 19 911 196 | 19 911 196 |  | 20 224 793 | 20 224 793 |
+| 05 | Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI |  | 87 600 | 87 600 |  | 87 600 | 87 600 |
+| + |  | Consommation |  | 69 797 | 69 797 |  | 69 797 | 69 797 |
+| 06 | Pensions des sapeurs-pompiers et anciens agents de la défense | Prévision LFI |  | 13 460 000 | 13 460 000 |  | 13 460 000 | 13 460 000 |
+| + |  | Consommation |  | 12 538 970 | 12 538 970 |  | 12 538 970 | 12 538 970 |
+| + | passive victimes d’accident |  |  |  |  |  |  |  |
+| 07 | Pensions de l’ORTF | Prévision LFI |  | 532 000 | 532 000 |  | 532 000 | 532 000 |
+| + |  | Consommation |  | 513 370 | 513 370 |  | 513 370 | 513 370 |
+| Total des crédits prévus en LFI |  |  | 15 800 000 | 2 529 993 100 | 2 545 793 100 | 15 800 000 | 2 529 993 100 | 2 545 793 100 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+48 628 583 | \+48 628 583 | 0 | \+48 741 676 | \+48 741 676 |
+| Total des crédits ouverts |  |  | 15 800 000 | 2 578 621 683 | 2 594 421 683 | 15 800 000 | 2 578 734 776 | 2 594 534 776 |
+| Total des crédits consommés |  |  | 15 051 691 | 2 511 677 014 | 2 526 728 705 | 15 051 691 | 2 511 990 611 | 2 527 042 302 |
+| Crédits consommés - crédits ouverts |  |  | -748 309 | -66 944 669 | -67 692 978 | -748 309 | -66 744 165 | -67 492 474 |
 <!-- /tableau -->
 
 <!-- tableau id=p076-t531 pages=76 -->

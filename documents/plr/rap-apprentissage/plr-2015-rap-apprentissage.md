@@ -131,15 +131,15 @@ En 2015, la ressource régionale pour l’apprentissage, constituée d’une par
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Répartition régionale de la ressource consacrée au développement de l'apprentissage |  | 1 397 823 400 | 1 397 823 400 |  |
-| + |  | 1 397 823 400 | 1 397 823 400 |  |
-| Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage |  | 92 906 600 | 92 906 600 |  |
-| + |  | 96 698 887 | 99 297 476 |  |
-| Total | 1 490 730 000 | 1 490 730 000 | 1 490 730 000 | 0 |
-| + | 1 498 340 257 | 1 494 522 287 | 1 497 120 876 | \+1 219 381 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Répartition régionale de la ressource consacrée au développement de l'apprentissage | Prévision LFI |  | 1 397 823 400 | 1 397 823 400 |  |
+| + | Exécution |  | 1 397 823 400 | 1 397 823 400 |  |
+| Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage | Prévision LFI |  | 92 906 600 | 92 906 600 |  |
+| + | Exécution |  | 96 698 887 | 99 297 476 |  |
+| Total | Prévision LFI | 1 490 730 000 | 1 490 730 000 | 1 490 730 000 | 0 |
+| + | Exécution | 1 498 340 257 | 1 494 522 287 | 1 497 120 876 | \+1 219 381 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
@@ -345,32 +345,32 @@ Conformément aux engagements du gouvernement, ces montants ont été versés au
 
 ### 2014 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p016-t255 pages=16 -->
+<!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Péréquation des disparités de la taxe | 60 000 000 | 60 000 000 |
-| + d’apprentissage | 200 000 000 | 200 000 000 |
-| 02 – Compensation au titre des | 430 773 990 | 430 773 990 |
-| + compétences transférées aux régions en matière d'apprentissage | 230 000 003 | 230 000 003 |
-| Total des AE prévues en LFI | 490 773 990 | 490 773 990 |
-| Total des AE consommées | 430 000 003 | 430 000 003 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Péréquation des disparités de la taxe | Prévision LFI 2014 | 60 000 000 | 60 000 000 |
+| + d’apprentissage | Consommation 2014 | 200 000 000 | 200 000 000 |
+| 02 – Compensation au titre des | Prévision LFI 2014 | 430 773 990 | 430 773 990 |
+| + compétences transférées aux régions en matière d'apprentissage | Consommation 2014 | 230 000 003 | 230 000 003 |
+| Total des AE prévues en LFI |  | 490 773 990 | 490 773 990 |
+| Total des AE consommées |  | 430 000 003 | 430 000 003 |
 <!-- /tableau -->
 
 ### 2014 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p016-t426 pages=16 -->
+<!-- tableau id=p016-t426 pages=16 lignes="Prévision LFI 2014|Consommation 2014" -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2014 Consommation 2014 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Péréquation des disparités de la taxe | 60 000 000 | 60 000 000 |
-| + d’apprentissage | 200 000 000 | 200 000 000 |
-| 02 – Compensation au titre des | 430 773 990 | 430 773 990 |
-| + compétences transférées aux régions en matière d'apprentissage | 230 000 003 | 230 000 003 |
-| Total des CP prévus en LFI | 490 773 990 | 490 773 990 |
-| Total des CP consommés | 430 000 003 | 430 000 003 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Péréquation des disparités de la taxe | Prévision LFI 2014 | 60 000 000 | 60 000 000 |
+| + d’apprentissage | Consommation 2014 | 200 000 000 | 200 000 000 |
+| 02 – Compensation au titre des | Prévision LFI 2014 | 430 773 990 | 430 773 990 |
+| + compétences transférées aux régions en matière d'apprentissage | Consommation 2014 | 230 000 003 | 230 000 003 |
+| Total des CP prévus en LFI |  | 490 773 990 | 490 773 990 |
+| Total des CP consommés |  | 430 000 003 | 430 000 003 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

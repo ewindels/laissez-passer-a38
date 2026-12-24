@@ -261,88 +261,87 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t243 pages=12-13 -->
-| Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
-| --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 304 – Inclusion sociale et protection des personnes | 5 143 182 243 | 5 701 716 503 | 5 143 182 243 | 5 701 716 503 |
-| + | 5 460 738 023 | 6 546 036 084 | 5 460 107 267 | 6 546 352 812 |
-| › 11 – Prime d'activité et autres dispositifs | 4 364 007 000 | 4 958 005 000 | 4 364 007 000 | 4 958 005 000 |
-| + | 4 744 023 040 | 5 811 220 759 | 4 744 023 040 | 5 811 220 759 |
-| › 12 – Économie sociale et solidaire | 245 000 | 222 325 | 245 000 | 222 325 |
-| + |  | 219 825 |  | 219 825 |
-| › 13 – Autres expérimentations | 845 639 | 888 639 | 845 639 | 888 639 |
-| + | 488 174 | 738 029 | 473 010 | 803 009 |
-| › 14 – Aide alimentaire | 44 211 902 | 44 155 404 | 44 211 902 | 44 155 404 |
-| + | 40 338 601 | 43 382 812 | 39 801 007 | 43 650 140 |
-| › 15 – Qualification en travail social | 6 526 335 | 6 529 335 | 6 526 335 | 6 529 335 |
-| + | 6 681 196 | 5 934 139 | 6 644 496 | 6 019 139 |
-| › 16 – Protection juridique des majeurs | 637 359 975 | 650 000 000 | 637 359 975 | 650 000 000 |
-| + | 637 686 489 | 649 443 663 | 637 633 142 | 649 474 236 |
-| › 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 29 984 392 | 31 915 800 | 29 984 392 | 31 915 800 |
-| + | 31 520 523 | 35 096 857 | 31 532 572 | 34 965 704 |
-| › 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) | 60 002 000 | 10 000 000 | 60 002 000 | 10 000 000 |
-| 157 – Handicap et dépendance | 11 699 547 816 | 10 606 027 430 | 11 699 547 816 | 10 606 027 430 |
-| + | 12 117 135 139 | 10 978 160 395 | 12 115 877 720 | 10 980 270 002 |
-| › 01 – Évaluation et orientation personnalisée des personnes handicapées(ancien) | 67 967 269 |  | 67 967 269 |  |
-| + | 69 688 753 |  | 69 070 480 |  |
-| › 02 – Incitation à l'activité professionnelle(ancien) | 2 754 659 601 |  | 2 754 659 601 |  |
-| + | 2 727 717 981 |  | 2 727 717 981 |  |
-| › 03 – Ressources d'existence(ancien) | 8 852 804 674 |  | 8 852 804 674 |  |
-| + | 9 293 721 475 |  | 9 293 721 475 |  |
-| › 04 – Compensation des conséquences du handicap(ancien) | 17 347 875 |  | 17 347 875 |  |
-| + | 19 882 669 |  | 19 708 276 |  |
-| › 05 – Personnes âgées(ancien) | 3 018 758 |  | 3 018 758 |  |
-| + | 2 008 145 |  | 2 785 537 |  |
-| › 06 – Pilotage du programme(ancien) | 3 749 639 |  | 3 749 639 |  |
-| + | 4 116 116 |  | 2 873 971 |  |
-| › 11 – Fonctionnement des maisons départementales des personnes handicapées(nouveau) |  | 7 500 |  | 7 500 |
-| + |  | 7 500 |  | 625 773 |
-| › 12 – Allocations et aides en faveur des personnes handicapées(nouveau) |  | 10 577 584 246 |  | 10 577 584 246 |
-| + |  | 10 950 109 730 |  | 10 949 812 158 |
-| › 13 – Pilotage du programme et animation des politiques inclusives(nouveau) |  | 28 435 684 |  | 28 435 684 |
-| + |  | 28 043 165 |  | 29 832 071 |
-| 137 – Égalité entre les femmes et les hommes | 27 631 060 | 29 772 326 | 27 631 060 | 29 772 326 |
-| + | 23 570 672 | 21 445 792 | 22 677 974 | 22 294 320 |
-| 11 – Actions et expérimentations pour la culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | 5 327 800 | 5 572 400 | 5 327 800 | 5 572 400 |
-| + | 4 582 969 | 3 518 777 | 4 396 926 | 3 708 860 |
-| 12 – Promotion des droits, prévention et lutte contre les violences sexistes | 16 088 300 | 16 327 700 | 16 088 300 | 16 327 700 |
-| + | 15 085 183 | 14 743 778 | 14 732 572 | 15 134 807 |
-| 13 – Soutien du programme égalité entre les femmes et les hommes | 1 200 500 | 1 023 781 | 1 200 500 | 1 023 781 |
-| + | 763 213 | 659 441 | 632 669 | 703 857 |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes | 15 000 | 20 500 | 15 000 | 20 500 |
-| + | 2 500 |  | 2 500 |  |
-| 15 – Prévention et lutte contre la prostitution et la traite des êtres humains | 4 999 460 | 6 827 945 | 4 999 460 | 6 827 945 |
-| + | 3 136 807 | 2 523 796 | 2 913 307 | 2 746 796 |
-| 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | 1 487 313 778 | 1 487 914 017 | 1 497 633 366 | 1 507 807 694 |
-| + | 1 452 499 229 | 1 438 179 005 | 1 477 825 591 | 1 470 334 197 |
-| 10 – Fonctionnement des services | 18 805 073 | 12 468 375 | 18 786 242 | 12 468 375 |
-| + | 23 124 152 | 16 882 520 | 24 274 595 | 16 593 676 |
-| 11 – Systèmes d'information | 27 895 000 | 31 095 000 | 27 895 000 | 31 095 000 |
-| + | 45 993 084 | 48 756 509 | 43 796 519 | 46 108 851 |
-| 12 – Affaires immobilières | 62 908 134 | 51 423 712 | 73 246 553 | 71 317 389 |
-| + | 48 742 328 | 42 754 842 | 79 216 242 | 77 837 589 |
-| 14 – Communication | 5 751 644 | 5 264 562 | 5 751 644 | 5 264 562 |
-| + | 4 965 739 | 3 949 054 | 5 034 397 | 3 803 425 |
-| 15 – Affaires européennes et internationales | 5 953 048 | 6 129 048 | 5 953 048 | 6 129 048 |
-| + | 6 354 318 | 5 086 553 | 6 352 859 | 5 088 936 |
-| 16 – Statistiques, études et recherche | 9 960 176 | 9 955 176 | 9 960 176 | 9 955 176 |
-| + | 9 845 383 | 9 241 160 | 9 023 629 | 9 458 032 |
-| 17 – Financement des agences régionales de santé | 598 427 957 | 604 267 500 | 598 427 957 | 604 267 500 |
-| + | 563 128 139 | 552 886 645 | 563 128 139 | 552 886 645 |
-| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | 235 713 346 | 271 800 359 | 235 713 346 | 271 800 359 |
-| + | 253 723 471 | 249 865 618 | 253 723 471 | 249 865 618 |
-| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | 322 080 706 | 296 091 602 | 322 080 706 | 296 091 602 |
-| + | 289 197 183 | 284 374 049 | 289 197 183 | 284 374 049 |
-| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | 14 286 386 | 12 776 465 | 14 286 386 | 12 776 465 |
-| + | 13 031 098 | 15 499 164 | 13 031 098 | 15 499 164 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | 43 427 700 | 40 772 876 | 43 427 700 | 40 772 876 |
-| + | 39 871 491 | 49 815 285 | 39 871 491 | 49 815 285 |
-| 22 – Personnels transversaux et de soutien | 115 298 027 | 121 533 998 | 115 298 027 | 121 533 998 |
-| + | 127 753 208 | 133 602 197 | 127 753 208 | 133 602 197 |
-| 23 – Politique des ressources humaines(libellé modifié) | 26 806 581 | 24 335 344 | 26 806 581 | 24 335 344 |
-| + | 26 769 635 | 25 465 409 | 23 422 760 | 25 400 730 |
+<!-- tableau id=p012-t243 pages=12-13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
+| --- | --- | --- | --- | --- | --- |
+| 304 – Inclusion sociale et protection des personnes | Prévision LFI y.c. FDC et ADP | 5 143 182 243 | 5 701 716 503 | 5 143 182 243 | 5 701 716 503 |
+| + | Consommation | 5 460 738 023 | 6 546 036 084 | 5 460 107 267 | 6 546 352 812 |
+| › 11 – Prime d'activité et autres dispositifs | Prévision LFI y.c. FDC et ADP | 4 364 007 000 | 4 958 005 000 | 4 364 007 000 | 4 958 005 000 |
+| + | Consommation | 4 744 023 040 | 5 811 220 759 | 4 744 023 040 | 5 811 220 759 |
+| › 12 – Économie sociale et solidaire | Prévision LFI y.c. FDC et ADP | 245 000 | 222 325 | 245 000 | 222 325 |
+| + | Consommation |  | 219 825 |  | 219 825 |
+| › 13 – Autres expérimentations | Prévision LFI y.c. FDC et ADP | 845 639 | 888 639 | 845 639 | 888 639 |
+| + | Consommation | 488 174 | 738 029 | 473 010 | 803 009 |
+| › 14 – Aide alimentaire | Prévision LFI y.c. FDC et ADP | 44 211 902 | 44 155 404 | 44 211 902 | 44 155 404 |
+| + | Consommation | 40 338 601 | 43 382 812 | 39 801 007 | 43 650 140 |
+| › 15 – Qualification en travail social | Prévision LFI y.c. FDC et ADP | 6 526 335 | 6 529 335 | 6 526 335 | 6 529 335 |
+| + | Consommation | 6 681 196 | 5 934 139 | 6 644 496 | 6 019 139 |
+| › 16 – Protection juridique des majeurs | Prévision LFI y.c. FDC et ADP | 637 359 975 | 650 000 000 | 637 359 975 | 650 000 000 |
+| + | Consommation | 637 686 489 | 649 443 663 | 637 633 142 | 649 474 236 |
+| › 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI y.c. FDC et ADP | 29 984 392 | 31 915 800 | 29 984 392 | 31 915 800 |
+| + | Consommation | 31 520 523 | 35 096 857 | 31 532 572 | 34 965 704 |
+| › 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  | 60 002 000 | 10 000 000 | 60 002 000 | 10 000 000 |
+| 157 – Handicap et dépendance | Prévision LFI y.c. FDC et ADP | 11 699 547 816 | 10 606 027 430 | 11 699 547 816 | 10 606 027 430 |
+| + | Consommation | 12 117 135 139 | 10 978 160 395 | 12 115 877 720 | 10 980 270 002 |
+| › 01 – Évaluation et orientation personnalisée des personnes handicapées(ancien) | Prévision LFI y.c. FDC et ADP | 67 967 269 |  | 67 967 269 |  |
+| + | Consommation | 69 688 753 |  | 69 070 480 |  |
+| › 02 – Incitation à l'activité professionnelle(ancien) | Prévision LFI y.c. FDC et ADP | 2 754 659 601 |  | 2 754 659 601 |  |
+| + | Consommation | 2 727 717 981 |  | 2 727 717 981 |  |
+| › 03 – Ressources d'existence(ancien) | Prévision LFI y.c. FDC et ADP | 8 852 804 674 |  | 8 852 804 674 |  |
+| + | Consommation | 9 293 721 475 |  | 9 293 721 475 |  |
+| › 04 – Compensation des conséquences du handicap(ancien) | Prévision LFI y.c. FDC et ADP | 17 347 875 |  | 17 347 875 |  |
+| + | Consommation | 19 882 669 |  | 19 708 276 |  |
+| › 05 – Personnes âgées(ancien) | Prévision LFI y.c. FDC et ADP | 3 018 758 |  | 3 018 758 |  |
+| + | Consommation | 2 008 145 |  | 2 785 537 |  |
+| › 06 – Pilotage du programme(ancien) | Prévision LFI y.c. FDC et ADP | 3 749 639 |  | 3 749 639 |  |
+| + | Consommation | 4 116 116 |  | 2 873 971 |  |
+| › 11 – Fonctionnement des maisons départementales des personnes handicapées(nouveau) | Prévision LFI y.c. FDC et ADP |  | 7 500 |  | 7 500 |
+| + | Consommation |  | 7 500 |  | 625 773 |
+| › 12 – Allocations et aides en faveur des personnes handicapées(nouveau) | Prévision LFI y.c. FDC et ADP |  | 10 577 584 246 |  | 10 577 584 246 |
+| + | Consommation |  | 10 950 109 730 |  | 10 949 812 158 |
+| › 13 – Pilotage du programme et animation des politiques inclusives(nouveau) | Prévision LFI y.c. FDC et ADP |  | 28 435 684 |  | 28 435 684 |
+| + | Consommation |  | 28 043 165 |  | 29 832 071 |
+| 137 – Égalité entre les femmes et les hommes | Prévision LFI y.c. FDC et ADP | 27 631 060 | 29 772 326 | 27 631 060 | 29 772 326 |
+| + | Consommation | 23 570 672 | 21 445 792 | 22 677 974 | 22 294 320 |
+| 11 – Actions et expérimentations pour la culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | Prévision LFI y.c. FDC et ADP | 5 327 800 | 5 572 400 | 5 327 800 | 5 572 400 |
+| + | Consommation | 4 582 969 | 3 518 777 | 4 396 926 | 3 708 860 |
+| 12 – Promotion des droits, prévention et lutte contre les violences sexistes | Prévision LFI y.c. FDC et ADP | 16 088 300 | 16 327 700 | 16 088 300 | 16 327 700 |
+| + | Consommation | 15 085 183 | 14 743 778 | 14 732 572 | 15 134 807 |
+| 13 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI y.c. FDC et ADP | 1 200 500 | 1 023 781 | 1 200 500 | 1 023 781 |
+| + | Consommation | 763 213 | 659 441 | 632 669 | 703 857 |
+| + Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |  |
+| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes | Prévision LFI y.c. FDC et ADP | 15 000 | 20 500 | 15 000 | 20 500 |
+| + | Consommation | 2 500 |  | 2 500 |  |
+| 15 – Prévention et lutte contre la prostitution et la traite des êtres humains | Prévision LFI y.c. FDC et ADP | 4 999 460 | 6 827 945 | 4 999 460 | 6 827 945 |
+| + | Consommation | 3 136 807 | 2 523 796 | 2 913 307 | 2 746 796 |
+| 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | Prévision LFI y.c. FDC et ADP | 1 487 313 778 | 1 487 914 017 | 1 497 633 366 | 1 507 807 694 |
+| + | Consommation | 1 452 499 229 | 1 438 179 005 | 1 477 825 591 | 1 470 334 197 |
+| 10 – Fonctionnement des services | Prévision LFI y.c. FDC et ADP | 18 805 073 | 12 468 375 | 18 786 242 | 12 468 375 |
+| + | Consommation | 23 124 152 | 16 882 520 | 24 274 595 | 16 593 676 |
+| 11 – Systèmes d'information | Prévision LFI y.c. FDC et ADP | 27 895 000 | 31 095 000 | 27 895 000 | 31 095 000 |
+| + | Consommation | 45 993 084 | 48 756 509 | 43 796 519 | 46 108 851 |
+| 12 – Affaires immobilières | Prévision LFI y.c. FDC et ADP | 62 908 134 | 51 423 712 | 73 246 553 | 71 317 389 |
+| + | Consommation | 48 742 328 | 42 754 842 | 79 216 242 | 77 837 589 |
+| 14 – Communication | Prévision LFI y.c. FDC et ADP | 5 751 644 | 5 264 562 | 5 751 644 | 5 264 562 |
+| + | Consommation | 4 965 739 | 3 949 054 | 5 034 397 | 3 803 425 |
+| 15 – Affaires européennes et internationales | Prévision LFI y.c. FDC et ADP | 5 953 048 | 6 129 048 | 5 953 048 | 6 129 048 |
+| + | Consommation | 6 354 318 | 5 086 553 | 6 352 859 | 5 088 936 |
+| 16 – Statistiques, études et recherche | Prévision LFI y.c. FDC et ADP | 9 960 176 | 9 955 176 | 9 960 176 | 9 955 176 |
+| + | Consommation | 9 845 383 | 9 241 160 | 9 023 629 | 9 458 032 |
+| 17 – Financement des agences régionales de santé | Prévision LFI y.c. FDC et ADP | 598 427 957 | 604 267 500 | 598 427 957 | 604 267 500 |
+| + | Consommation | 563 128 139 | 552 886 645 | 563 128 139 | 552 886 645 |
+| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | Prévision LFI y.c. FDC et ADP | 235 713 346 | 271 800 359 | 235 713 346 | 271 800 359 |
+| + | Consommation | 253 723 471 | 249 865 618 | 253 723 471 | 249 865 618 |
+| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | Prévision LFI y.c. FDC et ADP | 322 080 706 | 296 091 602 | 322 080 706 | 296 091 602 |
+| + | Consommation | 289 197 183 | 284 374 049 | 289 197 183 | 284 374 049 |
+| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | Prévision LFI y.c. FDC et ADP | 14 286 386 | 12 776 465 | 14 286 386 | 12 776 465 |
+| + | Consommation | 13 031 098 | 15 499 164 | 13 031 098 | 15 499 164 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI y.c. FDC et ADP | 43 427 700 | 40 772 876 | 43 427 700 | 40 772 876 |
+| + | Consommation | 39 871 491 | 49 815 285 | 39 871 491 | 49 815 285 |
+| 22 – Personnels transversaux et de soutien | Prévision LFI y.c. FDC et ADP | 115 298 027 | 121 533 998 | 115 298 027 | 121 533 998 |
+| + | Consommation | 127 753 208 | 133 602 197 | 127 753 208 | 133 602 197 |
+| 23 – Politique des ressources humaines(libellé modifié) | Prévision LFI y.c. FDC et ADP | 26 806 581 | 24 335 344 | 26 806 581 | 24 335 344 |
+| + | Consommation | 26 769 635 | 25 465 409 | 23 422 760 | 25 400 730 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -353,49 +352,49 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t243 pages=14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
-| --- | --- | --- | --- | --- |
-| 304 – Inclusion sociale et protection des personnes | 5 143 182 243 | 5 701 716 503 | 5 143 182 243 | 5 701 716 503 |
-| + | 5 460 738 023 | 6 546 036 084 | 5 460 107 267 | 6 546 352 812 |
-| › Titre 3. Dépenses de fonctionnement | 4 825 165 | 4 830 165 | 4 825 165 | 4 830 165 |
-| + | 11 126 950 | 20 593 007 | 11 153 065 | 20 633 807 |
-| › Titre 6. Dépenses d’intervention | 5 138 357 078 | 5 696 886 338 | 5 138 357 078 | 5 696 886 338 |
-| + | 5 449 611 073 | 6 525 443 077 | 5 448 954 202 | 6 525 719 005 |
-| 157 – Handicap et dépendance | 11 699 547 816 | 10 606 027 430 | 11 699 547 816 | 10 606 027 430 |
-| + | 12 117 135 139 | 10 978 160 395 | 12 115 877 720 | 10 980 270 002 |
-| › Titre 3. Dépenses de fonctionnement | 200 000 | 500 000 | 200 000 | 500 000 |
-| + | 2 609 447 | 1 697 412 | 2 571 302 | 1 590 939 |
-| › Titre 6. Dépenses d’intervention | 11 699 347 816 | 10 605 527 430 | 11 699 347 816 | 10 605 527 430 |
-| + | 12 114 525 692 | 10 976 462 983 | 12 113 306 418 | 10 978 679 063 |
-| 137 – Égalité entre les femmes et les hommes | 27 631 060 | 29 772 326 | 27 631 060 | 29 772 326 |
-| + | 23 570 672 | 21 445 792 | 22 677 974 | 22 294 320 |
-| › Titre 3. Dépenses de fonctionnement | 1 195 500 | 1 023 781 | 1 195 500 | 1 023 781 |
-| + | 4 094 922 | 1 238 277 | 3 898 646 | 1 386 516 |
-| › Titre 6. Dépenses d’intervention | 26 435 560 | 28 748 545 | 26 435 560 | 28 748 545 |
-| + | 19 475 750 | 20 207 515 | 18 779 328 | 20 907 804 |
-| 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | 1 487 313 778 | 1 487 914 017 | 1 497 633 366 | 1 507 807 694 |
-| + | 1 452 499 229 | 1 438 179 005 | 1 477 825 591 | 1 470 334 197 |
-| Titre 2. Dépenses de personnel | 730 806 165 | 742 975 300 | 730 806 165 | 742 975 300 |
-| + | 723 593 686 | 733 170 623 | 723 593 686 | 733 170 623 |
-| Autres dépenses : | 756 507 613 | 744 938 717 | 766 827 201 | 764 832 394 |
-| + | 728 905 543 | 705 008 382 | 754 231 905 | 737 163 574 |
-| Titre 3. Dépenses de fonctionnement | 748 421 715 | 737 213 960 | 758 741 303 | 757 107 637 |
-| + | 714 716 908 | 695 075 746 | 739 465 445 | 727 922 234 |
-| Titre 5. Dépenses d’investissement | 652 193 | 727 144 | 987 213 | 619 626 |
-| Titre 6. Dépenses d’intervention | 8 085 898 | 7 724 757 | 8 085 898 | 7 724 757 |
-| + | 13 536 442 | 9 205 492 | 13 779 247 | 8 621 714 |
-| Total des crédits prévus | 18 357 674 897 | 17 825 430 276 | 18 367 994 485 | 17 845 323 953 |
-| Total des crédits consommés dont : | 19 053 943 063 | 18 983 821 276 | 19 076 488 552 | 19 019 251 331 |
-| Titre 2. Dépenses de personnel | 730 806 165 | 742 975 300 | 730 806 165 | 742 975 300 |
-| + | 723 593 686 | 733 170 623 | 723 593 686 | 733 170 623 |
-| Autres dépenses : | 17 626 868 732 | 17 082 454 976 | 17 637 188 320 | 17 102 348 653 |
-| + | 18 330 349 377 | 18 250 650 653 | 18 352 894 866 | 18 286 080 708 |
-| Titre 3. Dépenses de fonctionnement | 754 642 380 | 743 567 906 | 764 961 968 | 763 461 583 |
-| + | 732 548 227 | 718 604 442 | 757 088 458 | 751 533 496 |
-| Titre 5. Dépenses d’investissement | 652 193 | 727 144 | 987 213 | 619 626 |
-| Titre 6. Dépenses d’intervention | 16 872 226 352 | 16 338 887 070 | 16 872 226 352 | 16 338 887 070 |
-| + | 17 597 148 957 | 17 531 319 067 | 17 594 819 195 | 17 533 927 586 |
+<!-- tableau id=p014-t243 pages=14 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2016 | Autorisations d’engagement › 2017 | Crédits de paiement › 2016 | Crédits de paiement › 2017 |
+| --- | --- | --- | --- | --- | --- |
+| 304 – Inclusion sociale et protection des personnes | Prévision LFI y.c. FDC et ADP | 5 143 182 243 | 5 701 716 503 | 5 143 182 243 | 5 701 716 503 |
+| + | Consommation | 5 460 738 023 | 6 546 036 084 | 5 460 107 267 | 6 546 352 812 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 4 825 165 | 4 830 165 | 4 825 165 | 4 830 165 |
+| + | Consommation | 11 126 950 | 20 593 007 | 11 153 065 | 20 633 807 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 5 138 357 078 | 5 696 886 338 | 5 138 357 078 | 5 696 886 338 |
+| + | Consommation | 5 449 611 073 | 6 525 443 077 | 5 448 954 202 | 6 525 719 005 |
+| 157 – Handicap et dépendance | Prévision LFI y.c. FDC et ADP | 11 699 547 816 | 10 606 027 430 | 11 699 547 816 | 10 606 027 430 |
+| + | Consommation | 12 117 135 139 | 10 978 160 395 | 12 115 877 720 | 10 980 270 002 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 200 000 | 500 000 | 200 000 | 500 000 |
+| + | Consommation | 2 609 447 | 1 697 412 | 2 571 302 | 1 590 939 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 11 699 347 816 | 10 605 527 430 | 11 699 347 816 | 10 605 527 430 |
+| + | Consommation | 12 114 525 692 | 10 976 462 983 | 12 113 306 418 | 10 978 679 063 |
+| 137 – Égalité entre les femmes et les hommes | Prévision LFI y.c. FDC et ADP | 27 631 060 | 29 772 326 | 27 631 060 | 29 772 326 |
+| + | Consommation | 23 570 672 | 21 445 792 | 22 677 974 | 22 294 320 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 1 195 500 | 1 023 781 | 1 195 500 | 1 023 781 |
+| + | Consommation | 4 094 922 | 1 238 277 | 3 898 646 | 1 386 516 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 26 435 560 | 28 748 545 | 26 435 560 | 28 748 545 |
+| + | Consommation | 19 475 750 | 20 207 515 | 18 779 328 | 20 907 804 |
+| 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | Prévision LFI y.c. FDC et ADP | 1 487 313 778 | 1 487 914 017 | 1 497 633 366 | 1 507 807 694 |
+| + | Consommation | 1 452 499 229 | 1 438 179 005 | 1 477 825 591 | 1 470 334 197 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 730 806 165 | 742 975 300 | 730 806 165 | 742 975 300 |
+| + | Consommation | 723 593 686 | 733 170 623 | 723 593 686 | 733 170 623 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 756 507 613 | 744 938 717 | 766 827 201 | 764 832 394 |
+| + | Consommation | 728 905 543 | 705 008 382 | 754 231 905 | 737 163 574 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 748 421 715 | 737 213 960 | 758 741 303 | 757 107 637 |
+| + | Consommation | 714 716 908 | 695 075 746 | 739 465 445 | 727 922 234 |
+| Titre 5. Dépenses d’investissement |  | 652 193 | 727 144 | 987 213 | 619 626 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 8 085 898 | 7 724 757 | 8 085 898 | 7 724 757 |
+| + | Consommation | 13 536 442 | 9 205 492 | 13 779 247 | 8 621 714 |
+| Total des crédits prévus |  | 18 357 674 897 | 17 825 430 276 | 18 367 994 485 | 17 845 323 953 |
+| Total des crédits consommés dont : |  | 19 053 943 063 | 18 983 821 276 | 19 076 488 552 | 19 019 251 331 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 730 806 165 | 742 975 300 | 730 806 165 | 742 975 300 |
+| + | Consommation | 723 593 686 | 733 170 623 | 723 593 686 | 733 170 623 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 17 626 868 732 | 17 082 454 976 | 17 637 188 320 | 17 102 348 653 |
+| + | Consommation | 18 330 349 377 | 18 250 650 653 | 18 352 894 866 | 18 286 080 708 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 754 642 380 | 743 567 906 | 764 961 968 | 763 461 583 |
+| + | Consommation | 732 548 227 | 718 604 442 | 757 088 458 | 751 533 496 |
+| Titre 5. Dépenses d’investissement |  | 652 193 | 727 144 | 987 213 | 619 626 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 16 872 226 352 | 16 338 887 070 | 16 872 226 352 | 16 338 887 070 |
+| + | Consommation | 17 597 148 957 | 17 531 319 067 | 17 594 819 195 | 17 533 927 586 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -972,32 +971,32 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p034-t255 pages=34 -->
+<!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  | 4 958 005 000 | 4 958 005 000 | 4 958 005 000 |
-| + |  | 5 811 220 759 | 5 811 220 759 |  |
-| 12 – Economie sociale et solidaire |  | 222 325 | 222 325 | 222 325 |
-| + |  | 219 825 | 219 825 |  |
-| 13 – Autres expérimentations |  | 888 639 | 888 639 | 888 639 |
-| + | 69 633 | 668 396 | 738 029 |  |
-| 14 – Aide alimentaire | 2 167 288 | 41 988 116 | 44 155 404 | 44 155 404 |
-| + | 17 444 132 | 25 938 680 | 43 382 812 |  |
-| 15 – Qualification en travail social |  | 6 529 335 | 6 529 335 | 6 529 335 |
-| + | 2 000 | 5 932 139 | 5 934 139 |  |
-| 16 – Protection juridique des majeurs |  | 650 000 000 | 650 000 000 | 650 000 000 |
-| + | 227 037 | 649 216 626 | 649 443 663 |  |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles | 2 662 877 | 29 252 923 | 31 915 800 | 31 915 800 |
-| + | 2 850 205 | 32 246 652 | 35 096 857 |  |
-| vulnérables |  |  |  |  |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| Total des AE prévues en LFI | 4 830 165 | 5 696 886 338 | 5 701 716 503 | 5 701 716 503 |
-| Ouvertures par voie de FDC et ADP | \+518 907 |  | \+518 907 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+846 078 446 |  | \+846 078 446 |  |
-| Total des AE ouvertes | 6 548 313 856 |  | 6 548 313 856 |  |
-| Total des AE consommées | 20 593 007 | 6 525 443 077 | 6 546 036 084 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2017 |  | 4 958 005 000 | 4 958 005 000 | 4 958 005 000 |
+| + | Consommation 2017 |  | 5 811 220 759 | 5 811 220 759 |  |
+| 12 – Economie sociale et solidaire | Prévision LFI 2017 |  | 222 325 | 222 325 | 222 325 |
+| + | Consommation 2017 |  | 219 825 | 219 825 |  |
+| 13 – Autres expérimentations | Prévision LFI 2017 |  | 888 639 | 888 639 | 888 639 |
+| + | Consommation 2017 | 69 633 | 668 396 | 738 029 |  |
+| 14 – Aide alimentaire | Prévision LFI 2017 | 2 167 288 | 41 988 116 | 44 155 404 | 44 155 404 |
+| + | Consommation 2017 | 17 444 132 | 25 938 680 | 43 382 812 |  |
+| 15 – Qualification en travail social | Prévision LFI 2017 |  | 6 529 335 | 6 529 335 | 6 529 335 |
+| + | Consommation 2017 | 2 000 | 5 932 139 | 5 934 139 |  |
+| 16 – Protection juridique des majeurs | Prévision LFI 2017 |  | 650 000 000 | 650 000 000 | 650 000 000 |
+| + | Consommation 2017 | 227 037 | 649 216 626 | 649 443 663 |  |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles | Prévision LFI 2017 | 2 662 877 | 29 252 923 | 31 915 800 | 31 915 800 |
+| + | Consommation 2017 | 2 850 205 | 32 246 652 | 35 096 857 |  |
+| + vulnérables |  |  |  |  |  |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| Total des AE prévues en LFI |  | 4 830 165 | 5 696 886 338 | 5 701 716 503 | 5 701 716 503 |
+| Ouvertures par voie de FDC et ADP |  | \+518 907 |  | \+518 907 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+846 078 446 |  | \+846 078 446 |  |
+| Total des AE ouvertes |  | 6 548 313 856 |  | 6 548 313 856 |  |
+| Total des AE consommées |  | 20 593 007 | 6 525 443 077 | 6 546 036 084 |  |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1005,32 +1004,32 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t256 pages=35 -->
+<!-- tableau id=p035-t256 pages=35 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  | 4 958 005 000 | 4 958 005 000 | 4 958 005 000 |
-| + |  | 5 811 220 759 | 5 811 220 759 |  |
-| 12 – Economie sociale et solidaire |  | 222 325 | 222 325 | 222 325 |
-| + |  | 219 825 | 219 825 |  |
-| 13 – Autres expérimentations |  | 888 639 | 888 639 | 888 639 |
-| + | 159 613 | 643 396 | 803 009 |  |
-| 14 – Aide alimentaire | 2 167 288 | 41 988 116 | 44 155 404 | 44 155 404 |
-| + | 17 511 218 | 26 138 922 | 43 650 140 |  |
-| 15 – Qualification en travail social |  | 6 529 335 | 6 529 335 | 6 529 335 |
-| + | 2 000 | 6 017 139 | 6 019 139 |  |
-| 16 – Protection juridique des majeurs |  | 650 000 000 | 650 000 000 | 650 000 000 |
-| + | 227 037 | 649 247 199 | 649 474 236 |  |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles | 2 662 877 | 29 252 923 | 31 915 800 | 31 915 800 |
-| + | 2 733 939 | 32 231 765 | 34 965 704 |  |
-| vulnérables |  |  |  |  |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| Total des CP prévus en LFI | 4 830 165 | 5 696 886 338 | 5 701 716 503 | 5 701 716 503 |
-| Ouvertures par voie de FDC et ADP | \+518 907 |  | \+518 907 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+846 104 650 |  | \+846 104 650 |  |
-| Total des CP ouverts | 6 548 340 060 |  | 6 548 340 060 |  |
-| Total des CP consommés | 20 633 807 | 6 525 719 005 | 6 546 352 812 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2017 |  | 4 958 005 000 | 4 958 005 000 | 4 958 005 000 |
+| + | Consommation 2017 |  | 5 811 220 759 | 5 811 220 759 |  |
+| 12 – Economie sociale et solidaire | Prévision LFI 2017 |  | 222 325 | 222 325 | 222 325 |
+| + | Consommation 2017 |  | 219 825 | 219 825 |  |
+| 13 – Autres expérimentations | Prévision LFI 2017 |  | 888 639 | 888 639 | 888 639 |
+| + | Consommation 2017 | 159 613 | 643 396 | 803 009 |  |
+| 14 – Aide alimentaire | Prévision LFI 2017 | 2 167 288 | 41 988 116 | 44 155 404 | 44 155 404 |
+| + | Consommation 2017 | 17 511 218 | 26 138 922 | 43 650 140 |  |
+| 15 – Qualification en travail social | Prévision LFI 2017 |  | 6 529 335 | 6 529 335 | 6 529 335 |
+| + | Consommation 2017 | 2 000 | 6 017 139 | 6 019 139 |  |
+| 16 – Protection juridique des majeurs | Prévision LFI 2017 |  | 650 000 000 | 650 000 000 | 650 000 000 |
+| + | Consommation 2017 | 227 037 | 649 247 199 | 649 474 236 |  |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles | Prévision LFI 2017 | 2 662 877 | 29 252 923 | 31 915 800 | 31 915 800 |
+| + | Consommation 2017 | 2 733 939 | 32 231 765 | 34 965 704 |  |
+| + vulnérables |  |  |  |  |  |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| Total des CP prévus en LFI |  | 4 830 165 | 5 696 886 338 | 5 701 716 503 | 5 701 716 503 |
+| Ouvertures par voie de FDC et ADP |  | \+518 907 |  | \+518 907 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+846 104 650 |  | \+846 104 650 |  |
+| Total des CP ouverts |  | 6 548 340 060 |  | 6 548 340 060 |  |
+| Total des CP consommés |  | 20 633 807 | 6 525 719 005 | 6 546 352 812 |  |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1040,54 +1039,54 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p036-t220 pages=36 -->
+<!-- tableau id=p036-t220 pages=36 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  | 4 364 007 000 | 4 364 007 000 | 4 364 007 000 |
-| + |  | 4 744 023 040 |  | 4 744 023 040 |
-| 12 – Economie sociale et solidaire |  | 245 000 | 245 000 | 245 000 |
-| 13 – Autres expérimentations |  | 845 639 | 845 639 | 845 639 |
-| + | 116 778 | 371 396 |  | 488 174 |
-| 14 – Aide alimentaire | 2 022 288 | 42 189 614 | 44 211 902 | 44 211 902 |
-| + | 2 181 307 | 38 157 294 |  | 40 338 601 |
-| 15 – Qualification en travail social |  | 6 526 335 | 6 526 335 | 6 526 335 |
-| + | 800 | 6 680 396 |  | 6 681 196 |
-| 16 – Protection juridique des majeurs |  | 637 359 975 | 637 359 975 | 637 359 975 |
-| + | 5 861 169 | 631 825 320 |  | 637 686 489 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles | 2 802 877 | 27 181 515 | 29 984 392 | 29 984 392 |
-| + | 2 966 896 | 28 553 627 |  | 31 520 523 |
-| vulnérables |  |  |  |  |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  | 60 002 000 | 60 002 000 | 60 002 000 |
-| Total des AE prévues en LFI | 4 825 165 | 5 138 357 078 | 5 143 182 243 | 5 143 182 243 |
-| Total des AE consommées | 11 126 950 | 5 449 611 073 |  | 5 460 738 023 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2016 |  | 4 364 007 000 | 4 364 007 000 | 4 364 007 000 |
+| + | Consommation 2016 |  | 4 744 023 040 |  | 4 744 023 040 |
+| 12 – Economie sociale et solidaire |  |  | 245 000 | 245 000 | 245 000 |
+| 13 – Autres expérimentations | Prévision LFI 2016 |  | 845 639 | 845 639 | 845 639 |
+| + | Consommation 2016 | 116 778 | 371 396 |  | 488 174 |
+| 14 – Aide alimentaire | Prévision LFI 2016 | 2 022 288 | 42 189 614 | 44 211 902 | 44 211 902 |
+| + | Consommation 2016 | 2 181 307 | 38 157 294 |  | 40 338 601 |
+| 15 – Qualification en travail social | Prévision LFI 2016 |  | 6 526 335 | 6 526 335 | 6 526 335 |
+| + | Consommation 2016 | 800 | 6 680 396 |  | 6 681 196 |
+| 16 – Protection juridique des majeurs | Prévision LFI 2016 |  | 637 359 975 | 637 359 975 | 637 359 975 |
+| + | Consommation 2016 | 5 861 169 | 631 825 320 |  | 637 686 489 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles | Prévision LFI 2016 | 2 802 877 | 27 181 515 | 29 984 392 | 29 984 392 |
+| + | Consommation 2016 | 2 966 896 | 28 553 627 |  | 31 520 523 |
+| + vulnérables |  |  |  |  |  |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 60 002 000 | 60 002 000 | 60 002 000 |
+| Total des AE prévues en LFI |  | 4 825 165 | 5 138 357 078 | 5 143 182 243 | 5 143 182 243 |
+| Total des AE consommées |  | 11 126 950 | 5 449 611 073 |  | 5 460 738 023 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p036-t531 pages=36 -->
+<!-- tableau id=p036-t531 pages=36 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  | 4 364 007 000 | 4 364 007 000 | 4 364 007 000 |
-| + |  | 4 744 023 040 |  | 4 744 023 040 |
-| 12 – Economie sociale et solidaire |  | 245 000 | 245 000 | 245 000 |
-| 13 – Autres expérimentations |  | 845 639 | 845 639 | 845 639 |
-| + | 196 614 | 276 396 |  | 473 010 |
-| 14 – Aide alimentaire | 2 022 288 | 42 189 614 | 44 211 902 | 44 211 902 |
-| + | 2 135 096 | 37 665 911 |  | 39 801 007 |
-| 15 – Qualification en travail social |  | 6 526 335 | 6 526 335 | 6 526 335 |
-| + | 1 600 | 6 642 896 |  | 6 644 496 |
-| 16 – Protection juridique des majeurs |  | 637 359 975 | 637 359 975 | 637 359 975 |
-| + | 5 861 810 | 631 771 332 |  | 637 633 142 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles | 2 802 877 | 27 181 515 | 29 984 392 | 29 984 392 |
-| + | 2 957 945 | 28 574 627 |  | 31 532 572 |
-| vulnérables |  |  |  |  |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  | 60 002 000 | 60 002 000 | 60 002 000 |
-| Total des CP prévus en LFI | 4 825 165 | 5 138 357 078 | 5 143 182 243 | 5 143 182 243 |
-| Total des CP consommés | 11 153 065 | 5 448 954 202 |  | 5 460 107 267 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2016 |  | 4 364 007 000 | 4 364 007 000 | 4 364 007 000 |
+| + | Consommation 2016 |  | 4 744 023 040 |  | 4 744 023 040 |
+| 12 – Economie sociale et solidaire |  |  | 245 000 | 245 000 | 245 000 |
+| 13 – Autres expérimentations | Prévision LFI 2016 |  | 845 639 | 845 639 | 845 639 |
+| + | Consommation 2016 | 196 614 | 276 396 |  | 473 010 |
+| 14 – Aide alimentaire | Prévision LFI 2016 | 2 022 288 | 42 189 614 | 44 211 902 | 44 211 902 |
+| + | Consommation 2016 | 2 135 096 | 37 665 911 |  | 39 801 007 |
+| 15 – Qualification en travail social | Prévision LFI 2016 |  | 6 526 335 | 6 526 335 | 6 526 335 |
+| + | Consommation 2016 | 1 600 | 6 642 896 |  | 6 644 496 |
+| 16 – Protection juridique des majeurs | Prévision LFI 2016 |  | 637 359 975 | 637 359 975 | 637 359 975 |
+| + | Consommation 2016 | 5 861 810 | 631 771 332 |  | 637 633 142 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles | Prévision LFI 2016 | 2 802 877 | 27 181 515 | 29 984 392 | 29 984 392 |
+| + | Consommation 2016 | 2 957 945 | 28 574 627 |  | 31 532 572 |
+| + vulnérables |  |  |  |  |  |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 60 002 000 | 60 002 000 | 60 002 000 |
+| Total des CP prévus en LFI |  | 4 825 165 | 5 138 357 078 | 5 143 182 243 | 5 143 182 243 |
+| Total des CP consommés |  | 11 153 065 | 5 448 954 202 |  | 5 460 107 267 |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -1253,32 +1252,32 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p042-t224 pages=42 -->
+<!-- tableau id=p042-t224 pages=42 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  | 4 958 005 000 | 4 958 005 000 |  | 4 958 005 000 | 4 958 005 000 |
-| + |  | 5 811 220 759 | 5 811 220 759 |  | 5 811 220 759 | 5 811 220 759 |
-| 12 – Economie sociale et solidaire |  | 222 325 | 222 325 |  | 222 325 | 222 325 |
-| + |  | 219 825 | 219 825 |  | 219 825 | 219 825 |
-| 13 – Autres expérimentations |  | 888 639 | 888 639 |  | 888 639 | 888 639 |
-| + |  | 738 029 | 738 029 |  | 803 009 | 803 009 |
-| 14 – Aide alimentaire |  | 44 155 404 | 44 155 404 |  | 44 155 404 | 44 155 404 |
-| + |  | 43 382 812 | 43 382 812 |  | 43 650 140 | 43 650 140 |
-| 15 – Qualification en travail social |  | 6 529 335 | 6 529 335 |  | 6 529 335 | 6 529 335 |
-| + |  | 5 934 139 | 5 934 139 |  | 6 019 139 | 6 019 139 |
-| 16 – Protection juridique des majeurs |  | 650 000 000 | 650 000 000 |  | 650 000 000 | 650 000 000 |
-| + |  | 649 443 663 | 649 443 663 |  | 649 474 236 | 649 474 236 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles |  | 31 915 800 | 31 915 800 |  | 31 915 800 | 31 915 800 |
-| + |  | 35 096 857 | 35 096 857 |  | 34 965 704 | 34 965 704 |
-| vulnérables |  |  |  |  |  |  |
-| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| Total des crédits prévus en LFI |  | 5 701 716 503 | 5 701 716 503 |  | 5 701 716 503 | 5 701 716 503 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+846 597 353 | \+846 597 353 | 0 | \+846 623 557 | \+846 623 557 |
-| Total des crédits ouverts | 0 | 6 548 313 856 | 6 548 313 856 | 0 | 6 548 340 060 | 6 548 340 060 |
-| Total des crédits consommés |  | 6 546 036 084 | 6 546 036 084 |  | 6 546 352 812 | 6 546 352 812 |
-| Crédits ouverts - crédits consommés | 0 | \+2 277 772 | \+2 277 772 | 0 | \+1 987 248 | \+1 987 248 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI |  | 4 958 005 000 | 4 958 005 000 |  | 4 958 005 000 | 4 958 005 000 |
+| + | Consommation |  | 5 811 220 759 | 5 811 220 759 |  | 5 811 220 759 | 5 811 220 759 |
+| 12 – Economie sociale et solidaire | Prévision LFI |  | 222 325 | 222 325 |  | 222 325 | 222 325 |
+| + | Consommation |  | 219 825 | 219 825 |  | 219 825 | 219 825 |
+| 13 – Autres expérimentations | Prévision LFI |  | 888 639 | 888 639 |  | 888 639 | 888 639 |
+| + | Consommation |  | 738 029 | 738 029 |  | 803 009 | 803 009 |
+| 14 – Aide alimentaire | Prévision LFI |  | 44 155 404 | 44 155 404 |  | 44 155 404 | 44 155 404 |
+| + | Consommation |  | 43 382 812 | 43 382 812 |  | 43 650 140 | 43 650 140 |
+| 15 – Qualification en travail social | Prévision LFI |  | 6 529 335 | 6 529 335 |  | 6 529 335 | 6 529 335 |
+| + | Consommation |  | 5 934 139 | 5 934 139 |  | 6 019 139 | 6 019 139 |
+| 16 – Protection juridique des majeurs | Prévision LFI |  | 650 000 000 | 650 000 000 |  | 650 000 000 | 650 000 000 |
+| + | Consommation |  | 649 443 663 | 649 443 663 |  | 649 474 236 | 649 474 236 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles | Prévision LFI |  | 31 915 800 | 31 915 800 |  | 31 915 800 | 31 915 800 |
+| + | Consommation |  | 35 096 857 | 35 096 857 |  | 34 965 704 | 34 965 704 |
+| + vulnérables |  |  |  |  |  |  |  |
+| 18 – Aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS) |  |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| Total des crédits prévus en LFI |  |  | 5 701 716 503 | 5 701 716 503 |  | 5 701 716 503 | 5 701 716 503 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+846 597 353 | \+846 597 353 | 0 | \+846 623 557 | \+846 623 557 |
+| Total des crédits ouverts |  | 0 | 6 548 313 856 | 6 548 313 856 | 0 | 6 548 340 060 | 6 548 340 060 |
+| Total des crédits consommés |  |  | 6 546 036 084 | 6 546 036 084 |  | 6 546 352 812 | 6 546 352 812 |
+| Crédits ouverts - crédits consommés |  | 0 | \+2 277 772 | \+2 277 772 | 0 | \+1 987 248 | \+1 987 248 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2619,42 +2618,42 @@ Même si le nombre d’appels est stable, le nombre de situations « préoccupan
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p079-t255 pages=79 -->
+<!-- tableau id=p079-t255 pages=79 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Fonctionnement des maisons |  | 7 500 | 7 500 | 7 500 |
-| + départementales des personnes handicapées(nouveau) |  | 7 500 | 7 500 |  |
-| 12 – Allocations et aides en faveur des |  | 10 577 584 246 | 10 577 584 246 | 10 577 584 246 |
-| + personnes handicapées(nouveau) | 1 164 288 | 10 948 945 442 | 10 950 109 730 |  |
-| 13 – Pilotage du programme et animation | 500 000 | 27 935 684 | 28 435 684 | 28 435 684 |
-| + des politiques inclusives(nouveau) | 533 124 | 27 510 041 | 28 043 165 |  |
-| Total des AE prévues en LFI | 500 000 | 10 605 527 430 | 10 606 027 430 | 10 606 027 430 |
-| Ouvertures par voie de FDC et ADP | \+5 000 000 |  | \+5 000 000 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+367 298 598 |  | \+367 298 598 |  |
-| Total des AE ouvertes | 10 978 326 028 |  | 10 978 326 028 |  |
-| Total des AE consommées | 1 697 412 | 10 976 462 983 | 10 978 160 395 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Fonctionnement des maisons | Prévision LFI 2017 |  | 7 500 | 7 500 | 7 500 |
+| + départementales des personnes handicapées(nouveau) | Consommation 2017 |  | 7 500 | 7 500 |  |
+| 12 – Allocations et aides en faveur des | Prévision LFI 2017 |  | 10 577 584 246 | 10 577 584 246 | 10 577 584 246 |
+| + personnes handicapées(nouveau) | Consommation 2017 | 1 164 288 | 10 948 945 442 | 10 950 109 730 |  |
+| 13 – Pilotage du programme et animation | Prévision LFI 2017 | 500 000 | 27 935 684 | 28 435 684 | 28 435 684 |
+| + des politiques inclusives(nouveau) | Consommation 2017 | 533 124 | 27 510 041 | 28 043 165 |  |
+| Total des AE prévues en LFI |  | 500 000 | 10 605 527 430 | 10 606 027 430 | 10 606 027 430 |
+| Ouvertures par voie de FDC et ADP |  | \+5 000 000 |  | \+5 000 000 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+367 298 598 |  | \+367 298 598 |  |
+| Total des AE ouvertes |  | 10 978 326 028 |  | 10 978 326 028 |  |
+| Total des AE consommées |  | 1 697 412 | 10 976 462 983 | 10 978 160 395 |  |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p079-t491 pages=79 -->
+<!-- tableau id=p079-t491 pages=79 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Fonctionnement des maisons |  | 7 500 | 7 500 | 7 500 |
-| + départementales des personnes handicapées(nouveau) |  | 625 773 | 625 773 |  |
-| 12 – Allocations et aides en faveur des |  | 10 577 584 246 | 10 577 584 246 | 10 577 584 246 |
-| + personnes handicapées(nouveau) | 873 216 | 10 948 938 942 | 10 949 812 158 |  |
-| 13 – Pilotage du programme et animation | 500 000 | 27 935 684 | 28 435 684 | 28 435 684 |
-| + des politiques inclusives(nouveau) | 717 723 | 29 114 348 | 29 832 071 |  |
-| Total des CP prévus en LFI | 500 000 | 10 605 527 430 | 10 606 027 430 | 10 606 027 430 |
-| Ouvertures par voie de FDC et ADP | \+5 000 000 |  | \+5 000 000 |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+369 676 772 |  | \+369 676 772 |  |
-| Total des CP ouverts | 10 980 704 202 |  | 10 980 704 202 |  |
-| Total des CP consommés | 1 590 939 | 10 978 679 063 | 10 980 270 002 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Fonctionnement des maisons | Prévision LFI 2017 |  | 7 500 | 7 500 | 7 500 |
+| + départementales des personnes handicapées(nouveau) | Consommation 2017 |  | 625 773 | 625 773 |  |
+| 12 – Allocations et aides en faveur des | Prévision LFI 2017 |  | 10 577 584 246 | 10 577 584 246 | 10 577 584 246 |
+| + personnes handicapées(nouveau) | Consommation 2017 | 873 216 | 10 948 938 942 | 10 949 812 158 |  |
+| 13 – Pilotage du programme et animation | Prévision LFI 2017 | 500 000 | 27 935 684 | 28 435 684 | 28 435 684 |
+| + des politiques inclusives(nouveau) | Consommation 2017 | 717 723 | 29 114 348 | 29 832 071 |  |
+| Total des CP prévus en LFI |  | 500 000 | 10 605 527 430 | 10 606 027 430 | 10 606 027 430 |
+| Ouvertures par voie de FDC et ADP |  | \+5 000 000 |  | \+5 000 000 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+369 676 772 |  | \+369 676 772 |  |
+| Total des CP ouverts |  | 10 980 704 202 |  | 10 980 704 202 |  |
+| Total des CP consommés |  | 1 590 939 | 10 978 679 063 | 10 980 270 002 |  |
 <!-- /tableau -->
 
 <!-- p. 80 -->
@@ -2664,50 +2663,50 @@ Même si le nombre d’appels est stable, le nombre de situations « préoccupan
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p080-t255 pages=80 -->
+<!-- tableau id=p080-t255 pages=80 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Évaluation et orientation personnalisée des personnes |  | 57 967 269 | 57 967 269 | 67 967 269 |
-| + | 634 547 | 69 054 206 |  | 69 688 753 |
-| handicapées |  |  |  |  |
-| 02 – Incitation à l'activité professionnelle |  | 2 754 659 601 | 2 754 659 601 | 2 754 659 601 |
-| + | 1 097 274 | 2 726 620 707 |  | 2 727 717 981 |
-| 03 – Ressources d'existence |  | 8 852 804 674 | 8 852 804 674 | 8 852 804 674 |
-| + |  | 9 293 721 475 |  | 9 293 721 475 |
-| 04 – Compensation des conséquences du handicap |  | 17 347 875 | 17 347 875 | 17 347 875 |
-| + | 132 240 | 19 750 429 |  | 19 882 669 |
-| 05 – Personnes âgées |  | 3 018 758 | 3 018 758 | 3 018 758 |
-| + | -673 230 | 2 681 375 |  | 2 008 145 |
-| 06 – Pilotage du programme | 200 000 | 3 549 639 | 3 749 639 | 3 749 639 |
-| + | 1 418 616 | 2 697 500 |  | 4 116 116 |
-| Total des AE prévues en LFI | 200 000 | 11 689 347 816 | 11 689 547 816 | 11 699 547 816 |
-| Total des AE consommées | 2 609 447 | 12 114 525 692 |  | 12 117 135 139 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Évaluation et orientation personnalisée des personnes | Prévision LFI 2016 |  | 57 967 269 | 57 967 269 | 67 967 269 |
+| + | Consommation 2016 | 634 547 | 69 054 206 |  | 69 688 753 |
+| + handicapées |  |  |  |  |  |
+| 02 – Incitation à l'activité professionnelle | Prévision LFI 2016 |  | 2 754 659 601 | 2 754 659 601 | 2 754 659 601 |
+| + | Consommation 2016 | 1 097 274 | 2 726 620 707 |  | 2 727 717 981 |
+| 03 – Ressources d'existence | Prévision LFI 2016 |  | 8 852 804 674 | 8 852 804 674 | 8 852 804 674 |
+| + | Consommation 2016 |  | 9 293 721 475 |  | 9 293 721 475 |
+| 04 – Compensation des conséquences du handicap | Prévision LFI 2016 |  | 17 347 875 | 17 347 875 | 17 347 875 |
+| + | Consommation 2016 | 132 240 | 19 750 429 |  | 19 882 669 |
+| 05 – Personnes âgées | Prévision LFI 2016 |  | 3 018 758 | 3 018 758 | 3 018 758 |
+| + | Consommation 2016 | -673 230 | 2 681 375 |  | 2 008 145 |
+| 06 – Pilotage du programme | Prévision LFI 2016 | 200 000 | 3 549 639 | 3 749 639 | 3 749 639 |
+| + | Consommation 2016 | 1 418 616 | 2 697 500 |  | 4 116 116 |
+| Total des AE prévues en LFI |  | 200 000 | 11 689 347 816 | 11 689 547 816 | 11 699 547 816 |
+| Total des AE consommées |  | 2 609 447 | 12 114 525 692 |  | 12 117 135 139 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p080-t519 pages=80 -->
+<!-- tableau id=p080-t519 pages=80 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 01 – Évaluation et orientation personnalisée des personnes |  | 57 967 269 | 57 967 269 | 67 967 269 |
-| + | 634 547 | 68 435 933 |  | 69 070 480 |
-| handicapées |  |  |  |  |
-| 02 – Incitation à l'activité professionnelle |  | 2 754 659 601 | 2 754 659 601 | 2 754 659 601 |
-| + | 1 097 274 | 2 726 620 707 |  | 2 727 717 981 |
-| 03 – Ressources d'existence |  | 8 852 804 674 | 8 852 804 674 | 8 852 804 674 |
-| + |  | 9 293 721 475 |  | 9 293 721 475 |
-| 04 – Compensation des conséquences du handicap |  | 17 347 875 | 17 347 875 | 17 347 875 |
-| + | 132 240 | 19 576 036 |  | 19 708 276 |
-| 05 – Personnes âgées |  | 3 018 758 | 3 018 758 | 3 018 758 |
-| + | -673 230 | 3 458 767 |  | 2 785 537 |
-| 06 – Pilotage du programme | 200 000 | 3 549 639 | 3 749 639 | 3 749 639 |
-| + | 1 380 471 | 1 493 500 |  | 2 873 971 |
-| Total des CP prévus en LFI | 200 000 | 11 689 347 816 | 11 689 547 816 | 11 699 547 816 |
-| Total des CP consommés | 2 571 302 | 12 113 306 418 |  | 12 115 877 720 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Évaluation et orientation personnalisée des personnes | Prévision LFI 2016 |  | 57 967 269 | 57 967 269 | 67 967 269 |
+| + | Consommation 2016 | 634 547 | 68 435 933 |  | 69 070 480 |
+| + handicapées |  |  |  |  |  |
+| 02 – Incitation à l'activité professionnelle | Prévision LFI 2016 |  | 2 754 659 601 | 2 754 659 601 | 2 754 659 601 |
+| + | Consommation 2016 | 1 097 274 | 2 726 620 707 |  | 2 727 717 981 |
+| 03 – Ressources d'existence | Prévision LFI 2016 |  | 8 852 804 674 | 8 852 804 674 | 8 852 804 674 |
+| + | Consommation 2016 |  | 9 293 721 475 |  | 9 293 721 475 |
+| 04 – Compensation des conséquences du handicap | Prévision LFI 2016 |  | 17 347 875 | 17 347 875 | 17 347 875 |
+| + | Consommation 2016 | 132 240 | 19 576 036 |  | 19 708 276 |
+| 05 – Personnes âgées | Prévision LFI 2016 |  | 3 018 758 | 3 018 758 | 3 018 758 |
+| + | Consommation 2016 | -673 230 | 3 458 767 |  | 2 785 537 |
+| 06 – Pilotage du programme | Prévision LFI 2016 | 200 000 | 3 549 639 | 3 749 639 | 3 749 639 |
+| + | Consommation 2016 | 1 380 471 | 1 493 500 |  | 2 873 971 |
+| Total des CP prévus en LFI |  | 200 000 | 11 689 347 816 | 11 689 547 816 | 11 699 547 816 |
+| Total des CP consommés |  | 2 571 302 | 12 113 306 418 |  | 12 115 877 720 |
 <!-- /tableau -->
 
 <!-- p. 81 -->
@@ -2891,22 +2890,22 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (7)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p088-t224 pages=88 -->
+<!-- tableau id=p088-t224 pages=88 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Fonctionnement des maisons |  | 7 500 | 7 500 |  | 7 500 | 7 500 |
-| + départementales des personnes handicapées(nouveau) |  | 7 500 | 7 500 |  | 625 773 | 625 773 |
-| 12 – Allocations et aides en faveur des |  | 10 577 584 246 | 10 577 584 246 |  | 10 577 584 246 | 10 577 584 246 |
-| + personnes handicapées(nouveau) |  | 10 950 109 730 | 10 950 109 730 |  | 10 949 812 158 | 10 949 812 158 |
-| 13 – Pilotage du programme et |  | 28 435 684 | 28 435 684 |  | 28 435 684 | 28 435 684 |
-| + animation des politiques inclusives(nouveau) |  | 28 043 165 | 28 043 165 |  | 29 832 071 | 29 832 071 |
-| Total des crédits prévus en LFI |  | 10 606 027 430 | 10 606 027 430 |  | 10 606 027 430 | 10 606 027 430 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | \+372 298 598 | \+372 298 598 | 0 | \+374 676 772 | \+374 676 772 |
-| Total des crédits ouverts | 0 | 10 978 326 028 | 10 978 326 028 | 0 | 10 980 704 202 | 10 980 704 202 |
-| Total des crédits consommés |  | 10 978 160 395 | 10 978 160 395 |  | 10 980 270 002 | 10 980 270 002 |
-| Crédits ouverts - crédits consommés | 0 | \+165 633 | \+165 633 | 0 | \+434 200 | \+434 200 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Fonctionnement des maisons | Prévision LFI |  | 7 500 | 7 500 |  | 7 500 | 7 500 |
+| + départementales des personnes handicapées(nouveau) | Consommation |  | 7 500 | 7 500 |  | 625 773 | 625 773 |
+| 12 – Allocations et aides en faveur des | Prévision LFI |  | 10 577 584 246 | 10 577 584 246 |  | 10 577 584 246 | 10 577 584 246 |
+| + personnes handicapées(nouveau) | Consommation |  | 10 950 109 730 | 10 950 109 730 |  | 10 949 812 158 | 10 949 812 158 |
+| 13 – Pilotage du programme et | Prévision LFI |  | 28 435 684 | 28 435 684 |  | 28 435 684 | 28 435 684 |
+| + animation des politiques inclusives(nouveau) | Consommation |  | 28 043 165 | 28 043 165 |  | 29 832 071 | 29 832 071 |
+| Total des crédits prévus en LFI |  |  | 10 606 027 430 | 10 606 027 430 |  | 10 606 027 430 | 10 606 027 430 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+372 298 598 | \+372 298 598 | 0 | \+374 676 772 | \+374 676 772 |
+| Total des crédits ouverts |  | 0 | 10 978 326 028 | 10 978 326 028 | 0 | 10 980 704 202 | 10 980 704 202 |
+| Total des crédits consommés |  |  | 10 978 160 395 | 10 978 160 395 |  | 10 980 270 002 | 10 980 270 002 |
+| Crédits ouverts - crédits consommés |  | 0 | \+165 633 | \+165 633 | 0 | \+434 200 | \+434 200 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -3596,48 +3595,48 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p110-t255 pages=110 -->
+<!-- tableau id=p110-t255 pages=110 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Actions et expérimentations pour la |  | 5 572 400 | 5 572 400 | 5 572 400 |
-| + culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | 109 724 | 3 409 053 | 3 518 777 |  |
-| 12 – Promotion des droits, prévention et |  | 16 327 700 | 16 327 700 | 16 327 700 |
-| + lutte contre les violences sexistes | 526 975 | 14 216 803 | 14 743 778 |  |
-| 13 – Soutien du programme égalité entre | 1 023 781 | 0 | 1 023 781 | 1 023 781 |
-| + les femmes et les hommes | 601 078 | 58 363 | 659 441 |  |
-| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  | 20 500 | 20 500 | 20 500 |
-| 15 – Prévention et lutte contre la |  | 6 827 945 | 6 827 945 | 6 827 945 |
-| + prostitution et la traite des êtres humains | 500 | 2 523 296 | 2 523 796 |  |
-| Total des AE prévues en LFI | 1 023 781 | 28 748 545 | 29 772 326 | 29 772 326 |
-| Ouvertures par voie de FDC et ADP | \+49 207 |  | \+49 207 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -7 438 606 |  | -7 438 606 |  |
-| Total des AE ouvertes | 22 382 927 |  | 22 382 927 |  |
-| Total des AE consommées | 1 238 277 | 20 207 515 | 21 445 792 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Actions et expérimentations pour la | Prévision LFI 2017 |  | 5 572 400 | 5 572 400 | 5 572 400 |
+| + culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | Consommation 2017 | 109 724 | 3 409 053 | 3 518 777 |  |
+| 12 – Promotion des droits, prévention et | Prévision LFI 2017 |  | 16 327 700 | 16 327 700 | 16 327 700 |
+| + lutte contre les violences sexistes | Consommation 2017 | 526 975 | 14 216 803 | 14 743 778 |  |
+| 13 – Soutien du programme égalité entre | Prévision LFI 2017 | 1 023 781 | 0 | 1 023 781 | 1 023 781 |
+| + les femmes et les hommes | Consommation 2017 | 601 078 | 58 363 | 659 441 |  |
+| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  |  | 20 500 | 20 500 | 20 500 |
+| 15 – Prévention et lutte contre la | Prévision LFI 2017 |  | 6 827 945 | 6 827 945 | 6 827 945 |
+| + prostitution et la traite des êtres humains | Consommation 2017 | 500 | 2 523 296 | 2 523 796 |  |
+| Total des AE prévues en LFI |  | 1 023 781 | 28 748 545 | 29 772 326 | 29 772 326 |
+| Ouvertures par voie de FDC et ADP |  | \+49 207 |  | \+49 207 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -7 438 606 |  | -7 438 606 |  |
+| Total des AE ouvertes |  | 22 382 927 |  | 22 382 927 |  |
+| Total des AE consommées |  | 1 238 277 | 20 207 515 | 21 445 792 |  |
 <!-- /tableau -->
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p110-t543 pages=110 -->
+<!-- tableau id=p110-t543 pages=110 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Actions et expérimentations pour la |  | 5 572 400 | 5 572 400 | 5 572 400 |
-| + culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | 106 117 | 3 602 743 | 3 708 860 |  |
-| 12 – Promotion des droits, prévention et |  | 16 327 700 | 16 327 700 | 16 327 700 |
-| + lutte contre les violences sexistes | 636 642 | 14 498 165 | 15 134 807 |  |
-| 13 – Soutien du programme égalité entre | 1 023 781 | 0 | 1 023 781 | 1 023 781 |
-| + les femmes et les hommes | 643 757 | 60 100 | 703 857 |  |
-| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  | 20 500 | 20 500 | 20 500 |
-| 15 – Prévention et lutte contre la |  | 6 827 945 | 6 827 945 | 6 827 945 |
-| + prostitution et la traite des êtres humains | 0 | 2 746 796 | 2 746 796 |  |
-| Total des CP prévus en LFI | 1 023 781 | 28 748 545 | 29 772 326 | 29 772 326 |
-| Ouvertures par voie de FDC et ADP | \+49 207 |  | \+49 207 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -7 438 606 |  | -7 438 606 |  |
-| Total des CP ouverts | 22 382 927 |  | 22 382 927 |  |
-| Total des CP consommés | 1 386 516 | 20 907 804 | 22 294 320 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Actions et expérimentations pour la | Prévision LFI 2017 |  | 5 572 400 | 5 572 400 | 5 572 400 |
+| + culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | Consommation 2017 | 106 117 | 3 602 743 | 3 708 860 |  |
+| 12 – Promotion des droits, prévention et | Prévision LFI 2017 |  | 16 327 700 | 16 327 700 | 16 327 700 |
+| + lutte contre les violences sexistes | Consommation 2017 | 636 642 | 14 498 165 | 15 134 807 |  |
+| 13 – Soutien du programme égalité entre | Prévision LFI 2017 | 1 023 781 | 0 | 1 023 781 | 1 023 781 |
+| + les femmes et les hommes | Consommation 2017 | 643 757 | 60 100 | 703 857 |  |
+| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  |  | 20 500 | 20 500 | 20 500 |
+| 15 – Prévention et lutte contre la | Prévision LFI 2017 |  | 6 827 945 | 6 827 945 | 6 827 945 |
+| + prostitution et la traite des êtres humains | Consommation 2017 | 0 | 2 746 796 | 2 746 796 |  |
+| Total des CP prévus en LFI |  | 1 023 781 | 28 748 545 | 29 772 326 | 29 772 326 |
+| Ouvertures par voie de FDC et ADP |  | \+49 207 |  | \+49 207 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -7 438 606 |  | -7 438 606 |  |
+| Total des CP ouverts |  | 22 382 927 |  | 22 382 927 |  |
+| Total des CP consommés |  | 1 386 516 | 20 907 804 | 22 294 320 |  |
 <!-- /tableau -->
 
 <!-- p. 111 -->
@@ -3647,44 +3646,44 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p111-t255 pages=111 -->
+<!-- tableau id=p111-t255 pages=111 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 11 – Actions et expérimentations pour la |  | 5 327 800 | 5 327 800 | 5 327 800 |
-| + culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | 557 133 | 4 025 836 |  | 4 582 969 |
-| 12 – Promotion des droits, prévention et |  | 16 088 300 | 16 088 300 | 16 088 300 |
-| + lutte contre les violences sexistes | 2 347 295 | 12 737 888 |  | 15 085 183 |
-| 13 – Soutien du programme égalité entre | 1 195 500 | 5 000 | 1 200 500 | 1 200 500 |
-| + les femmes et les hommes | 743 622 | 19 591 |  | 763 213 |
-| 14 – Actions de soutien, |  | 15 000 | 15 000 | 15 000 |
-| + d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  | 2 500 |  | 2 500 |
-| 15 – Prévention et lutte contre la |  | 4 999 460 | 4 999 460 | 4 999 460 |
-| + prostitution et la traite des êtres humains | 446 872 | 2 689 935 |  | 3 136 807 |
-| Total des AE prévues en LFI | 1 195 500 | 26 435 560 | 27 631 060 | 27 631 060 |
-| Total des AE consommées | 4 094 922 | 19 475 750 |  | 23 570 672 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Actions et expérimentations pour la | Prévision LFI 2016 |  | 5 327 800 | 5 327 800 | 5 327 800 |
+| + culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | Consommation 2016 | 557 133 | 4 025 836 |  | 4 582 969 |
+| 12 – Promotion des droits, prévention et | Prévision LFI 2016 |  | 16 088 300 | 16 088 300 | 16 088 300 |
+| + lutte contre les violences sexistes | Consommation 2016 | 2 347 295 | 12 737 888 |  | 15 085 183 |
+| 13 – Soutien du programme égalité entre | Prévision LFI 2016 | 1 195 500 | 5 000 | 1 200 500 | 1 200 500 |
+| + les femmes et les hommes | Consommation 2016 | 743 622 | 19 591 |  | 763 213 |
+| 14 – Actions de soutien, | Prévision LFI 2016 |  | 15 000 | 15 000 | 15 000 |
+| + d'expérimentation en faveur de l’égalité entre les femmes et les hommes | Consommation 2016 |  | 2 500 |  | 2 500 |
+| 15 – Prévention et lutte contre la | Prévision LFI 2016 |  | 4 999 460 | 4 999 460 | 4 999 460 |
+| + prostitution et la traite des êtres humains | Consommation 2016 | 446 872 | 2 689 935 |  | 3 136 807 |
+| Total des AE prévues en LFI |  | 1 195 500 | 26 435 560 | 27 631 060 | 27 631 060 |
+| Total des AE consommées |  | 4 094 922 | 19 475 750 |  | 23 570 672 |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p111-t515 pages=111 -->
+<!-- tableau id=p111-t515 pages=111 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- |
-| 11 – Actions et expérimentations pour la |  | 5 327 800 | 5 327 800 | 5 327 800 |
-| + culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | 559 341 | 3 837 585 |  | 4 396 926 |
-| 12 – Promotion des droits, prévention et |  | 16 088 300 | 16 088 300 | 16 088 300 |
-| + lutte contre les violences sexistes | 2 277 442 | 12 455 130 |  | 14 732 572 |
-| 13 – Soutien du programme égalité entre | 1 195 500 | 5 000 | 1 200 500 | 1 200 500 |
-| + les femmes et les hommes | 614 991 | 17 678 |  | 632 669 |
-| 14 – Actions de soutien, |  | 15 000 | 15 000 | 15 000 |
-| + d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  | 2 500 |  | 2 500 |
-| 15 – Prévention et lutte contre la |  | 4 999 460 | 4 999 460 | 4 999 460 |
-| + prostitution et la traite des êtres humains | 446 872 | 2 466 435 |  | 2 913 307 |
-| Total des CP prévus en LFI | 1 195 500 | 26 435 560 | 27 631 060 | 27 631 060 |
-| Total des CP consommés | 3 898 646 | 18 779 328 |  | 22 677 974 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Actions et expérimentations pour la | Prévision LFI 2016 |  | 5 327 800 | 5 327 800 | 5 327 800 |
+| + culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | Consommation 2016 | 559 341 | 3 837 585 |  | 4 396 926 |
+| 12 – Promotion des droits, prévention et | Prévision LFI 2016 |  | 16 088 300 | 16 088 300 | 16 088 300 |
+| + lutte contre les violences sexistes | Consommation 2016 | 2 277 442 | 12 455 130 |  | 14 732 572 |
+| 13 – Soutien du programme égalité entre | Prévision LFI 2016 | 1 195 500 | 5 000 | 1 200 500 | 1 200 500 |
+| + les femmes et les hommes | Consommation 2016 | 614 991 | 17 678 |  | 632 669 |
+| 14 – Actions de soutien, | Prévision LFI 2016 |  | 15 000 | 15 000 | 15 000 |
+| + d'expérimentation en faveur de l’égalité entre les femmes et les hommes | Consommation 2016 |  | 2 500 |  | 2 500 |
+| 15 – Prévention et lutte contre la | Prévision LFI 2016 |  | 4 999 460 | 4 999 460 | 4 999 460 |
+| + prostitution et la traite des êtres humains | Consommation 2016 | 446 872 | 2 466 435 |  | 2 913 307 |
+| Total des CP prévus en LFI |  | 1 195 500 | 26 435 560 | 27 631 060 | 27 631 060 |
+| Total des CP consommés |  | 3 898 646 | 18 779 328 |  | 22 677 974 |
 <!-- /tableau -->
 
 <!-- p. 112 -->
@@ -3818,25 +3817,25 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p115-t224 pages=115 -->
+<!-- tableau id=p115-t224 pages=115 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Actions et expérimentations pour la |  | 5 572 400 | 5 572 400 |  | 5 572 400 | 5 572 400 |
-| + culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale |  | 3 518 777 | 3 518 777 |  | 3 708 860 | 3 708 860 |
-| 12 – Promotion des droits, prévention et |  | 16 327 700 | 16 327 700 |  | 16 327 700 | 16 327 700 |
-| + lutte contre les violences sexistes |  | 14 743 778 | 14 743 778 |  | 15 134 807 | 15 134 807 |
-| 13 – Soutien du programme égalité entre |  | 1 023 781 | 1 023 781 |  | 1 023 781 | 1 023 781 |
-| + les femmes et les hommes |  | 659 441 | 659 441 |  | 703 857 | 703 857 |
-| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  | 20 500 | 20 500 |  | 20 500 | 20 500 |
-| 15 – Prévention et lutte contre la |  | 6 827 945 | 6 827 945 |  | 6 827 945 | 6 827 945 |
-| + prostitution et la traite des êtres humains |  | 2 523 796 | 2 523 796 |  | 2 746 796 | 2 746 796 |
-| Total des crédits prévus en LFI |  | 29 772 326 | 29 772 326 |  | 29 772 326 | 29 772 326 |
-| Ouvertures / annulations y.c. FDC et ADP | 0 | -7 389 399 | -7 389 399 | 0 | -7 389 399 | -7 389 399 |
-| Total des crédits ouverts | 0 | 22 382 927 | 22 382 927 | 0 | 22 382 927 | 22 382 927 |
-| Total des crédits consommés |  | 21 445 792 | 21 445 792 |  | 22 294 320 | 22 294 320 |
-| Crédits ouverts - crédits consommés | 0 | \+937 135 | \+937 135 | 0 | \+88 607 | \+88 607 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Actions et expérimentations pour la | Prévision LFI |  | 5 572 400 | 5 572 400 |  | 5 572 400 | 5 572 400 |
+| + culture de l'égalité et en faveur de l'égalité professionnelle, politique et sociale | Consommation |  | 3 518 777 | 3 518 777 |  | 3 708 860 | 3 708 860 |
+| 12 – Promotion des droits, prévention et | Prévision LFI |  | 16 327 700 | 16 327 700 |  | 16 327 700 | 16 327 700 |
+| + lutte contre les violences sexistes | Consommation |  | 14 743 778 | 14 743 778 |  | 15 134 807 | 15 134 807 |
+| 13 – Soutien du programme égalité entre | Prévision LFI |  | 1 023 781 | 1 023 781 |  | 1 023 781 | 1 023 781 |
+| + les femmes et les hommes | Consommation |  | 659 441 | 659 441 |  | 703 857 | 703 857 |
+| 14 – Actions de soutien, d'expérimentation en faveur de l’égalité entre les femmes et les hommes |  |  | 20 500 | 20 500 |  | 20 500 | 20 500 |
+| 15 – Prévention et lutte contre la | Prévision LFI |  | 6 827 945 | 6 827 945 |  | 6 827 945 | 6 827 945 |
+| + prostitution et la traite des êtres humains | Consommation |  | 2 523 796 | 2 523 796 |  | 2 746 796 | 2 746 796 |
+| Total des crédits prévus en LFI |  |  | 29 772 326 | 29 772 326 |  | 29 772 326 | 29 772 326 |
+| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -7 389 399 | -7 389 399 | 0 | -7 389 399 | -7 389 399 |
+| Total des crédits ouverts |  | 0 | 22 382 927 | 22 382 927 | 0 | 22 382 927 | 22 382 927 |
+| Total des crédits consommés |  |  | 21 445 792 | 21 445 792 |  | 22 294 320 | 22 294 320 |
+| Crédits ouverts - crédits consommés |  | 0 | \+937 135 | \+937 135 | 0 | \+88 607 | \+88 607 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -4688,43 +4687,43 @@ Deux publications « Études et résultats » font l’objet d’un retard impor
 
 ### 2017 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p138-t255 pages=138 -->
+<!-- tableau id=p138-t255 pages=138 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 12 468 375 |  |  | 12 468 375 | 12 468 375 |
-| + |  | 15 256 727 | 481 489 | 1 144 304 | 16 882 520 |  |
-| 11 – Systèmes d'information |  | 31 095 000 |  |  | 31 095 000 | 31 095 000 |
-| + |  | 48 589 477 | 167 032 |  | 48 756 509 |  |
-| 12 – Affaires immobilières |  | 51 423 712 |  |  | 51 423 712 | 51 423 712 |
-| + |  | 42 671 707 | 83 135 |  | 42 754 842 |  |
-| 14 – Communication |  | 5 264 562 |  |  | 5 264 562 | 5 264 562 |
-| + |  | 3 949 054 |  |  | 3 949 054 |  |
-| 15 – Affaires européennes et internationales |  | 599 583 |  | 5 529 465 | 6 129 048 | 6 129 048 |
-| + |  | 428 765 |  | 4 657 788 | 5 086 553 |  |
-| 16 – Statistiques, études et recherche |  | 7 759 884 |  | 2 195 292 | 9 955 176 | 9 955 176 |
-| + |  | 5 908 615 |  | 3 332 545 | 9 241 160 |  |
-| 17 – Financement des agences régionales de santé |  | 604 267 500 |  |  | 604 267 500 | 604 267 500 |
-| + |  | 552 886 645 |  |  | 552 886 645 |  |
-| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | 271 800 359 |  |  |  | 271 800 359 | 271 800 359 |
-| + | 249 865 618 |  |  |  | 249 865 618 |  |
-| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de l'éducation populaire et de la vie | 296 091 602 |  |  |  | 296 091 602 | 296 091 602 |
-| + | 284 374 049 |  |  |  | 284 374 049 |  |
-| associative |  |  |  |  |  |  |
-| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | 12 776 465 |  |  |  | 12 776 465 | 12 776 465 |
-| + | 15 499 164 |  |  |  | 15 499 164 |  |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | 40 772 876 |  |  |  | 40 772 876 | 40 772 876 |
-| + | 49 815 285 |  |  |  | 49 815 285 |  |
-| 22 – Personnels transversaux et de soutien | 121 533 998 |  |  |  | 121 533 998 | 121 533 998 |
-| + | 133 602 197 |  |  |  | 133 602 197 |  |
-| 23 – Politique des ressources humaines |  | 24 335 344 |  |  | 24 335 344 | 24 335 344 |
-| + (libellé modifié) | 14 310 | 25 384 756 | -4 512 | 70 855 | 25 465 409 |  |
-| Total des AE prévues en LFI | 742 975 300 | 737 213 960 |  | 7 724 757 | 1 487 914 017 | 1 487 914 017 |
-| Ouvertures par voie de FDC et ADP | \+107 836 | \+2 495 005 |  |  | \+2 602 841 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -4 122 069 | -36 493 148 |  |  | -40 615 217 |  |
-| Total des AE ouvertes | 738 961 067 | 710 940 574 |  |  | 1 449 901 641 |  |
-| Total des AE consommées | 733 170 623 | 695 075 746 | 727 144 | 9 205 492 | 1 438 179 005 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI 2017 |  | 12 468 375 |  |  | 12 468 375 | 12 468 375 |
+| + | Consommation 2017 |  | 15 256 727 | 481 489 | 1 144 304 | 16 882 520 |  |
+| 11 – Systèmes d'information | Prévision LFI 2017 |  | 31 095 000 |  |  | 31 095 000 | 31 095 000 |
+| + | Consommation 2017 |  | 48 589 477 | 167 032 |  | 48 756 509 |  |
+| 12 – Affaires immobilières | Prévision LFI 2017 |  | 51 423 712 |  |  | 51 423 712 | 51 423 712 |
+| + | Consommation 2017 |  | 42 671 707 | 83 135 |  | 42 754 842 |  |
+| 14 – Communication | Prévision LFI 2017 |  | 5 264 562 |  |  | 5 264 562 | 5 264 562 |
+| + | Consommation 2017 |  | 3 949 054 |  |  | 3 949 054 |  |
+| 15 – Affaires européennes et internationales | Prévision LFI 2017 |  | 599 583 |  | 5 529 465 | 6 129 048 | 6 129 048 |
+| + | Consommation 2017 |  | 428 765 |  | 4 657 788 | 5 086 553 |  |
+| 16 – Statistiques, études et recherche | Prévision LFI 2017 |  | 7 759 884 |  | 2 195 292 | 9 955 176 | 9 955 176 |
+| + | Consommation 2017 |  | 5 908 615 |  | 3 332 545 | 9 241 160 |  |
+| 17 – Financement des agences régionales de santé | Prévision LFI 2017 |  | 604 267 500 |  |  | 604 267 500 | 604 267 500 |
+| + | Consommation 2017 |  | 552 886 645 |  |  | 552 886 645 |  |
+| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | Prévision LFI 2017 | 271 800 359 |  |  |  | 271 800 359 | 271 800 359 |
+| + | Consommation 2017 | 249 865 618 |  |  |  | 249 865 618 |  |
+| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de l'éducation populaire et de la vie | Prévision LFI 2017 | 296 091 602 |  |  |  | 296 091 602 | 296 091 602 |
+| + | Consommation 2017 | 284 374 049 |  |  |  | 284 374 049 |  |
+| + associative |  |  |  |  |  |  |  |
+| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | Prévision LFI 2017 | 12 776 465 |  |  |  | 12 776 465 | 12 776 465 |
+| + | Consommation 2017 | 15 499 164 |  |  |  | 15 499 164 |  |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI 2017 | 40 772 876 |  |  |  | 40 772 876 | 40 772 876 |
+| + | Consommation 2017 | 49 815 285 |  |  |  | 49 815 285 |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI 2017 | 121 533 998 |  |  |  | 121 533 998 | 121 533 998 |
+| + | Consommation 2017 | 133 602 197 |  |  |  | 133 602 197 |  |
+| 23 – Politique des ressources humaines | Prévision LFI 2017 |  | 24 335 344 |  |  | 24 335 344 | 24 335 344 |
+| + (libellé modifié) | Consommation 2017 | 14 310 | 25 384 756 | -4 512 | 70 855 | 25 465 409 |  |
+| Total des AE prévues en LFI |  | 742 975 300 | 737 213 960 |  | 7 724 757 | 1 487 914 017 | 1 487 914 017 |
+| Ouvertures par voie de FDC et ADP |  | \+107 836 | \+2 495 005 |  |  | \+2 602 841 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -4 122 069 | -36 493 148 |  |  | -40 615 217 |  |
+| Total des AE ouvertes |  | 738 961 067 | 710 940 574 |  |  | 1 449 901 641 |  |
+| Total des AE consommées |  | 733 170 623 | 695 075 746 | 727 144 | 9 205 492 | 1 438 179 005 |  |
 <!-- /tableau -->
 
 <!-- p. 139 -->
@@ -4732,43 +4731,43 @@ Deux publications « Études et résultats » font l’objet d’un retard impor
 
 ### 2017 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p139-t256 pages=139 -->
+<!-- tableau id=p139-t256 pages=139 lignes="Prévision LFI 2017|Consommation 2017" -->
 2017 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2017 Consommation 2017 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 12 468 375 |  |  | 12 468 375 | 12 468 375 |
-| + |  | 15 032 697 | 416 675 | 1 144 304 | 16 593 676 |  |
-| 11 – Systèmes d'information |  | 31 095 000 |  |  | 31 095 000 | 31 095 000 |
-| + |  | 45 998 769 | 110 082 |  | 46 108 851 |  |
-| 12 – Affaires immobilières |  | 71 317 389 |  |  | 71 317 389 | 71 317 389 |
-| + |  | 77 744 720 | 92 869 |  | 77 837 589 |  |
-| 14 – Communication |  | 5 264 562 |  |  | 5 264 562 | 5 264 562 |
-| + |  | 3 803 425 |  |  | 3 803 425 |  |
-| 15 – Affaires européennes et internationales |  | 599 583 |  | 5 529 465 | 6 129 048 | 6 129 048 |
-| + |  | 431 148 |  | 4 657 788 | 5 088 936 |  |
-| 16 – Statistiques, études et recherche |  | 7 759 884 |  | 2 195 292 | 9 955 176 | 9 955 176 |
-| + |  | 6 709 265 |  | 2 748 767 | 9 458 032 |  |
-| 17 – Financement des agences régionales de santé |  | 604 267 500 |  |  | 604 267 500 | 604 267 500 |
-| + |  | 552 886 645 |  |  | 552 886 645 |  |
-| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | 271 800 359 |  |  |  | 271 800 359 | 271 800 359 |
-| + | 249 865 618 |  |  |  | 249 865 618 |  |
-| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de l'éducation populaire et de la vie | 296 091 602 |  |  |  | 296 091 602 | 296 091 602 |
-| + | 284 374 049 |  |  |  | 284 374 049 |  |
-| associative |  |  |  |  |  |  |
-| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | 12 776 465 |  |  |  | 12 776 465 | 12 776 465 |
-| + | 15 499 164 |  |  |  | 15 499 164 |  |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | 40 772 876 |  |  |  | 40 772 876 | 40 772 876 |
-| + | 49 815 285 |  |  |  | 49 815 285 |  |
-| 22 – Personnels transversaux et de soutien | 121 533 998 |  |  |  | 121 533 998 | 121 533 998 |
-| + | 133 602 197 |  |  |  | 133 602 197 |  |
-| 23 – Politique des ressources humaines |  | 24 335 344 |  |  | 24 335 344 | 24 335 344 |
-| + (libellé modifié) | 14 310 | 25 315 565 | 0 | 70 855 | 25 400 730 |  |
-| Total des CP prévus en LFI | 742 975 300 | 757 107 637 |  | 7 724 757 | 1 507 807 694 | 1 507 807 694 |
-| Ouvertures par voie de FDC et ADP | \+107 836 | \+2 495 005 |  |  | \+2 602 841 |  |
-| Ouvertures / annulations (hors FDC et ADP) | -4 122 069 | -26 779 217 |  |  | -30 901 286 |  |
-| Total des CP ouverts | 738 961 067 | 740 548 182 |  |  | 1 479 509 249 |  |
-| Total des CP consommés | 733 170 623 | 727 922 234 | 619 626 | 8 621 714 | 1 470 334 197 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI 2017 |  | 12 468 375 |  |  | 12 468 375 | 12 468 375 |
+| + | Consommation 2017 |  | 15 032 697 | 416 675 | 1 144 304 | 16 593 676 |  |
+| 11 – Systèmes d'information | Prévision LFI 2017 |  | 31 095 000 |  |  | 31 095 000 | 31 095 000 |
+| + | Consommation 2017 |  | 45 998 769 | 110 082 |  | 46 108 851 |  |
+| 12 – Affaires immobilières | Prévision LFI 2017 |  | 71 317 389 |  |  | 71 317 389 | 71 317 389 |
+| + | Consommation 2017 |  | 77 744 720 | 92 869 |  | 77 837 589 |  |
+| 14 – Communication | Prévision LFI 2017 |  | 5 264 562 |  |  | 5 264 562 | 5 264 562 |
+| + | Consommation 2017 |  | 3 803 425 |  |  | 3 803 425 |  |
+| 15 – Affaires européennes et internationales | Prévision LFI 2017 |  | 599 583 |  | 5 529 465 | 6 129 048 | 6 129 048 |
+| + | Consommation 2017 |  | 431 148 |  | 4 657 788 | 5 088 936 |  |
+| 16 – Statistiques, études et recherche | Prévision LFI 2017 |  | 7 759 884 |  | 2 195 292 | 9 955 176 | 9 955 176 |
+| + | Consommation 2017 |  | 6 709 265 |  | 2 748 767 | 9 458 032 |  |
+| 17 – Financement des agences régionales de santé | Prévision LFI 2017 |  | 604 267 500 |  |  | 604 267 500 | 604 267 500 |
+| + | Consommation 2017 |  | 552 886 645 |  |  | 552 886 645 |  |
+| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | Prévision LFI 2017 | 271 800 359 |  |  |  | 271 800 359 | 271 800 359 |
+| + | Consommation 2017 | 249 865 618 |  |  |  | 249 865 618 |  |
+| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de l'éducation populaire et de la vie | Prévision LFI 2017 | 296 091 602 |  |  |  | 296 091 602 | 296 091 602 |
+| + | Consommation 2017 | 284 374 049 |  |  |  | 284 374 049 |  |
+| + associative |  |  |  |  |  |  |  |
+| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | Prévision LFI 2017 | 12 776 465 |  |  |  | 12 776 465 | 12 776 465 |
+| + | Consommation 2017 | 15 499 164 |  |  |  | 15 499 164 |  |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI 2017 | 40 772 876 |  |  |  | 40 772 876 | 40 772 876 |
+| + | Consommation 2017 | 49 815 285 |  |  |  | 49 815 285 |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI 2017 | 121 533 998 |  |  |  | 121 533 998 | 121 533 998 |
+| + | Consommation 2017 | 133 602 197 |  |  |  | 133 602 197 |  |
+| 23 – Politique des ressources humaines | Prévision LFI 2017 |  | 24 335 344 |  |  | 24 335 344 | 24 335 344 |
+| + (libellé modifié) | Consommation 2017 | 14 310 | 25 315 565 | 0 | 70 855 | 25 400 730 |  |
+| Total des CP prévus en LFI |  | 742 975 300 | 757 107 637 |  | 7 724 757 | 1 507 807 694 | 1 507 807 694 |
+| Ouvertures par voie de FDC et ADP |  | \+107 836 | \+2 495 005 |  |  | \+2 602 841 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -4 122 069 | -26 779 217 |  |  | -30 901 286 |  |
+| Total des CP ouverts |  | 738 961 067 | 740 548 182 |  |  | 1 479 509 249 |  |
+| Total des CP consommés |  | 733 170 623 | 727 922 234 | 619 626 | 8 621 714 | 1 470 334 197 |  |
 <!-- /tableau -->
 
 <!-- p. 140 -->
@@ -4778,41 +4777,41 @@ Deux publications « Études et résultats » font l’objet d’un retard impor
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p140-t255 pages=140 -->
+<!-- tableau id=p140-t255 pages=140 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 18 767 573 |  | 37 500 | 18 805 073 | 18 805 073 |
-| + |  | 17 387 970 | 242 019 | 5 494 163 |  | 23 124 152 |
-| 11 – Systèmes d'information |  | 27 895 000 |  |  | 27 895 000 | 27 895 000 |
-| + |  | 45 608 856 | 384 228 |  |  | 45 993 084 |
-| 12 – Affaires immobilières |  | 62 908 134 |  |  | 62 908 134 | 62 908 134 |
-| + |  | 48 715 898 | 26 430 |  |  | 48 742 328 |
-| 14 – Communication |  | 5 741 644 |  | 10 000 | 5 751 644 | 5 751 644 |
-| + |  | 4 965 739 |  |  |  | 4 965 739 |
-| 15 – Affaires européennes et internationales |  | 599 583 |  | 5 353 465 | 5 953 048 | 5 953 048 |
-| + |  | 392 255 |  | 5 962 063 |  | 6 354 318 |
-| 16 – Statistiques, études et recherche |  | 7 275 243 |  | 2 684 933 | 9 960 176 | 9 960 176 |
-| + |  | 7 840 259 |  | 2 005 124 |  | 9 845 383 |
-| 17 – Financement des agences régionales de santé |  | 598 427 957 |  |  | 598 427 957 | 598 427 957 |
-| + |  | 563 128 139 |  |  |  | 563 128 139 |
-| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | 235 713 346 |  |  |  | 235 713 346 | 235 713 346 |
-| + | 253 723 471 |  |  |  |  | 253 723 471 |
-| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de | 322 080 706 |  |  |  | 322 080 706 | 322 080 706 |
-| + | 289 197 183 |  |  |  |  | 289 197 183 |
-| l'éducation populaire et de la vie associative |  |  |  |  |  |  |
-| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | 14 286 386 |  |  |  | 14 286 386 | 14 286 386 |
-| + | 13 031 098 |  |  |  |  | 13 031 098 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | 43 427 700 |  |  |  | 43 427 700 | 43 427 700 |
-| + | 39 871 491 |  |  |  |  | 39 871 491 |
-| l'hébergement |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 115 298 027 |  |  |  | 115 298 027 | 115 298 027 |
-| + | 127 753 208 |  |  |  |  | 127 753 208 |
-| 23 – Politique des ressources humaines(libellé modifié) |  | 26 806 581 |  |  | 26 806 581 | 26 806 581 |
-| + | 17 235 | 26 677 792 | -484 | 75 092 |  | 26 769 635 |
-| Total des AE prévues en LFI | 730 806 165 | 748 421 715 |  | 8 085 898 | 1 487 313 778 | 1 487 313 778 |
-| Total des AE consommées | 723 593 686 | 714 716 908 | 652 193 | 13 536 442 |  | 1 452 499 229 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI 2016 |  | 18 767 573 |  | 37 500 | 18 805 073 | 18 805 073 |
+| + | Consommation 2016 |  | 17 387 970 | 242 019 | 5 494 163 |  | 23 124 152 |
+| 11 – Systèmes d'information | Prévision LFI 2016 |  | 27 895 000 |  |  | 27 895 000 | 27 895 000 |
+| + | Consommation 2016 |  | 45 608 856 | 384 228 |  |  | 45 993 084 |
+| 12 – Affaires immobilières | Prévision LFI 2016 |  | 62 908 134 |  |  | 62 908 134 | 62 908 134 |
+| + | Consommation 2016 |  | 48 715 898 | 26 430 |  |  | 48 742 328 |
+| 14 – Communication | Prévision LFI 2016 |  | 5 741 644 |  | 10 000 | 5 751 644 | 5 751 644 |
+| + | Consommation 2016 |  | 4 965 739 |  |  |  | 4 965 739 |
+| 15 – Affaires européennes et internationales | Prévision LFI 2016 |  | 599 583 |  | 5 353 465 | 5 953 048 | 5 953 048 |
+| + | Consommation 2016 |  | 392 255 |  | 5 962 063 |  | 6 354 318 |
+| 16 – Statistiques, études et recherche | Prévision LFI 2016 |  | 7 275 243 |  | 2 684 933 | 9 960 176 | 9 960 176 |
+| + | Consommation 2016 |  | 7 840 259 |  | 2 005 124 |  | 9 845 383 |
+| 17 – Financement des agences régionales de santé | Prévision LFI 2016 |  | 598 427 957 |  |  | 598 427 957 | 598 427 957 |
+| + | Consommation 2016 |  | 563 128 139 |  |  |  | 563 128 139 |
+| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | Prévision LFI 2016 | 235 713 346 |  |  |  | 235 713 346 | 235 713 346 |
+| + | Consommation 2016 | 253 723 471 |  |  |  |  | 253 723 471 |
+| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de | Prévision LFI 2016 | 322 080 706 |  |  |  | 322 080 706 | 322 080 706 |
+| + | Consommation 2016 | 289 197 183 |  |  |  |  | 289 197 183 |
+| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
+| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | Prévision LFI 2016 | 14 286 386 |  |  |  | 14 286 386 | 14 286 386 |
+| + | Consommation 2016 | 13 031 098 |  |  |  |  | 13 031 098 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2016 | 43 427 700 |  |  |  | 43 427 700 | 43 427 700 |
+| + | Consommation 2016 | 39 871 491 |  |  |  |  | 39 871 491 |
+| + l'hébergement |  |  |  |  |  |  |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI 2016 | 115 298 027 |  |  |  | 115 298 027 | 115 298 027 |
+| + | Consommation 2016 | 127 753 208 |  |  |  |  | 127 753 208 |
+| 23 – Politique des ressources humaines(libellé modifié) | Prévision LFI 2016 |  | 26 806 581 |  |  | 26 806 581 | 26 806 581 |
+| + | Consommation 2016 | 17 235 | 26 677 792 | -484 | 75 092 |  | 26 769 635 |
+| Total des AE prévues en LFI |  | 730 806 165 | 748 421 715 |  | 8 085 898 | 1 487 313 778 | 1 487 313 778 |
+| Total des AE consommées |  | 723 593 686 | 714 716 908 | 652 193 | 13 536 442 |  | 1 452 499 229 |
 <!-- /tableau -->
 
 <!-- p. 141 -->
@@ -4820,41 +4819,41 @@ Deux publications « Études et résultats » font l’objet d’un retard impor
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p141-t256 pages=141 -->
+<!-- tableau id=p141-t256 pages=141 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 18 748 742 |  | 37 500 | 18 786 242 | 18 786 242 |
-| + |  | 18 512 713 | 267 719 | 5 494 163 |  | 24 274 595 |
-| 11 – Systèmes d'information |  | 27 895 000 |  |  | 27 895 000 | 27 895 000 |
-| + |  | 43 303 481 | 493 038 |  |  | 43 796 519 |
-| 12 – Affaires immobilières |  | 73 246 553 |  |  | 73 246 553 | 73 246 553 |
-| + |  | 78 989 786 | 226 456 |  |  | 79 216 242 |
-| 14 – Communication |  | 5 741 644 |  | 10 000 | 5 751 644 | 5 751 644 |
-| + |  | 5 034 397 |  |  |  | 5 034 397 |
-| 15 – Affaires européennes et internationales |  | 599 583 |  | 5 353 465 | 5 953 048 | 5 953 048 |
-| + |  | 390 796 |  | 5 962 063 |  | 6 352 859 |
-| 16 – Statistiques, études et recherche |  | 7 275 243 |  | 2 684 933 | 9 960 176 | 9 960 176 |
-| + |  | 6 775 700 |  | 2 247 929 |  | 9 023 629 |
-| 17 – Financement des agences régionales de santé |  | 598 427 957 |  |  | 598 427 957 | 598 427 957 |
-| + |  | 563 128 139 |  |  |  | 563 128 139 |
-| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | 235 713 346 |  |  |  | 235 713 346 | 235 713 346 |
-| + | 253 723 471 |  |  |  |  | 253 723 471 |
-| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de | 322 080 706 |  |  |  | 322 080 706 | 322 080 706 |
-| + | 289 197 183 |  |  |  |  | 289 197 183 |
-| l'éducation populaire et de la vie associative |  |  |  |  |  |  |
-| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | 14 286 386 |  |  |  | 14 286 386 | 14 286 386 |
-| + | 13 031 098 |  |  |  |  | 13 031 098 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | 43 427 700 |  |  |  | 43 427 700 | 43 427 700 |
-| + | 39 871 491 |  |  |  |  | 39 871 491 |
-| l'hébergement |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 115 298 027 |  |  |  | 115 298 027 | 115 298 027 |
-| + | 127 753 208 |  |  |  |  | 127 753 208 |
-| 23 – Politique des ressources humaines(libellé modifié) |  | 26 806 581 |  |  | 26 806 581 | 26 806 581 |
-| + | 17 235 | 23 330 433 | 0 | 75 092 |  | 23 422 760 |
-| Total des CP prévus en LFI | 730 806 165 | 758 741 303 |  | 8 085 898 | 1 497 633 366 | 1 497 633 366 |
-| Total des CP consommés | 723 593 686 | 739 465 445 | 987 213 | 13 779 247 |  | 1 477 825 591 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI 2016 |  | 18 748 742 |  | 37 500 | 18 786 242 | 18 786 242 |
+| + | Consommation 2016 |  | 18 512 713 | 267 719 | 5 494 163 |  | 24 274 595 |
+| 11 – Systèmes d'information | Prévision LFI 2016 |  | 27 895 000 |  |  | 27 895 000 | 27 895 000 |
+| + | Consommation 2016 |  | 43 303 481 | 493 038 |  |  | 43 796 519 |
+| 12 – Affaires immobilières | Prévision LFI 2016 |  | 73 246 553 |  |  | 73 246 553 | 73 246 553 |
+| + | Consommation 2016 |  | 78 989 786 | 226 456 |  |  | 79 216 242 |
+| 14 – Communication | Prévision LFI 2016 |  | 5 741 644 |  | 10 000 | 5 751 644 | 5 751 644 |
+| + | Consommation 2016 |  | 5 034 397 |  |  |  | 5 034 397 |
+| 15 – Affaires européennes et internationales | Prévision LFI 2016 |  | 599 583 |  | 5 353 465 | 5 953 048 | 5 953 048 |
+| + | Consommation 2016 |  | 390 796 |  | 5 962 063 |  | 6 352 859 |
+| 16 – Statistiques, études et recherche | Prévision LFI 2016 |  | 7 275 243 |  | 2 684 933 | 9 960 176 | 9 960 176 |
+| + | Consommation 2016 |  | 6 775 700 |  | 2 247 929 |  | 9 023 629 |
+| 17 – Financement des agences régionales de santé | Prévision LFI 2016 |  | 598 427 957 |  |  | 598 427 957 | 598 427 957 |
+| + | Consommation 2016 |  | 563 128 139 |  |  |  | 563 128 139 |
+| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | Prévision LFI 2016 | 235 713 346 |  |  |  | 235 713 346 | 235 713 346 |
+| + | Consommation 2016 | 253 723 471 |  |  |  |  | 253 723 471 |
+| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de | Prévision LFI 2016 | 322 080 706 |  |  |  | 322 080 706 | 322 080 706 |
+| + | Consommation 2016 | 289 197 183 |  |  |  |  | 289 197 183 |
+| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
+| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | Prévision LFI 2016 | 14 286 386 |  |  |  | 14 286 386 | 14 286 386 |
+| + | Consommation 2016 | 13 031 098 |  |  |  |  | 13 031 098 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2016 | 43 427 700 |  |  |  | 43 427 700 | 43 427 700 |
+| + | Consommation 2016 | 39 871 491 |  |  |  |  | 39 871 491 |
+| + l'hébergement |  |  |  |  |  |  |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI 2016 | 115 298 027 |  |  |  | 115 298 027 | 115 298 027 |
+| + | Consommation 2016 | 127 753 208 |  |  |  |  | 127 753 208 |
+| 23 – Politique des ressources humaines(libellé modifié) | Prévision LFI 2016 |  | 26 806 581 |  |  | 26 806 581 | 26 806 581 |
+| + | Consommation 2016 | 17 235 | 23 330 433 | 0 | 75 092 |  | 23 422 760 |
+| Total des CP prévus en LFI |  | 730 806 165 | 758 741 303 |  | 8 085 898 | 1 497 633 366 | 1 497 633 366 |
+| Total des CP consommés |  | 723 593 686 | 739 465 445 | 987 213 | 13 779 247 |  | 1 477 825 591 |
 <!-- /tableau -->
 
 <!-- p. 142 -->
@@ -5025,44 +5024,44 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p146-t224 pages=146 -->
+<!-- tableau id=p146-t224 pages=146 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 12 468 375 | 12 468 375 |  | 12 468 375 | 12 468 375 |
-| + |  | 16 882 520 | 16 882 520 |  | 16 593 676 | 16 593 676 |
-| 11 – Systèmes d'information |  | 31 095 000 | 31 095 000 |  | 31 095 000 | 31 095 000 |
-| + |  | 48 756 509 | 48 756 509 |  | 46 108 851 | 46 108 851 |
-| 12 – Affaires immobilières |  | 51 423 712 | 51 423 712 |  | 71 317 389 | 71 317 389 |
-| + |  | 42 754 842 | 42 754 842 |  | 77 837 589 | 77 837 589 |
-| 14 – Communication |  | 5 264 562 | 5 264 562 |  | 5 264 562 | 5 264 562 |
-| + |  | 3 949 054 | 3 949 054 |  | 3 803 425 | 3 803 425 |
-| 15 – Affaires européennes et internationales |  | 6 129 048 | 6 129 048 |  | 6 129 048 | 6 129 048 |
-| + |  | 5 086 553 | 5 086 553 |  | 5 088 936 | 5 088 936 |
-| 16 – Statistiques, études et recherche |  | 9 955 176 | 9 955 176 |  | 9 955 176 | 9 955 176 |
-| + |  | 9 241 160 | 9 241 160 |  | 9 458 032 | 9 458 032 |
-| 17 – Financement des agences régionales de santé |  | 604 267 500 | 604 267 500 |  | 604 267 500 | 604 267 500 |
-| + |  | 552 886 645 | 552 886 645 |  | 552 886 645 | 552 886 645 |
-| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | 271 800 359 | 0 | 271 800 359 | 271 800 359 | 0 | 271 800 359 |
-| + | 249 865 618 | 0 | 249 865 618 | 249 865 618 | 0 | 249 865 618 |
-| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de | 296 091 602 | 0 | 296 091 602 | 296 091 602 | 0 | 296 091 602 |
-| + | 284 374 049 | 0 | 284 374 049 | 284 374 049 | 0 | 284 374 049 |
-| l'éducation populaire et de la vie associative |  |  |  |  |  |  |
-| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | 12 776 465 | 0 | 12 776 465 | 12 776 465 | 0 | 12 776 465 |
-| + | 15 499 164 | 0 | 15 499 164 | 15 499 164 | 0 | 15 499 164 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et | 40 772 876 | 0 | 40 772 876 | 40 772 876 | 0 | 40 772 876 |
-| + | 49 815 285 | 0 | 49 815 285 | 49 815 285 | 0 | 49 815 285 |
-| de l'hébergement |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 121 533 998 | 0 | 121 533 998 | 121 533 998 | 0 | 121 533 998 |
-| + | 133 602 197 | 0 | 133 602 197 | 133 602 197 | 0 | 133 602 197 |
-| 23 – Politique des ressources humaines(libellé modifié) |  | 24 335 344 | 24 335 344 |  | 24 335 344 | 24 335 344 |
-| + | 14 310 | 25 451 099 | 25 465 409 | 14 310 | 25 386 420 | 25 400 730 |
-| Total des crédits prévus en LFI | 742 975 300 | 744 938 717 | 1 487 914 017 | 742 975 300 | 764 832 394 | 1 507 807 694 |
-| Ouvertures / annulations y.c. FDC et ADP | -4 014 233 | -33 998 143 | -38 012 376 | -4 014 233 | -24 284 212 | -28 298 445 |
-| Total des crédits ouverts | 738 961 067 | 710 940 574 | 1 449 901 641 | 738 961 067 | 740 548 182 | 1 479 509 249 |
-| Total des crédits consommés | 733 170 623 | 705 008 382 | 1 438 179 005 | 733 170 623 | 737 163 574 | 1 470 334 197 |
-| Crédits ouverts - crédits consommés | \+5 790 444 | \+5 932 192 | \+11 722 636 | \+5 790 444 | \+3 384 608 | \+9 175 052 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI |  | 12 468 375 | 12 468 375 |  | 12 468 375 | 12 468 375 |
+| + | Consommation |  | 16 882 520 | 16 882 520 |  | 16 593 676 | 16 593 676 |
+| 11 – Systèmes d'information | Prévision LFI |  | 31 095 000 | 31 095 000 |  | 31 095 000 | 31 095 000 |
+| + | Consommation |  | 48 756 509 | 48 756 509 |  | 46 108 851 | 46 108 851 |
+| 12 – Affaires immobilières | Prévision LFI |  | 51 423 712 | 51 423 712 |  | 71 317 389 | 71 317 389 |
+| + | Consommation |  | 42 754 842 | 42 754 842 |  | 77 837 589 | 77 837 589 |
+| 14 – Communication | Prévision LFI |  | 5 264 562 | 5 264 562 |  | 5 264 562 | 5 264 562 |
+| + | Consommation |  | 3 949 054 | 3 949 054 |  | 3 803 425 | 3 803 425 |
+| 15 – Affaires européennes et internationales | Prévision LFI |  | 6 129 048 | 6 129 048 |  | 6 129 048 | 6 129 048 |
+| + | Consommation |  | 5 086 553 | 5 086 553 |  | 5 088 936 | 5 088 936 |
+| 16 – Statistiques, études et recherche | Prévision LFI |  | 9 955 176 | 9 955 176 |  | 9 955 176 | 9 955 176 |
+| + | Consommation |  | 9 241 160 | 9 241 160 |  | 9 458 032 | 9 458 032 |
+| 17 – Financement des agences régionales de santé | Prévision LFI |  | 604 267 500 | 604 267 500 |  | 604 267 500 | 604 267 500 |
+| + | Consommation |  | 552 886 645 | 552 886 645 |  | 552 886 645 | 552 886 645 |
+| 18 – Personnels mettant en œuvre les politiques sociales et de la santé | Prévision LFI | 271 800 359 | 0 | 271 800 359 | 271 800 359 | 0 | 271 800 359 |
+| + | Consommation | 249 865 618 | 0 | 249 865 618 | 249 865 618 | 0 | 249 865 618 |
+| 19 – Personnels mettant en œuvre les politiques du sport, de la jeunesse, de | Prévision LFI | 296 091 602 | 0 | 296 091 602 | 296 091 602 | 0 | 296 091 602 |
+| + | Consommation | 284 374 049 | 0 | 284 374 049 | 284 374 049 | 0 | 284 374 049 |
+| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
+| 20 – Personnels mettant en œuvre les politiques pour les droits des femmes | Prévision LFI | 12 776 465 | 0 | 12 776 465 | 12 776 465 | 0 | 12 776 465 |
+| + | Consommation | 15 499 164 | 0 | 15 499 164 | 15 499 164 | 0 | 15 499 164 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et | Prévision LFI | 40 772 876 | 0 | 40 772 876 | 40 772 876 | 0 | 40 772 876 |
+| + | Consommation | 49 815 285 | 0 | 49 815 285 | 49 815 285 | 0 | 49 815 285 |
+| + de l'hébergement |  |  |  |  |  |  |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI | 121 533 998 | 0 | 121 533 998 | 121 533 998 | 0 | 121 533 998 |
+| + | Consommation | 133 602 197 | 0 | 133 602 197 | 133 602 197 | 0 | 133 602 197 |
+| 23 – Politique des ressources humaines(libellé modifié) | Prévision LFI |  | 24 335 344 | 24 335 344 |  | 24 335 344 | 24 335 344 |
+| + | Consommation | 14 310 | 25 451 099 | 25 465 409 | 14 310 | 25 386 420 | 25 400 730 |
+| Total des crédits prévus en LFI |  | 742 975 300 | 744 938 717 | 1 487 914 017 | 742 975 300 | 764 832 394 | 1 507 807 694 |
+| Ouvertures / annulations y.c. FDC et ADP |  | -4 014 233 | -33 998 143 | -38 012 376 | -4 014 233 | -24 284 212 | -28 298 445 |
+| Total des crédits ouverts |  | 738 961 067 | 710 940 574 | 1 449 901 641 | 738 961 067 | 740 548 182 | 1 479 509 249 |
+| Total des crédits consommés |  | 733 170 623 | 705 008 382 | 1 438 179 005 | 733 170 623 | 737 163 574 | 1 470 334 197 |
+| Crédits ouverts - crédits consommés |  | \+5 790 444 | \+5 932 192 | \+11 722 636 | \+5 790 444 | \+3 384 608 | \+9 175 052 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

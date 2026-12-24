@@ -222,27 +222,27 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p012-t242 pages=12 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
-| --- | --- | --- | --- | --- |
-| 112 Impulsion et coordination de la politique d’aménagement du territoire | 283 121 299 | 262 590 000 | 300 773 383 | 280 025 583 |
-| + | 189 896 876 | 245 851 348 | 251 049 884 | 243 930 118 |
-| › 01 Attractivité économique et compétitivité des territoires | 112 740 000 | 103 800 000 | 127 040 000 | 114 200 000 |
-| + | 54 054 260 | 58 130 110 | 107 189 385 | 89 671 129 |
-| › 02 Développement solidaire et équilibré des territoires | 144 113 426 | 133 060 000 | 147 465 510 | 140 095 583 |
-| + | 113 002 468 | 165 332 349 | 124 634 349 | 128 733 801 |
-| › 04 Instruments de pilotage et d’étude | 26 267 873 | 25 730 000 | 26 267 873 | 25 730 000 |
-| + | 22 840 148 | 22 388 889 | 19 226 150 | 25 525 188 |
-| 162 Interventions territoriales de l’État | 76 981 314 | 71 192 573 | 76 064 175 | 66 083 551 |
-| + | 72 506 638 | 56 053 099 | 52 236 707 | 58 182 580 |
-| › 02 Eau - Agriculture en Bretagne | 10 701 636 | 11 363 017 | 9 238 957 | 9 905 202 |
-| + | 10 402 049 | 1 128 096 | 9 232 911 | 5 908 823 |
-| › 04 Programme exceptionnel d’investissements en faveur de la Corse | 58 581 302 | 52 157 256 | 58 775 539 | 48 156 007 |
-| + | 54 731 909 | 48 356 987 | 35 235 171 | 45 256 539 |
-| › 06 Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | 4 779 986 | 4 763 795 | 5 131 292 | 5 113 866 |
-| + | 4 733 839 | 3 735 364 | 5 111 993 | 4 657 306 |
-| › 08 Plan chlordécone en Martinique et en Guadeloupe | 2 918 390 | 2 908 505 | 2 918 387 | 2 908 476 |
-| + | 2 638 841 | 2 832 652 | 2 656 632 | 2 359 912 |
+<!-- tableau id=p012-t242 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
+| --- | --- | --- | --- | --- | --- |
+| 112 Impulsion et coordination de la politique d’aménagement du territoire | Prévision LFI y.c. FDC et ADP | 283 121 299 | 262 590 000 | 300 773 383 | 280 025 583 |
+| + | Consommation | 189 896 876 | 245 851 348 | 251 049 884 | 243 930 118 |
+| › 01 Attractivité économique et compétitivité des territoires | Prévision LFI y.c. FDC et ADP | 112 740 000 | 103 800 000 | 127 040 000 | 114 200 000 |
+| + | Consommation | 54 054 260 | 58 130 110 | 107 189 385 | 89 671 129 |
+| › 02 Développement solidaire et équilibré des territoires | Prévision LFI y.c. FDC et ADP | 144 113 426 | 133 060 000 | 147 465 510 | 140 095 583 |
+| + | Consommation | 113 002 468 | 165 332 349 | 124 634 349 | 128 733 801 |
+| › 04 Instruments de pilotage et d’étude | Prévision LFI y.c. FDC et ADP | 26 267 873 | 25 730 000 | 26 267 873 | 25 730 000 |
+| + | Consommation | 22 840 148 | 22 388 889 | 19 226 150 | 25 525 188 |
+| 162 Interventions territoriales de l’État | Prévision LFI y.c. FDC et ADP | 76 981 314 | 71 192 573 | 76 064 175 | 66 083 551 |
+| + | Consommation | 72 506 638 | 56 053 099 | 52 236 707 | 58 182 580 |
+| › 02 Eau - Agriculture en Bretagne | Prévision LFI y.c. FDC et ADP | 10 701 636 | 11 363 017 | 9 238 957 | 9 905 202 |
+| + | Consommation | 10 402 049 | 1 128 096 | 9 232 911 | 5 908 823 |
+| › 04 Programme exceptionnel d’investissements en faveur de la Corse | Prévision LFI y.c. FDC et ADP | 58 581 302 | 52 157 256 | 58 775 539 | 48 156 007 |
+| + | Consommation | 54 731 909 | 48 356 987 | 35 235 171 | 45 256 539 |
+| › 06 Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI y.c. FDC et ADP | 4 779 986 | 4 763 795 | 5 131 292 | 5 113 866 |
+| + | Consommation | 4 733 839 | 3 735 364 | 5 111 993 | 4 657 306 |
+| › 08 Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI y.c. FDC et ADP | 2 918 390 | 2 908 505 | 2 918 387 | 2 908 476 |
+| + | Consommation | 2 638 841 | 2 832 652 | 2 656 632 | 2 359 912 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -250,41 +250,41 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p013-t242 pages=13 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
-| --- | --- | --- | --- | --- |
-| 112 / Impulsion et coordination de la politique d’aménagement du territoire | 283 121 299 | 262 590 000 | 300 773 383 | 280 025 583 |
-| + | 189 896 876 | 245 851 348 | 251 049 884 | 243 930 118 |
-| Titre 2. Dépenses de personnel | 10 717 873 | 10 560 000 | 10 717 873 | 10 560 000 |
-| + | 9 376 636 | 9 439 179 | 9 376 636 | 9 439 179 |
-| Autres dépenses : | 272 403 426 | 252 030 000 | 290 055 510 | 269 465 583 |
-| + | 180 520 240 | 236 412 169 | 241 673 248 | 234 490 939 |
-| Titre 3. Dépenses de fonctionnement | 17 350 000 | 16 270 000 | 17 350 000 | 16 270 000 |
-| + | 16 702 813 | 17 117 794 | 18 094 865 | 15 761 851 |
-| Titre 5. Dépenses d’investissement | 34 636 |  | 96 726 |  |
-| Titre 6. Dépenses d’intervention | 255 053 426 | 235 760 000 | 272 705 510 | 253 195 583 |
-| + | 163 782 791 | 219 294 375 | 223 481 657 | 218 729 088 |
-| 162 / Interventions territoriales de l’État | 76 981 314 | 71 192 573 | 76 064 175 | 66 083 551 |
-| + | 72 506 638 | 56 053 099 | 52 236 707 | 58 182 580 |
-| › Titre 3. Dépenses de fonctionnement | 2 338 353 | 2 873 390 | 2 338 344 | 2 873 387 |
-| + | 4 281 890 | 3 593 651 | 3 487 158 | 3 628 858 |
-| › Titre 5. Dépenses d’investissement | 20 000 | 15 000 | 20 000 | 15 000 |
-| + | 31 671 | 86 443 | 45 488 | 35 880 |
-| › Titre 6. Dépenses d’intervention | 74 622 961 | 68 304 183 | 73 705 831 | 63 195 164 |
-| + | 68 193 077 | 52 373 005 | 48 704 061 | 54 517 842 |
-| Total des crédits prévus | 360 102 613 | 333 782 573 | 376 837 558 | 346 109 134 |
-| Total des crédits consommés | 262 403 514 | 301 904 447 | 303 286 591 | 302 112 698 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 10 717 873 | 10 560 000 | 10 717 873 | 10 560 000 |
-| + | 9 376 636 | 9 439 179 | 9 376 636 | 9 439 179 |
-| Autres dépenses : | 349 384 740 | 323 222 573 | 366 119 685 | 335 549 134 |
-| + | 253 026 878 | 292 465 268 | 293 909 955 | 292 673 519 |
-| Titre 3. Dépenses de fonctionnement | 19 688 353 | 19 143 390 | 19 688 344 | 19 143 387 |
-| + | 20 984 703 | 20 711 445 | 21 582 023 | 19 390 709 |
-| Titre 5. Dépenses d’investissement | 20 000 | 15 000 | 20 000 | 15 000 |
-| + | 66 307 | 86 443 | 142 214 | 35 880 |
-| Titre 6. Dépenses d’intervention | 329 676 387 | 304 064 183 | 346 411 341 | 316 390 747 |
-| + | 231 975 868 | 271 667 380 | 272 185 718 | 273 246 930 |
+<!-- tableau id=p013-t242 pages=13 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
+| --- | --- | --- | --- | --- | --- |
+| 112 / Impulsion et coordination de la politique d’aménagement du territoire | Prévision LFI y.c. FDC et ADP | 283 121 299 | 262 590 000 | 300 773 383 | 280 025 583 |
+| + | Consommation | 189 896 876 | 245 851 348 | 251 049 884 | 243 930 118 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 10 717 873 | 10 560 000 | 10 717 873 | 10 560 000 |
+| + | Consommation | 9 376 636 | 9 439 179 | 9 376 636 | 9 439 179 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 272 403 426 | 252 030 000 | 290 055 510 | 269 465 583 |
+| + | Consommation | 180 520 240 | 236 412 169 | 241 673 248 | 234 490 939 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 17 350 000 | 16 270 000 | 17 350 000 | 16 270 000 |
+| + | Consommation | 16 702 813 | 17 117 794 | 18 094 865 | 15 761 851 |
+| Titre 5. Dépenses d’investissement |  | 34 636 |  | 96 726 |  |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 255 053 426 | 235 760 000 | 272 705 510 | 253 195 583 |
+| + | Consommation | 163 782 791 | 219 294 375 | 223 481 657 | 218 729 088 |
+| 162 / Interventions territoriales de l’État | Prévision LFI y.c. FDC et ADP | 76 981 314 | 71 192 573 | 76 064 175 | 66 083 551 |
+| + | Consommation | 72 506 638 | 56 053 099 | 52 236 707 | 58 182 580 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 2 338 353 | 2 873 390 | 2 338 344 | 2 873 387 |
+| + | Consommation | 4 281 890 | 3 593 651 | 3 487 158 | 3 628 858 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 20 000 | 15 000 | 20 000 | 15 000 |
+| + | Consommation | 31 671 | 86 443 | 45 488 | 35 880 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 74 622 961 | 68 304 183 | 73 705 831 | 63 195 164 |
+| + | Consommation | 68 193 077 | 52 373 005 | 48 704 061 | 54 517 842 |
+| Total des crédits prévus |  | 360 102 613 | 333 782 573 | 376 837 558 | 346 109 134 |
+| Total des crédits consommés |  | 262 403 514 | 301 904 447 | 303 286 591 | 302 112 698 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 10 717 873 | 10 560 000 | 10 717 873 | 10 560 000 |
+| + | Consommation | 9 376 636 | 9 439 179 | 9 376 636 | 9 439 179 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 349 384 740 | 323 222 573 | 366 119 685 | 335 549 134 |
+| + | Consommation | 253 026 878 | 292 465 268 | 293 909 955 | 292 673 519 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 19 688 353 | 19 143 390 | 19 688 344 | 19 143 387 |
+| + | Consommation | 20 984 703 | 20 711 445 | 21 582 023 | 19 390 709 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 20 000 | 15 000 | 20 000 | 15 000 |
+| + | Consommation | 66 307 | 86 443 | 142 214 | 35 880 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 329 676 387 | 304 064 183 | 346 411 341 | 316 390 747 |
+| + | Consommation | 231 975 868 | 271 667 380 | 272 185 718 | 273 246 930 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -590,42 +590,42 @@ Cet objectif tend à souligner la mission de prospective de la DATAR, au profit 
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p028-t254 pages=28 -->
+<!-- tableau id=p028-t254 pages=28 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Attractivité économique et compétitivité des territoires |  | 7 100 000 | 96 700 000 | 103 800 000 | 103 800 000 |
-| + |  |  | 6 996 442 | 51 133 668 | 58 130 110 |  |
-| 02 | Développement solidaire et équilibré des territoires |  |  | 133 060 000 | 133 060 000 | 133 060 000 |
-| + |  |  | 3 999 443 | 161 332 906 | 165 332 349 |  |
-| 04 | Instruments de pilotage et d’étude | 10 310 000 | 9 170 000 | 6 000 000 | 25 480 000 | 25 730 000 |
-| + |  | 9 439 179 | 6 121 909 | 6 827 801 | 22 388 889 |  |
-| Total des AE prévues en LFI |  | 10 310 000 | 16 270 000 | 235 760 000 | 262 340 000 | 262 590 000 |
-| Ouvertures par voie de FDC et ADP |  | \+79 768 | \+458 697 |  | \+538 465 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -774 189 | \+34 201 704 |  | \+33 427 515 |  |
-| Total des AE ouvertes |  | 9 615 579 | 286 690 401 |  | 296 305 980 |  |
-| Total des AE consommées |  | 9 439 179 | 17 117 794 | 219 294 375 | 245 851 348 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2013 |  | 7 100 000 | 96 700 000 | 103 800 000 | 103 800 000 |
+| + |  | Consommation 2013 |  | 6 996 442 | 51 133 668 | 58 130 110 |  |
+| 02 | Développement solidaire et équilibré des territoires | Prévision LFI 2013 |  |  | 133 060 000 | 133 060 000 | 133 060 000 |
+| + |  | Consommation 2013 |  | 3 999 443 | 161 332 906 | 165 332 349 |  |
+| 04 | Instruments de pilotage et d’étude | Prévision LFI 2013 | 10 310 000 | 9 170 000 | 6 000 000 | 25 480 000 | 25 730 000 |
+| + |  | Consommation 2013 | 9 439 179 | 6 121 909 | 6 827 801 | 22 388 889 |  |
+| Total des AE prévues en LFI |  |  | 10 310 000 | 16 270 000 | 235 760 000 | 262 340 000 | 262 590 000 |
+| Ouvertures par voie de FDC et ADP |  |  | \+79 768 | \+458 697 |  | \+538 465 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -774 189 | \+34 201 704 |  | \+33 427 515 |  |
+| Total des AE ouvertes |  |  | 9 615 579 | 286 690 401 |  | 296 305 980 |  |
+| Total des AE consommées |  |  | 9 439 179 | 17 117 794 | 219 294 375 | 245 851 348 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t479 pages=28 -->
+<!-- tableau id=p028-t479 pages=28 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 | Attractivité économique et compétitivité des territoires |  | 7 100 000 | 107 100 000 | 114 200 000 | 114 200 000 |
-| + |  |  | 7 202 405 | 82 468 724 | 89 671 129 |  |
-| 02 | Développement solidaire et équilibré des territoires |  |  | 140 095 583 | 140 095 583 | 140 095 583 |
-| + |  |  | 1 428 697 | 127 305 104 | 128 733 801 |  |
-| 04 | Instruments de pilotage et d’étude | 10 310 000 | 9 170 000 | 6 000 000 | 25 480 000 | 25 730 000 |
-| + |  | 9 439 179 | 7 130 749 | 8 955 260 | 25 525 188 |  |
-| Total des CP prévus en LFI |  | 10 310 000 | 16 270 000 | 253 195 583 | 279 775 583 | 280 025 583 |
-| Ouvertures par voie de FDC et ADP |  | \+79 768 | \+458 697 |  | \+538 465 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -774 189 | -10 561 374 |  | -11 335 563 |  |
-| Total des CP ouverts |  | 9 615 579 | 259 362 906 |  | 268 978 485 |  |
-| Total des CP consommés |  | 9 439 179 | 15 761 851 | 218 729 088 | 243 930 118 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2013 |  | 7 100 000 | 107 100 000 | 114 200 000 | 114 200 000 |
+| + |  | Consommation 2013 |  | 7 202 405 | 82 468 724 | 89 671 129 |  |
+| 02 | Développement solidaire et équilibré des territoires | Prévision LFI 2013 |  |  | 140 095 583 | 140 095 583 | 140 095 583 |
+| + |  | Consommation 2013 |  | 1 428 697 | 127 305 104 | 128 733 801 |  |
+| 04 | Instruments de pilotage et d’étude | Prévision LFI 2013 | 10 310 000 | 9 170 000 | 6 000 000 | 25 480 000 | 25 730 000 |
+| + |  | Consommation 2013 | 9 439 179 | 7 130 749 | 8 955 260 | 25 525 188 |  |
+| Total des CP prévus en LFI |  |  | 10 310 000 | 16 270 000 | 253 195 583 | 279 775 583 | 280 025 583 |
+| Ouvertures par voie de FDC et ADP |  |  | \+79 768 | \+458 697 |  | \+538 465 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -774 189 | -10 561 374 |  | -11 335 563 |  |
+| Total des CP ouverts |  |  | 9 615 579 | 259 362 906 |  | 268 978 485 |  |
+| Total des CP consommés |  |  | 9 439 179 | 15 761 851 | 218 729 088 | 243 930 118 |  |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -635,40 +635,36 @@ Cet objectif tend à souligner la mission de prospective de la DATAR, au profit 
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p029-t255 pages=29 -->
+<!-- tableau id=p029-t255 pages=29 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| 01 | Attractivité économique et compétitivité des territoires |  | 7 400 000 |  | 105 340 000 | 112 740 000 | 112 740 000 |
-| + |  |  | 7 229 161 |  | 46 825 099 |  | 54 054 260 |
-| 02 | Développement solidaire et équilibré des territoires | 0 |  |  | 144 113 426 | 144 113 426 | 144 113 426 |
-| + |  |  | 1 321 820 |  | 111 680 648 |  | 113 002 468 |
-| 04 | Instruments de pilotage et d’étude | 10 467 873 | 9 900 000 |  | 5 600 000 | 25 967 873 | 26 267 873 |
-| + |  | 9 376 636 | 8 151 832 | 34 636 | 5 277 044 |  | 22 840 148 |
-| Total des AE prévues en LFI |  | 10 467 873 | 17 300 000 |  | 255 053 426 | 282 821 299 | 283 121 299 |
-| Total des AE consommées |  | 9 376 636 | 16 702 813 | 34 636 | 163 782 791 |  | 189 896 876 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2012 |  | 7 400 000 |  | 105 340 000 | 112 740 000 | 112 740 000 |
+| + |  | Consommation 2012 |  | 7 229 161 |  | 46 825 099 |  | 54 054 260 |
+| 02 | Développement solidaire et équilibré des territoires | Prévision LFI 2012 | 0 |  |  | 144 113 426 | 144 113 426 | 144 113 426 |
+| + |  | Consommation 2012 |  | 1 321 820 |  | 111 680 648 |  | 113 002 468 |
+| 04 | Instruments de pilotage et d’étude | Prévision LFI 2012 | 10 467 873 | 9 900 000 |  | 5 600 000 | 25 967 873 | 26 267 873 |
+| + |  | Consommation 2012 | 9 376 636 | 8 151 832 | 34 636 | 5 277 044 |  | 22 840 148 |
+| Total des AE prévues en LFI |  |  | 10 467 873 | 17 300 000 |  | 255 053 426 | 282 821 299 | 283 121 299 |
+| Total des AE consommées |  |  | 9 376 636 | 16 702 813 | 34 636 | 163 782 791 |  | 189 896 876 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p029-t441 pages=29 -->
+<!-- tableau id=p029-t441 pages=29 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| 01 | Attractivité économique et compétitivité des territoires |  | 7 400 000 |  | 119 640 000 | 127 040 000 | 127 040 000 |
-| + |  |  | 7 875 922 |  | 99 313 463 |  | 107 189 385 |
-| 02 | Développement solidaire et équilibré des territoires | 0 |  |  | 147 465 510 | 147 465 510 | 147 465 510 |
-| + |  |  | 2 184 333 |  | 122 450 016 |  | 124 634 349 |
-| 04 | Instruments de pilotage et d’étude | 10 467 873 | 9 900 000 |  | 5 600 000 | 25 967 873 | 26 267 873 |
-| + |  | 9 376 636 | 8 034 610 | 96 726 | 1 718 178 |  | 19 226 150 |
-| Total des CP prévus en LFI |  | 10 467 873 | 17 300 000 |  | 272 705 510 | 300 473 383 | 300 773 383 |
-| Total des CP consommés |  | 9 376 636 | 18 094 865 | 96 726 | 223 481 657 |  | 251 049 884 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2012 |  | 7 400 000 |  | 119 640 000 | 127 040 000 | 127 040 000 |
+| + |  | Consommation 2012 |  | 7 875 922 |  | 99 313 463 |  | 107 189 385 |
+| 02 | Développement solidaire et équilibré des territoires | Prévision LFI 2012 | 0 |  |  | 147 465 510 | 147 465 510 | 147 465 510 |
+| + |  | Consommation 2012 |  | 2 184 333 |  | 122 450 016 |  | 124 634 349 |
+| 04 | Instruments de pilotage et d’étude | Prévision LFI 2012 | 10 467 873 | 9 900 000 |  | 5 600 000 | 25 967 873 | 26 267 873 |
+| + |  | Consommation 2012 | 9 376 636 | 8 034 610 | 96 726 | 1 718 178 |  | 19 226 150 |
+| Total des CP prévus en LFI |  |  | 10 467 873 | 17 300 000 |  | 272 705 510 | 300 473 383 | 300 773 383 |
+| Total des CP consommés |  |  | 9 376 636 | 18 094 865 | 96 726 | 223 481 657 |  | 251 049 884 |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -1012,22 +1008,22 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p038-t221 pages=38 -->
+<!-- tableau id=p038-t221 pages=38 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Attractivité économique et |  | 103 800 000 | 103 800 000 |  | 114 200 000 | 114 200 000 |
-| + | compétitivité des territoires |  | 58 130 110 | 58 130 110 |  | 89 671 129 | 89 671 129 |
-| 02 | Développement solidaire et |  | 133 060 000 | 133 060 000 |  | 140 095 583 | 140 095 583 |
-| + | équilibré des territoires |  | 165 332 349 | 165 332 349 |  | 128 733 801 | 128 733 801 |
-| 04 | Instruments de pilotage et | 10 310 000 | 15 170 000 | 25 730 000 | 10 310 000 | 15 170 000 | 25 730 000 |
-| + | d’étude | 9 439 179 | 12 949 710 | 22 388 889 | 9 439 179 | 16 086 009 | 25 525 188 |
-| Total des crédits prévus en LFI |  | 10 310 000 | 252 030 000 | 262 590 000 | 10 310 000 | 269 465 583 | 280 025 583 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -694 421 | \+34 660 401 | \+33 965 980 | -694 421 | -10 102 677 | -10 797 098 |
-| Total des crédits ouverts |  | 9 615 579 | 286 690 401 | 296 305 980 | 9 615 579 | 259 362 906 | 268 978 485 |
-| Total des crédits consommés |  | 9 439 179 | 236 412 169 | 245 851 348 | 9 439 179 | 234 490 939 | 243 930 118 |
-| Crédits ouverts - crédits consommés |  | \+176 400 | \+50 278 232 | \+50 454 632 | \+176 400 | \+24 871 967 | \+25 048 367 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Attractivité économique et | Prévision LFI |  | 103 800 000 | 103 800 000 |  | 114 200 000 | 114 200 000 |
+| + | compétitivité des territoires | Consommation |  | 58 130 110 | 58 130 110 |  | 89 671 129 | 89 671 129 |
+| 02 | Développement solidaire et | Prévision LFI |  | 133 060 000 | 133 060 000 |  | 140 095 583 | 140 095 583 |
+| + | équilibré des territoires | Consommation |  | 165 332 349 | 165 332 349 |  | 128 733 801 | 128 733 801 |
+| 04 | Instruments de pilotage et | Prévision LFI | 10 310 000 | 15 170 000 | 25 730 000 | 10 310 000 | 15 170 000 | 25 730 000 |
+| + | d’étude | Consommation | 9 439 179 | 12 949 710 | 22 388 889 | 9 439 179 | 16 086 009 | 25 525 188 |
+| Total des crédits prévus en LFI |  |  | 10 310 000 | 252 030 000 | 262 590 000 | 10 310 000 | 269 465 583 | 280 025 583 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -694 421 | \+34 660 401 | \+33 965 980 | -694 421 | -10 102 677 | -10 797 098 |
+| Total des crédits ouverts |  |  | 9 615 579 | 286 690 401 | 296 305 980 | 9 615 579 | 259 362 906 | 268 978 485 |
+| Total des crédits consommés |  |  | 9 439 179 | 236 412 169 | 245 851 348 | 9 439 179 | 234 490 939 | 243 930 118 |
+| Crédits ouverts - crédits consommés |  |  | \+176 400 | \+50 278 232 | \+50 454 632 | \+176 400 | \+24 871 967 | \+25 048 367 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2250,48 +2246,48 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 
 ### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p076-t254 pages=76 -->
+<!-- tableau id=p076-t254 pages=76 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 | Eau - Agriculture en Bretagne | 1 485 000 | 15 000 | 9 863 017 | 11 363 017 | 11 363 017 |
-| + |  | 1 100 401 | 35 880 | -8 185 | 1 128 096 |  |
-| 04 | Programme exceptionnel d’investissements en faveur de la |  |  | 22 157 256 | 22 157 256 | 52 157 256 |
-| + |  | 0 |  | 48 356 987 | 48 356 987 |  |
-|  | Corse |  |  |  |  |  |
-| 06 | Plan gouvernemental sur le Marais |  |  | 4 763 795 | 4 763 795 | 4 763 795 |
-|  | Poitevin - Poitou Charentes | 2 283 | 50 563 | 3 682 518 | 3 735 364 |  |
-| 08 | Plan chlordécone en Martinique et en Guadeloupe | 1 388 390 |  | 1 520 115 | 2 908 505 | 2 908 505 |
-| + |  | 2 490 967 |  | 341 685 | 2 832 652 |  |
-| Total des AE prévues en LFI |  | 2 873 390 | 15 000 | 38 304 183 | 41 192 573 | 71 192 573 |
-| Ouvertures par voie de FDC et ADP |  | \+30 000 000 |  |  | \+30 000 000 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -2 705 180 |  |  | -2 705 180 |  |
-| Total des AE ouvertes |  | 68 487 393 |  |  | 68 487 393 |  |
-| Total des AE consommées |  | 3 593 651 | 86 443 | 52 373 005 | 56 053 099 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Eau - Agriculture en Bretagne | Prévision LFI 2013 | 1 485 000 | 15 000 | 9 863 017 | 11 363 017 | 11 363 017 |
+| + |  | Consommation 2013 | 1 100 401 | 35 880 | -8 185 | 1 128 096 |  |
+| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2013 |  |  | 22 157 256 | 22 157 256 | 52 157 256 |
+| + |  | Consommation 2013 | 0 |  | 48 356 987 | 48 356 987 |  |
+| + | Corse |  |  |  |  |  |  |
+| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2013 |  |  | 4 763 795 | 4 763 795 | 4 763 795 |
+| + | Poitevin - Poitou Charentes | Consommation 2013 | 2 283 | 50 563 | 3 682 518 | 3 735 364 |  |
+| 08 | Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2013 | 1 388 390 |  | 1 520 115 | 2 908 505 | 2 908 505 |
+| + |  | Consommation 2013 | 2 490 967 |  | 341 685 | 2 832 652 |  |
+| Total des AE prévues en LFI |  |  | 2 873 390 | 15 000 | 38 304 183 | 41 192 573 | 71 192 573 |
+| Ouvertures par voie de FDC et ADP |  |  | \+30 000 000 |  |  | \+30 000 000 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -2 705 180 |  |  | -2 705 180 |  |
+| Total des AE ouvertes |  |  | 68 487 393 |  |  | 68 487 393 |  |
+| Total des AE consommées |  |  | 3 593 651 | 86 443 | 52 373 005 | 56 053 099 |  |
 <!-- /tableau -->
 
 ### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p076-t507 pages=76 -->
+<!-- tableau id=p076-t507 pages=76 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 | Eau - Agriculture en Bretagne | 1 485 000 | 15 000 | 8 405 202 | 9 905 202 | 9 905 202 |
-| + |  | 1 184 368 | 35 880 | 4 688 575 | 5 908 823 |  |
-| 04 | Programme exceptionnel d’investissements en faveur de la |  |  | 23 156 007 | 23 156 007 | 48 156 007 |
-| + |  | 10 705 |  | 45 245 834 | 45 256 539 |  |
-|  | Corse |  |  |  |  |  |
-| 06 | Plan gouvernemental sur le Marais |  |  | 5 113 866 | 5 113 866 | 5 113 866 |
-|  | Poitevin - Poitou Charentes | 554 661 | 0 | 4 102 645 | 4 657 306 |  |
-| 08 | Plan chlordécone en Martinique et en Guadeloupe | 1 388 387 |  | 1 520 089 | 2 908 476 | 2 908 476 |
-| + |  | 1 879 124 |  | 480 788 | 2 359 912 |  |
-| Total des CP prévus en LFI |  | 2 873 387 | 15 000 | 38 195 164 | 41 083 551 | 66 083 551 |
-| Ouvertures par voie de FDC et ADP |  | \+25 000 000 |  |  | \+25 000 000 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+31 009 903 |  |  | \+31 009 903 |  |
-| Total des CP ouverts |  | 97 093 454 |  |  | 97 093 454 |  |
-| Total des CP consommés |  | 3 628 858 | 35 880 | 54 517 842 | 58 182 580 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Eau - Agriculture en Bretagne | Prévision LFI 2013 | 1 485 000 | 15 000 | 8 405 202 | 9 905 202 | 9 905 202 |
+| + |  | Consommation 2013 | 1 184 368 | 35 880 | 4 688 575 | 5 908 823 |  |
+| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2013 |  |  | 23 156 007 | 23 156 007 | 48 156 007 |
+| + |  | Consommation 2013 | 10 705 |  | 45 245 834 | 45 256 539 |  |
+| + | Corse |  |  |  |  |  |  |
+| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2013 |  |  | 5 113 866 | 5 113 866 | 5 113 866 |
+| + | Poitevin - Poitou Charentes | Consommation 2013 | 554 661 | 0 | 4 102 645 | 4 657 306 |  |
+| 08 | Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2013 | 1 388 387 |  | 1 520 089 | 2 908 476 | 2 908 476 |
+| + |  | Consommation 2013 | 1 879 124 |  | 480 788 | 2 359 912 |  |
+| Total des CP prévus en LFI |  |  | 2 873 387 | 15 000 | 38 195 164 | 41 083 551 | 66 083 551 |
+| Ouvertures par voie de FDC et ADP |  |  | \+25 000 000 |  |  | \+25 000 000 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+31 009 903 |  |  | \+31 009 903 |  |
+| Total des CP ouverts |  |  | 97 093 454 |  |  | 97 093 454 |  |
+| Total des CP consommés |  |  | 3 628 858 | 35 880 | 54 517 842 | 58 182 580 |  |
 <!-- /tableau -->
 
 <!-- p. 77 -->
@@ -2301,46 +2297,42 @@ L’objectif principal de cette action consiste à réduire l’exposition des p
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p077-t255 pages=77 -->
+<!-- tableau id=p077-t255 pages=77 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |
-| 02 | Eau - Agriculture en Bretagne | 1 479 963 | 20 000 | 9 201 673 | 10 701 636 | 10 701 636 |
-| + |  | 1 159 891 | 1 371 | 9 240 787 |  | 10 402 049 |
-| 04 | Programme exceptionnel d’investissements en faveur de la |  |  | 28 581 302 | 28 581 302 | 58 581 302 |
-| + |  |  |  | 54 731 909 |  | 54 731 909 |
-|  | Corse |  |  |  |  |  |
-| 06 | Plan gouvernemental sur le Marais |  |  | 4 779 986 | 4 779 986 | 4 779 986 |
-| + | Poitevin - Poitou Charentes | 1 865 748 |  | 2 868 091 |  | 4 733 839 |
-| 08 | Plan chlordécone en Martinique et en Guadeloupe | 858 390 |  | 2 060 000 | 2 918 390 | 2 918 390 |
-| + |  | 1 256 251 | 30 300 | 1 352 290 |  | 2 638 841 |
-| Total des AE prévues en LFI |  | 2 338 353 | 20 000 | 44 622 961 | 46 981 314 | 76 981 314 |
-| Total des AE consommées |  | 4 281 890 | 31 671 | 68 193 077 |  | 72 506 638 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Eau - Agriculture en Bretagne | Prévision LFI 2012 | 1 479 963 | 20 000 | 9 201 673 | 10 701 636 | 10 701 636 |
+| + |  | Consommation 2012 | 1 159 891 | 1 371 | 9 240 787 |  | 10 402 049 |
+| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2012 |  |  | 28 581 302 | 28 581 302 | 58 581 302 |
+| + |  | Consommation 2012 |  |  | 54 731 909 |  | 54 731 909 |
+| + | Corse |  |  |  |  |  |  |
+| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2012 |  |  | 4 779 986 | 4 779 986 | 4 779 986 |
+| + | Poitevin - Poitou Charentes | Consommation 2012 | 1 865 748 |  | 2 868 091 |  | 4 733 839 |
+| 08 | Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2012 | 858 390 |  | 2 060 000 | 2 918 390 | 2 918 390 |
+| + |  | Consommation 2012 | 1 256 251 | 30 300 | 1 352 290 |  | 2 638 841 |
+| Total des AE prévues en LFI |  |  | 2 338 353 | 20 000 | 44 622 961 | 46 981 314 | 76 981 314 |
+| Total des AE consommées |  |  | 4 281 890 | 31 671 | 68 193 077 |  | 72 506 638 |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p077-t470 pages=77 -->
+<!-- tableau id=p077-t470 pages=77 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |
-| 02 | Eau - Agriculture en Bretagne | 1 479 957 | 20 000 | 7 739 000 | 9 238 957 | 9 238 957 |
-| + |  | 1 105 774 | 1 371 | 8 125 766 |  | 9 232 911 |
-| 04 | Programme exceptionnel d’investissements en faveur de la |  |  | 18 775 539 | 18 775 539 | 58 775 539 |
-| + |  |  |  | 35 235 171 |  | 35 235 171 |
-|  | Corse |  |  |  |  |  |
-| 06 | Plan gouvernemental sur le Marais |  |  | 5 131 292 | 5 131 292 | 5 131 292 |
-| + | Poitevin - Poitou Charentes | 1 008 313 |  | 4 103 680 |  | 5 111 993 |
-| 08 | Plan chlordécone en Martinique et en Guadeloupe | 858 387 |  | 2 060 000 | 2 918 387 | 2 918 387 |
-| + |  | 1 373 071 | 44 117 | 1 239 444 |  | 2 656 632 |
-| Total des CP prévus en LFI |  | 2 338 344 | 20 000 | 33 705 831 | 36 064 175 | 76 064 175 |
-| Total des CP consommés |  | 3 487 158 | 45 488 | 48 704 061 |  | 52 236 707 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Eau - Agriculture en Bretagne | Prévision LFI 2012 | 1 479 957 | 20 000 | 7 739 000 | 9 238 957 | 9 238 957 |
+| + |  | Consommation 2012 | 1 105 774 | 1 371 | 8 125 766 |  | 9 232 911 |
+| 04 | Programme exceptionnel d’investissements en faveur de la | Prévision LFI 2012 |  |  | 18 775 539 | 18 775 539 | 58 775 539 |
+| + |  | Consommation 2012 |  |  | 35 235 171 |  | 35 235 171 |
+| + | Corse |  |  |  |  |  |  |
+| 06 | Plan gouvernemental sur le Marais | Prévision LFI 2012 |  |  | 5 131 292 | 5 131 292 | 5 131 292 |
+| + | Poitevin - Poitou Charentes | Consommation 2012 | 1 008 313 |  | 4 103 680 |  | 5 111 993 |
+| 08 | Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2012 | 858 387 |  | 2 060 000 | 2 918 387 | 2 918 387 |
+| + |  | Consommation 2012 | 1 373 071 | 44 117 | 1 239 444 |  | 2 656 632 |
+| Total des CP prévus en LFI |  |  | 2 338 344 | 20 000 | 33 705 831 | 36 064 175 | 76 064 175 |
+| Total des CP consommés |  |  | 3 487 158 | 45 488 | 48 704 061 |  | 52 236 707 |
 <!-- /tableau -->
 
 <!-- p. 78 -->
@@ -2450,26 +2442,26 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p081-t221 pages=81 -->
+<!-- tableau id=p081-t221 pages=81 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Eau - Agriculture en Bretagne |  | 11 363 017 | 11 363 017 |  | 9 905 202 | 9 905 202 |
-| + |  |  | 1 128 096 | 1 128 096 |  | 5 908 823 | 5 908 823 |
-| 04 | Programme exceptionnel d’investissements en faveur de |  | 22 157 256 | 52 157 256 |  | 23 156 007 | 48 156 007 |
-| + |  |  | 48 356 987 | 48 356 987 |  | 45 256 539 | 45 256 539 |
-|  | la Corse |  |  |  |  |  |  |
-| 06 | Plan gouvernemental sur le |  | 4 763 795 | 4 763 795 |  | 5 113 866 | 5 113 866 |
-|  | Marais Poitevin - Poitou |  | 3 735 364 | 3 735 364 |  | 4 657 306 | 4 657 306 |
-|  | Charentes |  |  |  |  |  |  |
-| 08 | Plan chlordécone en Martinique et en Guadeloupe |  | 2 908 505 | 2 908 505 |  | 2 908 476 | 2 908 476 |
-| + |  |  | 2 832 652 | 2 832 652 |  | 2 359 912 | 2 359 912 |
-| Total des crédits prévus en LFI |  |  | 41 192 573 | 71 192 573 |  | 41 083 551 | 66 083 551 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+27 294 820 | \+27 294 820 | 0 | \+56 009 903 | \+56 009 903 |
-| Total des crédits ouverts |  | 0 | 68 487 393 | 68 487 393 | 0 | 97 093 454 | 97 093 454 |
-| Total des crédits consommés |  |  | 56 053 099 | 56 053 099 |  | 58 182 580 | 58 182 580 |
-| Crédits ouverts - crédits consommés |  | 0 | \+12 434 294 | \+12 434 294 | 0 | \+38 910 874 | \+38 910 874 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 | Eau - Agriculture en Bretagne | Prévision LFI |  | 11 363 017 | 11 363 017 |  | 9 905 202 | 9 905 202 |
+| + |  | Consommation |  | 1 128 096 | 1 128 096 |  | 5 908 823 | 5 908 823 |
+| 04 | Programme exceptionnel d’investissements en faveur de | Prévision LFI |  | 22 157 256 | 52 157 256 |  | 23 156 007 | 48 156 007 |
+| + |  | Consommation |  | 48 356 987 | 48 356 987 |  | 45 256 539 | 45 256 539 |
+| + | la Corse |  |  |  |  |  |  |  |
+| 06 | Plan gouvernemental sur le | Prévision LFI |  | 4 763 795 | 4 763 795 |  | 5 113 866 | 5 113 866 |
+| + | Marais Poitevin - Poitou | Consommation |  | 3 735 364 | 3 735 364 |  | 4 657 306 | 4 657 306 |
+| + | Charentes |  |  |  |  |  |  |  |
+| 08 | Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 2 908 505 | 2 908 505 |  | 2 908 476 | 2 908 476 |
+| + |  | Consommation |  | 2 832 652 | 2 832 652 |  | 2 359 912 | 2 359 912 |
+| Total des crédits prévus en LFI |  |  |  | 41 192 573 | 71 192 573 |  | 41 083 551 | 66 083 551 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+27 294 820 | \+27 294 820 | 0 | \+56 009 903 | \+56 009 903 |
+| Total des crédits ouverts |  |  | 0 | 68 487 393 | 68 487 393 | 0 | 97 093 454 | 97 093 454 |
+| Total des crédits consommés |  |  |  | 56 053 099 | 56 053 099 |  | 58 182 580 | 58 182 580 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+12 434 294 | \+12 434 294 | 0 | \+38 910 874 | \+38 910 874 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

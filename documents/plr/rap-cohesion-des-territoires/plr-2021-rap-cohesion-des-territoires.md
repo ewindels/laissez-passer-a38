@@ -681,79 +681,79 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p023-t250 pages=23-24 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables | 1 965 414 477 | 2 174 518 767 | 1 991 214 477 | 2 200 000 000 |
-| + | 2 411 855 632 | 2 876 597 469 | 2 433 958 870 | 2 897 851 608 |
-| 11 – Prévention de l'exclusion | 50 361 191 | 52 361 191 | 50 361 191 | 52 361 191 |
-| + | 54 900 134 | 72 170 109 | 54 880 583 | 71 787 166 |
-| 12 – Hébergement et logement adapté | 1 905 920 629 | 2 113 024 919 | 1 931 720 629 | 2 138 506 152 |
-| + | 2 345 141 740 | 2 786 966 161 | 2 367 702 447 | 2 809 370 004 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | 9 132 657 | 9 132 657 | 9 132 657 | 9 132 657 |
-| + | 11 813 758 | 17 461 199 | 11 375 839 | 16 694 437 |
-| 109 – Aide à l'accès au logement | 12 038 850 337 | 12 439 300 000 | 12 038 850 337 | 12 439 300 000 |
-| + | 13 893 480 945 | 12 438 300 000 | 13 893 480 945 | 12 437 407 088 |
-| 01 – Aides personnelles | 12 028 350 337 | 12 427 000 000 | 12 028 350 337 | 12 427 000 000 |
-| + | 13 884 589 327 | 12 429 661 500 | 13 884 589 327 | 12 428 768 588 |
-| 02 – Information relative au logement et accompagnement des publics en difficulté | 8 400 000 | 11 300 000 | 8 400 000 | 11 300 000 |
-| + | 8 264 433 | 8 638 500 | 8 264 433 | 8 638 500 |
-| 03 – Sécurisation des risques locatifs | 2 100 000 | 1 000 000 | 2 100 000 | 1 000 000 |
-| + | 627 185 | 0 | 627 185 | 0 |
-| 135 – Urbanisme, territoires et amélioration de l'habitat | 814 432 181 | 975 461 811 | 816 032 181 | 975 461 811 |
-| + | 592 594 052 | 1 395 649 605 | 510 107 077 | 941 240 786 |
-| 01 – Construction locative et amélioration du parc | 484 000 000 | 471 000 000 | 481 000 000 | 471 000 000 |
-| + | 374 398 439 | 362 974 543 | 285 242 470 | 314 505 804 |
-| 02 – Soutien à l'accession à la propriété | 4 050 000 | 4 100 000 | 4 050 000 | 4 100 000 |
-| + | 4 146 845 | 3 636 000 | 4 146 845 | 3 636 000 |
-| 03 – Lutte contre l'habitat indigne | 15 500 000 | 15 500 000 | 20 475 000 | 19 200 000 |
-| + | 8 974 775 | 11 298 442 | 8 987 020 | 10 682 888 |
-| 04 – Réglementation, politique technique et qualité de la construction | 227 550 000 | 217 400 000 | 227 550 000 | 217 400 000 |
-| + | 120 598 328 | 309 233 800 | 120 133 637 | 309 028 904 |
-| 05 – Soutien | 24 174 995 | 26 070 000 | 24 375 000 | 25 200 000 |
-| + | 35 311 516 | 47 994 378 | 32 919 453 | 46 923 652 |
-| 07 – Urbanisme et aménagement | 59 157 186 | 241 391 811 | 58 582 181 | 238 561 811 |
-| + | 49 164 149 | 227 600 914 | 58 677 651 | 233 668 221 |
-| 09 – Crédits Relance Cohésion | 0 | 0 | 0 | 0 |
-| + | 0 | 30 675 214 | 0 | 2 829 742 |
-| 10 – Crédits Relance Écologie | 0 | 0 | 0 | 0 |
-| + | 0 | 402 236 314 | 0 | 19 965 574 |
-| 112 – Impulsion et coordination de la politique d'aménagement du territoire | 223 078 981 | 192 521 330 | 259 146 315 | 247 476 690 |
-| + | 225 208 308 | 300 589 181 | 266 602 713 | 282 475 101 |
-| 11 – FNADT section locale | 123 659 804 | 75 246 423 | 111 161 252 | 103 018 783 |
-| + | 110 336 377 | 142 967 531 | 105 159 879 | 105 725 020 |
-| 12 – FNADT section générale | 39 932 694 | 51 930 000 | 47 573 072 | 56 613 000 |
-| + | 48 210 956 | 91 363 114 | 55 463 573 | 86 042 209 |
-| 13 – Soutien aux Opérateurs | 56 486 483 | 65 344 907 | 56 486 483 | 65 344 907 |
-| + | 71 398 161 | 68 601 450 | 73 443 770 | 68 929 789 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte | 3 000 000 | 0 | 43 925 508 | 22 500 000 |
-| + État-métropoles | -4 737 185 | -2 342 915 | 32 535 492 | 21 778 083 |
-| 147 – Politique de la ville | 469 737 729 | 513 245 065 | 494 737 729 | 513 245 065 |
-| + | 563 537 865 | 523 312 931 | 565 074 449 | 523 853 436 |
-| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 417 994 599 | 443 371 675 | 417 994 599 | 443 371 675 |
-| + | 461 919 430 | 459 826 950 | 461 937 600 | 459 602 606 |
-| 02 – Revitalisation économique et emploi | 32 871 481 | 36 001 741 | 32 871 481 | 36 001 741 |
-| + | 33 143 915 | 33 730 554 | 33 143 915 | 33 730 554 |
-| 03 – Stratégie, ressources et évaluation | 18 871 649 | 18 871 649 | 18 871 649 | 18 871 649 |
-| + | 43 474 520 | 15 355 427 | 44 992 934 | 16 120 276 |
-| 04 – Rénovation urbaine et amélioration du cadre de vie | 0 | 15 000 000 | 25 000 000 | 15 000 000 |
-| + | 25 000 000 | 14 400 000 | 25 000 000 | 14 400 000 |
-| 162 – Interventions territoriales de l'État | 65 384 019 | 159 006 426 | 57 106 871 | 72 752 916 |
-| + | 83 694 161 | 87 128 349 | 54 031 430 | 67 951 504 |
-| 02 – Eau - Agriculture en Bretagne | 1 976 372 | 1 967 274 | 1 775 299 | 1 964 782 |
-| + | 6 762 589 | 6 686 111 | 6 423 209 | 6 865 382 |
-| 04 – Programme exceptionnel d'investissements en faveur de la Corse | 36 768 407 | 36 690 760 | 37 780 838 | 37 697 582 |
-| + | 45 761 271 | 18 769 892 | 33 436 129 | 36 400 768 |
-| 08 – Volet territorialisé du plan national d'action chlordécone | 4 988 424 | 2 986 108 | 4 985 708 | 2 985 953 |
-| + | 4 313 199 | 4 979 931 | 3 769 737 | 3 764 733 |
-| 09 – Plan littoral 21 | 4 802 961 | 5 917 372 | 4 441 668 | 4 427 454 |
-| + | 4 600 717 | 5 569 206 | 3 064 496 | 4 220 388 |
-| 10 – Fonds interministériel pour la transformation de la Guyane | 16 788 087 | 110 115 330 | 7 426 693 | 23 713 717 |
-| + | 18 999 008 | 49 846 810 | 6 670 146 | 14 815 343 |
-| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | 59 768 | 59 491 | 696 665 | 693 403 |
-| + | 3 257 377 | 57 111 | 667 712 | 665 667 |
-| 12 – Service d'incendie et de secours à Wallis-et-Futuna | 0 | 1 270 091 | 0 | 1 270 025 |
-| + | 0 | 1 219 287 | 0 | 1 219 224 |
+<!-- tableau id=p023-t250 pages=23-24 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables | Prévision LFI y.c. FdC et AdP | 1 965 414 477 | 2 174 518 767 | 1 991 214 477 | 2 200 000 000 |
+| + | Consommation | 2 411 855 632 | 2 876 597 469 | 2 433 958 870 | 2 897 851 608 |
+| 11 – Prévention de l'exclusion | Prévision LFI y.c. FdC et AdP | 50 361 191 | 52 361 191 | 50 361 191 | 52 361 191 |
+| + | Consommation | 54 900 134 | 72 170 109 | 54 880 583 | 71 787 166 |
+| 12 – Hébergement et logement adapté | Prévision LFI y.c. FdC et AdP | 1 905 920 629 | 2 113 024 919 | 1 931 720 629 | 2 138 506 152 |
+| + | Consommation | 2 345 141 740 | 2 786 966 161 | 2 367 702 447 | 2 809 370 004 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI y.c. FdC et AdP | 9 132 657 | 9 132 657 | 9 132 657 | 9 132 657 |
+| + | Consommation | 11 813 758 | 17 461 199 | 11 375 839 | 16 694 437 |
+| 109 – Aide à l'accès au logement | Prévision LFI y.c. FdC et AdP | 12 038 850 337 | 12 439 300 000 | 12 038 850 337 | 12 439 300 000 |
+| + | Consommation | 13 893 480 945 | 12 438 300 000 | 13 893 480 945 | 12 437 407 088 |
+| 01 – Aides personnelles | Prévision LFI y.c. FdC et AdP | 12 028 350 337 | 12 427 000 000 | 12 028 350 337 | 12 427 000 000 |
+| + | Consommation | 13 884 589 327 | 12 429 661 500 | 13 884 589 327 | 12 428 768 588 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI y.c. FdC et AdP | 8 400 000 | 11 300 000 | 8 400 000 | 11 300 000 |
+| + | Consommation | 8 264 433 | 8 638 500 | 8 264 433 | 8 638 500 |
+| 03 – Sécurisation des risques locatifs | Prévision LFI y.c. FdC et AdP | 2 100 000 | 1 000 000 | 2 100 000 | 1 000 000 |
+| + | Consommation | 627 185 | 0 | 627 185 | 0 |
+| 135 – Urbanisme, territoires et amélioration de l'habitat | Prévision LFI y.c. FdC et AdP | 814 432 181 | 975 461 811 | 816 032 181 | 975 461 811 |
+| + | Consommation | 592 594 052 | 1 395 649 605 | 510 107 077 | 941 240 786 |
+| 01 – Construction locative et amélioration du parc | Prévision LFI y.c. FdC et AdP | 484 000 000 | 471 000 000 | 481 000 000 | 471 000 000 |
+| + | Consommation | 374 398 439 | 362 974 543 | 285 242 470 | 314 505 804 |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI y.c. FdC et AdP | 4 050 000 | 4 100 000 | 4 050 000 | 4 100 000 |
+| + | Consommation | 4 146 845 | 3 636 000 | 4 146 845 | 3 636 000 |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI y.c. FdC et AdP | 15 500 000 | 15 500 000 | 20 475 000 | 19 200 000 |
+| + | Consommation | 8 974 775 | 11 298 442 | 8 987 020 | 10 682 888 |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI y.c. FdC et AdP | 227 550 000 | 217 400 000 | 227 550 000 | 217 400 000 |
+| + | Consommation | 120 598 328 | 309 233 800 | 120 133 637 | 309 028 904 |
+| 05 – Soutien | Prévision LFI y.c. FdC et AdP | 24 174 995 | 26 070 000 | 24 375 000 | 25 200 000 |
+| + | Consommation | 35 311 516 | 47 994 378 | 32 919 453 | 46 923 652 |
+| 07 – Urbanisme et aménagement | Prévision LFI y.c. FdC et AdP | 59 157 186 | 241 391 811 | 58 582 181 | 238 561 811 |
+| + | Consommation | 49 164 149 | 227 600 914 | 58 677 651 | 233 668 221 |
+| 09 – Crédits Relance Cohésion | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 30 675 214 | 0 | 2 829 742 |
+| 10 – Crédits Relance Écologie | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 402 236 314 | 0 | 19 965 574 |
+| 112 – Impulsion et coordination de la politique d'aménagement du territoire | Prévision LFI y.c. FdC et AdP | 223 078 981 | 192 521 330 | 259 146 315 | 247 476 690 |
+| + | Consommation | 225 208 308 | 300 589 181 | 266 602 713 | 282 475 101 |
+| 11 – FNADT section locale | Prévision LFI y.c. FdC et AdP | 123 659 804 | 75 246 423 | 111 161 252 | 103 018 783 |
+| + | Consommation | 110 336 377 | 142 967 531 | 105 159 879 | 105 725 020 |
+| 12 – FNADT section générale | Prévision LFI y.c. FdC et AdP | 39 932 694 | 51 930 000 | 47 573 072 | 56 613 000 |
+| + | Consommation | 48 210 956 | 91 363 114 | 55 463 573 | 86 042 209 |
+| 13 – Soutien aux Opérateurs | Prévision LFI y.c. FdC et AdP | 56 486 483 | 65 344 907 | 56 486 483 | 65 344 907 |
+| + | Consommation | 71 398 161 | 68 601 450 | 73 443 770 | 68 929 789 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte | Prévision LFI y.c. FdC et AdP | 3 000 000 | 0 | 43 925 508 | 22 500 000 |
+| + État-métropoles | Consommation | -4 737 185 | -2 342 915 | 32 535 492 | 21 778 083 |
+| 147 – Politique de la ville | Prévision LFI y.c. FdC et AdP | 469 737 729 | 513 245 065 | 494 737 729 | 513 245 065 |
+| + | Consommation | 563 537 865 | 523 312 931 | 565 074 449 | 523 853 436 |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI y.c. FdC et AdP | 417 994 599 | 443 371 675 | 417 994 599 | 443 371 675 |
+| + | Consommation | 461 919 430 | 459 826 950 | 461 937 600 | 459 602 606 |
+| 02 – Revitalisation économique et emploi | Prévision LFI y.c. FdC et AdP | 32 871 481 | 36 001 741 | 32 871 481 | 36 001 741 |
+| + | Consommation | 33 143 915 | 33 730 554 | 33 143 915 | 33 730 554 |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI y.c. FdC et AdP | 18 871 649 | 18 871 649 | 18 871 649 | 18 871 649 |
+| + | Consommation | 43 474 520 | 15 355 427 | 44 992 934 | 16 120 276 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI y.c. FdC et AdP | 0 | 15 000 000 | 25 000 000 | 15 000 000 |
+| + | Consommation | 25 000 000 | 14 400 000 | 25 000 000 | 14 400 000 |
+| 162 – Interventions territoriales de l'État | Prévision LFI y.c. FdC et AdP | 65 384 019 | 159 006 426 | 57 106 871 | 72 752 916 |
+| + | Consommation | 83 694 161 | 87 128 349 | 54 031 430 | 67 951 504 |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI y.c. FdC et AdP | 1 976 372 | 1 967 274 | 1 775 299 | 1 964 782 |
+| + | Consommation | 6 762 589 | 6 686 111 | 6 423 209 | 6 865 382 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI y.c. FdC et AdP | 36 768 407 | 36 690 760 | 37 780 838 | 37 697 582 |
+| + | Consommation | 45 761 271 | 18 769 892 | 33 436 129 | 36 400 768 |
+| 08 – Volet territorialisé du plan national d'action chlordécone | Prévision LFI y.c. FdC et AdP | 4 988 424 | 2 986 108 | 4 985 708 | 2 985 953 |
+| + | Consommation | 4 313 199 | 4 979 931 | 3 769 737 | 3 764 733 |
+| 09 – Plan littoral 21 | Prévision LFI y.c. FdC et AdP | 4 802 961 | 5 917 372 | 4 441 668 | 4 427 454 |
+| + | Consommation | 4 600 717 | 5 569 206 | 3 064 496 | 4 220 388 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI y.c. FdC et AdP | 16 788 087 | 110 115 330 | 7 426 693 | 23 713 717 |
+| + | Consommation | 18 999 008 | 49 846 810 | 6 670 146 | 14 815 343 |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI y.c. FdC et AdP | 59 768 | 59 491 | 696 665 | 693 403 |
+| + | Consommation | 3 257 377 | 57 111 | 667 712 | 665 667 |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI y.c. FdC et AdP | 0 | 1 270 091 | 0 | 1 270 025 |
+| + | Consommation | 0 | 1 219 287 | 0 | 1 219 224 |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -764,73 +764,73 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p025-t250 pages=25-26 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables | 1 965 414 477 | 2 174 518 767 | 1 991 214 477 | 2 200 000 000 |
-| + | 2 411 855 632 | 2 876 597 469 | 2 433 958 870 | 2 897 851 608 |
-| › Titre 3. Dépenses de fonctionnement | 262 657 | 262 657 | 262 657 | 262 657 |
-| + | 8 065 137 | 17 008 119 | 31 016 137 | 41 387 457 |
-| › Titre 6. Dépenses d’intervention | 1 965 151 820 | 2 174 256 110 | 1 990 951 820 | 2 199 737 343 |
-| + | 2 403 790 495 | 2 859 589 351 | 2 402 942 733 | 2 856 464 151 |
-| 109 – Aide à l'accès au logement | 12 038 850 337 | 12 439 300 000 | 12 038 850 337 | 12 439 300 000 |
-| + | 13 893 480 945 | 12 438 300 000 | 13 893 480 945 | 12 437 407 088 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 0 | 0 | 0 |
-| + | 4 478 576 | 2 927 310 | 4 478 576 | 2 034 399 |
-| › Titre 6. Dépenses d’intervention | 12 038 850 337 | 12 439 300 000 | 12 038 850 337 | 12 439 300 000 |
-| + | 13 889 002 369 | 12 435 372 690 | 13 889 002 369 | 12 435 372 690 |
-| 135 – Urbanisme, territoires et amélioration de l'habitat | 814 432 181 | 975 461 811 | 816 032 181 | 975 461 811 |
-| + | 592 594 052 | 1 395 649 605 | 510 107 077 | 941 240 786 |
-| › Titre 3. Dépenses de fonctionnement | 76 486 181 | 76 368 866 | 76 861 181 | 75 398 861 |
-| + | 75 826 860 | 98 385 450 | 75 178 684 | 93 537 727 |
-| › Titre 5. Dépenses d’investissement | 9 100 000 | 11 100 000 | 8 325 000 | 10 600 000 |
-| + | 9 129 665 | 5 280 411 | 7 962 050 | 6 203 308 |
-| › Titre 6. Dépenses d’intervention | 728 846 000 | 887 992 945 | 730 846 000 | 889 462 950 |
-| + | 507 637 527 | 1 289 983 744 | 426 966 342 | 839 499 751 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | 2 000 000 | 0 | 2 000 000 |
-| 112 – Impulsion et coordination de la politique d'aménagement du territoire | 223 078 981 | 192 521 330 | 259 146 315 | 247 476 690 |
-| + | 225 208 308 | 300 589 181 | 266 602 713 | 282 475 101 |
-| › Titre 3. Dépenses de fonctionnement | 56 486 483 | 65 344 907 | 56 486 483 | 65 344 907 |
-| + | 54 850 395 | 67 910 706 | 58 749 278 | 68 550 719 |
-| › Titre 6. Dépenses d’intervention | 166 592 498 | 127 176 423 | 202 659 832 | 182 131 783 |
-| + | 170 357 913 | 232 178 475 | 207 853 436 | 213 624 382 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | 500 000 | 0 | 300 000 |
-| 147 – Politique de la ville | 469 737 729 | 513 245 065 | 494 737 729 | 513 245 065 |
-| + | 563 537 865 | 523 312 931 | 565 074 449 | 523 853 436 |
-| Titre 2. Dépenses de personnel | 18 871 649 | 18 871 649 | 18 871 649 | 18 871 649 |
-| + | 1 672 472 | 1 307 311 | 1 672 472 | 1 307 311 |
-| Autres dépenses : | 450 866 080 | 494 373 416 | 475 866 080 | 494 373 416 |
-| + | 561 865 393 | 522 005 620 | 563 401 977 | 522 546 125 |
-| Titre 3. Dépenses de fonctionnement | 29 406 486 | 32 332 976 | 29 406 486 | 32 332 976 |
-| + | 28 851 716 | 34 475 409 | 30 439 169 | 34 681 511 |
-| Titre 6. Dépenses d’intervention | 421 459 594 | 461 740 440 | 446 459 594 | 461 740 440 |
-| + | 533 013 677 | 487 530 212 | 532 962 807 | 487 864 614 |
-| Titre 7. Dépenses d’opérations financières | 0 | 300 000 | 0 | 300 000 |
-| + | 0 | 0 | 0 | 0 |
-| 162 – Interventions territoriales de l'État | 65 384 019 | 159 006 426 | 57 106 871 | 72 752 916 |
-| + | 83 694 161 | 87 128 349 | 54 031 430 | 67 951 504 |
-| › Titre 3. Dépenses de fonctionnement | 5 366 982 | 2 065 458 | 5 417 312 | 1 915 940 |
-| + | 3 307 693 | 4 430 760 | 2 817 910 | 3 040 827 |
-| › Titre 5. Dépenses d’investissement | 0 | 96 211 863 | 0 | 10 585 637 |
-| + | 6 046 415 | 24 962 803 | 534 933 | 2 785 556 |
-| › Titre 6. Dépenses d’intervention | 60 017 037 | 60 729 105 | 51 689 559 | 60 251 339 |
-| + | 74 340 053 | 57 734 785 | 50 678 587 | 62 125 121 |
-| Total | 15 576 897 724 | 16 454 053 399 | 15 657 087 910 | 16 448 236 482 |
-| + | 17 770 370 964 | 17 621 577 536 | 17 723 255 483 | 17 150 779 523 |
-| Titre 2. Dépenses de personnel | 18 871 649 | 18 871 649 | 18 871 649 | 18 871 649 |
-| + | 1 672 472 | 1 307 311 | 1 672 472 | 1 307 311 |
-| Autres dépenses : | 15 558 026 075 | 16 435 181 750 | 15 638 216 261 | 16 429 364 833 |
-| + | 17 768 698 491 | 17 620 270 225 | 17 721 583 011 | 17 149 472 213 |
-| › Titre 3. Dépenses de fonctionnement | 168 008 789 | 176 374 864 | 168 434 119 | 175 255 341 |
-| + | 175 380 378 | 225 137 754 | 202 679 753 | 243 232 640 |
-| › Titre 5. Dépenses d’investissement | 9 100 000 | 107 311 863 | 8 325 000 | 21 185 637 |
-| + | 15 176 080 | 30 243 215 | 8 496 983 | 8 988 864 |
-| › Titre 6. Dépenses d’intervention | 15 380 917 286 | 16 151 195 023 | 15 461 457 142 | 16 232 623 855 |
-| + | 17 578 142 034 | 17 362 389 256 | 17 510 406 275 | 16 894 950 709 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 300 000 | 0 | 300 000 |
-| + | 0 | 2 500 000 | 0 | 2 300 000 |
+<!-- tableau id=p025-t250 pages=25-26 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables | Prévision LFI y.c. FdC et AdP | 1 965 414 477 | 2 174 518 767 | 1 991 214 477 | 2 200 000 000 |
+| + | Consommation | 2 411 855 632 | 2 876 597 469 | 2 433 958 870 | 2 897 851 608 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 262 657 | 262 657 | 262 657 | 262 657 |
+| + | Consommation | 8 065 137 | 17 008 119 | 31 016 137 | 41 387 457 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 965 151 820 | 2 174 256 110 | 1 990 951 820 | 2 199 737 343 |
+| + | Consommation | 2 403 790 495 | 2 859 589 351 | 2 402 942 733 | 2 856 464 151 |
+| 109 – Aide à l'accès au logement | Prévision LFI y.c. FdC et AdP | 12 038 850 337 | 12 439 300 000 | 12 038 850 337 | 12 439 300 000 |
+| + | Consommation | 13 893 480 945 | 12 438 300 000 | 13 893 480 945 | 12 437 407 088 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 4 478 576 | 2 927 310 | 4 478 576 | 2 034 399 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 12 038 850 337 | 12 439 300 000 | 12 038 850 337 | 12 439 300 000 |
+| + | Consommation | 13 889 002 369 | 12 435 372 690 | 13 889 002 369 | 12 435 372 690 |
+| 135 – Urbanisme, territoires et amélioration de l'habitat | Prévision LFI y.c. FdC et AdP | 814 432 181 | 975 461 811 | 816 032 181 | 975 461 811 |
+| + | Consommation | 592 594 052 | 1 395 649 605 | 510 107 077 | 941 240 786 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 76 486 181 | 76 368 866 | 76 861 181 | 75 398 861 |
+| + | Consommation | 75 826 860 | 98 385 450 | 75 178 684 | 93 537 727 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 9 100 000 | 11 100 000 | 8 325 000 | 10 600 000 |
+| + | Consommation | 9 129 665 | 5 280 411 | 7 962 050 | 6 203 308 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 728 846 000 | 887 992 945 | 730 846 000 | 889 462 950 |
+| + | Consommation | 507 637 527 | 1 289 983 744 | 426 966 342 | 839 499 751 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 2 000 000 | 0 | 2 000 000 |
+| 112 – Impulsion et coordination de la politique d'aménagement du territoire | Prévision LFI y.c. FdC et AdP | 223 078 981 | 192 521 330 | 259 146 315 | 247 476 690 |
+| + | Consommation | 225 208 308 | 300 589 181 | 266 602 713 | 282 475 101 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 56 486 483 | 65 344 907 | 56 486 483 | 65 344 907 |
+| + | Consommation | 54 850 395 | 67 910 706 | 58 749 278 | 68 550 719 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 166 592 498 | 127 176 423 | 202 659 832 | 182 131 783 |
+| + | Consommation | 170 357 913 | 232 178 475 | 207 853 436 | 213 624 382 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 500 000 | 0 | 300 000 |
+| 147 – Politique de la ville | Prévision LFI y.c. FdC et AdP | 469 737 729 | 513 245 065 | 494 737 729 | 513 245 065 |
+| + | Consommation | 563 537 865 | 523 312 931 | 565 074 449 | 523 853 436 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 18 871 649 | 18 871 649 | 18 871 649 | 18 871 649 |
+| + | Consommation | 1 672 472 | 1 307 311 | 1 672 472 | 1 307 311 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 450 866 080 | 494 373 416 | 475 866 080 | 494 373 416 |
+| + | Consommation | 561 865 393 | 522 005 620 | 563 401 977 | 522 546 125 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 29 406 486 | 32 332 976 | 29 406 486 | 32 332 976 |
+| + | Consommation | 28 851 716 | 34 475 409 | 30 439 169 | 34 681 511 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 421 459 594 | 461 740 440 | 446 459 594 | 461 740 440 |
+| + | Consommation | 533 013 677 | 487 530 212 | 532 962 807 | 487 864 614 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 300 000 | 0 | 300 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 162 – Interventions territoriales de l'État | Prévision LFI y.c. FdC et AdP | 65 384 019 | 159 006 426 | 57 106 871 | 72 752 916 |
+| + | Consommation | 83 694 161 | 87 128 349 | 54 031 430 | 67 951 504 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 5 366 982 | 2 065 458 | 5 417 312 | 1 915 940 |
+| + | Consommation | 3 307 693 | 4 430 760 | 2 817 910 | 3 040 827 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 96 211 863 | 0 | 10 585 637 |
+| + | Consommation | 6 046 415 | 24 962 803 | 534 933 | 2 785 556 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 60 017 037 | 60 729 105 | 51 689 559 | 60 251 339 |
+| + | Consommation | 74 340 053 | 57 734 785 | 50 678 587 | 62 125 121 |
+| Total | Prévision LFI y.c. FdC et AdP | 15 576 897 724 | 16 454 053 399 | 15 657 087 910 | 16 448 236 482 |
+| + | Consommation | 17 770 370 964 | 17 621 577 536 | 17 723 255 483 | 17 150 779 523 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 18 871 649 | 18 871 649 | 18 871 649 | 18 871 649 |
+| + | Consommation | 1 672 472 | 1 307 311 | 1 672 472 | 1 307 311 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 15 558 026 075 | 16 435 181 750 | 15 638 216 261 | 16 429 364 833 |
+| + | Consommation | 17 768 698 491 | 17 620 270 225 | 17 721 583 011 | 17 149 472 213 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 168 008 789 | 176 374 864 | 168 434 119 | 175 255 341 |
+| + | Consommation | 175 380 378 | 225 137 754 | 202 679 753 | 243 232 640 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 9 100 000 | 107 311 863 | 8 325 000 | 21 185 637 |
+| + | Consommation | 15 176 080 | 30 243 215 | 8 496 983 | 8 988 864 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 15 380 917 286 | 16 151 195 023 | 15 461 457 142 | 16 232 623 855 |
+| + | Consommation | 17 578 142 034 | 17 362 389 256 | 17 510 406 275 | 16 894 950 709 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 300 000 | 0 | 300 000 |
+| + | Consommation | 0 | 2 500 000 | 0 | 2 300 000 |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -1058,42 +1058,42 @@ Ces deux indicateurs sont inférieurs aux cibles prévues. Un retard a été pri
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t263 pages=34 -->
+<!-- tableau id=p034-t263 pages=34 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 52 361 191 | 52 361 191 | 52 361 191 |
-| + | 446 116 | 71 723 994 | 72 170 109 |  |
-| 12 – Hébergement et logement adapté |  | 2 113 024 919 | 2 113 024 919 | 2 113 024 919 |
-| + | 10 255 596 | 2 776 710 564 | 2 786 966 161 |  |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | 262 657 | 8 870 000 | 9 132 657 | 9 132 657 |
-| + | 6 306 406 | 11 154 793 | 17 461 199 |  |
-| Total des AE prévues en LFI | 262 657 | 2 174 256 110 | 2 174 518 767 | 2 174 518 767 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +703 740 005 (hors titre 2) |  |  | \+703 740 005 |  |
-| Total des AE ouvertes 2 878 258 772 (hors titre 2) |  |  | 2 878 258 772 |  |
-| Total des AE consommées | 17 008 119 | 2 859 589 351 | 2 876 597 469 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI 2021 |  | 52 361 191 | 52 361 191 | 52 361 191 |
+| + | Consommation 2021 | 446 116 | 71 723 994 | 72 170 109 |  |
+| 12 – Hébergement et logement adapté | Prévision LFI 2021 |  | 2 113 024 919 | 2 113 024 919 | 2 113 024 919 |
+| + | Consommation 2021 | 10 255 596 | 2 776 710 564 | 2 786 966 161 |  |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2021 | 262 657 | 8 870 000 | 9 132 657 | 9 132 657 |
+| + | Consommation 2021 | 6 306 406 | 11 154 793 | 17 461 199 |  |
+| Total des AE prévues en LFI |  | 262 657 | 2 174 256 110 | 2 174 518 767 | 2 174 518 767 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +703 740 005 (hors titre 2) |  |  |  | \+703 740 005 |  |
+| Total des AE ouvertes 2 878 258 772 (hors titre 2) |  |  |  | 2 878 258 772 |  |
+| Total des AE consommées |  | 17 008 119 | 2 859 589 351 | 2 876 597 469 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t494 pages=34 -->
+<!-- tableau id=p034-t494 pages=34 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 52 361 191 | 52 361 191 | 52 361 191 |
-| + | 480 964 | 71 306 202 | 71 787 166 |  |
-| 12 – Hébergement et logement adapté |  | 2 138 506 152 | 2 138 506 152 | 2 138 506 152 |
-| + | 35 378 479 | 2 773 991 525 | 2 809 370 004 |  |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | 262 657 | 8 870 000 | 9 132 657 | 9 132 657 |
-| + | 5 528 014 | 11 166 423 | 16 694 437 |  |
-| Total des CP prévus en LFI | 262 657 | 2 199 737 343 | 2 200 000 000 | 2 200 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +708 992 265 (hors titre 2) |  |  | \+708 992 265 |  |
-| Total des CP ouverts 2 908 992 265 (hors titre 2) |  |  | 2 908 992 265 |  |
-| Total des CP consommés | 41 387 457 | 2 856 464 151 | 2 897 851 608 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI 2021 |  | 52 361 191 | 52 361 191 | 52 361 191 |
+| + | Consommation 2021 | 480 964 | 71 306 202 | 71 787 166 |  |
+| 12 – Hébergement et logement adapté | Prévision LFI 2021 |  | 2 138 506 152 | 2 138 506 152 | 2 138 506 152 |
+| + | Consommation 2021 | 35 378 479 | 2 773 991 525 | 2 809 370 004 |  |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2021 | 262 657 | 8 870 000 | 9 132 657 | 9 132 657 |
+| + | Consommation 2021 | 5 528 014 | 11 166 423 | 16 694 437 |  |
+| Total des CP prévus en LFI |  | 262 657 | 2 199 737 343 | 2 200 000 000 | 2 200 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +708 992 265 (hors titre 2) |  |  |  | \+708 992 265 |  |
+| Total des CP ouverts 2 908 992 265 (hors titre 2) |  |  |  | 2 908 992 265 |  |
+| Total des CP consommés |  | 41 387 457 | 2 856 464 151 | 2 897 851 608 |  |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1103,36 +1103,36 @@ Ces deux indicateurs sont inférieurs aux cibles prévues. Un retard a été pri
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t189 pages=35 -->
+<!-- tableau id=p035-t189 pages=35 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 50 361 191 | 50 361 191 | 50 361 191 |
-| + | 236 438 | 54 663 695 |  | 54 900 134 |
-| 12 – Hébergement et logement adapté |  | 1 905 920 629 | 1 905 920 629 | 1 905 920 629 |
-| + | 5 651 955 | 2 339 489 785 |  | 2 345 141 740 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | 262 657 | 8 870 000 | 9 132 657 | 9 132 657 |
-| + | 2 176 743 | 9 637 015 |  | 11 813 758 |
-| Total des AE prévues en LFI 262 657 1 965 151 820 |  |  | 1 965 414 477 | 1 965 414 477 |
-| Total des AE consommées 8 065 137 2 403 790 495 |  |  |  | 2 411 855 632 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI 2020 |  | 50 361 191 | 50 361 191 | 50 361 191 |
+| + | Consommation 2020 | 236 438 | 54 663 695 |  | 54 900 134 |
+| 12 – Hébergement et logement adapté | Prévision LFI 2020 |  | 1 905 920 629 | 1 905 920 629 | 1 905 920 629 |
+| + | Consommation 2020 | 5 651 955 | 2 339 489 785 |  | 2 345 141 740 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2020 | 262 657 | 8 870 000 | 9 132 657 | 9 132 657 |
+| + | Consommation 2020 | 2 176 743 | 9 637 015 |  | 11 813 758 |
+| Total des AE prévues en LFI 262 657 1 965 151 820 |  |  |  | 1 965 414 477 | 1 965 414 477 |
+| Total des AE consommées 8 065 137 2 403 790 495 |  |  |  |  | 2 411 855 632 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t380 pages=35 -->
+<!-- tableau id=p035-t380 pages=35 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 50 361 191 | 50 361 191 | 50 361 191 |
-| + | 212 304 | 54 668 279 |  | 54 880 583 |
-| 12 – Hébergement et logement adapté |  | 1 931 720 629 | 1 931 720 629 | 1 931 720 629 |
-| + | 29 067 377 | 2 338 635 070 |  | 2 367 702 447 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | 262 657 | 8 870 000 | 9 132 657 | 9 132 657 |
-| + | 1 736 455 | 9 639 384 |  | 11 375 839 |
-| Total des CP prévus en LFI 262 657 1 990 951 820 |  |  | 1 991 214 477 | 1 991 214 477 |
-| Total des CP consommés 31 016 137 2 402 942 733 |  |  |  | 2 433 958 870 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI 2020 |  | 50 361 191 | 50 361 191 | 50 361 191 |
+| + | Consommation 2020 | 212 304 | 54 668 279 |  | 54 880 583 |
+| 12 – Hébergement et logement adapté | Prévision LFI 2020 |  | 1 931 720 629 | 1 931 720 629 | 1 931 720 629 |
+| + | Consommation 2020 | 29 067 377 | 2 338 635 070 |  | 2 367 702 447 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion sociale | Prévision LFI 2020 | 262 657 | 8 870 000 | 9 132 657 | 9 132 657 |
+| + | Consommation 2020 | 1 736 455 | 9 639 384 |  | 11 375 839 |
+| Total des CP prévus en LFI 262 657 1 990 951 820 |  |  |  | 1 991 214 477 | 1 991 214 477 |
+| Total des CP consommés 31 016 137 2 402 942 733 |  |  |  |  | 2 433 958 870 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1252,23 +1252,23 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (8)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p039-t258 pages=39 -->
+<!-- tableau id=p039-t258 pages=39 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention de l'exclusion |  | 52 361 191 | 52 361 191 |  | 52 361 191 | 52 361 191 |
-| + |  | 72 170 109 | 72 170 109 |  | 71 787 166 | 71 787 166 |
-| 12 – Hébergement et logement adapté |  | 2 113 024 919 | 2 113 024 919 |  | 2 138 506 152 | 2 138 506 152 |
-| + |  | 2 786 966 161 | 2 786 966 161 |  | 2 809 370 004 | 2 809 370 004 |
-| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion |  | 9 132 657 | 9 132 657 |  | 9 132 657 | 9 132 657 |
-| + |  | 17 461 199 | 17 461 199 |  | 16 694 437 | 16 694 437 |
-| sociale |  |  |  |  |  |  |
-| Total des crédits prévus en LFI * | 0 | 2 174 518 767 | 2 174 518 767 | 0 | 2 200 000 000 | 2 200 000 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+703 740 005 | \+703 740 005 |  | \+708 992 265 | \+708 992 265 |
-| Total des crédits ouverts | 0 | 2 878 258 772 | 2 878 258 772 | 0 | 2 908 992 265 | 2 908 992 265 |
-| Total des crédits consommés | 0 | 2 876 597 469 | 2 876 597 469 | 0 | 2 897 851 608 | 2 897 851 608 |
-| Crédits ouverts - crédits consommés |  | \+1 661 303 | \+1 661 303 |  | \+11 140 657 | \+11 140 657 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention de l'exclusion | Prévision LFI |  | 52 361 191 | 52 361 191 |  | 52 361 191 | 52 361 191 |
+| + | Consommation |  | 72 170 109 | 72 170 109 |  | 71 787 166 | 71 787 166 |
+| 12 – Hébergement et logement adapté | Prévision LFI |  | 2 113 024 919 | 2 113 024 919 |  | 2 138 506 152 | 2 138 506 152 |
+| + | Consommation |  | 2 786 966 161 | 2 786 966 161 |  | 2 809 370 004 | 2 809 370 004 |
+| 14 – Conduite et animation des politiques de l'hébergement et de l'inclusion | Prévision LFI |  | 9 132 657 | 9 132 657 |  | 9 132 657 | 9 132 657 |
+| + | Consommation |  | 17 461 199 | 17 461 199 |  | 16 694 437 | 16 694 437 |
+| + sociale |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI * |  | 0 | 2 174 518 767 | 2 174 518 767 | 0 | 2 200 000 000 | 2 200 000 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+703 740 005 | \+703 740 005 |  | \+708 992 265 | \+708 992 265 |
+| Total des crédits ouverts |  | 0 | 2 878 258 772 | 2 878 258 772 | 0 | 2 908 992 265 | 2 908 992 265 |
+| Total des crédits consommés |  | 0 | 2 876 597 469 | 2 876 597 469 | 0 | 2 897 851 608 | 2 897 851 608 |
+| Crédits ouverts - crédits consommés |  |  | \+1 661 303 | \+1 661 303 |  | \+11 140 657 | \+11 140 657 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1918,42 +1918,42 @@ Le mois de juin, à mi-année, correspond à une photographie plus exacte et rep
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p062-t263 pages=62 -->
+<!-- tableau id=p062-t263 pages=62 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Aides personnelles |  | 12 427 000 000 | 12 427 000 000 | 12 427 000 000 |
-| + | 2 927 310 | 12 426 734 190 | 12 429 661 500 |  |
-| 02 – Information relative au logement et accompagnement des publics en difficulté |  | 11 300 000 | 11 300 000 | 11 300 000 |
-| + |  | 8 638 500 | 8 638 500 |  |
-| 03 – Sécurisation des risques locatifs |  | 1 000 000 | 1 000 000 | 1 000 000 |
-| + |  |  | 0 |  |
-| Total des AE prévues en LFI | 0 | 12 439 300 000 | 12 439 300 000 | 12 439 300 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -1 000 000 (hors titre 2) |  |  | -1 000 000 |  |
-| Total des AE ouvertes 12 438 300 000 (hors titre 2) |  |  | 12 438 300 000 |  |
-| Total des AE consommées | 2 927 310 | 12 435 372 690 | 12 438 300 000 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI 2021 |  | 12 427 000 000 | 12 427 000 000 | 12 427 000 000 |
+| + | Consommation 2021 | 2 927 310 | 12 426 734 190 | 12 429 661 500 |  |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2021 |  | 11 300 000 | 11 300 000 | 11 300 000 |
+| + | Consommation 2021 |  | 8 638 500 | 8 638 500 |  |
+| 03 – Sécurisation des risques locatifs | Prévision LFI 2021 |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2021 |  |  | 0 |  |
+| Total des AE prévues en LFI |  | 0 | 12 439 300 000 | 12 439 300 000 | 12 439 300 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -1 000 000 (hors titre 2) |  |  |  | -1 000 000 |  |
+| Total des AE ouvertes 12 438 300 000 (hors titre 2) |  |  |  | 12 438 300 000 |  |
+| Total des AE consommées |  | 2 927 310 | 12 435 372 690 | 12 438 300 000 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p062-t494 pages=62 -->
+<!-- tableau id=p062-t494 pages=62 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Aides personnelles |  | 12 427 000 000 | 12 427 000 000 | 12 427 000 000 |
-| + | 2 034 399 | 12 426 734 190 | 12 428 768 588 |  |
-| 02 – Information relative au logement et accompagnement des publics en difficulté |  | 11 300 000 | 11 300 000 | 11 300 000 |
-| + |  | 8 638 500 | 8 638 500 |  |
-| 03 – Sécurisation des risques locatifs |  | 1 000 000 | 1 000 000 | 1 000 000 |
-| + |  |  | 0 |  |
-| Total des CP prévus en LFI | 0 | 12 439 300 000 | 12 439 300 000 | 12 439 300 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -1 000 000 (hors titre 2) |  |  | -1 000 000 |  |
-| Total des CP ouverts 12 438 300 000 (hors titre 2) |  |  | 12 438 300 000 |  |
-| Total des CP consommés | 2 034 399 | 12 435 372 690 | 12 437 407 088 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI 2021 |  | 12 427 000 000 | 12 427 000 000 | 12 427 000 000 |
+| + | Consommation 2021 | 2 034 399 | 12 426 734 190 | 12 428 768 588 |  |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2021 |  | 11 300 000 | 11 300 000 | 11 300 000 |
+| + | Consommation 2021 |  | 8 638 500 | 8 638 500 |  |
+| 03 – Sécurisation des risques locatifs | Prévision LFI 2021 |  | 1 000 000 | 1 000 000 | 1 000 000 |
+| + | Consommation 2021 |  |  | 0 |  |
+| Total des CP prévus en LFI |  | 0 | 12 439 300 000 | 12 439 300 000 | 12 439 300 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -1 000 000 (hors titre 2) |  |  |  | -1 000 000 |  |
+| Total des CP ouverts 12 438 300 000 (hors titre 2) |  |  |  | 12 438 300 000 |  |
+| Total des CP consommés |  | 2 034 399 | 12 435 372 690 | 12 437 407 088 |  |
 <!-- /tableau -->
 
 <!-- p. 63 -->
@@ -1963,36 +1963,36 @@ Le mois de juin, à mi-année, correspond à une photographie plus exacte et rep
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p063-t259 pages=63 -->
+<!-- tableau id=p063-t259 pages=63 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Aides personnelles |  | 12 028 350 337 | 12 028 350 337 | 12 028 350 337 |
-| + | 4 478 576 | 13 880 110 751 |  | 13 884 589 327 |
-| 02 – Information relative au logement et accompagnement des publics en difficulté |  | 8 400 000 | 8 400 000 | 8 400 000 |
-| + |  | 8 264 433 |  | 8 264 433 |
-| 03 – Sécurisation des risques locatifs |  | 2 100 000 | 2 100 000 | 2 100 000 |
-| + |  | 627 185 |  | 627 185 |
-| Total des AE prévues en LFI 0 12 038 850 337 |  |  | 12 038 850 337 | 12 038 850 337 |
-| Total des AE consommées 4 478 576 13 889 002 369 |  |  |  | 13 893 480 945 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI 2020 |  | 12 028 350 337 | 12 028 350 337 | 12 028 350 337 |
+| + | Consommation 2020 | 4 478 576 | 13 880 110 751 |  | 13 884 589 327 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2020 |  | 8 400 000 | 8 400 000 | 8 400 000 |
+| + | Consommation 2020 |  | 8 264 433 |  | 8 264 433 |
+| 03 – Sécurisation des risques locatifs | Prévision LFI 2020 |  | 2 100 000 | 2 100 000 | 2 100 000 |
+| + | Consommation 2020 |  | 627 185 |  | 627 185 |
+| Total des AE prévues en LFI 0 12 038 850 337 |  |  |  | 12 038 850 337 | 12 038 850 337 |
+| Total des AE consommées 4 478 576 13 889 002 369 |  |  |  |  | 13 893 480 945 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p063-t450 pages=63 -->
+<!-- tableau id=p063-t450 pages=63 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Aides personnelles |  | 12 028 350 337 | 12 028 350 337 | 12 028 350 337 |
-| + | 4 478 576 | 13 880 110 751 |  | 13 884 589 327 |
-| 02 – Information relative au logement et accompagnement des publics en difficulté |  | 8 400 000 | 8 400 000 | 8 400 000 |
-| + |  | 8 264 433 |  | 8 264 433 |
-| 03 – Sécurisation des risques locatifs |  | 2 100 000 | 2 100 000 | 2 100 000 |
-| + |  | 627 185 |  | 627 185 |
-| Total des CP prévus en LFI 0 12 038 850 337 |  |  | 12 038 850 337 | 12 038 850 337 |
-| Total des CP consommés 4 478 576 13 889 002 369 |  |  |  | 13 893 480 945 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI 2020 |  | 12 028 350 337 | 12 028 350 337 | 12 028 350 337 |
+| + | Consommation 2020 | 4 478 576 | 13 880 110 751 |  | 13 884 589 327 |
+| 02 – Information relative au logement et accompagnement des publics en difficulté | Prévision LFI 2020 |  | 8 400 000 | 8 400 000 | 8 400 000 |
+| + | Consommation 2020 |  | 8 264 433 |  | 8 264 433 |
+| 03 – Sécurisation des risques locatifs | Prévision LFI 2020 |  | 2 100 000 | 2 100 000 | 2 100 000 |
+| + | Consommation 2020 |  | 627 185 |  | 627 185 |
+| Total des CP prévus en LFI 0 12 038 850 337 |  |  |  | 12 038 850 337 | 12 038 850 337 |
+| Total des CP consommés 4 478 576 13 889 002 369 |  |  |  |  | 13 893 480 945 |
 <!-- /tableau -->
 
 <!-- p. 64 -->
@@ -2103,23 +2103,23 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p067-t258 pages=67 -->
+<!-- tableau id=p067-t258 pages=67 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aides personnelles |  | 12 427 000 000 | 12 427 000 000 |  | 12 427 000 000 | 12 427 000 000 |
-| + |  | 12 429 661 500 | 12 429 661 500 |  | 12 428 768 588 | 12 428 768 588 |
-| 02 – Information relative au logement et accompagnement des publics en |  | 11 300 000 | 11 300 000 |  | 11 300 000 | 11 300 000 |
-| + |  | 8 638 500 | 8 638 500 |  | 8 638 500 | 8 638 500 |
-| difficulté |  |  |  |  |  |  |
-| 03 – Sécurisation des risques locatifs |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
-| + |  |  | 0 |  |  | 0 |
-| Total des crédits prévus en LFI * | 0 | 12 439 300 000 | 12 439 300 000 | 0 | 12 439 300 000 | 12 439 300 000 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -1 000 000 | -1 000 000 |  | -1 000 000 | -1 000 000 |
-| Total des crédits ouverts | 0 | 12 438 300 000 | 12 438 300 000 | 0 | 12 438 300 000 | 12 438 300 000 |
-| Total des crédits consommés | 0 | 12 438 300 000 | 12 438 300 000 | 0 | 12 437 407 088 | 12 437 407 088 |
-| Crédits ouverts - crédits consommés |  |  |  |  | \+892 912 | \+892 912 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides personnelles | Prévision LFI |  | 12 427 000 000 | 12 427 000 000 |  | 12 427 000 000 | 12 427 000 000 |
+| + | Consommation |  | 12 429 661 500 | 12 429 661 500 |  | 12 428 768 588 | 12 428 768 588 |
+| 02 – Information relative au logement et accompagnement des publics en | Prévision LFI |  | 11 300 000 | 11 300 000 |  | 11 300 000 | 11 300 000 |
+| + | Consommation |  | 8 638 500 | 8 638 500 |  | 8 638 500 | 8 638 500 |
+| + difficulté |  |  |  |  |  |  |  |
+| 03 – Sécurisation des risques locatifs | Prévision LFI |  | 1 000 000 | 1 000 000 |  | 1 000 000 | 1 000 000 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| Total des crédits prévus en LFI * |  | 0 | 12 439 300 000 | 12 439 300 000 | 0 | 12 439 300 000 | 12 439 300 000 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -1 000 000 | -1 000 000 |  | -1 000 000 | -1 000 000 |
+| Total des crédits ouverts |  | 0 | 12 438 300 000 | 12 438 300 000 | 0 | 12 438 300 000 | 12 438 300 000 |
+| Total des crédits consommés |  | 0 | 12 438 300 000 | 12 438 300 000 | 0 | 12 437 407 088 | 12 437 407 088 |
+| Crédits ouverts - crédits consommés |  |  |  |  |  | \+892 912 | \+892 912 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -3021,32 +3021,32 @@ Le ratio comparant la production de logements dans les EPA et hors EPA est de 1,
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p095-t263 pages=95 -->
+<!-- tableau id=p095-t263 pages=95 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc | 2 000 000 |  | 17 000 000 |  | 19 000 000 | 471 000 000 |
-| + | 1 029 140 |  | 361 945 403 |  | 362 974 543 |  |
-| 02 – Soutien à l'accession à la propriété | 4 100 000 |  |  |  | 4 100 000 | 4 100 000 |
-| + | 3 636 000 |  |  |  | 3 636 000 |  |
-| 03 – Lutte contre l'habitat indigne | 2 750 000 |  | 12 750 000 |  | 15 500 000 | 15 500 000 |
-| + | 3 788 662 | -4 562 | 7 514 343 |  | 11 298 442 |  |
-| 04 – Réglementation, politique technique et qualité de la construction | 43 800 000 |  | 173 600 000 |  | 217 400 000 | 217 400 000 |
-| + | 39 825 268 | 14 220 | 269 394 312 |  | 309 233 800 |  |
-| 05 – Soutien | 14 970 000 | 11 100 000 |  |  | 26 070 000 | 26 070 000 |
-| + | 40 663 871 | 5 270 754 | 2 059 753 |  | 47 994 378 |  |
-| 07 – Urbanisme et aménagement | 8 748 866 |  | 232 642 945 |  | 241 391 811 | 241 391 811 |
-| + | 9 228 479 |  | 216 372 435 | 2 000 000 | 227 600 914 |  |
-| 09 – Crédits Relance Cohésion |  |  |  |  | 0 | 0 |
-| + | 214 030 |  | 30 461 184 |  | 30 675 214 |  |
-| 10 – Crédits Relance Écologie |  |  |  |  | 0 | 0 |
-| + |  |  | 402 236 314 |  | 402 236 314 |  |
-| Total des AE prévues en LFI | 76 368 866 | 11 100 000 | 435 992 945 | 0 | 523 461 811 | 975 461 811 |
-| Ouvertures / annulations par FdC et AdP +566 612 655 (hors titre 2) |  |  |  |  | \+566 612 655 |  |
-| Ouvertures / annulations +635 567 669 (hors titre 2) hors FdC et AdP |  |  |  |  | \+635 567 669 |  |
-| Total des AE ouvertes 1 725 642 134 (hors titre 2) |  |  |  |  | 1 725 642 134 |  |
-| Total des AE consommées | 98 385 450 | 5 280 411 | 1 289 983 744 | 2 000 000 | 1 395 649 605 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Construction locative et amélioration du parc | Prévision LFI 2021 | 2 000 000 |  | 17 000 000 |  | 19 000 000 | 471 000 000 |
+| + | Consommation 2021 | 1 029 140 |  | 361 945 403 |  | 362 974 543 |  |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI 2021 | 4 100 000 |  |  |  | 4 100 000 | 4 100 000 |
+| + | Consommation 2021 | 3 636 000 |  |  |  | 3 636 000 |  |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI 2021 | 2 750 000 |  | 12 750 000 |  | 15 500 000 | 15 500 000 |
+| + | Consommation 2021 | 3 788 662 | -4 562 | 7 514 343 |  | 11 298 442 |  |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI 2021 | 43 800 000 |  | 173 600 000 |  | 217 400 000 | 217 400 000 |
+| + | Consommation 2021 | 39 825 268 | 14 220 | 269 394 312 |  | 309 233 800 |  |
+| 05 – Soutien | Prévision LFI 2021 | 14 970 000 | 11 100 000 |  |  | 26 070 000 | 26 070 000 |
+| + | Consommation 2021 | 40 663 871 | 5 270 754 | 2 059 753 |  | 47 994 378 |  |
+| 07 – Urbanisme et aménagement | Prévision LFI 2021 | 8 748 866 |  | 232 642 945 |  | 241 391 811 | 241 391 811 |
+| + | Consommation 2021 | 9 228 479 |  | 216 372 435 | 2 000 000 | 227 600 914 |  |
+| 09 – Crédits Relance Cohésion | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
+| + | Consommation 2021 | 214 030 |  | 30 461 184 |  | 30 675 214 |  |
+| 10 – Crédits Relance Écologie | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 402 236 314 |  | 402 236 314 |  |
+| Total des AE prévues en LFI |  | 76 368 866 | 11 100 000 | 435 992 945 | 0 | 523 461 811 | 975 461 811 |
+| Ouvertures / annulations par FdC et AdP +566 612 655 (hors titre 2) |  |  |  |  |  | \+566 612 655 |  |
+| Ouvertures / annulations +635 567 669 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+635 567 669 |  |
+| Total des AE ouvertes 1 725 642 134 (hors titre 2) |  |  |  |  |  | 1 725 642 134 |  |
+| Total des AE consommées |  | 98 385 450 | 5 280 411 | 1 289 983 744 | 2 000 000 | 1 395 649 605 |  |
 <!-- /tableau -->
 
 <!-- p. 96 -->
@@ -3054,32 +3054,32 @@ Le ratio comparant la production de logements dans les EPA et hors EPA est de 1,
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p096-t164 pages=96 -->
+<!-- tableau id=p096-t164 pages=96 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc | 2 000 000 |  | 17 000 000 |  | 19 000 000 | 471 000 000 |
-| + | 1 178 293 |  | 313 327 512 |  | 314 505 804 |  |
-| 02 – Soutien à l'accession à la propriété | 4 100 000 |  |  |  | 4 100 000 | 4 100 000 |
-| + | 3 636 000 |  |  |  | 3 636 000 |  |
-| 03 – Lutte contre l'habitat indigne | 2 500 000 |  | 16 700 000 |  | 19 200 000 | 19 200 000 |
-| + | 3 078 491 |  | 7 604 397 |  | 10 682 888 |  |
-| 04 – Réglementation, politique technique et qualité de la construction | 43 800 000 |  | 173 600 000 |  | 217 400 000 | 217 400 000 |
-| + | 39 758 122 | 14 220 | 269 256 563 |  | 309 028 904 |  |
-| 05 – Soutien | 14 600 000 | 10 600 000 |  |  | 25 200 000 | 25 200 000 |
-| + | 38 731 083 | 6 189 088 | 2 003 480 |  | 46 923 652 |  |
-| 07 – Urbanisme et aménagement | 8 398 861 |  | 230 162 950 |  | 238 561 811 | 238 561 811 |
-| + | 7 155 738 |  | 224 512 483 | 2 000 000 | 233 668 221 |  |
-| 09 – Crédits Relance Cohésion |  |  |  |  | 0 | 0 |
-| + |  |  | 2 829 742 |  | 2 829 742 |  |
-| 10 – Crédits Relance Écologie |  |  |  |  | 0 | 0 |
-| + |  |  | 19 965 574 |  | 19 965 574 |  |
-| Total des CP prévus en LFI | 75 398 861 | 10 600 000 | 437 462 950 | 0 | 523 461 811 | 975 461 811 |
-| Ouvertures / annulations par FdC et AdP +478 448 058 (hors titre 2) |  |  |  |  | \+478 448 058 |  |
-| Ouvertures / annulations +542 779 141 (hors titre 2) hors FdC et AdP |  |  |  |  | \+542 779 141 |  |
-| Total des CP ouverts 1 544 689 010 (hors titre 2) |  |  |  |  | 1 544 689 010 |  |
-| Total des CP consommés | 93 537 727 | 6 203 308 | 839 499 751 | 2 000 000 | 941 240 786 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Construction locative et amélioration du parc | Prévision LFI 2021 | 2 000 000 |  | 17 000 000 |  | 19 000 000 | 471 000 000 |
+| + | Consommation 2021 | 1 178 293 |  | 313 327 512 |  | 314 505 804 |  |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI 2021 | 4 100 000 |  |  |  | 4 100 000 | 4 100 000 |
+| + | Consommation 2021 | 3 636 000 |  |  |  | 3 636 000 |  |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI 2021 | 2 500 000 |  | 16 700 000 |  | 19 200 000 | 19 200 000 |
+| + | Consommation 2021 | 3 078 491 |  | 7 604 397 |  | 10 682 888 |  |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI 2021 | 43 800 000 |  | 173 600 000 |  | 217 400 000 | 217 400 000 |
+| + | Consommation 2021 | 39 758 122 | 14 220 | 269 256 563 |  | 309 028 904 |  |
+| 05 – Soutien | Prévision LFI 2021 | 14 600 000 | 10 600 000 |  |  | 25 200 000 | 25 200 000 |
+| + | Consommation 2021 | 38 731 083 | 6 189 088 | 2 003 480 |  | 46 923 652 |  |
+| 07 – Urbanisme et aménagement | Prévision LFI 2021 | 8 398 861 |  | 230 162 950 |  | 238 561 811 | 238 561 811 |
+| + | Consommation 2021 | 7 155 738 |  | 224 512 483 | 2 000 000 | 233 668 221 |  |
+| 09 – Crédits Relance Cohésion | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 2 829 742 |  | 2 829 742 |  |
+| 10 – Crédits Relance Écologie | Prévision LFI 2021 |  |  |  |  | 0 | 0 |
+| + | Consommation 2021 |  |  | 19 965 574 |  | 19 965 574 |  |
+| Total des CP prévus en LFI |  | 75 398 861 | 10 600 000 | 437 462 950 | 0 | 523 461 811 | 975 461 811 |
+| Ouvertures / annulations par FdC et AdP +478 448 058 (hors titre 2) |  |  |  |  |  | \+478 448 058 |  |
+| Ouvertures / annulations +542 779 141 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+542 779 141 |  |
+| Total des CP ouverts 1 544 689 010 (hors titre 2) |  |  |  |  |  | 1 544 689 010 |  |
+| Total des CP consommés |  | 93 537 727 | 6 203 308 | 839 499 751 | 2 000 000 | 941 240 786 |  |
 <!-- /tableau -->
 
 <!-- p. 97 -->
@@ -3089,44 +3089,44 @@ Le ratio comparant la production de logements dans les EPA et hors EPA est de 1,
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p097-t259 pages=97 -->
+<!-- tableau id=p097-t259 pages=97 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc 1 500 000 15 500 000 3 767 261 370 631 178 |  |  |  | 17 000 000 | 484 000 000 374 398 439 |
-| 02 – Soutien à l'accession à la propriété 4 050 000 4 146 845 |  |  |  | 4 050 000 | 4 050 000 4 146 845 |
-| 03 – Lutte contre l'habitat indigne 2 750 000 12 750 000 3 249 380 5 725 395 |  |  |  | 15 500 000 | 15 500 000 8 974 775 |
-| 04 – Réglementation, politique technique et qualité de la 44 300 000 183 250 000 construction 32 214 590 88 383 738 |  |  |  | 227 550 000 | 227 550 000 120 598 328 |
-| 05 – Soutien 15 074 995 6 600 000 24 976 170 9 129 665 1 205 681 |  |  |  | 21 674 995 | 24 174 995 35 311 516 |
-| 07 – Urbanisme et aménagement 8 748 866 50 346 000 7 472 615 41 691 534 |  |  |  | 59 094 866 | 59 157 186 49 164 149 |
-| 09 – Crédits Relance Cohésion |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| 10 – Crédits Relance Écologie |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| Total des AE prévues en LFI 76 423 861 6 600 000 261 846 000 |  |  |  | 344 869 861 | 814 432 181 |
-| Total des AE consommées 75 826 860 9 129 665 507 637 527 |  |  |  |  | 592 594 052 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Construction locative et amélioration du parc 1 500 000 15 500 000 3 767 261 370 631 178 |  |  |  |  | 17 000 000 | 484 000 000 374 398 439 |
+| 02 – Soutien à l'accession à la propriété 4 050 000 4 146 845 |  |  |  |  | 4 050 000 | 4 050 000 4 146 845 |
+| 03 – Lutte contre l'habitat indigne 2 750 000 12 750 000 3 249 380 5 725 395 |  |  |  |  | 15 500 000 | 15 500 000 8 974 775 |
+| 04 – Réglementation, politique technique et qualité de la 44 300 000 183 250 000 construction 32 214 590 88 383 738 |  |  |  |  | 227 550 000 | 227 550 000 120 598 328 |
+| 05 – Soutien 15 074 995 6 600 000 24 976 170 9 129 665 1 205 681 |  |  |  |  | 21 674 995 | 24 174 995 35 311 516 |
+| 07 – Urbanisme et aménagement 8 748 866 50 346 000 7 472 615 41 691 534 |  |  |  |  | 59 094 866 | 59 157 186 49 164 149 |
+| 09 – Crédits Relance Cohésion | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| 10 – Crédits Relance Écologie | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| Total des AE prévues en LFI 76 423 861 6 600 000 261 846 000 |  |  |  |  | 344 869 861 | 814 432 181 |
+| Total des AE consommées 75 826 860 9 129 665 507 637 527 |  |  |  |  |  | 592 594 052 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p097-t558 pages=97 -->
+<!-- tableau id=p097-t558 pages=97 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc 1 500 000 12 500 000 4 273 682 280 968 789 |  |  |  | 14 000 000 | 481 000 000 285 242 470 |
-| 02 – Soutien à l'accession à la propriété 4 050 000 4 146 845 |  |  |  | 4 050 000 | 4 050 000 4 146 845 |
-| 03 – Lutte contre l'habitat indigne 2 500 000 17 975 000 3 831 439 5 155 580 |  |  |  | 20 475 000 | 20 475 000 8 987 020 |
-| 04 – Réglementation, politique technique et qualité de la 44 300 000 183 250 000 construction 31 685 101 88 448 536 |  |  |  | 227 550 000 | 227 550 000 120 133 637 |
-| 05 – Soutien 16 050 000 5 825 000 23 385 212 7 962 050 1 572 191 |  |  |  | 21 875 000 | 24 375 000 32 919 453 |
-| 07 – Urbanisme et aménagement 8 398 861 50 121 000 7 856 406 50 821 245 |  |  |  | 58 519 861 | 58 582 181 58 677 651 |
-| 09 – Crédits Relance Cohésion |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| 10 – Crédits Relance Écologie |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| Total des CP prévus en LFI 76 798 861 5 825 000 263 846 000 |  |  |  | 346 469 861 | 816 032 181 |
-| Total des CP consommés 75 178 684 7 962 050 426 966 342 |  |  |  |  | 510 107 077 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Construction locative et amélioration du parc 1 500 000 12 500 000 4 273 682 280 968 789 |  |  |  |  | 14 000 000 | 481 000 000 285 242 470 |
+| 02 – Soutien à l'accession à la propriété 4 050 000 4 146 845 |  |  |  |  | 4 050 000 | 4 050 000 4 146 845 |
+| 03 – Lutte contre l'habitat indigne 2 500 000 17 975 000 3 831 439 5 155 580 |  |  |  |  | 20 475 000 | 20 475 000 8 987 020 |
+| 04 – Réglementation, politique technique et qualité de la 44 300 000 183 250 000 construction 31 685 101 88 448 536 |  |  |  |  | 227 550 000 | 227 550 000 120 133 637 |
+| 05 – Soutien 16 050 000 5 825 000 23 385 212 7 962 050 1 572 191 |  |  |  |  | 21 875 000 | 24 375 000 32 919 453 |
+| 07 – Urbanisme et aménagement 8 398 861 50 121 000 7 856 406 50 821 245 |  |  |  |  | 58 519 861 | 58 582 181 58 677 651 |
+| 09 – Crédits Relance Cohésion | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| 10 – Crédits Relance Écologie | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  |  |  | 0 |
+| Total des CP prévus en LFI 76 798 861 5 825 000 263 846 000 |  |  |  |  | 346 469 861 | 816 032 181 |
+| Total des CP consommés 75 178 684 7 962 050 426 966 342 |  |  |  |  |  | 510 107 077 |
 <!-- /tableau -->
 
 <!-- p. 98 -->
@@ -3430,32 +3430,32 @@ code général des impôts : 1414-II
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p109-t258 pages=109 -->
+<!-- tableau id=p109-t258 pages=109 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Construction locative et amélioration du parc |  | 19 000 000 | 471 000 000 |  | 19 000 000 | 471 000 000 |
-| + |  | 362 974 543 | 362 974 543 |  | 314 505 804 | 314 505 804 |
-| 02 – Soutien à l'accession à la propriété |  | 4 100 000 | 4 100 000 |  | 4 100 000 | 4 100 000 |
-| + |  | 3 636 000 | 3 636 000 |  | 3 636 000 | 3 636 000 |
-| 03 – Lutte contre l'habitat indigne |  | 15 500 000 | 15 500 000 |  | 19 200 000 | 19 200 000 |
-| + |  | 11 298 442 | 11 298 442 |  | 10 682 888 | 10 682 888 |
-| 04 – Réglementation, politique technique et qualité de la construction |  | 217 400 000 | 217 400 000 |  | 217 400 000 | 217 400 000 |
-| + |  | 309 233 800 | 309 233 800 |  | 309 028 904 | 309 028 904 |
-| 05 – Soutien |  | 26 070 000 | 26 070 000 |  | 25 200 000 | 25 200 000 |
-| + |  | 47 994 378 | 47 994 378 |  | 46 923 652 | 46 923 652 |
-| 07 – Urbanisme et aménagement |  | 241 391 811 | 241 391 811 |  | 238 561 811 | 238 561 811 |
-| + |  | 227 600 914 | 227 600 914 |  | 233 668 221 | 233 668 221 |
-| 09 – Crédits Relance Cohésion |  |  | 0 |  |  | 0 |
-| + |  | 30 675 214 | 30 675 214 |  | 2 829 742 | 2 829 742 |
-| 10 – Crédits Relance Écologie |  |  | 0 |  |  | 0 |
-| + |  | 402 236 314 | 402 236 314 |  | 19 965 574 | 19 965 574 |
-| Total des crédits prévus en LFI * | 0 | 523 461 811 | 523 461 811 | 0 | 523 461 811 | 523 461 811 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+1 202 180 323 | \+1 202 180 323 |  | \+1 021 227 199 | \+1 021 227 199 |
-| Total des crédits ouverts | 0 | 1 725 642 134 | 1 725 642 134 | 0 | 1 544 689 010 | 1 544 689 010 |
-| Total des crédits consommés | 0 | 1 395 649 605 | 1 395 649 605 | 0 | 941 240 786 | 941 240 786 |
-| Crédits ouverts - crédits consommés |  | \+329 992 530 | \+329 992 530 |  | \+603 448 224 | \+603 448 224 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Construction locative et amélioration du parc | Prévision LFI |  | 19 000 000 | 471 000 000 |  | 19 000 000 | 471 000 000 |
+| + | Consommation |  | 362 974 543 | 362 974 543 |  | 314 505 804 | 314 505 804 |
+| 02 – Soutien à l'accession à la propriété | Prévision LFI |  | 4 100 000 | 4 100 000 |  | 4 100 000 | 4 100 000 |
+| + | Consommation |  | 3 636 000 | 3 636 000 |  | 3 636 000 | 3 636 000 |
+| 03 – Lutte contre l'habitat indigne | Prévision LFI |  | 15 500 000 | 15 500 000 |  | 19 200 000 | 19 200 000 |
+| + | Consommation |  | 11 298 442 | 11 298 442 |  | 10 682 888 | 10 682 888 |
+| 04 – Réglementation, politique technique et qualité de la construction | Prévision LFI |  | 217 400 000 | 217 400 000 |  | 217 400 000 | 217 400 000 |
+| + | Consommation |  | 309 233 800 | 309 233 800 |  | 309 028 904 | 309 028 904 |
+| 05 – Soutien | Prévision LFI |  | 26 070 000 | 26 070 000 |  | 25 200 000 | 25 200 000 |
+| + | Consommation |  | 47 994 378 | 47 994 378 |  | 46 923 652 | 46 923 652 |
+| 07 – Urbanisme et aménagement | Prévision LFI |  | 241 391 811 | 241 391 811 |  | 238 561 811 | 238 561 811 |
+| + | Consommation |  | 227 600 914 | 227 600 914 |  | 233 668 221 | 233 668 221 |
+| 09 – Crédits Relance Cohésion | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 30 675 214 | 30 675 214 |  | 2 829 742 | 2 829 742 |
+| 10 – Crédits Relance Écologie | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  | 402 236 314 | 402 236 314 |  | 19 965 574 | 19 965 574 |
+| Total des crédits prévus en LFI * |  | 0 | 523 461 811 | 523 461 811 | 0 | 523 461 811 | 523 461 811 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+1 202 180 323 | \+1 202 180 323 |  | \+1 021 227 199 | \+1 021 227 199 |
+| Total des crédits ouverts |  | 0 | 1 725 642 134 | 1 725 642 134 | 0 | 1 544 689 010 | 1 544 689 010 |
+| Total des crédits consommés |  | 0 | 1 395 649 605 | 1 395 649 605 | 0 | 941 240 786 | 941 240 786 |
+| Crédits ouverts - crédits consommés |  |  | \+329 992 530 | \+329 992 530 |  | \+603 448 224 | \+603 448 224 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -4406,26 +4406,26 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p136-t189 pages=136 -->
+<!-- tableau id=p136-t189 pages=136 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANAH - Agence nationale de l'habitat | 0 | 138 | 12 | 0 | 12 | 0 |
-| + | 0 | 182 | 0 | 0 | 0 | 0 |
-| + | 0 | 166 | 14 | 0 | 14 | 0 |
-| CGLLS - Caisse de garantie du logement locatif social | 0 | 24 | 0 | 0 | 0 | 0 |
-| + | 0 | 28 | 0 | 0 | 0 | 0 |
-| + | 0 | 24 | 0 | 0 | 0 | 0 |
-| ANCOLS - Agence nationale de contrôle du logement social | 0 | 125 | 0 | 0 | 0 | 0 |
-| + | 0 | 136 | 0 | 0 | 0 | 0 |
-| + | 0 | 125 | 1 | 0 | 1 | 0 |
-| FNAP - Fonds national des aides à la pierre | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Total | 0 | 287 | 12 | 0 | 12 | 0 |
-| + | 0 | 346 | 0 | 0 | 0 | 0 |
-| + | 0 | 315 | 15 | 0 | 15 | 0 |
+| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANAH - Agence nationale de l'habitat | Réalisation 2020 | 0 | 138 | 12 | 0 | 12 | 0 |
+| + | Prévision 2021 | 0 | 182 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 166 | 14 | 0 | 14 | 0 |
+| CGLLS - Caisse de garantie du logement locatif social | Réalisation 2020 | 0 | 24 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 28 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 24 | 0 | 0 | 0 | 0 |
+| ANCOLS - Agence nationale de contrôle du logement social | Réalisation 2020 | 0 | 125 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 136 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 125 | 1 | 0 | 1 | 0 |
+| FNAP - Fonds national des aides à la pierre | Réalisation 2020 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Total | Réalisation 2020 | 0 | 287 | 12 | 0 | 12 | 0 |
+| + | Prévision 2021 | 0 | 346 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 315 | 15 | 0 | 15 | 0 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
@@ -5647,46 +5647,46 @@ Le deuxième sous-indicateur relatif au taux de réalisation des démarches sans
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p168-t263 pages=168 -->
+<!-- tableau id=p168-t263 pages=168 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 11 – FNADT section locale |  | 75 246 423 |  | 75 246 423 | 75 246 423 |
-| + | 1 332 518 | 141 135 012 | 500 000 | 142 967 531 |  |
-| 12 – FNADT section générale |  | 34 430 000 |  | 34 430 000 | 51 930 000 |
-| + | 858 966 | 90 504 149 |  | 91 363 114 |  |
-| 13 – Soutien aux Opérateurs | 65 344 907 |  |  | 65 344 907 | 65 344 907 |
-| + | 65 722 942 | 2 878 508 |  | 68 601 450 |  |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles |  |  |  | 0 | 0 |
-| + | -3 720 | -2 339 194 |  | -2 342 915 |  |
-| Total des AE prévues en LFI | 65 344 907 | 109 676 423 | 0 | 175 021 330 | 192 521 330 |
-| Ouvertures / annulations par FdC et AdP +25 877 300 (hors titre 2) |  |  |  | \+25 877 300 |  |
-| Ouvertures / annulations hors FdC et AdP +118 747 528 (hors titre 2) |  |  |  | \+118 747 528 |  |
-| Total des AE ouvertes 319 646 158 (hors titre 2) |  |  |  | 319 646 158 |  |
-| Total des AE consommées | 67 910 706 | 232 178 475 | 500 000 | 300 589 181 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – FNADT section locale | Prévision LFI 2021 |  | 75 246 423 |  | 75 246 423 | 75 246 423 |
+| + | Consommation 2021 | 1 332 518 | 141 135 012 | 500 000 | 142 967 531 |  |
+| 12 – FNADT section générale | Prévision LFI 2021 |  | 34 430 000 |  | 34 430 000 | 51 930 000 |
+| + | Consommation 2021 | 858 966 | 90 504 149 |  | 91 363 114 |  |
+| 13 – Soutien aux Opérateurs | Prévision LFI 2021 | 65 344 907 |  |  | 65 344 907 | 65 344 907 |
+| + | Consommation 2021 | 65 722 942 | 2 878 508 |  | 68 601 450 |  |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles | Prévision LFI 2021 |  |  |  | 0 | 0 |
+| + | Consommation 2021 | -3 720 | -2 339 194 |  | -2 342 915 |  |
+| Total des AE prévues en LFI |  | 65 344 907 | 109 676 423 | 0 | 175 021 330 | 192 521 330 |
+| Ouvertures / annulations par FdC et AdP +25 877 300 (hors titre 2) |  |  |  |  | \+25 877 300 |  |
+| Ouvertures / annulations hors FdC et AdP +118 747 528 (hors titre 2) |  |  |  |  | \+118 747 528 |  |
+| Total des AE ouvertes 319 646 158 (hors titre 2) |  |  |  |  | 319 646 158 |  |
+| Total des AE consommées |  | 67 910 706 | 232 178 475 | 500 000 | 300 589 181 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p168-t515 pages=168 -->
+<!-- tableau id=p168-t515 pages=168 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 11 – FNADT section locale |  | 103 018 783 |  | 103 018 783 | 103 018 783 |
-| + | 1 574 422 | 103 850 598 | 300 000 | 105 725 020 |  |
-| 12 – FNADT section générale |  | 39 113 000 |  | 39 113 000 | 56 613 000 |
-| + | 937 730 | 85 104 479 |  | 86 042 209 |  |
-| 13 – Soutien aux Opérateurs | 65 344 907 |  |  | 65 344 907 | 65 344 907 |
-| + | 66 038 567 | 2 891 222 |  | 68 929 789 |  |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles |  | 22 500 000 |  | 22 500 000 | 22 500 000 |
-| + |  | 21 778 083 |  | 21 778 083 |  |
-| Total des CP prévus en LFI | 65 344 907 | 164 631 783 | 0 | 229 976 690 | 247 476 690 |
-| Ouvertures / annulations par FdC et AdP +25 877 300 (hors titre 2) |  |  |  | \+25 877 300 |  |
-| Ouvertures / annulations hors FdC et AdP +52 735 139 (hors titre 2) |  |  |  | \+52 735 139 |  |
-| Total des CP ouverts 308 589 129 (hors titre 2) |  |  |  | 308 589 129 |  |
-| Total des CP consommés | 68 550 719 | 213 624 382 | 300 000 | 282 475 101 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – FNADT section locale | Prévision LFI 2021 |  | 103 018 783 |  | 103 018 783 | 103 018 783 |
+| + | Consommation 2021 | 1 574 422 | 103 850 598 | 300 000 | 105 725 020 |  |
+| 12 – FNADT section générale | Prévision LFI 2021 |  | 39 113 000 |  | 39 113 000 | 56 613 000 |
+| + | Consommation 2021 | 937 730 | 85 104 479 |  | 86 042 209 |  |
+| 13 – Soutien aux Opérateurs | Prévision LFI 2021 | 65 344 907 |  |  | 65 344 907 | 65 344 907 |
+| + | Consommation 2021 | 66 038 567 | 2 891 222 |  | 68 929 789 |  |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles | Prévision LFI 2021 |  | 22 500 000 |  | 22 500 000 | 22 500 000 |
+| + | Consommation 2021 |  | 21 778 083 |  | 21 778 083 |  |
+| Total des CP prévus en LFI |  | 65 344 907 | 164 631 783 | 0 | 229 976 690 | 247 476 690 |
+| Ouvertures / annulations par FdC et AdP +25 877 300 (hors titre 2) |  |  |  |  | \+25 877 300 |  |
+| Ouvertures / annulations hors FdC et AdP +52 735 139 (hors titre 2) |  |  |  |  | \+52 735 139 |  |
+| Total des CP ouverts 308 589 129 (hors titre 2) |  |  |  |  | 308 589 129 |  |
+| Total des CP consommés |  | 68 550 719 | 213 624 382 | 300 000 | 282 475 101 |  |
 <!-- /tableau -->
 
 <!-- p. 169 -->
@@ -5696,40 +5696,40 @@ Le deuxième sous-indicateur relatif au taux de réalisation des démarches sans
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p169-t259 pages=169 -->
+<!-- tableau id=p169-t259 pages=169 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 11 – FNADT section locale |  | 123 659 804 | 123 659 804 | 123 659 804 |
-| + | 1 502 491 | 108 833 886 |  | 110 336 377 |
-| 12 – FNADT section générale |  | 24 932 694 | 24 932 694 | 39 932 694 |
-| + | 4 218 388 | 43 992 568 |  | 48 210 956 |
-| 13 – Soutien aux Opérateurs | 56 486 483 |  | 56 486 483 | 56 486 483 |
-| + | 49 122 316 | 22 275 844 |  | 71 398 161 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles |  | 3 000 000 | 3 000 000 | 3 000 000 |
-| + | 7 200 | -4 744 385 |  | -4 737 185 |
-| Total des AE prévues en LFI 56 486 483 151 592 498 |  |  | 208 078 981 | 223 078 981 |
-| Total des AE consommées 54 850 395 170 357 913 |  |  |  | 225 208 308 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – FNADT section locale | Prévision LFI 2020 |  | 123 659 804 | 123 659 804 | 123 659 804 |
+| + | Consommation 2020 | 1 502 491 | 108 833 886 |  | 110 336 377 |
+| 12 – FNADT section générale | Prévision LFI 2020 |  | 24 932 694 | 24 932 694 | 39 932 694 |
+| + | Consommation 2020 | 4 218 388 | 43 992 568 |  | 48 210 956 |
+| 13 – Soutien aux Opérateurs | Prévision LFI 2020 | 56 486 483 |  | 56 486 483 | 56 486 483 |
+| + | Consommation 2020 | 49 122 316 | 22 275 844 |  | 71 398 161 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles | Prévision LFI 2020 |  | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation 2020 | 7 200 | -4 744 385 |  | -4 737 185 |
+| Total des AE prévues en LFI 56 486 483 151 592 498 |  |  |  | 208 078 981 | 223 078 981 |
+| Total des AE consommées 54 850 395 170 357 913 |  |  |  |  | 225 208 308 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p169-t471 pages=169 -->
+<!-- tableau id=p169-t471 pages=169 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 11 – FNADT section locale |  | 111 161 252 | 111 161 252 | 111 161 252 |
-| + | 1 261 791 | 103 898 088 |  | 105 159 879 |
-| 12 – FNADT section générale |  | 32 573 072 | 32 573 072 | 47 573 072 |
-| + | 6 677 215 | 48 786 357 |  | 55 463 573 |
-| 13 – Soutien aux Opérateurs | 56 486 483 |  | 56 486 483 | 56 486 483 |
-| + | 50 795 417 | 22 648 353 |  | 73 443 770 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles |  | 43 925 508 | 43 925 508 | 43 925 508 |
-| + | 14 854 | 32 520 638 |  | 32 535 492 |
-| Total des CP prévus en LFI 56 486 483 187 659 832 |  |  | 244 146 315 | 259 146 315 |
-| Total des CP consommés 58 749 278 207 853 436 |  |  |  | 266 602 713 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 11 – FNADT section locale | Prévision LFI 2020 |  | 111 161 252 | 111 161 252 | 111 161 252 |
+| + | Consommation 2020 | 1 261 791 | 103 898 088 |  | 105 159 879 |
+| 12 – FNADT section générale | Prévision LFI 2020 |  | 32 573 072 | 32 573 072 | 47 573 072 |
+| + | Consommation 2020 | 6 677 215 | 48 786 357 |  | 55 463 573 |
+| 13 – Soutien aux Opérateurs | Prévision LFI 2020 | 56 486 483 |  | 56 486 483 | 56 486 483 |
+| + | Consommation 2020 | 50 795 417 | 22 648 353 |  | 73 443 770 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles | Prévision LFI 2020 |  | 43 925 508 | 43 925 508 | 43 925 508 |
+| + | Consommation 2020 | 14 854 | 32 520 638 |  | 32 535 492 |
+| Total des CP prévus en LFI 56 486 483 187 659 832 |  |  |  | 244 146 315 | 259 146 315 |
+| Total des CP consommés 58 749 278 207 853 436 |  |  |  |  | 266 602 713 |
 <!-- /tableau -->
 
 <!-- p. 170 -->
@@ -5950,25 +5950,25 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p178-t258 pages=178 -->
+<!-- tableau id=p178-t258 pages=178 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – FNADT section locale |  | 75 246 423 | 75 246 423 |  | 103 018 783 | 103 018 783 |
-| + |  | 142 967 531 | 142 967 531 |  | 105 725 020 | 105 725 020 |
-| 12 – FNADT section générale |  | 34 430 000 | 51 930 000 |  | 39 113 000 | 56 613 000 |
-| + |  | 91 363 114 | 91 363 114 |  | 86 042 209 | 86 042 209 |
-| 13 – Soutien aux Opérateurs |  | 65 344 907 | 65 344 907 |  | 65 344 907 | 65 344 907 |
-| + |  | 68 601 450 | 68 601 450 |  | 68 929 789 | 68 929 789 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État- |  |  | 0 |  | 22 500 000 | 22 500 000 |
-| + |  | -2 342 915 | -2 342 915 |  | 21 778 083 | 21 778 083 |
-| métropoles |  |  |  |  |  |  |
-| Total des crédits prévus en LFI * | 0 | 175 021 330 | 175 021 330 | 0 | 229 976 690 | 229 976 690 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+144 624 828 | \+144 624 828 |  | \+78 612 439 | \+78 612 439 |
-| Total des crédits ouverts | 0 | 319 646 158 | 319 646 158 | 0 | 308 589 129 | 308 589 129 |
-| Total des crédits consommés | 0 | 300 589 181 | 300 589 181 | 0 | 282 475 101 | 282 475 101 |
-| Crédits ouverts - crédits consommés |  | \+19 056 977 | \+19 056 977 |  | \+26 114 028 | \+26 114 028 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – FNADT section locale | Prévision LFI |  | 75 246 423 | 75 246 423 |  | 103 018 783 | 103 018 783 |
+| + | Consommation |  | 142 967 531 | 142 967 531 |  | 105 725 020 | 105 725 020 |
+| 12 – FNADT section générale | Prévision LFI |  | 34 430 000 | 51 930 000 |  | 39 113 000 | 56 613 000 |
+| + | Consommation |  | 91 363 114 | 91 363 114 |  | 86 042 209 | 86 042 209 |
+| 13 – Soutien aux Opérateurs | Prévision LFI |  | 65 344 907 | 65 344 907 |  | 65 344 907 | 65 344 907 |
+| + | Consommation |  | 68 601 450 | 68 601 450 |  | 68 929 789 | 68 929 789 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État- | Prévision LFI |  |  | 0 |  | 22 500 000 | 22 500 000 |
+| + | Consommation |  | -2 342 915 | -2 342 915 |  | 21 778 083 | 21 778 083 |
+| + métropoles |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI * |  | 0 | 175 021 330 | 175 021 330 | 0 | 229 976 690 | 229 976 690 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+144 624 828 | \+144 624 828 |  | \+78 612 439 | \+78 612 439 |
+| Total des crédits ouverts |  | 0 | 319 646 158 | 319 646 158 | 0 | 308 589 129 | 308 589 129 |
+| Total des crédits consommés |  | 0 | 300 589 181 | 300 589 181 | 0 | 282 475 101 | 282 475 101 |
+| Crédits ouverts - crédits consommés |  |  | \+19 056 977 | \+19 056 977 |  | \+26 114 028 | \+26 114 028 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -6834,17 +6834,17 @@ Le programme 112 subventionne les opérateurs listés ci-dessus pour des prestat
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p202-t668 pages=202 -->
+<!-- tableau id=p202-t668 pages=202 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ANCT - Agence nationale de la cohésion des territoires | 0 | 297 | 4 | 0 | 0 | 0 |
-| + | 0 | 327 | 6 | 0 | 0 | 0 |
-| + | 0 | 325 | 5 | 0 | 0 | 0 |
-| Total | 0 | 297 | 4 | 0 | 0 | 0 |
-| + | 0 | 327 | 6 | 0 | 0 | 0 |
-| + | 0 | 325 | 5 | 0 | 0 | 0 |
+| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ANCT - Agence nationale de la cohésion des territoires | Réalisation 2020 | 0 | 297 | 4 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 327 | 6 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 325 | 5 | 0 | 0 | 0 |
+| Total | Réalisation 2020 | 0 | 297 | 4 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 327 | 6 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 325 | 5 | 0 | 0 | 0 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
@@ -7073,29 +7073,29 @@ AUTORISATIONS BUDGÉTAIRES
 
 ##### DÉPENSES PAR DESTINATION
 
-<!-- tableau id=p208-t394 pages=208 unite="(en milliers d'euros)" -->
+<!-- tableau id=p208-t394 pages=208 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DÉPENSES PAR DESTINATION
 
-| Destination › Budget initial Compte financier * | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Europe | 0 | 4 488 | 3 428 | 0 | 0 | 0 | 0 | 4 488 | 3 428 |
-| + | 0 | 1 805 | 1 733 | 748 | 728 | 2 | 2 | 2 555 | 2 463 |
-| Ingénierie | 0 | 7 262 | 5 652 | 21 738 | 21 538 | 0 | 0 | 29 000 | 27 190 |
-| + | 0 | 14 751 | 7 512 | 11 654 | 9 446 | 0 | 0 | 26 405 | 16 958 |
-| Plan France Relance | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 5 412 | 2 857 | 37 330 | 6 278 | 50 | 50 | 42 792 | 9 186 |
-| Programmes nationaux | 0 | 14 295 | 13 909 | 12 881 | 12 861 | 1 425 | 1 425 | 28 601 | 28 195 |
-| + | 0 | 6 045 | 4 595 | 8 039 | 4 536 | 456 | 92 | 14 540 | 9 224 |
-| Projets immobiliers | 0 | 1 673 | 1 711 | 0 | 0 | 15 038 | 17 880 | 16 711 | 19 591 |
-| + | 0 | 2 091 | 1 761 | 0 | 0 | 11 783 | 8 224 | 13 874 | 9 984 |
-| Support | 28 080 | 7 392 | 7 253 | 0 | 0 | 700 | 700 | 36 172 | 36 034 |
-| + | 28 022 | 9 653 | 9 114 | 0 | 0 | 359 | 548 | 38 035 | 37 684 |
-| Synergie | 0 | 2 536 | 2 580 | 0 | 0 | 2 000 | 2 000 | 4 536 | 4 580 |
-| + | 0 | 2 586 | 3 044 | 0 | 0 | 1 926 | 767 | 4 513 | 3 810 |
-| Veille et alerte / prospective | 0 | 840 | 840 | 784 | 687 | 0 | 0 | 1 624 | 1 527 |
-| + | 0 | 536 | 856 | 6 | 12 | 129 | 0 | 671 | 868 |
-| Total | 28 080 | 38 487 | 35 373 | 35 403 | 35 086 | 19 163 | 22 005 | 121 132 | 120 544 |
-| + | 28 022 | 42 878 | 31 473 | 57 777 | 21 000 | 14 706 | 9 682 | 143 384 | 90 178 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Europe | Budget initial | 0 | 4 488 | 3 428 | 0 | 0 | 0 | 0 | 4 488 | 3 428 |
+| + | Compte financier * | 0 | 1 805 | 1 733 | 748 | 728 | 2 | 2 | 2 555 | 2 463 |
+| Ingénierie | Budget initial | 0 | 7 262 | 5 652 | 21 738 | 21 538 | 0 | 0 | 29 000 | 27 190 |
+| + | Compte financier * | 0 | 14 751 | 7 512 | 11 654 | 9 446 | 0 | 0 | 26 405 | 16 958 |
+| Plan France Relance | Budget initial | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 5 412 | 2 857 | 37 330 | 6 278 | 50 | 50 | 42 792 | 9 186 |
+| Programmes nationaux | Budget initial | 0 | 14 295 | 13 909 | 12 881 | 12 861 | 1 425 | 1 425 | 28 601 | 28 195 |
+| + | Compte financier * | 0 | 6 045 | 4 595 | 8 039 | 4 536 | 456 | 92 | 14 540 | 9 224 |
+| Projets immobiliers | Budget initial | 0 | 1 673 | 1 711 | 0 | 0 | 15 038 | 17 880 | 16 711 | 19 591 |
+| + | Compte financier * | 0 | 2 091 | 1 761 | 0 | 0 | 11 783 | 8 224 | 13 874 | 9 984 |
+| Support | Budget initial | 28 080 | 7 392 | 7 253 | 0 | 0 | 700 | 700 | 36 172 | 36 034 |
+| + | Compte financier * | 28 022 | 9 653 | 9 114 | 0 | 0 | 359 | 548 | 38 035 | 37 684 |
+| Synergie | Budget initial | 0 | 2 536 | 2 580 | 0 | 0 | 2 000 | 2 000 | 4 536 | 4 580 |
+| + | Compte financier * | 0 | 2 586 | 3 044 | 0 | 0 | 1 926 | 767 | 4 513 | 3 810 |
+| Veille et alerte / prospective | Budget initial | 0 | 840 | 840 | 784 | 687 | 0 | 0 | 1 624 | 1 527 |
+| + | Compte financier * | 0 | 536 | 856 | 6 | 12 | 129 | 0 | 671 | 868 |
+| Total | Budget initial | 28 080 | 38 487 | 35 373 | 35 403 | 35 086 | 19 163 | 22 005 | 121 132 | 120 544 |
+| + | Compte financier * | 28 022 | 42 878 | 31 473 | 57 777 | 21 000 | 14 706 | 9 682 | 143 384 | 90 178 |
 
 * Voté
 <!-- /tableau -->
@@ -7485,46 +7485,46 @@ En 2021, 18 000 des 24 000 requalifications de logements financées par l’AN
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p220-t263 pages=220 -->
+<!-- tableau id=p220-t263 pages=220 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 1 406 486 | 441 615 189 |  | 443 021 675 | 443 371 675 |
-| + |  | 842 062 | 458 984 889 |  | 459 826 950 |  |
-| 02 – Revitalisation économique et emploi |  | 30 926 490 | 4 775 251 | 300 000 | 36 001 741 | 36 001 741 |
-| + |  | 30 298 203 | 3 432 351 |  | 33 730 554 |  |
-| 03 – Stratégie, ressources et évaluation | 18 871 649 |  |  |  | 18 871 649 | 18 871 649 |
-| + | 1 307 311 | 3 335 144 | 10 712 972 |  | 15 355 427 |  |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + |  |  | 14 400 000 |  | 14 400 000 |  |
-| Total des AE prévues en LFI | 18 871 649 | 32 332 976 | 461 390 440 | 300 000 | 512 895 065 | 513 245 065 |
-| Ouvertures / annulations par FdC et AdP +113 476 (hors titre 2) |  |  |  |  | \+113 476 |  |
-| Ouvertures / annulations -14 834 650 +29 519 294 (hors titre 2) hors FdC et AdP |  |  |  |  | \+14 684 644 |  |
-| Total des AE ouvertes 4 036 999 523 656 186 (hors titre 2) |  |  |  |  | 527 693 185 |  |
-| Total des AE consommées | 1 307 311 | 34 475 409 | 487 530 212 | 0 | 523 312 931 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2021 |  | 1 406 486 | 441 615 189 |  | 443 021 675 | 443 371 675 |
+| + | Consommation 2021 |  | 842 062 | 458 984 889 |  | 459 826 950 |  |
+| 02 – Revitalisation économique et emploi | Prévision LFI 2021 |  | 30 926 490 | 4 775 251 | 300 000 | 36 001 741 | 36 001 741 |
+| + | Consommation 2021 |  | 30 298 203 | 3 432 351 |  | 33 730 554 |  |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI 2021 | 18 871 649 |  |  |  | 18 871 649 | 18 871 649 |
+| + | Consommation 2021 | 1 307 311 | 3 335 144 | 10 712 972 |  | 15 355 427 |  |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2021 |  |  | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | Consommation 2021 |  |  | 14 400 000 |  | 14 400 000 |  |
+| Total des AE prévues en LFI |  | 18 871 649 | 32 332 976 | 461 390 440 | 300 000 | 512 895 065 | 513 245 065 |
+| Ouvertures / annulations par FdC et AdP +113 476 (hors titre 2) |  |  |  |  |  | \+113 476 |  |
+| Ouvertures / annulations -14 834 650 +29 519 294 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+14 684 644 |  |
+| Total des AE ouvertes 4 036 999 523 656 186 (hors titre 2) |  |  |  |  |  | 527 693 185 |  |
+| Total des AE consommées |  | 1 307 311 | 34 475 409 | 487 530 212 | 0 | 523 312 931 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p220-t523 pages=220 -->
+<!-- tableau id=p220-t523 pages=220 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 1 406 486 | 441 615 189 |  | 443 021 675 | 443 371 675 |
-| + |  | 905 148 | 458 697 458 |  | 459 602 606 |  |
-| 02 – Revitalisation économique et emploi |  | 30 926 490 | 4 775 251 | 300 000 | 36 001 741 | 36 001 741 |
-| + |  | 30 298 203 | 3 432 351 |  | 33 730 554 |  |
-| 03 – Stratégie, ressources et évaluation | 18 871 649 |  |  |  | 18 871 649 | 18 871 649 |
-| + | 1 307 311 | 3 478 160 | 11 334 805 |  | 16 120 276 |  |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + |  |  | 14 400 000 |  | 14 400 000 |  |
-| Total des CP prévus en LFI | 18 871 649 | 32 332 976 | 461 390 440 | 300 000 | 512 895 065 | 513 245 065 |
-| Ouvertures / annulations par FdC et AdP +113 476 (hors titre 2) |  |  |  |  | \+113 476 |  |
-| Ouvertures / annulations -14 834 650 +32 053 082 (hors titre 2) hors FdC et AdP |  |  |  |  | \+17 218 432 |  |
-| Total des CP ouverts 4 036 999 526 189 974 (hors titre 2) |  |  |  |  | 530 226 973 |  |
-| Total des CP consommés | 1 307 311 | 34 681 511 | 487 864 614 | 0 | 523 853 436 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2021 |  | 1 406 486 | 441 615 189 |  | 443 021 675 | 443 371 675 |
+| + | Consommation 2021 |  | 905 148 | 458 697 458 |  | 459 602 606 |  |
+| 02 – Revitalisation économique et emploi | Prévision LFI 2021 |  | 30 926 490 | 4 775 251 | 300 000 | 36 001 741 | 36 001 741 |
+| + | Consommation 2021 |  | 30 298 203 | 3 432 351 |  | 33 730 554 |  |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI 2021 | 18 871 649 |  |  |  | 18 871 649 | 18 871 649 |
+| + | Consommation 2021 | 1 307 311 | 3 478 160 | 11 334 805 |  | 16 120 276 |  |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2021 |  |  | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | Consommation 2021 |  |  | 14 400 000 |  | 14 400 000 |  |
+| Total des CP prévus en LFI |  | 18 871 649 | 32 332 976 | 461 390 440 | 300 000 | 512 895 065 | 513 245 065 |
+| Ouvertures / annulations par FdC et AdP +113 476 (hors titre 2) |  |  |  |  |  | \+113 476 |  |
+| Ouvertures / annulations -14 834 650 +32 053 082 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+17 218 432 |  |
+| Total des CP ouverts 4 036 999 526 189 974 (hors titre 2) |  |  |  |  |  | 530 226 973 |  |
+| Total des CP consommés |  | 1 307 311 | 34 681 511 | 487 864 614 | 0 | 523 853 436 |  |
 <!-- /tableau -->
 
 <!-- p. 221 -->
@@ -7534,40 +7534,40 @@ En 2021, 18 000 des 24 000 requalifications de logements financées par l’AN
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p221-t259 pages=221 -->
+<!-- tableau id=p221-t259 pages=221 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 1 406 486 | 416 238 113 | 417 644 599 | 417 994 599 |
-| + |  | 517 255 | 461 402 175 |  | 461 919 430 |
-| 02 – Revitalisation économique et emploi |  | 28 000 000 | 4 871 481 | 32 871 481 | 32 871 481 |
-| + |  | 27 418 858 | 5 725 057 |  | 33 143 915 |
-| 03 – Stratégie, ressources et évaluation | 18 871 649 |  |  | 18 871 649 | 18 871 649 |
-| + | 1 672 472 | 915 603 | 40 886 445 |  | 43 474 520 |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  |  | 0 | 0 |
-| + |  |  | 25 000 000 |  | 25 000 000 |
-| Total des AE prévues en LFI 18 871 649 29 406 486 421 109 594 |  |  |  | 469 387 729 | 469 737 729 |
-| Total des AE consommées 1 672 472 28 851 716 533 013 677 |  |  |  |  | 563 537 865 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2020 |  | 1 406 486 | 416 238 113 | 417 644 599 | 417 994 599 |
+| + | Consommation 2020 |  | 517 255 | 461 402 175 |  | 461 919 430 |
+| 02 – Revitalisation économique et emploi | Prévision LFI 2020 |  | 28 000 000 | 4 871 481 | 32 871 481 | 32 871 481 |
+| + | Consommation 2020 |  | 27 418 858 | 5 725 057 |  | 33 143 915 |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI 2020 | 18 871 649 |  |  | 18 871 649 | 18 871 649 |
+| + | Consommation 2020 | 1 672 472 | 915 603 | 40 886 445 |  | 43 474 520 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 |  |  | 25 000 000 |  | 25 000 000 |
+| Total des AE prévues en LFI 18 871 649 29 406 486 421 109 594 |  |  |  |  | 469 387 729 | 469 737 729 |
+| Total des AE consommées 1 672 472 28 851 716 533 013 677 |  |  |  |  |  | 563 537 865 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p221-t471 pages=221 -->
+<!-- tableau id=p221-t471 pages=221 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 1 406 486 | 416 238 113 | 417 644 599 | 417 994 599 |
-| + |  | 548 434 | 461 389 166 |  | 461 937 600 |
-| 02 – Revitalisation économique et emploi |  | 28 000 000 | 4 871 481 | 32 871 481 | 32 871 481 |
-| + |  | 27 418 858 | 5 725 057 |  | 33 143 915 |
-| 03 – Stratégie, ressources et évaluation | 18 871 649 |  |  | 18 871 649 | 18 871 649 |
-| + | 1 672 472 | 2 471 877 | 40 848 585 |  | 44 992 934 |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  |  | 25 000 000 | 25 000 000 | 25 000 000 |
-| + |  |  | 25 000 000 |  | 25 000 000 |
-| Total des CP prévus en LFI 18 871 649 29 406 486 446 109 594 |  |  |  | 494 387 729 | 494 737 729 |
-| Total des CP consommés 1 672 472 30 439 169 532 962 807 |  |  |  |  | 565 074 449 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI 2020 |  | 1 406 486 | 416 238 113 | 417 644 599 | 417 994 599 |
+| + | Consommation 2020 |  | 548 434 | 461 389 166 |  | 461 937 600 |
+| 02 – Revitalisation économique et emploi | Prévision LFI 2020 |  | 28 000 000 | 4 871 481 | 32 871 481 | 32 871 481 |
+| + | Consommation 2020 |  | 27 418 858 | 5 725 057 |  | 33 143 915 |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI 2020 | 18 871 649 |  |  | 18 871 649 | 18 871 649 |
+| + | Consommation 2020 | 1 672 472 | 2 471 877 | 40 848 585 |  | 44 992 934 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI 2020 |  |  | 25 000 000 | 25 000 000 | 25 000 000 |
+| + | Consommation 2020 |  |  | 25 000 000 |  | 25 000 000 |
+| Total des CP prévus en LFI 18 871 649 29 406 486 446 109 594 |  |  |  |  | 494 387 729 | 494 737 729 |
+| Total des CP consommés 1 672 472 30 439 169 532 962 807 |  |  |  |  |  | 565 074 449 |
 <!-- /tableau -->
 
 <!-- p. 222 -->
@@ -7781,24 +7781,24 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p230-t258 pages=230 -->
+<!-- tableau id=p230-t258 pages=230 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville |  | 443 021 675 | 443 371 675 |  | 443 021 675 | 443 371 675 |
-| + |  | 459 826 950 | 459 826 950 |  | 459 602 606 | 459 602 606 |
-| 02 – Revitalisation économique et emploi |  | 36 001 741 | 36 001 741 |  | 36 001 741 | 36 001 741 |
-| + |  | 33 730 554 | 33 730 554 |  | 33 730 554 | 33 730 554 |
-| 03 – Stratégie, ressources et évaluation | 18 871 649 |  | 18 871 649 | 18 871 649 |  | 18 871 649 |
-| + | 1 307 311 | 14 048 116 | 15 355 427 | 1 307 311 | 14 812 965 | 16 120 276 |
-| 04 – Rénovation urbaine et amélioration du cadre de vie |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
-| + |  | 14 400 000 | 14 400 000 |  | 14 400 000 | 14 400 000 |
-| Total des crédits prévus en LFI * | 18 871 649 | 494 023 416 | 512 895 065 | 18 871 649 | 494 023 416 | 512 895 065 |
-| Ouvertures / annulations y.c. FdC et AdP | -14 834 650 | \+29 632 770 | \+14 798 120 | -14 834 650 | \+32 166 558 | \+17 331 908 |
-| Total des crédits ouverts | 4 036 999 | 523 656 186 | 527 693 185 | 4 036 999 | 526 189 974 | 530 226 973 |
-| Total des crédits consommés | 1 307 311 | 522 005 620 | 523 312 931 | 1 307 311 | 522 546 125 | 523 853 436 |
-| Crédits ouverts - crédits consommés | \+2 729 688 | \+1 650 566 | \+4 380 254 | \+2 729 688 | \+3 643 849 | \+6 373 537 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Actions territorialisées et Dispositifs spécifiques de la politique de la ville | Prévision LFI |  | 443 021 675 | 443 371 675 |  | 443 021 675 | 443 371 675 |
+| + | Consommation |  | 459 826 950 | 459 826 950 |  | 459 602 606 | 459 602 606 |
+| 02 – Revitalisation économique et emploi | Prévision LFI |  | 36 001 741 | 36 001 741 |  | 36 001 741 | 36 001 741 |
+| + | Consommation |  | 33 730 554 | 33 730 554 |  | 33 730 554 | 33 730 554 |
+| 03 – Stratégie, ressources et évaluation | Prévision LFI | 18 871 649 |  | 18 871 649 | 18 871 649 |  | 18 871 649 |
+| + | Consommation | 1 307 311 | 14 048 116 | 15 355 427 | 1 307 311 | 14 812 965 | 16 120 276 |
+| 04 – Rénovation urbaine et amélioration du cadre de vie | Prévision LFI |  | 15 000 000 | 15 000 000 |  | 15 000 000 | 15 000 000 |
+| + | Consommation |  | 14 400 000 | 14 400 000 |  | 14 400 000 | 14 400 000 |
+| Total des crédits prévus en LFI * |  | 18 871 649 | 494 023 416 | 512 895 065 | 18 871 649 | 494 023 416 | 512 895 065 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -14 834 650 | \+29 632 770 | \+14 798 120 | -14 834 650 | \+32 166 558 | \+17 331 908 |
+| Total des crédits ouverts |  | 4 036 999 | 523 656 186 | 527 693 185 | 4 036 999 | 526 189 974 | 530 226 973 |
+| Total des crédits consommés |  | 1 307 311 | 522 005 620 | 523 312 931 | 1 307 311 | 522 546 125 | 523 853 436 |
+| Crédits ouverts - crédits consommés |  | \+2 729 688 | \+1 650 566 | \+4 380 254 | \+2 729 688 | \+3 643 849 | \+6 373 537 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -8793,30 +8793,30 @@ Pour la Martinique, la tendance pourrait s’expliquer par le possible retrait d
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p257-t263 pages=257 -->
+<!-- tableau id=p257-t263 pages=257 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne | 959 208 |  | 1 008 066 | 1 967 274 | 1 967 274 |
-| + | 1 786 475 | 6 264 | 4 893 373 | 6 686 111 |  |
-| 04 – Programme exceptionnel d'investissements en faveur de la Corse |  |  | 16 690 760 | 16 690 760 | 36 690 760 |
-| + | 0 |  | 18 769 892 | 18 769 892 |  |
-| 08 – Volet territorialisé du plan national d'action chlordécone | 956 250 | 112 500 | 1 917 358 | 2 986 108 | 2 986 108 |
-| + | 1 839 029 | 78 534 | 3 062 369 | 4 979 931 |  |
-| 09 – Plan littoral 21 | 150 000 |  | 5 767 372 | 5 917 372 | 5 917 372 |
-| + |  |  | 5 569 206 | 5 569 206 |  |
-| 10 – Fonds interministériel pour la transformation de la |  | 2 099 363 | 9 815 967 | 11 915 330 | 110 115 330 |
-| Guyane | 805 257 | 24 878 006 | 24 163 548 | 49 846 810 |  |
-| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire |  |  | 59 491 | 59 491 | 59 491 |
-| + |  |  | 57 111 | 57 111 |  |
-| 12 – Service d'incendie et de secours à Wallis-et-Futuna |  |  | 1 270 091 | 1 270 091 | 1 270 091 |
-| + |  |  | 1 219 287 | 1 219 287 |  |
-| Total des AE prévues en LFI | 2 065 458 | 2 211 863 | 36 529 105 | 40 806 426 | 159 006 426 |
-| Ouvertures / annulations par FdC et AdP +195 704 232 (hors titre 2) |  |  |  | \+195 704 232 |  |
-| Ouvertures / annulations hors FdC et AdP +31 387 797 (hors titre 2) |  |  |  | \+31 387 797 |  |
-| Total des AE ouvertes 267 898 455 (hors titre 2) |  |  |  | 267 898 455 |  |
-| Total des AE consommées | 4 430 760 | 24 962 803 | 57 734 785 | 87 128 349 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI 2021 | 959 208 |  | 1 008 066 | 1 967 274 | 1 967 274 |
+| + | Consommation 2021 | 1 786 475 | 6 264 | 4 893 373 | 6 686 111 |  |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2021 |  |  | 16 690 760 | 16 690 760 | 36 690 760 |
+| + | Consommation 2021 | 0 |  | 18 769 892 | 18 769 892 |  |
+| 08 – Volet territorialisé du plan national d'action chlordécone | Prévision LFI 2021 | 956 250 | 112 500 | 1 917 358 | 2 986 108 | 2 986 108 |
+| + | Consommation 2021 | 1 839 029 | 78 534 | 3 062 369 | 4 979 931 |  |
+| 09 – Plan littoral 21 | Prévision LFI 2021 | 150 000 |  | 5 767 372 | 5 917 372 | 5 917 372 |
+| + | Consommation 2021 |  |  | 5 569 206 | 5 569 206 |  |
+| 10 – Fonds interministériel pour la transformation de la |  |  | 2 099 363 | 9 815 967 | 11 915 330 | 110 115 330 |
+| Guyane |  | 805 257 | 24 878 006 | 24 163 548 | 49 846 810 |  |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2021 |  |  | 59 491 | 59 491 | 59 491 |
+| + | Consommation 2021 |  |  | 57 111 | 57 111 |  |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2021 |  |  | 1 270 091 | 1 270 091 | 1 270 091 |
+| + | Consommation 2021 |  |  | 1 219 287 | 1 219 287 |  |
+| Total des AE prévues en LFI |  | 2 065 458 | 2 211 863 | 36 529 105 | 40 806 426 | 159 006 426 |
+| Ouvertures / annulations par FdC et AdP +195 704 232 (hors titre 2) |  |  |  |  | \+195 704 232 |  |
+| Ouvertures / annulations hors FdC et AdP +31 387 797 (hors titre 2) |  |  |  |  | \+31 387 797 |  |
+| Total des AE ouvertes 267 898 455 (hors titre 2) |  |  |  |  | 267 898 455 |  |
+| Total des AE consommées |  | 4 430 760 | 24 962 803 | 57 734 785 | 87 128 349 |  |
 <!-- /tableau -->
 
 <!-- p. 258 -->
@@ -8824,30 +8824,30 @@ Pour la Martinique, la tendance pourrait s’expliquer par le possible retrait d
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p258-t164 pages=258 -->
+<!-- tableau id=p258-t164 pages=258 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne | 959 830 |  | 1 004 952 | 1 964 782 | 1 964 782 |
-| + | 1 229 174 | 6 264 | 5 629 944 | 6 865 382 |  |
-| 04 – Programme exceptionnel d'investissements en faveur de la Corse |  |  | 17 697 582 | 17 697 582 | 37 697 582 |
-| + | 70 685 |  | 36 330 083 | 36 400 768 |  |
-| 08 – Volet territorialisé du plan national d'action chlordécone | 856 110 | 112 500 | 2 017 343 | 2 985 953 | 2 985 953 |
-| + | 1 437 219 | 78 534 | 2 248 980 | 3 764 733 |  |
-| 09 – Plan littoral 21 | 100 000 |  | 4 327 454 | 4 427 454 | 4 427 454 |
-| + | 12 966 |  | 4 207 422 | 4 220 388 |  |
-| 10 – Fonds interministériel pour la transformation de la |  | 1 473 137 | 9 840 580 | 11 313 717 | 23 713 717 |
-| Guyane | 290 783 | 2 700 758 | 11 823 801 | 14 815 343 |  |
-| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire |  |  | 693 403 | 693 403 | 693 403 |
-| + |  |  | 665 667 | 665 667 |  |
-| 12 – Service d'incendie et de secours à Wallis-et-Futuna |  |  | 1 270 025 | 1 270 025 | 1 270 025 |
-| + |  |  | 1 219 224 | 1 219 224 |  |
-| Total des CP prévus en LFI 1 915 940 1 585 637 36 851 339 |  |  |  | 40 352 916 | 72 752 916 |
-| Ouvertures / annulations par FdC et AdP | \+36 938 500 (hors titre 2) |  |  | \+36 938 500 |  |
-| Ouvertures / annulations hors FdC et AdP | \+15 999 792 (hors titre 2) |  |  | \+15 999 792 |  |
-| Total des CP ouverts | 93 291 208 (hors titre 2) |  |  | 93 291 208 |  |
-| Total des CP consommés 3 040 827 2 785 556 62 125 121 |  |  |  | 67 951 504 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI 2021 | 959 830 |  | 1 004 952 | 1 964 782 | 1 964 782 |
+| + | Consommation 2021 | 1 229 174 | 6 264 | 5 629 944 | 6 865 382 |  |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2021 |  |  | 17 697 582 | 17 697 582 | 37 697 582 |
+| + | Consommation 2021 | 70 685 |  | 36 330 083 | 36 400 768 |  |
+| 08 – Volet territorialisé du plan national d'action chlordécone | Prévision LFI 2021 | 856 110 | 112 500 | 2 017 343 | 2 985 953 | 2 985 953 |
+| + | Consommation 2021 | 1 437 219 | 78 534 | 2 248 980 | 3 764 733 |  |
+| 09 – Plan littoral 21 | Prévision LFI 2021 | 100 000 |  | 4 327 454 | 4 427 454 | 4 427 454 |
+| + | Consommation 2021 | 12 966 |  | 4 207 422 | 4 220 388 |  |
+| 10 – Fonds interministériel pour la transformation de la |  |  | 1 473 137 | 9 840 580 | 11 313 717 | 23 713 717 |
+| Guyane |  | 290 783 | 2 700 758 | 11 823 801 | 14 815 343 |  |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI 2021 |  |  | 693 403 | 693 403 | 693 403 |
+| + | Consommation 2021 |  |  | 665 667 | 665 667 |  |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | Prévision LFI 2021 |  |  | 1 270 025 | 1 270 025 | 1 270 025 |
+| + | Consommation 2021 |  |  | 1 219 224 | 1 219 224 |  |
+| Total des CP prévus en LFI 1 915 940 1 585 637 36 851 339 |  |  |  |  | 40 352 916 | 72 752 916 |
+| Ouvertures / annulations par FdC et AdP |  | \+36 938 500 (hors titre 2) |  |  | \+36 938 500 |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+15 999 792 (hors titre 2) |  |  | \+15 999 792 |  |
+| Total des CP ouverts |  | 93 291 208 (hors titre 2) |  |  | 93 291 208 |  |
+| Total des CP consommés 3 040 827 2 785 556 62 125 121 |  |  |  |  | 67 951 504 |  |
 <!-- /tableau -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
@@ -9040,30 +9040,30 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p262-t258 pages=262 -->
+<!-- tableau id=p262-t258 pages=262 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Eau - Agriculture en Bretagne |  | 1 967 274 | 1 967 274 |  | 1 964 782 | 1 964 782 |
-| + |  | 6 686 111 | 6 686 111 |  | 6 865 382 | 6 865 382 |
-| 04 – Programme exceptionnel d'investissements en faveur de la Corse |  | 16 690 760 | 36 690 760 |  | 17 697 582 | 37 697 582 |
-| + |  | 18 769 892 | 18 769 892 |  | 36 400 768 | 36 400 768 |
-| 08 – Volet territorialisé du plan national d'action chlordécone |  | 2 986 108 | 2 986 108 |  | 2 985 953 | 2 985 953 |
-| + |  | 4 979 931 | 4 979 931 |  | 3 764 733 | 3 764 733 |
-| 09 – Plan littoral 21 |  | 5 917 372 | 5 917 372 |  | 4 427 454 | 4 427 454 |
-| + |  | 5 569 206 | 5 569 206 |  | 4 220 388 | 4 220 388 |
-| 10 – Fonds interministériel pour la transformation de la Guyane |  | 11 915 330 | 110 115 330 |  | 11 313 717 | 23 713 717 |
-| + |  | 49 846 810 | 49 846 810 |  | 14 815 343 | 14 815 343 |
-| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire |  | 59 491 | 59 491 |  | 693 403 | 693 403 |
-| + |  | 57 111 | 57 111 |  | 665 667 | 665 667 |
-| 12 – Service d'incendie et de secours à |  | 1 270 091 | 1 270 091 |  | 1 270 025 | 1 270 025 |
-| Wallis-et-Futuna |  | 1 219 287 | 1 219 287 |  | 1 219 224 | 1 219 224 |
-| Total des crédits prévus en LFI * | 0 | 40 806 426 | 40 806 426 | 0 | 40 352 916 | 40 352 916 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+227 092 029 | \+227 092 029 |  | \+52 938 292 | \+52 938 292 |
-| Total des crédits ouverts | 0 | 267 898 455 | 267 898 455 | 0 | 93 291 208 | 93 291 208 |
-| Total des crédits consommés | 0 | 87 128 349 | 87 128 349 | 0 | 67 951 504 | 67 951 504 |
-| Crédits ouverts - crédits consommés |  | \+180 770 106 | \+180 770 106 |  | \+25 339 704 | \+25 339 704 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Eau - Agriculture en Bretagne | Prévision LFI |  | 1 967 274 | 1 967 274 |  | 1 964 782 | 1 964 782 |
+| + | Consommation |  | 6 686 111 | 6 686 111 |  | 6 865 382 | 6 865 382 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 16 690 760 | 36 690 760 |  | 17 697 582 | 37 697 582 |
+| + | Consommation |  | 18 769 892 | 18 769 892 |  | 36 400 768 | 36 400 768 |
+| 08 – Volet territorialisé du plan national d'action chlordécone | Prévision LFI |  | 2 986 108 | 2 986 108 |  | 2 985 953 | 2 985 953 |
+| + | Consommation |  | 4 979 931 | 4 979 931 |  | 3 764 733 | 3 764 733 |
+| 09 – Plan littoral 21 | Prévision LFI |  | 5 917 372 | 5 917 372 |  | 4 427 454 | 4 427 454 |
+| + | Consommation |  | 5 569 206 | 5 569 206 |  | 4 220 388 | 4 220 388 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | Prévision LFI |  | 11 915 330 | 110 115 330 |  | 11 313 717 | 23 713 717 |
+| + | Consommation |  | 49 846 810 | 49 846 810 |  | 14 815 343 | 14 815 343 |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | Prévision LFI |  | 59 491 | 59 491 |  | 693 403 | 693 403 |
+| + | Consommation |  | 57 111 | 57 111 |  | 665 667 | 665 667 |
+| 12 – Service d'incendie et de secours à |  |  | 1 270 091 | 1 270 091 |  | 1 270 025 | 1 270 025 |
+| Wallis-et-Futuna |  |  | 1 219 287 | 1 219 287 |  | 1 219 224 | 1 219 224 |
+| Total des crédits prévus en LFI * |  | 0 | 40 806 426 | 40 806 426 | 0 | 40 352 916 | 40 352 916 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+227 092 029 | \+227 092 029 |  | \+52 938 292 | \+52 938 292 |
+| Total des crédits ouverts |  | 0 | 267 898 455 | 267 898 455 | 0 | 93 291 208 | 93 291 208 |
+| Total des crédits consommés |  | 0 | 87 128 349 | 87 128 349 | 0 | 67 951 504 | 67 951 504 |
+| Crédits ouverts - crédits consommés |  |  | \+180 770 106 | \+180 770 106 |  | \+25 339 704 | \+25 339 704 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

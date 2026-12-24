@@ -315,60 +315,60 @@ L’indicateur de valeur ajoutée (VA) mesure l’impact économique de la garan
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 
-<!-- tableau id=p013-t250 pages=13-14 -->
-| Programme / Action / Sous-action LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 134 – Développement des entreprises et régulations | 1 790 399 579 |  |  | 1 795 130 850 |  |  |
-| + | 2 273 482 095 | \+26,98 % | 77 548 | 2 279 006 037 | \+26,95 % | 77 548 |
-| 04 – Développement des postes, des télécommunications et du numérique | 715 155 509 |  |  | 715 615 879 |  |  |
-| + | 738 618 594 | \+3,28 % |  | 738 618 594 | \+3,21 % |  |
-| 07 – Développement international des entreprises et attractivité du territoire | 135 657 468 |  |  | 135 657 468 |  |  |
-| + | 184 878 959 | \+36,28 % |  | 184 878 959 | \+36,28 % |  |
-| 08 – Expertise, conseil et inspection | 16 651 455 |  |  | 16 651 455 |  |  |
-| + | 16 275 320 | -2,26 % |  | 16 275 320 | -2,26 % |  |
-| 13 – Régulation des communications électroniques, des postes et de la distribution de | 21 864 198 |  |  | 23 901 751 |  |  |
-| + | 22 198 685 | \+1,53 % |  | 24 236 238 | \+1,40 % |  |
-| la presse (ARCEP) |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence | 22 859 834 |  |  | 24 159 834 |  |  |
-| + (Autorité de la concurrence) | 22 985 014 | \+0,55 % | 5 000 | 24 385 014 | \+0,93 % | 5 000 |
-| 23 – Industrie et services | 637 447 598 |  |  | 639 718 799 |  |  |
-| + | 1 041 689 121 | \+63,42 % |  | 1 043 729 121 | \+63,15 % |  |
-| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du | 240 763 517 |  |  | 239 425 664 |  |  |
-| + | 246 836 402 | \+2,52 % | 72 548 | 246 882 791 | \+3,11 % | 72 548 |
-| consommateur |  |  |  |  |  |  |
-| 343 – Plan France Très haut débit | 21 801 144 |  |  | 621 801 144 |  |  |
-| + | 74 113 790 | \+239,95 % |  | 437 733 772 | -29,60 % |  |
-| 01 – Réseaux d'initiative publique |  |  |  | 600 000 000 |  |  |
-| + | 65 822 818 |  |  | 434 500 000 | -27,58 % |  |
-| 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | 21 801 144 |  |  | 21 801 144 |  |  |
-| + | 8 290 972 | -61,97 % |  | 3 233 772 | -85,17 % |  |
-| 220 – Statistiques et études économiques | 432 461 030 |  | 7 800 000 | 435 331 024 |  | 7 800 000 |
-| + | 458 914 015 | \+6,12 % | 6 800 000 | 454 831 894 | \+4,48 % | 6 800 000 |
-| 01 – Infrastructures statistiques et missions régaliennes | 130 809 439 |  | 2 057 432 | 130 549 758 |  | 2 057 432 |
-| + | 143 446 848 | \+9,66 % | 1 027 099 | 142 446 849 | \+9,11 % | 1 027 099 |
-| 06 – Action régionale | 49 119 787 |  | 189 619 | 49 119 484 |  | 189 619 |
-| + | 46 957 715 | -4,40 % | 233 887 | 46 957 715 | -4,40 % | 233 887 |
-| 08 – Information économique, démographique et sociale | 119 093 283 |  | 2 052 949 | 119 100 623 |  | 2 052 949 |
-| + | 125 376 661 | \+5,28 % | 739 014 | 122 976 661 | \+3,25 % | 739 014 |
-| 09 – Pilotage, soutien et formation initiale | 133 438 521 |  | 3 500 000 | 136 561 159 |  | 3 500 000 |
-| + | 143 132 791 | \+7,26 % | 4 800 000 | 142 450 669 | \+4,31 % | 4 800 000 |
-| 305 – Stratégies économiques | 416 727 562 |  | 1 500 000 | 417 346 126 |  | 1 500 000 |
-| + | 714 516 859 | \+71,46 % | 1 500 000 | 715 866 859 | \+71,53 % | 1 500 000 |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le | 332 704 863 |  | 1 500 000 | 333 279 863 |  | 1 500 000 |
-| + | 624 490 545 | \+87,70 % | 1 500 000 | 625 070 545 | \+87,55 % | 1 500 000 |
-| cadre national, international et européen |  |  |  |  |  |  |
-| 02 – Développement international de l'économie française | 64 820 519 |  |  | 64 820 519 |  |  |
-| + | 70 806 314 | \+9,23 % |  | 70 106 314 | \+8,15 % |  |
-| 04 – Économie sociale, solidaire et responsable | 19 202 180 |  |  | 19 245 744 |  |  |
-| + | 19 220 000 | \+0,09 % |  | 20 690 000 | \+7,50 % |  |
-| 367 – Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « | 748 000 000 |  |  | 748 000 000 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| Participations financières de l'État » |  |  |  |  |  |  |
-| 01 – Assurer un niveau de recettes au CAS PFE permettant la réalisation des opérations | 748 000 000 |  |  | 748 000 000 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| patrimoniales prévues en 2023 |  |  |  |  |  |  |
-| Totaux | 3 409 389 315 |  | 9 300 000 | 4 017 609 144 |  | 9 300 000 |
-| + | 3 521 026 759 | \+3,27 % | 8 377 548 | 3 887 438 562 | -3,24 % | 8 377 548 |
+<!-- tableau id=p013-t250 pages=13-14 lignes="LFI 2022|PLF 2023" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 134 – Développement des entreprises et régulations | LFI 2022 | 1 790 399 579 |  |  | 1 795 130 850 |  |  |
+| + | PLF 2023 | 2 273 482 095 | \+26,98 % | 77 548 | 2 279 006 037 | \+26,95 % | 77 548 |
+| 04 – Développement des postes, des télécommunications et du numérique | LFI 2022 | 715 155 509 |  |  | 715 615 879 |  |  |
+| + | PLF 2023 | 738 618 594 | \+3,28 % |  | 738 618 594 | \+3,21 % |  |
+| 07 – Développement international des entreprises et attractivité du territoire | LFI 2022 | 135 657 468 |  |  | 135 657 468 |  |  |
+| + | PLF 2023 | 184 878 959 | \+36,28 % |  | 184 878 959 | \+36,28 % |  |
+| 08 – Expertise, conseil et inspection | LFI 2022 | 16 651 455 |  |  | 16 651 455 |  |  |
+| + | PLF 2023 | 16 275 320 | -2,26 % |  | 16 275 320 | -2,26 % |  |
+| 13 – Régulation des communications électroniques, des postes et de la distribution de | LFI 2022 | 21 864 198 |  |  | 23 901 751 |  |  |
+| + | PLF 2023 | 22 198 685 | \+1,53 % |  | 24 236 238 | \+1,40 % |  |
+| + la presse (ARCEP) |  |  |  |  |  |  |  |
+| 15 – Mise en oeuvre du droit de la concurrence | LFI 2022 | 22 859 834 |  |  | 24 159 834 |  |  |
+| + (Autorité de la concurrence) | PLF 2023 | 22 985 014 | \+0,55 % | 5 000 | 24 385 014 | \+0,93 % | 5 000 |
+| 23 – Industrie et services | LFI 2022 | 637 447 598 |  |  | 639 718 799 |  |  |
+| + | PLF 2023 | 1 041 689 121 | \+63,42 % |  | 1 043 729 121 | \+63,15 % |  |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du | LFI 2022 | 240 763 517 |  |  | 239 425 664 |  |  |
+| + | PLF 2023 | 246 836 402 | \+2,52 % | 72 548 | 246 882 791 | \+3,11 % | 72 548 |
+| + consommateur |  |  |  |  |  |  |  |
+| 343 – Plan France Très haut débit | LFI 2022 | 21 801 144 |  |  | 621 801 144 |  |  |
+| + | PLF 2023 | 74 113 790 | \+239,95 % |  | 437 733 772 | -29,60 % |  |
+| 01 – Réseaux d'initiative publique | LFI 2022 |  |  |  | 600 000 000 |  |  |
+| + | PLF 2023 | 65 822 818 |  |  | 434 500 000 | -27,58 % |  |
+| 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | LFI 2022 | 21 801 144 |  |  | 21 801 144 |  |  |
+| + | PLF 2023 | 8 290 972 | -61,97 % |  | 3 233 772 | -85,17 % |  |
+| 220 – Statistiques et études économiques | LFI 2022 | 432 461 030 |  | 7 800 000 | 435 331 024 |  | 7 800 000 |
+| + | PLF 2023 | 458 914 015 | \+6,12 % | 6 800 000 | 454 831 894 | \+4,48 % | 6 800 000 |
+| 01 – Infrastructures statistiques et missions régaliennes | LFI 2022 | 130 809 439 |  | 2 057 432 | 130 549 758 |  | 2 057 432 |
+| + | PLF 2023 | 143 446 848 | \+9,66 % | 1 027 099 | 142 446 849 | \+9,11 % | 1 027 099 |
+| 06 – Action régionale | LFI 2022 | 49 119 787 |  | 189 619 | 49 119 484 |  | 189 619 |
+| + | PLF 2023 | 46 957 715 | -4,40 % | 233 887 | 46 957 715 | -4,40 % | 233 887 |
+| 08 – Information économique, démographique et sociale | LFI 2022 | 119 093 283 |  | 2 052 949 | 119 100 623 |  | 2 052 949 |
+| + | PLF 2023 | 125 376 661 | \+5,28 % | 739 014 | 122 976 661 | \+3,25 % | 739 014 |
+| 09 – Pilotage, soutien et formation initiale | LFI 2022 | 133 438 521 |  | 3 500 000 | 136 561 159 |  | 3 500 000 |
+| + | PLF 2023 | 143 132 791 | \+7,26 % | 4 800 000 | 142 450 669 | \+4,31 % | 4 800 000 |
+| 305 – Stratégies économiques | LFI 2022 | 416 727 562 |  | 1 500 000 | 417 346 126 |  | 1 500 000 |
+| + | PLF 2023 | 714 516 859 | \+71,46 % | 1 500 000 | 715 866 859 | \+71,53 % | 1 500 000 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le | LFI 2022 | 332 704 863 |  | 1 500 000 | 333 279 863 |  | 1 500 000 |
+| + | PLF 2023 | 624 490 545 | \+87,70 % | 1 500 000 | 625 070 545 | \+87,55 % | 1 500 000 |
+| + cadre national, international et européen |  |  |  |  |  |  |  |
+| 02 – Développement international de l'économie française | LFI 2022 | 64 820 519 |  |  | 64 820 519 |  |  |
+| + | PLF 2023 | 70 806 314 | \+9,23 % |  | 70 106 314 | \+8,15 % |  |
+| 04 – Économie sociale, solidaire et responsable | LFI 2022 | 19 202 180 |  |  | 19 245 744 |  |  |
+| + | PLF 2023 | 19 220 000 | \+0,09 % |  | 20 690 000 | \+7,50 % |  |
+| 367 – Financement des opérations patrimoniales en 2023 sur le compte d'affectation spéciale « | LFI 2022 | 748 000 000 |  |  | 748 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| + Participations financières de l'État » |  |  |  |  |  |  |  |
+| 01 – Assurer un niveau de recettes au CAS PFE permettant la réalisation des opérations | LFI 2022 | 748 000 000 |  |  | 748 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| + patrimoniales prévues en 2023 |  |  |  |  |  |  |  |
+| Totaux | LFI 2022 | 3 409 389 315 |  | 9 300 000 | 4 017 609 144 |  | 9 300 000 |
+| + | PLF 2023 | 3 521 026 759 | \+3,27 % | 8 377 548 | 3 887 438 562 | -3,24 % | 8 377 548 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -996,62 +996,62 @@ En vertu des décrets d’attribution du ministère de l’Europe et des Affaire
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t263 pages=34 -->
+<!-- tableau id=p034-t263 pages=34 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | 0 | 43 573 000 | 0 | 667 882 509 | 3 700 000 | 715 155 509 | 0 |
-| + | 0 | 45 073 000 | 3 700 000 | 689 845 594 | 0 | 738 618 594 | 0 |
-| numérique |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | 0 | 135 657 468 | 0 | 0 | 0 | 135 657 468 | 0 |
-| + | 0 | 179 504 959 | 0 | 5 374 000 | 0 | 184 878 959 | 0 |
-| territoire |  |  |  |  |  |  |  |
-| 08 – Expertise, conseil et inspection | 16 562 046 | 89 409 | 0 | 0 | 0 | 16 651 455 | 0 |
-| + | 16 185 911 | 89 409 | 0 | 0 | 0 | 16 275 320 | 0 |
-| 13 – Régulation des communications électroniques, | 16 360 684 | 5 293 514 | 200 000 | 0 | 10 000 | 21 864 198 | 0 |
-| + | 16 618 171 | 5 360 514 | 200 000 | 0 | 20 000 | 22 198 685 | 0 |
-| des postes et de la distribution de la presse (ARCEP) |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | 18 769 764 | 3 660 070 | 430 000 | 0 | 0 | 22 859 834 | 0 |
-| + | 18 885 014 | 3 475 000 | 625 000 | 0 | 0 | 22 985 014 | 5 000 |
-| concurrence) |  |  |  |  |  |  |  |
-| 23 – Industrie et services | 110 567 040 | 6 279 265 | 0 | 520 601 293 | 0 | 637 447 598 | 0 |
-| + | 114 763 361 | 36 541 176 | 0 | 890 384 584 | 0 | 1 041 689 121 | 0 |
-| 24 – Régulation concurrentielle des marchés, protection économique | 223 994 444 | 10 883 704 | 0 | 5 885 369 | 0 | 240 763 517 | 0 |
-| + | 231 236 387 | 9 714 646 | 0 | 5 885 369 | 0 | 246 836 402 | 72 548 |
-| et sécurité du consommateur |  |  |  |  |  |  |  |
-| Totaux | 386 253 978 | 205 436 430 | 630 000 | 1 194 369 171 | 3 710 000 | 1 790 399 579 | 0 |
-| + | 397 688 844 | 279 758 704 | 4 525 000 | 1 591 489 547 | 20 000 | 2 273 482 095 | 77 548 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Développement des postes, des télécommunications et du | LFI 2022 | 0 | 43 573 000 | 0 | 667 882 509 | 3 700 000 | 715 155 509 | 0 |
+| + | PLF 2023 | 0 | 45 073 000 | 3 700 000 | 689 845 594 | 0 | 738 618 594 | 0 |
+| + numérique |  |  |  |  |  |  |  |  |
+| 07 – Développement international des entreprises et attractivité du | LFI 2022 | 0 | 135 657 468 | 0 | 0 | 0 | 135 657 468 | 0 |
+| + | PLF 2023 | 0 | 179 504 959 | 0 | 5 374 000 | 0 | 184 878 959 | 0 |
+| + territoire |  |  |  |  |  |  |  |  |
+| 08 – Expertise, conseil et inspection | LFI 2022 | 16 562 046 | 89 409 | 0 | 0 | 0 | 16 651 455 | 0 |
+| + | PLF 2023 | 16 185 911 | 89 409 | 0 | 0 | 0 | 16 275 320 | 0 |
+| 13 – Régulation des communications électroniques, | LFI 2022 | 16 360 684 | 5 293 514 | 200 000 | 0 | 10 000 | 21 864 198 | 0 |
+| + | PLF 2023 | 16 618 171 | 5 360 514 | 200 000 | 0 | 20 000 | 22 198 685 | 0 |
+| + des postes et de la distribution de la presse (ARCEP) |  |  |  |  |  |  |  |  |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | LFI 2022 | 18 769 764 | 3 660 070 | 430 000 | 0 | 0 | 22 859 834 | 0 |
+| + | PLF 2023 | 18 885 014 | 3 475 000 | 625 000 | 0 | 0 | 22 985 014 | 5 000 |
+| + concurrence) |  |  |  |  |  |  |  |  |
+| 23 – Industrie et services | LFI 2022 | 110 567 040 | 6 279 265 | 0 | 520 601 293 | 0 | 637 447 598 | 0 |
+| + | PLF 2023 | 114 763 361 | 36 541 176 | 0 | 890 384 584 | 0 | 1 041 689 121 | 0 |
+| 24 – Régulation concurrentielle des marchés, protection économique | LFI 2022 | 223 994 444 | 10 883 704 | 0 | 5 885 369 | 0 | 240 763 517 | 0 |
+| + | PLF 2023 | 231 236 387 | 9 714 646 | 0 | 5 885 369 | 0 | 246 836 402 | 72 548 |
+| + et sécurité du consommateur |  |  |  |  |  |  |  |  |
+| Totaux | LFI 2022 | 386 253 978 | 205 436 430 | 630 000 | 1 194 369 171 | 3 710 000 | 1 790 399 579 | 0 |
+| + | PLF 2023 | 397 688 844 | 279 758 704 | 4 525 000 | 1 591 489 547 | 20 000 | 2 273 482 095 | 77 548 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p034-t575 pages=34-35 -->
+<!-- tableau id=p034-t575 pages=34-35 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | 0 | 44 033 370 | 0 | 667 882 509 | 3 700 000 | 715 615 879 | 0 |
-| + | 0 | 45 073 000 | 3 700 000 | 689 845 594 | 0 | 738 618 594 | 0 |
-| numérique |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | 0 | 135 657 468 | 0 | 0 | 0 | 135 657 468 | 0 |
-| + | 0 | 179 504 959 | 0 | 5 374 000 | 0 | 184 878 959 | 0 |
-| territoire |  |  |  |  |  |  |  |
-| 08 – Expertise, conseil et inspection | 16 562 046 | 89 409 | 0 | 0 | 0 | 16 651 455 | 0 |
-| + | 16 185 911 | 89 409 | 0 | 0 | 0 | 16 275 320 | 0 |
-| 13 – Régulation des communications électroniques, | 16 360 684 | 7 381 067 | 150 000 | 0 | 10 000 | 23 901 751 | 0 |
-| + | 16 618 171 | 7 398 067 | 200 000 | 0 | 20 000 | 24 236 238 | 0 |
-| des postes et de la distribution de la presse (ARCEP) |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | 18 769 764 | 4 960 070 | 430 000 | 0 | 0 | 24 159 834 | 0 |
-| + | 18 885 014 | 4 845 000 | 655 000 | 0 | 0 | 24 385 014 | 5 000 |
-| concurrence) |  |  |  |  |  |  |  |
-| 23 – Industrie et services | 110 567 040 | 7 050 466 | 0 | 522 101 293 | 0 | 639 718 799 | 0 |
-| + | 114 763 361 | 36 541 176 | 0 | 892 424 584 | 0 | 1 043 729 121 | 0 |
-| 24 – Régulation concurrentielle des marchés, protection économique | 223 994 444 | 9 545 851 | 0 | 5 885 369 | 0 | 239 425 664 | 0 |
-| + | 231 236 387 | 9 761 035 | 0 | 5 885 369 | 0 | 246 882 791 | 72 548 |
-| et sécurité du consommateur |  |  |  |  |  |  |  |
-| Totaux | 386 253 978 | 208 717 701 | 580 000 | 1 195 869 171 | 3 710 000 | 1 795 130 850 | 0 |
-| + | 397 688 844 | 283 212 646 | 4 555 000 | 1 593 529 547 | 20 000 | 2 279 006 037 | 77 548 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 04 – Développement des postes, des télécommunications et du | LFI 2022 | 0 | 44 033 370 | 0 | 667 882 509 | 3 700 000 | 715 615 879 | 0 |
+| + | PLF 2023 | 0 | 45 073 000 | 3 700 000 | 689 845 594 | 0 | 738 618 594 | 0 |
+| + numérique |  |  |  |  |  |  |  |  |
+| 07 – Développement international des entreprises et attractivité du | LFI 2022 | 0 | 135 657 468 | 0 | 0 | 0 | 135 657 468 | 0 |
+| + | PLF 2023 | 0 | 179 504 959 | 0 | 5 374 000 | 0 | 184 878 959 | 0 |
+| + territoire |  |  |  |  |  |  |  |  |
+| 08 – Expertise, conseil et inspection | LFI 2022 | 16 562 046 | 89 409 | 0 | 0 | 0 | 16 651 455 | 0 |
+| + | PLF 2023 | 16 185 911 | 89 409 | 0 | 0 | 0 | 16 275 320 | 0 |
+| 13 – Régulation des communications électroniques, | LFI 2022 | 16 360 684 | 7 381 067 | 150 000 | 0 | 10 000 | 23 901 751 | 0 |
+| + | PLF 2023 | 16 618 171 | 7 398 067 | 200 000 | 0 | 20 000 | 24 236 238 | 0 |
+| + des postes et de la distribution de la presse (ARCEP) |  |  |  |  |  |  |  |  |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | LFI 2022 | 18 769 764 | 4 960 070 | 430 000 | 0 | 0 | 24 159 834 | 0 |
+| + | PLF 2023 | 18 885 014 | 4 845 000 | 655 000 | 0 | 0 | 24 385 014 | 5 000 |
+| + concurrence) |  |  |  |  |  |  |  |  |
+| 23 – Industrie et services | LFI 2022 | 110 567 040 | 7 050 466 | 0 | 522 101 293 | 0 | 639 718 799 | 0 |
+| + | PLF 2023 | 114 763 361 | 36 541 176 | 0 | 892 424 584 | 0 | 1 043 729 121 | 0 |
+| 24 – Régulation concurrentielle des marchés, protection économique | LFI 2022 | 223 994 444 | 9 545 851 | 0 | 5 885 369 | 0 | 239 425 664 | 0 |
+| + | PLF 2023 | 231 236 387 | 9 761 035 | 0 | 5 885 369 | 0 | 246 882 791 | 72 548 |
+| + et sécurité du consommateur |  |  |  |  |  |  |  |  |
+| Totaux | LFI 2022 | 386 253 978 | 208 717 701 | 580 000 | 1 195 869 171 | 3 710 000 | 1 795 130 850 | 0 |
+| + | PLF 2023 | 397 688 844 | 283 212 646 | 4 555 000 | 1 593 529 547 | 20 000 | 2 279 006 037 | 77 548 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1062,78 +1062,78 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p036-t226 pages=36 -->
+<!-- tableau id=p036-t226 pages=36 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 386 253 978 |  | 386 253 978 |  |
-| + | 397 688 844 |  | 397 688 844 |  |
-| + | 403 700 356 |  | 403 700 356 |  |
-| + | 406 262 364 |  | 406 262 364 |  |
-| 3 - Dépenses de fonctionnement | 205 436 430 |  | 208 717 701 |  |
-| + | 279 758 704 | 77 548 | 283 212 646 | 77 548 |
-| + | 301 693 689 | 77 548 | 287 678 349 | 77 548 |
-| + | 278 717 687 | 77 548 | 280 828 016 | 77 548 |
-| 5 - Dépenses d’investissement | 630 000 |  | 580 000 |  |
-| + | 4 525 000 |  | 4 555 000 |  |
-| + | 3 700 000 |  | 3 700 000 |  |
-| + | 500 000 |  | 500 000 |  |
-| 6 - Dépenses d’intervention | 1 194 369 171 |  | 1 195 869 171 |  |
-| + | 1 591 489 547 |  | 1 593 529 547 |  |
-| + | 1 916 284 407 |  | 1 916 299 407 |  |
-| + | 2 183 214 688 |  | 2 183 214 688 |  |
-| 7 - Dépenses d’opérations financières | 3 710 000 |  | 3 710 000 |  |
-| + | 20 000 |  | 20 000 |  |
-| + | 15 000 |  | 15 000 |  |
-| + | 9 000 |  | 9 000 |  |
-| Totaux | 1 790 399 579 |  | 1 795 130 850 |  |
-| + | 2 273 482 095 | 77 548 | 2 279 006 037 | 77 548 |
-| + | 2 625 393 452 | 77 548 | 2 611 393 112 | 77 548 |
-| + | 2 868 703 739 | 77 548 | 2 870 814 068 | 77 548 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 386 253 978 |  | 386 253 978 |  |
+| + | PLF 2023 | 397 688 844 |  | 397 688 844 |  |
+| + | Prévision indicative 2024 | 403 700 356 |  | 403 700 356 |  |
+| + | Prévision indicative 2025 | 406 262 364 |  | 406 262 364 |  |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 205 436 430 |  | 208 717 701 |  |
+| + | PLF 2023 | 279 758 704 | 77 548 | 283 212 646 | 77 548 |
+| + | Prévision indicative 2024 | 301 693 689 | 77 548 | 287 678 349 | 77 548 |
+| + | Prévision indicative 2025 | 278 717 687 | 77 548 | 280 828 016 | 77 548 |
+| 5 - Dépenses d’investissement | LFI 2022 | 630 000 |  | 580 000 |  |
+| + | PLF 2023 | 4 525 000 |  | 4 555 000 |  |
+| + | Prévision indicative 2024 | 3 700 000 |  | 3 700 000 |  |
+| + | Prévision indicative 2025 | 500 000 |  | 500 000 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 1 194 369 171 |  | 1 195 869 171 |  |
+| + | PLF 2023 | 1 591 489 547 |  | 1 593 529 547 |  |
+| + | Prévision indicative 2024 | 1 916 284 407 |  | 1 916 299 407 |  |
+| + | Prévision indicative 2025 | 2 183 214 688 |  | 2 183 214 688 |  |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 3 710 000 |  | 3 710 000 |  |
+| + | PLF 2023 | 20 000 |  | 20 000 |  |
+| + | Prévision indicative 2024 | 15 000 |  | 15 000 |  |
+| + | Prévision indicative 2025 | 9 000 |  | 9 000 |  |
+| Totaux | LFI 2022 | 1 790 399 579 |  | 1 795 130 850 |  |
+| + | PLF 2023 | 2 273 482 095 | 77 548 | 2 279 006 037 | 77 548 |
+| + | Prévision indicative 2024 | 2 625 393 452 | 77 548 | 2 611 393 112 | 77 548 |
+| + | Prévision indicative 2025 | 2 868 703 739 | 77 548 | 2 870 814 068 | 77 548 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p036-t630 pages=36-37 -->
+<!-- tableau id=p036-t630 pages=36-37 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 386 253 978 |  | 386 253 978 |  |
-| + | 397 688 844 |  | 397 688 844 |  |
-| 21 – Rémunérations d’activité | 243 868 480 |  | 243 868 480 |  |
-| + | 256 592 420 |  | 256 592 420 |  |
-| 22 – Cotisations et contributions sociales | 137 668 797 |  | 137 668 797 |  |
-| + | 138 186 471 |  | 138 186 471 |  |
-| 23 – Prestations sociales et allocations diverses | 4 716 701 |  | 4 716 701 |  |
-| + | 2 909 953 |  | 2 909 953 |  |
-| 3 – Dépenses de fonctionnement | 205 436 430 |  | 208 717 701 |  |
-| + | 279 758 704 | 77 548 | 283 212 646 | 77 548 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 80 266 317 |  | 83 547 588 |  |
-| + | 108 773 780 | 77 548 | 112 227 722 | 77 548 |
-| 32 – Subventions pour charges de service public | 125 170 113 |  | 125 170 113 |  |
-| + | 170 984 924 |  | 170 984 924 |  |
-| 5 – Dépenses d’investissement | 630 000 |  | 580 000 |  |
-| + | 4 525 000 |  | 4 555 000 |  |
-| 52 – Dépenses pour immobilisations incorporelles de l’État | 630 000 |  | 580 000 |  |
-| + | 825 000 |  | 855 000 |  |
-| 53 – Subventions pour charges d'investissement | 3 700 000 |  | 3 700 000 |  |
-| 6 – Dépenses d’intervention | 1 194 369 171 |  | 1 195 869 171 |  |
-| + | 1 591 489 547 |  | 1 593 529 547 |  |
-| 62 – Transferts aux entreprises | 1 153 247 416 |  | 1 153 742 416 |  |
-| + | 1 536 020 216 |  | 1 538 020 216 |  |
-| 63 – Transferts aux collectivités territoriales | 9 000 000 |  | 9 000 000 |  |
-| + | 9 000 000 |  | 9 000 000 |  |
-| 64 – Transferts aux autres collectivités | 32 121 755 |  | 33 126 755 |  |
-| + | 46 469 331 |  | 46 509 331 |  |
-| 7 – Dépenses d’opérations financières | 3 710 000 |  | 3 710 000 |  |
-| + | 20 000 |  | 20 000 |  |
-| 71 – Prêts et avances | 10 000 |  | 10 000 |  |
-| + | 20 000 |  | 20 000 |  |
-| 72 – Dotations en fonds propres | 3 700 000 |  | 3 700 000 |  |
-| Totaux | 1 790 399 579 |  | 1 795 130 850 |  |
-| + | 2 273 482 095 | 77 548 | 2 279 006 037 | 77 548 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 386 253 978 |  | 386 253 978 |  |
+| + | PLF 2023 | 397 688 844 |  | 397 688 844 |  |
+| 21 – Rémunérations d’activité | LFI 2022 | 243 868 480 |  | 243 868 480 |  |
+| + | PLF 2023 | 256 592 420 |  | 256 592 420 |  |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 137 668 797 |  | 137 668 797 |  |
+| + | PLF 2023 | 138 186 471 |  | 138 186 471 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 4 716 701 |  | 4 716 701 |  |
+| + | PLF 2023 | 2 909 953 |  | 2 909 953 |  |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 205 436 430 |  | 208 717 701 |  |
+| + | PLF 2023 | 279 758 704 | 77 548 | 283 212 646 | 77 548 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 80 266 317 |  | 83 547 588 |  |
+| + | PLF 2023 | 108 773 780 | 77 548 | 112 227 722 | 77 548 |
+| 32 – Subventions pour charges de service public | LFI 2022 | 125 170 113 |  | 125 170 113 |  |
+| + | PLF 2023 | 170 984 924 |  | 170 984 924 |  |
+| 5 – Dépenses d’investissement | LFI 2022 | 630 000 |  | 580 000 |  |
+| + | PLF 2023 | 4 525 000 |  | 4 555 000 |  |
+| 52 – Dépenses pour immobilisations incorporelles de l’État | LFI 2022 | 630 000 |  | 580 000 |  |
+| + | PLF 2023 | 825 000 |  | 855 000 |  |
+| 53 – Subventions pour charges d'investissement | PLF 2023 | 3 700 000 |  | 3 700 000 |  |
+| 6 – Dépenses d’intervention | LFI 2022 | 1 194 369 171 |  | 1 195 869 171 |  |
+| + | PLF 2023 | 1 591 489 547 |  | 1 593 529 547 |  |
+| 62 – Transferts aux entreprises | LFI 2022 | 1 153 247 416 |  | 1 153 742 416 |  |
+| + | PLF 2023 | 1 536 020 216 |  | 1 538 020 216 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2022 | 9 000 000 |  | 9 000 000 |  |
+| + | PLF 2023 | 9 000 000 |  | 9 000 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2022 | 32 121 755 |  | 33 126 755 |  |
+| + | PLF 2023 | 46 469 331 |  | 46 509 331 |  |
+| 7 – Dépenses d’opérations financières | LFI 2022 | 3 710 000 |  | 3 710 000 |  |
+| + | PLF 2023 | 20 000 |  | 20 000 |  |
+| 71 – Prêts et avances | LFI 2022 | 10 000 |  | 10 000 |  |
+| + | PLF 2023 | 20 000 |  | 20 000 |  |
+| 72 – Dotations en fonds propres | PLF 2023 | 3 700 000 |  | 3 700 000 |  |
+| Totaux | LFI 2022 | 1 790 399 579 |  | 1 795 130 850 |  |
+| + | PLF 2023 | 2 273 482 095 | 77 548 | 2 279 006 037 | 77 548 |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -3389,32 +3389,32 @@ Au T4 2021, 8,5 millions de locaux étaient raccordables à la fibre optique ju
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p098-t263 pages=98 -->
+<!-- tableau id=p098-t263 pages=98 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Réseaux d'initiative publique | 0 | 0 |
-| + | 65 822 818 | 0 |
-| 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | 21 801 144 | 0 |
-| + | 8 290 972 | 0 |
-| Totaux | 21 801 144 | 0 |
-| + | 74 113 790 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 65 822 818 | 0 |
+| 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | LFI 2022 | 21 801 144 | 0 |
+| + | PLF 2023 | 8 290 972 | 0 |
+| Totaux | LFI 2022 | 21 801 144 | 0 |
+| + | PLF 2023 | 74 113 790 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p098-t419 pages=98 -->
+<!-- tableau id=p098-t419 pages=98 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Réseaux d'initiative publique | 600 000 000 | 0 |
-| + | 434 500 000 | 0 |
-| 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | 21 801 144 | 0 |
-| + | 3 233 772 | 0 |
-| Totaux | 621 801 144 | 0 |
-| + | 437 733 772 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Réseaux d'initiative publique | LFI 2022 | 600 000 000 | 0 |
+| + | PLF 2023 | 434 500 000 | 0 |
+| 02 – Autres projets concourant à la mise en œuvre du plan France très haut débit | LFI 2022 | 21 801 144 | 0 |
+| + | PLF 2023 | 3 233 772 | 0 |
+| Totaux | LFI 2022 | 621 801 144 | 0 |
+| + | PLF 2023 | 437 733 772 | 0 |
 <!-- /tableau -->
 
 <!-- p. 99 -->
@@ -3422,34 +3422,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p099-t226 pages=99 -->
+<!-- tableau id=p099-t226 pages=99 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 - Dépenses d’intervention | 21 801 144 |  | 621 801 144 |  |
-| + | 74 113 790 |  | 437 733 772 |  |
-| + | 3 800 000 |  | 425 450 000 |  |
-| + | 3 800 000 |  | 415 210 750 |  |
-| Totaux | 21 801 144 |  | 621 801 144 |  |
-| + | 74 113 790 |  | 437 733 772 |  |
-| + | 3 800 000 |  | 425 450 000 |  |
-| + | 3 800 000 |  | 415 210 750 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2022 | 21 801 144 |  | 621 801 144 |  |
+| + | PLF 2023 | 74 113 790 |  | 437 733 772 |  |
+| + | Prévision indicative 2024 | 3 800 000 |  | 425 450 000 |  |
+| + | Prévision indicative 2025 | 3 800 000 |  | 415 210 750 |  |
+| Totaux | LFI 2022 | 21 801 144 |  | 621 801 144 |  |
+| + | PLF 2023 | 74 113 790 |  | 437 733 772 |  |
+| + | Prévision indicative 2024 | 3 800 000 |  | 425 450 000 |  |
+| + | Prévision indicative 2025 | 3 800 000 |  | 415 210 750 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p099-t479 pages=99 -->
+<!-- tableau id=p099-t479 pages=99 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 21 801 144 |  | 621 801 144 |  |
-| + | 74 113 790 |  | 437 733 772 |  |
-| 63 – Transferts aux collectivités territoriales | 21 801 144 |  | 621 801 144 |  |
-| + | 74 113 790 |  | 437 733 772 |  |
-| Totaux | 21 801 144 |  | 621 801 144 |  |
-| + | 74 113 790 |  | 437 733 772 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2022 | 21 801 144 |  | 621 801 144 |  |
+| + | PLF 2023 | 74 113 790 |  | 437 733 772 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2022 | 21 801 144 |  | 621 801 144 |  |
+| + | PLF 2023 | 74 113 790 |  | 437 733 772 |  |
+| Totaux | LFI 2022 | 21 801 144 |  | 621 801 144 |  |
+| + | PLF 2023 | 74 113 790 |  | 437 733 772 |  |
 <!-- /tableau -->
 
 <!-- p. 100 -->
@@ -3869,40 +3869,40 @@ L’Insee porte une attention particulière à l’appréciation des utilisateur
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p113-t263 pages=113 -->
+<!-- tableau id=p113-t263 pages=113 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Infrastructures statistiques et missions régaliennes | 101 596 735 | 5 968 923 | 23 243 781 | 130 809 439 | 2 057 432 |
-| + | 113 199 804 | 10 197 280 | 20 049 764 | 143 446 848 | 1 027 099 |
-| 06 – Action régionale | 48 203 216 | 916 571 | 0 | 49 119 787 | 189 619 |
-| + | 46 334 595 | 623 120 | 0 | 46 957 715 | 233 887 |
-| 08 – Information économique, démographique et sociale | 114 584 966 | 4 508 317 | 0 | 119 093 283 | 2 052 949 |
-| + | 117 322 899 | 8 053 762 | 0 | 125 376 661 | 739 014 |
-| 09 – Pilotage, soutien et formation initiale | 104 228 885 | 29 209 636 | 0 | 133 438 521 | 3 500 000 |
-| + | 106 261 540 | 36 871 251 | 0 | 143 132 791 | 4 800 000 |
-| Totaux | 368 613 802 | 40 603 447 | 23 243 781 | 432 461 030 | 7 800 000 |
-| + | 383 118 838 | 55 745 413 | 20 049 764 | 458 914 015 | 6 800 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Infrastructures statistiques et missions régaliennes | LFI 2022 | 101 596 735 | 5 968 923 | 23 243 781 | 130 809 439 | 2 057 432 |
+| + | PLF 2023 | 113 199 804 | 10 197 280 | 20 049 764 | 143 446 848 | 1 027 099 |
+| 06 – Action régionale | LFI 2022 | 48 203 216 | 916 571 | 0 | 49 119 787 | 189 619 |
+| + | PLF 2023 | 46 334 595 | 623 120 | 0 | 46 957 715 | 233 887 |
+| 08 – Information économique, démographique et sociale | LFI 2022 | 114 584 966 | 4 508 317 | 0 | 119 093 283 | 2 052 949 |
+| + | PLF 2023 | 117 322 899 | 8 053 762 | 0 | 125 376 661 | 739 014 |
+| 09 – Pilotage, soutien et formation initiale | LFI 2022 | 104 228 885 | 29 209 636 | 0 | 133 438 521 | 3 500 000 |
+| + | PLF 2023 | 106 261 540 | 36 871 251 | 0 | 143 132 791 | 4 800 000 |
+| Totaux | LFI 2022 | 368 613 802 | 40 603 447 | 23 243 781 | 432 461 030 | 7 800 000 |
+| + | PLF 2023 | 383 118 838 | 55 745 413 | 20 049 764 | 458 914 015 | 6 800 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p113-t462 pages=113 -->
+<!-- tableau id=p113-t462 pages=113 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Infrastructures statistiques et missions régaliennes | 101 596 735 | 5 709 242 | 23 243 781 | 130 549 758 | 2 057 432 |
-| + | 113 199 804 | 9 197 281 | 20 049 764 | 142 446 849 | 1 027 099 |
-| 06 – Action régionale | 48 203 216 | 916 268 | 0 | 49 119 484 | 189 619 |
-| + | 46 334 595 | 623 120 | 0 | 46 957 715 | 233 887 |
-| 08 – Information économique, démographique et sociale | 114 584 966 | 4 515 657 | 0 | 119 100 623 | 2 052 949 |
-| + | 117 322 899 | 5 653 762 | 0 | 122 976 661 | 739 014 |
-| 09 – Pilotage, soutien et formation initiale | 104 228 885 | 32 332 274 | 0 | 136 561 159 | 3 500 000 |
-| + | 106 261 540 | 36 189 129 | 0 | 142 450 669 | 4 800 000 |
-| Totaux | 368 613 802 | 43 473 441 | 23 243 781 | 435 331 024 | 7 800 000 |
-| + | 383 118 838 | 51 663 292 | 20 049 764 | 454 831 894 | 6 800 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Infrastructures statistiques et missions régaliennes | LFI 2022 | 101 596 735 | 5 709 242 | 23 243 781 | 130 549 758 | 2 057 432 |
+| + | PLF 2023 | 113 199 804 | 9 197 281 | 20 049 764 | 142 446 849 | 1 027 099 |
+| 06 – Action régionale | LFI 2022 | 48 203 216 | 916 268 | 0 | 49 119 484 | 189 619 |
+| + | PLF 2023 | 46 334 595 | 623 120 | 0 | 46 957 715 | 233 887 |
+| 08 – Information économique, démographique et sociale | LFI 2022 | 114 584 966 | 4 515 657 | 0 | 119 100 623 | 2 052 949 |
+| + | PLF 2023 | 117 322 899 | 5 653 762 | 0 | 122 976 661 | 739 014 |
+| 09 – Pilotage, soutien et formation initiale | LFI 2022 | 104 228 885 | 32 332 274 | 0 | 136 561 159 | 3 500 000 |
+| + | PLF 2023 | 106 261 540 | 36 189 129 | 0 | 142 450 669 | 4 800 000 |
+| Totaux | LFI 2022 | 368 613 802 | 43 473 441 | 23 243 781 | 435 331 024 | 7 800 000 |
+| + | PLF 2023 | 383 118 838 | 51 663 292 | 20 049 764 | 454 831 894 | 6 800 000 |
 <!-- /tableau -->
 
 <!-- p. 114 -->
@@ -3910,54 +3910,54 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p114-t206 pages=114 -->
+<!-- tableau id=p114-t206 pages=114 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 368 613 802 | 800 000 | 368 613 802 | 800 000 |
-| + | 383 118 838 | 800 000 | 383 118 838 | 800 000 |
-| + | 384 960 828 | 800 000 | 384 960 828 | 800 000 |
-| + | 385 116 279 | 800 000 | 385 116 279 | 800 000 |
-| 3 - Dépenses de fonctionnement | 40 603 447 | 7 000 000 | 43 473 441 | 7 000 000 |
-| + | 55 745 413 | 6 000 000 | 51 663 292 | 6 000 000 |
-| + | 67 870 044 | 6 000 000 | 55 681 658 | 6 000 000 |
-| + | 51 104 993 | 6 000 000 | 51 887 024 | 6 000 000 |
-| 6 - Dépenses d’intervention | 23 243 781 |  | 23 243 781 |  |
-| + | 20 049 764 |  | 20 049 764 |  |
-| + | 21 963 684 |  | 21 863 684 |  |
-| + | 19 701 785 |  | 19 801 785 |  |
-| Totaux | 432 461 030 | 7 800 000 | 435 331 024 | 7 800 000 |
-| + | 458 914 015 | 6 800 000 | 454 831 894 | 6 800 000 |
-| + | 474 794 556 | 6 800 000 | 462 506 170 | 6 800 000 |
-| + | 455 923 057 | 6 800 000 | 456 805 088 | 6 800 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 368 613 802 | 800 000 | 368 613 802 | 800 000 |
+| + | PLF 2023 | 383 118 838 | 800 000 | 383 118 838 | 800 000 |
+| + | Prévision indicative 2024 | 384 960 828 | 800 000 | 384 960 828 | 800 000 |
+| + | Prévision indicative 2025 | 385 116 279 | 800 000 | 385 116 279 | 800 000 |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 40 603 447 | 7 000 000 | 43 473 441 | 7 000 000 |
+| + | PLF 2023 | 55 745 413 | 6 000 000 | 51 663 292 | 6 000 000 |
+| + | Prévision indicative 2024 | 67 870 044 | 6 000 000 | 55 681 658 | 6 000 000 |
+| + | Prévision indicative 2025 | 51 104 993 | 6 000 000 | 51 887 024 | 6 000 000 |
+| 6 - Dépenses d’intervention | LFI 2022 | 23 243 781 |  | 23 243 781 |  |
+| + | PLF 2023 | 20 049 764 |  | 20 049 764 |  |
+| + | Prévision indicative 2024 | 21 963 684 |  | 21 863 684 |  |
+| + | Prévision indicative 2025 | 19 701 785 |  | 19 801 785 |  |
+| Totaux | LFI 2022 | 432 461 030 | 7 800 000 | 435 331 024 | 7 800 000 |
+| + | PLF 2023 | 458 914 015 | 6 800 000 | 454 831 894 | 6 800 000 |
+| + | Prévision indicative 2024 | 474 794 556 | 6 800 000 | 462 506 170 | 6 800 000 |
+| + | Prévision indicative 2025 | 455 923 057 | 6 800 000 | 456 805 088 | 6 800 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p114-t514 pages=114 -->
+<!-- tableau id=p114-t514 pages=114 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 368 613 802 | 800 000 | 368 613 802 | 800 000 |
-| + | 383 118 838 | 800 000 | 383 118 838 | 800 000 |
-| 21 – Rémunérations d’activité | 234 887 619 | 509 026 | 234 887 619 | 509 026 |
-| + | 244 943 135 | 511 472 | 244 943 135 | 511 472 |
-| 22 – Cotisations et contributions sociales | 132 117 443 | 287 474 | 132 117 443 | 287 474 |
-| + | 136 172 535 | 284 345 | 136 172 535 | 284 345 |
-| 23 – Prestations sociales et allocations diverses | 1 608 740 | 3 500 | 1 608 740 | 3 500 |
-| + | 2 003 168 | 4 183 | 2 003 168 | 4 183 |
-| 3 – Dépenses de fonctionnement | 40 603 447 | 7 000 000 | 43 473 441 | 7 000 000 |
-| + | 55 745 413 | 6 000 000 | 51 663 292 | 6 000 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 40 603 447 | 7 000 000 | 43 473 441 | 7 000 000 |
-| + | 55 745 413 | 6 000 000 | 51 663 292 | 6 000 000 |
-| 6 – Dépenses d’intervention | 23 243 781 |  | 23 243 781 |  |
-| + | 20 049 764 |  | 20 049 764 |  |
-| 63 – Transferts aux collectivités territoriales | 23 243 781 |  | 23 243 781 |  |
-| + | 20 049 764 |  | 20 049 764 |  |
-| Totaux | 432 461 030 | 7 800 000 | 435 331 024 | 7 800 000 |
-| + | 458 914 015 | 6 800 000 | 454 831 894 | 6 800 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 368 613 802 | 800 000 | 368 613 802 | 800 000 |
+| + | PLF 2023 | 383 118 838 | 800 000 | 383 118 838 | 800 000 |
+| 21 – Rémunérations d’activité | LFI 2022 | 234 887 619 | 509 026 | 234 887 619 | 509 026 |
+| + | PLF 2023 | 244 943 135 | 511 472 | 244 943 135 | 511 472 |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 132 117 443 | 287 474 | 132 117 443 | 287 474 |
+| + | PLF 2023 | 136 172 535 | 284 345 | 136 172 535 | 284 345 |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 1 608 740 | 3 500 | 1 608 740 | 3 500 |
+| + | PLF 2023 | 2 003 168 | 4 183 | 2 003 168 | 4 183 |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 40 603 447 | 7 000 000 | 43 473 441 | 7 000 000 |
+| + | PLF 2023 | 55 745 413 | 6 000 000 | 51 663 292 | 6 000 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 40 603 447 | 7 000 000 | 43 473 441 | 7 000 000 |
+| + | PLF 2023 | 55 745 413 | 6 000 000 | 51 663 292 | 6 000 000 |
+| 6 – Dépenses d’intervention | LFI 2022 | 23 243 781 |  | 23 243 781 |  |
+| + | PLF 2023 | 20 049 764 |  | 20 049 764 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2022 | 23 243 781 |  | 23 243 781 |  |
+| + | PLF 2023 | 20 049 764 |  | 20 049 764 |  |
+| Totaux | LFI 2022 | 432 461 030 | 7 800 000 | 435 331 024 | 7 800 000 |
+| + | PLF 2023 | 458 914 015 | 6 800 000 | 454 831 894 | 6 800 000 |
 <!-- /tableau -->
 
 <!-- p. 115 -->
@@ -4948,38 +4948,38 @@ S’agissant du coût complet, l’hypothèse formulée est celle d’une baiss
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p140-t263 pages=140 -->
+<!-- tableau id=p140-t263 pages=140 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, | 70 004 863 | 261 600 000 | 1 100 000 | 332 704 863 | 1 500 000 |
-| + | 78 670 545 | 544 600 000 | 1 220 000 | 624 490 545 | 1 500 000 |
-| international et européen |  |  |  |  |  |
-| 02 – Développement international de l'économie française | 59 720 519 | 5 100 000 | 0 | 64 820 519 | 0 |
-| + | 64 786 314 | 6 020 000 | 0 | 70 806 314 | 0 |
-| 04 – Économie sociale, solidaire et responsable | 0 | 200 000 | 19 002 180 | 19 202 180 | 0 |
-| + | 0 | 90 000 | 19 130 000 | 19 220 000 | 0 |
-| Totaux | 129 725 382 | 266 900 000 | 20 102 180 | 416 727 562 | 1 500 000 |
-| + | 143 456 859 | 550 710 000 | 20 350 000 | 714 516 859 | 1 500 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, | LFI 2022 | 70 004 863 | 261 600 000 | 1 100 000 | 332 704 863 | 1 500 000 |
+| + | PLF 2023 | 78 670 545 | 544 600 000 | 1 220 000 | 624 490 545 | 1 500 000 |
+| + international et européen |  |  |  |  |  |  |
+| 02 – Développement international de l'économie française | LFI 2022 | 59 720 519 | 5 100 000 | 0 | 64 820 519 | 0 |
+| + | PLF 2023 | 64 786 314 | 6 020 000 | 0 | 70 806 314 | 0 |
+| 04 – Économie sociale, solidaire et responsable | LFI 2022 | 0 | 200 000 | 19 002 180 | 19 202 180 | 0 |
+| + | PLF 2023 | 0 | 90 000 | 19 130 000 | 19 220 000 | 0 |
+| Totaux | LFI 2022 | 129 725 382 | 266 900 000 | 20 102 180 | 416 727 562 | 1 500 000 |
+| + | PLF 2023 | 143 456 859 | 550 710 000 | 20 350 000 | 714 516 859 | 1 500 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p140-t449 pages=140 -->
+<!-- tableau id=p140-t449 pages=140 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, | 70 004 863 | 261 600 000 | 1 675 000 | 333 279 863 | 1 500 000 |
-| + | 78 670 545 | 544 600 000 | 1 800 000 | 625 070 545 | 1 500 000 |
-| international et européen |  |  |  |  |  |
-| 02 – Développement international de l'économie française | 59 720 519 | 5 100 000 | 0 | 64 820 519 | 0 |
-| + | 64 786 314 | 5 320 000 | 0 | 70 106 314 | 0 |
-| 04 – Économie sociale, solidaire et responsable | 0 | 200 000 | 19 045 744 | 19 245 744 | 0 |
-| + | 0 | 90 000 | 20 600 000 | 20 690 000 | 0 |
-| Totaux | 129 725 382 | 266 900 000 | 20 720 744 | 417 346 126 | 1 500 000 |
-| + | 143 456 859 | 550 010 000 | 22 400 000 | 715 866 859 | 1 500 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, | LFI 2022 | 70 004 863 | 261 600 000 | 1 675 000 | 333 279 863 | 1 500 000 |
+| + | PLF 2023 | 78 670 545 | 544 600 000 | 1 800 000 | 625 070 545 | 1 500 000 |
+| + international et européen |  |  |  |  |  |  |
+| 02 – Développement international de l'économie française | LFI 2022 | 59 720 519 | 5 100 000 | 0 | 64 820 519 | 0 |
+| + | PLF 2023 | 64 786 314 | 5 320 000 | 0 | 70 106 314 | 0 |
+| 04 – Économie sociale, solidaire et responsable | LFI 2022 | 0 | 200 000 | 19 045 744 | 19 245 744 | 0 |
+| + | PLF 2023 | 0 | 90 000 | 20 600 000 | 20 690 000 | 0 |
+| Totaux | LFI 2022 | 129 725 382 | 266 900 000 | 20 720 744 | 417 346 126 | 1 500 000 |
+| + | PLF 2023 | 143 456 859 | 550 010 000 | 22 400 000 | 715 866 859 | 1 500 000 |
 <!-- /tableau -->
 
 <!-- p. 141 -->
@@ -4987,56 +4987,56 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p141-t206 pages=141 -->
+<!-- tableau id=p141-t206 pages=141 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 129 725 382 |  | 129 725 382 |  |
-| + | 143 456 859 |  | 143 456 859 |  |
-| + | 148 884 722 |  | 148 884 722 |  |
-| + | 151 928 229 |  | 151 928 229 |  |
-| 3 - Dépenses de fonctionnement | 266 900 000 | 1 500 000 | 266 900 000 | 1 500 000 |
-| + | 550 710 000 | 1 500 000 | 550 010 000 | 1 500 000 |
-| + | 533 410 000 | 1 500 000 | 534 260 000 | 1 500 000 |
-| + | 511 561 700 | 1 500 000 | 512 861 700 | 1 500 000 |
-| 6 - Dépenses d’intervention | 20 102 180 |  | 20 720 744 |  |
-| + | 20 350 000 |  | 22 400 000 |  |
-| + | 20 250 000 |  | 24 130 000 |  |
-| + | 20 250 000 |  | 24 490 000 |  |
-| Totaux | 416 727 562 | 1 500 000 | 417 346 126 | 1 500 000 |
-| + | 714 516 859 | 1 500 000 | 715 866 859 | 1 500 000 |
-| + | 702 544 722 | 1 500 000 | 707 274 722 | 1 500 000 |
-| + | 683 739 929 | 1 500 000 | 689 279 929 | 1 500 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 129 725 382 |  | 129 725 382 |  |
+| + | PLF 2023 | 143 456 859 |  | 143 456 859 |  |
+| + | Prévision indicative 2024 | 148 884 722 |  | 148 884 722 |  |
+| + | Prévision indicative 2025 | 151 928 229 |  | 151 928 229 |  |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 266 900 000 | 1 500 000 | 266 900 000 | 1 500 000 |
+| + | PLF 2023 | 550 710 000 | 1 500 000 | 550 010 000 | 1 500 000 |
+| + | Prévision indicative 2024 | 533 410 000 | 1 500 000 | 534 260 000 | 1 500 000 |
+| + | Prévision indicative 2025 | 511 561 700 | 1 500 000 | 512 861 700 | 1 500 000 |
+| 6 - Dépenses d’intervention | LFI 2022 | 20 102 180 |  | 20 720 744 |  |
+| + | PLF 2023 | 20 350 000 |  | 22 400 000 |  |
+| + | Prévision indicative 2024 | 20 250 000 |  | 24 130 000 |  |
+| + | Prévision indicative 2025 | 20 250 000 |  | 24 490 000 |  |
+| Totaux | LFI 2022 | 416 727 562 | 1 500 000 | 417 346 126 | 1 500 000 |
+| + | PLF 2023 | 714 516 859 | 1 500 000 | 715 866 859 | 1 500 000 |
+| + | Prévision indicative 2024 | 702 544 722 | 1 500 000 | 707 274 722 | 1 500 000 |
+| + | Prévision indicative 2025 | 683 739 929 | 1 500 000 | 689 279 929 | 1 500 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p141-t514 pages=141 -->
+<!-- tableau id=p141-t514 pages=141 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 129 725 382 |  | 129 725 382 |  |
-| + | 143 456 859 |  | 143 456 859 |  |
-| 21 – Rémunérations d’activité | 96 285 109 |  | 96 285 109 |  |
-| + | 107 919 752 |  | 107 919 752 |  |
-| 22 – Cotisations et contributions sociales | 32 601 274 |  | 32 601 274 |  |
-| + | 34 656 416 |  | 34 656 416 |  |
-| 23 – Prestations sociales et allocations diverses | 838 999 |  | 838 999 |  |
-| + | 880 691 |  | 880 691 |  |
-| 3 – Dépenses de fonctionnement | 266 900 000 | 1 500 000 | 266 900 000 | 1 500 000 |
-| + | 550 710 000 | 1 500 000 | 550 010 000 | 1 500 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 266 900 000 | 1 500 000 | 266 900 000 | 1 500 000 |
-| + | 550 710 000 | 1 500 000 | 550 010 000 | 1 500 000 |
-| 6 – Dépenses d’intervention | 20 102 180 |  | 20 720 744 |  |
-| + | 20 350 000 |  | 22 400 000 |  |
-| 62 – Transferts aux entreprises | 19 002 180 |  | 19 620 744 |  |
-| + | 19 130 000 |  | 21 175 000 |  |
-| 64 – Transferts aux autres collectivités | 1 100 000 |  | 1 100 000 |  |
-| + | 1 220 000 |  | 1 225 000 |  |
-| Totaux | 416 727 562 | 1 500 000 | 417 346 126 | 1 500 000 |
-| + | 714 516 859 | 1 500 000 | 715 866 859 | 1 500 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 129 725 382 |  | 129 725 382 |  |
+| + | PLF 2023 | 143 456 859 |  | 143 456 859 |  |
+| 21 – Rémunérations d’activité | LFI 2022 | 96 285 109 |  | 96 285 109 |  |
+| + | PLF 2023 | 107 919 752 |  | 107 919 752 |  |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 32 601 274 |  | 32 601 274 |  |
+| + | PLF 2023 | 34 656 416 |  | 34 656 416 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 838 999 |  | 838 999 |  |
+| + | PLF 2023 | 880 691 |  | 880 691 |  |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 266 900 000 | 1 500 000 | 266 900 000 | 1 500 000 |
+| + | PLF 2023 | 550 710 000 | 1 500 000 | 550 010 000 | 1 500 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 266 900 000 | 1 500 000 | 266 900 000 | 1 500 000 |
+| + | PLF 2023 | 550 710 000 | 1 500 000 | 550 010 000 | 1 500 000 |
+| 6 – Dépenses d’intervention | LFI 2022 | 20 102 180 |  | 20 720 744 |  |
+| + | PLF 2023 | 20 350 000 |  | 22 400 000 |  |
+| 62 – Transferts aux entreprises | LFI 2022 | 19 002 180 |  | 19 620 744 |  |
+| + | PLF 2023 | 19 130 000 |  | 21 175 000 |  |
+| 64 – Transferts aux autres collectivités | LFI 2022 | 1 100 000 |  | 1 100 000 |  |
+| + | PLF 2023 | 1 220 000 |  | 1 225 000 |  |
+| Totaux | LFI 2022 | 416 727 562 | 1 500 000 | 417 346 126 | 1 500 000 |
+| + | PLF 2023 | 714 516 859 | 1 500 000 | 715 866 859 | 1 500 000 |
 <!-- /tableau -->
 
 <!-- p. 142 -->

@@ -325,29 +325,29 @@ Enfin, les bénéficiaires ont respecté les échéanciers de remboursement. La
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p012-t250 pages=12 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la |  | 10 000 000 000 | 10 000 000 000 |  |
-| + |  | 8 067 896 000 | 8 067 896 000 |  |
-| politique agricole commune |  |  |  |  |
-| 823 - Avances à des organismes distincts de l'État et gérant des services publics |  | 375 000 000 | 358 000 000 |  |
-| + |  | 162 363 458 | 105 595 458 |  |
-| 824 - Avances à des services de l'État |  | 1 060 575 233 | 1 060 575 233 |  |
-| + |  | 1 100 575 233 | 1 100 575 233 |  |
-| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des |  | 15 000 000 | 15 000 000 |  |
-| + |  | 0 | 0 |  |
-| infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |
-| 826 - Avances aux exploitants d'aéroports touchés par la crise de Covid-19 au titre des dépenses de sûreté-sécurité |  | 250 000 000 | 250 000 000 |  |
-| + |  | 249 951 109 | 249 951 109 |  |
-| 827 - Avances remboursables destinées à soutenir Île-de- |  | 0 | 0 |  |
-| France Mobilités à la suite des conséquences de l'épidémie de la Covid-19 |  | 800 000 000 | 800 000 000 |  |
-| 828 - Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des |  | 0 | 0 |  |
-| + |  | 647 309 566 | 647 309 566 |  |
-| conséquences de l'épidémie de la Covid-19 |  |  |  |  |
-| Total et solde | 10 491 376 505 | 11 700 575 233 | 11 683 575 233 | -1 192 198 728 |
-| + | 8 384 054 265 | 11 028 095 366 | 10 971 327 366 | -2 587 273 100 |
-| Solde cumulé du compte depuis sa création |  |  |  | -6 207 312 291 |
+<!-- tableau id=p012-t250 pages=12 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 821 - Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la | Prévision LFI |  | 10 000 000 000 | 10 000 000 000 |  |
+| + | Exécution |  | 8 067 896 000 | 8 067 896 000 |  |
+| + politique agricole commune |  |  |  |  |  |
+| 823 - Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI |  | 375 000 000 | 358 000 000 |  |
+| + | Exécution |  | 162 363 458 | 105 595 458 |  |
+| 824 - Avances à des services de l'État | Prévision LFI |  | 1 060 575 233 | 1 060 575 233 |  |
+| + | Exécution |  | 1 100 575 233 | 1 100 575 233 |  |
+| 825 - Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des | Prévision LFI |  | 15 000 000 | 15 000 000 |  |
+| + | Exécution |  | 0 | 0 |  |
+| + infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
+| 826 - Avances aux exploitants d'aéroports touchés par la crise de Covid-19 au titre des dépenses de sûreté-sécurité | Prévision LFI |  | 250 000 000 | 250 000 000 |  |
+| + | Exécution |  | 249 951 109 | 249 951 109 |  |
+| 827 - Avances remboursables destinées à soutenir Île-de- |  |  | 0 | 0 |  |
+| France Mobilités à la suite des conséquences de l'épidémie de la Covid-19 |  |  | 800 000 000 | 800 000 000 |  |
+| 828 - Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 647 309 566 | 647 309 566 |  |
+| + conséquences de l'épidémie de la Covid-19 |  |  |  |  |  |
+| Total et solde | Prévision LFI | 10 491 376 505 | 11 700 575 233 | 11 683 575 233 | -1 192 198 728 |
+| + | Exécution | 8 384 054 265 | 11 028 095 366 | 10 971 327 366 | -2 587 273 100 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -6 207 312 291 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -517,41 +517,41 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p018-t250 pages=18 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
-| + | 8 108 211 000 | 8 067 896 000 | 8 108 211 000 | 8 067 896 000 |
-| commune |  |  |  |  |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
-| + | 8 108 211 000 | 8 067 896 000 | 8 108 211 000 | 8 067 896 000 |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 320 000 000 | 375 000 000 | 320 000 000 | 358 000 000 |
-| + | 90 000 000 | 162 363 458 | 90 000 000 | 105 595 458 |
-| 01 – Avances à des organismes distincts de l'État et gérant des services publics | 320 000 000 | 375 000 000 | 320 000 000 | 358 000 000 |
-| + | 90 000 000 | 162 363 458 | 90 000 000 | 105 595 458 |
-| 824 – Avances à des services de l'État | 50 000 000 | 1 060 575 233 | 50 000 000 | 1 060 575 233 |
-| + | 1 250 000 000 | 1 100 575 233 | 1 250 000 000 | 1 100 575 233 |
-| 01 – Avances au budget annexe « Contrôle et exploitation aériens » | 50 000 000 | 1 060 575 233 | 50 000 000 | 1 060 575 233 |
-| + | 1 250 000 000 | 1 100 575 233 | 1 250 000 000 | 1 100 575 233 |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |
-| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + Benfluorex | 0 | 0 | 0 | 0 |
-| 826 – Avances aux exploitants d'aéroports touchés par la crise de Covid- | 0 | 250 000 000 | 0 | 250 000 000 |
-| 19 au titre des dépenses de sûreté-sécurité | 299 763 300 | 249 951 109 | 299 763 300 | 249 951 109 |
-| 01 – Avances aux exploitants d'aéroports touchés par la crise de Covid- | 0 | 250 000 000 | 0 | 250 000 000 |
-| 19 au titre des dépenses de sûreté-sécurité | 299 763 300 | 249 951 109 | 299 763 300 | 249 951 109 |
-| 827 – Avances remboursables destinées à soutenir Île-de-France | 0 | 0 | 0 | 0 |
-| + Mobilités à la suite des conséquences de l'épidémie de la Covid-19 | 1 175 000 000 | 800 000 000 | 1 175 000 000 | 800 000 000 |
-| 01 – Avances remboursables destinées à soutenir Île-de-France | 0 | 0 | 0 | 0 |
-| + Mobilités à la suite des conséquences de l’épidémie de la Covid-19 | 1 175 000 000 | 800 000 000 | 1 175 000 000 | 800 000 000 |
-| 828 – Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de | 0 | 0 | 0 | 0 |
-| + | 0 | 647 309 566 | 0 | 647 309 566 |
-| l'épidémie de la Covid-19 |  |  |  |  |
-| 01 – Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de | 0 | 0 | 0 | 0 |
-| + | 0 | 647 309 566 | 0 | 647 309 566 |
-| l’épidémie de la Covid-19 |  |  |  |  |
+<!-- tableau id=p018-t250 pages=18 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
+| + | Consommation | 8 108 211 000 | 8 067 896 000 | 8 108 211 000 | 8 067 896 000 |
+| + commune |  |  |  |  |  |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
+| + | Consommation | 8 108 211 000 | 8 067 896 000 | 8 108 211 000 | 8 067 896 000 |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI y.c. FdC et AdP | 320 000 000 | 375 000 000 | 320 000 000 | 358 000 000 |
+| + | Consommation | 90 000 000 | 162 363 458 | 90 000 000 | 105 595 458 |
+| 01 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI y.c. FdC et AdP | 320 000 000 | 375 000 000 | 320 000 000 | 358 000 000 |
+| + | Consommation | 90 000 000 | 162 363 458 | 90 000 000 | 105 595 458 |
+| 824 – Avances à des services de l'État | Prévision LFI y.c. FdC et AdP | 50 000 000 | 1 060 575 233 | 50 000 000 | 1 060 575 233 |
+| + | Consommation | 1 250 000 000 | 1 100 575 233 | 1 250 000 000 | 1 100 575 233 |
+| 01 – Avances au budget annexe « Contrôle et exploitation aériens » | Prévision LFI y.c. FdC et AdP | 50 000 000 | 1 060 575 233 | 50 000 000 | 1 060 575 233 |
+| + | Consommation | 1 250 000 000 | 1 100 575 233 | 1 250 000 000 | 1 100 575 233 |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
+| 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + Benfluorex | Consommation | 0 | 0 | 0 | 0 |
+| 826 – Avances aux exploitants d'aéroports touchés par la crise de Covid- |  | 0 | 250 000 000 | 0 | 250 000 000 |
+| 19 au titre des dépenses de sûreté-sécurité |  | 299 763 300 | 249 951 109 | 299 763 300 | 249 951 109 |
+| 01 – Avances aux exploitants d'aéroports touchés par la crise de Covid- |  | 0 | 250 000 000 | 0 | 250 000 000 |
+| 19 au titre des dépenses de sûreté-sécurité |  | 299 763 300 | 249 951 109 | 299 763 300 | 249 951 109 |
+| 827 – Avances remboursables destinées à soutenir Île-de-France | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + Mobilités à la suite des conséquences de l'épidémie de la Covid-19 | Consommation | 1 175 000 000 | 800 000 000 | 1 175 000 000 | 800 000 000 |
+| 01 – Avances remboursables destinées à soutenir Île-de-France | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + Mobilités à la suite des conséquences de l’épidémie de la Covid-19 | Consommation | 1 175 000 000 | 800 000 000 | 1 175 000 000 | 800 000 000 |
+| 828 – Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 647 309 566 | 0 | 647 309 566 |
+| + l'épidémie de la Covid-19 |  |  |  |  |  |
+| 01 – Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 647 309 566 | 0 | 647 309 566 |
+| + l’épidémie de la Covid-19 |  |  |  |  |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -559,44 +559,44 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p019-t250 pages=19 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
-| + | 8 108 211 000 | 8 067 896 000 | 8 108 211 000 | 8 067 896 000 |
-| commune |  |  |  |  |
-| › Titre 7. Dépenses d’opérations financières | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
-| + | 8 108 211 000 | 8 067 896 000 | 8 108 211 000 | 8 067 896 000 |
-| 823 – Avances à des organismes distincts de l'État et gérant des services publics | 320 000 000 | 375 000 000 | 320 000 000 | 358 000 000 |
-| + | 90 000 000 | 162 363 458 | 90 000 000 | 105 595 458 |
-| › Titre 7. Dépenses d’opérations financières | 320 000 000 | 375 000 000 | 320 000 000 | 358 000 000 |
-| + | 90 000 000 | 162 363 458 | 90 000 000 | 105 595 458 |
-| 824 – Avances à des services de l'État | 50 000 000 | 1 060 575 233 | 50 000 000 | 1 060 575 233 |
-| + | 1 250 000 000 | 1 100 575 233 | 1 250 000 000 | 1 100 575 233 |
-| › Titre 7. Dépenses d’opérations financières | 50 000 000 | 1 060 575 233 | 50 000 000 | 1 060 575 233 |
-| + | 1 250 000 000 | 1 100 575 233 | 1 250 000 000 | 1 100 575 233 |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |
-| › Titre 7. Dépenses d’opérations financières | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
-| + | 0 | 0 | 0 | 0 |
-| 826 – Avances aux exploitants d'aéroports touchés par la crise de Covid- | 0 | 250 000 000 | 0 | 250 000 000 |
-| 19 au titre des dépenses de sûreté-sécurité | 299 763 300 | 249 951 109 | 299 763 300 | 249 951 109 |
-| Titre 7. Dépenses d’opérations financières | 0 | 250 000 000 | 0 | 250 000 000 |
-| + | 299 763 300 | 249 951 109 | 299 763 300 | 249 951 109 |
-| 827 – Avances remboursables destinées à soutenir Île-de-France | 0 | 0 | 0 | 0 |
-| Mobilités à la suite des conséquences de l'épidémie de la Covid-19 | 1 175 000 000 | 800 000 000 | 1 175 000 000 | 800 000 000 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 1 175 000 000 | 800 000 000 | 1 175 000 000 | 800 000 000 |
-| 828 – Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de | 0 | 0 | 0 | 0 |
-| + | 0 | 647 309 566 | 0 | 647 309 566 |
-| l'épidémie de la Covid-19 |  |  |  |  |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 0 | 647 309 566 | 0 | 647 309 566 |
-| Total | 10 385 000 000 | 11 700 575 233 | 10 385 000 000 | 11 683 575 233 |
-| + | 10 922 974 300 | 11 028 095 366 | 10 922 974 300 | 10 971 327 366 |
-| Titre 7. Dépenses d’opérations financières | 10 385 000 000 | 11 700 575 233 | 10 385 000 000 | 11 683 575 233 |
-| + | 10 922 974 300 | 11 028 095 366 | 10 922 974 300 | 10 971 327 366 |
+<!-- tableau id=p019-t250 pages=19 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
+| + | Consommation | 8 108 211 000 | 8 067 896 000 | 8 108 211 000 | 8 067 896 000 |
+| commune |  |  |  |  |  |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 | 10 000 000 000 |
+| + | Consommation | 8 108 211 000 | 8 067 896 000 | 8 108 211 000 | 8 067 896 000 |
+| 823 – Avances à des organismes distincts de l'État et gérant des services publics | Prévision LFI y.c. FdC et AdP | 320 000 000 | 375 000 000 | 320 000 000 | 358 000 000 |
+| + | Consommation | 90 000 000 | 162 363 458 | 90 000 000 | 105 595 458 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 320 000 000 | 375 000 000 | 320 000 000 | 358 000 000 |
+| + | Consommation | 90 000 000 | 162 363 458 | 90 000 000 | 105 595 458 |
+| 824 – Avances à des services de l'État | Prévision LFI y.c. FdC et AdP | 50 000 000 | 1 060 575 233 | 50 000 000 | 1 060 575 233 |
+| + | Consommation | 1 250 000 000 | 1 100 575 233 | 1 250 000 000 | 1 100 575 233 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 50 000 000 | 1 060 575 233 | 50 000 000 | 1 060 575 233 |
+| + | Consommation | 1 250 000 000 | 1 100 575 233 | 1 250 000 000 | 1 100 575 233 |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 15 000 000 | 15 000 000 | 15 000 000 | 15 000 000 |
+| + | Consommation | 0 | 0 | 0 | 0 |
+| 826 – Avances aux exploitants d'aéroports touchés par la crise de Covid- |  | 0 | 250 000 000 | 0 | 250 000 000 |
+| 19 au titre des dépenses de sûreté-sécurité |  | 299 763 300 | 249 951 109 | 299 763 300 | 249 951 109 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 250 000 000 | 0 | 250 000 000 |
+| + | Consommation | 299 763 300 | 249 951 109 | 299 763 300 | 249 951 109 |
+| 827 – Avances remboursables destinées à soutenir Île-de-France |  | 0 | 0 | 0 | 0 |
+| Mobilités à la suite des conséquences de l'épidémie de la Covid-19 |  | 1 175 000 000 | 800 000 000 | 1 175 000 000 | 800 000 000 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 1 175 000 000 | 800 000 000 | 1 175 000 000 | 800 000 000 |
+| 828 – Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 647 309 566 | 0 | 647 309 566 |
+| l'épidémie de la Covid-19 |  |  |  |  |  |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 647 309 566 | 0 | 647 309 566 |
+| Total | Prévision LFI y.c. FdC et AdP | 10 385 000 000 | 11 700 575 233 | 10 385 000 000 | 11 683 575 233 |
+| + | Consommation | 10 922 974 300 | 11 028 095 366 | 10 922 974 300 | 10 971 327 366 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 10 385 000 000 | 11 700 575 233 | 10 385 000 000 | 11 683 575 233 |
+| + | Consommation | 10 922 974 300 | 11 028 095 366 | 10 922 974 300 | 10 971 327 366 |
 <!-- /tableau -->
 
 <!-- p. 21 -->

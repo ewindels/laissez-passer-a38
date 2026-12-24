@@ -127,16 +127,16 @@ Désormais, compte tenu des dispositions législatives prises par la loi n° 201
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Répartition régionale de la ressource consacrée au développement de l'apprentissage |  | 1 393 550 853 | 1 393 550 853 |  |
-| + |  | 1 393 550 853 | 1 393 550 853 |  |
-| Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage |  | 179 689 222 | 179 689 222 |  |
-| + |  | 241 455 651 | 241 484 105 |  |
-| Total | 1 573 240 075 | 1 573 240 075 | 1 573 240 075 | 0 |
-| + | 1 596 036 770 | 1 635 006 504 | 1 635 034 958 | -38 998 188 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+16 210 351 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Répartition régionale de la ressource consacrée au développement de l'apprentissage | Prévision LFI |  | 1 393 550 853 | 1 393 550 853 |  |
+| + | Exécution |  | 1 393 550 853 | 1 393 550 853 |  |
+| Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage | Prévision LFI |  | 179 689 222 | 179 689 222 |  |
+| + | Exécution |  | 241 455 651 | 241 484 105 |  |
+| Total | Prévision LFI | 1 573 240 075 | 1 573 240 075 | 1 573 240 075 | 0 |
+| + | Exécution | 1 596 036 770 | 1 635 006 504 | 1 635 034 958 | -38 998 188 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+16 210 351 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

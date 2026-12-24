@@ -160,29 +160,27 @@ Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés 
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t242 pages=10 -->
-| Section / Programme | Recettes | Autorisations › d’engagement | Crédits de › paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Section : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | 380 000 000 | 380 000 000 | 447 000 000 | -67 000 000 |
-| + | 391 774 430 | 379 500 000 | 273 313 467 | \+118 460 963 |
-| › Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  | 380 000 000 | 447 000 000 |  |
-| + |  | 379 500 000 | 273 313 467 |  |
-| › Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 132 140 000 | 250 210 000 | 250 210 000 | -118 070 000 |
-| + | 43 128 101 | 13 569 063 | 13 670 648 | \+29 457 453 |
-| › Prêts à des États étrangers pour consolidation de dettes envers la France |  | 250 210 000 | 250 210 000 |  |
-| + |  | 13 569 063 | 13 670 648 |  |
-| › Section : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 157 862 360 | 447 000 000 | 330 000 000 | -172 137 640 |
-| + | 157 862 360 | 447 000 000 | 238 000 000 | -80 137 640 |
-| › Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |  | 447 000 000 | 330 000 000 |  |
-| + |  | 447 000 000 | 238 000 000 |  |
-| › Section : Prêts aux États membres de la zone euro | 0 | 0 | 0 | 0 |
-| + |  | 16 291 088 | 16 291 088 | -16 291 088 |
-| › Prêts aux États membres de l’Union européenne dont la monnaie est l’euro |  | 0 | 0 |  |
-| + |  | 16 291 088 | 16 291 088 |  |
-| Total | 670 002 360 592 764 891 | 1 077 210 000 | 1 027 210 000 541 275 203 | -357 207 640 +51 489 688 |
-| + |  | 856 360 151 |  |  |
+<!-- tableau id=p010-t242 pages=10 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations › d’engagement | Crédits de › paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | Prévision LFI | 380 000 000 | 380 000 000 | 447 000 000 | -67 000 000 |
+| + | Exécution | 391 774 430 | 379 500 000 | 273 313 467 | \+118 460 963 |
+| › Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure | Prévision LFI |  | 380 000 000 | 447 000 000 |  |
+| + | Exécution |  | 379 500 000 | 273 313 467 |  |
+| › Section : Prêts à des États étrangers pour consolidation de dettes envers la France | Prévision LFI | 132 140 000 | 250 210 000 | 250 210 000 | -118 070 000 |
+| + | Exécution | 43 128 101 | 13 569 063 | 13 670 648 | \+29 457 453 |
+| › Prêts à des États étrangers pour consolidation de dettes envers la France | Prévision LFI |  | 250 210 000 | 250 210 000 |  |
+| + | Exécution |  | 13 569 063 | 13 670 648 |  |
+| › Section : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI | 157 862 360 | 447 000 000 | 330 000 000 | -172 137 640 |
+| + | Exécution | 157 862 360 | 447 000 000 | 238 000 000 | -80 137 640 |
+| › Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prévision LFI |  | 447 000 000 | 330 000 000 |  |
+| + | Exécution |  | 447 000 000 | 238 000 000 |  |
+| › Section : Prêts aux États membres de la zone euro | Prévision LFI | 0 | 0 | 0 | 0 |
+| + | Exécution |  | 16 291 088 | 16 291 088 | -16 291 088 |
+| › Prêts aux États membres de l’Union européenne dont la monnaie est l’euro | Prévision LFI |  | 0 | 0 |  |
+| + | Exécution |  | 16 291 088 | 16 291 088 |  |
+| Total | Prévision LFI | 670 002 360 592 764 891 | 1 077 210 000 | 1 027 210 000 541 275 203 | -357 207 640 +51 489 688 |
+| + | Exécution |  | 856 360 151 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

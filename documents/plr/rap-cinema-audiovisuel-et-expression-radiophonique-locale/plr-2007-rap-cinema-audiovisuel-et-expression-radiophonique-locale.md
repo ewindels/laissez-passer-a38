@@ -414,46 +414,46 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p018-t254 pages=18 -->
+<!-- tableau id=p018-t254 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Production et création |  | 118 800 000 | 118 800 000 | 118 800 000 |
-| + |  |  | 140 064 385 | 140 064 385 |  |
-| 02 | Distribution et promotion |  | 41 453 000 | 41 453 000 | 41 453 000 |
-| + |  |  | 57 500 000 | 57 500 000 |  |
-| 03 | Diffusion |  | 96 612 000 | 96 612 000 | 96 612 000 |
-| + |  |  | 80 000 000 | 80 000 000 |  |
-| 04 | Fonction support | 12 951 000 |  | 12 951 000 | 12 951 000 |
-| + |  | 12 951 000 |  | 12 951 000 |  |
-| Totaux des AE prévues en LFI |  | 12 951 000 | 256 865 000 | 269 816 000 | 269 816 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+64 233 096 |  | \+64 233 096 |  |
-| Totaux des AE ouvertes |  | 334 049 096 |  | 334 049 096 |  |
-| Totaux des AE consommées |  | 12 951 000 | 277 564 385 | 290 515 385 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Production et création | Prévision LFI 2007 |  | 118 800 000 | 118 800 000 | 118 800 000 |
+| + |  | Consommation 2007 |  | 140 064 385 | 140 064 385 |  |
+| 02 | Distribution et promotion | Prévision LFI 2007 |  | 41 453 000 | 41 453 000 | 41 453 000 |
+| + |  | Consommation 2007 |  | 57 500 000 | 57 500 000 |  |
+| 03 | Diffusion | Prévision LFI 2007 |  | 96 612 000 | 96 612 000 | 96 612 000 |
+| + |  | Consommation 2007 |  | 80 000 000 | 80 000 000 |  |
+| 04 | Fonction support | Prévision LFI 2007 | 12 951 000 |  | 12 951 000 | 12 951 000 |
+| + |  | Consommation 2007 | 12 951 000 |  | 12 951 000 |  |
+| Totaux des AE prévues en LFI |  |  | 12 951 000 | 256 865 000 | 269 816 000 | 269 816 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+64 233 096 |  | \+64 233 096 |  |
+| Totaux des AE ouvertes |  |  | 334 049 096 |  | 334 049 096 |  |
+| Totaux des AE consommées |  |  | 12 951 000 | 277 564 385 | 290 515 385 |  |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p018-t502 pages=18 -->
+<!-- tableau id=p018-t502 pages=18 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Production et création |  | 118 800 000 | 118 800 000 | 118 800 000 |
-| + |  |  | 140 064 385 | 140 064 385 |  |
-| 02 | Distribution et promotion |  | 41 453 000 | 41 453 000 | 41 453 000 |
-| + |  |  | 57 500 000 | 57 500 000 |  |
-| 03 | Diffusion |  | 96 612 000 | 96 612 000 | 96 612 000 |
-| + |  |  | 80 000 000 | 80 000 000 |  |
-| 04 | Fonction support | 12 951 000 |  | 12 951 000 | 12 951 000 |
-| + |  | 12 951 000 |  | 12 951 000 |  |
-| Totaux des CP prévus en LFI |  | 12 951 000 | 256 865 000 | 269 816 000 | 269 816 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+64 233 096 |  | \+64 233 096 |  |
-| Totaux des CP ouverts |  | 334 049 096 |  | 334 049 096 |  |
-| Totaux des CP consommés |  | 12 951 000 | 277 564 385 | 290 515 385 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Production et création | Prévision LFI 2007 |  | 118 800 000 | 118 800 000 | 118 800 000 |
+| + |  | Consommation 2007 |  | 140 064 385 | 140 064 385 |  |
+| 02 | Distribution et promotion | Prévision LFI 2007 |  | 41 453 000 | 41 453 000 | 41 453 000 |
+| + |  | Consommation 2007 |  | 57 500 000 | 57 500 000 |  |
+| 03 | Diffusion | Prévision LFI 2007 |  | 96 612 000 | 96 612 000 | 96 612 000 |
+| + |  | Consommation 2007 |  | 80 000 000 | 80 000 000 |  |
+| 04 | Fonction support | Prévision LFI 2007 | 12 951 000 |  | 12 951 000 | 12 951 000 |
+| + |  | Consommation 2007 | 12 951 000 |  | 12 951 000 |  |
+| Totaux des CP prévus en LFI |  |  | 12 951 000 | 256 865 000 | 269 816 000 | 269 816 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+64 233 096 |  | \+64 233 096 |  |
+| Totaux des CP ouverts |  |  | 334 049 096 |  | 334 049 096 |  |
+| Totaux des CP consommés |  |  | 12 951 000 | 277 564 385 | 290 515 385 |  |
 <!-- /tableau -->
 
 <!-- p. 19 -->
@@ -463,44 +463,40 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p019-t255 pages=19 -->
+<!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |
-| 01 | Production et création |  | 116 750 000 | 116 750 000 | 116 750 000 |
-| + |  |  | 124 500 000 |  | 124 500 000 |
-| 02 | Distribution et promotion |  | 40 828 000 | 40 828 000 | 40 828 000 |
-| + |  |  | 43 500 000 |  | 43 500 000 |
-| 03 | Diffusion |  | 94 050 000 | 94 050 000 | 94 050 000 |
-| + |  |  | 81 600 000 |  | 81 600 000 |
-| 04 | Fonction support | 12 133 000 |  | 12 133 000 | 12 133 000 |
-| + |  | 12 133 000 |  |  | 12 133 000 |
-| Totaux des AE prévues en LFI |  | 12 133 000 | 251 628 000 | 263 761 000 | 263 761 000 |
-| Totaux des AE consommées |  | 12 133 000 | 249 600 000 |  | 261 733 000 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Production et création | Prévision LFI 2006 |  | 116 750 000 | 116 750 000 | 116 750 000 |
+| + |  | Consommation 2006 |  | 124 500 000 |  | 124 500 000 |
+| 02 | Distribution et promotion | Prévision LFI 2006 |  | 40 828 000 | 40 828 000 | 40 828 000 |
+| + |  | Consommation 2006 |  | 43 500 000 |  | 43 500 000 |
+| 03 | Diffusion | Prévision LFI 2006 |  | 94 050 000 | 94 050 000 | 94 050 000 |
+| + |  | Consommation 2006 |  | 81 600 000 |  | 81 600 000 |
+| 04 | Fonction support | Prévision LFI 2006 | 12 133 000 |  | 12 133 000 | 12 133 000 |
+| + |  | Consommation 2006 | 12 133 000 |  |  | 12 133 000 |
+| Totaux des AE prévues en LFI |  |  | 12 133 000 | 251 628 000 | 263 761 000 | 263 761 000 |
+| Totaux des AE consommées |  |  | 12 133 000 | 249 600 000 |  | 261 733 000 |
 <!-- /tableau -->
 
 ### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p019-t464 pages=19 -->
+<!-- tableau id=p019-t464 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |
-| 01 | Production et création |  | 116 750 000 | 116 750 000 | 116 750 000 |
-| + |  |  | 124 500 000 |  | 124 500 000 |
-| 02 | Distribution et promotion |  | 40 828 000 | 40 828 000 | 40 828 000 |
-| + |  |  | 43 500 000 |  | 43 500 000 |
-| 03 | Diffusion |  | 94 050 000 | 94 050 000 | 94 050 000 |
-| + |  |  | 81 600 000 |  | 81 600 000 |
-| 04 | Fonction support | 12 133 000 |  | 12 133 000 | 12 133 000 |
-| + |  | 12 133 000 |  |  | 12 133 000 |
-| Totaux des CP prévus en LFI |  | 12 133 000 | 251 628 000 | 263 761 000 | 263 761 000 |
-| Totaux des CP consommés |  | 12 133 000 | 249 600 000 |  | 261 733 000 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Production et création | Prévision LFI 2006 |  | 116 750 000 | 116 750 000 | 116 750 000 |
+| + |  | Consommation 2006 |  | 124 500 000 |  | 124 500 000 |
+| 02 | Distribution et promotion | Prévision LFI 2006 |  | 40 828 000 | 40 828 000 | 40 828 000 |
+| + |  | Consommation 2006 |  | 43 500 000 |  | 43 500 000 |
+| 03 | Diffusion | Prévision LFI 2006 |  | 94 050 000 | 94 050 000 | 94 050 000 |
+| + |  | Consommation 2006 |  | 81 600 000 |  | 81 600 000 |
+| 04 | Fonction support | Prévision LFI 2006 | 12 133 000 |  | 12 133 000 | 12 133 000 |
+| + |  | Consommation 2006 | 12 133 000 |  |  | 12 133 000 |
+| Totaux des CP prévus en LFI |  |  | 12 133 000 | 251 628 000 | 263 761 000 | 263 761 000 |
+| Totaux des CP consommés |  |  | 12 133 000 | 249 600 000 |  | 261 733 000 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -926,24 +922,24 @@ Par ailleurs, le CNC cherche également à augmenter les recettes générées pa
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p033-t221 pages=33 -->
+<!-- tableau id=p033-t221 pages=33 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Production et création |  | 118 800 000 | 118 800 000 |  | 118 800 000 | 118 800 000 |
-| + |  |  | 140 064 385 | 140 064 385 |  | 140 064 385 | 140 064 385 |
-| 02 | Distribution et promotion |  | 41 453 000 | 41 453 000 |  | 41 453 000 | 41 453 000 |
-| + |  |  | 57 500 000 | 57 500 000 |  | 57 500 000 | 57 500 000 |
-| 03 | Diffusion |  | 96 612 000 | 96 612 000 |  | 96 612 000 | 96 612 000 |
-| + |  |  | 80 000 000 | 80 000 000 |  | 80 000 000 | 80 000 000 |
-| 04 | Fonction support |  | 12 951 000 | 12 951 000 |  | 12 951 000 | 12 951 000 |
-| + |  |  | 12 951 000 | 12 951 000 |  | 12 951 000 | 12 951 000 |
-| Totaux des crédits prévus en LFI |  |  | 269 816 000 | 269 816 000 |  | 269 816 000 | 269 816 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+64 233 096 | \+64 233 096 | 0 | \+64 233 096 | \+64 233 096 |
-| Totaux des crédits ouverts |  | 0 | 334 049 096 | 334 049 096 | 0 | 334 049 096 | 334 049 096 |
-| Totaux des crédits consommés |  |  | 290 515 385 | 290 515 385 |  | 290 515 385 | 290 515 385 |
-| Crédits consommés - crédits ouverts |  | 0 | -43 533 711 | -43 533 711 | 0 | -43 533 711 | -43 533 711 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Production et création | Prévision LFI |  | 118 800 000 | 118 800 000 |  | 118 800 000 | 118 800 000 |
+| + |  | Consommation |  | 140 064 385 | 140 064 385 |  | 140 064 385 | 140 064 385 |
+| 02 | Distribution et promotion | Prévision LFI |  | 41 453 000 | 41 453 000 |  | 41 453 000 | 41 453 000 |
+| + |  | Consommation |  | 57 500 000 | 57 500 000 |  | 57 500 000 | 57 500 000 |
+| 03 | Diffusion | Prévision LFI |  | 96 612 000 | 96 612 000 |  | 96 612 000 | 96 612 000 |
+| + |  | Consommation |  | 80 000 000 | 80 000 000 |  | 80 000 000 | 80 000 000 |
+| 04 | Fonction support | Prévision LFI |  | 12 951 000 | 12 951 000 |  | 12 951 000 | 12 951 000 |
+| + |  | Consommation |  | 12 951 000 | 12 951 000 |  | 12 951 000 | 12 951 000 |
+| Totaux des crédits prévus en LFI |  |  |  | 269 816 000 | 269 816 000 |  | 269 816 000 | 269 816 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+64 233 096 | \+64 233 096 | 0 | \+64 233 096 | \+64 233 096 |
+| Totaux des crédits ouverts |  |  | 0 | 334 049 096 | 334 049 096 | 0 | 334 049 096 | 334 049 096 |
+| Totaux des crédits consommés |  |  |  | 290 515 385 | 290 515 385 |  | 290 515 385 | 290 515 385 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -43 533 711 | -43 533 711 | 0 | -43 533 711 | -43 533 711 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1216,48 +1212,48 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p044-t254 pages=44 -->
+<!-- tableau id=p044-t254 pages=44 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Production et création audiovisuelles |  | 218 507 000 | 218 507 000 | 218 507 000 |
-| + |  |  | 227 800 000 | 227 800 000 |  |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les |  | 4 230 000 | 4 230 000 | 4 230 000 |
-| + |  |  | 4 230 000 | 4 230 000 |  |
-|  | marchés étrangers |  |  |  |  |
-| 03 | Soutien aux industries techniques |  | 1 700 000 | 1 700 000 | 1 700 000 |
-| + |  |  | 1 700 000 | 1 700 000 |  |
-| 04 | Fonction support | 11 316 000 |  | 11 316 000 | 11 316 000 |
-| + |  | 11 316 000 |  | 11 316 000 |  |
-| Totaux des AE prévues en LFI |  | 11 316 000 | 224 437 000 | 235 753 000 | 235 753 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+62 885 926 |  | \+62 885 926 |  |
-| Totaux des AE ouvertes |  | 298 638 926 |  | 298 638 926 |  |
-| Totaux des AE consommées |  | 11 316 000 | 233 730 000 | 245 046 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Production et création audiovisuelles | Prévision LFI 2007 |  | 218 507 000 | 218 507 000 | 218 507 000 |
+| + |  | Consommation 2007 |  | 227 800 000 | 227 800 000 |  |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2007 |  | 4 230 000 | 4 230 000 | 4 230 000 |
+| + |  | Consommation 2007 |  | 4 230 000 | 4 230 000 |  |
+| + | marchés étrangers |  |  |  |  |  |
+| 03 | Soutien aux industries techniques | Prévision LFI 2007 |  | 1 700 000 | 1 700 000 | 1 700 000 |
+| + |  | Consommation 2007 |  | 1 700 000 | 1 700 000 |  |
+| 04 | Fonction support | Prévision LFI 2007 | 11 316 000 |  | 11 316 000 | 11 316 000 |
+| + |  | Consommation 2007 | 11 316 000 |  | 11 316 000 |  |
+| Totaux des AE prévues en LFI |  |  | 11 316 000 | 224 437 000 | 235 753 000 | 235 753 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+62 885 926 |  | \+62 885 926 |  |
+| Totaux des AE ouvertes |  |  | 298 638 926 |  | 298 638 926 |  |
+| Totaux des AE consommées |  |  | 11 316 000 | 233 730 000 | 245 046 000 |  |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p044-t507 pages=44 -->
+<!-- tableau id=p044-t507 pages=44 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Production et création audiovisuelles |  | 218 507 000 | 218 507 000 | 218 507 000 |
-| + |  |  | 227 800 000 | 227 800 000 |  |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les |  | 4 230 000 | 4 230 000 | 4 230 000 |
-| + |  |  | 4 230 000 | 4 230 000 |  |
-|  | marchés étrangers |  |  |  |  |
-| 03 | Soutien aux industries techniques |  | 1 700 000 | 1 700 000 | 1 700 000 |
-| + |  |  | 1 700 000 | 1 700 000 |  |
-| 04 | Fonction support | 11 316 000 |  | 11 316 000 | 11 316 000 |
-| + |  | 11 316 000 |  | 11 316 000 |  |
-| Totaux des CP prévus en LFI |  | 11 316 000 | 224 437 000 | 235 753 000 | 235 753 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+62 885 926 |  | \+62 885 926 |  |
-| Totaux des CP ouverts |  | 298 638 926 |  | 298 638 926 |  |
-| Totaux des CP consommés |  | 11 316 000 | 233 730 000 | 245 046 000 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Production et création audiovisuelles | Prévision LFI 2007 |  | 218 507 000 | 218 507 000 | 218 507 000 |
+| + |  | Consommation 2007 |  | 227 800 000 | 227 800 000 |  |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2007 |  | 4 230 000 | 4 230 000 | 4 230 000 |
+| + |  | Consommation 2007 |  | 4 230 000 | 4 230 000 |  |
+| + | marchés étrangers |  |  |  |  |  |
+| 03 | Soutien aux industries techniques | Prévision LFI 2007 |  | 1 700 000 | 1 700 000 | 1 700 000 |
+| + |  | Consommation 2007 |  | 1 700 000 | 1 700 000 |  |
+| 04 | Fonction support | Prévision LFI 2007 | 11 316 000 |  | 11 316 000 | 11 316 000 |
+| + |  | Consommation 2007 | 11 316 000 |  | 11 316 000 |  |
+| Totaux des CP prévus en LFI |  |  | 11 316 000 | 224 437 000 | 235 753 000 | 235 753 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+62 885 926 |  | \+62 885 926 |  |
+| Totaux des CP ouverts |  |  | 298 638 926 |  | 298 638 926 |  |
+| Totaux des CP consommés |  |  | 11 316 000 | 233 730 000 | 245 046 000 |  |
 <!-- /tableau -->
 
 <!-- p. 45 -->
@@ -1267,46 +1263,42 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p045-t255 pages=45 -->
+<!-- tableau id=p045-t255 pages=45 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |
-| 01 | Production et création audiovisuelles |  | 215 329 000 | 215 329 000 | 215 329 000 |
-| + |  |  | 205 800 000 |  | 205 800 000 |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les |  | 4 230 000 | 4 230 000 | 4 230 000 |
-| + |  |  | 4 230 000 |  | 4 230 000 |
-|  | marchés étrangers |  |  |  |  |
-| 03 | Soutien aux industries techniques |  | 1 550 000 | 1 550 000 | 1 550 000 |
-| + |  |  | 1 550 000 |  | 1 550 000 |
-| 04 | Fonction support | 10 661 000 |  | 10 661 000 | 10 661 000 |
-| + |  | 10 661 000 |  |  | 10 661 000 |
-| Totaux des AE prévues en LFI |  | 10 661 000 | 221 109 000 | 231 770 000 | 231 770 000 |
-| Totaux des AE consommées |  | 10 661 000 | 211 580 000 |  | 222 241 000 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Production et création audiovisuelles | Prévision LFI 2006 |  | 215 329 000 | 215 329 000 | 215 329 000 |
+| + |  | Consommation 2006 |  | 205 800 000 |  | 205 800 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2006 |  | 4 230 000 | 4 230 000 | 4 230 000 |
+| + |  | Consommation 2006 |  | 4 230 000 |  | 4 230 000 |
+| + | marchés étrangers |  |  |  |  |  |
+| 03 | Soutien aux industries techniques | Prévision LFI 2006 |  | 1 550 000 | 1 550 000 | 1 550 000 |
+| + |  | Consommation 2006 |  | 1 550 000 |  | 1 550 000 |
+| 04 | Fonction support | Prévision LFI 2006 | 10 661 000 |  | 10 661 000 | 10 661 000 |
+| + |  | Consommation 2006 | 10 661 000 |  |  | 10 661 000 |
+| Totaux des AE prévues en LFI |  |  | 10 661 000 | 221 109 000 | 231 770 000 | 231 770 000 |
+| Totaux des AE consommées |  |  | 10 661 000 | 211 580 000 |  | 222 241 000 |
 <!-- /tableau -->
 
 ### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p045-t470 pages=45 -->
+<!-- tableau id=p045-t470 pages=45 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |
-| 01 | Production et création audiovisuelles |  | 215 329 000 | 215 329 000 | 215 329 000 |
-| + |  |  | 205 800 000 |  | 205 800 000 |
-| 02 | Promotion et vente de programmes audiovisuels en France et sur les |  | 4 230 000 | 4 230 000 | 4 230 000 |
-| + |  |  | 4 230 000 |  | 4 230 000 |
-|  | marchés étrangers |  |  |  |  |
-| 03 | Soutien aux industries techniques |  | 1 550 000 | 1 550 000 | 1 550 000 |
-| + |  |  | 1 550 000 |  | 1 550 000 |
-| 04 | Fonction support | 10 661 000 |  | 10 661 000 | 10 661 000 |
-| + |  | 10 661 000 |  |  | 10 661 000 |
-| Totaux des CP prévus en LFI |  | 10 661 000 | 221 109 000 | 231 770 000 | 231 770 000 |
-| Totaux des CP consommés |  | 10 661 000 | 211 580 000 |  | 222 241 000 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Production et création audiovisuelles | Prévision LFI 2006 |  | 215 329 000 | 215 329 000 | 215 329 000 |
+| + |  | Consommation 2006 |  | 205 800 000 |  | 205 800 000 |
+| 02 | Promotion et vente de programmes audiovisuels en France et sur les | Prévision LFI 2006 |  | 4 230 000 | 4 230 000 | 4 230 000 |
+| + |  | Consommation 2006 |  | 4 230 000 |  | 4 230 000 |
+| + | marchés étrangers |  |  |  |  |  |
+| 03 | Soutien aux industries techniques | Prévision LFI 2006 |  | 1 550 000 | 1 550 000 | 1 550 000 |
+| + |  | Consommation 2006 |  | 1 550 000 |  | 1 550 000 |
+| 04 | Fonction support | Prévision LFI 2006 | 10 661 000 |  | 10 661 000 | 10 661 000 |
+| + |  | Consommation 2006 | 10 661 000 |  |  | 10 661 000 |
+| Totaux des CP prévus en LFI |  |  | 10 661 000 | 221 109 000 | 231 770 000 | 231 770 000 |
+| Totaux des CP consommés |  |  | 10 661 000 | 211 580 000 |  | 222 241 000 |
 <!-- /tableau -->
 
 <!-- p. 46 -->
@@ -1585,25 +1577,25 @@ L’indicateur n° 1, qui rend compte du nombre de jours de tournages réalisés
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p055-t221 pages=55 -->
+<!-- tableau id=p055-t221 pages=55 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Production et création audiovisuelles |  | 218 507 000 | 218 507 000 |  | 218 507 000 | 218 507 000 |
-| + |  |  | 227 800 000 | 227 800 000 |  | 227 800 000 | 227 800 000 |
-| 02 | Promotion et vente de programmes audiovisuels en |  | 4 230 000 | 4 230 000 |  | 4 230 000 | 4 230 000 |
-| + |  |  | 4 230 000 | 4 230 000 |  | 4 230 000 | 4 230 000 |
-|  | France et sur les marchés étrangers |  |  |  |  |  |  |
-| 03 | Soutien aux industries techniques |  | 1 700 000 | 1 700 000 |  | 1 700 000 | 1 700 000 |
-| + |  |  | 1 700 000 | 1 700 000 |  | 1 700 000 | 1 700 000 |
-| 04 | Fonction support |  | 11 316 000 | 11 316 000 |  | 11 316 000 | 11 316 000 |
-| + |  |  | 11 316 000 | 11 316 000 |  | 11 316 000 | 11 316 000 |
-| Totaux des crédits prévus en LFI |  |  | 235 753 000 | 235 753 000 |  | 235 753 000 | 235 753 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+62 885 926 | \+62 885 926 | 0 | \+62 885 926 | \+62 885 926 |
-| Totaux des crédits ouverts |  | 0 | 298 638 926 | 298 638 926 | 0 | 298 638 926 | 298 638 926 |
-| Totaux des crédits consommés |  |  | 245 046 000 | 245 046 000 |  | 245 046 000 | 245 046 000 |
-| Crédits consommés - crédits ouverts |  | 0 | -53 592 926 | -53 592 926 | 0 | -53 592 926 | -53 592 926 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Production et création audiovisuelles | Prévision LFI |  | 218 507 000 | 218 507 000 |  | 218 507 000 | 218 507 000 |
+| + |  | Consommation |  | 227 800 000 | 227 800 000 |  | 227 800 000 | 227 800 000 |
+| 02 | Promotion et vente de programmes audiovisuels en | Prévision LFI |  | 4 230 000 | 4 230 000 |  | 4 230 000 | 4 230 000 |
+| + |  | Consommation |  | 4 230 000 | 4 230 000 |  | 4 230 000 | 4 230 000 |
+| + | France et sur les marchés étrangers |  |  |  |  |  |  |  |
+| 03 | Soutien aux industries techniques | Prévision LFI |  | 1 700 000 | 1 700 000 |  | 1 700 000 | 1 700 000 |
+| + |  | Consommation |  | 1 700 000 | 1 700 000 |  | 1 700 000 | 1 700 000 |
+| 04 | Fonction support | Prévision LFI |  | 11 316 000 | 11 316 000 |  | 11 316 000 | 11 316 000 |
+| + |  | Consommation |  | 11 316 000 | 11 316 000 |  | 11 316 000 | 11 316 000 |
+| Totaux des crédits prévus en LFI |  |  |  | 235 753 000 | 235 753 000 |  | 235 753 000 | 235 753 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+62 885 926 | \+62 885 926 | 0 | \+62 885 926 | \+62 885 926 |
+| Totaux des crédits ouverts |  |  | 0 | 298 638 926 | 298 638 926 | 0 | 298 638 926 | 298 638 926 |
+| Totaux des crédits consommés |  |  |  | 245 046 000 | 245 046 000 |  | 245 046 000 | 245 046 000 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -53 592 926 | -53 592 926 | 0 | -53 592 926 | -53 592 926 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1841,38 +1833,38 @@ L’année 2007 a été marquée par l’entrée en vigueur, le 28 février, du 
 
 ### 2007 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p064-t254 pages=64 -->
+<!-- tableau id=p064-t254 pages=64 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à l’expression radiophonique locale |  | 24 003 600 | 24 003 600 | 24 003 600 |
-| + |  |  | 25 765 156 | 25 765 156 |  |
-| 02 | Fonction support | 96 400 |  | 96 400 | 96 400 |
-| + |  | 12 328 |  | 12 328 |  |
-| Totaux des AE prévues en LFI |  | 96 400 | 24 003 600 | 24 100 000 | 24 100 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 758 879 |  | \+1 758 879 |  |
-| Totaux des AE ouvertes |  | 25 858 879 |  | 25 858 879 |  |
-| Totaux des AE consommées |  | 12 328 | 25 765 156 | 25 777 484 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à l’expression radiophonique locale | Prévision LFI 2007 |  | 24 003 600 | 24 003 600 | 24 003 600 |
+| + |  | Consommation 2007 |  | 25 765 156 | 25 765 156 |  |
+| 02 | Fonction support | Prévision LFI 2007 | 96 400 |  | 96 400 | 96 400 |
+| + |  | Consommation 2007 | 12 328 |  | 12 328 |  |
+| Totaux des AE prévues en LFI |  |  | 96 400 | 24 003 600 | 24 100 000 | 24 100 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 758 879 |  | \+1 758 879 |  |
+| Totaux des AE ouvertes |  |  | 25 858 879 |  | 25 858 879 |  |
+| Totaux des AE consommées |  |  | 12 328 | 25 765 156 | 25 777 484 |  |
 <!-- /tableau -->
 
 ### 2007 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p064-t456 pages=64 -->
+<!-- tableau id=p064-t456 pages=64 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2007 Consommation 2007 |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à l’expression radiophonique locale |  | 24 003 600 | 24 003 600 | 24 003 600 |
-| + |  |  | 25 780 167 | 25 780 167 |  |
-| 02 | Fonction support | 96 400 |  | 96 400 | 96 400 |
-| + |  | 11 903 |  | 11 903 |  |
-| Totaux des CP prévus en LFI |  | 96 400 | 24 003 600 | 24 100 000 | 24 100 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+1 773 890 |  | \+1 773 890 |  |
-| Totaux des CP ouverts |  | 25 873 890 |  | 25 873 890 |  |
-| Totaux des CP consommés |  | 11 903 | 25 780 167 | 25 792 070 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à l’expression radiophonique locale | Prévision LFI 2007 |  | 24 003 600 | 24 003 600 | 24 003 600 |
+| + |  | Consommation 2007 |  | 25 780 167 | 25 780 167 |  |
+| 02 | Fonction support | Prévision LFI 2007 | 96 400 |  | 96 400 | 96 400 |
+| + |  | Consommation 2007 | 11 903 |  | 11 903 |  |
+| Totaux des CP prévus en LFI |  |  | 96 400 | 24 003 600 | 24 100 000 | 24 100 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 773 890 |  | \+1 773 890 |  |
+| Totaux des CP ouverts |  |  | 25 873 890 |  | 25 873 890 |  |
+| Totaux des CP consommés |  |  | 11 903 | 25 780 167 | 25 792 070 |  |
 <!-- /tableau -->
 
 <!-- p. 65 -->
@@ -1882,36 +1874,32 @@ L’année 2007 a été marquée par l’entrée en vigueur, le 28 février, du 
 
 ### 2006 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p065-t255 pages=65 -->
+<!-- tableau id=p065-t255 pages=65 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |
-| 01 | Soutien à l’expression radiophonique locale |  | 23 655 000 | 23 655 000 | 23 655 000 |
-| + |  |  | 25 926 930 |  | 25 926 930 |
-| 02 | Fonction support | 95 000 |  | 95 000 | 95 000 |
-| + |  | 25 066 |  |  | 25 066 |
-| Totaux des AE prévues en LFI |  | 95 000 | 23 655 000 | 23 750 000 | 23 750 000 |
-| Totaux des AE consommées |  | 25 066 | 25 926 930 |  | 25 951 996 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à l’expression radiophonique locale | Prévision LFI 2006 |  | 23 655 000 | 23 655 000 | 23 655 000 |
+| + |  | Consommation 2006 |  | 25 926 930 |  | 25 926 930 |
+| 02 | Fonction support | Prévision LFI 2006 | 95 000 |  | 95 000 | 95 000 |
+| + |  | Consommation 2006 | 25 066 |  |  | 25 066 |
+| Totaux des AE prévues en LFI |  |  | 95 000 | 23 655 000 | 23 750 000 | 23 750 000 |
+| Totaux des AE consommées |  |  | 25 066 | 25 926 930 |  | 25 951 996 |
 <!-- /tableau -->
 
 ### 2006 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p065-t418 pages=65 -->
+<!-- tableau id=p065-t418 pages=65 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2006 |  |  |  |  |  |
-| Consommation 2006 |  |  |  |  |  |
-| 01 | Soutien à l’expression radiophonique locale |  | 23 655 000 | 23 655 000 | 23 655 000 |
-| + |  |  | 25 911 919 |  | 25 911 919 |
-| 02 | Fonction support | 95 000 |  | 95 000 | 95 000 |
-| + |  | 25 066 |  |  | 25 066 |
-| Totaux des CP prévus en LFI |  | 95 000 | 23 655 000 | 23 750 000 | 23 750 000 |
-| Totaux des CP consommés |  | 25 066 | 25 911 919 |  | 25 936 985 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à l’expression radiophonique locale | Prévision LFI 2006 |  | 23 655 000 | 23 655 000 | 23 655 000 |
+| + |  | Consommation 2006 |  | 25 911 919 |  | 25 911 919 |
+| 02 | Fonction support | Prévision LFI 2006 | 95 000 |  | 95 000 | 95 000 |
+| + |  | Consommation 2006 | 25 066 |  |  | 25 066 |
+| Totaux des CP prévus en LFI |  |  | 95 000 | 23 655 000 | 23 750 000 | 23 750 000 |
+| Totaux des CP consommés |  |  | 25 066 | 25 911 919 |  | 25 936 985 |
 <!-- /tableau -->
 
 <!-- p. 66 -->
@@ -2082,20 +2070,20 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p072-t221 pages=72 -->
+<!-- tableau id=p072-t221 pages=72 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à l’expression radiophonique locale |  | 24 003 600 | 24 003 600 |  | 24 003 600 | 24 003 600 |
-| + |  |  | 25 765 156 | 25 765 156 |  | 25 780 167 | 25 780 167 |
-| 02 | Fonction support |  | 96 400 | 96 400 |  | 96 400 | 96 400 |
-| + |  |  | 12 328 | 12 328 |  | 11 903 | 11 903 |
-| Totaux des crédits prévus en LFI |  |  | 24 100 000 | 24 100 000 |  | 24 100 000 | 24 100 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+1 758 879 | \+1 758 879 | 0 | \+1 773 890 | \+1 773 890 |
-| Totaux des crédits ouverts |  | 0 | 25 858 879 | 25 858 879 | 0 | 25 873 890 | 25 873 890 |
-| Totaux des crédits consommés |  |  | 25 777 484 | 25 777 484 |  | 25 792 070 | 25 792 070 |
-| Crédits consommés - crédits ouverts |  | 0 | -81 395 | -81 395 | 0 | -81 820 | -81 820 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à l’expression radiophonique locale | Prévision LFI |  | 24 003 600 | 24 003 600 |  | 24 003 600 | 24 003 600 |
+| + |  | Consommation |  | 25 765 156 | 25 765 156 |  | 25 780 167 | 25 780 167 |
+| 02 | Fonction support | Prévision LFI |  | 96 400 | 96 400 |  | 96 400 | 96 400 |
+| + |  | Consommation |  | 12 328 | 12 328 |  | 11 903 | 11 903 |
+| Totaux des crédits prévus en LFI |  |  |  | 24 100 000 | 24 100 000 |  | 24 100 000 | 24 100 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+1 758 879 | \+1 758 879 | 0 | \+1 773 890 | \+1 773 890 |
+| Totaux des crédits ouverts |  |  | 0 | 25 858 879 | 25 858 879 | 0 | 25 873 890 | 25 873 890 |
+| Totaux des crédits consommés |  |  |  | 25 777 484 | 25 777 484 |  | 25 792 070 | 25 792 070 |
+| Crédits consommés - crédits ouverts |  |  | 0 | -81 395 | -81 395 | 0 | -81 820 | -81 820 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

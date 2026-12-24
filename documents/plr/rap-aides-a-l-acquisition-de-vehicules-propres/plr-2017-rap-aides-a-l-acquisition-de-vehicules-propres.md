@@ -113,16 +113,16 @@ Le compte retrace :
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres |  | 320 000 000 | 320 000 000 |  |
-| + |  | 265 601 999 | 258 873 298 |  |
-| Contribution au financement de l'attribution d'aides au retrait de véhicules polluants |  | 27 000 000 | 27 000 000 |  |
-| + |  | 35 999 772 | 35 999 772 |  |
-| Total | 347 000 000 | 347 000 000 | 347 000 000 | 0 |
-| + | 351 838 567 | 301 601 771 | 294 873 070 | \+56 965 497 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+305 669 426 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres | Prévision LFI |  | 320 000 000 | 320 000 000 |  |
+| + | Exécution |  | 265 601 999 | 258 873 298 |  |
+| Contribution au financement de l'attribution d'aides au retrait de véhicules polluants | Prévision LFI |  | 27 000 000 | 27 000 000 |  |
+| + | Exécution |  | 35 999 772 | 35 999 772 |  |
+| Total | Prévision LFI | 347 000 000 | 347 000 000 | 347 000 000 | 0 |
+| + | Exécution | 351 838 567 | 301 601 771 | 294 873 070 | \+56 965 497 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+305 669 426 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

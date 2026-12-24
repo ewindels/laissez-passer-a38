@@ -115,18 +115,18 @@ Ce compte de concours financiers est composé de deux sections :
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie | 0 | 6 000 000 | 6 000 000 | -6 000 000 |
-| Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  | 6 000 000 | 6 000 000 |  |
-| Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 104 545 946 881 | 103 713 439 443 | 103 713 439 443 | \+832 507 438 |
-| + | 100 954 357 995 | 99 573 091 988 | 99 573 092 069 | \+1 381 265 926 |
-| Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 103 713 439 443 | 103 713 439 443 |  |
-| + |  | 99 573 091 988 | 99 573 092 069 |  |
-| Total | 104 545 946 881 | 103 719 439 443 | 103 719 439 443 | \+826 507 438 |
-| + | 100 954 357 995 | 99 573 091 988 | 99 573 092 069 | \+1 381 265 926 |
-| Solde cumulé du compte depuis sa création |  |  |  | -301 693 302 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  | 0 | 6 000 000 | 6 000 000 | -6 000 000 |
+| Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie |  |  | 6 000 000 | 6 000 000 |  |
+| Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI | 104 545 946 881 | 103 713 439 443 | 103 713 439 443 | \+832 507 438 |
+| + | Exécution | 100 954 357 995 | 99 573 091 988 | 99 573 092 069 | \+1 381 265 926 |
+| Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI |  | 103 713 439 443 | 103 713 439 443 |  |
+| + | Exécution |  | 99 573 091 988 | 99 573 092 069 |  |
+| Total | Prévision LFI | 104 545 946 881 | 103 719 439 443 | 103 719 439 443 | \+826 507 438 |
+| + | Exécution | 100 954 357 995 | 99 573 091 988 | 99 573 092 069 | \+1 381 265 926 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | -301 693 302 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
@@ -552,25 +552,25 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p028-t255 pages=28 -->
+<!-- tableau id=p028-t255 pages=28 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Avances sur le montant des | 95 974 240 564 | 95 974 240 564 |
-| + impositions revenant aux régions, départements, communes, établissements et divers organismes | 91 860 439 645 |  |
-| 02 – Avances aux départements sur le | 5 877 904 311 | 5 877 904 311 |
-| + produit de la taxe intérieure de consommation sur les produits pétroliers | 5 875 956 245 |  |
-| 03 – Avances aux départements sur les | 906 427 651 | 906 427 651 |
-| + frais de gestion de la taxe foncière sur les propriétés bâties | 899 891 841 |  |
-| 04 – Avances aux régions sur les frais de | 954 866 917 | 954 866 917 |
-| + gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises | 936 804 257 |  |
-| (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |
-| Total des AE prévues en LFI | 103 713 439 443 | 103 713 439 443 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |
-| Total des AE ouvertes | 103 713 439 443 |  |
-| Total des AE consommées | 99 573 091 988 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Avances sur le montant des | Prévision LFI 2016 | 95 974 240 564 | 95 974 240 564 |
+| + impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2016 | 91 860 439 645 |  |
+| 02 – Avances aux départements sur le | Prévision LFI 2016 | 5 877 904 311 | 5 877 904 311 |
+| + produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2016 | 5 875 956 245 |  |
+| 03 – Avances aux départements sur les | Prévision LFI 2016 | 906 427 651 | 906 427 651 |
+| + frais de gestion de la taxe foncière sur les propriétés bâties | Consommation 2016 | 899 891 841 |  |
+| 04 – Avances aux régions sur les frais de | Prévision LFI 2016 | 954 866 917 | 954 866 917 |
+| + gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises | Consommation 2016 | 936 804 257 |  |
+| + (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |  |
+| Total des AE prévues en LFI |  | 103 713 439 443 | 103 713 439 443 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Total des AE ouvertes |  | 103 713 439 443 |  |
+| Total des AE consommées |  | 99 573 091 988 |  |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -578,25 +578,25 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p029-t256 pages=29 -->
+<!-- tableau id=p029-t256 pages=29 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Avances sur le montant des | 95 974 240 564 | 95 974 240 564 |
-| + impositions revenant aux régions, départements, communes, établissements et divers organismes | 91 860 439 726 |  |
-| 02 – Avances aux départements sur le | 5 877 904 311 | 5 877 904 311 |
-| + produit de la taxe intérieure de consommation sur les produits pétroliers | 5 875 956 245 |  |
-| 03 – Avances aux départements sur les | 906 427 651 | 906 427 651 |
-| + frais de gestion de la taxe foncière sur les propriétés bâties | 899 891 841 |  |
-| 04 – Avances aux régions sur les frais de | 954 866 917 | 954 866 917 |
-| + gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises | 936 804 257 |  |
-| (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |
-| Total des CP prévus en LFI | 103 713 439 443 | 103 713 439 443 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  |  |
-| Total des CP ouverts | 103 713 439 443 |  |
-| Total des CP consommés | 99 573 092 069 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Avances sur le montant des | Prévision LFI 2016 | 95 974 240 564 | 95 974 240 564 |
+| + impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2016 | 91 860 439 726 |  |
+| 02 – Avances aux départements sur le | Prévision LFI 2016 | 5 877 904 311 | 5 877 904 311 |
+| + produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2016 | 5 875 956 245 |  |
+| 03 – Avances aux départements sur les | Prévision LFI 2016 | 906 427 651 | 906 427 651 |
+| + frais de gestion de la taxe foncière sur les propriétés bâties | Consommation 2016 | 899 891 841 |  |
+| 04 – Avances aux régions sur les frais de | Prévision LFI 2016 | 954 866 917 | 954 866 917 |
+| + gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises | Consommation 2016 | 936 804 257 |  |
+| + (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |  |
+| Total des CP prévus en LFI |  | 103 713 439 443 | 103 713 439 443 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Total des CP ouverts |  | 103 713 439 443 |  |
+| Total des CP consommés |  | 99 573 092 069 |  |
 <!-- /tableau -->
 
 <!-- p. 30 -->
@@ -606,42 +606,42 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p030-t241 pages=30 -->
+<!-- tableau id=p030-t241 pages=30 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Avances sur le montant des | 93 793 451 284 | 93 793 451 284 |
-| + impositions revenant aux régions, départements, communes, établissements et divers organismes | 89 383 875 035 | 89 383 875 035 |
-| 02 – Avances aux départements sur le | 5 880 850 162 | 5 880 850 162 |
-| + produit de la taxe intérieure de consommation sur les produits pétroliers | 5 874 558 058 | 5 874 558 058 |
-| 03 – Avances aux départements sur les | 874 432 324 | 874 432 324 |
-| + frais de gestion de la taxe foncière sur les propriétés bâties | 866 494 065 | 866 494 065 |
-| 04 – Avances aux régions sur les frais de | 917 678 742 | 917 678 742 |
-| + gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises | 930 186 462 | 930 186 462 |
-| (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |
-| Total des AE prévues en LFI | 101 466 412 512 | 101 466 412 512 |
-| Total des AE consommées | 97 055 113 620 | 97 055 113 620 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Avances sur le montant des | Prévision LFI 2015 | 93 793 451 284 | 93 793 451 284 |
+| + impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2015 | 89 383 875 035 | 89 383 875 035 |
+| 02 – Avances aux départements sur le | Prévision LFI 2015 | 5 880 850 162 | 5 880 850 162 |
+| + produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2015 | 5 874 558 058 | 5 874 558 058 |
+| 03 – Avances aux départements sur les | Prévision LFI 2015 | 874 432 324 | 874 432 324 |
+| + frais de gestion de la taxe foncière sur les propriétés bâties | Consommation 2015 | 866 494 065 | 866 494 065 |
+| 04 – Avances aux régions sur les frais de | Prévision LFI 2015 | 917 678 742 | 917 678 742 |
+| + gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises | Consommation 2015 | 930 186 462 | 930 186 462 |
+| + (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |  |
+| Total des AE prévues en LFI |  | 101 466 412 512 | 101 466 412 512 |
+| Total des AE consommées |  | 97 055 113 620 | 97 055 113 620 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p030-t539 pages=30 -->
+<!-- tableau id=p030-t539 pages=30 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Avances sur le montant des | 93 793 451 284 | 93 793 451 284 |
-| + impositions revenant aux régions, départements, communes, établissements et divers organismes | 89 383 876 105 | 89 383 876 105 |
-| 02 – Avances aux départements sur le | 5 880 850 162 | 5 880 850 162 |
-| + produit de la taxe intérieure de consommation sur les produits pétroliers | 5 874 558 058 | 5 874 558 058 |
-| 03 – Avances aux départements sur les | 874 432 324 | 874 432 324 |
-| + frais de gestion de la taxe foncière sur les propriétés bâties | 866 494 065 | 866 494 065 |
-| 04 – Avances aux régions sur les frais de | 917 678 742 | 917 678 742 |
-| + gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises | 930 186 462 | 930 186 462 |
-| (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |
-| Total des CP prévus en LFI | 101 466 412 512 | 101 466 412 512 |
-| Total des CP consommés | 97 055 114 690 | 97 055 114 690 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Avances sur le montant des | Prévision LFI 2015 | 93 793 451 284 | 93 793 451 284 |
+| + impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2015 | 89 383 876 105 | 89 383 876 105 |
+| 02 – Avances aux départements sur le | Prévision LFI 2015 | 5 880 850 162 | 5 880 850 162 |
+| + produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2015 | 5 874 558 058 | 5 874 558 058 |
+| 03 – Avances aux départements sur les | Prévision LFI 2015 | 874 432 324 | 874 432 324 |
+| + frais de gestion de la taxe foncière sur les propriétés bâties | Consommation 2015 | 866 494 065 | 866 494 065 |
+| 04 – Avances aux régions sur les frais de | Prévision LFI 2015 | 917 678 742 | 917 678 742 |
+| + gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises | Consommation 2015 | 930 186 462 | 930 186 462 |
+| + (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |  |
+| Total des CP prévus en LFI |  | 101 466 412 512 | 101 466 412 512 |
+| Total des CP consommés |  | 97 055 114 690 | 97 055 114 690 |
 <!-- /tableau -->
 
 <!-- p. 31 -->
@@ -671,24 +671,24 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p032-t224 pages=32 -->
+<!-- tableau id=p032-t224 pages=32 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Avances sur le montant des |  | 95 974 240 564 | 95 974 240 564 |  | 95 974 240 564 | 95 974 240 564 |
-| + impositions revenant aux régions, départements, communes, établissements et divers organismes |  | 91 860 439 645 | 91 860 439 645 |  | 91 860 439 726 | 91 860 439 726 |
-| 02 – Avances aux départements sur le |  | 5 877 904 311 | 5 877 904 311 |  | 5 877 904 311 | 5 877 904 311 |
-| + produit de la taxe intérieure de consommation sur les produits pétroliers |  | 5 875 956 245 | 5 875 956 245 |  | 5 875 956 245 | 5 875 956 245 |
-| 03 – Avances aux départements sur les |  | 906 427 651 | 906 427 651 |  | 906 427 651 | 906 427 651 |
-| + frais de gestion de la taxe foncière sur les propriétés bâties |  | 899 891 841 | 899 891 841 |  | 899 891 841 | 899 891 841 |
-| 04 – Avances aux régions sur les frais |  | 954 866 917 | 954 866 917 |  | 954 866 917 | 954 866 917 |
-| + de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  | 936 804 257 | 936 804 257 |  | 936 804 257 | 936 804 257 |
-| Total des crédits prévus en LFI |  | 103 713 439 443 | 103 713 439 443 |  | 103 713 439 443 | 103 713 439 443 |
-| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |
-| Total des crédits ouverts |  | 103 713 439 443 | 103 713 439 443 |  | 103 713 439 443 | 103 713 439 443 |
-| Total des crédits consommés |  | 99 573 091 988 | 99 573 091 988 |  | 99 573 092 069 | 99 573 092 069 |
-| Crédits ouverts - crédits consommés |  | \+4 140 347 455 | \+4 140 347 455 |  | \+4 140 347 374 | \+4 140 347 374 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Avances sur le montant des | Prévision LFI |  | 95 974 240 564 | 95 974 240 564 |  | 95 974 240 564 | 95 974 240 564 |
+| + impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation |  | 91 860 439 645 | 91 860 439 645 |  | 91 860 439 726 | 91 860 439 726 |
+| 02 – Avances aux départements sur le | Prévision LFI |  | 5 877 904 311 | 5 877 904 311 |  | 5 877 904 311 | 5 877 904 311 |
+| + produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation |  | 5 875 956 245 | 5 875 956 245 |  | 5 875 956 245 | 5 875 956 245 |
+| 03 – Avances aux départements sur les | Prévision LFI |  | 906 427 651 | 906 427 651 |  | 906 427 651 | 906 427 651 |
+| + frais de gestion de la taxe foncière sur les propriétés bâties | Consommation |  | 899 891 841 | 899 891 841 |  | 899 891 841 | 899 891 841 |
+| 04 – Avances aux régions sur les frais | Prévision LFI |  | 954 866 917 | 954 866 917 |  | 954 866 917 | 954 866 917 |
+| + de gestion de la contribution foncière des entreprises (CFE), de la contribution sur la valeur ajoutée des entreprises (CVAE) et de la taxe d'habitation (TH) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) | Consommation |  | 936 804 257 | 936 804 257 |  | 936 804 257 | 936 804 257 |
+| Total des crédits prévus en LFI |  |  | 103 713 439 443 | 103 713 439 443 |  | 103 713 439 443 | 103 713 439 443 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |
+| Total des crédits ouverts |  |  | 103 713 439 443 | 103 713 439 443 |  | 103 713 439 443 | 103 713 439 443 |
+| Total des crédits consommés |  |  | 99 573 091 988 | 99 573 091 988 |  | 99 573 092 069 | 99 573 092 069 |
+| Crédits ouverts - crédits consommés |  |  | \+4 140 347 455 | \+4 140 347 455 |  | \+4 140 347 374 | \+4 140 347 374 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

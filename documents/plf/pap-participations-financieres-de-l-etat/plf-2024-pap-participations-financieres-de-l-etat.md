@@ -209,18 +209,18 @@ Le Commissaire aux participations de l’État, directeur général du service �
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t250 pages=10 -->
-| Section / Programme 2024 2025 2026 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 731 - Opérations en capital intéressant les participations financières de l'État |  | 3 387 000 000 | 3 387 000 000 |  |
-| + |  | 3 387 000 000 | 3 387 000 000 |  |
-| + |  | 3 387 000 000 | 3 387 000 000 |  |
-| 732 - Désendettement de l'État et d'établissements publics de l'État |  | 6 474 951 599 | 6 474 951 599 |  |
-| + |  | 8 699 867 964 | 8 699 867 964 |  |
-| + |  | 8 981 065 161 | 8 981 065 161 |  |
-| Total | 9 861 951 599 | 9 861 951 599 | 9 861 951 599 |  |
-| + | 12 086 867 964 | 12 086 867 964 | 12 086 867 964 |  |
-| + | 12 368 065 161 | 12 368 065 161 | 12 368 065 161 |  |
+<!-- tableau id=p010-t250 pages=10 lignes=2024|2025|2026 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 731 - Opérations en capital intéressant les participations financières de l'État | 2024 |  | 3 387 000 000 | 3 387 000 000 |  |
+| + | 2025 |  | 3 387 000 000 | 3 387 000 000 |  |
+| + | 2026 |  | 3 387 000 000 | 3 387 000 000 |  |
+| 732 - Désendettement de l'État et d'établissements publics de l'État | 2024 |  | 6 474 951 599 | 6 474 951 599 |  |
+| + | 2025 |  | 8 699 867 964 | 8 699 867 964 |  |
+| + | 2026 |  | 8 981 065 161 | 8 981 065 161 |  |
+| Total | 2024 | 9 861 951 599 | 9 861 951 599 | 9 861 951 599 |  |
+| + | 2025 | 12 086 867 964 | 12 086 867 964 | 12 086 867 964 |  |
+| + | 2026 | 12 368 065 161 | 12 368 065 161 | 12 368 065 161 |  |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -324,24 +324,24 @@ Cependant comme les années précédentes, la prévision de recettes est une pr�
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2023 ET 2024
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme / Action / Sous-action LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 731 – Opérations en capital intéressant les participations financières de l'État | 10 531 000 000 |  |  | 10 531 000 000 |  |  |
-| + | 3 387 000 000 | -67,84 % |  | 3 387 000 000 | -67,84 % |  |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts | 10 331 000 000 |  |  | 10 331 000 000 |  |  |
-| + | 3 180 000 000 | -69,22 % |  | 3 180 000 000 | -69,22 % |  |
-| assimilés |  |  |  |  |  |  |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société | 126 000 000 |  |  | 126 000 000 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 04 – Autres investissements financiers de nature patrimoniale | 74 000 000 |  |  | 74 000 000 |  |  |
-| + | 207 000 000 | \+179,73 % |  | 207 000 000 | \+179,73 % |  |
-| 732 – Désendettement de l'État et d'établissements publics de l'État | 6 586 486 312 |  |  | 6 586 486 312 |  |  |
-| + | 6 474 951 599 | -1,69 % |  | 6 474 951 599 | -1,69 % |  |
-| 01 – Désendettement de l'État ou d'établissements publics de l'État | 6 586 486 312 |  |  | 6 586 486 312 |  |  |
-| + | 6 474 951 599 | -1,69 % |  | 6 474 951 599 | -1,69 % |  |
-| Totaux | 17 117 486 312 |  |  | 17 117 486 312 |  |  |
-| + | 9 861 951 599 | -42,39 % |  | 9 861 951 599 | -42,39 % |  |
+<!-- tableau id=p013-t250 pages=13 lignes="LFI 2023|PLF 2024" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | LFI 2023 | 10 531 000 000 |  |  | 10 531 000 000 |  |  |
+| + | PLF 2024 | 3 387 000 000 | -67,84 % |  | 3 387 000 000 | -67,84 % |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts | LFI 2023 | 10 331 000 000 |  |  | 10 331 000 000 |  |  |
+| + | PLF 2024 | 3 180 000 000 | -69,22 % |  | 3 180 000 000 | -69,22 % |  |
+| + assimilés |  |  |  |  |  |  |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | LFI 2023 | 126 000 000 |  |  | 126 000 000 |  |  |
+| + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
+| 04 – Autres investissements financiers de nature patrimoniale | LFI 2023 | 74 000 000 |  |  | 74 000 000 |  |  |
+| + | PLF 2024 | 207 000 000 | \+179,73 % |  | 207 000 000 | \+179,73 % |  |
+| 732 – Désendettement de l'État et d'établissements publics de l'État | LFI 2023 | 6 586 486 312 |  |  | 6 586 486 312 |  |  |
+| + | PLF 2024 | 6 474 951 599 | -1,69 % |  | 6 474 951 599 | -1,69 % |  |
+| 01 – Désendettement de l'État ou d'établissements publics de l'État | LFI 2023 | 6 586 486 312 |  |  | 6 586 486 312 |  |  |
+| + | PLF 2024 | 6 474 951 599 | -1,69 % |  | 6 474 951 599 | -1,69 % |  |
+| Totaux | LFI 2023 | 17 117 486 312 |  |  | 17 117 486 312 |  |  |
+| + | PLF 2024 | 9 861 951 599 | -42,39 % |  | 9 861 951 599 | -42,39 % |  |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -349,29 +349,29 @@ Cependant comme les années précédentes, la prévision de recettes est une pr�
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Programme / Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 731 – Opérations en capital intéressant les participations financières de l'État | 10 531 000 000 |  |  | 10 531 000 000 |  |  |
-| + | 3 387 000 000 | -67,84 % |  | 3 387 000 000 | -67,84 % |  |
-| + | 3 387 000 000 |  |  | 3 387 000 000 |  |  |
-| + | 3 387 000 000 |  |  | 3 387 000 000 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 10 531 000 000 |  |  | 10 531 000 000 |  |  |
-| + | 3 387 000 000 | -67,84 % |  | 3 387 000 000 | -67,84 % |  |
-| + | 3 387 000 000 |  |  | 3 387 000 000 |  |  |
-| + | 3 387 000 000 |  |  | 3 387 000 000 |  |  |
-| 732 – Désendettement de l'État et d'établissements publics de l'État | 6 586 486 312 |  |  | 6 586 486 312 |  |  |
-| + | 6 474 951 599 | -1,69 % |  | 6 474 951 599 | -1,69 % |  |
-| + | 8 699 867 964 | \+34,36 % |  | 8 699 867 964 | \+34,36 % |  |
-| + | 8 981 065 161 | \+3,23 % |  | 8 981 065 161 | \+3,23 % |  |
-| › Titre 7 – Dépenses d’opérations financières | 6 586 486 312 |  |  | 6 586 486 312 |  |  |
-| + | 6 474 951 599 | -1,69 % |  | 6 474 951 599 | -1,69 % |  |
-| + | 8 699 867 964 | \+34,36 % |  | 8 699 867 964 | \+34,36 % |  |
-| + | 8 981 065 161 | \+3,23 % |  | 8 981 065 161 | \+3,23 % |  |
-| Totaux | 17 117 486 312 |  |  | 17 117 486 312 |  |  |
-| + | 9 861 951 599 | -42,39 % |  | 9 861 951 599 | -42,39 % |  |
-| + | 12 086 867 964 | \+22,56 % |  | 12 086 867 964 | \+22,56 % |  |
-| + | 12 368 065 161 | \+2,33 % |  | 12 368 065 161 | \+2,33 % |  |
+<!-- tableau id=p014-t250 pages=14 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 731 – Opérations en capital intéressant les participations financières de l'État | LFI 2023 | 10 531 000 000 |  |  | 10 531 000 000 |  |  |
+| + | PLF 2024 | 3 387 000 000 | -67,84 % |  | 3 387 000 000 | -67,84 % |  |
+| + | Prévision indicative 2025 | 3 387 000 000 |  |  | 3 387 000 000 |  |  |
+| + | Prévision indicative 2026 | 3 387 000 000 |  |  | 3 387 000 000 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 10 531 000 000 |  |  | 10 531 000 000 |  |  |
+| + | PLF 2024 | 3 387 000 000 | -67,84 % |  | 3 387 000 000 | -67,84 % |  |
+| + | Prévision indicative 2025 | 3 387 000 000 |  |  | 3 387 000 000 |  |  |
+| + | Prévision indicative 2026 | 3 387 000 000 |  |  | 3 387 000 000 |  |  |
+| 732 – Désendettement de l'État et d'établissements publics de l'État | LFI 2023 | 6 586 486 312 |  |  | 6 586 486 312 |  |  |
+| + | PLF 2024 | 6 474 951 599 | -1,69 % |  | 6 474 951 599 | -1,69 % |  |
+| + | Prévision indicative 2025 | 8 699 867 964 | \+34,36 % |  | 8 699 867 964 | \+34,36 % |  |
+| + | Prévision indicative 2026 | 8 981 065 161 | \+3,23 % |  | 8 981 065 161 | \+3,23 % |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2023 | 6 586 486 312 |  |  | 6 586 486 312 |  |  |
+| + | PLF 2024 | 6 474 951 599 | -1,69 % |  | 6 474 951 599 | -1,69 % |  |
+| + | Prévision indicative 2025 | 8 699 867 964 | \+34,36 % |  | 8 699 867 964 | \+34,36 % |  |
+| + | Prévision indicative 2026 | 8 981 065 161 | \+3,23 % |  | 8 981 065 161 | \+3,23 % |  |
+| Totaux | LFI 2023 | 17 117 486 312 |  |  | 17 117 486 312 |  |  |
+| + | PLF 2024 | 9 861 951 599 | -42,39 % |  | 9 861 951 599 | -42,39 % |  |
+| + | Prévision indicative 2025 | 12 086 867 964 | \+22,56 % |  | 12 086 867 964 | \+22,56 % |  |
+| + | Prévision indicative 2026 | 12 368 065 161 | \+2,33 % |  | 12 368 065 161 | \+2,33 % |  |
 <!-- /tableau -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
@@ -994,36 +994,36 @@ L’APE encourage ainsi les entreprises de son périmètre d’intervention à s
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p031-t265 pages=31 -->
+<!-- tableau id=p031-t265 pages=31 lignes="LFI 2023|PLF 2024" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | 10 331 000 000 | 0 |
-| + | 3 180 000 000 | 0 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société | 126 000 000 | 0 |
-| + | 0 | 0 |
-| 04 – Autres investissements financiers de nature patrimoniale | 74 000 000 | 0 |
-| + | 207 000 000 | 0 |
-| Totaux | 10 531 000 000 | 0 |
-| + | 3 387 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | LFI 2023 | 10 331 000 000 | 0 |
+| + | PLF 2024 | 3 180 000 000 | 0 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | LFI 2023 | 126 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 |
+| 04 – Autres investissements financiers de nature patrimoniale | LFI 2023 | 74 000 000 | 0 |
+| + | PLF 2024 | 207 000 000 | 0 |
+| Totaux | LFI 2023 | 10 531 000 000 | 0 |
+| + | PLF 2024 | 3 387 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p031-t444 pages=31 -->
+<!-- tableau id=p031-t444 pages=31 lignes="LFI 2023|PLF 2024" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2023 PLF 2024 | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | 10 331 000 000 | 0 |
-| + | 3 180 000 000 | 0 |
-| 03 – Achats ou souscriptions de titres, parts ou droits de société | 126 000 000 | 0 |
-| + | 0 | 0 |
-| 04 – Autres investissements financiers de nature patrimoniale | 74 000 000 | 0 |
-| + | 207 000 000 | 0 |
-| Totaux | 10 531 000 000 | 0 |
-| + | 3 387 000 000 | 0 |
+| Action / Sous-action |  | Titre 7 Dépenses d’opérations financières | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | LFI 2023 | 10 331 000 000 | 0 |
+| + | PLF 2024 | 3 180 000 000 | 0 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | LFI 2023 | 126 000 000 | 0 |
+| + | PLF 2024 | 0 | 0 |
+| 04 – Autres investissements financiers de nature patrimoniale | LFI 2023 | 74 000 000 | 0 |
+| + | PLF 2024 | 207 000 000 | 0 |
+| Totaux | LFI 2023 | 10 531 000 000 | 0 |
+| + | PLF 2024 | 3 387 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 32 -->
@@ -1031,34 +1031,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p032-t227 pages=32 -->
+<!-- tableau id=p032-t227 pages=32 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 10 531 000 000 |  | 10 531 000 000 |  |
-| + | 3 387 000 000 |  | 3 387 000 000 |  |
-| + | 3 387 000 000 |  | 3 387 000 000 |  |
-| + | 3 387 000 000 |  | 3 387 000 000 |  |
-| Totaux | 10 531 000 000 |  | 10 531 000 000 |  |
-| + | 3 387 000 000 |  | 3 387 000 000 |  |
-| + | 3 387 000 000 |  | 3 387 000 000 |  |
-| + | 3 387 000 000 |  | 3 387 000 000 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2023 | 10 531 000 000 |  | 10 531 000 000 |  |
+| + | PLF 2024 | 3 387 000 000 |  | 3 387 000 000 |  |
+| + | Prévision indicative 2025 | 3 387 000 000 |  | 3 387 000 000 |  |
+| + | Prévision indicative 2026 | 3 387 000 000 |  | 3 387 000 000 |  |
+| Totaux | LFI 2023 | 10 531 000 000 |  | 10 531 000 000 |  |
+| + | PLF 2024 | 3 387 000 000 |  | 3 387 000 000 |  |
+| + | Prévision indicative 2025 | 3 387 000 000 |  | 3 387 000 000 |  |
+| + | Prévision indicative 2026 | 3 387 000 000 |  | 3 387 000 000 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p032-t483 pages=32 -->
+<!-- tableau id=p032-t483 pages=32 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 10 531 000 000 |  | 10 531 000 000 |  |
-| + | 3 387 000 000 |  | 3 387 000 000 |  |
-| 73 – Dépenses de participations financières | 10 531 000 000 |  | 10 531 000 000 |  |
-| + | 3 387 000 000 |  | 3 387 000 000 |  |
-| Totaux | 10 531 000 000 |  | 10 531 000 000 |  |
-| + | 3 387 000 000 |  | 3 387 000 000 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2023 | 10 531 000 000 |  | 10 531 000 000 |  |
+| + | PLF 2024 | 3 387 000 000 |  | 3 387 000 000 |  |
+| 73 – Dépenses de participations financières | LFI 2023 | 10 531 000 000 |  | 10 531 000 000 |  |
+| + | PLF 2024 | 3 387 000 000 |  | 3 387 000 000 |  |
+| Totaux | LFI 2023 | 10 531 000 000 |  | 10 531 000 000 |  |
+| + | PLF 2024 | 3 387 000 000 |  | 3 387 000 000 |  |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -1577,34 +1577,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-<!-- tableau id=p048-t227 pages=48 -->
+<!-- tableau id=p048-t227 pages=48 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
 
-| Titre LFI 2023 PLF 2024 Prévision indicative 2025 Prévision indicative 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 - Dépenses d’opérations financières | 6 586 486 312 |  | 6 586 486 312 |  |
-| + | 6 474 951 599 |  | 6 474 951 599 |  |
-| + | 8 699 867 964 |  | 8 699 867 964 |  |
-| + | 8 981 065 161 |  | 8 981 065 161 |  |
-| Totaux | 6 586 486 312 |  | 6 586 486 312 |  |
-| + | 6 474 951 599 |  | 6 474 951 599 |  |
-| + | 8 699 867 964 |  | 8 699 867 964 |  |
-| + | 8 981 065 161 |  | 8 981 065 161 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 - Dépenses d’opérations financières | LFI 2023 | 6 586 486 312 |  | 6 586 486 312 |  |
+| + | PLF 2024 | 6 474 951 599 |  | 6 474 951 599 |  |
+| + | Prévision indicative 2025 | 8 699 867 964 |  | 8 699 867 964 |  |
+| + | Prévision indicative 2026 | 8 981 065 161 |  | 8 981 065 161 |  |
+| Totaux | LFI 2023 | 6 586 486 312 |  | 6 586 486 312 |  |
+| + | PLF 2024 | 6 474 951 599 |  | 6 474 951 599 |  |
+| + | Prévision indicative 2025 | 8 699 867 964 |  | 8 699 867 964 |  |
+| + | Prévision indicative 2026 | 8 981 065 161 |  | 8 981 065 161 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-<!-- tableau id=p048-t483 pages=48 -->
+<!-- tableau id=p048-t483 pages=48 lignes="LFI 2023|PLF 2024" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
 
-| Titre / Catégorie LFI 2023 PLF 2024 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 7 – Dépenses d’opérations financières | 6 586 486 312 |  | 6 586 486 312 |  |
-| + | 6 474 951 599 |  | 6 474 951 599 |  |
-| 73 – Dépenses de participations financières | 6 586 486 312 |  | 6 586 486 312 |  |
-| + | 6 474 951 599 |  | 6 474 951 599 |  |
-| Totaux | 6 586 486 312 |  | 6 586 486 312 |  |
-| + | 6 474 951 599 |  | 6 474 951 599 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 7 – Dépenses d’opérations financières | LFI 2023 | 6 586 486 312 |  | 6 586 486 312 |  |
+| + | PLF 2024 | 6 474 951 599 |  | 6 474 951 599 |  |
+| 73 – Dépenses de participations financières | LFI 2023 | 6 586 486 312 |  | 6 586 486 312 |  |
+| + | PLF 2024 | 6 474 951 599 |  | 6 474 951 599 |  |
+| Totaux | LFI 2023 | 6 586 486 312 |  | 6 586 486 312 |  |
+| + | PLF 2024 | 6 474 951 599 |  | 6 474 951 599 |  |
 <!-- /tableau -->
 
 <!-- p. 49 -->

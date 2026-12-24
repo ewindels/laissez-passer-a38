@@ -185,33 +185,32 @@ Source des données : Caisses de retraite Mode de calcul : cet indicateur corres
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p011-t243 pages=11 -->
-| Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
-| --- | --- | --- | --- | --- |
-| Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |
-| 198 – Régimes sociaux et de retraite des transports terrestres | 4 035 921 512 | 4 038 730 778 | 4 035 921 512 | 4 038 730 778 |
-| + | 4 088 816 356 | 4 066 076 667 | 4 088 816 356 | 4 066 076 667 |
-| › 03 – Régime de retraite du personnel de la SNCF | 3 196 130 000 | 3 215 618 329 | 3 196 130 000 | 3 215 618 329 |
-| + | 3 281 292 196 | 3 266 461 732 | 3 281 292 196 | 3 266 461 732 |
-| › 04 – Régime de retraite du personnel de la RATP | 643 240 000 | 652 571 360 | 643 240 000 | 652 571 360 |
-| + | 618 324 301 | 636 600 000 | 618 324 301 | 636 600 000 |
-| › 05 – Autres régimes | 196 551 512 | 170 541 089 | 196 551 512 | 170 541 089 |
-| + | 189 199 859 | 163 014 935 | 189 199 859 | 163 014 935 |
-| 197 – Régimes de retraite et de sécurité sociale des marins | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
-| + | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
-| › 01 – Régimes de retraite et de sécurité sociale des marins | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
-| + | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
-| 195 – Régimes de retraite des mines, de la SEITA et divers | 1 525 080 597 | 1 456 785 889 | 1 525 080 597 | 1 456 785 889 |
-| + | 1 509 793 281 | 1 429 440 000 | 1 509 793 281 | 1 429 440 000 |
-| › 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | 1 356 725 807 | 1 293 463 659 | 1 356 725 807 | 1 293 463 659 |
-| + | 1 342 949 004 | 1 263 710 000 | 1 342 949 004 | 1 263 710 000 |
-| › 02 – Régime de retraite de la SEITA | 165 334 790 | 160 620 000 | 165 334 790 | 160 620 000 |
-| + | 163 754 277 | 163 000 000 | 163 754 277 | 163 000 000 |
-| › 03 – Caisse des retraites de l'Imprimerie nationale | 0 | 0 | 0 | 0 |
-| › 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 2 700 000 | 2 422 230 | 2 700 000 | 2 422 230 |
-| + | 2 770 000 | 2 450 000 | 2 770 000 | 2 450 000 |
-| › 07 – Versements liés à la liquidation de l'ORTF | 320 000 | 280 000 | 320 000 | 280 000 |
-| + | 320 000 | 280 000 | 320 000 | 280 000 |
+<!-- tableau id=p011-t243 pages=11 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
+| --- | --- | --- | --- | --- | --- |
+| 198 – Régimes sociaux et de retraite des transports terrestres | Prévision LFI y.c. FDC et ADP | 4 035 921 512 | 4 038 730 778 | 4 035 921 512 | 4 038 730 778 |
+| + | Consommation | 4 088 816 356 | 4 066 076 667 | 4 088 816 356 | 4 066 076 667 |
+| › 03 – Régime de retraite du personnel de la SNCF | Prévision LFI y.c. FDC et ADP | 3 196 130 000 | 3 215 618 329 | 3 196 130 000 | 3 215 618 329 |
+| + | Consommation | 3 281 292 196 | 3 266 461 732 | 3 281 292 196 | 3 266 461 732 |
+| › 04 – Régime de retraite du personnel de la RATP | Prévision LFI y.c. FDC et ADP | 643 240 000 | 652 571 360 | 643 240 000 | 652 571 360 |
+| + | Consommation | 618 324 301 | 636 600 000 | 618 324 301 | 636 600 000 |
+| › 05 – Autres régimes | Prévision LFI y.c. FDC et ADP | 196 551 512 | 170 541 089 | 196 551 512 | 170 541 089 |
+| + | Consommation | 189 199 859 | 163 014 935 | 189 199 859 | 163 014 935 |
+| 197 – Régimes de retraite et de sécurité sociale des marins | Prévision LFI y.c. FDC et ADP | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
+| + | Consommation | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
+| › 01 – Régimes de retraite et de sécurité sociale des marins | Prévision LFI y.c. FDC et ADP | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
+| + | Consommation | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
+| 195 – Régimes de retraite des mines, de la SEITA et divers | Prévision LFI y.c. FDC et ADP | 1 525 080 597 | 1 456 785 889 | 1 525 080 597 | 1 456 785 889 |
+| + | Consommation | 1 509 793 281 | 1 429 440 000 | 1 509 793 281 | 1 429 440 000 |
+| › 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI y.c. FDC et ADP | 1 356 725 807 | 1 293 463 659 | 1 356 725 807 | 1 293 463 659 |
+| + | Consommation | 1 342 949 004 | 1 263 710 000 | 1 342 949 004 | 1 263 710 000 |
+| › 02 – Régime de retraite de la SEITA | Prévision LFI y.c. FDC et ADP | 165 334 790 | 160 620 000 | 165 334 790 | 160 620 000 |
+| + | Consommation | 163 754 277 | 163 000 000 | 163 754 277 | 163 000 000 |
+| › 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 | 0 | 0 |
+| › 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI y.c. FDC et ADP | 2 700 000 | 2 422 230 | 2 700 000 | 2 422 230 |
+| + | Consommation | 2 770 000 | 2 450 000 | 2 770 000 | 2 450 000 |
+| › 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI y.c. FDC et ADP | 320 000 | 280 000 | 320 000 | 280 000 |
+| + | Consommation | 320 000 | 280 000 | 320 000 | 280 000 |
 
 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions"
 
@@ -223,29 +222,29 @@ Source des données : Caisses de retraite Mode de calcul : cet indicateur corres
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p012-t243 pages=12 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
-| --- | --- | --- | --- | --- |
-| 198 / Régimes sociaux et de retraite des transports terrestres | 4 035 921 512 | 4 038 730 778 | 4 035 921 512 | 4 038 730 778 |
-| + | 4 088 816 356 | 4 066 076 667 | 4 088 816 356 | 4 066 076 667 |
-| › Titre 6. Dépenses d’intervention | 4 035 921 512 | 4 038 730 778 | 4 035 921 512 | 4 038 730 778 |
-| + | 4 088 816 356 | 4 066 076 667 | 4 088 816 356 | 4 066 076 667 |
-| 197 / Régimes de retraite et de sécurité sociale des marins | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
-| + | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
-| › Titre 3. Dépenses de fonctionnement | 10 255 958 | 9 849 897 | 10 255 958 | 9 849 897 |
-| + | 10 255 958 | 9 849 897 | 10 255 958 | 9 849 897 |
-| › Titre 6. Dépenses d’intervention | 842 696 623 | 814 988 410 | 842 696 623 | 814 988 410 |
-| + | 842 696 623 | 814 988 410 | 842 696 623 | 814 988 410 |
-| 195 / Régimes de retraite des mines, de la SEITA et divers | 1 525 080 597 | 1 456 785 889 | 1 525 080 597 | 1 456 785 889 |
-| + | 1 509 793 281 | 1 429 440 000 | 1 509 793 281 | 1 429 440 000 |
-| › Titre 6. Dépenses d’intervention | 1 525 080 597 | 1 456 785 889 | 1 525 080 597 | 1 456 785 889 |
-| + | 1 509 793 281 | 1 429 440 000 | 1 509 793 281 | 1 429 440 000 |
-| Total des crédits prévus | 6 413 954 690 | 6 320 354 974 | 6 413 954 690 | 6 320 354 974 |
-| Total des crédits consommés dont : | 6 451 562 218 | 6 320 354 974 | 6 451 562 218 | 6 320 354 974 |
-| Titre 3. Dépenses de fonctionnement | 10 255 958 | 9 849 897 | 10 255 958 | 9 849 897 |
-| + | 10 255 958 | 9 849 897 | 10 255 958 | 9 849 897 |
-| Titre 6. Dépenses d’intervention | 6 403 698 732 | 6 310 505 077 | 6 403 698 732 | 6 310 505 077 |
-| + | 6 441 306 260 | 6 310 505 077 | 6 441 306 260 | 6 310 505 077 |
+<!-- tableau id=p012-t243 pages=12 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2015 | Autorisations d’engagement › 2016 | Crédits de paiement › 2015 | Crédits de paiement › 2016 |
+| --- | --- | --- | --- | --- | --- |
+| 198 / Régimes sociaux et de retraite des transports terrestres | Prévision LFI y.c. FDC et ADP | 4 035 921 512 | 4 038 730 778 | 4 035 921 512 | 4 038 730 778 |
+| + | Consommation | 4 088 816 356 | 4 066 076 667 | 4 088 816 356 | 4 066 076 667 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 4 035 921 512 | 4 038 730 778 | 4 035 921 512 | 4 038 730 778 |
+| + | Consommation | 4 088 816 356 | 4 066 076 667 | 4 088 816 356 | 4 066 076 667 |
+| 197 / Régimes de retraite et de sécurité sociale des marins | Prévision LFI y.c. FDC et ADP | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
+| + | Consommation | 852 952 581 | 824 838 307 | 852 952 581 | 824 838 307 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 10 255 958 | 9 849 897 | 10 255 958 | 9 849 897 |
+| + | Consommation | 10 255 958 | 9 849 897 | 10 255 958 | 9 849 897 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 842 696 623 | 814 988 410 | 842 696 623 | 814 988 410 |
+| + | Consommation | 842 696 623 | 814 988 410 | 842 696 623 | 814 988 410 |
+| 195 / Régimes de retraite des mines, de la SEITA et divers | Prévision LFI y.c. FDC et ADP | 1 525 080 597 | 1 456 785 889 | 1 525 080 597 | 1 456 785 889 |
+| + | Consommation | 1 509 793 281 | 1 429 440 000 | 1 509 793 281 | 1 429 440 000 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 1 525 080 597 | 1 456 785 889 | 1 525 080 597 | 1 456 785 889 |
+| + | Consommation | 1 509 793 281 | 1 429 440 000 | 1 509 793 281 | 1 429 440 000 |
+| Total des crédits prévus |  | 6 413 954 690 | 6 320 354 974 | 6 413 954 690 | 6 320 354 974 |
+| Total des crédits consommés dont : |  | 6 451 562 218 | 6 320 354 974 | 6 451 562 218 | 6 320 354 974 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 10 255 958 | 9 849 897 | 10 255 958 | 9 849 897 |
+| + | Consommation | 10 255 958 | 9 849 897 | 10 255 958 | 9 849 897 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 6 403 698 732 | 6 310 505 077 | 6 403 698 732 | 6 310 505 077 |
+| + | Consommation | 6 441 306 260 | 6 310 505 077 | 6 441 306 260 | 6 310 505 077 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -520,42 +519,42 @@ Entre 2015 et 2016, le nombre d’indus générés est passé de 26 à 31 (+19 %
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p020-t255 pages=20 -->
+<!-- tableau id=p020-t255 pages=20 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 215 618 329 | 3 215 618 329 |
-| + | 3 266 461 732 |  |
-| 04 – Régime de retraite du personnel de la RATP | 652 571 360 | 652 571 360 |
-| + | 636 600 000 |  |
-| 05 – Autres régimes | 170 541 089 | 170 541 089 |
-| + | 163 014 935 |  |
-| Total des AE prévues en LFI | 4 038 730 778 | 4 038 730 778 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+27 345 889 |  |
-| Total des AE ouvertes | 4 066 076 667 |  |
-| Total des AE consommées | 4 066 076 667 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI 2016 | 3 215 618 329 | 3 215 618 329 |
+| + | Consommation 2016 | 3 266 461 732 |  |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI 2016 | 652 571 360 | 652 571 360 |
+| + | Consommation 2016 | 636 600 000 |  |
+| 05 – Autres régimes | Prévision LFI 2016 | 170 541 089 | 170 541 089 |
+| + | Consommation 2016 | 163 014 935 |  |
+| Total des AE prévues en LFI |  | 4 038 730 778 | 4 038 730 778 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+27 345 889 |  |
+| Total des AE ouvertes |  | 4 066 076 667 |  |
+| Total des AE consommées |  | 4 066 076 667 |  |
 <!-- /tableau -->
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p020-t489 pages=20 -->
+<!-- tableau id=p020-t489 pages=20 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 215 618 329 | 3 215 618 329 |
-| + | 3 266 461 732 |  |
-| 04 – Régime de retraite du personnel de la RATP | 652 571 360 | 652 571 360 |
-| + | 636 600 000 |  |
-| 05 – Autres régimes | 170 541 089 | 170 541 089 |
-| + | 163 014 935 |  |
-| Total des CP prévus en LFI | 4 038 730 778 | 4 038 730 778 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | \+27 345 889 |  |
-| Total des CP ouverts | 4 066 076 667 |  |
-| Total des CP consommés | 4 066 076 667 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI 2016 | 3 215 618 329 | 3 215 618 329 |
+| + | Consommation 2016 | 3 266 461 732 |  |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI 2016 | 652 571 360 | 652 571 360 |
+| + | Consommation 2016 | 636 600 000 |  |
+| 05 – Autres régimes | Prévision LFI 2016 | 170 541 089 | 170 541 089 |
+| + | Consommation 2016 | 163 014 935 |  |
+| Total des CP prévus en LFI |  | 4 038 730 778 | 4 038 730 778 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | \+27 345 889 |  |
+| Total des CP ouverts |  | 4 066 076 667 |  |
+| Total des CP consommés |  | 4 066 076 667 |  |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -565,36 +564,36 @@ Entre 2015 et 2016, le nombre d’indus générés est passé de 26 à 31 (+19 %
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p021-t255 pages=21 -->
+<!-- tableau id=p021-t255 pages=21 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 196 130 000 | 3 196 130 000 |
-| + | 3 281 292 196 | 3 281 292 196 |
-| 04 – Régime de retraite du personnel de la RATP | 643 240 000 | 643 240 000 |
-| + | 618 324 301 | 618 324 301 |
-| 05 – Autres régimes | 196 551 512 | 196 551 512 |
-| + | 189 199 859 | 189 199 859 |
-| Total des AE prévues en LFI | 4 035 921 512 | 4 035 921 512 |
-| Total des AE consommées | 4 088 816 356 | 4 088 816 356 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI 2015 | 3 196 130 000 | 3 196 130 000 |
+| + | Consommation 2015 | 3 281 292 196 | 3 281 292 196 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI 2015 | 643 240 000 | 643 240 000 |
+| + | Consommation 2015 | 618 324 301 | 618 324 301 |
+| 05 – Autres régimes | Prévision LFI 2015 | 196 551 512 | 196 551 512 |
+| + | Consommation 2015 | 189 199 859 | 189 199 859 |
+| Total des AE prévues en LFI |  | 4 035 921 512 | 4 035 921 512 |
+| Total des AE consommées |  | 4 088 816 356 | 4 088 816 356 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p021-t444 pages=21 -->
+<!-- tableau id=p021-t444 pages=21 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF | 3 196 130 000 | 3 196 130 000 |
-| + | 3 281 292 196 | 3 281 292 196 |
-| 04 – Régime de retraite du personnel de la RATP | 643 240 000 | 643 240 000 |
-| + | 618 324 301 | 618 324 301 |
-| 05 – Autres régimes | 196 551 512 | 196 551 512 |
-| + | 189 199 859 | 189 199 859 |
-| Total des CP prévus en LFI | 4 035 921 512 | 4 035 921 512 |
-| Total des CP consommés | 4 088 816 356 | 4 088 816 356 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI 2015 | 3 196 130 000 | 3 196 130 000 |
+| + | Consommation 2015 | 3 281 292 196 | 3 281 292 196 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI 2015 | 643 240 000 | 643 240 000 |
+| + | Consommation 2015 | 618 324 301 | 618 324 301 |
+| 05 – Autres régimes | Prévision LFI 2015 | 196 551 512 | 196 551 512 |
+| + | Consommation 2015 | 189 199 859 | 189 199 859 |
+| Total des CP prévus en LFI |  | 4 035 921 512 | 4 035 921 512 |
+| Total des CP consommés |  | 4 088 816 356 | 4 088 816 356 |
 <!-- /tableau -->
 
 <!-- p. 22 -->
@@ -650,22 +649,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p024-t224 pages=24 -->
+<!-- tableau id=p024-t224 pages=24 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 03 – Régime de retraite du personnel de la SNCF |  | 3 215 618 329 | 3 215 618 329 |  | 3 215 618 329 | 3 215 618 329 |
-| + |  | 3 266 461 732 | 3 266 461 732 |  | 3 266 461 732 | 3 266 461 732 |
-| 04 – Régime de retraite du personnel de la RATP |  | 652 571 360 | 652 571 360 |  | 652 571 360 | 652 571 360 |
-| + |  | 636 600 000 | 636 600 000 |  | 636 600 000 | 636 600 000 |
-| 05 – Autres régimes |  | 170 541 089 | 170 541 089 |  | 170 541 089 | 170 541 089 |
-| + |  | 163 014 935 | 163 014 935 |  | 163 014 935 | 163 014 935 |
-| Total des crédits prévus en LFI |  | 4 038 730 778 | 4 038 730 778 |  | 4 038 730 778 | 4 038 730 778 |
-| Ouvertures / annulations y.c. FDC et ADP |  | \+27 345 889 | \+27 345 889 |  | \+27 345 889 | \+27 345 889 |
-| Total des crédits ouverts |  | 4 066 076 667 | 4 066 076 667 |  | 4 066 076 667 | 4 066 076 667 |
-| Total des crédits consommés |  | 4 066 076 667 | 4 066 076 667 |  | 4 066 076 667 | 4 066 076 667 |
-| Crédits ouverts - crédits consommés |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 03 – Régime de retraite du personnel de la SNCF | Prévision LFI |  | 3 215 618 329 | 3 215 618 329 |  | 3 215 618 329 | 3 215 618 329 |
+| + | Consommation |  | 3 266 461 732 | 3 266 461 732 |  | 3 266 461 732 | 3 266 461 732 |
+| 04 – Régime de retraite du personnel de la RATP | Prévision LFI |  | 652 571 360 | 652 571 360 |  | 652 571 360 | 652 571 360 |
+| + | Consommation |  | 636 600 000 | 636 600 000 |  | 636 600 000 | 636 600 000 |
+| 05 – Autres régimes | Prévision LFI |  | 170 541 089 | 170 541 089 |  | 170 541 089 | 170 541 089 |
+| + | Consommation |  | 163 014 935 | 163 014 935 |  | 163 014 935 | 163 014 935 |
+| Total des crédits prévus en LFI |  |  | 4 038 730 778 | 4 038 730 778 |  | 4 038 730 778 | 4 038 730 778 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | \+27 345 889 | \+27 345 889 |  | \+27 345 889 | \+27 345 889 |
+| Total des crédits ouverts |  |  | 4 066 076 667 | 4 066 076 667 |  | 4 066 076 667 | 4 066 076 667 |
+| Total des crédits consommés |  |  | 4 066 076 667 | 4 066 076 667 |  | 4 066 076 667 | 4 066 076 667 |
+| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -1466,17 +1465,17 @@ Les tableaux de compte de résultat et de financement abrégé incluent les char
 
 Avertissement
 
-<!-- tableau id=p046-t685 pages=46 unite="(en milliers d’euros)" -->
+<!-- tableau id=p046-t685 pages=46 unite="(en milliers d’euros)" lignes="Budget initial 2016|Compte de résultat 2016 (1)" -->
 Les dépenses présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination › Budget initial 2016 Compte de résultat 2016 (1) | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 - Pensions de retraite des marins | 6 825 | 2 311 | 2 164 | 1 066 050 | 1 066 050 | 1 968 | 2 023 | 1 077 154 | 1 077 062 |
-| + | 7 093 | 2 057 | 2 203 | 1 060 894 | 1 060 894 | 1 459 | 1 401 | 1 071 503 | 1 071 591 |
-| 2 - Prévoyance des marins | 15 121 | 5 120 | 4 795 | 485 158 | 457 158 | 4 067 | 4 181 | 509 466 | 481 255 |
-| + | 13 954 | 4 840 | 4 936 | 436 566 | 436 566 | 2 888 | 2 835 | 458 248 | 458 291 |
-| Budget initial 2016 | 21 946 | 7 431 | 6 959 | 1 551 208 | 1 523 208 | 6 035 | 6 204 | 1 586 620 | 1 558 317 |
-| Compte financier 2016 (1) | 21 047 | 6 897 | 7 139 | 1 497 460 | 1 497 460 | 4 347 | 4 236 | 1 529 751 | 1 529 882 |
+| Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 - Pensions de retraite des marins | Budget initial 2016 | 6 825 | 2 311 | 2 164 | 1 066 050 | 1 066 050 | 1 968 | 2 023 | 1 077 154 | 1 077 062 |
+| + | Compte de résultat 2016 (1) | 7 093 | 2 057 | 2 203 | 1 060 894 | 1 060 894 | 1 459 | 1 401 | 1 071 503 | 1 071 591 |
+| 2 - Prévoyance des marins | Budget initial 2016 | 15 121 | 5 120 | 4 795 | 485 158 | 457 158 | 4 067 | 4 181 | 509 466 | 481 255 |
+| + | Compte de résultat 2016 (1) | 13 954 | 4 840 | 4 936 | 436 566 | 436 566 | 2 888 | 2 835 | 458 248 | 458 291 |
+| Budget initial 2016 |  | 21 946 | 7 431 | 6 959 | 1 551 208 | 1 523 208 | 6 035 | 6 204 | 1 586 620 | 1 558 317 |
+| Compte financier 2016 (1) |  | 21 047 | 6 897 | 7 139 | 1 497 460 | 1 497 460 | 4 347 | 4 236 | 1 529 751 | 1 529 882 |
 <!-- /tableau -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -1771,28 +1770,28 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 
 ### 2016 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p056-t255 pages=56 -->
+<!-- tableau id=p056-t255 pages=56 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | 1 293 463 659 | 1 293 463 659 |
-| + | 1 263 710 000 |  |
-| nationale de sécurité sociale dans les mines |  |  |
-| 02 – Régime de retraite de la SEITA | 160 620 000 | 160 620 000 |
-| + | 163 000 000 |  |
-| 03 – Caisse des retraites de l'Imprimerie nationale | 0 | 0 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 2 422 230 | 2 422 230 |
-| + | 2 450 000 |  |
-| 07 – Versements liés à la liquidation de l'ORTF | 280 000 | 280 000 |
-| + | 280 000 |  |
-| 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |
-| 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |
-| Total des AE prévues en LFI | 1 456 785 889 | 1 456 785 889 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -27 345 889 |  |
-| Total des AE ouvertes | 1 429 440 000 |  |
-| Total des AE consommées | 1 429 440 000 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2016 | 1 293 463 659 | 1 293 463 659 |
+| + | Consommation 2016 | 1 263 710 000 |  |
+| + nationale de sécurité sociale dans les mines |  |  |  |
+| 02 – Régime de retraite de la SEITA | Prévision LFI 2016 | 160 620 000 | 160 620 000 |
+| + | Consommation 2016 | 163 000 000 |  |
+| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2016 | 2 422 230 | 2 422 230 |
+| + | Consommation 2016 | 2 450 000 |  |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2016 | 280 000 | 280 000 |
+| + | Consommation 2016 | 280 000 |  |
+| 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |
+| 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |
+| Total des AE prévues en LFI |  | 1 456 785 889 | 1 456 785 889 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -27 345 889 |  |
+| Total des AE ouvertes |  | 1 429 440 000 |  |
+| Total des AE consommées |  | 1 429 440 000 |  |
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -1800,28 +1799,28 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 
 ### 2016 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p057-t256 pages=57 -->
+<!-- tableau id=p057-t256 pages=57 lignes="Prévision LFI 2016|Consommation 2016" -->
 2016 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2016 Consommation 2016 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | 1 293 463 659 | 1 293 463 659 |
-| + | 1 263 710 000 |  |
-| nationale de sécurité sociale dans les mines |  |  |
-| 02 – Régime de retraite de la SEITA | 160 620 000 | 160 620 000 |
-| + | 163 000 000 |  |
-| 03 – Caisse des retraites de l'Imprimerie nationale | 0 | 0 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 2 422 230 | 2 422 230 |
-| + | 2 450 000 |  |
-| 07 – Versements liés à la liquidation de l'ORTF | 280 000 | 280 000 |
-| + | 280 000 |  |
-| 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |
-| 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |
-| Total des CP prévus en LFI | 1 456 785 889 | 1 456 785 889 |
-| Ouvertures par voie de FDC et ADP |  |  |
-| Ouvertures / annulations (hors FDC et ADP) | -27 345 889 |  |
-| Total des CP ouverts | 1 429 440 000 |  |
-| Total des CP consommés | 1 429 440 000 |  |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2016 | 1 293 463 659 | 1 293 463 659 |
+| + | Consommation 2016 | 1 263 710 000 |  |
+| + nationale de sécurité sociale dans les mines |  |  |  |
+| 02 – Régime de retraite de la SEITA | Prévision LFI 2016 | 160 620 000 | 160 620 000 |
+| + | Consommation 2016 | 163 000 000 |  |
+| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2016 | 2 422 230 | 2 422 230 |
+| + | Consommation 2016 | 2 450 000 |  |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2016 | 280 000 | 280 000 |
+| + | Consommation 2016 | 280 000 |  |
+| 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |
+| 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |
+| Total des CP prévus en LFI |  | 1 456 785 889 | 1 456 785 889 |
+| Ouvertures par voie de FDC et ADP |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  | -27 345 889 |  |
+| Total des CP ouverts |  | 1 429 440 000 |  |
+| Total des CP consommés |  | 1 429 440 000 |  |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1831,44 +1830,44 @@ S’agissant de la SEITA, la campagne URSSAF lancée fin 2013 et exploitée plei
 
 ### 2015 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p058-t255 pages=58 -->
+<!-- tableau id=p058-t255 pages=58 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | 1 356 725 807 | 1 356 725 807 |
-| + | 1 342 949 004 | 1 342 949 004 |
-| nationale de sécurité sociale dans les mines |  |  |
-| 02 – Régime de retraite de la SEITA | 165 334 790 | 165 334 790 |
-| + | 163 754 277 | 163 754 277 |
-| 03 – Caisse des retraites de l'Imprimerie nationale | 0 | 0 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 2 700 000 | 2 700 000 |
-| + | 2 770 000 | 2 770 000 |
-| 07 – Versements liés à la liquidation de l'ORTF | 320 000 | 320 000 |
-| + | 320 000 | 320 000 |
-| Total des AE prévues en LFI | 1 525 080 597 | 1 525 080 597 |
-| Total des AE consommées | 1 509 793 281 | 1 509 793 281 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2015 | 1 356 725 807 | 1 356 725 807 |
+| + | Consommation 2015 | 1 342 949 004 | 1 342 949 004 |
+| + nationale de sécurité sociale dans les mines |  |  |  |
+| 02 – Régime de retraite de la SEITA | Prévision LFI 2015 | 165 334 790 | 165 334 790 |
+| + | Consommation 2015 | 163 754 277 | 163 754 277 |
+| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2015 | 2 700 000 | 2 700 000 |
+| + | Consommation 2015 | 2 770 000 | 2 770 000 |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2015 | 320 000 | 320 000 |
+| + | Consommation 2015 | 320 000 | 320 000 |
+| Total des AE prévues en LFI |  | 1 525 080 597 | 1 525 080 597 |
+| Total des AE consommées |  | 1 509 793 281 | 1 509 793 281 |
 <!-- /tableau -->
 
 ### 2015 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p058-t494 pages=58 -->
+<!-- tableau id=p058-t494 pages=58 lignes="Prévision LFI 2015|Consommation 2015" -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action / sous-action Prévision LFI 2015 Consommation 2015 | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
-| --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome | 1 356 725 807 | 1 356 725 807 |
-| + | 1 342 949 004 | 1 342 949 004 |
-| nationale de sécurité sociale dans les mines |  |  |
-| 02 – Régime de retraite de la SEITA | 165 334 790 | 165 334 790 |
-| + | 163 754 277 | 163 754 277 |
-| 03 – Caisse des retraites de l'Imprimerie nationale | 0 | 0 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | 2 700 000 | 2 700 000 |
-| + | 2 770 000 | 2 770 000 |
-| 07 – Versements liés à la liquidation de l'ORTF | 320 000 | 320 000 |
-| + | 320 000 | 320 000 |
-| Total des CP prévus en LFI | 1 525 080 597 | 1 525 080 597 |
-| Total des CP consommés | 1 509 793 281 | 1 509 793 281 |
+| Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
+| --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI 2015 | 1 356 725 807 | 1 356 725 807 |
+| + | Consommation 2015 | 1 342 949 004 | 1 342 949 004 |
+| + nationale de sécurité sociale dans les mines |  |  |  |
+| 02 – Régime de retraite de la SEITA | Prévision LFI 2015 | 165 334 790 | 165 334 790 |
+| + | Consommation 2015 | 163 754 277 | 163 754 277 |
+| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI 2015 | 2 700 000 | 2 700 000 |
+| + | Consommation 2015 | 2 770 000 | 2 770 000 |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI 2015 | 320 000 | 320 000 |
+| + | Consommation 2015 | 320 000 | 320 000 |
+| Total des CP prévus en LFI |  | 1 525 080 597 | 1 525 080 597 |
+| Total des CP consommés |  | 1 509 793 281 | 1 509 793 281 |
 <!-- /tableau -->
 
 <!-- p. 59 -->
@@ -1924,28 +1923,28 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p061-t224 pages=61 -->
+<!-- tableau id=p061-t224 pages=61 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome |  | 1 293 463 659 | 1 293 463 659 |  | 1 293 463 659 | 1 293 463 659 |
-| + |  | 1 263 710 000 | 1 263 710 000 |  | 1 263 710 000 | 1 263 710 000 |
-| nationale de sécurité sociale dans les mines |  |  |  |  |  |  |
-| 02 – Régime de retraite de la SEITA |  | 160 620 000 | 160 620 000 |  | 160 620 000 | 160 620 000 |
-| + |  | 163 000 000 | 163 000 000 |  | 163 000 000 | 163 000 000 |
-| 03 – Caisse des retraites de l'Imprimerie nationale |  | 0 | 0 |  | 0 | 0 |
-| 04 – Caisse des retraites des régies ferroviaires d'outre-mer |  | 2 422 230 | 2 422 230 |  | 2 422 230 | 2 422 230 |
-| + |  | 2 450 000 | 2 450 000 |  | 2 450 000 | 2 450 000 |
-| 07 – Versements liés à la liquidation de l'ORTF |  | 280 000 | 280 000 |  | 280 000 | 280 000 |
-| + |  | 280 000 | 280 000 |  | 280 000 | 280 000 |
-| 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |  |  |  |
-| 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |  |  |  |
-| Total des crédits prévus en LFI |  | 1 456 785 889 | 1 456 785 889 |  | 1 456 785 889 | 1 456 785 889 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -27 345 889 | -27 345 889 |  | -27 345 889 | -27 345 889 |
-| Total des crédits ouverts |  | 1 429 440 000 | 1 429 440 000 |  | 1 429 440 000 | 1 429 440 000 |
-| Total des crédits consommés |  | 1 429 440 000 | 1 429 440 000 |  | 1 429 440 000 | 1 429 440 000 |
-| Crédits ouverts - crédits consommés |  | 0 | 0 |  | 0 | 0 |
+| Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 1 293 463 659 | 1 293 463 659 |  | 1 293 463 659 | 1 293 463 659 |
+| + | Consommation |  | 1 263 710 000 | 1 263 710 000 |  | 1 263 710 000 | 1 263 710 000 |
+| + nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
+| 02 – Régime de retraite de la SEITA | Prévision LFI |  | 160 620 000 | 160 620 000 |  | 160 620 000 | 160 620 000 |
+| + | Consommation |  | 163 000 000 | 163 000 000 |  | 163 000 000 | 163 000 000 |
+| 03 – Caisse des retraites de l'Imprimerie nationale |  |  | 0 | 0 |  | 0 | 0 |
+| 04 – Caisse des retraites des régies ferroviaires d'outre-mer | Prévision LFI |  | 2 422 230 | 2 422 230 |  | 2 422 230 | 2 422 230 |
+| + | Consommation |  | 2 450 000 | 2 450 000 |  | 2 450 000 | 2 450 000 |
+| 07 – Versements liés à la liquidation de l'ORTF | Prévision LFI |  | 280 000 | 280 000 |  | 280 000 | 280 000 |
+| + | Consommation |  | 280 000 | 280 000 |  | 280 000 | 280 000 |
+| 09 – Contributions exceptionnelles au compte d'affectation spéciale "Pensions" |  |  |  |  |  |  |  |
+| 10 – Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI |  |  | 1 456 785 889 | 1 456 785 889 |  | 1 456 785 889 | 1 456 785 889 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -27 345 889 | -27 345 889 |  | -27 345 889 | -27 345 889 |
+| Total des crédits ouverts |  |  | 1 429 440 000 | 1 429 440 000 |  | 1 429 440 000 | 1 429 440 000 |
+| Total des crédits consommés |  |  | 1 429 440 000 | 1 429 440 000 |  | 1 429 440 000 | 1 429 440 000 |
+| Crédits ouverts - crédits consommés |  |  | 0 | 0 |  | 0 | 0 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI

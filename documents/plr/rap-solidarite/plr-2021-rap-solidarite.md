@@ -437,71 +437,71 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p015-t250 pages=15-16 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 304 – Inclusion sociale et protection des personnes | 12 410 746 537 | 12 388 815 214 | 12 410 746 537 | 12 388 815 214 |
-| + | 14 595 587 731 | 12 428 397 277 | 14 590 786 719 | 12 425 821 101 |
-| 11 – Prime d'activité et autres dispositifs | 11 220 406 583 | 11 098 281 582 | 11 220 406 583 | 11 098 281 582 |
-| + | 13 316 698 178 | 11 196 523 358 | 13 316 698 178 | 11 196 523 358 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations | 1 700 848 | 5 700 848 | 1 700 848 | 5 700 848 |
-| + | 2 268 129 | 8 327 427 | 1 780 987 | 7 934 281 |
-| 14 – Aide alimentaire | 72 645 438 | 64 520 359 | 72 645 438 | 64 520 359 |
-| + | 170 898 197 | 78 789 309 | 169 988 475 | 79 408 207 |
-| 15 – Qualification en travail social | 5 266 485 | 5 659 277 | 5 266 485 | 5 659 277 |
-| + | 3 740 763 | 5 014 948 | 3 734 487 | 4 711 845 |
-| 16 – Protection juridique des majeurs | 688 446 627 | 714 070 070 | 688 446 627 | 714 070 070 |
-| + | 700 886 319 | 727 805 428 | 701 609 600 | 727 763 454 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | 206 793 056 | 246 250 457 | 206 793 056 | 246 250 457 |
-| + | 194 872 469 | 153 433 458 | 194 468 032 | 151 486 520 |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | 487 500 | 1 732 621 | 487 500 | 1 732 621 |
-| + | 300 000 | 1 000 000 | 300 000 | 1 000 000 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la | 215 000 000 | 252 600 000 | 215 000 000 | 252 600 000 |
-| + Pauvreté des Enfants et des Jeunes | 205 923 676 | 257 503 348 | 202 206 960 | 256 993 435 |
-| 157 – Handicap et dépendance | 12 536 826 918 | 12 668 464 888 | 12 536 826 918 | 12 663 564 888 |
-| + | 13 068 516 891 | 12 832 977 880 | 13 067 188 338 | 12 831 939 901 |
-| 12 – Allocations et aides en faveur des personnes handicapées | 12 508 200 600 | 12 627 085 689 | 12 508 200 600 | 12 627 085 689 |
-| + | 13 027 261 469 | 12 789 268 026 | 13 027 464 351 | 12 789 055 526 |
-| 13 – Pilotage du programme et animation des politiques inclusives | 28 626 318 | 41 379 199 | 28 626 318 | 36 479 199 |
-| + | 41 255 422 | 43 709 854 | 39 723 987 | 42 884 375 |
-| 137 – Égalité entre les femmes et les hommes | 30 171 581 | 48 695 581 | 30 171 581 | 41 495 581 |
-| + | 35 776 671 | 48 520 628 | 36 513 381 | 41 905 047 |
-| 21 – Politiques publiques - Accès au droit | 22 712 048 | 39 236 048 | 22 712 048 | 32 036 048 |
-| + | 30 481 470 | 42 083 577 | 30 814 003 | 35 425 755 |
-| 22 – Partenariats et innovations | 5 899 426 | 7 899 426 | 5 899 426 | 7 899 426 |
-| + | 4 664 517 | 5 598 736 | 5 139 369 | 5 577 192 |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 1 560 107 | 1 560 107 | 1 560 107 | 1 560 107 |
-| + | 630 683 | 838 315 | 560 009 | 902 101 |
-| 124 – Conduite et soutien des politiques sanitaires et sociales | 1 333 152 252 | 1 151 113 955 | 1 304 877 015 | 1 160 028 154 |
-| + | 1 383 072 850 | 1 140 974 509 | 1 324 688 517 | 1 176 461 443 |
-| 10 – Fonctionnement des services | 15 921 745 | 14 799 835 | 16 052 054 | 14 999 159 |
-| + | 14 277 079 | 27 705 635 | 14 584 609 | 21 570 441 |
-| 11 – Systèmes d'information | 48 514 191 | 58 514 191 | 48 484 869 | 58 484 869 |
-| + | 71 768 513 | 70 979 223 | 64 865 841 | 66 111 758 |
-| 12 – Affaires immobilières | 85 068 348 | 45 715 832 | 56 653 593 | 55 150 995 |
-| + | 101 243 315 | -3 427 221 | 52 569 055 | 46 296 814 |
-| 14 – Communication | 5 529 562 | 7 640 564 | 5 529 562 | 7 640 564 |
-| + | 6 085 242 | 16 013 246 | 7 143 259 | 12 944 924 |
-| 15 – Affaires européennes et internationales | 4 680 793 | 3 890 793 | 4 679 956 | 3 889 956 |
-| + | 2 806 663 | 2 951 776 | 2 811 259 | 2 948 023 |
-| 16 – Statistiques, études et recherche | 9 825 617 | 12 105 617 | 9 823 946 | 11 373 946 |
-| + | 11 101 278 | 13 459 883 | 9 651 564 | 13 871 196 |
-| 17 – Financement des agences régionales de santé | 562 118 479 | 594 181 339 | 562 118 479 | 594 181 339 |
-| + | 574 928 265 | 592 735 312 | 574 928 265 | 592 735 312 |
-| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé* | 387 967 472 | 240 305 954 | 387 967 472 | 240 305 954 |
-| + | 382 252 733 | 248 346 200 | 382 252 733 | 248 346 200 |
-| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | 13 496 941 | 13 789 153 | 13 496 941 | 13 789 153 |
-| + | 14 300 577 | 13 901 000 | 14 300 577 | 13 901 000 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | 55 348 024 | 53 068 575 | 55 348 024 | 53 068 575 |
-| + | 55 209 827 | 47 122 662 | 55 209 827 | 47 122 662 |
-| 22 – Personnels transversaux et de soutien | 118 977 912 | 81 758 300 | 118 977 912 | 81 758 300 |
-| + | 126 697 114 | 89 167 994 | 126 697 114 | 89 167 994 |
-| 23 – Politique des ressources humaines | 25 703 168 | 25 343 802 | 25 744 207 | 25 385 344 |
-| + | 22 402 243 | 22 018 798 | 19 674 414 | 21 445 120 |
-| 371 – Prise en charge par l'État du financement de l'indemnité inflation | 0 | 0 | 0 | 0 |
-| + | 0 | 3 000 000 000 | 0 | 3 000 000 000 |
-| 01 – Prise en charge par l’État du financement de l’indemnité inflation | 0 | 0 | 0 | 0 |
-| + | 0 | 3 000 000 000 | 0 | 3 000 000 000 |
+<!-- tableau id=p015-t250 pages=15-16 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 304 – Inclusion sociale et protection des personnes | Prévision LFI y.c. FdC et AdP | 12 410 746 537 | 12 388 815 214 | 12 410 746 537 | 12 388 815 214 |
+| + | Consommation | 14 595 587 731 | 12 428 397 277 | 14 590 786 719 | 12 425 821 101 |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI y.c. FdC et AdP | 11 220 406 583 | 11 098 281 582 | 11 220 406 583 | 11 098 281 582 |
+| + | Consommation | 13 316 698 178 | 11 196 523 358 | 13 316 698 178 | 11 196 523 358 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI y.c. FdC et AdP | 1 700 848 | 5 700 848 | 1 700 848 | 5 700 848 |
+| + | Consommation | 2 268 129 | 8 327 427 | 1 780 987 | 7 934 281 |
+| 14 – Aide alimentaire | Prévision LFI y.c. FdC et AdP | 72 645 438 | 64 520 359 | 72 645 438 | 64 520 359 |
+| + | Consommation | 170 898 197 | 78 789 309 | 169 988 475 | 79 408 207 |
+| 15 – Qualification en travail social | Prévision LFI y.c. FdC et AdP | 5 266 485 | 5 659 277 | 5 266 485 | 5 659 277 |
+| + | Consommation | 3 740 763 | 5 014 948 | 3 734 487 | 4 711 845 |
+| 16 – Protection juridique des majeurs | Prévision LFI y.c. FdC et AdP | 688 446 627 | 714 070 070 | 688 446 627 | 714 070 070 |
+| + | Consommation | 700 886 319 | 727 805 428 | 701 609 600 | 727 763 454 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI y.c. FdC et AdP | 206 793 056 | 246 250 457 | 206 793 056 | 246 250 457 |
+| + | Consommation | 194 872 469 | 153 433 458 | 194 468 032 | 151 486 520 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI y.c. FdC et AdP | 487 500 | 1 732 621 | 487 500 | 1 732 621 |
+| + | Consommation | 300 000 | 1 000 000 | 300 000 | 1 000 000 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la | Prévision LFI y.c. FdC et AdP | 215 000 000 | 252 600 000 | 215 000 000 | 252 600 000 |
+| + Pauvreté des Enfants et des Jeunes | Consommation | 205 923 676 | 257 503 348 | 202 206 960 | 256 993 435 |
+| 157 – Handicap et dépendance | Prévision LFI y.c. FdC et AdP | 12 536 826 918 | 12 668 464 888 | 12 536 826 918 | 12 663 564 888 |
+| + | Consommation | 13 068 516 891 | 12 832 977 880 | 13 067 188 338 | 12 831 939 901 |
+| 12 – Allocations et aides en faveur des personnes handicapées | Prévision LFI y.c. FdC et AdP | 12 508 200 600 | 12 627 085 689 | 12 508 200 600 | 12 627 085 689 |
+| + | Consommation | 13 027 261 469 | 12 789 268 026 | 13 027 464 351 | 12 789 055 526 |
+| 13 – Pilotage du programme et animation des politiques inclusives | Prévision LFI y.c. FdC et AdP | 28 626 318 | 41 379 199 | 28 626 318 | 36 479 199 |
+| + | Consommation | 41 255 422 | 43 709 854 | 39 723 987 | 42 884 375 |
+| 137 – Égalité entre les femmes et les hommes | Prévision LFI y.c. FdC et AdP | 30 171 581 | 48 695 581 | 30 171 581 | 41 495 581 |
+| + | Consommation | 35 776 671 | 48 520 628 | 36 513 381 | 41 905 047 |
+| 21 – Politiques publiques - Accès au droit | Prévision LFI y.c. FdC et AdP | 22 712 048 | 39 236 048 | 22 712 048 | 32 036 048 |
+| + | Consommation | 30 481 470 | 42 083 577 | 30 814 003 | 35 425 755 |
+| 22 – Partenariats et innovations | Prévision LFI y.c. FdC et AdP | 5 899 426 | 7 899 426 | 5 899 426 | 7 899 426 |
+| + | Consommation | 4 664 517 | 5 598 736 | 5 139 369 | 5 577 192 |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI y.c. FdC et AdP | 1 560 107 | 1 560 107 | 1 560 107 | 1 560 107 |
+| + | Consommation | 630 683 | 838 315 | 560 009 | 902 101 |
+| 124 – Conduite et soutien des politiques sanitaires et sociales | Prévision LFI y.c. FdC et AdP | 1 333 152 252 | 1 151 113 955 | 1 304 877 015 | 1 160 028 154 |
+| + | Consommation | 1 383 072 850 | 1 140 974 509 | 1 324 688 517 | 1 176 461 443 |
+| 10 – Fonctionnement des services | Prévision LFI y.c. FdC et AdP | 15 921 745 | 14 799 835 | 16 052 054 | 14 999 159 |
+| + | Consommation | 14 277 079 | 27 705 635 | 14 584 609 | 21 570 441 |
+| 11 – Systèmes d'information | Prévision LFI y.c. FdC et AdP | 48 514 191 | 58 514 191 | 48 484 869 | 58 484 869 |
+| + | Consommation | 71 768 513 | 70 979 223 | 64 865 841 | 66 111 758 |
+| 12 – Affaires immobilières | Prévision LFI y.c. FdC et AdP | 85 068 348 | 45 715 832 | 56 653 593 | 55 150 995 |
+| + | Consommation | 101 243 315 | -3 427 221 | 52 569 055 | 46 296 814 |
+| 14 – Communication | Prévision LFI y.c. FdC et AdP | 5 529 562 | 7 640 564 | 5 529 562 | 7 640 564 |
+| + | Consommation | 6 085 242 | 16 013 246 | 7 143 259 | 12 944 924 |
+| 15 – Affaires européennes et internationales | Prévision LFI y.c. FdC et AdP | 4 680 793 | 3 890 793 | 4 679 956 | 3 889 956 |
+| + | Consommation | 2 806 663 | 2 951 776 | 2 811 259 | 2 948 023 |
+| 16 – Statistiques, études et recherche | Prévision LFI y.c. FdC et AdP | 9 825 617 | 12 105 617 | 9 823 946 | 11 373 946 |
+| + | Consommation | 11 101 278 | 13 459 883 | 9 651 564 | 13 871 196 |
+| 17 – Financement des agences régionales de santé | Prévision LFI y.c. FdC et AdP | 562 118 479 | 594 181 339 | 562 118 479 | 594 181 339 |
+| + | Consommation | 574 928 265 | 592 735 312 | 574 928 265 | 592 735 312 |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé* | Prévision LFI y.c. FdC et AdP | 387 967 472 | 240 305 954 | 387 967 472 | 240 305 954 |
+| + | Consommation | 382 252 733 | 248 346 200 | 382 252 733 | 248 346 200 |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI y.c. FdC et AdP | 13 496 941 | 13 789 153 | 13 496 941 | 13 789 153 |
+| + | Consommation | 14 300 577 | 13 901 000 | 14 300 577 | 13 901 000 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI y.c. FdC et AdP | 55 348 024 | 53 068 575 | 55 348 024 | 53 068 575 |
+| + | Consommation | 55 209 827 | 47 122 662 | 55 209 827 | 47 122 662 |
+| 22 – Personnels transversaux et de soutien | Prévision LFI y.c. FdC et AdP | 118 977 912 | 81 758 300 | 118 977 912 | 81 758 300 |
+| + | Consommation | 126 697 114 | 89 167 994 | 126 697 114 | 89 167 994 |
+| 23 – Politique des ressources humaines | Prévision LFI y.c. FdC et AdP | 25 703 168 | 25 343 802 | 25 744 207 | 25 385 344 |
+| + | Consommation | 22 402 243 | 22 018 798 | 19 674 414 | 21 445 120 |
+| 371 – Prise en charge par l'État du financement de l'indemnité inflation | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 3 000 000 000 | 0 | 3 000 000 000 |
+| 01 – Prise en charge par l’État du financement de l’indemnité inflation | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 3 000 000 000 | 0 | 3 000 000 000 |
 
 *Les tableaux financiers du présent RAP 2021 ne contiennent plus de référence à l’action 19 «  Personnels mettant en œuvre les politiques du sport, de la jeunesse et de la vie associative » du programme 124, supprimée à compter de 2021 en raison des transferts en LFI vers le ministère de l’éducation nationale. Aussi, les crédits de l’action 19 attachés à l’exercice 2020 ont été ajoutés aux crédits 2020 de l’action 18 «  Personnels mettant en œuvre les politiques sociales et de la santé ».
 <!-- /tableau -->
@@ -516,63 +516,63 @@ Cette présentation contrainte des crédits de 2020 est sans conséquence sur le
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p017-t250 pages=17-18 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
-| --- | --- | --- | --- | --- |
-| 304 – Inclusion sociale et protection des personnes | 12 410 746 537 | 12 388 815 214 | 12 410 746 537 | 12 388 815 214 |
-| + | 14 595 587 731 | 12 428 397 277 | 14 590 786 719 | 12 425 821 101 |
-| Titre 2. Dépenses de personnel | 1 947 603 | 1 947 603 | 1 947 603 | 1 947 603 |
-| + | 1 091 724 | 1 698 787 | 1 091 724 | 1 698 787 |
-| Autres dépenses : | 12 408 798 934 | 12 386 867 611 | 12 408 798 934 | 12 386 867 611 |
-| + | 14 594 496 007 | 12 426 698 490 | 14 589 694 995 | 12 424 122 313 |
-| Titre 3. Dépenses de fonctionnement | 9 165 134 | 11 049 749 | 9 165 134 | 11 049 749 |
-| + | 20 529 579 | 29 800 122 | 18 559 397 | 28 936 861 |
-| Titre 6. Dépenses d’intervention | 12 399 633 800 | 12 375 817 862 | 12 399 633 800 | 12 375 817 862 |
-| + | 14 573 965 039 | 12 396 898 367 | 14 571 134 209 | 12 395 185 452 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 1 389 | 0 | 1 389 | 0 |
-| 157 – Handicap et dépendance | 12 536 826 918 | 12 668 464 888 | 12 536 826 918 | 12 663 564 888 |
-| + | 13 068 516 891 | 12 832 977 880 | 13 067 188 338 | 12 831 939 901 |
-| › Titre 3. Dépenses de fonctionnement | 474 227 | 474 227 | 474 227 | 474 227 |
-| + | 3 740 644 | 2 186 568 | 2 420 092 | 3 861 905 |
-| › Titre 6. Dépenses d’intervention | 12 536 352 691 | 12 667 990 661 | 12 536 352 691 | 12 663 090 661 |
-| + | 13 064 776 247 | 12 830 791 312 | 13 064 768 247 | 12 828 077 996 |
-| 137 – Égalité entre les femmes et les hommes | 30 171 581 | 48 695 581 | 30 171 581 | 41 495 581 |
-| + | 35 776 671 | 48 520 628 | 36 513 381 | 41 905 047 |
-| › Titre 3. Dépenses de fonctionnement | 1 560 107 | 1 560 107 | 1 560 107 | 1 560 107 |
-| + | 946 970 | 1 402 492 | 813 180 | 1 469 835 |
-| › Titre 6. Dépenses d’intervention | 28 611 474 | 47 135 474 | 28 611 474 | 39 935 474 |
-| + | 34 829 700 | 47 118 135 | 35 700 201 | 40 435 212 |
-| 124 – Conduite et soutien des politiques sanitaires et sociales | 1 333 152 252 | 1 151 113 955 | 1 304 877 015 | 1 160 028 154 |
-| + | 1 383 072 850 | 1 140 974 509 | 1 324 688 517 | 1 176 461 443 |
-| Titre 2. Dépenses de personnel | 575 790 349 | 388 921 982 | 575 790 349 | 388 921 982 |
-| + | 578 463 877 | 398 553 139 | 578 463 877 | 398 553 139 |
-| Autres dépenses : | 757 361 903 | 762 191 973 | 729 086 666 | 771 106 172 |
-| + | 804 608 972 | 742 421 370 | 746 224 639 | 777 908 304 |
-| Titre 3. Dépenses de fonctionnement | 752 753 438 | 756 222 076 | 724 478 201 | 765 136 375 |
-| + | 790 615 513 | 734 325 529 | 735 590 579 | 770 148 788 |
-| Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 7 521 571 | 1 705 296 | 4 003 485 | 1 795 912 |
-| Titre 6. Dépenses d’intervention | 4 608 465 | 5 969 897 | 4 608 465 | 5 969 797 |
-| + | 6 471 888 | 6 390 545 | 6 630 575 | 5 963 603 |
-| 371 – Prise en charge par l'État du financement de l'indemnité inflation | 0 | 0 | 0 | 0 |
-| + | 0 | 3 000 000 000 | 0 | 3 000 000 000 |
-| › Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 0 | 3 000 000 000 | 0 | 3 000 000 000 |
-| Total | 26 310 897 288 | 26 257 089 638 | 26 282 622 051 | 26 253 903 837 |
-| + | 29 082 954 142 | 29 450 870 293 | 29 019 176 955 | 29 476 127 492 |
-| Titre 2. Dépenses de personnel | 577 737 952 | 390 869 585 | 577 737 952 | 390 869 585 |
-| + | 579 555 601 | 400 251 927 | 579 555 601 | 400 251 927 |
-| Autres dépenses : | 25 733 159 336 | 25 866 220 053 | 25 704 884 099 | 25 863 034 252 |
-| + | 28 503 398 541 | 29 050 618 367 | 28 439 621 353 | 29 075 875 565 |
-| › Titre 3. Dépenses de fonctionnement | 763 952 906 | 769 306 159 | 735 677 669 | 778 220 458 |
-| + | 815 832 707 | 767 714 711 | 757 383 247 | 804 417 390 |
-| › Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 7 521 571 | 1 705 296 | 4 003 485 | 1 795 912 |
-| › Titre 6. Dépenses d’intervention | 24 969 206 430 | 25 096 913 894 | 24 969 206 430 | 25 084 813 794 |
-| + | 27 680 042 875 | 28 281 198 360 | 27 678 233 233 | 28 269 662 263 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 1 389 | 0 | 1 389 | 0 |
+<!-- tableau id=p017-t250 pages=17-18 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2020 | Autorisations d'engagement › 2021 | Crédits de paiement › 2020 | Crédits de paiement › 2021 |
+| --- | --- | --- | --- | --- | --- |
+| 304 – Inclusion sociale et protection des personnes | Prévision LFI y.c. FdC et AdP | 12 410 746 537 | 12 388 815 214 | 12 410 746 537 | 12 388 815 214 |
+| + | Consommation | 14 595 587 731 | 12 428 397 277 | 14 590 786 719 | 12 425 821 101 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 1 947 603 | 1 947 603 | 1 947 603 | 1 947 603 |
+| + | Consommation | 1 091 724 | 1 698 787 | 1 091 724 | 1 698 787 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 12 408 798 934 | 12 386 867 611 | 12 408 798 934 | 12 386 867 611 |
+| + | Consommation | 14 594 496 007 | 12 426 698 490 | 14 589 694 995 | 12 424 122 313 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 9 165 134 | 11 049 749 | 9 165 134 | 11 049 749 |
+| + | Consommation | 20 529 579 | 29 800 122 | 18 559 397 | 28 936 861 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 12 399 633 800 | 12 375 817 862 | 12 399 633 800 | 12 375 817 862 |
+| + | Consommation | 14 573 965 039 | 12 396 898 367 | 14 571 134 209 | 12 395 185 452 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 1 389 | 0 | 1 389 | 0 |
+| 157 – Handicap et dépendance | Prévision LFI y.c. FdC et AdP | 12 536 826 918 | 12 668 464 888 | 12 536 826 918 | 12 663 564 888 |
+| + | Consommation | 13 068 516 891 | 12 832 977 880 | 13 067 188 338 | 12 831 939 901 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 474 227 | 474 227 | 474 227 | 474 227 |
+| + | Consommation | 3 740 644 | 2 186 568 | 2 420 092 | 3 861 905 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 12 536 352 691 | 12 667 990 661 | 12 536 352 691 | 12 663 090 661 |
+| + | Consommation | 13 064 776 247 | 12 830 791 312 | 13 064 768 247 | 12 828 077 996 |
+| 137 – Égalité entre les femmes et les hommes | Prévision LFI y.c. FdC et AdP | 30 171 581 | 48 695 581 | 30 171 581 | 41 495 581 |
+| + | Consommation | 35 776 671 | 48 520 628 | 36 513 381 | 41 905 047 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 1 560 107 | 1 560 107 | 1 560 107 | 1 560 107 |
+| + | Consommation | 946 970 | 1 402 492 | 813 180 | 1 469 835 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 28 611 474 | 47 135 474 | 28 611 474 | 39 935 474 |
+| + | Consommation | 34 829 700 | 47 118 135 | 35 700 201 | 40 435 212 |
+| 124 – Conduite et soutien des politiques sanitaires et sociales | Prévision LFI y.c. FdC et AdP | 1 333 152 252 | 1 151 113 955 | 1 304 877 015 | 1 160 028 154 |
+| + | Consommation | 1 383 072 850 | 1 140 974 509 | 1 324 688 517 | 1 176 461 443 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 575 790 349 | 388 921 982 | 575 790 349 | 388 921 982 |
+| + | Consommation | 578 463 877 | 398 553 139 | 578 463 877 | 398 553 139 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 757 361 903 | 762 191 973 | 729 086 666 | 771 106 172 |
+| + | Consommation | 804 608 972 | 742 421 370 | 746 224 639 | 777 908 304 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 752 753 438 | 756 222 076 | 724 478 201 | 765 136 375 |
+| + | Consommation | 790 615 513 | 734 325 529 | 735 590 579 | 770 148 788 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 7 521 571 | 1 705 296 | 4 003 485 | 1 795 912 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 4 608 465 | 5 969 897 | 4 608 465 | 5 969 797 |
+| + | Consommation | 6 471 888 | 6 390 545 | 6 630 575 | 5 963 603 |
+| 371 – Prise en charge par l'État du financement de l'indemnité inflation | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 3 000 000 000 | 0 | 3 000 000 000 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 3 000 000 000 | 0 | 3 000 000 000 |
+| Total | Prévision LFI y.c. FdC et AdP | 26 310 897 288 | 26 257 089 638 | 26 282 622 051 | 26 253 903 837 |
+| + | Consommation | 29 082 954 142 | 29 450 870 293 | 29 019 176 955 | 29 476 127 492 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 577 737 952 | 390 869 585 | 577 737 952 | 390 869 585 |
+| + | Consommation | 579 555 601 | 400 251 927 | 579 555 601 | 400 251 927 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 25 733 159 336 | 25 866 220 053 | 25 704 884 099 | 25 863 034 252 |
+| + | Consommation | 28 503 398 541 | 29 050 618 367 | 28 439 621 353 | 29 075 875 565 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 763 952 906 | 769 306 159 | 735 677 669 | 778 220 458 |
+| + | Consommation | 815 832 707 | 767 714 711 | 757 383 247 | 804 417 390 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 7 521 571 | 1 705 296 | 4 003 485 | 1 795 912 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 24 969 206 430 | 25 096 913 894 | 24 969 206 430 | 25 084 813 794 |
+| + | Consommation | 27 680 042 875 | 28 281 198 360 | 27 678 233 233 | 28 269 662 263 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 1 389 | 0 | 1 389 | 0 |
 <!-- /tableau -->
 
 <!-- p. 18 -->
@@ -1084,62 +1084,62 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t263 pages=34 -->
+<!-- tableau id=p034-t263 pages=34 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  |  | 11 098 281 582 | 11 098 281 582 | 11 098 281 582 |
-| + |  |  | 11 196 523 358 | 11 196 523 358 |  |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations |  | 1 700 848 | 4 000 000 | 5 700 848 | 5 700 848 |
-| + |  | 2 483 017 | 5 844 411 | 8 327 427 |  |
-| 14 – Aide alimentaire |  | 2 700 000 | 61 820 359 | 64 520 359 | 64 520 359 |
-| + |  | 6 100 042 | 72 689 267 | 78 789 309 |  |
-| 15 – Qualification en travail social | 1 947 603 | 2 353 424 | 1 358 250 | 5 659 277 | 5 659 277 |
-| + | 1 698 787 | 2 317 087 | 999 074 | 5 014 948 |  |
-| 16 – Protection juridique des majeurs |  |  | 714 070 070 | 714 070 070 | 714 070 070 |
-| + |  | 638 522 | 727 166 906 | 727 805 428 |  |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables |  | 2 295 477 | 243 954 980 | 246 250 457 | 246 250 457 |
-| + |  | 16 542 025 | 136 891 433 | 153 433 458 |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) |  |  | 1 732 621 | 1 732 621 | 1 732 621 |
-| + |  |  | 1 000 000 | 1 000 000 |  |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes |  | 2 000 000 | 250 600 000 | 252 600 000 | 252 600 000 |
-| + |  | 1 719 430 | 255 783 919 | 257 503 348 |  |
-| Total des AE prévues en LFI | 1 947 603 | 11 049 749 | 12 375 817 862 | 12 388 815 214 | 12 388 815 214 |
-| Ouvertures / annulations par FdC et AdP +2 050 000 (hors titre 2) |  |  |  | \+2 050 000 |  |
-| Ouvertures / annulations hors FdC et AdP -9 738 +141 174 378 (hors titre 2) |  |  |  | \+141 164 640 |  |
-| Total des AE ouvertes 1 937 865 12 530 091 989 (hors titre 2) |  |  |  | 12 532 029 854 |  |
-| Total des AE consommées | 1 698 787 | 29 800 122 | 12 396 898 367 | 12 428 397 277 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2021 |  |  | 11 098 281 582 | 11 098 281 582 | 11 098 281 582 |
+| + | Consommation 2021 |  |  | 11 196 523 358 | 11 196 523 358 |  |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2021 |  | 1 700 848 | 4 000 000 | 5 700 848 | 5 700 848 |
+| + | Consommation 2021 |  | 2 483 017 | 5 844 411 | 8 327 427 |  |
+| 14 – Aide alimentaire | Prévision LFI 2021 |  | 2 700 000 | 61 820 359 | 64 520 359 | 64 520 359 |
+| + | Consommation 2021 |  | 6 100 042 | 72 689 267 | 78 789 309 |  |
+| 15 – Qualification en travail social | Prévision LFI 2021 | 1 947 603 | 2 353 424 | 1 358 250 | 5 659 277 | 5 659 277 |
+| + | Consommation 2021 | 1 698 787 | 2 317 087 | 999 074 | 5 014 948 |  |
+| 16 – Protection juridique des majeurs | Prévision LFI 2021 |  |  | 714 070 070 | 714 070 070 | 714 070 070 |
+| + | Consommation 2021 |  | 638 522 | 727 166 906 | 727 805 428 |  |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2021 |  | 2 295 477 | 243 954 980 | 246 250 457 | 246 250 457 |
+| + | Consommation 2021 |  | 16 542 025 | 136 891 433 | 153 433 458 |  |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI 2021 |  |  | 1 732 621 | 1 732 621 | 1 732 621 |
+| + | Consommation 2021 |  |  | 1 000 000 | 1 000 000 |  |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2021 |  | 2 000 000 | 250 600 000 | 252 600 000 | 252 600 000 |
+| + | Consommation 2021 |  | 1 719 430 | 255 783 919 | 257 503 348 |  |
+| Total des AE prévues en LFI |  | 1 947 603 | 11 049 749 | 12 375 817 862 | 12 388 815 214 | 12 388 815 214 |
+| Ouvertures / annulations par FdC et AdP +2 050 000 (hors titre 2) |  |  |  |  | \+2 050 000 |  |
+| Ouvertures / annulations hors FdC et AdP -9 738 +141 174 378 (hors titre 2) |  |  |  |  | \+141 164 640 |  |
+| Total des AE ouvertes 1 937 865 12 530 091 989 (hors titre 2) |  |  |  |  | 12 532 029 854 |  |
+| Total des AE consommées |  | 1 698 787 | 29 800 122 | 12 396 898 367 | 12 428 397 277 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t616 pages=34-35 -->
+<!-- tableau id=p034-t616 pages=34-35 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  |  | 11 098 281 582 | 11 098 281 582 | 11 098 281 582 |
-| + |  |  | 11 196 523 358 | 11 196 523 358 |  |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations |  | 1 700 848 | 4 000 000 | 5 700 848 | 5 700 848 |
-| + |  | 2 104 870 | 5 829 411 | 7 934 281 |  |
-| 14 – Aide alimentaire |  | 2 700 000 | 61 820 359 | 64 520 359 | 64 520 359 |
-| + |  | 6 679 605 | 72 728 602 | 79 408 207 |  |
-| 15 – Qualification en travail social | 1 947 603 | 2 353 424 | 1 358 250 | 5 659 277 | 5 659 277 |
-| + | 1 698 787 | 2 058 984 | 954 074 | 4 711 845 |  |
-| 16 – Protection juridique des majeurs |  |  | 714 070 070 | 714 070 070 | 714 070 070 |
-| + |  | 638 522 | 727 124 933 | 727 763 454 |  |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables |  | 2 295 477 | 243 954 980 | 246 250 457 | 246 250 457 |
-| + |  | 16 060 770 | 135 425 750 | 151 486 520 |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants |  |  | 1 732 621 | 1 732 621 | 1 732 621 |
-| + dans leur pays d'origine (AVFS) |  |  | 1 000 000 | 1 000 000 |  |
-| 19 – Stratégie interministérielle de Prévention et de Lutte |  | 2 000 000 | 250 600 000 | 252 600 000 | 252 600 000 |
-| + contre la Pauvreté des Enfants et des Jeunes |  | 1 394 111 | 255 599 324 | 256 993 435 |  |
-| Total des CP prévus en LFI 1 947 603 11 049 749 12 375 817 862 |  |  |  | 12 388 815 214 | 12 388 815 214 |
-| Ouvertures / annulations par FdC et AdP |  | \+2 050 000 (hors titre 2) |  | \+2 050 000 |  |
-| Ouvertures / annulations hors FdC et AdP -9 738 +141 075 662 (hors titre 2) |  |  |  | \+141 065 924 |  |
-| Total des CP ouverts 1 937 865 12 529 993 273 (hors titre 2) |  |  |  | 12 531 931 138 |  |
-| Total des CP consommés 1 698 787 28 936 861 12 395 185 452 |  |  |  | 12 425 821 101 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2021 |  |  | 11 098 281 582 | 11 098 281 582 | 11 098 281 582 |
+| + | Consommation 2021 |  |  | 11 196 523 358 | 11 196 523 358 |  |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2021 |  | 1 700 848 | 4 000 000 | 5 700 848 | 5 700 848 |
+| + | Consommation 2021 |  | 2 104 870 | 5 829 411 | 7 934 281 |  |
+| 14 – Aide alimentaire | Prévision LFI 2021 |  | 2 700 000 | 61 820 359 | 64 520 359 | 64 520 359 |
+| + | Consommation 2021 |  | 6 679 605 | 72 728 602 | 79 408 207 |  |
+| 15 – Qualification en travail social | Prévision LFI 2021 | 1 947 603 | 2 353 424 | 1 358 250 | 5 659 277 | 5 659 277 |
+| + | Consommation 2021 | 1 698 787 | 2 058 984 | 954 074 | 4 711 845 |  |
+| 16 – Protection juridique des majeurs | Prévision LFI 2021 |  |  | 714 070 070 | 714 070 070 | 714 070 070 |
+| + | Consommation 2021 |  | 638 522 | 727 124 933 | 727 763 454 |  |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2021 |  | 2 295 477 | 243 954 980 | 246 250 457 | 246 250 457 |
+| + | Consommation 2021 |  | 16 060 770 | 135 425 750 | 151 486 520 |  |
+| 18 – Aide à la vie familiale et sociale des anciens migrants | Prévision LFI 2021 |  |  | 1 732 621 | 1 732 621 | 1 732 621 |
+| + dans leur pays d'origine (AVFS) | Consommation 2021 |  |  | 1 000 000 | 1 000 000 |  |
+| 19 – Stratégie interministérielle de Prévention et de Lutte | Prévision LFI 2021 |  | 2 000 000 | 250 600 000 | 252 600 000 | 252 600 000 |
+| + contre la Pauvreté des Enfants et des Jeunes | Consommation 2021 |  | 1 394 111 | 255 599 324 | 256 993 435 |  |
+| Total des CP prévus en LFI 1 947 603 11 049 749 12 375 817 862 |  |  |  |  | 12 388 815 214 | 12 388 815 214 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+2 050 000 (hors titre 2) |  | \+2 050 000 |  |
+| Ouvertures / annulations hors FdC et AdP -9 738 +141 075 662 (hors titre 2) |  |  |  |  | \+141 065 924 |  |
+| Total des CP ouverts 1 937 865 12 529 993 273 (hors titre 2) |  |  |  |  | 12 531 931 138 |  |
+| Total des CP consommés 1 698 787 28 936 861 12 395 185 452 |  |  |  |  | 12 425 821 101 |  |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1149,32 +1149,32 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t432 pages=35 -->
+<!-- tableau id=p035-t432 pages=35 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  |  | 11 220 406 583 |  | 11 220 406 583 | 11 220 406 583 |
-| + |  |  | 13 316 698 178 |  |  | 13 316 698 178 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations |  | 724 337 | 976 511 |  | 1 700 848 | 1 700 848 |
-| + |  | 1 145 804 | 1 122 325 |  |  | 2 268 129 |
-| 14 – Aide alimentaire |  | 2 167 288 | 70 478 150 |  | 72 645 438 | 72 645 438 |
-| + |  | 8 221 560 | 162 676 637 |  |  | 170 898 197 |
-| 15 – Qualification en travail social | 1 947 603 | 1 960 632 | 1 358 250 |  | 5 266 485 | 5 266 485 |
-| + | 1 091 724 | 1 581 730 | 1 067 308 |  |  | 3 740 763 |
-| 16 – Protection juridique des majeurs |  |  | 688 446 627 |  | 688 446 627 | 688 446 627 |
-| + |  | 524 234 | 700 362 085 |  |  | 700 886 319 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles |  | 2 312 877 | 204 480 179 |  | 206 793 056 | 206 793 056 |
-| + |  | 7 496 337 | 187 374 743 | 1 389 |  | 194 872 469 |
-| vulnérables |  |  |  |  |  |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays |  |  | 487 500 |  | 487 500 | 487 500 |
-| + |  | 8 738 | 291 262 |  |  | 300 000 |
-| d'origine (AVFS) |  |  |  |  |  |  |
-| 19 – Stratégie interministérielle de |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
-| + Prévention et de Lutte contre la |  | 1 551 174 | 204 372 502 |  |  | 205 923 676 |
-| Pauvreté des Enfants et des Jeunes |  |  |  |  |  |  |
-| Total des AE prévues en LFI 1 947 603 9 165 134 12 399 633 800 0 |  |  |  |  | 12 410 746 537 | 12 410 746 537 |
-| Total des AE consommées 1 091 724 20 529 579 14 573 965 039 1 389 |  |  |  |  |  | 14 595 587 731 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2020 |  |  | 11 220 406 583 |  | 11 220 406 583 | 11 220 406 583 |
+| + | Consommation 2020 |  |  | 13 316 698 178 |  |  | 13 316 698 178 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2020 |  | 724 337 | 976 511 |  | 1 700 848 | 1 700 848 |
+| + | Consommation 2020 |  | 1 145 804 | 1 122 325 |  |  | 2 268 129 |
+| 14 – Aide alimentaire | Prévision LFI 2020 |  | 2 167 288 | 70 478 150 |  | 72 645 438 | 72 645 438 |
+| + | Consommation 2020 |  | 8 221 560 | 162 676 637 |  |  | 170 898 197 |
+| 15 – Qualification en travail social | Prévision LFI 2020 | 1 947 603 | 1 960 632 | 1 358 250 |  | 5 266 485 | 5 266 485 |
+| + | Consommation 2020 | 1 091 724 | 1 581 730 | 1 067 308 |  |  | 3 740 763 |
+| 16 – Protection juridique des majeurs | Prévision LFI 2020 |  |  | 688 446 627 |  | 688 446 627 | 688 446 627 |
+| + | Consommation 2020 |  | 524 234 | 700 362 085 |  |  | 700 886 319 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles | Prévision LFI 2020 |  | 2 312 877 | 204 480 179 |  | 206 793 056 | 206 793 056 |
+| + | Consommation 2020 |  | 7 496 337 | 187 374 743 | 1 389 |  | 194 872 469 |
+| + vulnérables |  |  |  |  |  |  |  |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays | Prévision LFI 2020 |  |  | 487 500 |  | 487 500 | 487 500 |
+| + | Consommation 2020 |  | 8 738 | 291 262 |  |  | 300 000 |
+| + d'origine (AVFS) |  |  |  |  |  |  |  |
+| 19 – Stratégie interministérielle de | Prévision LFI 2020 |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
+| + Prévention et de Lutte contre la | Consommation 2020 |  | 1 551 174 | 204 372 502 |  |  | 205 923 676 |
+| + Pauvreté des Enfants et des Jeunes |  |  |  |  |  |  |  |
+| Total des AE prévues en LFI 1 947 603 9 165 134 12 399 633 800 0 |  |  |  |  |  | 12 410 746 537 | 12 410 746 537 |
+| Total des AE consommées 1 091 724 20 529 579 14 573 965 039 1 389 |  |  |  |  |  |  | 14 595 587 731 |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1182,32 +1182,32 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p036-t136 pages=36 -->
+<!-- tableau id=p036-t136 pages=36 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prime d'activité et autres dispositifs |  |  | 11 220 406 583 |  | 11 220 406 583 | 11 220 406 583 |
-| + |  |  | 13 316 698 178 |  |  | 13 316 698 178 |
-| 13 – Ingénierie, outils de la gouvernance et expérimentations |  | 724 337 | 976 511 |  | 1 700 848 | 1 700 848 |
-| + |  | 658 662 | 1 122 325 |  |  | 1 780 987 |
-| 14 – Aide alimentaire |  | 2 167 288 | 70 478 150 |  | 72 645 438 | 72 645 438 |
-| + |  | 7 314 838 | 162 673 637 |  |  | 169 988 475 |
-| 15 – Qualification en travail social | 1 947 603 | 1 960 632 | 1 358 250 |  | 5 266 485 | 5 266 485 |
-| + | 1 091 724 | 1 575 454 | 1 067 308 |  |  | 3 734 487 |
-| 16 – Protection juridique des majeurs |  |  | 688 446 627 |  | 688 446 627 | 688 446 627 |
-| + |  | 524 234 | 701 085 366 |  |  | 701 609 600 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles |  | 2 312 877 | 204 480 179 |  | 206 793 056 | 206 793 056 |
-| + |  | 7 405 251 | 187 061 392 | 1 389 |  | 194 468 032 |
-| vulnérables |  |  |  |  |  |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays |  |  | 487 500 |  | 487 500 | 487 500 |
-| + |  | 8 738 | 291 262 |  |  | 300 000 |
-| d'origine (AVFS) |  |  |  |  |  |  |
-| 19 – Stratégie interministérielle de |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
-| + Prévention et de Lutte contre la |  | 1 072 218 | 201 134 742 |  |  | 202 206 960 |
-| Pauvreté des Enfants et des Jeunes |  |  |  |  |  |  |
-| Total des CP prévus en LFI 1 947 603 9 165 134 12 399 633 800 0 |  |  |  |  | 12 410 746 537 | 12 410 746 537 |
-| Total des CP consommés 1 091 724 18 559 397 14 571 134 209 1 389 |  |  |  |  |  | 14 590 786 719 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prime d'activité et autres dispositifs | Prévision LFI 2020 |  |  | 11 220 406 583 |  | 11 220 406 583 | 11 220 406 583 |
+| + | Consommation 2020 |  |  | 13 316 698 178 |  |  | 13 316 698 178 |
+| 13 – Ingénierie, outils de la gouvernance et expérimentations | Prévision LFI 2020 |  | 724 337 | 976 511 |  | 1 700 848 | 1 700 848 |
+| + | Consommation 2020 |  | 658 662 | 1 122 325 |  |  | 1 780 987 |
+| 14 – Aide alimentaire | Prévision LFI 2020 |  | 2 167 288 | 70 478 150 |  | 72 645 438 | 72 645 438 |
+| + | Consommation 2020 |  | 7 314 838 | 162 673 637 |  |  | 169 988 475 |
+| 15 – Qualification en travail social | Prévision LFI 2020 | 1 947 603 | 1 960 632 | 1 358 250 |  | 5 266 485 | 5 266 485 |
+| + | Consommation 2020 | 1 091 724 | 1 575 454 | 1 067 308 |  |  | 3 734 487 |
+| 16 – Protection juridique des majeurs | Prévision LFI 2020 |  |  | 688 446 627 |  | 688 446 627 | 688 446 627 |
+| + | Consommation 2020 |  | 524 234 | 701 085 366 |  |  | 701 609 600 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles | Prévision LFI 2020 |  | 2 312 877 | 204 480 179 |  | 206 793 056 | 206 793 056 |
+| + | Consommation 2020 |  | 7 405 251 | 187 061 392 | 1 389 |  | 194 468 032 |
+| + vulnérables |  |  |  |  |  |  |  |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays | Prévision LFI 2020 |  |  | 487 500 |  | 487 500 | 487 500 |
+| + | Consommation 2020 |  | 8 738 | 291 262 |  |  | 300 000 |
+| + d'origine (AVFS) |  |  |  |  |  |  |  |
+| 19 – Stratégie interministérielle de | Prévision LFI 2020 |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
+| + Prévention et de Lutte contre la | Consommation 2020 |  | 1 072 218 | 201 134 742 |  |  | 202 206 960 |
+| + Pauvreté des Enfants et des Jeunes |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI 1 947 603 9 165 134 12 399 633 800 0 |  |  |  |  |  | 12 410 746 537 | 12 410 746 537 |
+| Total des CP consommés 1 091 724 18 559 397 14 571 134 209 1 389 |  |  |  |  |  |  | 14 590 786 719 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2375,17 +2375,17 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p069-t189 pages=69 -->
+<!-- tableau id=p069-t189 pages=69 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| AFA - Agence française de l'adoption | 0 | 24 | 9 | 0 | 0 | 0 |
-| + | 0 | 30 | 15 | 0 | 0 | 0 |
-| + | 0 | 25 | 8 | 0 | 0 | 2 |
-| Total | 0 | 24 | 9 | 0 | 0 | 0 |
-| + | 0 | 30 | 15 | 0 | 0 | 0 |
-| + | 0 | 25 | 8 | 0 | 0 | 2 |
+| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| AFA - Agence française de l'adoption | Réalisation 2020 | 0 | 24 | 9 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 30 | 15 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 25 | 8 | 0 | 0 | 2 |
+| Total | Réalisation 2020 | 0 | 24 | 9 | 0 | 0 | 0 |
+| + | Prévision 2021 | 0 | 30 | 15 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 25 | 8 | 0 | 0 | 2 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->
@@ -2977,38 +2977,38 @@ Ainsi, l’ensemble de ces données n’est à ce jour pas totalement comptabili
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p087-t263 pages=87 -->
+<!-- tableau id=p087-t263 pages=87 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des personnes handicapées |  | 12 627 085 689 | 12 627 085 689 | 12 627 085 689 |
-| + | 1 011 939 | 12 788 256 087 | 12 789 268 026 |  |
-| 13 – Pilotage du programme et animation des politiques inclusives | 474 227 | 40 904 972 | 41 379 199 | 41 379 199 |
-| + | 1 174 629 | 42 535 225 | 43 709 854 |  |
-| Total des AE prévues en LFI | 474 227 | 12 667 990 661 | 12 668 464 888 | 12 668 464 888 |
-| Ouvertures / annulations par FdC et AdP +5 000 000 (hors titre 2) |  |  | \+5 000 000 |  |
-| Ouvertures / annulations hors FdC et AdP +160 913 422 (hors titre 2) |  |  | \+160 913 422 |  |
-| Total des AE ouvertes 12 834 378 310 (hors titre 2) |  |  | 12 834 378 310 |  |
-| Total des AE consommées | 2 186 568 | 12 830 791 312 | 12 832 977 880 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 12 – Allocations et aides en faveur des personnes handicapées | Prévision LFI 2021 |  | 12 627 085 689 | 12 627 085 689 | 12 627 085 689 |
+| + | Consommation 2021 | 1 011 939 | 12 788 256 087 | 12 789 268 026 |  |
+| 13 – Pilotage du programme et animation des politiques inclusives | Prévision LFI 2021 | 474 227 | 40 904 972 | 41 379 199 | 41 379 199 |
+| + | Consommation 2021 | 1 174 629 | 42 535 225 | 43 709 854 |  |
+| Total des AE prévues en LFI |  | 474 227 | 12 667 990 661 | 12 668 464 888 | 12 668 464 888 |
+| Ouvertures / annulations par FdC et AdP +5 000 000 (hors titre 2) |  |  |  | \+5 000 000 |  |
+| Ouvertures / annulations hors FdC et AdP +160 913 422 (hors titre 2) |  |  |  | \+160 913 422 |  |
+| Total des AE ouvertes 12 834 378 310 (hors titre 2) |  |  |  | 12 834 378 310 |  |
+| Total des AE consommées |  | 2 186 568 | 12 830 791 312 | 12 832 977 880 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p087-t472 pages=87 -->
+<!-- tableau id=p087-t472 pages=87 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des personnes handicapées |  | 12 627 085 689 | 12 627 085 689 | 12 627 085 689 |
-| + | 799 439 | 12 788 256 087 | 12 789 055 526 |  |
-| 13 – Pilotage du programme et animation des politiques inclusives | 474 227 | 36 004 972 | 36 479 199 | 36 479 199 |
-| + | 3 062 467 | 39 821 909 | 42 884 375 |  |
-| Total des CP prévus en LFI | 474 227 | 12 663 090 661 | 12 663 564 888 | 12 663 564 888 |
-| Ouvertures / annulations par FdC et AdP +5 000 000 (hors titre 2) |  |  | \+5 000 000 |  |
-| Ouvertures / annulations hors FdC et AdP +165 466 224 (hors titre 2) |  |  | \+165 466 224 |  |
-| Total des CP ouverts 12 834 031 112 (hors titre 2) |  |  | 12 834 031 112 |  |
-| Total des CP consommés | 3 861 905 | 12 828 077 996 | 12 831 939 901 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 12 – Allocations et aides en faveur des personnes handicapées | Prévision LFI 2021 |  | 12 627 085 689 | 12 627 085 689 | 12 627 085 689 |
+| + | Consommation 2021 | 799 439 | 12 788 256 087 | 12 789 055 526 |  |
+| 13 – Pilotage du programme et animation des politiques inclusives | Prévision LFI 2021 | 474 227 | 36 004 972 | 36 479 199 | 36 479 199 |
+| + | Consommation 2021 | 3 062 467 | 39 821 909 | 42 884 375 |  |
+| Total des CP prévus en LFI |  | 474 227 | 12 663 090 661 | 12 663 564 888 | 12 663 564 888 |
+| Ouvertures / annulations par FdC et AdP +5 000 000 (hors titre 2) |  |  |  | \+5 000 000 |  |
+| Ouvertures / annulations hors FdC et AdP +165 466 224 (hors titre 2) |  |  |  | \+165 466 224 |  |
+| Total des CP ouverts 12 834 031 112 (hors titre 2) |  |  |  | 12 834 031 112 |  |
+| Total des CP consommés |  | 3 861 905 | 12 828 077 996 | 12 831 939 901 |  |
 <!-- /tableau -->
 
 <!-- p. 88 -->
@@ -3018,32 +3018,32 @@ Ainsi, l’ensemble de ces données n’est à ce jour pas totalement comptabili
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p088-t189 pages=88 -->
+<!-- tableau id=p088-t189 pages=88 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des personnes handicapées |  | 12 508 200 600 | 12 508 200 600 | 12 508 200 600 |
-| + | 637 500 | 13 026 623 969 |  | 13 027 261 469 |
-| 13 – Pilotage du programme et animation des politiques inclusives | 474 227 | 28 152 091 | 28 626 318 | 28 626 318 |
-| + | 3 103 144 | 38 152 278 |  | 41 255 422 |
-| Total des AE prévues en LFI 474 227 12 536 352 691 |  |  | 12 536 826 918 | 12 536 826 918 |
-| Total des AE consommées 3 740 644 13 064 776 247 |  |  |  | 13 068 516 891 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 12 – Allocations et aides en faveur des personnes handicapées | Prévision LFI 2020 |  | 12 508 200 600 | 12 508 200 600 | 12 508 200 600 |
+| + | Consommation 2020 | 637 500 | 13 026 623 969 |  | 13 027 261 469 |
+| 13 – Pilotage du programme et animation des politiques inclusives | Prévision LFI 2020 | 474 227 | 28 152 091 | 28 626 318 | 28 626 318 |
+| + | Consommation 2020 | 3 103 144 | 38 152 278 |  | 41 255 422 |
+| Total des AE prévues en LFI 474 227 12 536 352 691 |  |  |  | 12 536 826 918 | 12 536 826 918 |
+| Total des AE consommées 3 740 644 13 064 776 247 |  |  |  |  | 13 068 516 891 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p088-t358 pages=88 -->
+<!-- tableau id=p088-t358 pages=88 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des personnes handicapées |  | 12 508 200 600 | 12 508 200 600 | 12 508 200 600 |
-| + | 840 382 | 13 026 623 969 |  | 13 027 464 351 |
-| 13 – Pilotage du programme et animation des politiques inclusives | 474 227 | 28 152 091 | 28 626 318 | 28 626 318 |
-| + | 1 579 709 | 38 144 278 |  | 39 723 987 |
-| Total des CP prévus en LFI 474 227 12 536 352 691 |  |  | 12 536 826 918 | 12 536 826 918 |
-| Total des CP consommés 2 420 092 13 064 768 247 |  |  |  | 13 067 188 338 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 12 – Allocations et aides en faveur des personnes handicapées | Prévision LFI 2020 |  | 12 508 200 600 | 12 508 200 600 | 12 508 200 600 |
+| + | Consommation 2020 | 840 382 | 13 026 623 969 |  | 13 027 464 351 |
+| 13 – Pilotage du programme et animation des politiques inclusives | Prévision LFI 2020 | 474 227 | 28 152 091 | 28 626 318 | 28 626 318 |
+| + | Consommation 2020 | 1 579 709 | 38 144 278 |  | 39 723 987 |
+| Total des CP prévus en LFI 474 227 12 536 352 691 |  |  |  | 12 536 826 918 | 12 536 826 918 |
+| Total des CP consommés 2 420 092 13 064 768 247 |  |  |  |  | 13 067 188 338 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3247,20 +3247,20 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p096-t258 pages=96 -->
+<!-- tableau id=p096-t258 pages=96 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des |  | 12 627 085 689 | 12 627 085 689 |  | 12 627 085 689 | 12 627 085 689 |
-| + personnes handicapées |  | 12 789 268 026 | 12 789 268 026 |  | 12 789 055 526 | 12 789 055 526 |
-| 13 – Pilotage du programme et animation |  | 41 379 199 | 41 379 199 |  | 36 479 199 | 36 479 199 |
-| + des politiques inclusives |  | 43 709 854 | 43 709 854 |  | 42 884 375 | 42 884 375 |
-| Total des crédits prévus en LFI * | 0 | 12 668 464 888 | 12 668 464 888 | 0 | 12 663 564 888 | 12 663 564 888 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+165 913 422 | \+165 913 422 |  | \+170 466 224 | \+170 466 224 |
-| Total des crédits ouverts | 0 | 12 834 378 310 | 12 834 378 310 | 0 | 12 834 031 112 | 12 834 031 112 |
-| Total des crédits consommés | 0 | 12 832 977 880 | 12 832 977 880 | 0 | 12 831 939 901 | 12 831 939 901 |
-| Crédits ouverts - crédits consommés |  | \+1 400 430 | \+1 400 430 |  | \+2 091 211 | \+2 091 211 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 12 – Allocations et aides en faveur des | Prévision LFI |  | 12 627 085 689 | 12 627 085 689 |  | 12 627 085 689 | 12 627 085 689 |
+| + personnes handicapées | Consommation |  | 12 789 268 026 | 12 789 268 026 |  | 12 789 055 526 | 12 789 055 526 |
+| 13 – Pilotage du programme et animation | Prévision LFI |  | 41 379 199 | 41 379 199 |  | 36 479 199 | 36 479 199 |
+| + des politiques inclusives | Consommation |  | 43 709 854 | 43 709 854 |  | 42 884 375 | 42 884 375 |
+| Total des crédits prévus en LFI * |  | 0 | 12 668 464 888 | 12 668 464 888 | 0 | 12 663 564 888 | 12 663 564 888 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+165 913 422 | \+165 913 422 |  | \+170 466 224 | \+170 466 224 |
+| Total des crédits ouverts |  | 0 | 12 834 378 310 | 12 834 378 310 | 0 | 12 834 031 112 | 12 834 031 112 |
+| Total des crédits consommés |  | 0 | 12 832 977 880 | 12 832 977 880 | 0 | 12 831 939 901 | 12 831 939 901 |
+| Crédits ouverts - crédits consommés |  |  | \+1 400 430 | \+1 400 430 |  | \+2 091 211 | \+2 091 211 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -4017,42 +4017,42 @@ La réalisation 2021 est légèrement supérieure à la prévision actualisée, 
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p119-t263 pages=119 -->
+<!-- tableau id=p119-t263 pages=119 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 21 – Politiques publiques - Accès au droit |  | 39 236 048 | 39 236 048 | 39 236 048 |
-| + | 259 631 | 41 823 946 | 42 083 577 |  |
-| 22 – Partenariats et innovations |  | 7 899 426 | 7 899 426 | 7 899 426 |
-| + | 308 096 | 5 290 640 | 5 598 736 |  |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 1 560 107 |  | 1 560 107 | 1 560 107 |
-| + | 834 765 | 3 550 | 838 315 |  |
-| Total des AE prévues en LFI | 1 560 107 | 47 135 474 | 48 695 581 | 48 695 581 |
-| Ouvertures / annulations par FdC et AdP +843 513 (hors titre 2) |  |  | \+843 513 |  |
-| Ouvertures / annulations hors FdC et AdP -666 830 (hors titre 2) |  |  | -666 830 |  |
-| Total des AE ouvertes 48 872 264 (hors titre 2) |  |  | 48 872 264 |  |
-| Total des AE consommées | 1 402 492 | 47 118 135 | 48 520 628 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 21 – Politiques publiques - Accès au droit | Prévision LFI 2021 |  | 39 236 048 | 39 236 048 | 39 236 048 |
+| + | Consommation 2021 | 259 631 | 41 823 946 | 42 083 577 |  |
+| 22 – Partenariats et innovations | Prévision LFI 2021 |  | 7 899 426 | 7 899 426 | 7 899 426 |
+| + | Consommation 2021 | 308 096 | 5 290 640 | 5 598 736 |  |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI 2021 | 1 560 107 |  | 1 560 107 | 1 560 107 |
+| + | Consommation 2021 | 834 765 | 3 550 | 838 315 |  |
+| Total des AE prévues en LFI |  | 1 560 107 | 47 135 474 | 48 695 581 | 48 695 581 |
+| Ouvertures / annulations par FdC et AdP +843 513 (hors titre 2) |  |  |  | \+843 513 |  |
+| Ouvertures / annulations hors FdC et AdP -666 830 (hors titre 2) |  |  |  | -666 830 |  |
+| Total des AE ouvertes 48 872 264 (hors titre 2) |  |  |  | 48 872 264 |  |
+| Total des AE consommées |  | 1 402 492 | 47 118 135 | 48 520 628 |  |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p119-t494 pages=119 -->
+<!-- tableau id=p119-t494 pages=119 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 21 – Politiques publiques - Accès au droit |  | 32 036 048 | 32 036 048 | 32 036 048 |
-| + | 274 127 | 35 151 628 | 35 425 755 |  |
-| 22 – Partenariats et innovations |  | 7 899 426 | 7 899 426 | 7 899 426 |
-| + | 296 608 | 5 280 584 | 5 577 192 |  |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 1 560 107 |  | 1 560 107 | 1 560 107 |
-| + | 899 101 | 3 000 | 902 101 |  |
-| Total des CP prévus en LFI | 1 560 107 | 39 935 474 | 41 495 581 | 41 495 581 |
-| Ouvertures / annulations par FdC et AdP +843 513 (hors titre 2) |  |  | \+843 513 |  |
-| Ouvertures / annulations hors FdC et AdP +237 692 (hors titre 2) |  |  | \+237 692 |  |
-| Total des CP ouverts 42 576 786 (hors titre 2) |  |  | 42 576 786 |  |
-| Total des CP consommés | 1 469 835 | 40 435 212 | 41 905 047 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 21 – Politiques publiques - Accès au droit | Prévision LFI 2021 |  | 32 036 048 | 32 036 048 | 32 036 048 |
+| + | Consommation 2021 | 274 127 | 35 151 628 | 35 425 755 |  |
+| 22 – Partenariats et innovations | Prévision LFI 2021 |  | 7 899 426 | 7 899 426 | 7 899 426 |
+| + | Consommation 2021 | 296 608 | 5 280 584 | 5 577 192 |  |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI 2021 | 1 560 107 |  | 1 560 107 | 1 560 107 |
+| + | Consommation 2021 | 899 101 | 3 000 | 902 101 |  |
+| Total des CP prévus en LFI |  | 1 560 107 | 39 935 474 | 41 495 581 | 41 495 581 |
+| Ouvertures / annulations par FdC et AdP +843 513 (hors titre 2) |  |  |  | \+843 513 |  |
+| Ouvertures / annulations hors FdC et AdP +237 692 (hors titre 2) |  |  |  | \+237 692 |  |
+| Total des CP ouverts 42 576 786 (hors titre 2) |  |  |  | 42 576 786 |  |
+| Total des CP consommés |  | 1 469 835 | 40 435 212 | 41 905 047 |  |
 <!-- /tableau -->
 
 <!-- p. 120 -->
@@ -4062,36 +4062,36 @@ La réalisation 2021 est légèrement supérieure à la prévision actualisée, 
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p120-t189 pages=120 -->
+<!-- tableau id=p120-t189 pages=120 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 21 – Politiques publiques - Accès au droit |  | 22 712 048 | 22 712 048 | 22 712 048 |
-| + | 79 744 | 30 401 727 |  | 30 481 470 |
-| 22 – Partenariats et innovations |  | 5 899 426 | 5 899 426 | 5 899 426 |
-| + | 257 125 | 4 407 392 |  | 4 664 517 |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 1 560 107 |  | 1 560 107 | 1 560 107 |
-| + | 610 101 | 20 582 |  | 630 683 |
-| Total des AE prévues en LFI 1 560 107 28 611 474 |  |  | 30 171 581 | 30 171 581 |
-| Total des AE consommées 946 970 34 829 700 |  |  |  | 35 776 671 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 21 – Politiques publiques - Accès au droit | Prévision LFI 2020 |  | 22 712 048 | 22 712 048 | 22 712 048 |
+| + | Consommation 2020 | 79 744 | 30 401 727 |  | 30 481 470 |
+| 22 – Partenariats et innovations | Prévision LFI 2020 |  | 5 899 426 | 5 899 426 | 5 899 426 |
+| + | Consommation 2020 | 257 125 | 4 407 392 |  | 4 664 517 |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI 2020 | 1 560 107 |  | 1 560 107 | 1 560 107 |
+| + | Consommation 2020 | 610 101 | 20 582 |  | 630 683 |
+| Total des AE prévues en LFI 1 560 107 28 611 474 |  |  |  | 30 171 581 | 30 171 581 |
+| Total des AE consommées 946 970 34 829 700 |  |  |  |  | 35 776 671 |
 <!-- /tableau -->
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p120-t380 pages=120 -->
+<!-- tableau id=p120-t380 pages=120 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 21 – Politiques publiques - Accès au droit |  | 22 712 048 | 22 712 048 | 22 712 048 |
-| + | 56 238 | 30 757 765 |  | 30 814 003 |
-| 22 – Partenariats et innovations |  | 5 899 426 | 5 899 426 | 5 899 426 |
-| + | 217 514 | 4 921 855 |  | 5 139 369 |
-| 23 – Soutien du programme égalité entre les femmes et les hommes | 1 560 107 |  | 1 560 107 | 1 560 107 |
-| + | 539 427 | 20 582 |  | 560 009 |
-| Total des CP prévus en LFI 1 560 107 28 611 474 |  |  | 30 171 581 | 30 171 581 |
-| Total des CP consommés 813 180 35 700 201 |  |  |  | 36 513 381 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 21 – Politiques publiques - Accès au droit | Prévision LFI 2020 |  | 22 712 048 | 22 712 048 | 22 712 048 |
+| + | Consommation 2020 | 56 238 | 30 757 765 |  | 30 814 003 |
+| 22 – Partenariats et innovations | Prévision LFI 2020 |  | 5 899 426 | 5 899 426 | 5 899 426 |
+| + | Consommation 2020 | 217 514 | 4 921 855 |  | 5 139 369 |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI 2020 | 1 560 107 |  | 1 560 107 | 1 560 107 |
+| + | Consommation 2020 | 539 427 | 20 582 |  | 560 009 |
+| Total des CP prévus en LFI 1 560 107 28 611 474 |  |  |  | 30 171 581 | 30 171 581 |
+| Total des CP consommés 813 180 35 700 201 |  |  |  |  | 36 513 381 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4252,22 +4252,22 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p124-t258 pages=124 -->
+<!-- tableau id=p124-t258 pages=124 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 21 – Politiques publiques - Accès au droit |  | 39 236 048 | 39 236 048 |  | 32 036 048 | 32 036 048 |
-| + |  | 42 083 577 | 42 083 577 |  | 35 425 755 | 35 425 755 |
-| 22 – Partenariats et innovations |  | 7 899 426 | 7 899 426 |  | 7 899 426 | 7 899 426 |
-| + |  | 5 598 736 | 5 598 736 |  | 5 577 192 | 5 577 192 |
-| 23 – Soutien du programme égalité entre les femmes et les hommes |  | 1 560 107 | 1 560 107 |  | 1 560 107 | 1 560 107 |
-| + |  | 838 315 | 838 315 |  | 902 101 | 902 101 |
-| Total des crédits prévus en LFI * | 0 | 48 695 581 | 48 695 581 | 0 | 41 495 581 | 41 495 581 |
-| Ouvertures / annulations y.c. FdC et AdP |  | \+176 683 | \+176 683 |  | \+1 081 205 | \+1 081 205 |
-| Total des crédits ouverts | 0 | 48 872 264 | 48 872 264 | 0 | 42 576 786 | 42 576 786 |
-| Total des crédits consommés | 0 | 48 520 628 | 48 520 628 | 0 | 41 905 047 | 41 905 047 |
-| Crédits ouverts - crédits consommés |  | \+351 636 | \+351 636 |  | \+671 739 | \+671 739 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 21 – Politiques publiques - Accès au droit | Prévision LFI |  | 39 236 048 | 39 236 048 |  | 32 036 048 | 32 036 048 |
+| + | Consommation |  | 42 083 577 | 42 083 577 |  | 35 425 755 | 35 425 755 |
+| 22 – Partenariats et innovations | Prévision LFI |  | 7 899 426 | 7 899 426 |  | 7 899 426 | 7 899 426 |
+| + | Consommation |  | 5 598 736 | 5 598 736 |  | 5 577 192 | 5 577 192 |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI |  | 1 560 107 | 1 560 107 |  | 1 560 107 | 1 560 107 |
+| + | Consommation |  | 838 315 | 838 315 |  | 902 101 | 902 101 |
+| Total des crédits prévus en LFI * |  | 0 | 48 695 581 | 48 695 581 | 0 | 41 495 581 | 41 495 581 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | \+176 683 | \+176 683 |  | \+1 081 205 | \+1 081 205 |
+| Total des crédits ouverts |  | 0 | 48 872 264 | 48 872 264 | 0 | 42 576 786 | 42 576 786 |
+| Total des crédits consommés |  | 0 | 48 520 628 | 48 520 628 | 0 | 41 905 047 | 41 905 047 |
+| Crédits ouverts - crédits consommés |  |  | \+351 636 | \+351 636 |  | \+671 739 | \+671 739 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -5173,41 +5173,41 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p148-t263 pages=148 -->
+<!-- tableau id=p148-t263 pages=148 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 14 799 835 |  |  | 14 799 835 | 14 799 835 |
-| + |  | 27 064 154 | 601 481 | 40 000 | 27 705 635 |  |
-| 11 – Systèmes d'information |  | 57 152 191 |  | 1 362 000 | 58 514 191 | 58 514 191 |
-| + |  | 69 301 646 | 144 049 | 1 533 529 | 70 979 223 |  |
-| 12 – Affaires immobilières |  | 45 715 832 |  |  | 45 715 832 | 45 715 832 |
-| + |  | -4 386 987 | 959 766 |  | -3 427 221 |  |
-| 14 – Communication |  | 7 640 564 |  |  | 7 640 564 | 7 640 564 |
-| + |  | 16 006 121 |  | 7 125 | 16 013 246 |  |
-| 15 – Affaires européennes et internationales |  | 482 896 |  | 3 407 897 | 3 890 793 | 3 890 793 |
-| + |  | 189 710 |  | 2 762 066 | 2 951 776 |  |
-| 16 – Statistiques, études et recherche |  | 10 100 617 |  | 1 200 000 | 11 300 617 | 12 105 617 |
-| + |  | 11 445 190 |  | 2 014 693 | 13 459 883 |  |
-| 17 – Financement des agences régionales de santé |  | 594 181 339 |  |  | 594 181 339 | 594 181 339 |
-| + |  | 592 735 312 |  |  | 592 735 312 |  |
-| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | 240 305 954 |  |  |  | 240 305 954 | 240 305 954 |
-| + | 248 346 200 |  |  |  | 248 346 200 |  |
-| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | 13 789 153 |  |  |  | 13 789 153 | 13 789 153 |
-| + | 13 901 000 |  |  |  | 13 901 000 |  |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | 53 068 575 |  |  |  | 53 068 575 | 53 068 575 |
-| + | 47 122 662 |  |  |  | 47 122 662 |  |
-| l'hébergement |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 81 758 300 |  |  |  | 81 758 300 | 81 758 300 |
-| + | 89 167 994 |  |  |  | 89 167 994 |  |
-| 23 – Politique des ressources humaines |  | 25 343 802 |  |  | 25 343 802 | 25 343 802 |
-| + | 15 283 | 21 970 383 |  | 33 132 | 22 018 798 |  |
-| Total des AE prévues en LFI | 388 921 982 | 755 417 076 | 0 | 5 969 897 | 1 150 308 955 | 1 151 113 955 |
-| Ouvertures / annulations par FdC et AdP +1 890 803 +14 202 544 (hors titre 2) |  |  |  |  | \+16 093 347 |  |
-| Ouvertures / annulations +15 552 845 +18 584 879 (hors titre 2) hors FdC et AdP |  |  |  |  | \+34 137 724 |  |
-| Total des AE ouvertes 406 365 630 794 174 395 (hors titre 2) |  |  |  |  | 1 200 540 026 |  |
-| Total des AE consommées | 398 553 139 | 734 325 529 | 1 705 296 | 6 390 545 | 1 140 974 509 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI 2021 |  | 14 799 835 |  |  | 14 799 835 | 14 799 835 |
+| + | Consommation 2021 |  | 27 064 154 | 601 481 | 40 000 | 27 705 635 |  |
+| 11 – Systèmes d'information | Prévision LFI 2021 |  | 57 152 191 |  | 1 362 000 | 58 514 191 | 58 514 191 |
+| + | Consommation 2021 |  | 69 301 646 | 144 049 | 1 533 529 | 70 979 223 |  |
+| 12 – Affaires immobilières | Prévision LFI 2021 |  | 45 715 832 |  |  | 45 715 832 | 45 715 832 |
+| + | Consommation 2021 |  | -4 386 987 | 959 766 |  | -3 427 221 |  |
+| 14 – Communication | Prévision LFI 2021 |  | 7 640 564 |  |  | 7 640 564 | 7 640 564 |
+| + | Consommation 2021 |  | 16 006 121 |  | 7 125 | 16 013 246 |  |
+| 15 – Affaires européennes et internationales | Prévision LFI 2021 |  | 482 896 |  | 3 407 897 | 3 890 793 | 3 890 793 |
+| + | Consommation 2021 |  | 189 710 |  | 2 762 066 | 2 951 776 |  |
+| 16 – Statistiques, études et recherche | Prévision LFI 2021 |  | 10 100 617 |  | 1 200 000 | 11 300 617 | 12 105 617 |
+| + | Consommation 2021 |  | 11 445 190 |  | 2 014 693 | 13 459 883 |  |
+| 17 – Financement des agences régionales de santé | Prévision LFI 2021 |  | 594 181 339 |  |  | 594 181 339 | 594 181 339 |
+| + | Consommation 2021 |  | 592 735 312 |  |  | 592 735 312 |  |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | Prévision LFI 2021 | 240 305 954 |  |  |  | 240 305 954 | 240 305 954 |
+| + | Consommation 2021 | 248 346 200 |  |  |  | 248 346 200 |  |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2021 | 13 789 153 |  |  |  | 13 789 153 | 13 789 153 |
+| + | Consommation 2021 | 13 901 000 |  |  |  | 13 901 000 |  |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2021 | 53 068 575 |  |  |  | 53 068 575 | 53 068 575 |
+| + | Consommation 2021 | 47 122 662 |  |  |  | 47 122 662 |  |
+| + l'hébergement |  |  |  |  |  |  |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI 2021 | 81 758 300 |  |  |  | 81 758 300 | 81 758 300 |
+| + | Consommation 2021 | 89 167 994 |  |  |  | 89 167 994 |  |
+| 23 – Politique des ressources humaines | Prévision LFI 2021 |  | 25 343 802 |  |  | 25 343 802 | 25 343 802 |
+| + | Consommation 2021 | 15 283 | 21 970 383 |  | 33 132 | 22 018 798 |  |
+| Total des AE prévues en LFI |  | 388 921 982 | 755 417 076 | 0 | 5 969 897 | 1 150 308 955 | 1 151 113 955 |
+| Ouvertures / annulations par FdC et AdP +1 890 803 +14 202 544 (hors titre 2) |  |  |  |  |  | \+16 093 347 |  |
+| Ouvertures / annulations +15 552 845 +18 584 879 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+34 137 724 |  |
+| Total des AE ouvertes 406 365 630 794 174 395 (hors titre 2) |  |  |  |  |  | 1 200 540 026 |  |
+| Total des AE consommées |  | 398 553 139 | 734 325 529 | 1 705 296 | 6 390 545 | 1 140 974 509 |  |
 <!-- /tableau -->
 
 <!-- p. 149 -->
@@ -5215,79 +5215,79 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p149-t136 pages=149 -->
+<!-- tableau id=p149-t136 pages=149 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 14 999 159 |  |  | 14 999 159 | 14 999 159 |
-| + |  | 20 921 696 | 608 745 | 40 000 | 21 570 441 |  |
-| 11 – Systèmes d'information |  | 57 122 869 |  | 1 362 000 | 58 484 869 | 58 484 869 |
-| + |  | 64 505 547 | 72 681 | 1 533 529 | 66 111 758 |  |
-| 12 – Affaires immobilières |  | 55 150 995 |  |  | 55 150 995 | 55 150 995 |
-| + |  | 45 182 328 | 1 114 486 |  | 46 296 814 |  |
-| 14 – Communication |  | 7 640 564 |  |  | 7 640 564 | 7 640 564 |
-| + |  | 12 937 799 |  | 7 125 | 12 944 924 |  |
-| 15 – Affaires européennes et internationales |  | 482 159 |  | 3 407 797 | 3 889 956 | 3 889 956 |
-| + |  | 185 957 |  | 2 762 066 | 2 948 023 |  |
-| 16 – Statistiques, études et recherche |  | 9 368 946 |  | 1 200 000 | 10 568 946 | 11 373 946 |
-| + |  | 12 283 497 |  | 1 587 699 | 13 871 196 |  |
-| 17 – Financement des agences régionales de santé |  | 594 181 339 |  |  | 594 181 339 | 594 181 339 |
-| + |  | 592 735 312 |  |  | 592 735 312 |  |
-| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | 240 305 954 |  |  |  | 240 305 954 | 240 305 954 |
-| + | 248 346 200 |  |  |  | 248 346 200 |  |
-| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | 13 789 153 |  |  |  | 13 789 153 | 13 789 153 |
-| + | 13 901 000 |  |  |  | 13 901 000 |  |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | 53 068 575 |  |  |  | 53 068 575 | 53 068 575 |
-| + | 47 122 662 |  |  |  | 47 122 662 |  |
-| l'hébergement |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 81 758 300 |  |  |  | 81 758 300 | 81 758 300 |
-| + | 89 167 994 |  |  |  | 89 167 994 |  |
-| 23 – Politique des ressources humaines |  | 25 385 344 |  |  | 25 385 344 | 25 385 344 |
-| + | 15 283 | 21 396 652 |  | 33 185 | 21 445 120 |  |
-| Total des CP prévus en LFI 388 921 982 764 331 375 0 5 969 797 |  |  |  |  | 1 159 223 154 | 1 160 028 154 |
-| Ouvertures / annulations par FdC et AdP +1 890 803 +14 202 544 (hors titre 2) |  |  |  |  | \+16 093 347 |  |
-| Ouvertures / annulations +15 552 845 +28 814 743 (hors titre 2) hors FdC et AdP |  |  |  |  | \+44 367 588 |  |
-| Total des CP ouverts 406 365 630 813 318 459 (hors titre 2) |  |  |  |  | 1 219 684 089 |  |
-| Total des CP consommés 398 553 139 770 148 788 1 795 912 5 963 603 |  |  |  |  | 1 176 461 443 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI 2021 |  | 14 999 159 |  |  | 14 999 159 | 14 999 159 |
+| + | Consommation 2021 |  | 20 921 696 | 608 745 | 40 000 | 21 570 441 |  |
+| 11 – Systèmes d'information | Prévision LFI 2021 |  | 57 122 869 |  | 1 362 000 | 58 484 869 | 58 484 869 |
+| + | Consommation 2021 |  | 64 505 547 | 72 681 | 1 533 529 | 66 111 758 |  |
+| 12 – Affaires immobilières | Prévision LFI 2021 |  | 55 150 995 |  |  | 55 150 995 | 55 150 995 |
+| + | Consommation 2021 |  | 45 182 328 | 1 114 486 |  | 46 296 814 |  |
+| 14 – Communication | Prévision LFI 2021 |  | 7 640 564 |  |  | 7 640 564 | 7 640 564 |
+| + | Consommation 2021 |  | 12 937 799 |  | 7 125 | 12 944 924 |  |
+| 15 – Affaires européennes et internationales | Prévision LFI 2021 |  | 482 159 |  | 3 407 797 | 3 889 956 | 3 889 956 |
+| + | Consommation 2021 |  | 185 957 |  | 2 762 066 | 2 948 023 |  |
+| 16 – Statistiques, études et recherche | Prévision LFI 2021 |  | 9 368 946 |  | 1 200 000 | 10 568 946 | 11 373 946 |
+| + | Consommation 2021 |  | 12 283 497 |  | 1 587 699 | 13 871 196 |  |
+| 17 – Financement des agences régionales de santé | Prévision LFI 2021 |  | 594 181 339 |  |  | 594 181 339 | 594 181 339 |
+| + | Consommation 2021 |  | 592 735 312 |  |  | 592 735 312 |  |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | Prévision LFI 2021 | 240 305 954 |  |  |  | 240 305 954 | 240 305 954 |
+| + | Consommation 2021 | 248 346 200 |  |  |  | 248 346 200 |  |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2021 | 13 789 153 |  |  |  | 13 789 153 | 13 789 153 |
+| + | Consommation 2021 | 13 901 000 |  |  |  | 13 901 000 |  |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2021 | 53 068 575 |  |  |  | 53 068 575 | 53 068 575 |
+| + | Consommation 2021 | 47 122 662 |  |  |  | 47 122 662 |  |
+| + l'hébergement |  |  |  |  |  |  |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI 2021 | 81 758 300 |  |  |  | 81 758 300 | 81 758 300 |
+| + | Consommation 2021 | 89 167 994 |  |  |  | 89 167 994 |  |
+| 23 – Politique des ressources humaines | Prévision LFI 2021 |  | 25 385 344 |  |  | 25 385 344 | 25 385 344 |
+| + | Consommation 2021 | 15 283 | 21 396 652 |  | 33 185 | 21 445 120 |  |
+| Total des CP prévus en LFI 388 921 982 764 331 375 0 5 969 797 |  |  |  |  |  | 1 159 223 154 | 1 160 028 154 |
+| Ouvertures / annulations par FdC et AdP +1 890 803 +14 202 544 (hors titre 2) |  |  |  |  |  | \+16 093 347 |  |
+| Ouvertures / annulations +15 552 845 +28 814 743 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+44 367 588 |  |
+| Total des CP ouverts 406 365 630 813 318 459 (hors titre 2) |  |  |  |  |  | 1 219 684 089 |  |
+| Total des CP consommés 398 553 139 770 148 788 1 795 912 5 963 603 |  |  |  |  |  | 1 176 461 443 |  |
 <!-- /tableau -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
 ##### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p149-t685 pages=149-150 -->
+<!-- tableau id=p149-t685 pages=149-150 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 15 921 745 |  |  | 15 921 745 | 15 921 745 |
-| + |  | 13 778 534 | 249 621 | 248 925 |  | 14 277 079 |
-| 11 – Systèmes d'information |  | 48 514 191 |  |  | 48 514 191 | 48 514 191 |
-| + |  | 66 837 521 | 2 674 694 | 2 256 298 |  | 71 768 513 |
-| 12 – Affaires immobilières |  | 85 068 348 |  |  | 85 068 348 | 85 068 348 |
-| + |  | 96 646 059 | 4 597 257 |  |  | 101 243 315 |
-| 14 – Communication 5 529 562 |  |  |  |  | 5 529 562 | 5 529 562 |
-| 6 085 242 |  |  |  |  |  | 6 085 242 |
-| 15 – Affaires européennes et internationales |  | 1 272 328 |  | 3 408 465 | 4 680 793 | 4 680 793 |
-| + |  | 66 663 |  | 2 740 000 |  | 2 806 663 |
-| 16 – Statistiques, études et recherche |  | 8 150 617 |  | 1 200 000 | 9 350 617 | 9 825 617 |
-| + |  | 9 980 818 |  | 1 120 461 |  | 11 101 278 |
-| 17 – Financement des agences régionales de santé |  | 562 118 479 |  |  | 562 118 479 | 562 118 479 |
-| + |  | 574 928 265 |  |  |  | 574 928 265 |
-| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | 387 967 472 |  |  |  | 387 967 472 | 387 967 472 |
-| + | 382 252 733 |  |  |  |  | 382 252 733 |
-| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | 13 496 941 |  |  |  | 13 496 941 | 13 496 941 |
-| + | 14 300 577 |  |  |  |  | 14 300 577 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | 55 348 024 |  |  |  | 55 348 024 | 55 348 024 |
-| + | 55 209 827 |  |  |  |  | 55 209 827 |
-| l'hébergement |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 118 977 912 |  |  |  | 118 977 912 | 118 977 912 |
-| + | 126 697 114 |  |  |  |  | 126 697 114 |
-| 23 – Politique des ressources humaines |  | 25 703 168 |  |  | 25 703 168 | 25 703 168 |
-| + | 3 627 | 22 292 411 |  | 106 205 |  | 22 402 243 |
-| Total des AE prévues en LFI 575 790 349 752 278 438 0 4 608 465 |  |  |  |  | 1 332 677 252 | 1 333 152 252 |
-| Total des AE consommées 578 463 877 790 615 513 7 521 571 6 471 888 |  |  |  |  |  | 1 383 072 850 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI 2020 |  | 15 921 745 |  |  | 15 921 745 | 15 921 745 |
+| + | Consommation 2020 |  | 13 778 534 | 249 621 | 248 925 |  | 14 277 079 |
+| 11 – Systèmes d'information | Prévision LFI 2020 |  | 48 514 191 |  |  | 48 514 191 | 48 514 191 |
+| + | Consommation 2020 |  | 66 837 521 | 2 674 694 | 2 256 298 |  | 71 768 513 |
+| 12 – Affaires immobilières | Prévision LFI 2020 |  | 85 068 348 |  |  | 85 068 348 | 85 068 348 |
+| + | Consommation 2020 |  | 96 646 059 | 4 597 257 |  |  | 101 243 315 |
+| 14 – Communication 5 529 562 |  |  |  |  |  | 5 529 562 | 5 529 562 |
+| 6 085 242 |  |  |  |  |  |  | 6 085 242 |
+| 15 – Affaires européennes et internationales | Prévision LFI 2020 |  | 1 272 328 |  | 3 408 465 | 4 680 793 | 4 680 793 |
+| + | Consommation 2020 |  | 66 663 |  | 2 740 000 |  | 2 806 663 |
+| 16 – Statistiques, études et recherche | Prévision LFI 2020 |  | 8 150 617 |  | 1 200 000 | 9 350 617 | 9 825 617 |
+| + | Consommation 2020 |  | 9 980 818 |  | 1 120 461 |  | 11 101 278 |
+| 17 – Financement des agences régionales de santé | Prévision LFI 2020 |  | 562 118 479 |  |  | 562 118 479 | 562 118 479 |
+| + | Consommation 2020 |  | 574 928 265 |  |  |  | 574 928 265 |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | Prévision LFI 2020 | 387 967 472 |  |  |  | 387 967 472 | 387 967 472 |
+| + | Consommation 2020 | 382 252 733 |  |  |  |  | 382 252 733 |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2020 | 13 496 941 |  |  |  | 13 496 941 | 13 496 941 |
+| + | Consommation 2020 | 14 300 577 |  |  |  |  | 14 300 577 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2020 | 55 348 024 |  |  |  | 55 348 024 | 55 348 024 |
+| + | Consommation 2020 | 55 209 827 |  |  |  |  | 55 209 827 |
+| + l'hébergement |  |  |  |  |  |  |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI 2020 | 118 977 912 |  |  |  | 118 977 912 | 118 977 912 |
+| + | Consommation 2020 | 126 697 114 |  |  |  |  | 126 697 114 |
+| 23 – Politique des ressources humaines | Prévision LFI 2020 |  | 25 703 168 |  |  | 25 703 168 | 25 703 168 |
+| + | Consommation 2020 | 3 627 | 22 292 411 |  | 106 205 |  | 22 402 243 |
+| Total des AE prévues en LFI 575 790 349 752 278 438 0 4 608 465 |  |  |  |  |  | 1 332 677 252 | 1 333 152 252 |
+| Total des AE consommées 578 463 877 790 615 513 7 521 571 6 471 888 |  |  |  |  |  |  | 1 383 072 850 |
 <!-- /tableau -->
 
 <!-- p. 150 -->
@@ -5295,38 +5295,38 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 
 ##### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p150-t433 pages=150 -->
+<!-- tableau id=p150-t433 pages=150 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 16 052 054 |  |  | 16 052 054 | 16 052 054 |
-| + |  | 14 016 636 | 259 300 | 308 674 |  | 14 584 609 |
-| 11 – Systèmes d'information |  | 48 484 869 |  |  | 48 484 869 | 48 484 869 |
-| + |  | 59 964 503 | 2 645 040 | 2 256 298 |  | 64 865 841 |
-| 12 – Affaires immobilières |  | 56 653 593 |  |  | 56 653 593 | 56 653 593 |
-| + |  | 51 469 910 | 1 099 146 |  |  | 52 569 055 |
-| 14 – Communication |  | 5 529 562 |  |  | 5 529 562 | 5 529 562 |
-| + |  | 7 143 259 |  |  |  | 7 143 259 |
-| 15 – Affaires européennes et internationales |  | 1 271 491 |  | 3 408 465 | 4 679 956 | 4 679 956 |
-| + |  | 71 259 |  | 2 740 000 |  | 2 811 259 |
-| 16 – Statistiques, études et recherche |  | 8 148 946 |  | 1 200 000 | 9 348 946 | 9 823 946 |
-| + |  | 8 438 913 |  | 1 212 651 |  | 9 651 564 |
-| 17 – Financement des agences régionales de santé |  | 562 118 479 |  |  | 562 118 479 | 562 118 479 |
-| + |  | 574 928 265 |  |  |  | 574 928 265 |
-| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | 387 967 472 |  |  |  | 387 967 472 | 387 967 472 |
-| + | 382 252 733 |  |  |  |  | 382 252 733 |
-| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | 13 496 941 |  |  |  | 13 496 941 | 13 496 941 |
-| + | 14 300 577 |  |  |  |  | 14 300 577 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | 55 348 024 |  |  |  | 55 348 024 | 55 348 024 |
-| + | 55 209 827 |  |  |  |  | 55 209 827 |
-| l'hébergement |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 118 977 912 |  |  |  | 118 977 912 | 118 977 912 |
-| + | 126 697 114 |  |  |  |  | 126 697 114 |
-| 23 – Politique des ressources humaines |  | 25 744 207 |  |  | 25 744 207 | 25 744 207 |
-| + | 3 627 | 19 557 835 |  | 112 952 |  | 19 674 414 |
-| Total des CP prévus en LFI 575 790 349 724 003 201 0 4 608 465 |  |  |  |  | 1 304 402 015 | 1 304 877 015 |
-| Total des CP consommés 578 463 877 735 590 579 4 003 485 6 630 575 |  |  |  |  |  | 1 324 688 517 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI 2020 |  | 16 052 054 |  |  | 16 052 054 | 16 052 054 |
+| + | Consommation 2020 |  | 14 016 636 | 259 300 | 308 674 |  | 14 584 609 |
+| 11 – Systèmes d'information | Prévision LFI 2020 |  | 48 484 869 |  |  | 48 484 869 | 48 484 869 |
+| + | Consommation 2020 |  | 59 964 503 | 2 645 040 | 2 256 298 |  | 64 865 841 |
+| 12 – Affaires immobilières | Prévision LFI 2020 |  | 56 653 593 |  |  | 56 653 593 | 56 653 593 |
+| + | Consommation 2020 |  | 51 469 910 | 1 099 146 |  |  | 52 569 055 |
+| 14 – Communication | Prévision LFI 2020 |  | 5 529 562 |  |  | 5 529 562 | 5 529 562 |
+| + | Consommation 2020 |  | 7 143 259 |  |  |  | 7 143 259 |
+| 15 – Affaires européennes et internationales | Prévision LFI 2020 |  | 1 271 491 |  | 3 408 465 | 4 679 956 | 4 679 956 |
+| + | Consommation 2020 |  | 71 259 |  | 2 740 000 |  | 2 811 259 |
+| 16 – Statistiques, études et recherche | Prévision LFI 2020 |  | 8 148 946 |  | 1 200 000 | 9 348 946 | 9 823 946 |
+| + | Consommation 2020 |  | 8 438 913 |  | 1 212 651 |  | 9 651 564 |
+| 17 – Financement des agences régionales de santé | Prévision LFI 2020 |  | 562 118 479 |  |  | 562 118 479 | 562 118 479 |
+| + | Consommation 2020 |  | 574 928 265 |  |  |  | 574 928 265 |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | Prévision LFI 2020 | 387 967 472 |  |  |  | 387 967 472 | 387 967 472 |
+| + | Consommation 2020 | 382 252 733 |  |  |  |  | 382 252 733 |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2020 | 13 496 941 |  |  |  | 13 496 941 | 13 496 941 |
+| + | Consommation 2020 | 14 300 577 |  |  |  |  | 14 300 577 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2020 | 55 348 024 |  |  |  | 55 348 024 | 55 348 024 |
+| + | Consommation 2020 | 55 209 827 |  |  |  |  | 55 209 827 |
+| + l'hébergement |  |  |  |  |  |  |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI 2020 | 118 977 912 |  |  |  | 118 977 912 | 118 977 912 |
+| + | Consommation 2020 | 126 697 114 |  |  |  |  | 126 697 114 |
+| 23 – Politique des ressources humaines | Prévision LFI 2020 |  | 25 744 207 |  |  | 25 744 207 | 25 744 207 |
+| + | Consommation 2020 | 3 627 | 19 557 835 |  | 112 952 |  | 19 674 414 |
+| Total des CP prévus en LFI 575 790 349 724 003 201 0 4 608 465 |  |  |  |  |  | 1 304 402 015 | 1 304 877 015 |
+| Total des CP consommés 578 463 877 735 590 579 4 003 485 6 630 575 |  |  |  |  |  |  | 1 324 688 517 |
 <!-- /tableau -->
 
 <!-- p. 151 -->
@@ -5515,41 +5515,41 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p155-t258 pages=155 -->
+<!-- tableau id=p155-t258 pages=155 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 10 – Fonctionnement des services |  | 14 799 835 | 14 799 835 |  | 14 999 159 | 14 999 159 |
-| + |  | 27 705 635 | 27 705 635 |  | 21 570 441 | 21 570 441 |
-| 11 – Systèmes d'information |  | 58 514 191 | 58 514 191 |  | 58 484 869 | 58 484 869 |
-| + |  | 70 979 223 | 70 979 223 |  | 66 111 758 | 66 111 758 |
-| 12 – Affaires immobilières |  | 45 715 832 | 45 715 832 |  | 55 150 995 | 55 150 995 |
-| + |  | -3 427 221 | -3 427 221 |  | 46 296 814 | 46 296 814 |
-| 14 – Communication |  | 7 640 564 | 7 640 564 |  | 7 640 564 | 7 640 564 |
-| + |  | 16 013 246 | 16 013 246 |  | 12 944 924 | 12 944 924 |
-| 15 – Affaires européennes et internationales |  | 3 890 793 | 3 890 793 |  | 3 889 956 | 3 889 956 |
-| + |  | 2 951 776 | 2 951 776 |  | 2 948 023 | 2 948 023 |
-| 16 – Statistiques, études et recherche |  | 11 300 617 | 12 105 617 |  | 10 568 946 | 11 373 946 |
-| + |  | 13 459 883 | 13 459 883 |  | 13 871 196 | 13 871 196 |
-| 17 – Financement des agences régionales de santé |  | 594 181 339 | 594 181 339 |  | 594 181 339 | 594 181 339 |
-| + |  | 592 735 312 | 592 735 312 |  | 592 735 312 | 592 735 312 |
-| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | 240 305 954 |  | 240 305 954 | 240 305 954 |  | 240 305 954 |
-| + | 248 346 200 |  | 248 346 200 | 248 346 200 |  | 248 346 200 |
-| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | 13 789 153 |  | 13 789 153 | 13 789 153 |  | 13 789 153 |
-| + | 13 901 000 |  | 13 901 000 | 13 901 000 |  | 13 901 000 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | 53 068 575 |  | 53 068 575 | 53 068 575 |  | 53 068 575 |
-| + | 47 122 662 |  | 47 122 662 | 47 122 662 |  | 47 122 662 |
-| l'hébergement |  |  |  |  |  |  |
-| 22 – Personnels transversaux et de soutien | 81 758 300 |  | 81 758 300 | 81 758 300 |  | 81 758 300 |
-| + | 89 167 994 |  | 89 167 994 | 89 167 994 |  | 89 167 994 |
-| 23 – Politique des ressources humaines |  | 25 343 802 | 25 343 802 |  | 25 385 344 | 25 385 344 |
-| + | 15 283 | 22 003 515 | 22 018 798 | 15 283 | 21 429 837 | 21 445 120 |
-| Total des crédits prévus en LFI * | 388 921 982 | 761 386 973 | 1 150 308 955 | 388 921 982 | 770 301 172 | 1 159 223 154 |
-| Ouvertures / annulations y.c. FdC et AdP | \+17 443 648 | \+32 787 422 | \+50 231 071 | \+17 443 648 | \+43 017 287 | \+60 460 935 |
-| Total des crédits ouverts | 406 365 630 | 794 174 395 | 1 200 540 026 | 406 365 630 | 813 318 459 | 1 219 684 089 |
-| Total des crédits consommés | 398 553 139 | 742 421 370 | 1 140 974 509 | 398 553 139 | 777 908 304 | 1 176 461 443 |
-| Crédits ouverts - crédits consommés | \+7 812 491 | \+51 753 026 | \+59 565 517 | \+7 812 491 | \+35 410 155 | \+43 222 646 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 10 – Fonctionnement des services | Prévision LFI |  | 14 799 835 | 14 799 835 |  | 14 999 159 | 14 999 159 |
+| + | Consommation |  | 27 705 635 | 27 705 635 |  | 21 570 441 | 21 570 441 |
+| 11 – Systèmes d'information | Prévision LFI |  | 58 514 191 | 58 514 191 |  | 58 484 869 | 58 484 869 |
+| + | Consommation |  | 70 979 223 | 70 979 223 |  | 66 111 758 | 66 111 758 |
+| 12 – Affaires immobilières | Prévision LFI |  | 45 715 832 | 45 715 832 |  | 55 150 995 | 55 150 995 |
+| + | Consommation |  | -3 427 221 | -3 427 221 |  | 46 296 814 | 46 296 814 |
+| 14 – Communication | Prévision LFI |  | 7 640 564 | 7 640 564 |  | 7 640 564 | 7 640 564 |
+| + | Consommation |  | 16 013 246 | 16 013 246 |  | 12 944 924 | 12 944 924 |
+| 15 – Affaires européennes et internationales | Prévision LFI |  | 3 890 793 | 3 890 793 |  | 3 889 956 | 3 889 956 |
+| + | Consommation |  | 2 951 776 | 2 951 776 |  | 2 948 023 | 2 948 023 |
+| 16 – Statistiques, études et recherche | Prévision LFI |  | 11 300 617 | 12 105 617 |  | 10 568 946 | 11 373 946 |
+| + | Consommation |  | 13 459 883 | 13 459 883 |  | 13 871 196 | 13 871 196 |
+| 17 – Financement des agences régionales de santé | Prévision LFI |  | 594 181 339 | 594 181 339 |  | 594 181 339 | 594 181 339 |
+| + | Consommation |  | 592 735 312 | 592 735 312 |  | 592 735 312 | 592 735 312 |
+| 18 – Personnels mettant en oeuvre les politiques sociales et de la santé | Prévision LFI | 240 305 954 |  | 240 305 954 | 240 305 954 |  | 240 305 954 |
+| + | Consommation | 248 346 200 |  | 248 346 200 | 248 346 200 |  | 248 346 200 |
+| 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI | 13 789 153 |  | 13 789 153 | 13 789 153 |  | 13 789 153 |
+| + | Consommation | 13 901 000 |  | 13 901 000 | 13 901 000 |  | 13 901 000 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI | 53 068 575 |  | 53 068 575 | 53 068 575 |  | 53 068 575 |
+| + | Consommation | 47 122 662 |  | 47 122 662 | 47 122 662 |  | 47 122 662 |
+| + l'hébergement |  |  |  |  |  |  |  |
+| 22 – Personnels transversaux et de soutien | Prévision LFI | 81 758 300 |  | 81 758 300 | 81 758 300 |  | 81 758 300 |
+| + | Consommation | 89 167 994 |  | 89 167 994 | 89 167 994 |  | 89 167 994 |
+| 23 – Politique des ressources humaines | Prévision LFI |  | 25 343 802 | 25 343 802 |  | 25 385 344 | 25 385 344 |
+| + | Consommation | 15 283 | 22 003 515 | 22 018 798 | 15 283 | 21 429 837 | 21 445 120 |
+| Total des crédits prévus en LFI * |  | 388 921 982 | 761 386 973 | 1 150 308 955 | 388 921 982 | 770 301 172 | 1 159 223 154 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+17 443 648 | \+32 787 422 | \+50 231 071 | \+17 443 648 | \+43 017 287 | \+60 460 935 |
+| Total des crédits ouverts |  | 406 365 630 | 794 174 395 | 1 200 540 026 | 406 365 630 | 813 318 459 | 1 219 684 089 |
+| Total des crédits consommés |  | 398 553 139 | 742 421 370 | 1 140 974 509 | 398 553 139 | 777 908 304 | 1 176 461 443 |
+| Crédits ouverts - crédits consommés |  | \+7 812 491 | \+51 753 026 | \+59 565 517 | \+7 812 491 | \+35 410 155 | \+43 222 646 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -7193,17 +7193,17 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
 ##### EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-<!-- tableau id=p190-t583 pages=190 -->
+<!-- tableau id=p190-t583 pages=190 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur › Réalisation 2020 Prévision 2021 Réalisation 2021 | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
-| --- | --- | --- | --- | --- | --- | --- |
-| ARS - Agences régionales de santé | 0 | 8 029 | 95 | 47 | 45 | 0 |
-| + | 0 | 8 473 | 0 | 0 | 0 | 0 |
-| + | 1 | 8 299 | 121 | 13 | 88 | 0 |
-| Total | 0 | 8 029 | 95 | 47 | 45 | 0 |
-| + | 0 | 8 473 | 0 | 0 | 0 | 0 |
-| + | 1 | 8 299 | 121 | 13 | 88 | 0 |
+| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| ARS - Agences régionales de santé | Réalisation 2020 | 0 | 8 029 | 95 | 47 | 45 | 0 |
+| + | Prévision 2021 | 0 | 8 473 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 1 | 8 299 | 121 | 13 | 88 | 0 |
+| Total | Réalisation 2020 | 0 | 8 029 | 95 | 47 | 45 | 0 |
+| + | Prévision 2021 | 0 | 8 473 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 1 | 8 299 | 121 | 13 | 88 | 0 |
 
 * Les emplois sous plafond 2021 font référence aux plafonds des autorisations d'emplois votés en loi de finances initiale 2021 ou, le cas échéant, en lois de finances rectificatives 2021
 <!-- /tableau -->

@@ -154,21 +154,21 @@ OBJECTIF : S'adresser au public le plus large dans un environnement numérique
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p009-t243 pages=9 -->
-| Programme Prévision LFI Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| France Télévisions |  | 2 429 824 798 | 2 429 824 798 |  |
-| + |  | 2 431 968 898 | 2 431 968 898 |  |
-| ARTE France |  | 265 940 903 | 265 940 903 |  |
-| + |  | 265 940 903 | 265 940 903 |  |
-| Radio France |  | 614 524 966 | 614 524 966 |  |
-| + |  | 612 993 466 | 612 993 466 |  |
-| Contribution au financement de l'action audiovisuelle extérieure |  | 169 857 945 | 169 857 945 |  |
-| + |  | 169 245 345 | 169 245 345 |  |
-| Institut national de l'audiovisuel |  | 70 950 976 | 70 950 976 |  |
-| + |  | 70 950 976 | 70 950 976 |  |
-| Total | 3 551 099 588 | 3 551 099 588 | 3 551 099 588 | 0 |
-| + | 3 551 768 234 | 3 551 099 588 | 3 551 099 588 | \+668 646 |
+<!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| France Télévisions | Prévision LFI |  | 2 429 824 798 | 2 429 824 798 |  |
+| + | Exécution |  | 2 431 968 898 | 2 431 968 898 |  |
+| ARTE France | Prévision LFI |  | 265 940 903 | 265 940 903 |  |
+| + | Exécution |  | 265 940 903 | 265 940 903 |  |
+| Radio France | Prévision LFI |  | 614 524 966 | 614 524 966 |  |
+| + | Exécution |  | 612 993 466 | 612 993 466 |  |
+| Contribution au financement de l'action audiovisuelle extérieure | Prévision LFI |  | 169 857 945 | 169 857 945 |  |
+| + | Exécution |  | 169 245 345 | 169 245 345 |  |
+| Institut national de l'audiovisuel | Prévision LFI |  | 70 950 976 | 70 950 976 |  |
+| + | Exécution |  | 70 950 976 | 70 950 976 |  |
+| Total | Prévision LFI | 3 551 099 588 | 3 551 099 588 | 3 551 099 588 | 0 |
+| + | Exécution | 3 551 768 234 | 3 551 099 588 | 3 551 099 588 | \+668 646 |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)

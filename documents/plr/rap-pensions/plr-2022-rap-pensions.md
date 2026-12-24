@@ -365,24 +365,24 @@ Concernant le programme 743, la spécificité de ses dépenses (pensions et allo
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p017-t250 pages=17 -->
-| Section / Programme Prévision LFI Exécution | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Section : Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 57 856 184 037 | 57 687 426 487 | 57 687 426 487 | \+168 757 550 |
-| + | 58 314 725 775 | 58 838 300 725 | 58 838 300 725 | -523 574 950 |
-| 741 - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité |  | 57 687 426 487 | 57 687 426 487 |  |
-| + |  | 58 838 300 725 | 58 838 300 725 |  |
-| Section : Ouvriers des établissements industriels de l'État | 1 920 441 993 | 1 935 789 335 | 1 935 789 335 | -15 347 342 |
-| + | 1 937 869 693 | 1 967 380 857 | 1 967 380 857 | -29 511 164 |
-| 742 - Ouvriers des établissements industriels de l'État |  | 1 935 789 335 | 1 935 789 335 |  |
-| + |  | 1 967 380 857 | 1 967 380 857 |  |
-| Section : Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 479 076 153 | 1 481 246 153 | 1 481 246 153 | -2 170 000 |
-| + | 1 476 779 262 | 1 474 996 018 | 1 474 996 018 | \+1 783 244 |
-| 743 - Pensions militaires d'invalidité et des victimes de guerre et autres pensions |  | 1 481 246 153 | 1 481 246 153 |  |
-| + |  | 1 474 996 018 | 1 474 996 018 |  |
-| Total et solde | 61 255 702 183 | 61 104 461 975 | 61 104 461 975 | \+151 240 208 |
-| + | 61 729 374 729 | 62 280 677 599 | 62 280 677 599 | -551 302 870 |
-| Solde cumulé du compte depuis sa création |  |  |  | \+8 939 172 469 |
+<!-- tableau id=p017-t250 pages=17 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | Prévision LFI | 57 856 184 037 | 57 687 426 487 | 57 687 426 487 | \+168 757 550 |
+| + | Exécution | 58 314 725 775 | 58 838 300 725 | 58 838 300 725 | -523 574 950 |
+| 741 - Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | Prévision LFI |  | 57 687 426 487 | 57 687 426 487 |  |
+| + | Exécution |  | 58 838 300 725 | 58 838 300 725 |  |
+| Section : Ouvriers des établissements industriels de l'État | Prévision LFI | 1 920 441 993 | 1 935 789 335 | 1 935 789 335 | -15 347 342 |
+| + | Exécution | 1 937 869 693 | 1 967 380 857 | 1 967 380 857 | -29 511 164 |
+| 742 - Ouvriers des établissements industriels de l'État | Prévision LFI |  | 1 935 789 335 | 1 935 789 335 |  |
+| + | Exécution |  | 1 967 380 857 | 1 967 380 857 |  |
+| Section : Pensions militaires d'invalidité et des victimes de guerre et autres pensions | Prévision LFI | 1 479 076 153 | 1 481 246 153 | 1 481 246 153 | -2 170 000 |
+| + | Exécution | 1 476 779 262 | 1 474 996 018 | 1 474 996 018 | \+1 783 244 |
+| 743 - Pensions militaires d'invalidité et des victimes de guerre et autres pensions | Prévision LFI |  | 1 481 246 153 | 1 481 246 153 |  |
+| + | Exécution |  | 1 474 996 018 | 1 474 996 018 |  |
+| Total et solde | Prévision LFI | 61 255 702 183 | 61 104 461 975 | 61 104 461 975 | \+151 240 208 |
+| + | Exécution | 61 729 374 729 | 62 280 677 599 | 62 280 677 599 | -551 302 870 |
+| Solde cumulé du compte depuis sa création |  |  |  |  | \+8 939 172 469 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -742,43 +742,43 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p027-t250 pages=27 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
-| --- | --- | --- | --- | --- |
-| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 56 743 576 489 | 57 687 426 487 | 56 743 576 489 | 57 687 426 487 |
-| + | 56 933 098 925 | 58 838 300 725 | 56 933 098 925 | 58 838 300 725 |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 46 445 587 839 | 47 413 564 383 | 46 445 587 839 | 47 413 564 383 |
-| + | 46 697 261 191 | 48 436 200 596 | 46 697 261 191 | 48 436 200 596 |
-| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | 10 165 711 087 | 10 138 743 465 | 10 165 711 087 | 10 138 743 465 |
-| + | 10 102 306 007 | 10 265 738 692 | 10 102 306 007 | 10 265 738 692 |
-| 03 – Allocations temporaires d'invalidité | 132 277 563 | 135 118 639 | 132 277 563 | 135 118 639 |
-| + | 133 531 727 | 136 361 436 | 133 531 727 | 136 361 436 |
-| 742 – Ouvriers des établissements industriels de l'État | 1 937 512 232 | 1 935 789 335 | 1 937 512 232 | 1 935 789 335 |
-| + | 1 922 337 500 | 1 967 380 857 | 1 922 337 500 | 1 967 380 857 |
-| 01 – Prestations vieillesse et invalidité | 1 872 999 809 | 1 874 491 483 | 1 872 999 809 | 1 874 491 483 |
-| + | 1 861 382 316 | 1 905 043 114 | 1 861 382 316 | 1 905 043 114 |
-| 03 – Autres dépenses spécifiques | 1 779 576 | 1 541 590 | 1 779 576 | 1 541 590 |
-| + | 745 246 | 2 160 630 | 745 246 | 2 160 630 |
-| 04 – Gestion du régime | 6 131 000 | 6 108 323 | 6 131 000 | 6 108 323 |
-| + | 6 992 502 | 7 016 445 | 6 992 502 | 7 016 445 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 56 601 847 | 53 647 939 | 56 601 847 | 53 647 939 |
-| + | 53 217 435 | 53 160 668 | 53 217 435 | 53 160 668 |
-| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 543 513 468 | 1 481 246 153 | 1 543 513 468 | 1 481 246 153 |
-| + | 1 538 180 638 | 1 474 996 018 | 1 538 180 638 | 1 474 996 018 |
-| 01 – Reconnaissance de la Nation | 645 573 500 | 604 858 370 | 645 573 500 | 604 858 370 |
-| + | 639 998 522 | 602 692 114 | 639 998 522 | 602 692 114 |
-| 02 – Réparation | 850 860 000 | 808 549 719 | 850 860 000 | 808 549 719 |
-| + | 851 759 037 | 803 270 859 | 851 759 037 | 803 270 859 |
-| 03 – Pensions d'Alsace-Moselle | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
-| + | 15 652 721 | 16 077 332 | 15 652 721 | 16 077 332 |
-| 04 – Allocations de reconnaissance des anciens supplétifs | 18 880 968 | 39 805 064 | 18 880 968 | 39 805 064 |
-| + | 18 704 696 | 41 036 658 | 18 704 696 | 41 036 658 |
-| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | 45 000 | 43 000 | 45 000 | 43 000 |
-| + | 36 955 | 36 775 | 36 955 | 36 775 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | 12 054 000 | 11 900 000 | 12 054 000 | 11 900 000 |
-| + | 11 933 321 | 11 795 519 | 11 933 321 | 11 795 519 |
-| 07 – Pensions de l'ORTF | 100 000 | 90 000 | 100 000 | 90 000 |
-| + | 95 385 | 86 761 | 95 385 | 86 761 |
+<!-- tableau id=p027-t250 pages=27 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
+| --- | --- | --- | --- | --- | --- |
+| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | Prévision LFI y.c. FdC et AdP | 56 743 576 489 | 57 687 426 487 | 56 743 576 489 | 57 687 426 487 |
+| + | Consommation | 56 933 098 925 | 58 838 300 725 | 56 933 098 925 | 58 838 300 725 |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI y.c. FdC et AdP | 46 445 587 839 | 47 413 564 383 | 46 445 587 839 | 47 413 564 383 |
+| + | Consommation | 46 697 261 191 | 48 436 200 596 | 46 697 261 191 | 48 436 200 596 |
+| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI y.c. FdC et AdP | 10 165 711 087 | 10 138 743 465 | 10 165 711 087 | 10 138 743 465 |
+| + | Consommation | 10 102 306 007 | 10 265 738 692 | 10 102 306 007 | 10 265 738 692 |
+| 03 – Allocations temporaires d'invalidité | Prévision LFI y.c. FdC et AdP | 132 277 563 | 135 118 639 | 132 277 563 | 135 118 639 |
+| + | Consommation | 133 531 727 | 136 361 436 | 133 531 727 | 136 361 436 |
+| 742 – Ouvriers des établissements industriels de l'État | Prévision LFI y.c. FdC et AdP | 1 937 512 232 | 1 935 789 335 | 1 937 512 232 | 1 935 789 335 |
+| + | Consommation | 1 922 337 500 | 1 967 380 857 | 1 922 337 500 | 1 967 380 857 |
+| 01 – Prestations vieillesse et invalidité | Prévision LFI y.c. FdC et AdP | 1 872 999 809 | 1 874 491 483 | 1 872 999 809 | 1 874 491 483 |
+| + | Consommation | 1 861 382 316 | 1 905 043 114 | 1 861 382 316 | 1 905 043 114 |
+| 03 – Autres dépenses spécifiques | Prévision LFI y.c. FdC et AdP | 1 779 576 | 1 541 590 | 1 779 576 | 1 541 590 |
+| + | Consommation | 745 246 | 2 160 630 | 745 246 | 2 160 630 |
+| 04 – Gestion du régime | Prévision LFI y.c. FdC et AdP | 6 131 000 | 6 108 323 | 6 131 000 | 6 108 323 |
+| + | Consommation | 6 992 502 | 7 016 445 | 6 992 502 | 7 016 445 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI y.c. FdC et AdP | 56 601 847 | 53 647 939 | 56 601 847 | 53 647 939 |
+| + | Consommation | 53 217 435 | 53 160 668 | 53 217 435 | 53 160 668 |
+| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | Prévision LFI y.c. FdC et AdP | 1 543 513 468 | 1 481 246 153 | 1 543 513 468 | 1 481 246 153 |
+| + | Consommation | 1 538 180 638 | 1 474 996 018 | 1 538 180 638 | 1 474 996 018 |
+| 01 – Reconnaissance de la Nation | Prévision LFI y.c. FdC et AdP | 645 573 500 | 604 858 370 | 645 573 500 | 604 858 370 |
+| + | Consommation | 639 998 522 | 602 692 114 | 639 998 522 | 602 692 114 |
+| 02 – Réparation | Prévision LFI y.c. FdC et AdP | 850 860 000 | 808 549 719 | 850 860 000 | 808 549 719 |
+| + | Consommation | 851 759 037 | 803 270 859 | 851 759 037 | 803 270 859 |
+| 03 – Pensions d'Alsace-Moselle | Prévision LFI y.c. FdC et AdP | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
+| + | Consommation | 15 652 721 | 16 077 332 | 15 652 721 | 16 077 332 |
+| 04 – Allocations de reconnaissance des anciens supplétifs | Prévision LFI y.c. FdC et AdP | 18 880 968 | 39 805 064 | 18 880 968 | 39 805 064 |
+| + | Consommation | 18 704 696 | 41 036 658 | 18 704 696 | 41 036 658 |
+| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI y.c. FdC et AdP | 45 000 | 43 000 | 45 000 | 43 000 |
+| + | Consommation | 36 955 | 36 775 | 36 955 | 36 775 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI y.c. FdC et AdP | 12 054 000 | 11 900 000 | 12 054 000 | 11 900 000 |
+| + | Consommation | 11 933 321 | 11 795 519 | 11 933 321 | 11 795 519 |
+| 07 – Pensions de l'ORTF | Prévision LFI y.c. FdC et AdP | 100 000 | 90 000 | 100 000 | 90 000 |
+| + | Consommation | 95 385 | 86 761 | 95 385 | 86 761 |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -786,47 +786,47 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p028-t250 pages=28 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
-| --- | --- | --- | --- | --- |
-| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | 56 743 576 489 | 57 687 426 487 | 56 743 576 489 | 57 687 426 487 |
-| + | 56 933 098 925 | 58 838 300 725 | 56 933 098 925 | 58 838 300 725 |
-| Titre 2. Dépenses de personnel | 56 740 576 489 | 57 684 426 487 | 56 740 576 489 | 57 684 426 487 |
-| + | 56 931 014 817 | 58 835 902 862 | 56 931 014 817 | 58 835 902 862 |
-| Autres dépenses : | 3 000 000 | 3 000 000 | 3 000 000 | 3 000 000 |
-| + | 2 084 109 | 2 397 863 | 2 084 109 | 2 397 863 |
-| Titre 3. Dépenses de fonctionnement | 350 000 | 350 000 | 350 000 | 350 000 |
-| + | 118 496 | 68 032 | 118 496 | 68 032 |
-| Titre 6. Dépenses d’intervention | 2 650 000 | 2 650 000 | 2 650 000 | 2 650 000 |
-| + | 1 965 613 | 2 329 832 | 1 965 613 | 2 329 832 |
-| 742 – Ouvriers des établissements industriels de l'État | 1 937 512 232 | 1 935 789 335 | 1 937 512 232 | 1 935 789 335 |
-| + | 1 922 337 500 | 1 967 380 857 | 1 922 337 500 | 1 967 380 857 |
-| Titre 2. Dépenses de personnel | 1 930 823 214 | 1 929 173 704 | 1 930 823 214 | 1 929 173 704 |
-| + | 1 914 807 215 | 1 959 834 907 | 1 914 807 215 | 1 959 834 907 |
-| Autres dépenses : | 6 689 018 | 6 615 631 | 6 689 018 | 6 615 631 |
-| + | 7 530 285 | 7 545 949 | 7 530 285 | 7 545 949 |
-| Titre 3. Dépenses de fonctionnement | 6 689 018 | 6 615 631 | 6 689 018 | 6 615 631 |
-| + | 7 530 285 | 7 545 949 | 7 530 285 | 7 545 949 |
-| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | 1 543 513 468 | 1 481 246 153 | 1 543 513 468 | 1 481 246 153 |
-| + | 1 538 180 638 | 1 474 996 018 | 1 538 180 638 | 1 474 996 018 |
-| Titre 2. Dépenses de personnel | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
-| + | 15 652 721 | 16 077 332 | 15 652 721 | 16 077 332 |
-| Autres dépenses : | 1 527 513 468 | 1 465 246 153 | 1 527 513 468 | 1 465 246 153 |
-| + | 1 522 527 917 | 1 458 918 685 | 1 522 527 917 | 1 458 918 685 |
-| Titre 3. Dépenses de fonctionnement | 473 600 | 477 600 | 473 600 | 477 600 |
-| + | 416 602 | 446 743 | 416 602 | 446 743 |
-| Titre 6. Dépenses d’intervention | 1 527 039 868 | 1 464 768 553 | 1 527 039 868 | 1 464 768 553 |
-| + | 1 522 111 315 | 1 458 471 943 | 1 522 111 315 | 1 458 471 943 |
-| Total | 60 224 602 189 | 61 104 461 975 | 60 224 602 189 | 61 104 461 975 |
-| + | 60 393 617 063 | 62 280 677 599 | 60 393 617 063 | 62 280 677 599 |
-| Titre 2. Dépenses de personnel | 58 687 399 703 | 59 629 600 191 | 58 687 399 703 | 59 629 600 191 |
-| + | 58 861 474 753 | 60 811 815 101 | 58 861 474 753 | 60 811 815 101 |
-| Autres dépenses : | 1 537 202 486 | 1 474 861 784 | 1 537 202 486 | 1 474 861 784 |
-| + | 1 532 142 310 | 1 468 862 498 | 1 532 142 310 | 1 468 862 498 |
-| › Titre 3. Dépenses de fonctionnement | 7 512 618 | 7 443 231 | 7 512 618 | 7 443 231 |
-| + | 8 065 383 | 8 060 724 | 8 065 383 | 8 060 724 |
-| › Titre 6. Dépenses d’intervention | 1 529 689 868 | 1 467 418 553 | 1 529 689 868 | 1 467 418 553 |
-| + | 1 524 076 927 | 1 460 801 774 | 1 524 076 927 | 1 460 801 774 |
+<!-- tableau id=p028-t250 pages=28 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2021 | Autorisations d'engagement › 2022 | Crédits de paiement › 2021 | Crédits de paiement › 2022 |
+| --- | --- | --- | --- | --- | --- |
+| 741 – Pensions civiles et militaires de retraite et allocations temporaires d'invalidité | Prévision LFI y.c. FdC et AdP | 56 743 576 489 | 57 687 426 487 | 56 743 576 489 | 57 687 426 487 |
+| + | Consommation | 56 933 098 925 | 58 838 300 725 | 56 933 098 925 | 58 838 300 725 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 56 740 576 489 | 57 684 426 487 | 56 740 576 489 | 57 684 426 487 |
+| + | Consommation | 56 931 014 817 | 58 835 902 862 | 56 931 014 817 | 58 835 902 862 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 3 000 000 | 3 000 000 | 3 000 000 | 3 000 000 |
+| + | Consommation | 2 084 109 | 2 397 863 | 2 084 109 | 2 397 863 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 350 000 | 350 000 | 350 000 | 350 000 |
+| + | Consommation | 118 496 | 68 032 | 118 496 | 68 032 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 2 650 000 | 2 650 000 | 2 650 000 | 2 650 000 |
+| + | Consommation | 1 965 613 | 2 329 832 | 1 965 613 | 2 329 832 |
+| 742 – Ouvriers des établissements industriels de l'État | Prévision LFI y.c. FdC et AdP | 1 937 512 232 | 1 935 789 335 | 1 937 512 232 | 1 935 789 335 |
+| + | Consommation | 1 922 337 500 | 1 967 380 857 | 1 922 337 500 | 1 967 380 857 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 1 930 823 214 | 1 929 173 704 | 1 930 823 214 | 1 929 173 704 |
+| + | Consommation | 1 914 807 215 | 1 959 834 907 | 1 914 807 215 | 1 959 834 907 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 6 689 018 | 6 615 631 | 6 689 018 | 6 615 631 |
+| + | Consommation | 7 530 285 | 7 545 949 | 7 530 285 | 7 545 949 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 6 689 018 | 6 615 631 | 6 689 018 | 6 615 631 |
+| + | Consommation | 7 530 285 | 7 545 949 | 7 530 285 | 7 545 949 |
+| 743 – Pensions militaires d'invalidité et des victimes de guerre et autres pensions | Prévision LFI y.c. FdC et AdP | 1 543 513 468 | 1 481 246 153 | 1 543 513 468 | 1 481 246 153 |
+| + | Consommation | 1 538 180 638 | 1 474 996 018 | 1 538 180 638 | 1 474 996 018 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 16 000 000 | 16 000 000 | 16 000 000 | 16 000 000 |
+| + | Consommation | 15 652 721 | 16 077 332 | 15 652 721 | 16 077 332 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 1 527 513 468 | 1 465 246 153 | 1 527 513 468 | 1 465 246 153 |
+| + | Consommation | 1 522 527 917 | 1 458 918 685 | 1 522 527 917 | 1 458 918 685 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 473 600 | 477 600 | 473 600 | 477 600 |
+| + | Consommation | 416 602 | 446 743 | 416 602 | 446 743 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 527 039 868 | 1 464 768 553 | 1 527 039 868 | 1 464 768 553 |
+| + | Consommation | 1 522 111 315 | 1 458 471 943 | 1 522 111 315 | 1 458 471 943 |
+| Total | Prévision LFI y.c. FdC et AdP | 60 224 602 189 | 61 104 461 975 | 60 224 602 189 | 61 104 461 975 |
+| + | Consommation | 60 393 617 063 | 62 280 677 599 | 60 393 617 063 | 62 280 677 599 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 58 687 399 703 | 59 629 600 191 | 58 687 399 703 | 59 629 600 191 |
+| + | Consommation | 58 861 474 753 | 60 811 815 101 | 58 861 474 753 | 60 811 815 101 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 1 537 202 486 | 1 474 861 784 | 1 537 202 486 | 1 474 861 784 |
+| + | Consommation | 1 532 142 310 | 1 468 862 498 | 1 532 142 310 | 1 468 862 498 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 7 512 618 | 7 443 231 | 7 512 618 | 7 443 231 |
+| + | Consommation | 8 065 383 | 8 060 724 | 8 065 383 | 8 060 724 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 529 689 868 | 1 467 418 553 | 1 529 689 868 | 1 467 418 553 |
+| + | Consommation | 1 524 076 927 | 1 460 801 774 | 1 524 076 927 | 1 460 801 774 |
 <!-- /tableau -->
 
 <!-- p. 29 -->
@@ -1012,42 +1012,42 @@ La prévision de dépense d’ATI a été correctement anticipée, à 136 M€ 
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t263 pages=35 -->
+<!-- tableau id=p035-t263 pages=35 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 47 410 764 383 | 200 000 | 2 600 000 | 47 413 564 383 | 47 413 564 383 |
-| + | 48 433 837 275 | 33 490 | 2 329 832 | 48 436 200 596 |  |
-| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | 10 138 593 465 | 100 000 | 50 000 | 10 138 743 465 | 10 138 743 465 |
-| + | 10 265 704 434 | 34 258 |  | 10 265 738 692 |  |
-| 03 – Allocations temporaires d'invalidité | 135 068 639 | 50 000 |  | 135 118 639 | 135 118 639 |
-| + | 136 361 153 | 283 |  | 136 361 436 |  |
-| Total des AE prévues en LFI | 57 684 426 487 | 350 000 | 2 650 000 | 57 687 426 487 | 57 687 426 487 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +2 270 961 642 +6 128 188 (hors titre 2) |  |  |  | \+2 277 089 830 |  |
-| Total des AE ouvertes 59 955 388 129 9 128 188 (hors titre 2) |  |  |  | 59 964 516 317 |  |
-| Total des AE consommées | 58 835 902 862 | 68 032 | 2 329 832 | 58 838 300 725 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2022 | 47 410 764 383 | 200 000 | 2 600 000 | 47 413 564 383 | 47 413 564 383 |
+| + | Consommation 2022 | 48 433 837 275 | 33 490 | 2 329 832 | 48 436 200 596 |  |
+| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2022 | 10 138 593 465 | 100 000 | 50 000 | 10 138 743 465 | 10 138 743 465 |
+| + | Consommation 2022 | 10 265 704 434 | 34 258 |  | 10 265 738 692 |  |
+| 03 – Allocations temporaires d'invalidité | Prévision LFI 2022 | 135 068 639 | 50 000 |  | 135 118 639 | 135 118 639 |
+| + | Consommation 2022 | 136 361 153 | 283 |  | 136 361 436 |  |
+| Total des AE prévues en LFI |  | 57 684 426 487 | 350 000 | 2 650 000 | 57 687 426 487 | 57 687 426 487 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +2 270 961 642 +6 128 188 (hors titre 2) |  |  |  |  | \+2 277 089 830 |  |
+| Total des AE ouvertes 59 955 388 129 9 128 188 (hors titre 2) |  |  |  |  | 59 964 516 317 |  |
+| Total des AE consommées |  | 58 835 902 862 | 68 032 | 2 329 832 | 58 838 300 725 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p035-t494 pages=35 -->
+<!-- tableau id=p035-t494 pages=35 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 47 410 764 383 | 200 000 | 2 600 000 | 47 413 564 383 | 47 413 564 383 |
-| + | 48 433 837 275 | 33 490 | 2 329 832 | 48 436 200 596 |  |
-| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | 10 138 593 465 | 100 000 | 50 000 | 10 138 743 465 | 10 138 743 465 |
-| + | 10 265 704 434 | 34 258 |  | 10 265 738 692 |  |
-| 03 – Allocations temporaires d'invalidité | 135 068 639 | 50 000 |  | 135 118 639 | 135 118 639 |
-| + | 136 361 153 | 283 |  | 136 361 436 |  |
-| Total des CP prévus en LFI | 57 684 426 487 | 350 000 | 2 650 000 | 57 687 426 487 | 57 687 426 487 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +2 270 961 642 +6 128 188 (hors titre 2) |  |  |  | \+2 277 089 830 |  |
-| Total des CP ouverts 59 955 388 129 9 128 188 (hors titre 2) |  |  |  | 59 964 516 317 |  |
-| Total des CP consommés | 58 835 902 862 | 68 032 | 2 329 832 | 58 838 300 725 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2022 | 47 410 764 383 | 200 000 | 2 600 000 | 47 413 564 383 | 47 413 564 383 |
+| + | Consommation 2022 | 48 433 837 275 | 33 490 | 2 329 832 | 48 436 200 596 |  |
+| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2022 | 10 138 593 465 | 100 000 | 50 000 | 10 138 743 465 | 10 138 743 465 |
+| + | Consommation 2022 | 10 265 704 434 | 34 258 |  | 10 265 738 692 |  |
+| 03 – Allocations temporaires d'invalidité | Prévision LFI 2022 | 135 068 639 | 50 000 |  | 135 118 639 | 135 118 639 |
+| + | Consommation 2022 | 136 361 153 | 283 |  | 136 361 436 |  |
+| Total des CP prévus en LFI |  | 57 684 426 487 | 350 000 | 2 650 000 | 57 687 426 487 | 57 687 426 487 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +2 270 961 642 +6 128 188 (hors titre 2) |  |  |  |  | \+2 277 089 830 |  |
+| Total des CP ouverts 59 955 388 129 9 128 188 (hors titre 2) |  |  |  |  | 59 964 516 317 |  |
+| Total des CP consommés |  | 58 835 902 862 | 68 032 | 2 329 832 | 58 838 300 725 |  |
 <!-- /tableau -->
 
 <!-- p. 36 -->
@@ -1057,36 +1057,36 @@ La prévision de dépense d’ATI a été correctement anticipée, à 136 M€ 
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p036-t259 pages=36 -->
+<!-- tableau id=p036-t259 pages=36 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 46 442 787 839 | 200 000 | 2 600 000 | 46 445 587 839 | 46 445 587 839 |
-| + | 46 695 246 055 | 49 523 | 1 965 613 |  | 46 697 261 191 |
-| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | 10 165 561 087 | 100 000 | 50 000 | 10 165 711 087 | 10 165 711 087 |
-| + | 10 102 245 124 | 60 883 |  |  | 10 102 306 007 |
-| 03 – Allocations temporaires d'invalidité | 132 227 563 | 50 000 |  | 132 277 563 | 132 277 563 |
-| + | 133 523 637 | 8 090 |  |  | 133 531 727 |
-| Total des AE prévues en LFI 56 740 576 489 350 000 2 650 000 |  |  |  | 56 743 576 489 | 56 743 576 489 |
-| Total des AE consommées 56 931 014 817 118 496 1 965 613 |  |  |  |  | 56 933 098 925 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2021 | 46 442 787 839 | 200 000 | 2 600 000 | 46 445 587 839 | 46 445 587 839 |
+| + | Consommation 2021 | 46 695 246 055 | 49 523 | 1 965 613 |  | 46 697 261 191 |
+| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2021 | 10 165 561 087 | 100 000 | 50 000 | 10 165 711 087 | 10 165 711 087 |
+| + | Consommation 2021 | 10 102 245 124 | 60 883 |  |  | 10 102 306 007 |
+| 03 – Allocations temporaires d'invalidité | Prévision LFI 2021 | 132 227 563 | 50 000 |  | 132 277 563 | 132 277 563 |
+| + | Consommation 2021 | 133 523 637 | 8 090 |  |  | 133 531 727 |
+| Total des AE prévues en LFI 56 740 576 489 350 000 2 650 000 |  |  |  |  | 56 743 576 489 | 56 743 576 489 |
+| Total des AE consommées 56 931 014 817 118 496 1 965 613 |  |  |  |  |  | 56 933 098 925 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p036-t450 pages=36 -->
+<!-- tableau id=p036-t450 pages=36 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 46 442 787 839 | 200 000 | 2 600 000 | 46 445 587 839 | 46 445 587 839 |
-| + | 46 695 246 055 | 49 523 | 1 965 613 |  | 46 697 261 191 |
-| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | 10 165 561 087 | 100 000 | 50 000 | 10 165 711 087 | 10 165 711 087 |
-| + | 10 102 245 124 | 60 883 |  |  | 10 102 306 007 |
-| 03 – Allocations temporaires d'invalidité | 132 227 563 | 50 000 |  | 132 277 563 | 132 277 563 |
-| + | 133 523 637 | 8 090 |  |  | 133 531 727 |
-| Total des CP prévus en LFI 56 740 576 489 350 000 2 650 000 |  |  |  | 56 743 576 489 | 56 743 576 489 |
-| Total des CP consommés 56 931 014 817 118 496 1 965 613 |  |  |  |  | 56 933 098 925 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2021 | 46 442 787 839 | 200 000 | 2 600 000 | 46 445 587 839 | 46 445 587 839 |
+| + | Consommation 2021 | 46 695 246 055 | 49 523 | 1 965 613 |  | 46 697 261 191 |
+| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2021 | 10 165 561 087 | 100 000 | 50 000 | 10 165 711 087 | 10 165 711 087 |
+| + | Consommation 2021 | 10 102 245 124 | 60 883 |  |  | 10 102 306 007 |
+| 03 – Allocations temporaires d'invalidité | Prévision LFI 2021 | 132 227 563 | 50 000 |  | 132 277 563 | 132 277 563 |
+| + | Consommation 2021 | 133 523 637 | 8 090 |  |  | 133 531 727 |
+| Total des CP prévus en LFI 56 740 576 489 350 000 2 650 000 |  |  |  |  | 56 743 576 489 | 56 743 576 489 |
+| Total des CP consommés 56 931 014 817 118 496 1 965 613 |  |  |  |  |  | 56 933 098 925 |
 <!-- /tableau -->
 
 <!-- p. 37 -->
@@ -1161,23 +1161,23 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p039-t258 pages=39 -->
+<!-- tableau id=p039-t258 pages=39 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de | 47 410 764 383 | 2 800 000 | 47 413 564 383 | 47 410 764 383 | 2 800 000 | 47 413 564 383 |
-| + | 48 433 837 275 | 2 363 322 | 48 436 200 596 | 48 433 837 275 | 2 363 322 | 48 436 200 596 |
-| retraite |  |  |  |  |  |  |
-| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | 10 138 593 465 | 150 000 | 10 138 743 465 | 10 138 593 465 | 150 000 | 10 138 743 465 |
-| + | 10 265 704 434 | 34 258 | 10 265 738 692 | 10 265 704 434 | 34 258 | 10 265 738 692 |
-| 03 – Allocations temporaires d'invalidité | 135 068 639 | 50 000 | 135 118 639 | 135 068 639 | 50 000 | 135 118 639 |
-| + | 136 361 153 | 283 | 136 361 436 | 136 361 153 | 283 | 136 361 436 |
-| Total des crédits prévus en LFI * | 57 684 426 487 | 3 000 000 | 57 687 426 487 | 57 684 426 487 | 3 000 000 | 57 687 426 487 |
-| Ouvertures / annulations y.c. FdC et AdP | \+2 270 961 642 | \+6 128 188 | \+2 277 089 830 | \+2 270 961 642 | \+6 128 188 | \+2 277 089 830 |
-| Total des crédits ouverts | 59 955 388 129 | 9 128 188 | 59 964 516 317 | 59 955 388 129 | 9 128 188 | 59 964 516 317 |
-| Total des crédits consommés | 58 835 902 862 | 2 397 863 | 58 838 300 725 | 58 835 902 862 | 2 397 863 | 58 838 300 725 |
-| Crédits ouverts - crédits consommés | \+1 119 485 267 | \+6 730 325 | \+1 126 215 592 | \+1 119 485 267 | \+6 730 325 | \+1 126 215 592 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de | Prévision LFI | 47 410 764 383 | 2 800 000 | 47 413 564 383 | 47 410 764 383 | 2 800 000 | 47 413 564 383 |
+| + | Consommation | 48 433 837 275 | 2 363 322 | 48 436 200 596 | 48 433 837 275 | 2 363 322 | 48 436 200 596 |
+| + retraite |  |  |  |  |  |  |  |
+| 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI | 10 138 593 465 | 150 000 | 10 138 743 465 | 10 138 593 465 | 150 000 | 10 138 743 465 |
+| + | Consommation | 10 265 704 434 | 34 258 | 10 265 738 692 | 10 265 704 434 | 34 258 | 10 265 738 692 |
+| 03 – Allocations temporaires d'invalidité | Prévision LFI | 135 068 639 | 50 000 | 135 118 639 | 135 068 639 | 50 000 | 135 118 639 |
+| + | Consommation | 136 361 153 | 283 | 136 361 436 | 136 361 153 | 283 | 136 361 436 |
+| Total des crédits prévus en LFI * |  | 57 684 426 487 | 3 000 000 | 57 687 426 487 | 57 684 426 487 | 3 000 000 | 57 687 426 487 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+2 270 961 642 | \+6 128 188 | \+2 277 089 830 | \+2 270 961 642 | \+6 128 188 | \+2 277 089 830 |
+| Total des crédits ouverts |  | 59 955 388 129 | 9 128 188 | 59 964 516 317 | 59 955 388 129 | 9 128 188 | 59 964 516 317 |
+| Total des crédits consommés |  | 58 835 902 862 | 2 397 863 | 58 838 300 725 | 58 835 902 862 | 2 397 863 | 58 838 300 725 |
+| Crédits ouverts - crédits consommés |  | \+1 119 485 267 | \+6 730 325 | \+1 126 215 592 | \+1 119 485 267 | \+6 730 325 | \+1 126 215 592 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -1713,46 +1713,46 @@ Cet écart s’explique notamment par des montants moyens de pensions plus élev
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p056-t263 pages=56 -->
+<!-- tableau id=p056-t263 pages=56 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Prestations vieillesse et invalidité | 1 874 491 483 |  | 1 874 491 483 | 1 874 491 483 |
-| + | 1 905 043 114 |  | 1 905 043 114 |  |
-| 03 – Autres dépenses spécifiques | 1 541 590 |  | 1 541 590 | 1 541 590 |
-| + | 2 143 677 | 16 953 | 2 160 630 |  |
-| 04 – Gestion du régime |  | 6 108 323 | 6 108 323 | 6 108 323 |
-| + |  | 7 016 445 | 7 016 445 |  |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 53 140 631 | 507 308 | 53 647 939 | 53 647 939 |
-| + | 52 648 117 | 512 551 | 53 160 668 |  |
-| Total des AE prévues en LFI | 1 929 173 704 | 6 615 631 | 1 935 789 335 | 1 935 789 335 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+125 737 782 | \+1 219 974 | \+126 957 756 |  |
-| Total des AE ouvertes | 2 054 911 486 | 7 835 605 | 2 062 747 091 |  |
-| Total des AE consommées | 1 959 834 907 | 7 545 949 | 1 967 380 857 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Prestations vieillesse et invalidité | Prévision LFI 2022 | 1 874 491 483 |  | 1 874 491 483 | 1 874 491 483 |
+| + | Consommation 2022 | 1 905 043 114 |  | 1 905 043 114 |  |
+| 03 – Autres dépenses spécifiques | Prévision LFI 2022 | 1 541 590 |  | 1 541 590 | 1 541 590 |
+| + | Consommation 2022 | 2 143 677 | 16 953 | 2 160 630 |  |
+| 04 – Gestion du régime | Prévision LFI 2022 |  | 6 108 323 | 6 108 323 | 6 108 323 |
+| + | Consommation 2022 |  | 7 016 445 | 7 016 445 |  |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2022 | 53 140 631 | 507 308 | 53 647 939 | 53 647 939 |
+| + | Consommation 2022 | 52 648 117 | 512 551 | 53 160 668 |  |
+| Total des AE prévues en LFI |  | 1 929 173 704 | 6 615 631 | 1 935 789 335 | 1 935 789 335 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+125 737 782 | \+1 219 974 | \+126 957 756 |  |
+| Total des AE ouvertes |  | 2 054 911 486 | 7 835 605 | 2 062 747 091 |  |
+| Total des AE consommées |  | 1 959 834 907 | 7 545 949 | 1 967 380 857 |  |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p056-t515 pages=56 -->
+<!-- tableau id=p056-t515 pages=56 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Prestations vieillesse et invalidité | 1 874 491 483 |  | 1 874 491 483 | 1 874 491 483 |
-| + | 1 905 043 114 |  | 1 905 043 114 |  |
-| 03 – Autres dépenses spécifiques | 1 541 590 |  | 1 541 590 | 1 541 590 |
-| + | 2 143 677 | 16 953 | 2 160 630 |  |
-| 04 – Gestion du régime |  | 6 108 323 | 6 108 323 | 6 108 323 |
-| + |  | 7 016 445 | 7 016 445 |  |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 53 140 631 | 507 308 | 53 647 939 | 53 647 939 |
-| + | 52 648 117 | 512 551 | 53 160 668 |  |
-| Total des CP prévus en LFI | 1 929 173 704 | 6 615 631 | 1 935 789 335 | 1 935 789 335 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+125 737 782 | \+1 219 974 | \+126 957 756 |  |
-| Total des CP ouverts | 2 054 911 486 | 7 835 605 | 2 062 747 091 |  |
-| Total des CP consommés | 1 959 834 907 | 7 545 949 | 1 967 380 857 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Prestations vieillesse et invalidité | Prévision LFI 2022 | 1 874 491 483 |  | 1 874 491 483 | 1 874 491 483 |
+| + | Consommation 2022 | 1 905 043 114 |  | 1 905 043 114 |  |
+| 03 – Autres dépenses spécifiques | Prévision LFI 2022 | 1 541 590 |  | 1 541 590 | 1 541 590 |
+| + | Consommation 2022 | 2 143 677 | 16 953 | 2 160 630 |  |
+| 04 – Gestion du régime | Prévision LFI 2022 |  | 6 108 323 | 6 108 323 | 6 108 323 |
+| + | Consommation 2022 |  | 7 016 445 | 7 016 445 |  |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2022 | 53 140 631 | 507 308 | 53 647 939 | 53 647 939 |
+| + | Consommation 2022 | 52 648 117 | 512 551 | 53 160 668 |  |
+| Total des CP prévus en LFI |  | 1 929 173 704 | 6 615 631 | 1 935 789 335 | 1 935 789 335 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+125 737 782 | \+1 219 974 | \+126 957 756 |  |
+| Total des CP ouverts |  | 2 054 911 486 | 7 835 605 | 2 062 747 091 |  |
+| Total des CP consommés |  | 1 959 834 907 | 7 545 949 | 1 967 380 857 |  |
 <!-- /tableau -->
 
 <!-- p. 57 -->
@@ -1762,40 +1762,40 @@ Cet écart s’explique notamment par des montants moyens de pensions plus élev
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p057-t259 pages=57 -->
+<!-- tableau id=p057-t259 pages=57 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Prestations vieillesse et invalidité | 1 872 999 809 |  | 1 872 999 809 | 1 872 999 809 |
-| + | 1 861 382 316 |  |  | 1 861 382 316 |
-| 03 – Autres dépenses spécifiques | 1 779 576 |  | 1 779 576 | 1 779 576 |
-| + | 724 259 | 20 987 |  | 745 246 |
-| 04 – Gestion du régime |  | 6 131 000 | 6 131 000 | 6 131 000 |
-| + |  | 6 992 502 |  | 6 992 502 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 56 043 829 | 558 018 | 56 601 847 | 56 601 847 |
-| + | 52 700 639 | 516 796 |  | 53 217 435 |
-| Total des AE prévues en LFI 1 930 823 214 6 689 018 |  |  | 1 937 512 232 | 1 937 512 232 |
-| Total des AE consommées 1 914 807 215 7 530 285 |  |  |  | 1 922 337 500 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Prestations vieillesse et invalidité | Prévision LFI 2021 | 1 872 999 809 |  | 1 872 999 809 | 1 872 999 809 |
+| + | Consommation 2021 | 1 861 382 316 |  |  | 1 861 382 316 |
+| 03 – Autres dépenses spécifiques | Prévision LFI 2021 | 1 779 576 |  | 1 779 576 | 1 779 576 |
+| + | Consommation 2021 | 724 259 | 20 987 |  | 745 246 |
+| 04 – Gestion du régime | Prévision LFI 2021 |  | 6 131 000 | 6 131 000 | 6 131 000 |
+| + | Consommation 2021 |  | 6 992 502 |  | 6 992 502 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2021 | 56 043 829 | 558 018 | 56 601 847 | 56 601 847 |
+| + | Consommation 2021 | 52 700 639 | 516 796 |  | 53 217 435 |
+| Total des AE prévues en LFI 1 930 823 214 6 689 018 |  |  |  | 1 937 512 232 | 1 937 512 232 |
+| Total des AE consommées 1 914 807 215 7 530 285 |  |  |  |  | 1 922 337 500 |
 <!-- /tableau -->
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p057-t471 pages=57 -->
+<!-- tableau id=p057-t471 pages=57 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Prestations vieillesse et invalidité | 1 872 999 809 |  | 1 872 999 809 | 1 872 999 809 |
-| + | 1 861 382 316 |  |  | 1 861 382 316 |
-| 03 – Autres dépenses spécifiques | 1 779 576 |  | 1 779 576 | 1 779 576 |
-| + | 724 259 | 20 987 |  | 745 246 |
-| 04 – Gestion du régime |  | 6 131 000 | 6 131 000 | 6 131 000 |
-| + |  | 6 992 502 |  | 6 992 502 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | 56 043 829 | 558 018 | 56 601 847 | 56 601 847 |
-| + | 52 700 639 | 516 796 |  | 53 217 435 |
-| Total des CP prévus en LFI 1 930 823 214 6 689 018 |  |  | 1 937 512 232 | 1 937 512 232 |
-| Total des CP consommés 1 914 807 215 7 530 285 |  |  |  | 1 922 337 500 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Prestations vieillesse et invalidité | Prévision LFI 2021 | 1 872 999 809 |  | 1 872 999 809 | 1 872 999 809 |
+| + | Consommation 2021 | 1 861 382 316 |  |  | 1 861 382 316 |
+| 03 – Autres dépenses spécifiques | Prévision LFI 2021 | 1 779 576 |  | 1 779 576 | 1 779 576 |
+| + | Consommation 2021 | 724 259 | 20 987 |  | 745 246 |
+| 04 – Gestion du régime | Prévision LFI 2021 |  | 6 131 000 | 6 131 000 | 6 131 000 |
+| + | Consommation 2021 |  | 6 992 502 |  | 6 992 502 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM) | Prévision LFI 2021 | 56 043 829 | 558 018 | 56 601 847 | 56 601 847 |
+| + | Consommation 2021 | 52 700 639 | 516 796 |  | 53 217 435 |
+| Total des CP prévus en LFI 1 930 823 214 6 689 018 |  |  |  | 1 937 512 232 | 1 937 512 232 |
+| Total des CP consommés 1 914 807 215 7 530 285 |  |  |  |  | 1 922 337 500 |
 <!-- /tableau -->
 
 <!-- p. 58 -->
@@ -1864,25 +1864,25 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p059-t258 pages=59 -->
+<!-- tableau id=p059-t258 pages=59 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prestations vieillesse et invalidité | 1 874 491 483 |  | 1 874 491 483 | 1 874 491 483 |  | 1 874 491 483 |
-| + | 1 905 043 114 |  | 1 905 043 114 | 1 905 043 114 |  | 1 905 043 114 |
-| 03 – Autres dépenses spécifiques | 1 541 590 |  | 1 541 590 | 1 541 590 |  | 1 541 590 |
-| + | 2 143 677 | 16 953 | 2 160 630 | 2 143 677 | 16 953 | 2 160 630 |
-| 04 – Gestion du régime |  | 6 108 323 | 6 108 323 |  | 6 108 323 | 6 108 323 |
-| + |  | 7 016 445 | 7 016 445 |  | 7 016 445 | 7 016 445 |
-| 05 – Rentes accidents du travail des ouvriers civils des établissements | 53 140 631 | 507 308 | 53 647 939 | 53 140 631 | 507 308 | 53 647 939 |
-| + | 52 648 117 | 512 551 | 53 160 668 | 52 648 117 | 512 551 | 53 160 668 |
-| militaires (RATOCEM) |  |  |  |  |  |  |
-| Total des crédits prévus en LFI * | 1 929 173 704 | 6 615 631 | 1 935 789 335 | 1 929 173 704 | 6 615 631 | 1 935 789 335 |
-| Ouvertures / annulations y.c. FdC et AdP | \+125 737 782 | \+1 219 974 | \+126 957 756 | \+125 737 782 | \+1 219 974 | \+126 957 756 |
-| Total des crédits ouverts | 2 054 911 486 | 7 835 605 | 2 062 747 091 | 2 054 911 486 | 7 835 605 | 2 062 747 091 |
-| Total des crédits consommés | 1 959 834 907 | 7 545 949 | 1 967 380 857 | 1 959 834 907 | 7 545 949 | 1 967 380 857 |
-| Crédits ouverts - crédits consommés | \+95 076 579 | \+289 656 | \+95 366 234 | \+95 076 579 | \+289 656 | \+95 366 234 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Prestations vieillesse et invalidité | Prévision LFI | 1 874 491 483 |  | 1 874 491 483 | 1 874 491 483 |  | 1 874 491 483 |
+| + | Consommation | 1 905 043 114 |  | 1 905 043 114 | 1 905 043 114 |  | 1 905 043 114 |
+| 03 – Autres dépenses spécifiques | Prévision LFI | 1 541 590 |  | 1 541 590 | 1 541 590 |  | 1 541 590 |
+| + | Consommation | 2 143 677 | 16 953 | 2 160 630 | 2 143 677 | 16 953 | 2 160 630 |
+| 04 – Gestion du régime | Prévision LFI |  | 6 108 323 | 6 108 323 |  | 6 108 323 | 6 108 323 |
+| + | Consommation |  | 7 016 445 | 7 016 445 |  | 7 016 445 | 7 016 445 |
+| 05 – Rentes accidents du travail des ouvriers civils des établissements | Prévision LFI | 53 140 631 | 507 308 | 53 647 939 | 53 140 631 | 507 308 | 53 647 939 |
+| + | Consommation | 52 648 117 | 512 551 | 53 160 668 | 52 648 117 | 512 551 | 53 160 668 |
+| + militaires (RATOCEM) |  |  |  |  |  |  |  |
+| Total des crédits prévus en LFI * |  | 1 929 173 704 | 6 615 631 | 1 935 789 335 | 1 929 173 704 | 6 615 631 | 1 935 789 335 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+125 737 782 | \+1 219 974 | \+126 957 756 | \+125 737 782 | \+1 219 974 | \+126 957 756 |
+| Total des crédits ouverts |  | 2 054 911 486 | 7 835 605 | 2 062 747 091 | 2 054 911 486 | 7 835 605 | 2 062 747 091 |
+| Total des crédits consommés |  | 1 959 834 907 | 7 545 949 | 1 967 380 857 | 1 959 834 907 | 7 545 949 | 1 967 380 857 |
+| Crédits ouverts - crédits consommés |  | \+95 076 579 | \+289 656 | \+95 366 234 | \+95 076 579 | \+289 656 | \+95 366 234 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2145,30 +2145,30 @@ La dépense du programme est en diminution tendancielle en raison de la baisse d
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p068-t263 pages=68 -->
+<!-- tableau id=p068-t263 pages=68 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Reconnaissance de la Nation |  |  | 604 858 370 | 604 858 370 | 604 858 370 |
-| + |  |  | 602 692 114 | 602 692 114 |  |
-| 02 – Réparation |  | 100 000 | 808 449 719 | 808 549 719 | 808 549 719 |
-| + |  | 50 365 | 803 220 494 | 803 270 859 |  |
-| 03 – Pensions d'Alsace-Moselle | 16 000 000 |  |  | 16 000 000 | 16 000 000 |
-| + | 16 077 332 |  |  | 16 077 332 |  |
-| 04 – Allocations de reconnaissance des anciens supplétifs |  |  | 39 805 064 | 39 805 064 | 39 805 064 |
-| + |  |  | 41 036 658 | 41 036 658 |  |
-| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien |  | 7 600 | 35 400 | 43 000 | 43 000 |
-| + |  | 7 622 | 29 153 | 36 775 |  |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident |  | 370 000 | 11 530 000 | 11 900 000 | 11 900 000 |
-| + |  | 365 968 | 11 429 551 | 11 795 519 |  |
-| 07 – Pensions de l'ORTF |  |  | 90 000 | 90 000 | 90 000 |
-| + |  | 22 787 | 63 974 | 86 761 |  |
-| Total des AE prévues en LFI | 16 000 000 | 477 600 | 1 464 768 553 | 1 481 246 153 | 1 481 246 153 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +3 553 345 +77 662 037 (hors titre 2) |  |  |  | \+81 215 382 |  |
-| Total des AE ouvertes 19 553 345 1 542 908 190 (hors titre 2) |  |  |  | 1 562 461 535 |  |
-| Total des AE consommées | 16 077 332 | 446 743 | 1 458 471 943 | 1 474 996 018 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Reconnaissance de la Nation | Prévision LFI 2022 |  |  | 604 858 370 | 604 858 370 | 604 858 370 |
+| + | Consommation 2022 |  |  | 602 692 114 | 602 692 114 |  |
+| 02 – Réparation | Prévision LFI 2022 |  | 100 000 | 808 449 719 | 808 549 719 | 808 549 719 |
+| + | Consommation 2022 |  | 50 365 | 803 220 494 | 803 270 859 |  |
+| 03 – Pensions d'Alsace-Moselle | Prévision LFI 2022 | 16 000 000 |  |  | 16 000 000 | 16 000 000 |
+| + | Consommation 2022 | 16 077 332 |  |  | 16 077 332 |  |
+| 04 – Allocations de reconnaissance des anciens supplétifs | Prévision LFI 2022 |  |  | 39 805 064 | 39 805 064 | 39 805 064 |
+| + | Consommation 2022 |  |  | 41 036 658 | 41 036 658 |  |
+| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2022 |  | 7 600 | 35 400 | 43 000 | 43 000 |
+| + | Consommation 2022 |  | 7 622 | 29 153 | 36 775 |  |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI 2022 |  | 370 000 | 11 530 000 | 11 900 000 | 11 900 000 |
+| + | Consommation 2022 |  | 365 968 | 11 429 551 | 11 795 519 |  |
+| 07 – Pensions de l'ORTF | Prévision LFI 2022 |  |  | 90 000 | 90 000 | 90 000 |
+| + | Consommation 2022 |  | 22 787 | 63 974 | 86 761 |  |
+| Total des AE prévues en LFI |  | 16 000 000 | 477 600 | 1 464 768 553 | 1 481 246 153 | 1 481 246 153 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +3 553 345 +77 662 037 (hors titre 2) |  |  |  |  | \+81 215 382 |  |
+| Total des AE ouvertes 19 553 345 1 542 908 190 (hors titre 2) |  |  |  |  | 1 562 461 535 |  |
+| Total des AE consommées |  | 16 077 332 | 446 743 | 1 458 471 943 | 1 474 996 018 |  |
 <!-- /tableau -->
 
 <!-- p. 69 -->
@@ -2176,57 +2176,57 @@ La dépense du programme est en diminution tendancielle en raison de la baisse d
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p069-t164 pages=69 -->
+<!-- tableau id=p069-t164 pages=69 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Reconnaissance de la Nation |  |  | 604 858 370 | 604 858 370 | 604 858 370 |
-| + |  |  | 602 692 114 | 602 692 114 |  |
-| 02 – Réparation |  | 100 000 | 808 449 719 | 808 549 719 | 808 549 719 |
-| + |  | 50 365 | 803 220 494 | 803 270 859 |  |
-| 03 – Pensions d'Alsace-Moselle | 16 000 000 |  |  | 16 000 000 | 16 000 000 |
-| + | 16 077 332 |  |  | 16 077 332 |  |
-| 04 – Allocations de reconnaissance des anciens supplétifs |  |  | 39 805 064 | 39 805 064 | 39 805 064 |
-| + |  |  | 41 036 658 | 41 036 658 |  |
-| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien |  | 7 600 | 35 400 | 43 000 | 43 000 |
-| + |  | 7 622 | 29 153 | 36 775 |  |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident |  | 370 000 | 11 530 000 | 11 900 000 | 11 900 000 |
-| + |  | 365 968 | 11 429 551 | 11 795 519 |  |
-| 07 – Pensions de l'ORTF |  |  | 90 000 | 90 000 | 90 000 |
-| + |  | 22 787 | 63 974 | 86 761 |  |
-| Total des CP prévus en LFI 16 000 000 477 600 1 464 768 553 |  |  |  | 1 481 246 153 | 1 481 246 153 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +3 553 345 +77 662 037 (hors titre 2) |  |  |  | \+81 215 382 |  |
-| Total des CP ouverts 19 553 345 1 542 908 190 (hors titre 2) |  |  |  | 1 562 461 535 |  |
-| Total des CP consommés 16 077 332 446 743 1 458 471 943 |  |  |  | 1 474 996 018 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Reconnaissance de la Nation | Prévision LFI 2022 |  |  | 604 858 370 | 604 858 370 | 604 858 370 |
+| + | Consommation 2022 |  |  | 602 692 114 | 602 692 114 |  |
+| 02 – Réparation | Prévision LFI 2022 |  | 100 000 | 808 449 719 | 808 549 719 | 808 549 719 |
+| + | Consommation 2022 |  | 50 365 | 803 220 494 | 803 270 859 |  |
+| 03 – Pensions d'Alsace-Moselle | Prévision LFI 2022 | 16 000 000 |  |  | 16 000 000 | 16 000 000 |
+| + | Consommation 2022 | 16 077 332 |  |  | 16 077 332 |  |
+| 04 – Allocations de reconnaissance des anciens supplétifs | Prévision LFI 2022 |  |  | 39 805 064 | 39 805 064 | 39 805 064 |
+| + | Consommation 2022 |  |  | 41 036 658 | 41 036 658 |  |
+| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2022 |  | 7 600 | 35 400 | 43 000 | 43 000 |
+| + | Consommation 2022 |  | 7 622 | 29 153 | 36 775 |  |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI 2022 |  | 370 000 | 11 530 000 | 11 900 000 | 11 900 000 |
+| + | Consommation 2022 |  | 365 968 | 11 429 551 | 11 795 519 |  |
+| 07 – Pensions de l'ORTF | Prévision LFI 2022 |  |  | 90 000 | 90 000 | 90 000 |
+| + | Consommation 2022 |  | 22 787 | 63 974 | 86 761 |  |
+| Total des CP prévus en LFI 16 000 000 477 600 1 464 768 553 |  |  |  |  | 1 481 246 153 | 1 481 246 153 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +3 553 345 +77 662 037 (hors titre 2) |  |  |  |  | \+81 215 382 |  |
+| Total des CP ouverts 19 553 345 1 542 908 190 (hors titre 2) |  |  |  |  | 1 562 461 535 |  |
+| Total des CP consommés 16 077 332 446 743 1 458 471 943 |  |  |  |  | 1 474 996 018 |  |
 <!-- /tableau -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
 ##### 2021 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p069-t580 pages=69 -->
+<!-- tableau id=p069-t580 pages=69 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Reconnaissance de la Nation |  |  | 645 573 500 | 645 573 500 | 645 573 500 |
-| + |  |  | 639 998 522 |  | 639 998 522 |
-| 02 – Réparation |  | 100 000 | 850 760 000 | 850 860 000 | 850 860 000 |
-| + |  | 23 863 | 851 735 174 |  | 851 759 037 |
-| 03 – Pensions d'Alsace-Moselle | 16 000 000 |  |  | 16 000 000 | 16 000 000 |
-| + | 15 652 721 |  |  |  | 15 652 721 |
-| 04 – Allocations de reconnaissance des anciens supplétifs |  |  | 18 880 968 | 18 880 968 | 18 880 968 |
-| + |  |  | 18 704 696 |  | 18 704 696 |
-| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien |  | 7 600 | 37 400 | 45 000 | 45 000 |
-| + |  | 7 622 | 29 332 |  | 36 955 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident |  | 366 000 | 11 688 000 | 12 054 000 | 12 054 000 |
-| + |  | 364 269 | 11 569 051 |  | 11 933 321 |
-| 07 – Pensions de l'ORTF |  |  | 100 000 | 100 000 | 100 000 |
-| + |  | 20 847 | 74 538 |  | 95 385 |
-| Total des AE prévues en LFI 16 000 000 473 600 1 527 039 868 |  |  |  | 1 543 513 468 | 1 543 513 468 |
-| Total des AE consommées 15 652 721 416 602 1 522 111 315 |  |  |  |  | 1 538 180 638 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Reconnaissance de la Nation | Prévision LFI 2021 |  |  | 645 573 500 | 645 573 500 | 645 573 500 |
+| + | Consommation 2021 |  |  | 639 998 522 |  | 639 998 522 |
+| 02 – Réparation | Prévision LFI 2021 |  | 100 000 | 850 760 000 | 850 860 000 | 850 860 000 |
+| + | Consommation 2021 |  | 23 863 | 851 735 174 |  | 851 759 037 |
+| 03 – Pensions d'Alsace-Moselle | Prévision LFI 2021 | 16 000 000 |  |  | 16 000 000 | 16 000 000 |
+| + | Consommation 2021 | 15 652 721 |  |  |  | 15 652 721 |
+| 04 – Allocations de reconnaissance des anciens supplétifs | Prévision LFI 2021 |  |  | 18 880 968 | 18 880 968 | 18 880 968 |
+| + | Consommation 2021 |  |  | 18 704 696 |  | 18 704 696 |
+| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2021 |  | 7 600 | 37 400 | 45 000 | 45 000 |
+| + | Consommation 2021 |  | 7 622 | 29 332 |  | 36 955 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI 2021 |  | 366 000 | 11 688 000 | 12 054 000 | 12 054 000 |
+| + | Consommation 2021 |  | 364 269 | 11 569 051 |  | 11 933 321 |
+| 07 – Pensions de l'ORTF | Prévision LFI 2021 |  |  | 100 000 | 100 000 | 100 000 |
+| + | Consommation 2021 |  | 20 847 | 74 538 |  | 95 385 |
+| Total des AE prévues en LFI 16 000 000 473 600 1 527 039 868 |  |  |  |  | 1 543 513 468 | 1 543 513 468 |
+| Total des AE consommées 15 652 721 416 602 1 522 111 315 |  |  |  |  |  | 1 538 180 638 |
 <!-- /tableau -->
 
 <!-- p. 70 -->
@@ -2234,27 +2234,27 @@ La dépense du programme est en diminution tendancielle en raison de la baisse d
 
 ##### 2021 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p070-t164 pages=70 -->
+<!-- tableau id=p070-t164 pages=70 lignes="Prévision LFI 2021|Consommation 2021" -->
 2021 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2021 Consommation 2021 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Reconnaissance de la Nation |  |  | 645 573 500 | 645 573 500 | 645 573 500 |
-| + |  |  | 639 998 522 |  | 639 998 522 |
-| 02 – Réparation |  | 100 000 | 850 760 000 | 850 860 000 | 850 860 000 |
-| + |  | 23 863 | 851 735 174 |  | 851 759 037 |
-| 03 – Pensions d'Alsace-Moselle | 16 000 000 |  |  | 16 000 000 | 16 000 000 |
-| + | 15 652 721 |  |  |  | 15 652 721 |
-| 04 – Allocations de reconnaissance des anciens supplétifs |  |  | 18 880 968 | 18 880 968 | 18 880 968 |
-| + |  |  | 18 704 696 |  | 18 704 696 |
-| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien |  | 7 600 | 37 400 | 45 000 | 45 000 |
-| + |  | 7 622 | 29 332 |  | 36 955 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident |  | 366 000 | 11 688 000 | 12 054 000 | 12 054 000 |
-| + |  | 364 269 | 11 569 051 |  | 11 933 321 |
-| 07 – Pensions de l'ORTF |  |  | 100 000 | 100 000 | 100 000 |
-| + |  | 20 847 | 74 538 |  | 95 385 |
-| Total des CP prévus en LFI 16 000 000 473 600 1 527 039 868 |  |  |  | 1 543 513 468 | 1 543 513 468 |
-| Total des CP consommés 15 652 721 416 602 1 522 111 315 |  |  |  |  | 1 538 180 638 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Reconnaissance de la Nation | Prévision LFI 2021 |  |  | 645 573 500 | 645 573 500 | 645 573 500 |
+| + | Consommation 2021 |  |  | 639 998 522 |  | 639 998 522 |
+| 02 – Réparation | Prévision LFI 2021 |  | 100 000 | 850 760 000 | 850 860 000 | 850 860 000 |
+| + | Consommation 2021 |  | 23 863 | 851 735 174 |  | 851 759 037 |
+| 03 – Pensions d'Alsace-Moselle | Prévision LFI 2021 | 16 000 000 |  |  | 16 000 000 | 16 000 000 |
+| + | Consommation 2021 | 15 652 721 |  |  |  | 15 652 721 |
+| 04 – Allocations de reconnaissance des anciens supplétifs | Prévision LFI 2021 |  |  | 18 880 968 | 18 880 968 | 18 880 968 |
+| + | Consommation 2021 |  |  | 18 704 696 |  | 18 704 696 |
+| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI 2021 |  | 7 600 | 37 400 | 45 000 | 45 000 |
+| + | Consommation 2021 |  | 7 622 | 29 332 |  | 36 955 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | Prévision LFI 2021 |  | 366 000 | 11 688 000 | 12 054 000 | 12 054 000 |
+| + | Consommation 2021 |  | 364 269 | 11 569 051 |  | 11 933 321 |
+| 07 – Pensions de l'ORTF | Prévision LFI 2021 |  |  | 100 000 | 100 000 | 100 000 |
+| + | Consommation 2021 |  | 20 847 | 74 538 |  | 95 385 |
+| Total des CP prévus en LFI 16 000 000 473 600 1 527 039 868 |  |  |  |  | 1 543 513 468 | 1 543 513 468 |
+| Total des CP consommés 15 652 721 416 602 1 522 111 315 |  |  |  |  |  | 1 538 180 638 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2313,31 +2313,31 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p072-t258 pages=72 -->
+<!-- tableau id=p072-t258 pages=72 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Reconnaissance de la Nation |  | 604 858 370 | 604 858 370 |  | 604 858 370 | 604 858 370 |
-| + |  | 602 692 114 | 602 692 114 |  | 602 692 114 | 602 692 114 |
-| 02 – Réparation |  | 808 549 719 | 808 549 719 |  | 808 549 719 | 808 549 719 |
-| + |  | 803 270 859 | 803 270 859 |  | 803 270 859 | 803 270 859 |
-| 03 – Pensions d'Alsace-Moselle | 16 000 000 |  | 16 000 000 | 16 000 000 |  | 16 000 000 |
-| + | 16 077 332 |  | 16 077 332 | 16 077 332 |  | 16 077 332 |
-| 04 – Allocations de reconnaissance des anciens supplétifs |  | 39 805 064 | 39 805 064 |  | 39 805 064 | 39 805 064 |
-| + |  | 41 036 658 | 41 036 658 |  | 41 036 658 | 41 036 658 |
-| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien |  | 43 000 | 43 000 |  | 43 000 | 43 000 |
-| + |  | 36 775 | 36 775 |  | 36 775 | 36 775 |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive |  | 11 900 000 | 11 900 000 |  | 11 900 000 | 11 900 000 |
-| + |  | 11 795 519 | 11 795 519 |  | 11 795 519 | 11 795 519 |
-| victimes d'accident |  |  |  |  |  |  |
-| 07 – Pensions de l'ORTF |  | 90 000 | 90 000 |  | 90 000 | 90 000 |
-| + |  | 86 761 | 86 761 |  | 86 761 | 86 761 |
-| Total des crédits prévus en LFI * | 16 000 000 | 1 465 246 153 | 1 481 246 153 | 16 000 000 | 1 465 246 153 | 1 481 246 153 |
-| Ouvertures / annulations y.c. FdC et AdP | \+3 553 345 | \+77 662 037 | \+81 215 382 | \+3 553 345 | \+77 662 037 | \+81 215 382 |
-| Total des crédits ouverts | 19 553 345 | 1 542 908 190 | 1 562 461 535 | 19 553 345 | 1 542 908 190 | 1 562 461 535 |
-| Total des crédits consommés | 16 077 332 | 1 458 918 685 | 1 474 996 018 | 16 077 332 | 1 458 918 685 | 1 474 996 018 |
-| Crédits ouverts - crédits consommés | \+3 476 013 | \+83 989 505 | \+87 465 517 | \+3 476 013 | \+83 989 505 | \+87 465 517 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Reconnaissance de la Nation | Prévision LFI |  | 604 858 370 | 604 858 370 |  | 604 858 370 | 604 858 370 |
+| + | Consommation |  | 602 692 114 | 602 692 114 |  | 602 692 114 | 602 692 114 |
+| 02 – Réparation | Prévision LFI |  | 808 549 719 | 808 549 719 |  | 808 549 719 | 808 549 719 |
+| + | Consommation |  | 803 270 859 | 803 270 859 |  | 803 270 859 | 803 270 859 |
+| 03 – Pensions d'Alsace-Moselle | Prévision LFI | 16 000 000 |  | 16 000 000 | 16 000 000 |  | 16 000 000 |
+| + | Consommation | 16 077 332 |  | 16 077 332 | 16 077 332 |  | 16 077 332 |
+| 04 – Allocations de reconnaissance des anciens supplétifs | Prévision LFI |  | 39 805 064 | 39 805 064 |  | 39 805 064 | 39 805 064 |
+| + | Consommation |  | 41 036 658 | 41 036 658 |  | 41 036 658 | 41 036 658 |
+| 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | Prévision LFI |  | 43 000 | 43 000 |  | 43 000 | 43 000 |
+| + | Consommation |  | 36 775 | 36 775 |  | 36 775 | 36 775 |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive | Prévision LFI |  | 11 900 000 | 11 900 000 |  | 11 900 000 | 11 900 000 |
+| + | Consommation |  | 11 795 519 | 11 795 519 |  | 11 795 519 | 11 795 519 |
+| + victimes d'accident |  |  |  |  |  |  |  |
+| 07 – Pensions de l'ORTF | Prévision LFI |  | 90 000 | 90 000 |  | 90 000 | 90 000 |
+| + | Consommation |  | 86 761 | 86 761 |  | 86 761 | 86 761 |
+| Total des crédits prévus en LFI * |  | 16 000 000 | 1 465 246 153 | 1 481 246 153 | 16 000 000 | 1 465 246 153 | 1 481 246 153 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+3 553 345 | \+77 662 037 | \+81 215 382 | \+3 553 345 | \+77 662 037 | \+81 215 382 |
+| Total des crédits ouverts |  | 19 553 345 | 1 542 908 190 | 1 562 461 535 | 19 553 345 | 1 542 908 190 | 1 562 461 535 |
+| Total des crédits consommés |  | 16 077 332 | 1 458 918 685 | 1 474 996 018 | 16 077 332 | 1 458 918 685 | 1 474 996 018 |
+| Crédits ouverts - crédits consommés |  | \+3 476 013 | \+83 989 505 | \+87 465 517 | \+3 476 013 | \+83 989 505 | \+87 465 517 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

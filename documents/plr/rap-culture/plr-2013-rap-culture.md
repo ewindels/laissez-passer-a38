@@ -281,45 +281,45 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p014-t242 pages=14 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
-| --- | --- | --- | --- | --- |
-| 175 Patrimoines | 806 649 512 | 771 478 045 | 880 575 291 | 786 487 967 |
-| + | 774 413 866 | 777 589 503 | 801 843 415 | 797 990 541 |
-| › 01 Patrimoine monumental | 343 811 477 | 349 172 718 | 381 730 067 | 330 848 703 |
-| + | 291 751 801 | 317 396 781 | 303 963 635 | 299 888 249 |
-| › 02 Architecture | 26 767 202 | 27 925 738 | 27 763 202 | 28 025 738 |
-| + | 30 856 838 | 27 732 032 | 29 479 614 | 29 535 924 |
-| › 03 Patrimoine des musées de France | 368 911 862 | 354 063 581 | 392 939 738 | 383 139 288 |
-| + | 380 818 037 | 341 243 154 | 398 773 167 | 376 696 804 |
-| › 04 Patrimoine archivistique et célébrations nationales | 37 730 348 | 21 943 162 | 49 276 661 | 26 046 392 |
-| + | 28 685 736 | 21 678 656 | 32 176 346 | 24 874 297 |
-| › 07 Patrimoine linguistique | 2 646 333 | 2 613 833 | 2 646 333 | 2 613 833 |
-| + | 2 836 656 | 3 067 552 | 2 836 656 | 2 826 079 |
-| › 08 Acquisition et enrichissement des collections publiques | 16 706 024 | 8 553 013 | 16 706 024 | 8 553 013 |
-| + | 15 411 757 | 8 697 593 | 15 258 567 | 8 734 757 |
-| › 09 Patrimoine archéologique | 10 076 266 | 7 206 000 | 9 513 266 | 7 261 000 |
-| + | 24 053 041 | 57 773 735 | 19 355 430 | 55 434 431 |
-| 131 Création | 736 014 586 | 752 250 936 | 788 244 586 | 775 710 912 |
-| + | 727 602 178 | 738 655 113 | 787 495 950 | 761 553 260 |
-| › 01 Soutien à la création, à la production et à la diffusion du spectacle vivant | 665 233 001 | 679 334 391 | 718 893 001 | 712 868 871 |
-| + | 660 080 997 | 670 388 721 | 710 678 552 | 699 868 103 |
-| › 02 Soutien à la création, à la production et à la diffusion des arts plastiques | 70 781 585 | 72 916 545 | 69 351 585 | 62 842 041 |
-| + | 67 521 181 | 68 266 392 | 76 817 398 | 61 685 157 |
-| 224 Transmission des savoirs et démocratisation de la culture | 1 060 125 443 | 1 074 252 617 | 1 082 132 568 | 1 089 696 749 |
-| + | 1 044 413 809 | 1 036 118 532 | 1 060 851 818 | 1 058 577 839 |
-| › 01 Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 210 803 621 | 218 178 658 | 228 869 871 | 235 538 500 |
-| + | 214 111 636 | 212 671 756 | 223 077 425 | 227 419 879 |
-| › 02 Soutien à la démocratisation et à l’éducation artistique et culturelle | 30 743 475 | 83 737 114 | 31 889 878 | 83 737 114 |
-| + (libellé modifié) | 29 331 410 | 71 823 533 | 29 334 930 | 76 895 579 |
-| › 03 Soutien aux établissements d’enseignement spécialisé | 29 228 000 | 21 921 000 | 29 228 000 | 21 921 000 |
-| + | 26 765 502 | 20 122 834 | 27 301 053 | 20 334 767 |
-| › 04 Actions en faveur de l’accès à la culture (ancien) | 52 197 168 |  | 51 987 168 |  |
-| + | 46 004 042 |  | 49 745 749 |  |
-| › 06 Action culturelle internationale | 9 245 658 | 6 150 932 | 9 245 658 | 6 150 932 |
-| + | 8 837 568 | 6 265 707 | 8 813 215 | 5 745 993 |
-| › 07 Fonctions de soutien du ministère | 727 907 521 | 744 264 913 | 730 911 993 | 742 349 203 |
-| + | 719 363 651 | 725 234 702 | 722 579 446 | 728 181 621 |
+<!-- tableau id=p014-t242 pages=14 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
+| --- | --- | --- | --- | --- | --- |
+| 175 Patrimoines | Prévision LFI y.c. FDC et ADP | 806 649 512 | 771 478 045 | 880 575 291 | 786 487 967 |
+| + | Consommation | 774 413 866 | 777 589 503 | 801 843 415 | 797 990 541 |
+| › 01 Patrimoine monumental | Prévision LFI y.c. FDC et ADP | 343 811 477 | 349 172 718 | 381 730 067 | 330 848 703 |
+| + | Consommation | 291 751 801 | 317 396 781 | 303 963 635 | 299 888 249 |
+| › 02 Architecture | Prévision LFI y.c. FDC et ADP | 26 767 202 | 27 925 738 | 27 763 202 | 28 025 738 |
+| + | Consommation | 30 856 838 | 27 732 032 | 29 479 614 | 29 535 924 |
+| › 03 Patrimoine des musées de France | Prévision LFI y.c. FDC et ADP | 368 911 862 | 354 063 581 | 392 939 738 | 383 139 288 |
+| + | Consommation | 380 818 037 | 341 243 154 | 398 773 167 | 376 696 804 |
+| › 04 Patrimoine archivistique et célébrations nationales | Prévision LFI y.c. FDC et ADP | 37 730 348 | 21 943 162 | 49 276 661 | 26 046 392 |
+| + | Consommation | 28 685 736 | 21 678 656 | 32 176 346 | 24 874 297 |
+| › 07 Patrimoine linguistique | Prévision LFI y.c. FDC et ADP | 2 646 333 | 2 613 833 | 2 646 333 | 2 613 833 |
+| + | Consommation | 2 836 656 | 3 067 552 | 2 836 656 | 2 826 079 |
+| › 08 Acquisition et enrichissement des collections publiques | Prévision LFI y.c. FDC et ADP | 16 706 024 | 8 553 013 | 16 706 024 | 8 553 013 |
+| + | Consommation | 15 411 757 | 8 697 593 | 15 258 567 | 8 734 757 |
+| › 09 Patrimoine archéologique | Prévision LFI y.c. FDC et ADP | 10 076 266 | 7 206 000 | 9 513 266 | 7 261 000 |
+| + | Consommation | 24 053 041 | 57 773 735 | 19 355 430 | 55 434 431 |
+| 131 Création | Prévision LFI y.c. FDC et ADP | 736 014 586 | 752 250 936 | 788 244 586 | 775 710 912 |
+| + | Consommation | 727 602 178 | 738 655 113 | 787 495 950 | 761 553 260 |
+| › 01 Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI y.c. FDC et ADP | 665 233 001 | 679 334 391 | 718 893 001 | 712 868 871 |
+| + | Consommation | 660 080 997 | 670 388 721 | 710 678 552 | 699 868 103 |
+| › 02 Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI y.c. FDC et ADP | 70 781 585 | 72 916 545 | 69 351 585 | 62 842 041 |
+| + | Consommation | 67 521 181 | 68 266 392 | 76 817 398 | 61 685 157 |
+| 224 Transmission des savoirs et démocratisation de la culture | Prévision LFI y.c. FDC et ADP | 1 060 125 443 | 1 074 252 617 | 1 082 132 568 | 1 089 696 749 |
+| + | Consommation | 1 044 413 809 | 1 036 118 532 | 1 060 851 818 | 1 058 577 839 |
+| › 01 Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI y.c. FDC et ADP | 210 803 621 | 218 178 658 | 228 869 871 | 235 538 500 |
+| + | Consommation | 214 111 636 | 212 671 756 | 223 077 425 | 227 419 879 |
+| › 02 Soutien à la démocratisation et à l’éducation artistique et culturelle | Prévision LFI y.c. FDC et ADP | 30 743 475 | 83 737 114 | 31 889 878 | 83 737 114 |
+| + (libellé modifié) | Consommation | 29 331 410 | 71 823 533 | 29 334 930 | 76 895 579 |
+| › 03 Soutien aux établissements d’enseignement spécialisé | Prévision LFI y.c. FDC et ADP | 29 228 000 | 21 921 000 | 29 228 000 | 21 921 000 |
+| + | Consommation | 26 765 502 | 20 122 834 | 27 301 053 | 20 334 767 |
+| › 04 Actions en faveur de l’accès à la culture (ancien) | Prévision LFI y.c. FDC et ADP | 52 197 168 |  | 51 987 168 |  |
+| + | Consommation | 46 004 042 |  | 49 745 749 |  |
+| › 06 Action culturelle internationale | Prévision LFI y.c. FDC et ADP | 9 245 658 | 6 150 932 | 9 245 658 | 6 150 932 |
+| + | Consommation | 8 837 568 | 6 265 707 | 8 813 215 | 5 745 993 |
+| › 07 Fonctions de soutien du ministère | Prévision LFI y.c. FDC et ADP | 727 907 521 | 744 264 913 | 730 911 993 | 742 349 203 |
+| + | Consommation | 719 363 651 | 725 234 702 | 722 579 446 | 728 181 621 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -327,58 +327,58 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p015-t242 pages=15-16 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
-| --- | --- | --- | --- | --- |
-| 175 / Patrimoines | 806 649 512 | 771 478 045 | 880 575 291 | 786 487 967 |
-| + | 774 413 866 | 777 589 503 | 801 843 415 | 797 990 541 |
-| › Titre 3. Dépenses de fonctionnement | 415 116 725 | 356 397 888 | 418 420 436 | 356 239 354 |
-| + | 388 935 367 | 358 741 537 | 393 888 106 | 362 554 354 |
-| › Titre 5. Dépenses d’investissement | 183 665 532 | 136 749 508 | 217 190 186 | 145 112 013 |
-| + | 108 368 910 | 128 471 478 | 176 950 071 | 125 885 916 |
-| › Titre 6. Dépenses d’intervention | 207 867 255 | 203 070 550 | 244 964 669 | 214 916 501 |
-| + | 206 703 249 | 213 183 966 | 176 296 560 | 230 349 744 |
-| › Titre 7. Dépenses d’opérations financières |  | 75 260 099 |  | 70 220 099 |
-| + | 70 406 340 | 77 192 522 | 54 708 678 | 79 200 527 |
-| 131 / Création | 736 014 586 | 752 250 936 | 788 244 586 | 775 710 912 |
-| + | 727 602 178 | 738 655 113 | 787 495 950 | 761 553 260 |
-| › Titre 3. Dépenses de fonctionnement | 306 712 672 | 281 521 006 | 307 842 672 | 281 521 006 |
-| + | 289 477 074 | 280 563 885 | 291 486 394 | 283 099 865 |
-| › Titre 5. Dépenses d’investissement | 13 150 000 | 5 215 868 | 19 050 000 | 8 956 362 |
-| + | 7 774 217 | 6 132 713 | 13 664 909 | 6 729 313 |
-| › Titre 6. Dépenses d’intervention | 416 151 914 | 450 335 786 | 461 351 914 | 467 535 268 |
-| + | 415 683 762 | 440 351 901 | 467 677 522 | 460 814 968 |
-| › Titre 7. Dépenses d’opérations financières |  | 15 178 276 |  | 17 698 276 |
-| + | 14 667 125 | 11 606 614 | 14 667 125 | 10 909 114 |
-| 224 / Transmission des savoirs et démocratisation de la culture | 1 060 125 443 | 1 074 252 617 | 1 082 132 568 | 1 089 696 749 |
-| + | 1 044 413 809 | 1 036 118 532 | 1 060 851 818 | 1 058 577 839 |
-| Titre 2. Dépenses de personnel | 642 205 246 | 659 539 911 | 642 205 246 | 659 539 911 |
-| + | 630 881 639 | 642 346 757 | 630 881 639 | 642 346 757 |
-| Autres dépenses : | 417 920 197 | 414 712 706 | 439 927 322 | 430 156 838 |
-| + | 413 532 170 | 393 771 775 | 429 970 179 | 416 231 082 |
-| Titre 3. Dépenses de fonctionnement | 215 565 035 | 208 856 194 | 219 269 507 | 208 856 194 |
-| + | 214 506 392 | 209 418 141 | 216 939 639 | 212 295 887 |
-| Titre 5. Dépenses d’investissement | 15 342 524 | 12 940 000 | 25 957 524 | 28 984 290 |
-| + | 12 093 792 | 6 149 172 | 26 457 163 | 19 384 983 |
-| Titre 6. Dépenses d’intervention | 187 012 638 | 185 245 968 | 194 700 291 | 184 645 810 |
-| + | 179 455 960 | 171 606 470 | 179 097 351 | 177 952 220 |
-| Titre 7. Dépenses d’opérations financières |  | 7 670 544 |  | 7 670 544 |
-| + | 7 476 026 | 6 597 992 | 7 476 026 | 6 597 992 |
-| Total des crédits prévus | 2 602 789 541 | 2 597 981 598 | 2 750 952 445 | 2 651 895 628 |
-| Total des crédits consommés | 2 546 429 853 | 2 552 363 148 | 2 650 191 183 | 2 618 121 640 |
-| Dont : |  |  |  |  |
-| Titre 2. Dépenses de personnel | 642 205 246 | 659 539 911 | 642 205 246 | 659 539 911 |
-| + | 630 881 639 | 642 346 757 | 630 881 639 | 642 346 757 |
-| Autres dépenses : | 1 960 584 295 | 1 938 441 687 | 2 108 747 199 | 1 992 355 717 |
-| + | 1 915 548 214 | 1 910 016 391 | 2 019 309 544 | 1 975 774 883 |
-| Titre 3. Dépenses de fonctionnement | 937 394 432 | 846 775 088 | 945 532 615 | 846 616 554 |
-| + | 892 918 833 | 848 723 563 | 902 314 139 | 857 950 106 |
-| Titre 5. Dépenses d’investissement | 212 158 056 | 154 905 376 | 262 197 710 | 183 052 665 |
-| + | 128 236 919 | 140 753 363 | 217 072 143 | 152 000 212 |
-| Titre 6. Dépenses d’intervention | 811 031 807 | 838 652 304 | 901 016 874 | 867 097 579 |
-| + | 801 842 971 | 825 142 337 | 823 071 433 | 869 116 932 |
-| Titre 7. Dépenses d’opérations financières |  | 98 108 919 |  | 95 588 919 |
-| + | 92 549 491 | 95 397 128 | 76 851 829 | 96 707 633 |
+<!-- tableau id=p015-t242 pages=15-16 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d’engagement › 2012 | Autorisations d’engagement › 2013 | Crédits de paiement › 2012 | Crédits de paiement › 2013 |
+| --- | --- | --- | --- | --- | --- |
+| 175 / Patrimoines | Prévision LFI y.c. FDC et ADP | 806 649 512 | 771 478 045 | 880 575 291 | 786 487 967 |
+| + | Consommation | 774 413 866 | 777 589 503 | 801 843 415 | 797 990 541 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 415 116 725 | 356 397 888 | 418 420 436 | 356 239 354 |
+| + | Consommation | 388 935 367 | 358 741 537 | 393 888 106 | 362 554 354 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 183 665 532 | 136 749 508 | 217 190 186 | 145 112 013 |
+| + | Consommation | 108 368 910 | 128 471 478 | 176 950 071 | 125 885 916 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 207 867 255 | 203 070 550 | 244 964 669 | 214 916 501 |
+| + | Consommation | 206 703 249 | 213 183 966 | 176 296 560 | 230 349 744 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP |  | 75 260 099 |  | 70 220 099 |
+| + | Consommation | 70 406 340 | 77 192 522 | 54 708 678 | 79 200 527 |
+| 131 / Création | Prévision LFI y.c. FDC et ADP | 736 014 586 | 752 250 936 | 788 244 586 | 775 710 912 |
+| + | Consommation | 727 602 178 | 738 655 113 | 787 495 950 | 761 553 260 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 306 712 672 | 281 521 006 | 307 842 672 | 281 521 006 |
+| + | Consommation | 289 477 074 | 280 563 885 | 291 486 394 | 283 099 865 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 13 150 000 | 5 215 868 | 19 050 000 | 8 956 362 |
+| + | Consommation | 7 774 217 | 6 132 713 | 13 664 909 | 6 729 313 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 416 151 914 | 450 335 786 | 461 351 914 | 467 535 268 |
+| + | Consommation | 415 683 762 | 440 351 901 | 467 677 522 | 460 814 968 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP |  | 15 178 276 |  | 17 698 276 |
+| + | Consommation | 14 667 125 | 11 606 614 | 14 667 125 | 10 909 114 |
+| 224 / Transmission des savoirs et démocratisation de la culture | Prévision LFI y.c. FDC et ADP | 1 060 125 443 | 1 074 252 617 | 1 082 132 568 | 1 089 696 749 |
+| + | Consommation | 1 044 413 809 | 1 036 118 532 | 1 060 851 818 | 1 058 577 839 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 642 205 246 | 659 539 911 | 642 205 246 | 659 539 911 |
+| + | Consommation | 630 881 639 | 642 346 757 | 630 881 639 | 642 346 757 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 417 920 197 | 414 712 706 | 439 927 322 | 430 156 838 |
+| + | Consommation | 413 532 170 | 393 771 775 | 429 970 179 | 416 231 082 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 215 565 035 | 208 856 194 | 219 269 507 | 208 856 194 |
+| + | Consommation | 214 506 392 | 209 418 141 | 216 939 639 | 212 295 887 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 15 342 524 | 12 940 000 | 25 957 524 | 28 984 290 |
+| + | Consommation | 12 093 792 | 6 149 172 | 26 457 163 | 19 384 983 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 187 012 638 | 185 245 968 | 194 700 291 | 184 645 810 |
+| + | Consommation | 179 455 960 | 171 606 470 | 179 097 351 | 177 952 220 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP |  | 7 670 544 |  | 7 670 544 |
+| + | Consommation | 7 476 026 | 6 597 992 | 7 476 026 | 6 597 992 |
+| Total des crédits prévus |  | 2 602 789 541 | 2 597 981 598 | 2 750 952 445 | 2 651 895 628 |
+| Total des crédits consommés |  | 2 546 429 853 | 2 552 363 148 | 2 650 191 183 | 2 618 121 640 |
+| Dont : |  |  |  |  |  |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FDC et ADP | 642 205 246 | 659 539 911 | 642 205 246 | 659 539 911 |
+| + | Consommation | 630 881 639 | 642 346 757 | 630 881 639 | 642 346 757 |
+| Autres dépenses : | Prévision LFI y.c. FDC et ADP | 1 960 584 295 | 1 938 441 687 | 2 108 747 199 | 1 992 355 717 |
+| + | Consommation | 1 915 548 214 | 1 910 016 391 | 2 019 309 544 | 1 975 774 883 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FDC et ADP | 937 394 432 | 846 775 088 | 945 532 615 | 846 616 554 |
+| + | Consommation | 892 918 833 | 848 723 563 | 902 314 139 | 857 950 106 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 212 158 056 | 154 905 376 | 262 197 710 | 183 052 665 |
+| + | Consommation | 128 236 919 | 140 753 363 | 217 072 143 | 152 000 212 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FDC et ADP | 811 031 807 | 838 652 304 | 901 016 874 | 867 097 579 |
+| + | Consommation | 801 842 971 | 825 142 337 | 823 071 433 | 869 116 932 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FDC et ADP |  | 98 108 919 |  | 95 588 919 |
+| + | Consommation | 92 549 491 | 95 397 128 | 76 851 829 | 96 707 633 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -919,30 +919,30 @@ Le ministère de la culture et de la communication a poursuivi en 2013 ses effor
 
 #### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p032-t254 pages=32 -->
+<!-- tableau id=p032-t254 pages=32 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Patrimoine monumental | 48 109 387 | 109 566 851 | 150 910 697 | 40 055 000 | 348 641 935 | 349 172 718 |
-| + |  | 40 694 863 | 110 187 900 | 125 699 946 | 40 814 072 | 317 396 781 |  |
-| 02 | Architecture | 17 815 938 |  | 8 912 300 | 1 197 500 | 27 925 738 | 27 925 738 |
-| + |  | 17 469 451 | -1 524 | 9 138 455 | 1 125 650 | 27 732 032 |  |
-| 03 | Patrimoine des musées de France | 279 109 432 | 18 800 895 | 24 244 400 | 31 688 854 | 353 843 581 | 354 063 581 |
-| + |  | 275 196 226 | 8 197 940 | 25 714 808 | 32 134 180 | 341 243 154 |  |
-| 04 | Patrimoine archivistique et célébrations nationales | 10 013 348 | 4 445 314 | 6 604 500 |  | 21 063 162 | 21 943 162 |
-| + |  | 12 139 452 | 2 954 570 | 6 584 634 |  | 21 678 656 |  |
-| 07 | Patrimoine linguistique | 50 000 |  | 2 563 833 |  | 2 613 833 | 2 613 833 |
-| + |  | 40 300 |  | 3 027 252 |  | 3 067 552 |  |
-| 08 | Acquisition et enrichissement des collections publiques | 50 000 | 2 896 448 | 3 287 820 | 2 318 745 | 8 553 013 | 8 553 013 |
-| + |  | 64 893 | 3 336 495 | 2 177 585 | 3 118 620 | 8 697 593 |  |
-| 09 | Patrimoine archéologique | 159 000 | 500 000 | 6 547 000 |  | 7 206 000 | 7 206 000 |
-| + |  | 13 136 352 | 3 796 097 | 40 841 286 |  | 57 773 735 |  |
-| Total des AE prévues en LFI |  | 355 307 105 | 136 209 508 | 203 070 550 | 75 260 099 | 769 847 262 | 771 478 045 |
-| Ouvertures par voie de FDC et ADP |  | \+2 532 920 |  |  |  | \+2 532 920 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+121 350 308 |  |  |  | \+121 350 308 |  |
-| Total des AE ouvertes |  | 893 730 490 |  |  |  | 893 730 490 |  |
-| Total des AE consommées |  | 358 741 537 | 128 471 478 | 213 183 966 | 77 192 522 | 777 589 503 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Patrimoine monumental | Prévision LFI 2013 | 48 109 387 | 109 566 851 | 150 910 697 | 40 055 000 | 348 641 935 | 349 172 718 |
+| + |  | Consommation 2013 | 40 694 863 | 110 187 900 | 125 699 946 | 40 814 072 | 317 396 781 |  |
+| 02 | Architecture | Prévision LFI 2013 | 17 815 938 |  | 8 912 300 | 1 197 500 | 27 925 738 | 27 925 738 |
+| + |  | Consommation 2013 | 17 469 451 | -1 524 | 9 138 455 | 1 125 650 | 27 732 032 |  |
+| 03 | Patrimoine des musées de France | Prévision LFI 2013 | 279 109 432 | 18 800 895 | 24 244 400 | 31 688 854 | 353 843 581 | 354 063 581 |
+| + |  | Consommation 2013 | 275 196 226 | 8 197 940 | 25 714 808 | 32 134 180 | 341 243 154 |  |
+| 04 | Patrimoine archivistique et célébrations nationales | Prévision LFI 2013 | 10 013 348 | 4 445 314 | 6 604 500 |  | 21 063 162 | 21 943 162 |
+| + |  | Consommation 2013 | 12 139 452 | 2 954 570 | 6 584 634 |  | 21 678 656 |  |
+| 07 | Patrimoine linguistique | Prévision LFI 2013 | 50 000 |  | 2 563 833 |  | 2 613 833 | 2 613 833 |
+| + |  | Consommation 2013 | 40 300 |  | 3 027 252 |  | 3 067 552 |  |
+| 08 | Acquisition et enrichissement des collections publiques | Prévision LFI 2013 | 50 000 | 2 896 448 | 3 287 820 | 2 318 745 | 8 553 013 | 8 553 013 |
+| + |  | Consommation 2013 | 64 893 | 3 336 495 | 2 177 585 | 3 118 620 | 8 697 593 |  |
+| 09 | Patrimoine archéologique | Prévision LFI 2013 | 159 000 | 500 000 | 6 547 000 |  | 7 206 000 | 7 206 000 |
+| + |  | Consommation 2013 | 13 136 352 | 3 796 097 | 40 841 286 |  | 57 773 735 |  |
+| Total des AE prévues en LFI |  |  | 355 307 105 | 136 209 508 | 203 070 550 | 75 260 099 | 769 847 262 | 771 478 045 |
+| Ouvertures par voie de FDC et ADP |  |  | \+2 532 920 |  |  |  | \+2 532 920 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+121 350 308 |  |  |  | \+121 350 308 |  |
+| Total des AE ouvertes |  |  | 893 730 490 |  |  |  | 893 730 490 |  |
+| Total des AE consommées |  |  | 358 741 537 | 128 471 478 | 213 183 966 | 77 192 522 | 777 589 503 |  |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -950,30 +950,30 @@ Le ministère de la culture et de la communication a poursuivi en 2013 ses effor
 
 #### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p033-t254 pages=33 -->
+<!-- tableau id=p033-t254 pages=33 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2013 Consommation 2013 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Patrimoine monumental | 47 969 387 | 91 694 385 | 157 799 148 | 31 855 000 | 329 317 920 | 330 848 703 |
-| + |  | 39 782 769 | 89 208 767 | 137 975 592 | 32 921 121 | 299 888 249 |  |
-| 02 | Architecture | 17 915 938 |  | 8 912 300 | 1 197 500 | 28 025 738 | 28 025 738 |
-| + |  | 18 576 880 | 824 602 | 9 008 792 | 1 125 650 | 29 535 924 |  |
-| 03 | Patrimoine des musées de France | 279 109 432 | 34 084 102 | 27 796 900 | 34 848 854 | 375 839 288 | 383 139 288 |
-| + |  | 274 739 570 | 26 809 123 | 33 112 975 | 42 035 136 | 376 696 804 |  |
-| 04 | Patrimoine archivistique et célébrations nationales | 9 894 814 | 7 317 078 | 7 954 500 |  | 25 166 392 | 26 046 392 |
-| + |  | 15 873 483 | 3 873 815 | 5 126 999 |  | 24 874 297 |  |
-| 07 | Patrimoine linguistique | 50 000 |  | 2 563 833 |  | 2 613 833 | 2 613 833 |
-| + |  | 40 300 |  | 2 785 779 |  | 2 826 079 |  |
-| 08 | Acquisition et enrichissement des collections publiques | 50 000 | 2 896 448 | 3 287 820 | 2 318 745 | 8 553 013 | 8 553 013 |
-| + |  | 63 867 | 3 336 495 | 2 215 775 | 3 118 620 | 8 734 757 |  |
-| 09 | Patrimoine archéologique | 159 000 | 500 000 | 6 602 000 |  | 7 261 000 | 7 261 000 |
-| + |  | 13 477 485 | 1 833 114 | 40 123 832 |  | 55 434 431 |  |
-| Total des CP prévus en LFI |  | 355 148 571 | 136 492 013 | 214 916 501 | 70 220 099 | 776 777 184 | 786 487 967 |
-| Ouvertures par voie de FDC et ADP |  | \+17 835 788 |  |  |  | \+17 835 788 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+29 607 527 |  |  |  | \+29 607 527 |  |
-| Total des CP ouverts |  | 824 220 499 |  |  |  | 824 220 499 |  |
-| Total des CP consommés |  | 362 554 354 | 125 885 916 | 230 349 744 | 79 200 527 | 797 990 541 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Patrimoine monumental | Prévision LFI 2013 | 47 969 387 | 91 694 385 | 157 799 148 | 31 855 000 | 329 317 920 | 330 848 703 |
+| + |  | Consommation 2013 | 39 782 769 | 89 208 767 | 137 975 592 | 32 921 121 | 299 888 249 |  |
+| 02 | Architecture | Prévision LFI 2013 | 17 915 938 |  | 8 912 300 | 1 197 500 | 28 025 738 | 28 025 738 |
+| + |  | Consommation 2013 | 18 576 880 | 824 602 | 9 008 792 | 1 125 650 | 29 535 924 |  |
+| 03 | Patrimoine des musées de France | Prévision LFI 2013 | 279 109 432 | 34 084 102 | 27 796 900 | 34 848 854 | 375 839 288 | 383 139 288 |
+| + |  | Consommation 2013 | 274 739 570 | 26 809 123 | 33 112 975 | 42 035 136 | 376 696 804 |  |
+| 04 | Patrimoine archivistique et célébrations nationales | Prévision LFI 2013 | 9 894 814 | 7 317 078 | 7 954 500 |  | 25 166 392 | 26 046 392 |
+| + |  | Consommation 2013 | 15 873 483 | 3 873 815 | 5 126 999 |  | 24 874 297 |  |
+| 07 | Patrimoine linguistique | Prévision LFI 2013 | 50 000 |  | 2 563 833 |  | 2 613 833 | 2 613 833 |
+| + |  | Consommation 2013 | 40 300 |  | 2 785 779 |  | 2 826 079 |  |
+| 08 | Acquisition et enrichissement des collections publiques | Prévision LFI 2013 | 50 000 | 2 896 448 | 3 287 820 | 2 318 745 | 8 553 013 | 8 553 013 |
+| + |  | Consommation 2013 | 63 867 | 3 336 495 | 2 215 775 | 3 118 620 | 8 734 757 |  |
+| 09 | Patrimoine archéologique | Prévision LFI 2013 | 159 000 | 500 000 | 6 602 000 |  | 7 261 000 | 7 261 000 |
+| + |  | Consommation 2013 | 13 477 485 | 1 833 114 | 40 123 832 |  | 55 434 431 |  |
+| Total des CP prévus en LFI |  |  | 355 148 571 | 136 492 013 | 214 916 501 | 70 220 099 | 776 777 184 | 786 487 967 |
+| Ouvertures par voie de FDC et ADP |  |  | \+17 835 788 |  |  |  | \+17 835 788 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+29 607 527 |  |  |  | \+29 607 527 |  |
+| Total des CP ouverts |  |  | 824 220 499 |  |  |  | 824 220 499 |  |
+| Total des CP consommés |  |  | 362 554 354 | 125 885 916 | 230 349 744 | 79 200 527 | 797 990 541 |  |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -983,56 +983,52 @@ Le ministère de la culture et de la communication a poursuivi en 2013 ses effor
 
 #### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p034-t255 pages=34 -->
+<!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| 01 | Patrimoine monumental | 86 128 006 | 117 178 204 | 139 405 267 |  | 342 711 477 | 343 811 477 |
-| + |  | 46 212 623 | 78 613 677 | 130 205 652 | 36 719 849 |  | 291 751 801 |
-| 02 | Architecture | 18 115 202 | 70 000 | 8 582 000 |  | 26 767 202 | 26 767 202 |
-| + |  | 19 517 761 | 509 994 | 10 157 858 | 671 225 |  | 30 856 838 |
-| 03 | Patrimoine des musées de France | 297 623 680 | 33 287 432 | 37 700 750 |  | 368 611 862 | 368 911 862 |
-| + |  | 298 844 951 | 13 816 123 | 40 487 937 | 27 669 026 |  | 380 818 037 |
-| 04 | Patrimoine archivistique et célébrations nationales | 8 003 348 | 24 737 000 | 4 590 000 |  | 37 330 348 | 37 730 348 |
-| + |  | 15 627 883 | 7 957 353 | 5 100 500 |  |  | 28 685 736 |
-| 07 | Patrimoine linguistique | 50 000 |  | 2 596 333 |  | 2 646 333 | 2 646 333 |
-| + |  | 66 703 |  | 2 769 953 |  |  | 2 836 656 |
-| 08 | Acquisition et enrichissement des collections publiques | 4 337 489 | 5 792 896 | 6 575 639 |  | 16 706 024 | 16 706 024 |
-| + |  | 945 | 5 573 459 | 4 491 113 | 5 346 240 |  | 15 411 757 |
-| 09 | Patrimoine archéologique | 159 000 | 1 500 000 | 8 417 266 |  | 10 076 266 | 10 076 266 |
-| + |  | 8 664 501 | 1 898 304 | 13 490 236 |  |  | 24 053 041 |
-| Total des AE prévues en LFI |  | 414 416 725 | 182 565 532 | 207 867 255 |  | 804 849 512 | 806 649 512 |
-| Total des AE consommées |  | 388 935 367 | 108 368 910 | 206 703 249 | 70 406 340 |  | 774 413 866 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Patrimoine monumental | Prévision LFI 2012 | 86 128 006 | 117 178 204 | 139 405 267 |  | 342 711 477 | 343 811 477 |
+| + |  | Consommation 2012 | 46 212 623 | 78 613 677 | 130 205 652 | 36 719 849 |  | 291 751 801 |
+| 02 | Architecture | Prévision LFI 2012 | 18 115 202 | 70 000 | 8 582 000 |  | 26 767 202 | 26 767 202 |
+| + |  | Consommation 2012 | 19 517 761 | 509 994 | 10 157 858 | 671 225 |  | 30 856 838 |
+| 03 | Patrimoine des musées de France | Prévision LFI 2012 | 297 623 680 | 33 287 432 | 37 700 750 |  | 368 611 862 | 368 911 862 |
+| + |  | Consommation 2012 | 298 844 951 | 13 816 123 | 40 487 937 | 27 669 026 |  | 380 818 037 |
+| 04 | Patrimoine archivistique et célébrations nationales | Prévision LFI 2012 | 8 003 348 | 24 737 000 | 4 590 000 |  | 37 330 348 | 37 730 348 |
+| + |  | Consommation 2012 | 15 627 883 | 7 957 353 | 5 100 500 |  |  | 28 685 736 |
+| 07 | Patrimoine linguistique | Prévision LFI 2012 | 50 000 |  | 2 596 333 |  | 2 646 333 | 2 646 333 |
+| + |  | Consommation 2012 | 66 703 |  | 2 769 953 |  |  | 2 836 656 |
+| 08 | Acquisition et enrichissement des collections publiques | Prévision LFI 2012 | 4 337 489 | 5 792 896 | 6 575 639 |  | 16 706 024 | 16 706 024 |
+| + |  | Consommation 2012 | 945 | 5 573 459 | 4 491 113 | 5 346 240 |  | 15 411 757 |
+| 09 | Patrimoine archéologique | Prévision LFI 2012 | 159 000 | 1 500 000 | 8 417 266 |  | 10 076 266 | 10 076 266 |
+| + |  | Consommation 2012 | 8 664 501 | 1 898 304 | 13 490 236 |  |  | 24 053 041 |
+| Total des AE prévues en LFI |  |  | 414 416 725 | 182 565 532 | 207 867 255 |  | 804 849 512 | 806 649 512 |
+| Total des AE consommées |  |  | 388 935 367 | 108 368 910 | 206 703 249 | 70 406 340 |  | 774 413 866 |
 <!-- /tableau -->
 
 #### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p034-t541 pages=34 -->
+<!-- tableau id=p034-t541 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| 01 | Patrimoine monumental | 86 528 006 | 115 679 693 | 175 312 368 |  | 377 520 067 | 381 730 067 |
-| + |  | 50 913 190 | 107 345 763 | 112 409 833 | 33 294 849 |  | 303 963 635 |
-| 02 | Architecture | 18 661 202 | 570 000 | 8 532 000 |  | 27 763 202 | 27 763 202 |
-| + |  | 18 307 680 | 2 026 280 | 8 474 429 | 671 225 |  | 29 479 614 |
-| 03 | Patrimoine des musées de France | 298 121 391 | 44 278 597 | 36 079 750 |  | 378 479 738 | 392 939 738 |
-| + |  | 303 981 821 | 44 979 080 | 34 415 902 | 15 396 364 |  | 398 773 167 |
-| 04 | Patrimoine archivistique et célébrations nationales | 9 863 348 | 30 792 000 | 8 221 313 |  | 48 876 661 | 49 276 661 |
-| + |  | 12 549 336 | 15 911 464 | 3 715 546 |  |  | 32 176 346 |
-| 07 | Patrimoine linguistique | 50 000 |  | 2 596 333 |  | 2 646 333 | 2 646 333 |
-| + |  | 66 703 |  | 2 769 953 |  |  | 2 836 656 |
-| 08 | Acquisition et enrichissement des collections publiques | 4 337 489 | 5 792 896 | 6 575 639 |  | 16 706 024 | 16 706 024 |
-| + |  | 945 | 5 573 459 | 4 337 923 | 5 346 240 |  | 15 258 567 |
-| 09 | Patrimoine archéologique | 159 000 | 1 707 000 | 7 647 266 |  | 9 513 266 | 9 513 266 |
-| + |  | 8 068 431 | 1 114 025 | 10 172 974 |  |  | 19 355 430 |
-| Total des CP prévus en LFI |  | 417 720 436 | 198 820 186 | 244 964 669 |  | 861 505 291 | 880 575 291 |
-| Total des CP consommés |  | 393 888 106 | 176 950 071 | 176 296 560 | 54 708 678 |  | 801 843 415 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Patrimoine monumental | Prévision LFI 2012 | 86 528 006 | 115 679 693 | 175 312 368 |  | 377 520 067 | 381 730 067 |
+| + |  | Consommation 2012 | 50 913 190 | 107 345 763 | 112 409 833 | 33 294 849 |  | 303 963 635 |
+| 02 | Architecture | Prévision LFI 2012 | 18 661 202 | 570 000 | 8 532 000 |  | 27 763 202 | 27 763 202 |
+| + |  | Consommation 2012 | 18 307 680 | 2 026 280 | 8 474 429 | 671 225 |  | 29 479 614 |
+| 03 | Patrimoine des musées de France | Prévision LFI 2012 | 298 121 391 | 44 278 597 | 36 079 750 |  | 378 479 738 | 392 939 738 |
+| + |  | Consommation 2012 | 303 981 821 | 44 979 080 | 34 415 902 | 15 396 364 |  | 398 773 167 |
+| 04 | Patrimoine archivistique et célébrations nationales | Prévision LFI 2012 | 9 863 348 | 30 792 000 | 8 221 313 |  | 48 876 661 | 49 276 661 |
+| + |  | Consommation 2012 | 12 549 336 | 15 911 464 | 3 715 546 |  |  | 32 176 346 |
+| 07 | Patrimoine linguistique | Prévision LFI 2012 | 50 000 |  | 2 596 333 |  | 2 646 333 | 2 646 333 |
+| + |  | Consommation 2012 | 66 703 |  | 2 769 953 |  |  | 2 836 656 |
+| 08 | Acquisition et enrichissement des collections publiques | Prévision LFI 2012 | 4 337 489 | 5 792 896 | 6 575 639 |  | 16 706 024 | 16 706 024 |
+| + |  | Consommation 2012 | 945 | 5 573 459 | 4 337 923 | 5 346 240 |  | 15 258 567 |
+| 09 | Patrimoine archéologique | Prévision LFI 2012 | 159 000 | 1 707 000 | 7 647 266 |  | 9 513 266 | 9 513 266 |
+| + |  | Consommation 2012 | 8 068 431 | 1 114 025 | 10 172 974 |  |  | 19 355 430 |
+| Total des CP prévus en LFI |  |  | 417 720 436 | 198 820 186 | 244 964 669 |  | 861 505 291 | 880 575 291 |
+| Total des CP consommés |  |  | 393 888 106 | 176 950 071 | 176 296 560 | 54 708 678 |  | 801 843 415 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1327,30 +1323,30 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p042-t221 pages=42 -->
+<!-- tableau id=p042-t221 pages=42 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Patrimoine monumental |  | 348 641 935 | 349 172 718 |  | 329 317 920 | 330 848 703 |
-| + |  |  | 317 396 781 | 317 396 781 |  | 299 888 249 | 299 888 249 |
-| 02 | Architecture |  | 27 925 738 | 27 925 738 |  | 28 025 738 | 28 025 738 |
-| + |  |  | 27 732 032 | 27 732 032 |  | 29 535 924 | 29 535 924 |
-| 03 | Patrimoine des musées de |  | 353 843 581 | 354 063 581 |  | 375 839 288 | 383 139 288 |
-|  | France |  | 341 243 154 | 341 243 154 |  | 376 696 804 | 376 696 804 |
-| 04 | Patrimoine archivistique et célébrations nationales |  | 21 063 162 | 21 943 162 |  | 25 166 392 | 26 046 392 |
-| + |  |  | 21 678 656 | 21 678 656 |  | 24 874 297 | 24 874 297 |
-| 07 | Patrimoine linguistique |  | 2 613 833 | 2 613 833 |  | 2 613 833 | 2 613 833 |
-| + |  |  | 3 067 552 | 3 067 552 |  | 2 826 079 | 2 826 079 |
-| 08 | Acquisition et enrichissement des collections publiques |  | 8 553 013 | 8 553 013 |  | 8 553 013 | 8 553 013 |
-| + |  |  | 8 697 593 | 8 697 593 |  | 8 734 757 | 8 734 757 |
-| 09 | Patrimoine archéologique |  | 7 206 000 | 7 206 000 |  | 7 261 000 | 7 261 000 |
-| + |  |  | 57 773 735 | 57 773 735 |  | 55 434 431 | 55 434 431 |
-| Total des crédits prévus en LFI |  |  | 769 847 262 | 771 478 045 |  | 776 777 184 | 786 487 967 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+123 883 228 | \+123 883 228 | 0 | \+47 443 315 | \+47 443 315 |
-| Total des crédits ouverts |  | 0 | 893 730 490 | 893 730 490 | 0 | 824 220 499 | 824 220 499 |
-| Total des crédits consommés |  |  | 777 589 503 | 777 589 503 |  | 797 990 541 | 797 990 541 |
-| Crédits ouverts - crédits consommés |  | 0 | \+116 140 987 | \+116 140 987 | 0 | \+26 229 958 | \+26 229 958 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Patrimoine monumental | Prévision LFI |  | 348 641 935 | 349 172 718 |  | 329 317 920 | 330 848 703 |
+| + |  | Consommation |  | 317 396 781 | 317 396 781 |  | 299 888 249 | 299 888 249 |
+| 02 | Architecture | Prévision LFI |  | 27 925 738 | 27 925 738 |  | 28 025 738 | 28 025 738 |
+| + |  | Consommation |  | 27 732 032 | 27 732 032 |  | 29 535 924 | 29 535 924 |
+| 03 | Patrimoine des musées de | Prévision LFI |  | 353 843 581 | 354 063 581 |  | 375 839 288 | 383 139 288 |
+| + | France | Consommation |  | 341 243 154 | 341 243 154 |  | 376 696 804 | 376 696 804 |
+| 04 | Patrimoine archivistique et célébrations nationales | Prévision LFI |  | 21 063 162 | 21 943 162 |  | 25 166 392 | 26 046 392 |
+| + |  | Consommation |  | 21 678 656 | 21 678 656 |  | 24 874 297 | 24 874 297 |
+| 07 | Patrimoine linguistique | Prévision LFI |  | 2 613 833 | 2 613 833 |  | 2 613 833 | 2 613 833 |
+| + |  | Consommation |  | 3 067 552 | 3 067 552 |  | 2 826 079 | 2 826 079 |
+| 08 | Acquisition et enrichissement des collections publiques | Prévision LFI |  | 8 553 013 | 8 553 013 |  | 8 553 013 | 8 553 013 |
+| + |  | Consommation |  | 8 697 593 | 8 697 593 |  | 8 734 757 | 8 734 757 |
+| 09 | Patrimoine archéologique | Prévision LFI |  | 7 206 000 | 7 206 000 |  | 7 261 000 | 7 261 000 |
+| + |  | Consommation |  | 57 773 735 | 57 773 735 |  | 55 434 431 | 55 434 431 |
+| Total des crédits prévus en LFI |  |  |  | 769 847 262 | 771 478 045 |  | 776 777 184 | 786 487 967 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+123 883 228 | \+123 883 228 | 0 | \+47 443 315 | \+47 443 315 |
+| Total des crédits ouverts |  |  | 0 | 893 730 490 | 893 730 490 | 0 | 824 220 499 | 824 220 499 |
+| Total des crédits consommés |  |  |  | 777 589 503 | 777 589 503 |  | 797 990 541 | 797 990 541 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+116 140 987 | \+116 140 987 | 0 | \+26 229 958 | \+26 229 958 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2712,23 +2708,23 @@ Le CMN a par ailleurs bénéficié de 8 M€ de ressources d’investissement, t
 
 Avertissement
 
-<!-- tableau id=p083-t182 pages=83 unite="(en milliers d’euros)" -->
+<!-- tableau id=p083-t182 pages=83 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Conservation, restauration et entretien des monuments | 1 665 | 5 984 |  | 34 252 | 41 901 |
-| + | 1 662 | 6 254 |  | 29 266 | 37 182 |
-| Editions | 1 662 | 1 755 |  |  | 3 417 |
-| + | 1 658 | 1 626 |  |  | 3 284 |
-| Fonctions supports | 9 456 | 6 839 |  | 3 557 | 19 852 |
-| + | 9 438 | 6 233 |  | 981 | 16 652 |
-| Ouverture des monuments et accueil du public | 25 916 | 15 873 |  | 5 139 | 46 928 |
-| + | 25 865 | 15 087 |  | 2 347 | 43 299 |
-| Valorisation économique des monuments | 5 988 | 7 337 |  | 2 581 | 15 906 |
-| + | 5 975 | 7 032 |  | 1 278 | 14 285 |
-| Total des crédits prévus | 44 687 | 37 788 |  | 45 529 | 128 004 |
-| Total des crédits consommés | 44 598 | 36 232 |  | 33 872 | 114 702 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Conservation, restauration et entretien des monuments | Prévision | 1 665 | 5 984 |  | 34 252 | 41 901 |
+| + | Consommation | 1 662 | 6 254 |  | 29 266 | 37 182 |
+| Editions | Prévision | 1 662 | 1 755 |  |  | 3 417 |
+| + | Consommation | 1 658 | 1 626 |  |  | 3 284 |
+| Fonctions supports | Prévision | 9 456 | 6 839 |  | 3 557 | 19 852 |
+| + | Consommation | 9 438 | 6 233 |  | 981 | 16 652 |
+| Ouverture des monuments et accueil du public | Prévision | 25 916 | 15 873 |  | 5 139 | 46 928 |
+| + | Consommation | 25 865 | 15 087 |  | 2 347 | 43 299 |
+| Valorisation économique des monuments | Prévision | 5 988 | 7 337 |  | 2 581 | 15 906 |
+| + | Consommation | 5 975 | 7 032 |  | 1 278 | 14 285 |
+| Total des crédits prévus |  | 44 687 | 37 788 |  | 45 529 | 128 004 |
+| Total des crédits consommés |  | 44 598 | 36 232 |  | 33 872 | 114 702 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2852,23 +2848,23 @@ Les crédits d'investissement ont été consommés à hauteur de 22,3 M€. Pour
 
 Avertissement
 
-<!-- tableau id=p086-t269 pages=86 unite="(en milliers d’euros)" -->
+<!-- tableau id=p086-t269 pages=86 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Organismes associés |  |  |  | 260 | 260 |
-| + |  |  |  | 4 275 | 4 275 |
-| Patrimoine | 941 | 722 |  | 1 614 | 3 277 |
-| + | 1 007 | 813 |  | 4 486 | 6 306 |
-| Programmation / production | 11 677 | 8 967 |  | 150 | 20 794 |
-| + | 11 918 | 9 624 |  |  | 21 542 |
-| Support | 37 750 | 28 989 |  | 21 150 | 87 889 |
-| + | 35 340 | 28 540 |  | 13 523 | 77 403 |
-| Transmission et diffusion des savoirs | 7 356 | 5 649 |  |  | 13 005 |
-| + | 7 089 | 5 725 |  |  | 12 814 |
-| Total des crédits prévus | 57 724 | 44 327 |  | 23 174 | 125 225 |
-| Total des crédits consommés | 55 354 | 44 702 |  | 22 284 | 122 340 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Organismes associés | Prévision |  |  |  | 260 | 260 |
+| + | Consommation |  |  |  | 4 275 | 4 275 |
+| Patrimoine | Prévision | 941 | 722 |  | 1 614 | 3 277 |
+| + | Consommation | 1 007 | 813 |  | 4 486 | 6 306 |
+| Programmation / production | Prévision | 11 677 | 8 967 |  | 150 | 20 794 |
+| + | Consommation | 11 918 | 9 624 |  |  | 21 542 |
+| Support | Prévision | 37 750 | 28 989 |  | 21 150 | 87 889 |
+| + | Consommation | 35 340 | 28 540 |  | 13 523 | 77 403 |
+| Transmission et diffusion des savoirs | Prévision | 7 356 | 5 649 |  |  | 13 005 |
+| + | Consommation | 7 089 | 5 725 |  |  | 12 814 |
+| Total des crédits prévus |  | 57 724 | 44 327 |  | 23 174 | 125 225 |
+| Total des crédits consommés |  | 55 354 | 44 702 |  | 22 284 | 122 340 |
 <!-- /tableau -->
 
 #### CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4836,42 +4832,38 @@ En ce qui concerne les arts plastiques, le taux de manifestations hors les murs 
 
 #### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p139-t254 pages=139 -->
+<!-- tableau id=p139-t254 pages=139 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |  |  |  |  |
-| Consommation 2013 |  |  |  |  |  |  |  |
-| 01 | Soutien à la création, à la | 270 114 470 | 3 630 000 | 395 819 918 | 9 770 003 | 679 334 391 | 679 334 391 |
-| + | production et à la diffusion du spectacle vivant | 266 039 578 | 4 808 910 | 390 204 796 | 9 335 437 | 670 388 721 |  |
-| 02 | Soutien à la création, à la | 11 056 536 | 1 585 868 | 54 515 868 | 5 408 273 | 72 566 545 | 72 916 545 |
-| + | production et à la diffusion des arts plastiques | 14 524 307 | 1 323 803 | 50 147 105 | 2 271 177 | 68 266 392 |  |
-| Total des AE prévues en LFI |  | 281 171 006 | 5 215 868 | 450 335 786 | 15 178 276 | 751 900 936 | 752 250 936 |
-| Ouvertures par voie de FDC et ADP |  | \+749 451 |  |  |  | \+749 451 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -4 924 100 |  |  |  | -4 924 100 |  |
-| Total des AE ouvertes |  | 747 726 287 |  |  |  | 747 726 287 |  |
-| Total des AE consommées |  | 280 563 885 | 6 132 713 | 440 351 901 | 11 606 614 | 738 655 113 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à la création, à la | Prévision LFI 2013 | 270 114 470 | 3 630 000 | 395 819 918 | 9 770 003 | 679 334 391 | 679 334 391 |
+| + | production et à la diffusion du spectacle vivant | Consommation 2013 | 266 039 578 | 4 808 910 | 390 204 796 | 9 335 437 | 670 388 721 |  |
+| 02 | Soutien à la création, à la | Prévision LFI 2013 | 11 056 536 | 1 585 868 | 54 515 868 | 5 408 273 | 72 566 545 | 72 916 545 |
+| + | production et à la diffusion des arts plastiques | Consommation 2013 | 14 524 307 | 1 323 803 | 50 147 105 | 2 271 177 | 68 266 392 |  |
+| Total des AE prévues en LFI |  |  | 281 171 006 | 5 215 868 | 450 335 786 | 15 178 276 | 751 900 936 | 752 250 936 |
+| Ouvertures par voie de FDC et ADP |  |  | \+749 451 |  |  |  | \+749 451 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -4 924 100 |  |  |  | -4 924 100 |  |
+| Total des AE ouvertes |  |  | 747 726 287 |  |  |  | 747 726 287 |  |
+| Total des AE consommées |  |  | 280 563 885 | 6 132 713 | 440 351 901 | 11 606 614 | 738 655 113 |  |
 <!-- /tableau -->
 
 #### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p139-t474 pages=139 -->
+<!-- tableau id=p139-t474 pages=139 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |  |  |  |  |
-| Consommation 2013 |  |  |  |  |  |  |  |
-| 01 | Soutien à la création, à la | 270 114 470 | 7 413 894 | 423 050 504 | 12 290 003 | 712 868 871 | 712 868 871 |
-| + | production et à la diffusion du spectacle vivant | 268 668 105 | 5 560 510 | 417 001 551 | 8 637 937 | 699 868 103 |  |
-| 02 | Soutien à la création, à la | 11 056 536 | 1 542 468 | 44 484 764 | 5 408 273 | 62 492 041 | 62 842 041 |
-| + | production et à la diffusion des arts plastiques | 14 431 760 | 1 168 803 | 43 813 417 | 2 271 177 | 61 685 157 |  |
-| Total des CP prévus en LFI |  | 281 171 006 | 8 956 362 | 467 535 268 | 17 698 276 | 775 360 912 | 775 710 912 |
-| Ouvertures par voie de FDC et ADP |  | \+749 451 |  |  |  | \+749 451 |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | -8 295 774 |  |  |  | -8 295 774 |  |
-| Total des CP ouverts |  | 767 814 589 |  |  |  | 767 814 589 |  |
-| Total des CP consommés |  | 283 099 865 | 6 729 313 | 460 814 968 | 10 909 114 | 761 553 260 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à la création, à la | Prévision LFI 2013 | 270 114 470 | 7 413 894 | 423 050 504 | 12 290 003 | 712 868 871 | 712 868 871 |
+| + | production et à la diffusion du spectacle vivant | Consommation 2013 | 268 668 105 | 5 560 510 | 417 001 551 | 8 637 937 | 699 868 103 |  |
+| 02 | Soutien à la création, à la | Prévision LFI 2013 | 11 056 536 | 1 542 468 | 44 484 764 | 5 408 273 | 62 492 041 | 62 842 041 |
+| + | production et à la diffusion des arts plastiques | Consommation 2013 | 14 431 760 | 1 168 803 | 43 813 417 | 2 271 177 | 61 685 157 |  |
+| Total des CP prévus en LFI |  |  | 281 171 006 | 8 956 362 | 467 535 268 | 17 698 276 | 775 360 912 | 775 710 912 |
+| Ouvertures par voie de FDC et ADP |  |  | \+749 451 |  |  |  | \+749 451 |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | -8 295 774 |  |  |  | -8 295 774 |  |
+| Total des CP ouverts |  |  | 767 814 589 |  |  |  | 767 814 589 |  |
+| Total des CP consommés |  |  | 283 099 865 | 6 729 313 | 460 814 968 | 10 909 114 | 761 553 260 |  |
 <!-- /tableau -->
 
 <!-- p. 140 -->
@@ -4881,36 +4873,32 @@ En ce qui concerne les arts plastiques, le taux de manifestations hors les murs 
 
 #### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p140-t255 pages=140 -->
+<!-- tableau id=p140-t255 pages=140 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| 01 | Soutien à la création, à la | 288 588 245 | 5 300 000 | 371 344 756 |  | 665 233 001 | 665 233 001 |
-| + | production et à la diffusion du spectacle vivant | 273 923 624 | 3 810 092 | 370 069 238 | 12 278 043 |  | 660 080 997 |
-| 02 | Soutien à la création, à la | 17 774 427 | 7 850 000 | 44 807 158 |  | 70 431 585 | 70 781 585 |
-| + | production et à la diffusion des arts plastiques | 15 553 450 | 3 964 125 | 45 614 524 | 2 389 082 |  | 67 521 181 |
-| Total des AE prévues en LFI |  | 306 362 672 | 13 150 000 | 416 151 914 |  | 735 664 586 | 736 014 586 |
-| Total des AE consommées |  | 289 477 074 | 7 774 217 | 415 683 762 | 14 667 125 |  | 727 602 178 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à la création, à la | Prévision LFI 2012 | 288 588 245 | 5 300 000 | 371 344 756 |  | 665 233 001 | 665 233 001 |
+| + | production et à la diffusion du spectacle vivant | Consommation 2012 | 273 923 624 | 3 810 092 | 370 069 238 | 12 278 043 |  | 660 080 997 |
+| 02 | Soutien à la création, à la | Prévision LFI 2012 | 17 774 427 | 7 850 000 | 44 807 158 |  | 70 431 585 | 70 781 585 |
+| + | production et à la diffusion des arts plastiques | Consommation 2012 | 15 553 450 | 3 964 125 | 45 614 524 | 2 389 082 |  | 67 521 181 |
+| Total des AE prévues en LFI |  |  | 306 362 672 | 13 150 000 | 416 151 914 |  | 735 664 586 | 736 014 586 |
+| Total des AE consommées |  |  | 289 477 074 | 7 774 217 | 415 683 762 | 14 667 125 |  | 727 602 178 |
 <!-- /tableau -->
 
 #### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p140-t436 pages=140 -->
+<!-- tableau id=p140-t436 pages=140 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |
-| 01 | Soutien à la création, à la | 289 718 245 | 11 500 000 | 417 674 756 |  | 718 893 001 | 718 893 001 |
-| + | production et à la diffusion du spectacle vivant | 275 837 470 | 1 705 784 | 420 857 255 | 12 278 043 |  | 710 678 552 |
-| 02 | Soutien à la création, à la | 17 774 427 | 7 550 000 | 43 677 158 |  | 69 001 585 | 69 351 585 |
-| + | production et à la diffusion des arts plastiques | 15 648 924 | 11 959 125 | 46 820 267 | 2 389 082 |  | 76 817 398 |
-| Total des CP prévus en LFI |  | 307 492 672 | 19 050 000 | 461 351 914 |  | 787 894 586 | 788 244 586 |
-| Total des CP consommés |  | 291 486 394 | 13 664 909 | 467 677 522 | 14 667 125 |  | 787 495 950 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à la création, à la | Prévision LFI 2012 | 289 718 245 | 11 500 000 | 417 674 756 |  | 718 893 001 | 718 893 001 |
+| + | production et à la diffusion du spectacle vivant | Consommation 2012 | 275 837 470 | 1 705 784 | 420 857 255 | 12 278 043 |  | 710 678 552 |
+| 02 | Soutien à la création, à la | Prévision LFI 2012 | 17 774 427 | 7 550 000 | 43 677 158 |  | 69 001 585 | 69 351 585 |
+| + | production et à la diffusion des arts plastiques | Consommation 2012 | 15 648 924 | 11 959 125 | 46 820 267 | 2 389 082 |  | 76 817 398 |
+| Total des CP prévus en LFI |  |  | 307 492 672 | 19 050 000 | 461 351 914 |  | 787 894 586 | 788 244 586 |
+| Total des CP consommés |  |  | 291 486 394 | 13 664 909 | 467 677 522 | 14 667 125 |  | 787 495 950 |
 <!-- /tableau -->
 
 <!-- p. 141 -->
@@ -5156,20 +5144,20 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p148-t221 pages=148 -->
+<!-- tableau id=p148-t221 pages=148 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la |  | 679 334 391 | 679 334 391 |  | 712 868 871 | 712 868 871 |
-| + | production et à la diffusion du spectacle vivant |  | 670 388 721 | 670 388 721 |  | 699 868 103 | 699 868 103 |
-| 02 | Soutien à la création, à la |  | 72 566 545 | 72 916 545 |  | 62 492 041 | 62 842 041 |
-| + | production et à la diffusion des arts plastiques |  | 68 266 392 | 68 266 392 |  | 61 685 157 | 61 685 157 |
-| Total des crédits prévus en LFI |  |  | 751 900 936 | 752 250 936 |  | 775 360 912 | 775 710 912 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | -4 174 649 | -4 174 649 | 0 | -7 546 323 | -7 546 323 |
-| Total des crédits ouverts |  | 0 | 747 726 287 | 747 726 287 | 0 | 767 814 589 | 767 814 589 |
-| Total des crédits consommés |  |  | 738 655 113 | 738 655 113 |  | 761 553 260 | 761 553 260 |
-| Crédits ouverts - crédits consommés |  | 0 | \+9 071 174 | \+9 071 174 | 0 | \+6 261 329 | \+6 261 329 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien à la création, à la | Prévision LFI |  | 679 334 391 | 679 334 391 |  | 712 868 871 | 712 868 871 |
+| + | production et à la diffusion du spectacle vivant | Consommation |  | 670 388 721 | 670 388 721 |  | 699 868 103 | 699 868 103 |
+| 02 | Soutien à la création, à la | Prévision LFI |  | 72 566 545 | 72 916 545 |  | 62 492 041 | 62 842 041 |
+| + | production et à la diffusion des arts plastiques | Consommation |  | 68 266 392 | 68 266 392 |  | 61 685 157 | 61 685 157 |
+| Total des crédits prévus en LFI |  |  |  | 751 900 936 | 752 250 936 |  | 775 360 912 | 775 710 912 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -4 174 649 | -4 174 649 | 0 | -7 546 323 | -7 546 323 |
+| Total des crédits ouverts |  |  | 0 | 747 726 287 | 747 726 287 | 0 | 767 814 589 | 767 814 589 |
+| Total des crédits consommés |  |  |  | 738 655 113 | 738 655 113 |  | 761 553 260 | 761 553 260 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+9 071 174 | \+9 071 174 | 0 | \+6 261 329 | \+6 261 329 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -5857,21 +5845,21 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p176-t547 pages=176 unite="(en milliers d’euros)" -->
+<!-- tableau id=p176-t547 pages=176 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Diffusion musicale | 2 380 | 4 596 |  | 283 | 7 259 |
-| + | 2 549 | 6 141 |  | 392 | 9 082 |
-| Patrimoine | 3 817 | 1 279 |  | 166 | 5 262 |
-| + | 3 866 | 2 084 |  | 165 | 6 115 |
-| Pédagogie, médiathèque, information | 2 804 | 3 225 |  | 100 | 6 129 |
-| + | 2 787 | 2 740 |  | 100 | 5 627 |
-| Services généraux | 7 923 | 8 806 |  | 2 766 | 19 495 |
-| + | 7 376 | 9 937 |  | 1 283 | 18 596 |
-| Total des crédits prévus | 16 924 | 17 906 |  | 3 315 | 38 145 |
-| Total des crédits consommés | 16 578 | 20 902 |  | 1 940 | 39 420 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Diffusion musicale | Prévision | 2 380 | 4 596 |  | 283 | 7 259 |
+| + | Consommation | 2 549 | 6 141 |  | 392 | 9 082 |
+| Patrimoine | Prévision | 3 817 | 1 279 |  | 166 | 5 262 |
+| + | Consommation | 3 866 | 2 084 |  | 165 | 6 115 |
+| Pédagogie, médiathèque, information | Prévision | 2 804 | 3 225 |  | 100 | 6 129 |
+| + | Consommation | 2 787 | 2 740 |  | 100 | 5 627 |
+| Services généraux | Prévision | 7 923 | 8 806 |  | 2 766 | 19 495 |
+| + | Consommation | 7 376 | 9 937 |  | 1 283 | 18 596 |
+| Total des crédits prévus |  | 16 924 | 17 906 |  | 3 315 | 38 145 |
+| Total des crédits consommés |  | 16 578 | 20 902 |  | 1 940 | 39 420 |
 <!-- /tableau -->
 
 <!-- p. 177 -->
@@ -6225,19 +6213,19 @@ Tableau de financement abrégé (en milliers d’euros)
 
 Avertissement
 
-<!-- tableau id=p185-t608 pages=185 unite="(en milliers d’euros)" -->
+<!-- tableau id=p185-t608 pages=185 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Exploitation et valorisation du site |  | 7 635 |  | 2 701 | 10 336 |
-| + |  | 7 393 |  | 4 433 | 11 826 |
-| Fonctions de soutien | 12 742 | 2 363 |  | 274 | 15 379 |
-| + | 12 630 | 2 316 |  | 379 | 15 325 |
-| Manifestations culturelles |  | 9 823 |  | 0 | 9 823 |
-| + |  | 9 863 |  | 433 | 10 296 |
-| Total des crédits prévus | 12 742 | 19 821 |  | 2 975 | 35 538 |
-| Total des crédits consommés | 12 630 | 19 572 |  | 5 245 | 37 447 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Exploitation et valorisation du site | Prévision |  | 7 635 |  | 2 701 | 10 336 |
+| + | Consommation |  | 7 393 |  | 4 433 | 11 826 |
+| Fonctions de soutien | Prévision | 12 742 | 2 363 |  | 274 | 15 379 |
+| + | Consommation | 12 630 | 2 316 |  | 379 | 15 325 |
+| Manifestations culturelles | Prévision |  | 9 823 |  | 0 | 9 823 |
+| + | Consommation |  | 9 863 |  | 433 | 10 296 |
+| Total des crédits prévus |  | 12 742 | 19 821 |  | 2 975 | 35 538 |
+| Total des crédits consommés |  | 12 630 | 19 572 |  | 5 245 | 37 447 |
 <!-- /tableau -->
 
 <!-- p. 186 -->
@@ -7396,58 +7384,54 @@ Coût des fonctions de soutien par ETP (indicateur 3.1) Le coût moyen des fonct
 
 #### 2013 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p221-t254 pages=221 -->
+<!-- tableau id=p221-t254 pages=221 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |  |  |  |  |  |
-| Consommation 2013 |  |  |  |  |  |  |  |  |
-| 01 | Soutien aux établissements d’enseignement supérieur et |  | 131 297 827 | 3 840 000 | 75 370 287 | 7 670 544 | 218 178 658 | 218 178 658 |
-| + |  |  | 134 153 131 | 2 291 235 | 69 629 398 | 6 597 992 | 212 671 756 |  |
-|  | insertion professionnelle |  |  |  |  |  |  |  |
-| 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  | 1 933 365 |  | 81 803 749 |  | 83 737 114 | 83 737 114 |
-| + |  |  | 2 175 339 |  | 69 648 194 |  | 71 823 533 |  |
-|  | (libellé modifié) |  |  |  |  |  |  |  |
-| 03 | Soutien aux établissements d’enseignement spécialisé |  |  |  | 21 921 000 |  | 21 921 000 | 21 921 000 |
-| + |  |  |  |  | 20 122 834 |  | 20 122 834 |  |
-| 06 | Action culturelle internationale |  |  |  | 6 150 932 |  | 6 150 932 | 6 150 932 |
-| + |  |  | 969 534 |  | 5 296 173 |  | 6 265 707 |  |
-| 07 | Fonctions de soutien du ministère | 659 539 911 | 75 123 834 | 9 100 000 |  |  | 743 763 745 | 744 264 913 |
-| + |  | 642 346 757 | 72 120 137 | 3 857 937 | 6 909 871 |  | 725 234 702 |  |
-| Total des AE prévues en LFI |  | 659 539 911 | 208 355 026 | 12 940 000 | 185 245 968 | 7 670 544 | 1 073 751 449 | 1 074 252 617 |
-| Ouvertures par voie de FDC et ADP |  | \+332 | \+2 822 369 |  |  |  | \+2 822 701 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | -16 968 585 | -997 302 |  |  |  | -17 965 887 |  |
-| Total des AE ouvertes |  | 642 571 658 | 416 036 605 |  |  |  | 1 058 608 263 |  |
-| Total des AE consommées |  | 642 346 757 | 209 418 141 | 6 149 172 | 171 606 470 | 6 597 992 | 1 036 118 532 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2013 |  | 131 297 827 | 3 840 000 | 75 370 287 | 7 670 544 | 218 178 658 | 218 178 658 |
+| + |  | Consommation 2013 |  | 134 153 131 | 2 291 235 | 69 629 398 | 6 597 992 | 212 671 756 |  |
+| + | insertion professionnelle |  |  |  |  |  |  |  |  |
+| 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle | Prévision LFI 2013 |  | 1 933 365 |  | 81 803 749 |  | 83 737 114 | 83 737 114 |
+| + |  | Consommation 2013 |  | 2 175 339 |  | 69 648 194 |  | 71 823 533 |  |
+| + | (libellé modifié) |  |  |  |  |  |  |  |  |
+| 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2013 |  |  |  | 21 921 000 |  | 21 921 000 | 21 921 000 |
+| + |  | Consommation 2013 |  |  |  | 20 122 834 |  | 20 122 834 |  |
+| 06 | Action culturelle internationale | Prévision LFI 2013 |  |  |  | 6 150 932 |  | 6 150 932 | 6 150 932 |
+| + |  | Consommation 2013 |  | 969 534 |  | 5 296 173 |  | 6 265 707 |  |
+| 07 | Fonctions de soutien du ministère | Prévision LFI 2013 | 659 539 911 | 75 123 834 | 9 100 000 |  |  | 743 763 745 | 744 264 913 |
+| + |  | Consommation 2013 | 642 346 757 | 72 120 137 | 3 857 937 | 6 909 871 |  | 725 234 702 |  |
+| Total des AE prévues en LFI |  |  | 659 539 911 | 208 355 026 | 12 940 000 | 185 245 968 | 7 670 544 | 1 073 751 449 | 1 074 252 617 |
+| Ouvertures par voie de FDC et ADP |  |  | \+332 | \+2 822 369 |  |  |  | \+2 822 701 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | -16 968 585 | -997 302 |  |  |  | -17 965 887 |  |
+| Total des AE ouvertes |  |  | 642 571 658 | 416 036 605 |  |  |  | 1 058 608 263 |  |
+| Total des AE consommées |  |  | 642 346 757 | 209 418 141 | 6 149 172 | 171 606 470 | 6 597 992 | 1 036 118 532 |  |
 <!-- /tableau -->
 
 #### 2013 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p221-t533 pages=221 -->
+<!-- tableau id=p221-t533 pages=221 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2013 |  |  |  |  |  |  |  |  |
-| Consommation 2013 |  |  |  |  |  |  |  |  |
-| 01 | Soutien aux établissements d’enseignement supérieur et |  | 131 297 827 | 18 500 000 | 74 770 129 | 7 670 544 | 232 238 500 | 235 538 500 |
-| + |  |  | 134 822 321 | 15 279 330 | 70 720 236 | 6 597 992 | 227 419 879 |  |
-|  | insertion professionnelle |  |  |  |  |  |  |  |
-| 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  | 1 933 365 |  | 81 803 749 |  | 83 737 114 | 83 737 114 |
-| + |  |  | 2 204 763 |  | 74 690 816 |  | 76 895 579 |  |
-|  | (libellé modifié) |  |  |  |  |  |  |  |
-| 03 | Soutien aux établissements d’enseignement spécialisé |  |  |  | 21 921 000 |  | 21 921 000 | 21 921 000 |
-| + |  |  |  |  | 20 334 767 |  | 20 334 767 |  |
-| 06 | Action culturelle internationale |  |  |  | 6 150 932 |  | 6 150 932 | 6 150 932 |
-| + |  |  | 449 820 |  | 5 296 173 |  | 5 745 993 |  |
-| 07 | Fonctions de soutien du ministère | 659 539 911 | 75 123 834 | 7 184 290 |  |  | 741 848 035 | 742 349 203 |
-| + |  | 642 346 757 | 74 818 983 | 4 105 653 | 6 910 228 |  | 728 181 621 |  |
-| Total des CP prévus en LFI |  | 659 539 911 | 208 355 026 | 25 684 290 | 184 645 810 | 7 670 544 | 1 085 895 581 | 1 089 696 749 |
-| Ouvertures par voie de FDC et ADP |  | \+332 | \+2 822 369 |  |  |  | \+2 822 701 |  |
-| Ouvertures/annulations (hors FDC et ADP) |  | -16 968 585 | -6 007 102 |  |  |  | -22 975 687 |  |
-| Total des CP ouverts |  | 642 571 658 | 423 170 937 |  |  |  | 1 065 742 595 |  |
-| Total des CP consommés |  | 642 346 757 | 212 295 887 | 19 384 983 | 177 952 220 | 6 597 992 | 1 058 577 839 |  |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2013 |  | 131 297 827 | 18 500 000 | 74 770 129 | 7 670 544 | 232 238 500 | 235 538 500 |
+| + |  | Consommation 2013 |  | 134 822 321 | 15 279 330 | 70 720 236 | 6 597 992 | 227 419 879 |  |
+| + | insertion professionnelle |  |  |  |  |  |  |  |  |
+| 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle | Prévision LFI 2013 |  | 1 933 365 |  | 81 803 749 |  | 83 737 114 | 83 737 114 |
+| + |  | Consommation 2013 |  | 2 204 763 |  | 74 690 816 |  | 76 895 579 |  |
+| + | (libellé modifié) |  |  |  |  |  |  |  |  |
+| 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2013 |  |  |  | 21 921 000 |  | 21 921 000 | 21 921 000 |
+| + |  | Consommation 2013 |  |  |  | 20 334 767 |  | 20 334 767 |  |
+| 06 | Action culturelle internationale | Prévision LFI 2013 |  |  |  | 6 150 932 |  | 6 150 932 | 6 150 932 |
+| + |  | Consommation 2013 |  | 449 820 |  | 5 296 173 |  | 5 745 993 |  |
+| 07 | Fonctions de soutien du ministère | Prévision LFI 2013 | 659 539 911 | 75 123 834 | 7 184 290 |  |  | 741 848 035 | 742 349 203 |
+| + |  | Consommation 2013 | 642 346 757 | 74 818 983 | 4 105 653 | 6 910 228 |  | 728 181 621 |  |
+| Total des CP prévus en LFI |  |  | 659 539 911 | 208 355 026 | 25 684 290 | 184 645 810 | 7 670 544 | 1 085 895 581 | 1 089 696 749 |
+| Ouvertures par voie de FDC et ADP |  |  | \+332 | \+2 822 369 |  |  |  | \+2 822 701 |  |
+| Ouvertures/annulations (hors FDC et ADP) |  |  | -16 968 585 | -6 007 102 |  |  |  | -22 975 687 |  |
+| Total des CP ouverts |  |  | 642 571 658 | 423 170 937 |  |  |  | 1 065 742 595 |  |
+| Total des CP consommés |  |  | 642 346 757 | 212 295 887 | 19 384 983 | 177 952 220 | 6 597 992 | 1 058 577 839 |  |
 <!-- /tableau -->
 
 <!-- p. 222 -->
@@ -7457,56 +7441,52 @@ Coût des fonctions de soutien par ETP (indicateur 3.1) Le coût moyen des fonct
 
 #### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p222-t255 pages=222 -->
+<!-- tableau id=p222-t255 pages=222 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |  |
-| 01 | Soutien aux établissements d’enseignement supérieur et |  | 137 236 048 | 3 842 470 | 67 380 103 |  | 208 458 621 | 210 803 621 |
-| + |  |  | 126 189 536 | 13 442 543 | 67 003 531 | 7 476 026 |  | 214 111 636 |
-|  | insertion professionnelle |  |  |  |  |  |  |  |
-| 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  |  |  | 30 743 475 |  | 30 743 475 | 30 743 475 |
-| + |  |  | 17 904 |  | 29 313 506 |  |  | 29 331 410 |
-|  | (libellé modifié) |  |  |  |  |  |  |  |
-| 03 | Soutien aux établissements d’enseignement spécialisé |  |  |  | 29 228 000 |  | 29 228 000 | 29 228 000 |
-| + |  |  |  |  | 26 765 502 |  |  | 26 765 502 |
-| 04 | Actions en faveur de l’accès à la culture |  | 1 781 766 |  | 50 415 402 |  | 52 197 168 | 52 197 168 |
-| + |  |  | 2 413 585 | -5 014 217 | 48 604 674 |  |  | 46 004 042 |
-| 06 | Action culturelle internationale |  |  |  | 9 245 658 |  | 9 245 658 | 9 245 658 |
-| + |  |  | 1 083 466 |  | 7 754 102 |  |  | 8 837 568 |
-| 07 | Fonctions de soutien du ministère | 642 205 246 | 76 280 559 | 9 155 054 |  |  | 727 640 859 | 727 907 521 |
-| + |  | 630 881 639 | 84 801 901 | 3 665 466 | 14 645 |  |  | 719 363 651 |
-| Total des AE prévues en LFI |  | 642 205 246 | 215 298 373 | 12 997 524 | 187 012 638 |  | 1 057 513 781 | 1 060 125 443 |
-| Total des AE consommées |  | 630 881 639 | 214 506 392 | 12 093 792 | 179 455 960 | 7 476 026 |  | 1 044 413 809 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2012 |  | 137 236 048 | 3 842 470 | 67 380 103 |  | 208 458 621 | 210 803 621 |
+| + |  | Consommation 2012 |  | 126 189 536 | 13 442 543 | 67 003 531 | 7 476 026 |  | 214 111 636 |
+| + | insertion professionnelle |  |  |  |  |  |  |  |  |
+| 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle | Prévision LFI 2012 |  |  |  | 30 743 475 |  | 30 743 475 | 30 743 475 |
+| + |  | Consommation 2012 |  | 17 904 |  | 29 313 506 |  |  | 29 331 410 |
+| + | (libellé modifié) |  |  |  |  |  |  |  |  |
+| 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2012 |  |  |  | 29 228 000 |  | 29 228 000 | 29 228 000 |
+| + |  | Consommation 2012 |  |  |  | 26 765 502 |  |  | 26 765 502 |
+| 04 | Actions en faveur de l’accès à la culture | Prévision LFI 2012 |  | 1 781 766 |  | 50 415 402 |  | 52 197 168 | 52 197 168 |
+| + |  | Consommation 2012 |  | 2 413 585 | -5 014 217 | 48 604 674 |  |  | 46 004 042 |
+| 06 | Action culturelle internationale | Prévision LFI 2012 |  |  |  | 9 245 658 |  | 9 245 658 | 9 245 658 |
+| + |  | Consommation 2012 |  | 1 083 466 |  | 7 754 102 |  |  | 8 837 568 |
+| 07 | Fonctions de soutien du ministère | Prévision LFI 2012 | 642 205 246 | 76 280 559 | 9 155 054 |  |  | 727 640 859 | 727 907 521 |
+| + |  | Consommation 2012 | 630 881 639 | 84 801 901 | 3 665 466 | 14 645 |  |  | 719 363 651 |
+| Total des AE prévues en LFI |  |  | 642 205 246 | 215 298 373 | 12 997 524 | 187 012 638 |  | 1 057 513 781 | 1 060 125 443 |
+| Total des AE consommées |  |  | 630 881 639 | 214 506 392 | 12 093 792 | 179 455 960 | 7 476 026 |  | 1 044 413 809 |
 <!-- /tableau -->
 
 #### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p222-t519 pages=222 -->
+<!-- tableau id=p222-t519 pages=222 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2012 |  |  |  |  |  |  |  |  |
-| Consommation 2012 |  |  |  |  |  |  |  |  |
-| 01 | Soutien aux établissements d’enseignement supérieur et |  | 137 236 048 | 15 157 470 | 74 131 353 |  | 226 524 871 | 228 869 871 |
-| + |  |  | 126 109 185 | 22 103 168 | 67 389 046 | 7 476 026 |  | 223 077 425 |
-|  | insertion professionnelle |  |  |  |  |  |  |  |
-| 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle |  |  |  | 31 889 878 |  | 31 889 878 | 31 889 878 |
-| + |  |  | 17 904 |  | 29 317 026 |  |  | 29 334 930 |
-|  | (libellé modifié) |  |  |  |  |  |  |  |
-| 03 | Soutien aux établissements d’enseignement spécialisé |  |  |  | 29 228 000 |  | 29 228 000 | 29 228 000 |
-| + |  |  |  |  | 27 301 053 |  |  | 27 301 053 |
-| 04 | Actions en faveur de l’accès à la culture |  | 1 781 766 |  | 50 205 402 |  | 51 987 168 | 51 987 168 |
-| + |  |  | 2 463 263 | 0 | 47 282 486 |  |  | 49 745 749 |
-| 06 | Action culturelle internationale |  |  |  | 9 245 658 |  | 9 245 658 | 9 245 658 |
-| + |  |  | 1 059 113 |  | 7 754 102 |  |  | 8 813 215 |
-| 07 | Fonctions de soutien du ministère | 642 205 246 | 79 985 031 | 8 455 054 |  |  | 730 645 331 | 730 911 993 |
-| + |  | 630 881 639 | 87 290 174 | 4 353 995 | 53 638 |  |  | 722 579 446 |
-| Total des CP prévus en LFI |  | 642 205 246 | 219 002 845 | 23 612 524 | 194 700 291 |  | 1 079 520 906 | 1 082 132 568 |
-| Total des CP consommés |  | 630 881 639 | 216 939 639 | 26 457 163 | 179 097 351 | 7 476 026 |  | 1 060 851 818 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2012 |  | 137 236 048 | 15 157 470 | 74 131 353 |  | 226 524 871 | 228 869 871 |
+| + |  | Consommation 2012 |  | 126 109 185 | 22 103 168 | 67 389 046 | 7 476 026 |  | 223 077 425 |
+| + | insertion professionnelle |  |  |  |  |  |  |  |  |
+| 02 | Soutien à la démocratisation et à l’éducation artistique et culturelle | Prévision LFI 2012 |  |  |  | 31 889 878 |  | 31 889 878 | 31 889 878 |
+| + |  | Consommation 2012 |  | 17 904 |  | 29 317 026 |  |  | 29 334 930 |
+| + | (libellé modifié) |  |  |  |  |  |  |  |  |
+| 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2012 |  |  |  | 29 228 000 |  | 29 228 000 | 29 228 000 |
+| + |  | Consommation 2012 |  |  |  | 27 301 053 |  |  | 27 301 053 |
+| 04 | Actions en faveur de l’accès à la culture | Prévision LFI 2012 |  | 1 781 766 |  | 50 205 402 |  | 51 987 168 | 51 987 168 |
+| + |  | Consommation 2012 |  | 2 463 263 | 0 | 47 282 486 |  |  | 49 745 749 |
+| 06 | Action culturelle internationale | Prévision LFI 2012 |  |  |  | 9 245 658 |  | 9 245 658 | 9 245 658 |
+| + |  | Consommation 2012 |  | 1 059 113 |  | 7 754 102 |  |  | 8 813 215 |
+| 07 | Fonctions de soutien du ministère | Prévision LFI 2012 | 642 205 246 | 79 985 031 | 8 455 054 |  |  | 730 645 331 | 730 911 993 |
+| + |  | Consommation 2012 | 630 881 639 | 87 290 174 | 4 353 995 | 53 638 |  |  | 722 579 446 |
+| Total des CP prévus en LFI |  |  | 642 205 246 | 219 002 845 | 23 612 524 | 194 700 291 |  | 1 079 520 906 | 1 082 132 568 |
+| Total des CP consommés |  |  | 630 881 639 | 216 939 639 | 26 457 163 | 179 097 351 | 7 476 026 |  | 1 060 851 818 |
 <!-- /tableau -->
 
 <!-- p. 223 -->
@@ -7758,28 +7738,28 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
 #### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p230-t221 pages=230 -->
+<!-- tableau id=p230-t221 pages=230 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et |  | 218 178 658 | 218 178 658 |  | 232 238 500 | 235 538 500 |
-| + |  |  | 212 671 756 | 212 671 756 |  | 227 419 879 | 227 419 879 |
-|  | insertion professionnelle |  |  |  |  |  |  |
-| 02 | Soutien à la démocratisation et à l’éducation artistique et |  | 83 737 114 | 83 737 114 |  | 83 737 114 | 83 737 114 |
-| + |  |  | 71 823 533 | 71 823 533 |  | 76 895 579 | 76 895 579 |
-|  | culturelle (libellé modifié) |  |  |  |  |  |  |
-| 03 | Soutien aux établissements d’enseignement spécialisé |  | 21 921 000 | 21 921 000 |  | 21 921 000 | 21 921 000 |
-| + |  |  | 20 122 834 | 20 122 834 |  | 20 334 767 | 20 334 767 |
-| 06 | Action culturelle internationale |  | 6 150 932 | 6 150 932 |  | 6 150 932 | 6 150 932 |
-| + |  |  | 6 265 707 | 6 265 707 |  | 5 745 993 | 5 745 993 |
-| 07 | Fonctions de soutien du ministère | 659 539 911 | 84 223 834 | 744 264 913 | 659 539 911 | 82 308 124 | 742 349 203 |
-| + |  | 642 346 757 | 82 887 945 | 725 234 702 | 642 346 757 | 85 834 864 | 728 181 621 |
-| Total des crédits prévus en LFI |  | 659 539 911 | 414 211 538 | 1 074 252 617 | 659 539 911 | 426 355 670 | 1 089 696 749 |
-| Ouvertures / annulations y.c. FDC et ADP |  | -16 968 253 | \+1 825 067 | -15 143 186 | -16 968 253 | -3 184 733 | -20 152 986 |
-| Total des crédits ouverts |  | 642 571 658 | 416 036 605 | 1 058 608 263 | 642 571 658 | 423 170 937 | 1 065 742 595 |
-| Total des crédits consommés |  | 642 346 757 | 393 771 775 | 1 036 118 532 | 642 346 757 | 416 231 082 | 1 058 577 839 |
-| Crédits ouverts - crédits consommés |  | \+224 901 | \+22 264 830 | \+22 489 731 | \+224 901 | \+6 939 855 | \+7 164 756 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI |  | 218 178 658 | 218 178 658 |  | 232 238 500 | 235 538 500 |
+| + |  | Consommation |  | 212 671 756 | 212 671 756 |  | 227 419 879 | 227 419 879 |
+| + | insertion professionnelle |  |  |  |  |  |  |  |
+| 02 | Soutien à la démocratisation et à l’éducation artistique et | Prévision LFI |  | 83 737 114 | 83 737 114 |  | 83 737 114 | 83 737 114 |
+| + |  | Consommation |  | 71 823 533 | 71 823 533 |  | 76 895 579 | 76 895 579 |
+| + | culturelle (libellé modifié) |  |  |  |  |  |  |  |
+| 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI |  | 21 921 000 | 21 921 000 |  | 21 921 000 | 21 921 000 |
+| + |  | Consommation |  | 20 122 834 | 20 122 834 |  | 20 334 767 | 20 334 767 |
+| 06 | Action culturelle internationale | Prévision LFI |  | 6 150 932 | 6 150 932 |  | 6 150 932 | 6 150 932 |
+| + |  | Consommation |  | 6 265 707 | 6 265 707 |  | 5 745 993 | 5 745 993 |
+| 07 | Fonctions de soutien du ministère | Prévision LFI | 659 539 911 | 84 223 834 | 744 264 913 | 659 539 911 | 82 308 124 | 742 349 203 |
+| + |  | Consommation | 642 346 757 | 82 887 945 | 725 234 702 | 642 346 757 | 85 834 864 | 728 181 621 |
+| Total des crédits prévus en LFI |  |  | 659 539 911 | 414 211 538 | 1 074 252 617 | 659 539 911 | 426 355 670 | 1 089 696 749 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | -16 968 253 | \+1 825 067 | -15 143 186 | -16 968 253 | -3 184 733 | -20 152 986 |
+| Total des crédits ouverts |  |  | 642 571 658 | 416 036 605 | 1 058 608 263 | 642 571 658 | 423 170 937 | 1 065 742 595 |
+| Total des crédits consommés |  |  | 642 346 757 | 393 771 775 | 1 036 118 532 | 642 346 757 | 416 231 082 | 1 058 577 839 |
+| Crédits ouverts - crédits consommés |  |  | \+224 901 | \+22 264 830 | \+22 489 731 | \+224 901 | \+6 939 855 | \+7 164 756 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -9171,19 +9151,19 @@ L’intégralité des crédits de la ligne « autres ressources » du tableau de
 
 Avertissement
 
-<!-- tableau id=p274-t678 pages=274-275 unite="(en milliers d’euros)" -->
+<!-- tableau id=p274-t678 pages=274-275 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Les dépenses 2013 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Compte de soutien cinéma, audiovisuel et multimédia |  |  | 935 439 | 123 725 | 1 059 164 |
-| + |  |  | 657 762 | 112 096 | 769 858 |
-| Gestion du CNC | 29 814 | 10 062 |  | 3 754 | 43 630 |
-| + | 29 048 | 10 289 | 150 000 | 1 683 | 191 020 |
-| Ressources affectées |  |  | 20 043 |  | 20 043 |
-| + |  |  | 11 993 |  | 11 993 |
-| Total des crédits prévus | 29 814 | 10 062 | 955 482 | 127 479 | 1 122 837 |
-| Total des crédits consommés | 29 048 | 10 289 | 819 755 | 113 779 | 972 871 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Compte de soutien cinéma, audiovisuel et multimédia | Prévision |  |  | 935 439 | 123 725 | 1 059 164 |
+| + | Consommation |  |  | 657 762 | 112 096 | 769 858 |
+| Gestion du CNC | Prévision | 29 814 | 10 062 |  | 3 754 | 43 630 |
+| + | Consommation | 29 048 | 10 289 | 150 000 | 1 683 | 191 020 |
+| Ressources affectées | Prévision |  |  | 20 043 |  | 20 043 |
+| + | Consommation |  |  | 11 993 |  | 11 993 |
+| Total des crédits prévus |  | 29 814 | 10 062 | 955 482 | 127 479 | 1 122 837 |
+| Total des crédits consommés |  | 29 048 | 10 289 | 819 755 | 113 779 | 972 871 |
 <!-- /tableau -->
 
 <!-- p. 275 -->

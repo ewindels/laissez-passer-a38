@@ -374,21 +374,21 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p016-t242 pages=16 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2010 | Autorisations d’engagement › 2011 | Crédits de paiement › 2010 | Crédits de paiement › 2011 |
-| --- | --- | --- | --- | --- |
-| 623 Edition et diffusion | 101 033 168 | 98 518 264 | 99 593 426 | 108 786 903 |
-| + | 99 028 028 | 93 303 219 | 87 906 828 | 97 488 508 |
-| › 01 Diffusion légale | 38 244 663 | 35 025 857 | 38 244 663 | 35 025 857 |
-| + | 30 714 095 | 32 734 562 | 29 323 861 | 32 378 193 |
-| › 02 Edition et information administrative | 62 788 505 | 63 492 407 | 61 348 763 | 73 761 046 |
-| + | 68 313 933 | 60 568 657 | 58 582 967 | 65 110 315 |
-| 624 Pilotage et activités de développement des publications | 98 394 255 | 84 328 786 | 93 272 779 | 84 406 932 |
-| + | 89 985 856 | 81 819 912 | 83 306 734 | 82 665 565 |
-| › 01 Pilotage, modernisation et activités numériques | 81 077 569 | 74 243 433 | 75 886 093 | 74 321 579 |
-| + | 74 273 042 | 72 212 611 | 68 732 846 | 73 185 608 |
-| › 02 Promotion et distribution des publications | 17 316 686 | 10 085 353 | 17 386 686 | 10 085 353 |
-| + | 15 712 814 | 9 607 301 | 14 573 888 | 9 479 957 |
+<!-- tableau id=p016-t242 pages=16 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2010 | Autorisations d’engagement › 2011 | Crédits de paiement › 2010 | Crédits de paiement › 2011 |
+| --- | --- | --- | --- | --- | --- |
+| 623 Edition et diffusion | Prévision LFI y.c. FDC et ADP | 101 033 168 | 98 518 264 | 99 593 426 | 108 786 903 |
+| + | Consommation | 99 028 028 | 93 303 219 | 87 906 828 | 97 488 508 |
+| › 01 Diffusion légale | Prévision LFI y.c. FDC et ADP | 38 244 663 | 35 025 857 | 38 244 663 | 35 025 857 |
+| + | Consommation | 30 714 095 | 32 734 562 | 29 323 861 | 32 378 193 |
+| › 02 Edition et information administrative | Prévision LFI y.c. FDC et ADP | 62 788 505 | 63 492 407 | 61 348 763 | 73 761 046 |
+| + | Consommation | 68 313 933 | 60 568 657 | 58 582 967 | 65 110 315 |
+| 624 Pilotage et activités de développement des publications | Prévision LFI y.c. FDC et ADP | 98 394 255 | 84 328 786 | 93 272 779 | 84 406 932 |
+| + | Consommation | 89 985 856 | 81 819 912 | 83 306 734 | 82 665 565 |
+| › 01 Pilotage, modernisation et activités numériques | Prévision LFI y.c. FDC et ADP | 81 077 569 | 74 243 433 | 75 886 093 | 74 321 579 |
+| + | Consommation | 74 273 042 | 72 212 611 | 68 732 846 | 73 185 608 |
+| › 02 Promotion et distribution des publications | Prévision LFI y.c. FDC et ADP | 17 316 686 | 10 085 353 | 17 386 686 | 10 085 353 |
+| + | Consommation | 15 712 814 | 9 607 301 | 14 573 888 | 9 479 957 |
 <!-- /tableau -->
 
 <!-- p. 17 -->

@@ -429,41 +429,41 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p015-t239 pages=15 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
-| --- | --- | --- | --- | --- |
-| 219 – Sport | 775 117 002 | 694 673 299 | 775 088 339 | 593 164 632 |
-| + | 668 129 672 | 518 642 277 | 639 026 388 | 520 463 252 |
-| 01 – Promotion du sport pour le plus grand nombre | 349 485 465 | 297 578 236 | 349 396 817 | 197 747 221 |
-| + | 359 397 787 | 236 796 050 | 323 691 179 | 239 294 941 |
-| 02 – Développement du sport de haut niveau | 343 670 823 | 314 955 146 | 343 579 660 | 313 126 346 |
-| + | 262 146 638 | 237 403 437 | 268 279 481 | 237 054 916 |
-| 03 – Prévention par le sport et protection des sportifs | 33 815 037 | 33 645 227 | 33 868 300 | 33 698 490 |
-| + | 21 647 239 | 20 953 605 | 21 950 890 | 20 793 809 |
-| 04 – Promotion des métiers du sport | 48 145 677 | 48 494 690 | 48 243 562 | 48 592 575 |
-| + | 24 938 009 | 23 489 185 | 25 104 839 | 23 319 586 |
-| 163 – Jeunesse et vie associative | 938 570 841 | 883 101 987 | 938 570 841 | 883 101 987 |
-| + | 769 640 849 | 822 119 475 | 772 517 592 | 833 714 296 |
-| 01 – Développement de la vie associative | 95 383 313 | 90 589 128 | 95 383 313 | 90 589 128 |
-| + | 84 997 032 | 72 858 928 | 84 217 506 | 73 265 230 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 164 343 984 | 147 266 484 | 164 343 984 | 147 266 484 |
-| + | 150 365 039 | 144 367 324 | 148 922 370 | 151 558 232 |
-| 04 – Développement du service civique | 518 796 356 | 579 359 187 | 518 796 356 | 579 359 187 |
-| + | 418 220 743 | 548 910 682 | 418 300 007 | 548 843 381 |
-| 06 – Service National Universel | 160 047 188 | 65 887 188 | 160 047 188 | 65 887 188 |
-| + | 116 058 035 | 55 982 540 | 121 077 710 | 60 047 453 |
-| 350 – Jeux olympiques et paralympiques 2024 | 42 910 000 | 3 253 000 | 133 650 000 | 48 205 300 |
-| + | 45 481 320 | -26 384 475 | 136 095 355 | -12 185 728 |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 42 760 000 | 3 253 000 | 103 500 000 | 48 205 300 |
-| + | 15 271 510 | -26 364 475 | 76 011 510 | -12 280 488 |
-| 02 – Comité d'organisation des jeux olympiques et paralympiques | 0 | 0 | 30 000 000 | 0 |
-| + | 29 900 000 | 0 | 59 900 000 | 0 |
-| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | 150 000 | 0 | 150 000 | 0 |
-| + | 309 810 | -20 000 | 183 845 | 94 761 |
-| 385 – Jeux olympiques et paralympiques d'hiver 2030 | 0 | 20 000 000 | 0 | 9 200 000 |
-| + | 0 | 19 105 400 | 0 | 8 899 400 |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 0 | 20 000 000 | 0 | 9 200 000 |
-| + Alpes 2030 | 0 | 19 105 400 | 0 | 8 899 400 |
+<!-- tableau id=p015-t239 pages=15 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
+| --- | --- | --- | --- | --- | --- |
+| 219 – Sport | Prévision LFI y.c. FdC et AdP | 775 117 002 | 694 673 299 | 775 088 339 | 593 164 632 |
+| + | Consommation | 668 129 672 | 518 642 277 | 639 026 388 | 520 463 252 |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI y.c. FdC et AdP | 349 485 465 | 297 578 236 | 349 396 817 | 197 747 221 |
+| + | Consommation | 359 397 787 | 236 796 050 | 323 691 179 | 239 294 941 |
+| 02 – Développement du sport de haut niveau | Prévision LFI y.c. FdC et AdP | 343 670 823 | 314 955 146 | 343 579 660 | 313 126 346 |
+| + | Consommation | 262 146 638 | 237 403 437 | 268 279 481 | 237 054 916 |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI y.c. FdC et AdP | 33 815 037 | 33 645 227 | 33 868 300 | 33 698 490 |
+| + | Consommation | 21 647 239 | 20 953 605 | 21 950 890 | 20 793 809 |
+| 04 – Promotion des métiers du sport | Prévision LFI y.c. FdC et AdP | 48 145 677 | 48 494 690 | 48 243 562 | 48 592 575 |
+| + | Consommation | 24 938 009 | 23 489 185 | 25 104 839 | 23 319 586 |
+| 163 – Jeunesse et vie associative | Prévision LFI y.c. FdC et AdP | 938 570 841 | 883 101 987 | 938 570 841 | 883 101 987 |
+| + | Consommation | 769 640 849 | 822 119 475 | 772 517 592 | 833 714 296 |
+| 01 – Développement de la vie associative | Prévision LFI y.c. FdC et AdP | 95 383 313 | 90 589 128 | 95 383 313 | 90 589 128 |
+| + | Consommation | 84 997 032 | 72 858 928 | 84 217 506 | 73 265 230 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI y.c. FdC et AdP | 164 343 984 | 147 266 484 | 164 343 984 | 147 266 484 |
+| + | Consommation | 150 365 039 | 144 367 324 | 148 922 370 | 151 558 232 |
+| 04 – Développement du service civique | Prévision LFI y.c. FdC et AdP | 518 796 356 | 579 359 187 | 518 796 356 | 579 359 187 |
+| + | Consommation | 418 220 743 | 548 910 682 | 418 300 007 | 548 843 381 |
+| 06 – Service National Universel | Prévision LFI y.c. FdC et AdP | 160 047 188 | 65 887 188 | 160 047 188 | 65 887 188 |
+| + | Consommation | 116 058 035 | 55 982 540 | 121 077 710 | 60 047 453 |
+| 350 – Jeux olympiques et paralympiques 2024 | Prévision LFI y.c. FdC et AdP | 42 910 000 | 3 253 000 | 133 650 000 | 48 205 300 |
+| + | Consommation | 45 481 320 | -26 384 475 | 136 095 355 | -12 185 728 |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI y.c. FdC et AdP | 42 760 000 | 3 253 000 | 103 500 000 | 48 205 300 |
+| + | Consommation | 15 271 510 | -26 364 475 | 76 011 510 | -12 280 488 |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | Prévision LFI y.c. FdC et AdP | 0 | 0 | 30 000 000 | 0 |
+| + | Consommation | 29 900 000 | 0 | 59 900 000 | 0 |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | Prévision LFI y.c. FdC et AdP | 150 000 | 0 | 150 000 | 0 |
+| + | Consommation | 309 810 | -20 000 | 183 845 | 94 761 |
+| 385 – Jeux olympiques et paralympiques d'hiver 2030 | Prévision LFI y.c. FdC et AdP | 0 | 20 000 000 | 0 | 9 200 000 |
+| + | Consommation | 0 | 19 105 400 | 0 | 8 899 400 |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI y.c. FdC et AdP | 0 | 20 000 000 | 0 | 9 200 000 |
+| + Alpes 2030 | Consommation | 0 | 19 105 400 | 0 | 8 899 400 |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -471,65 +471,65 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p016-t239 pages=16-17 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
-| --- | --- | --- | --- | --- |
-| 219 – Sport | 775 117 002 | 694 673 299 | 775 088 339 | 593 164 632 |
-| + | 668 129 672 | 518 642 277 | 639 026 388 | 520 463 252 |
-| Titre 2. Dépenses de personnel | 129 488 048 | 132 382 134 | 129 488 048 | 132 382 134 |
-| + | 130 915 399 | 129 856 494 | 130 915 399 | 129 856 494 |
-| Autres dépenses : | 645 628 954 | 562 291 165 | 645 600 291 | 460 782 498 |
-| + | 537 214 273 | 388 785 783 | 508 110 989 | 390 606 759 |
-| Titre 3. Dépenses de fonctionnement | 76 067 157 | 76 969 243 | 75 904 657 | 77 131 743 |
-| + | 87 968 846 | 77 458 342 | 90 149 264 | 77 808 076 |
-| Titre 5. Dépenses d’investissement | 4 700 000 | 5 360 632 | 8 160 904 | 7 669 332 |
-| + | 4 202 113 | 5 363 275 | 8 722 750 | 6 278 817 |
-| Titre 6. Dépenses d’intervention | 564 861 797 | 479 961 290 | 560 881 930 | 375 981 423 |
-| + | 445 504 114 | 305 964 166 | 409 046 975 | 306 519 866 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 652 800 | 0 |
-| + | -460 800 | 0 | 192 000 | 0 |
-| 163 – Jeunesse et vie associative | 938 570 841 | 883 101 987 | 938 570 841 | 883 101 987 |
-| + | 769 640 849 | 822 119 475 | 772 517 592 | 833 714 296 |
-| Titre 2. Dépenses de personnel | 40 952 981 | 27 324 000 | 40 952 981 | 27 324 000 |
-| + | 16 601 447 | 6 138 120 | 16 601 447 | 6 138 120 |
-| Autres dépenses : | 897 617 860 | 855 777 987 | 897 617 860 | 855 777 987 |
-| + | 753 039 402 | 815 981 355 | 755 916 145 | 827 576 176 |
-| Titre 3. Dépenses de fonctionnement | 643 901 617 | 623 601 369 | 643 901 617 | 623 601 369 |
-| + | 517 550 008 | 600 174 078 | 522 485 362 | 604 801 760 |
-| Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 52 598 | 0 | 52 598 | 0 |
-| Titre 6. Dépenses d’intervention | 253 716 243 | 232 176 618 | 253 716 243 | 232 176 618 |
-| + | 235 436 796 | 215 807 277 | 233 378 185 | 222 774 416 |
-| 350 – Jeux olympiques et paralympiques 2024 | 42 910 000 | 3 253 000 | 133 650 000 | 48 205 300 |
-| + | 45 481 320 | -26 384 475 | 136 095 355 | -12 185 728 |
-| › Titre 3. Dépenses de fonctionnement | 18 500 000 | 3 253 000 | 18 500 000 | 3 253 000 |
-| + | 15 211 133 | 3 158 442 | 15 096 373 | 2 637 515 |
-| › Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 9 000 000 |
-| + | 6 694 | 0 | 13 131 755 | 3 750 000 |
-| › Titre 6. Dépenses d’intervention | 24 410 000 | 0 | 115 150 000 | 35 952 300 |
-| + | 30 263 493 | -29 542 917 | 107 867 227 | -18 573 242 |
-| 385 – Jeux olympiques et paralympiques d'hiver 2030 | 0 | 20 000 000 | 0 | 9 200 000 |
-| + | 0 | 19 105 400 | 0 | 8 899 400 |
-| › Titre 3. Dépenses de fonctionnement | 0 | 2 000 000 | 0 | 2 000 000 |
-| + | 0 | 1 830 417 | 0 | 1 830 417 |
-| › Titre 5. Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 0 | 13 006 487 | 0 | 5 045 807 |
-| › Titre 6. Dépenses d’intervention | 0 | 18 000 000 | 0 | 7 200 000 |
-| + | 0 | 4 268 496 | 0 | 2 023 176 |
-| Total | 1 756 597 843 | 1 601 028 286 | 1 847 309 180 | 1 533 671 919 |
-| + | 1 483 251 842 | 1 333 482 676 | 1 547 639 335 | 1 350 891 221 |
-| Titre 2. Dépenses de personnel | 170 441 029 | 159 706 134 | 170 441 029 | 159 706 134 |
-| + | 147 516 847 | 135 994 614 | 147 516 847 | 135 994 614 |
-| Autres dépenses : | 1 586 156 814 | 1 441 322 152 | 1 676 868 151 | 1 373 965 785 |
-| + | 1 335 734 995 | 1 197 488 062 | 1 400 122 489 | 1 214 896 606 |
-| Titre 3. Dépenses de fonctionnement | 738 468 774 | 705 823 612 | 738 306 274 | 705 986 112 |
-| + | 620 729 987 | 682 621 279 | 627 730 998 | 687 077 767 |
-| Titre 5. Dépenses d’investissement | 4 700 000 | 5 360 632 | 8 160 904 | 16 669 332 |
-| + | 4 261 405 | 18 369 762 | 21 907 104 | 15 074 624 |
-| Titre 6. Dépenses d’intervention | 842 988 040 | 730 137 908 | 929 748 173 | 651 310 341 |
-| + | 711 204 403 | 496 497 022 | 750 292 387 | 512 744 215 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 652 800 | 0 |
-| + | -460 800 | 0 | 192 000 | 0 |
+<!-- tableau id=p016-t239 pages=16-17 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2024 | Autorisations d'engagement › 2025 | Crédits de paiement › 2024 | Crédits de paiement › 2025 |
+| --- | --- | --- | --- | --- | --- |
+| 219 – Sport | Prévision LFI y.c. FdC et AdP | 775 117 002 | 694 673 299 | 775 088 339 | 593 164 632 |
+| + | Consommation | 668 129 672 | 518 642 277 | 639 026 388 | 520 463 252 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 129 488 048 | 132 382 134 | 129 488 048 | 132 382 134 |
+| + | Consommation | 130 915 399 | 129 856 494 | 130 915 399 | 129 856 494 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 645 628 954 | 562 291 165 | 645 600 291 | 460 782 498 |
+| + | Consommation | 537 214 273 | 388 785 783 | 508 110 989 | 390 606 759 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 76 067 157 | 76 969 243 | 75 904 657 | 77 131 743 |
+| + | Consommation | 87 968 846 | 77 458 342 | 90 149 264 | 77 808 076 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 4 700 000 | 5 360 632 | 8 160 904 | 7 669 332 |
+| + | Consommation | 4 202 113 | 5 363 275 | 8 722 750 | 6 278 817 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 564 861 797 | 479 961 290 | 560 881 930 | 375 981 423 |
+| + | Consommation | 445 504 114 | 305 964 166 | 409 046 975 | 306 519 866 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 652 800 | 0 |
+| + | Consommation | -460 800 | 0 | 192 000 | 0 |
+| 163 – Jeunesse et vie associative | Prévision LFI y.c. FdC et AdP | 938 570 841 | 883 101 987 | 938 570 841 | 883 101 987 |
+| + | Consommation | 769 640 849 | 822 119 475 | 772 517 592 | 833 714 296 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 40 952 981 | 27 324 000 | 40 952 981 | 27 324 000 |
+| + | Consommation | 16 601 447 | 6 138 120 | 16 601 447 | 6 138 120 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 897 617 860 | 855 777 987 | 897 617 860 | 855 777 987 |
+| + | Consommation | 753 039 402 | 815 981 355 | 755 916 145 | 827 576 176 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 643 901 617 | 623 601 369 | 643 901 617 | 623 601 369 |
+| + | Consommation | 517 550 008 | 600 174 078 | 522 485 362 | 604 801 760 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 52 598 | 0 | 52 598 | 0 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 253 716 243 | 232 176 618 | 253 716 243 | 232 176 618 |
+| + | Consommation | 235 436 796 | 215 807 277 | 233 378 185 | 222 774 416 |
+| 350 – Jeux olympiques et paralympiques 2024 | Prévision LFI y.c. FdC et AdP | 42 910 000 | 3 253 000 | 133 650 000 | 48 205 300 |
+| + | Consommation | 45 481 320 | -26 384 475 | 136 095 355 | -12 185 728 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 18 500 000 | 3 253 000 | 18 500 000 | 3 253 000 |
+| + | Consommation | 15 211 133 | 3 158 442 | 15 096 373 | 2 637 515 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 9 000 000 |
+| + | Consommation | 6 694 | 0 | 13 131 755 | 3 750 000 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 24 410 000 | 0 | 115 150 000 | 35 952 300 |
+| + | Consommation | 30 263 493 | -29 542 917 | 107 867 227 | -18 573 242 |
+| 385 – Jeux olympiques et paralympiques d'hiver 2030 | Prévision LFI y.c. FdC et AdP | 0 | 20 000 000 | 0 | 9 200 000 |
+| + | Consommation | 0 | 19 105 400 | 0 | 8 899 400 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 0 | 2 000 000 | 0 | 2 000 000 |
+| + | Consommation | 0 | 1 830 417 | 0 | 1 830 417 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 0 | 13 006 487 | 0 | 5 045 807 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 18 000 000 | 0 | 7 200 000 |
+| + | Consommation | 0 | 4 268 496 | 0 | 2 023 176 |
+| Total | Prévision LFI y.c. FdC et AdP | 1 756 597 843 | 1 601 028 286 | 1 847 309 180 | 1 533 671 919 |
+| + | Consommation | 1 483 251 842 | 1 333 482 676 | 1 547 639 335 | 1 350 891 221 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 170 441 029 | 159 706 134 | 170 441 029 | 159 706 134 |
+| + | Consommation | 147 516 847 | 135 994 614 | 147 516 847 | 135 994 614 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 1 586 156 814 | 1 441 322 152 | 1 676 868 151 | 1 373 965 785 |
+| + | Consommation | 1 335 734 995 | 1 197 488 062 | 1 400 122 489 | 1 214 896 606 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 738 468 774 | 705 823 612 | 738 306 274 | 705 986 112 |
+| + | Consommation | 620 729 987 | 682 621 279 | 627 730 998 | 687 077 767 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 4 700 000 | 5 360 632 | 8 160 904 | 16 669 332 |
+| + | Consommation | 4 261 405 | 18 369 762 | 21 907 104 | 15 074 624 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 842 988 040 | 730 137 908 | 929 748 173 | 651 310 341 |
+| + | Consommation | 711 204 403 | 496 497 022 | 750 292 387 | 512 744 215 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 652 800 | 0 |
+| + | Consommation | -460 800 | 0 | 192 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -1018,46 +1018,46 @@ Pour l’année 2025, la collecte des données est encore en cours au moment de 
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p034-t244 pages=34 -->
+<!-- tableau id=p034-t244 pages=34 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 39 343 970 | 9 826 327 |  | 248 392 939 | 297 563 236 | 297 578 236 |
-| + | 129 856 494 | 12 512 728 |  | 94 426 828 | 236 796 050 |  |
-| 02 – Développement du sport de haut niveau | 63 278 659 | 43 104 516 | 5 360 632 | 203 211 339 | 314 955 146 | 314 955 146 |
-| + |  | 43 850 687 | 5 363 275 | 188 189 475 | 237 403 437 |  |
-| 03 – Prévention par le sport et protection des sportifs | 7 995 882 | 805 169 |  | 24 844 176 | 33 645 227 | 33 645 227 |
-| + |  | 972 573 |  | 19 981 031 | 20 953 605 |  |
-| 04 – Promotion des métiers du sport | 21 763 623 | 23 233 231 |  | 3 497 836 | 48 494 690 | 48 494 690 |
-| + |  | 20 122 354 |  | 3 366 831 | 23 489 185 |  |
-| Total des AE prévues en LFI 132 382 134 76 969 243 5 360 632 479 946 290 |  |  |  |  | 694 658 299 | 694 673 299 |
-| Ouvertures / annulations par FdC et AdP |  | \+1 813 427 (hors titre 2) |  |  | \+1 813 427 |  |
-| Ouvertures / annulations +39 150 -171 987 783 (hors titre 2) hors FdC et AdP |  |  |  |  | -171 948 633 |  |
-| Total des AE ouvertes 132 421 284 392 101 809 (hors titre 2) |  |  |  |  | 524 523 093 |  |
-| Total des AE consommées 129 856 494 77 458 342 5 363 275 305 964 166 |  |  |  |  | 518 642 277 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2025 | 39 343 970 | 9 826 327 |  | 248 392 939 | 297 563 236 | 297 578 236 |
+| + | Consommation 2025 | 129 856 494 | 12 512 728 |  | 94 426 828 | 236 796 050 |  |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2025 | 63 278 659 | 43 104 516 | 5 360 632 | 203 211 339 | 314 955 146 | 314 955 146 |
+| + | Consommation 2025 |  | 43 850 687 | 5 363 275 | 188 189 475 | 237 403 437 |  |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2025 | 7 995 882 | 805 169 |  | 24 844 176 | 33 645 227 | 33 645 227 |
+| + | Consommation 2025 |  | 972 573 |  | 19 981 031 | 20 953 605 |  |
+| 04 – Promotion des métiers du sport | Prévision LFI 2025 | 21 763 623 | 23 233 231 |  | 3 497 836 | 48 494 690 | 48 494 690 |
+| + | Consommation 2025 |  | 20 122 354 |  | 3 366 831 | 23 489 185 |  |
+| Total des AE prévues en LFI 132 382 134 76 969 243 5 360 632 479 946 290 |  |  |  |  |  | 694 658 299 | 694 673 299 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+1 813 427 (hors titre 2) |  |  | \+1 813 427 |  |
+| Ouvertures / annulations +39 150 -171 987 783 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -171 948 633 |  |
+| Total des AE ouvertes 132 421 284 392 101 809 (hors titre 2) |  |  |  |  |  | 524 523 093 |  |
+| Total des AE consommées 129 856 494 77 458 342 5 363 275 305 964 166 |  |  |  |  |  | 518 642 277 |  |
 <!-- /tableau -->
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p034-t503 pages=34 -->
+<!-- tableau id=p034-t503 pages=34 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 39 343 970 | 9 926 327 |  | 148 461 924 | 197 732 221 | 197 747 221 |
-| + | 129 856 494 | 13 198 894 |  | 96 239 553 | 239 294 941 |  |
-| 02 – Développement du sport de haut niveau | 63 278 659 | 43 167 016 | 7 669 332 | 199 011 339 | 313 126 346 | 313 126 346 |
-| + |  | 43 857 265 | 6 278 817 | 186 918 835 | 237 054 916 |  |
-| 03 – Prévention par le sport et protection des sportifs | 7 995 882 | 805 169 |  | 24 897 439 | 33 698 490 | 33 698 490 |
-| + |  | 809 163 |  | 19 984 646 | 20 793 809 |  |
-| 04 – Promotion des métiers du sport | 21 763 623 | 23 233 231 |  | 3 595 721 | 48 592 575 | 48 592 575 |
-| + |  | 19 942 754 |  | 3 376 831 | 23 319 586 |  |
-| Total des CP prévus en LFI 132 382 134 77 131 743 7 669 332 375 966 423 |  |  |  |  | 593 149 632 | 593 164 632 |
-| Ouvertures / annulations par FdC et AdP |  | \+1 813 427 (hors titre 2) |  |  | \+1 813 427 |  |
-| Ouvertures / annulations +39 150 -70 904 806 (hors titre 2) hors FdC et AdP |  |  |  |  | -70 865 656 |  |
-| Total des CP ouverts 132 421 284 391 676 119 (hors titre 2) |  |  |  |  | 524 097 403 |  |
-| Total des CP consommés 129 856 494 77 808 076 6 278 817 306 519 866 |  |  |  |  | 520 463 252 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2025 | 39 343 970 | 9 926 327 |  | 148 461 924 | 197 732 221 | 197 747 221 |
+| + | Consommation 2025 | 129 856 494 | 13 198 894 |  | 96 239 553 | 239 294 941 |  |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2025 | 63 278 659 | 43 167 016 | 7 669 332 | 199 011 339 | 313 126 346 | 313 126 346 |
+| + | Consommation 2025 |  | 43 857 265 | 6 278 817 | 186 918 835 | 237 054 916 |  |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2025 | 7 995 882 | 805 169 |  | 24 897 439 | 33 698 490 | 33 698 490 |
+| + | Consommation 2025 |  | 809 163 |  | 19 984 646 | 20 793 809 |  |
+| 04 – Promotion des métiers du sport | Prévision LFI 2025 | 21 763 623 | 23 233 231 |  | 3 595 721 | 48 592 575 | 48 592 575 |
+| + | Consommation 2025 |  | 19 942 754 |  | 3 376 831 | 23 319 586 |  |
+| Total des CP prévus en LFI 132 382 134 77 131 743 7 669 332 375 966 423 |  |  |  |  |  | 593 149 632 | 593 164 632 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+1 813 427 (hors titre 2) |  |  | \+1 813 427 |  |
+| Ouvertures / annulations +39 150 -70 904 806 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -70 865 656 |  |
+| Total des CP ouverts 132 421 284 391 676 119 (hors titre 2) |  |  |  |  |  | 524 097 403 |  |
+| Total des CP consommés 129 856 494 77 808 076 6 278 817 306 519 866 |  |  |  |  |  | 520 463 252 |  |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -1067,40 +1067,40 @@ Pour l’année 2025, la collecte des données est encore en cours au moment de 
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p035-t175 pages=35 -->
+<!-- tableau id=p035-t175 pages=35 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le | 39 001 800 | 9 400 200 |  | 301 068 465 |  | 349 470 465 | 349 485 465 |
-| + plus grand nombre | 130 915 399 | 24 307 666 | -233 | 204 174 954 |  |  | 359 397 787 |
-| 02 – Développement du sport de | 60 885 281 | 43 349 222 | 4 700 000 | 234 736 320 |  | 343 670 823 | 343 670 823 |
-| + haut niveau |  | 43 255 749 | 4 202 345 | 215 149 344 | -460 800 |  | 262 146 638 |
-| 03 – Prévention par le sport et | 7 665 692 | 805 169 |  | 25 344 176 |  | 33 815 037 | 33 815 037 |
-| + protection des sportifs |  | 696 698 |  | 20 950 541 |  |  | 21 647 239 |
-| 04 – Promotion des métiers du | 21 935 275 | 22 512 566 |  | 3 697 836 |  | 48 145 677 | 48 145 677 |
-| + sport |  | 19 708 734 |  | 5 229 275 |  |  | 24 938 009 |
-| Total des AE prévues en LFI 129 488 048 76 067 157 4 700 000 564 846 797 0 |  |  |  |  |  | 775 102 002 | 775 117 002 |
-| Total des AE consommées 130 915 399 87 968 846 4 202 113 445 504 114 -460 800 |  |  |  |  |  |  | 668 129 672 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le | Prévision LFI 2024 | 39 001 800 | 9 400 200 |  | 301 068 465 |  | 349 470 465 | 349 485 465 |
+| + plus grand nombre | Consommation 2024 | 130 915 399 | 24 307 666 | -233 | 204 174 954 |  |  | 359 397 787 |
+| 02 – Développement du sport de | Prévision LFI 2024 | 60 885 281 | 43 349 222 | 4 700 000 | 234 736 320 |  | 343 670 823 | 343 670 823 |
+| + haut niveau | Consommation 2024 |  | 43 255 749 | 4 202 345 | 215 149 344 | -460 800 |  | 262 146 638 |
+| 03 – Prévention par le sport et | Prévision LFI 2024 | 7 665 692 | 805 169 |  | 25 344 176 |  | 33 815 037 | 33 815 037 |
+| + protection des sportifs | Consommation 2024 |  | 696 698 |  | 20 950 541 |  |  | 21 647 239 |
+| 04 – Promotion des métiers du | Prévision LFI 2024 | 21 935 275 | 22 512 566 |  | 3 697 836 |  | 48 145 677 | 48 145 677 |
+| + sport | Consommation 2024 |  | 19 708 734 |  | 5 229 275 |  |  | 24 938 009 |
+| Total des AE prévues en LFI 129 488 048 76 067 157 4 700 000 564 846 797 0 |  |  |  |  |  |  | 775 102 002 | 775 117 002 |
+| Total des AE consommées 130 915 399 87 968 846 4 202 113 445 504 114 -460 800 |  |  |  |  |  |  |  | 668 129 672 |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p035-t384 pages=35 -->
+<!-- tableau id=p035-t384 pages=35 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le | 39 001 800 | 9 300 200 |  | 301 079 817 |  | 349 381 817 | 349 396 817 |
-| + plus grand nombre | 130 915 399 | 26 370 930 |  | 166 404 849 |  |  | 323 691 179 |
-| 02 – Développement du sport de | 60 885 281 | 43 286 722 | 8 160 904 | 230 593 953 | 652 800 | 343 579 660 | 343 579 660 |
-| + haut niveau |  | 43 244 931 | 8 722 750 | 216 119 799 | 192 000 |  | 268 279 481 |
-| 03 – Prévention par le sport et | 7 665 692 | 805 169 |  | 25 397 439 |  | 33 868 300 | 33 868 300 |
-| + protection des sportifs |  | 906 249 |  | 21 044 641 |  |  | 21 950 890 |
-| 04 – Promotion des métiers du | 21 935 275 | 22 512 566 |  | 3 795 721 |  | 48 243 562 | 48 243 562 |
-| + sport |  | 19 627 154 |  | 5 477 685 |  |  | 25 104 839 |
-| Total des CP prévus en LFI 129 488 048 75 904 657 8 160 904 560 866 930 652 800 |  |  |  |  |  | 775 073 339 | 775 088 339 |
-| Total des CP consommés 130 915 399 90 149 264 8 722 750 409 046 975 192 000 |  |  |  |  |  |  | 639 026 388 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le | Prévision LFI 2024 | 39 001 800 | 9 300 200 |  | 301 079 817 |  | 349 381 817 | 349 396 817 |
+| + plus grand nombre | Consommation 2024 | 130 915 399 | 26 370 930 |  | 166 404 849 |  |  | 323 691 179 |
+| 02 – Développement du sport de | Prévision LFI 2024 | 60 885 281 | 43 286 722 | 8 160 904 | 230 593 953 | 652 800 | 343 579 660 | 343 579 660 |
+| + haut niveau | Consommation 2024 |  | 43 244 931 | 8 722 750 | 216 119 799 | 192 000 |  | 268 279 481 |
+| 03 – Prévention par le sport et | Prévision LFI 2024 | 7 665 692 | 805 169 |  | 25 397 439 |  | 33 868 300 | 33 868 300 |
+| + protection des sportifs | Consommation 2024 |  | 906 249 |  | 21 044 641 |  |  | 21 950 890 |
+| 04 – Promotion des métiers du | Prévision LFI 2024 | 21 935 275 | 22 512 566 |  | 3 795 721 |  | 48 243 562 | 48 243 562 |
+| + sport | Consommation 2024 |  | 19 627 154 |  | 5 477 685 |  |  | 25 104 839 |
+| Total des CP prévus en LFI 129 488 048 75 904 657 8 160 904 560 866 930 652 800 |  |  |  |  |  |  | 775 073 339 | 775 088 339 |
+| Total des CP consommés 130 915 399 90 149 264 8 722 750 409 046 975 192 000 |  |  |  |  |  |  |  | 639 026 388 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1284,24 +1284,24 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (6)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p041-t254 pages=41 -->
+<!-- tableau id=p041-t254 pages=41 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 39 343 970 | 258 219 266 | 297 578 236 | 39 343 970 | 158 388 251 | 197 747 221 |
-| + | 129 856 494 | 106 939 556 | 236 796 050 | 129 856 494 | 109 438 448 | 239 294 941 |
-| 02 – Développement du sport de haut niveau | 63 278 659 | 251 676 487 | 314 955 146 | 63 278 659 | 249 847 687 | 313 126 346 |
-| + |  | 237 403 437 | 237 403 437 |  | 237 054 916 | 237 054 916 |
-| 03 – Prévention par le sport et protection des sportifs | 7 995 882 | 25 649 345 | 33 645 227 | 7 995 882 | 25 702 608 | 33 698 490 |
-| + |  | 20 953 605 | 20 953 605 |  | 20 793 809 | 20 793 809 |
-| 04 – Promotion des métiers du sport | 21 763 623 | 26 731 067 | 48 494 690 | 21 763 623 | 26 828 952 | 48 592 575 |
-| + |  | 23 489 185 | 23 489 185 |  | 23 319 586 | 23 319 586 |
-| Total des crédits prévus en LFI * | 132 382 134 | 562 276 165 | 694 658 299 | 132 382 134 | 460 767 498 | 593 149 632 |
-| Ouvertures / annulations y.c. FdC et AdP | \+39 150 | -170 174 356 | -170 135 206 | \+39 150 | -69 091 379 | -69 052 229 |
-| Total des crédits ouverts | 132 421 284 | 392 101 809 | 524 523 093 | 132 421 284 | 391 676 119 | 524 097 403 |
-| Total des crédits consommés | 129 856 494 | 388 785 783 | 518 642 277 | 129 856 494 | 390 606 759 | 520 463 252 |
-| Crédits ouverts - crédits consommés | \+2 564 790 | \+3 316 026 | \+5 880 816 | \+2 564 790 | \+1 069 360 | \+3 634 151 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI | 39 343 970 | 258 219 266 | 297 578 236 | 39 343 970 | 158 388 251 | 197 747 221 |
+| + | Consommation | 129 856 494 | 106 939 556 | 236 796 050 | 129 856 494 | 109 438 448 | 239 294 941 |
+| 02 – Développement du sport de haut niveau | Prévision LFI | 63 278 659 | 251 676 487 | 314 955 146 | 63 278 659 | 249 847 687 | 313 126 346 |
+| + | Consommation |  | 237 403 437 | 237 403 437 |  | 237 054 916 | 237 054 916 |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI | 7 995 882 | 25 649 345 | 33 645 227 | 7 995 882 | 25 702 608 | 33 698 490 |
+| + | Consommation |  | 20 953 605 | 20 953 605 |  | 20 793 809 | 20 793 809 |
+| 04 – Promotion des métiers du sport | Prévision LFI | 21 763 623 | 26 731 067 | 48 494 690 | 21 763 623 | 26 828 952 | 48 592 575 |
+| + | Consommation |  | 23 489 185 | 23 489 185 |  | 23 319 586 | 23 319 586 |
+| Total des crédits prévus en LFI * |  | 132 382 134 | 562 276 165 | 694 658 299 | 132 382 134 | 460 767 498 | 593 149 632 |
+| Ouvertures / annulations y.c. FdC et AdP |  | \+39 150 | -170 174 356 | -170 135 206 | \+39 150 | -69 091 379 | -69 052 229 |
+| Total des crédits ouverts |  | 132 421 284 | 392 101 809 | 524 523 093 | 132 421 284 | 391 676 119 | 524 097 403 |
+| Total des crédits consommés |  | 129 856 494 | 388 785 783 | 518 642 277 | 129 856 494 | 390 606 759 | 520 463 252 |
+| Crédits ouverts - crédits consommés |  | \+2 564 790 | \+3 316 026 | \+5 880 816 | \+2 564 790 | \+1 069 360 | \+3 634 151 |
 
 * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 39 150 €.
 <!-- /tableau -->
@@ -3487,46 +3487,46 @@ La réalisation 2025 porte sur l’année scolaire 2024-2025. Le taux de contrô
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p095-t244 pages=95 -->
+<!-- tableau id=p095-t244 pages=95 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative |  | 4 215 304 | 51 373 824 | 55 589 128 | 90 589 128 |
-| + |  | 3 824 158 | 69 034 770 | 72 858 928 |  |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire |  | 1 463 690 | 145 802 794 | 147 266 484 | 147 266 484 |
-| + |  | 1 696 114 | 142 671 210 | 144 367 324 |  |
-| 04 – Développement du service civique |  | 579 359 187 |  | 579 359 187 | 579 359 187 |
-| + |  | 544 834 031 | 4 076 651 | 548 910 682 |  |
-| 06 – Service National Universel | 27 324 000 | 38 563 188 |  | 65 887 188 | 65 887 188 |
-| + | 6 138 120 | 49 819 775 | 24 645 | 55 982 540 |  |
-| Total des AE prévues en LFI 27 324 000 623 601 369 197 176 618 |  |  |  | 848 101 987 | 883 101 987 |
-| Ouvertures / annulations par FdC et AdP |  | \+57 921 845 (hors titre 2) |  | \+57 921 845 |  |
-| Ouvertures / annulations hors FdC et AdP |  | -64 707 388 (hors titre 2) |  | -64 707 388 |  |
-| Total des AE ouvertes 27 324 000 813 992 444 (hors titre 2) |  |  |  | 841 316 444 |  |
-| Total des AE consommées 6 138 120 600 174 078 215 807 277 |  |  |  | 822 119 475 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | Prévision LFI 2025 |  | 4 215 304 | 51 373 824 | 55 589 128 | 90 589 128 |
+| + | Consommation 2025 |  | 3 824 158 | 69 034 770 | 72 858 928 |  |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI 2025 |  | 1 463 690 | 145 802 794 | 147 266 484 | 147 266 484 |
+| + | Consommation 2025 |  | 1 696 114 | 142 671 210 | 144 367 324 |  |
+| 04 – Développement du service civique | Prévision LFI 2025 |  | 579 359 187 |  | 579 359 187 | 579 359 187 |
+| + | Consommation 2025 |  | 544 834 031 | 4 076 651 | 548 910 682 |  |
+| 06 – Service National Universel | Prévision LFI 2025 | 27 324 000 | 38 563 188 |  | 65 887 188 | 65 887 188 |
+| + | Consommation 2025 | 6 138 120 | 49 819 775 | 24 645 | 55 982 540 |  |
+| Total des AE prévues en LFI 27 324 000 623 601 369 197 176 618 |  |  |  |  | 848 101 987 | 883 101 987 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+57 921 845 (hors titre 2) |  | \+57 921 845 |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | -64 707 388 (hors titre 2) |  | -64 707 388 |  |
+| Total des AE ouvertes 27 324 000 813 992 444 (hors titre 2) |  |  |  |  | 841 316 444 |  |
+| Total des AE consommées 6 138 120 600 174 078 215 807 277 |  |  |  |  | 822 119 475 |  |
 <!-- /tableau -->
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p095-t495 pages=95 -->
+<!-- tableau id=p095-t495 pages=95 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative |  | 4 215 304 | 51 373 824 | 55 589 128 | 90 589 128 |
-| + |  | 4 246 610 | 69 018 620 | 73 265 230 |  |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire |  | 1 463 690 | 145 802 794 | 147 266 484 | 147 266 484 |
-| + |  | 1 956 016 | 149 602 216 | 151 558 232 |  |
-| 04 – Développement du service civique |  | 579 359 187 |  | 579 359 187 | 579 359 187 |
-| + |  | 544 773 011 | 4 070 370 | 548 843 381 |  |
-| 06 – Service National Universel | 27 324 000 | 38 563 188 |  | 65 887 188 | 65 887 188 |
-| + | 6 138 120 | 53 826 122 | 83 210 | 60 047 453 |  |
-| Total des CP prévus en LFI 27 324 000 623 601 369 197 176 618 |  |  |  | 848 101 987 | 883 101 987 |
-| Ouvertures / annulations par FdC et AdP |  | \+58 067 678 (hors titre 2) |  | \+58 067 678 |  |
-| Ouvertures / annulations hors FdC et AdP |  | -54 156 635 (hors titre 2) |  | -54 156 635 |  |
-| Total des CP ouverts 27 324 000 824 689 030 (hors titre 2) |  |  |  | 852 013 030 |  |
-| Total des CP consommés 6 138 120 604 801 760 222 774 416 |  |  |  | 833 714 296 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | Prévision LFI 2025 |  | 4 215 304 | 51 373 824 | 55 589 128 | 90 589 128 |
+| + | Consommation 2025 |  | 4 246 610 | 69 018 620 | 73 265 230 |  |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI 2025 |  | 1 463 690 | 145 802 794 | 147 266 484 | 147 266 484 |
+| + | Consommation 2025 |  | 1 956 016 | 149 602 216 | 151 558 232 |  |
+| 04 – Développement du service civique | Prévision LFI 2025 |  | 579 359 187 |  | 579 359 187 | 579 359 187 |
+| + | Consommation 2025 |  | 544 773 011 | 4 070 370 | 548 843 381 |  |
+| 06 – Service National Universel | Prévision LFI 2025 | 27 324 000 | 38 563 188 |  | 65 887 188 | 65 887 188 |
+| + | Consommation 2025 | 6 138 120 | 53 826 122 | 83 210 | 60 047 453 |  |
+| Total des CP prévus en LFI 27 324 000 623 601 369 197 176 618 |  |  |  |  | 848 101 987 | 883 101 987 |
+| Ouvertures / annulations par FdC et AdP |  |  | \+58 067 678 (hors titre 2) |  | \+58 067 678 |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | -54 156 635 (hors titre 2) |  | -54 156 635 |  |
+| Total des CP ouverts 27 324 000 824 689 030 (hors titre 2) |  |  |  |  | 852 013 030 |  |
+| Total des CP consommés 6 138 120 604 801 760 222 774 416 |  |  |  |  | 833 714 296 |  |
 <!-- /tableau -->
 
 <!-- p. 96 -->
@@ -3536,40 +3536,40 @@ La réalisation 2025 porte sur l’année scolaire 2024-2025. Le taux de contrô
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p096-t175 pages=96 -->
+<!-- tableau id=p096-t175 pages=96 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative |  | 4 215 304 |  | 53 668 009 | 57 883 313 | 95 383 313 |
-| + |  | 3 930 212 |  | 81 066 821 |  | 84 997 032 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire |  | 1 795 750 |  | 162 548 234 | 164 343 984 | 164 343 984 |
-| + |  | 1 632 451 |  | 148 732 589 |  | 150 365 039 |
-| 04 – Développement du service civique |  | 518 796 356 |  |  | 518 796 356 | 518 796 356 |
-| + |  | 413 939 761 | 26 299 | 4 254 682 |  | 418 220 743 |
-| 06 – Service National Universel | 40 952 981 | 119 094 207 |  |  | 160 047 188 | 160 047 188 |
-| + | 16 601 447 | 98 047 584 | 26 299 | 1 382 704 |  | 116 058 035 |
-| Total des AE prévues en LFI 40 952 981 643 901 617 0 216 216 243 |  |  |  |  | 901 070 841 | 938 570 841 |
-| Total des AE consommées 16 601 447 517 550 008 52 598 235 436 796 |  |  |  |  |  | 769 640 849 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | Prévision LFI 2024 |  | 4 215 304 |  | 53 668 009 | 57 883 313 | 95 383 313 |
+| + | Consommation 2024 |  | 3 930 212 |  | 81 066 821 |  | 84 997 032 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI 2024 |  | 1 795 750 |  | 162 548 234 | 164 343 984 | 164 343 984 |
+| + | Consommation 2024 |  | 1 632 451 |  | 148 732 589 |  | 150 365 039 |
+| 04 – Développement du service civique | Prévision LFI 2024 |  | 518 796 356 |  |  | 518 796 356 | 518 796 356 |
+| + | Consommation 2024 |  | 413 939 761 | 26 299 | 4 254 682 |  | 418 220 743 |
+| 06 – Service National Universel | Prévision LFI 2024 | 40 952 981 | 119 094 207 |  |  | 160 047 188 | 160 047 188 |
+| + | Consommation 2024 | 16 601 447 | 98 047 584 | 26 299 | 1 382 704 |  | 116 058 035 |
+| Total des AE prévues en LFI 40 952 981 643 901 617 0 216 216 243 |  |  |  |  |  | 901 070 841 | 938 570 841 |
+| Total des AE consommées 16 601 447 517 550 008 52 598 235 436 796 |  |  |  |  |  |  | 769 640 849 |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p096-t384 pages=96 -->
+<!-- tableau id=p096-t384 pages=96 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative |  | 4 215 304 |  | 53 668 009 | 57 883 313 | 95 383 313 |
-| + |  | 3 243 282 |  | 80 974 224 |  | 84 217 506 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire |  | 1 795 750 |  | 162 548 234 | 164 343 984 | 164 343 984 |
-| + |  | 2 210 741 |  | 146 711 629 |  | 148 922 370 |
-| 04 – Développement du service civique |  | 518 796 356 |  |  | 518 796 356 | 518 796 356 |
-| + |  | 413 944 845 | 26 299 | 4 328 862 |  | 418 300 007 |
-| 06 – Service National Universel | 40 952 981 | 119 094 207 |  |  | 160 047 188 | 160 047 188 |
-| + | 16 601 447 | 103 086 493 | 26 299 | 1 363 471 |  | 121 077 710 |
-| Total des CP prévus en LFI 40 952 981 643 901 617 0 216 216 243 |  |  |  |  | 901 070 841 | 938 570 841 |
-| Total des CP consommés 16 601 447 522 485 362 52 598 233 378 185 |  |  |  |  |  | 772 517 592 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | Prévision LFI 2024 |  | 4 215 304 |  | 53 668 009 | 57 883 313 | 95 383 313 |
+| + | Consommation 2024 |  | 3 243 282 |  | 80 974 224 |  | 84 217 506 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI 2024 |  | 1 795 750 |  | 162 548 234 | 164 343 984 | 164 343 984 |
+| + | Consommation 2024 |  | 2 210 741 |  | 146 711 629 |  | 148 922 370 |
+| 04 – Développement du service civique | Prévision LFI 2024 |  | 518 796 356 |  |  | 518 796 356 | 518 796 356 |
+| + | Consommation 2024 |  | 413 944 845 | 26 299 | 4 328 862 |  | 418 300 007 |
+| 06 – Service National Universel | Prévision LFI 2024 | 40 952 981 | 119 094 207 |  |  | 160 047 188 | 160 047 188 |
+| + | Consommation 2024 | 16 601 447 | 103 086 493 | 26 299 | 1 363 471 |  | 121 077 710 |
+| Total des CP prévus en LFI 40 952 981 643 901 617 0 216 216 243 |  |  |  |  |  | 901 070 841 | 938 570 841 |
+| Total des CP consommés 16 601 447 522 485 362 52 598 233 378 185 |  |  |  |  |  |  | 772 517 592 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -3762,24 +3762,24 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (11)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p102-t254 pages=102 -->
+<!-- tableau id=p102-t254 pages=102 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative |  | 55 589 128 | 90 589 128 |  | 55 589 128 | 90 589 128 |
-| + |  | 72 858 928 | 72 858 928 |  | 73 265 230 | 73 265 230 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire |  | 147 266 484 | 147 266 484 |  | 147 266 484 | 147 266 484 |
-| + |  | 144 367 324 | 144 367 324 |  | 151 558 232 | 151 558 232 |
-| 04 – Développement du service civique |  | 579 359 187 | 579 359 187 |  | 579 359 187 | 579 359 187 |
-| + |  | 548 910 682 | 548 910 682 |  | 548 843 381 | 548 843 381 |
-| 06 – Service National Universel | 27 324 000 | 38 563 188 | 65 887 188 | 27 324 000 | 38 563 188 | 65 887 188 |
-| + | 6 138 120 | 49 844 420 | 55 982 540 | 6 138 120 | 53 909 332 | 60 047 453 |
-| Total des crédits prévus en LFI * | 27 324 000 | 820 777 987 | 848 101 987 | 27 324 000 | 820 777 987 | 848 101 987 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -6 785 543 | -6 785 543 |  | \+3 911 043 | \+3 911 043 |
-| Total des crédits ouverts | 27 324 000 | 813 992 444 | 841 316 444 | 27 324 000 | 824 689 030 | 852 013 030 |
-| Total des crédits consommés | 6 138 120 | 815 981 355 | 822 119 475 | 6 138 120 | 827 576 176 | 833 714 296 |
-| Crédits ouverts - crédits consommés | \+21 185 880 | -1 988 911 | \+19 196 969 | \+21 185 880 | -2 887 146 | \+18 298 734 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | Prévision LFI |  | 55 589 128 | 90 589 128 |  | 55 589 128 | 90 589 128 |
+| + | Consommation |  | 72 858 928 | 72 858 928 |  | 73 265 230 | 73 265 230 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | Prévision LFI |  | 147 266 484 | 147 266 484 |  | 147 266 484 | 147 266 484 |
+| + | Consommation |  | 144 367 324 | 144 367 324 |  | 151 558 232 | 151 558 232 |
+| 04 – Développement du service civique | Prévision LFI |  | 579 359 187 | 579 359 187 |  | 579 359 187 | 579 359 187 |
+| + | Consommation |  | 548 910 682 | 548 910 682 |  | 548 843 381 | 548 843 381 |
+| 06 – Service National Universel | Prévision LFI | 27 324 000 | 38 563 188 | 65 887 188 | 27 324 000 | 38 563 188 | 65 887 188 |
+| + | Consommation | 6 138 120 | 49 844 420 | 55 982 540 | 6 138 120 | 53 909 332 | 60 047 453 |
+| Total des crédits prévus en LFI * |  | 27 324 000 | 820 777 987 | 848 101 987 | 27 324 000 | 820 777 987 | 848 101 987 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -6 785 543 | -6 785 543 |  | \+3 911 043 | \+3 911 043 |
+| Total des crédits ouverts |  | 27 324 000 | 813 992 444 | 841 316 444 | 27 324 000 | 824 689 030 | 852 013 030 |
+| Total des crédits consommés |  | 6 138 120 | 815 981 355 | 822 119 475 | 6 138 120 | 827 576 176 | 833 714 296 |
+| Crédits ouverts - crédits consommés |  | \+21 185 880 | -1 988 911 | \+19 196 969 | \+21 185 880 | -2 887 146 | \+18 298 734 |
 
 * hors FdC et AdP pour les montants de la LFI Total des autorisations de fongibilité asymétrique délivrées au programme : 19 967 283 €.
 <!-- /tableau -->
@@ -4990,46 +4990,46 @@ Au cours de l’année 2025, aucun besoin complémentaire n’a été nécessair
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p138-t244 pages=138 -->
+<!-- tableau id=p138-t244 pages=138 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 3 253 000 |  |  | 3 253 000 | 3 253 000 |
-| + | 3 178 442 |  | -29 542 917 | -26 364 475 |  |
-| 02 – Comité d'organisation des jeux olympiques et paralympiques |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| 04 – Héritage des jeux olympiques et paralympiques |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques |  |  |  | 0 | 0 |
-| + | -20 000 |  |  | -20 000 |  |
-| Total des AE prévues en LFI 3 253 000 0 0 |  |  |  | 3 253 000 | 3 253 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -2 500 000 (hors titre 2) |  |  | -2 500 000 |  |
-| Total des AE ouvertes | 753 000 (hors titre 2) |  |  | 753 000 |  |
-| Total des AE consommées 3 158 442 0 -29 542 917 |  |  |  | -26 384 475 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI 2025 | 3 253 000 |  |  | 3 253 000 | 3 253 000 |
+| + | Consommation 2025 | 3 178 442 |  | -29 542 917 | -26 364 475 |  |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| + | Consommation 2025 |  |  |  | 0 |  |
+| 04 – Héritage des jeux olympiques et paralympiques | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| + | Consommation 2025 |  |  |  | 0 |  |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| + | Consommation 2025 | -20 000 |  |  | -20 000 |  |
+| Total des AE prévues en LFI 3 253 000 0 0 |  |  |  |  | 3 253 000 | 3 253 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -2 500 000 (hors titre 2) |  |  | -2 500 000 |  |
+| Total des AE ouvertes |  | 753 000 (hors titre 2) |  |  | 753 000 |  |
+| Total des AE consommées 3 158 442 0 -29 542 917 |  |  |  |  | -26 384 475 |  |
 <!-- /tableau -->
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p138-t495 pages=138 -->
+<!-- tableau id=p138-t495 pages=138 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 3 253 000 | 9 000 000 | 35 952 300 | 48 205 300 | 48 205 300 |
-| + | 2 542 754 | 3 750 000 | -18 573 242 | -12 280 488 |  |
-| 02 – Comité d'organisation des jeux olympiques et paralympiques |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| 04 – Héritage des jeux olympiques et paralympiques |  |  |  | 0 | 0 |
-| + |  |  |  | 0 |  |
-| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques |  |  |  | 0 | 0 |
-| + | 94 761 |  |  | 94 761 |  |
-| Total des CP prévus en LFI 3 253 000 9 000 000 35 952 300 |  |  |  | 48 205 300 | 48 205 300 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | -44 619 715 (hors titre 2) |  |  | -44 619 715 |  |
-| Total des CP ouverts | 3 585 585 (hors titre 2) |  |  | 3 585 585 |  |
-| Total des CP consommés 2 637 515 3 750 000 -18 573 242 |  |  |  | -12 185 728 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI 2025 | 3 253 000 | 9 000 000 | 35 952 300 | 48 205 300 | 48 205 300 |
+| + | Consommation 2025 | 2 542 754 | 3 750 000 | -18 573 242 | -12 280 488 |  |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| + | Consommation 2025 |  |  |  | 0 |  |
+| 04 – Héritage des jeux olympiques et paralympiques | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| + | Consommation 2025 |  |  |  | 0 |  |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| + | Consommation 2025 | 94 761 |  |  | 94 761 |  |
+| Total des CP prévus en LFI 3 253 000 9 000 000 35 952 300 |  |  |  |  | 48 205 300 | 48 205 300 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | -44 619 715 (hors titre 2) |  |  | -44 619 715 |  |
+| Total des CP ouverts |  | 3 585 585 (hors titre 2) |  |  | 3 585 585 |  |
+| Total des CP consommés 2 637 515 3 750 000 -18 573 242 |  |  |  |  | -12 185 728 |  |
 <!-- /tableau -->
 
 <!-- p. 139 -->
@@ -5039,40 +5039,40 @@ Au cours de l’année 2025, aucun besoin complémentaire n’a été nécessair
 
 ##### 2024 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p139-t175 pages=139 -->
+<!-- tableau id=p139-t175 pages=139 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 18 500 000 |  | 24 260 000 | 42 760 000 | 42 760 000 |
-| + | 15 026 513 | 6 694 | 238 303 |  | 15 271 510 |
-| 02 – Comité d'organisation des jeux olympiques et paralympiques |  |  |  | 0 | 0 |
-| + |  |  | 29 900 000 |  | 29 900 000 |
-| 04 – Héritage des jeux olympiques et paralympiques |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques |  |  | 150 000 | 150 000 | 150 000 |
-| + | 184 620 |  | 125 190 |  | 309 810 |
-| Total des AE prévues en LFI 18 500 000 0 24 410 000 |  |  |  | 42 910 000 | 42 910 000 |
-| Total des AE consommées 15 211 133 6 694 30 263 493 |  |  |  |  | 45 481 320 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI 2024 | 18 500 000 |  | 24 260 000 | 42 760 000 | 42 760 000 |
+| + | Consommation 2024 | 15 026 513 | 6 694 | 238 303 |  | 15 271 510 |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  | 29 900 000 |  | 29 900 000 |
+| 04 – Héritage des jeux olympiques et paralympiques | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  |  |  | 0 |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | Prévision LFI 2024 |  |  | 150 000 | 150 000 | 150 000 |
+| + | Consommation 2024 | 184 620 |  | 125 190 |  | 309 810 |
+| Total des AE prévues en LFI 18 500 000 0 24 410 000 |  |  |  |  | 42 910 000 | 42 910 000 |
+| Total des AE consommées 15 211 133 6 694 30 263 493 |  |  |  |  |  | 45 481 320 |
 <!-- /tableau -->
 
 ##### 2024 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p139-t384 pages=139 -->
+<!-- tableau id=p139-t384 pages=139 lignes="Prévision LFI 2024|Consommation 2024" -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2024 Consommation 2024 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 18 500 000 |  | 85 000 000 | 103 500 000 | 103 500 000 |
-| + | 15 026 513 | 13 131 755 | 47 853 242 |  | 76 011 510 |
-| 02 – Comité d'organisation des jeux olympiques et paralympiques |  |  | 30 000 000 | 30 000 000 | 30 000 000 |
-| + |  |  | 59 900 000 |  | 59 900 000 |
-| 04 – Héritage des jeux olympiques et paralympiques |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |
-| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques |  |  | 150 000 | 150 000 | 150 000 |
-| + | 69 860 |  | 113 985 |  | 183 845 |
-| Total des CP prévus en LFI 18 500 000 0 115 150 000 |  |  |  | 133 650 000 | 133 650 000 |
-| Total des CP consommés 15 096 373 13 131 755 107 867 227 |  |  |  |  | 136 095 355 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI 2024 | 18 500 000 |  | 85 000 000 | 103 500 000 | 103 500 000 |
+| + | Consommation 2024 | 15 026 513 | 13 131 755 | 47 853 242 |  | 76 011 510 |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | Prévision LFI 2024 |  |  | 30 000 000 | 30 000 000 | 30 000 000 |
+| + | Consommation 2024 |  |  | 59 900 000 |  | 59 900 000 |
+| 04 – Héritage des jeux olympiques et paralympiques | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| + | Consommation 2024 |  |  |  |  | 0 |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | Prévision LFI 2024 |  |  | 150 000 | 150 000 | 150 000 |
+| + | Consommation 2024 | 69 860 |  | 113 985 |  | 183 845 |
+| Total des CP prévus en LFI 18 500 000 0 115 150 000 |  |  |  |  | 133 650 000 | 133 650 000 |
+| Total des CP consommés 15 096 373 13 131 755 107 867 227 |  |  |  |  |  | 136 095 355 |
 <!-- /tableau -->
 
 ##### PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -5158,24 +5158,24 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ##### ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-<!-- tableau id=p142-t254 pages=142 -->
+<!-- tableau id=p142-t254 pages=142 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages |  | 3 253 000 | 3 253 000 |  | 48 205 300 | 48 205 300 |
-| + olympiques et paralympiques |  | -26 364 475 | -26 364 475 |  | -12 280 488 | -12 280 488 |
-| 02 – Comité d'organisation des jeux |  |  | 0 |  |  | 0 |
-| + olympiques et paralympiques |  |  | 0 |  |  | 0 |
-| 04 – Héritage des jeux olympiques et |  |  | 0 |  |  | 0 |
-| + paralympiques |  |  | 0 |  |  | 0 |
-| 05 – Autres dépenses liées aux Jeux |  |  | 0 |  |  | 0 |
-| + olympiques et paralympiques |  | -20 000 | -20 000 |  | 94 761 | 94 761 |
-| Total des crédits prévus en LFI * | 0 | 3 253 000 | 3 253 000 | 0 | 48 205 300 | 48 205 300 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -2 500 000 | -2 500 000 |  | -44 619 715 | -44 619 715 |
-| Total des crédits ouverts | 0 | 753 000 | 753 000 | 0 | 3 585 585 | 3 585 585 |
-| Total des crédits consommés | 0 | -26 384 475 | -26 384 475 | 0 | -12 185 728 | -12 185 728 |
-| Crédits ouverts - crédits consommés |  | \+27 137 475 | \+27 137 475 |  | \+15 771 313 | \+15 771 313 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages | Prévision LFI |  | 3 253 000 | 3 253 000 |  | 48 205 300 | 48 205 300 |
+| + olympiques et paralympiques | Consommation |  | -26 364 475 | -26 364 475 |  | -12 280 488 | -12 280 488 |
+| 02 – Comité d'organisation des jeux | Prévision LFI |  |  | 0 |  |  | 0 |
+| + olympiques et paralympiques | Consommation |  |  | 0 |  |  | 0 |
+| 04 – Héritage des jeux olympiques et | Prévision LFI |  |  | 0 |  |  | 0 |
+| + paralympiques | Consommation |  |  | 0 |  |  | 0 |
+| 05 – Autres dépenses liées aux Jeux | Prévision LFI |  |  | 0 |  |  | 0 |
+| + olympiques et paralympiques | Consommation |  | -20 000 | -20 000 |  | 94 761 | 94 761 |
+| Total des crédits prévus en LFI * |  | 0 | 3 253 000 | 3 253 000 | 0 | 48 205 300 | 48 205 300 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -2 500 000 | -2 500 000 |  | -44 619 715 | -44 619 715 |
+| Total des crédits ouverts |  | 0 | 753 000 | 753 000 | 0 | 3 585 585 | 3 585 585 |
+| Total des crédits consommés |  | 0 | -26 384 475 | -26 384 475 | 0 | -12 185 728 | -12 185 728 |
+| Crédits ouverts - crédits consommés |  |  | \+27 137 475 | \+27 137 475 |  | \+15 771 313 | \+15 771 313 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -5518,21 +5518,21 @@ TRESORERIE
 
 ##### DEPENSES PAR DESTINATION
 
-<!-- tableau id=p151-t177 pages=151 unite="(en milliers d'euros)" -->
+<!-- tableau id=p151-t177 pages=151 unite="(en milliers d'euros)" lignes="Budget initial|Compte financier *" -->
 DEPENSES PAR DESTINATION
 
-| Destination Budget initial Compte financier * | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Fonctionnement général | 0 | 0 | 0 | 0 | 0 |
-| + | 8 592 | 17 533 | 0 | 0 | 26 125 |
-| Opérations d'aménagement | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 41 996 | 0 | 0 | 41 996 |
-| Opérations d'équipement | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 27 468 | 27 468 |
-| Réserves | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| Total | 0 | 0 | 0 | 0 | 0 |
-| + | 8 592 | 59 529 | 0 | 27 468 | 95 588 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Fonctionnement général | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 8 592 | 17 533 | 0 | 0 | 26 125 |
+| Opérations d'aménagement | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 41 996 | 0 | 0 | 41 996 |
+| Opérations d'équipement | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 27 468 | 27 468 |
+| Réserves | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 0 | 0 | 0 | 0 | 0 |
+| Total | Budget initial | 0 | 0 | 0 | 0 | 0 |
+| + | Compte financier * | 8 592 | 59 529 | 0 | 27 468 | 95 588 |
 
 * Étape du processus de validation du compte financier non indiquée
 <!-- /tableau -->
@@ -5627,42 +5627,42 @@ A cet effet, sur un total d’une quarantaine d’équipements ou d’aménageme
 
 ##### 2025 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p156-t244 pages=156 -->
+<!-- tableau id=p156-t244 pages=156 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et | 2 000 000 |  | 18 000 000 | 20 000 000 | 20 000 000 |
-| + paralympiques Alpes 2030 | 1 830 417 | 13 006 487 | 4 268 496 | 19 105 400 |  |
-| 02 – Comité d'organisation des Jeux olympiques et |  |  |  | 0 | 0 |
-| + paralympiques Alpes 2030 |  |  |  | 0 |  |
-| 03 – Autres dépenses liées aux Jeux olympiques et |  |  |  | 0 | 0 |
-| + paralympiques 2030 |  |  |  | 0 |  |
-| Total des AE prévues en LFI 2 000 000 0 18 000 000 |  |  |  | 20 000 000 | 20 000 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+600 000 (hors titre 2) |  |  | \+600 000 |  |
-| Total des AE ouvertes | 20 600 000 (hors titre 2) |  |  | 20 600 000 |  |
-| Total des AE consommées 1 830 417 13 006 487 4 268 496 |  |  |  | 19 105 400 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et | Prévision LFI 2025 | 2 000 000 |  | 18 000 000 | 20 000 000 | 20 000 000 |
+| + paralympiques Alpes 2030 | Consommation 2025 | 1 830 417 | 13 006 487 | 4 268 496 | 19 105 400 |  |
+| 02 – Comité d'organisation des Jeux olympiques et | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| + paralympiques Alpes 2030 | Consommation 2025 |  |  |  | 0 |  |
+| 03 – Autres dépenses liées aux Jeux olympiques et | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| + paralympiques 2030 | Consommation 2025 |  |  |  | 0 |  |
+| Total des AE prévues en LFI 2 000 000 0 18 000 000 |  |  |  |  | 20 000 000 | 20 000 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+600 000 (hors titre 2) |  |  | \+600 000 |  |
+| Total des AE ouvertes |  | 20 600 000 (hors titre 2) |  |  | 20 600 000 |  |
+| Total des AE consommées 1 830 417 13 006 487 4 268 496 |  |  |  |  | 19 105 400 |  |
 <!-- /tableau -->
 
 ##### 2025 / CREDITS DE PAIEMENT
 
-<!-- tableau id=p156-t473 pages=156 -->
+<!-- tableau id=p156-t473 pages=156 lignes="Prévision LFI 2025|Consommation 2025" -->
 2025 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2025 Consommation 2025 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et | 2 000 000 |  | 7 200 000 | 9 200 000 | 9 200 000 |
-| + paralympiques Alpes 2030 | 1 830 417 | 5 045 807 | 2 023 176 | 8 899 400 |  |
-| 02 – Comité d'organisation des Jeux olympiques et |  |  |  | 0 | 0 |
-| + paralympiques Alpes 2030 |  |  |  | 0 |  |
-| 03 – Autres dépenses liées aux Jeux olympiques et |  |  |  | 0 | 0 |
-| + paralympiques 2030 |  |  |  | 0 |  |
-| Total des CP prévus en LFI 2 000 000 0 7 200 000 |  |  |  | 9 200 000 | 9 200 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+600 000 (hors titre 2) |  |  | \+600 000 |  |
-| Total des CP ouverts | 9 800 000 (hors titre 2) |  |  | 9 800 000 |  |
-| Total des CP consommés 1 830 417 5 045 807 2 023 176 |  |  |  | 8 899 400 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et | Prévision LFI 2025 | 2 000 000 |  | 7 200 000 | 9 200 000 | 9 200 000 |
+| + paralympiques Alpes 2030 | Consommation 2025 | 1 830 417 | 5 045 807 | 2 023 176 | 8 899 400 |  |
+| 02 – Comité d'organisation des Jeux olympiques et | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| + paralympiques Alpes 2030 | Consommation 2025 |  |  |  | 0 |  |
+| 03 – Autres dépenses liées aux Jeux olympiques et | Prévision LFI 2025 |  |  |  | 0 | 0 |
+| + paralympiques 2030 | Consommation 2025 |  |  |  | 0 |  |
+| Total des CP prévus en LFI 2 000 000 0 7 200 000 |  |  |  |  | 9 200 000 | 9 200 000 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+600 000 (hors titre 2) |  |  | \+600 000 |  |
+| Total des CP ouverts |  | 9 800 000 (hors titre 2) |  |  | 9 800 000 |  |
+| Total des CP consommés 1 830 417 5 045 807 2 023 176 |  |  |  |  | 8 899 400 |  |
 <!-- /tableau -->
 
 <!-- p. 157 -->

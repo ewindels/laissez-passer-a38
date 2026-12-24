@@ -261,37 +261,37 @@ Les cibles pour les exercices 2026 et suivants sont maintenues.
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2025 ET 2026
 
-<!-- tableau id=p012-t239 pages=12 -->
-| Programme / Action / Sous-action LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 219 – Sport | 694 658 299 |  | 15 000 | 593 149 632 |  | 15 000 |
-| + | 567 919 047 | -18,24 % | 15 000 | 554 410 380 | -6,53 % | 15 000 |
-| 01 – Promotion du sport pour le plus grand nombre | 297 563 236 |  | 15 000 | 197 732 221 |  | 15 000 |
-| + | 146 604 406 | -50,73 % | 15 000 | 146 773 391 | -25,77 % | 15 000 |
-| 02 – Développement du sport de haut niveau | 314 955 146 |  |  | 313 126 346 |  |  |
-| + | 338 910 005 | \+7,61 % |  | 325 081 205 | \+3,82 % |  |
-| 03 – Prévention par le sport et protection des sportifs | 33 645 227 |  |  | 33 698 490 |  |  |
-| + | 33 763 371 | \+0,35 % |  | 33 816 634 | \+0,35 % |  |
-| 04 – Promotion des métiers du sport | 48 494 690 |  |  | 48 592 575 |  |  |
-| + | 48 641 265 | \+0,30 % |  | 48 739 150 | \+0,30 % |  |
-| 163 – Jeunesse et vie associative | 848 101 987 |  | 35 000 000 | 848 101 987 |  | 35 000 000 |
-| + | 626 640 612 | -26,11 % | 35 000 000 | 626 640 612 | -26,11 % | 35 000 000 |
-| 01 – Développement de la vie associative | 55 589 128 |  | 35 000 000 | 55 589 128 |  | 35 000 000 |
-| + | 48 260 543 | -13,18 % | 35 000 000 | 48 260 543 | -13,18 % | 35 000 000 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 147 266 484 |  |  | 147 266 484 |  |  |
-| + | 113 380 069 | -23,01 % |  | 113 380 069 | -23,01 % |  |
-| 04 – Développement du service civique | 579 359 187 |  |  | 579 359 187 |  |  |
-| + | 465 000 000 | -19,74 % |  | 465 000 000 | -19,74 % |  |
-| 06 – Service National Universel | 65 887 188 | -100,00 % |  | 65 887 188 | -100,00 % |  |
-| 350 – Jeux olympiques et paralympiques 2024 | 3 253 000 | -100,00 % |  | 48 205 300 | -100,00 % |  |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques | 3 253 000 |  |  | 48 205 300 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 385 – Jeux olympiques et paralympiques d'hiver 2030 | 20 000 000 400 707 649 | \+1 903,54 % |  | 9 200 000 54 805 758 | \+495,71 % |  |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030 | 20 000 000 |  |  | 9 200 000 |  |  |
-| + | 39 207 649 | \+96,04 % |  | 13 205 758 | \+43,54 % |  |
-| 02 – Comité d'organisation des Jeux olympiques et paralympiques Alpes 2030 | 361 500 000 |  |  | 41 600 000 |  |  |
-| Totaux | 1 566 013 286 |  | 35 015 000 | 1 498 656 919 |  | 35 015 000 |
-| + | 1 595 267 308 | \+1,87 % | 35 015 000 | 1 235 856 750 | -17,54 % | 35 015 000 |
+<!-- tableau id=p012-t239 pages=12 lignes="LFI 2025|PLF 2026" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 219 – Sport | LFI 2025 | 694 658 299 |  | 15 000 | 593 149 632 |  | 15 000 |
+| + | PLF 2026 | 567 919 047 | -18,24 % | 15 000 | 554 410 380 | -6,53 % | 15 000 |
+| 01 – Promotion du sport pour le plus grand nombre | LFI 2025 | 297 563 236 |  | 15 000 | 197 732 221 |  | 15 000 |
+| + | PLF 2026 | 146 604 406 | -50,73 % | 15 000 | 146 773 391 | -25,77 % | 15 000 |
+| 02 – Développement du sport de haut niveau | LFI 2025 | 314 955 146 |  |  | 313 126 346 |  |  |
+| + | PLF 2026 | 338 910 005 | \+7,61 % |  | 325 081 205 | \+3,82 % |  |
+| 03 – Prévention par le sport et protection des sportifs | LFI 2025 | 33 645 227 |  |  | 33 698 490 |  |  |
+| + | PLF 2026 | 33 763 371 | \+0,35 % |  | 33 816 634 | \+0,35 % |  |
+| 04 – Promotion des métiers du sport | LFI 2025 | 48 494 690 |  |  | 48 592 575 |  |  |
+| + | PLF 2026 | 48 641 265 | \+0,30 % |  | 48 739 150 | \+0,30 % |  |
+| 163 – Jeunesse et vie associative | LFI 2025 | 848 101 987 |  | 35 000 000 | 848 101 987 |  | 35 000 000 |
+| + | PLF 2026 | 626 640 612 | -26,11 % | 35 000 000 | 626 640 612 | -26,11 % | 35 000 000 |
+| 01 – Développement de la vie associative | LFI 2025 | 55 589 128 |  | 35 000 000 | 55 589 128 |  | 35 000 000 |
+| + | PLF 2026 | 48 260 543 | -13,18 % | 35 000 000 | 48 260 543 | -13,18 % | 35 000 000 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | LFI 2025 | 147 266 484 |  |  | 147 266 484 |  |  |
+| + | PLF 2026 | 113 380 069 | -23,01 % |  | 113 380 069 | -23,01 % |  |
+| 04 – Développement du service civique | LFI 2025 | 579 359 187 |  |  | 579 359 187 |  |  |
+| + | PLF 2026 | 465 000 000 | -19,74 % |  | 465 000 000 | -19,74 % |  |
+| 06 – Service National Universel | LFI 2025 | 65 887 188 | -100,00 % |  | 65 887 188 | -100,00 % |  |
+| 350 – Jeux olympiques et paralympiques 2024 | LFI 2025 | 3 253 000 | -100,00 % |  | 48 205 300 | -100,00 % |  |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | LFI 2025 | 3 253 000 |  |  | 48 205 300 |  |  |
+| + | PLF 2026 |  | -100,00 % |  |  | -100,00 % |  |
+| 385 – Jeux olympiques et paralympiques d'hiver 2030 | PLF 2026 | 20 000 000 400 707 649 | \+1 903,54 % |  | 9 200 000 54 805 758 | \+495,71 % |  |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030 | LFI 2025 | 20 000 000 |  |  | 9 200 000 |  |  |
+| + | PLF 2026 | 39 207 649 | \+96,04 % |  | 13 205 758 | \+43,54 % |  |
+| 02 – Comité d'organisation des Jeux olympiques et paralympiques Alpes 2030 | PLF 2026 | 361 500 000 |  |  | 41 600 000 |  |  |
+| Totaux | LFI 2025 | 1 566 013 286 |  | 35 015 000 | 1 498 656 919 |  | 35 015 000 |
+| + | PLF 2026 | 1 595 267 308 | \+1,87 % | 35 015 000 | 1 235 856 750 | -17,54 % | 35 015 000 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -942,40 +942,40 @@ La prévision actualisée concernant la « proportion de diplômés BPJEPS, spé
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p033-t267 pages=33 -->
+<!-- tableau id=p033-t267 pages=33 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 39 343 970 | 9 826 327 | 0 | 248 392 939 | 297 563 236 | 15 000 |
-| + | 39 925 308 | 9 826 327 | 0 | 96 852 771 | 146 604 406 | 15 000 |
-| 02 – Développement du sport de haut niveau | 63 278 659 | 43 104 516 | 5 360 632 | 203 211 339 | 314 955 146 | 0 |
-| + | 64 213 653 | 42 660 272 | 5 360 632 | 226 675 448 | 338 910 005 | 0 |
-| 03 – Prévention par le sport et protection des sportifs | 7 995 882 | 805 169 | 0 | 24 844 176 | 33 645 227 | 0 |
-| + | 8 114 026 | 805 169 | 0 | 24 844 176 | 33 763 371 | 0 |
-| 04 – Promotion des métiers du sport | 21 763 623 | 23 233 231 | 0 | 3 497 836 | 48 494 690 | 0 |
-| + | 22 085 198 | 23 233 231 | 0 | 3 322 836 | 48 641 265 | 0 |
-| Totaux | 132 382 134 | 76 969 243 | 5 360 632 | 479 946 290 | 694 658 299 | 15 000 |
-| + | 134 338 185 | 76 524 999 | 5 360 632 | 351 695 231 | 567 919 047 | 15 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | LFI 2025 | 39 343 970 | 9 826 327 | 0 | 248 392 939 | 297 563 236 | 15 000 |
+| + | PLF 2026 | 39 925 308 | 9 826 327 | 0 | 96 852 771 | 146 604 406 | 15 000 |
+| 02 – Développement du sport de haut niveau | LFI 2025 | 63 278 659 | 43 104 516 | 5 360 632 | 203 211 339 | 314 955 146 | 0 |
+| + | PLF 2026 | 64 213 653 | 42 660 272 | 5 360 632 | 226 675 448 | 338 910 005 | 0 |
+| 03 – Prévention par le sport et protection des sportifs | LFI 2025 | 7 995 882 | 805 169 | 0 | 24 844 176 | 33 645 227 | 0 |
+| + | PLF 2026 | 8 114 026 | 805 169 | 0 | 24 844 176 | 33 763 371 | 0 |
+| 04 – Promotion des métiers du sport | LFI 2025 | 21 763 623 | 23 233 231 | 0 | 3 497 836 | 48 494 690 | 0 |
+| + | PLF 2026 | 22 085 198 | 23 233 231 | 0 | 3 322 836 | 48 641 265 | 0 |
+| Totaux | LFI 2025 | 132 382 134 | 76 969 243 | 5 360 632 | 479 946 290 | 694 658 299 | 15 000 |
+| + | PLF 2026 | 134 338 185 | 76 524 999 | 5 360 632 | 351 695 231 | 567 919 047 | 15 000 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p033-t463 pages=33 -->
+<!-- tableau id=p033-t463 pages=33 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le plus grand nombre | 39 343 970 | 9 926 327 | 0 | 148 461 924 | 197 732 221 | 15 000 |
-| + | 39 925 308 | 9 926 327 | 0 | 96 921 756 | 146 773 391 | 15 000 |
-| 02 – Développement du sport de haut niveau | 63 278 659 | 43 167 016 | 7 669 332 | 199 011 339 | 313 126 346 | 0 |
-| + | 64 213 653 | 42 722 772 | 7 669 332 | 210 475 448 | 325 081 205 | 0 |
-| 03 – Prévention par le sport et protection des sportifs | 7 995 882 | 805 169 | 0 | 24 897 439 | 33 698 490 | 0 |
-| + | 8 114 026 | 805 169 | 0 | 24 897 439 | 33 816 634 | 0 |
-| 04 – Promotion des métiers du sport | 21 763 623 | 23 233 231 | 0 | 3 595 721 | 48 592 575 | 0 |
-| + | 22 085 198 | 23 233 231 | 0 | 3 420 721 | 48 739 150 | 0 |
-| Totaux | 132 382 134 | 77 131 743 | 7 669 332 | 375 966 423 | 593 149 632 | 15 000 |
-| + | 134 338 185 | 76 687 499 | 7 669 332 | 335 715 364 | 554 410 380 | 15 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Promotion du sport pour le plus grand nombre | LFI 2025 | 39 343 970 | 9 926 327 | 0 | 148 461 924 | 197 732 221 | 15 000 |
+| + | PLF 2026 | 39 925 308 | 9 926 327 | 0 | 96 921 756 | 146 773 391 | 15 000 |
+| 02 – Développement du sport de haut niveau | LFI 2025 | 63 278 659 | 43 167 016 | 7 669 332 | 199 011 339 | 313 126 346 | 0 |
+| + | PLF 2026 | 64 213 653 | 42 722 772 | 7 669 332 | 210 475 448 | 325 081 205 | 0 |
+| 03 – Prévention par le sport et protection des sportifs | LFI 2025 | 7 995 882 | 805 169 | 0 | 24 897 439 | 33 698 490 | 0 |
+| + | PLF 2026 | 8 114 026 | 805 169 | 0 | 24 897 439 | 33 816 634 | 0 |
+| 04 – Promotion des métiers du sport | LFI 2025 | 21 763 623 | 23 233 231 | 0 | 3 595 721 | 48 592 575 | 0 |
+| + | PLF 2026 | 22 085 198 | 23 233 231 | 0 | 3 420 721 | 48 739 150 | 0 |
+| Totaux | LFI 2025 | 132 382 134 | 77 131 743 | 7 669 332 | 375 966 423 | 593 149 632 | 15 000 |
+| + | PLF 2026 | 134 338 185 | 76 687 499 | 7 669 332 | 335 715 364 | 554 410 380 | 15 000 |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -983,76 +983,72 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p034-t209 pages=34 -->
+<!-- tableau id=p034-t209 pages=34 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 2 - Dépenses de personnel | 132 382 134 |  | 132 382 134 |  |
-| + | 134 338 185 |  | 134 338 185 |  |
-| + | 133 675 812 |  | 133 675 812 |  |
-| + | 133 134 258 |  | 133 134 258 |  |
-| 3 - Dépenses de fonctionnement | 76 969 243 |  | 77 131 743 |  |
-| + | 76 524 999 |  | 76 687 499 |  |
-| + | 73 560 001 |  | 73 722 501 |  |
-| + | 73 423 258 |  | 73 585 758 |  |
-| 5 - Dépenses d’investissement | 5 360 632 |  | 7 669 332 |  |
-| + | 5 360 632 |  | 7 669 332 |  |
-| + | 5 360 632 |  | 7 669 332 |  |
-| + | 5 360 632 |  | 7 669 332 |  |
-| 6 - Dépenses d’intervention | 479 946 290 | 15 000 | 375 966 423 | 15 000 |
-| + | 351 695 231 | 15 000 | 335 715 364 | 15 000 |
-| + | 294 886 785 | 15 000 | 292 906 918 | 15 000 |
-| + | 302 576 785 | 15 000 | 293 596 918 | 15 000 |
-| Totaux | 694 658 299 | 15 000 | 593 149 632 | 15 000 |
-| + | 567 919 047 | 15 000 | 554 410 380 | 15 000 |
-| + | 507 483 230 | 15 000 | 507 974 563 | 15 000 |
-| + | 514 494 933 | 15 000 | 507 986 266 | 15 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2025 | 132 382 134 |  | 132 382 134 |  |
+| + | PLF 2026 | 134 338 185 |  | 134 338 185 |  |
+| + | Prévision indicative 2027 | 133 675 812 |  | 133 675 812 |  |
+| + | Prévision indicative 2028 | 133 134 258 |  | 133 134 258 |  |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 76 969 243 |  | 77 131 743 |  |
+| + | PLF 2026 | 76 524 999 |  | 76 687 499 |  |
+| + | Prévision indicative 2027 | 73 560 001 |  | 73 722 501 |  |
+| + | Prévision indicative 2028 | 73 423 258 |  | 73 585 758 |  |
+| 5 - Dépenses d’investissement | LFI 2025 | 5 360 632 |  | 7 669 332 |  |
+| + | PLF 2026 | 5 360 632 |  | 7 669 332 |  |
+| + | Prévision indicative 2027 | 5 360 632 |  | 7 669 332 |  |
+| + | Prévision indicative 2028 | 5 360 632 |  | 7 669 332 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 479 946 290 | 15 000 | 375 966 423 | 15 000 |
+| + | PLF 2026 | 351 695 231 | 15 000 | 335 715 364 | 15 000 |
+| + | Prévision indicative 2027 | 294 886 785 | 15 000 | 292 906 918 | 15 000 |
+| + | Prévision indicative 2028 | 302 576 785 | 15 000 | 293 596 918 | 15 000 |
+| Totaux | LFI 2025 | 694 658 299 | 15 000 | 593 149 632 | 15 000 |
+| + | PLF 2026 | 567 919 047 | 15 000 | 554 410 380 | 15 000 |
+| + | Prévision indicative 2027 | 507 483 230 | 15 000 | 507 974 563 | 15 000 |
+| + | Prévision indicative 2028 | 514 494 933 | 15 000 | 507 986 266 | 15 000 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p034-t598 pages=34-35 -->
+<!-- tableau id=p034-t598 pages=34-35 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 132 382 134 | 0 | 132 382 134 | 0 |
-| + | 134 338 185 | 0 | 134 338 185 | 0 |
-| 21 – Rémunérations d’activité | 79 490 296 | 0 | 79 490 296 | 0 |
-| + | 80 062 118 | 0 | 80 062 118 | 0 |
-| 22 – Cotisations et contributions sociales | 52 356 283 | 0 | 52 356 283 | 0 |
-| + | 53 439 044 | 0 | 53 439 044 | 0 |
-| 23 – Prestations sociales et allocations diverses | 535 555 | 0 | 535 555 | 0 |
-| + | 837 023 | 0 | 837 023 | 0 |
-| › 3 – Dépenses de fonctionnement | 76 969 243 | 0 | 77 131 743 | 0 |
-| + | 76 524 999 | 0 | 76 687 499 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 19 565 320 | 0 | 19 727 820 | 0 |
-| + | 19 565 320 | 0 | 19 727 820 | 0 |
-| 32 – Subventions pour charges de service public | 57 403 923 | 0 | 57 403 923 | 0 |
-| + | 56 959 679 | 0 | 56 959 679 | 0 |
-| 5 – Dépenses d’investissement | 5 360 632 | 0 | 7 669 332 | 0 |
-| + | 5 360 632 | 0 | 7 669 332 | 0 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 2 163 882 | 0 | 4 472 582 | 0 |
-| + | 2 163 882 | 0 | 4 472 582 | 0 |
-| 53 – Subventions pour charges d'investissement | 3 196 750 | 0 | 3 196 750 | 0 |
-| + | 3 196 750 | 0 | 3 196 750 | 0 |
-| 6 – Dépenses d’intervention | 479 946 290 | 15 000 | 375 966 423 | 15 000 |
-| + | 351 695 231 | 15 000 | 335 715 364 | 15 000 |
-| 61 – Transferts aux ménages | 7 410 000 | 0 | 7 410 000 | 0 |
-| + | 12 700 000 | 0 | 12 700 000 | 0 |
-| 62 – Transferts aux entreprises | 271 914 | 0 | 271 914 | 0 |
-| + | 271 914 | 0 | 271 914 | 0 |
-| 63 – Transferts aux collectivités territoriales | 75 669 610 | 0 | 75 669 610 | 0 |
-| + | 75 668 719 | 0 | 75 668 719 | 0 |
-| 64 – Transferts aux autres collectivités | 396 594 766 | 15 000 | 292 614 899 | 15 000 |
-| + | 263 054 598 | 15 000 | 247 074 731 | 15 000 |
-| Totaux | 694 658 299 | 15 000 | 593 149 632 | 15 000 |
-| + | 567 919 047 | 15 000 | 554 410 380 | 15 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2025 | 132 382 134 | 0 | 132 382 134 | 0 |
+| + | PLF 2026 | 134 338 185 | 0 | 134 338 185 | 0 |
+| 21 – Rémunérations d’activité | LFI 2025 | 79 490 296 | 0 | 79 490 296 | 0 |
+| + | PLF 2026 | 80 062 118 | 0 | 80 062 118 | 0 |
+| 22 – Cotisations et contributions sociales | LFI 2025 | 52 356 283 | 0 | 52 356 283 | 0 |
+| + | PLF 2026 | 53 439 044 | 0 | 53 439 044 | 0 |
+| 23 – Prestations sociales et allocations diverses | LFI 2025 | 535 555 | 0 | 535 555 | 0 |
+| + | PLF 2026 | 837 023 | 0 | 837 023 | 0 |
+| › 3 – Dépenses de fonctionnement | LFI 2025 | 76 969 243 | 0 | 77 131 743 | 0 |
+| + | PLF 2026 | 76 524 999 | 0 | 76 687 499 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 19 565 320 | 0 | 19 727 820 | 0 |
+| + | PLF 2026 | 19 565 320 | 0 | 19 727 820 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 57 403 923 | 0 | 57 403 923 | 0 |
+| + | PLF 2026 | 56 959 679 | 0 | 56 959 679 | 0 |
+| 5 – Dépenses d’investissement | LFI 2025 | 5 360 632 | 0 | 7 669 332 | 0 |
+| + | PLF 2026 | 5 360 632 | 0 | 7 669 332 | 0 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2025 | 2 163 882 | 0 | 4 472 582 | 0 |
+| + | PLF 2026 | 2 163 882 | 0 | 4 472 582 | 0 |
+| 53 – Subventions pour charges d'investissement | LFI 2025 | 3 196 750 | 0 | 3 196 750 | 0 |
+| + | PLF 2026 | 3 196 750 | 0 | 3 196 750 | 0 |
+| 6 – Dépenses d’intervention | LFI 2025 | 479 946 290 | 15 000 | 375 966 423 | 15 000 |
+| + | PLF 2026 | 351 695 231 | 15 000 | 335 715 364 | 15 000 |
+| 61 – Transferts aux ménages | LFI 2025 | 7 410 000 | 0 | 7 410 000 | 0 |
+| + | PLF 2026 | 12 700 000 | 0 | 12 700 000 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 271 914 | 0 | 271 914 | 0 |
+| + | PLF 2026 | 271 914 | 0 | 271 914 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2025 | 75 669 610 | 0 | 75 669 610 | 0 |
+| + | PLF 2026 | 75 668 719 | 0 | 75 668 719 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 396 594 766 | 15 000 | 292 614 899 | 15 000 |
+| + | PLF 2026 | 263 054 598 | 15 000 | 247 074 731 | 15 000 |
+| Totaux | LFI 2025 | 694 658 299 | 15 000 | 593 149 632 | 15 000 |
+| + | PLF 2026 | 567 919 047 | 15 000 | 554 410 380 | 15 000 |
 <!-- /tableau -->
 
 <!-- p. 35 -->
@@ -2584,40 +2580,40 @@ L’ajustement de cet indicateur permet de mieux rendre compte de la mise en œu
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p084-t267 pages=84 -->
+<!-- tableau id=p084-t267 pages=84 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative | 0 | 4 215 304 | 51 373 824 | 55 589 128 | 35 000 000 |
-| + | 0 | 4 215 304 | 44 045 239 | 48 260 543 | 35 000 000 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 0 | 1 463 690 | 145 802 794 | 147 266 484 | 0 |
-| + | 0 | 1 548 690 | 111 831 379 | 113 380 069 | 0 |
-| 04 – Développement du service civique | 0 | 579 359 187 | 0 | 579 359 187 | 0 |
-| + | 0 | 465 000 000 | 0 | 465 000 000 | 0 |
-| 06 – Service National Universel | 27 324 000 | 38 563 188 | 0 | 65 887 188 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| Totaux | 27 324 000 | 623 601 369 | 197 176 618 | 848 101 987 | 35 000 000 |
-| + | 0 | 470 763 994 | 155 876 618 | 626 640 612 | 35 000 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | LFI 2025 | 0 | 4 215 304 | 51 373 824 | 55 589 128 | 35 000 000 |
+| + | PLF 2026 | 0 | 4 215 304 | 44 045 239 | 48 260 543 | 35 000 000 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | LFI 2025 | 0 | 1 463 690 | 145 802 794 | 147 266 484 | 0 |
+| + | PLF 2026 | 0 | 1 548 690 | 111 831 379 | 113 380 069 | 0 |
+| 04 – Développement du service civique | LFI 2025 | 0 | 579 359 187 | 0 | 579 359 187 | 0 |
+| + | PLF 2026 | 0 | 465 000 000 | 0 | 465 000 000 | 0 |
+| 06 – Service National Universel | LFI 2025 | 27 324 000 | 38 563 188 | 0 | 65 887 188 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2025 | 27 324 000 | 623 601 369 | 197 176 618 | 848 101 987 | 35 000 000 |
+| + | PLF 2026 | 0 | 470 763 994 | 155 876 618 | 626 640 612 | 35 000 000 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p084-t463 pages=84 -->
+<!-- tableau id=p084-t463 pages=84 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Développement de la vie associative | 0 | 4 215 304 | 51 373 824 | 55 589 128 | 35 000 000 |
-| + | 0 | 4 215 304 | 44 045 239 | 48 260 543 | 35 000 000 |
-| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | 0 | 1 463 690 | 145 802 794 | 147 266 484 | 0 |
-| + | 0 | 1 548 690 | 111 831 379 | 113 380 069 | 0 |
-| 04 – Développement du service civique | 0 | 579 359 187 | 0 | 579 359 187 | 0 |
-| + | 0 | 465 000 000 | 0 | 465 000 000 | 0 |
-| 06 – Service National Universel | 27 324 000 | 38 563 188 | 0 | 65 887 188 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 |
-| Totaux | 27 324 000 | 623 601 369 | 197 176 618 | 848 101 987 | 35 000 000 |
-| + | 0 | 470 763 994 | 155 876 618 | 626 640 612 | 35 000 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Développement de la vie associative | LFI 2025 | 0 | 4 215 304 | 51 373 824 | 55 589 128 | 35 000 000 |
+| + | PLF 2026 | 0 | 4 215 304 | 44 045 239 | 48 260 543 | 35 000 000 |
+| 02 – Actions en faveur de la jeunesse et de l'éducation populaire | LFI 2025 | 0 | 1 463 690 | 145 802 794 | 147 266 484 | 0 |
+| + | PLF 2026 | 0 | 1 548 690 | 111 831 379 | 113 380 069 | 0 |
+| 04 – Développement du service civique | LFI 2025 | 0 | 579 359 187 | 0 | 579 359 187 | 0 |
+| + | PLF 2026 | 0 | 465 000 000 | 0 | 465 000 000 | 0 |
+| 06 – Service National Universel | LFI 2025 | 27 324 000 | 38 563 188 | 0 | 65 887 188 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2025 | 27 324 000 | 623 601 369 | 197 176 618 | 848 101 987 | 35 000 000 |
+| + | PLF 2026 | 0 | 470 763 994 | 155 876 618 | 626 640 612 | 35 000 000 |
 <!-- /tableau -->
 
 <!-- p. 85 -->
@@ -2625,55 +2621,51 @@ CREDITS DE PAIEMENTS
 
 ##### PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-<!-- tableau id=p085-t209 pages=85 -->
+<!-- tableau id=p085-t209 pages=85 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
-| --- | --- | --- | --- | --- |
-| LFI 2025 |  |  |  |  |
-| PLF 2026 |  |  |  |  |
-| Prévision indicative 2027 |  |  |  |  |
-| Prévision indicative 2028 |  |  |  |  |
-| 2 - Dépenses de personnel | 27 324 000 |  | 27 324 000 |  |
-| 3 - Dépenses de fonctionnement | 623 601 369 |  | 623 601 369 |  |
-| + | 470 763 994 |  | 470 763 994 |  |
-| + | 470 763 994 |  | 470 763 994 |  |
-| + | 470 763 994 |  | 470 763 994 |  |
-| 6 - Dépenses d’intervention | 197 176 618 | 35 000 000 | 197 176 618 | 35 000 000 |
-| + | 155 876 618 | 35 000 000 | 155 876 618 | 35 000 000 |
-| + | 155 876 618 | 35 000 000 | 155 876 618 | 35 000 000 |
-| + | 155 876 618 | 35 000 000 | 155 876 618 | 35 000 000 |
-| Totaux | 848 101 987 | 35 000 000 | 848 101 987 | 35 000 000 |
-| + | 626 640 612 | 35 000 000 | 626 640 612 | 35 000 000 |
-| + | 626 640 612 | 35 000 000 | 626 640 612 | 35 000 000 |
-| + | 626 640 612 | 35 000 000 | 626 640 612 | 35 000 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel |  | 27 324 000 |  | 27 324 000 |  |
+| 3 - Dépenses de fonctionnement | LFI 2025 | 623 601 369 |  | 623 601 369 |  |
+| + | PLF 2026 | 470 763 994 |  | 470 763 994 |  |
+| + | Prévision indicative 2027 | 470 763 994 |  | 470 763 994 |  |
+| + | Prévision indicative 2028 | 470 763 994 |  | 470 763 994 |  |
+| 6 - Dépenses d’intervention | LFI 2025 | 197 176 618 | 35 000 000 | 197 176 618 | 35 000 000 |
+| + | PLF 2026 | 155 876 618 | 35 000 000 | 155 876 618 | 35 000 000 |
+| + | Prévision indicative 2027 | 155 876 618 | 35 000 000 | 155 876 618 | 35 000 000 |
+| + | Prévision indicative 2028 | 155 876 618 | 35 000 000 | 155 876 618 | 35 000 000 |
+| Totaux | LFI 2025 | 848 101 987 | 35 000 000 | 848 101 987 | 35 000 000 |
+| + | PLF 2026 | 626 640 612 | 35 000 000 | 626 640 612 | 35 000 000 |
+| + | Prévision indicative 2027 | 626 640 612 | 35 000 000 | 626 640 612 | 35 000 000 |
+| + | Prévision indicative 2028 | 626 640 612 | 35 000 000 | 626 640 612 | 35 000 000 |
 <!-- /tableau -->
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p085-t534 pages=85 -->
+<!-- tableau id=p085-t534 pages=85 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 27 324 000 | 0 | 27 324 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| 21 – Rémunérations d’activité | 27 324 000 | 0 | 27 324 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| › 3 – Dépenses de fonctionnement | 623 601 369 | 0 | 623 601 369 | 0 |
-| + | 470 763 994 | 0 | 470 763 994 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 44 242 182 | 0 | 44 242 182 | 0 |
-| + | 5 763 994 | 0 | 5 763 994 | 0 |
-| 32 – Subventions pour charges de service public | 579 359 187 | 0 | 579 359 187 | 0 |
-| + | 465 000 000 | 0 | 465 000 000 | 0 |
-| 6 – Dépenses d’intervention | 197 176 618 | 35 000 000 | 197 176 618 | 35 000 000 |
-| + | 155 876 618 | 35 000 000 | 155 876 618 | 35 000 000 |
-| 63 – Transferts aux collectivités territoriales | 835 282 | 0 | 835 282 | 0 |
-| + | 835 282 | 0 | 835 282 | 0 |
-| 64 – Transferts aux autres collectivités | 196 341 336 | 35 000 000 | 196 341 336 | 35 000 000 |
-| + | 155 041 336 | 35 000 000 | 155 041 336 | 35 000 000 |
-| Totaux | 848 101 987 | 35 000 000 | 848 101 987 | 35 000 000 |
-| + | 626 640 612 | 35 000 000 | 626 640 612 | 35 000 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2025 | 27 324 000 | 0 | 27 324 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| 21 – Rémunérations d’activité | LFI 2025 | 27 324 000 | 0 | 27 324 000 | 0 |
+| + | PLF 2026 | 0 | 0 | 0 | 0 |
+| › 3 – Dépenses de fonctionnement | LFI 2025 | 623 601 369 | 0 | 623 601 369 | 0 |
+| + | PLF 2026 | 470 763 994 | 0 | 470 763 994 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2025 | 44 242 182 | 0 | 44 242 182 | 0 |
+| + | PLF 2026 | 5 763 994 | 0 | 5 763 994 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 579 359 187 | 0 | 579 359 187 | 0 |
+| + | PLF 2026 | 465 000 000 | 0 | 465 000 000 | 0 |
+| 6 – Dépenses d’intervention | LFI 2025 | 197 176 618 | 35 000 000 | 197 176 618 | 35 000 000 |
+| + | PLF 2026 | 155 876 618 | 35 000 000 | 155 876 618 | 35 000 000 |
+| 63 – Transferts aux collectivités territoriales | LFI 2025 | 835 282 | 0 | 835 282 | 0 |
+| + | PLF 2026 | 835 282 | 0 | 835 282 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 196 341 336 | 35 000 000 | 196 341 336 | 35 000 000 |
+| + | PLF 2026 | 155 041 336 | 35 000 000 | 155 041 336 | 35 000 000 |
+| Totaux | LFI 2025 | 848 101 987 | 35 000 000 | 848 101 987 | 35 000 000 |
+| + | PLF 2026 | 626 640 612 | 35 000 000 | 626 640 612 | 35 000 000 |
 <!-- /tableau -->
 
 <!-- p. 86 -->
@@ -3580,32 +3572,32 @@ Unité 2023 2024 2025 (Cible PAP
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p115-t267 pages=115 -->
+<!-- tableau id=p115-t267 pages=115 lignes="LFI 2025|PLF 2026" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030 | 2 000 000 | 0 | 18 000 000 | 20 000 000 | 0 |
-| + | 4 000 000 | 27 571 966 | 7 635 683 | 39 207 649 | 0 |
-| 02 – Comité d'organisation des Jeux olympiques et paralympiques Alpes 2030 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 361 500 000 | 361 500 000 | 0 |
-| Totaux | 2 000 000 | 0 | 18 000 000 | 20 000 000 | 0 |
-| + | 4 000 000 | 27 571 966 | 369 135 683 | 400 707 649 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030 | LFI 2025 | 2 000 000 | 0 | 18 000 000 | 20 000 000 | 0 |
+| + | PLF 2026 | 4 000 000 | 27 571 966 | 7 635 683 | 39 207 649 | 0 |
+| 02 – Comité d'organisation des Jeux olympiques et paralympiques Alpes 2030 | LFI 2025 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 361 500 000 | 361 500 000 | 0 |
+| Totaux | LFI 2025 | 2 000 000 | 0 | 18 000 000 | 20 000 000 | 0 |
+| + | PLF 2026 | 4 000 000 | 27 571 966 | 369 135 683 | 400 707 649 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p115-t420 pages=115 -->
+<!-- tableau id=p115-t420 pages=115 lignes="LFI 2025|PLF 2026" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2025 PLF 2026 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030 | 2 000 000 | 0 | 7 200 000 | 9 200 000 | 0 |
-| + | 4 000 000 | 7 290 492 | 1 915 266 | 13 205 758 | 0 |
-| 02 – Comité d'organisation des Jeux olympiques et paralympiques Alpes 2030 | 0 | 0 | 0 | 0 | 0 |
-| + | 0 | 0 | 41 600 000 | 41 600 000 | 0 |
-| Totaux | 2 000 000 | 0 | 7 200 000 | 9 200 000 | 0 |
-| + | 4 000 000 | 7 290 492 | 43 515 266 | 54 805 758 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques Alpes 2030 | LFI 2025 | 2 000 000 | 0 | 7 200 000 | 9 200 000 | 0 |
+| + | PLF 2026 | 4 000 000 | 7 290 492 | 1 915 266 | 13 205 758 | 0 |
+| 02 – Comité d'organisation des Jeux olympiques et paralympiques Alpes 2030 | LFI 2025 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 0 | 0 | 41 600 000 | 41 600 000 | 0 |
+| Totaux | LFI 2025 | 2 000 000 | 0 | 7 200 000 | 9 200 000 | 0 |
+| + | PLF 2026 | 4 000 000 | 7 290 492 | 43 515 266 | 54 805 758 | 0 |
 <!-- /tableau -->
 
 <!-- p. 116 -->
@@ -3641,29 +3633,29 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-<!-- tableau id=p116-t522 pages=116 -->
+<!-- tableau id=p116-t522 pages=116 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie LFI 2025 PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 2 000 000 | 0 | 2 000 000 | 0 |
-| + | 4 000 000 | 0 | 4 000 000 | 0 |
-| 32 – Subventions pour charges de service public | 2 000 000 | 0 | 2 000 000 | 0 |
-| + | 4 000 000 | 0 | 4 000 000 | 0 |
-| › 5 – Dépenses d’investissement | 0 | 0 | 0 | 0 |
-| + | 27 571 966 | 0 | 7 290 492 | 0 |
-| 53 – Subventions pour charges d'investissement | 0 | 0 | 0 | 0 |
-| + | 27 571 966 | 0 | 7 290 492 | 0 |
-| › 6 – Dépenses d’intervention | 18 000 000 | 0 | 7 200 000 | 0 |
-| + | 369 135 683 | 0 | 43 515 266 | 0 |
-| 62 – Transferts aux entreprises | 0 | 0 | 0 | 0 |
-| + | 1 388 306 | 0 | 348 230 | 0 |
-| 63 – Transferts aux collectivités territoriales | 0 | 0 | 0 | 0 |
-| + | 6 247 377 | 0 | 1 567 036 | 0 |
-| 64 – Transferts aux autres collectivités | 18 000 000 | 0 | 7 200 000 | 0 |
-| + | 361 500 000 | 0 | 41 600 000 | 0 |
-| Totaux | 20 000 000 | 0 | 9 200 000 | 0 |
-| + | 400 707 649 | 0 | 54 805 758 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2025 | 2 000 000 | 0 | 2 000 000 | 0 |
+| + | PLF 2026 | 4 000 000 | 0 | 4 000 000 | 0 |
+| 32 – Subventions pour charges de service public | LFI 2025 | 2 000 000 | 0 | 2 000 000 | 0 |
+| + | PLF 2026 | 4 000 000 | 0 | 4 000 000 | 0 |
+| › 5 – Dépenses d’investissement | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 27 571 966 | 0 | 7 290 492 | 0 |
+| 53 – Subventions pour charges d'investissement | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 27 571 966 | 0 | 7 290 492 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2025 | 18 000 000 | 0 | 7 200 000 | 0 |
+| + | PLF 2026 | 369 135 683 | 0 | 43 515 266 | 0 |
+| 62 – Transferts aux entreprises | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 1 388 306 | 0 | 348 230 | 0 |
+| 63 – Transferts aux collectivités territoriales | LFI 2025 | 0 | 0 | 0 | 0 |
+| + | PLF 2026 | 6 247 377 | 0 | 1 567 036 | 0 |
+| 64 – Transferts aux autres collectivités | LFI 2025 | 18 000 000 | 0 | 7 200 000 | 0 |
+| + | PLF 2026 | 361 500 000 | 0 | 41 600 000 | 0 |
+| Totaux | LFI 2025 | 20 000 000 | 0 | 9 200 000 | 0 |
+| + | PLF 2026 | 400 707 649 | 0 | 54 805 758 | 0 |
 <!-- /tableau -->
 
 <!-- p. 117 -->

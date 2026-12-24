@@ -351,114 +351,114 @@ Indicateur 2.2 : Nombre d'heures de patrouille de voie publique rapporté à l'
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 
-<!-- tableau id=p014-t241 pages=14-15 -->
+<!-- tableau id=p014-t241 pages=14-15 lignes="LFI 2022|PLF 2023" -->
 RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 
-| Programme / Action / Sous-action LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 176 – Police nationale | 11 999 246 890 |  | 13 864 053 | 11 630 482 080 |  | 13 864 053 |
-| + | 12 702 800 038 | \+5,86 % | 15 858 015 | 12 372 926 960 | \+6,38 % | 15 858 015 |
-| 01 – Ordre public et protection de la souveraineté | 1 467 793 550 |  |  | 1 467 793 550 |  |  |
-| + | 1 488 463 529 | \+1,41 % |  | 1 488 463 529 | \+1,41 % |  |
-| › 01-01 – Ordre public et protection de la souveraineté - Administration centrale et | 75 738 148 |  |  | 75 738 148 |  |  |
-| + | 76 804 719 | \+1,41 % |  | 76 804 719 | \+1,41 % |  |
-| › cabinets |  |  |  |  |  |  |
-| › 01-02 – Ordre public et protection de la souveraineté - Hors administration centrale et | 1 392 055 402 |  |  | 1 392 055 402 |  |  |
-| + | 1 411 658 810 | \+1,41 % |  | 1 411 658 810 | \+1,41 % |  |
-| › cabinets |  |  |  |  |  |  |
-| 02 – Sécurité et paix publiques | 3 370 144 824 |  |  | 3 370 144 824 |  |  |
-| + | 2 831 071 118 | -16,00 % |  | 2 831 071 118 | -16,00 % |  |
-| › 02-01 – Sécurité et paix publiques - Administration centrale et cabinets | 173 899 472 |  |  | 173 899 472 |  |  |
-| + | 146 083 270 | -16,00 % |  | 146 083 270 | -16,00 % |  |
-| › 02-02 – Sécurité et paix publiques - Hors administration centrale et cabinet | 3 196 245 352 |  |  | 3 196 245 352 |  |  |
-| + | 2 684 987 848 | -16,00 % |  | 2 684 987 848 | -16,00 % |  |
-| 03 – Sécurité routière | 470 684 852 |  |  | 470 684 852 |  |  |
-| + | 398 355 293 | -15,37 % |  | 398 355 293 | -15,37 % |  |
-| › 03-01 – Sécurité routière - Administration centrale et cabinet | 24 287 339 |  |  | 24 287 339 |  |  |
-| + | 20 555 133 | -15,37 % |  | 20 555 133 | -15,37 % |  |
-| › 03-02 – Sécurité routière - Hors administration centrale et cabinets | 446 397 513 |  |  | 446 397 513 |  |  |
-| + | 377 800 160 | -15,37 % |  | 377 800 160 | -15,37 % |  |
-| 04 – Police des étrangers et sûreté des transports internationaux | 1 060 938 948 |  |  | 1 060 938 948 |  |  |
-| + | 1 046 278 161 | -1,38 % |  | 1 046 278 161 | -1,38 % |  |
-| › 04-03 – Autres actions relatives à la police des étrangers et à la sureté des transports | 54 744 450 |  |  | 54 744 450 |  |  |
-| + | 53 987 953 | -1,38 % |  | 53 987 953 | -1,38 % |  |
-| › internationaux - Administration centrale et cabinets |  |  |  |  |  |  |
-| › 04-04 – Autres actions relatives à la police des étrangers et à la sureté des transports | 1 006 194 498 |  |  | 1 006 194 498 |  |  |
-| + | 992 290 208 | -1,38 % |  | 992 290 208 | -1,38 % |  |
-| › internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |
-| 05 – Missions de police judiciaire et concours à la justice | 3 194 736 209 |  |  | 3 194 736 209 |  |  |
-| + | 2 765 912 363 | -13,42 % |  | 2 765 912 363 | -13,42 % |  |
-| › 05-01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | 164 848 388 |  |  | 164 848 388 |  |  |
-| + | 142 721 081 | -13,42 % |  | 142 721 081 | -13,42 % |  |
-| › 05-02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et | 3 029 887 821 |  |  | 3 029 887 821 |  |  |
-| + | 2 623 191 282 | -13,42 % |  | 2 623 191 282 | -13,42 % |  |
-| › cabinets |  |  |  |  |  |  |
-| 06 – Commandement, ressources humaines et logistique | 2 434 948 507 |  | 13 864 053 | 2 066 183 697 |  | 13 864 053 |
-| + | 4 172 719 574 | \+71,37 % | 15 858 015 | 3 842 846 496 | \+85,99 % | 15 858 015 |
-| 06-01 – Formation | 41 844 509 |  |  | 41 844 509 |  |  |
-| + | 43 299 666 | \+3,48 % |  | 43 299 666 | \+3,48 % |  |
-| 06-02 – Action sociale | 36 917 671 |  | 500 000 | 36 047 671 |  | 500 000 |
-| + | 35 495 184 | -3,85 % | 500 000 | 34 625 184 | -3,95 % | 500 000 |
-| 06-03 – Immobilier | 404 246 386 |  |  | 171 648 537 |  |  |
-| + | 478 883 870 | \+18,46 % |  | 228 692 729 | \+33,23 % |  |
-| 06-05 – Système d'information et de communication : hors ACROPOL | 90 930 422 |  |  | 94 240 760 |  |  |
-| + | 168 482 942 | \+85,29 % |  | 174 963 280 | \+85,66 % |  |
-| 06-07 – Soutien (autres dépenses) | 1 821 923 145 |  | 13 364 053 | 1 683 315 846 |  | 13 364 053 |
-| + | 1 142 986 895 | -37,26 % | 15 358 015 | 1 057 694 620 | -37,17 % | 15 358 015 |
-| 06-08 – Soutien (autres dépenses) - Administration centrale et cabinets | 39 086 374 2 303 571 017 | \+5 793,54 % |  | 39 086 374 2 303 571 017 | \+5 793,54 % |  |
-| 152 – Gendarmerie nationale | 9 941 164 076 |  | 159 203 055 | 9 315 038 356 |  | 159 203 055 |
-| + | 10 367 449 313 | \+4,29 % | 182 046 779 | 9 910 086 369 | \+6,39 % | 182 046 779 |
-| 01 – Ordre et sécurité publics | 3 622 636 149 |  |  | 3 622 636 149 |  |  |
-| + | 3 911 789 679 | \+7,98 % |  | 3 911 789 679 | \+7,98 % |  |
-| 01-01 – Ordre et sécurité publics - hors administration centrale et cabinet | 3 612 061 779 |  |  | 3 612 061 779 |  |  |
-| + | 3 892 444 875 | \+7,76 % |  | 3 892 444 875 | \+7,76 % |  |
-| 01-02 – Ordre et sécurité publics - administration centrale et cabinet | 10 574 370 |  |  | 10 574 370 |  |  |
-| + | 19 344 804 | \+82,94 % |  | 19 344 804 | \+82,94 % |  |
-| 02 – Sécurité routière | 744 705 379 |  |  | 744 705 379 |  |  |
-| + | 767 429 771 | \+3,05 % |  | 767 429 771 | \+3,05 % |  |
-| 02-01 – Sécurité routière - hors administration centrale et cabinet | 744 335 394 |  |  | 744 335 394 |  |  |
-| + | 767 117 045 | \+3,06 % |  | 767 117 045 | \+3,06 % |  |
-| 02-02 – Sécurité routière - administration centrale et cabinet | 369 985 |  |  | 369 985 |  |  |
-| + | 312 726 | -15,48 % |  | 312 726 | -15,48 % |  |
-| 03 – Missions de police judiciaire et concours à la justice | 2 252 632 779 |  |  | 2 252 632 779 |  |  |
-| + | 2 412 873 179 | \+7,11 % |  | 2 412 873 179 | \+7,11 % |  |
-| 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et | 2 242 614 570 |  |  | 2 242 614 570 |  |  |
-| + | 2 402 057 162 | \+7,11 % |  | 2 402 057 162 | \+7,11 % |  |
-| cabinet |  |  |  |  |  |  |
-| 03-02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | 10 018 209 |  |  | 10 018 209 |  |  |
-| + | 10 816 017 | \+7,96 % |  | 10 816 017 | \+7,96 % |  |
-| 04 – Commandement, ressources humaines et logistique | 3 180 364 198 |  | 159 203 055 | 2 554 238 478 |  | 159 203 055 |
-| + | 3 115 603 634 | -2,04 % | 182 046 779 | 2 658 240 690 | \+4,07 % | 182 046 779 |
-| 04-01 – Commandement, ressources humaines et logistique | 3 036 306 620 |  | 159 203 055 | 2 410 180 900 |  | 159 203 055 |
-| + | 2 969 360 129 | -2,20 % | 182 046 779 | 2 511 997 185 | \+4,22 % | 182 046 779 |
-| 04-02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | 144 057 578 |  |  | 144 057 578 |  |  |
-| + | 146 243 505 | \+1,52 % |  | 146 243 505 | \+1,52 % |  |
-| 05 – Exercice des missions militaires | 140 825 571 |  |  | 140 825 571 |  |  |
-| + | 159 753 050 | \+13,44 % |  | 159 753 050 | \+13,44 % |  |
-| 05-01 – Exercice des missions militaires - hors administration centrale et cabinet | 139 758 088 |  |  | 139 758 088 |  |  |
-| + | 159 753 050 | \+14,31 % |  | 159 753 050 | \+14,31 % |  |
-| 05-02 – Exercice des missions militaires - administration centrale et cabinet | 1 067 483 |  |  | 1 067 483 |  |  |
-|  |  | -100,00 % |  |  | -100,00 % |  |
-| 207 – Sécurité et éducation routières | 51 026 161 |  | 60 000 | 50 131 161 |  | 60 000 |
-| + | 75 270 325 | \+47,51 % | 120 000 | 74 375 325 | \+48,36 % | 120 000 |
-| 01 – Observation, prospective, réglementation et soutien au programme | 4 282 463 |  |  | 4 282 463 |  |  |
-| + | 10 743 342 | \+150,87 % |  | 10 743 342 | \+150,87 % |  |
-| 02 – Démarches interministérielles et communication | 23 687 071 |  | 60 000 | 23 687 071 |  | 60 000 |
-| + | 38 658 271 | \+63,20 % | 120 000 | 38 658 271 | \+63,20 % | 120 000 |
-| 03 – Éducation routière | 23 056 627 |  |  | 22 161 627 |  |  |
-| + | 25 868 712 | \+12,20 % |  | 24 973 712 | \+12,69 % |  |
-| 161 – Sécurité civile | 677 992 702 |  | 995 538 | 568 129 954 |  | 995 538 |
-| + | 1 069 997 431 | \+57,82 % | 400 000 | 640 609 225 | \+12,76 % | 400 000 |
-| 11 – Prévention et gestion de crises | 35 484 054 |  |  | 37 727 406 |  |  |
-| + | 69 169 207 | \+94,93 % |  | 48 289 207 | \+28,00 % |  |
-| 12 – Préparation et interventions spécialisées des moyens nationaux | 490 434 414 |  | 995 538 | 377 925 040 |  | 995 538 |
-| + | 815 061 501 | \+66,19 % | 400 000 | 413 128 186 | \+9,31 % | 400 000 |
-| 13 – Soutien aux acteurs de la sécurité civile | 140 851 325 |  |  | 141 254 599 |  |  |
-| + | 171 360 510 | \+21,66 % |  | 164 785 619 | \+16,66 % |  |
-| 14 – Fonctionnement, soutien et logistique | 11 222 909 |  |  | 11 222 909 |  |  |
-| + | 14 406 213 | \+28,36 % |  | 14 406 213 | \+28,36 % |  |
-| Totaux | 22 669 429 829 |  | 174 122 646 | 21 563 781 551 |  | 174 122 646 |
-| + | 24 215 517 107 | \+6,82 % | 198 424 794 | 22 997 997 879 | \+6,65 % | 198 424 794 |
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 176 – Police nationale | LFI 2022 | 11 999 246 890 |  | 13 864 053 | 11 630 482 080 |  | 13 864 053 |
+| + | PLF 2023 | 12 702 800 038 | \+5,86 % | 15 858 015 | 12 372 926 960 | \+6,38 % | 15 858 015 |
+| 01 – Ordre public et protection de la souveraineté | LFI 2022 | 1 467 793 550 |  |  | 1 467 793 550 |  |  |
+| + | PLF 2023 | 1 488 463 529 | \+1,41 % |  | 1 488 463 529 | \+1,41 % |  |
+| › 01-01 – Ordre public et protection de la souveraineté - Administration centrale et | LFI 2022 | 75 738 148 |  |  | 75 738 148 |  |  |
+| + | PLF 2023 | 76 804 719 | \+1,41 % |  | 76 804 719 | \+1,41 % |  |
+| + cabinets |  |  |  |  |  |  |  |
+| › 01-02 – Ordre public et protection de la souveraineté - Hors administration centrale et | LFI 2022 | 1 392 055 402 |  |  | 1 392 055 402 |  |  |
+| + | PLF 2023 | 1 411 658 810 | \+1,41 % |  | 1 411 658 810 | \+1,41 % |  |
+| + cabinets |  |  |  |  |  |  |  |
+| 02 – Sécurité et paix publiques | LFI 2022 | 3 370 144 824 |  |  | 3 370 144 824 |  |  |
+| + | PLF 2023 | 2 831 071 118 | -16,00 % |  | 2 831 071 118 | -16,00 % |  |
+| › 02-01 – Sécurité et paix publiques - Administration centrale et cabinets | LFI 2022 | 173 899 472 |  |  | 173 899 472 |  |  |
+| + | PLF 2023 | 146 083 270 | -16,00 % |  | 146 083 270 | -16,00 % |  |
+| › 02-02 – Sécurité et paix publiques - Hors administration centrale et cabinet | LFI 2022 | 3 196 245 352 |  |  | 3 196 245 352 |  |  |
+| + | PLF 2023 | 2 684 987 848 | -16,00 % |  | 2 684 987 848 | -16,00 % |  |
+| 03 – Sécurité routière | LFI 2022 | 470 684 852 |  |  | 470 684 852 |  |  |
+| + | PLF 2023 | 398 355 293 | -15,37 % |  | 398 355 293 | -15,37 % |  |
+| › 03-01 – Sécurité routière - Administration centrale et cabinet | LFI 2022 | 24 287 339 |  |  | 24 287 339 |  |  |
+| + | PLF 2023 | 20 555 133 | -15,37 % |  | 20 555 133 | -15,37 % |  |
+| › 03-02 – Sécurité routière - Hors administration centrale et cabinets | LFI 2022 | 446 397 513 |  |  | 446 397 513 |  |  |
+| + | PLF 2023 | 377 800 160 | -15,37 % |  | 377 800 160 | -15,37 % |  |
+| 04 – Police des étrangers et sûreté des transports internationaux | LFI 2022 | 1 060 938 948 |  |  | 1 060 938 948 |  |  |
+| + | PLF 2023 | 1 046 278 161 | -1,38 % |  | 1 046 278 161 | -1,38 % |  |
+| › 04-03 – Autres actions relatives à la police des étrangers et à la sureté des transports | LFI 2022 | 54 744 450 |  |  | 54 744 450 |  |  |
+| + | PLF 2023 | 53 987 953 | -1,38 % |  | 53 987 953 | -1,38 % |  |
+| + internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
+| › 04-04 – Autres actions relatives à la police des étrangers et à la sureté des transports | LFI 2022 | 1 006 194 498 |  |  | 1 006 194 498 |  |  |
+| + | PLF 2023 | 992 290 208 | -1,38 % |  | 992 290 208 | -1,38 % |  |
+| + internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
+| 05 – Missions de police judiciaire et concours à la justice | LFI 2022 | 3 194 736 209 |  |  | 3 194 736 209 |  |  |
+| + | PLF 2023 | 2 765 912 363 | -13,42 % |  | 2 765 912 363 | -13,42 % |  |
+| › 05-01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | LFI 2022 | 164 848 388 |  |  | 164 848 388 |  |  |
+| + | PLF 2023 | 142 721 081 | -13,42 % |  | 142 721 081 | -13,42 % |  |
+| › 05-02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et | LFI 2022 | 3 029 887 821 |  |  | 3 029 887 821 |  |  |
+| + | PLF 2023 | 2 623 191 282 | -13,42 % |  | 2 623 191 282 | -13,42 % |  |
+| + cabinets |  |  |  |  |  |  |  |
+| 06 – Commandement, ressources humaines et logistique | LFI 2022 | 2 434 948 507 |  | 13 864 053 | 2 066 183 697 |  | 13 864 053 |
+| + | PLF 2023 | 4 172 719 574 | \+71,37 % | 15 858 015 | 3 842 846 496 | \+85,99 % | 15 858 015 |
+| 06-01 – Formation | LFI 2022 | 41 844 509 |  |  | 41 844 509 |  |  |
+| + | PLF 2023 | 43 299 666 | \+3,48 % |  | 43 299 666 | \+3,48 % |  |
+| 06-02 – Action sociale | LFI 2022 | 36 917 671 |  | 500 000 | 36 047 671 |  | 500 000 |
+| + | PLF 2023 | 35 495 184 | -3,85 % | 500 000 | 34 625 184 | -3,95 % | 500 000 |
+| 06-03 – Immobilier | LFI 2022 | 404 246 386 |  |  | 171 648 537 |  |  |
+| + | PLF 2023 | 478 883 870 | \+18,46 % |  | 228 692 729 | \+33,23 % |  |
+| 06-05 – Système d'information et de communication : hors ACROPOL | LFI 2022 | 90 930 422 |  |  | 94 240 760 |  |  |
+| + | PLF 2023 | 168 482 942 | \+85,29 % |  | 174 963 280 | \+85,66 % |  |
+| 06-07 – Soutien (autres dépenses) | LFI 2022 | 1 821 923 145 |  | 13 364 053 | 1 683 315 846 |  | 13 364 053 |
+| + | PLF 2023 | 1 142 986 895 | -37,26 % | 15 358 015 | 1 057 694 620 | -37,17 % | 15 358 015 |
+| 06-08 – Soutien (autres dépenses) - Administration centrale et cabinets | PLF 2023 | 39 086 374 2 303 571 017 | \+5 793,54 % |  | 39 086 374 2 303 571 017 | \+5 793,54 % |  |
+| 152 – Gendarmerie nationale | LFI 2022 | 9 941 164 076 |  | 159 203 055 | 9 315 038 356 |  | 159 203 055 |
+| + | PLF 2023 | 10 367 449 313 | \+4,29 % | 182 046 779 | 9 910 086 369 | \+6,39 % | 182 046 779 |
+| 01 – Ordre et sécurité publics | LFI 2022 | 3 622 636 149 |  |  | 3 622 636 149 |  |  |
+| + | PLF 2023 | 3 911 789 679 | \+7,98 % |  | 3 911 789 679 | \+7,98 % |  |
+| 01-01 – Ordre et sécurité publics - hors administration centrale et cabinet | LFI 2022 | 3 612 061 779 |  |  | 3 612 061 779 |  |  |
+| + | PLF 2023 | 3 892 444 875 | \+7,76 % |  | 3 892 444 875 | \+7,76 % |  |
+| 01-02 – Ordre et sécurité publics - administration centrale et cabinet | LFI 2022 | 10 574 370 |  |  | 10 574 370 |  |  |
+| + | PLF 2023 | 19 344 804 | \+82,94 % |  | 19 344 804 | \+82,94 % |  |
+| 02 – Sécurité routière | LFI 2022 | 744 705 379 |  |  | 744 705 379 |  |  |
+| + | PLF 2023 | 767 429 771 | \+3,05 % |  | 767 429 771 | \+3,05 % |  |
+| 02-01 – Sécurité routière - hors administration centrale et cabinet | LFI 2022 | 744 335 394 |  |  | 744 335 394 |  |  |
+| + | PLF 2023 | 767 117 045 | \+3,06 % |  | 767 117 045 | \+3,06 % |  |
+| 02-02 – Sécurité routière - administration centrale et cabinet | LFI 2022 | 369 985 |  |  | 369 985 |  |  |
+| + | PLF 2023 | 312 726 | -15,48 % |  | 312 726 | -15,48 % |  |
+| 03 – Missions de police judiciaire et concours à la justice | LFI 2022 | 2 252 632 779 |  |  | 2 252 632 779 |  |  |
+| + | PLF 2023 | 2 412 873 179 | \+7,11 % |  | 2 412 873 179 | \+7,11 % |  |
+| 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et | LFI 2022 | 2 242 614 570 |  |  | 2 242 614 570 |  |  |
+| + | PLF 2023 | 2 402 057 162 | \+7,11 % |  | 2 402 057 162 | \+7,11 % |  |
+| + cabinet |  |  |  |  |  |  |  |
+| 03-02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2022 | 10 018 209 |  |  | 10 018 209 |  |  |
+| + | PLF 2023 | 10 816 017 | \+7,96 % |  | 10 816 017 | \+7,96 % |  |
+| 04 – Commandement, ressources humaines et logistique | LFI 2022 | 3 180 364 198 |  | 159 203 055 | 2 554 238 478 |  | 159 203 055 |
+| + | PLF 2023 | 3 115 603 634 | -2,04 % | 182 046 779 | 2 658 240 690 | \+4,07 % | 182 046 779 |
+| 04-01 – Commandement, ressources humaines et logistique | LFI 2022 | 3 036 306 620 |  | 159 203 055 | 2 410 180 900 |  | 159 203 055 |
+| + | PLF 2023 | 2 969 360 129 | -2,20 % | 182 046 779 | 2 511 997 185 | \+4,22 % | 182 046 779 |
+| 04-02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | LFI 2022 | 144 057 578 |  |  | 144 057 578 |  |  |
+| + | PLF 2023 | 146 243 505 | \+1,52 % |  | 146 243 505 | \+1,52 % |  |
+| 05 – Exercice des missions militaires | LFI 2022 | 140 825 571 |  |  | 140 825 571 |  |  |
+| + | PLF 2023 | 159 753 050 | \+13,44 % |  | 159 753 050 | \+13,44 % |  |
+| 05-01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2022 | 139 758 088 |  |  | 139 758 088 |  |  |
+| + | PLF 2023 | 159 753 050 | \+14,31 % |  | 159 753 050 | \+14,31 % |  |
+| 05-02 – Exercice des missions militaires - administration centrale et cabinet | LFI 2022 | 1 067 483 |  |  | 1 067 483 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| 207 – Sécurité et éducation routières | LFI 2022 | 51 026 161 |  | 60 000 | 50 131 161 |  | 60 000 |
+| + | PLF 2023 | 75 270 325 | \+47,51 % | 120 000 | 74 375 325 | \+48,36 % | 120 000 |
+| 01 – Observation, prospective, réglementation et soutien au programme | LFI 2022 | 4 282 463 |  |  | 4 282 463 |  |  |
+| + | PLF 2023 | 10 743 342 | \+150,87 % |  | 10 743 342 | \+150,87 % |  |
+| 02 – Démarches interministérielles et communication | LFI 2022 | 23 687 071 |  | 60 000 | 23 687 071 |  | 60 000 |
+| + | PLF 2023 | 38 658 271 | \+63,20 % | 120 000 | 38 658 271 | \+63,20 % | 120 000 |
+| 03 – Éducation routière | LFI 2022 | 23 056 627 |  |  | 22 161 627 |  |  |
+| + | PLF 2023 | 25 868 712 | \+12,20 % |  | 24 973 712 | \+12,69 % |  |
+| 161 – Sécurité civile | LFI 2022 | 677 992 702 |  | 995 538 | 568 129 954 |  | 995 538 |
+| + | PLF 2023 | 1 069 997 431 | \+57,82 % | 400 000 | 640 609 225 | \+12,76 % | 400 000 |
+| 11 – Prévention et gestion de crises | LFI 2022 | 35 484 054 |  |  | 37 727 406 |  |  |
+| + | PLF 2023 | 69 169 207 | \+94,93 % |  | 48 289 207 | \+28,00 % |  |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | LFI 2022 | 490 434 414 |  | 995 538 | 377 925 040 |  | 995 538 |
+| + | PLF 2023 | 815 061 501 | \+66,19 % | 400 000 | 413 128 186 | \+9,31 % | 400 000 |
+| 13 – Soutien aux acteurs de la sécurité civile | LFI 2022 | 140 851 325 |  |  | 141 254 599 |  |  |
+| + | PLF 2023 | 171 360 510 | \+21,66 % |  | 164 785 619 | \+16,66 % |  |
+| 14 – Fonctionnement, soutien et logistique | LFI 2022 | 11 222 909 |  |  | 11 222 909 |  |  |
+| + | PLF 2023 | 14 406 213 | \+28,36 % |  | 14 406 213 | \+28,36 % |  |
+| Totaux | LFI 2022 | 22 669 429 829 |  | 174 122 646 | 21 563 781 551 |  | 174 122 646 |
+| + | PLF 2023 | 24 215 517 107 | \+6,82 % | 198 424 794 | 22 997 997 879 | \+6,65 % | 198 424 794 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -469,94 +469,94 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p016-t239 pages=16-17 -->
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 176 – Police nationale | 11 999 246 890 |  | 13 864 053 | 11 630 482 080 |  | 13 864 053 |
-| + | 12 702 800 038 | \+5,86 % | 15 858 015 | 12 372 926 960 | \+6,38 % | 15 858 015 |
-| + | 12 836 695 870 | \+1,05 % | 16 560 415 | 12 709 295 321 | \+2,72 % | 16 560 415 |
-| + | 13 279 725 477 | \+3,45 % | 17 175 015 | 13 064 526 939 | \+2,80 % | 17 175 015 |
-| › Titre 2 – Dépenses de personnel | 10 321 786 239 |  |  | 10 321 786 239 |  |  |
-| + | 10 833 651 481 | \+4,96 % |  | 10 833 651 481 | \+4,96 % |  |
-| + | 11 080 599 182 | \+2,28 % |  | 11 080 599 182 | \+2,28 % |  |
-| + | 11 238 642 365 | \+1,43 % |  | 11 238 642 365 | \+1,43 % |  |
-| › Titre 3 – Dépenses de fonctionnement | 1 058 363 425 |  | 13 864 053 | 922 106 453 |  | 13 864 053 |
-| + | 1 120 389 775 | \+5,86 % | 15 858 015 | 1 044 817 827 | \+13,31 % | 15 858 015 |
-| + | 1 169 805 351 | \+4,41 % | 16 560 415 | 1 075 059 670 | \+2,89 % | 16 560 415 |
-| + | 1 279 332 717 | \+9,36 % | 17 175 015 | 1 154 975 744 | \+7,43 % | 17 175 015 |
-| › Titre 5 – Dépenses d’investissement | 583 514 931 |  |  | 351 007 093 |  |  |
-| + | 713 176 487 | \+22,22 % |  | 458 875 357 | \+30,73 % |  |
-| + | 548 086 120 | -23,15 % |  | 515 431 252 | \+12,32 % |  |
-| + | 725 668 100 | \+32,40 % |  | 634 826 535 | \+23,16 % |  |
-| › Titre 6 – Dépenses d’intervention | 33 432 295 |  |  | 33 432 295 |  |  |
-| + | 33 432 295 |  |  | 33 432 295 |  |  |
-| + | 33 432 295 |  |  | 33 432 295 |  |  |
-| + | 33 432 295 |  |  | 33 432 295 |  |  |
-| › Titre 7 – Dépenses d’opérations financières | 2 150 000 |  |  | 2 150 000 |  |  |
-| + | 2 150 000 |  |  | 2 150 000 |  |  |
-| + | 4 772 922 | \+122,00 % |  | 4 772 922 | \+122,00 % |  |
-| + | 2 650 000 | -44,48 % |  | 2 650 000 | -44,48 % |  |
-| 152 – Gendarmerie nationale | 9 941 164 076 |  | 159 203 055 | 9 315 038 356 |  | 159 203 055 |
-| + | 10 367 449 313 | \+4,29 % | 182 046 779 | 9 910 086 369 | \+6,39 % | 182 046 779 |
-| + | 10 543 337 975 | \+1,70 % | 182 046 779 | 10 226 130 368 | \+3,19 % | 182 046 779 |
-| + | 11 325 558 918 | \+7,42 % | 182 046 779 | 10 427 049 268 | \+1,96 % | 182 046 779 |
-| › Titre 2 – Dépenses de personnel | 7 815 196 786 |  | 109 203 055 | 7 815 196 786 |  | 109 203 055 |
-| + | 8 354 918 174 | \+6,91 % | 127 046 779 | 8 354 918 174 | \+6,91 % | 127 046 779 |
-| + | 8 698 561 303 | \+4,11 % | 127 046 779 | 8 698 561 303 | \+4,11 % | 127 046 779 |
-| + | 8 830 718 584 | \+1,52 % | 127 046 779 | 8 830 718 584 | \+1,52 % | 127 046 779 |
-| › Titre 3 – Dépenses de fonctionnement | 1 800 524 540 |  | 50 000 000 | 1 208 548 728 |  | 50 000 000 |
-| + | 1 751 652 454 | -2,71 % | 55 000 000 | 1 287 681 103 | \+6,55 % | 55 000 000 |
-| + | 1 587 042 960 | -9,40 % | 55 000 000 | 1 329 595 996 | \+3,26 % | 55 000 000 |
-| + | 1 581 421 650 | -0,35 % | 55 000 000 | 1 320 340 372 | -0,70 % | 55 000 000 |
-| › Titre 5 – Dépenses d’investissement | 315 442 750 |  |  | 284 513 484 |  |  |
-| + | 250 878 685 | -20,47 % |  | 260 707 734 | -8,37 % |  |
-| + | 247 733 712 | -1,25 % |  | 191 193 711 | -26,66 % |  |
-| + | 903 418 684 | \+264,67 % |  | 269 210 954 | \+40,81 % |  |
-| › Titre 6 – Dépenses d’intervention | 10 000 000 |  |  | 6 779 358 |  |  |
-| + | 10 000 000 |  |  | 6 779 358 |  |  |
-| + | 10 000 000 |  |  | 6 779 358 |  |  |
-| + | 10 000 000 |  |  | 6 779 358 |  |  |
-| 207 – Sécurité et éducation routières | 51 026 161 |  | 60 000 | 50 131 161 |  | 60 000 |
-| + | 75 270 325 | \+47,51 % | 120 000 | 74 375 325 | \+48,36 % | 120 000 |
-| + | 105 175 327 | \+39,73 % | 120 000 | 105 175 327 | \+41,41 % | 120 000 |
-| + | 108 575 325 | \+3,23 % | 120 000 | 108 575 325 | \+3,23 % | 120 000 |
-| Titre 3 – Dépenses de fonctionnement | 37 976 588 |  |  | 37 081 588 |  |  |
-| + | 60 790 449 | \+60,07 % |  | 59 895 449 | \+61,52 % |  |
-| + | 89 866 303 | \+47,83 % | 120 000 | 89 866 303 | \+50,04 % | 120 000 |
-| + | 92 034 893 | \+2,41 % | 120 000 | 92 034 893 | \+2,41 % | 120 000 |
-| Titre 5 – Dépenses d’investissement | 3 835 943 |  |  | 3 835 943 |  |  |
-| + | 3 922 635 | \+2,26 % |  | 3 922 635 | \+2,26 % |  |
-| + | 3 991 281 | \+1,75 % |  | 3 991 281 | \+1,75 % |  |
-| + | 4 061 129 | \+1,75 % |  | 4 061 129 | \+1,75 % |  |
-| Titre 6 – Dépenses d’intervention | 9 213 630 |  | 60 000 | 9 213 630 |  | 60 000 |
-| + | 10 557 241 | \+14,58 % | 120 000 | 10 557 241 | \+14,58 % | 120 000 |
-| + | 11 317 743 | \+7,20 % |  | 11 317 743 | \+7,20 % |  |
-| + | 12 479 303 | \+10,26 % |  | 12 479 303 | \+10,26 % |  |
-| 161 – Sécurité civile | 677 992 702 |  | 995 538 | 568 129 954 |  | 995 538 |
-| + | 1 069 997 431 | \+57,82 % | 400 000 | 640 609 225 | \+12,76 % | 400 000 |
-| + | 571 467 298 | -46,59 % | 400 000 | 715 356 722 | \+11,67 % | 400 000 |
-| + | 632 839 846 | \+10,74 % | 400 000 | 736 895 033 | \+3,01 % | 400 000 |
-| Titre 2 – Dépenses de personnel | 190 392 906 |  |  | 190 392 906 |  |  |
-| + | 201 827 016 | \+6,01 % |  | 201 827 016 | \+6,01 % |  |
-| + | 208 130 531 | \+3,12 % |  | 208 130 531 | \+3,12 % |  |
-| + | 214 216 581 | \+2,92 % |  | 214 216 581 | \+2,92 % |  |
-| Titre 3 – Dépenses de fonctionnement | 321 933 291 |  | 845 538 | 154 448 931 |  | 845 538 |
-| + | 164 863 212 | -48,79 % | 400 000 | 176 895 712 | \+14,53 % | 400 000 |
-| + | 123 730 081 | -24,95 % | 400 000 | 187 262 580 | \+5,86 % | 400 000 |
-| + | 149 972 540 | \+21,21 % | 400 000 | 185 435 040 | -0,98 % | 400 000 |
-| Titre 5 – Dépenses d’investissement | 37 940 781 550 883 696 72 552 696 96 730 996 | \+1 351,96 % -86,83 % +33,33 % | 150 000 | 95 159 119 116 037 881 163 125 728 165 331 952 | \+21,94 % +40,58 % +1,35 % | 150 000 |
-| Titre 6 – Dépenses d’intervention | 123 379 548 |  |  | 123 782 822 |  |  |
-| + | 150 001 919 | \+21,58 % |  | 143 427 028 | \+15,87 % |  |
-| + | 164 728 227 | \+9,82 % |  | 154 512 120 | \+7,73 % |  |
-| + | 170 051 184 | \+3,23 % |  | 170 042 915 | \+10,05 % |  |
-| Titre 7 – Dépenses d’opérations financières | 4 346 176 |  |  | 4 346 176 |  |  |
-| + | 2 421 588 | -44,28 % |  | 2 421 588 | -44,28 % |  |
-| + | 2 325 763 | -3,96 % |  | 2 325 763 | -3,96 % |  |
-| + | 1 868 545 | -19,66 % |  | 1 868 545 | -19,66 % |  |
-| Totaux | 22 669 429 829 |  | 174 122 646 | 21 563 781 551 |  | 174 122 646 |
-| + | 24 215 517 107 | \+6,82 % | 198 424 794 | 22 997 997 879 | \+6,65 % | 198 424 794 |
-| + | 24 056 676 470 | -0,66 % | 199 127 194 | 23 755 957 738 | \+3,30 % | 199 127 194 |
-| + | 25 346 699 566 | \+5,36 % | 199 741 794 | 24 337 046 565 | \+2,45 % | 199 741 794 |
+<!-- tableau id=p016-t239 pages=16-17 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 176 – Police nationale | LFI 2022 | 11 999 246 890 |  | 13 864 053 | 11 630 482 080 |  | 13 864 053 |
+| + | PLF 2023 | 12 702 800 038 | \+5,86 % | 15 858 015 | 12 372 926 960 | \+6,38 % | 15 858 015 |
+| + | Prévision indicative 2024 | 12 836 695 870 | \+1,05 % | 16 560 415 | 12 709 295 321 | \+2,72 % | 16 560 415 |
+| + | Prévision indicative 2025 | 13 279 725 477 | \+3,45 % | 17 175 015 | 13 064 526 939 | \+2,80 % | 17 175 015 |
+| › Titre 2 – Dépenses de personnel | LFI 2022 | 10 321 786 239 |  |  | 10 321 786 239 |  |  |
+| + | PLF 2023 | 10 833 651 481 | \+4,96 % |  | 10 833 651 481 | \+4,96 % |  |
+| + | Prévision indicative 2024 | 11 080 599 182 | \+2,28 % |  | 11 080 599 182 | \+2,28 % |  |
+| + | Prévision indicative 2025 | 11 238 642 365 | \+1,43 % |  | 11 238 642 365 | \+1,43 % |  |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 1 058 363 425 |  | 13 864 053 | 922 106 453 |  | 13 864 053 |
+| + | PLF 2023 | 1 120 389 775 | \+5,86 % | 15 858 015 | 1 044 817 827 | \+13,31 % | 15 858 015 |
+| + | Prévision indicative 2024 | 1 169 805 351 | \+4,41 % | 16 560 415 | 1 075 059 670 | \+2,89 % | 16 560 415 |
+| + | Prévision indicative 2025 | 1 279 332 717 | \+9,36 % | 17 175 015 | 1 154 975 744 | \+7,43 % | 17 175 015 |
+| › Titre 5 – Dépenses d’investissement | LFI 2022 | 583 514 931 |  |  | 351 007 093 |  |  |
+| + | PLF 2023 | 713 176 487 | \+22,22 % |  | 458 875 357 | \+30,73 % |  |
+| + | Prévision indicative 2024 | 548 086 120 | -23,15 % |  | 515 431 252 | \+12,32 % |  |
+| + | Prévision indicative 2025 | 725 668 100 | \+32,40 % |  | 634 826 535 | \+23,16 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 33 432 295 |  |  | 33 432 295 |  |  |
+| + | PLF 2023 | 33 432 295 |  |  | 33 432 295 |  |  |
+| + | Prévision indicative 2024 | 33 432 295 |  |  | 33 432 295 |  |  |
+| + | Prévision indicative 2025 | 33 432 295 |  |  | 33 432 295 |  |  |
+| › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 2 150 000 |  |  | 2 150 000 |  |  |
+| + | PLF 2023 | 2 150 000 |  |  | 2 150 000 |  |  |
+| + | Prévision indicative 2024 | 4 772 922 | \+122,00 % |  | 4 772 922 | \+122,00 % |  |
+| + | Prévision indicative 2025 | 2 650 000 | -44,48 % |  | 2 650 000 | -44,48 % |  |
+| 152 – Gendarmerie nationale | LFI 2022 | 9 941 164 076 |  | 159 203 055 | 9 315 038 356 |  | 159 203 055 |
+| + | PLF 2023 | 10 367 449 313 | \+4,29 % | 182 046 779 | 9 910 086 369 | \+6,39 % | 182 046 779 |
+| + | Prévision indicative 2024 | 10 543 337 975 | \+1,70 % | 182 046 779 | 10 226 130 368 | \+3,19 % | 182 046 779 |
+| + | Prévision indicative 2025 | 11 325 558 918 | \+7,42 % | 182 046 779 | 10 427 049 268 | \+1,96 % | 182 046 779 |
+| › Titre 2 – Dépenses de personnel | LFI 2022 | 7 815 196 786 |  | 109 203 055 | 7 815 196 786 |  | 109 203 055 |
+| + | PLF 2023 | 8 354 918 174 | \+6,91 % | 127 046 779 | 8 354 918 174 | \+6,91 % | 127 046 779 |
+| + | Prévision indicative 2024 | 8 698 561 303 | \+4,11 % | 127 046 779 | 8 698 561 303 | \+4,11 % | 127 046 779 |
+| + | Prévision indicative 2025 | 8 830 718 584 | \+1,52 % | 127 046 779 | 8 830 718 584 | \+1,52 % | 127 046 779 |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 1 800 524 540 |  | 50 000 000 | 1 208 548 728 |  | 50 000 000 |
+| + | PLF 2023 | 1 751 652 454 | -2,71 % | 55 000 000 | 1 287 681 103 | \+6,55 % | 55 000 000 |
+| + | Prévision indicative 2024 | 1 587 042 960 | -9,40 % | 55 000 000 | 1 329 595 996 | \+3,26 % | 55 000 000 |
+| + | Prévision indicative 2025 | 1 581 421 650 | -0,35 % | 55 000 000 | 1 320 340 372 | -0,70 % | 55 000 000 |
+| › Titre 5 – Dépenses d’investissement | LFI 2022 | 315 442 750 |  |  | 284 513 484 |  |  |
+| + | PLF 2023 | 250 878 685 | -20,47 % |  | 260 707 734 | -8,37 % |  |
+| + | Prévision indicative 2024 | 247 733 712 | -1,25 % |  | 191 193 711 | -26,66 % |  |
+| + | Prévision indicative 2025 | 903 418 684 | \+264,67 % |  | 269 210 954 | \+40,81 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 10 000 000 |  |  | 6 779 358 |  |  |
+| + | PLF 2023 | 10 000 000 |  |  | 6 779 358 |  |  |
+| + | Prévision indicative 2024 | 10 000 000 |  |  | 6 779 358 |  |  |
+| + | Prévision indicative 2025 | 10 000 000 |  |  | 6 779 358 |  |  |
+| 207 – Sécurité et éducation routières | LFI 2022 | 51 026 161 |  | 60 000 | 50 131 161 |  | 60 000 |
+| + | PLF 2023 | 75 270 325 | \+47,51 % | 120 000 | 74 375 325 | \+48,36 % | 120 000 |
+| + | Prévision indicative 2024 | 105 175 327 | \+39,73 % | 120 000 | 105 175 327 | \+41,41 % | 120 000 |
+| + | Prévision indicative 2025 | 108 575 325 | \+3,23 % | 120 000 | 108 575 325 | \+3,23 % | 120 000 |
+| Titre 3 – Dépenses de fonctionnement | LFI 2022 | 37 976 588 |  |  | 37 081 588 |  |  |
+| + | PLF 2023 | 60 790 449 | \+60,07 % |  | 59 895 449 | \+61,52 % |  |
+| + | Prévision indicative 2024 | 89 866 303 | \+47,83 % | 120 000 | 89 866 303 | \+50,04 % | 120 000 |
+| + | Prévision indicative 2025 | 92 034 893 | \+2,41 % | 120 000 | 92 034 893 | \+2,41 % | 120 000 |
+| Titre 5 – Dépenses d’investissement | LFI 2022 | 3 835 943 |  |  | 3 835 943 |  |  |
+| + | PLF 2023 | 3 922 635 | \+2,26 % |  | 3 922 635 | \+2,26 % |  |
+| + | Prévision indicative 2024 | 3 991 281 | \+1,75 % |  | 3 991 281 | \+1,75 % |  |
+| + | Prévision indicative 2025 | 4 061 129 | \+1,75 % |  | 4 061 129 | \+1,75 % |  |
+| Titre 6 – Dépenses d’intervention | LFI 2022 | 9 213 630 |  | 60 000 | 9 213 630 |  | 60 000 |
+| + | PLF 2023 | 10 557 241 | \+14,58 % | 120 000 | 10 557 241 | \+14,58 % | 120 000 |
+| + | Prévision indicative 2024 | 11 317 743 | \+7,20 % |  | 11 317 743 | \+7,20 % |  |
+| + | Prévision indicative 2025 | 12 479 303 | \+10,26 % |  | 12 479 303 | \+10,26 % |  |
+| 161 – Sécurité civile | LFI 2022 | 677 992 702 |  | 995 538 | 568 129 954 |  | 995 538 |
+| + | PLF 2023 | 1 069 997 431 | \+57,82 % | 400 000 | 640 609 225 | \+12,76 % | 400 000 |
+| + | Prévision indicative 2024 | 571 467 298 | -46,59 % | 400 000 | 715 356 722 | \+11,67 % | 400 000 |
+| + | Prévision indicative 2025 | 632 839 846 | \+10,74 % | 400 000 | 736 895 033 | \+3,01 % | 400 000 |
+| Titre 2 – Dépenses de personnel | LFI 2022 | 190 392 906 |  |  | 190 392 906 |  |  |
+| + | PLF 2023 | 201 827 016 | \+6,01 % |  | 201 827 016 | \+6,01 % |  |
+| + | Prévision indicative 2024 | 208 130 531 | \+3,12 % |  | 208 130 531 | \+3,12 % |  |
+| + | Prévision indicative 2025 | 214 216 581 | \+2,92 % |  | 214 216 581 | \+2,92 % |  |
+| Titre 3 – Dépenses de fonctionnement | LFI 2022 | 321 933 291 |  | 845 538 | 154 448 931 |  | 845 538 |
+| + | PLF 2023 | 164 863 212 | -48,79 % | 400 000 | 176 895 712 | \+14,53 % | 400 000 |
+| + | Prévision indicative 2024 | 123 730 081 | -24,95 % | 400 000 | 187 262 580 | \+5,86 % | 400 000 |
+| + | Prévision indicative 2025 | 149 972 540 | \+21,21 % | 400 000 | 185 435 040 | -0,98 % | 400 000 |
+| Titre 5 – Dépenses d’investissement |  | 37 940 781 550 883 696 72 552 696 96 730 996 | \+1 351,96 % -86,83 % +33,33 % | 150 000 | 95 159 119 116 037 881 163 125 728 165 331 952 | \+21,94 % +40,58 % +1,35 % | 150 000 |
+| Titre 6 – Dépenses d’intervention | LFI 2022 | 123 379 548 |  |  | 123 782 822 |  |  |
+| + | PLF 2023 | 150 001 919 | \+21,58 % |  | 143 427 028 | \+15,87 % |  |
+| + | Prévision indicative 2024 | 164 728 227 | \+9,82 % |  | 154 512 120 | \+7,73 % |  |
+| + | Prévision indicative 2025 | 170 051 184 | \+3,23 % |  | 170 042 915 | \+10,05 % |  |
+| Titre 7 – Dépenses d’opérations financières | LFI 2022 | 4 346 176 |  |  | 4 346 176 |  |  |
+| + | PLF 2023 | 2 421 588 | -44,28 % |  | 2 421 588 | -44,28 % |  |
+| + | Prévision indicative 2024 | 2 325 763 | -3,96 % |  | 2 325 763 | -3,96 % |  |
+| + | Prévision indicative 2025 | 1 868 545 | -19,66 % |  | 1 868 545 | -19,66 % |  |
+| Totaux | LFI 2022 | 22 669 429 829 |  | 174 122 646 | 21 563 781 551 |  | 174 122 646 |
+| + | PLF 2023 | 24 215 517 107 | \+6,82 % | 198 424 794 | 22 997 997 879 | \+6,65 % | 198 424 794 |
+| + | Prévision indicative 2024 | 24 056 676 470 | -0,66 % | 199 127 194 | 23 755 957 738 | \+3,30 % | 199 127 194 |
+| + | Prévision indicative 2025 | 25 346 699 566 | \+5,36 % | 199 741 794 | 24 337 046 565 | \+2,45 % | 199 741 794 |
 <!-- /tableau -->
 
 <!-- p. 17 -->
@@ -1433,65 +1433,65 @@ Le nombre d’unités de force mobile devant s’accroître, le nombre de béné
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p039-t263 pages=39-40 -->
+<!-- tableau id=p039-t263 pages=39-40 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 467 793 550 | 0 | 0 | 0 | 0 | 1 467 793 550 | 0 |
-| + | 1 488 463 529 | 0 | 0 | 0 | 0 | 1 488 463 529 | 0 |
-| › 01.01 – Ordre public et protection de la souveraineté - | 75 738 148 | 0 | 0 | 0 | 0 | 75 738 148 | 0 |
-| + | 76 804 719 | 0 | 0 | 0 | 0 | 76 804 719 | 0 |
-| › Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | 1 392 055 402 | 0 | 0 | 0 | 0 | 1 392 055 402 | 0 |
-| + | 1 411 658 810 | 0 | 0 | 0 | 0 | 1 411 658 810 | 0 |
-| › administration centrale et cabinets |  |  |  |  |  |  |  |
-| 02 – Sécurité et paix publiques | 3 370 144 824 | 0 | 0 | 0 | 0 | 3 370 144 824 | 0 |
-| + | 2 831 071 118 | 0 | 0 | 0 | 0 | 2 831 071 118 | 0 |
-| › 02.01 – Sécurité et paix publiques | 173 899 472 | 0 | 0 | 0 | 0 | 173 899 472 | 0 |
-| + - Administration centrale et cabinets | 146 083 270 | 0 | 0 | 0 | 0 | 146 083 270 | 0 |
-| › 02.02 – Sécurité et paix publiques | 3 196 245 352 | 0 | 0 | 0 | 0 | 3 196 245 352 | 0 |
-| + - Hors administration centrale et cabinet | 2 684 987 848 | 0 | 0 | 0 | 0 | 2 684 987 848 | 0 |
-| 03 – Sécurité routière | 470 684 852 | 0 | 0 | 0 | 0 | 470 684 852 | 0 |
-| + | 398 355 293 | 0 | 0 | 0 | 0 | 398 355 293 | 0 |
-| › 03.01 – Sécurité routière - | 24 287 339 | 0 | 0 | 0 | 0 | 24 287 339 | 0 |
-| + Administration centrale et cabinet | 20 555 133 | 0 | 0 | 0 | 0 | 20 555 133 | 0 |
-| › 03.02 – Sécurité routière - Hors administration centrale et | 446 397 513 | 0 | 0 | 0 | 0 | 446 397 513 | 0 |
-| + | 377 800 160 | 0 | 0 | 0 | 0 | 377 800 160 | 0 |
-| › cabinets |  |  |  |  |  |  |  |
-| 04 – Police des étrangers et sûreté des transports internationaux | 1 060 938 948 | 0 | 0 | 0 | 0 | 1 060 938 948 | 0 |
-| + | 1 046 278 161 | 0 | 0 | 0 | 0 | 1 046 278 161 | 0 |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la | 54 744 450 | 0 | 0 | 0 | 0 | 54 744 450 | 0 |
-| + | 53 987 953 | 0 | 0 | 0 | 0 | 53 987 953 | 0 |
-| › sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la | 1 006 194 498 | 0 | 0 | 0 | 0 | 1 006 194 498 | 0 |
-| + | 992 290 208 | 0 | 0 | 0 | 0 | 992 290 208 | 0 |
-| › sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
-| 05 – Missions de police judiciaire et concours à la justice | 3 194 736 209 | 0 | 0 | 0 | 0 | 3 194 736 209 | 0 |
-| + | 2 765 912 363 | 0 | 0 | 0 | 0 | 2 765 912 363 | 0 |
-| › 05.01 – Missions de police judiciaire et concours à la | 164 848 388 | 0 | 0 | 0 | 0 | 164 848 388 | 0 |
-| + | 142 721 081 | 0 | 0 | 0 | 0 | 142 721 081 | 0 |
-| › justice - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 05.02 – Missions de police judiciaire et concours à la | 3 029 887 821 | 0 | 0 | 0 | 0 | 3 029 887 821 | 0 |
-| + | 2 623 191 282 | 0 | 0 | 0 | 0 | 2 623 191 282 | 0 |
-| › justice - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
-| 06 – Commandement, ressources humaines et logistique | 757 487 856 | 1 058 363 425 | 583 514 931 | 33 432 295 | 2 150 000 | 2 434 948 507 | 13 864 053 |
-| + | 2 303 571 017 | 1 120 389 775 | 713 176 487 | 33 432 295 | 2 150 000 | 4 172 719 574 | 15 858 015 |
-| › 06.01 – Formation | 0 | 41 844 509 | 0 | 0 | 0 | 41 844 509 | 0 |
-| + | 0 | 43 299 666 | 0 | 0 | 0 | 43 299 666 | 0 |
-| › 06.02 – Action sociale | 0 | 36 917 671 | 0 | 0 | 0 | 36 917 671 | 500 000 |
-| + | 0 | 35 495 184 | 0 | 0 | 0 | 35 495 184 | 500 000 |
-| › 06.03 – Immobilier | 0 | 0 | 402 096 386 | 0 | 2 150 000 | 404 246 386 | 0 |
-| + | 0 | 0 | 476 733 870 | 0 | 2 150 000 | 478 883 870 | 0 |
-| › 06.05 – Système d'information et de communication : hors | 0 | 65 569 752 | 25 360 670 | 0 | 0 | 90 930 422 | 0 |
-| + | 0 | 84 867 247 | 83 615 695 | 0 | 0 | 168 482 942 | 0 |
-| › ACROPOL |  |  |  |  |  |  |  |
-| › 06.07 – Soutien (autres dépenses) | 718 401 482 | 914 031 493 | 156 057 875 | 33 432 295 | 0 | 1 821 923 145 | 13 364 053 |
-| + | 0 | 956 727 678 | 152 826 922 | 33 432 295 | 0 | 1 142 986 895 | 15 358 015 |
-| › 06.08 – Soutien (autres dépenses) | 39 086 374 | 0 | 0 | 0 | 0 | 39 086 374 | 0 |
-| + - Administration centrale et cabinets | 2 303 571 017 | 0 | 0 | 0 | 0 | 2 303 571 017 | 0 |
-| Totaux | 10 321 786 239 | 1 058 363 425 | 583 514 931 | 33 432 295 | 2 150 000 | 11 999 246 890 | 13 864 053 |
-| + | 10 833 651 481 | 1 120 389 775 | 713 176 487 | 33 432 295 | 2 150 000 | 12 702 800 038 | 15 858 015 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | LFI 2022 | 1 467 793 550 | 0 | 0 | 0 | 0 | 1 467 793 550 | 0 |
+| + | PLF 2023 | 1 488 463 529 | 0 | 0 | 0 | 0 | 1 488 463 529 | 0 |
+| › 01.01 – Ordre public et protection de la souveraineté - | LFI 2022 | 75 738 148 | 0 | 0 | 0 | 0 | 75 738 148 | 0 |
+| + | PLF 2023 | 76 804 719 | 0 | 0 | 0 | 0 | 76 804 719 | 0 |
+| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors | LFI 2022 | 1 392 055 402 | 0 | 0 | 0 | 0 | 1 392 055 402 | 0 |
+| + | PLF 2023 | 1 411 658 810 | 0 | 0 | 0 | 0 | 1 411 658 810 | 0 |
+| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 02 – Sécurité et paix publiques | LFI 2022 | 3 370 144 824 | 0 | 0 | 0 | 0 | 3 370 144 824 | 0 |
+| + | PLF 2023 | 2 831 071 118 | 0 | 0 | 0 | 0 | 2 831 071 118 | 0 |
+| › 02.01 – Sécurité et paix publiques | LFI 2022 | 173 899 472 | 0 | 0 | 0 | 0 | 173 899 472 | 0 |
+| + - Administration centrale et cabinets | PLF 2023 | 146 083 270 | 0 | 0 | 0 | 0 | 146 083 270 | 0 |
+| › 02.02 – Sécurité et paix publiques | LFI 2022 | 3 196 245 352 | 0 | 0 | 0 | 0 | 3 196 245 352 | 0 |
+| + - Hors administration centrale et cabinet | PLF 2023 | 2 684 987 848 | 0 | 0 | 0 | 0 | 2 684 987 848 | 0 |
+| 03 – Sécurité routière | LFI 2022 | 470 684 852 | 0 | 0 | 0 | 0 | 470 684 852 | 0 |
+| + | PLF 2023 | 398 355 293 | 0 | 0 | 0 | 0 | 398 355 293 | 0 |
+| › 03.01 – Sécurité routière - | LFI 2022 | 24 287 339 | 0 | 0 | 0 | 0 | 24 287 339 | 0 |
+| + Administration centrale et cabinet | PLF 2023 | 20 555 133 | 0 | 0 | 0 | 0 | 20 555 133 | 0 |
+| › 03.02 – Sécurité routière - Hors administration centrale et | LFI 2022 | 446 397 513 | 0 | 0 | 0 | 0 | 446 397 513 | 0 |
+| + | PLF 2023 | 377 800 160 | 0 | 0 | 0 | 0 | 377 800 160 | 0 |
+| + cabinets |  |  |  |  |  |  |  |  |
+| 04 – Police des étrangers et sûreté des transports internationaux | LFI 2022 | 1 060 938 948 | 0 | 0 | 0 | 0 | 1 060 938 948 | 0 |
+| + | PLF 2023 | 1 046 278 161 | 0 | 0 | 0 | 0 | 1 046 278 161 | 0 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la | LFI 2022 | 54 744 450 | 0 | 0 | 0 | 0 | 54 744 450 | 0 |
+| + | PLF 2023 | 53 987 953 | 0 | 0 | 0 | 0 | 53 987 953 | 0 |
+| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la | LFI 2022 | 1 006 194 498 | 0 | 0 | 0 | 0 | 1 006 194 498 | 0 |
+| + | PLF 2023 | 992 290 208 | 0 | 0 | 0 | 0 | 992 290 208 | 0 |
+| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 05 – Missions de police judiciaire et concours à la justice | LFI 2022 | 3 194 736 209 | 0 | 0 | 0 | 0 | 3 194 736 209 | 0 |
+| + | PLF 2023 | 2 765 912 363 | 0 | 0 | 0 | 0 | 2 765 912 363 | 0 |
+| › 05.01 – Missions de police judiciaire et concours à la | LFI 2022 | 164 848 388 | 0 | 0 | 0 | 0 | 164 848 388 | 0 |
+| + | PLF 2023 | 142 721 081 | 0 | 0 | 0 | 0 | 142 721 081 | 0 |
+| + justice - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 05.02 – Missions de police judiciaire et concours à la | LFI 2022 | 3 029 887 821 | 0 | 0 | 0 | 0 | 3 029 887 821 | 0 |
+| + | PLF 2023 | 2 623 191 282 | 0 | 0 | 0 | 0 | 2 623 191 282 | 0 |
+| + justice - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 06 – Commandement, ressources humaines et logistique | LFI 2022 | 757 487 856 | 1 058 363 425 | 583 514 931 | 33 432 295 | 2 150 000 | 2 434 948 507 | 13 864 053 |
+| + | PLF 2023 | 2 303 571 017 | 1 120 389 775 | 713 176 487 | 33 432 295 | 2 150 000 | 4 172 719 574 | 15 858 015 |
+| › 06.01 – Formation | LFI 2022 | 0 | 41 844 509 | 0 | 0 | 0 | 41 844 509 | 0 |
+| + | PLF 2023 | 0 | 43 299 666 | 0 | 0 | 0 | 43 299 666 | 0 |
+| › 06.02 – Action sociale | LFI 2022 | 0 | 36 917 671 | 0 | 0 | 0 | 36 917 671 | 500 000 |
+| + | PLF 2023 | 0 | 35 495 184 | 0 | 0 | 0 | 35 495 184 | 500 000 |
+| › 06.03 – Immobilier | LFI 2022 | 0 | 0 | 402 096 386 | 0 | 2 150 000 | 404 246 386 | 0 |
+| + | PLF 2023 | 0 | 0 | 476 733 870 | 0 | 2 150 000 | 478 883 870 | 0 |
+| › 06.05 – Système d'information et de communication : hors | LFI 2022 | 0 | 65 569 752 | 25 360 670 | 0 | 0 | 90 930 422 | 0 |
+| + | PLF 2023 | 0 | 84 867 247 | 83 615 695 | 0 | 0 | 168 482 942 | 0 |
+| + ACROPOL |  |  |  |  |  |  |  |  |
+| › 06.07 – Soutien (autres dépenses) | LFI 2022 | 718 401 482 | 914 031 493 | 156 057 875 | 33 432 295 | 0 | 1 821 923 145 | 13 364 053 |
+| + | PLF 2023 | 0 | 956 727 678 | 152 826 922 | 33 432 295 | 0 | 1 142 986 895 | 15 358 015 |
+| › 06.08 – Soutien (autres dépenses) | LFI 2022 | 39 086 374 | 0 | 0 | 0 | 0 | 39 086 374 | 0 |
+| + - Administration centrale et cabinets | PLF 2023 | 2 303 571 017 | 0 | 0 | 0 | 0 | 2 303 571 017 | 0 |
+| Totaux | LFI 2022 | 10 321 786 239 | 1 058 363 425 | 583 514 931 | 33 432 295 | 2 150 000 | 11 999 246 890 | 13 864 053 |
+| + | PLF 2023 | 10 833 651 481 | 1 120 389 775 | 713 176 487 | 33 432 295 | 2 150 000 | 12 702 800 038 | 15 858 015 |
 <!-- /tableau -->
 
 <!-- p. 40 -->
@@ -1499,65 +1499,65 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p040-t372 pages=40-41 -->
+<!-- tableau id=p040-t372 pages=40-41 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la souveraineté | 1 467 793 550 | 0 | 0 | 0 | 0 | 1 467 793 550 | 0 |
-| + | 1 488 463 529 | 0 | 0 | 0 | 0 | 1 488 463 529 | 0 |
-| › 01.01 – Ordre public et protection de la souveraineté - | 75 738 148 | 0 | 0 | 0 | 0 | 75 738 148 | 0 |
-| + | 76 804 719 | 0 | 0 | 0 | 0 | 76 804 719 | 0 |
-| › Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | 1 392 055 402 | 0 | 0 | 0 | 0 | 1 392 055 402 | 0 |
-| + | 1 411 658 810 | 0 | 0 | 0 | 0 | 1 411 658 810 | 0 |
-| › administration centrale et cabinets |  |  |  |  |  |  |  |
-| 02 – Sécurité et paix publiques | 3 370 144 824 | 0 | 0 | 0 | 0 | 3 370 144 824 | 0 |
-| + | 2 831 071 118 | 0 | 0 | 0 | 0 | 2 831 071 118 | 0 |
-| › 02.01 – Sécurité et paix publiques | 173 899 472 | 0 | 0 | 0 | 0 | 173 899 472 | 0 |
-| + - Administration centrale et cabinets | 146 083 270 | 0 | 0 | 0 | 0 | 146 083 270 | 0 |
-| › 02.02 – Sécurité et paix publiques | 3 196 245 352 | 0 | 0 | 0 | 0 | 3 196 245 352 | 0 |
-| + - Hors administration centrale et cabinet | 2 684 987 848 | 0 | 0 | 0 | 0 | 2 684 987 848 | 0 |
-| 03 – Sécurité routière | 470 684 852 | 0 | 0 | 0 | 0 | 470 684 852 | 0 |
-| + | 398 355 293 | 0 | 0 | 0 | 0 | 398 355 293 | 0 |
-| › 03.01 – Sécurité routière - | 24 287 339 | 0 | 0 | 0 | 0 | 24 287 339 | 0 |
-| + Administration centrale et cabinet | 20 555 133 | 0 | 0 | 0 | 0 | 20 555 133 | 0 |
-| › 03.02 – Sécurité routière - Hors administration centrale et | 446 397 513 | 0 | 0 | 0 | 0 | 446 397 513 | 0 |
-| + | 377 800 160 | 0 | 0 | 0 | 0 | 377 800 160 | 0 |
-| › cabinets |  |  |  |  |  |  |  |
-| 04 – Police des étrangers et sûreté des transports internationaux | 1 060 938 948 | 0 | 0 | 0 | 0 | 1 060 938 948 | 0 |
-| + | 1 046 278 161 | 0 | 0 | 0 | 0 | 1 046 278 161 | 0 |
-| 04.03 – Autres actions relatives à la police des étrangers et à la | 54 744 450 | 0 | 0 | 0 | 0 | 54 744 450 | 0 |
-| + | 53 987 953 | 0 | 0 | 0 | 0 | 53 987 953 | 0 |
-| sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| 04.04 – Autres actions relatives à la police des étrangers et à la | 1 006 194 498 | 0 | 0 | 0 | 0 | 1 006 194 498 | 0 |
-| + | 992 290 208 | 0 | 0 | 0 | 0 | 992 290 208 | 0 |
-| sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
-| 05 – Missions de police judiciaire et concours à la justice | 3 194 736 209 | 0 | 0 | 0 | 0 | 3 194 736 209 | 0 |
-| + | 2 765 912 363 | 0 | 0 | 0 | 0 | 2 765 912 363 | 0 |
-| 05.01 – Missions de police judiciaire et concours à la | 164 848 388 | 0 | 0 | 0 | 0 | 164 848 388 | 0 |
-| + | 142 721 081 | 0 | 0 | 0 | 0 | 142 721 081 | 0 |
-| justice - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| 05.02 – Missions de police judiciaire et concours à la | 3 029 887 821 | 0 | 0 | 0 | 0 | 3 029 887 821 | 0 |
-| + | 2 623 191 282 | 0 | 0 | 0 | 0 | 2 623 191 282 | 0 |
-| justice - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
-| 06 – Commandement, ressources humaines et logistique | 757 487 856 | 922 106 453 | 351 007 093 | 33 432 295 | 2 150 000 | 2 066 183 697 | 13 864 053 |
-| + | 2 303 571 017 | 1 044 817 827 | 458 875 357 | 33 432 295 | 2 150 000 | 3 842 846 496 | 15 858 015 |
-| 06.01 – Formation | 0 | 41 844 509 | 0 | 0 | 0 | 41 844 509 | 0 |
-| + | 0 | 43 299 666 | 0 | 0 | 0 | 43 299 666 | 0 |
-| 06.02 – Action sociale | 0 | 36 047 671 | 0 | 0 | 0 | 36 047 671 | 500 000 |
-| + | 0 | 34 625 184 | 0 | 0 | 0 | 34 625 184 | 500 000 |
-| 06.03 – Immobilier | 0 | 0 | 169 498 537 | 0 | 2 150 000 | 171 648 537 | 0 |
-| + | 0 | 0 | 226 542 729 | 0 | 2 150 000 | 228 692 729 | 0 |
-| 06.05 – Système d'information et de communication : hors | 0 | 68 790 079 | 25 450 681 | 0 | 0 | 94 240 760 | 0 |
-| + | 0 | 95 457 574 | 79 505 706 | 0 | 0 | 174 963 280 | 0 |
-| ACROPOL |  |  |  |  |  |  |  |
-| 06.07 – Soutien (autres dépenses) | 718 401 482 | 775 424 194 | 156 057 875 | 33 432 295 | 0 | 1 683 315 846 | 13 364 053 |
-| + | 0 | 871 435 403 | 152 826 922 | 33 432 295 | 0 | 1 057 694 620 | 15 358 015 |
-| 06.08 – Soutien (autres dépenses) | 39 086 374 | 0 | 0 | 0 | 0 | 39 086 374 | 0 |
-| + - Administration centrale et cabinets | 2 303 571 017 | 0 | 0 | 0 | 0 | 2 303 571 017 | 0 |
-| Totaux | 10 321 786 239 | 922 106 453 | 351 007 093 | 33 432 295 | 2 150 000 | 11 630 482 080 | 13 864 053 |
-| + | 10 833 651 481 | 1 044 817 827 | 458 875 357 | 33 432 295 | 2 150 000 | 12 372 926 960 | 15 858 015 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre public et protection de la souveraineté | LFI 2022 | 1 467 793 550 | 0 | 0 | 0 | 0 | 1 467 793 550 | 0 |
+| + | PLF 2023 | 1 488 463 529 | 0 | 0 | 0 | 0 | 1 488 463 529 | 0 |
+| › 01.01 – Ordre public et protection de la souveraineté - | LFI 2022 | 75 738 148 | 0 | 0 | 0 | 0 | 75 738 148 | 0 |
+| + | PLF 2023 | 76 804 719 | 0 | 0 | 0 | 0 | 76 804 719 | 0 |
+| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors | LFI 2022 | 1 392 055 402 | 0 | 0 | 0 | 0 | 1 392 055 402 | 0 |
+| + | PLF 2023 | 1 411 658 810 | 0 | 0 | 0 | 0 | 1 411 658 810 | 0 |
+| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 02 – Sécurité et paix publiques | LFI 2022 | 3 370 144 824 | 0 | 0 | 0 | 0 | 3 370 144 824 | 0 |
+| + | PLF 2023 | 2 831 071 118 | 0 | 0 | 0 | 0 | 2 831 071 118 | 0 |
+| › 02.01 – Sécurité et paix publiques | LFI 2022 | 173 899 472 | 0 | 0 | 0 | 0 | 173 899 472 | 0 |
+| + - Administration centrale et cabinets | PLF 2023 | 146 083 270 | 0 | 0 | 0 | 0 | 146 083 270 | 0 |
+| › 02.02 – Sécurité et paix publiques | LFI 2022 | 3 196 245 352 | 0 | 0 | 0 | 0 | 3 196 245 352 | 0 |
+| + - Hors administration centrale et cabinet | PLF 2023 | 2 684 987 848 | 0 | 0 | 0 | 0 | 2 684 987 848 | 0 |
+| 03 – Sécurité routière | LFI 2022 | 470 684 852 | 0 | 0 | 0 | 0 | 470 684 852 | 0 |
+| + | PLF 2023 | 398 355 293 | 0 | 0 | 0 | 0 | 398 355 293 | 0 |
+| › 03.01 – Sécurité routière - | LFI 2022 | 24 287 339 | 0 | 0 | 0 | 0 | 24 287 339 | 0 |
+| + Administration centrale et cabinet | PLF 2023 | 20 555 133 | 0 | 0 | 0 | 0 | 20 555 133 | 0 |
+| › 03.02 – Sécurité routière - Hors administration centrale et | LFI 2022 | 446 397 513 | 0 | 0 | 0 | 0 | 446 397 513 | 0 |
+| + | PLF 2023 | 377 800 160 | 0 | 0 | 0 | 0 | 377 800 160 | 0 |
+| + cabinets |  |  |  |  |  |  |  |  |
+| 04 – Police des étrangers et sûreté des transports internationaux | LFI 2022 | 1 060 938 948 | 0 | 0 | 0 | 0 | 1 060 938 948 | 0 |
+| + | PLF 2023 | 1 046 278 161 | 0 | 0 | 0 | 0 | 1 046 278 161 | 0 |
+| 04.03 – Autres actions relatives à la police des étrangers et à la | LFI 2022 | 54 744 450 | 0 | 0 | 0 | 0 | 54 744 450 | 0 |
+| + | PLF 2023 | 53 987 953 | 0 | 0 | 0 | 0 | 53 987 953 | 0 |
+| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 04.04 – Autres actions relatives à la police des étrangers et à la | LFI 2022 | 1 006 194 498 | 0 | 0 | 0 | 0 | 1 006 194 498 | 0 |
+| + | PLF 2023 | 992 290 208 | 0 | 0 | 0 | 0 | 992 290 208 | 0 |
+| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 05 – Missions de police judiciaire et concours à la justice | LFI 2022 | 3 194 736 209 | 0 | 0 | 0 | 0 | 3 194 736 209 | 0 |
+| + | PLF 2023 | 2 765 912 363 | 0 | 0 | 0 | 0 | 2 765 912 363 | 0 |
+| 05.01 – Missions de police judiciaire et concours à la | LFI 2022 | 164 848 388 | 0 | 0 | 0 | 0 | 164 848 388 | 0 |
+| + | PLF 2023 | 142 721 081 | 0 | 0 | 0 | 0 | 142 721 081 | 0 |
+| + justice - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 05.02 – Missions de police judiciaire et concours à la | LFI 2022 | 3 029 887 821 | 0 | 0 | 0 | 0 | 3 029 887 821 | 0 |
+| + | PLF 2023 | 2 623 191 282 | 0 | 0 | 0 | 0 | 2 623 191 282 | 0 |
+| + justice - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
+| 06 – Commandement, ressources humaines et logistique | LFI 2022 | 757 487 856 | 922 106 453 | 351 007 093 | 33 432 295 | 2 150 000 | 2 066 183 697 | 13 864 053 |
+| + | PLF 2023 | 2 303 571 017 | 1 044 817 827 | 458 875 357 | 33 432 295 | 2 150 000 | 3 842 846 496 | 15 858 015 |
+| 06.01 – Formation | LFI 2022 | 0 | 41 844 509 | 0 | 0 | 0 | 41 844 509 | 0 |
+| + | PLF 2023 | 0 | 43 299 666 | 0 | 0 | 0 | 43 299 666 | 0 |
+| 06.02 – Action sociale | LFI 2022 | 0 | 36 047 671 | 0 | 0 | 0 | 36 047 671 | 500 000 |
+| + | PLF 2023 | 0 | 34 625 184 | 0 | 0 | 0 | 34 625 184 | 500 000 |
+| 06.03 – Immobilier | LFI 2022 | 0 | 0 | 169 498 537 | 0 | 2 150 000 | 171 648 537 | 0 |
+| + | PLF 2023 | 0 | 0 | 226 542 729 | 0 | 2 150 000 | 228 692 729 | 0 |
+| 06.05 – Système d'information et de communication : hors | LFI 2022 | 0 | 68 790 079 | 25 450 681 | 0 | 0 | 94 240 760 | 0 |
+| + | PLF 2023 | 0 | 95 457 574 | 79 505 706 | 0 | 0 | 174 963 280 | 0 |
+| + ACROPOL |  |  |  |  |  |  |  |  |
+| 06.07 – Soutien (autres dépenses) | LFI 2022 | 718 401 482 | 775 424 194 | 156 057 875 | 33 432 295 | 0 | 1 683 315 846 | 13 364 053 |
+| + | PLF 2023 | 0 | 871 435 403 | 152 826 922 | 33 432 295 | 0 | 1 057 694 620 | 15 358 015 |
+| 06.08 – Soutien (autres dépenses) | LFI 2022 | 39 086 374 | 0 | 0 | 0 | 0 | 39 086 374 | 0 |
+| + - Administration centrale et cabinets | PLF 2023 | 2 303 571 017 | 0 | 0 | 0 | 0 | 2 303 571 017 | 0 |
+| Totaux | LFI 2022 | 10 321 786 239 | 922 106 453 | 351 007 093 | 33 432 295 | 2 150 000 | 11 630 482 080 | 13 864 053 |
+| + | PLF 2023 | 10 833 651 481 | 1 044 817 827 | 458 875 357 | 33 432 295 | 2 150 000 | 12 372 926 960 | 15 858 015 |
 <!-- /tableau -->
 
 <!-- p. 41 -->
@@ -1568,77 +1568,77 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p042-t226 pages=42 -->
+<!-- tableau id=p042-t226 pages=42 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 10 321 786 239 |  | 10 321 786 239 |  |
-| + | 10 833 651 481 |  | 10 833 651 481 |  |
-| + | 11 080 599 182 |  | 11 080 599 182 |  |
-| + | 11 238 642 365 |  | 11 238 642 365 |  |
-| 3 - Dépenses de fonctionnement | 1 058 363 425 | 13 864 053 | 922 106 453 | 13 864 053 |
-| + | 1 120 389 775 | 15 858 015 | 1 044 817 827 | 15 858 015 |
-| + | 1 169 805 351 | 16 560 415 | 1 075 059 670 | 16 560 415 |
-| + | 1 279 332 717 | 17 175 015 | 1 154 975 744 | 17 175 015 |
-| 5 - Dépenses d’investissement | 583 514 931 |  | 351 007 093 |  |
-| + | 713 176 487 |  | 458 875 357 |  |
-| + | 548 086 120 |  | 515 431 252 |  |
-| + | 725 668 100 |  | 634 826 535 |  |
-| 6 - Dépenses d’intervention | 33 432 295 |  | 33 432 295 |  |
-| + | 33 432 295 |  | 33 432 295 |  |
-| + | 33 432 295 |  | 33 432 295 |  |
-| + | 33 432 295 |  | 33 432 295 |  |
-| 7 - Dépenses d’opérations financières | 2 150 000 |  | 2 150 000 |  |
-| + | 2 150 000 |  | 2 150 000 |  |
-| + | 4 772 922 |  | 4 772 922 |  |
-| + | 2 650 000 |  | 2 650 000 |  |
-| Totaux | 11 999 246 890 | 13 864 053 | 11 630 482 080 | 13 864 053 |
-| + | 12 702 800 038 | 15 858 015 | 12 372 926 960 | 15 858 015 |
-| + | 12 836 695 870 | 16 560 415 | 12 709 295 321 | 16 560 415 |
-| + | 13 279 725 477 | 17 175 015 | 13 064 526 939 | 17 175 015 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 10 321 786 239 |  | 10 321 786 239 |  |
+| + | PLF 2023 | 10 833 651 481 |  | 10 833 651 481 |  |
+| + | Prévision indicative 2024 | 11 080 599 182 |  | 11 080 599 182 |  |
+| + | Prévision indicative 2025 | 11 238 642 365 |  | 11 238 642 365 |  |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 1 058 363 425 | 13 864 053 | 922 106 453 | 13 864 053 |
+| + | PLF 2023 | 1 120 389 775 | 15 858 015 | 1 044 817 827 | 15 858 015 |
+| + | Prévision indicative 2024 | 1 169 805 351 | 16 560 415 | 1 075 059 670 | 16 560 415 |
+| + | Prévision indicative 2025 | 1 279 332 717 | 17 175 015 | 1 154 975 744 | 17 175 015 |
+| 5 - Dépenses d’investissement | LFI 2022 | 583 514 931 |  | 351 007 093 |  |
+| + | PLF 2023 | 713 176 487 |  | 458 875 357 |  |
+| + | Prévision indicative 2024 | 548 086 120 |  | 515 431 252 |  |
+| + | Prévision indicative 2025 | 725 668 100 |  | 634 826 535 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 33 432 295 |  | 33 432 295 |  |
+| + | PLF 2023 | 33 432 295 |  | 33 432 295 |  |
+| + | Prévision indicative 2024 | 33 432 295 |  | 33 432 295 |  |
+| + | Prévision indicative 2025 | 33 432 295 |  | 33 432 295 |  |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 2 150 000 |  | 2 150 000 |  |
+| + | PLF 2023 | 2 150 000 |  | 2 150 000 |  |
+| + | Prévision indicative 2024 | 4 772 922 |  | 4 772 922 |  |
+| + | Prévision indicative 2025 | 2 650 000 |  | 2 650 000 |  |
+| Totaux | LFI 2022 | 11 999 246 890 | 13 864 053 | 11 630 482 080 | 13 864 053 |
+| + | PLF 2023 | 12 702 800 038 | 15 858 015 | 12 372 926 960 | 15 858 015 |
+| + | Prévision indicative 2024 | 12 836 695 870 | 16 560 415 | 12 709 295 321 | 16 560 415 |
+| + | Prévision indicative 2025 | 13 279 725 477 | 17 175 015 | 13 064 526 939 | 17 175 015 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p042-t620 pages=42-43 -->
+<!-- tableau id=p042-t620 pages=42-43 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 10 321 786 239 |  | 10 321 786 239 |  |
-| + | 10 833 651 481 |  | 10 833 651 481 |  |
-| 21 – Rémunérations d’activité | 6 201 147 599 |  | 6 201 147 599 |  |
-| + | 6 530 744 092 |  | 6 530 744 092 |  |
-| 22 – Cotisations et contributions sociales | 4 089 723 161 |  | 4 089 723 161 |  |
-| + | 4 267 647 845 |  | 4 267 647 845 |  |
-| 23 – Prestations sociales et allocations diverses | 30 915 479 |  | 30 915 479 |  |
-| + | 35 259 544 |  | 35 259 544 |  |
-| 3 – Dépenses de fonctionnement | 1 058 363 425 | 13 864 053 | 922 106 453 | 13 864 053 |
-| + | 1 120 389 775 | 15 858 015 | 1 044 817 827 | 15 858 015 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 1 030 828 307 | 13 864 053 | 894 571 335 | 13 864 053 |
-| + | 1 092 654 657 | 15 858 015 | 1 017 082 709 | 15 858 015 |
-| 32 – Subventions pour charges de service public | 27 535 118 |  | 27 535 118 |  |
-| + | 27 735 118 |  | 27 735 118 |  |
-| 5 – Dépenses d’investissement | 583 514 931 |  | 351 007 093 |  |
-| + | 713 176 487 |  | 458 875 357 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 577 494 105 |  | 344 479 511 |  |
-| + | 688 500 661 |  | 441 392 775 |  |
-| 52 – Dépenses pour immobilisations incorporelles de l’État | 6 020 826 |  | 6 527 582 |  |
-| + | 24 320 826 |  | 17 127 582 |  |
-| 53 – Subventions pour charges d'investissement | 355 000 |  | 355 000 |  |
-| 6 – Dépenses d’intervention | 33 432 295 |  | 33 432 295 |  |
-| + | 33 432 295 |  | 33 432 295 |  |
-| 63 – Transferts aux collectivités territoriales | 27 991 567 |  | 27 991 567 |  |
-| + | 27 991 567 |  | 27 991 567 |  |
-| 64 – Transferts aux autres collectivités | 5 440 728 |  | 5 440 728 |  |
-| + | 5 440 728 |  | 5 440 728 |  |
-| 7 – Dépenses d’opérations financières | 2 150 000 |  | 2 150 000 |  |
-| + | 2 150 000 |  | 2 150 000 |  |
-| 72 – Dotations en fonds propres | 2 150 000 |  | 2 150 000 |  |
-| + | 2 150 000 |  | 2 150 000 |  |
-| Totaux | 11 999 246 890 | 13 864 053 | 11 630 482 080 | 13 864 053 |
-| + | 12 702 800 038 | 15 858 015 | 12 372 926 960 | 15 858 015 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 10 321 786 239 |  | 10 321 786 239 |  |
+| + | PLF 2023 | 10 833 651 481 |  | 10 833 651 481 |  |
+| 21 – Rémunérations d’activité | LFI 2022 | 6 201 147 599 |  | 6 201 147 599 |  |
+| + | PLF 2023 | 6 530 744 092 |  | 6 530 744 092 |  |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 4 089 723 161 |  | 4 089 723 161 |  |
+| + | PLF 2023 | 4 267 647 845 |  | 4 267 647 845 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 30 915 479 |  | 30 915 479 |  |
+| + | PLF 2023 | 35 259 544 |  | 35 259 544 |  |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 1 058 363 425 | 13 864 053 | 922 106 453 | 13 864 053 |
+| + | PLF 2023 | 1 120 389 775 | 15 858 015 | 1 044 817 827 | 15 858 015 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 1 030 828 307 | 13 864 053 | 894 571 335 | 13 864 053 |
+| + | PLF 2023 | 1 092 654 657 | 15 858 015 | 1 017 082 709 | 15 858 015 |
+| 32 – Subventions pour charges de service public | LFI 2022 | 27 535 118 |  | 27 535 118 |  |
+| + | PLF 2023 | 27 735 118 |  | 27 735 118 |  |
+| 5 – Dépenses d’investissement | LFI 2022 | 583 514 931 |  | 351 007 093 |  |
+| + | PLF 2023 | 713 176 487 |  | 458 875 357 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2022 | 577 494 105 |  | 344 479 511 |  |
+| + | PLF 2023 | 688 500 661 |  | 441 392 775 |  |
+| 52 – Dépenses pour immobilisations incorporelles de l’État | LFI 2022 | 6 020 826 |  | 6 527 582 |  |
+| + | PLF 2023 | 24 320 826 |  | 17 127 582 |  |
+| 53 – Subventions pour charges d'investissement | PLF 2023 | 355 000 |  | 355 000 |  |
+| 6 – Dépenses d’intervention | LFI 2022 | 33 432 295 |  | 33 432 295 |  |
+| + | PLF 2023 | 33 432 295 |  | 33 432 295 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2022 | 27 991 567 |  | 27 991 567 |  |
+| + | PLF 2023 | 27 991 567 |  | 27 991 567 |  |
+| 64 – Transferts aux autres collectivités | LFI 2022 | 5 440 728 |  | 5 440 728 |  |
+| + | PLF 2023 | 5 440 728 |  | 5 440 728 |  |
+| 7 – Dépenses d’opérations financières | LFI 2022 | 2 150 000 |  | 2 150 000 |  |
+| + | PLF 2023 | 2 150 000 |  | 2 150 000 |  |
+| 72 – Dotations en fonds propres | LFI 2022 | 2 150 000 |  | 2 150 000 |  |
+| + | PLF 2023 | 2 150 000 |  | 2 150 000 |  |
+| Totaux | LFI 2022 | 11 999 246 890 | 13 864 053 | 11 630 482 080 | 13 864 053 |
+| + | PLF 2023 | 12 702 800 038 | 15 858 015 | 12 372 926 960 | 15 858 015 |
 <!-- /tableau -->
 
 <!-- p. 43 -->
@@ -4452,46 +4452,46 @@ Afin de parvenir à une réduction du nombre de signalements, la gendarmerie :
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p113-t263 pages=113 -->
+<!-- tableau id=p113-t263 pages=113 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 3 622 636 149 | 0 | 0 | 0 | 3 622 636 149 | 0 |
-| + | 3 911 789 679 | 0 | 0 | 0 | 3 911 789 679 | 0 |
-| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | 3 612 061 779 | 0 | 0 | 0 | 3 612 061 779 | 0 |
-| + | 3 892 444 875 | 0 | 0 | 0 | 3 892 444 875 | 0 |
-| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | 10 574 370 | 0 | 0 | 0 | 10 574 370 | 0 |
-| + | 19 344 804 | 0 | 0 | 0 | 19 344 804 | 0 |
-| 02 – Sécurité routière | 744 705 379 | 0 | 0 | 0 | 744 705 379 | 0 |
-| + | 767 429 771 | 0 | 0 | 0 | 767 429 771 | 0 |
-| › 02.01 – Sécurité routière - hors administration centrale et cabinet | 744 335 394 | 0 | 0 | 0 | 744 335 394 | 0 |
-| + | 767 117 045 | 0 | 0 | 0 | 767 117 045 | 0 |
-| › 02.02 – Sécurité routière - administration centrale et cabinet | 369 985 | 0 | 0 | 0 | 369 985 | 0 |
-| + | 312 726 | 0 | 0 | 0 | 312 726 | 0 |
-| 03 – Missions de police judiciaire et concours à la justice | 2 252 632 779 | 0 | 0 | 0 | 2 252 632 779 | 0 |
-| + | 2 412 873 179 | 0 | 0 | 0 | 2 412 873 179 | 0 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | 2 242 614 570 | 0 | 0 | 0 | 2 242 614 570 | 0 |
-| + | 2 402 057 162 | 0 | 0 | 0 | 2 402 057 162 | 0 |
-| › administration centrale et cabinet |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | 10 018 209 | 0 | 0 | 0 | 10 018 209 | 0 |
-| + | 10 816 017 | 0 | 0 | 0 | 10 816 017 | 0 |
-| › centrale et cabinet |  |  |  |  |  |  |
-| 04 – Commandement, ressources humaines et logistique | 1 054 396 908 | 1 800 524 540 | 315 442 750 | 10 000 000 | 3 180 364 198 | 159 203 055 |
-| + | 1 103 072 495 | 1 751 652 454 | 250 878 685 | 10 000 000 | 3 115 603 634 | 182 046 779 |
-| › 04.01 – Commandement, ressources humaines et logistique | 910 339 330 | 1 800 524 540 | 315 442 750 | 10 000 000 | 3 036 306 620 | 159 203 055 |
-| + | 956 828 990 | 1 751 652 454 | 250 878 685 | 10 000 000 | 2 969 360 129 | 182 046 779 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | 144 057 578 | 0 | 0 | 0 | 144 057 578 | 0 |
-| + | 146 243 505 | 0 | 0 | 0 | 146 243 505 | 0 |
-| › centrale et cabinet |  |  |  |  |  |  |
-| 05 – Exercice des missions militaires | 140 825 571 | 0 | 0 | 0 | 140 825 571 | 0 |
-| + | 159 753 050 | 0 | 0 | 0 | 159 753 050 | 0 |
-| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | 139 758 088 | 0 | 0 | 0 | 139 758 088 | 0 |
-| + | 159 753 050 | 0 | 0 | 0 | 159 753 050 | 0 |
-| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | 1 067 483 | 0 | 0 | 0 | 1 067 483 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Totaux | 7 815 196 786 | 1 800 524 540 | 315 442 750 | 10 000 000 | 9 941 164 076 | 159 203 055 |
-| + | 8 354 918 174 | 1 751 652 454 | 250 878 685 | 10 000 000 | 10 367 449 313 | 182 046 779 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | LFI 2022 | 3 622 636 149 | 0 | 0 | 0 | 3 622 636 149 | 0 |
+| + | PLF 2023 | 3 911 789 679 | 0 | 0 | 0 | 3 911 789 679 | 0 |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | LFI 2022 | 3 612 061 779 | 0 | 0 | 0 | 3 612 061 779 | 0 |
+| + | PLF 2023 | 3 892 444 875 | 0 | 0 | 0 | 3 892 444 875 | 0 |
+| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | LFI 2022 | 10 574 370 | 0 | 0 | 0 | 10 574 370 | 0 |
+| + | PLF 2023 | 19 344 804 | 0 | 0 | 0 | 19 344 804 | 0 |
+| 02 – Sécurité routière | LFI 2022 | 744 705 379 | 0 | 0 | 0 | 744 705 379 | 0 |
+| + | PLF 2023 | 767 429 771 | 0 | 0 | 0 | 767 429 771 | 0 |
+| › 02.01 – Sécurité routière - hors administration centrale et cabinet | LFI 2022 | 744 335 394 | 0 | 0 | 0 | 744 335 394 | 0 |
+| + | PLF 2023 | 767 117 045 | 0 | 0 | 0 | 767 117 045 | 0 |
+| › 02.02 – Sécurité routière - administration centrale et cabinet | LFI 2022 | 369 985 | 0 | 0 | 0 | 369 985 | 0 |
+| + | PLF 2023 | 312 726 | 0 | 0 | 0 | 312 726 | 0 |
+| 03 – Missions de police judiciaire et concours à la justice | LFI 2022 | 2 252 632 779 | 0 | 0 | 0 | 2 252 632 779 | 0 |
+| + | PLF 2023 | 2 412 873 179 | 0 | 0 | 0 | 2 412 873 179 | 0 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors | LFI 2022 | 2 242 614 570 | 0 | 0 | 0 | 2 242 614 570 | 0 |
+| + | PLF 2023 | 2 402 057 162 | 0 | 0 | 0 | 2 402 057 162 | 0 |
+| + administration centrale et cabinet |  |  |  |  |  |  |  |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration | LFI 2022 | 10 018 209 | 0 | 0 | 0 | 10 018 209 | 0 |
+| + | PLF 2023 | 10 816 017 | 0 | 0 | 0 | 10 816 017 | 0 |
+| + centrale et cabinet |  |  |  |  |  |  |  |
+| 04 – Commandement, ressources humaines et logistique | LFI 2022 | 1 054 396 908 | 1 800 524 540 | 315 442 750 | 10 000 000 | 3 180 364 198 | 159 203 055 |
+| + | PLF 2023 | 1 103 072 495 | 1 751 652 454 | 250 878 685 | 10 000 000 | 3 115 603 634 | 182 046 779 |
+| › 04.01 – Commandement, ressources humaines et logistique | LFI 2022 | 910 339 330 | 1 800 524 540 | 315 442 750 | 10 000 000 | 3 036 306 620 | 159 203 055 |
+| + | PLF 2023 | 956 828 990 | 1 751 652 454 | 250 878 685 | 10 000 000 | 2 969 360 129 | 182 046 779 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration | LFI 2022 | 144 057 578 | 0 | 0 | 0 | 144 057 578 | 0 |
+| + | PLF 2023 | 146 243 505 | 0 | 0 | 0 | 146 243 505 | 0 |
+| + centrale et cabinet |  |  |  |  |  |  |  |
+| 05 – Exercice des missions militaires | LFI 2022 | 140 825 571 | 0 | 0 | 0 | 140 825 571 | 0 |
+| + | PLF 2023 | 159 753 050 | 0 | 0 | 0 | 159 753 050 | 0 |
+| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2022 | 139 758 088 | 0 | 0 | 0 | 139 758 088 | 0 |
+| + | PLF 2023 | 159 753 050 | 0 | 0 | 0 | 159 753 050 | 0 |
+| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | LFI 2022 | 1 067 483 | 0 | 0 | 0 | 1 067 483 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2022 | 7 815 196 786 | 1 800 524 540 | 315 442 750 | 10 000 000 | 9 941 164 076 | 159 203 055 |
+| + | PLF 2023 | 8 354 918 174 | 1 751 652 454 | 250 878 685 | 10 000 000 | 10 367 449 313 | 182 046 779 |
 <!-- /tableau -->
 
 <!-- p. 114 -->
@@ -4499,46 +4499,46 @@ AUTORISATIONS D'ENGAGEMENT
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p114-t136 pages=114 -->
+<!-- tableau id=p114-t136 pages=114 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre et sécurité publics | 3 622 636 149 | 0 | 0 | 0 | 3 622 636 149 | 0 |
-| + | 3 911 789 679 | 0 | 0 | 0 | 3 911 789 679 | 0 |
-| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | 3 612 061 779 | 0 | 0 | 0 | 3 612 061 779 | 0 |
-| + | 3 892 444 875 | 0 | 0 | 0 | 3 892 444 875 | 0 |
-| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | 10 574 370 | 0 | 0 | 0 | 10 574 370 | 0 |
-| + | 19 344 804 | 0 | 0 | 0 | 19 344 804 | 0 |
-| 02 – Sécurité routière | 744 705 379 | 0 | 0 | 0 | 744 705 379 | 0 |
-| + | 767 429 771 | 0 | 0 | 0 | 767 429 771 | 0 |
-| › 02.01 – Sécurité routière - hors administration centrale et cabinet | 744 335 394 | 0 | 0 | 0 | 744 335 394 | 0 |
-| + | 767 117 045 | 0 | 0 | 0 | 767 117 045 | 0 |
-| › 02.02 – Sécurité routière - administration centrale et cabinet | 369 985 | 0 | 0 | 0 | 369 985 | 0 |
-| + | 312 726 | 0 | 0 | 0 | 312 726 | 0 |
-| 03 – Missions de police judiciaire et concours à la justice | 2 252 632 779 | 0 | 0 | 0 | 2 252 632 779 | 0 |
-| + | 2 412 873 179 | 0 | 0 | 0 | 2 412 873 179 | 0 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | 2 242 614 570 | 0 | 0 | 0 | 2 242 614 570 | 0 |
-| + | 2 402 057 162 | 0 | 0 | 0 | 2 402 057 162 | 0 |
-| › administration centrale et cabinet |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | 10 018 209 | 0 | 0 | 0 | 10 018 209 | 0 |
-| + | 10 816 017 | 0 | 0 | 0 | 10 816 017 | 0 |
-| › centrale et cabinet |  |  |  |  |  |  |
-| 04 – Commandement, ressources humaines et logistique | 1 054 396 908 | 1 208 548 728 | 284 513 484 | 6 779 358 | 2 554 238 478 | 159 203 055 |
-| + | 1 103 072 495 | 1 287 681 103 | 260 707 734 | 6 779 358 | 2 658 240 690 | 182 046 779 |
-| › 04.01 – Commandement, ressources humaines et logistique | 910 339 330 | 1 208 548 728 | 284 513 484 | 6 779 358 | 2 410 180 900 | 159 203 055 |
-| + | 956 828 990 | 1 287 681 103 | 260 707 734 | 6 779 358 | 2 511 997 185 | 182 046 779 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | 144 057 578 | 0 | 0 | 0 | 144 057 578 | 0 |
-| + | 146 243 505 | 0 | 0 | 0 | 146 243 505 | 0 |
-| › centrale et cabinet |  |  |  |  |  |  |
-| 05 – Exercice des missions militaires | 140 825 571 | 0 | 0 | 0 | 140 825 571 | 0 |
-| + | 159 753 050 | 0 | 0 | 0 | 159 753 050 | 0 |
-| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | 139 758 088 | 0 | 0 | 0 | 139 758 088 | 0 |
-| + | 159 753 050 | 0 | 0 | 0 | 159 753 050 | 0 |
-| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | 1 067 483 | 0 | 0 | 0 | 1 067 483 | 0 |
-| + | 0 | 0 | 0 | 0 | 0 | 0 |
-| Totaux | 7 815 196 786 | 1 208 548 728 | 284 513 484 | 6 779 358 | 9 315 038 356 | 159 203 055 |
-| + | 8 354 918 174 | 1 287 681 103 | 260 707 734 | 6 779 358 | 9 910 086 369 | 182 046 779 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Ordre et sécurité publics | LFI 2022 | 3 622 636 149 | 0 | 0 | 0 | 3 622 636 149 | 0 |
+| + | PLF 2023 | 3 911 789 679 | 0 | 0 | 0 | 3 911 789 679 | 0 |
+| › 01.01 – Ordre et sécurité publics - hors administration centrale et cabinet | LFI 2022 | 3 612 061 779 | 0 | 0 | 0 | 3 612 061 779 | 0 |
+| + | PLF 2023 | 3 892 444 875 | 0 | 0 | 0 | 3 892 444 875 | 0 |
+| › 01.02 – Ordre et sécurité publics - administration centrale et cabinet | LFI 2022 | 10 574 370 | 0 | 0 | 0 | 10 574 370 | 0 |
+| + | PLF 2023 | 19 344 804 | 0 | 0 | 0 | 19 344 804 | 0 |
+| 02 – Sécurité routière | LFI 2022 | 744 705 379 | 0 | 0 | 0 | 744 705 379 | 0 |
+| + | PLF 2023 | 767 429 771 | 0 | 0 | 0 | 767 429 771 | 0 |
+| › 02.01 – Sécurité routière - hors administration centrale et cabinet | LFI 2022 | 744 335 394 | 0 | 0 | 0 | 744 335 394 | 0 |
+| + | PLF 2023 | 767 117 045 | 0 | 0 | 0 | 767 117 045 | 0 |
+| › 02.02 – Sécurité routière - administration centrale et cabinet | LFI 2022 | 369 985 | 0 | 0 | 0 | 369 985 | 0 |
+| + | PLF 2023 | 312 726 | 0 | 0 | 0 | 312 726 | 0 |
+| 03 – Missions de police judiciaire et concours à la justice | LFI 2022 | 2 252 632 779 | 0 | 0 | 0 | 2 252 632 779 | 0 |
+| + | PLF 2023 | 2 412 873 179 | 0 | 0 | 0 | 2 412 873 179 | 0 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors | LFI 2022 | 2 242 614 570 | 0 | 0 | 0 | 2 242 614 570 | 0 |
+| + | PLF 2023 | 2 402 057 162 | 0 | 0 | 0 | 2 402 057 162 | 0 |
+| + administration centrale et cabinet |  |  |  |  |  |  |  |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration | LFI 2022 | 10 018 209 | 0 | 0 | 0 | 10 018 209 | 0 |
+| + | PLF 2023 | 10 816 017 | 0 | 0 | 0 | 10 816 017 | 0 |
+| + centrale et cabinet |  |  |  |  |  |  |  |
+| 04 – Commandement, ressources humaines et logistique | LFI 2022 | 1 054 396 908 | 1 208 548 728 | 284 513 484 | 6 779 358 | 2 554 238 478 | 159 203 055 |
+| + | PLF 2023 | 1 103 072 495 | 1 287 681 103 | 260 707 734 | 6 779 358 | 2 658 240 690 | 182 046 779 |
+| › 04.01 – Commandement, ressources humaines et logistique | LFI 2022 | 910 339 330 | 1 208 548 728 | 284 513 484 | 6 779 358 | 2 410 180 900 | 159 203 055 |
+| + | PLF 2023 | 956 828 990 | 1 287 681 103 | 260 707 734 | 6 779 358 | 2 511 997 185 | 182 046 779 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration | LFI 2022 | 144 057 578 | 0 | 0 | 0 | 144 057 578 | 0 |
+| + | PLF 2023 | 146 243 505 | 0 | 0 | 0 | 146 243 505 | 0 |
+| + centrale et cabinet |  |  |  |  |  |  |  |
+| 05 – Exercice des missions militaires | LFI 2022 | 140 825 571 | 0 | 0 | 0 | 140 825 571 | 0 |
+| + | PLF 2023 | 159 753 050 | 0 | 0 | 0 | 159 753 050 | 0 |
+| › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2022 | 139 758 088 | 0 | 0 | 0 | 139 758 088 | 0 |
+| + | PLF 2023 | 159 753 050 | 0 | 0 | 0 | 159 753 050 | 0 |
+| › 05.02 – Exercice des missions militaires - administration centrale et cabinet | LFI 2022 | 1 067 483 | 0 | 0 | 0 | 1 067 483 | 0 |
+| + | PLF 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Totaux | LFI 2022 | 7 815 196 786 | 1 208 548 728 | 284 513 484 | 6 779 358 | 9 315 038 356 | 159 203 055 |
+| + | PLF 2023 | 8 354 918 174 | 1 287 681 103 | 260 707 734 | 6 779 358 | 9 910 086 369 | 182 046 779 |
 <!-- /tableau -->
 
 <!-- p. 115 -->
@@ -4546,62 +4546,62 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p115-t226 pages=115 -->
+<!-- tableau id=p115-t226 pages=115 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 7 815 196 786 | 109 203 055 | 7 815 196 786 | 109 203 055 |
-| + | 8 354 918 174 | 127 046 779 | 8 354 918 174 | 127 046 779 |
-| + | 8 698 561 303 | 127 046 779 | 8 698 561 303 | 127 046 779 |
-| + | 8 830 718 584 | 127 046 779 | 8 830 718 584 | 127 046 779 |
-| 3 - Dépenses de fonctionnement | 1 800 524 540 | 50 000 000 | 1 208 548 728 | 50 000 000 |
-| + | 1 751 652 454 | 55 000 000 | 1 287 681 103 | 55 000 000 |
-| + | 1 587 042 960 | 55 000 000 | 1 329 595 996 | 55 000 000 |
-| + | 1 581 421 650 | 55 000 000 | 1 320 340 372 | 55 000 000 |
-| 5 - Dépenses d’investissement | 315 442 750 |  | 284 513 484 |  |
-| + | 250 878 685 |  | 260 707 734 |  |
-| + | 247 733 712 |  | 191 193 711 |  |
-| + | 903 418 684 |  | 269 210 954 |  |
-| 6 - Dépenses d’intervention | 10 000 000 |  | 6 779 358 |  |
-| + | 10 000 000 |  | 6 779 358 |  |
-| + | 10 000 000 |  | 6 779 358 |  |
-| + | 10 000 000 |  | 6 779 358 |  |
-| Totaux | 9 941 164 076 | 159 203 055 | 9 315 038 356 | 159 203 055 |
-| + | 10 367 449 313 | 182 046 779 | 9 910 086 369 | 182 046 779 |
-| + | 10 543 337 975 | 182 046 779 | 10 226 130 368 | 182 046 779 |
-| + | 11 325 558 918 | 182 046 779 | 10 427 049 268 | 182 046 779 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 7 815 196 786 | 109 203 055 | 7 815 196 786 | 109 203 055 |
+| + | PLF 2023 | 8 354 918 174 | 127 046 779 | 8 354 918 174 | 127 046 779 |
+| + | Prévision indicative 2024 | 8 698 561 303 | 127 046 779 | 8 698 561 303 | 127 046 779 |
+| + | Prévision indicative 2025 | 8 830 718 584 | 127 046 779 | 8 830 718 584 | 127 046 779 |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 1 800 524 540 | 50 000 000 | 1 208 548 728 | 50 000 000 |
+| + | PLF 2023 | 1 751 652 454 | 55 000 000 | 1 287 681 103 | 55 000 000 |
+| + | Prévision indicative 2024 | 1 587 042 960 | 55 000 000 | 1 329 595 996 | 55 000 000 |
+| + | Prévision indicative 2025 | 1 581 421 650 | 55 000 000 | 1 320 340 372 | 55 000 000 |
+| 5 - Dépenses d’investissement | LFI 2022 | 315 442 750 |  | 284 513 484 |  |
+| + | PLF 2023 | 250 878 685 |  | 260 707 734 |  |
+| + | Prévision indicative 2024 | 247 733 712 |  | 191 193 711 |  |
+| + | Prévision indicative 2025 | 903 418 684 |  | 269 210 954 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 10 000 000 |  | 6 779 358 |  |
+| + | PLF 2023 | 10 000 000 |  | 6 779 358 |  |
+| + | Prévision indicative 2024 | 10 000 000 |  | 6 779 358 |  |
+| + | Prévision indicative 2025 | 10 000 000 |  | 6 779 358 |  |
+| Totaux | LFI 2022 | 9 941 164 076 | 159 203 055 | 9 315 038 356 | 159 203 055 |
+| + | PLF 2023 | 10 367 449 313 | 182 046 779 | 9 910 086 369 | 182 046 779 |
+| + | Prévision indicative 2024 | 10 543 337 975 | 182 046 779 | 10 226 130 368 | 182 046 779 |
+| + | Prévision indicative 2025 | 11 325 558 918 | 182 046 779 | 10 427 049 268 | 182 046 779 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p115-t592 pages=115-116 -->
+<!-- tableau id=p115-t592 pages=115-116 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 7 815 196 786 | 109 203 055 | 7 815 196 786 | 109 203 055 |
-| + | 8 354 918 174 | 127 046 779 | 8 354 918 174 | 127 046 779 |
-| 21 – Rémunérations d’activité | 3 922 030 834 | 51 647 828 | 3 922 030 834 | 51 647 828 |
-| + | 4 189 564 647 | 60 804 906 | 4 189 564 647 | 60 804 906 |
-| 22 – Cotisations et contributions sociales | 3 875 270 297 | 57 555 227 | 3 875 270 297 | 57 555 227 |
-| + | 4 146 925 423 | 66 100 338 | 4 146 925 423 | 66 100 338 |
-| 23 – Prestations sociales et allocations diverses | 17 895 655 |  | 17 895 655 |  |
-| + | 18 428 104 | 141 535 | 18 428 104 | 141 535 |
-| 3 – Dépenses de fonctionnement | 1 800 524 540 | 50 000 000 | 1 208 548 728 | 50 000 000 |
-| + | 1 751 652 454 | 55 000 000 | 1 287 681 103 | 55 000 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 1 800 524 540 | 50 000 000 | 1 208 548 728 | 50 000 000 |
-| + | 1 751 652 454 | 55 000 000 | 1 287 681 103 | 55 000 000 |
-| 5 – Dépenses d’investissement | 315 442 750 |  | 284 513 484 |  |
-| + | 250 878 685 |  | 260 707 734 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 315 442 750 |  | 284 513 484 |  |
-| + | 250 878 685 |  | 260 707 734 |  |
-| 6 – Dépenses d’intervention | 10 000 000 |  | 6 779 358 |  |
-| + | 10 000 000 |  | 6 779 358 |  |
-| 63 – Transferts aux collectivités territoriales | 10 000 000 |  | 6 779 358 |  |
-| + | 10 000 000 |  | 6 779 358 |  |
-| Totaux | 9 941 164 076 | 159 203 055 | 9 315 038 356 | 159 203 055 |
-| + | 10 367 449 313 | 182 046 779 | 9 910 086 369 | 182 046 779 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 7 815 196 786 | 109 203 055 | 7 815 196 786 | 109 203 055 |
+| + | PLF 2023 | 8 354 918 174 | 127 046 779 | 8 354 918 174 | 127 046 779 |
+| 21 – Rémunérations d’activité | LFI 2022 | 3 922 030 834 | 51 647 828 | 3 922 030 834 | 51 647 828 |
+| + | PLF 2023 | 4 189 564 647 | 60 804 906 | 4 189 564 647 | 60 804 906 |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 3 875 270 297 | 57 555 227 | 3 875 270 297 | 57 555 227 |
+| + | PLF 2023 | 4 146 925 423 | 66 100 338 | 4 146 925 423 | 66 100 338 |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 17 895 655 |  | 17 895 655 |  |
+| + | PLF 2023 | 18 428 104 | 141 535 | 18 428 104 | 141 535 |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 1 800 524 540 | 50 000 000 | 1 208 548 728 | 50 000 000 |
+| + | PLF 2023 | 1 751 652 454 | 55 000 000 | 1 287 681 103 | 55 000 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 1 800 524 540 | 50 000 000 | 1 208 548 728 | 50 000 000 |
+| + | PLF 2023 | 1 751 652 454 | 55 000 000 | 1 287 681 103 | 55 000 000 |
+| 5 – Dépenses d’investissement | LFI 2022 | 315 442 750 |  | 284 513 484 |  |
+| + | PLF 2023 | 250 878 685 |  | 260 707 734 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2022 | 315 442 750 |  | 284 513 484 |  |
+| + | PLF 2023 | 250 878 685 |  | 260 707 734 |  |
+| 6 – Dépenses d’intervention | LFI 2022 | 10 000 000 |  | 6 779 358 |  |
+| + | PLF 2023 | 10 000 000 |  | 6 779 358 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2022 | 10 000 000 |  | 6 779 358 |  |
+| + | PLF 2023 | 10 000 000 |  | 6 779 358 |  |
+| Totaux | LFI 2022 | 9 941 164 076 | 159 203 055 | 9 315 038 356 | 159 203 055 |
+| + | PLF 2023 | 10 367 449 313 | 182 046 779 | 9 910 086 369 | 182 046 779 |
 <!-- /tableau -->
 
 <!-- p. 116 -->
@@ -6157,36 +6157,36 @@ A partir de 2023, voire de 2022, la diminution du délai médian entre deux exam
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p151-t263 pages=151 -->
+<!-- tableau id=p151-t263 pages=151 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au programme | 2 449 667 | 0 | 1 832 796 | 4 282 463 | 0 |
-| + | 8 743 342 | 0 | 2 000 000 | 10 743 342 | 0 |
-| 02 – Démarches interministérielles et communication | 20 306 237 | 0 | 3 380 834 | 23 687 071 | 60 000 |
-| + | 35 201 030 | 0 | 3 457 241 | 38 658 271 | 120 000 |
-| 03 – Éducation routière | 15 220 684 | 3 835 943 | 4 000 000 | 23 056 627 | 0 |
-| + | 16 846 077 | 3 922 635 | 5 100 000 | 25 868 712 | 0 |
-| Totaux | 37 976 588 | 3 835 943 | 9 213 630 | 51 026 161 | 60 000 |
-| + | 60 790 449 | 3 922 635 | 10 557 241 | 75 270 325 | 120 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au programme | LFI 2022 | 2 449 667 | 0 | 1 832 796 | 4 282 463 | 0 |
+| + | PLF 2023 | 8 743 342 | 0 | 2 000 000 | 10 743 342 | 0 |
+| 02 – Démarches interministérielles et communication | LFI 2022 | 20 306 237 | 0 | 3 380 834 | 23 687 071 | 60 000 |
+| + | PLF 2023 | 35 201 030 | 0 | 3 457 241 | 38 658 271 | 120 000 |
+| 03 – Éducation routière | LFI 2022 | 15 220 684 | 3 835 943 | 4 000 000 | 23 056 627 | 0 |
+| + | PLF 2023 | 16 846 077 | 3 922 635 | 5 100 000 | 25 868 712 | 0 |
+| Totaux | LFI 2022 | 37 976 588 | 3 835 943 | 9 213 630 | 51 026 161 | 60 000 |
+| + | PLF 2023 | 60 790 449 | 3 922 635 | 10 557 241 | 75 270 325 | 120 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p151-t441 pages=151 -->
+<!-- tableau id=p151-t441 pages=151 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Observation, prospective, réglementation et soutien au programme | 2 449 667 | 0 | 1 832 796 | 4 282 463 | 0 |
-| + | 8 743 342 | 0 | 2 000 000 | 10 743 342 | 0 |
-| 02 – Démarches interministérielles et communication | 20 306 237 | 0 | 3 380 834 | 23 687 071 | 60 000 |
-| + | 35 201 030 | 0 | 3 457 241 | 38 658 271 | 120 000 |
-| 03 – Éducation routière | 14 325 684 | 3 835 943 | 4 000 000 | 22 161 627 | 0 |
-| + | 15 951 077 | 3 922 635 | 5 100 000 | 24 973 712 | 0 |
-| Totaux | 37 081 588 | 3 835 943 | 9 213 630 | 50 131 161 | 60 000 |
-| + | 59 895 449 | 3 922 635 | 10 557 241 | 74 375 325 | 120 000 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Observation, prospective, réglementation et soutien au programme | LFI 2022 | 2 449 667 | 0 | 1 832 796 | 4 282 463 | 0 |
+| + | PLF 2023 | 8 743 342 | 0 | 2 000 000 | 10 743 342 | 0 |
+| 02 – Démarches interministérielles et communication | LFI 2022 | 20 306 237 | 0 | 3 380 834 | 23 687 071 | 60 000 |
+| + | PLF 2023 | 35 201 030 | 0 | 3 457 241 | 38 658 271 | 120 000 |
+| 03 – Éducation routière | LFI 2022 | 14 325 684 | 3 835 943 | 4 000 000 | 22 161 627 | 0 |
+| + | PLF 2023 | 15 951 077 | 3 922 635 | 5 100 000 | 24 973 712 | 0 |
+| Totaux | LFI 2022 | 37 081 588 | 3 835 943 | 9 213 630 | 50 131 161 | 60 000 |
+| + | PLF 2023 | 59 895 449 | 3 922 635 | 10 557 241 | 74 375 325 | 120 000 |
 <!-- /tableau -->
 
 <!-- p. 152 -->
@@ -6194,54 +6194,54 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p152-t226 pages=152 -->
+<!-- tableau id=p152-t226 pages=152 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 37 976 588 |  | 37 081 588 |  |
-| + | 60 790 449 |  | 59 895 449 |  |
-| + | 89 866 303 | 120 000 | 89 866 303 | 120 000 |
-| + | 92 034 893 | 120 000 | 92 034 893 | 120 000 |
-| 5 - Dépenses d’investissement | 3 835 943 |  | 3 835 943 |  |
-| + | 3 922 635 |  | 3 922 635 |  |
-| + | 3 991 281 |  | 3 991 281 |  |
-| + | 4 061 129 |  | 4 061 129 |  |
-| 6 - Dépenses d’intervention | 9 213 630 | 60 000 | 9 213 630 | 60 000 |
-| + | 10 557 241 | 120 000 | 10 557 241 | 120 000 |
-| + | 11 317 743 |  | 11 317 743 |  |
-| + | 12 479 303 |  | 12 479 303 |  |
-| Totaux | 51 026 161 | 60 000 | 50 131 161 | 60 000 |
-| + | 75 270 325 | 120 000 | 74 375 325 | 120 000 |
-| + | 105 175 327 | 120 000 | 105 175 327 | 120 000 |
-| + | 108 575 325 | 120 000 | 108 575 325 | 120 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 37 976 588 |  | 37 081 588 |  |
+| + | PLF 2023 | 60 790 449 |  | 59 895 449 |  |
+| + | Prévision indicative 2024 | 89 866 303 | 120 000 | 89 866 303 | 120 000 |
+| + | Prévision indicative 2025 | 92 034 893 | 120 000 | 92 034 893 | 120 000 |
+| 5 - Dépenses d’investissement | LFI 2022 | 3 835 943 |  | 3 835 943 |  |
+| + | PLF 2023 | 3 922 635 |  | 3 922 635 |  |
+| + | Prévision indicative 2024 | 3 991 281 |  | 3 991 281 |  |
+| + | Prévision indicative 2025 | 4 061 129 |  | 4 061 129 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 9 213 630 | 60 000 | 9 213 630 | 60 000 |
+| + | PLF 2023 | 10 557 241 | 120 000 | 10 557 241 | 120 000 |
+| + | Prévision indicative 2024 | 11 317 743 |  | 11 317 743 |  |
+| + | Prévision indicative 2025 | 12 479 303 |  | 12 479 303 |  |
+| Totaux | LFI 2022 | 51 026 161 | 60 000 | 50 131 161 | 60 000 |
+| + | PLF 2023 | 75 270 325 | 120 000 | 74 375 325 | 120 000 |
+| + | Prévision indicative 2024 | 105 175 327 | 120 000 | 105 175 327 | 120 000 |
+| + | Prévision indicative 2025 | 108 575 325 | 120 000 | 108 575 325 | 120 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p152-t534 pages=152 -->
+<!-- tableau id=p152-t534 pages=152 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 37 976 588 |  | 37 081 588 |  |
-| + | 60 790 449 |  | 59 895 449 |  |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 37 976 588 |  | 37 081 588 |  |
-| + | 60 790 449 |  | 59 895 449 |  |
-| 5 – Dépenses d’investissement | 3 835 943 |  | 3 835 943 |  |
-| + | 3 922 635 |  | 3 922 635 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 3 835 943 |  | 3 835 943 |  |
-| + | 3 922 635 |  | 3 922 635 |  |
-| 6 – Dépenses d’intervention | 9 213 630 | 60 000 | 9 213 630 | 60 000 |
-| + | 10 557 241 | 120 000 | 10 557 241 | 120 000 |
-| 61 – Transferts aux ménages | 4 000 000 | 60 000 | 4 000 000 | 60 000 |
-| + | 5 100 000 | 120 000 | 5 100 000 | 120 000 |
-| 62 – Transferts aux entreprises | 1 000 000 |  | 1 000 000 |  |
-| + | 1 167 204 |  | 1 167 204 |  |
-| 64 – Transferts aux autres collectivités | 4 213 630 |  | 4 213 630 |  |
-| + | 4 290 037 |  | 4 290 037 |  |
-| Totaux | 51 026 161 | 60 000 | 50 131 161 | 60 000 |
-| + | 75 270 325 | 120 000 | 74 375 325 | 120 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 37 976 588 |  | 37 081 588 |  |
+| + | PLF 2023 | 60 790 449 |  | 59 895 449 |  |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 37 976 588 |  | 37 081 588 |  |
+| + | PLF 2023 | 60 790 449 |  | 59 895 449 |  |
+| 5 – Dépenses d’investissement | LFI 2022 | 3 835 943 |  | 3 835 943 |  |
+| + | PLF 2023 | 3 922 635 |  | 3 922 635 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2022 | 3 835 943 |  | 3 835 943 |  |
+| + | PLF 2023 | 3 922 635 |  | 3 922 635 |  |
+| 6 – Dépenses d’intervention | LFI 2022 | 9 213 630 | 60 000 | 9 213 630 | 60 000 |
+| + | PLF 2023 | 10 557 241 | 120 000 | 10 557 241 | 120 000 |
+| 61 – Transferts aux ménages | LFI 2022 | 4 000 000 | 60 000 | 4 000 000 | 60 000 |
+| + | PLF 2023 | 5 100 000 | 120 000 | 5 100 000 | 120 000 |
+| 62 – Transferts aux entreprises | LFI 2022 | 1 000 000 |  | 1 000 000 |  |
+| + | PLF 2023 | 1 167 204 |  | 1 167 204 |  |
+| 64 – Transferts aux autres collectivités | LFI 2022 | 4 213 630 |  | 4 213 630 |  |
+| + | PLF 2023 | 4 290 037 |  | 4 290 037 |  |
+| Totaux | LFI 2022 | 51 026 161 | 60 000 | 50 131 161 | 60 000 |
+| + | PLF 2023 | 75 270 325 | 120 000 | 74 375 325 | 120 000 |
 <!-- /tableau -->
 
 <!-- p. 153 -->
@@ -7316,42 +7316,42 @@ Les cibles proposées pour 2023 (9 %) et 2024 (21 %) s’appuient sur la déli
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p183-t263 pages=183 -->
+<!-- tableau id=p183-t263 pages=183 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de crises | 11 602 298 | 17 741 756 | 0 | 6 140 000 | 0 | 35 484 054 | 0 |
-| + | 11 392 873 | 25 136 334 | 25 000 000 | 7 640 000 | 0 | 69 169 207 | 0 |
-| 12 – Préparation et interventions spécialisées des moyens | 171 276 829 | 281 249 060 | 37 908 525 | 0 | 0 | 490 434 414 | 995 538 |
-| + | 181 959 537 | 111 880 524 | 521 221 440 | 0 | 0 | 815 061 501 | 400 000 |
-| nationaux |  |  |  |  |  |  |  |
-| 13 – Soutien aux acteurs de la sécurité civile | 2 738 541 | 16 545 060 | 0 | 117 221 548 | 4 346 176 | 140 851 325 | 0 |
-| + | 2 786 782 | 19 360 221 | 4 630 000 | 142 161 919 | 2 421 588 | 171 360 510 | 0 |
-| 14 – Fonctionnement, soutien et logistique | 4 775 238 | 6 397 415 | 32 256 | 18 000 | 0 | 11 222 909 | 0 |
-| + | 5 687 824 | 8 486 133 | 32 256 | 200 000 | 0 | 14 406 213 | 0 |
-| Totaux | 190 392 906 | 321 933 291 | 37 940 781 | 123 379 548 | 4 346 176 | 677 992 702 | 995 538 |
-| + | 201 827 016 | 164 863 212 | 550 883 696 | 150 001 919 | 2 421 588 | 1 069 997 431 | 400 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de crises | LFI 2022 | 11 602 298 | 17 741 756 | 0 | 6 140 000 | 0 | 35 484 054 | 0 |
+| + | PLF 2023 | 11 392 873 | 25 136 334 | 25 000 000 | 7 640 000 | 0 | 69 169 207 | 0 |
+| 12 – Préparation et interventions spécialisées des moyens | LFI 2022 | 171 276 829 | 281 249 060 | 37 908 525 | 0 | 0 | 490 434 414 | 995 538 |
+| + | PLF 2023 | 181 959 537 | 111 880 524 | 521 221 440 | 0 | 0 | 815 061 501 | 400 000 |
+| + nationaux |  |  |  |  |  |  |  |  |
+| 13 – Soutien aux acteurs de la sécurité civile | LFI 2022 | 2 738 541 | 16 545 060 | 0 | 117 221 548 | 4 346 176 | 140 851 325 | 0 |
+| + | PLF 2023 | 2 786 782 | 19 360 221 | 4 630 000 | 142 161 919 | 2 421 588 | 171 360 510 | 0 |
+| 14 – Fonctionnement, soutien et logistique | LFI 2022 | 4 775 238 | 6 397 415 | 32 256 | 18 000 | 0 | 11 222 909 | 0 |
+| + | PLF 2023 | 5 687 824 | 8 486 133 | 32 256 | 200 000 | 0 | 14 406 213 | 0 |
+| Totaux | LFI 2022 | 190 392 906 | 321 933 291 | 37 940 781 | 123 379 548 | 4 346 176 | 677 992 702 | 995 538 |
+| + | PLF 2023 | 201 827 016 | 164 863 212 | 550 883 696 | 150 001 919 | 2 421 588 | 1 069 997 431 | 400 000 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p183-t470 pages=183 -->
+<!-- tableau id=p183-t470 pages=183 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 – Prévention et gestion de crises | 11 602 298 | 17 741 756 | 2 243 352 | 6 140 000 | 0 | 37 727 406 | 0 |
-| + | 11 392 873 | 23 756 334 | 5 500 000 | 7 640 000 | 0 | 48 289 207 | 0 |
-| 12 – Préparation et interventions spécialisées des moyens | 171 276 829 | 113 764 700 | 92 883 511 | 0 | 0 | 377 925 040 | 995 538 |
-| + | 181 959 537 | 125 293 024 | 105 875 625 | 0 | 0 | 413 128 186 | 400 000 |
-| nationaux |  |  |  |  |  |  |  |
-| 13 – Soutien aux acteurs de la sécurité civile | 2 738 541 | 16 545 060 | 0 | 117 624 822 | 4 346 176 | 141 254 599 | 0 |
-| + | 2 786 782 | 19 360 221 | 4 630 000 | 135 587 028 | 2 421 588 | 164 785 619 | 0 |
-| 14 – Fonctionnement, soutien et logistique | 4 775 238 | 6 397 415 | 32 256 | 18 000 | 0 | 11 222 909 | 0 |
-| + | 5 687 824 | 8 486 133 | 32 256 | 200 000 | 0 | 14 406 213 | 0 |
-| Totaux | 190 392 906 | 154 448 931 | 95 159 119 | 123 782 822 | 4 346 176 | 568 129 954 | 995 538 |
-| + | 201 827 016 | 176 895 712 | 116 037 881 | 143 427 028 | 2 421 588 | 640 609 225 | 400 000 |
+| Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Prévention et gestion de crises | LFI 2022 | 11 602 298 | 17 741 756 | 2 243 352 | 6 140 000 | 0 | 37 727 406 | 0 |
+| + | PLF 2023 | 11 392 873 | 23 756 334 | 5 500 000 | 7 640 000 | 0 | 48 289 207 | 0 |
+| 12 – Préparation et interventions spécialisées des moyens | LFI 2022 | 171 276 829 | 113 764 700 | 92 883 511 | 0 | 0 | 377 925 040 | 995 538 |
+| + | PLF 2023 | 181 959 537 | 125 293 024 | 105 875 625 | 0 | 0 | 413 128 186 | 400 000 |
+| + nationaux |  |  |  |  |  |  |  |  |
+| 13 – Soutien aux acteurs de la sécurité civile | LFI 2022 | 2 738 541 | 16 545 060 | 0 | 117 624 822 | 4 346 176 | 141 254 599 | 0 |
+| + | PLF 2023 | 2 786 782 | 19 360 221 | 4 630 000 | 135 587 028 | 2 421 588 | 164 785 619 | 0 |
+| 14 – Fonctionnement, soutien et logistique | LFI 2022 | 4 775 238 | 6 397 415 | 32 256 | 18 000 | 0 | 11 222 909 | 0 |
+| + | PLF 2023 | 5 687 824 | 8 486 133 | 32 256 | 200 000 | 0 | 14 406 213 | 0 |
+| Totaux | LFI 2022 | 190 392 906 | 154 448 931 | 95 159 119 | 123 782 822 | 4 346 176 | 568 129 954 | 995 538 |
+| + | PLF 2023 | 201 827 016 | 176 895 712 | 116 037 881 | 143 427 028 | 2 421 588 | 640 609 225 | 400 000 |
 <!-- /tableau -->
 
 <!-- p. 184 -->
@@ -7359,77 +7359,77 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p184-t226 pages=184 -->
+<!-- tableau id=p184-t226 pages=184 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 - Dépenses de personnel | 190 392 906 |  | 190 392 906 |  |
-| + | 201 827 016 |  | 201 827 016 |  |
-| + | 208 130 531 |  | 208 130 531 |  |
-| + | 214 216 581 |  | 214 216 581 |  |
-| 3 - Dépenses de fonctionnement | 321 933 291 | 845 538 | 154 448 931 | 845 538 |
-| + | 164 863 212 | 400 000 | 176 895 712 | 400 000 |
-| + | 123 730 081 | 400 000 | 187 262 580 | 400 000 |
-| + | 149 972 540 | 400 000 | 185 435 040 | 400 000 |
-| 5 - Dépenses d’investissement | 37 940 781 | 150 000 | 95 159 119 | 150 000 |
-| + | 550 883 696 |  | 116 037 881 |  |
-| + | 72 552 696 |  | 163 125 728 |  |
-| + | 96 730 996 |  | 165 331 952 |  |
-| 6 - Dépenses d’intervention | 123 379 548 |  | 123 782 822 |  |
-| + | 150 001 919 |  | 143 427 028 |  |
-| + | 164 728 227 |  | 154 512 120 |  |
-| + | 170 051 184 |  | 170 042 915 |  |
-| 7 - Dépenses d’opérations financières | 4 346 176 |  | 4 346 176 |  |
-| + | 2 421 588 |  | 2 421 588 |  |
-| + | 2 325 763 |  | 2 325 763 |  |
-| + | 1 868 545 |  | 1 868 545 |  |
-| Totaux | 677 992 702 | 995 538 | 568 129 954 | 995 538 |
-| + | 1 069 997 431 | 400 000 | 640 609 225 | 400 000 |
-| + | 571 467 298 | 400 000 | 715 356 722 | 400 000 |
-| + | 632 839 846 | 400 000 | 736 895 033 | 400 000 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 - Dépenses de personnel | LFI 2022 | 190 392 906 |  | 190 392 906 |  |
+| + | PLF 2023 | 201 827 016 |  | 201 827 016 |  |
+| + | Prévision indicative 2024 | 208 130 531 |  | 208 130 531 |  |
+| + | Prévision indicative 2025 | 214 216 581 |  | 214 216 581 |  |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 321 933 291 | 845 538 | 154 448 931 | 845 538 |
+| + | PLF 2023 | 164 863 212 | 400 000 | 176 895 712 | 400 000 |
+| + | Prévision indicative 2024 | 123 730 081 | 400 000 | 187 262 580 | 400 000 |
+| + | Prévision indicative 2025 | 149 972 540 | 400 000 | 185 435 040 | 400 000 |
+| 5 - Dépenses d’investissement | LFI 2022 | 37 940 781 | 150 000 | 95 159 119 | 150 000 |
+| + | PLF 2023 | 550 883 696 |  | 116 037 881 |  |
+| + | Prévision indicative 2024 | 72 552 696 |  | 163 125 728 |  |
+| + | Prévision indicative 2025 | 96 730 996 |  | 165 331 952 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 123 379 548 |  | 123 782 822 |  |
+| + | PLF 2023 | 150 001 919 |  | 143 427 028 |  |
+| + | Prévision indicative 2024 | 164 728 227 |  | 154 512 120 |  |
+| + | Prévision indicative 2025 | 170 051 184 |  | 170 042 915 |  |
+| 7 - Dépenses d’opérations financières | LFI 2022 | 4 346 176 |  | 4 346 176 |  |
+| + | PLF 2023 | 2 421 588 |  | 2 421 588 |  |
+| + | Prévision indicative 2024 | 2 325 763 |  | 2 325 763 |  |
+| + | Prévision indicative 2025 | 1 868 545 |  | 1 868 545 |  |
+| Totaux | LFI 2022 | 677 992 702 | 995 538 | 568 129 954 | 995 538 |
+| + | PLF 2023 | 1 069 997 431 | 400 000 | 640 609 225 | 400 000 |
+| + | Prévision indicative 2024 | 571 467 298 | 400 000 | 715 356 722 | 400 000 |
+| + | Prévision indicative 2025 | 632 839 846 | 400 000 | 736 895 033 | 400 000 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p184-t620 pages=184-185 -->
+<!-- tableau id=p184-t620 pages=184-185 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 2 – Dépenses de personnel | 190 392 906 |  | 190 392 906 |  |
-| + | 201 827 016 |  | 201 827 016 |  |
-| 21 – Rémunérations d’activité | 113 102 549 |  | 113 102 549 |  |
-| + | 120 192 844 |  | 120 192 844 |  |
-| 22 – Cotisations et contributions sociales | 77 124 142 |  | 77 124 142 |  |
-| + | 81 426 586 |  | 81 426 586 |  |
-| 23 – Prestations sociales et allocations diverses | 166 215 |  | 166 215 |  |
-| + | 207 586 |  | 207 586 |  |
-| 3 – Dépenses de fonctionnement | 321 933 291 | 845 538 | 154 448 931 | 845 538 |
-| + | 164 863 212 | 400 000 | 176 895 712 | 400 000 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 316 933 291 | 845 538 | 149 448 931 | 845 538 |
-| + | 159 583 212 | 400 000 | 171 615 712 | 400 000 |
-| 32 – Subventions pour charges de service public | 5 000 000 |  | 5 000 000 |  |
-| + | 5 280 000 |  | 5 280 000 |  |
-| 5 – Dépenses d’investissement | 37 940 781 | 150 000 | 95 159 119 | 150 000 |
-| + | 550 883 696 |  | 116 037 881 |  |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 37 940 781 | 150 000 | 95 159 119 | 150 000 |
-| + | 546 253 696 |  | 111 407 881 |  |
-| 53 – Subventions pour charges d'investissement | 4 630 000 |  | 4 630 000 |  |
-| 6 – Dépenses d’intervention | 123 379 548 |  | 123 782 822 |  |
-| + | 150 001 919 |  | 143 427 028 |  |
-| 61 – Transferts aux ménages | 16 780 000 |  | 16 780 000 |  |
-| + | 25 030 000 |  | 25 030 000 |  |
-| 63 – Transferts aux collectivités territoriales | 96 643 548 |  | 96 643 548 |  |
-| + | 105 331 919 |  | 105 331 919 |  |
-| 64 – Transferts aux autres collectivités | 9 956 000 |  | 10 359 274 |  |
-| + | 19 640 000 |  | 13 065 109 |  |
-| 7 – Dépenses d’opérations financières | 4 346 176 |  | 4 346 176 |  |
-| + | 2 421 588 |  | 2 421 588 |  |
-| 72 – Dotations en fonds propres | 4 346 176 |  | 4 346 176 |  |
-| + | 2 421 588 |  | 2 421 588 |  |
-| Totaux | 677 992 702 | 995 538 | 568 129 954 | 995 538 |
-| + | 1 069 997 431 | 400 000 | 640 609 225 | 400 000 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 2 – Dépenses de personnel | LFI 2022 | 190 392 906 |  | 190 392 906 |  |
+| + | PLF 2023 | 201 827 016 |  | 201 827 016 |  |
+| 21 – Rémunérations d’activité | LFI 2022 | 113 102 549 |  | 113 102 549 |  |
+| + | PLF 2023 | 120 192 844 |  | 120 192 844 |  |
+| 22 – Cotisations et contributions sociales | LFI 2022 | 77 124 142 |  | 77 124 142 |  |
+| + | PLF 2023 | 81 426 586 |  | 81 426 586 |  |
+| 23 – Prestations sociales et allocations diverses | LFI 2022 | 166 215 |  | 166 215 |  |
+| + | PLF 2023 | 207 586 |  | 207 586 |  |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 321 933 291 | 845 538 | 154 448 931 | 845 538 |
+| + | PLF 2023 | 164 863 212 | 400 000 | 176 895 712 | 400 000 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 316 933 291 | 845 538 | 149 448 931 | 845 538 |
+| + | PLF 2023 | 159 583 212 | 400 000 | 171 615 712 | 400 000 |
+| 32 – Subventions pour charges de service public | LFI 2022 | 5 000 000 |  | 5 000 000 |  |
+| + | PLF 2023 | 5 280 000 |  | 5 280 000 |  |
+| 5 – Dépenses d’investissement | LFI 2022 | 37 940 781 | 150 000 | 95 159 119 | 150 000 |
+| + | PLF 2023 | 550 883 696 |  | 116 037 881 |  |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2022 | 37 940 781 | 150 000 | 95 159 119 | 150 000 |
+| + | PLF 2023 | 546 253 696 |  | 111 407 881 |  |
+| 53 – Subventions pour charges d'investissement | PLF 2023 | 4 630 000 |  | 4 630 000 |  |
+| 6 – Dépenses d’intervention | LFI 2022 | 123 379 548 |  | 123 782 822 |  |
+| + | PLF 2023 | 150 001 919 |  | 143 427 028 |  |
+| 61 – Transferts aux ménages | LFI 2022 | 16 780 000 |  | 16 780 000 |  |
+| + | PLF 2023 | 25 030 000 |  | 25 030 000 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2022 | 96 643 548 |  | 96 643 548 |  |
+| + | PLF 2023 | 105 331 919 |  | 105 331 919 |  |
+| 64 – Transferts aux autres collectivités | LFI 2022 | 9 956 000 |  | 10 359 274 |  |
+| + | PLF 2023 | 19 640 000 |  | 13 065 109 |  |
+| 7 – Dépenses d’opérations financières | LFI 2022 | 4 346 176 |  | 4 346 176 |  |
+| + | PLF 2023 | 2 421 588 |  | 2 421 588 |  |
+| 72 – Dotations en fonds propres | LFI 2022 | 4 346 176 |  | 4 346 176 |  |
+| + | PLF 2023 | 2 421 588 |  | 2 421 588 |  |
+| Totaux | LFI 2022 | 677 992 702 | 995 538 | 568 129 954 | 995 538 |
+| + | PLF 2023 | 1 069 997 431 | 400 000 | 640 609 225 | 400 000 |
 <!-- /tableau -->
 
 <!-- p. 185 -->

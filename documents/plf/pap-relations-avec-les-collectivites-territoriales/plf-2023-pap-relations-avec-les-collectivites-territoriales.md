@@ -286,35 +286,35 @@ Les modalités de la péréquation régionale ont été revues à compter de 202
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 
-<!-- tableau id=p013-t250 pages=13 -->
-| Programme / Action / Sous-action LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 4 657 399 513 |  |  | 4 113 334 621 |  |  |
-| + | 4 029 138 260 | -13,49 % |  | 4 073 306 730 | -0,97 % |  |
-| 01 – Soutien aux projets des communes et groupements de communes | 2 402 875 860 |  |  | 1 661 054 388 |  |  |
-| + | 1 852 938 930 | -22,89 % |  | 1 730 242 730 | \+4,17 % |  |
-| 02 – Dotation générale de décentralisation des communes | 135 021 895 |  |  | 135 021 895 |  |  |
-| + | 135 215 167 | \+0,14 % |  | 135 215 167 | \+0,14 % |  |
-| 03 – Soutien aux projets des départements et des régions | 231 855 969 |  |  | 153 539 437 |  |  |
-| + | 211 855 969 | -8,63 % |  | 163 350 433 | \+6,39 % |  |
-| 04 – Dotation générale de décentralisation des départements | 317 314 386 |  |  | 317 314 386 |  |  |
-| + | 265 581 125 | -16,30 % |  | 265 581 125 | -16,30 % |  |
-| 05 – Dotation générale de décentralisation des régions | 1 313 962 935 |  |  | 1 313 962 935 |  |  |
-| + | 1 298 030 418 | -1,21 % |  | 1 298 030 418 | -1,21 % |  |
-| 06 – Dotation générale de décentralisation concours particuliers | 256 368 468 |  |  | 256 368 468 |  |  |
-| + | 265 516 651 | \+3,57 % |  | 265 516 651 | \+3,57 % |  |
-| 09 – Dotation de soutien à l'investissement local exceptionnelle |  |  |  | 276 073 112 |  |  |
-| + |  |  |  | 215 370 206 | -21,99 % |  |
-| 122 – Concours spécifiques et administration | 259 296 260 |  | 76 936 | 235 576 876 |  | 76 936 |
-| + | 251 703 409 | -2,93 % | 76 936 | 295 601 191 | \+25,48 % | 76 936 |
-| 01 – Aides exceptionnelles aux collectivités territoriales | 111 600 000 |  |  | 88 042 291 |  |  |
-| + | 99 500 000 | -10,84 % |  | 143 908 563 | \+63,45 % |  |
-| 02 – Administration des relations avec les collectivités territoriales | 2 310 126 |  | 76 936 | 2 148 451 |  | 76 936 |
-| + | 4 692 951 | \+103,15 % | 76 936 | 4 182 170 | \+94,66 % | 76 936 |
-| 04 – Dotations Outre-Mer | 145 386 134 |  |  | 145 386 134 |  |  |
-| + | 147 510 458 | \+1,46 % |  | 147 510 458 | \+1,46 % |  |
-| Totaux | 4 916 695 773 |  | 76 936 | 4 348 911 497 |  | 76 936 |
-| + | 4 280 841 669 | -12,93 % | 76 936 | 4 368 907 921 | \+0,46 % | 76 936 |
+<!-- tableau id=p013-t250 pages=13 lignes="LFI 2022|PLF 2023" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | LFI 2022 | 4 657 399 513 |  |  | 4 113 334 621 |  |  |
+| + | PLF 2023 | 4 029 138 260 | -13,49 % |  | 4 073 306 730 | -0,97 % |  |
+| 01 – Soutien aux projets des communes et groupements de communes | LFI 2022 | 2 402 875 860 |  |  | 1 661 054 388 |  |  |
+| + | PLF 2023 | 1 852 938 930 | -22,89 % |  | 1 730 242 730 | \+4,17 % |  |
+| 02 – Dotation générale de décentralisation des communes | LFI 2022 | 135 021 895 |  |  | 135 021 895 |  |  |
+| + | PLF 2023 | 135 215 167 | \+0,14 % |  | 135 215 167 | \+0,14 % |  |
+| 03 – Soutien aux projets des départements et des régions | LFI 2022 | 231 855 969 |  |  | 153 539 437 |  |  |
+| + | PLF 2023 | 211 855 969 | -8,63 % |  | 163 350 433 | \+6,39 % |  |
+| 04 – Dotation générale de décentralisation des départements | LFI 2022 | 317 314 386 |  |  | 317 314 386 |  |  |
+| + | PLF 2023 | 265 581 125 | -16,30 % |  | 265 581 125 | -16,30 % |  |
+| 05 – Dotation générale de décentralisation des régions | LFI 2022 | 1 313 962 935 |  |  | 1 313 962 935 |  |  |
+| + | PLF 2023 | 1 298 030 418 | -1,21 % |  | 1 298 030 418 | -1,21 % |  |
+| 06 – Dotation générale de décentralisation concours particuliers | LFI 2022 | 256 368 468 |  |  | 256 368 468 |  |  |
+| + | PLF 2023 | 265 516 651 | \+3,57 % |  | 265 516 651 | \+3,57 % |  |
+| 09 – Dotation de soutien à l'investissement local exceptionnelle | LFI 2022 |  |  |  | 276 073 112 |  |  |
+| + | PLF 2023 |  |  |  | 215 370 206 | -21,99 % |  |
+| 122 – Concours spécifiques et administration | LFI 2022 | 259 296 260 |  | 76 936 | 235 576 876 |  | 76 936 |
+| + | PLF 2023 | 251 703 409 | -2,93 % | 76 936 | 295 601 191 | \+25,48 % | 76 936 |
+| 01 – Aides exceptionnelles aux collectivités territoriales | LFI 2022 | 111 600 000 |  |  | 88 042 291 |  |  |
+| + | PLF 2023 | 99 500 000 | -10,84 % |  | 143 908 563 | \+63,45 % |  |
+| 02 – Administration des relations avec les collectivités territoriales | LFI 2022 | 2 310 126 |  | 76 936 | 2 148 451 |  | 76 936 |
+| + | PLF 2023 | 4 692 951 | \+103,15 % | 76 936 | 4 182 170 | \+94,66 % | 76 936 |
+| 04 – Dotations Outre-Mer | LFI 2022 | 145 386 134 |  |  | 145 386 134 |  |  |
+| + | PLF 2023 | 147 510 458 | \+1,46 % |  | 147 510 458 | \+1,46 % |  |
+| Totaux | LFI 2022 | 4 916 695 773 |  | 76 936 | 4 348 911 497 |  | 76 936 |
+| + | PLF 2023 | 4 280 841 669 | -12,93 % | 76 936 | 4 368 907 921 | \+0,46 % | 76 936 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -322,37 +322,37 @@ Les modalités de la péréquation régionale ont été revues à compter de 202
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p014-t250 pages=14 -->
-| Programme / Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | 4 657 399 513 |  |  | 4 113 334 621 |  |  |
-| + | 4 029 138 260 | -13,49 % |  | 4 073 306 730 | -0,97 % |  |
-| + | 4 033 237 260 | \+0,10 % |  | 4 023 134 768 | -1,23 % |  |
-| + | 4 035 055 260 | \+0,05 % |  | 3 944 872 029 | -1,95 % |  |
-| › Titre 6 – Dépenses d’intervention | 4 657 399 513 |  |  | 4 113 334 621 |  |  |
-| + | 4 029 138 260 | -13,49 % |  | 4 073 306 730 | -0,97 % |  |
-| + | 4 033 237 260 | \+0,10 % |  | 4 023 134 768 | -1,23 % |  |
-| + | 4 035 055 260 | \+0,05 % |  | 3 944 872 029 | -1,95 % |  |
-| 122 – Concours spécifiques et administration | 259 296 260 |  | 76 936 | 235 576 876 |  | 76 936 |
-| + | 251 703 409 | -2,93 % | 76 936 | 295 601 191 | \+25,48 % | 76 936 |
-| + | 202 896 209 | -19,39 % | 76 936 | 252 676 919 | -14,52 % | 76 936 |
-| + | 203 096 209 | \+0,10 % | 76 936 | 217 260 228 | -14,02 % | 76 936 |
-| › Titre 3 – Dépenses de fonctionnement | 1 100 126 |  | 76 936 | 1 063 251 |  | 76 936 |
-| + | 600 751 | -45,39 % | 76 936 | 689 970 | -35,11 % | 76 936 |
-| + | 593 551 | -1,20 % | 76 936 | 682 770 | -1,04 % | 76 936 |
-| + | 593 551 |  | 76 936 | 682 770 |  | 76 936 |
-| › Titre 5 – Dépenses d’investissement | 1 210 000 |  |  | 1 085 200 |  |  |
-| + | 4 092 200 | \+238,20 % |  | 3 492 200 | \+221,80 % |  |
-| + | 3 092 200 | -24,44 % |  | 3 467 200 | -0,72 % |  |
-| + | 2 092 200 | -32,34 % |  | 2 467 200 | -28,84 % |  |
-| › Titre 6 – Dépenses d’intervention | 256 986 134 |  |  | 233 428 425 |  |  |
-| + | 247 010 458 | -3,88 % |  | 291 419 021 | \+24,84 % |  |
-| + | 199 210 458 | -19,35 % |  | 248 526 949 | -14,72 % |  |
-| + | 200 410 458 | \+0,60 % |  | 214 110 258 | -13,85 % |  |
-| Totaux | 4 916 695 773 |  | 76 936 | 4 348 911 497 |  | 76 936 |
-| + | 4 280 841 669 | -12,93 % | 76 936 | 4 368 907 921 | \+0,46 % | 76 936 |
-| + | 4 236 133 469 | -1,04 % | 76 936 | 4 275 811 687 | -2,13 % | 76 936 |
-| + | 4 238 151 469 | \+0,05 % | 76 936 | 4 162 132 257 | -2,66 % | 76 936 |
+<!-- tableau id=p014-t250 pages=14 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 119 – Concours financiers aux collectivités territoriales et à leurs groupements | LFI 2022 | 4 657 399 513 |  |  | 4 113 334 621 |  |  |
+| + | PLF 2023 | 4 029 138 260 | -13,49 % |  | 4 073 306 730 | -0,97 % |  |
+| + | Prévision indicative 2024 | 4 033 237 260 | \+0,10 % |  | 4 023 134 768 | -1,23 % |  |
+| + | Prévision indicative 2025 | 4 035 055 260 | \+0,05 % |  | 3 944 872 029 | -1,95 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 4 657 399 513 |  |  | 4 113 334 621 |  |  |
+| + | PLF 2023 | 4 029 138 260 | -13,49 % |  | 4 073 306 730 | -0,97 % |  |
+| + | Prévision indicative 2024 | 4 033 237 260 | \+0,10 % |  | 4 023 134 768 | -1,23 % |  |
+| + | Prévision indicative 2025 | 4 035 055 260 | \+0,05 % |  | 3 944 872 029 | -1,95 % |  |
+| 122 – Concours spécifiques et administration | LFI 2022 | 259 296 260 |  | 76 936 | 235 576 876 |  | 76 936 |
+| + | PLF 2023 | 251 703 409 | -2,93 % | 76 936 | 295 601 191 | \+25,48 % | 76 936 |
+| + | Prévision indicative 2024 | 202 896 209 | -19,39 % | 76 936 | 252 676 919 | -14,52 % | 76 936 |
+| + | Prévision indicative 2025 | 203 096 209 | \+0,10 % | 76 936 | 217 260 228 | -14,02 % | 76 936 |
+| › Titre 3 – Dépenses de fonctionnement | LFI 2022 | 1 100 126 |  | 76 936 | 1 063 251 |  | 76 936 |
+| + | PLF 2023 | 600 751 | -45,39 % | 76 936 | 689 970 | -35,11 % | 76 936 |
+| + | Prévision indicative 2024 | 593 551 | -1,20 % | 76 936 | 682 770 | -1,04 % | 76 936 |
+| + | Prévision indicative 2025 | 593 551 |  | 76 936 | 682 770 |  | 76 936 |
+| › Titre 5 – Dépenses d’investissement | LFI 2022 | 1 210 000 |  |  | 1 085 200 |  |  |
+| + | PLF 2023 | 4 092 200 | \+238,20 % |  | 3 492 200 | \+221,80 % |  |
+| + | Prévision indicative 2024 | 3 092 200 | -24,44 % |  | 3 467 200 | -0,72 % |  |
+| + | Prévision indicative 2025 | 2 092 200 | -32,34 % |  | 2 467 200 | -28,84 % |  |
+| › Titre 6 – Dépenses d’intervention | LFI 2022 | 256 986 134 |  |  | 233 428 425 |  |  |
+| + | PLF 2023 | 247 010 458 | -3,88 % |  | 291 419 021 | \+24,84 % |  |
+| + | Prévision indicative 2024 | 199 210 458 | -19,35 % |  | 248 526 949 | -14,72 % |  |
+| + | Prévision indicative 2025 | 200 410 458 | \+0,60 % |  | 214 110 258 | -13,85 % |  |
+| Totaux | LFI 2022 | 4 916 695 773 |  | 76 936 | 4 348 911 497 |  | 76 936 |
+| + | PLF 2023 | 4 280 841 669 | -12,93 % | 76 936 | 4 368 907 921 | \+0,46 % | 76 936 |
+| + | Prévision indicative 2024 | 4 236 133 469 | -1,04 % | 76 936 | 4 275 811 687 | -2,13 % | 76 936 |
+| + | Prévision indicative 2025 | 4 238 151 469 | \+0,05 % | 76 936 | 4 162 132 257 | -2,66 % | 76 936 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -616,52 +616,52 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention acco
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p024-t263 pages=24 -->
+<!-- tableau id=p024-t263 pages=24 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Soutien aux projets des communes et groupements de communes | 2 402 875 860 | 0 |
-| + | 1 852 938 930 | 0 |
-| 02 – Dotation générale de décentralisation des communes | 135 021 895 | 0 |
-| + | 135 215 167 | 0 |
-| 03 – Soutien aux projets des départements et des régions | 231 855 969 | 0 |
-| + | 211 855 969 | 0 |
-| 04 – Dotation générale de décentralisation des départements | 317 314 386 | 0 |
-| + | 265 581 125 | 0 |
-| 05 – Dotation générale de décentralisation des régions | 1 313 962 935 | 0 |
-| + | 1 298 030 418 | 0 |
-| 06 – Dotation générale de décentralisation concours particuliers | 256 368 468 | 0 |
-| + | 265 516 651 | 0 |
-| 09 – Dotation de soutien à l'investissement local exceptionnelle | 0 | 0 |
-| + | 0 | 0 |
-| Totaux | 4 657 399 513 | 0 |
-| + | 4 029 138 260 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes et groupements de communes | LFI 2022 | 2 402 875 860 | 0 |
+| + | PLF 2023 | 1 852 938 930 | 0 |
+| 02 – Dotation générale de décentralisation des communes | LFI 2022 | 135 021 895 | 0 |
+| + | PLF 2023 | 135 215 167 | 0 |
+| 03 – Soutien aux projets des départements et des régions | LFI 2022 | 231 855 969 | 0 |
+| + | PLF 2023 | 211 855 969 | 0 |
+| 04 – Dotation générale de décentralisation des départements | LFI 2022 | 317 314 386 | 0 |
+| + | PLF 2023 | 265 581 125 | 0 |
+| 05 – Dotation générale de décentralisation des régions | LFI 2022 | 1 313 962 935 | 0 |
+| + | PLF 2023 | 1 298 030 418 | 0 |
+| 06 – Dotation générale de décentralisation concours particuliers | LFI 2022 | 256 368 468 | 0 |
+| + | PLF 2023 | 265 516 651 | 0 |
+| 09 – Dotation de soutien à l'investissement local exceptionnelle | LFI 2022 | 0 | 0 |
+| + | PLF 2023 | 0 | 0 |
+| Totaux | LFI 2022 | 4 657 399 513 | 0 |
+| + | PLF 2023 | 4 029 138 260 | 0 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p024-t527 pages=24 -->
+<!-- tableau id=p024-t527 pages=24 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
-| --- | --- | --- |
-| 01 – Soutien aux projets des communes et groupements de communes | 1 661 054 388 | 0 |
-| + | 1 730 242 730 | 0 |
-| 02 – Dotation générale de décentralisation des communes | 135 021 895 | 0 |
-| + | 135 215 167 | 0 |
-| 03 – Soutien aux projets des départements et des régions | 153 539 437 | 0 |
-| + | 163 350 433 | 0 |
-| 04 – Dotation générale de décentralisation des départements | 317 314 386 | 0 |
-| + | 265 581 125 | 0 |
-| 05 – Dotation générale de décentralisation des régions | 1 313 962 935 | 0 |
-| + | 1 298 030 418 | 0 |
-| 06 – Dotation générale de décentralisation concours particuliers | 256 368 468 | 0 |
-| + | 265 516 651 | 0 |
-| 09 – Dotation de soutien à l'investissement local exceptionnelle | 276 073 112 | 0 |
-| + | 215 370 206 | 0 |
-| Totaux | 4 113 334 621 | 0 |
-| + | 4 073 306 730 | 0 |
+| Action / Sous-action |  | Titre 6 Dépenses d’intervention | FdC et AdP attendus |
+| --- | --- | --- | --- |
+| 01 – Soutien aux projets des communes et groupements de communes | LFI 2022 | 1 661 054 388 | 0 |
+| + | PLF 2023 | 1 730 242 730 | 0 |
+| 02 – Dotation générale de décentralisation des communes | LFI 2022 | 135 021 895 | 0 |
+| + | PLF 2023 | 135 215 167 | 0 |
+| 03 – Soutien aux projets des départements et des régions | LFI 2022 | 153 539 437 | 0 |
+| + | PLF 2023 | 163 350 433 | 0 |
+| 04 – Dotation générale de décentralisation des départements | LFI 2022 | 317 314 386 | 0 |
+| + | PLF 2023 | 265 581 125 | 0 |
+| 05 – Dotation générale de décentralisation des régions | LFI 2022 | 1 313 962 935 | 0 |
+| + | PLF 2023 | 1 298 030 418 | 0 |
+| 06 – Dotation générale de décentralisation concours particuliers | LFI 2022 | 256 368 468 | 0 |
+| + | PLF 2023 | 265 516 651 | 0 |
+| 09 – Dotation de soutien à l'investissement local exceptionnelle | LFI 2022 | 276 073 112 | 0 |
+| + | PLF 2023 | 215 370 206 | 0 |
+| Totaux | LFI 2022 | 4 113 334 621 | 0 |
+| + | PLF 2023 | 4 073 306 730 | 0 |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -669,34 +669,34 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p025-t226 pages=25 -->
+<!-- tableau id=p025-t226 pages=25 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 - Dépenses d’intervention | 4 657 399 513 |  | 4 113 334 621 |  |
-| + | 4 029 138 260 |  | 4 073 306 730 |  |
-| + | 4 033 237 260 |  | 4 023 134 768 |  |
-| + | 4 035 055 260 |  | 3 944 872 029 |  |
-| Totaux | 4 657 399 513 |  | 4 113 334 621 |  |
-| + | 4 029 138 260 |  | 4 073 306 730 |  |
-| + | 4 033 237 260 |  | 4 023 134 768 |  |
-| + | 4 035 055 260 |  | 3 944 872 029 |  |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 - Dépenses d’intervention | LFI 2022 | 4 657 399 513 |  | 4 113 334 621 |  |
+| + | PLF 2023 | 4 029 138 260 |  | 4 073 306 730 |  |
+| + | Prévision indicative 2024 | 4 033 237 260 |  | 4 023 134 768 |  |
+| + | Prévision indicative 2025 | 4 035 055 260 |  | 3 944 872 029 |  |
+| Totaux | LFI 2022 | 4 657 399 513 |  | 4 113 334 621 |  |
+| + | PLF 2023 | 4 029 138 260 |  | 4 073 306 730 |  |
+| + | Prévision indicative 2024 | 4 033 237 260 |  | 4 023 134 768 |  |
+| + | Prévision indicative 2025 | 4 035 055 260 |  | 3 944 872 029 |  |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p025-t479 pages=25 -->
+<!-- tableau id=p025-t479 pages=25 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 6 – Dépenses d’intervention | 4 657 399 513 |  | 4 113 334 621 |  |
-| + | 4 029 138 260 |  | 4 073 306 730 |  |
-| 63 – Transferts aux collectivités territoriales | 4 657 399 513 |  | 4 113 334 621 |  |
-| + | 4 029 138 260 |  | 4 073 306 730 |  |
-| Totaux | 4 657 399 513 |  | 4 113 334 621 |  |
-| + | 4 029 138 260 |  | 4 073 306 730 |  |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 6 – Dépenses d’intervention | LFI 2022 | 4 657 399 513 |  | 4 113 334 621 |  |
+| + | PLF 2023 | 4 029 138 260 |  | 4 073 306 730 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2022 | 4 657 399 513 |  | 4 113 334 621 |  |
+| + | PLF 2023 | 4 029 138 260 |  | 4 073 306 730 |  |
+| Totaux | LFI 2022 | 4 657 399 513 |  | 4 113 334 621 |  |
+| + | PLF 2023 | 4 029 138 260 |  | 4 073 306 730 |  |
 <!-- /tableau -->
 
 <!-- p. 26 -->
@@ -1293,36 +1293,36 @@ Afin de tenir compte du temps nécessaire pour compenser le retard pris en raiso
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p045-t263 pages=45 -->
+<!-- tableau id=p045-t263 pages=45 lignes="LFI 2022|PLF 2023" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales | 0 | 0 | 111 600 000 | 111 600 000 | 0 |
-| + | 0 | 0 | 99 500 000 | 99 500 000 | 0 |
-| 02 – Administration des relations avec les collectivités territoriales | 1 100 126 | 1 210 000 | 0 | 2 310 126 | 76 936 |
-| + | 600 751 | 4 092 200 | 0 | 4 692 951 | 76 936 |
-| 04 – Dotations Outre-Mer | 0 | 0 | 145 386 134 | 145 386 134 | 0 |
-| + | 0 | 0 | 147 510 458 | 147 510 458 | 0 |
-| Totaux | 1 100 126 | 1 210 000 | 256 986 134 | 259 296 260 | 76 936 |
-| + | 600 751 | 4 092 200 | 247 010 458 | 251 703 409 | 76 936 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | LFI 2022 | 0 | 0 | 111 600 000 | 111 600 000 | 0 |
+| + | PLF 2023 | 0 | 0 | 99 500 000 | 99 500 000 | 0 |
+| 02 – Administration des relations avec les collectivités territoriales | LFI 2022 | 1 100 126 | 1 210 000 | 0 | 2 310 126 | 76 936 |
+| + | PLF 2023 | 600 751 | 4 092 200 | 0 | 4 692 951 | 76 936 |
+| 04 – Dotations Outre-Mer | LFI 2022 | 0 | 0 | 145 386 134 | 145 386 134 | 0 |
+| + | PLF 2023 | 0 | 0 | 147 510 458 | 147 510 458 | 0 |
+| Totaux | LFI 2022 | 1 100 126 | 1 210 000 | 256 986 134 | 259 296 260 | 76 936 |
+| + | PLF 2023 | 600 751 | 4 092 200 | 247 010 458 | 251 703 409 | 76 936 |
 <!-- /tableau -->
 
 ##### CRÉDITS DE PAIEMENTS
 
-<!-- tableau id=p045-t441 pages=45 -->
+<!-- tableau id=p045-t441 pages=45 lignes="LFI 2022|PLF 2023" -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2022 PLF 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aides exceptionnelles aux collectivités territoriales | 0 | 0 | 88 042 291 | 88 042 291 | 0 |
-| + | 0 | 0 | 143 908 563 | 143 908 563 | 0 |
-| 02 – Administration des relations avec les collectivités territoriales | 1 063 251 | 1 085 200 | 0 | 2 148 451 | 76 936 |
-| + | 689 970 | 3 492 200 | 0 | 4 182 170 | 76 936 |
-| 04 – Dotations Outre-Mer | 0 | 0 | 145 386 134 | 145 386 134 | 0 |
-| + | 0 | 0 | 147 510 458 | 147 510 458 | 0 |
-| Totaux | 1 063 251 | 1 085 200 | 233 428 425 | 235 576 876 | 76 936 |
-| + | 689 970 | 3 492 200 | 291 419 021 | 295 601 191 | 76 936 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aides exceptionnelles aux collectivités territoriales | LFI 2022 | 0 | 0 | 88 042 291 | 88 042 291 | 0 |
+| + | PLF 2023 | 0 | 0 | 143 908 563 | 143 908 563 | 0 |
+| 02 – Administration des relations avec les collectivités territoriales | LFI 2022 | 1 063 251 | 1 085 200 | 0 | 2 148 451 | 76 936 |
+| + | PLF 2023 | 689 970 | 3 492 200 | 0 | 4 182 170 | 76 936 |
+| 04 – Dotations Outre-Mer | LFI 2022 | 0 | 0 | 145 386 134 | 145 386 134 | 0 |
+| + | PLF 2023 | 0 | 0 | 147 510 458 | 147 510 458 | 0 |
+| Totaux | LFI 2022 | 1 063 251 | 1 085 200 | 233 428 425 | 235 576 876 | 76 936 |
+| + | PLF 2023 | 689 970 | 3 492 200 | 291 419 021 | 295 601 191 | 76 936 |
 <!-- /tableau -->
 
 <!-- p. 46 -->
@@ -1330,50 +1330,50 @@ CRÉDITS DE PAIEMENTS
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-<!-- tableau id=p046-t226 pages=46 -->
+<!-- tableau id=p046-t226 pages=46 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
 
-| Titre LFI 2022 PLF 2023 Prévision indicative 2024 Prévision indicative 2025 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 - Dépenses de fonctionnement | 1 100 126 | 76 936 | 1 063 251 | 76 936 |
-| + | 600 751 | 76 936 | 689 970 | 76 936 |
-| + | 593 551 | 76 936 | 682 770 | 76 936 |
-| + | 593 551 | 76 936 | 682 770 | 76 936 |
-| 5 - Dépenses d’investissement | 1 210 000 |  | 1 085 200 |  |
-| + | 4 092 200 |  | 3 492 200 |  |
-| + | 3 092 200 |  | 3 467 200 |  |
-| + | 2 092 200 |  | 2 467 200 |  |
-| 6 - Dépenses d’intervention | 256 986 134 |  | 233 428 425 |  |
-| + | 247 010 458 |  | 291 419 021 |  |
-| + | 199 210 458 |  | 248 526 949 |  |
-| + | 200 410 458 |  | 214 110 258 |  |
-| Totaux | 259 296 260 | 76 936 | 235 576 876 | 76 936 |
-| + | 251 703 409 | 76 936 | 295 601 191 | 76 936 |
-| + | 202 896 209 | 76 936 | 252 676 919 | 76 936 |
-| + | 203 096 209 | 76 936 | 217 260 228 | 76 936 |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 - Dépenses de fonctionnement | LFI 2022 | 1 100 126 | 76 936 | 1 063 251 | 76 936 |
+| + | PLF 2023 | 600 751 | 76 936 | 689 970 | 76 936 |
+| + | Prévision indicative 2024 | 593 551 | 76 936 | 682 770 | 76 936 |
+| + | Prévision indicative 2025 | 593 551 | 76 936 | 682 770 | 76 936 |
+| 5 - Dépenses d’investissement | LFI 2022 | 1 210 000 |  | 1 085 200 |  |
+| + | PLF 2023 | 4 092 200 |  | 3 492 200 |  |
+| + | Prévision indicative 2024 | 3 092 200 |  | 3 467 200 |  |
+| + | Prévision indicative 2025 | 2 092 200 |  | 2 467 200 |  |
+| 6 - Dépenses d’intervention | LFI 2022 | 256 986 134 |  | 233 428 425 |  |
+| + | PLF 2023 | 247 010 458 |  | 291 419 021 |  |
+| + | Prévision indicative 2024 | 199 210 458 |  | 248 526 949 |  |
+| + | Prévision indicative 2025 | 200 410 458 |  | 214 110 258 |  |
+| Totaux | LFI 2022 | 259 296 260 | 76 936 | 235 576 876 | 76 936 |
+| + | PLF 2023 | 251 703 409 | 76 936 | 295 601 191 | 76 936 |
+| + | Prévision indicative 2024 | 202 896 209 | 76 936 | 252 676 919 | 76 936 |
+| + | Prévision indicative 2025 | 203 096 209 | 76 936 | 217 260 228 | 76 936 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-<!-- tableau id=p046-t554 pages=46 -->
+<!-- tableau id=p046-t554 pages=46 lignes="LFI 2022|PLF 2023" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2022 ET 2023
 
-| Titre / Catégorie LFI 2022 PLF 2023 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 1 100 126 | 76 936 | 1 063 251 | 76 936 |
-| + | 600 751 | 76 936 | 689 970 | 76 936 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 1 100 126 | 76 936 | 1 063 251 | 76 936 |
-| + | 600 751 | 76 936 | 689 970 | 76 936 |
-| 5 – Dépenses d’investissement | 1 210 000 |  | 1 085 200 |  |
-| + | 4 092 200 |  | 3 492 200 |  |
-| 52 – Dépenses pour immobilisations incorporelles de l’État | 1 210 000 |  | 1 085 200 |  |
-| + | 4 092 200 |  | 3 492 200 |  |
-| 6 – Dépenses d’intervention | 256 986 134 |  | 233 428 425 |  |
-| + | 247 010 458 |  | 291 419 021 |  |
-| 63 – Transferts aux collectivités territoriales | 256 986 134 |  | 233 428 425 |  |
-| + | 247 010 458 |  | 291 419 021 |  |
-| Totaux | 259 296 260 | 76 936 | 235 576 876 | 76 936 |
-| + | 251 703 409 | 76 936 | 295 601 191 | 76 936 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2022 | 1 100 126 | 76 936 | 1 063 251 | 76 936 |
+| + | PLF 2023 | 600 751 | 76 936 | 689 970 | 76 936 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2022 | 1 100 126 | 76 936 | 1 063 251 | 76 936 |
+| + | PLF 2023 | 600 751 | 76 936 | 689 970 | 76 936 |
+| 5 – Dépenses d’investissement | LFI 2022 | 1 210 000 |  | 1 085 200 |  |
+| + | PLF 2023 | 4 092 200 |  | 3 492 200 |  |
+| 52 – Dépenses pour immobilisations incorporelles de l’État | LFI 2022 | 1 210 000 |  | 1 085 200 |  |
+| + | PLF 2023 | 4 092 200 |  | 3 492 200 |  |
+| 6 – Dépenses d’intervention | LFI 2022 | 256 986 134 |  | 233 428 425 |  |
+| + | PLF 2023 | 247 010 458 |  | 291 419 021 |  |
+| 63 – Transferts aux collectivités territoriales | LFI 2022 | 256 986 134 |  | 233 428 425 |  |
+| + | PLF 2023 | 247 010 458 |  | 291 419 021 |  |
+| Totaux | LFI 2022 | 259 296 260 | 76 936 | 235 576 876 | 76 936 |
+| + | PLF 2023 | 251 703 409 | 76 936 | 295 601 191 | 76 936 |
 <!-- /tableau -->
 
 <!-- p. 47 -->

@@ -321,25 +321,25 @@ SECTION DES OPÉRATIONS EN CAPITAL
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p015-t242 pages=15 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FDC et ADP Consommation | Autorisations d’engagement › 2008 | Autorisations d’engagement › 2009 | Crédits de paiement › 2008 | Crédits de paiement › 2009 |
-| --- | --- | --- | --- | --- |
-| 621 Accès au droit, publications officielles et annonces légales | 143 355 518 | 149 235 953 | 147 126 518 | 151 743 469 |
-| + | 139 893 195 | 144 553 462 | 137 418 288 | 135 257 898 |
-| › 01 Intégration et édition des données | 55 964 852 | 58 634 922 | 57 007 852 | 60 252 754 |
-| + | 56 767 143 | 54 839 086 | 58 304 113 | 53 704 520 |
-| › 02 Diffusion des données | 49 538 653 | 52 704 631 | 51 048 653 | 54 024 715 |
-| + | 48 336 345 | 49 801 409 | 46 842 106 | 43 171 121 |
-| › 03 Soutien technique, administratif et commercial | 37 852 013 | 37 896 400 | 39 070 013 | 37 466 000 |
-| + | 34 789 707 | 39 912 967 | 32 272 069 | 38 382 257 |
-| 622 Édition publique et information administrative | 50 542 089 | 45 478 290 | 49 082 089 | 44 278 290 |
-| + | 37 044 983 | 33 085 305 | 35 908 647 | 34 026 364 |
-| › 01 Edition, diffusion, documentation | 30 715 147 | 30 961 290 | 30 215 147 | 30 161 290 |
-| + | 22 410 851 | 22 333 151 | 22 834 909 | 21 863 951 |
-| › 02 Renseignement administratif | 11 689 843 | 9 211 000 | 11 429 843 | 9 211 000 |
-| + | 7 567 596 | 6 210 064 | 6 617 340 | 7 500 804 |
-| › 03 Soutien | 8 137 099 | 5 306 000 | 7 437 099 | 4 906 000 |
-| + | 7 066 536 | 4 542 090 | 6 456 398 | 4 661 609 |
+<!-- tableau id=p015-t242 pages=15 lignes="Prévision LFI y.c. FDC et ADP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d’engagement › 2008 | Autorisations d’engagement › 2009 | Crédits de paiement › 2008 | Crédits de paiement › 2009 |
+| --- | --- | --- | --- | --- | --- |
+| 621 Accès au droit, publications officielles et annonces légales | Prévision LFI y.c. FDC et ADP | 143 355 518 | 149 235 953 | 147 126 518 | 151 743 469 |
+| + | Consommation | 139 893 195 | 144 553 462 | 137 418 288 | 135 257 898 |
+| › 01 Intégration et édition des données | Prévision LFI y.c. FDC et ADP | 55 964 852 | 58 634 922 | 57 007 852 | 60 252 754 |
+| + | Consommation | 56 767 143 | 54 839 086 | 58 304 113 | 53 704 520 |
+| › 02 Diffusion des données | Prévision LFI y.c. FDC et ADP | 49 538 653 | 52 704 631 | 51 048 653 | 54 024 715 |
+| + | Consommation | 48 336 345 | 49 801 409 | 46 842 106 | 43 171 121 |
+| › 03 Soutien technique, administratif et commercial | Prévision LFI y.c. FDC et ADP | 37 852 013 | 37 896 400 | 39 070 013 | 37 466 000 |
+| + | Consommation | 34 789 707 | 39 912 967 | 32 272 069 | 38 382 257 |
+| 622 Édition publique et information administrative | Prévision LFI y.c. FDC et ADP | 50 542 089 | 45 478 290 | 49 082 089 | 44 278 290 |
+| + | Consommation | 37 044 983 | 33 085 305 | 35 908 647 | 34 026 364 |
+| › 01 Edition, diffusion, documentation | Prévision LFI y.c. FDC et ADP | 30 715 147 | 30 961 290 | 30 215 147 | 30 161 290 |
+| + | Consommation | 22 410 851 | 22 333 151 | 22 834 909 | 21 863 951 |
+| › 02 Renseignement administratif | Prévision LFI y.c. FDC et ADP | 11 689 843 | 9 211 000 | 11 429 843 | 9 211 000 |
+| + | Consommation | 7 567 596 | 6 210 064 | 6 617 340 | 7 500 804 |
+| › 03 Soutien | Prévision LFI y.c. FDC et ADP | 8 137 099 | 5 306 000 | 7 437 099 | 4 906 000 |
+| + | Consommation | 7 066 536 | 4 542 090 | 6 456 398 | 4 661 609 |
 <!-- /tableau -->
 
 <!-- p. 16 -->

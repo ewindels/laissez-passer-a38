@@ -455,23 +455,23 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p019-t239 pages=19 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
-| --- | --- | --- | --- | --- |
-| 623 – Édition et diffusion | 51 112 240 | 45 873 717 | 44 942 104 | 46 891 320 |
-| + | 42 236 158 | 42 323 321 | 44 520 915 | 43 113 644 |
-| 01 – Accès au droit et diffusion légale | 33 210 923 | 29 879 441 | 28 853 027 | 30 612 835 |
-| + | 29 559 260 | 29 759 218 | 31 500 290 | 30 348 996 |
-| 02 – Information administrative et vie publique | 17 901 317 | 15 994 276 | 16 089 077 | 16 278 485 |
-| + | 12 676 897 | 12 564 103 | 13 020 624 | 12 764 647 |
-| 624 – Pilotage et ressources humaines | 104 267 482 | 106 795 031 | 104 408 667 | 105 705 031 |
-| + | 99 330 182 | 99 676 063 | 97 758 775 | 99 533 336 |
-| 01 – Pilotage, modernisation et activités numériques | 8 511 342 | 10 679 556 | 8 652 527 | 9 589 556 |
-| + | 9 240 226 | 9 126 689 | 7 668 819 | 8 998 962 |
-| 03 – Dépenses de personnel | 62 896 140 | 65 315 475 | 62 896 140 | 65 315 475 |
-| + | 61 858 192 | 63 507 851 | 61 858 192 | 63 507 851 |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | 32 860 000 | 30 800 000 | 32 860 000 | 30 800 000 |
-| + | 28 231 764 | 27 041 523 | 28 231 764 | 27 026 523 |
+<!-- tableau id=p019-t239 pages=19 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
+| --- | --- | --- | --- | --- | --- |
+| 623 – Édition et diffusion | Prévision LFI y.c. FdC et AdP | 51 112 240 | 45 873 717 | 44 942 104 | 46 891 320 |
+| + | Consommation | 42 236 158 | 42 323 321 | 44 520 915 | 43 113 644 |
+| 01 – Accès au droit et diffusion légale | Prévision LFI y.c. FdC et AdP | 33 210 923 | 29 879 441 | 28 853 027 | 30 612 835 |
+| + | Consommation | 29 559 260 | 29 759 218 | 31 500 290 | 30 348 996 |
+| 02 – Information administrative et vie publique | Prévision LFI y.c. FdC et AdP | 17 901 317 | 15 994 276 | 16 089 077 | 16 278 485 |
+| + | Consommation | 12 676 897 | 12 564 103 | 13 020 624 | 12 764 647 |
+| 624 – Pilotage et ressources humaines | Prévision LFI y.c. FdC et AdP | 104 267 482 | 106 795 031 | 104 408 667 | 105 705 031 |
+| + | Consommation | 99 330 182 | 99 676 063 | 97 758 775 | 99 533 336 |
+| 01 – Pilotage, modernisation et activités numériques | Prévision LFI y.c. FdC et AdP | 8 511 342 | 10 679 556 | 8 652 527 | 9 589 556 |
+| + | Consommation | 9 240 226 | 9 126 689 | 7 668 819 | 8 998 962 |
+| 03 – Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 62 896 140 | 65 315 475 | 62 896 140 | 65 315 475 |
+| + | Consommation | 61 858 192 | 63 507 851 | 61 858 192 | 63 507 851 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI y.c. FdC et AdP | 32 860 000 | 30 800 000 | 32 860 000 | 30 800 000 |
+| + | Consommation | 28 231 764 | 27 041 523 | 28 231 764 | 27 026 523 |
 <!-- /tableau -->
 
 <!-- p. 20 -->
@@ -479,43 +479,43 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p020-t239 pages=20 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
-| --- | --- | --- | --- | --- |
-| 623 – Édition et diffusion | 51 112 240 | 45 873 717 | 44 942 104 | 46 891 320 |
-| + | 42 236 158 | 42 323 321 | 44 520 915 | 43 113 644 |
-| › Titre 3. Dépenses de fonctionnement | 30 509 571 | 34 271 386 | 30 483 435 | 33 641 356 |
-| + | 32 155 372 | 29 280 437 | 32 512 280 | 29 188 257 |
-| › Titre 5. Dépenses d’investissement | 20 602 669 | 11 602 331 | 14 458 669 | 13 249 964 |
-| + | 10 080 786 | 13 042 884 | 12 008 634 | 13 925 387 |
-| 624 – Pilotage et ressources humaines | 104 267 482 | 106 795 031 | 104 408 667 | 105 705 031 |
-| + | 99 330 182 | 99 676 063 | 97 758 775 | 99 533 336 |
-| Titre 2. Dépenses de personnel | 62 896 140 | 65 315 475 | 62 896 140 | 65 315 475 |
-| + | 61 858 192 | 63 507 851 | 61 858 192 | 63 507 851 |
-| Autres dépenses : | 41 371 342 | 41 479 556 | 41 512 527 | 40 389 556 |
-| + | 37 471 990 | 36 168 212 | 35 900 583 | 36 025 484 |
-| Titre 3. Dépenses de fonctionnement | 40 071 342 | 38 192 556 | 39 677 527 | 38 192 556 |
-| + | 35 695 314 | 33 238 990 | 34 301 345 | 33 566 068 |
-| Titre 5. Dépenses d’investissement | 1 300 000 | 3 287 000 | 1 835 000 | 2 197 000 |
-| + | 1 777 933 | 2 924 218 | 1 600 495 | 2 454 413 |
-| Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 3 | 5 004 | 3 | 5 004 |
-| Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | -1 260 | 0 | -1 260 | 0 |
-| Total | 155 379 722 | 152 668 748 | 149 350 771 | 152 596 351 |
-| + | 141 566 340 | 141 999 384 | 142 279 690 | 142 646 979 |
-| Titre 2. Dépenses de personnel | 62 896 140 | 65 315 475 | 62 896 140 | 65 315 475 |
-| + | 61 858 192 | 63 507 851 | 61 858 192 | 63 507 851 |
-| Autres dépenses : | 92 483 582 | 87 353 273 | 86 454 631 | 87 280 876 |
-| + | 79 708 148 | 78 491 533 | 80 421 498 | 79 139 128 |
-| › Titre 3. Dépenses de fonctionnement | 70 580 913 | 72 463 942 | 70 160 962 | 71 833 912 |
-| + | 67 850 686 | 62 519 428 | 66 813 625 | 62 754 325 |
-| › Titre 5. Dépenses d’investissement | 21 902 669 | 14 889 331 | 16 293 669 | 15 446 964 |
-| + | 11 858 719 | 15 967 102 | 13 609 129 | 16 379 800 |
-| › Titre 6. Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 3 | 5 004 | 3 | 5 004 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | -1 260 | 0 | -1 260 | 0 |
+<!-- tableau id=p020-t239 pages=20 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2022 | Autorisations d'engagement › 2023 | Crédits de paiement › 2022 | Crédits de paiement › 2023 |
+| --- | --- | --- | --- | --- | --- |
+| 623 – Édition et diffusion | Prévision LFI y.c. FdC et AdP | 51 112 240 | 45 873 717 | 44 942 104 | 46 891 320 |
+| + | Consommation | 42 236 158 | 42 323 321 | 44 520 915 | 43 113 644 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 30 509 571 | 34 271 386 | 30 483 435 | 33 641 356 |
+| + | Consommation | 32 155 372 | 29 280 437 | 32 512 280 | 29 188 257 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 20 602 669 | 11 602 331 | 14 458 669 | 13 249 964 |
+| + | Consommation | 10 080 786 | 13 042 884 | 12 008 634 | 13 925 387 |
+| 624 – Pilotage et ressources humaines | Prévision LFI y.c. FdC et AdP | 104 267 482 | 106 795 031 | 104 408 667 | 105 705 031 |
+| + | Consommation | 99 330 182 | 99 676 063 | 97 758 775 | 99 533 336 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 62 896 140 | 65 315 475 | 62 896 140 | 65 315 475 |
+| + | Consommation | 61 858 192 | 63 507 851 | 61 858 192 | 63 507 851 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 41 371 342 | 41 479 556 | 41 512 527 | 40 389 556 |
+| + | Consommation | 37 471 990 | 36 168 212 | 35 900 583 | 36 025 484 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 40 071 342 | 38 192 556 | 39 677 527 | 38 192 556 |
+| + | Consommation | 35 695 314 | 33 238 990 | 34 301 345 | 33 566 068 |
+| Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 1 300 000 | 3 287 000 | 1 835 000 | 2 197 000 |
+| + | Consommation | 1 777 933 | 2 924 218 | 1 600 495 | 2 454 413 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 3 | 5 004 | 3 | 5 004 |
+| Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | -1 260 | 0 | -1 260 | 0 |
+| Total | Prévision LFI y.c. FdC et AdP | 155 379 722 | 152 668 748 | 149 350 771 | 152 596 351 |
+| + | Consommation | 141 566 340 | 141 999 384 | 142 279 690 | 142 646 979 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 62 896 140 | 65 315 475 | 62 896 140 | 65 315 475 |
+| + | Consommation | 61 858 192 | 63 507 851 | 61 858 192 | 63 507 851 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 92 483 582 | 87 353 273 | 86 454 631 | 87 280 876 |
+| + | Consommation | 79 708 148 | 78 491 533 | 80 421 498 | 79 139 128 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 70 580 913 | 72 463 942 | 70 160 962 | 71 833 912 |
+| + | Consommation | 67 850 686 | 62 519 428 | 66 813 625 | 62 754 325 |
+| › Titre 5. Dépenses d’investissement | Prévision LFI y.c. FdC et AdP | 21 902 669 | 14 889 331 | 16 293 669 | 15 446 964 |
+| + | Consommation | 11 858 719 | 15 967 102 | 13 609 129 | 16 379 800 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 3 | 5 004 | 3 | 5 004 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | -1 260 | 0 | -1 260 | 0 |
 <!-- /tableau -->
 
 <!-- p. 21 -->
@@ -689,38 +689,38 @@ Les actions de maintenance préventive et curative sont réalisées régulièrem
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p027-t244 pages=27 -->
+<!-- tableau id=p027-t244 pages=27 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Accès au droit et diffusion légale | 23 709 441 | 6 170 000 | 29 879 441 | 29 879 441 |
-| + | 20 225 983 | 9 533 235 | 29 759 218 |  |
-| 02 – Information administrative et vie publique | 10 561 945 | 5 432 331 | 15 994 276 | 15 994 276 |
-| + | 9 054 454 | 3 509 648 | 12 564 103 |  |
-| Total des AE prévues en LFI 34 271 386 11 602 331 |  |  | 45 873 717 | 45 873 717 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+7 093 376 (hors titre 2) |  | \+7 093 376 |  |
-| Total des AE ouvertes | 52 967 093 (hors titre 2) |  | 52 967 093 |  |
-| Total des AE consommées 29 280 437 13 042 884 |  |  | 42 323 321 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accès au droit et diffusion légale | Prévision LFI 2023 | 23 709 441 | 6 170 000 | 29 879 441 | 29 879 441 |
+| + | Consommation 2023 | 20 225 983 | 9 533 235 | 29 759 218 |  |
+| 02 – Information administrative et vie publique | Prévision LFI 2023 | 10 561 945 | 5 432 331 | 15 994 276 | 15 994 276 |
+| + | Consommation 2023 | 9 054 454 | 3 509 648 | 12 564 103 |  |
+| Total des AE prévues en LFI 34 271 386 11 602 331 |  |  |  | 45 873 717 | 45 873 717 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+7 093 376 (hors titre 2) |  | \+7 093 376 |  |
+| Total des AE ouvertes |  | 52 967 093 (hors titre 2) |  | 52 967 093 |  |
+| Total des AE consommées 29 280 437 13 042 884 |  |  |  | 42 323 321 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t451 pages=27 -->
+<!-- tableau id=p027-t451 pages=27 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- |
-| 01 – Accès au droit et diffusion légale | 23 125 952 | 7 486 883 | 30 612 835 | 30 612 835 |
-| + | 20 823 124 | 9 525 872 | 30 348 996 |  |
-| 02 – Information administrative et vie publique | 10 515 404 | 5 763 081 | 16 278 485 | 16 278 485 |
-| + | 8 365 133 | 4 399 515 | 12 764 647 |  |
-| Total des CP prévus en LFI 33 641 356 13 249 964 |  |  | 46 891 320 | 46 891 320 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP | \+1 348 263 (hors titre 2) |  | \+1 348 263 |  |
-| Total des CP ouverts | 48 239 583 (hors titre 2) |  | 48 239 583 |  |
-| Total des CP consommés 29 188 257 13 925 387 |  |  | 43 113 644 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accès au droit et diffusion légale | Prévision LFI 2023 | 23 125 952 | 7 486 883 | 30 612 835 | 30 612 835 |
+| + | Consommation 2023 | 20 823 124 | 9 525 872 | 30 348 996 |  |
+| 02 – Information administrative et vie publique | Prévision LFI 2023 | 10 515 404 | 5 763 081 | 16 278 485 | 16 278 485 |
+| + | Consommation 2023 | 8 365 133 | 4 399 515 | 12 764 647 |  |
+| Total des CP prévus en LFI 33 641 356 13 249 964 |  |  |  | 46 891 320 | 46 891 320 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  | \+1 348 263 (hors titre 2) |  | \+1 348 263 |  |
+| Total des CP ouverts |  | 48 239 583 (hors titre 2) |  | 48 239 583 |  |
+| Total des CP consommés 29 188 257 13 925 387 |  |  |  | 43 113 644 |  |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -730,32 +730,32 @@ Les actions de maintenance préventive et curative sont réalisées régulièrem
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p028-t175 pages=28 -->
+<!-- tableau id=p028-t175 pages=28 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Accès au droit et diffusion légale | 20 555 923 | 12 655 000 | 33 210 923 | 33 210 923 |
-| + | 22 963 786 | 6 595 474 |  | 29 559 260 |
-| 02 – Information administrative et vie publique | 9 953 648 | 7 947 669 | 17 901 317 | 17 901 317 |
-| + | 9 191 585 | 3 485 312 |  | 12 676 897 |
-| Total des AE prévues en LFI 30 509 571 20 602 669 |  |  | 51 112 240 | 51 112 240 |
-| Total des AE consommées 32 155 372 10 080 786 |  |  |  | 42 236 158 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accès au droit et diffusion légale | Prévision LFI 2022 | 20 555 923 | 12 655 000 | 33 210 923 | 33 210 923 |
+| + | Consommation 2022 | 22 963 786 | 6 595 474 |  | 29 559 260 |
+| 02 – Information administrative et vie publique | Prévision LFI 2022 | 9 953 648 | 7 947 669 | 17 901 317 | 17 901 317 |
+| + | Consommation 2022 | 9 191 585 | 3 485 312 |  | 12 676 897 |
+| Total des AE prévues en LFI 30 509 571 20 602 669 |  |  |  | 51 112 240 | 51 112 240 |
+| Total des AE consommées 32 155 372 10 080 786 |  |  |  |  | 42 236 158 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p028-t340 pages=28 -->
+<!-- tableau id=p028-t340 pages=28 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- |
-| 01 – Accès au droit et diffusion légale | 20 973 027 | 7 880 000 | 28 853 027 | 28 853 027 |
-| + | 23 560 710 | 7 939 580 |  | 31 500 290 |
-| 02 – Information administrative et vie publique | 9 510 408 | 6 578 669 | 16 089 077 | 16 089 077 |
-| + | 8 951 570 | 4 069 054 |  | 13 020 624 |
-| Total des CP prévus en LFI 30 483 435 14 458 669 |  |  | 44 942 104 | 44 942 104 |
-| Total des CP consommés 32 512 280 12 008 634 |  |  |  | 44 520 915 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- |
+| 01 – Accès au droit et diffusion légale | Prévision LFI 2022 | 20 973 027 | 7 880 000 | 28 853 027 | 28 853 027 |
+| + | Consommation 2022 | 23 560 710 | 7 939 580 |  | 31 500 290 |
+| 02 – Information administrative et vie publique | Prévision LFI 2022 | 9 510 408 | 6 578 669 | 16 089 077 | 16 089 077 |
+| + | Consommation 2022 | 8 951 570 | 4 069 054 |  | 13 020 624 |
+| Total des CP prévus en LFI 30 483 435 14 458 669 |  |  |  | 44 942 104 | 44 942 104 |
+| Total des CP consommés 32 512 280 12 008 634 |  |  |  |  | 44 520 915 |
 <!-- /tableau -->
 
 ##### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1376,48 +1376,48 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 
 ##### 2023 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p051-t244 pages=51 -->
+<!-- tableau id=p051-t244 pages=51 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage, modernisation et activités numériques |  | 7 392 556 | 3 287 000 |  | 10 679 556 | 10 679 556 |
-| + |  | 6 197 468 | 2 924 218 | 5 004 | 9 126 689 |  |
-| 02 – Promotion et distribution des publications |  |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |  |
-| 03 – Dépenses de personnel | 65 315 475 |  |  |  | 65 315 475 | 65 315 475 |
-| + | 63 507 851 |  |  |  | 63 507 851 |  |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
-| + |  | 27 041 523 |  |  | 27 041 523 |  |
-| journaux officiels |  |  |  |  |  |  |
-| Total des AE prévues en LFI 65 315 475 38 192 556 3 287 000 0 |  |  |  |  | 106 795 031 | 106 795 031 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  | -1 536 547 (hors titre 2) |  |  | -1 536 547 |  |
-| Total des AE ouvertes 65 315 475 39 943 009 (hors titre 2) |  |  |  |  | 105 258 484 |  |
-| Total des AE consommées 63 507 851 33 238 990 2 924 218 5 004 |  |  |  |  | 99 676 063 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage, modernisation et activités numériques | Prévision LFI 2023 |  | 7 392 556 | 3 287 000 |  | 10 679 556 | 10 679 556 |
+| + | Consommation 2023 |  | 6 197 468 | 2 924 218 | 5 004 | 9 126 689 |  |
+| 02 – Promotion et distribution des publications | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  | 0 |  |
+| 03 – Dépenses de personnel | Prévision LFI 2023 | 65 315 475 |  |  |  | 65 315 475 | 65 315 475 |
+| + | Consommation 2023 | 63 507 851 |  |  |  | 63 507 851 |  |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des | Prévision LFI 2023 |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
+| + | Consommation 2023 |  | 27 041 523 |  |  | 27 041 523 |  |
+| + journaux officiels |  |  |  |  |  |  |  |
+| Total des AE prévues en LFI 65 315 475 38 192 556 3 287 000 0 |  |  |  |  |  | 106 795 031 | 106 795 031 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | -1 536 547 (hors titre 2) |  |  | -1 536 547 |  |
+| Total des AE ouvertes 65 315 475 39 943 009 (hors titre 2) |  |  |  |  |  | 105 258 484 |  |
+| Total des AE consommées 63 507 851 33 238 990 2 924 218 5 004 |  |  |  |  |  | 99 676 063 |  |
 <!-- /tableau -->
 
 ##### 2023 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p051-t511 pages=51 -->
+<!-- tableau id=p051-t511 pages=51 lignes="Prévision LFI 2023|Consommation 2023" -->
 2023 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2023 Consommation 2023 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage, modernisation et activités numériques |  | 7 392 556 | 2 197 000 |  | 9 589 556 | 9 589 556 |
-| + |  | 6 539 546 | 2 454 413 | 5 004 | 8 998 962 |  |
-| 02 – Promotion et distribution des publications |  |  |  |  | 0 | 0 |
-| + |  |  |  |  | 0 |  |
-| 03 – Dépenses de personnel | 65 315 475 |  |  |  | 65 315 475 | 65 315 475 |
-| + | 63 507 851 |  |  |  | 63 507 851 |  |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
-| + |  | 27 026 523 |  |  | 27 026 523 |  |
-| journaux officiels |  |  |  |  |  |  |
-| Total des CP prévus en LFI 65 315 475 38 192 556 2 197 000 0 |  |  |  |  | 105 705 031 | 105 705 031 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP |  | -900 000 (hors titre 2) |  |  | -900 000 |  |
-| Total des CP ouverts 65 315 475 39 489 556 (hors titre 2) |  |  |  |  | 104 805 031 |  |
-| Total des CP consommés 63 507 851 33 566 068 2 454 413 5 004 |  |  |  |  | 99 533 336 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage, modernisation et activités numériques | Prévision LFI 2023 |  | 7 392 556 | 2 197 000 |  | 9 589 556 | 9 589 556 |
+| + | Consommation 2023 |  | 6 539 546 | 2 454 413 | 5 004 | 8 998 962 |  |
+| 02 – Promotion et distribution des publications | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
+| + | Consommation 2023 |  |  |  |  | 0 |  |
+| 03 – Dépenses de personnel | Prévision LFI 2023 | 65 315 475 |  |  |  | 65 315 475 | 65 315 475 |
+| + | Consommation 2023 | 63 507 851 |  |  |  | 63 507 851 |  |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des | Prévision LFI 2023 |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
+| + | Consommation 2023 |  | 27 026 523 |  |  | 27 026 523 |  |
+| + journaux officiels |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI 65 315 475 38 192 556 2 197 000 0 |  |  |  |  |  | 105 705 031 | 105 705 031 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP |  |  | -900 000 (hors titre 2) |  |  | -900 000 |  |
+| Total des CP ouverts 65 315 475 39 489 556 (hors titre 2) |  |  |  |  |  | 104 805 031 |  |
+| Total des CP consommés 63 507 851 33 566 068 2 454 413 5 004 |  |  |  |  |  | 99 533 336 |  |
 <!-- /tableau -->
 
 <!-- p. 52 -->
@@ -1427,42 +1427,42 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 
 ##### 2022 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p052-t245 pages=52 -->
+<!-- tableau id=p052-t245 pages=52 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage, modernisation et activités numériques |  | 7 211 342 | 1 300 000 |  |  | 8 511 342 | 8 511 342 |
-| + |  | 7 463 550 | 1 777 933 | 3 | -1 260 |  | 9 240 226 |
-| 02 – Promotion et distribution des publications |  |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  |  | 0 |
-| 03 – Dépenses de personnel | 62 896 140 |  |  |  |  | 62 896 140 | 62 896 140 |
-| + | 61 858 192 |  |  |  |  |  | 61 858 192 |
-| 04 – Convention Etat - Société anonyme de composition et |  | 32 860 000 |  |  |  | 32 860 000 | 32 860 000 |
-| + |  | 28 231 764 |  |  |  |  | 28 231 764 |
-| d'impression des journaux officiels |  |  |  |  |  |  |  |
-| Total des AE prévues en LFI 62 896 140 40 071 342 1 300 000 0 0 |  |  |  |  |  | 104 267 482 | 104 267 482 |
-| Total des AE consommées 61 858 192 35 695 314 1 777 933 3 -1 260 |  |  |  |  |  |  | 99 330 182 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage, modernisation et activités numériques | Prévision LFI 2022 |  | 7 211 342 | 1 300 000 |  |  | 8 511 342 | 8 511 342 |
+| + | Consommation 2022 |  | 7 463 550 | 1 777 933 | 3 | -1 260 |  | 9 240 226 |
+| 02 – Promotion et distribution des publications | Prévision LFI 2022 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2022 |  |  |  |  |  |  | 0 |
+| 03 – Dépenses de personnel | Prévision LFI 2022 | 62 896 140 |  |  |  |  | 62 896 140 | 62 896 140 |
+| + | Consommation 2022 | 61 858 192 |  |  |  |  |  | 61 858 192 |
+| 04 – Convention Etat - Société anonyme de composition et | Prévision LFI 2022 |  | 32 860 000 |  |  |  | 32 860 000 | 32 860 000 |
+| + | Consommation 2022 |  | 28 231 764 |  |  |  |  | 28 231 764 |
+| + d'impression des journaux officiels |  |  |  |  |  |  |  |  |
+| Total des AE prévues en LFI 62 896 140 40 071 342 1 300 000 0 0 |  |  |  |  |  |  | 104 267 482 | 104 267 482 |
+| Total des AE consommées 61 858 192 35 695 314 1 777 933 3 -1 260 |  |  |  |  |  |  |  | 99 330 182 |
 <!-- /tableau -->
 
 ##### 2022 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p052-t471 pages=52 -->
+<!-- tableau id=p052-t471 pages=52 lignes="Prévision LFI 2022|Consommation 2022" -->
 2022 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2022 Consommation 2022 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Pilotage, modernisation et activités numériques |  | 6 817 527 | 1 835 000 |  |  | 8 652 527 | 8 652 527 |
-| + |  | 6 069 581 | 1 600 495 | 3 | -1 260 |  | 7 668 819 |
-| 02 – Promotion et distribution des publications |  |  |  |  |  | 0 | 0 |
-| + |  |  |  |  |  |  | 0 |
-| 03 – Dépenses de personnel | 62 896 140 |  |  |  |  | 62 896 140 | 62 896 140 |
-| + | 61 858 192 |  |  |  |  |  | 61 858 192 |
-| 04 – Convention Etat - Société anonyme de composition et |  | 32 860 000 |  |  |  | 32 860 000 | 32 860 000 |
-| + |  | 28 231 764 |  |  |  |  | 28 231 764 |
-| d'impression des journaux officiels |  |  |  |  |  |  |  |
-| Total des CP prévus en LFI 62 896 140 39 677 527 1 835 000 0 0 |  |  |  |  |  | 104 408 667 | 104 408 667 |
-| Total des CP consommés 61 858 192 34 301 345 1 600 495 3 -1 260 |  |  |  |  |  |  | 97 758 775 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Pilotage, modernisation et activités numériques | Prévision LFI 2022 |  | 6 817 527 | 1 835 000 |  |  | 8 652 527 | 8 652 527 |
+| + | Consommation 2022 |  | 6 069 581 | 1 600 495 | 3 | -1 260 |  | 7 668 819 |
+| 02 – Promotion et distribution des publications | Prévision LFI 2022 |  |  |  |  |  | 0 | 0 |
+| + | Consommation 2022 |  |  |  |  |  |  | 0 |
+| 03 – Dépenses de personnel | Prévision LFI 2022 | 62 896 140 |  |  |  |  | 62 896 140 | 62 896 140 |
+| + | Consommation 2022 | 61 858 192 |  |  |  |  |  | 61 858 192 |
+| 04 – Convention Etat - Société anonyme de composition et | Prévision LFI 2022 |  | 32 860 000 |  |  |  | 32 860 000 | 32 860 000 |
+| + | Consommation 2022 |  | 28 231 764 |  |  |  |  | 28 231 764 |
+| + d'impression des journaux officiels |  |  |  |  |  |  |  |  |
+| Total des CP prévus en LFI 62 896 140 39 677 527 1 835 000 0 0 |  |  |  |  |  |  | 104 408 667 | 104 408 667 |
+| Total des CP consommés 61 858 192 34 301 345 1 600 495 3 -1 260 |  |  |  |  |  |  |  | 97 758 775 |
 <!-- /tableau -->
 
 <!-- p. 53 -->

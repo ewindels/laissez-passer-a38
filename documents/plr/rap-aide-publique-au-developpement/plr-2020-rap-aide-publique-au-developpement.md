@@ -245,29 +245,29 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
-<!-- tableau id=p013-t249 pages=13 -->
-| Numéro et intitulé du programme ou de l’action Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
-| --- | --- | --- | --- | --- |
-| 110 – Aide économique et financière au développement | 1 305 765 394 | 4 464 336 042 | 1 074 752 833 | 1 136 844 974 |
-| + | 820 134 730 | 3 764 335 981 | 994 043 800 | 1 180 183 771 |
-| 01 – Aide économique et financière multilatérale | 71 515 000 | 2 836 330 000 | 648 391 535 | 711 733 804 |
-| + | -147 968 010 | 2 606 728 200 | 617 405 571 | 694 786 568 |
-| 02 – Aide économique et financière bilatérale | 1 234 250 394 | 1 310 355 000 | 334 314 945 | 339 671 357 |
-| + | 968 102 740 | 793 575 232 | 284 591 876 | 334 610 881 |
-| 03 – Traitement de la dette des pays pauvres | 0 | 317 651 042 | 92 046 353 | 85 439 813 |
-| + | 1 | 364 032 550 | 92 046 354 | 150 786 323 |
-| 209 – Solidarité à l'égard des pays en développement | 3 194 353 520 | 2 834 871 508 | 2 003 743 769 | 2 131 513 350 |
-| + | 3 148 731 117 | 2 759 327 078 | 1 998 314 589 | 2 200 019 400 |
-| 02 – Coopération bilatérale | 1 989 773 453 | 1 464 761 164 | 793 450 441 | 839 011 164 |
-| + | 1 928 414 859 | 1 406 643 978 | 776 118 767 | 900 600 217 |
-| 05 – Coopération multilatérale | 188 395 739 | 366 253 061 | 194 109 000 | 288 644 903 |
-| + | 220 394 719 | 356 024 423 | 222 295 214 | 302 775 025 |
-| 07 – Coopération communautaire | 863 033 740 | 842 408 360 | 863 033 740 | 842 408 360 |
-| + | 842 408 360 | 842 408 360 | 842 408 360 | 842 408 360 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | 153 150 588 | 161 448 923 | 153 150 588 | 161 448 923 |
-| + | 156 045 460 | 152 607 762 | 156 045 460 | 152 593 242 |
-| 09 – Actions de co-développement | 0 | 0 | 0 | 0 |
-| + | 1 467 719 | 1 642 555 | 1 446 788 | 1 642 555 |
+<!-- tableau id=p013-t249 pages=13 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou de l’action |  | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
+| --- | --- | --- | --- | --- | --- |
+| 110 – Aide économique et financière au développement | Prévision LFI y.c. FdC et AdP | 1 305 765 394 | 4 464 336 042 | 1 074 752 833 | 1 136 844 974 |
+| + | Consommation | 820 134 730 | 3 764 335 981 | 994 043 800 | 1 180 183 771 |
+| 01 – Aide économique et financière multilatérale | Prévision LFI y.c. FdC et AdP | 71 515 000 | 2 836 330 000 | 648 391 535 | 711 733 804 |
+| + | Consommation | -147 968 010 | 2 606 728 200 | 617 405 571 | 694 786 568 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI y.c. FdC et AdP | 1 234 250 394 | 1 310 355 000 | 334 314 945 | 339 671 357 |
+| + | Consommation | 968 102 740 | 793 575 232 | 284 591 876 | 334 610 881 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI y.c. FdC et AdP | 0 | 317 651 042 | 92 046 353 | 85 439 813 |
+| + | Consommation | 1 | 364 032 550 | 92 046 354 | 150 786 323 |
+| 209 – Solidarité à l'égard des pays en développement | Prévision LFI y.c. FdC et AdP | 3 194 353 520 | 2 834 871 508 | 2 003 743 769 | 2 131 513 350 |
+| + | Consommation | 3 148 731 117 | 2 759 327 078 | 1 998 314 589 | 2 200 019 400 |
+| 02 – Coopération bilatérale | Prévision LFI y.c. FdC et AdP | 1 989 773 453 | 1 464 761 164 | 793 450 441 | 839 011 164 |
+| + | Consommation | 1 928 414 859 | 1 406 643 978 | 776 118 767 | 900 600 217 |
+| 05 – Coopération multilatérale | Prévision LFI y.c. FdC et AdP | 188 395 739 | 366 253 061 | 194 109 000 | 288 644 903 |
+| + | Consommation | 220 394 719 | 356 024 423 | 222 295 214 | 302 775 025 |
+| 07 – Coopération communautaire | Prévision LFI y.c. FdC et AdP | 863 033 740 | 842 408 360 | 863 033 740 | 842 408 360 |
+| + | Consommation | 842 408 360 | 842 408 360 | 842 408 360 | 842 408 360 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI y.c. FdC et AdP | 153 150 588 | 161 448 923 | 153 150 588 | 161 448 923 |
+| + | Consommation | 156 045 460 | 152 607 762 | 156 045 460 | 152 593 242 |
+| 09 – Actions de co-développement | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | 1 467 719 | 1 642 555 | 1 446 788 | 1 642 555 |
 <!-- /tableau -->
 
 <!-- p. 14 -->
@@ -275,39 +275,39 @@ La colonne « ETPT » est renseignée de la façon suivante :
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
-<!-- tableau id=p014-t249 pages=14 -->
-| Numéro et intitulé du programme ou du titre Prévision LFI y.c. FdC et AdP Consommation | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
-| --- | --- | --- | --- | --- |
-| 110 – Aide économique et financière au développement | 1 305 765 394 | 4 464 336 042 | 1 074 752 833 | 1 136 844 974 |
-| + | 820 134 730 | 3 764 335 981 | 994 043 800 | 1 180 183 771 |
-| › Titre 3. Dépenses de fonctionnement | 8 180 000 | 11 320 000 | 8 180 000 | 11 320 000 |
-| + | 7 518 832 | 11 324 380 | 6 128 336 | 7 183 631 |
-| › Titre 6. Dépenses d’intervention | 1 297 585 394 | 2 184 365 000 | 499 891 055 | 508 660 295 |
-| + | 812 615 898 | 1 620 460 273 | 421 233 686 | 577 671 587 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 2 268 651 042 | 566 681 778 | 616 864 679 |
-| + | 0 | 2 132 551 329 | 566 681 778 | 595 328 553 |
-| 209 – Solidarité à l'égard des pays en développement | 3 194 353 520 | 2 834 871 508 | 2 003 743 769 | 2 131 513 350 |
-| + | 3 148 731 117 | 2 759 327 078 | 1 998 314 589 | 2 200 019 400 |
-| Titre 2. Dépenses de personnel | 153 150 588 | 161 448 923 | 153 150 588 | 161 448 923 |
-| + | 155 884 222 | 152 465 916 | 155 884 222 | 152 465 916 |
-| Autres dépenses : | 3 041 202 932 | 2 673 422 585 | 1 850 593 181 | 1 970 064 427 |
-| + | 2 992 846 895 | 2 606 861 162 | 1 842 430 368 | 2 047 553 483 |
-| Titre 3. Dépenses de fonctionnement | 853 872 | 84 997 743 | 6 567 133 | 7 389 585 |
-| + | 9 605 795 | 68 117 420 | 11 761 739 | 13 575 744 |
-| Titre 6. Dépenses d’intervention | 3 040 349 060 | 2 588 424 842 | 1 844 026 048 | 1 962 674 842 |
-| + | 2 983 241 101 | 2 538 743 742 | 1 830 668 629 | 2 033 977 740 |
-| Total | 4 500 118 914 | 7 299 207 550 | 3 078 496 602 | 3 268 358 324 |
-| + | 3 968 865 847 | 6 523 663 060 | 2 992 358 390 | 3 380 203 170 |
-| Titre 2. Dépenses de personnel | 153 150 588 | 161 448 923 | 153 150 588 | 161 448 923 |
-| + | 155 884 222 | 152 465 916 | 155 884 222 | 152 465 916 |
-| Autres dépenses : | 4 346 968 326 | 7 137 758 627 | 2 925 346 014 | 3 106 909 401 |
-| + | 3 812 981 625 | 6 371 197 143 | 2 836 474 168 | 3 227 737 254 |
-| › Titre 3. Dépenses de fonctionnement | 9 033 872 | 96 317 743 | 14 747 133 | 18 709 585 |
-| + | 17 124 627 | 79 441 800 | 17 890 075 | 20 759 375 |
-| › Titre 6. Dépenses d’intervention | 4 337 934 454 | 4 772 789 842 | 2 343 917 103 | 2 471 335 137 |
-| + | 3 795 856 998 | 4 159 204 015 | 2 251 902 315 | 2 611 649 326 |
-| › Titre 7. Dépenses d’opérations financières | 0 | 2 268 651 042 | 566 681 778 | 616 864 679 |
-| + | 0 | 2 132 551 329 | 566 681 778 | 595 328 553 |
+<!-- tableau id=p014-t249 pages=14 lignes="Prévision LFI y.c. FdC et AdP|Consommation" -->
+| Numéro et intitulé du programme ou du titre |  | Autorisations d'engagement › 2019 | Autorisations d'engagement › 2020 | Crédits de paiement › 2019 | Crédits de paiement › 2020 |
+| --- | --- | --- | --- | --- | --- |
+| 110 – Aide économique et financière au développement | Prévision LFI y.c. FdC et AdP | 1 305 765 394 | 4 464 336 042 | 1 074 752 833 | 1 136 844 974 |
+| + | Consommation | 820 134 730 | 3 764 335 981 | 994 043 800 | 1 180 183 771 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 8 180 000 | 11 320 000 | 8 180 000 | 11 320 000 |
+| + | Consommation | 7 518 832 | 11 324 380 | 6 128 336 | 7 183 631 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 297 585 394 | 2 184 365 000 | 499 891 055 | 508 660 295 |
+| + | Consommation | 812 615 898 | 1 620 460 273 | 421 233 686 | 577 671 587 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 2 268 651 042 | 566 681 778 | 616 864 679 |
+| + | Consommation | 0 | 2 132 551 329 | 566 681 778 | 595 328 553 |
+| 209 – Solidarité à l'égard des pays en développement | Prévision LFI y.c. FdC et AdP | 3 194 353 520 | 2 834 871 508 | 2 003 743 769 | 2 131 513 350 |
+| + | Consommation | 3 148 731 117 | 2 759 327 078 | 1 998 314 589 | 2 200 019 400 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 153 150 588 | 161 448 923 | 153 150 588 | 161 448 923 |
+| + | Consommation | 155 884 222 | 152 465 916 | 155 884 222 | 152 465 916 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 3 041 202 932 | 2 673 422 585 | 1 850 593 181 | 1 970 064 427 |
+| + | Consommation | 2 992 846 895 | 2 606 861 162 | 1 842 430 368 | 2 047 553 483 |
+| Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 853 872 | 84 997 743 | 6 567 133 | 7 389 585 |
+| + | Consommation | 9 605 795 | 68 117 420 | 11 761 739 | 13 575 744 |
+| Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 3 040 349 060 | 2 588 424 842 | 1 844 026 048 | 1 962 674 842 |
+| + | Consommation | 2 983 241 101 | 2 538 743 742 | 1 830 668 629 | 2 033 977 740 |
+| Total | Prévision LFI y.c. FdC et AdP | 4 500 118 914 | 7 299 207 550 | 3 078 496 602 | 3 268 358 324 |
+| + | Consommation | 3 968 865 847 | 6 523 663 060 | 2 992 358 390 | 3 380 203 170 |
+| Titre 2. Dépenses de personnel | Prévision LFI y.c. FdC et AdP | 153 150 588 | 161 448 923 | 153 150 588 | 161 448 923 |
+| + | Consommation | 155 884 222 | 152 465 916 | 155 884 222 | 152 465 916 |
+| Autres dépenses : | Prévision LFI y.c. FdC et AdP | 4 346 968 326 | 7 137 758 627 | 2 925 346 014 | 3 106 909 401 |
+| + | Consommation | 3 812 981 625 | 6 371 197 143 | 2 836 474 168 | 3 227 737 254 |
+| › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 9 033 872 | 96 317 743 | 14 747 133 | 18 709 585 |
+| + | Consommation | 17 124 627 | 79 441 800 | 17 890 075 | 20 759 375 |
+| › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 4 337 934 454 | 4 772 789 842 | 2 343 917 103 | 2 471 335 137 |
+| + | Consommation | 3 795 856 998 | 4 159 204 015 | 2 251 902 315 | 2 611 649 326 |
+| › Titre 7. Dépenses d’opérations financières | Prévision LFI y.c. FdC et AdP | 0 | 2 268 651 042 | 566 681 778 | 616 864 679 |
+| + | Consommation | 0 | 2 132 551 329 | 566 681 778 | 595 328 553 |
 <!-- /tableau -->
 
 <!-- p. 15 -->
@@ -718,42 +718,42 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p026-t262 pages=26 -->
+<!-- tableau id=p026-t262 pages=26 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière multilatérale |  | 885 330 000 | 1 951 000 000 | 2 836 330 000 | 2 836 330 000 |
-| + | 944 040 | 769 435 189 | 1 836 348 971 | 2 606 728 200 |  |
-| 02 – Aide économique et financière bilatérale | 11 320 000 | 1 299 035 000 |  | 1 310 355 000 | 1 310 355 000 |
-| + | 10 380 340 | 783 194 891 |  | 793 575 232 |  |
-| 03 – Traitement de la dette des pays pauvres |  |  | 317 651 042 | 317 651 042 | 317 651 042 |
-| + |  | 67 830 192 | 296 202 358 | 364 032 550 |  |
-| Total des AE prévues en LFI | 11 320 000 | 2 184 365 000 | 2 268 651 042 | 4 464 336 042 | 4 464 336 042 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP -329 170 233 (hors titre 2) |  |  |  | -329 170 233 |  |
-| Total des AE ouvertes 4 135 165 809 (hors titre 2) |  |  |  | 4 135 165 809 |  |
-| Total des AE consommées | 11 324 380 | 1 620 460 273 | 2 132 551 329 | 3 764 335 981 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2020 |  | 885 330 000 | 1 951 000 000 | 2 836 330 000 | 2 836 330 000 |
+| + | Consommation 2020 | 944 040 | 769 435 189 | 1 836 348 971 | 2 606 728 200 |  |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2020 | 11 320 000 | 1 299 035 000 |  | 1 310 355 000 | 1 310 355 000 |
+| + | Consommation 2020 | 10 380 340 | 783 194 891 |  | 793 575 232 |  |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2020 |  |  | 317 651 042 | 317 651 042 | 317 651 042 |
+| + | Consommation 2020 |  | 67 830 192 | 296 202 358 | 364 032 550 |  |
+| Total des AE prévues en LFI |  | 11 320 000 | 2 184 365 000 | 2 268 651 042 | 4 464 336 042 | 4 464 336 042 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP -329 170 233 (hors titre 2) |  |  |  |  | -329 170 233 |  |
+| Total des AE ouvertes 4 135 165 809 (hors titre 2) |  |  |  |  | 4 135 165 809 |  |
+| Total des AE consommées |  | 11 324 380 | 1 620 460 273 | 2 132 551 329 | 3 764 335 981 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p026-t494 pages=26 -->
+<!-- tableau id=p026-t494 pages=26 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière multilatérale |  | 173 728 372 | 538 005 432 | 711 733 804 | 711 733 804 |
-| + | 215 080 | 175 618 499 | 518 952 988 | 694 786 568 |  |
-| 02 – Aide économique et financière bilatérale | 11 320 000 | 328 351 357 |  | 339 671 357 | 339 671 357 |
-| + | 6 968 551 | 327 642 329 |  | 334 610 881 |  |
-| 03 – Traitement de la dette des pays pauvres |  | 6 580 566 | 78 859 247 | 85 439 813 | 85 439 813 |
-| + |  | 74 410 758 | 76 375 564 | 150 786 323 |  |
-| Total des CP prévus en LFI | 11 320 000 | 508 660 295 | 616 864 679 | 1 136 844 974 | 1 136 844 974 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| Ouvertures / annulations hors FdC et AdP +50 636 938 (hors titre 2) |  |  |  | \+50 636 938 |  |
-| Total des CP ouverts 1 187 481 912 (hors titre 2) |  |  |  | 1 187 481 912 |  |
-| Total des CP consommés | 7 183 631 | 577 671 587 | 595 328 553 | 1 180 183 771 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2020 |  | 173 728 372 | 538 005 432 | 711 733 804 | 711 733 804 |
+| + | Consommation 2020 | 215 080 | 175 618 499 | 518 952 988 | 694 786 568 |  |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2020 | 11 320 000 | 328 351 357 |  | 339 671 357 | 339 671 357 |
+| + | Consommation 2020 | 6 968 551 | 327 642 329 |  | 334 610 881 |  |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2020 |  | 6 580 566 | 78 859 247 | 85 439 813 | 85 439 813 |
+| + | Consommation 2020 |  | 74 410 758 | 76 375 564 | 150 786 323 |  |
+| Total des CP prévus en LFI |  | 11 320 000 | 508 660 295 | 616 864 679 | 1 136 844 974 | 1 136 844 974 |
+| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations hors FdC et AdP +50 636 938 (hors titre 2) |  |  |  |  | \+50 636 938 |  |
+| Total des CP ouverts 1 187 481 912 (hors titre 2) |  |  |  |  | 1 187 481 912 |  |
+| Total des CP consommés |  | 7 183 631 | 577 671 587 | 595 328 553 | 1 180 183 771 |  |
 <!-- /tableau -->
 
 <!-- p. 27 -->
@@ -763,36 +763,36 @@ Dans le cadre de la volonté du gouvernement d'une aide plus transparente et eff
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p027-t262 pages=27 -->
+<!-- tableau id=p027-t262 pages=27 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière multilatérale |  | 71 515 000 |  | 71 515 000 | 71 515 000 |
-| + | 2 098 000 | -150 066 010 |  |  | -147 968 010 |
-| 02 – Aide économique et financière bilatérale | 8 180 000 | 1 226 070 394 |  | 1 234 250 394 | 1 234 250 394 |
-| + | 5 420 832 | 962 681 907 |  |  | 968 102 740 |
-| 03 – Traitement de la dette des pays pauvres |  |  |  | 0 | 0 |
-| + |  | 1 |  |  | 1 |
-| Total des AE prévues en LFI 8 180 000 1 297 585 394 0 |  |  |  | 1 305 765 394 | 1 305 765 394 |
-| Total des AE consommées 7 518 832 812 615 898 0 |  |  |  |  | 820 134 730 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2019 |  | 71 515 000 |  | 71 515 000 | 71 515 000 |
+| + | Consommation 2019 | 2 098 000 | -150 066 010 |  |  | -147 968 010 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2019 | 8 180 000 | 1 226 070 394 |  | 1 234 250 394 | 1 234 250 394 |
+| + | Consommation 2019 | 5 420 832 | 962 681 907 |  |  | 968 102 740 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 |  | 1 |  |  | 1 |
+| Total des AE prévues en LFI 8 180 000 1 297 585 394 0 |  |  |  |  | 1 305 765 394 | 1 305 765 394 |
+| Total des AE consommées 7 518 832 812 615 898 0 |  |  |  |  |  | 820 134 730 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p027-t454 pages=27 -->
+<!-- tableau id=p027-t454 pages=27 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière multilatérale |  | 154 860 093 | 493 531 442 | 648 391 535 | 648 391 535 |
-| + | 85 000 | 123 789 129 | 493 531 442 |  | 617 405 571 |
-| 02 – Aide économique et financière bilatérale | 8 180 000 | 326 134 945 |  | 334 314 945 | 334 314 945 |
-| + | 6 043 336 | 278 548 540 |  |  | 284 591 876 |
-| 03 – Traitement de la dette des pays pauvres |  | 18 896 017 | 73 150 336 | 92 046 353 | 92 046 353 |
-| + |  | 18 896 017 | 73 150 336 |  | 92 046 354 |
-| Total des CP prévus en LFI 8 180 000 499 891 055 566 681 778 |  |  |  | 1 074 752 833 | 1 074 752 833 |
-| Total des CP consommés 6 128 336 421 233 686 566 681 778 |  |  |  |  | 994 043 800 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2019 |  | 154 860 093 | 493 531 442 | 648 391 535 | 648 391 535 |
+| + | Consommation 2019 | 85 000 | 123 789 129 | 493 531 442 |  | 617 405 571 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2019 | 8 180 000 | 326 134 945 |  | 334 314 945 | 334 314 945 |
+| + | Consommation 2019 | 6 043 336 | 278 548 540 |  |  | 284 591 876 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2019 |  | 18 896 017 | 73 150 336 | 92 046 353 | 92 046 353 |
+| + | Consommation 2019 |  | 18 896 017 | 73 150 336 |  | 92 046 354 |
+| Total des CP prévus en LFI 8 180 000 499 891 055 566 681 778 |  |  |  |  | 1 074 752 833 | 1 074 752 833 |
+| Total des CP consommés 6 128 336 421 233 686 566 681 778 |  |  |  |  |  | 994 043 800 |
 <!-- /tableau -->
 
 <!-- p. 28 -->
@@ -916,22 +916,22 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p031-t272 pages=31 -->
+<!-- tableau id=p031-t272 pages=31 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière multilatérale |  | 2 836 330 000 | 2 836 330 000 |  | 711 733 804 | 711 733 804 |
-| + |  | 2 606 728 200 | 2 606 728 200 |  | 694 786 568 | 694 786 568 |
-| 02 – Aide économique et financière bilatérale |  | 1 310 355 000 | 1 310 355 000 |  | 339 671 357 | 339 671 357 |
-| + |  | 793 575 232 | 793 575 232 |  | 334 610 881 | 334 610 881 |
-| 03 – Traitement de la dette des pays pauvres |  | 317 651 042 | 317 651 042 |  | 85 439 813 | 85 439 813 |
-| + |  | 364 032 550 | 364 032 550 |  | 150 786 323 | 150 786 323 |
-| Total des crédits prévus en LFI * | 0 | 4 464 336 042 | 4 464 336 042 | 0 | 1 136 844 974 | 1 136 844 974 |
-| Ouvertures / annulations y.c. FdC et AdP |  | -329 170 233 | -329 170 233 |  | \+50 636 938 | \+50 636 938 |
-| Total des crédits ouverts | 0 | 4 135 165 809 | 4 135 165 809 | 0 | 1 187 481 912 | 1 187 481 912 |
-| Total des crédits consommés | 0 | 3 764 335 981 | 3 764 335 981 | 0 | 1 180 183 771 | 1 180 183 771 |
-| Crédits ouverts - crédits consommés |  | \+370 829 828 | \+370 829 828 |  | \+7 298 141 | \+7 298 141 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 – Aide économique et financière multilatérale | Prévision LFI |  | 2 836 330 000 | 2 836 330 000 |  | 711 733 804 | 711 733 804 |
+| + | Consommation |  | 2 606 728 200 | 2 606 728 200 |  | 694 786 568 | 694 786 568 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI |  | 1 310 355 000 | 1 310 355 000 |  | 339 671 357 | 339 671 357 |
+| + | Consommation |  | 793 575 232 | 793 575 232 |  | 334 610 881 | 334 610 881 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI |  | 317 651 042 | 317 651 042 |  | 85 439 813 | 85 439 813 |
+| + | Consommation |  | 364 032 550 | 364 032 550 |  | 150 786 323 | 150 786 323 |
+| Total des crédits prévus en LFI * |  | 0 | 4 464 336 042 | 4 464 336 042 | 0 | 1 136 844 974 | 1 136 844 974 |
+| Ouvertures / annulations y.c. FdC et AdP |  |  | -329 170 233 | -329 170 233 |  | \+50 636 938 | \+50 636 938 |
+| Total des crédits ouverts |  | 0 | 4 135 165 809 | 4 135 165 809 | 0 | 1 187 481 912 | 1 187 481 912 |
+| Total des crédits consommés |  | 0 | 3 764 335 981 | 3 764 335 981 | 0 | 1 180 183 771 | 1 180 183 771 |
+| Crédits ouverts - crédits consommés |  |  | \+370 829 828 | \+370 829 828 |  | \+7 298 141 | \+7 298 141 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->
@@ -2844,50 +2844,50 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 
 ### 2020 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p081-t262 pages=81 -->
+<!-- tableau id=p081-t262 pages=81 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 317 133 | 1 464 444 031 | 1 464 761 164 | 1 464 761 164 |
-| + | 25 433 | 8 035 565 | 1 398 582 980 | 1 406 643 978 |  |
-| 05 – Coopération multilatérale |  | 84 680 610 | 281 572 451 | 366 253 061 | 366 253 061 |
-| + |  | 60 081 390 | 295 943 033 | 356 024 423 |  |
-| 07 – Coopération communautaire |  |  | 842 408 360 | 842 408 360 | 842 408 360 |
-| + |  |  | 842 408 360 | 842 408 360 |  |
-| 08 – Dépenses de personnels concourant au programme | 161 448 923 |  |  | 161 448 923 | 161 448 923 |
-| + "Solidarité à l'égard des pays en développement" | 152 219 620 |  | 388 143 | 152 607 762 |  |
-| 09 – Actions de co-développement |  |  |  | 0 | 0 |
-| + | 220 864 | 465 | 1 421 227 | 1 642 555 |  |
-| Total des AE prévues en LFI | 161 448 923 | 84 997 743 | 2 588 424 842 | 2 834 871 508 | 2 834 871 508 |
-| Ouvertures / annulations par FdC et AdP +2 268 546 (hors titre 2) |  |  |  | \+2 268 546 |  |
-| Ouvertures / annulations hors FdC et AdP -5 287 244 +34 582 203 (hors titre 2) |  |  |  | \+29 294 959 |  |
-| Total des AE ouvertes 156 161 679 2 710 273 334 (hors titre 2) |  |  |  | 2 866 435 013 |  |
-| Total des AE consommées | 152 465 916 | 68 117 420 | 2 538 743 742 | 2 759 327 078 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI 2020 |  | 317 133 | 1 464 444 031 | 1 464 761 164 | 1 464 761 164 |
+| + | Consommation 2020 | 25 433 | 8 035 565 | 1 398 582 980 | 1 406 643 978 |  |
+| 05 – Coopération multilatérale | Prévision LFI 2020 |  | 84 680 610 | 281 572 451 | 366 253 061 | 366 253 061 |
+| + | Consommation 2020 |  | 60 081 390 | 295 943 033 | 356 024 423 |  |
+| 07 – Coopération communautaire | Prévision LFI 2020 |  |  | 842 408 360 | 842 408 360 | 842 408 360 |
+| + | Consommation 2020 |  |  | 842 408 360 | 842 408 360 |  |
+| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2020 | 161 448 923 |  |  | 161 448 923 | 161 448 923 |
+| + "Solidarité à l'égard des pays en développement" | Consommation 2020 | 152 219 620 |  | 388 143 | 152 607 762 |  |
+| 09 – Actions de co-développement | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 | 220 864 | 465 | 1 421 227 | 1 642 555 |  |
+| Total des AE prévues en LFI |  | 161 448 923 | 84 997 743 | 2 588 424 842 | 2 834 871 508 | 2 834 871 508 |
+| Ouvertures / annulations par FdC et AdP +2 268 546 (hors titre 2) |  |  |  |  | \+2 268 546 |  |
+| Ouvertures / annulations hors FdC et AdP -5 287 244 +34 582 203 (hors titre 2) |  |  |  |  | \+29 294 959 |  |
+| Total des AE ouvertes 156 161 679 2 710 273 334 (hors titre 2) |  |  |  |  | 2 866 435 013 |  |
+| Total des AE consommées |  | 152 465 916 | 68 117 420 | 2 538 743 742 | 2 759 327 078 |  |
 <!-- /tableau -->
 
 ### 2020 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p081-t538 pages=81 -->
+<!-- tableau id=p081-t538 pages=81 lignes="Prévision LFI 2020|Consommation 2020" -->
 2020 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2020 Consommation 2020 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 317 133 | 838 694 031 | 839 011 164 | 839 011 164 |
-| + | 25 433 | 7 743 287 | 892 831 498 | 900 600 217 |  |
-| 05 – Coopération multilatérale |  | 7 072 452 | 281 572 451 | 288 644 903 | 288 644 903 |
-| + |  | 5 831 992 | 296 943 033 | 302 775 025 |  |
-| 07 – Coopération communautaire |  |  | 842 408 360 | 842 408 360 | 842 408 360 |
-| + |  |  | 842 408 360 | 842 408 360 |  |
-| 08 – Dépenses de personnels concourant au programme | 161 448 923 |  |  | 161 448 923 | 161 448 923 |
-| + "Solidarité à l'égard des pays en développement" | 152 219 620 |  | 373 623 | 152 593 242 |  |
-| 09 – Actions de co-développement |  |  |  | 0 | 0 |
-| + | 220 864 | 465 | 1 421 227 | 1 642 555 |  |
-| Total des CP prévus en LFI | 161 448 923 | 7 389 585 | 1 962 674 842 | 2 131 513 350 | 2 131 513 350 |
-| Ouvertures / annulations par FdC et AdP +2 268 546 (hors titre 2) |  |  |  | \+2 268 546 |  |
-| Ouvertures / annulations hors FdC et AdP -5 287 244 +80 230 337 (hors titre 2) |  |  |  | \+74 943 093 |  |
-| Total des CP ouverts 156 161 679 2 052 563 310 (hors titre 2) |  |  |  | 2 208 724 989 |  |
-| Total des CP consommés | 152 465 916 | 13 575 744 | 2 033 977 740 | 2 200 019 400 |  |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI 2020 |  | 317 133 | 838 694 031 | 839 011 164 | 839 011 164 |
+| + | Consommation 2020 | 25 433 | 7 743 287 | 892 831 498 | 900 600 217 |  |
+| 05 – Coopération multilatérale | Prévision LFI 2020 |  | 7 072 452 | 281 572 451 | 288 644 903 | 288 644 903 |
+| + | Consommation 2020 |  | 5 831 992 | 296 943 033 | 302 775 025 |  |
+| 07 – Coopération communautaire | Prévision LFI 2020 |  |  | 842 408 360 | 842 408 360 | 842 408 360 |
+| + | Consommation 2020 |  |  | 842 408 360 | 842 408 360 |  |
+| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2020 | 161 448 923 |  |  | 161 448 923 | 161 448 923 |
+| + "Solidarité à l'égard des pays en développement" | Consommation 2020 | 152 219 620 |  | 373 623 | 152 593 242 |  |
+| 09 – Actions de co-développement | Prévision LFI 2020 |  |  |  | 0 | 0 |
+| + | Consommation 2020 | 220 864 | 465 | 1 421 227 | 1 642 555 |  |
+| Total des CP prévus en LFI |  | 161 448 923 | 7 389 585 | 1 962 674 842 | 2 131 513 350 | 2 131 513 350 |
+| Ouvertures / annulations par FdC et AdP +2 268 546 (hors titre 2) |  |  |  |  | \+2 268 546 |  |
+| Ouvertures / annulations hors FdC et AdP -5 287 244 +80 230 337 (hors titre 2) |  |  |  |  | \+74 943 093 |  |
+| Total des CP ouverts 156 161 679 2 052 563 310 (hors titre 2) |  |  |  |  | 2 208 724 989 |  |
+| Total des CP consommés |  | 152 465 916 | 13 575 744 | 2 033 977 740 | 2 200 019 400 |  |
 <!-- /tableau -->
 
 <!-- p. 82 -->
@@ -2897,44 +2897,44 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 
 ### 2019 / AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p082-t262 pages=82 -->
+<!-- tableau id=p082-t262 pages=82 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 317 133 | 1 989 456 320 | 1 989 773 453 | 1 989 773 453 |
-| + |  | 6 169 965 | 1 922 244 894 |  | 1 928 414 859 |
-| 05 – Coopération multilatérale |  | 536 739 | 187 859 000 | 188 395 739 | 188 395 739 |
-| + |  | 3 433 995 | 216 960 724 |  | 220 394 719 |
-| 07 – Coopération communautaire |  |  | 863 033 740 | 863 033 740 | 863 033 740 |
-| + |  |  | 842 408 360 |  | 842 408 360 |
-| 08 – Dépenses de personnels concourant au programme | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
-| + "Solidarité à l'égard des pays en développement" | 155 853 113 | 1 834 | 190 513 |  | 156 045 460 |
-| 09 – Actions de co-développement |  |  |  | 0 | 0 |
-| + | 31 108 |  | 1 436 610 |  | 1 467 719 |
-| Total des AE prévues en LFI 153 150 588 853 872 3 040 349 060 |  |  |  | 3 194 353 520 | 3 194 353 520 |
-| Total des AE consommées 155 884 222 9 605 795 2 983 241 101 |  |  |  |  | 3 148 731 117 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI 2019 |  | 317 133 | 1 989 456 320 | 1 989 773 453 | 1 989 773 453 |
+| + | Consommation 2019 |  | 6 169 965 | 1 922 244 894 |  | 1 928 414 859 |
+| 05 – Coopération multilatérale | Prévision LFI 2019 |  | 536 739 | 187 859 000 | 188 395 739 | 188 395 739 |
+| + | Consommation 2019 |  | 3 433 995 | 216 960 724 |  | 220 394 719 |
+| 07 – Coopération communautaire | Prévision LFI 2019 |  |  | 863 033 740 | 863 033 740 | 863 033 740 |
+| + | Consommation 2019 |  |  | 842 408 360 |  | 842 408 360 |
+| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
+| + "Solidarité à l'égard des pays en développement" | Consommation 2019 | 155 853 113 | 1 834 | 190 513 |  | 156 045 460 |
+| 09 – Actions de co-développement | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 | 31 108 |  | 1 436 610 |  | 1 467 719 |
+| Total des AE prévues en LFI 153 150 588 853 872 3 040 349 060 |  |  |  |  | 3 194 353 520 | 3 194 353 520 |
+| Total des AE consommées 155 884 222 9 605 795 2 983 241 101 |  |  |  |  |  | 3 148 731 117 |
 <!-- /tableau -->
 
 ### 2019 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p082-t497 pages=82 -->
+<!-- tableau id=p082-t497 pages=82 lignes="Prévision LFI 2019|Consommation 2019" -->
 2019 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI 2019 Consommation 2019 | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 317 133 | 793 133 308 | 793 450 441 | 793 450 441 |
-| + |  | 5 425 415 | 770 693 352 |  | 776 118 767 |
-| 05 – Coopération multilatérale |  | 6 250 000 | 187 859 000 | 194 109 000 | 194 109 000 |
-| + |  | 6 334 491 | 215 960 724 |  | 222 295 214 |
-| 07 – Coopération communautaire |  |  | 863 033 740 | 863 033 740 | 863 033 740 |
-| + |  |  | 842 408 360 |  | 842 408 360 |
-| 08 – Dépenses de personnels concourant au programme | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
-| + "Solidarité à l'égard des pays en développement" | 155 853 113 | 1 834 | 190 513 |  | 156 045 460 |
-| 09 – Actions de co-développement |  |  |  | 0 | 0 |
-| + | 31 108 |  | 1 415 680 |  | 1 446 788 |
-| Total des CP prévus en LFI 153 150 588 6 567 133 1 844 026 048 |  |  |  | 2 003 743 769 | 2 003 743 769 |
-| Total des CP consommés 155 884 222 11 761 739 1 830 668 629 |  |  |  |  | 1 998 314 589 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI 2019 |  | 317 133 | 793 133 308 | 793 450 441 | 793 450 441 |
+| + | Consommation 2019 |  | 5 425 415 | 770 693 352 |  | 776 118 767 |
+| 05 – Coopération multilatérale | Prévision LFI 2019 |  | 6 250 000 | 187 859 000 | 194 109 000 | 194 109 000 |
+| + | Consommation 2019 |  | 6 334 491 | 215 960 724 |  | 222 295 214 |
+| 07 – Coopération communautaire | Prévision LFI 2019 |  |  | 863 033 740 | 863 033 740 | 863 033 740 |
+| + | Consommation 2019 |  |  | 842 408 360 |  | 842 408 360 |
+| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
+| + "Solidarité à l'égard des pays en développement" | Consommation 2019 | 155 853 113 | 1 834 | 190 513 |  | 156 045 460 |
+| 09 – Actions de co-développement | Prévision LFI 2019 |  |  |  | 0 | 0 |
+| + | Consommation 2019 | 31 108 |  | 1 415 680 |  | 1 446 788 |
+| Total des CP prévus en LFI 153 150 588 6 567 133 1 844 026 048 |  |  |  |  | 2 003 743 769 | 2 003 743 769 |
+| Total des CP consommés 155 884 222 11 761 739 1 830 668 629 |  |  |  |  |  | 1 998 314 589 |
 <!-- /tableau -->
 
 <!-- p. 83 -->
@@ -3077,27 +3077,27 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-<!-- tableau id=p086-t272 pages=86 -->
+<!-- tableau id=p086-t272 pages=86 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action ou de la sous-action Prévision LFI Consommation | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
-| --- | --- | --- | --- | --- | --- | --- |
-| 02 – Coopération bilatérale |  | 1 464 761 164 | 1 464 761 164 |  | 839 011 164 | 839 011 164 |
-| + | 25 433 | 1 406 618 545 | 1 406 643 978 | 25 433 | 900 574 784 | 900 600 217 |
-| 05 – Coopération multilatérale |  | 366 253 061 | 366 253 061 |  | 288 644 903 | 288 644 903 |
-| + |  | 356 024 423 | 356 024 423 |  | 302 775 025 | 302 775 025 |
-| 07 – Coopération communautaire |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
-| + |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays | 161 448 923 |  | 161 448 923 | 161 448 923 |  | 161 448 923 |
-| + | 152 219 620 | 388 143 | 152 607 762 | 152 219 620 | 373 623 | 152 593 242 |
-| en développement" |  |  |  |  |  |  |
-| 09 – Actions de co-développement |  |  | 0 |  |  | 0 |
-| + | 220 864 | 1 421 691 | 1 642 555 | 220 864 | 1 421 691 | 1 642 555 |
-| Total des crédits prévus en LFI * | 161 448 923 | 2 673 422 585 | 2 834 871 508 | 161 448 923 | 1 970 064 427 | 2 131 513 350 |
-| Ouvertures / annulations y.c. FdC et AdP | -5 287 244 | \+36 850 749 | \+31 563 505 | -5 287 244 | \+82 498 883 | \+77 211 639 |
-| Total des crédits ouverts | 156 161 679 | 2 710 273 334 | 2 866 435 013 | 156 161 679 | 2 052 563 310 | 2 208 724 989 |
-| Total des crédits consommés | 152 465 916 | 2 606 861 162 | 2 759 327 078 | 152 465 916 | 2 047 553 483 | 2 200 019 400 |
-| Crédits ouverts - crédits consommés | \+3 695 763 | \+103 412 172 | \+107 107 935 | \+3 695 763 | \+5 009 827 | \+8 705 590 |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 02 – Coopération bilatérale | Prévision LFI |  | 1 464 761 164 | 1 464 761 164 |  | 839 011 164 | 839 011 164 |
+| + | Consommation | 25 433 | 1 406 618 545 | 1 406 643 978 | 25 433 | 900 574 784 | 900 600 217 |
+| 05 – Coopération multilatérale | Prévision LFI |  | 366 253 061 | 366 253 061 |  | 288 644 903 | 288 644 903 |
+| + | Consommation |  | 356 024 423 | 356 024 423 |  | 302 775 025 | 302 775 025 |
+| 07 – Coopération communautaire | Prévision LFI |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
+| + | Consommation |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays | Prévision LFI | 161 448 923 |  | 161 448 923 | 161 448 923 |  | 161 448 923 |
+| + | Consommation | 152 219 620 | 388 143 | 152 607 762 | 152 219 620 | 373 623 | 152 593 242 |
+| + en développement" |  |  |  |  |  |  |  |
+| 09 – Actions de co-développement | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation | 220 864 | 1 421 691 | 1 642 555 | 220 864 | 1 421 691 | 1 642 555 |
+| Total des crédits prévus en LFI * |  | 161 448 923 | 2 673 422 585 | 2 834 871 508 | 161 448 923 | 1 970 064 427 | 2 131 513 350 |
+| Ouvertures / annulations y.c. FdC et AdP |  | -5 287 244 | \+36 850 749 | \+31 563 505 | -5 287 244 | \+82 498 883 | \+77 211 639 |
+| Total des crédits ouverts |  | 156 161 679 | 2 710 273 334 | 2 866 435 013 | 156 161 679 | 2 052 563 310 | 2 208 724 989 |
+| Total des crédits consommés |  | 152 465 916 | 2 606 861 162 | 2 759 327 078 | 152 465 916 | 2 047 553 483 | 2 200 019 400 |
+| Crédits ouverts - crédits consommés |  | \+3 695 763 | \+103 412 172 | \+107 107 935 | \+3 695 763 | \+5 009 827 | \+8 705 590 |
 
 * hors FdC et AdP pour les montants de la LFI
 <!-- /tableau -->

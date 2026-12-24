@@ -211,18 +211,18 @@ La prévision et les objectifs sont baissiers, dans la logique de la politique d
 
 ##### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p012-t239 pages=12 -->
-| Section / Programme 2027 2028 2029 | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| 721 - Contribution des cessions immobilières au désendettement de l'État |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| + |  | 0 | 0 |  |
-| 723 - Opérations immobilières et entretien des bâtiments de l'État |  | 240 000 000 | 197 000 000 |  |
-| + |  | 340 000 000 | 291 300 000 |  |
-| + |  | 340 000 000 | 340 000 000 |  |
-| Total | 300 000 000 | 240 000 000 | 197 000 000 | \+103 000 000 |
-| + | 300 000 000 | 340 000 000 | 291 300 000 | \+8 700 000 |
-| + | 300 000 000 | 340 000 000 | 340 000 000 | -40 000 000 |
+<!-- tableau id=p012-t239 pages=12 lignes=2027|2028|2029 -->
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| 721 - Contribution des cessions immobilières au désendettement de l'État | 2027 |  | 0 | 0 |  |
+| + | 2028 |  | 0 | 0 |  |
+| + | 2029 |  | 0 | 0 |  |
+| 723 - Opérations immobilières et entretien des bâtiments de l'État | 2027 |  | 240 000 000 | 197 000 000 |  |
+| + | 2028 |  | 340 000 000 | 291 300 000 |  |
+| + | 2029 |  | 340 000 000 | 340 000 000 |  |
+| Total | 2027 | 300 000 000 | 240 000 000 | 197 000 000 | \+103 000 000 |
+| + | 2028 | 300 000 000 | 340 000 000 | 291 300 000 | \+8 700 000 |
+| + | 2029 | 300 000 000 | 340 000 000 | 340 000 000 | -40 000 000 |
 <!-- /tableau -->
 
 (+ : excédent ; - : charge)
@@ -270,21 +270,21 @@ Les conséquences, sur les recettes du CAS, de la mise en place de l’établiss
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
-<!-- tableau id=p015-t262 pages=15 -->
-| Programme / Action / Sous-action LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 723 – Opérations immobilières et entretien des bâtiments de l'État | 204 000 000 |  |  | 315 500 000 |  |  |
-| + | 240 000 000 | \+17,65 % |  | 197 000 000 | -37,56 % |  |
-| 11 – Opérations structurantes et cessions | 44 000 000 |  |  | 155 500 000 |  |  |
-| + | 65 000 000 | \+47,73 % |  | 15 000 000 | -90,35 % |  |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 7 000 000 |  |  | 16 000 000 |  |  |
-| + | 15 000 000 | \+114,29 % |  | 15 000 000 | -6,25 % |  |
-| 13 – Maintenance à la charge du propriétaire | 54 000 000 |  |  | 64 000 000 |  |  |
-| + | 97 000 000 | \+79,63 % |  | 97 000 000 | \+51,56 % |  |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 99 000 000 |  |  | 80 000 000 |  |  |
-| + | 63 000 000 | -36,36 % |  | 70 000 000 | -12,50 % |  |
-| Totaux | 204 000 000 |  |  | 315 500 000 |  |  |
-| + | 240 000 000 | \+17,65 % |  | 197 000 000 | -37,56 % |  |
+<!-- tableau id=p015-t262 pages=15 lignes="LFI 2026|PLF 2027" -->
+| Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 723 – Opérations immobilières et entretien des bâtiments de l'État | LFI 2026 | 204 000 000 |  |  | 315 500 000 |  |  |
+| + | PLF 2027 | 240 000 000 | \+17,65 % |  | 197 000 000 | -37,56 % |  |
+| 11 – Opérations structurantes et cessions | LFI 2026 | 44 000 000 |  |  | 155 500 000 |  |  |
+| + | PLF 2027 | 65 000 000 | \+47,73 % |  | 15 000 000 | -90,35 % |  |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | LFI 2026 | 7 000 000 |  |  | 16 000 000 |  |  |
+| + | PLF 2027 | 15 000 000 | \+114,29 % |  | 15 000 000 | -6,25 % |  |
+| 13 – Maintenance à la charge du propriétaire | LFI 2026 | 54 000 000 |  |  | 64 000 000 |  |  |
+| + | PLF 2027 | 97 000 000 | \+79,63 % |  | 97 000 000 | \+51,56 % |  |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | LFI 2026 | 99 000 000 |  |  | 80 000 000 |  |  |
+| + | PLF 2027 | 63 000 000 | -36,36 % |  | 70 000 000 | -12,50 % |  |
+| Totaux | LFI 2026 | 204 000 000 |  |  | 315 500 000 |  |  |
+| + | PLF 2027 | 240 000 000 | \+17,65 % |  | 197 000 000 | -37,56 % |  |
 <!-- /tableau -->
 
 <!-- p. 16 -->
@@ -598,40 +598,40 @@ L’objectif de diminution se fonde sur les éléments de contexte suivants :
 
 ##### AUTORISATIONS D'ENGAGEMENT
 
-<!-- tableau id=p032-t266 pages=32 -->
+<!-- tableau id=p032-t266 pages=32 lignes="LFI 2026|PLF 2027" -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 22 000 000 | 22 000 000 | 0 | 0 | 44 000 000 | 0 |
-| + | 25 000 000 | 37 000 000 | 0 | 3 000 000 | 65 000 000 | 0 |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 6 000 000 | 1 000 000 | 0 | 0 | 7 000 000 | 0 |
-| + | 14 000 000 | 1 000 000 | 0 | 0 | 15 000 000 | 0 |
-| 13 – Maintenance à la charge du propriétaire | 49 000 000 | 5 000 000 | 0 | 0 | 54 000 000 | 0 |
-| + | 90 000 000 | 3 000 000 | 4 000 000 | 0 | 97 000 000 | 0 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 22 000 000 | 77 000 000 | 0 | 0 | 99 000 000 | 0 |
-| + | 30 000 000 | 33 000 000 | 0 | 0 | 63 000 000 | 0 |
-| Totaux | 99 000 000 | 105 000 000 | 0 | 0 | 204 000 000 | 0 |
-| + | 159 000 000 | 74 000 000 | 4 000 000 | 3 000 000 | 240 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | LFI 2026 | 22 000 000 | 22 000 000 | 0 | 0 | 44 000 000 | 0 |
+| + | PLF 2027 | 25 000 000 | 37 000 000 | 0 | 3 000 000 | 65 000 000 | 0 |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | LFI 2026 | 6 000 000 | 1 000 000 | 0 | 0 | 7 000 000 | 0 |
+| + | PLF 2027 | 14 000 000 | 1 000 000 | 0 | 0 | 15 000 000 | 0 |
+| 13 – Maintenance à la charge du propriétaire | LFI 2026 | 49 000 000 | 5 000 000 | 0 | 0 | 54 000 000 | 0 |
+| + | PLF 2027 | 90 000 000 | 3 000 000 | 4 000 000 | 0 | 97 000 000 | 0 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | LFI 2026 | 22 000 000 | 77 000 000 | 0 | 0 | 99 000 000 | 0 |
+| + | PLF 2027 | 30 000 000 | 33 000 000 | 0 | 0 | 63 000 000 | 0 |
+| Totaux | LFI 2026 | 99 000 000 | 105 000 000 | 0 | 0 | 204 000 000 | 0 |
+| + | PLF 2027 | 159 000 000 | 74 000 000 | 4 000 000 | 3 000 000 | 240 000 000 | 0 |
 <!-- /tableau -->
 
 ##### CREDITS DE PAIEMENTS
 
-<!-- tableau id=p032-t465 pages=32 -->
+<!-- tableau id=p032-t465 pages=32 lignes="LFI 2026|PLF 2027" -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action LFI 2026 PLF 2027 | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 – Opérations structurantes et cessions | 22 000 000 | 133 500 000 | 0 | 0 | 155 500 000 | 0 |
-| + | 7 500 000 | 7 500 000 | 0 | 0 | 15 000 000 | 0 |
-| 12 – Contrôles règlementaires, audits, expertises et diagnostics | 14 000 000 | 2 000 000 | 0 | 0 | 16 000 000 | 0 |
-| + | 14 000 000 | 1 000 000 | 0 | 0 | 15 000 000 | 0 |
-| 13 – Maintenance à la charge du propriétaire | 58 000 000 | 6 000 000 | 0 | 0 | 64 000 000 | 0 |
-| + | 90 000 000 | 3 000 000 | 4 000 000 | 0 | 97 000 000 | 0 |
-| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | 24 000 000 | 56 000 000 | 0 | 0 | 80 000 000 | 0 |
-| + | 30 000 000 | 40 000 000 | 0 | 0 | 70 000 000 | 0 |
-| Totaux | 118 000 000 | 197 500 000 | 0 | 0 | 315 500 000 | 0 |
-| + | 141 500 000 | 51 500 000 | 4 000 000 | 0 | 197 000 000 | 0 |
+| Action / Sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 – Opérations structurantes et cessions | LFI 2026 | 22 000 000 | 133 500 000 | 0 | 0 | 155 500 000 | 0 |
+| + | PLF 2027 | 7 500 000 | 7 500 000 | 0 | 0 | 15 000 000 | 0 |
+| 12 – Contrôles règlementaires, audits, expertises et diagnostics | LFI 2026 | 14 000 000 | 2 000 000 | 0 | 0 | 16 000 000 | 0 |
+| + | PLF 2027 | 14 000 000 | 1 000 000 | 0 | 0 | 15 000 000 | 0 |
+| 13 – Maintenance à la charge du propriétaire | LFI 2026 | 58 000 000 | 6 000 000 | 0 | 0 | 64 000 000 | 0 |
+| + | PLF 2027 | 90 000 000 | 3 000 000 | 4 000 000 | 0 | 97 000 000 | 0 |
+| 14 – Gros entretien, réhabilitation, mise en conformité et remise en état | LFI 2026 | 24 000 000 | 56 000 000 | 0 | 0 | 80 000 000 | 0 |
+| + | PLF 2027 | 30 000 000 | 40 000 000 | 0 | 0 | 70 000 000 | 0 |
+| Totaux | LFI 2026 | 118 000 000 | 197 500 000 | 0 | 0 | 315 500 000 | 0 |
+| + | PLF 2027 | 141 500 000 | 51 500 000 | 4 000 000 | 0 | 197 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 33 -->
@@ -666,31 +666,31 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
 ##### PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-<!-- tableau id=p033-t625 pages=33-34 -->
+<!-- tableau id=p033-t625 pages=33-34 lignes="LFI 2026|PLF 2027" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2026 ET 2027
 
-| Titre / Catégorie LFI 2026 PLF 2027 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
-| --- | --- | --- | --- | --- |
-| 3 – Dépenses de fonctionnement | 99 000 000 | 0 | 118 000 000 | 0 |
-| + | 159 000 000 | 0 | 141 500 000 | 0 |
-| 31 – Dépenses de fonctionnement autres que celles de personnel | 99 000 000 | 0 | 118 000 000 | 0 |
-| + | 159 000 000 | 0 | 141 500 000 | 0 |
-| › 5 – Dépenses d’investissement | 105 000 000 | 0 | 197 500 000 | 0 |
-| + | 74 000 000 | 0 | 51 500 000 | 0 |
-| 51 – Dépenses pour immobilisations corporelles de l’État | 102 000 000 | 0 | 194 500 000 | 0 |
-| + | 74 000 000 | 0 | 51 500 000 | 0 |
-| 53 – Subventions pour charges d'investissement | 3 000 000 | 0 | 3 000 000 | 0 |
-| + | 0 | 0 | 0 | 0 |
-| › 6 – Dépenses d’intervention | 0 | 0 | 0 | 0 |
-| + | 4 000 000 | 0 | 4 000 000 | 0 |
-| 62 – Transferts aux entreprises | 0 | 0 | 0 | 0 |
-| + | 4 000 000 | 0 | 4 000 000 | 0 |
-| › 7 – Dépenses d’opérations financières | 0 | 0 | 0 | 0 |
-| + | 3 000 000 | 0 | 0 | 0 |
-| 72 – Dotations en fonds propres | 0 | 0 | 0 | 0 |
-| + | 3 000 000 | 0 | 0 | 0 |
-| Totaux | 204 000 000 | 0 | 315 500 000 | 0 |
-| + | 240 000 000 | 0 | 197 000 000 | 0 |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
+| --- | --- | --- | --- | --- | --- |
+| 3 – Dépenses de fonctionnement | LFI 2026 | 99 000 000 | 0 | 118 000 000 | 0 |
+| + | PLF 2027 | 159 000 000 | 0 | 141 500 000 | 0 |
+| 31 – Dépenses de fonctionnement autres que celles de personnel | LFI 2026 | 99 000 000 | 0 | 118 000 000 | 0 |
+| + | PLF 2027 | 159 000 000 | 0 | 141 500 000 | 0 |
+| › 5 – Dépenses d’investissement | LFI 2026 | 105 000 000 | 0 | 197 500 000 | 0 |
+| + | PLF 2027 | 74 000 000 | 0 | 51 500 000 | 0 |
+| 51 – Dépenses pour immobilisations corporelles de l’État | LFI 2026 | 102 000 000 | 0 | 194 500 000 | 0 |
+| + | PLF 2027 | 74 000 000 | 0 | 51 500 000 | 0 |
+| 53 – Subventions pour charges d'investissement | LFI 2026 | 3 000 000 | 0 | 3 000 000 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 0 |
+| › 6 – Dépenses d’intervention | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 4 000 000 | 0 | 4 000 000 | 0 |
+| 62 – Transferts aux entreprises | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 4 000 000 | 0 | 4 000 000 | 0 |
+| › 7 – Dépenses d’opérations financières | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 3 000 000 | 0 | 0 | 0 |
+| 72 – Dotations en fonds propres | LFI 2026 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 3 000 000 | 0 | 0 | 0 |
+| Totaux | LFI 2026 | 204 000 000 | 0 | 315 500 000 | 0 |
+| + | PLF 2027 | 240 000 000 | 0 | 197 000 000 | 0 |
 <!-- /tableau -->
 
 <!-- p. 34 -->

@@ -201,27 +201,25 @@ Périmètre du CAS
 
 ### ÉQUILIBRE DU COMPTE
 
-<!-- tableau id=p010-t242 pages=10 -->
-| Section / Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
-| --- | --- | --- | --- | --- |
-| Prévision LFI |  |  |  |  |
-| › Exécution |  |  |  |  |
-| › Section : Contrôle automatisé | 192 000 000 | 192 000 000 | 192 000 000 | 0 |
-| + | 192 003 927 | 224 866 451 | 226 878 931 | -34 875 004 |
-| › Radars |  | 176 000 000 | 176 000 000 |  |
-| + |  | 200 045 365 | 197 707 306 |  |
-| › Fichier national du permis de conduire |  | 16 000 000 | 16 000 000 |  |
-| + |  | 24 821 086 | 29 171 625 |  |
-| › Section : Circulation et stationnement routiers | 1 205 672 833 | 1 205 672 833 | 1 205 672 833 | 0 |
-| + | 1 104 083 335 | 1 148 141 376 | 1 148 504 928 | -44 421 593 |
-| › Contrôle et modernisation de la politique de la circulation et du stationnement routiers |  | 37 051 628 | 37 051 628 |  |
-| + |  | 43 365 900 | 43 365 900 |  |
-| › Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières |  | 661 922 239 | 661 922 239 |  |
-| + |  | 646 140 862 | 646 504 414 |  |
-| › Désendettement de l’État |  | 506 698 966 | 506 698 966 |  |
-| + |  | 458 634 614 | 458 634 614 |  |
-| Total | 1 397 672 833 1 296 087 262 | 1 397 672 833 | 1 397 672 833 1 375 383 859 | 0 -79 296 597 |
-| + |  | 1 373 007 827 |  |  |
+<!-- tableau id=p010-t242 pages=10 lignes="Prévision LFI|Exécution" -->
+| Section / Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| --- | --- | --- | --- | --- | --- |
+| Section : Contrôle automatisé | Prévision LFI | 192 000 000 | 192 000 000 | 192 000 000 | 0 |
+| + | Exécution | 192 003 927 | 224 866 451 | 226 878 931 | -34 875 004 |
+| › Radars | Prévision LFI |  | 176 000 000 | 176 000 000 |  |
+| + | Exécution |  | 200 045 365 | 197 707 306 |  |
+| › Fichier national du permis de conduire | Prévision LFI |  | 16 000 000 | 16 000 000 |  |
+| + | Exécution |  | 24 821 086 | 29 171 625 |  |
+| › Section : Circulation et stationnement routiers | Prévision LFI | 1 205 672 833 | 1 205 672 833 | 1 205 672 833 | 0 |
+| + | Exécution | 1 104 083 335 | 1 148 141 376 | 1 148 504 928 | -44 421 593 |
+| › Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI |  | 37 051 628 | 37 051 628 |  |
+| + | Exécution |  | 43 365 900 | 43 365 900 |  |
+| › Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI |  | 661 922 239 | 661 922 239 |  |
+| + | Exécution |  | 646 140 862 | 646 504 414 |  |
+| › Désendettement de l’État | Prévision LFI |  | 506 698 966 | 506 698 966 |  |
+| + | Exécution |  | 458 634 614 | 458 634 614 |  |
+| Total | Prévision LFI | 1 397 672 833 1 296 087 262 | 1 397 672 833 | 1 397 672 833 1 375 383 859 | 0 -79 296 597 |
+| + | Exécution |  | 1 373 007 827 |  |  |
 <!-- /tableau -->
 
 (+ : excédent ;   - : charge)
@@ -553,42 +551,42 @@ La disponibilité des radars présente une forte augmentation par rapport à 201
 
 ### 2012 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p023-t254 pages=23 -->
+<!-- tableau id=p023-t254 pages=23 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Dispositifs de contrôle | 99 201 050 | 9 200 000 |  |  | 108 401 050 | 108 401 050 |
-| + |  | 108 865 665 | 22 723 166 |  |  | 131 588 831 |  |
-| 02 | Centre National de Traitement | 64 703 950 |  |  |  | 64 703 950 | 64 703 950 |
-| + |  | 50 747 483 |  |  | 13 956 467 | 64 703 950 |  |
-| 03 | Soutien au programme | 2 895 000 |  |  |  | 2 895 000 | 2 895 000 |
-| + |  | 3 576 441 | 155 997 | 20 146 |  | 3 752 584 |  |
-| Total des AE prévues en LFI |  | 166 800 000 | 9 200 000 |  |  | 176 000 000 | 176 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+28 120 365 |  |  |  | \+28 120 365 |  |
-| Total des AE ouvertes |  | 204 120 365 |  |  |  | 204 120 365 |  |
-| Total des AE consommées |  | 163 189 589 | 22 879 163 | 20 146 | 13 956 467 | 200 045 365 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Dispositifs de contrôle | Prévision LFI 2012 | 99 201 050 | 9 200 000 |  |  | 108 401 050 | 108 401 050 |
+| + |  | Consommation 2012 | 108 865 665 | 22 723 166 |  |  | 131 588 831 |  |
+| 02 | Centre National de Traitement | Prévision LFI 2012 | 64 703 950 |  |  |  | 64 703 950 | 64 703 950 |
+| + |  | Consommation 2012 | 50 747 483 |  |  | 13 956 467 | 64 703 950 |  |
+| 03 | Soutien au programme | Prévision LFI 2012 | 2 895 000 |  |  |  | 2 895 000 | 2 895 000 |
+| + |  | Consommation 2012 | 3 576 441 | 155 997 | 20 146 |  | 3 752 584 |  |
+| Total des AE prévues en LFI |  |  | 166 800 000 | 9 200 000 |  |  | 176 000 000 | 176 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+28 120 365 |  |  |  | \+28 120 365 |  |
+| Total des AE ouvertes |  |  | 204 120 365 |  |  |  | 204 120 365 |  |
+| Total des AE consommées |  |  | 163 189 589 | 22 879 163 | 20 146 | 13 956 467 | 200 045 365 |  |
 <!-- /tableau -->
 
 ### 2012 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p023-t486 pages=23 -->
+<!-- tableau id=p023-t486 pages=23 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI 2012 Consommation 2012 |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Dispositifs de contrôle | 99 201 050 | 9 200 000 |  |  | 108 401 050 | 108 401 050 |
-| + |  | 100 136 786 | 28 677 102 |  |  | 128 813 888 |  |
-| 02 | Centre National de Traitement | 64 703 950 |  |  |  | 64 703 950 | 64 703 950 |
-| + |  | 50 747 483 |  |  | 13 956 467 | 64 703 950 |  |
-| 03 | Soutien au programme | 2 895 000 |  |  |  | 2 895 000 | 2 895 000 |
-| + |  | 4 033 471 | 155 997 | 0 |  | 4 189 468 |  |
-| Total des CP prévus en LFI |  | 166 800 000 | 9 200 000 |  |  | 176 000 000 | 176 000 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
-| Ouvertures / annulations (hors FDC et ADP) |  | \+93 804 630 |  |  |  | \+93 804 630 |  |
-| Total des CP ouverts |  | 269 804 630 |  |  |  | 269 804 630 |  |
-| Total des CP consommés |  | 154 917 740 | 28 833 099 | 0 | 13 956 467 | 197 707 306 |  |
+| Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Dispositifs de contrôle | Prévision LFI 2012 | 99 201 050 | 9 200 000 |  |  | 108 401 050 | 108 401 050 |
+| + |  | Consommation 2012 | 100 136 786 | 28 677 102 |  |  | 128 813 888 |  |
+| 02 | Centre National de Traitement | Prévision LFI 2012 | 64 703 950 |  |  |  | 64 703 950 | 64 703 950 |
+| + |  | Consommation 2012 | 50 747 483 |  |  | 13 956 467 | 64 703 950 |  |
+| 03 | Soutien au programme | Prévision LFI 2012 | 2 895 000 |  |  |  | 2 895 000 | 2 895 000 |
+| + |  | Consommation 2012 | 4 033 471 | 155 997 | 0 |  | 4 189 468 |  |
+| Total des CP prévus en LFI |  |  | 166 800 000 | 9 200 000 |  |  | 176 000 000 | 176 000 000 |
+| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
+| Ouvertures / annulations (hors FDC et ADP) |  |  | \+93 804 630 |  |  |  | \+93 804 630 |  |
+| Total des CP ouverts |  |  | 269 804 630 |  |  |  | 269 804 630 |  |
+| Total des CP consommés |  |  | 154 917 740 | 28 833 099 | 0 | 13 956 467 | 197 707 306 |  |
 <!-- /tableau -->
 
 <!-- p. 24 -->
@@ -598,40 +596,36 @@ La disponibilité des radars présente une forte augmentation par rapport à 201
 
 ### 2011 / AUTORISATIONS D’ENGAGEMENT
 
-<!-- tableau id=p024-t255 pages=24 -->
+<!-- tableau id=p024-t255 pages=24 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |
-| 01 | Dispositifs de contrôle | 75 650 000 | 0 |  | 75 650 000 | 75 650 000 |
-| + |  | 84 830 737 | 1 649 252 |  |  | 86 479 989 |
-| 02 | Centre National de Traitement | 52 770 000 | 22 580 000 |  | 75 350 000 | 75 350 000 |
-| + |  | 78 978 669 | -4 335 943 |  |  | 74 642 726 |
-| 03 | Soutien au programme | 5 000 000 |  |  | 5 000 000 | 5 000 000 |
-| + |  | 1 771 310 | 149 906 | 16 744 |  | 1 937 960 |
-| Total des AE prévues en LFI |  | 133 420 000 | 22 580 000 |  | 156 000 000 | 156 000 000 |
-| Total des AE consommées |  | 165 580 716 | -2 536 785 | 16 744 |  | 163 060 675 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Dispositifs de contrôle | Prévision LFI 2011 | 75 650 000 | 0 |  | 75 650 000 | 75 650 000 |
+| + |  | Consommation 2011 | 84 830 737 | 1 649 252 |  |  | 86 479 989 |
+| 02 | Centre National de Traitement | Prévision LFI 2011 | 52 770 000 | 22 580 000 |  | 75 350 000 | 75 350 000 |
+| + |  | Consommation 2011 | 78 978 669 | -4 335 943 |  |  | 74 642 726 |
+| 03 | Soutien au programme | Prévision LFI 2011 | 5 000 000 |  |  | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2011 | 1 771 310 | 149 906 | 16 744 |  | 1 937 960 |
+| Total des AE prévues en LFI |  |  | 133 420 000 | 22 580 000 |  | 156 000 000 | 156 000 000 |
+| Total des AE consommées |  |  | 165 580 716 | -2 536 785 | 16 744 |  | 163 060 675 |
 <!-- /tableau -->
 
 ### 2011 / CRÉDITS DE PAIEMENT
 
-<!-- tableau id=p024-t441 pages=24 -->
+<!-- tableau id=p024-t441 pages=24 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- |
-| Prévision LFI 2011 |  |  |  |  |  |  |
-| Consommation 2011 |  |  |  |  |  |  |
-| 01 | Dispositifs de contrôle | 75 650 000 | 0 |  | 75 650 000 | 75 650 000 |
-| + |  | 79 764 561 | 52 251 145 |  |  | 132 015 706 |
-| 02 | Centre National de Traitement | 52 770 000 | 22 580 000 |  | 75 350 000 | 75 350 000 |
-| + |  | 94 367 786 | 0 |  |  | 94 367 786 |
-| 03 | Soutien au programme | 5 000 000 |  |  | 5 000 000 | 5 000 000 |
-| + |  | 1 731 660 | 290 944 | 16 744 |  | 2 039 348 |
-| Total des CP prévus en LFI |  | 133 420 000 | 22 580 000 |  | 156 000 000 | 156 000 000 |
-| Total des CP consommés |  | 175 864 007 | 52 542 089 | 16 744 |  | 228 422 840 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Dispositifs de contrôle | Prévision LFI 2011 | 75 650 000 | 0 |  | 75 650 000 | 75 650 000 |
+| + |  | Consommation 2011 | 79 764 561 | 52 251 145 |  |  | 132 015 706 |
+| 02 | Centre National de Traitement | Prévision LFI 2011 | 52 770 000 | 22 580 000 |  | 75 350 000 | 75 350 000 |
+| + |  | Consommation 2011 | 94 367 786 | 0 |  |  | 94 367 786 |
+| 03 | Soutien au programme | Prévision LFI 2011 | 5 000 000 |  |  | 5 000 000 | 5 000 000 |
+| + |  | Consommation 2011 | 1 731 660 | 290 944 | 16 744 |  | 2 039 348 |
+| Total des CP prévus en LFI |  |  | 133 420 000 | 22 580 000 |  | 156 000 000 | 156 000 000 |
+| Total des CP consommés |  |  | 175 864 007 | 52 542 089 | 16 744 |  | 228 422 840 |
 <!-- /tableau -->
 
 <!-- p. 25 -->
@@ -695,22 +689,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 ### ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-<!-- tableau id=p027-t221 pages=27 -->
+<!-- tableau id=p027-t221 pages=27 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action / sous-action Prévision LFI Consommation |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Dispositifs de contrôle |  | 108 401 050 | 108 401 050 |  | 108 401 050 | 108 401 050 |
-| + |  |  | 131 588 831 | 131 588 831 |  | 128 813 888 | 128 813 888 |
-| 02 | Centre National de Traitement |  | 64 703 950 | 64 703 950 |  | 64 703 950 | 64 703 950 |
-| + |  |  | 64 703 950 | 64 703 950 |  | 64 703 950 | 64 703 950 |
-| 03 | Soutien au programme |  | 2 895 000 | 2 895 000 |  | 2 895 000 | 2 895 000 |
-| + |  |  | 3 752 584 | 3 752 584 |  | 4 189 468 | 4 189 468 |
-| Total des crédits prévus en LFI |  |  | 176 000 000 | 176 000 000 |  | 176 000 000 | 176 000 000 |
-| Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+28 120 365 | \+28 120 365 | 0 | \+93 804 630 | \+93 804 630 |
-| Total des crédits ouverts |  | 0 | 204 120 365 | 204 120 365 | 0 | 269 804 630 | 269 804 630 |
-| Total des crédits consommés |  |  | 200 045 365 | 200 045 365 |  | 197 707 306 | 197 707 306 |
-| Crédits ouverts - crédits consommés |  | 0 | \+4 075 000 | \+4 075 000 | 0 | \+72 097 324 | \+72 097 324 |
+| Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 01 | Dispositifs de contrôle | Prévision LFI |  | 108 401 050 | 108 401 050 |  | 108 401 050 | 108 401 050 |
+| + |  | Consommation |  | 131 588 831 | 131 588 831 |  | 128 813 888 | 128 813 888 |
+| 02 | Centre National de Traitement | Prévision LFI |  | 64 703 950 | 64 703 950 |  | 64 703 950 | 64 703 950 |
+| + |  | Consommation |  | 64 703 950 | 64 703 950 |  | 64 703 950 | 64 703 950 |
+| 03 | Soutien au programme | Prévision LFI |  | 2 895 000 | 2 895 000 |  | 2 895 000 | 2 895 000 |
+| + |  | Consommation |  | 3 752 584 | 3 752 584 |  | 4 189 468 | 4 189 468 |
+| Total des crédits prévus en LFI |  |  |  | 176 000 000 | 176 000 000 |  | 176 000 000 | 176 000 000 |
+| Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+28 120 365 | \+28 120 365 | 0 | \+93 804 630 | \+93 804 630 |
+| Total des crédits ouverts |  |  | 0 | 204 120 365 | 204 120 365 | 0 | 269 804 630 | 269 804 630 |
+| Total des crédits consommés |  |  |  | 200 045 365 | 200 045 365 |  | 197 707 306 | 197 707 306 |
+| Crédits ouverts - crédits consommés |  |  | 0 | \+4 075 000 | \+4 075 000 | 0 | \+72 097 324 | \+72 097 324 |
 <!-- /tableau -->
 
 (*) hors FDC et ADP pour les montants de la LFI
@@ -2321,17 +2315,17 @@ Tableau de financement abrégé (en milliers d’euros)
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
-<!-- tableau id=p073-t585 pages=73 unite="(en milliers d’euros)" -->
+<!-- tableau id=p073-t585 pages=73 unite="(en milliers d’euros)" lignes=Prévision|Consommation -->
 Avertissement : Les dépenses 2012 présentées par destination n’incluent pas les charges non décaissables comme les amortissements et les dépréciations d’actifs.
 
-| Destination Prévision Consommation | Personnel | Fonctionnement | Intervention | Investissement | Total |
-| --- | --- | --- | --- | --- | --- |
-| Déploiement du procès-verbal électronique | 800 | 23 480 | 0 | 4 615 | 28 895 |
-| + | 654 | 19 554 | 0 | 6 798 | 27 006 |
-| Radars | 1 600 | 63 695 | 0 | 13 956 | 79 251 |
-| + | 1 308 | 68 154 | 0 | 11 539 | 81 001 |
-| Total des crédits prévus | 2 400 | 87 175 | 0 | 18 571 | 108 146 |
-| Total des crédits consommés | 1 962 | 87 708 | 0 | 18 337 | 108 007 |
+| Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| Déploiement du procès-verbal électronique | Prévision | 800 | 23 480 | 0 | 4 615 | 28 895 |
+| + | Consommation | 654 | 19 554 | 0 | 6 798 | 27 006 |
+| Radars | Prévision | 1 600 | 63 695 | 0 | 13 956 | 79 251 |
+| + | Consommation | 1 308 | 68 154 | 0 | 11 539 | 81 001 |
+| Total des crédits prévus |  | 2 400 | 87 175 | 0 | 18 571 | 108 146 |
+| Total des crédits consommés |  | 1 962 | 87 708 | 0 | 18 337 | 108 007 |
 <!-- /tableau -->
 
 <!-- p. 74 -->
