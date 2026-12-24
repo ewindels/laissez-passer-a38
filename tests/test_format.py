@@ -70,6 +70,16 @@ class TestFormatMarkdown(unittest.TestCase):
         self.assertEqual(blocs[2]["legende_de"], "p012-t243")
         self.assertEqual(blocs[4]["note_de"], "p012-t243")
 
+    def test_termes_des_lignes(self):
+        t = {"id": "t1", "termes": ["LFI 2025", "PLF 2026"], "chemins": [["Programme"], [], ["AE"]],
+             "lignes": [["851 – Prêts", "LFI 2025", "1 000"], ["concourant", "PLF 2026", "600"],
+                        ["au commerce", "", ""], ["852 – Dettes", "PLF 2026", "211"]]}
+        md = fmt.ecrire_tableau(t, niveaux=[(1, False), (1, True), (1, True), (1, False)])
+        self.assertIn('lignes="LFI 2025|PLF 2026"', md)
+        lu = fmt.lire(document(md))[1][2]["tableau"]
+        self.assertEqual((lu["termes"], lu["colonne_termes"]), (t["termes"], 1))
+        self.assertEqual([r["terme"] for r in lu["rangees"]], ["LFI 2025", "PLF 2026", None, "PLF 2026"])
+
     def test_bruit_d_extraction(self):
         md = fmt.ecrire_tableau({"id": "t1", "chemins": [["A"]], "lignes": [["a\r\nb\x03"], ["  + c"]]})
         _, blocs = fmt.lire(fmt.ecrire_document(META, [{"type": "paragraphe", "texte": "x\x02y\rz"}, {"type": "tableau", "md": md}]))
@@ -102,6 +112,11 @@ class TestFormatMarkdown(unittest.TestCase):
             "<!-- tableau id=t1 forme=x -->\n" + grille + "<!-- /tableau -->",
             "attribut inconnu",
         )
+        termes = '<!-- tableau id=t1 lignes="A|B" -->\n| X |  | Y |\n| --- | --- | --- |\n'
+        self.refus(termes.replace("A|B", "A") + "| a | A | 1 |\n<!-- /tableau -->", "deux termes")
+        self.refus(termes + "| a | C | 1 |\n<!-- /tableau -->", "aucune colonne")
+        self.refus(termes + "| a | A | 1 |\n| + |  | 2 |\n<!-- /tableau -->", "a son terme")
+        self.refus(termes + "| a | B | 1 |\n| + | A | 2 |\n<!-- /tableau -->", "hors d'ordre")
         self.refus("<!-- tableau pages=1 -->\n" + grille + "<!-- /tableau -->", "un id")
         self.refus("<!-- tableau id=t1 -->\n" + grille, "non fermée")
         self.refus(
