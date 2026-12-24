@@ -778,7 +778,7 @@ Malgré une baisse de ces crédits non-maastrichtiens en LFI 2024 (12,53 % des C
 <!-- tableau id=p032-t491 pages=32-33 -->
 Tableau n° 5 :  crédits de paiement ouverts en LFI pour le PIA 3 et le plan France 2030 (en Md€ et en %) selon leur répartition entre crédits entrant ou non dans le déficit public
 
-| Année | Total des CP ouverts en LFI › hors transferts (Md€) | Dont crédits maastrichtiens › en Md€ | Dont crédits maastrichtiens › en % | Dont crédits non maastrichtiens › en Md€ | Dont crédits non maastrichtiens › en % |
+| Année | Total des CP ouverts en LFI hors transferts (Md€) | Dont crédits maastrichtiens › en Md€ | Dont crédits maastrichtiens › en % | Dont crédits non maastrichtiens › en Md€ | Dont crédits non maastrichtiens › en % |
 | --- | --- | --- | --- | --- | --- |
 | 2018 | 1,08 | 0,33 | 30,52 | 0,75 | 69,48 |
 | 2019 | 1,05 | 0,70 | 66,65 | 0,35 | 33,35 |
@@ -1235,7 +1235,7 @@ Tableau n° 12 : enveloppes et niveau d’exécution des FSPJ de la mission (en 
 COUR DES COMPTES
 
 <!-- tableau id=p048-t114 pages=48 -->
-| Programme | Nom | AE | CP |  | Engagé › (au T3) | Décaissé (T4) |
+| Programme | Nom | AE | CP |  | Engagé (au T3) | Décaissé (T4) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | French tech souveraineté (2020) | 900 | 700 | 391 |  | 374 |
 |  | Fond Deep Tech (2023) | 145 | 145 | 100 |  | 0 |
@@ -1297,7 +1297,7 @@ En 2024, les retours financiers présentés dans le rapport relatif aux investis
 <!-- tableau id=p050-t408 pages=50 -->
 Tableau n° 13 : retours financiers réalisés et prévisionnels par nature pour tous les PIA et France 2030 (en M€)
 
-| Type de retour | Nature des retours | Retours › réalisés › 2010 - › 2023 | 2024 | Retours prévisionnels | Retours prévisionnels › 2025 | Retours prévisionnels › 2026 | Retours prévisionnels › 2027 | Retours prévisionnels › À partir de 2028 | Total |
+| Type de retour | Nature des retours | Retours réalisés › 2010 - › 2023 | 2024 | Retours prévisionnels | Retours prévisionnels › 2025 | Retours prévisionnels › 2026 | Retours prévisionnels › 2027 | Retours prévisionnels › À partir de 2028 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prêts | Prêts | 2 397 |  | 114,1 | 211,3 | 25,9 | 24,7 | 86,8 | 2 859,8 |
 | Aides d’État | Avances remboursables, redevances | 878 |  | 275,6 | 311,6 | 999* | 1 032** | 1095,4*** | 4591,6 |
@@ -1516,7 +1516,7 @@ Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution b
 <!-- tableau id=p062-t168 pages=62 -->
 Annexe n° 2 : programmation financière prévisionnelle avec réserve et engagements auprès des bénéficiaires finaux, par objectifs et leviers au 31 décembre 2023 et 2024 (en Md€)
 
-|  | Ventilation par objectifs et leviers France 2030 en › Md€ | Ventilation par objectifs et leviers France 2030 en › Md€ | Ventilation par objectifs et leviers France 2030 en › Md€ | Programmation 2023 › Enveloppe au 31 décembre 2023 | Programmation 2023 › Engagement auprès des bénéficiaires finaux au 31 décembre 2023 | Programmation 2024 › Enveloppe au 31 décembre 2024 | Programmation 2024 › Engagement auprès des bénéficiaires finaux au 31 décembre 2024 |
+|  | Ventilation par objectifs et leviers France 2030 en Md€ | Ventilation par objectifs et leviers France 2030 en Md€ | Ventilation par objectifs et leviers France 2030 en Md€ | Programmation 2023 › Enveloppe au 31 décembre 2023 | Programmation 2023 › Engagement auprès des bénéficiaires finaux au 31 décembre 2023 | Programmation 2024 › Enveloppe au 31 décembre 2024 | Programmation 2024 › Engagement auprès des bénéficiaires finaux au 31 décembre 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectifs |  | 1 | Faire émerger en France d’ici 2030 des réacteurs nucléaires de petite taille, innovants et avec une meilleure gestion des déchets | 0,90 | 0,59 | 0,90 | 0,63 |
 | + |  | 2 | Faire de la France le leader de l'hydrogène décarboné et développer des technologies d’ENR à la pointe | 2,89 | 2,14 | 2,89 | 1,47 |
@@ -1611,7 +1611,7 @@ ANNEXES
 <!-- tableau id=p065-t161 pages=65 -->
 Annexe n° 5 : flux extra-budgétaire par opérateur et par programme au 31 décembre 2024 (en Md€)
 
-| Plan France 2030 | Ademe › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › Ademe › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › ANR › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › ANR › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › Bpifrance+ CNES › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › Bpifrance+ CNES › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › CDC › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › CDC › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › Autres (État) › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › Autres (État) › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › Total › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › Total › Reste à engage r | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires › finaux) › Total › D |
+| Plan France 2030 | Ademe › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Ademe › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › ANR › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › ANR › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Bpifrance+ CNES › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Bpifrance+ CNES › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › CDC › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › CDC › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Autres (État) › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Autres (État) › D | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Total › E | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Total › Reste à engage r | Cycle opérationnel engagements et décaissements au 31 décembre 2024 (opérateurs-bénéficiaires finaux) › Total › D |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 424 |  | 3,03 | 0,38 | 4,67 | 1,50 | 16,20 | 4,13 | 1,55 | 0,58 | 1,10 | 0,42 | 26,56 | 13,87 | 7,00 |
 | › 424.1 |  | - | - | 2,11 | 0,47 | - | - | - | - | - | - | 2,11 | 0,09 | 0,47 |

@@ -1423,7 +1423,7 @@ ANNEXES
 <!-- tableau id=p057-t150 pages=57 -->
 Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
 
-| Libellé | Libellé | 2022 | 2022 | 2023 | 2023 |  | Évolution spontanée › En › Md€ | Évolution spontanée › En % | Évolution spontanée › En % |
+| Libellé | Libellé | 2022 | 2022 | 2023 | 2023 |  | Évolution spontanée › En Md€ | Évolution spontanée › En % | Évolution spontanée › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu | 1,0 |  | 1,3 |  | 0,3 |  | 33,0 % |  |
 |  | Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes | 4,0 |  | 5,0 |  | 0,9 |  | 23,2 % |  |

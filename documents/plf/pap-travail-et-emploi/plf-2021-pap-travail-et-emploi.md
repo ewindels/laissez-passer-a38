@@ -1959,7 +1959,7 @@ PLF 2021 - montant des aides au poste
 <!-- tableau id=p059-t348 pages=59 -->
 AI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x [(2) x (1+ (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x [(2) x (1+ (3)] |
 | --- | --- | --- | --- |
 | 20 500 | 1 393 € | 5% | 29,97 M€ |
 <!-- /tableau -->
@@ -1977,7 +1977,7 @@ Ce sont 35 800 aides au poste qui sont financées dans le PLF 2021.
 <!-- tableau id=p059-t559 pages=59 -->
 ACI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 35 800 | 20 582 € | 5% | 773,68 M€ |
 <!-- /tableau -->
@@ -1993,7 +1993,7 @@ Les entreprises d’insertion bénéficient d’une aide au poste (article R. 51
 <!-- tableau id=p059-t729 pages=59 -->
 EI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 18 000 | 10 719 € | 5% | 202,6 M€ |
 <!-- /tableau -->
@@ -2010,7 +2010,7 @@ Les entreprises de travail temporaire d’insertion bénéficient d’une aide a
 <!-- tableau id=p060-t172 pages=60 -->
 ETTI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 16 000 | 4 784 € | 10% | 68,9 M€ |
 <!-- /tableau -->
@@ -2026,7 +2026,7 @@ La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel 
 <!-- tableau id=p060-t379 pages=60 -->
 EITI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 1 500 | 5 653 € | 0% | 8,48 M€ |
 <!-- /tableau -->
@@ -2040,7 +2040,7 @@ Le Pacte d’ambition prévoit également des innovations permettant un élargis
 Les contrats de professionnalisation inclusion sont des dispositifs expérimentaux qui bénéficient d'une aide État/Pôle emploi de 4 000 € par contrat. Le contrat de professionnalisation fournira une solution de qualification aujourd’hui difficilement accessible pour une personne en parcours.
 
 <!-- tableau id=p060-t622 pages=60 -->
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 2 000 | 4 000 € | 0% | 8,00 M€ |
 <!-- /tableau -->
@@ -2053,7 +2053,7 @@ Avec une aide au poste réduite en remplacement du dispositif actuel de renouvel
 <!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
 <!-- tableau id=p061-t133 pages=61 -->
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 700 | 12 702 € | 0 % | 8,89 M€ |
 <!-- /tableau -->
@@ -2063,7 +2063,7 @@ Avec une aide au poste réduite en remplacement du dispositif actuel de renouvel
 Cette aide financière est destinée à l’accompagnement des créateurs d’entreprise. Elle consiste à financer 50% du coût de l’accompagnement par les réseaux, spécialisés dans l’accompagnement à l’entrepreneuriat et à la création d’activité des demandeurs d’emplois, de jeunes travailleurs indépendants par an à compter de 2020. Cette mesure complétera le programme d’accélérateur « entrepreneuriat pour tous » 2019-2022 porté par la BPI et financé par le PIC qui vise à soutenir les structures d’aide à la création d’activité des résidents des QPV.
 
 <!-- tableau id=p061-t296 pages=61 -->
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 10 000 | 1 000 € | 0,00 % | 10 M€ |
 <!-- /tableau -->
@@ -2145,7 +2145,7 @@ Les montants d’aide au poste déterminés pour l’année 2021 sont les suivan
 <!-- tableau id=p063-t144 pages=63 -->
 MAD
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 27 036 | 14 839 € | 401,19 M€ |
 <!-- /tableau -->
@@ -2157,7 +2157,7 @@ Le coût total des aides au poste finançant l’embauche en CDI des salariés d
 <!-- tableau id=p063-t309 pages=63 -->
 MAD
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 1 600 | 4 178 € | 6,68 M€ |
 <!-- /tableau -->
@@ -2169,7 +2169,7 @@ MAD
 <!-- tableau id=p063-t498 pages=63 -->
 CDD Tremplin
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 3 500 | 10 719 € | 5% | 39,39 M€ |
 <!-- /tableau -->
@@ -2181,7 +2181,7 @@ CDD Tremplin
 <!-- tableau id=p063-t650 pages=63 -->
 EA TT
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 2 000 | 4 557 € | 9,11 M€ |
 <!-- /tableau -->
@@ -2196,7 +2196,7 @@ EA TT
 <!-- tableau id=p064-t132 pages=64 -->
 EA pro-inclusion
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 500 | 12 207 € | 6,10 M€ |
 <!-- /tableau -->
@@ -2208,7 +2208,7 @@ EA pro-inclusion
 <!-- tableau id=p064-t296 pages=64 -->
 EA pénitentiaires
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 150 | 14 839 € | 2,23 M€ |
 <!-- /tableau -->

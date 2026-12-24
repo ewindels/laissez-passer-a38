@@ -1008,7 +1008,7 @@ Généralisation du revenu de solidarité active
 <!-- tableau id=p042-t585 pages=42 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Expérimentation du revenu de solidarité active | 17 100 000 |  | 0 | \+17 100 000 | \+30 000 000 |
 | Autres expériences en matière sociale et d’économie sociale | 10 000 000 |  | \+1 585 271 | \+11 585 271 | \+16 279 614 |
@@ -1666,7 +1666,7 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- tableau id=p069-t173 pages=69 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 294 527 564 |  |  | 1 294 840 311 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -1919,7 +1919,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p077-t409 pages=77 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -1978,7 +1978,7 @@ Protection des enfants et des familles
 <!-- tableau id=p078-t600 pages=78 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence au sein du programme entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- |
 | Accompagnement des familles dans leur rôle de parents | 15 500 000 | \+10 233 871 | \+25 733 871 | \+33 839 075 |
 | Soutien en faveur des familles monoparentales | 601 476 989 | \+1 415 740 | \+602 892 729 | \+1 021 558 835 |
@@ -2719,7 +2719,7 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- tableau id=p105-t173 pages=105 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 8 192 084 155 |  |  | 8 198 242 725 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -3061,7 +3061,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p117-t165 pages=117 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -3135,7 +3135,7 @@ Pilotage du programme
 <!-- tableau id=p118-t628 pages=118 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Évaluation et orientation personnalisée des personnes handicapées | 14 100 000 |  | \+96 922 955 | \+111 022 955 | \+95 252 689 |
 | Incitation à l’activité professionnelle | 2 481 100 000 |  | \+5 600 251 | \+2 486 700 251 | \+2 349 945 350 |
@@ -3895,7 +3895,7 @@ Les prestations sociales obligatoires représentent une dépense de 70 200 €. 
 <!-- tableau id=p145-t173 pages=145 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 28 336 828 |  |  | 28 496 137 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -4177,7 +4177,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p152-t171 pages=152 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Accès des femmes aux responsabilités et à la prise de décision | 529 922 | \+1 191 794 | \+308 303 | \+2 030 019 | \+1 614 166 |
 | Égalité professionnelle | 5 513 647 | \+6 117 878 | \+772 106 | \+12 403 631 | \+11 349 591 |
@@ -5062,7 +5062,7 @@ Les contrats de projets Etat régions de ce programme concernent l’observation
 <!-- tableau id=p185-t173 pages=185 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 076 696 099 |  |  | 1 071 949 996 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -5735,7 +5735,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p200-t171 pages=200 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | État-major de l’administration sanitaire et sociale | 54 190 821 | \+12 654 234 | -7 446 812 | \+59 398 243 | \+61 386 956 |
 | Statistiques, études et recherche | 34 493 648 | \+8 967 773 | -43 461 421 | 0 | 0 |

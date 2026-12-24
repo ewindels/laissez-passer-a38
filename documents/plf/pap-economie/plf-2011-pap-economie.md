@@ -191,7 +191,7 @@ Indicateur 220-2.1 Pourcentage de communes pour lesquelles l’enquête de recen
 <!-- tableau id=p011-t348 pages=11 -->
 Indicateur 134-1.2 : Taux de pérennité à 3 ans des entreprises aidées
 
-| Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 134) › a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO-GARANTIE l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité › points | Prévision 2011 › >10 (génération 2006) |
+| Sous-indicateur (voir le détail dans la présentation de l’objectif n° 1 du programme n° 134) a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO-GARANTIE l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité points | Prévision 2011 › >10 (génération 2006) |
 | --- | --- | --- |
 | b) Taux de pérennité à 3 ans des entreprises aidées par le FISAC | % | 91 |
 <!-- /tableau -->
@@ -397,7 +397,7 @@ CRE, Autorité de la concurrence) (objectif 5). RÉCAPITULATION DES OBJECTIFS ET
 <!-- tableau id=p022-t254 pages=22 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 35 124 208 | 17 400 000 |  | 109 000 000 | 161 524 208 |  |
 | 03 | Actions en faveur des entreprises industrielles | 93 891 637 | 41 130 128 |  | 95 557 423 | 230 579 188 | 285 000 |
@@ -423,7 +423,7 @@ CRE, Autorité de la concurrence) (objectif 5). RÉCAPITULATION DES OBJECTIFS ET
 <!-- tableau id=p023-t254 pages=23 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 35 124 208 | 17 400 000 |  | 109 000 000 | 161 524 208 |  |
 | 03 | Actions en faveur des entreprises industrielles | 93 891 637 | 41 129 690 |  | 108 048 968 | 243 070 295 | 285 000 |
@@ -451,7 +451,7 @@ CRE, Autorité de la concurrence) (objectif 5). RÉCAPITULATION DES OBJECTIFS ET
 <!-- tableau id=p024-t255 pages=24 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 34 957 964 | 20 560 000 |  | 133 521 240 | 189 039 204 |  |
 | 03 | Actions en faveur des entreprises industrielles | 93 645 411 | 61 906 939 |  | 106 165 264 | 261 717 614 | 264 000 |
@@ -477,7 +477,7 @@ CRE, Autorité de la concurrence) (objectif 5). RÉCAPITULATION DES OBJECTIFS ET
 <!-- tableau id=p025-t254 pages=25 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 34 957 964 | 20 560 000 |  | 118 607 018 | 174 124 982 |  |
 | 03 | Actions en faveur des entreprises industrielles | 93 645 411 | 61 906 477 |  | 106 365 499 | 261 917 387 | 264 000 |
@@ -1542,7 +1542,7 @@ Source des données : DG TRESOR / OSEO-Garantie Avertissement : Il a été proc�
 <!-- tableau id=p058-t359 pages=58 -->
 indicateur de la mission
 
-| a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO-GARANTIE l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité › points | 2008 Réalisation › 7,8 (génération 2003) | 2009 Réalisation › 9 (génération 2004) | 2010 Prévision PAP 2010 › >20* | 2010 Prévision actualisée › >10 (génération 2005) | 2011 Prévision › >10 (génération 2006) | 2013 Cible › ≥ 10 |
+| a) Ecart entre le taux de pérennité à 3 ans des entreprises nouvelles aidées par OSEO-GARANTIE l’année de leur création et le taux de pérennité à 3 ans des entreprises créées en France | Unité points | 2008 Réalisation › 7,8 (génération 2003) | 2009 Réalisation › 9 (génération 2004) | 2010 Prévision PAP 2010 › >20* | 2010 Prévision actualisée › >10 (génération 2005) | 2011 Prévision › >10 (génération 2006) | 2013 Cible › ≥ 10 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | b) Taux de pérennité à 3 ans des entreprises aidées par le FISAC | % | 94 | 90,8 |  | 91 | 91 | 92 |
 <!-- /tableau -->
@@ -1809,7 +1809,7 @@ Le traitement de certains différends et plaintes est soumis à délais tandis q
 <!-- tableau id=p065-t626 pages=65 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés › pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A+ | 743 | 705 | -38 | 83 499 180 |
 | Catégorie A | 2 480 | 2 462 | -18 | 187 646 486 |
@@ -1835,7 +1835,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p066-t246 pages=66 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées › prévues | dont primo- › recrutements | Sorties › prévues | dont départs en retraite | dont autres › départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ | 67 | 26 | 103 | 38 | 61 | -36 |
 | Catégorie A | 177 | 72 | 175 | 70 | 105 | -11 |
@@ -2171,7 +2171,7 @@ Afin de mettre en œuvre la mesure décidée par le comité interministériel de
 <!-- tableau id=p074-t173 pages=74 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 129 790 650 |  |  | 1 124 797 863 |  |
 |  | 706 628 310 |  |  | 701 635 523 |  |
@@ -3104,7 +3104,7 @@ Le titre 6 versé à des opérateurs depuis le programme 134 correspond aux cré
 <!-- tableau id=p102-t472 pages=102 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -3999,7 +3999,7 @@ SERVICES DU PREMIER MINISTRE
 <!-- tableau id=p123-t168 pages=123 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Moyens des politiques du tourisme et actions en faveur des PME, du commerce, de l’artisanat et des services et des professions libérales | 161 524 208 | \+64 161 040 | \+11 657 534 | 237 342 782 | 255 016 074 |
 | Actions en faveur des entreprises industrielles | 243 355 295 | -85 629 373 | -56 809 188 | 100 916 734 | 105 900 405 |
@@ -4136,7 +4136,7 @@ Selon les estimations de l’Organisation Mondiale du Tourisme, après une anné
 <!-- tableau id=p130-t254 pages=130 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | 34 758 261 | 5 100 000 | 39 858 261 |  |
 | 02 | Économie du tourisme et développement de l’activité touristique | 3 499 748 | 5 867 460 | 9 367 208 |  |
@@ -4149,7 +4149,7 @@ Selon les estimations de l’Organisation Mondiale du Tourisme, après une anné
 <!-- tableau id=p130-t429 pages=130 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | 34 758 261 | 5 100 000 | 39 858 261 |  |
 | 02 | Économie du tourisme et développement de l’activité touristique | 2 059 748 | 5 699 460 | 7 759 208 |  |
@@ -4548,7 +4548,7 @@ Pour les huit régions dans lesquelles un volet Tourisme n’est pas inclus dans
 <!-- tableau id=p146-t173 pages=146 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 61 753 688 |  |  | 61 132 481 |  |
 |  | 61 753 688 |  |  | 61 132 481 |  |
@@ -4759,7 +4759,7 @@ La dotation du GIE Atout-France, d'un montant de 34,8M€ comprend en 2011 un mo
 <!-- tableau id=p152-t559 pages=152 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -4931,7 +4931,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p156-t630 pages=156 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Promotion de l’image touristique de la France et de ses savoir-faire | 39 858 261 |  | \+8 303 160 | 48 161 421 | 51 200 845 |
 | Économie du tourisme et développement de l’activité touristique | 7 759 208 |  | \+22 972 077 | 30 731 285 | 34 899 838 |
@@ -5419,7 +5419,7 @@ La construction de l’indicateur s’appuie sur les données collectées depuis
 <!-- tableau id=p179-t417 pages=179 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés › pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A+ | 345 | 338 | -7 | 42 186 806 |
 | Catégorie A | 1 125 | 1 127 | \+2 | 100 832 389 |
@@ -5706,7 +5706,7 @@ Par ailleurs, l’action sociale ministérielle et interministérielle (aide aux
 <!-- tableau id=p186-t173 pages=186 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 429 971 589 |  |  | 420 307 447 |  |
 |  | 68 311 210 |  |  | 58 647 068 |  |
@@ -6072,7 +6072,7 @@ Action régionale
 <!-- tableau id=p196-t171 pages=196 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Infrastructure statistique | 144 431 144 | \+57 529 730 | \+19 911 654 | 221 872 528 | 211 788 402 |
 | Information sur les entreprises et synthèses économiques | 59 005 220 | \+27 756 669 | \+9 606 880 | 96 368 769 | 79 893 608 |
@@ -6184,7 +6184,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p201-t254 pages=201 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 56 339 524 | 339 640 309 |  | 200 000 | 396 179 833 | 1 500 000 |
 | 02 | Développement international de l’économie française | 74 773 056 | 20 487 404 | 2 097 071 |  | 97 357 531 | 100 000 |
@@ -6197,7 +6197,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p201-t429 pages=201 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 56 339 524 | 339 640 309 |  | 200 000 | 396 179 833 | 1 500 000 |
 | 02 | Développement international de l’économie française | 74 773 056 | 20 487 404 | 2 097 071 |  | 97 357 531 | 100 000 |
@@ -6215,7 +6215,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p202-t255 pages=202 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 54 074 914 | 156 083 342 |  | 178 699 | 210 336 955 |  |
 | 02 | Développement international de l’économie française | 94 228 907 | 25 650 666 | 2 203 950 |  | 122 083 523 |  |
@@ -6228,7 +6228,7 @@ La finalité du programme est d’aider l’exécutif à concevoir et à mettre 
 <!-- tableau id=p202-t429 pages=202 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 54 074 914 | 156 330 721 |  | 178 982 | 210 584 617 |  |
 | 02 | Développement international de l’économie française | 94 228 907 | 25 691 320 | 2 207 443 |  | 122 127 670 |  |
@@ -6680,7 +6680,7 @@ AE = CP
 <!-- tableau id=p216-t691 pages=216 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées › prévues | dont primo- › recrutements | Sorties prévues | dont départs › en retraite | dont autres départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ | 52 | 26 | 51 | 7 | 29 | 1 |
 | Catégorie A | 47 | 38 | 70 | 11 | 35 | -23 |
@@ -6957,7 +6957,7 @@ L’action sociale ministérielle et interministérielle (aides aux familles, lo
 <!-- tableau id=p223-t173 pages=223 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 352 468 143 |  |  | 350 821 955 |  |
 |  | 189 896 441 |  |  | 188 250 253 |  |
@@ -7320,7 +7320,7 @@ DE L’ETAT
 <!-- tableau id=p232-t692 pages=232 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 397 679 833 |  | \+21 087 961 | 418 767 794 | 210 931 439 |
 | Développement international de l’économie française | 97 457 531 |  | \+1 883 153 | 99 340 684 | 123 964 309 |

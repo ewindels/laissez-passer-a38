@@ -328,7 +328,7 @@ Cette part diminue très légèrement par rapport au PLF 2015 de 0,1 point. Cett
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p015-t508 pages=15 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P167 – Liens entre la Nation et son armée | 37 558 |  | \+114 198 | 151 756 | \+304,1 % |
 | › P167_01 – Journée défense et citoyenneté | 15 299 |  | \+114 198 | 129 497 | \+746,4 % |
@@ -1469,7 +1469,7 @@ SYNTHÈSE PAR OS ET PAR TITRE (M€)
 Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) associés aux hypothèses d'engagements 2014 et 2015 sont construits sur la base d'une ressource incluant les crédits ouverts en loi de finances initiale, les fonds de concours ou attributions de produits attendus et les reports de crédits issus des gestions précédentes. Ces échéanciers ne préjugent pas de l'exécution effective des années concernées.
 
 <!-- tableau id=p051-t625 pages=51 -->
-| Opérations › stratégiques | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
+| Opérations stratégiques | Engagements › RàP à fin 2014 | Engagements › Eng 2015 | Engagements › Eng 2016 | Paiements › 2015 | Paiements › 2016 | Paiements › 2017 | Paiements › 2018 | Paiements › >2018 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Reconnaissance et réparation | 0,02 |  |  | 0,02 | - | - | - | - | 0,02 |
 |  |  | 2 593,30 |  | 2 593,30 | - | - | - | - | 2 593,30 |
@@ -3066,7 +3066,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 <!-- tableau id=p090-t345 pages=90 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 › sur AE antérieures à 2016 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
 | 298 250 | 298 250 |  |  |  |
 | AE nouvelles pour 2016 | CP demandés sur AE nouvelles en 2016 | Estimation des CP 2017 sur AE nouvelles en 2016 | Estimation des CP 2018 sur AE nouvelles en 2016 | Estimation des CP au-delà de 2018 |

@@ -819,7 +819,7 @@ Le taux de défaillance est de 11,73 % en 2024 (contre 7,3 % en 2023) en rapport
 <!-- tableau id=p032-t362 pages=32 -->
 garanti par l’État octroyés par taille d’entreprise – 31 décembre 2024
 
-| Taille | Octroi › Nb de dossiers de PGE | Octroi › Encours (Md€) | Remboursement › Nb restant de dossiers de PGE et part du total* (en %) | Remboursement › Part (en %) de PGE remboursés en intégralité | Remboursement › Capital restant dû en Md€ | Remboursement › % de PGE avec durée maximale de rembour-sement | Remboursement › Part (en %) d’entreprises avec différé supplémen-taire | Appels en › garantie cumulés (M€, % du montant octroyé) |
+| Taille | Octroi › Nb de dossiers de PGE | Octroi › Encours (Md€) | Remboursement › Nb restant de dossiers de PGE et part du total* (en %) | Remboursement › Part (en %) de PGE remboursés en intégralité | Remboursement › Capital restant dû en Md€ | Remboursement › % de PGE avec durée maximale de rembour-sement | Remboursement › Part (en %) d’entreprises avec différé supplémen-taire | Appels en garantie cumulés (M€, % du montant octroyé) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | GE | 384 | 16,21 | 117 (0,02 %) | 63,54 % | 1,23 | 30,5 % | 0 % | 78,8 (0,48 %) |
 | ETI | 15 293 | 39,96 | 8 940 (1,59 %) | 41,11 % | 11,17 | 56,8 % | 50 % | 923 (2,31 %) |
@@ -950,7 +950,7 @@ Concernant les autres garanties que les PGE dans l’action 3 « financement des
 <!-- tableau id=p037-t286 pages=37 -->
 (en M€)
 
-| Dispositifs | Maximal garanti | Nominal sur lequel portent les garanties | Nominal Fin 2022 | Nominal Fin 202321 |  | Appels et › dépenses › budgétaires › en 2024 |
+| Dispositifs | Maximal garanti | Nominal sur lequel portent les garanties | Nominal Fin 2022 | Nominal Fin 202321 |  | Appels et dépenses budgétaires en 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action 3 - Financement des entreprises et industrie |  |  |  |  |  |  |
 | PGE Résilience | 300 000 | 144 500 au 30 septembre 2023 | 400 | 1 641 | 23,2 |  |
@@ -1315,7 +1315,7 @@ ANNEXES
 <!-- tableau id=p053-t161 pages=53 -->
 l’exécution budgétaire 2023
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour |  | Appréciation par › la Cour du degré › de mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 |  | (Recommandation nouvelle) | Un amendement en première lecture au Sénat a supprimé le programme. |  |  | Mise en œuvre Recommandation levée |  |
 |  |  | Mettre fin à la budgétisation de l’amortissement de la dette covid |  |  |  |  |  |

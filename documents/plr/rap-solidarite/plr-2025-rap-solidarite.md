@@ -1017,7 +1017,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p031-t407 pages=31 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/2025 |  | 451 420 |  | 451 420 |  |  |  |  |
 | 08/2025 |  | 1 |  | 1 |  |  |  |  |
@@ -1055,7 +1055,7 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 <!-- tableau id=p032-t136 pages=32 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/07/2025 |  |  |  |  |  | 18 034 300 |  | 18 034 300 |
 | 03/12/2025 |  |  |  |  |  | 159 000 |  | 159 000 |
@@ -1067,7 +1067,7 @@ DECRETS DE TRANSFERT
 <!-- tableau id=p032-t278 pages=32 -->
 DECRETS DE VIREMENT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11/07/2025 |  |  |  |  |  | 538 000 |  | 288 000 |
 | 03/12/2025 |  |  |  |  |  | 312 976 |  | 312 976 |
@@ -2508,7 +2508,7 @@ Un total de 4,8 M€ en AE et 4,2 M€ en CP a été consommé pour financer des
 <!-- tableau id=p071-t199 pages=71 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public | 2 457 719 | 2 457 719 |  |  |  |  |
 | Transferts | 2 457 720 | 2 457 720 |  |  |  |  |
@@ -3545,7 +3545,7 @@ Ainsi, en 2025, les crédits consommés s’élèvent à 5,1 M€ en AE et CP.
 <!-- tableau id=p102-t199 pages=102 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 1 566 203 565 | 1 566 203 565 |  |  | 1 576 791 083 | 1 576 791 083 |
 | › Transferts | 1 566 203 565 | 1 566 203 565 |  |  | 1 576 791 083 | 1 576 791 083 |
@@ -4491,7 +4491,7 @@ De décembre 2023 à décembre 2025, 68 478 victimes ont bénéficié de l’AUU
 <!-- tableau id=p131-t199 pages=131 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ecoles d'art en Région (P361) | 520 | 520 |  |  | 500 | 500 |
 | › Transferts | 520 | 520 |  |  | 500 | 500 |

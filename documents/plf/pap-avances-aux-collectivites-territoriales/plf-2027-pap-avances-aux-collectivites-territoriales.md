@@ -200,7 +200,7 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 ##### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p011-t239 pages=11 lignes=2027|2028|2029 -->
-| Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Section : Avances aux collectivités et établissements publics, et aux collectivités régies par les articles 74 et 76 de la Constitution | 2027 |  | 206 000 000 | 206 000 000 | -206 000 000 |
 | + | 2028 |  | 206 000 000 | 206 000 000 | -206 000 000 |
@@ -441,7 +441,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p020-t236 pages=20 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 7 - Dépenses d’opérations financières | LFI 2026 | 206 000 000 |  | 206 000 000 |  |
 | + | PLF 2027 | 206 000 000 |  | 206 000 000 |  |
@@ -786,7 +786,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p033-t236 pages=33 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 7 - Dépenses d’opérations financières | LFI 2026 | 135 695 446 995 |  | 135 695 446 995 |  |
 | + | PLF 2027 | 140 226 061 986 |  | 140 226 061 986 |  |
@@ -1231,7 +1231,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p054-t236 pages=54 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 7 - Dépenses d’opérations financières | PLF 2027 | 7 050 256 234 |  | 7 050 256 234 |  |
 | + | Prévision indicative 2028 | 7 050 256 234 |  | 7 050 256 234 |  |

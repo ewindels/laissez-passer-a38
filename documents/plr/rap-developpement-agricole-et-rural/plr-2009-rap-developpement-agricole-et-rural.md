@@ -125,7 +125,7 @@ Ce compte d’affectation spéciale retrace :
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p008-t444 pages=8 -->
-| Programme - Ministre intéressé | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
+| Programme - Ministre intéressé | Recettes constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- |
 | Développement et transfert en agriculture |  | 48 788 652 |  |
 | Ministre de l’agriculture et de la pêche |  | 49 191 437 |  |
@@ -322,7 +322,7 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert (libellé modifié) | Prévision LFI 2008 |  | 90 000 000 | 90 000 000 | 90 000 000 |
 | + |  | Consommation 2008 |  | 93 707 999 |  | 93 707 999 |
@@ -337,7 +337,7 @@ OBJECTIF 1 Orienter les structures chargées du conseil vers l’adaptation des 
 <!-- tableau id=p018-t418 pages=18 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert (libellé modifié) | Prévision LFI 2008 |  | 98 000 000 | 98 000 000 | 98 000 000 |
 | + |  | Consommation 2008 |  | 90 001 374 |  | 90 001 374 |
@@ -414,7 +414,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement et transfert (libellé modifié) | 48 696 832 | 49 126 013 | 49 126 013 |  |  |
 | 02 | Fonction support | 91 820 | 65 424 | 65 424 |  |  |
@@ -898,7 +898,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p038-t236 pages=38 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Recherche appliquée et innovation (libellé modifié) | 67 751 611 | 62 875 403 | 62 875 403 |  |  |
 | 02 | Fonction support | 313 853 | 277 743 | 277 743 |  |  |

@@ -1274,7 +1274,7 @@ AE = CP
 <!-- tableau id=p049-t150 pages=49 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A + | 9 |  | 6 | 14 |  |  | 7 | 5 |
 | Catégorie A | 17 |  | 6 | 23 |  |  | 7 | 6 |
@@ -1700,7 +1700,7 @@ CREDITS DE PAIEMENT  (CP)
 <!-- tableau id=p058-t173 pages=58 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 646 628 214 |  |  | 627 404 473 |  |
 |  | 402 067 766 |  |  | 382 844 025 |  |
@@ -2551,7 +2551,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p080-t423 pages=80 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -3317,7 +3317,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p097-t168 pages=97 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Coordination du travail gouvernemental | 86 742 297 | \+68 994 385 | \+391 334 | 156 128 016 | 157 534 447 |
 | Coordination de la sécurité et de la défense | 237 095 815 |  | \+100 089 | 237 195 904 | 220 086 432 |
@@ -4283,7 +4283,7 @@ AE = CP
 <!-- tableau id=p131-t137 pages=131 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 3 | 3 | 6 | 6 |  |  | 8 | 3 |
 | Contractuels |  |  |  | 12 |  |  | 7 | 12 |
@@ -4646,7 +4646,7 @@ CREDITS DE PAIEMENT  (CP)
 <!-- tableau id=p138-t173 pages=138 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 147 727 988 |  |  | 92 254 098 |  |
 |  | 94 869 866 |  |  | 39 395 976 |  |
@@ -5075,7 +5075,7 @@ Défenseur des droits
 <!-- tableau id=p150-t168 pages=150 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Médiateur de la République (ancien) |  |  |  |  | 12 770 178 |
 | Commission nationale de l’informatique et des libertés | 17 322 769 |  |  | 17 322 769 | 16 014 168 |
@@ -5211,7 +5211,7 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 3
 <!-- tableau id=p155-t254 pages=155 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles | 92 882 672 | 6 000 000 | 98 882 672 | 3 359 000 |
 | 02 | Loyers et charges immobilières des administrations déconcentrées | 306 157 989 |  | 306 157 989 |  |
@@ -5223,7 +5223,7 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 3
 <!-- tableau id=p155-t408 pages=155 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles | 92 882 672 | 6 000 000 | 98 882 672 | 3 359 000 |
 | 02 | Loyers et charges immobilières des administrations déconcentrées | 348 657 989 |  | 348 657 989 |  |
@@ -5240,7 +5240,7 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 3
 <!-- tableau id=p156-t255 pages=156 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles | 86 570 411 |  |
 | 02 | Loyers et charges immobilières des administrations déconcentrées | 704 256 654 |  |
@@ -5252,7 +5252,7 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 3
 <!-- tableau id=p156-t409 pages=156 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Fonctionnement courant des directions départementales interministérielles | 86 822 415 |  |
 | 02 | Loyers et charges immobilières des administrations déconcentrées | 351 756 654 |  |
@@ -5456,7 +5456,7 @@ Exécution des prévisions : La valeur du ratio affichée en 2010 est une estima
 <!-- tableau id=p166-t173 pages=166 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 790 827 065 |  |  | 438 579 069 |  |
 |  | 790 827 065 |  |  | 438 579 069 |  |
@@ -5865,7 +5865,7 @@ DE L’ALIMENTATION
 <!-- tableau id=p172-t147 pages=172 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Fonctionnement courant des directions départementales interministérielles | 102 241 672 |  | -21 696 053 | 80 545 619 | 0 |
 | Loyers et charges immobilières des administrations déconcentrées | 348 657 989 |  | -348 657 989 | 0 | 0 |

@@ -281,7 +281,7 @@ Au total, 2015 a été une année d’inflexion dans la hausse continue des dép
 <!-- tableau id=p014-t251 pages=14 -->
 Tableau n° 2 :  Crédits autorisés, disponibles et exécutés par action (AE=CP, M€)
 
-|  | LFI | Crédits après › LFR et › régulation | Execution | Exe finale - LFI |
+|  | LFI | Crédits après › LFR et régulation | Execution | Exe finale - LFI |
 | --- | --- | --- | --- | --- |
 | P 195 - Régimes de retraite des mines, de la SEITA et divers | 1 525,1 | 1 509,8 | 1 509,8 | -15,3 |
 | 826 - Régimes de retraite fermés : Mines | 1 356,7 | 1 342,9 | 1 342,9 | -13,8 |

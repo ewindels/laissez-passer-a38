@@ -492,7 +492,7 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après le
 <!-- entete-page: 18 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p018-t126 pages=18 unite="(En millions €)" -->
-|  | Loi de finances › initiale | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Annulations | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Ouvertures | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Total net |
+|  | Loi de finances initiale | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Annulations | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Ouvertures | Loi de finances rectificative n° 2010-237 du 9 mars 2010 › Total net |
 | --- | --- | --- | --- | --- | --- |
 | BUDGET GÉNÉRAL |  |  |  |  |  |
 | › Dépenses |  |  |  |  |  |
@@ -537,7 +537,7 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après le
 <!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 EXPOSE GENERAL DES MOTIFS 19 -->
 
 <!-- tableau id=p019-t129 pages=19 unite="(En millions €)" -->
-| Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Annulations | Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Ouvertures | Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Total net | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Annulations | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Ouvertures | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Total net | Total des › prévisions pour 2010 |
+| Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Annulations | Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Ouvertures | Loi de finances rectificative n° 2010-463 du 7 mai 2010 › Total net | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Décrets d'avances et d'annulations | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Annulations | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Ouvertures | Loi de finances rectificative n° 2010-1658 du 29 décembre 2010 › Total net | Total des prévisions pour 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | -75 -75 0 | 75 75 0 | 0 0 0 0 | 0 | -6 297 -1 212 -2 631 -4 878 0 | 3 542 169 3 373 0 | -2 755 -1 212 -2 462 -1 505 0 | 409 403 102 821 90 552 421 672 3 122 |
 |  | -75 | 75 | 0 | 0 | -4 878 | 3 373 | -1 505 | 424 794 |
@@ -859,7 +859,7 @@ DE 2009 A 2010 ET DE 2010 A 2011 (en euros)
 <!-- tableau id=p028-t191 pages=28 -->
 MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 
-| Désignation | Prévisions › des lois de finances initiale et rectificative | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
+| Désignation | Prévisions des lois de finances initiale et rectificative | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
 | I. Autorisations d’engagement Budget général : Dépenses brutes A déduire : Remboursements et dégrèvements d’impôts | 411 217 - 90 552 | 9 148 | 80 | - 80 | 1 879 | - 1 879 |
 | Dépenses nettes | 320 665 | 9 148 | 80 | - 80 | 1 879 | - 1 879 |
@@ -889,7 +889,7 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 <!-- tableau id=p029-t191 pages=29 unite="(En millions €)" -->
 ET RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES
 
-| Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours | Modifications › de crédits liées à des plus-values de recettes | Autres modifications réglementaires | Crédits ouverts | Reports à la gestion suivante | Situation › avant l’intervention du projet de loi de règlement |
+| Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours | Modifications de crédits liées à des plus-values de recettes | Autres modifications réglementaires | Crédits ouverts | Reports à la gestion suivante | Situation avant l’intervention du projet de loi de règlement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31 | - 31 | 3 570 |  |  | 423 935 | - 10 910 | 413 025 |
 | + |  |  |  |  | - 90 552 |  | - 90 552 |
@@ -973,7 +973,7 @@ Pour leur part, les fonds de concours restent à un niveau comparable en exécut
 Les recettes fiscales, hors R & D, s'établissent à 253,6 milliards € contre 214,3 milliards € en 2009 (+ 18,3 %). Elles se composent de 343,5 milliards € de recettes fiscales brutes desquelles se déduisent 89,9 milliards € de remboursements et dégrèvements.
 
 <!-- tableau id=p033-t171 pages=33 -->
-| en milliards € | LFI › 2010 | LFR IV › 2010 | Niveau à la fin › décembre › 2010 | Niveau à la fin › décembre › 2009 | Variations en % › Exécution › 2010 / 2009 | Variations en % › Exécution › 2010 / 2009 |
+| en milliards € | LFI › 2010 | LFR IV › 2010 | Niveau à la fin décembre › 2010 | Niveau à la fin décembre › 2009 | Variations en % › Exécution › 2010 / 2009 | Variations en % › Exécution › 2010 / 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | Périmètre | Périmètre |
 |  |  |  |  |  | courant | constant |
@@ -1400,7 +1400,7 @@ Le total des produits régaliens nets atteint 253,9 milliards € (241,2 milliar
 <!-- tableau id=p045-t182 pages=45 unite="(En millions €)" -->
 IV. SYNTHESE GENERALE
 
-| Grandes rubriques budgétaires | Prévisions budgétaires (1) › Loi de finances initiale | Prévisions budgétaires (1) › Lois de finances initiale et rectificatives | Modifications réglementaires | Situation avant › l'intervention du projet de loi de règlement | Projet de loi de règlement › Recettes et dépenses | Projet de loi de règlement › Ajustements de crédits |
+| Grandes rubriques budgétaires | Prévisions budgétaires (1) › Loi de finances initiale | Prévisions budgétaires (1) › Lois de finances initiale et rectificatives | Modifications réglementaires | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Recettes et dépenses | Projet de loi de règlement › Ajustements de crédits |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ressources Budget général net des prélèvements et hors R & D | 163 064 | 170 755 |  | 170 755 | 171 949 |  |
 | Budgets annexes | 2 131 | 2 131 |  | 2 131 | 2 304 |  |
@@ -1750,7 +1750,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- tableau id=p059-t265 pages=59 -->
 1
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations › d'engagement › complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagement non › engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 728 270 407,12 |  |  | 52 831 745,88 |
 | › | - Action de la France en Europe et dans le monde |  | 1 792 757 161,57 |  |  | 50 555 170,43 |
@@ -1785,7 +1785,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- entete-page: 60 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p060-t114 pages=60 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations › d'engagement › complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagement non › engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Culture |  | 2 915 646 499,72 |  |  | 120 188 888,28 |
 | › | - Patrimoines |  | 1 214 654 204,77 |  |  | 110 274 398,23 |
@@ -1841,7 +1841,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- entete-page: ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 61 -->
 
 <!-- tableau id=p061-t114 pages=61 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagement non › engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- |
 | Gestion des finances publiques et des ressources humaines |  | 11 565 229 172,09 |  | 152 419 629,91 |
 |  | - Gestion fiscale et financière de l'État et du secteur public local | 8 387 707 689,64 |  | 118 640 580,36 |
@@ -1892,7 +1892,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- entete-page: 62 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p062-t128 pages=62 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagement non › engagéesetnon › reportées |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagéesetnon reportées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | (en euros) |
 |  | Provisions |  | 0,00 |  |  |  | 41 824 000,00 |
@@ -1941,7 +1941,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- entete-page: ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE Projet de loi de règlement des comptes et rapport de gestion pour l’année 2010 63 -->
 
 <!-- tableau id=p063-t125 pages=63 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations › d'engagement › complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagement non › engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Sécurité civile |  | 451 750 203,37 |  |  | 7 100 872,63 |
 | › | - Interventions des services opérationnels |  | 234 574 953,78 |  |  | 77 998,22 |
@@ -1983,7 +1983,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- tableau id=p064-t180 pages=64-68 -->
 4
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non › consommés et non › reportés › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 750 822 266,45 |  |  |  | 785 464,55 |
 | › | - Action de la France en Europe et dans le monde |  | 1 815 626 135,31 |  |  |  | 359 507,69 |
@@ -2487,7 +2487,7 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2011 à l’excepti
 <!-- tableau id=p078-t135 pages=78 -->
 Exposé des motifs : L’origine des ouvertures complémentaires est détaillée ci-dessous.
 
-| N° des › programmes ou comptes | Comptes spéciaux | Autorisations d’engagement › complémentaires demandées | Crédits de paiement ou découverts › complémentaires demandés | Explications |
+| N° des programmes ou comptes | Comptes spéciaux | Autorisations d’engagement complémentaires demandées | Crédits de paiement ou découverts complémentaires demandés | Explications |
 | --- | --- | --- | --- | --- |
 | 952 | OPERATIONS AVEC LE FONDS |  |  | Ce compte est doté pour mémoire. Il s’agit d’inscrire une autorisation de découvert correspondant au solde |
 |  | MONETAIRE INTERNATIONAL |  | 8 996 405 691,69 | débiteur de 9 058 435 752,65 € repris au 1er janvier 2010 diminué du solde créditeur des opérations de l’année 2010 de 62 030 060,96 €. |

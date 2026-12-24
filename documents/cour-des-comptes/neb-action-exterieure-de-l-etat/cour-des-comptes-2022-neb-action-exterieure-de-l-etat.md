@@ -1831,7 +1831,7 @@ ANNEXES
 <!-- tableau id=p067-t158 pages=67 -->
 Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2020
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour du › degré de mise › en œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2020 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Mettre à profit la création d’un outil interministériel de programmation pluriannuelle de l’ensemble des dépenses immobilières, pour apprécier, au plan physico-financier comme au plan de la pertinence, les dépenses et opérations sur l’ensemble des programmes concernés 723 et 105, découlant de la stratégie du ministère. | Après analyse des outils interministériels disponibles, le Ministère a dû faire le constat qu’ils ne permettent pas un suivi de la programmation pluriannuelle de l’ensemble des dépenses immobilières du MEAE. Ainsi, d’un point de vue budgétaire, il est constaté que l’outil de programmation budgétaire (OPB) ne recense que la programmation portée par le CAS 723, ce qui le rend inadapté à une gestion budgétaire reposant sur deux programmes et au suivi physique de la programmation immobilière (qui nécessite une vue d’ensemble des opérations, quelle que soit leur imputation budgétaire). De même Chorus-RT (référentiel technique) est certes adapté à la constitution et la tenue à jour d’un inventaire physique des biens immobiliers implantés à l’étranger, mais il ne constitue pas pour autant un réel outil de gestion technique de patrimoine, étant dépourvu de fonctionnalités permettant la génération automatique d’alertes ou encore l’établissement de programmations théoriques. Pour pallier l’inadéquation de ces outils à ses besoins, le MEAE a décidé en 2021 de se doter de deux nouveaux outils spécifiques. Le premier d’entre eux, dénommé outil de gestion physico-financière (ou OGPF), intègre progressivement l’ensemble des opérations budgétaires et comptables gérées par la DIL en France, hors les opérations immobilières suivies notamment par l’outil EDIFLEX. Il permettra en outre, pour chaque projet ainsi validé, de piloter le calendrier et le budget et de renseigner une fiche d’opération comportant les éléments relatifs à la domanialité (adresse, surfaces traitées, statut du bâtiment…), à la conduite du projet (intervenants, calendrier prévisionnel détaillé,…), ainsi que les données budgétaires (détail des marchés et autres engagements juridiques, échéancier budgétaire,..). La mise à jour de l’outil et des fiches, dont le niveau de complétude attendu sera ajusté en fonction de seuils financiers, alimentera ensuite des tableaux de bord. L’utilisation de cet outil a d’ores-et-déjà conduit à une meilleure gestion de certaines activités du programme 105 et de faciliter la constitution de tableaux de suivi financiers. L’outil destiné à la gestion technique du patrimoine, disponible sur le marché, | Les opérations structurantes menées sur les emprises du MEAE en France et à l’étranger sont principalement portées par le CAS 723 depuis 2006, alimenté par le produit des cessions immobilières réalisées. Cependant la raréfaction des ressources sur le CAS a poussé le MEAE à réinscrire sur le programme 105 certaines opérations immobilières. Cette transition se poursuit, en témoigne l’augmentation constante de la dotation annuelle sur le P105 depuis 2016, passant de 7 M€ en 2017 à 41,7 M€ en 2022. La recommandation réitérée de la Cour visait l’établissement d’une programmation immobilière pluriannuelle. Elle apparaît en cours de mise en œuvre. | En cours de mise en œuvre |  |
 <!-- /tableau -->
@@ -2095,7 +2095,7 @@ M€) ;
 <!-- tableau id=p076-t308 pages=76 -->
 La liste des fonds de concours et attributions de produits figure ci-après :
 
-| Programme | N° | Libellé FDC |  | Titre |  | Taux de › restitution |
+| Programme | N° | Libellé FDC |  | Titre |  | Taux de restitution |
 | --- | --- | --- | --- | --- | --- | --- |
 | P 105 | 1-1-00241 |  | Participation de la Commission européenne aux dépenses de coopération militaire et de sécurité exposées par la France | HT2 | 100% |  |
 | › | 1-1-00637 |  | Participation de la Commission européenne aux dépenses du centre de crise et de soutien | HT2 | 100% |  |
@@ -2118,7 +2118,7 @@ ANNEXES
 77
 
 <!-- tableau id=p077-t114 pages=77 -->
-| Programme | N° | Libellé FDC | Libellé FDC | Titre |  | Taux de › restitution |
+| Programme | N° | Libellé FDC | Libellé FDC | Titre |  | Taux de restitution |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 1-3-00559 |  | Participation de tiers non métropolitains aux projets liés à la diplomatie culturelle et d'influence | HT2 | 100% |  |
 | › P 209 | 1-1-00638 |  | Participation de la Commission européenne aux dépenses du centre de crise et de soutien | HT2 | 100% |  |
@@ -2196,7 +2196,7 @@ ANNEXES
 <!-- tableau id=p079-t213 pages=79 -->
 Tableau n° 10 : transferts entrants (HT2) :
 
-|  | Prog. › sortant | Ministère |  | Prog. › entrant | Objet | Objet | AE | CP |
+|  | Prog. sortant | Ministère |  | Prog. entrant | Objet | Objet | AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 359 | SPM |  | 105 | Remboursement dépassement du budget du Forum des Mondes Méditerranéens |  | 1 293 458 | 1 293 458 |
 | 144 |  | MINARM | 105 |  |  | Financement pour les personnels affectés | 9 259 530 | 9 728 055 |

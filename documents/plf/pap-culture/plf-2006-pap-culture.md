@@ -121,7 +121,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Patrimoines |  |  | Ministre de la culture et de la communication | 1.082.163.806 |  | 976.200.308 |  | 3.968 |  |
 | › Création |  |  | Ministre de la culture et de la communication | 939.297.885 |  | 949.499.971 |  | 978 |  |
@@ -139,7 +139,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 175 | Patrimoines | 1.121.911.819 | 1.082.163.806 | 39.711.750 | 1.077.584.864 | 976.200.308 | 27.411.750 |
 | › 01 | Patrimoine monumental et archéologique | 327.436.079 | 287.581.398 | 36.509.700 | 296.213.790 | 262.915.354 | 24.209.700 |
@@ -176,7 +176,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 175 | Patrimoines | 1.121.911.819 | 1.082.163.806 | 39.711.750 | 1.077.584.864 | 976.200.308 | 27.411.750 |
 |  | Titre 2. Dépenses de personnel | 291.673.623 | 178.207.534 | 89.000 | 291.673.623 | 178.207.534 | 89.000 |
@@ -228,7 +228,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et |  |  |  |  |  |  |
 |  | archéologique | 17.709.290 | 29.585.821 | 113.358.904 | 126.927.383 | 287.581.398 | 36.509.700 |
@@ -249,7 +249,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t469 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental et |  |  |  |  |  |  |
 |  | archéologique | 17.709.290 | 29.531.921 | 88.065.749 | 127.608.394 | 262.915.354 | 24.209.700 |
@@ -876,7 +876,7 @@ L’atteinte de cet objectif dépend de la qualité d’animation du dispositif 
 <!-- tableau id=p025-t587 pages=25 -->
 Indicateur n° 1 : Amélioration des procédures de protection
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 23 | 25 |  | 50 |
 | mois | 86 |  |  | 85 | 85 | 75 |
@@ -945,7 +945,7 @@ NB : En 2003 et 2004, compte tenu des aléas de gestion dans un contexte budgét
 <!-- tableau id=p026-t581 pages=26 -->
 Indicateur n° 4 : Qualité de la maîtrise d’ouvrage Etat
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | ratio | 1,12 |  | 1,02 | 1,01 | 1,00 | 1,00 |
 | ratio | 1,10 |  | 1,03 | 1,05 | 1,04 | 1,00 |
@@ -1029,7 +1029,7 @@ Les enquêtes menées par la BnF (site François-Mitterrand) ont permis de mesur
 <!-- tableau id=p028-t318 pages=28 -->
 Indicateur n° 1 : Mise à disposition d’outils de connaissance (inventaires, catalogues)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 26.345 |  | 20.227 | 15.000 | 16.000 | 17.000 |
 | › % | 28 | 29,5 |  | 31 | 35 | 50 |
@@ -1067,7 +1067,7 @@ NB : la loi n° 2004-809 du 13 août 2004 relative aux libertés et aux responsa
 <!-- tableau id=p029-t260 pages=29 -->
 Indicateur n° 2 : Accessibilité physique des collections au public
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 82,54 |  | 85,48 | 86 | 88 | 90 |
 | €/m² | 380 |  | 382 | 382 | 383 |  |
@@ -1116,7 +1116,7 @@ Musées nationaux : taux d’ouverture des salles Musées nationaux : coût de l
 <!-- tableau id=p030-t107 pages=30 -->
 Indicateur n° 3 : Fréquentation physique payante et gratuite des institutions patrimoniales et architecturales (grands événements compris)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 71.931.175 |  | 72.742.375 | 72.897.223 | 73.000.000 | 74.000.000 |
 | Nombre |  |  | 1.452.590 | 1.453.000 | 1.453.000 | 1.500.000 |
@@ -1138,7 +1138,7 @@ Sites gérés par le CMN, journées du patrimoine, musées de France Archives na
 <!-- tableau id=p030-t418 pages=30 -->
 Indicateur n° 4 : Part du jeune public dans la fréquentation totale des institutions patrimoniales et architecturales
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 26,1 |  | 26,2 | 25,7 | 26,2 | 27 |
 | % | 17 |  | 18 | 19 |  | 22 |
@@ -1164,7 +1164,7 @@ Pour les musées, le chiffrage repose sur des estimations, la gratuité étant l
 <!-- tableau id=p030-t683 pages=30 -->
 Indicateur n° 5 : Fréquentation des sites Internet relatifs au patrimoine et à l’architecture (nombre de connexions)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 15.386.272 |  | 18.341.363 | 20.458.700 | 21.990.000 | 23.000.000 |
 | Nombre | 7.780.000 |  | 9.981.377 | 11.970.000 | 13.650.000 | 15.000.000 |
@@ -1193,7 +1193,7 @@ Le temps de connexion moyen au site Internet de la BnF (www.bnf.fr) était de 11
 <!-- tableau id=p031-t248 pages=31 -->
 Indicateur n° 6 : Taux de satisfaction du public des institutions et des sites patrimoniaux
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 96 |  | 96 | 96 | 96 | 96 |
 | % |  |  |  | 95 | 95 | 95 |
@@ -1231,7 +1231,7 @@ Le développement des ressources propres des établissements publics patrimoniau
 <!-- tableau id=p032-t107 pages=32 -->
 Indicateur n° 1 : Effet de levier de la participation financière de l’Etat dans les travaux de restauration des monuments historiques et du patrimoine immobilier muséal
 
-| Unités › ratio | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités ratio | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | ratio | 3,61 | 3,70 | 3,89 | 3,89 | 3,92 | 4,00 |
 <!-- /tableau -->
@@ -1275,7 +1275,7 @@ NB : Le mécénat fiscal 60% Etat et 40% entreprise n’a pas été utilisé à 
 <!-- tableau id=p032-t650 pages=32 -->
 Indicateur n° 3 : Part des ressources propres des institutions patrimoniales dans le budget total
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 44,47 |  | 48,43 | 47,81 | 43 | 48 |
 | % | 13 |  | 10 | 14 | 15 | 20 |
@@ -1331,7 +1331,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p034-t528 pages=34 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Filière administrative |  |  | 2.523 | 833 |  | -1.690 | 40.720.587 |
 | Filière ouvrière et technique |  |  | 1.045 | 506 |  | -539 | 23.126.300 |
@@ -2318,7 +2318,7 @@ Pour le patrimoine écrit, 275 k€ sont consacrés aux Fonds régionaux d’acq
 <!-- tableau id=p051-t412 pages=51 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 1.082.163.806 |  | 733.706.054 |  | 348.457.752 |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 242.494.254 n.d.** |  |  |  |
@@ -2342,7 +2342,7 @@ Pour le patrimoine écrit, 275 k€ sont consacrés aux Fonds régionaux d’acq
 <!-- tableau id=p052-t241 pages=52 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 410.521.237 | 411.449.237 | 460.473.262 | 420.409.537 |
 | Transferts ou dotations |  |  |  | 0 | 0 | 0 | 0 |
@@ -2417,7 +2417,7 @@ En 2004, le total des entrées dans les salles de lecture de l’ensemble des si
 <!-- tableau id=p053-t567 pages=53 -->
 Financements de l’État
 
-| Programme ou action intéressé / › nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement |  | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n°1.5 : patrimoine écrit et documentaire |  |  |  |  | 113.321.735 |  |  | 113.321.735 |  | 121.633.475 |  | 115.133.475 |  |
 | › Subventions pour charges de service public* |  |  |  |  | 113.321.735 |  |  | 113.321.735 |  | 121.633.735 |  | 115.133.475 |  |
@@ -2514,7 +2514,7 @@ En 2004, la fréquentation générale du Centre Pompidou a atteint 5 368 548 vis
 <!-- tableau id=p055-t258 pages=55 -->
 Financements de l’État
 
-| Programme ou action intéressé / › nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 | PLF 2006 › Crédits de › paiement |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n°1.3 : patrimoine des musées de France |  |  |  |  | 80.168.183 |  |  | 78.868.183 |  | 81.984.096 |  | 79.884.096 |
 | › Subventions pour charges de service public |  |  |  |  | 80.168.183 |  |  | 78.868.183 |  | 81.984.096 |  | 79.884.096 |
@@ -2611,7 +2611,7 @@ Le Louvre, y compris l’auditorium et le musée Delacroix, a accueilli 6,894 mi
 <!-- tableau id=p057-t103 pages=57 -->
 Financements de l’État
 
-| Programme ou action intéressé / › nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 | PLF 2006 › Crédits de › paiement |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n°1.3 : patrimoine des musées de France |  |  |  |  | 104.989.307 |  |  | 100.692.307 |  | 126.720.709 |  | 111.928.209 |
 | › Subventions pour charges de service public |  |  |  |  | 104.989.307 |  |  | 100.692.307 |  | 126.720.709 |  | 111.928.209 |
@@ -2726,7 +2726,7 @@ Acquisition et enrichissement des collections publiques
 <!-- tableau id=p059-t130 pages=59 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Patrimoine monumental et archéologique |  |  | 262.915.354 | \+1.401.270 | \+151.531.268 |  | 415.847.892 |
 | Architecture |  |  | 30.550.963 |  | \+58.077.828 |  | 88.628.791 |
@@ -2856,7 +2856,7 @@ Le programme Patrimoines se voit ré-affecter 73 % des crédits de l’action «
 <!-- tableau id=p064-t244 pages=64 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et |  |  |  |  |  |  |
 |  | à la diffusion du spectacle vivant | 7.182.795 | 279.174.463 | 8.608.000 | 304.456.180 | 599.421.438 |  |
@@ -2874,7 +2874,7 @@ Autorisations d’engagement
 <!-- tableau id=p064-t432 pages=64 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et |  |  |  |  |  |  |
 |  | à la diffusion du spectacle vivant | 7.182.795 | 280.851.963 | 6.158.146 | 314.553.213 | 608.746.117 |  |
@@ -2898,7 +2898,7 @@ Crédits de paiement
 <!-- tableau id=p065-t174 pages=65 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et |  |  |  |  |  |  |
 |  | à la diffusion du spectacle vivant | 8.530.007 | 270.911.226 | 9.155.000 | 309.111.902 | 597.708.135 |  |
@@ -2916,7 +2916,7 @@ Autorisations d’engagement
 <!-- tableau id=p065-t362 pages=65 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et |  |  |  |  |  |  |
 |  | à la diffusion du spectacle vivant | 8.530.007 | 276.155.226 | 9.390.685 | 303.677.497 | 597.753.415 |  |
@@ -3274,7 +3274,7 @@ Dans la perspective du maintien de la diversité de l’offre culturelle, les di
 <!-- tableau id=p075-t107 pages=75 -->
 Indicateur n° 1 : Part des artistes ayant bénéficié pour la première fois de commandes, d’acquisitions et d’aides à la création par l’État.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 34 |  | 41 | 38 | 38 | 39 |
 | % | 33 |  | 35 | 35 | 35 | 39 |
@@ -3470,7 +3470,7 @@ L’objectif est d’augmenter la fréquentation des bibliothèques publiques, c
 <!-- tableau id=p078-t358 pages=78 -->
 Indicateur n° 1 : Evolution de la fréquentation des lieux subventionnés par secteur.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 2 196 868 |  | 2 209 940 | 2 220 000 | 2 230 000 | 2 300 000 |
 | Nombre | 1 392 264 |  | 1 434 032 | 1 462 712 | 1 491 900 | 1 600 000 |
@@ -3526,7 +3526,7 @@ N2 = Nombre de places mises à la vente pour l’ensemble d’une saison dans le
 <!-- tableau id=p079-t278 pages=79 -->
 Indicateur n° 3 : Part du public scolaire (en sorties scolaires) dans la fréquentation, par secteur.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 13,20 |  | 12,90 | 13 | 13 | 17 |
 | % | 38 |  | 38 | 38 | 39 | 41 |
@@ -3616,7 +3616,7 @@ N1 = Nombre de représentations des spectacles (dans ou en dehors de la région 
 <!-- tableau id=p081-t097 pages=81 -->
 Indicateur n° 2 : Efficacité du soutien à l’exportation des industries culturelles (livres et disques).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | ratio | 66,22 |  | 65,35 | 65,35 | 65,78 | 66,66 |
 | % | 34 |  |  | 35 | 36 | 37 |
@@ -3639,7 +3639,7 @@ S’agissant des plasticiens, les partenaires veillent à ce que les artistes b�
 <!-- tableau id=p081-t571 pages=81 -->
 Indicateur n° 1 : Place de la rémunération des artistes dans les structures subventionnées.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 6,60 |  | 7 | 8 | 8 | 9 * |
 | % | 35 |  | 38 | 37 | 38 | 39 |
@@ -3684,7 +3684,7 @@ Dans le secteur du multimédia, plusieurs dispositifs d’aide favorisent l’in
 <!-- tableau id=p082-t541 pages=82 -->
 Indicateur n° 1 : Evolution de la part de marché des commerces culturels indépendants (librairies et disquaires).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 19,30 |  | 19,20 | 19 | 18,80 | 19 |
 | % | 10,40 |  | 9,15 | 9,15 | 9,80 | 10 |
@@ -3775,7 +3775,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p084-t494 pages=84 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Filière administrative |  |  | 422 | 357 |  | -65 | 17.844.370 |
 | Filière ouvrière et technique |  |  | 423 | 407 |  | -16 | 19.002.294 |
@@ -4415,7 +4415,7 @@ Enfin, des crédits déconcentrés s’élèvent à 8,9 M€ en AE=CP
 <!-- tableau id=p096-t456 pages=96 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 939.297.885 | 911.985.877 |  | 27.312.008 |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 37.514.094 n.d.** |  |  |
@@ -4441,7 +4441,7 @@ Enfin, des crédits déconcentrés s’élèvent à 8,9 M€ en AE=CP
 <!-- tableau id=p097-t241 pages=97 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 284.388.580 | 289.656.580 | 295.329.841 | 297.169.491 |
 | Transferts ou dotations |  |  |  | 146.372 | 146.372 | 146.372 | 146.372 |
@@ -4551,7 +4551,7 @@ Les spectacles présentés au cours de la saison 2003/2004 ont rassemblé, toute
 <!-- tableau id=p099-t103 pages=99 -->
 Financements de l’État
 
-| Action n°2.1 : soutien à la création, à la production et à la diffusion du spectacle vivant › Subventions pour charges de service public | Action intéressée / nature de la › dépense › Action n°2.1 : soutien à la création, à la production et à la diffusion du spectacle vivant › Subventions pour charges de service public | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations d’engagement › 109.001.094 108.929.094 › 108.954.902 108.782.902 | LFI 2005 › Crédits de › paiement › 109.001.094 108.929.094 › 108.954.902 108.782.902 | 111.158.378 111.659.378 › 111.127.186 111.613.186 | PLF 2006 › Autorisations › d’engagement › 111.158.378 111.659.378 › 111.127.186 111.613.186 | PLF 2006 › Crédits de › paiement › 111.158.378 111.659.378 › 111.127.186 111.613.186 |
+| Action n°2.1 : soutien à la création, à la production et à la diffusion du spectacle vivant › Subventions pour charges de service public | Action intéressée / nature de la dépense › Action n°2.1 : soutien à la création, à la production et à la diffusion du spectacle vivant › Subventions pour charges de service public | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement › 109.001.094 108.929.094 › 108.954.902 108.782.902 | LFI 2005 › Crédits de paiement › 109.001.094 108.929.094 › 108.954.902 108.782.902 | 111.158.378 111.659.378 › 111.127.186 111.613.186 | PLF 2006 › Autorisations d’engagement › 111.158.378 111.659.378 › 111.127.186 111.613.186 | PLF 2006 › Crédits de paiement › 111.158.378 111.659.378 › 111.127.186 111.613.186 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transferts ou dotations |  |  |  | 46.192 | 46.192 |  | 46.192 | 46.192 |
 |  | Total |  |  | 109.001.094 | 108.929.094 |  | 111.173.378 | 111.659.378 |
@@ -4648,7 +4648,7 @@ La fréquentation des Théâtres nationaux de la saison 2003-2004 s’est établ
 <!-- tableau id=p100-t531 pages=100 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n°2.1 : soutien à la création, à la production et à la diffusion du spectacle vivant |  |  |  |  | 66.096.796 | 66.096.796 |  | 68.537.413 | 68.537.413 |
 | Subventions pour charges de service public |  |  |  | 65.996.616 65.996.616 |  |  | 68.437.233 68.437.233 |  |  |
@@ -4739,7 +4739,7 @@ Enfin, le musée a accueilli 130 204 visiteurs en 2004.
 <!-- tableau id=p102-t266 pages=102 -->
 Financements de l’État
 
-| Action n°2.1 : soutien à la création, à la production et à la diffusion du spectacle vivant › Subventions pour charges de service public | Action intéressée / nature de la › dépense › Action n°2.1 : soutien à la création, à la production et à la diffusion du spectacle vivant › Subventions pour charges de service public | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations d’engagement › 26.064.045 26.064.045 | LFI 2005 › Crédits de › paiement › 26.064.045 26.064.045 | 27.921.038 27.966.038 | PLF 2006 › Autorisations › d’engagement › 27.921.038 27.966.038 | PLF 2006 › Crédits de › paiement › 27.921.038 27.966.038 |
+| Action n°2.1 : soutien à la création, à la production et à la diffusion du spectacle vivant › Subventions pour charges de service public | Action intéressée / nature de la dépense › Action n°2.1 : soutien à la création, à la production et à la diffusion du spectacle vivant › Subventions pour charges de service public | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement › 26.064.045 26.064.045 | LFI 2005 › Crédits de paiement › 26.064.045 26.064.045 | 27.921.038 27.966.038 | PLF 2006 › Autorisations d’engagement › 27.921.038 27.966.038 | PLF 2006 › Crédits de paiement › 27.921.038 27.966.038 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Total |  |  | 26.064.045 | 26.064.045 |  | 27.921.038 | 27.966.038 |
 <!-- /tableau -->
@@ -4849,7 +4849,7 @@ En 2004, la fréquentation des espaces gérés par l’EPPGHV s’est établie �
 <!-- tableau id=p104-t131 pages=104 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n°2.1 : soutien à la création, à la production et à la diffusion du spectacle vivant |  |  |  | 29.843.181 | 35.194.181 |  | 30.089.414 | 31.242.214 |
 | Subventions pour charges de service public |  |  |  | 29.843.181 35.194.181 |  | 30.089.414 31.242.214 |  |  |
@@ -4941,7 +4941,7 @@ Comme l’ensemble des établissements sous tutelle du ministère de la culture,
 <!-- tableau id=p105-t386 pages=105 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | MISSION CULTURE |  |  |  |  | 31.307.052 | 31.417.751 |  | 27.469.552 | 29.152.215 |
 | Action n°1.6 : patrimoine cinématographique |  |  |  | 13.957.030 14.067.729 |  |  | 10.957.030 12.502.693 |  |  |
@@ -5056,7 +5056,7 @@ Soutien à la création, à la production, à la diffusion et à la valorisation
 <!-- tableau id=p108-t136 pages=108 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soutien à la création, à la production et à la diffusion du spectacle vivant |  |  | 608.746.117 |  | \+23.862.884 |  | 632.609.001 |
 | Soutien à la création, à la production et à la diffusion des arts plastiques |  |  | 103.955.040 |  | \+11.999.505 |  | 115.954.545 |
@@ -5169,7 +5169,7 @@ Le programme Création se voit ré-affecter 15% des crédits de l’action « Fo
 <!-- tableau id=p112-t244 pages=112 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion |  |  |  |  |  |  |
 |  | professionnelle | 121.912.705 | 129.079.320 | 13.697.265 | 67.139.603 | 331.828.893 |  |
@@ -5191,7 +5191,7 @@ Autorisations d’engagement
 <!-- tableau id=p112-t480 pages=112 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion |  |  |  |  |  |  |
 |  | professionnelle | 121.912.705 | 130.543.264 | 19.439.995 | 66.775.723 | 338.671.687 | 762.245 |
@@ -5593,7 +5593,7 @@ En ce qui concerne les écoles d’architecture notamment, mais également les �
 <!-- tableau id=p122-t621 pages=122 -->
 Indicateur n° 1 : Taux d’insertion dans un emploi en rapport avec la formation reçue dans un établissement sous tutelle ou sous contrôle du ministère de la Culture et de la Communication, dans un délai de 3 ans après l’obtention du diplôme.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 73,3 |  |  | \+ |
 | % |  |  | 80 |  |  | \+ |
@@ -5734,7 +5734,7 @@ Le label « Tourisme et handicap » créé par le ministère chargé du tourisme
 <!-- tableau id=p125-t549 pages=125 -->
 Indicateur n° 1 : Part des établissements en conformité avec la charte d’accessibilité des personnes handicapées dans la fréquentation des établissements ouverts au public.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 57,6 | 58,8 | 60 | 65 |
 | % |  |  | 23,5 | 25 | 27 | 35 |
@@ -5821,7 +5821,7 @@ En outre, le ministère, conscient de la nécessité d’enrichir l’évaluatio
 <!-- tableau id=p127-t539 pages=127 -->
 Indicateur n° 1 : Part d’étudiants, d’artistes et de professionnels de la culture européens et étrangers accueillis dans des institutions culturelles et des structures de formation en France subventionnées par le ministère.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 3,2 | 3,7 | 4,3 | 7 |
 | % |  |  | 11 | 11,7 | 12,3 | 15 |
@@ -5854,7 +5854,7 @@ Le choix de cet objectif se justifie par la volonté du ministère de consacrer 
 <!-- tableau id=p128-t335 pages=128 -->
 Indicateur n° 1 : Montant des fonctions de soutien et part des fonctions de soutien par rapport au budget global du ministère.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | MEUR | 85,7 |  | 78,9 |  |  |  |
 | % | 3,19 |  | 2,90 |  |  | 2,90 |
@@ -6774,7 +6774,7 @@ Par ailleurs 1,9M€ en AE et 2,4 M€ en CP sont affectés aux opérations de c
 <!-- tableau id=p144-t272 pages=144 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 864.915.855 |  | 829.052.458 |  | 35.863.397 |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 47.978.471 n.d.** |  |  |  |
@@ -6798,7 +6798,7 @@ Par ailleurs 1,9M€ en AE et 2,4 M€ en CP sont affectés aux opérations de c
 <!-- tableau id=p145-t241 pages=145 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 136.546.418 | 135.358.048 | 138.933.315 | 140.397.259 |
 | Transferts ou dotations |  |  |  | 12.705.054 | 12.705.054 | 13.021.180 | 13.021.180 |
@@ -6881,7 +6881,7 @@ Comme les autres établissements publics du ministère, les CNSMD devront établ
 <!-- tableau id=p146-t557 pages=146 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n°3.1 : soutien aux établissements d’enseignement supérieur et insertion professionnelle |  |  |  |  | 33.574.151 | 33.574.151 |  | 35.159.934 | 35.159.934 |
 | Subventions pour charges de service public |  |  |  | 32.629.116 32.629.116 |  |  | 34.214.899 34.214.899 |  |  |
@@ -6999,7 +6999,7 @@ Au-delà des 10 Écoles nationales supérieures d’art et de design, on dénomb
 <!-- tableau id=p148-t498 pages=148 -->
 Financements de l’État
 
-| Programme ou action intéressé / › nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement |  | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n°3.1 : soutien aux établissements d’enseignement supérieur et insertion professionnelle |  |  |  |  | 30.539.691 |  |  | 30.895.691 |  | 31.639.725 |  | 31.427.667 |  |
 | › Subventions pour charges de service public |  |  |  |  | 29.897.017 |  |  | 30.253.017 |  | 30.997.051 |  | 30.784.993 |  |
@@ -7129,7 +7129,7 @@ Comme les autres établissements publics du ministère, les Écoles d’architec
 <!-- tableau id=p150-t512 pages=150 -->
 Financements de l’État
 
-| Programme ou action intéressé / › nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement |  | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+| Programme ou action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n°3.1 : soutien aux établissements d’enseignement supérieur et insertion professionnelle |  |  |  |  | 46.805.557 |  |  | 45.305.557 |  | 47.287.933 |  | 48.787.933 |  |
 | › Subventions pour charges de service public |  |  |  |  | 36.544.731 |  |  | 35.044.731 |  | 36.710.981 |  | 38.210.981 |  |
@@ -7254,7 +7254,7 @@ Fonctions soutien communes aux trois programmes
 <!-- tableau id=p153-t136 pages=153 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle |  |  | 338.671.687 | \+31.269.847 |  |  | 369.941.534 |
 | Soutien à l’éducation artistique |  |  | 31.342.900 | \+4.693.084 |  |  | 36.035.984 |

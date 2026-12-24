@@ -1642,7 +1642,7 @@ IV. COMPTES DE CONCOURS FINANCIERS
 <!-- tableau id=p070-t193 pages=70 unite="(En €)" -->
 BUDGET GÉNÉRAL
 
-| Mission / Programme |  | Autorisations › d’engagement › supplémentaires | Crédits › de paiement › supplémentaires | Autorisations › d’engagement › annulées | Crédits › de paiement › annulés |
+| Mission / Programme |  | Autorisations d’engagement supplémentaires | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- | --- |
 |  |  | ouvertes | ouverts |  |  |
 |  | Administration générale et territoriale de l’État | 3 200 | 3 200 |  |  |
@@ -1710,7 +1710,7 @@ BUDGET GÉNÉRAL
 <!-- entete-page: PLFR 2012 ÉTATS LEGISLATIFS ANNEXES Projet de loi de finances rectificative 71 -->
 
 <!-- tableau id=p071-t126 pages=71 unite="(En €)" -->
-| Mission / Programme | Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits › de paiement › supplémentaires | Autorisations › d’engagement › annulées | Crédits › de paiement › annulés |
+| Mission / Programme | Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | ouverts |  |  |
 |  | Stratégie des finances publiques et modernisation de |  |  |  |  |
@@ -1782,7 +1782,7 @@ BUDGET GÉNÉRAL
 <!-- tableau id=p074-t193 pages=74 unite="(En €)" -->
 BUDGETS ANNEXES
 
-| Mission / Programme | Mission / Programme | Autorisations › d’engagement › supplémentaires | Crédits › de paiement › supplémentaires | Autorisations › d’engagement › annulées | Crédits › de paiement › annulés |
+| Mission / Programme | Mission / Programme | Autorisations d’engagement supplémentaires | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- | --- |
 |  |  | ouvertes | ouverts |  |  |
 |  | Contrôle et exploitation aériens | 4 000 000 | 5 800 000 | 4 000 000 | 5 800 000 |
@@ -1811,7 +1811,7 @@ BUDGETS ANNEXES
 <!-- tableau id=p076-t193 pages=76 unite="(En €)" -->
 COMPTES D’AFFECTATION SPÉCIALE
 
-| Mission / Programme | Mission / Programme | Autorisations › d’engagement › supplémentaires | Crédits › de paiement › supplémentaires | Autorisations › d’engagement › annulées | Crédits › de paiement › annulés |
+| Mission / Programme | Mission / Programme | Autorisations d’engagement supplémentaires | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- | --- |
 |  |  | ouvertes | ouverts |  |  |
 |  | Participation de la France au désendettement de |  |  |  |  |
@@ -1834,7 +1834,7 @@ COMPTES D’AFFECTATION SPÉCIALE
 <!-- tableau id=p077-t193 pages=77 unite="(En €)" -->
 COMPTES DE CONCOURS FINANCIERS
 
-| Mission / Programme | Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits › de paiement › supplémentaires | Autorisations › d’engagement › annulées | Crédits › de paiement › annulés |
+| Mission / Programme | Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | ouverts |  |  |
 |  | Avances aux organismes de sécurité sociale |  |  | 3 378 150 000 | 3 378 150 000 |
@@ -8327,7 +8327,7 @@ Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er aoû
 <!-- tableau id=p270-t160 pages=270 -->
 Décrets pris en application de l’article 12 de la loi n°2001-692 du 1er août 2001 Virements de crédits
 
-| Date de › publication du | Mission / Programme | Annulation / › Ouverture | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Hors titre 2 | Crédits de paiement › Titre 2 | Crédits de paiement › Hors titre 2 |
+| Date de publication du | Mission / Programme | Annulation / › Ouverture | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Hors titre 2 | Crédits de paiement › Titre 2 | Crédits de paiement › Hors titre 2 |
 | --- | --- | --- | --- | --- | --- | --- |
 | texte au JO |  |  |  |  |  |  |
 | › 13/04/2012 | Défense |  |  |  |  |  |

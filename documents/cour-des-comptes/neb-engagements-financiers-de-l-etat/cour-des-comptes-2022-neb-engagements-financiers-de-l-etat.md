@@ -616,7 +616,7 @@ La crise sanitaire a nécessité la mise en place de dispositifs de garantie por
 <!-- tableau id=p027-t138 pages=27 -->
 Tableau n° 9 : garanties émises par l’État en réponse à la crise de la Covid-19 (en Md€)
 
-| Dispositifs | Montant › maximal | Nominal sur | Nominal total | Nominal total | Montant des › dépenses |
+| Dispositifs | Montant maximal | Nominal sur | Nominal total | Nominal total | Montant des dépenses |
 | --- | --- | --- | --- | --- | --- |
 |  |  | lequelportentles |  |  | budgétaires |
 |  | garanti par la France | garanties | Fin 2021 | Fin 2022 | associées en |

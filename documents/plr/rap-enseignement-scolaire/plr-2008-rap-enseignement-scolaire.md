@@ -543,7 +543,7 @@ A la rentrée 2008, l’éducation nationale a mis en place une importante réfo
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2007 | 3 976 750 188 | 9 944 000 |  | 36 000 | 3 986 730 188 | 3 986 730 188 |
 | + |  | Consommation 2007 | 4 161 819 414 | 8 317 298 |  | 163 152 |  | 4 170 299 864 |
@@ -568,7 +568,7 @@ A la rentrée 2008, l’éducation nationale a mis en place une importante réfo
 <!-- tableau id=p022-t534 pages=22 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2007 | 3 976 750 188 | 9 944 000 |  | 36 000 | 3 986 730 188 | 3 986 730 188 |
 | + |  | Consommation 2007 | 4 161 819 414 | 7 957 817 |  | 127 713 |  | 4 169 904 944 |
@@ -718,7 +718,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p026-t236 pages=26 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 328 189 240 | 4 328 173 394 | 5 184 615 631 | 4 327 844 938 | 5 182 593 691 |
 | 02 | Enseignement élémentaire | 8 207 577 498 | 8 207 725 981 | 9 846 784 846 | 8 224 054 582 | 9 860 480 706 |
@@ -1152,7 +1152,7 @@ Le point de vue du contribuable et celui du citoyen se rejoignent dans cet objec
 <!-- tableau id=p036-t594 pages=36 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 1 959 540 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -1180,7 +1180,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p037-t241 pages=37 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 14765 | 10678 | 14827 |  |
 | Enseignants stagiaires | 13734 |  | 13344 |  |
@@ -1832,7 +1832,7 @@ Ventilation des dépenses de l’action « Remplacement » : les moyens de rempl
 Le montant total des dépenses exécutées en 2008 diffère du montant des crédits ouverts en loi de finances en raison, notamment, des mouvements de crédits suivants : Titre 2 : abondement en fin de gestion par voie d’arrêté de répartition à hauteur de 97,5 M€ pour couvrir les dépenses de personnels ; Hors titre 2 : solde des ouvertures et des annulations de - 1,4 M€. Des écarts apparaissent au niveau des actions entre les crédits inscrits en loi de finances initiale et la dépense constatée. Ces écarts qui découlent, pour l’essentiel, de contraintes techniques, n’ont pas été redressés dans le volet dépense de l’analyse des coûts. L’exécution 2008 du programme avant ventilation des dépenses est supérieure de 0,6 % à la prévision inscrite en loi de finances. Les résultats obtenus après ventilation interne des dépenses confirment, en proportion, cet écart. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p052-t417 pages=52 -->
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 5 017 488 158 | \+167 127 473 | 5 184 615 631 | \+135 758 534 | \+193 873 670 |
 | Enseignement élémentaire | 9 529 286 492 | \+317 498 354 | 9 846 784 846 | \+177 393 425 | \+411 031 439 |
@@ -2105,7 +2105,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p064-t255 pages=64 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | Prévision LFI 2007 | 9 944 420 621 | 2 187 294 |  | 4 520 708 | 9 951 128 623 | 9 951 128 623 |
 | + |  | Consommation 2007 | 9 756 015 153 | 6 951 934 | 249 034 | 76 353 846 |  | 9 839 569 967 |
@@ -2147,7 +2147,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p065-t254 pages=65 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | Prévision LFI 2007 | 9 944 420 621 | 2 187 294 |  | 4 520 708 | 9 951 128 623 | 9 951 128 623 |
 | + |  | Consommation 2007 | 9 756 015 153 | 5 409 427 | 179 176 | 77 525 076 |  | 9 839 128 832 |
@@ -2330,7 +2330,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p069-t256 pages=69 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 40 | 45 | 40 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2345,7 +2345,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p069-t432 pages=69 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération du salaire des apprentis | 210 | 250 | 240 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2372,7 +2372,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p070-t236 pages=70 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 050 619 981 | 10 048 437 236 | 12 425 366 381 | 10 045 699 762 | 12 420 794 281 |
 | 02 | Enseignement général et technologique en lycée | 7 671 439 005 | 7 672 330 879 | 9 640 779 105 | 7 679 345 832 | 9 645 496 100 |
@@ -3029,7 +3029,7 @@ On peut constater une amélioration de l’indicateur concernant les heures d’
 <!-- tableau id=p086-t143 pages=86 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 3 | 4 |  | (après transferts) 5 – (3 + 4) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -3057,7 +3057,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p086-t476 pages=86 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 414 | 372 | 447 |  |
 | Enseignants du 2nd degré | 18445 | 17257 | 10266 |  |
@@ -3169,7 +3169,7 @@ Les hausses de la valeur du point fonction publique intervenues au 1er mars 2008
 <!-- tableau id=p089-t419 pages=89 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT › concernés | Mois | Mois | Coût 2008 | Coût 2008 |  | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | Mois | Mois | Coût 2008 | Coût 2008 |  | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2007 |  |  |  |  | 10 770 000 |  |  |
 |  | Mesures statutaires |  |  |  |  | 4 780 000 |  | 11 040 000 |
@@ -4085,7 +4085,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p109-t259 pages=109 -->
-| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2008 › après › ventilation interne | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2008 après ventilation interne | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement en collège | 10 048 437 236 | \+1 973 529 974 | 12 021 967 210 | -212 944 727 | \+163 935 260 |
 | Enseignement général et technologique en lycée | 7 672 330 879 | \+1 653 099 137 | 9 325 430 016 | \+1 754 467 888 | \+258 320 683 |
@@ -4127,7 +4127,7 @@ Les dépenses de l’action « Pilotage et encadrement pédagogique » destinée
 Le montant des dépenses exécutées en 2008 correspond aux crédits ouverts en loi de finances initiale (moins de 0,001 % d’écart). Des écarts apparaissent au niveau des actions entre les crédits inscrits en loi de finances initiale et la dépense constatée. Ces écarts qui découlent, pour l’essentiel, de contraintes techniques, n’ont pas été redressés dans le volet dépense de l’analyse des coûts. En effet, en raison de l’impossibilité technique d’imputer des personnels sur plusieurs actions dans l’application Paye des agents de l’Etat, le montant de la dépense imputé sur l’action 5 « Enseignement post-baccalauréat en lycée » est considérablement sous évalué au profit de l’action 2 « Enseignement général et technologique en lycée ». Pour les mêmes raisons, la dépense sur les actions 6 «Besoins éducatifs particuliers » et 8 « Information et orientation » semble sous exécutée. Les résultats obtenus après ventilation interne de la dépense font apparaître les mêmes écarts en proportion. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p110-t541 pages=110 -->
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2008 | Écart › à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement en collège | 12 021 967 210 | \+403 399 171 | 12 425 366 381 | -237 907 276 | \+153 528 440 |
 | Enseignement général et technologique en lycée | 9 325 430 016 | \+315 349 089 | 9 640 779 105 | \+1 804 343 736 | \+255 751 397 |
@@ -4333,7 +4333,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p119-t255 pages=119 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | Prévision LFI 2007 | 820 986 246 | 28 383 274 |  | 1 114 951 500 | 1 964 321 020 | 1 964 321 020 |
 | + |  | Consommation 2007 | 846 384 722 | 56 328 786 |  | 1 174 929 895 |  | 2 077 643 403 |
@@ -4354,7 +4354,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p119-t488 pages=119 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | Prévision LFI 2007 | 820 986 246 | 28 383 274 |  | 1 114 951 500 | 1 964 321 020 | 1 964 321 020 |
 | + |  | Consommation 2007 | 846 384 722 | 28 125 457 |  | 1 200 666 040 |  | 2 075 176 219 |
@@ -4491,7 +4491,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p123-t256 pages=123 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 230 | 235 | 235 |
 |  | Impôt sur le revenu |  |  |  |
@@ -4506,7 +4506,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p123-t424 pages=123 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | 740 | 790 | 770 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -4531,7 +4531,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p124-t236 pages=124 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 2 155 171 979 | 2 155 684 631 | 2 255 223 421 | 2 157 704 295 | 2 256 037 963 |
 | 02 | Santé scolaire | 390 858 885 | 390 875 704 | 405 581 350 | 391 048 864 | 405 750 993 |
@@ -4743,7 +4743,7 @@ Conformément à l’objectif de la loi du 11 février 2005, les élèves handic
 <!-- tableau id=p130-t524 pages=130 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 3 | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -5468,7 +5468,7 @@ Le montant des dépenses exécutées en gestion 2008 par rapport aux crédits ou
 <!-- tableau id=p149-t143 pages=149 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Vie scolaire et éducation à la responsabilité | 2 155 684 631 | \+99 538 790 | 2 255 223 421 | \+86 315 331 | \+97 214 989 |
 | Santé scolaire | 390 875 704 | \+14 705 646 | 405 581 350 | \+113 565 672 | \+39 636 470 |
@@ -5709,7 +5709,7 @@ Dans le second degré, l’accompagnement éducatif mis en place depuis la rentr
 <!-- tableau id=p160-t255 pages=160 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2007 | 568 573 952 |  |  | 568 573 952 | 568 573 952 |
 | + |  | Consommation 2007 | 376 626 430 |  |  |  | 376 626 430 |
@@ -5747,7 +5747,7 @@ Dans le second degré, l’accompagnement éducatif mis en place depuis la rentr
 <!-- tableau id=p161-t254 pages=161 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2007 | 568 573 952 |  |  | 568 573 952 | 568 573 952 |
 | + |  | Consommation 2007 | 376 626 430 |  |  |  | 376 626 430 |
@@ -5888,7 +5888,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p165-t236 pages=165 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 376 375 867 | 376 375 867 | 428 476 369 | 377 787 619 | 427 274 368 |
 | 02 | Enseignement élémentaire | 1 105 338 122 | 1 105 338 122 | 1 260 635 230 | 1 108 691 800 | 1 256 147 081 |
@@ -6431,7 +6431,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p179-t410 pages=179 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 1838 | 1838 | 1978 |  |
 | Enseignants du 2nd degré | 3614 | 3614 | 2274 |  |
@@ -6508,7 +6508,7 @@ Les hausses de la valeur du point fonction publique intervenues au 1er mars  200
 <!-- tableau id=p181-t135 pages=181 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | Mois | Coût 2008 | Coût 2008 |  | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | Mois | Coût 2008 | Coût 2008 |  | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2007 |  |  |  | 8 310 000 |  |  |
 |  | Mesures statutaires |  |  |  | 4 550 000 |  | 13 650 000 |
@@ -7090,7 +7090,7 @@ Ventilation des dépenses de l’action « Remplacement » : les moyens de rempl
 L’écart entre le montant des dépenses exécutées en gestion 2008 et les crédits ouverts en loi de finances a nécessité un abondement en fin de gestion de 40,8 M€ en crédits de titre 2, par voie d’arrêté de répartition, afin de couvrir les dépenses de personnels. Des écarts apparaissent au niveau des actions entre les crédits inscrits en loi de finances initiale et la dépense constatée. Ces écarts qui découlent, pour l’essentiel, de contraintes techniques, n’ont pas été redressés dans le volet dépense de l’analyse des coûts. L’exécution 2008 du programme avant ventilation des crédits correspond globalement (à 0,55 % près) à la prévision inscrite en loi de finances. Toutefois, en raison de l’impossibilité technique d’imputer des personnels sur plusieurs actions dans l’application Paye, le montant de la dépense imputée sur l’action 6 « Enseignement post-baccalauréat en lycée » est considérablement sous évalué au profit de l’action 4 « Enseignement général et technologique en lycée ». De la même manière, les dépenses de l’action 7 « Dispositifs spécifiques de scolarisation » ont été sous évaluées. Aussi, on retrouve les mêmes écarts entre actions après ventilation interne de la dépense. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p196-t497 pages=196 -->
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 413 149 052 | \+15 327 317 | 428 476 369 | -53 085 102 | -14 445 114 |
 | Enseignement élémentaire | 1 215 516 691 | \+45 118 539 | 1 260 635 230 | -3 389 833 | \+36 104 867 |
@@ -7351,7 +7351,7 @@ Cet objectif (Cf. indicateurs 3.1 et 3.2) a été atteint si l’on exclut les s
 <!-- tableau id=p206-t255 pages=206 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | Prévision LFI 2007 | 326 329 258 | 1 291 348 |  | 39 053 964 | 366 674 570 | 366 674 570 |
 | + |  | Consommation 2007 | 377 043 012 | 1 407 271 |  | 39 336 098 |  | 417 786 381 |
@@ -7385,7 +7385,7 @@ Cet objectif (Cf. indicateurs 3.1 et 3.2) a été atteint si l’on exclut les s
 <!-- tableau id=p207-t254 pages=207 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | Prévision LFI 2007 | 326 329 258 | 1 291 348 |  | 39 053 964 | 366 674 570 | 366 674 570 |
 | + |  | Consommation 2007 | 377 043 012 | 1 486 725 |  | 39 099 306 |  | 417 629 043 |
@@ -7655,7 +7655,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p214-t236 pages=214 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 403 796 860 | 404 028 068 | 28 990 773 | 360 251 921 | 28 990 773 |
 | 02 | Évaluation et contrôle | 91 093 024 | 90 731 387 | 0 | 90 487 445 | 0 |
@@ -8201,7 +8201,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p226-t143 pages=226 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 3 | 4 |  | (après transferts) 5 – (3 + 4) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -8230,7 +8230,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p226-t496 pages=226 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Personnels d’accompagnement et de suivi des élèves et étudiants | 63 | 47 | 63 |  |
 | Personnels d’encadrement | 69 | 40 | 62 |  |
@@ -9322,7 +9322,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p253-t165 pages=253 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | CEREQ - Centre d’étude et de recherche sur les qualifications (CEREQ) |  |  | 169 |  | 5 | 144 | 20 | 164 | 6 | 138 | 7 | 145 |
@@ -10035,7 +10035,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p268-t143 pages=268 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 404 028 068 | -375 037 295 | 28 990 773 | \+1 961 243 | \+28 990 773 |
 | Évaluation et contrôle | 90 731 387 | -90 731 387 | 0 | 0 | 0 |
@@ -10241,7 +10241,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p277-t255 pages=277 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | Prévision LFI 2007 | 647 579 185 | 5 551 702 |  | 23 598 192 | 676 729 079 | 676 729 079 |
 | + |  | Consommation 2007 | 639 144 054 | 3 918 830 |  | 37 015 273 |  | 680 078 157 |
@@ -10262,7 +10262,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p277-t493 pages=277 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | Prévision LFI 2007 | 647 579 185 | 5 542 458 |  | 23 526 935 | 676 648 578 | 676 648 578 |
 | + |  | Consommation 2007 | 639 144 054 | 2 556 447 |  | 38 316 674 |  | 680 017 175 |
@@ -10411,7 +10411,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p281-t342 pages=281 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 230 | 235 | 235 |
 |  | Impôt sur le revenu |  |  |  |
@@ -10433,7 +10433,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p282-t236 pages=282 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 651 120 480 | 650 872 226 | 621 272 160 | 649 015 150 | 611 824 595 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 556 794 510 | 520 797 163 | 536 331 985 | 578 546 127 | 587 774 081 |
@@ -10671,7 +10671,7 @@ Le troisième objectif vise à maintenir la diversité des voies de formation po
 <!-- tableau id=p290-t567 pages=290 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 31 372 000 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart › à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › LFI › 2008 | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › Écart à la LFI › 2008 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2007 et 2008 | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2008) |  |
@@ -10700,7 +10700,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p291-t241 pages=291 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | A administratifs | 31 | 28 | 11 |  |
 | A techniques | 28 | 16 | 9 |  |
@@ -11553,7 +11553,7 @@ Les dépenses apparaissant dans le tableau ci-dessus, sont dues à des erreurs d
 <!-- tableau id=p312-t650 pages=312 -->
 BILAN DE LA CONSOMMATION DES CRÉDITS DE L’ACTION 5
 
-| La différence entre la LFI 2008 › mouvements suivants : | et la consommation (29 121 € en AE et de 50 631 € en CP) s’explique par les › AE | et la consommation (29 121 € en AE et de 50 631 € en CP) s’explique par les › CP |
+| La différence entre la LFI 2008 mouvements suivants : | et la consommation (29 121 € en AE et de 50 631 € en CP) s’explique par les › AE | et la consommation (29 121 € en AE et de 50 631 € en CP) s’explique par les › CP |
 | --- | --- | --- |
 | Annulations (réserve de précaution) | -6 680 | -6 679 |
 | retraits d'engagements | -3 637 | 0 |
@@ -11612,7 +11612,7 @@ Les chiffres ont été retraités pour tenir compte du transfert de l’ENESAD e
 <!-- tableau id=p314-t165 pages=314 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | CEZ Rambouillet | 34 | 0 |  |  | 34 | 0 | 40 | 40 | 30 | 0 | 55 | 55 |
@@ -11834,7 +11834,7 @@ Les dépenses de personnel permanent affecté à l’aide sociale aux élèves, 
 Les dépenses des actions après ventilation interne sont supérieures aux prévisions, à l'exception de celles relatives à l'aide sociale aux élèves, d'une part, et aux moyens communs à l'enseignement technique agricole, public et privé, d'autre part. Les moyens déversés hors de l'action « Mise en œuvre de l'enseignement dans les établissements publics » sont un peu plus élevés que prévus : l'écart positif sur la dépense après ventilation interne (+ 5,2 M€) est inférieur à l'écart sur la dépense directe (+7,6 M€). Les actions "Mise en œuvre des enseignements dans les établissements privés", "Aide sociale aux élèves (enseignement public et privé)" et "Évolution des compétences et dynamique territoriale" reçoivent un peu plus que prévu. Par rapport à l'exécution 2007, les dépenses après ventilation interne des actions "Mise en œuvre de l'enseignement dans les établissements publics" et "Aide sociale aux élèves" diminuent. Pour les autres actions, les dépenses après ventilation interne progressent. Ces variations reflètent largement celles observées sur les dépenses directes. Toutefois, alors que la dépense directe de l'action "Évolution des compétences et dynamiques territoriale" recule de 2007 à 2008, la dépense après ventilation interne augmente avec des déversements en hausse par rapport à 2007. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p320-t373 pages=320 -->
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre de l’enseignement dans les établissements publics | 591 818 629 | \+29 453 531 | 621 272 160 | \+374 405 | -26 110 178 |
 | Mise en oeuvre des enseignements dans les établissements privés | 523 922 028 | \+12 409 957 | 536 331 985 | \+4 734 736 | \+14 196 277 |

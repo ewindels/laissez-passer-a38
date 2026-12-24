@@ -3236,7 +3236,7 @@ L’indicateur « délai moyen du remboursement forfaitaire des dépenses de ca
 <!-- tableau id=p082-t518 pages=82 -->
 (du point de vue du citoyen)
 
-| 3.1.1. - Municipales - Délai moyen du remboursement de la propagande électorale › 3.1.2. - Départementales - Délai moyen du remboursement de la propagande électorale › 3.1.3. - Sénatoriales - Délai moyen du remboursement de la propagande électorale | Unité › jours | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) › Sans objet | 2025 (Cible) › Sans objet | 2026 (Cible) › Non déterminé › Sans objet › Non déterminé |
+| 3.1.1. - Municipales - Délai moyen du remboursement de la propagande électorale › 3.1.2. - Départementales - Délai moyen du remboursement de la propagande électorale › 3.1.3. - Sénatoriales - Délai moyen du remboursement de la propagande électorale | Unité jours | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) › Sans objet | 2025 (Cible) › Sans objet | 2026 (Cible) › Non déterminé › Sans objet › Non déterminé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3.1.4. - Européennes - Délai moyen du remboursement de la propagande électorale | jours |  |  |  | 102 | Sans objet | Sans objet |
 | 3.1.5. - Régionales - Délai moyen du remboursement de la propagande électorale | jours |  |  |  | Sans objet | Sans objet | Sans objet |
@@ -3280,7 +3280,7 @@ Le délai moyen définitif de l’élection donnée est connu une à deux année
 <!-- tableau id=p083-t408 pages=83 -->
 (du point de vue du citoyen)
 
-| 3.2.1. - Municipales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.2. - Départementales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.3. - Sénatoriales - Délai moyen du remboursement forfaitaire des dépenses de campagne | Unité › jours | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) › Sans objet | 2025 (Cible) › Sans objet | 2026 (Cible) › Non déterminé › Sans objet › Non déterminé |
+| 3.2.1. - Municipales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.2. - Départementales - Délai moyen du remboursement forfaitaire des dépenses de campagne › 3.2.3. - Sénatoriales - Délai moyen du remboursement forfaitaire des dépenses de campagne | Unité jours | 2021 | 2022 | 2023 (Cible PAP 2023) | 2024 (Cible) › Sans objet | 2025 (Cible) › Sans objet | 2026 (Cible) › Non déterminé › Sans objet › Non déterminé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 3.2.4. - Européennes - Délai moyen du remboursement forfaitaire des dépenses de campagne | jours |  |  |  | 127 | Sans objet | Sans objet |
 | 3.2.5. - Régionales - Délai moyen du remboursement forfaitaire des dépenses de campagne | jours |  |  |  | Sans objet | Sans objet | Sans objet |

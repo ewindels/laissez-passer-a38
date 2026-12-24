@@ -8121,7 +8121,7 @@ Seuils maximums de prise en compte de l’énergie issue de certaines matières
 <!-- tableau id=p366-t132 pages=366 -->
 premières, avant et après révision selon le dispositif proposé
 
-| Catégorie de matières premières | Seuil pour › les essences › en 2025 | Seuil pour › les gazoles › en 2025 | Seuil pour › les essences › en 2026 | Seuil pour › les gazoles › en 2026 |
+| Catégorie de matières premières | Seuil pour › les essences en 2025 | Seuil pour › les gazoles en 2025 | Seuil pour › les essences en 2026 | Seuil pour › les gazoles en 2026 |
 | --- | --- | --- | --- | --- |
 | 1. Cultures destinées à l’alimentation humaine ou animale et résidus assimilés | 7 % | 7 % | 7 % | 7 % |
 | › 2. Égouts issus des plantes sucrières et obtenus après deux extractions sucrières et amidons résiduels issus des plantes riches en amidon, en fin de processus de transformation de l’amidon | 1,2 % | 1,1 % | 1,2 % | 1,1 % |
@@ -9083,7 +9083,7 @@ Tarifs réduits d’accise sur l’électricité prévu par le présent article 
 <!-- tableau id=p405-t275 pages=405 -->
 ou à la concurrence internationale
 
-|  | Exposition au prix de l’électricité ou à la concurrence › internationale des activités industrielles | Tarif réduit (en euros par › MWh) |
+|  | Exposition au prix de l’électricité ou à la concurrence internationale des activités industrielles | Tarif réduit (en euros par MWh) |
 | --- | --- | --- |
 | Activités grandes consommatrices d’électricité |  | 5,5 |
 | Activités électrosensibles |  | 3 |
@@ -9132,7 +9132,7 @@ Une disposition de l’article 20 de la loi de finances pour 2025 a conduit à h
 <!-- tableau id=p407-t534 pages=407 -->
 Tarifs normaux d’accise appliqués aux consommations de combustibles prévus à l’article L. 312-36 du code des impositions sur les biens et services
 
-|  | Catégorie fiscale › (combustible) | Tarif normal (en euros par › MWh) |
+|  | Catégorie fiscale (combustible) | Tarif normal (en euros par MWh) |
 | --- | --- | --- |
 | Charbons |  | 10,54 |
 | Fiouls lourds |  | 10,54 |
@@ -9360,7 +9360,7 @@ Montants d’imposition forfaitaire des centrales de production d’énergie
 <!-- tableau id=p416-t275 pages=416 -->
 électrique d’origine photovoltaïque et hydraulique
 
-| Type de centrale de production électrique | Montant d’imposition forfaitaire › (en euros par kilowatt de puissance › électrique installée) |
+| Type de centrale de production électrique | Montant d’imposition forfaitaire (en euros par kilowatt de puissance électrique installée) |
 | --- | --- |
 | Centrale hydraulique | 3,542 |
 | Centrale photovoltaïque mise en service avant le 2 janvier 2021 | 8,51 |
@@ -11927,7 +11927,7 @@ Au total, tous secteurs confondus, le dispositif proposé par le Gouvernement da
 <!-- tableau id=p524-t150 pages=524 unite="(en unités)" -->
 Nombre d’entités concernées par la perte du bénéfice de la franchise en base de TVA par rapport à la situation antérieure à la LFI 2025, par secteur d’activité
 
-| Secteur d’activité | Nombre d’entités concernées par la perte › du bénéfice de la franchise en base › de TVA |
+| Secteur d’activité | Nombre d’entités concernées par la perte du bénéfice de la franchise en base de TVA |
 | --- | --- |
 | Commerce hors alimentaire | 15 000 |
 | Hébergement et restauration | 10 000 |

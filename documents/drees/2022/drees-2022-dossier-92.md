@@ -1142,7 +1142,7 @@ Plus généralement, on propose d’exclure du champ du calcul l’ensemble des 
 <!-- tableau id=p032-t349 pages=32 -->
 Tableau 7  Écarts de situation familiale entre l’ERFS et données exhaustives de la CNAF pour les foyers bénéfi-ciaires du RSA en 2018
 
-|  | T2 | Recourants non › éligibles | Recourants non › éligibles › T3 | Recourants non › éligibles › T4 | T2 | Recourants éli- › gibles | Recourants éli- › gibles › T3 | Recourants éli- › gibles › T4 |
+|  | T2 | Recourants non éligibles | Recourants non éligibles › T3 | Recourants non éligibles › T4 | T2 | Recourants éli-gibles | Recourants éli-gibles › T3 | Recourants éli-gibles › T4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de foyers ERFS (en milliers) |  | 230 | 210 | 220 |  | 1040 | 1050 | 1040 |
 | dont non-correspondances de situation conjugale |  | 27 % | 29 % | 25 % |  | 4 % | 4 % | 4 % |

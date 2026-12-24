@@ -117,7 +117,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Conseil d’État et autres juridictions administratives | Premier ministre |  | 246.285.145 |  | 238.410.000 |  | 2.836 |  |
 |  | Conseil économique et social |  | Premier ministre |  | 35.500.863 |  | 35.500.863 |  | 162 |
@@ -134,7 +134,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 165 | Conseil d’État et autres juridictions |  |  |  |  |  |  |
 |  |  | 196.877.011 | 246.285.145 | 572.867 | 193.577.011 | 238.410.000 | 572.867 |
@@ -165,7 +165,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 165 | Conseil d’État et autres juridictions |  |  |  |  |  |  |
 | › |  | 196.877.011 | 246.285.145 | 572.867 | 193.577.011 | 238.410.000 | 572.867 |
@@ -217,7 +217,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil |  |  |  |  |  |  |
 |  | d’État | 21.164.316 | 0 | 0 |  | 21.164.316 | 22.867 |
@@ -237,7 +237,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t459 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonction juridictionnelle : Conseil |  |  |  |  |  |  |
 |  | d’État | 21.164.316 | 0 | 0 |  | 21.164.316 | 22.867 |
@@ -600,7 +600,7 @@ Devant les tribunaux administratifs, l’importance de l’augmentation du conte
 <!-- tableau id=p018-t608 pages=18 -->
 Indicateur n° 2 : Proportion d’affaires en stock enregistrées depuis plus de 2 ans.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 8.5 |  | 6 | 6 | 5 | 5 |
 | % | 46 |  | 43 | 35 | 27 | 20 |
@@ -640,7 +640,7 @@ Indicateur n° 3 : Délai moyen de l’instance pour les affaires en cassation d
 <!-- tableau id=p019-t370 pages=19 -->
 Indicateur n° 4 : Nombre de juridictions pour lesquelles le délai prévisible moyen de jugement des affaires en stock est supérieur à 2 ans.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 5 |  | 3 | 2 | 1 | 0 |
 | Nombre | 7 |  | 5 | 4 | 3 | 0 |
@@ -715,7 +715,7 @@ Afin de mesurer les efforts des membres du Conseil d’Etat et des magistrats de
 <!-- tableau id=p020-t466 pages=20 -->
 Indicateur n° 1 : Nombre d’affaires réglées par membre du Conseil d’Etat ou par magistrat des tribunaux administratifs et des cours administratives d’appel.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nbre | 69 |  | 69 | 72 | 73 | 75 |
 | Nbre | 92 |  | 96 | 97 | 98 | 98 |
@@ -745,7 +745,7 @@ Nombre d’affaires réglées par les tribunaux administratifs au cours de l’a
 <!-- tableau id=p021-t097 pages=21 -->
 Indicateur n° 2 : Nombre d’affaires réglées par agents de greffe.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nbre | non disponible |  | 109 | 115 | 117 | 120 |
 | Nbre | non disponible |  | 76 | 79 | 82 | 85 |
@@ -803,7 +803,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p022-t520 pages=22 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Membres du Conseil d’Etat |  |  | 204 | 219 |  | \+15 | 31.673.193 |
 | Magistrats de l’ordre administratif |  |  | 943 | 964 |  | \+21 | 99.064.856 |
@@ -1126,7 +1126,7 @@ Ces ETP sont composés de 662 ETP travaillés de magistrats et de 675 ETP travai
 <!-- tableau id=p028-t635 pages=28 -->
 L’ensemble des dépenses de fonctionnement courant des tribunaux administratifs est affecté à cette fonction juridictionnelle des tribunaux administratifs.
 
-|  | Dépenses de › fonctionnement courant | volume | Unité |  | Coût / › unité | AE 2006 | AE 2006 | CP 2006 |
+|  | Dépenses de fonctionnement courant | volume | Unité |  | Coût / unité | AE 2006 | AE 2006 | CP 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | TA |  | 1337 | ETPT | 2844 |  |  | 4 313 000 | 3 803 000 |
 | dont achat, entretien, réparation et location de matériels |  | 1337 | ETPT | 909 |  | 1 463 650 |  | 1 215 450 |
@@ -1419,7 +1419,7 @@ Les dépenses d’investissement affectées à l’action soutien regroupent les
 <!-- tableau id=p034-t574 pages=34 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 246.285.145 |  | 227.989.145 |  | 18.296.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 12.124.655 |  | 10.420.855 |  | 1.703.800 |
@@ -1469,7 +1469,7 @@ Soutien
 <!-- tableau id=p036-t136 pages=36 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fonction juridictionnelle : Conseil d’État |  |  | 21.164.316 | \+9.224.961 |  |  | 30.389.277 |
 | Fonction juridictionnelle : cours administratives d’appel |  |  | 41.896.060 | \+8.586.538 |  |  | 50.482.598 |
@@ -1553,7 +1553,7 @@ Enfin, les dépenses de mise en jeu de la responsabilité de l’Etat sont répa
 <!-- tableau id=p040-t244 pages=40 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil économique et social | 30.775.699 | 3.725.164 | 1.000.000 | 35.500.863 |  |
 | Totaux |  | 30.775.699 | 3.725.164 | 1.000.000 | 35.500.863 |  |
@@ -1564,7 +1564,7 @@ Autorisations d’engagement
 <!-- tableau id=p040-t353 pages=40 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Conseil économique et social | 30.775.699 | 3.725.164 | 1.000.000 | 35.500.863 |  |
 | Totaux |  | 30.775.699 | 3.725.164 | 1.000.000 | 35.500.863 |  |
@@ -1901,7 +1901,7 @@ Crédits demandés pour 2006
 <!-- tableau id=p048-t301 pages=48 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 35.500.863 |  | 35.500.863 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -1931,7 +1931,7 @@ Crédits demandés pour 2006
 <!-- tableau id=p050-t244 pages=50 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des |  |  |  |  |  |
 |  | comptes publics | 39.075.997 |  |  | 39.075.997 |  |
@@ -1948,7 +1948,7 @@ Autorisations d’engagement
 <!-- tableau id=p050-t424 pages=50 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des |  |  |  |  |  |
 |  | comptes publics | 39.075.997 |  |  | 39.075.997 |  |
@@ -2183,7 +2183,7 @@ L’appréciation de la performance des juridictions financières au regard des 
 <!-- tableau id=p056-t462 pages=56 -->
 Indicateur n° 1 : Proportion de la masse financière jugée, certifiée ou fiabilisée.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | S.O. | S.O. | S.O. | S.O. | 15 |  |
 | % | N.S. |  | N.S. |  | 15 | 15-25 |
@@ -2224,7 +2224,7 @@ Par ailleurs, la mesure de l’appréciation de la qualité de la gestion publiq
 <!-- tableau id=p057-t357 pages=57 -->
 Indicateur n° 1 : Proportion des entités contrôlées dans l’année par rapport à l’ensemble du champ de contrôle des juridictions financières.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre ou % |  |  | 488 | 472 |  | 15-25 |
 | nombre ou % | 14 |  | 13,58 |  | 15 | 15-25 |
@@ -2294,7 +2294,7 @@ Les CRTC ne sont pas maîtresses des saisines budgétaires ainsi que des demande
 <!-- tableau id=p058-t460 pages=58 -->
 Indicateur n° 2 : Réalisation des travaux dans les délais.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  | 90 | 90 | 100 |
 | % |  |  |  | 90 | 90 | 100 |
@@ -2327,7 +2327,7 @@ Enfin un outil automatisé de comptabilité de coût et de gestion de masse sala
 <!-- tableau id=p059-t107 pages=59 -->
 Indicateur n° 1 : Poids de la masse salariale de la fonction soutien par rapport à la masse salariale globale des juridictions financières
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 25 | 19 | 13 | 12 |
 <!-- /tableau -->
@@ -2389,7 +2389,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p060-t486 pages=60 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A + |  |  | 690 | 711 |  | \+21 | 94.497.416 |
 | Catégorie A |  |  | 214 | 311 |  | \+97 | 21.685.919 |
@@ -2762,7 +2762,7 @@ o le ravalement de la Cour d’honneur du Palais Cambon, o la climatisation de l
 <!-- tableau id=p068-t125 pages=68 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 171.241.268 |  | 169.541.268 |  | 1.700.000 |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 1.700.000 n.d.** |  |  |  |
@@ -2810,7 +2810,7 @@ Soutien aux activités des juridictions financières
 <!-- tableau id=p070-t130 pages=70 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Contrôle externe et indépendant des comptes publics |  |  | 39.075.997 | \+11.250.826 |  |  | 50.326.823 |
 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique |  |  | 76.543.814 | \+23.643.869 |  |  | 100.187.683 |

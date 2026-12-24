@@ -783,7 +783,7 @@ Précisions méthodologiques : en cohérence avec l’indicateur 3-2, les ressou
 <!-- tableau id=p032-t173 pages=32 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 2 092 233 200 |  |  | 2 092 233 200 |  |
 |  | 2 092 233 200 |  |  | 2 092 233 200 |  |
@@ -1355,7 +1355,7 @@ Somme des dépenses des services communs et des dépenses d'administration gén�
 <!-- tableau id=p053-t173 pages=53 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 241 934 420 |  |  | 241 934 420 |  |
 |  | 241 934 420 |  |  | 241 934 420 |  |
@@ -1435,7 +1435,7 @@ Les ressources propres sont en diminution de 2,2 M€ suite à l’absence de pr
 Au total, les charges d’ARTE France devraient augmenter de 2,8 %, soit 6,8 M€, dont l’essentiel sera affecté aux coûts de programmes d’une part, et aux coûts de diffusion d’autre part. Le budget 2011 présenté ci-dessous est modifié par rapport aux lignes financières du COM prévues en 2011, afin de faire apparaître les redéploiements à prévoir vers les dépenses de diffusion. Les arbitrages concernant ces redéploiements n’ayant pas encore été rendus au sein de la société, le budget 2011 ci-dessous conserve un caractère indicatif. Les redéploiements définitifs seront arbitrés en fin d’année 2010 par le conseil de surveillance d’ARTE, au moment de l’adoption du budget prévisionnel 2011.
 
 <!-- tableau id=p055-t349 pages=55 -->
-| Tableau budgétaire* ARTE France (En millions € Hors Taxes) | Réalisé 2009 | Budget 2010 | PLF 2011 | PLF 2011 / Budget 2010 › Écart | PLF 2011 / Budget 2010 › Évolution | Rappel de l'évolution de la › ressource publique 2009/2010 |
+| Tableau budgétaire* ARTE France (En millions € Hors Taxes) | Réalisé 2009 | Budget 2010 | PLF 2011 | PLF 2011 / Budget 2010 › Écart | PLF 2011 / Budget 2010 › Évolution | Rappel de l'évolution de la ressource publique 2009/2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Contribution à l'audiovisuel public | 227,6 | 237,0 | 246,6 | 9,6 | 4,1 % | \+ 9,4 |
 | Ressources Propres et prélèvement sur fonds de roulement | 4,2 | 4,6 | 2,4 | - 2,2 | - 47,8 % |  |
@@ -1960,7 +1960,7 @@ Sources des données : Radio France, comptes 2008 et 2009, rapports d’exécuti
 <!-- tableau id=p074-t173 pages=74 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 583 862 843 |  |  | 583 862 843 |  |
 |  | 583 862 843 |  |  | 583 862 843 |  |
@@ -2146,7 +2146,7 @@ Toutefois, cette augmentation des ressources publiques, nécessaire au financeme
 <!-- tableau id=p081-t254 pages=81 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 125 197 562 |  |
 | Total |  | 125 197 562 |  |
@@ -2157,7 +2157,7 @@ Toutefois, cette augmentation des ressources publiques, nécessaire au financeme
 <!-- tableau id=p081-t387 pages=81 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 125 197 562 |  |
 | Total |  | 125 197 562 |  |
@@ -2173,7 +2173,7 @@ Toutefois, cette augmentation des ressources publiques, nécessaire au financeme
 <!-- tableau id=p082-t255 pages=82 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 117 517 100 |  |
 | Total |  | 117 517 100 |  |
@@ -2184,7 +2184,7 @@ Toutefois, cette augmentation des ressources publiques, nécessaire au financeme
 <!-- tableau id=p082-t387 pages=82 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 117 517 100 |  |
 | Total |  | 117 517 100 |  |
@@ -2308,7 +2308,7 @@ Présente dans le trio de tête des plus grands réseaux mondiaux de télévisio
 <!-- tableau id=p089-t173 pages=89 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 117 517 100 |  |  | 117 517 100 |  |
 |  | 117 517 100 |  |  | 117 517 100 |  |
@@ -2854,7 +2854,7 @@ Recettes commerciales rapportées aux recettes totales (recettes d'exploitation 
 <!-- tableau id=p110-t173 pages=110 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 87 206 469 |  |  | 87 206 469 |  |
 |  | 87 206 469 |  |  | 87 206 469 |  |

@@ -206,7 +206,7 @@ Ces évolutions défavorables du positionnement concurrentiel des différentes c
 <!-- tableau id=p009-t368 pages=9 -->
 Coût de touchée par passager (moyenne pondérée ensemble du panel en €)
 
-|  | panel France › € par passager › A320 TBC | panel Europe (hors France) › € par passager › A320 TBC | panel Europe (hors France) › % › écart Fr/Eur | panel Europe (hors France) › € par passager › écart Fr/Eur | ensemble panel (Fr + Europe) › € par passager › A320 TBC |
+|  | panel France › € par passager › A320 TBC | panel Europe (hors France) › € par passager › A320 TBC | panel Europe (hors France) › % écart Fr/Eur | panel Europe (hors France) › € par passager écart Fr/Eur | ensemble panel (Fr + Europe) › € par passager › A320 TBC |
 | --- | --- | --- | --- | --- | --- |
 | Hub/national/ bas-coûts | 44,1 | 44,8 | -2 | -0,7 | 44,7 |
 | Régional | 33,4 | 32,5 | 3 | 0,9 | 32,7 |

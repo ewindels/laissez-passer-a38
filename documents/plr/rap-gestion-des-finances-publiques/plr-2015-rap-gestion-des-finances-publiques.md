@@ -549,7 +549,7 @@ Analyse des écarts : Au RAP 2015, les dépenses complètes de la mission « Ges
 <!-- tableau id=p020-t480 pages=20-21 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 156 - Gestion fiscale et financière de l'État et du secteur public local | 8 149 612 | 0 | \+259 747 | 8 409 359 | \+3,2 | 8 535 264 | -1,5 |
 | › 156_01 - Fiscalité des grandes entreprises | 115 856 | \+30 322 | \+3 879 | 150 057 | \+29,5 | 131 108 | \+14,5 |

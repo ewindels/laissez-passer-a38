@@ -2925,7 +2925,7 @@ Les seuils unitaires au-delà desquels les revenus sont taxables ont été fixé
 <!-- tableau id=p181-t198 pages=181 -->
 Tableau n° 15 : seuils unitaires par technologie
 
-| Technologie de production | Puissance › électrique installée › (en mégawatts) | Seuil unitaire › (en euros par › mégawattheure) |
+| Technologie de production | Puissance électrique installée › (en mégawatts) | Seuil unitaire (en euros par mégawattheure) |
 | --- | --- | --- |
 | Nucléaire | - | 90 |
 | Éolien | - | 100 |
@@ -3458,7 +3458,7 @@ Pour 2023, à ce stade, l’estimation consiste à considérer un majorant du co
 <!-- tableau id=p207-t337 pages=207 -->
 Tableau n° 28 : évaluation du coût de production national entre 2021 et 2023 – données de référence
 
-| Prix de marché | Prix de marché | Technologie | Amortissement › et OPEX fixes* › (€/kW/an) | OPEX › variables** › (€/MWh) |
+| Prix de marché | Prix de marché | Technologie | Amortissement et OPEX fixes* (€/kW/an) | OPEX variables** (€/MWh) |
 | --- | --- | --- | --- | --- |
 | gaz (€/MWh) | 10 | Nucléaire existant | 215 | 10 |
 | charbon ($/tonne) | 30 | CCG gaz naturel | 101 | 20 |
@@ -3488,7 +3488,7 @@ Tableau n° 28 : évaluation du coût de production national entre 2021 et 2023 
 <!-- tableau id=p208-t198 pages=208 -->
 Tableau n° 29 : évaluation du coût de production national en 2021
 
-| Prix de marché | Prix de marché |  | OPEX › variables | Puissance › installée | Production* | Coût de production | Coût de production |
+| Prix de marché | Prix de marché |  | OPEX variables | Puissance installée | Production* | Coût de production | Coût de production |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | gaz (€/MWh) | 37 | Technologies | €/MWh | GW | TWh | M€ | €/MWh |
 | charbon ($/tonne) | 100 | Nucléaire existant | 10 | 61,4 | 360,7 | 16 808 | 46,6 |
@@ -3512,7 +3512,7 @@ Tableau n° 29 : évaluation du coût de production national en 2021
 <!-- tableau id=p208-t433 pages=208 -->
 Tableau n° 30 : évaluation du coût de production national en 2022
 
-| Prix d’achat › moyen** |  |  | OPEX › variables | Puissance › installée | Production* | Coût de production | Coût de production |
+| Prix d’achat moyen** |  |  | OPEX variables | Puissance installée | Production* | Coût de production | Coût de production |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | gaz (€/MWh) | 72 | Technologies | €/MWh | GW | TWh | M€ | €/MWh |
 | charbon ($/tonne) | 140 | Nucléaire existant | 10 | 61,4 | 279,0 | 15 991 | 57,3 |
@@ -3539,7 +3539,7 @@ Tableau n° 30 : évaluation du coût de production national en 2022
 <!-- tableau id=p209-t198 pages=209 -->
 Tableau n° 31 : évaluation du coût de production national en 2023
 
-| Prix d’achat moyen** › gaz (€/MWh) 107 | Technologies | OPEX variables › €/MWh | Puissance installée › GW | Production* › TWh | Coût de production › M€ | Coût de production › €/MWh |
+| Prix d’achat moyen** gaz (€/MWh) 107 | Technologies | OPEX variables › €/MWh | Puissance installée › GW | Production* › TWh | Coût de production › M€ | Coût de production › €/MWh |
 | --- | --- | --- | --- | --- | --- | --- |
 | charbon 210 ($/tonne) | Nucléaire existant | 10 | 61,4 | >310 | < 16 300 | < 55 |
 | › CO2 81 (€/tonne) | CCG gaz naturel | 230 | 12,1 | 27 | 7 438 | 275,5 |
@@ -3576,7 +3576,7 @@ Pour 2022, les volumes de consommation et les prix moyens hors taxe sont ceux co
 <!-- tableau id=p211-t198 pages=211 -->
 Tableau n° 32 : éléments de bilan électrique monétaire
 
-|  | 2022 - France métropolitaine (estimations) › factures HT clients résidentiels › (1) | 2022 - France métropolitaine (estimations) › factures HT clients non résidentiels › (2) | 2022 - France métropolitaine (estimations) › pertes réseaux et autres consommations › (3) | 2022 - France métropolitaine (estimations) › compensation Etat des fournisseurs › (4) | 2022 - France métropolitaine (estimations) › CSPE classique métropole ** › (5) | 2022 - France métropolitaine (estimations) › dépenses en couverture des imports, des coûts de production et de commercialisation › (1)+(2)+(3)+(4)+(5) | 2022 - France métropolitaine (estimations) › coûts de commercialisation | 2022 - France métropolitaine (estimations) › imports nets**** | 2022 - France métropolitaine (estimations) › production |
+|  | 2022 - France métropolitaine (estimations) › factures HT clients résidentiels (1) | 2022 - France métropolitaine (estimations) › factures HT clients non résidentiels (2) | 2022 - France métropolitaine (estimations) › pertes réseaux et autres consommations (3) | 2022 - France métropolitaine (estimations) › compensation Etat des fournisseurs (4) | 2022 - France métropolitaine (estimations) › CSPE classique métropole ** (5) | 2022 - France métropolitaine (estimations) › dépenses en couverture des imports, des coûts de production et de commercialisation (1)+(2)+(3)+(4)+(5) | 2022 - France métropolitaine (estimations) › coûts de commercialisation | 2022 - France métropolitaine (estimations) › imports nets**** | 2022 - France métropolitaine (estimations) › production |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | prix* / coût unitaire (€/MWh) | 101,1 | 97,2 | ≈ 75 |  |  | ≈ 92 |  |  | 84 |
 | volumes (TWh) | 151 | 256 | 56 |  |  | 463 |  | 16 | 447 |

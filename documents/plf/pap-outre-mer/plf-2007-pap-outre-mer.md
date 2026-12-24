@@ -93,7 +93,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Emploi outre-mer |  | Ministre de l’outre-mer |  | 1 162 503 548 |  | 1 158 333 548 | 3 715 |
 |  | Conditions de vie outre-mer |  | Ministre de l’outre-mer |  | 459 682 437 |  | 392 182 437 |  |
@@ -107,7 +107,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 138 | Emploi outre-mer | 1 420 533 053 | 1 162 503 548 | 3 840 000 | 1 219 246 032 | 1 158 333 548 | 3 840 000 |
 | › 01 | Abaissement du coût du travail et dialogue social | 888 867 021 | 844 723 548 |  | 882 590 821 | 838 443 548 |  |
@@ -597,7 +597,7 @@ Précisions méthodologiques : Source des données : Source interne : tableau de
 <!-- tableau id=p029-t221 pages=29 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abaissement du coût du travail et dialogue social |  | 844 723 548 | 844 723 548 |  | 838 443 548 | 838 443 548 |
 | 02 | Mesures d’insertion et aides directes à l’emploi | 85 890 000 | 231 890 000 | 317 780 000 | 85 890 000 | 234 000 000 | 319 890 000 |
@@ -609,7 +609,7 @@ Précisions méthodologiques : Source des données : Source interne : tableau de
 <!-- tableau id=p029-t387 pages=29 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Fonctionnaires et contractuels militaires |  | 734 | 734 | 0 | 54 869 000 |
 | Volontaires du SMA |  | 2 900 | 2 900 | 0 | 26 321 540 |
@@ -1158,7 +1158,7 @@ Mesures d’insertion et aides directes à l’emploi
 <!-- tableau id=p044-t605 pages=44 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre › programmes | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Abaissement du coût du travail et dialogue social | 838 443 548 |  |  |  | \+3 001 000 | \+841 444 548 | \+885 134 952 |  |
 | Mesures d’insertion et aides directes à l’emploi | 323 730 000 |  |  |  | \+3 271 000 | \+327 001 000 | \+348 499 342 |  |
@@ -2075,7 +2075,7 @@ Culture, jeunesse et sports
 <!-- tableau id=p077-t171 pages=77 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Logement | 175 750 000 |  |  |  | \+1 792 000 |  | \+177 542 000 |  | \+173 357 267 |  |
 | Aménagement du territoire | 101 150 000 |  |  |  | \+2 041 000 |  | \+103 191 000 |  | \+96 782 954 |  |
@@ -2858,7 +2858,7 @@ CONDITIONS DE VIE OUTRE-MER
 <!-- tableau id=p104-t601 pages=104 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre › programmes | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Collectivités territoriales | 313 280 198 |  | \+9 064 000 |  |  | \+322 344 198 | \+277 774 974 |  |
 | Coopération régionale | 3 000 000 |  | \+1 645 000 |  |  | \+4 645 000 | \+6 493 053 |  |

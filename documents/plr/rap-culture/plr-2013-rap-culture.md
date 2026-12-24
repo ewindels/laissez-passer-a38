@@ -986,7 +986,7 @@ Le ministère de la culture et de la communication a poursuivi en 2013 ses effor
 <!-- tableau id=p034-t255 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental | Prévision LFI 2012 | 86 128 006 | 117 178 204 | 139 405 267 |  | 342 711 477 | 343 811 477 |
 | + |  | Consommation 2012 | 46 212 623 | 78 613 677 | 130 205 652 | 36 719 849 |  | 291 751 801 |
@@ -1011,7 +1011,7 @@ Le ministère de la culture et de la communication a poursuivi en 2013 ses effor
 <!-- tableau id=p034-t541 pages=34 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental | Prévision LFI 2012 | 86 528 006 | 115 679 693 | 175 312 368 |  | 377 520 067 | 381 730 067 |
 | + |  | Consommation 2012 | 50 913 190 | 107 345 763 | 112 409 833 | 33 294 849 |  | 303 963 635 |
@@ -1230,7 +1230,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p039-t342 pages=39-41 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 100102 | Déduction des charges foncières afférentes aux monuments historiques dont la gestion ne procure pas de revenus | 40 | 35 | 40 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2465,7 +2465,7 @@ Une exécution 2013 de 2,95 M€ en AE et 2,71 M€ en CP a été réalisé au t
 <!-- tableau id=p076-t472 pages=76 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce › programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | CAPA - Cité de l’architecture et du patrimoine |  | 133 |  |  |  | 132 | 1 | 1 |  | 133 | 4 | 4 |
@@ -2485,7 +2485,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 175 Patrimoines 77 -->
 
 <!-- tableau id=p077-t113 pages=77 -->
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce › programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | MuCEM - Musée des civilisations de l’Europe et de la Méditerranée |  | 26 |  |  |  | 63 |  |  |  | 62 | 12 | 12 |
@@ -4264,7 +4264,7 @@ de la culture
 <!-- tableau id=p120-t157 pages=120 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Patrimoine monumental | 330 849 |  | \+144 276 | 475 125 | \+43,6 % |
 | 02 - Architecture | 28 026 |  | \+66 293 | 94 319 | \+236,5 % |
@@ -4283,7 +4283,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p120-t465 pages=120 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Patrimoine monumental | 299 888 |  | \+97 735 | 397 623 | \+32,6 % |
 | 02 - Architecture | 29 536 |  | \+17 084 | 46 620 | \+57,8 % |
@@ -4350,7 +4350,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p122-t257 pages=122 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Patrimoine monumental | 199 787 |  | \+91 815 | 291 602 | \+46 % | 297 512 | -5 910 | -2 % |
@@ -4835,7 +4835,7 @@ En ce qui concerne les arts plastiques, le taux de manifestations hors les murs 
 <!-- tableau id=p139-t254 pages=139 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2013 | 270 114 470 | 3 630 000 | 395 819 918 | 9 770 003 | 679 334 391 | 679 334 391 |
 | + |  | Consommation 2013 | 266 039 578 | 4 808 910 | 390 204 796 | 9 335 437 | 670 388 721 |  |
@@ -4853,7 +4853,7 @@ En ce qui concerne les arts plastiques, le taux de manifestations hors les murs 
 <!-- tableau id=p139-t474 pages=139 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2013 | 270 114 470 | 7 413 894 | 423 050 504 | 12 290 003 | 712 868 871 | 712 868 871 |
 | + |  | Consommation 2013 | 268 668 105 | 5 560 510 | 417 001 551 | 8 637 937 | 699 868 103 |  |
@@ -4876,7 +4876,7 @@ En ce qui concerne les arts plastiques, le taux de manifestations hors les murs 
 <!-- tableau id=p140-t255 pages=140 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2012 | 288 588 245 | 5 300 000 | 371 344 756 |  | 665 233 001 | 665 233 001 |
 | + |  | Consommation 2012 | 273 923 624 | 3 810 092 | 370 069 238 | 12 278 043 |  | 660 080 997 |
@@ -4891,7 +4891,7 @@ En ce qui concerne les arts plastiques, le taux de manifestations hors les murs 
 <!-- tableau id=p140-t436 pages=140 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2012 | 289 718 245 | 11 500 000 | 417 674 756 |  | 718 893 001 | 718 893 001 |
 | + |  | Consommation 2012 | 275 837 470 | 1 705 784 | 420 857 255 | 12 278 043 |  | 710 678 552 |
@@ -5041,7 +5041,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p145-t342 pages=145-146 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 730301 | Taux de 2,10 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles | 100 | 90 | 70 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -5102,7 +5102,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p146-t435 pages=146-147 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 320129 | Crédit d’impôt pour dépenses de production d’oeuvres audiovisuelles | 51 | 50 | 54 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -5647,7 +5647,7 @@ Parmi les subventions pour charges de service public versées depuis le programm
 <!-- tableau id=p170-t460 pages=170 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce › programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | Centre national de la danse |  | 93 | 1 | 1 |  | 105 |  |  |  | 99 | 1 | 1 |
@@ -5667,7 +5667,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 131 Création 171 -->
 
 <!-- tableau id=p171-t113 pages=171 -->
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce › programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | Théâtre national de Chaillot |  | 131 |  |  |  | 140 |  |  |  | 135 | 1 | 1 |
@@ -6823,7 +6823,7 @@ déconcentrés
 <!-- tableau id=p202-t658 pages=202 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Soutien à la création, à la production et à la diffusion du spectacle vivant | 712 869 |  | \+28 853 | 741 722 | \+4 % |
 | 02 - Soutien à la création, à la production et à la diffusion des arts plastiques | 62 842 |  | \+49 299 | 112 141 | \+78,4 % |
@@ -6840,7 +6840,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p203-t218 pages=203 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Soutien à la création, à la production et à la diffusion du spectacle vivant | 699 868 |  | \+14 770 | 714 638 | \+2,1 % |
 | 02 - Soutien à la création, à la production et à la diffusion des arts plastiques | 61 685 |  | \+26 952 | 88 637 | \+43,7 % |
@@ -6897,7 +6897,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p204-t529 pages=204 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Soutien à la création, à la production et à la diffusion du spectacle vivant | 685 950 |  | \+57 441 | 743 391 | \+8,4 % | 702 723 | \+40 668 | \+5,8 % |
@@ -7387,7 +7387,7 @@ Coût des fonctions de soutien par ETP (indicateur 3.1) Le coût moyen des fonct
 <!-- tableau id=p221-t254 pages=221 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2013 |  | 131 297 827 | 3 840 000 | 75 370 287 | 7 670 544 | 218 178 658 | 218 178 658 |
 | + |  | Consommation 2013 |  | 134 153 131 | 2 291 235 | 69 629 398 | 6 597 992 | 212 671 756 |  |
@@ -7411,7 +7411,7 @@ Coût des fonctions de soutien par ETP (indicateur 3.1) Le coût moyen des fonct
 <!-- tableau id=p221-t533 pages=221 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2013 |  | 131 297 827 | 18 500 000 | 74 770 129 | 7 670 544 | 232 238 500 | 235 538 500 |
 | + |  | Consommation 2013 |  | 134 822 321 | 15 279 330 | 70 720 236 | 6 597 992 | 227 419 879 |  |
@@ -7440,7 +7440,7 @@ Coût des fonctions de soutien par ETP (indicateur 3.1) Le coût moyen des fonct
 <!-- tableau id=p222-t255 pages=222 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2012 |  | 137 236 048 | 3 842 470 | 67 380 103 |  | 208 458 621 | 210 803 621 |
 | + |  | Consommation 2012 |  | 126 189 536 | 13 442 543 | 67 003 531 | 7 476 026 |  | 214 111 636 |
@@ -7463,7 +7463,7 @@ Coût des fonctions de soutien par ETP (indicateur 3.1) Le coût moyen des fonct
 <!-- tableau id=p222-t519 pages=222 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2012 |  | 137 236 048 | 15 157 470 | 74 131 353 |  | 226 524 871 | 228 869 871 |
 | + |  | Consommation 2012 |  | 126 109 185 | 22 103 168 | 67 389 046 | 7 476 026 |  | 223 077 425 |
@@ -7683,7 +7683,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p228-t342 pages=228 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 320129 | Crédit d’impôt pour dépenses de production d’oeuvres audiovisuelles | 51 | 50 | 54 |
 | › | Impôt sur les sociétés |  |  |  |
@@ -7856,7 +7856,7 @@ Mouvements de fongibilité Aucun mouvement de fongibilité asymétrique n’a é
 <!-- tableau id=p234-t457 pages=234 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -7964,7 +7964,7 @@ La filière administrative comprend, par exemple, le corps des inspecteurs et co
 <!-- tableau id=p237-t459 pages=237 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale | 1 749 | 1 808 | 1 840 |
 | Services régionaux | 2 452 | 2 396 | 2 458 |
@@ -7999,7 +7999,7 @@ L’exécution brute en emplois a porté sur 10 730 ETPT. Cette exécution a du 
 <!-- tableau id=p238-t486 pages=238 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2012 retraitée | 449,9 |
 | › Exécution 2012 hors CAS Pensions | 450,1 |
@@ -8328,7 +8328,7 @@ Il est à noter qu’une partie des opérations d’investissement programmées 
 Ces crédits ont permis la poursuite des opérations déjà engagées sous maîtrise d’ouvrage déléguée à l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC) sur les écoles de Strasbourg et de Clermont-Ferrand, ainsi que quelques études sur le site de l’école de Toulouse en vue de prochains travaux. Par ailleurs, 0,63 M€ de CP exécutés par erreur en titre 3, ont permis de poursuivre les travaux engagés sous maîtrise d’ouvrage école à Lyon et à Grenoble pour respectivement : 0,31 et 0,32 M€ de CP. Sur Strasbourg, les travaux concernent l’extension et la restructuration de l’école, dont la maîtrise d’œuvre est assurée par l’architecte Marc Mimram. La construction d’un bâtiment neuf est en cours et viendra s’ajouter à l’immeuble principal du 8, boulevard Wilson, en cours de réfection. L’opération permettra de quasiment doubler les surfaces utilisées par l’école. Sur Clermont-Ferrand, les travaux de réhabilitation et d’extension de l’ancien hôpital Sabourin en vue du relogement de l’école d’architecture se poursuivent. L’établissement disposera ainsi de 6 000 m² de surface utile nette. Le coût total des travaux est estimé à 31 M€ dont 4,5 M€ financés par les collectivités territoriales. La consommation sur les opérations d’investissement est donc supérieure à la programmation. Cette surconsommation a pu être absorbée sous plafond par fongibilité avec d’autres opérations d’investissement dont la mise en œuvre avait pris du retard. Ces opérations sont détaillées ci-dessous :
 
 <!-- tableau id=p247-t603 pages=247 -->
-| Ecoles d’architecture › en M€ | LFI › AE CP AE CP 1,38 3,40 8,20 8,20 0,22 0,06 0,32 0,31 | LFI › AE CP AE CP 1,38 3,40 8,20 8,20 0,22 0,06 0,32 0,31 | exécution › AE CP AE CP 1,38 3,40 8,20 8,20 0,22 0,06 0,32 0,31 | exécution › AE CP AE CP 1,38 3,40 8,20 8,20 0,22 0,06 0,32 0,31 |
+| Ecoles d’architecture en M€ | LFI › AE CP AE CP 1,38 3,40 8,20 8,20 0,22 0,06 0,32 0,31 | LFI › AE CP AE CP 1,38 3,40 8,20 8,20 0,22 0,06 0,32 0,31 | exécution › AE CP AE CP 1,38 3,40 8,20 8,20 0,22 0,06 0,32 0,31 | exécution › AE CP AE CP 1,38 3,40 8,20 8,20 0,22 0,06 0,32 0,31 |
 | --- | --- | --- | --- | --- |
 | ENSA Strasbourg |  |  |  |  |
 | ENSA Clermont |  |  |  |  |
@@ -8518,7 +8518,7 @@ DÉPENSES D’INTERVENTION
 Les dépenses d’intervention s’élèvent à 69,65 M€ en AE et 74,69 M€ en CP, dont 67,87 M€ en AE et 69,78 M€ en CP en fonctionnement et 1,78 M€ en AE et 4,91 M€ en CP en investissement. Ces crédits recouvrent notamment les actions prioritaires menées dans le domaine de l’éducation artistique et culturelle.
 
 <!-- tableau id=p254-t651 pages=254 -->
-| Catégorie › fonctionnement | 67 866 924 69 783 647 13 973 184,00 14 695 707,70 53 893 740,00 55 087 939,30 1 781 270 4 907 169 | Autorisations › d’engagement › 67 866 924 69 783 647 13 973 184,00 14 695 707,70 53 893 740,00 55 087 939,30 1 781 270 4 907 169 | Crédits › de paiement › 67 866 924 69 783 647 13 973 184,00 14 695 707,70 53 893 740,00 55 087 939,30 1 781 270 4 907 169 |
+| Catégorie fonctionnement | 67 866 924 69 783 647 13 973 184,00 14 695 707,70 53 893 740,00 55 087 939,30 1 781 270 4 907 169 | Autorisations d’engagement › 67 866 924 69 783 647 13 973 184,00 14 695 707,70 53 893 740,00 55 087 939,30 1 781 270 4 907 169 | Crédits de paiement › 67 866 924 69 783 647 13 973 184,00 14 695 707,70 53 893 740,00 55 087 939,30 1 781 270 4 907 169 |
 | --- | --- | --- | --- |
 | Crédits centraux |  |  |  |
 | Crédits déconcentrés |  |  |  |
@@ -8769,7 +8769,7 @@ DÉPENSES DE FONCTIONNEMENT
 <!-- tableau id=p264-t431 pages=264 -->
 Dépenses de fonctionnement autres que celles de personnel : 72,12 M€ en AE et 74,82 M€ en CP Ces dépenses se décomposent de la manière suivante :
 
-|  | en M€ |  | LFI › crédits centraux › AE = › CP | crédits centraux | exécution › crédits centraux › AE | exécution › crédits centraux › CP | LFI › crédits déconcentrés › AE = › CP | exécution › crédits déconcentrés › AE | exécution › crédits déconcentrés › CP | LFI › TOTAL › AE = CP | exécution › TOTAL › AE | exécution › TOTAL › CP |
+|  | en M€ |  | LFI crédits centraux › AE = › CP | crédits centraux | exécution crédits centraux › AE | exécution crédits centraux › CP | LFI crédits déconcentrés › AE = › CP | exécution crédits déconcentrés › AE | exécution crédits déconcentrés › CP | LFI › TOTAL › AE = CP | exécution › TOTAL › AE | exécution › TOTAL › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | immobilières et frais |  |  |  |  |  |  |  |  | 19,93 | 4,90 6,80 |  |
@@ -8896,7 +8896,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p268-t423 pages=268-269 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce › programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | AFR - Académie de France à Rome |  | 48 |  |  |  | 48 |  |  |  | 47 |  |  |
@@ -10113,7 +10113,7 @@ Les dépenses 2013 présentées par destination n’incluent pas les charges non
 <!-- tableau id=p298-t193 pages=298 unite="(en milliers d’euros)" -->
 FINANCEMENT DE L’ÉTAT
 
-| Programme intéressé › ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations › d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations › d’engagement | Réalisation 2013 › Crédits › de paiement |
+| Programme intéressé ou nature de la dépense | Réalisation 2012 (RAP 2012) › Autorisations d’engagement | Réalisation 2012 (RAP 2012) › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | Réalisation 2013 › Autorisations d’engagement | Réalisation 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | 224 / Transmission des savoirs et démocratisation de la culture | 6 592 | 6 592 | 6 390 | 6 390 | 6 439 | 6 439 |
 | › Subventions pour charges de service public | 6 398 | 6 398 | 6 291 | 6 291 | 6 149 | 6 149 |
@@ -10322,7 +10322,7 @@ déconcentrés
 <!-- tableau id=p303-t157 pages=303 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 235 539 | \+151 406 | \+1 265 | 388 209 | \+64,8 % |
 | 02 - Soutien à la démocratisation et à l’éducation artistique et culturelle (libellé modifié) | 83 737 | \+17 227 | \+339 | 101 303 | \+21 % |
@@ -10352,7 +10352,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p303-t621 pages=303 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 227 420 | \+80 444 | \+868 | 308 732 | \+35,8 % |
 | 02 - Soutien à la démocratisation et à l’éducation artistique et culturelle (libellé modifié) | 76 896 | \+8 716 | \+461 | 86 073 | \+11,9 % |
@@ -10389,7 +10389,7 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- tableau id=p304-t397 pages=304 unite="(en milliers d’euros)" -->
 TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
-| Intitulé de l’action | LFI › 2013 › Crédits › complets | Exécution › 2013 › Dépenses › complètes | Exécution › 2012 › Dépenses › complètes | Variation entre › LFI directe et › LFI complète › 2013 | Variation entre › Dépenses › directes et › complètes 2013 | Écart entre › LFI complète › et dépenses › complètes 2013 | Variation entre › LFI complète › et dépenses › complètes 2013 | Variation entre › dépenses › complètes › 2012-2013 |
+| Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | [(1) et (2)] | [(4) et (5)] | [(2) et (5)] | [(2) et (5)] | [(7) et (5)] |
 |  | (2) | (5) | (7) | (3) | (6) |  |  |  |
@@ -10453,7 +10453,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p306-t715 pages=306-307 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 205 213 | \+61 988 | \+431 | 267 632 | \+30,4 % | 336 510 | -68 878 | -20,5 % |

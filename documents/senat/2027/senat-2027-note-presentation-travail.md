@@ -657,7 +657,7 @@ En comparant les prévisions pour 2027 au réalisé en 2025, les moyens apparais
 <!-- tableau id=p031-t150 pages=31 unite="(en millions d’euros, en EPTP et en pourcentage)" -->
 et les dernières exécutions connues
 
-|  |  | 2024 | 2024 › Prévu | 2024 | 2024 › Réalisé | 2025 › Prévu | 2025 | 2025 › Réalisé | 2027 | 2027 | 2027 › Prévu | Évolution PLF 2027 / › réalisé 2025 › M € |  | Évolution PLF 2027 / › réalisé 2025 | Évolution PLF 2027 / › réalisé 2025 › % |  |
+|  |  | 2024 | 2024 › Prévu | 2024 | 2024 › Réalisé | 2025 › Prévu | 2025 | 2025 › Réalisé | 2027 | 2027 | 2027 › Prévu | Évolution PLF 2027 / réalisé 2025 › M € |  | Évolution PLF 2027 / réalisé 2025 | Évolution PLF 2027 / réalisé 2025 › % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ateliers et chantiers d’insertion (ACI) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Crédits (CP) |  |  | 1 053,2 | 982,6 |  | 986,2 | 884,6 |  |  | 948,1 |  | 63,5 |  |  |  | 7,2 % |

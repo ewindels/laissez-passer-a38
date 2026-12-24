@@ -1280,7 +1280,7 @@ Pour 2024, il est prévu de poursuivre ces actions culturelles en coordination a
 <!-- tableau id=p042-t105 pages=42 -->
 Chapitre 4. Le ministère de la Culture
 
-| (en millions d'euros) | (crédits exécutés) › AE | 2022 › (crédits exécutés) | 2022 › (crédits exécutés) › CP | (crédits ouverts en LFI) › AE | 2023 › (crédits ouverts en LFI) | 2023 › (crédits ouverts en LFI) › CP | 2024 › (prévision PLF) › AE | 2024 › (prévision PLF) › CP |
+| (en millions d'euros) | (crédits exécutés) › AE | 2022 (crédits exécutés) | 2022 (crédits exécutés) › CP | (crédits ouverts en LFI) › AE | 2023 (crédits ouverts en LFI) | 2023 (crédits ouverts en LFI) › CP | 2024 (prévision PLF) › AE | 2024 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de la Culture | 4 258,31 |  | 4 236,92 | 4 441,20 |  | 4 422,75 | 4 924,74 | 4 |
 | Patrimoines | 1 122,12 |  | 1 096,81 | 1 111,68 |  | 1 100,02 | 1 476,22 | 1 190,61 |
@@ -2849,7 +2849,7 @@ programme (407,7M€).
 <!-- tableau id=p093-t388 pages=93 -->
 Détail des contributions internationales dans le domaine culturel :
 
-| Organisations internationales › (en millions d’euros) | Organisations internationales › (en millions d’euros) | Exécution 2022 › (AE=CP) | Exécution 2022 › (AE=CP) | LFI 2023 › (AE = CP) | LFI 2023 › (AE = CP) | PLF 2024 › (AE = CP) | PLF 2024 › (AE = CP) |
+| Organisations internationales › (en millions d’euros) | Organisations internationales › (en millions d’euros) | Exécution 2022 (AE=CP) | Exécution 2022 (AE=CP) | LFI 2023 (AE = CP) | LFI 2023 (AE = CP) | PLF 2024 (AE = CP) | PLF 2024 (AE = CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |  |
 | › International Holocaust Remembrance Alliance (IHRA) |  |  | 0,030 |  | 0,060 |  | 0,060 |
@@ -3426,7 +3426,7 @@ En complément des travaux délégués à l’APIJ, les services du ministère d
 <!-- tableau id=p117-t105 pages=117 -->
 Chapitre 12. Le ministère des Outre-mer
 
-| (en millions d'euros) |  | 2022 › (crédits exécutés) › AE | 2022 › (crédits exécutés) › CP | (crédits › AE | 2023 › ouverts en LFI) | ouverts en LFI) › CP | 2024 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) |  | 2022 (crédits exécutés) › AE | 2022 (crédits exécutés) › CP | (crédits › AE | 2023 ouverts en LFI) | ouverts en LFI) › CP | 2024 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère des Outre-mer |  | 19,03 | 8,31 | 15,26 |  | 6,34 | 13,20 | 6,34 |
 | › | Patrimoines | 13,98 | 4,49 | 10,94 |  | 3,35 | 8,88 | 3,35 |
@@ -4373,7 +4373,7 @@ Depuis le 1er octobre 2020, conformément à la loi du 30 octobre 2019, le CNM d
 <!-- tableau id=p142-t105 pages=142-143 -->
 Chapitre 2. Les dépenses fiscales
 
-| N° |  | Dispositif › (dispositifs inactifs en gris) |  | 2022 (données PAP › 2024) |  | 2023 (données PAP › 2024) |  | 2024 (données PAP › 2024) |
+| N° |  | Dispositif (dispositifs inactifs en gris) |  | 2022 (données PAP › 2024) |  | 2023 (données PAP › 2024) |  | 2024 (données PAP › 2024) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DIRECTION GENERALE DU PATRIMOINE |  |  | 242 |  | 237 |  | 193 |  |
 | + | 175 - Patrimoines |  | 242 |  | 237 |  | 193 |  |
@@ -4418,7 +4418,7 @@ Chapitre 2. Les dépenses fiscales
 <!-- pied-page: 144 -->
 
 <!-- tableau id=p144-t078 pages=144-145 -->
-| N° | N° |  | Dispositif › (dispositifs inactifs en gris) |  | 2022 (données PAP › 2024) |  | 2023 (données PAP › 2024) |  | 2024 (données PAP › 2024) |
+| N° | N° |  | Dispositif (dispositifs inactifs en gris) |  | 2022 (données PAP › 2024) |  | 2023 (données PAP › 2024) |  | 2024 (données PAP › 2024) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 740103 |  |  | Franchise en base pour les auteurs et les interprètes des œuvres de l’esprit dont le chiffre d’affaires, revalorisé chaque année, n’excède pas la limite fixée au III de l’article | 4 |  | 3 |  | 3 |  |
 |  |  |  | 293 B du CGI |  |  |  |  |  |  |

@@ -380,7 +380,7 @@ L’essentiel des crédits budgétaires et des dépenses fiscales de la mission 
 <!-- tableau id=p019-t626 pages=19 -->
 Tableau n° 4 : répartition des dépenses de la mission en fonction des cotations (en Md€)
 
-| Montants › cotés | Prévisions pour 2025 (PLF 2025) › Crédits budgétaires | Prévisions pour 2025 (PLF 2025) › Dépenses fiscales | LFI 2025 (PLF 2026) › Crédits budgétaires | LFI 2025 (PLF 2026) › Dépenses fiscales |
+| Montants cotés | Prévisions pour 2025 (PLF 2025) › Crédits budgétaires | Prévisions pour 2025 (PLF 2025) › Dépenses fiscales | LFI 2025 (PLF 2026) › Crédits budgétaires | LFI 2025 (PLF 2026) › Dépenses fiscales |
 | --- | --- | --- | --- | --- |
 | Favorables | 0,0 | 0,26 | 0,0 | 0,20 |
 | Neutres | 1,29 | 6,74 | 1,27 | 6,66 |
@@ -669,7 +669,7 @@ Le taux de défaut s’élève à 12,1 % fin 2025 (contre 11,7 % en 2024) en rap
 <!-- tableau id=p030-t149 pages=30 -->
 Tableau n° 11 : répartition en nombre et en montant des dossiers de prêt garanti par l’État octroyés par taille d’entreprise – 31 décembre 2025
 
-| Taille | Octroi › Nb de dossiers de PGE | Octroi › Encours (Md€) | Remboursement › Nb restant de dossiers de PGE et part du total (en %) | Remboursement › Part (en %) de PGE remboursés en intégralité | Remboursement › Capital restant dû en Md€ | Remboursement › % de PGE avec durée maximale de rembour-sement | Remboursement › Part (en %) d’entreprises avec différé supplémen-taire | Appels en garantie › cumulés (Md€, % du montant octroyé) |
+| Taille | Octroi › Nb de dossiers de PGE | Octroi › Encours (Md€) | Remboursement › Nb restant de dossiers de PGE et part du total (en %) | Remboursement › Part (en %) de PGE remboursés en intégralité | Remboursement › Capital restant dû en Md€ | Remboursement › % de PGE avec durée maximale de rembour-sement | Remboursement › Part (en %) d’entreprises avec différé supplémen-taire | Appels en garantie cumulés (Md€, % du montant octroyé) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | GE | 383 | 16 | 82 (21 %) | 79 % | 0,4 | 18 % | 0 % | 0,08 (0,49 %) |
 | ETI | 6 437 | 20 | 3 378 (53 %) | 41 % | 3,0 | 58 % | 50 % | 0,69 (3,41 %) |
@@ -755,7 +755,7 @@ Concernant les autres garanties que les PGE dans l’action 3 « financement des
 <!-- tableau id=p033-t136 pages=33 -->
 Tableau n° 14 : garanties émises par l’État en réponse à la crise de la covid 19 (en M€)
 
-| Dispositifs | Maximal garanti | Maximal garanti | Nominal18 sur lequel portent les garanties en 2025 | Nominal18 sur lequel portent les garanties en 2025 | Nominal Fin 2024 | Nominal Fin 2024 | Nominal Fin 2023 | Nominal Fin 2023 |  | Appels et › dépenses › budgétaires en › 2025 |
+| Dispositifs | Maximal garanti | Maximal garanti | Nominal18 sur lequel portent les garanties en 2025 | Nominal18 sur lequel portent les garanties en 2025 | Nominal Fin 2024 | Nominal Fin 2024 | Nominal Fin 2023 | Nominal Fin 2023 |  | Appels et dépenses budgétaires en 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 3 - Financement des entreprises et industrie |  |  |  |  |  |  |  |  |  |  |
 | PGE Résilience (dont GE)19 | 146 13420 |  | 1 280 |  | 1 454 |  | 1 641 |  | 47 (appels au titre de novembre 2024 à octobre 2025) |  |
@@ -777,7 +777,7 @@ Tableau n° 14 : garanties émises par l’État en réponse à la crise de la c
 <!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t114 pages=34 -->
-| Dispositifs | Maximal garanti | Nominal18 sur lequel portent les garanties en 2025 › les garanties en 2025 | Nominal Fin 2024 | Nominal Fin 2023 | Appels et dépenses budgétaires en 2025 › budgétaires en 2025 |
+| Dispositifs | Maximal garanti | Nominal18 sur lequel portent les garanties en 2025 les garanties en 2025 | Nominal Fin 2024 | Nominal Fin 2023 | Appels et dépenses budgétaires en 2025 budgétaires en 2025 |
 | --- | --- | --- | --- | --- | --- |
 | Action 3 - Financement des entreprises et industrie |  |  |  |  |  |
 | PGE Résilience (dont |  |  |  |  | 47 (appels au |

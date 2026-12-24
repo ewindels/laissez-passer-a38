@@ -424,7 +424,7 @@ En 2023, le taux d’éloignement a continué à être impacté par les mesures 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p017-t169 pages=17 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 303 – Immigration et asile | LFI 2024 | 1 333 426 696 |  | 83 913 660 | 1 725 143 750 |  | 83 913 660 |
 | + | PLF 2025 | 1 360 646 008 | \+2,04 % | 83 698 038 | 1 681 331 079 | -2,54 % | 83 698 038 |
@@ -930,7 +930,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p032-t152 pages=32 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 255 273 115 | 48 913 660 | 262 726 460 | 48 913 660 |
 | + | PLF 2025 | 269 216 109 | 36 698 038 | 271 271 243 | 36 698 038 |
@@ -1116,7 +1116,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p036-t314 pages=36 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 › sur AE antérieures à 2025 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 sur AE antérieures à 2025 |
 | --- | --- | --- | --- | --- |
 | 31/12/2024 |  |  |  |  |
 | › 0 | 1 681 331 079 | 0 | 0 | 0 |
@@ -1533,7 +1533,7 @@ En raison de la simultanéité de la fin de gestion de la programmation 2014-202
 <!-- tableau id=p049-t184 pages=49 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | OFPRA - Office français de protection des réfugiés et apatrides (P303) | 107 885 442 | 107 885 442 | 97 161 036 | 97 161 036 |
 | › Subvention pour charges de service public | 106 010 442 | 106 010 442 | 96 318 985 | 96 318 985 |
@@ -1563,7 +1563,7 @@ En 2025, le programme 303 financera les opérateurs suivants :
 <!-- tableau id=p050-t136 pages=50 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes › (1) | LFI 2024 › ETPT rémunérés par ce programme › (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes › (1) | PLF 2025 › ETPT rémunérés par ce programme › (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2025 › ETPT rémunérés par les opérateurs › dont apprentis |
+| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes (1) | LFI 2024 › ETPT rémunérés par ce programme (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes (1) | PLF 2025 › ETPT rémunérés par ce programme (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2025 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OFPRA - Office français de protection des réfugiés et apatrides | 14 |  | 1 036 |  |  |  |  |  | 1 065 |  |  |  |
 | Total ETPT | 14 |  | 1 036 |  |  |  |  |  | 1 065 |  |  |  |
@@ -1643,7 +1643,7 @@ Le Gouvernement souhaite l’allocation en 2025, de 29 ETPT supplémentaires au 
 <!-- tableau id=p052-t478 pages=52 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P303 Immigration et asile | 107 885 | 107 885 | 97 161 | 97 161 |
 | Subvention pour charges de service public | 106 010 | 106 010 | 96 319 | 96 319 |
@@ -2050,7 +2050,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p067-t152 pages=67 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 321 011 177 |  | 320 958 734 |  |
 | + | PLF 2025 | 296 263 061 |  | 296 710 618 |  |
@@ -2372,7 +2372,7 @@ Ce transfert en base 2025 est de 5,6 M€ en AE et CP (il a été de 5,8 M€ en
 <!-- tableau id=p077-t199 pages=77 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | OFII - Office français de l'immigration et de l'intégration (P104) | 254 993 580 | 254 993 580 | 275 771 632 | 275 771 632 |
 | › Subvention pour charges de service public | 226 985 136 | 226 985 136 | 249 303 652 | 249 303 652 |
@@ -2399,7 +2399,7 @@ Les crédits de l’action 11 du programme 104, principale source de financement
 <!-- tableau id=p077-t585 pages=77 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes › (1) | LFI 2024 › ETPT rémunérés par ce programme › (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes › (1) | PLF 2025 › ETPT rémunérés par ce programme › (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes (1) | LFI 2024 › ETPT rémunérés par ce programme (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes (1) | PLF 2025 › ETPT rémunérés par ce programme (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OFII - Office français de l'immigration et de l'intégration |  |  | 1 227 |  |  |  |  |  | 1 193 |  |  |
 | Total ETPT |  |  | 1 227 |  |  |  |  |  | 1 193 |  |  |
@@ -2482,7 +2482,7 @@ En 2025, l’OFII mettra en œuvre une réforme du contrat d’intégration rép
 <!-- tableau id=p080-t493 pages=80 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P303 Immigration et asile | 306 742 | 306 742 | 359 558 | 359 558 |
 | Subvention pour charges de service public | 6 500 | 6 500 | 6 000 | 6 000 |

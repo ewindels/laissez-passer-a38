@@ -454,7 +454,7 @@ Sur le programme 307 « Administration territoriale de l’État », la surconso
 <!-- tableau id=p018-t163 pages=18 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 307 - Administration territoriale | 1 752 292 | 0 | \+212 858 | 1 965 150 | \+12,1 | 1 982 523 | -0,9 |
 | › 307_01 - Coordination de la sécurité des personnes et des biens | 200 444 | \+24 764 | \+26 347 | 251 555 | \+25,5 | 210 755 | \+19,4 |
@@ -3805,7 +3805,7 @@ Mode de calcul : le mode de calcul est fixé par la loi n° 2005-102 du 11 févr
 <!-- tableau id=p099-t656 pages=99 -->
 (du point de vue du contribuable)
 
-| Nombre d'heures d'indisponibilité du réseau général de transport › Nombre d'heures d'indisponibilité des applications | Unité › Heure | 2013 Réalisation › 8h56 › 25h34 | 2014 Réalisation › 7h26 › 55h33 | 2015 Prévision PAP 2015 › 10h › 35h | 2015 Prévision actualisée PAP 2016 › s.o. › 35h | 2015 Réalisation › 10h10 › 22h52 | 2017 Cible PAP 2015 › 9h › 35h |
+| Nombre d'heures d'indisponibilité du réseau général de transport › Nombre d'heures d'indisponibilité des applications | Unité › Heure | 2013 Réalisation › 8h56 › 25h34 | 2014 Réalisation › 7h26 › 55h33 | 2015 Prévision PAP 2015 › 10h › 35h | 2015 Prévision actualisée PAP 2016 s.o. › 35h | 2015 Réalisation › 10h10 › 22h52 | 2017 Cible PAP 2015 › 9h › 35h |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d'efficience bureautique | €/poste | 438 | 384 | 383 | 640 | 664 | 383 |
 | Nombre de postes bureautiques | Nombre | 182 645 | 190 002 | 185 913 | 189 774 | 190 618 | 185 913 |

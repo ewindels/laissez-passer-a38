@@ -424,7 +424,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Remboursements et restitutions liés à la mécanique de l’impôt | 56 776 126 353 | 56 776 126 353 | 56 776 126 353 |  |  |
 | 12 | Remboursements et dégrèvements liées à des politiques publiques | 9 933 592 305 | 9 933 592 305 | 9 933 592 305 |  |  |
@@ -977,7 +977,7 @@ Les crédits du programme « Remboursements et dégrèvements d’impôts locaux
 <!-- tableau id=p042-t241 pages=42 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale | Prévision LFI 2010 | 11 549 000 000 | 11 549 000 000 |
 | + |  | Consommation 2010 | 11 651 159 920 | 11 651 159 920 |
@@ -1051,7 +1051,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p045-t236 pages=45 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale | 6 743 364 219 | 6 743 364 219 | 6 743 364 219 |  |  |
 | 02 | Taxes foncières | 857 674 465 | 857 674 465 | 857 674 465 |  |  |

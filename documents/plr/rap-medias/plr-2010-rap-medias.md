@@ -432,7 +432,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p021-t255 pages=21 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | Prévision LFI 2009 | 111 382 348 |  |  | 111 382 348 | 111 382 348 |
 | + |  | Consommation 2009 | 111 382 348 |  |  |  | 111 382 348 |
@@ -447,7 +447,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p021-t425 pages=21 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | Prévision LFI 2009 | 111 382 348 |  |  | 111 382 348 | 111 382 348 |
 | + |  | Consommation 2009 | 111 382 319 |  |  |  | 111 382 319 |
@@ -564,7 +564,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p025-t342 pages=25 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 730305 | Taux de 2,10 % applicable aux publications de presse | 190 | 200 | 190 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -593,7 +593,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p026-t137 pages=26 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 720203 | Exonération des publications des collectivités publiques et des organismes à but non lucratif | 1 | 1 | 1 |
 | › | Taxe sur la valeur ajoutée |  |  |  |
@@ -612,7 +612,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | 113 387 230 | 113 387 229 | 113 462 917 | 113 387 229 | 113 461 775 |
 | 02 | Aides à la presse | 336 014 243 | 329 088 556 | 330 905 058 | 952 162 317 | 953 951 412 |
@@ -1288,7 +1288,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p050-t259 pages=50 -->
-| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2010 › après › ventilation interne | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2010 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Abonnement de l’État à l’AFP | 113 387 229 |  | 113 387 229 | -1 | \+2 004 910 |
 | Aides à la presse | 329 088 556 |  | 329 088 556 | \+24 664 449 | \+4 754 327 |
@@ -1300,7 +1300,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p050-t394 pages=50 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action |  | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action |  | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2010 | Écart › à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Abonnement de l’État à l’AFP |  | 113 387 229 | \+75 688 | 113 462 917 | \+36 025 | \+2 032 961 |
 | Aides à la presse |  | 329 088 556 | \+1 816 502 | 330 905 058 | \+25 529 071 | \+5 546 644 |
@@ -1443,7 +1443,7 @@ Créé en 1982, comme un élément essentiel de la politique de libéralisation 
 <!-- tableau id=p056-t255 pages=56 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale | Prévision LFI 2009 |  | 26 418 800 | 26 418 800 | 26 418 800 |
 | + |  | Consommation 2009 |  | 27 561 443 |  | 27 561 443 |
@@ -1458,7 +1458,7 @@ Créé en 1982, comme un élément essentiel de la politique de libéralisation 
 <!-- tableau id=p056-t418 pages=56 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale | Prévision LFI 2009 |  | 26 418 800 | 26 418 800 | 26 418 800 |
 | + |  | Consommation 2009 |  | 27 561 443 |  | 27 561 443 |
@@ -1569,7 +1569,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p060-t236 pages=60 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à l’expression radiophonique locale | 28 664 530 | 28 658 843 | 28 929 156 | 29 015 398 | 29 281 632 |
 | 02 | Fonction support | 8 632 | 9 057 | 9 057 | 9 057 | 9 057 |
@@ -1855,7 +1855,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p069-t259 pages=69 -->
-| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2010 › après › ventilation interne | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2010 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Soutien à l’expression radiophonique locale | 28 658 843 |  | 28 658 843 | -243 157 | \+1 097 400 |
 | Fonction support | 9 057 |  | 9 057 | -106 943 | -4 611 |
@@ -1867,7 +1867,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p069-t394 pages=69 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action |  | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action |  | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2010 | Écart › à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Soutien à l’expression radiophonique locale |  | 28 658 843 | \+270 313 | 28 929 156 | -303 358 | \+1 367 713 |
 | Fonction support |  | 9 057 |  | 9 057 | -106 943 | -4 611 |
@@ -2017,7 +2017,7 @@ puisqu’il apporte depuis 2009 un complément de financement à France Télévi
 <!-- tableau id=p076-t255 pages=76 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -2033,7 +2033,7 @@ puisqu’il apporte depuis 2009 un complément de financement à France Télévi
 <!-- tableau id=p076-t418 pages=76 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -2119,7 +2119,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p079-t342 pages=79 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 920202 | Taux réduit de la taxe sur la publicité diffusée par les chaînes de télévision applicable aux services de télévision autres que ceux diffusés par voie hertzienne terrestre en mode analogique | ε | ε | ε |
 | › | Taxes sur le chiffre d’affaires des opérateurs du secteur audiovisuel et de communications électroniques |  |  |  |
@@ -2146,7 +2146,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p080-t236 pages=80 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions (libellé modifié) | 423 275 000 | 423 275 000 | 423 275 000 |  |  |
 | 02 | Passage à la télévision tout numérique (nouveau) | 40 000 000 | 40 000 000 | 40 000 000 |  |  |
@@ -2319,7 +2319,7 @@ Malgré un changement de calendrier en cours d'année pour des raisons technique
 <!-- tableau id=p085-t184 pages=85 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 463 275 000 |  |  |  |  |  |  |
 |  | 463 275 000 |  |  |  |  |  |  |
@@ -2526,7 +2526,7 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- tableau id=p093-t255 pages=93 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -2541,7 +2541,7 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- tableau id=p093-t395 pages=93 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -2624,7 +2624,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p096-t236 pages=96 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Action audiovisuelle extérieure (libellé modifié) | 212 870 000 | 212 870 000 | 212 870 000 |  |  |
 | Total |  | 212 870 000 | 212 870 000 | 212 870 000 |  |  |

@@ -235,7 +235,7 @@ Le ministère chargé des outre-mer coordonne, sous l’autorité du Premier min
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p011-t169 pages=11 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 138 – Emploi outre-mer | LFI 2024 | 1 899 452 874 |  | 40 000 000 | 1 884 690 019 |  | 40 000 000 |
 | + | PLF 2025 | 1 971 896 828 | \+3,81 % | 40 000 000 | 1 949 296 450 | \+3,43 % | 40 000 000 |
@@ -557,7 +557,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p020-t152 pages=20 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2024 | 210 822 902 |  | 210 822 902 |  |
 | + | PLF 2025 | 212 678 303 |  | 212 678 303 |  |
@@ -996,7 +996,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p032-t314 pages=32 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP |  | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 › sur AE antérieures à 2025 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP |  | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 sur AE antérieures à 2025 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2024 |  |  |  |  |  |
 | › 59 271 599 | 15 850 615 |  | 12 368 014 | 10 698 721 | 20 354 249 |
@@ -1456,7 +1456,7 @@ Sur l’exercice 2025, il est proposé de financer le dispositif CAP ESSOR, outi
 <!-- tableau id=p049-t199 pages=49 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | LADOM - L'agence de l'Outre-mer pour la mobilité (P138) | 18 581 727 | 13 357 836 | 14 317 727 | 11 693 836 |
 | › Subvention pour charges de service public | 7 447 073 | 7 447 073 | 6 283 073 | 6 283 073 |
@@ -1475,7 +1475,7 @@ L’évolution du montant de la SCSP traduit l’effort demandé à l’opérate
 <!-- tableau id=p049-t521 pages=49 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes › (1) | LFI 2024 › ETPT rémunérés par ce programme › (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes › (1) | PLF 2025 › ETPT rémunérés par ce programme › (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes (1) | LFI 2024 › ETPT rémunérés par ce programme (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes (1) | PLF 2025 › ETPT rémunérés par ce programme (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LADOM - L'agence de l'Outre-mer pour la mobilité |  |  | 140 | 15 | 15 |  |  |  | 140 | 15 | 13 | 2 |
 | Total ETPT |  |  | 140 | 15 | 15 |  |  |  | 140 | 15 | 13 | 2 |
@@ -1626,7 +1626,7 @@ L’accord-cadre 2024-2026 s’articule autour de 2 axes principaux, déclinant 
 <!-- tableau id=p053-t496 pages=53 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P138 Emploi outre-mer | 18 582 | 13 358 | 14 318 | 11 694 |
 | Subvention pour charges de service public | 7 447 | 7 447 | 6 283 | 6 283 |
@@ -1913,7 +1913,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p062-t157 pages=62 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 3 386 585 | 331 500 | 3 386 585 | 331 500 |
 | + | PLF 2025 | 3 982 101 | 331 500 | 3 982 101 | 331 500 |
@@ -2260,7 +2260,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2024
 <!-- tableau id=p074-t310 pages=74 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP |  | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 › sur AE antérieures à 2025 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2025 › CP demandés sur AE antérieures à 2025 › CP PLF › CP FdC et AdP |  | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2025 | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2025 | CP au-delà de 2027 › Estimation des CP au-delà de 2027 sur AE antérieures à 2025 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2024 |  |  |  |  |  |
 | › 2 257 628 863 | 330 378 579 |  | 300 286 211 | 213 654 395 | 1 416 413 397 |
@@ -3001,7 +3001,7 @@ SOCIETE DE GESTION DES FONDS DE GARANTIE D’OUTRE-MER (SOGEFOM)
 <!-- tableau id=p097-t199 pages=97 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Atout-France (P134) | 200 000 | 200 000 | 200 000 | 200 000 |
 | › Transferts | 200 000 | 200 000 | 200 000 | 200 000 |

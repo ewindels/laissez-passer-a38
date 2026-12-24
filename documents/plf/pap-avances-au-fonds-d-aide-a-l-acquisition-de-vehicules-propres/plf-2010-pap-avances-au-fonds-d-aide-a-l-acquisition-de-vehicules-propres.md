@@ -238,7 +238,7 @@ L'année 2010 voit l'abaissement de 5gCO2/km des seuils d’éligibilité au bon
 <!-- tableau id=p015-t254 pages=15 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres | 339 600 000 |  |
 | Total |  | 339 600 000 |  |
@@ -249,7 +249,7 @@ L'année 2010 voit l'abaissement de 5gCO2/km des seuils d’éligibilité au bon
 <!-- tableau id=p015-t395 pages=15 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres | 339 600 000 |  |
 | Total |  | 339 600 000 |  |
@@ -265,7 +265,7 @@ L'année 2010 voit l'abaissement de 5gCO2/km des seuils d’éligibilité au bon
 <!-- tableau id=p016-t255 pages=16 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres | 473 000 000 |  |
 | Total |  | 473 000 000 |  |
@@ -276,7 +276,7 @@ L'année 2010 voit l'abaissement de 5gCO2/km des seuils d’éligibilité au bon
 <!-- tableau id=p016-t395 pages=16 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de l’aide à l’acquisition de véhicules propres | 473 000 000 |  |
 | Total |  | 473 000 000 |  |
@@ -400,7 +400,7 @@ Source des données : MEEDDM /CGDD / Observatoire statistique des transports à 
 <!-- tableau id=p023-t173 pages=23 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 473 000 000 |  |  | 473 000 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -517,7 +517,7 @@ Pour ce qui concerne précisément le programme n°872, aucune dépense n’est 
 <!-- tableau id=p029-t254 pages=29 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | 0 |  |
 | Total |  | 0 |  |
@@ -528,7 +528,7 @@ Pour ce qui concerne précisément le programme n°872, aucune dépense n’est 
 <!-- tableau id=p029-t411 pages=29 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | 0 |  |
 | Total |  | 0 |  |
@@ -544,7 +544,7 @@ Pour ce qui concerne précisément le programme n°872, aucune dépense n’est 
 <!-- tableau id=p030-t255 pages=30 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | 5 000 000 |  |
 | Total |  | 5 000 000 |  |
@@ -555,7 +555,7 @@ Pour ce qui concerne précisément le programme n°872, aucune dépense n’est 
 <!-- tableau id=p030-t411 pages=30 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans | 5 000 000 |  |
 | Total |  | 5 000 000 |  |
@@ -657,7 +657,7 @@ Source des données : Agence de services et de paiement (ASP).
 <!-- tableau id=p037-t173 pages=37 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 5 000 000 |  |  | 5 000 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |

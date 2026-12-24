@@ -1713,7 +1713,7 @@ Il en ressort des taux d’exécution extrêmement différenciés d’une missio
 <!-- tableau id=p089-t210 pages=89 -->
 Tableau n° 18 : taux d’exécution des crédits des missions du budget général par rapport à la LFI (hors FDC)
 
-| Missions | Exécution par rapport › à la LFI (%) |
+| Missions | Exécution par rapport à la LFI (%) |
 | --- | --- |
 | Aide publique au développement | 81,3 % |
 | › Investir pour la France de 2030 | 81,4 % |

@@ -70,7 +70,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR DOTATION
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Dotation | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement | Crédits de paiement |
+| Dotation | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Provision relative aux rémunérations |  | Ministre du budget, des comptes publics et | 150 000 000 |  | 150 000 000 |
 | publiques |  | de la fonction publique |  |  |  |
@@ -189,7 +189,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p014-t237 pages=14 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel |  | 0 | 150 000 000 |  | 0 | 150 000 000 |
 | › Rémunérations d’activité |  | 0 | 150 000 000 |  | 0 | 150 000 000 |
@@ -233,7 +233,7 @@ ACTION n° 01 : Provision relative aux rémunérations publiques
 <!-- tableau id=p017-t224 pages=17 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-|  | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement | Autorisations d’engagement › Autres titres |  | Total |  | Crédits de paiement › Titre 2 › Dépenses › de personnel | Autres titres | Total |
+|  | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement | Autorisations d’engagement › Autres titres |  | Total |  | Crédits de paiement › Titre 2 › Dépenses de personnel | Autres titres | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Provision relative aux rémunérations publiques | 150 000 000 |  |  | 0 | 150 000 000 |  | 150 000 000 | 0 | 150 000 000 |
 | Totaux |  | 150 000 000 |  |  | 0 | 150 000 000 |  | 150 000 000 | 0 | 150 000 000 |
@@ -341,7 +341,7 @@ La dotation « Provision relative aux rémunérations publiques » vise à perme
 <!-- tableau id=p024-t237 pages=24 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 3. Dépenses de fonctionnement |  | 75 459 149 | 75 000 000 |  | 75 459 149 | 75 000 000 |
 | › Dépenses de fonctionnement autres que celles de personnel |  | 75 459 149 | 75 000 000 |  | 75 459 149 | 75 000 000 |

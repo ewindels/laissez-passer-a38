@@ -314,7 +314,7 @@ La réduction progressive des délais de traitement demeure un objectif priorita
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
 <!-- tableau id=p013-t159 pages=13 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | LFI 2025 | 1 765 050 569 |  | 13 983 000 | 1 769 140 569 |  | 13 983 000 |
 | + | PLF 2026 | 1 652 495 770 | -6,38 % | 12 435 000 | 1 659 876 270 | -6,18 % | 12 435 000 |
@@ -378,7 +378,7 @@ La réduction progressive des délais de traitement demeure un objectif priorita
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p014-t474 pages=14 -->
-| Programme | LFI 2025 › ETPT | LFI 2025 › dont ETPT opérateurs rémunérés par le › programme | LFI 2025 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › Total | PLF 2026 › ETPT | PLF 2026 › dont ETPT opérateurs rémunérés par le › programme | PLF 2026 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2025 › ETPT | LFI 2025 › dont ETPT opérateurs rémunérés par le programme | LFI 2025 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › Total | PLF 2026 › ETPT | PLF 2026 › dont ETPT opérateurs rémunérés par le programme | PLF 2026 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation |  |  | 1 205 | 36 | 1 241 |  |  | 1 205 | 36 | 1 241 |
 | 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 16 |  |  |  |  | 16 |  |  |  |  |
@@ -990,7 +990,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p029-t222 pages=29 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 139 871 428 | 13 760 000 | 139 871 428 | 13 760 000 |
 | + | PLF 2026 | 134 358 347 | 12 300 000 | 134 358 347 | 12 300 000 |
@@ -1018,7 +1018,7 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- tableau id=p030-t143 pages=30 lignes="LFI 2025|PLF 2026" -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 – Dépenses de fonctionnement | LFI 2025 | 139 871 428 | 13 760 000 | 139 871 428 | 13 760 000 |
 | + | PLF 2026 | 134 358 347 | 12 300 000 | 134 358 347 | 12 300 000 |
@@ -2297,7 +2297,7 @@ SYNTHÈSE ACTION 09
 <!-- tableau id=p060-t188 pages=60 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | INI - Institution nationale des Invalides (P169) | 21 639 000 | 25 729 000 | 14 539 000 | 21 919 500 |
 | › Subvention pour charges de service public | 14 439 000 | 14 439 000 | 14 439 000 | 14 439 000 |
@@ -2321,7 +2321,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p060-t515 pages=60 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | INI - Institution nationale des Invalides |  |  | 410 | 9 |  | 5 |  |  | 410 | 9 |  | 5 |
 | ONaCVG - Office nationale des combattants et victimes de guerre |  |  | 779 | 26 | 6 | 20 |  |  | 779 | 26 | 6 | 20 |
@@ -2395,7 +2395,7 @@ Ces volets sont déclinés sur les typologies d’activités relevant du centre 
 <!-- tableau id=p063-t142 pages=63 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 21 639 | 25 729 | 14 539 | 21 920 |
 | Subvention pour charges de service public | 14 439 | 14 439 | 14 439 | 14 439 |
@@ -2481,7 +2481,7 @@ Participation de l’opérateur au plan de relance Sans objet.
 <!-- tableau id=p065-t340 pages=65 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 237 531 | 237 531 | 216 280 | 216 280 |
 | Subvention pour charges de service public | 65 716 | 65 716 | 59 636 | 59 636 |
@@ -2509,7 +2509,7 @@ La SCI 2026 va permettre le renforcement des capacités d’investissement infor
 <!-- tableau id=p066-t162 pages=66 unite="(en ETPT)" -->
 CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
-|  | LFI 2025 › (1) | PLF 2026 |
+|  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 805 | 805 |
 | › – sous plafond | 779 | 779 |
@@ -2596,7 +2596,7 @@ Sans objet.
 <!-- tableau id=p068-t142 pages=68 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 1 739 | 1 739 | 1 739 | 1 739 |
 | Subvention pour charges de service public | 1 739 | 1 739 | 1 739 | 1 739 |
@@ -2777,7 +2777,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p074-t222 pages=74 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 1 589 256 |  | 1 589 256 |  |
 | + | PLF 2026 | 1 508 987 |  | 1 508 987 |  |

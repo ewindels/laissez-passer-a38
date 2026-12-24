@@ -389,7 +389,7 @@ La mesure du délai séparant la décision d’attribution de subvention de la f
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI 2010 |  | 685 051 757 | 685 051 757 | 685 051 757 |
 | + |  | Consommation 2010 | 358 475 | 635 856 970 |  | 636 215 445 |
@@ -404,7 +404,7 @@ La mesure du délai séparant la décision d’attribution de subvention de la f
 <!-- tableau id=p019-t418 pages=19 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI 2010 |  | 644 767 377 | 644 767 377 | 644 767 377 |
 | + |  | Consommation 2010 | 0 | 626 724 158 |  | 626 724 158 |
@@ -508,7 +508,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p023-t342 pages=23 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 730220 | Taux de 5,5 % pour les prestations de déneigement des voies publiques rattachées à un service public de voirie communale | 10 | 15 | 10 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -529,7 +529,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p024-t236 pages=24 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | 631 405 201 | 612 526 657 | 612 526 657 | 574 728 850 | 574 728 850 |
 | 02 | Dotation générale de décentralisation | 130 232 555 | 130 407 599 | 130 407 599 | 129 151 620 | 129 151 620 |
@@ -988,7 +988,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p042-t255 pages=42 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | Prévision LFI 2010 | 224 455 969 | 224 455 969 |
 | + |  | Consommation 2010 | 222 970 098 | 222 970 098 |
@@ -1003,7 +1003,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p042-t418 pages=42 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | Prévision LFI 2010 | 222 242 831 | 222 242 831 |
 | + |  | Consommation 2010 | 218 346 838 | 218 346 838 |
@@ -1109,7 +1109,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p046-t236 pages=46 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | 206 099 793 | 205 490 237 | 205 490 237 | 197 625 524 | 197 625 524 |
 | 02 | Dotation générale de décentralisation | 267 690 613 | 267 690 613 | 267 690 613 | 267 690 613 | 267 690 613 |
@@ -1571,7 +1571,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p060-t255 pages=60 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -1586,7 +1586,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p060-t395 pages=60 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |
 | Consommation 2010 |  |  |  |
@@ -1687,7 +1687,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p064-t236 pages=64 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Dotation générale de décentralisation | 899 280 689 | 899 280 689 | 899 280 689 | 899 280 689 | 899 280 689 |
 | Total |  | 899 280 689 | 899 280 689 | 899 280 689 | 899 280 689 | 899 280 689 |
@@ -1961,7 +1961,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p077-t255 pages=77 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2010 |  |  | 154 072 400 | 154 072 400 | 154 072 400 |
 | + |  | Consommation 2010 | -384 |  | 185 431 726 |  | 185 431 342 |
@@ -1980,7 +1980,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p077-t464 pages=77 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2010 |  |  | 145 472 400 | 145 472 400 | 145 472 400 |
 | + |  | Consommation 2010 | 0 |  | 244 276 786 |  | 244 276 786 |
@@ -2144,7 +2144,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p082-t236 pages=82 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales | 154 878 857 | 155 280 626 | 155 280 626 | 238 421 593 | 238 421 593 |
 | 02 | Administration des relations avec les collectivités territoriales | 2 351 343 | 2 646 788 | 13 103 002 | 45 705 | 10 674 611 |
@@ -2805,7 +2805,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p103-t288 pages=103 -->
-| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2011 › après › ventilation interne | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2011 après ventilation interne | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Aides exceptionnelles aux collectivités territoriales | 155 280 626 | 0 | 155 280 626 | \+11 542 081 | -88 996 160 |
 | Administration des relations avec les collectivités territoriales | 2 646 788 | 0 | 2 646 788 | \+52 472 | \+662 869 |
@@ -2819,7 +2819,7 @@ Modalités de déversement
 <!-- tableau id=p103-t483 pages=103 -->
 Il n’y a pas de ventilation interne au programme. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Aides exceptionnelles aux collectivités territoriales | 155 280 626 | 0 | 155 280 626 | \+11 542 081 | -88 996 160 |
 | Administration des relations avec les collectivités territoriales | 2 646 788 | \+10 456 214 | 13 103 002 | \+375 108 | \+2 041 772 |

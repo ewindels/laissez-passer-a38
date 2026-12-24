@@ -1701,7 +1701,7 @@ Données provisoires 2017 - Source DGEFP-SDPFC
 <!-- tableau id=p052-t146 pages=52 -->
 (Source : ESF 2017)
 
-| Sections |  | Plan 50 à › moins de | Plan 11 à 49 | Plan < 11 | Professionnalisation | CPF | CIF-CDI | CIF-CDD |
+| Sections |  | Plan 50 à moins de | Plan 11 à 49 | Plan < 11 | Professionnalisation | CPF | CIF-CDI | CIF-CDD |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 300 |  |  |  |  |  |  |
 | Nombre d’Opca concernés |  | 20 | 20 | 20 | 20 | 20 | 34 |  |
@@ -2041,7 +2041,7 @@ Ventilation du « Quota » au titre de la collecte 2017 de la taxe d’apprentis
 <!-- tableau id=p064-t240 pages=64 -->
 En milliers d’euros
 
-| Collecteurs | Concours financiers obligatoires | Versements affectés | Subventions CFA/SA/écoles › d’entreprises | Subventions CFA/SA/écoles › d’entreprises › Versements non affectés | TOTAL |
+| Collecteurs | Concours financiers obligatoires | Versements affectés | Subventions CFA/SA/écoles d’entreprises | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | Collecteurs régionaux | 127 657 602 |  | 99 923 469 | 43 988 085 | 271 569 156 |
 | Collecteurs nationaux | 294 367 087 |  | 161 382 522 | 112 834 500 | 568 584 109 |
@@ -3046,7 +3046,7 @@ Le taux de sorties positives s’élève à 48 % en 2017 avec une part croissant
 <!-- tableau id=p095-t261 pages=95 -->
 Tableau - Evolution des indicateurs de performance du COP (résultats des années 2014, 2015 et 2016, 2017 et objectifs de l’année 2017)
 
-| Orientations › stratégiques | Indicateurs de performance | Résultats › 2014 | Résultats › 2015 | Résultats › 2016 | Résultats › 2017 | Cibles › 2017 |
+| Orientations stratégiques | Indicateurs de performance | Résultats › 2014 | Résultats › 2015 | Résultats › 2016 | Résultats › 2017 | Cibles › 2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Améliorer les résultats d'insertion et la qualité de l'offre de service de l'EPIDE tout en augmentant les capacités d'accueil | Taux d'occupation | 89% | 90% | 78% | 78% | 90% |
 | › | Taux de volontaires intégrés résidant dans les QPV | 37% | 33% | 29% | 29% | 50% |
@@ -4500,7 +4500,7 @@ Le répertoire national des certifications professionnelles (RNCP) a été ouver
 <!-- tableau id=p140-t274 pages=140 -->
 (Certifications actives en 2017)
 
-|  | Certifications › actives › 2017 |
+|  | Certifications actives › 2017 |
 | --- | --- |
 | Certifications enregistrées de droit | 8 457 |
 | dont enseignement supérieur | 6 784 |
@@ -4874,7 +4874,7 @@ La part des fonds publics dans le financement des actions des Greta est majorita
 <!-- tableau id=p153-t144 pages=153 -->
 Répartition du chiffre d'affaires (CA) par région académique et académie selon l'origine du financement en 2016, en milliers d'euros.
 
-| Académies et régions académiques | Académies et régions académiques | CA fonds publics | CA fonds publics | CA › fonds › privés | % › fonds › publics | Total CA | Total CA | % CA total | % CA total | CA hors › GIP › FCIP |
+| Académies et régions académiques | Académies et régions académiques | CA fonds publics | CA fonds publics | CA fonds privés | % fonds publics | Total CA | Total CA | % CA total | % CA total | CA hors › GIP › FCIP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Clermont-Ferrand |  |  | 10 315 | 5 747 | 64,2 |  | 16 062 |  | 454,7 | 15 990 |
 | Grenoble |  |  | 19 528 | 10 766 | 64,5 |  | 30 294 |  | 857,6 | 29 361 |

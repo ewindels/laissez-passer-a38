@@ -4812,7 +4812,7 @@ SOINS DE SUITE ET DE RÉADAPTATION, SOINS PSYCHIATRIQUES, ACCUEIL DES PERSONNES 
 <!-- tableau id=p271-t220 pages=271 -->
 Tableau n° 26 : dépenses d’assurance maladie pour les établissements de soins de suite et de réadaptation et de psychiatrie (en M€)363
 
-|  |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Évolu- › tion 2011- › 2019 |
+|  |  | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | Évolu-tion 2011-2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SSR | Total | 7683 | 7873 | 8048 | 8307 | 8324 | 8315 | 8545 | 8516 | 8613 | 1,4 % |
 | › | DAF | 5834 | 5917 | 5997 | 6163 | 6127 | 6078 | 6177 | 6201 | 6276 | 0,9 % |

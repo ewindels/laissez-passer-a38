@@ -1722,7 +1722,7 @@ En 2021, l’ANTAI a bénéficié du versement d’une dotation de 26,2 M€ (2
 <!-- tableau id=p052-t503 pages=52 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANTAI - Agence nationale de traitement automatisé des infractions | Réalisation 2020 | 0 | 38 | 6 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 47 | 10 | 0 | 2 | 0 |

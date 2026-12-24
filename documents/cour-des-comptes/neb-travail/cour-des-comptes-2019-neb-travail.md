@@ -1129,7 +1129,7 @@ On note également une sur-exécution des CUI-CIE dans les DOM (+ 5,6 M€ en CP
 <!-- tableau id=p050-t327 pages=50 -->
 Tableau n° 6 : Évolution 2012-2019 des contrats aidés
 
-|  | 2012 › réalisé | 2013 › réalisé | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé | 2019 › LFI | 2019 › réalisé |
+|  | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 › LFI | 2019 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PEC (2018) |  |  |  |  |  |  |  |  |  |
 | CUI-CAE (hors SIAE) | 344 556 | 312 899 | 267 568 | 288 008 | 300 102 | 226 515 | 128 056 | 100 000 | 80 239 |
@@ -1285,7 +1285,7 @@ Le nombre d’entrées en Garantie jeunes atteint 97 838 au 31 décembre 2019, s
 <!-- tableau id=p057-t245 pages=57 -->
 Tableau n° 7 : Évolution 2014-2019 des financements de l’État alloués aux missions locales
 
-| En CP (M€) | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé | 2019 › LFI | 2019 › réalisé |
+| En CP (M€) | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 › LFI | 2019 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits alloués aux missions locales | 242,2 | 266,0 | 280,9 | 323,3 | 322,8 | 351,0 | 396,4 |
 | Subvention de fonctionnement | 191,9 | 192,8 | 196,5 | 208,3 | 199,4 | 197,9 | 198,4 |
@@ -2518,7 +2518,7 @@ MISSION TRAVAIL ET EMPLOI 107
 <!-- tableau id=p111-t216 pages=111 -->
 Annexe n° 6 : Évolution 2014-2019 de l’insertion par l’activité économique
 
-|  | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé | 2019 › LFI | 2019 › réalisé |
+|  | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 › LFI | 2019 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ateliers et chantiers d'insertion (ACI) |  |  |  |  |  |  |  |
 | › Coût budgétaire pour l'Etat (CP en M€) au titre des exonérations de charges sociales | s.o | s.o | s.o | 103,2 | 126,5 | 19,0 | 18,4 |

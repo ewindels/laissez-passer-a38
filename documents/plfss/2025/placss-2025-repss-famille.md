@@ -1970,7 +1970,7 @@ En 2024, 84 % des familles bénéficiaires de la Prepare ont deux enfants ou plu
 <!-- tableau id=p058-t072 pages=58 -->
 Tableau 1 ● Nombre d’enfants à charge en fonction du type de Prepare en 2024
 
-| Nombre d’enfants à › charge | Bénéficiaires › PreParE (Ensemble) | PreParE à taux plein › Effectifs | PreParE à taux plein › % | PreParE à › Effectif | PreParE à taux réduit › % |
+| Nombre d’enfants à charge | Bénéficiaires › PreParE (Ensemble) | PreParE à taux plein › Effectifs | PreParE à taux plein › % | PreParE à Effectif | PreParE à taux réduit › % |
 | --- | --- | --- | --- | --- | --- |
 | 1 enfant | 30 589 | 17 501 | 57% | 13 088 | 43% |
 | 2 enfants | 99 668 | 42 487 | 43% | 57 181 | 57% |

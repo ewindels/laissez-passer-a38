@@ -11765,7 +11765,7 @@ Le projet OPER@ (Outil de pilotage et de rémunération en EPLE)(ex- SI Paie en 
 <!-- tableau id=p308-t340 pages=308 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) › a | Coût révisé du projet (M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) a | Coût révisé du projet (M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Schéma pluriannuel de stratégie immobilière – SPSI / Administration centrale du MENJ- (**) | 2008 | 6 | 10 | 27,8 | 22 | - 5,8 |
 | Réhabilitation du site de Descartes | 2009 | 5 | 15 | 16,5 | 24,4 | 7,9 |
@@ -14052,7 +14052,7 @@ La hausse de la dotation intègre les effets financiers d’une mesure nouvelle 
 <!-- tableau id=p359-t476 pages=359 -->
 %
 
-| Examens * | Frais de jury › (titre 2) › (1) | Frais d’organisation › et de déplacement › (hors titre 2) › (2) | Coût global › d’un examen › (3) = (1) + (2) | Nombre de › candidats inscrits › (4) | Coût par › candidat inscrit › (5)= (3) / (4) |
+| Examens * | Frais de jury (titre 2) (1) | Frais d’organisation et de déplacement (hors titre 2) (2) | Coût global d’un examen (3) = (1) + (2) | Nombre de candidats inscrits (4) | Coût par candidat inscrit (5)= (3) / (4) |
 | --- | --- | --- | --- | --- | --- |
 | Baccalauréat général | 23 980 935 € | 4 456 523 € | 28 437 457 € | 405 399 | 70 € |
 | Baccalauréat technologique | 7 644 958 € | 2 331 852 € | 9 976 809 € | 194 512 | 51 € |

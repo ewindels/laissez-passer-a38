@@ -564,7 +564,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p027-t254 pages=27 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  | 1 623 000 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 3 660 533 606 | 3 660 533 606 | 444 170 000 |
@@ -581,7 +581,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p027-t511 pages=27 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  | 754 373 869 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 3 660 533 606 | 3 660 533 606 | 318 078 216 |
@@ -603,7 +603,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p028-t255 pages=28 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  | 1 058 000 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 3 461 565 892 | 3 461 565 892 | 528 150 000 |
@@ -620,7 +620,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p028-t512 pages=28 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières |  |  |  |  | 894 210 000 |
 | 10 | Infrastructures de transports collectifs et ferroviaires |  |  | 3 461 565 892 | 3 461 565 892 | 353 448 702 |
@@ -1796,7 +1796,7 @@ La mise en place des crédits ne saurait être linéaire, car souvent le contrat
 <!-- tableau id=p067-t173 pages=67 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 8 206 585 472 |  |  | 6 006 612 991 |  |
 |  | 8 206 585 472 |  |  | 6 006 612 991 |  |
@@ -2366,7 +2366,7 @@ Fonctionnement du contrôle routier 0,64 M€ en AE et CP sont prévus pour perm
 <!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p082-t153 pages=82 -->
-| Objet de la dépense | Coût total › (arrondi) |
+| Objet de la dépense | Coût total (arrondi) |
 | --- | --- |
 | Maintenance matériel de pesage | 191 175 |
 | Petites fournitures de contrôle | 98 000 |
@@ -2603,7 +2603,7 @@ Les crédits du programme destinés aux opérateurs en 2012 correspondent :
 <!-- tableau id=p088-t569 pages=88 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -3084,7 +3084,7 @@ Stratégie et soutien
 <!-- tableau id=p100-t171 pages=100 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Développement des infrastructures routières | 754 373 869 | \+1 602 392 | \+163 306 824 | 919 283 085 | 1 061 346 181 |
 | Infrastructures de transports collectifs et ferroviaires | 3 978 611 822 | \+8 320 057 | \+13 190 305 | 4 000 122 184 | 3 836 061 751 |
@@ -3714,7 +3714,7 @@ Action 2
 <!-- tableau id=p121-t173 pages=121 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 60 436 028 |  |  | 57 751 976 |  |
 |  | 60 436 028 |  |  | 57 751 976 |  |
@@ -4312,7 +4312,7 @@ Démarches interministérielles et communication
 <!-- tableau id=p133-t610 pages=133 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Observation, prospective, réglementation et soutien au programme | 3 790 000 | -954 000 | \+70 674 827 | 73 510 827 | 72 898 071 |
 | Démarches interministérielles et communication | 27 100 000 | \+549 000 | \+21 715 912 | 49 364 912 | 50 271 652 |
@@ -4981,7 +4981,7 @@ Les personnels d’administration centrale et des services déconcentrés travai
 <!-- tableau id=p159-t173 pages=159 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 153 094 806 |  |  | 136 981 646 |  |
 |  | 153 094 806 |  |  | 136 981 646 |  |
@@ -5721,7 +5721,7 @@ La subvention pour charges de service publics (17,26 M€ en AE=CP) versée à l
 <!-- tableau id=p179-t486 pages=179 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -5935,7 +5935,7 @@ DÉCONCENTRÉES
 <!-- tableau id=p183-t669 pages=183 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Sécurité et sûreté maritimes | 28 796 866 | \+2 747 830 | \+135 121 302 | 166 665 998 | 167 478 195 |
 | Gens de mer et enseignement maritime | 27 299 991 | \+1 064 247 | \+59 564 567 | 87 928 805 | 77 897 275 |
@@ -6418,7 +6418,7 @@ Sources des données : Observatoire des Sciences et des Techniques (sous-indicat
 <!-- tableau id=p203-t173 pages=203 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 198 128 312 |  |  | 198 113 545 |  |
 |  | 198 128 312 |  |  | 198 113 545 |  |
@@ -6554,7 +6554,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p207-t423 pages=207 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -7764,7 +7764,7 @@ Conformément aux dispositions de la loi du 3 août 2009 n° 2009-967 de program
 <!-- tableau id=p250-t173 pages=250 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 377 481 952 |  |  | 361 966 786 |  |
 |  | 377 481 952 |  |  | 361 966 786 |  |
@@ -8690,7 +8690,7 @@ Les crédits versés en titre 6 sont principalement destinés à l’ASP – pro
 <!-- tableau id=p277-t460 pages=277 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -8717,7 +8717,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p278-t150 pages=278 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › programme chef de file | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs (3) › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs (3) › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs (3) › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs (3) › sous | LFI 2011 › ETP rémunérés › par les opérateurs (3) › hors | LFI 2011 › ETP rémunérés › par les opérateurs (3) › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs (3) › sous | PLF 2012 › ETP rémunérés › par les opérateurs (3) › hors | PLF 2012 › ETP rémunérés › par les opérateurs (3) › dont |
+| Intitulé de l’opérateur programme chef de file | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs (3) › sous | LFI 2011 › ETP rémunérés par les opérateurs (3) › hors | LFI 2011 › ETP rémunérés par les opérateurs (3) › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs (3) › sous | PLF 2012 › ETP rémunérés par les opérateurs (3) › hors | PLF 2012 › ETP rémunérés par les opérateurs (3) › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -10056,7 +10056,7 @@ DE L’AGRICULTURE
 <!-- tableau id=p311-t645 pages=311 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Urbanisme, aménagement et sites - planification | 75 072 114 | -3 100 000 | \+438 672 499 | 510 644 613 | 472 343 772 |
 | Appui technique |  |  | \+597 411 473 | 597 411 473 | 655 010 699 |
@@ -10596,7 +10596,7 @@ Globalement, les résultats de l’IGN en matière de recherche sont satisfaisan
 <!-- tableau id=p332-t173 pages=332 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 81 856 335 |  |  | 81 708 746 |  |
 |  | 81 856 335 |  |  | 81 708 746 |  |
@@ -10756,7 +10756,7 @@ La subvention pour charges de service public versée à l’opérateur est prév
 <!-- tableau id=p337-t473 pages=337 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -11164,7 +11164,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p351-t254 pages=351 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 118 220 000 | 900 000 | 133 520 000 | 252 640 000 |  |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 39 599 765 | 17 854 272 |  | 641 000 | 58 095 037 | 260 000 |
@@ -11178,7 +11178,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p351-t458 pages=351 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 118 220 000 | 900 000 | 28 520 000 | 147 640 000 |  |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 39 599 765 | 17 854 272 |  | 641 000 | 58 095 037 | 260 000 |
@@ -11197,7 +11197,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p352-t255 pages=352 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 120 080 000 | 400 000 | 94 686 654 | 215 166 654 | 14 000 000 |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 38 800 000 | 12 454 272 |  | 645 500 | 51 899 772 | 200 000 |
@@ -11211,7 +11211,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p352-t458 pages=352 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions |  | 119 980 000 | 400 000 | 24 823 483 | 145 203 483 | 14 000 000 |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 38 800 000 | 12 454 272 |  | 645 500 | 51 899 772 | 200 000 |
@@ -11885,7 +11885,7 @@ Les dépenses de personnel inscrites sur le programme 181 concernent uniquement 
 <!-- tableau id=p377-t400 pages=377 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 41 | 2 | 6 | 42 |  |  | 6 | 1 |
 | Catégorie B | 3 | 1 | 6 | 2 |  |  | 6 | -1 |
@@ -12141,7 +12141,7 @@ Total des crédits de paiement pour ce programme
 <!-- tableau id=p383-t173 pages=383 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 422 641 528 |  |  | 349 621 017 |  |
 |  | 383 841 528 |  |  | 310 821 017 |  |
@@ -13019,7 +13019,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p406-t475 pages=406 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -13039,7 +13039,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p407-t150 pages=407 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › programme chef de file | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs (3) › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs (3) › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs (3) › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs (3) › sous | LFI 2011 › ETP rémunérés › par les opérateurs (3) › hors | LFI 2011 › ETP rémunérés › par les opérateurs (3) › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs (3) › sous | PLF 2012 › ETP rémunérés › par les opérateurs (3) › hors | PLF 2012 › ETP rémunérés › par les opérateurs (3) › dont |
+| Intitulé de l’opérateur programme chef de file | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs (3) › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs (3) › sous | LFI 2011 › ETP rémunérés par les opérateurs (3) › hors | LFI 2011 › ETP rémunérés par les opérateurs (3) › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs (3) › sous | PLF 2012 › ETP rémunérés par les opérateurs (3) › hors | PLF 2012 › ETP rémunérés par les opérateurs (3) › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -13830,7 +13830,7 @@ DURABLE ET DE LA MER
 <!-- tableau id=p428-t168 pages=428 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Prévention des risques technologiques et des pollutions | 147 640 000 |  | \+216 544 605 | 364 184 605 | 373 367 259 |
 | Contrôle de la sûreté nucléaire et de la radioprotection | 58 355 037 |  | \+10 078 941 | 68 433 978 | 61 826 614 |
@@ -14664,7 +14664,7 @@ Les agents œuvrant aux actions du programme 174 « Énergie, climat et après m
 <!-- tableau id=p456-t173 pages=456 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 739 851 039 |  |  | 749 987 914 |  |
 |  | 739 851 039 |  |  | 749 987 914 |  |
@@ -15503,7 +15503,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p477-t405 pages=477 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -15939,7 +15939,7 @@ Soutien
 <!-- tableau id=p488-t175 pages=488 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2012 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou › au sein du programme | Ventilation des crédits de pilotage, › de polyvalence › entre programmes | PLF 2012 › après ventilation › (y.c. FDC et ADP) | LFI 2011 › après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action |  | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou au sein du programme | Ventilation des crédits de pilotage, › de polyvalence entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Politique de l’énergie |  | 6 484 750 | \+674 928 | \+30 836 463 | 37 996 141 | 38 179 546 |
 | Gestion économique et sociale de l’après-mines |  | 662 347 046 | \+11 772 | \+537 845 | 662 896 663 | 709 058 644 |
@@ -16071,7 +16071,7 @@ Le programme 217, « support » du ministère de l’écologie, du développemen
 <!-- tableau id=p494-t254 pages=494-495 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 43 515 003 | 7 950 000 | 9 051 306 | 60 516 309 | 800 000 |
 | 02 | Fonction juridique |  | 3 000 000 |  |  | 3 000 000 | 320 000 |
@@ -16112,7 +16112,7 @@ Le programme 217, « support » du ministère de l’écologie, du développemen
 <!-- tableau id=p496-t254 pages=496-497 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 44 065 003 | 7 000 000 | 9 451 306 | 60 516 309 | 800 000 |
 | 02 | Fonction juridique |  | 3 000 000 |  |  | 3 000 000 | 320 000 |
@@ -16155,7 +16155,7 @@ Le programme 217, « support » du ministère de l’écologie, du développemen
 <!-- tableau id=p498-t255 pages=498-499 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 51 114 441 | 7 521 000 | 9 899 098 | 68 534 539 | 600 600 |
 | 02 | Fonction juridique |  | 5 641 293 |  |  | 5 641 293 | 21 000 |
@@ -16196,7 +16196,7 @@ Le programme 217, « support » du ministère de l’écologie, du développemen
 <!-- tableau id=p500-t254 pages=500-501 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable |  | 51 237 339 | 7 521 000 | 9 549 098 | 68 307 437 | 600 600 |
 | 02 | Fonction juridique |  | 5 641 293 |  |  | 5 641 293 | 21 000 |
@@ -17305,7 +17305,7 @@ Les résultats prévisionnels sont en-deçà des 6% fixés par la circulaire du 
 <!-- tableau id=p529-t280 pages=529 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés › pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A | 13 531 | 13 526 | -5 | 1 039 553 738 |
 | Catégorie B | 22 345 | 21 681 | -664 | 1 062 440 432 |
@@ -17335,7 +17335,7 @@ Une partie de ces crédits sera consacrée à la rémunération des personnels m
 <!-- tableau id=p529-t601 pages=529 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 1 004 | 405 | 6,3 | 730 | 240 | 0 | 7,7 | -274 |
 | Catégorie B | 1 473 | 792 | 6,6 | 1 005 | 450 | 0 | 7,9 | -469 |
@@ -17672,7 +17672,7 @@ Enfin, la stratégie nationale de développement durable 2010 – 2013 soutient 
 <!-- tableau id=p538-t173 pages=538 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 4 059 568 441 |  |  | 3 829 987 289 |  |
 |  | 614 988 151 |  |  | 385 406 999 |  |
@@ -18544,7 +18544,7 @@ Les effectifs de l’administration centrale regroupent principalement les perso
 - les effectifs du centre d’évaluation, de documentation et d’innovation pédagogiques (CEDIP).
 
 <!-- tableau id=p559-t371 pages=559 -->
-| ACTION n° 08 : Personnels oeuvrant pour les politiques du › transports" | ACTION n° 08 : Personnels oeuvrant pour les politiques du › Titre 2 | ACTION n° 08 : Personnels oeuvrant pour les politiques du › Hors titre 2 | programme "Infrastructures et services de › Total |
+| ACTION n° 08 : Personnels oeuvrant pour les politiques du › transports" | ACTION n° 08 : Personnels oeuvrant pour les politiques du › Titre 2 | ACTION n° 08 : Personnels oeuvrant pour les politiques du › Hors titre 2 | programme "Infrastructures et services de Total |
 | --- | --- | --- | --- |
 | Autorisations d’engagement | 821 971 236 | 0 | 821 971 236 |
 | Crédits de paiement | 821 971 236 | 0 | 821 971 236 |
@@ -19124,7 +19124,7 @@ Variation financière des subventions entre 2011 et 2012 : compensation de l’�
 <!-- tableau id=p573-t443 pages=573 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -19858,7 +19858,7 @@ DÉCONCENTRÉES
 <!-- tableau id=p585-t171 pages=585 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Stratégie, expertise et études en matière de développement durable | 61 316 309 |  | -61 316 309 | 0 | 0 |
 | Fonction juridique | 3 320 000 |  | -3 320 000 | 0 | 0 |

@@ -3339,7 +3339,7 @@ Source : Insee-Population 2024 estimée au 1er janvier 2025. Remarques : certain
 Source : ONISR. (2024, 29 octobre). Les familles de départements des ILSR. https://www.onisr.securite-routiere.gouv.fr/etat-de-linsecurite-routiere/les-indi-cateurs-de-mon-departement-ou-de-ma-region/les-familles-de-departements-des-indicateurs-locaux-de-securite-routiere-ilsr
 
 <!-- tableau id=p048-t405 pages=48 -->
-| Répartition des tués par mode de déplacement › et famille de département de l’accident (2020-2024) | Répartition des tués par mode de déplacement › et famille de département de l’accident (2020-2024) | Répartition des tués par mode de déplacement › et famille de département de l’accident (2020-2024) |  |  |
+| Répartition des tués par mode de déplacement et famille de département de l’accident (2020-2024) | Répartition des tués par mode de déplacement et famille de département de l’accident (2020-2024) | Répartition des tués par mode de déplacement et famille de département de l’accident (2020-2024) |  |  |
 | --- | --- | --- | --- | --- |
 | 1-De montagne 9% 11% 3% 22% | 48% |  |  | 7% |
 | 4% |  |  |  |  |
@@ -3397,7 +3397,7 @@ Paris et sa petite couronne se caractérisent par une mortalité en forte augmen
 <!-- tableau id=p049-t064 pages=49 -->
 Indicateurs urbains de sécurité routière (hors autoroute)
 
-| Communautés d'agglomération, urbaines et métropoles (plus de 150 000 hab en France métropolitaine, principales CA des DROM) (population 2021) * | Population municipale 2022, au 1er janvier 2024 | Personnes tuées … › en 2024 | Personnes tuées … › en 2023 | Personnes tuées … › en 2022 | Personnes tuées … › en 2021 | Personnes tuées … › en 2020 | Moyenne T 2020-2024 | Tués par › million d'habitants moyenne annuelle 2020 - 2024 | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › piétons | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › en vélo | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › en 2RM | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › dans un accident avec cond. novice (< 2 ans de permis) | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › dans un accident avec cond. alcoolisé / alcool connu |
+| Communautés d'agglomération, urbaines et métropoles (plus de 150 000 hab en France métropolitaine, principales CA des DROM) (population 2021) * | Population municipale 2022, au 1er janvier 2024 | Personnes tuées … › en 2024 | Personnes tuées … › en 2023 | Personnes tuées … › en 2022 | Personnes tuées … › en 2021 | Personnes tuées … › en 2020 | Moyenne T 2020-2024 | Tués par million d'habitants moyenne annuelle 2020 - 2024 | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › piétons | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › en vélo | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › en 2RM | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › dans un accident avec cond. novice (< 2 ans de permis) | En moyenne 2020-2024, part dans la mortalité des personnes tuées… › dans un accident avec cond. alcoolisé / alcool connu |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Paris et petite couronne | 6 828 726 | 83 | 77 | 89 | 111 | 99 | 92 | 13 | 41 % | 9 % | 31 % | 15 % | 24 % |
 | Grande Couronne de Paris ** | 5 464 840 | 126 | 146 | 146 | 141 | 118 | 135 | 25 | 20 % | 5 % | 23 % | 19 % | 21 % |
@@ -4412,7 +4412,7 @@ dans l’aire d’attraction d’une ville », Insee Focus, 211. https://www.ins
 <!-- tableau id=p061-t086 pages=61 -->
 Indicateurs de sécurité routière sur le réseau routier géré par les départements
 
-|  |  | 2024 › Acc1 | 2024 › Tués1 | Personnes › tuées sur la période 2020- › 2024 › piétons | Personnes › tuées sur la période 2020- › 2024 › en › vélo (dont | Lin. › (km)2 |  | 2024 › Acc1 | 2024 › Tués1 | Personnes › tuées sur la période 2020- › 2024 › piétons | Personnes › tuées sur la période 2020- › 2024 › en › vélo (dont | Lin. › (km)2 |
+|  |  | 2024 › Acc1 | 2024 › Tués1 | Personnes tuées sur la période 2020-2024 › piétons | Personnes tuées sur la période 2020-2024 › en vélo (dont | Lin. (km)2 |  | 2024 › Acc1 | 2024 › Tués1 | Personnes tuées sur la période 2020-2024 › piétons | Personnes tuées sur la période 2020-2024 › en vélo (dont | Lin. (km)2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | EDPm) |  |  |  |  |  | EDPm) |  |
 | 1 | Ain | 311 | 33 | 11 | 14 | 4 453 | 50 Manche | 266 | 29 | 18 | 15 | 7 995 |
@@ -4795,7 +4795,7 @@ L’étude1 s’enrichit des retours d’expérience d’autres collectivités. 
 <!-- tableau id=p066-t097 pages=66 -->
 Population et victimes dans les accidents enregistrés par les forces de l’ordre en Outre-mer en 2024
 
-|  | Population › en milliers › d'hab | Population › 14-24 › ans (%) | 65 ans › et + (%) | Tués | Blessés |
+|  | Population › en milliers d'hab | Population › 14-24 ans (%) | 65 ans et + (%) | Tués | Blessés |
 | --- | --- | --- | --- | --- | --- |
 | Guadeloupe | 380 | 13 % | 22 % | 54 | 760 |
 | Martinique | 353 | 11 % | 24 % | 24 | 748 |
@@ -7198,7 +7198,7 @@ Nombre de conducteurs tués selon le mode et l’âge, pour les novices et les e
 <!-- tableau id=p083-t087 pages=83 -->
 Nombre de conducteurs novices selon leur responsabilité présumée dans les accidents mortels
 
-|  | Conducteurs novices › Responsabilité présumée › Oui | Conducteurs novices › Responsabilité présumée › Non | Conducteurs novices › Responsabilité présumée › Part de › responsables › présumés | Conducteurs › expérimentés 20-34 ans › Part de › responsables › présumés |
+|  | Conducteurs novices › Responsabilité présumée › Oui | Conducteurs novices › Responsabilité présumée › Non | Conducteurs novices › Responsabilité présumée › Part de responsables présumés | Conducteurs expérimentés 20-34 ans › Part de responsables présumés |
 | --- | --- | --- | --- | --- |
 | Motocyclettes | 88 | 32 | 73% | 80% |
 | Véhicules de tourisme | 294 | 82 | 78% | 70% |
@@ -7212,7 +7212,7 @@ Nombre de conducteurs novices selon leur responsabilité présumée dans les acc
 <!-- tableau id=p083-t274 pages=83 -->
 Nombre de conducteurs novices selon le facteur de vitesse excessive dans les accidents mortels
 
-|  | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs › expérimentés 20-34 ans Part facteur vitesse |
+|  | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs novices Facteur Facteur Part vitesse vitesse non facteur identifié identifié vitesse | Conducteurs expérimentés 20-34 ans Part facteur vitesse |
 | --- | --- | --- | --- | --- |
 | Motocyclettes | 52 | 68 | 43% | 55% |
 | Véhicules de tourisme | 156 | 220 | 41% | 31% |
@@ -7252,7 +7252,7 @@ Dans les accidents mortels, une vitesse excessive est identifiée chez 35 % des 
 En 2024, l’alcool est présent chez 20 % des con-ducteurs novices impliqués dans un accident mor-tel, soit une part inférieure à celle des conducteurs expérimentés âgés de 20 à 34 ans (26 %) ; les stu-péfiants sont aussi un facteur pour les conducteurs novices (14 %), inférieur au taux des conducteurs expérimentés âgés de 20 à 34 ans (18 %).
 
 <!-- tableau id=p083-t463 pages=83 -->
-| Conducteurs novices selon l'alcoolémie › positive |  | Conducteurs novices selon l'alcoolémie › connue | Conducteurs novices selon l'alcoolémie › Part positive | Conducteurs expérimentés 20-34 ans › Part de responsables présumés |
+| Conducteurs novices selon l'alcoolémie positive |  | Conducteurs novices selon l'alcoolémie › connue | Conducteurs novices selon l'alcoolémie › Part positive | Conducteurs expérimentés 20-34 ans › Part de responsables présumés |
 | --- | --- | --- | --- | --- |
 | Motocyclettes | 15 | 93 | 16% | 34% |
 | Véhicules de tourisme | 81 | 330 | 25% | 29% |
@@ -7268,7 +7268,7 @@ La proportion de conducteurs d’automobiles novices positifs à l’alcool est 
 La part des conducteurs novices contrôlés positifs aux stupéfiants impliqués dans un accident mortel varie en fonction de l'âge : 17 % chez les 20-24 ans, 25 % chez les 25-29 ans avec un légère à 23 % chez
 
 <!-- tableau id=p083-t648 pages=83 -->
-| Conducteurs novices selon le contrôle stupéfiant › positive |  | Conducteurs novices selon le contrôle stupéfiant › connue | Conducteurs novices selon le contrôle stupéfiant › Part positive | Conducteurs expérimentés 20-34 ans › Part de responsables présumés |
+| Conducteurs novices selon le contrôle stupéfiant positive |  | Conducteurs novices selon le contrôle stupéfiant › connue | Conducteurs novices selon le contrôle stupéfiant › Part positive | Conducteurs expérimentés 20-34 ans › Part de responsables présumés |
 | --- | --- | --- | --- | --- |
 | Motocyclettes | 11 | 90 | 12% | 31% |
 | Véhicules de tourisme | 54 | 316 | 17% | 18% |
@@ -10979,7 +10979,7 @@ En 2019, les voiturettes ont été mal identifiées dans le fichier BAAC et ont 
 <!-- tableau id=p110-t592 pages=110 -->
 Localisation des accidents impliquant un taxi en 2024
 
-|  | Accidents › corporels | Personnes › tuées |
+|  | Accidents corporels | Personnes tuées |
 | --- | --- | --- |
 | Paris | 129 | 1 |
 | Petite couronne | 18 | 0 |
@@ -12506,7 +12506,7 @@ Les KPIs (Key Performance Indicators) sont des indi-cateurs chiffrés permettant
 Source : Observatoire des vitesses - Résultats de l’année 2024, ONISR, 2025. Part des occupants de véhicules avec la ceinture de sécurité attachée selon le mode, le réseau, l’âge, la place dans le véhicule, France métropolitaine, 2024
 
 <!-- tableau id=p125-t292 pages=125 -->
-| Réseau | VT › Avant | VT › Arrière › Adultes | VT › Arrière › Enfants | VU (avant) | Ces K mains › ture (1 |
+| Réseau | VT › Avant | VT › Arrière › Adultes | VT › Arrière › Enfants | VU (avant) | Ces K mains ture (1 |
 | --- | --- | --- | --- | --- | --- |
 | Autoroutes de liaison | 98,6 % | 91,6 % | 96,5 % | 93,5 % | équiva FLAM |
 | › Routes à 2 ou 3 voies hors agglomération | 98,4 % |  |  | 96,6 % | ( systém en cha |
@@ -19537,7 +19537,7 @@ Victimes selon l'âge et le sexe
 <!-- tableau id=p198-t432 pages=198 -->
 Victimes tous modes de déplacement, dont la marche (hors COM-NC)
 
-|  | Tous › France métropolitaine › Tués | modes de › France métropolitaine › Blessés | déplacement › DROM › Tués | déplacement › DROM › Blessés | France métropolitaine › Tués | Marche à pied › France métropolitaine › Blessés | Marche à pied › DROM › Tués | Dont marche › DROM › Blessés | Dont marche › France métropolitaine › Tués | EDP sans › France métropolitaine › Blessés | moteur › DROM › Tués | DROM › Blessés |
+|  | Tous › France métropolitaine › Tués | modes de France métropolitaine › Blessés | déplacement › DROM › Tués | déplacement › DROM › Blessés | France métropolitaine › Tués | Marche à pied › France métropolitaine › Blessés | Marche à pied › DROM › Tués | Dont marche › DROM › Blessés | Dont marche › France métropolitaine › Tués | EDP sans France métropolitaine › Blessés | moteur › DROM › Tués | DROM › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0-4 ans | 18 | 964 | 2 | 69 | 4 | 300 | 2 | 14 | 0 | 7 | 0 | 1 |
 | 5-9 ans | 11 | 1 229 | 2 | 123 | 3 | 440 | 2 | 34 | 1 | 18 | 0 | 2 |

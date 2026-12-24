@@ -420,7 +420,7 @@ Au 30 juin 2025, ce sont plus de 340 appels à projets ou appels à manifestatio
 <!-- entete-page: 16 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir PRESENTATION GENERALE PLF 2026 -->
 
 <!-- tableau id=p018-t114 pages=18 -->
-| Ventilation par objectifs et leviers FR30 en M€ | Ventilation par objectifs et leviers FR30 en M€ | Ventilation par objectifs et leviers FR30 en M€ | Enveloppes au › 31 décembre › 2023 | Engagements au › 30 juin 2025 |
+| Ventilation par objectifs et leviers FR30 en M€ | Ventilation par objectifs et leviers FR30 en M€ | Ventilation par objectifs et leviers FR30 en M€ | Enveloppes au 31 décembre › 2023 | Engagements au 30 juin 2025 |
 | --- | --- | --- | --- | --- |
 |  |  | Faire émerger en France d’ici 2030 des réacteurs nucléaires de petite taille, innovants et avec une meilleure gestion des déchets | 900 | 626 |
 |  | 1 |  |  |  |
@@ -1380,7 +1380,7 @@ En effet, les niveaux de risques associés aux prêts et aux avances remboursabl
 Les retours attendus relatifs aux prêts se décomposent en deux parties : (a) l’échéancier de remboursement du principal et (b) le reversement des intérêts des prêts consentis et recettes diverses (rémunération des actifs). La liquidité des prêts est certaine lorsqu’ils sont octroyés directement à l’opérateur. Le PIA agit en tant que prêteur à l’opérateur et non aux bénéficiaires finaux. L’Etat n’assume pas le risque en cas de défaut. Les retours peuvent aussi correspondre au remboursement, par l’EPIC Bpifrance, du solde éventuellement disponible quand des fonds de garantie ont été mis en place, après extinction des risques sur l’ensemble des dispositifs de prêts.
 
 <!-- tableau id=p046-t309 pages=46 -->
-| NATURE DU ROI | ACTION › Accélération du › developpement des › écosystèmes d'innovation | Opérateur | 2011-2024 | 2025 | 2026 | à partir › de 2027 | Total › général |
+| NATURE DU ROI | ACTION › Accélération du developpement des écosystèmes d'innovation | Opérateur | 2011-2024 | 2025 | 2026 | à partir de 2027 | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | performants_Technologies |  |  |  |  |  |  |
 |  | numériques | CDC | 24,6 | 17,0 | 19,1 | 102,4 | 163,2 |
@@ -1443,7 +1443,7 @@ Par ailleurs, les retours liés à l’action « Recherche aéronautique » sont
 <!-- entete-page: 46 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN OEUVRE PLF 2026 -->
 
 <!-- tableau id=p048-t083 pages=48 -->
-| ACTION | Opérateur | 2011-2024 | 2025 |  | 2026- › 2027 | 2028-2030 | >2030 |  | Total › général |
+| ACTION | Opérateur | 2011-2024 | 2025 |  | 2026-2027 | 2028-2030 | >2030 |  | Total général |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accélération du developpement des écosystèmes d'innovation performants_Transports et mobilité durables | ADEME | 2,9 | 1,1 | 5,1 |  | 1,2 | 0,1 | 10,5 |  |
 | Concours d'innovation_ADEME | ADEME | 3,7 | 2,8 |  | 6,9 | 3,5 | 0,4 |  | 17,2 |
@@ -1751,7 +1751,7 @@ Des projets liés à l’hydrogène ont également été soutenus dans le cadre 
 <!-- entete-page: PLF 2026 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir MISE EN ŒUVRE DES PRIORITES STRATEGIQUES 57 -->
 
 <!-- tableau id=p059-t114 pages=59 -->
-| Dispositif | Dispositif | Enveloppe (en M€) |  | Engagement au › 30/06/2025 (en › M€) | Taux d'engagement |
+| Dispositif | Dispositif | Enveloppe (en M€) |  | Engagement au 30/06/2025 (en › M€) | Taux d'engagement |
 | --- | --- | --- | --- | --- | --- |
 | PEPR |  | 83 | 71 |  | 85% |
 |  | Prématuration - | 40 | 13 |  | 33% |
@@ -1792,7 +1792,7 @@ Ce deuxième volet de l’objectif 2 est à ce jour mis en œuvre à travers les
 - Une aide aux collectivités dans le déploiement de bornes électriques en zones évènementielles bas carbone est en place ayant permis de soutenir 19 projets pour 1 M€.
 
 <!-- tableau id=p060-t207 pages=60 -->
-| Dispositif |  | Enveloppe (en M€) |  | Engagement au › 30/06/2025 (en › M€) | Taux d'engagement |
+| Dispositif |  | Enveloppe (en M€) |  | Engagement au 30/06/2025 (en › M€) | Taux d'engagement |
 | --- | --- | --- | --- | --- | --- |
 | PEPR |  | 45,1 | 45,1 |  | 100% |
 | Prématuration - Maturation |  | 20 | 20 |  | 100% |
@@ -3245,7 +3245,7 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 <!-- tableau id=p115-t150 pages=115 -->
 Aspects financiers au 30 juin 2025
 
-| Montants en M€ | Montants en M€ |  | Nombre › de › projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements › Montant engagé DC | Engagements › Montant engagé DC |  | Contractualisations › Montant › contractualisé › DNC | Contractualisations › Montant contractualisé DC | Contractualisations › Montant contractualisé DC | Montant décaissé DC | Montant décaissé DC |
+| Montants en M€ | Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements › Montant engagé DC | Engagements › Montant engagé DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations › Montant contractualisé DC | Contractualisations › Montant contractualisé DC | Montant décaissé DC | Montant décaissé DC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 11,6 |  |
 |  | Initiatives d'excellence en formations innovantes hors | 18 |  | 136,4 |  | 52,7 |  | 136,4 |  | 52,7 |  | 82,4 |  |
@@ -4089,7 +4089,7 @@ L’évaluation par le HCERES des IHU1 et IHU2 a été finalisée en juillet 202
 <!-- tableau id=p141-t175 pages=141 -->
 2.2.1.6. La « French Tech »
 
-| Aspects financiers au 30 juin 2025 › Actions En M€ | Aspects financiers au 30 juin 2025 › PIA | Aspects financiers au 30 juin 2025 | Aspects financiers au 30 juin 2025 › Opérate › ur | Aspects financiers au 30 juin 2025 › Enveloppe | Aspects financiers au 30 juin 2025 › Enveloppe | Aspects financiers au 30 juin 2025 › Engagements | Aspects financiers au 30 juin 2025 › Engagements | Aspects financiers au 30 juin 2025 | Aspects financiers au 30 juin 2025 › Contractuali › sations | Aspects financiers au 30 juin 2025 | Aspects financiers au 30 juin 2025 › Décaissement › s |
+| Aspects financiers au 30 juin 2025 › Actions En M€ | Aspects financiers au 30 juin 2025 › PIA | Aspects financiers au 30 juin 2025 | Aspects financiers au 30 juin 2025 › Opérate ur | Aspects financiers au 30 juin 2025 › Enveloppe | Aspects financiers au 30 juin 2025 › Enveloppe | Aspects financiers au 30 juin 2025 › Engagements | Aspects financiers au 30 juin 2025 › Engagements | Aspects financiers au 30 juin 2025 | Aspects financiers au 30 juin 2025 › Contractuali sations | Aspects financiers au 30 juin 2025 | Aspects financiers au 30 juin 2025 › Décaissement s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | French Tech | 2 | CDC |  |  | 219 |  | 212 |  | 204 |  | 185 |
 | Adaptation et qualification de la main d'œuvre -French Tech Tremplin | 3 | BPI |  | 26 |  | 22 |  | 21 |  | 21 |  |

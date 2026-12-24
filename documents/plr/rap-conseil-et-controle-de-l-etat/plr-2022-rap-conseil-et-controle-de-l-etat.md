@@ -3160,7 +3160,7 @@ Pour tenir compte de la suppression du régime de responsabilité personnelle et
 L’indicateur agrège sur les années 2021 et précédentes les constats d’audit portant sur les comptes de l’État et sur les comptes du régime général de sécurité sociale. Une baisse de l’indicateur traduit une amélioration de la fiabilité des états financiers audités. Cet indicateur devrait atteindre une valeur nulle à terme, dans la perspective de la fiabilisation des comptes soumis à la certification. La décomposition selon l’origine des comptes conduit à présenter les projections ainsi :
 
 <!-- tableau id=p085-t490 pages=85 -->
-| Nombre de constats d’audit (2020- › 2022) ou d’observations d’audit (2022-2023) | 2020 | 2021 | Prévision › 2022 PAP 2022 | Réalisation 2022 › Constats d’audits | Réalisation 2022 › Observations d’audit | Cible 2023 › observations d’audit |
+| Nombre de constats d’audit (2020-2022) ou d’observations d’audit (2022-2023) | 2020 | 2021 | Prévision › 2022 PAP 2022 | Réalisation 2022 › Constats d’audits | Réalisation 2022 › Observations d’audit | Cible 2023 observations d’audit |
 | --- | --- | --- | --- | --- | --- | --- |
 | Certification des comptes de l’État | 23 | 22 | 22 | 22 | 15 | 17 |
 | Certification des comptes du régime général de la Sécurité sociale (1) | 101 | 114 | 109 | 121(3) | 54 | 50 |

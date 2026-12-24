@@ -6588,7 +6588,7 @@ Grâce à ces actions, ce sont 45 armes à feu qui ont été saisies en 2020 lor
 <!-- tableau id=p183-t266 pages=183 -->
 Nombre d'heures de patrouille de voie publique (du point de vue du contribuable)
 
-| Nombre d’heures de patrouille de voie publique (DOM-COM) | Unité › heure | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée › en hausse | 2022 Prévision › en hausse | Cible › en hausse |
+| Nombre d’heures de patrouille de voie publique (DOM-COM) | Unité heure | 2019 Réalisation | 2020 Réalisation | 2021 Prévision PAP 2021 | 2021 Prévision actualisée en hausse | 2022 Prévision en hausse | Cible en hausse |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CONTEXTE : Nombre d'heures de patrouille de | heure | 44 023 | 47 090 | Sans objet | En hausse | En hausse | En hausse |
 | voie publique effectuées par la gendarmerie nationale |  | 251,75 | 881,25 |  |  |  |  |
@@ -14242,7 +14242,7 @@ Le dispositif a été modifié, en vue de sa mise en extinction, par l’article
 <!-- tableau id=p394-t368 pages=394 -->
 TABLEAU G : PENSIONS DE RETRAITE VERSÉES EN 2020 (EXÉCUTION) : 2 162 567 996 EUROS
 
-| Territoires | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 › (PCMR, ATI, PMI et RC) |
+| Territoires | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Saint Martin Saint Barthélémy | 955 548 482 | 0 | 3 311 498 | 0 | 1 742 289 | 5 053 787 | 960 602 269 |
 | Guadeloupe |  |  |  |  |  |  |  |
@@ -14266,7 +14266,7 @@ Source : DGFIP, service des retraites de l’État
 <!-- tableau id=p394-t647 pages=394-395 -->
 TABLEAU H : PENSIONS DE RETRAITE VERSÉES EN 2021 (PRÉVISION) : 2 198 090 000 EUROS
 
-| Territoires | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 › (PCMR, ATI, PMI et RC) |
+| Territoires | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Saint Martin Saint Barthélémy | 977 390 000 | 0 | 3 180 000 | 0 | 1 660 000 | 4 840 000 | 982 230 000 |
 | Guadeloupe |  |  |  |  |  |  |  |
@@ -14293,7 +14293,7 @@ Source : DGFIP, service des retraites de l’État
 <!-- tableau id=p395-t289 pages=395 -->
 TABLEAU I : PENSIONS DE RETRAITE VERSÉES EN 2022 (PRÉVISION) : 2 233 090 000 EUROS
 
-| Territoires | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 › (PCMR, ATI, PMI et RC) |
+| Territoires | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Saint Martin Saint Barthélémy | 1 003 080 000 | 0 | 3 080 000 | 0 | 1 650 000 | 4 730 000 | 1 007 810 000 |
 | Guadeloupe |  |  |  |  |  |  |  |

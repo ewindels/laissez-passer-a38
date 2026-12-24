@@ -257,7 +257,7 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- tableau id=p016-t254 pages=16 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Contribution à l’exploitation des services nationaux de transport conventionnés (nouveau) | 127 500 000 |  |
 | Total |  | 127 500 000 |  |
@@ -268,7 +268,7 @@ OBJECTIF 1 Améliorer l’efficacité et l’attractivité des services nationau
 <!-- tableau id=p016-t388 pages=16 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Contribution à l’exploitation des services nationaux de transport conventionnés (nouveau) | 127 500 000 |  |
 | Total |  | 127 500 000 |  |
@@ -425,7 +425,7 @@ Source des données : SNCF.
 <!-- tableau id=p024-t173 pages=24 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * › (3) | AE LFI 2010 + reports 2009 vers 2010 › (1) › AE demandées pour 2011 › (4) | CP demandés sur AE antérieures à 2011 ** › (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 › (6) | CP LFI 2010 + reports 2009 vers 2010 › (2) › Total des CP demandés pour 2011 › (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 › (8) |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * (3) | AE LFI 2010 + reports 2009 vers 2010 (1) › AE demandées pour 2011 (4) | CP demandés sur AE antérieures à 2011 ** (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 (6) | CP LFI 2010 + reports 2009 vers 2010 (2) › Total des CP demandés pour 2011 (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 (8) |
 | --- | --- | --- | --- | --- | --- |
 |  | 127 500 000 | 0 | 127 500 000 | 127 500 000 | 0 |
 |  | 127 500 000 | 0 | 127 500 000 | 127 500 000 | 0 |
@@ -548,7 +548,7 @@ Ce programme permet donc de contribuer au financement du matériel roulant en as
 <!-- tableau id=p030-t254 pages=30 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés (nouveau) | 82 500 000 |  |
 | Total |  | 82 500 000 |  |
@@ -559,7 +559,7 @@ Ce programme permet donc de contribuer au financement du matériel roulant en as
 <!-- tableau id=p030-t388 pages=30 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Contribution au matériel roulant des services nationaux de transport conventionnés (nouveau) | 82 500 000 |  |
 | Total |  | 82 500 000 |  |
@@ -667,7 +667,7 @@ Source des données : SNCF.
 <!-- tableau id=p037-t173 pages=37 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * › (3) | AE LFI 2010 + reports 2009 vers 2010 › (1) › AE demandées pour 2011 › (4) | CP demandés sur AE antérieures à 2011 ** › (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 › (6) | CP LFI 2010 + reports 2009 vers 2010 › (2) › Total des CP demandés pour 2011 › (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 › (8) |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * (3) | AE LFI 2010 + reports 2009 vers 2010 (1) › AE demandées pour 2011 (4) | CP demandés sur AE antérieures à 2011 ** (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 (6) | CP LFI 2010 + reports 2009 vers 2010 (2) › Total des CP demandés pour 2011 (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 (8) |
 | --- | --- | --- | --- | --- | --- |
 |  | 82 500 000 | 0 | 82 500 000 | 82 500 000 | 0 |
 |  | 82 500 000 | 0 | 82 500 000 | 82 500 000 | 0 |

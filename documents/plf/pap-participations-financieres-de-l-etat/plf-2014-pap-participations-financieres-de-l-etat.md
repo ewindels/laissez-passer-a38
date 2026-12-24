@@ -318,7 +318,7 @@ Commentaires :
 <!-- tableau id=p019-t697 pages=19 -->
 Le tableau ci-dessous présente les évolutions de ce ratio selon les principaux secteurs d’activité du périmètre :
 
-|  | Industrie de défense Infrastructures de transport › 2011 › 2012 retraité 2012 2011 retraité | Transports › 2012 | Transports › 2011 › retraité | Energie › 2012 | Energie › 2011 › retraité | Services › 2012 | Services › 2011 › retraité | Médias › 2011 › 2012 retraité |
+|  | Industrie de défense Infrastructures de transport › 2011 › 2012 retraité 2012 2011 retraité | Transports › 2012 | Transports › 2011 retraité | Energie › 2012 | Energie › 2011 retraité | Services › 2012 | Services › 2011 retraité | Médias › 2011 › 2012 retraité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rentabilité financière des |  |  |  |  |  |  |  |  |
 | capitaux propres | 15,40% 18,50% 9,50% 17,60% | 4,50% | 3,80% | 7,10% | 3,70% | 6,20% | 9,80% | 1,80% 2,10% |
@@ -354,7 +354,7 @@ Explication sur la construction de l’indicateur : le résultat opérationnel e
 <!-- tableau id=p020-t599 pages=20 -->
 Le tableau ci-dessous présente les évolutions de ce ratio selon les principaux secteurs d’activité du périmètre :
 
-|  | Industrie de défense Infrastructures de transport › 2011 › 2012 retraité 2012 2011 retraité | Transports › 2012 | Transports › 2011 › retraité | Energie › 2012 | Energie › 2011 › retraité | Services › 2012 | Services › 2011 › retraité | Médias › 2011 › 2012 retraité |
+|  | Industrie de défense Infrastructures de transport › 2011 › 2012 retraité 2012 2011 retraité | Transports › 2012 | Transports › 2011 retraité | Energie › 2012 | Energie › 2011 retraité | Services › 2012 | Services › 2011 retraité | Médias › 2011 › 2012 retraité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Marge opérationnelle | 12,40% 13,70% 23,50% 24,90% | 4,50% | 3,80% | 10,50% | 9,10% | 5,50% | 4,60% | 0,50% 0,10% |
 | › Résultat opérationnel | 146 540 2 302 2 625 | 1 725 | 1 381 | 8 364 | 6 587 | 985 | 805 | 20 6 |
@@ -391,7 +391,7 @@ Commentaires :
 <!-- tableau id=p021-t410 pages=21 -->
 Le tableau ci-dessous présente les évolutions de ce ratio selon les principaux secteurs d’activité du périmètre :
 
-|  | Industrie de défense Infrastructures de transport › 2011 › 2012 retraité 2012 2011 retraité | Transports › 2012 | Transports › 2011 › retraité | Energie › 2012 | Energie › 2011 › retraité | Services › 2012 | Services › 2011 › retraité | Médias › 2011 › 2012 retraité |
+|  | Industrie de défense Infrastructures de transport › 2011 › 2012 retraité 2012 2011 retraité | Transports › 2012 | Transports › 2011 retraité | Energie › 2012 | Energie › 2011 retraité | Services › 2012 | Services › 2011 retraité | Médias › 2011 › 2012 retraité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rentabilité opérationnelle |  |  |  |  |  |  |  |  |
 | des capitaux employés | 3,00% 12,70% 5,20% 6,60% | 7,70% | 5,90% | 12,20% | 9,70% | 1,60% | 1,20% | 4,20% 1,10% |
@@ -425,7 +425,7 @@ Commentaires : *La réalisation 2012 ainsi que la prévision 2013 ont été actu
 <!-- tableau id=p022-t208 pages=22 -->
 Le tableau ci-dessous présente les évolutions de ce ratio selon les principaux secteurs d’activité du périmètre :
 
-|  | Industrie de défense Infrastructures de transport › 2011 › 2012 retraité 2012 2011 retraité | Transports › 2012 | Transports › 2011 › retraité | Energie › 2012 | Energie › 2011 › retraité | Services › 2012 | Services › 2011 › retraité | Médias › 2011 › 2012 retraité |
+|  | Industrie de défense Infrastructures de transport › 2011 › 2012 retraité 2012 2011 retraité | Transports › 2012 | Transports › 2011 retraité | Energie › 2012 | Energie › 2011 retraité | Services › 2012 | Services › 2011 retraité | Médias › 2011 › 2012 retraité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dettes nettes / EBITDA | -6,6 -1,4 8,3 7,4 | 3,6 | 3,5 | 3,6 | 3 | 1,4 | 2 | -0,5 -0,3 |
 | Dettes nettes | -1 045 -934 35 862 31 555 | 16 190 | 17 354 | 58 072 | 47 069 | 3 223 | 4 297 | -114 -61 |
@@ -590,7 +590,7 @@ Compte tenu de la nature de l’indicateur 2.2, et notamment de sa dépendance �
 <!-- tableau id=p026-t254 pages=26 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 4 762 000 000 | 4 762 000 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 378 000 000 | 378 000 000 |  |
@@ -607,7 +607,7 @@ Compte tenu de la nature de l’indicateur 2.2, et notamment de sa dépendance �
 <!-- tableau id=p026-t509 pages=26 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 4 762 000 000 | 4 762 000 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 378 000 000 | 378 000 000 |  |
@@ -629,7 +629,7 @@ Compte tenu de la nature de l’indicateur 2.2, et notamment de sa dépendance �
 <!-- tableau id=p027-t255 pages=27 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 2 089 003 000 | 2 089 003 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 418 000 000 | 418 000 000 |  |
@@ -646,7 +646,7 @@ Compte tenu de la nature de l’indicateur 2.2, et notamment de sa dépendance �
 <!-- tableau id=p027-t510 pages=27 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés |  | 2 089 003 000 | 2 089 003 000 |  |
 | 03 | Achats ou souscriptions de titres, parts ou droits de société |  | 418 000 000 | 418 000 000 |  |
@@ -713,7 +713,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p030-t311 pages=30 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements › au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | 0 |
 | + | 0 |  |  |  |
@@ -729,7 +729,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p030-t533 pages=30 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -994,7 +994,7 @@ Faute de visibilité sur les recettes et dépenses du compte à moyen terme, qui
 <!-- tableau id=p039-t254 pages=39 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 1 500 000 000 |  |
 | Total |  | 1 500 000 000 |  |
@@ -1005,7 +1005,7 @@ Faute de visibilité sur les recettes et dépenses du compte à moyen terme, qui
 <!-- tableau id=p039-t387 pages=39 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 1 500 000 000 |  |
 | Total |  | 1 500 000 000 |  |
@@ -1021,7 +1021,7 @@ Faute de visibilité sur les recettes et dépenses du compte à moyen terme, qui
 <!-- tableau id=p040-t255 pages=40 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |
@@ -1032,7 +1032,7 @@ Faute de visibilité sur les recettes et dépenses du compte à moyen terme, qui
 <!-- tableau id=p040-t387 pages=40 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- |
 | 01 | Désendettement de l’État ou d’établissements publics de l’État | 4 000 000 000 |  |
 | Total |  | 4 000 000 000 |  |

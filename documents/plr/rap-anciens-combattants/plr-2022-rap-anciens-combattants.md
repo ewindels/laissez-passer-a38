@@ -1450,7 +1450,7 @@ Le coût moyen unitaire par personne, sur la base de l’effectif moyen de 2022 
 <!-- tableau id=p040-t640 pages=40 -->
 Évolution des effectifs et des crédits consacrés aux pensions militaires d’invalidité et des victimes de guerre
 
-| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés › (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre › (2) | Évolution effectifs (en %) | Ratio › (3) |
+| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2014 | 1 412 744 700 | -5,23 % | 1 364 978 370 | -7,19 % | 254 668 | -4,59 % | 5 234 |
 | 2015 | 1 295 550 000 | -8,30 % | 1 278 408 380 | -6,34 % | 241 360 | -5,23 % | 5 155 |
@@ -1560,7 +1560,7 @@ En 2022, 602,1 M€ ont été versés aux bénéficiaires par le CAS « Pensio
 <!-- tableau id=p041-t594 pages=41 -->
 Évolution des effectifs et des crédits consacrés à la retraite du combattant
 
-| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés › (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de retraite du combattant au 31 décembre (*) › (2) | Évolution effectifs (en %) | Ratio › (3) |
+| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de retraite du combattant au 31 décembre (*) (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2014 | 807 940 000 | -1,63 % | 813 229 659 | -4,52 % | 1 159 167 | -3,42 % | 689 |
 | 2015 | 784 700 000 | -2,88 % | 771 498 790 | -5,13 % | 1 108 925 | -4,33 % | 680 |
@@ -1886,7 +1886,7 @@ au 31 décembre N-1
 <!-- tableau id=p047-t553 pages=47 -->
 SYNTHESE ACTION 02
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommatio n › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommatio n (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 116 334 48 9 | 0 |  | 108 693 969 | -7 640 52 0 | 116 334 48 9 | 0 | 108 693 969 | -7 640 520 |
 | Total |  | 116 334 48 9 | 0 | 0 | 108 693 969 | -7 640 52 0 | 116 334 48 9 | 0 | 108 693 969 | -7 640 520 |
@@ -2527,7 +2527,7 @@ Cette OB a vocation à transcrire l’utilisation du FdC FSE. Les écarts positi
 <!-- tableau id=p060-t704 pages=60 -->
 AUTORISATIONS D’ENGAGEMENTS ET CRÉDITS DE PAIEMENTS (EN M€)
 
-| Niveau | Description | Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Engagement hors TF › (3) | Écart Utilisation / Prévision LFI › (4) = (3) - (1) - (2) | Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Consommation › (3) | Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Engagement hors TF (3) | Écart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommation (3) | Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | JDC | 20 372 873 | 0 | 16 152 117 | -4 220 756 | 20 357 863 | 0 | 14 575 087 | -5 782 776 |
 | OS | SMV | 3 230 000 | 840 551 | 15 491 745 | 11 421 194 | 3 230 000 | 840 551 | 16 273 777 | 12 203 226 |
@@ -2712,7 +2712,7 @@ En Algérie, la restauration du cimetière de Saint-Eugène Bologhine a été r�
 <!-- tableau id=p064-t712 pages=64-65 -->
 SYNTHÉSE ACTION 09
 
-| . › Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Engagement hors TF › (3) | AE › Écart Utilisation / Prévision LFI › (4) = (3) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| . › Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Engagement hors TF (3) | AE › Écart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Mémoire (MEM) | 6 900 000 |  | 7 220 941 | 320 941 | 6 900 000 |  | 6 843 544 | -56 456 |
 | OS | Sépultures de guerre et lieux de mémoire (SEPU) | 10 950 000 | 59 000 | 10 902 402 | -106 598 | 10 950 000 | 59 000 | 10 873 036 | -135 964 |

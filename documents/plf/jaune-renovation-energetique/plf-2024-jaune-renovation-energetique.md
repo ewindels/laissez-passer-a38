@@ -856,7 +856,7 @@ L’année 2022 présente un creux en termes de CEE attendus et de montant d’a
 <!-- tableau id=p026-t092 pages=26-27 -->
 Les programmes dans le secteur du bâtiment sont les suivants :
 
-| Nom du programme | Thème | Objet | Volume (GWhc) | Budget (en M€) | Statut | Durée (ans) | Année début | Année fin | Délivrance › en 4e › période › CEE › (TWhc) | Délivrance 2022 (TWhc) |
+| Nom du programme | Thème | Objet | Volume (GWhc) | Budget (en M€) | Statut | Durée (ans) | Année début | Année fin | Délivrance en 4e période › CEE (TWhc) | Délivrance 2022 (TWhc) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | FGRE | Bâtiment – Massification | Fonds de garantie | 3 000 | 19,00 | En cours | 7 | 2018 | 2024 | 3,00 | 0,00 |
 | Service d'Accompagn ement à la rénovation énergétique (SARE) | Bâtiment – Formation | Service public de la performance énergétique de l’habitat | 40 000 | 200,00 | En cours | 5 | 2020 | 2024 | 7,58 | 6,05 |

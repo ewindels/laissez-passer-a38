@@ -1124,7 +1124,7 @@ Tableau 4 : Composition comparée des recettes des départements
 <!-- tableau id=p051-t191 pages=51 -->
 en 2014 et 2025
 
-|  | Md€ | 2014 › Md€ | 2014 › % | Md€ | 2025 › Md€ | 2025 › % | Évolution › (en pts de › % ou p.p) |
+|  | Md€ | 2014 › Md€ | 2014 › % | Md€ | 2025 › Md€ | 2025 › % | Évolution (en pts de % ou p.p) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôts directs locaux |  | 21,4 | 32% |  | 3,5 | 5% | -28 |
 | Impôts transférés |  | 13,2 | 20% |  | 36,0 | 49% | \+29 |
@@ -1227,7 +1227,7 @@ Tableau 5 : Composition comparée des recettes de fonctionnement des
 <!-- tableau id=p055-t191 pages=55 -->
 régions et des collectivités territoriales uniques en 2014 et 2025
 
-|  |  | 2014 › Md€ | 2014 | 2014 › % |  | 2025 › Md€ | 2025 | 2025 › % |  | Evolution › (p.p.) |
+|  |  | 2014 › Md€ | 2014 | 2014 › % |  | 2025 › Md€ | 2025 | 2025 › % |  | Evolution (p.p.) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôts directs locaux |  | 4,6 |  | 21% |  | -1,5 |  | -5% |  | -25 |
 | Fiscalité transférée |  | 4,2 |  | 19% |  | 22,8 |  | 72% |  | \+53 |
@@ -1382,7 +1382,7 @@ Tableau 7 : Fiscalité locale à la charge des entreprises en 2014 et en
 <!-- tableau id=p061-t264 pages=61 -->
 2024 (Md€)
 
-|  | 2014 › Md€ | 2014 › % | 2024 › Md€ | 2024 › % | Evol. › (p.p.) |
+|  | 2014 › Md€ | 2014 › % | 2024 › Md€ | 2024 › % | Evol. (p.p.) |
 | --- | --- | --- | --- | --- | --- |
 | Fiscalité directe | 37,6 | 71,8 % | 32,2 | 62,3 % | - 9,6 |
 | › Taxe foncière | 13,6 | 26,0 % | 16,8 | 32,5 % | \+6,5 |
@@ -3040,7 +3040,7 @@ Tableau 16 : Simulation de l’évolution des cotisations acquittées par les co
 <!-- tableau id=p144-t208 pages=144 -->
 communale
 
-| Tranche › d'évolution des cotisations | Valeurs vénales des biens › Nombre de locaux en millions | Valeurs vénales des biens › Evolution totale des cotisations ( en M€) | Valeurs vénales des biens › Evolution moyenne de la ( cotisation (en €) | Loyers › Nombre de locaux en millions | Loyers › Evolution totale des cotisations (ec n M€) | Loyers › Evolution moyenne de la (ec cotisation (en €) |
+| Tranche d'évolution des cotisations | Valeurs vénales des biens › Nombre de locaux en millions | Valeurs vénales des biens › Evolution totale des cotisations ( en M€) | Valeurs vénales des biens › Evolution moyenne de la ( cotisation (en €) | Loyers › Nombre de locaux en millions | Loyers › Evolution totale des cotisations (ec n M€) | Loyers › Evolution moyenne de la (ec cotisation (en €) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Plus de +100% | 0,5 | 191 | 382 | 0,5 | 148 | 296 |
 | Entre +70% et +100% | 0,5 | 205 | 409 | 0,5 | 139 | 279 |

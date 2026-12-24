@@ -585,7 +585,7 @@ Outre les déversements internes aux programmes du MESR, les actions de politiqu
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p025-t369 pages=25-26 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P150 – Formations supérieures et recherche universitaire | 12 831 919 | 0 | \+2 368 287 | 15 200 206 | \+18,5 % |
 | › P150_01 – Formation initiale et continue du baccalauréat à la licence | 2 932 138 | \+737 936 | \+2 791 019 | 6 461 092 | \+120,4 % |
@@ -1044,7 +1044,7 @@ Historique des valeurs de l’indicateur
 Le taux de réussite dans ces filières doit augmenter afin de participer pleinement à la réalisation de l'objectif de 50 % d'une classe d'âge diplômée de l'enseignement supérieur. Si les taux de réussite sont variables selon le type de baccalauréat obtenu, les STS sont, par la pédagogie mise en œuvre, les plus propices à faire réussir les bacheliers des filières technologique et professionnelle. En ce qui concerne la part des inscrits dans les formations professionnelles courtes parmi les bacheliers technologiques et professionnels, les sous-indicateurs rapportent le nombre de nouveaux bacheliers technologiques ou professionnels inscrits dans le périmètre observé au nombre de nouveaux bacheliers technologiques ou professionnels inscrits dans l’ensemble de l’enseignement supérieur (enseignement supérieur public et privé sous et hors contrat).
 
 <!-- tableau id=p043-t420 pages=43 -->
-|  | unité de mesure | cohorte 2003-2005 › réalisé 2005 | cohorte 2004-2006 › réalisé 2006 | cohorte 2005-2007 › réalisé 2007 | cohorte 2006-2008 › réalisé 2008 | cohorte 2007-2009 › réalisé 2009 | cohorte 2008-2010 › réalisé 2010 | cohorte 2009-2011 › réalisé 2011 | cohorte 2010-2012 › réalisé 2012 | cohorte 2011-2013 › réalisé 2013 |
+|  | unité de mesure | cohorte 2003-2005 réalisé 2005 | cohorte 2004-2006 réalisé 2006 | cohorte 2005-2007 réalisé 2007 | cohorte 2006-2008 réalisé 2008 | cohorte 2007-2009 réalisé 2009 | cohorte 2008-2010 réalisé 2010 | cohorte 2009-2011 réalisé 2011 | cohorte 2010-2012 réalisé 2012 | cohorte 2011-2013 réalisé 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’obtention du DUT en 2 ans (part des inscrits ayant obtenu leur DUT en 2ans) | % | 65,0 | 66,9 | 66,4 | 67,0 | 67,3 | 65,4 | 63,7 | 64,5 | 65,0 |
 | dont bac général (pour info) | % | 72,1 | 74,4 | 73,7 | 73,7 | 73,6 | 72 | 70,7 | 71,2 | 71,8 |
@@ -1075,7 +1075,7 @@ Les perspectives de réussite en licence sont fortement corrélées au type de b
 La réussite en Master en 2 ans a progressé régulièrement entre les années 2007 et 2013. Hommes et femmes ont des taux de réussite très proches en Master (respectivement 53 % et 54 %). La réussite dans les disciplines relevant des lettres, langues, arts et des sciences humaines et sociales est nettement inférieure à celle des autres disciplines et notamment des sciences (46 % contre 64 %). La réussite reste fortement corrélée au parcours scolaire antérieur mais les différences liées au type de baccalauréat obtenu sont nettement moindres que pour la licence : la réussite des bacheliers professionnels, qui représentent moins de 1% des inscrits en Master, est de 44 % et celle des bacheliers technologiques (8% des effectifs) de 51 % contre 54 % en moyenne.
 
 <!-- tableau id=p044-t188 pages=44 -->
-|  | unité de mesure | périodicité de mesure | 2008 › réalisé | 2009 › réalisé | 2010 › réalisé | 2011 › réalisé | 2012 › réalisé | 2013 › réalisé | 2014 › réalisé |
+|  | unité de mesure | périodicité de mesure | 2008 réalisé | 2009 réalisé | 2010 réalisé | 2011 réalisé | 2012 réalisé | 2013 réalisé | 2014 réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part des doctorats obtenus en moins de 40 mois | % | annuelle | 34,4 % | 35,1 % | 35,3 % | 37,2 % | 39,6% | 40,8% | 41,4% |
 | Part des doctorats obtenus en moins de 52 mois | % | annuelle | 67,3 % | 70,2 % | 68,7 % | 70,0 % | 72,3% | 73,2% | 72,8% |
@@ -6169,7 +6169,7 @@ La part des contrats de recherche passés avec des entreprises dans les ressourc
 <!-- tableau id=p185-t422 pages=185 -->
 (du point de vue du contribuable)
 
-| Dépenses de R&D privée supplémentaires par euro de crédit d'impôt recherche | Unité › ratio | 2013 Réalisation › >=1 | 2014 Réalisation › >=1 | 2015 Prévision PAP 2015 › >=1 | 2015 Prévision actualisée › >=1 | 2016 Prévision › >=1 | 2017 Cible › >=1 |
+| Dépenses de R&D privée supplémentaires par euro de crédit d'impôt recherche | Unité ratio | 2013 Réalisation › >=1 | 2014 Réalisation › >=1 | 2015 Prévision PAP 2015 › >=1 | 2015 Prévision actualisée › >=1 | 2016 Prévision › >=1 | 2017 Cible › >=1 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de croissance de l'intensité en R&D des secteurs marchands | % | n.d. | n.d. | >=0 | >=0 | >=0 | >=0 |
 <!-- /tableau -->
@@ -15837,7 +15837,7 @@ Cybersécurité En 2016, les efforts de recherche en cybersécurité seront foca
 <!-- tableau id=p442-t218 pages=442 -->
 TABLEAU DES AUTORISATIONS D’ENGAGEMENT ET DES CRÉDITS DE PAIEMENTS (EN M€)
 
-| Ni › veau | D i ti › escrp on | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | U itéd' › n œuvre | V l › oume | Ratio › (en CP) |
+| Ni veau | D i ti escrp on | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | U itéd' n œuvre | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale en sciences et techniques de l'inf ormation et de la communication | 6 299 000 | 6 299 000 | - | - | ND |
 |  | Total | 6 299 000 | 6 299 000 |  |  |  |
@@ -15929,7 +15929,7 @@ Par ailleurs, le programme 191 finance un grand nombre d’études de R&T dans l
 <!-- tableau id=p444-t292 pages=444 -->
 TABLEAU DES AUTORISATIONS D'ENGAGEMENT ET DES CRÉDITS DE PAIEMENT (EN M€)
 
-| Ni › veau | D i ti › escrp on | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | U itéd' › n œuv re | V l › oume | Ratio › (en CP) |
+| Ni veau | D i ti escrp on | Prévisions de crédits 2016 › AE | Prévisions de crédits 2016 › CP | U itéd' n œuv re | V l oume | Ratio › (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale dans le domaine aérospatial | 152 756 714 | 152 756 714 | - | - | ND |
 |  | Total | 152 756 714 | 152 756 714 |  |  |  |

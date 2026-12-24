@@ -383,7 +383,7 @@ Mode de calcul : bénéficiaires de l’AAH percevant des ressources d’activit
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
 <!-- tableau id=p016-t169 pages=16 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 304 – Inclusion sociale et protection des personnes | LFI 2025 | 14 155 960 001 |  |  | 14 157 121 335 |  |  |
 | + | PLF 2026 | 13 120 127 815 | -7,32 % |  | 13 121 340 299 | -7,32 % |  |
@@ -916,7 +916,7 @@ CR֤ÉDITS DE PAIEMENTS
 <!-- tableau id=p032-t236 pages=32 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 3 400 000 |  | 3 400 000 |  |
 | + | PLF 2026 | 3 400 000 |  | 3 400 000 |  |
@@ -1814,7 +1814,7 @@ Dans le cadre des contrats locaux des solidarités, les conseils départementaux
 <!-- tableau id=p059-t199 pages=59 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | FranceAgriMer (P149) | 3 515 958 | 3 515 958 | 3 515 958 | 3 515 958 |
 | › Subvention pour charges de service public | 3 515 958 | 3 515 958 | 3 515 958 | 3 515 958 |
@@ -2238,7 +2238,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p074-t236 pages=74 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 1 700 000 |  | 1 700 000 |  |
 | + | PLF 2026 | 4 262 880 |  | 4 262 880 |  |
@@ -2956,7 +2956,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p099-t236 pages=99 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 1 484 357 |  | 1 484 357 |  |
 | + | PLF 2026 | 1 323 353 |  | 1 323 353 |  |

@@ -260,7 +260,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p015-t254 pages=15 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 500 000 000 |  |
 | Total |  | 7 500 000 000 |  |
@@ -271,7 +271,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p015-t395 pages=15 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 500 000 000 |  |
 | Total |  | 7 500 000 000 |  |
@@ -287,7 +287,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p016-t255 pages=16 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 500 000 000 |  |
 | Total |  | 7 500 000 000 |  |
@@ -298,7 +298,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p016-t395 pages=16 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 500 000 000 |  |
 | Total |  | 7 500 000 000 |  |
@@ -444,7 +444,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p023-t173 pages=23 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 7 500 000 000 |  |  | 7 500 000 000 |  |
 |  | 7 500 000 000 |  |  | 7 500 000 000 |  |
@@ -558,7 +558,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p029-t254 pages=29 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 62 600 000 |  |
 | Total |  | 62 600 000 |  |
@@ -569,7 +569,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p029-t395 pages=29 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 62 600 000 |  |
 | Total |  | 62 600 000 |  |
@@ -585,7 +585,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p030-t255 pages=30 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 50 000 000 |  |
 | Total |  | 50 000 000 |  |
@@ -596,7 +596,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p030-t395 pages=30 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 50 000 000 |  |
 | Total |  | 50 000 000 |  |
@@ -774,7 +774,7 @@ Précisions méthodologiques (a) L’Agence de financement des infrastructures d
 <!-- tableau id=p038-t173 pages=38 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 50 000 000 |  |  | 50 000 000 |  |
 |  | 50 000 000 |  |  | 50 000 000 |  |
@@ -890,7 +890,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p043-t254 pages=43 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 250 291 607 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -902,7 +902,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p043-t387 pages=43 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 250 291 607 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -919,7 +919,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p044-t255 pages=44 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 194 382 536 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -931,7 +931,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p044-t387 pages=44 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 194 382 536 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -1101,7 +1101,7 @@ Source des données : Direction générale du Trésor.
 <!-- tableau id=p052-t173 pages=52 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 194 382 536 |  |  | 194 382 536 |  |
 |  | 194 382 536 |  |  | 194 382 536 |  |

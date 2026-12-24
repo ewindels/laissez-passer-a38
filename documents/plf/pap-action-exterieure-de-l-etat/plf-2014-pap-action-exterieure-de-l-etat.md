@@ -1386,7 +1386,7 @@ Par ailleurs, les crédits du programme sont modifiés par la prise en compte de
 - Sur l’action 7, un transfert sortant de 39 870€ à destination du programme 185 au titre de la prise en charge des frais de fonctionnement des EAF de Djibouti et d’Indonésie. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p049-t453 pages=49 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Titulaires et CDI en administration centrale | 2 256 |  | 0 | 0 | -13 | 2 243 | 162 509 688 |
@@ -1418,7 +1418,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p050-t137 pages=50 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 371 | 170 | 7,3 | 361 | 124 |  | 7,7 | -10 |
 | Titulaires et CDI dans le réseau | 558 |  | 8,2 | 545 |  |  | 7,7 | -13 |
@@ -1643,7 +1643,7 @@ Les 8 082 ETPT du programme rassemblent les personnels servant dans les directio
 <!-- tableau id=p054-t367 pages=54 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-|  |  | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement › autres | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement › G4 + policiers | Effectifs gérés (inclus dans le plafond d'emplois) › Total |
+|  |  | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement autres | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement › G4 + policiers | Effectifs gérés (inclus dans le plafond d'emplois) › Total |
 | --- | --- | --- | --- | --- |
 |  | ETP | 14 739 | 854 | 15 593 |
 | Effectifs gérants | 356 | 2,42 % | 41,69 % | 2,28 % |
@@ -2944,7 +2944,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p088-t647 pages=88 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Coordination de l’action diplomatique | 88 856 | \+79 760 | \+373 | 168 989 | \+90,2 % |
 | 02 - Action européenne | 49 596 | \+11 056 | \+52 | 60 704 | \+22,4 % |
@@ -3907,7 +3907,7 @@ L’opérateur de la mobilité étudiante étrangère en France regroupe l’ex-
 <!-- tableau id=p113-t607 pages=113 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Titulaires et CDI en administration centrale | 105 |  | 0 | -10 | -6 | 89 | 6 621 381 |
@@ -3939,7 +3939,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p114-t260 pages=114 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 129 | 6 | 7,3 | 124 | 4 |  | 7,7 | -5 |
 | Titulaires et CDI dans le réseau | 0 |  | 8,2 | 0 |  |  | 7,7 | 0 |
@@ -4010,7 +4010,7 @@ Ces établissements disposent de deux types de personnels : - des personnels exp
 <!-- tableau id=p116-t452 pages=116 -->
 Effectifs gérés (inclus dans le plafond d'emplois)
 
-|  |  | intégralement › autres | partiellement › G4 + policiers | Total |
+|  |  | intégralement autres | partiellement › G4 + policiers | Total |
 | --- | --- | --- | --- | --- |
 |  | ETP | 14 739 | 854 | 15 593 |
 | Effectifs gérants | 356 | 2,42% | 41,69 % | 2,28 % |
@@ -4151,7 +4151,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p120-t311 pages=120 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 197 340 | 197 340 |  |  |  |
 | AE nouvelles pour 2014 | CP demandés sur AE nouvelles en 2014 | Estimation des CP 2015 sur AE nouvelles en 2014 | Estimation des CP 2016 sur AE nouvelles en 2014 | Estimation des CP au-delà de 2016 |
@@ -4165,7 +4165,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p120-t533 pages=120 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -4898,7 +4898,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p139-t405 pages=139 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | AEFE - Agence pour l’enseignement français à l’étranger |  | 6 240 | 4 340 |  |  | 6 353 | 4 561 |  |  | 6 353 | 4 661 |  |
@@ -5390,7 +5390,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p153-t180 pages=153 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Animation du réseau | 44 194 | \+35 842 | \+18 252 | 98 287 | \+122,4 % |
 | 02 - Coopération culturelle et promotion du français | 73 650 | \+28 414 | \+14 442 | 116 506 | \+58,2 % |
@@ -5770,7 +5770,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p166-t400 pages=166 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Titulaires et CDI en administration centrale | 519 |  |  |  | -6 | 513 | 31 454 683 |
@@ -5872,7 +5872,7 @@ Les emplois des actions « Offre d’un service public de qualité aux Français
 <!-- tableau id=p169-t150 pages=169 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-|  |  | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement › autres | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement › G4 + policiers | Effectifs gérés (inclus dans le plafond d'emplois) › Total |
+|  |  | Effectifs gérés (inclus dans le plafond d'emplois) › intégralement autres | Effectifs gérés (inclus dans le plafond d'emplois) › partiellement › G4 + policiers | Effectifs gérés (inclus dans le plafond d'emplois) › Total |
 | --- | --- | --- | --- | --- |
 |  | ETP | 14 739 | 854 | 15 593 |
 | Effectifs gérants | 356 | 2,42% | 41,69 % | 2,28 % |
@@ -6343,7 +6343,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p183-t632 pages=183 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Offre d’un service public de qualité aux Français à l’étranger | 210 835 |  | \+75 854 | 286 689 | \+36 % |
 | 02 - Accès des élèves français au réseau AEFE | 118 800 |  |  | 118 800 | 0 % |

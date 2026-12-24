@@ -757,7 +757,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p025-t254 pages=25 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Nouveaux cursus à l'université | Prévision LFI |  |  | 0 |  | 25 000 000 | 25 000 000 |
 | + | Consommation |  |  | 0 |  | 26 000 000 | 26 000 000 |
@@ -1198,7 +1198,7 @@ L’exécution des crédits a été conforme à la prévision initiale hors annu
 <!-- tableau id=p039-t199 pages=39 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANR - Agence nationale de la recherche (P172) |  | 215 000 000 |  | 224 000 000 |  | 224 000 000 |
 | › Transferts |  | 215 000 000 |  | 224 000 000 |  | 224 000 000 |
@@ -1781,7 +1781,7 @@ Conformément au rythme prévisionnel de décaissement actualisé dans les conve
 <!-- tableau id=p060-t199 pages=60 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ADEME - Agence de l'environnement et de la maîtrise de l'énergie (P181) |  | 39 000 000 |  | 5 000 000 |  |  |
 | › Transferts |  | 39 000 000 |  | 5 000 000 |  |  |
@@ -2081,7 +2081,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p068-t254 pages=68 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien à l'innovation collaborative | Prévision LFI |  |  | 0 |  | 42 500 000 | 42 500 000 |
 | + | Consommation |  |  | 0 |  | 42 500 000 | 42 500 000 |
@@ -2765,7 +2765,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p091-t254 pages=91 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Programmes et équipements prioritaires de recherche | Prévision LFI |  |  | 0 |  | 200 000 000 | 200 000 000 |
 | + | Consommation |  |  | 0 |  | 100 000 000 | 100 000 000 |
@@ -3262,7 +3262,7 @@ En 2023, 2400 M€ d’AE reportées des exercices précédents ont été consom
 <!-- tableau id=p105-t199 pages=105 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) |  |  |  |  | 2 500 000 | 2 500 000 |
 | › Transferts |  |  |  |  | 2 500 000 | 2 500 000 |
@@ -3554,7 +3554,7 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 <!-- tableau id=p114-t373 pages=114 -->
 DÉCRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/06/2023 |  |  |  |  |  | 30 000 000 |  | 30 000 000 |
 | 20/11/2023 |  |  |  |  |  | 60 000 000 |  | 60 000 000 |
@@ -3847,7 +3847,7 @@ L’exécution 2022 est conforme à la prévision initiale. Les AE non consommé
 <!-- tableau id=p124-t199 pages=124 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANR - Agence nationale de la recherche (P172) | 1 740 000 000 | 160 000 000 |  |  | 110 000 000 | 90 000 000 |
 | › Transferts | 1 740 000 000 | 160 000 000 |  |  | 110 000 000 | 90 000 000 |

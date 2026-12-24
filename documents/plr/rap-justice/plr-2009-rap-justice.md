@@ -585,7 +585,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | Prévision LFI 2008 | 807 687 419 | 49 435 592 |  |  | 857 123 011 | 857 123 011 |
 | + |  | Consommation 2008 | 786 124 509 | 52 563 102 |  |  |  | 838 687 611 |
@@ -612,7 +612,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p026-t534 pages=26 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | Prévision LFI 2008 | 807 687 419 | 49 435 592 |  |  | 857 123 011 | 857 123 011 |
 | + |  | Consommation 2008 | 786 124 509 | 54 321 399 |  |  |  | 840 445 908 |
@@ -830,7 +830,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p031-t236 pages=31 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des contentieux civils | 856 482 975 | 857 140 011 | 1 330 396 714 | 862 534 361 | 1 335 473 716 |
 | 02 | Conduite de la politique pénale et jugement des affaires pénales | 943 325 546 | 953 940 586 | 1 519 198 889 | 977 307 326 | 1 387 227 408 |
@@ -1541,7 +1541,7 @@ Mode de calcul : Cet indicateur a pour seul objet de mesurer l’utilisation de 
 <!-- tableau id=p046-t617 pages=46 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 19 300 000 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -2932,7 +2932,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p085-t622 pages=85 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -3295,7 +3295,7 @@ Lors de la prévision 2009, le poids des actions « Cassation » et « Enregistr
 L’action « Conseil supérieur de la magistrature » représente une part très faible du programme : 0,24 % en 2008, 0,10 % en prévision 2009 et 0,08 % en exécution 2009. L’écart entre les dépenses prévisionnelles et exécutées est cependant de -20 %, conduisant à nuancer la précision de l’évaluation des dépenses de personnel effectuée lors de l’élaboration du PAP 2009. Entre 2008 et 2009, la consommation des crédits inscrits sur cette action présente une augmentation de 12 % en volume. Celle-ci est liée à une consommation supérieure des crédits de fonctionnement consécutive à la prise en charge par le CSM, depuis 2009, du règlement d’une redevance pour occupation de ses locaux. Le poids de l’action « Support à l’accès au droit et à la justice », composée au demeurant uniquement de dépenses de personnel, est stable : 0,97 % des crédits du programme en prévision, 0,94 % en exécution. Elle présente une légère évolution entre 2008 et 2009, soit une augmentation en volume de 2 %. Les éléments permettant d’éclairer ce résultat ont été mentionnés dans la partie justification au premier euro. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p096-t330 pages=96 -->
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Traitement et jugement des contentieux civils | 1 299 065 238 | \+31 331 476 | 1 330 396 714 | -7 888 573 | \+76 313 807 |
 | Conduite de la politique pénale et jugement des affaires pénales | 1 460 830 456 | \+58 368 433 | 1 519 198 889 | \+47 468 477 | \+129 914 425 |
@@ -3639,7 +3639,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p109-t255 pages=109 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2008 | 1 068 429 892 | 24 986 455 | 842 109 831 | 2 500 000 | 1 938 026 178 | 1 938 026 178 |
 | + |  | Consommation 2008 | 1 077 434 157 | 67 461 323 | 701 207 308 | 3 470 248 |  | 1 849 573 036 |
@@ -3656,7 +3656,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p109-t447 pages=109 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2008 | 1 068 429 892 | 24 986 455 | 287 559 831 | 2 500 000 | 1 383 476 178 | 1 383 476 178 |
 | + |  | Consommation 2008 | 1 077 434 157 | 69 245 480 | 271 282 784 | 5 077 449 |  | 1 423 039 870 |
@@ -3840,7 +3840,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p114-t236 pages=114 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | 1 487 021 586 | 1 435 709 837 | 1 805 672 622 | 1 424 808 758 | 1 799 166 225 |
 | 02 | Accueil et accompagnement des personnes placées sous main de justice | 2 508 434 282 | 696 081 856 | 784 659 363 | 694 089 737 | 783 337 247 |
@@ -4269,7 +4269,7 @@ Sources de données : ENAP. Fréquence : annuelle.
 <!-- tableau id=p126-t490 pages=126 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -4526,7 +4526,7 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 <!-- tableau id=p132-t605 pages=132 -->
 PRESTATIONS SOCIALES
 
-|  | Type de dépenses | Nombre de › bénéficiaires | Prévisions | Réalisations |
+|  | Type de dépenses | Nombre de bénéficiaires | Prévisions | Réalisations |
 | --- | --- | --- | --- | --- |
 | Congés de longue durée |  | 212 | 2 600 000 | 2 795 881 |
 | Accidents de service, de travail et maladies professionnelles |  | 3 367 | 1 600 000 | 1 521 603 |
@@ -4723,7 +4723,7 @@ Le nombre de postes informatiques de travail (hors portable) de l’administrati
 <!-- tableau id=p138-t184 pages=138 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 4 773 082 846 |  |  |  |  |  |  |
 |  | 3 165 171 658 |  |  |  |  |  |  |
@@ -5038,7 +5038,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p146-t640 pages=146 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -5231,7 +5231,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p151-t259 pages=151 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Garde et contrôle des personnes placées sous main de justice | 1 435 709 837 | \+298 445 464 | 1 734 155 301 | \+33 810 472 | \+21 499 465 |
 | Accueil et accompagnement des personnes placées sous main de justice | 696 081 856 | \+71 454 633 | 767 536 489 | \+7 906 110 | \+111 128 124 |
@@ -5282,7 +5282,7 @@ Par ailleurs, le déversement interne qui porte sur un montant plus élevé par 
 <!-- tableau id=p153-t156 pages=153 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Garde et contrôle des personnes placées sous main de justice | 1 734 155 301 | \+71 517 321 | 1 805 672 622 | \+35 124 081 | \+33 346 751 |
 | Accueil et accompagnement des personnes placées sous main de justice | 767 536 489 | \+17 122 874 | 784 659 363 | \+6 343 744 | \+113 156 919 |
@@ -5516,7 +5516,7 @@ pour les seuls placements en raison notamment de l’ouverture de 2 centres édu
 <!-- tableau id=p161-t255 pages=161 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | Prévision LFI 2008 | 216 506 497 | 210 837 006 | 2 631 122 | 2 807 868 | 432 782 493 | 432 782 493 |
 | + |  | Consommation 2008 | 232 305 652 | 160 195 852 | 997 267 | 18 557 |  | 393 517 328 |
@@ -5535,7 +5535,7 @@ pour les seuls placements en raison notamment de l’ouverture de 2 centres édu
 <!-- tableau id=p161-t476 pages=161 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | Prévision LFI 2008 | 216 506 497 | 194 972 324 | 2 631 122 | 2 807 868 | 416 917 811 | 416 917 811 |
 | + |  | Consommation 2008 | 232 305 652 | 162 090 968 | 2 197 325 | 26 160 |  | 396 620 105 |
@@ -5726,7 +5726,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p166-t236 pages=166 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 424 233 332 | 426 091 271 | 602 295 160 | 434 211 395 | 605 683 118 |
 | 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 134 343 624 | 138 099 821 | 187 550 841 | 140 410 635 | 188 327 724 |
@@ -6106,7 +6106,7 @@ Cette progression devrait se stabiliser. L’objectif de la PJJ est de maintenir
 <!-- tableau id=p178-t519 pages=178 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -6276,7 +6276,7 @@ La surestimation des effectifs de l’administration centrale dans ODE a pour ef
 <!-- tableau id=p182-t580 pages=182 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › 8 854* |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › 8 854* |
 | --- | --- | --- |
 | Effectifs gérants | 446 | 5,03 % |
 | administrant et gérant | 184 | 2,0 % |
@@ -6495,7 +6495,7 @@ L’augmentation du parc s’explique par le développement des équipements à 
 <!-- tableau id=p188-t184 pages=188 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 795 787 099 |  |  |  |  |  |  |
 |  | 378 052 302 |  |  |  |  |  |  |
@@ -7190,7 +7190,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p202-t259 pages=202 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 426 091 271 | \+157 728 049 | 583 819 320 | -19 463 928 | \+47 225 460 |
 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 138 099 821 | \+43 697 762 | 181 797 583 | \+922 980 | -57 823 261 |
@@ -7217,7 +7217,7 @@ Les écarts entre les dépenses après déversement et les prévisions établies
 <!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 182 Protection judiciaire de la jeunesse 203 -->
 
 <!-- tableau id=p203-t113 pages=203 -->
-| Intitulé de l’action | Dépenses directes réimputées | Exécution 2008 › Dépenses directes réimputées | Dépenses directes réimputées | Exécution 2009 › Dépenses directes réimputées | Ventilation interne › au sein › du programme |  | Exécution 2009 › après réimputation › et ventilation › interne | Écart à la prévision 2009 |
+| Intitulé de l’action | Dépenses directes réimputées | Exécution 2008 › Dépenses directes réimputées | Dépenses directes réimputées | Exécution 2009 › Dépenses directes réimputées | Ventilation interne au sein du programme |  | Exécution 2009 après réimputation et ventilation interne | Écart à la prévision 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formation (Centre national de formation et d’études) | 35 825 190 |  | 35 010 435 |  | - 35 010 435 |  |  |  |
 | Total | 776 214 704 |  | 765 616 903 |  |  | 765 616 903 |  | - 18 675 528 |
@@ -7240,7 +7240,7 @@ Les deux tiers des dépenses directes du programme (66%) correspondent au secteu
 Cette évolution s’explique par la forte baisse des prises en charge des jeunes majeurs, principalement effectuées au sein de services et établissements associatifs. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p203-t489 pages=203 -->
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | 583 819 320 | \+18 475 840 | 602 295 160 | -17 946 591 | \+51 451 220 |
 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | 181 797 583 | \+5 753 258 | 187 550 841 | \+1 592 046 | -58 433 505 |
@@ -7426,7 +7426,7 @@ Le coût par victime ayant appelé le « 08VICTIMES », qui constitue un indicat
 <!-- tableau id=p211-t255 pages=211 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | Prévision LFI 2008 |  |  | 347 510 616 | 347 510 616 | 347 510 616 |
 | + |  | Consommation 2008 | 1 098 000 |  | 425 073 723 |  | 426 171 723 |
@@ -7445,7 +7445,7 @@ Le coût par victime ayant appelé le « 08VICTIMES », qui constitue un indicat
 <!-- tableau id=p211-t464 pages=211 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | Prévision LFI 2008 |  |  | 314 445 526 | 314 445 526 | 314 445 526 |
 | + |  | Consommation 2008 | 0 |  | 306 757 280 |  | 306 757 280 |
@@ -7578,7 +7578,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p215-t342 pages=215 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 730209 | Taux de 5,5 % applicable aux prestations réalisées par les avocats et les avoués dans le cadre de l’aide juridictionnelle | 45 | 45 | 45 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -7604,7 +7604,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p216-t236 pages=216 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 372 424 251 | 299 930 929 | 319 497 239 | 322 598 504 | 342 170 434 |
 | 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | 5 248 695 | 5 415 880 | 14 081 770 | 5 659 597 | 14 330 521 |
@@ -7869,7 +7869,7 @@ Suite à ces mouvements, le montant des crédits du programme 101, y compris le 
 <!-- tableau id=p226-t184 pages=226 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 414 517 033 |  |  |  |  |  |  |
 |  | 414 517 033 |  |  |  |  |  |  |
@@ -8191,7 +8191,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p237-t259 pages=237 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Aide juridictionnelle | 299 930 929 |  | 299 930 929 | \+2 071 409 | -6 826 351 |
 | Développement de l’accès au droit et du réseau judiciaire de proximité | 5 415 880 |  | 5 415 880 | -1 044 120 | -669 872 |
@@ -8205,7 +8205,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p237-t424 pages=237 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Aide juridictionnelle | 299 930 929 | \+19 566 310 | 319 497 239 | \+1 705 688 | -6 323 478 |
 | Développement de l’accès au droit et du réseau judiciaire de proximité | 5 415 880 | \+8 665 890 | 14 081 770 | -1 197 757 | -383 681 |
@@ -8403,7 +8403,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p245-t231 pages=245 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |  |  |
@@ -8430,7 +8430,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p245-t510 pages=245 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |  |  |
@@ -8622,7 +8622,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p250-t236 pages=250 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major | 10 187 352 | 10 288 292 | 22 284 125 | 10 287 156 | 21 617 082 |
 | 02 | Activité normative | 21 958 127 | 21 958 127 | 0 | 21 873 072 | 0 |
@@ -8886,7 +8886,7 @@ L'augmentation continue jusqu'en 2008 est liée d'une part au développement du 
 <!-- tableau id=p258-t546 pages=258 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -9150,7 +9150,7 @@ La consommation des crédits au titre du CAS pensions pour les personnels civils
 <!-- tableau id=p264-t187 pages=264 -->
 PRESTATIONS SOCIALES
 
-| Type de dépenses | Nombre de › bénéficiaires | Prévisions | Réalisations |
+| Type de dépenses | Nombre de bénéficiaires | Prévisions | Réalisations |
 | --- | --- | --- | --- |
 | Congés de longue durée |  | 70 000 | 108 623 |
 | Accidents de service, de travail et maladies professionnelles |  |  | 25 783 |
@@ -9232,7 +9232,7 @@ Ce ratio d’efficience bureautique est établi au niveau de la mission justice.
 <!-- tableau id=p266-t184 pages=266 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 239 839 501 |  |  |  |  |  |  |
 |  | 142 740 171 |  |  |  |  |  |  |
@@ -9674,7 +9674,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p279-t622 pages=279 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -9974,7 +9974,7 @@ Cette ventilation interne fait apparaître les mouvements suivants :
 - une progression par rapport à la prévision pour les actions n°1 « état-major » et n°2 « activité normative », qui s’explique notamment par la création à l'été d'un secrétariat d'État. Cette création s’est traduite par des mouvements de personnels au profit de l’« état-major », - une stabilité de l'action « évaluation, contrôle, études et recherche ». DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p286-t232 pages=286 -->
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | État major | 22 284 125 | 0 | 22 284 125 | \+6 979 341 | -3 309 983 |
 | Activité normative | 45 949 794 | -45 949 794 | 0 | 0 | 0 |
@@ -10337,7 +10337,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p299-t236 pages=299 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Activité normative |  |  |  | 0 | 0 |
 | 03 | Évaluation, contrôle, études et recherche | 1 627 415 | 1 627 415 | 0 | 1 627 415 | 0 |
@@ -10393,7 +10393,7 @@ ACTION n° 04 : Gestion de l’administration centrale
 <!-- tableau id=p301-t478 pages=301 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -10425,7 +10425,7 @@ Les crédits répartis par catégorie d’emplois n’incluent pas les prestatio
 <!-- tableau id=p302-t137 pages=302 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties | dont départs › en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire | 0 | 0 | 0 | 0 | 0 |
 | Personnels d’encadrement | 0 | 0 | 0 | 0 | 0 |
@@ -10580,7 +10580,7 @@ La répartition en deux programmes distincts des crédits d’administration cen
 <!-- tableau id=p305-t184 pages=305 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 13 916 886 |  |  |  |  |  |  |
 |  | 10 931 650 |  |  |  |  |  |  |
@@ -10757,7 +10757,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p309-t259 pages=309 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Activité normative |  |  |  | -190 000 | 0 |
 | Évaluation, contrôle, études et recherche | 1 627 415 |  | 1 627 415 | \+22 723 | \+1 627 415 |
@@ -10770,7 +10770,7 @@ Modalités de déversement
 <!-- tableau id=p309-t428 pages=309 -->
 Il n’y a pas de ventilation interne au programme. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action |  |  | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action |  |  | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2009 | Écart › à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activité normative |  |  |  |  |  | 0 | 0 |
 | Évaluation, contrôle, études et recherche |  |  | 1 627 415 | -1 627 415 | 0 | 0 | 0 |

@@ -824,7 +824,7 @@ Le projet de loi de finances (PLF) pour 2010 a été construit avec une hypothè
 <!-- tableau id=p031-t493 pages=31 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- |
 |  | Mesures statutaires |  |  | 412 255 | 412 255 |
 | › | Mesures pour le personnel civil |  | 01 | 59 919 | 59 919 |
@@ -1078,7 +1078,7 @@ AU TITRE DE L’EXERCICE 2010
 <!-- tableau id=p037-t173 pages=37 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 183 905 470 |  |  | 164 972 454 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -1497,7 +1497,7 @@ Politique de mémoire
 <!-- tableau id=p047-t575 pages=47 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Journée d’appel de préparation à la défense | 145 334 539 |  | \+18 764 240 | \+164 098 779 | \+173 181 892 |
 | Politique de mémoire | 7 449 239 |  | \+238 402 | \+7 687 641 | \+7 035 016 |
@@ -2316,7 +2316,7 @@ Le programme 169 « Mémoire, reconnaissance et réparation en faveur du monde c
 <!-- /tableau -->
 
 <!-- tableau id=p075-t687 pages=75 -->
-| Catégorie d’emploi | Coûts d’entrée (1) | Coûts de sortie › (1) |
+| Catégorie d’emploi | Coûts d’entrée (1) | Coûts de sortie (1) |
 | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 37 677 | 71 938 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 26 596 | 41 226 |
@@ -3626,7 +3626,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p104-t165 pages=104 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs › sous | Prévision 2010 › ETP rémunérés › par les opérateurs › hors | Prévision 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -3794,7 +3794,7 @@ Réparation des conséquences sanitaires des essais nucléaires français
 <!-- tableau id=p108-t614 pages=108 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Administration de la dette viagère | 2 589 000 000 | \+14 047 094 | \+4 244 562 | \+2 607 291 656 | \+2 633 408 071 |
 | Gestion des droits liés aux pensions militaires d’invalidité | 213 930 319 | \+16 119 669 | \+1 604 245 | \+231 654 233 | \+251 821 503 |
@@ -3904,7 +3904,7 @@ Le programme « Indemnisation des victimes des persécutions antisémites et des
 <!-- tableau id=p115-t254 pages=115 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 2 050 000 | 300 000 | 50 132 146 | 52 482 146 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  |  | 44 717 854 | 44 717 854 |  |
@@ -3916,7 +3916,7 @@ Le programme « Indemnisation des victimes des persécutions antisémites et des
 <!-- tableau id=p115-t432 pages=115 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 2 050 000 | 600 000 | 50 132 146 | 52 782 146 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  |  | 44 717 854 | 44 717 854 |  |
@@ -3933,7 +3933,7 @@ Le programme « Indemnisation des victimes des persécutions antisémites et des
 <!-- tableau id=p116-t255 pages=116 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 899 506 | 1 200 000 | 55 180 276 | 58 279 782 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  |  | 47 718 048 | 47 718 048 |  |
@@ -3945,7 +3945,7 @@ Le programme « Indemnisation des victimes des persécutions antisémites et des
 <!-- tableau id=p116-t433 pages=116 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 1 899 506 | 600 000 | 55 180 276 | 57 679 782 |  |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  |  | 47 718 048 | 47 718 048 |  |
@@ -4082,7 +4082,7 @@ Sources des données : les données sont issues de la DSAF et de l’ONAC. Ne so
 <!-- tableau id=p122-t415 pages=122 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi |  | Emplois (ETPT) › Plafond › autorisé › pour 2009 | Demandés › pour 2010 | Variation › 2010/ 2009 | Crédits › Demandés › pour 2010 › (y.c. charges sociales) |
+| Catégorie d’emploi |  | Emplois (ETPT) › Plafond autorisé pour 2009 | Demandés pour 2010 | Variation › 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A |  | 4 | 4 | 0 | 237 400 |
 | Catégorie C |  | 5 | 5 | 0 | 189 500 |
@@ -4490,7 +4490,7 @@ mondiale
 <!-- tableau id=p131-t600 pages=131 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 52 782 146 |  | \+993 257 | \+53 775 403 | \+59 020 633 |
 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 44 717 854 |  |  | \+44 717 854 | \+47 718 048 |

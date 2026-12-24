@@ -153,7 +153,7 @@ La seconde section correspond aux « Prêts pour le développement économique e
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p008-t519 pages=8 -->
-| Section / Programme | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
+| Section / Programme | Recettes constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- |
 | Section 1. Prêts et avances à des particuliers ou à des associations | 580 853 | 484 557 | \+96 296 |
 | Prêts et avances à des particuliers ou à des associations |  | 482 093 |  |
@@ -322,7 +322,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 0 | 0 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2010 | 70 000 | 70 000 |
@@ -341,7 +341,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- tableau id=p017-t525 pages=17 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 0 | 0 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2010 | 70 000 | 70 000 |
@@ -365,7 +365,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 25 000 | 25 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2009 | 75 000 | 75 000 |
@@ -381,7 +381,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- tableau id=p018-t459 pages=18 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 25 000 | 25 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2009 | 75 000 | 75 000 |
@@ -453,7 +453,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  |  |  |  |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 38 393 | 40 857 | 40 857 |  |  |
@@ -785,7 +785,7 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- tableau id=p034-t255 pages=34 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -800,7 +800,7 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- tableau id=p034-t402 pages=34 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -878,7 +878,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p037-t236 pages=37 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 2 966 000 | 6 893 900 | 6 893 900 |  |  |
 | Total |  | 2 966 000 | 6 893 900 | 6 893 900 |  |  |
@@ -1145,7 +1145,7 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- tableau id=p048-t255 pages=48 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -1160,7 +1160,7 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- tableau id=p048-t402 pages=48 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |
 | Consommation 2009 |  |  |  |
@@ -1238,7 +1238,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p051-t236 pages=51 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts aux constructeurs automobiles |  |  |  |  |  |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | 161 000 000 | 3 000 000 | 3 000 000 |  |  |
@@ -1325,7 +1325,7 @@ En 2010, 4 prêts ont été engagés alors qu’aucun n’avait été accordé e
 <!-- tableau id=p055-t184 pages=55 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 250 000 000 |  |  |  |  |  |  |
 |  | 250 000 000 |  |  |  |  |  |  |
@@ -1559,7 +1559,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p064-t236 pages=64 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts aux petites et moyennes entreprises (nouveau) | 1 000 000 000 | 1 000 000 000 | 1 000 000 000 |  |  |
 | Total |  | 1 000 000 000 | 1 000 000 000 | 1 000 000 000 |  |  |

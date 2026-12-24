@@ -10847,7 +10847,7 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 Les créances concernées sont globales (brutes), contrairement à celles présentées au chapitre A qui excluent les créances faisant l’objet de procédures collectives (redressement ou liquidation judiciaires).
 
 <!-- tableau id=p200-t225 pages=200 unite="(Montants en millions €)" -->
-| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2001 | Apurement a) encaissements b) admissions en non-valeurs › 2002 | Apurement a) encaissements b) admissions en non-valeurs › 2003 | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2001 | Apurement a) encaissements b) admissions en non-valeurs › 2002 | Apurement a) encaissements b) admissions en non-valeurs › 2003 | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2001 | 2 707 | 267 | 2 440 | a) 730 b) 210 | a) 215 b) 194 | a) 50 b) 213 | a) 22 b) 142 | a) 1 017 b) 759 | 41,68 | 664 |

@@ -673,7 +673,7 @@ Pour leur part, les fonds de concours (5,1 milliards €) augmentent de 38,6 % p
 <!-- tableau id=p027-t148 pages=27 -->
 1.2 Les recettes fiscales, nettes des R&D, s'établissent à 280,1 milliards € contre 274,3 milliards € en 2014 (+ 2,1 %).
 
-| en milliards € | Total des › prévisions au › 31/12/2015 | Exécution › au 31 décembre › 2015 | Exécution › au 31 décembre › 2015 | Variations en % › Exécution | Variations en % › Exécution |
+| en milliards € | Total des prévisions au 31/12/2015 | Exécution au 31 décembre › 2015 | Exécution au 31 décembre › 2015 | Variations en % › Exécution | Variations en % › Exécution |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | 2015 / 2014 | 2015 / 2014 |
 |  | 2015 | 2015 | 2014 |  |  |

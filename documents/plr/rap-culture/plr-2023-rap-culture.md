@@ -1068,7 +1068,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p032-t245 pages=32 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 20 140 |  | 20 140 |  |  |  |  |
 | 03/2023 |  | 304 400 |  | 304 400 |  |  |  |  |
@@ -1090,7 +1090,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p032-t524 pages=32 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 29 701 755 |  | 29 701 755 |  |  |  |  |
 | 03/2023 |  | 149 055 |  | 166 427 |  |  |  |  |
@@ -2076,7 +2076,7 @@ Les crédits sont imputés en 2023 en dotations en fonds propres (catégorie 72)
 <!-- tableau id=p060-t199 pages=60-63 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | AFR - Académie de France à Rome (P131) | 829 350 | 829 350 | 855 000 | 855 000 | 842 705 | 842 705 |
 | › Dotations en fonds propres | 829 350 | 829 350 |  |  | 820 800 | 820 800 |
@@ -2228,7 +2228,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- tableau id=p063-t439 pages=63-64 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | CAPA - Cité de l'architecture et du patrimoine | 9 | 125 | 2 | 2 | 0 | 0 |
 | + | 12 | 130 | 3 | 0 | 0 | 0 |
@@ -2392,7 +2392,7 @@ Sur le plan social, l’année 2023 a été marquée par les élections du CSE q
 <!-- tableau id=p067-t229 pages=67 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 13 |  |  |  |  |
 | › Transferts |  | 13 |  |  |  |  |
@@ -2644,7 +2644,7 @@ L’année 2023 étant la deuxième année du contrat d’objectifs et de perfor
 <!-- tableau id=p072-t692 pages=72-73 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 4 |  |  |  |  |
 | › Transferts |  | 4 |  |  |  |  |
@@ -2929,7 +2929,7 @@ S’agissant de la stratégie immobilière, après validation interministériell
 <!-- tableau id=p079-t372 pages=79 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P209 – Solidarité à l'égard des pays en développement |  | 287 |  |  |  |  |
 | › Transferts |  | 287 |  |  |  |  |
@@ -3477,7 +3477,7 @@ Un contrat d’objectifs et de performance, couvrant la période 2023-2026, a é
 <!-- tableau id=p091-t412 pages=91-92 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 53 003 | 55 883 | 53 531 | 56 531 | 52 972 | 60 822 |
 | › Subventions pour charges de service public | 37 363 | 37 363 | 36 935 | 36 935 | 36 836 | 36 836 |
@@ -3756,7 +3756,7 @@ Le contrat d’objectifs et de performance (COP) 2020-2024 de l’établissement
 <!-- tableau id=p097-t606 pages=97 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 63 431 | 63 431 |  |  | 113 678 | 113 678 |
 | › Subventions pour charges de service public | 5 886 | 5 886 |  |  | 10 439 | 10 439 |
@@ -4002,7 +4002,7 @@ Le conseil d’orientation a été réuni en février 2023 sur les orientations 
 <!-- tableau id=p103-t217 pages=103 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 51 | 51 |  |  |  |  |
 | › Transferts | 51 | 51 |  |  |  |  |
@@ -4267,7 +4267,7 @@ Enfin, un audit du dispositif de contrôle interne financier (CIF) de l’établ
 <!-- tableau id=p109-t165 pages=109 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P362 – Écologie | 654 | 654 |  |  |  |  |
 | › Dotations en fonds propres | 654 | 654 |  |  |  |  |
@@ -4595,7 +4595,7 @@ Le nouveau schéma pluriannuel de stratégie immobilière 2024-2028 dit de 3e g�
 <!-- tableau id=p116-t348 pages=116 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation |  |  |  |  | 24 | 24 |
 | › Transferts |  |  |  |  | 24 | 24 |
@@ -4941,7 +4941,7 @@ Pierre-Olivier Costa est président du MuCEM depuis le 12 novembre 2022. Le cont
 <!-- tableau id=p124-t396 pages=124 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 18 855 | 18 855 | 19 703 | 19 703 | 19 205 | 19 205 |
 | › Subventions pour charges de service public | 17 770 | 17 770 | 19 322 | 19 322 | 18 270 | 18 270 |
@@ -5194,7 +5194,7 @@ Le COP comprend 21 indicateurs, avec un fort renouvellement des approches : 10 i
 <!-- tableau id=p129-t476 pages=129 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 35 136 | 35 136 | 37 168 | 37 168 | 36 700 | 36 700 |
 | › Subventions pour charges de service public | 35 136 | 35 136 | 35 668 | 35 668 | 35 275 | 35 275 |
@@ -5464,7 +5464,7 @@ La Présidente-Directrice de l’établissement, Laurence des Cars, a été nomm
 <!-- tableau id=p135-t453 pages=135-136 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P362 – Écologie |  | 4 149 |  |  |  | 2 965 |
 | › Dotations en fonds propres |  | 4 149 |  |  |  | 2 965 |
@@ -6229,7 +6229,7 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement p
 <!-- tableau id=p153-t281 pages=153 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 4 553 | 4 553 | 4 452 | 4 452 | 4 930 | 4 930 |
 | › Subventions pour charges de service public | 4 126 | 4 126 | 4 089 | 4 089 | 4 434 | 4 434 |
@@ -6480,7 +6480,7 @@ Depuis le mois de septembre 2023, Didier Fusillier occupe les fonctions de prés
 <!-- tableau id=p159-t165 pages=159 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P209 – Solidarité à l'égard des pays en développement |  | 200 |  |  |  | 180 |
 | › Transferts |  | 200 |  |  |  | 180 |
@@ -6648,7 +6648,7 @@ L’établissement a conclu avec l’État un contrat d’objectif et de perform
 <!-- tableau id=p162-t642 pages=162-163 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P362 – Écologie |  | 3 406 |  |  |  |  |
 | › Dotations en fonds propres |  | 3 406 |  |  |  |  |
@@ -7464,7 +7464,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p185-t244 pages=185 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 10/2023 |  | 260 000 |  | 260 000 |  |  |  |  |
 | 12/2023 |  | 150 000 |  | 150 000 |  |  |  |  |
@@ -8645,7 +8645,7 @@ Les crédits prévus en LFI s’élevaient à 22 M€ en AE et en CP et étaient
 <!-- tableau id=p214-t199 pages=214-216 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | AFR - Académie de France à Rome (P131) | 6 088 157 | 6 088 157 | 5 386 109 | 5 386 109 | 5 207 141 | 5 207 141 |
 | › Subventions pour charges de service public | 5 677 487 | 5 677 487 | 4 958 328 | 4 958 328 | 4 800 749 | 4 800 749 |
@@ -8761,7 +8761,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- tableau id=p216-t507 pages=216-217 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | AFR - Académie de France à Rome | 0 | 46 | 3 | 0 | 0 | 0 |
 | + | 0 | 47 | 0 | 0 | 0 | 0 |
@@ -8897,7 +8897,7 @@ Enfin, un nouveau contrat d’objectifs et de performance a été adopté lors d
 <!-- tableau id=p220-t165 pages=220 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 829 | 829 | 855 | 855 | 843 | 843 |
 | › Dotations en fonds propres | 829 | 829 |  |  | 821 | 821 |
@@ -9126,7 +9126,7 @@ Le CND est dirigé, depuis 2019, par Catherine Tsekenis (lettre de mission sign�
 <!-- tableau id=p224-t654 pages=224-225 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  |  |  |  |  | 3 |
 | › Transferts |  |  |  |  |  | 3 |
@@ -9681,7 +9681,7 @@ L’année 2022 est la dernière année du quatrième contrat d’objectifs et d
 <!-- tableau id=p236-t165 pages=236 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 160 | 160 |  |  | 125 | 125 |
 | › Dotations en fonds propres | 160 | 160 |  |  | 125 | 125 |
@@ -9940,7 +9940,7 @@ Son mandat a été renouvelé une première fois pour trois ans par décret du p
 <!-- tableau id=p240-t575 pages=240 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 1 012 | 1 012 |  |  | 1 000 | 1 000 |
 | › Dotations en fonds propres | 1 012 | 1 012 |  |  | 1 000 | 1 000 |
@@ -10277,7 +10277,7 @@ Un contrat d’objectifs et de performance couvrant la période 2020-2024 a ét�
 <!-- tableau id=p248-t177 pages=248 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P216 – Conduite et pilotage des politiques de l'intérieur |  | 71 |  |  |  |  |
 | › Transferts |  | 71 |  |  |  |  |
@@ -10814,7 +10814,7 @@ L’établissement est placé sous la direction du chef d’orchestre Louis Lang
 <!-- tableau id=p259-t554 pages=259-260 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P131 – Création | 13 026 | 13 026 | 13 310 | 13 310 | 13 785 | 13 785 |
 | › Subventions pour charges de service public | 12 498 | 12 498 | 12 910 | 12 910 | 12 910 | 12 910 |
@@ -11086,7 +11086,7 @@ Un contrat d’objectifs et de moyens (COM) couvrant la période 2022-2026, a é
 <!-- tableau id=p265-t517 pages=265-266 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P131 – Création | 105 950 | 105 950 | 106 151 | 106 151 | 104 271 | 104 271 |
 | › Subventions pour charges de service public | 101 150 | 101 150 | 101 151 | 101 151 | 99 521 | 99 521 |
@@ -11339,7 +11339,7 @@ Le chorégraphe Rachid Ouramdane est placé à la tête de l’établissement pa
 <!-- tableau id=p271-t525 pages=271 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P362 – Écologie | 0 | 7 163 |  |  |  |  |
 | › Dotations en fonds propres | 0 | 7 163 |  |  |  |  |
@@ -11582,7 +11582,7 @@ L’établissement est dirigé par Wajdi Mouawad, nommé par décret du Préside
 <!-- tableau id=p276-t593 pages=276 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P131 – Création | 11 298 | 11 298 | 10 740 | 10 740 | 11 212 | 11 212 |
 | › Subventions pour charges de service public | 9 997 | 9 997 | 10 180 | 10 180 | 10 180 | 10 180 |
@@ -11809,7 +11809,7 @@ Il inscrit son action dans le cadre d’une lettre de mission signée le 1er jui
 <!-- tableau id=p281-t424 pages=281 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P131 – Création | 15 082 | 15 082 | 13 375 | 13 375 | 14 680 | 14 680 |
 | › Subventions pour charges de service public | 12 540 | 12 540 | 12 930 | 12 930 | 13 147 | 13 147 |
@@ -12039,7 +12039,7 @@ Stanislas Nordey a assuré la direction du TNS jusqu’au 31 août 2023. Au 1er 
 <!-- tableau id=p285-t586 pages=285 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P362 – Écologie |  | 1 149 |  |  |  |  |
 | › Dotations en fonds propres |  | 1 149 |  |  |  |  |
@@ -12290,7 +12290,7 @@ En 2023, ce dernier s’est vu confier deux missions en vue d’un rapprochement
 <!-- tableau id=p290-t668 pages=290-291 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines |  |  |  |  | 40 | 40 |
 | › Dotations en fonds propres |  |  |  |  | 40 | 40 |
@@ -13096,7 +13096,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p311-t244 pages=311 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 07/2023 |  | 15 974 |  | 15 974 |  |  |  |  |
 | 10/2023 |  | 3 573 |  | 3 573 |  |  |  |  |
@@ -13108,7 +13108,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p311-t386 pages=311 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 03/2023 |  |  |  | 180 000 |  |  |  |  |
 | 08/2023 |  | 104 100 |  | 304 100 |  |  |  |  |
@@ -13197,7 +13197,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p313-t254 pages=313 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI |  | 294 088 502 | 295 888 502 |  | 293 979 899 | 295 779 899 |
 | + | Consommation |  | 287 535 867 | 287 535 867 |  | 290 775 120 | 290 775 120 |
@@ -13956,7 +13956,7 @@ Ces crédits correspondent à la dotation en fonds propres versée à Universcie
 <!-- tableau id=p339-t199 pages=339-342 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Atout-France (P134) | 125 000 | 125 000 |  |  | 125 000 | 125 000 |
 | › Transferts | 125 000 | 125 000 |  |  | 125 000 | 125 000 |
@@ -14145,7 +14145,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- tableau id=p343-t180 pages=343 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | CNAC - Centre national des arts du cirque | 0 | 37 | 3 | 0 | 0 | 0 |
 | + | 0 | 37 | 3 | 0 | 0 | 0 |
@@ -14265,7 +14265,7 @@ En 2023, un nouveau contrat d’objectifs et de performance couvrant la période
 <!-- tableau id=p345-t620 pages=345-346 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P362 – Écologie | 0 | 953 |  |  |  |  |
 | › Dotations en fonds propres | 0 | 953 |  |  |  |  |
@@ -14365,7 +14365,7 @@ La présidence de l’établissement est assurée par Anne Loiret, nommée le 22
 <!-- tableau id=p348-t165 pages=348 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P131 – Création | 25 | 25 |  |  |  |  |
 | › Subventions pour charges de service public | 25 | 25 |  |  |  |  |
@@ -14624,7 +14624,7 @@ La présidence de l’établissement est assurée par Carine Soulay depuis le 8 
 <!-- tableau id=p352-t652 pages=352-353 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P362 – Écologie |  | 2 276 |  |  |  |  |
 | › Dotations en fonds propres |  | 2 276 |  |  |  |  |
@@ -14900,7 +14900,7 @@ Le projet d’établissement a été présenté au CA du 3 décembre 2020. Il s�
 <!-- tableau id=p358-t655 pages=358-359 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P131 – Création | 200 | 200 |  |  |  |  |
 | › Subventions pour charges de service public | 200 | 200 |  |  |  |  |
@@ -15457,7 +15457,7 @@ Les deux principaux projets, hors projets financés au titre du plan de relance,
 <!-- tableau id=p370-t361 pages=370-371 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 5 |  |  |  | 6 |
 | › Transferts |  | 5 |  |  |  | 6 |
@@ -15735,7 +15735,7 @@ Enfin, Sylvain Lizon a pris la direction de la Villa Arson le 13 septembre 2018.
 <!-- tableau id=p376-t165 pages=376 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 2 |  |  |  | 5 |
 | › Transferts |  | 2 |  |  |  | 5 |
@@ -15994,7 +15994,7 @@ L’établissement est dirigé par Emmanuel Tibloux depuis le 28 juillet 2018. I
 <!-- tableau id=p380-t586 pages=380-381 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  |  |  |  |  | 4 |
 | › Transferts |  |  |  |  |  | 4 |
@@ -16277,7 +16277,7 @@ La présidence du CA de l’établissement est assurée par Éléonore Ladreit d
 <!-- tableau id=p386-t165 pages=386 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 10 | 10 |  |  | 106 | 106 |
 | › Dotations en fonds propres | 10 | 10 |  |  | 106 | 106 |
@@ -16840,7 +16840,7 @@ Une réflexion a été entamée à l’été 2023 pour revoir la gouvernance str
 <!-- tableau id=p397-t319 pages=397 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 3 |  |  |  | 3 |
 | › Transferts |  | 3 |  |  |  | 3 |
@@ -17081,7 +17081,7 @@ L’année 2023 correspond à la première année de mise en œuvre du nouveau c
 <!-- tableau id=p402-t165 pages=402 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 15 |  |  |  |  |
 | › Transferts |  | 15 |  |  |  |  |
@@ -17347,7 +17347,7 @@ Les cartographies des risques et plans d’action en matière de contrôle inter
 <!-- tableau id=p408-t371 pages=408 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  |  |  |  | 40 | 43 |
 | › Transferts |  |  |  |  | 40 | 43 |
@@ -17871,7 +17871,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p422-t655 pages=422 -->
 FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
-| Nature de dépenses | Autorisations d'engagement › Ouvertes › en 2022 | Autorisations d'engagement › Prévues en LFI › pour 2023 | Autorisations d'engagement › Ouvertes › en 2023 | Crédits de paiement › Ouverts › en 2022 | Crédits de paiement › Prévus en LFI › pour 2023 | Crédits de paiement › Ouverts › en 2023 |
+| Nature de dépenses | Autorisations d'engagement › Ouvertes en 2022 | Autorisations d'engagement › Prévues en LFI pour 2023 | Autorisations d'engagement › Ouvertes en 2023 | Crédits de paiement › Ouverts en 2022 | Crédits de paiement › Prévus en LFI pour 2023 | Crédits de paiement › Ouverts en 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de personnel | 27 417 |  | 2 630 | 27 417 |  | 2 630 |
 | Autres natures de dépenses | 1 769 834 |  | 572 697 | 1 769 834 | 1 000 000 | 572 697 |
@@ -17888,7 +17888,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p423-t244 pages=423 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 | 2 630 | 7 390 | 2 630 | 7 390 |  |  |  |  |
 | 03/2023 |  | 11 844 |  | 11 844 |  |  |  |  |
@@ -17910,7 +17910,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p423-t524 pages=423 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 60 000 |  | 60 000 |  |  |  |  |
 | 03/2023 |  | 8 380 |  | 8 380 |  |  |  |  |
@@ -17991,7 +17991,7 @@ DÉCRETS DE TRANSFERT
 <!-- tableau id=p425-t136 pages=425 -->
 DÉCRETS DE VIREMENT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/06/2023 |  | 180 000 |  | 180 000 |  |  |  |  |
 | 20/11/2023 |  | 601 410 |  | 601 410 | 6 445 817 |  | 6 445 817 |  |
@@ -18610,7 +18610,7 @@ Les crédits du plan de rénovation concernant le parc des logements de fonction
 <!-- tableau id=p443-t199 pages=443-445 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | AFR - Académie de France à Rome (P131) |  |  |  |  | 45 000 | 36 000 |
 | › Transferts |  |  |  |  | 45 000 | 36 000 |
@@ -18729,7 +18729,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- tableau id=p445-t587 pages=445 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | OPPIC - Opérateur du patrimoine et des projets immobiliers de la Culture | 0 | 120 | 1 | 0 | 0 | 0 |
 | + | 0 | 125 | 4 | 0 | 4 | 0 |
@@ -18807,7 +18807,7 @@ Plusieurs chantiers importants ont été menés en 2023 :
 <!-- tableau id=p448-t280 pages=448 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P224 – Soutien aux politiques du ministère de la culture | 12 825 | 12 825 | 12 216 | 12 216 | 12 451 | 12 451 |
 | › Subventions pour charges de service public | 12 825 | 12 825 | 12 216 | 12 216 | 12 451 | 12 451 |

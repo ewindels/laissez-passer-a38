@@ -4821,7 +4821,7 @@ En décembre 2019, 114 apprentis effectuaient leur formation dans les services d
 <!-- tableau id=p128-t161 pages=128 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) › (inclus dans le plafond d'emplois) |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
 | (ETP) |  | 41 283 |
 | Effectifs gérants | 948 | 2,30% |
@@ -7067,7 +7067,7 @@ Ces apprentis, dont l’âge moyen est de 23 ans, préparent pour la grande majo
 <!-- tableau id=p183-t677 pages=183 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés |  |  | Effectifs gérés en physiques › (inclus dans le plafond d'emplois) |
+| Ratios gestionnaires / effectifs gérés |  |  | Effectifs gérés en physiques (inclus dans le plafond d'emplois) |
 | --- | --- | --- | --- |
 |  |  | ETP | 9 375 |
 | › Effectifs gérants |  | 291,14 | 3,11% |

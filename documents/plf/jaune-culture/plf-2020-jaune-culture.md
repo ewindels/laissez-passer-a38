@@ -297,7 +297,7 @@ NB : ce tableau additionne des dépenses budgétaires, des taxes affectées et d
 ## Chapitre 1. Le ministère de l’Action et des Comptes publics
 
 <!-- tableau id=p009-t252 pages=9 -->
-| (en millions d'euros) | 2018 › (crédits exécutés) › AE | 2018 › (crédits exécutés) › CP | (crédits › AE | 2019 › ouverts | en LFI) › CP | 2020 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de l’Action et des Comptes publics | 9,40 | 8,09 | 9,26 |  | 9,71 | 9,16 | 9,16 |
 | Patrimoines | 0,22 | 0,21 | 0,34 |  | 0,29 | 0,21 | 0,21 |
@@ -453,7 +453,7 @@ Les actions menées par ces enseignants s’inscrivent dans le cadre de la conve
 <!-- tableau id=p014-t162 pages=14 -->
 Chapitre 3. Le ministère des Armées
 
-| (en millions d'euros) | 2018 › (crédits exécutés) › AE | 2018 › (crédits exécutés) › CP | (crédits › AE | 2019 › ouverts | en LFI) › CP | 2020 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère des Armées | 96,01 | 102,40 | 80,41 |  | 97,66 | 102,45 | 112,90 |
 | Patrimoines | 94,60 | 101,13 | 78,72 |  | 95,92 | 100,44 | 110,85 |
@@ -1650,7 +1650,7 @@ l’Éducation nationale et les collectivités locales ; - les conditions de la 
 <!-- tableau id=p056-t148 pages=56 -->
 Chapitre 8. Le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation
 
-| (en millions d'euros) |  | 2018 › (crédits exécutés) › AE | 2018 › (crédits exécutés) › CP | (crédits › AE | 2019 › ouverts en LFI) | 2019 › ouverts en LFI) › CP | 2020 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) |  | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts en LFI) | 2019 ouverts en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation |  | 597,72 | 597,90 | 578,80 |  | 578,80 | 583,17 | 583,17 |
 |  | Patrimoines | 131,91 | 131,91 | 127,69 |  | 127,69 | 129,42 | 129,42 |
@@ -2002,7 +2002,7 @@ La dotation en PLF 2020 s’élève 7,6 M€ (AE=CP) conformément aux dispositi
 <!-- tableau id=p068-t144 pages=68 -->
 Chapitre 10. Le ministère de l’Intérieur
 
-| (en millions d'euros) | 2018 › (crédits exécutés) › AE | 2018 › (crédits exécutés) › CP | (crédits › AE | 2019 › ouverts | en LFI) › CP | 2020 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de l’Intérieur | 6,50 | 5,55 | 7,08 |  | 7,37 | 10,79 | 10,63 |
 | › Patrimoines | 6,50 | 5,55 | 7,08 |  | 7,37 | 10,79 | 10,63 |
@@ -2076,7 +2076,7 @@ Au cours du 1er trimestre 2018, il est acté que la sécurisation des lieux cult
 <!-- tableau id=p070-t149 pages=70 -->
 Chapitre 11. Le ministère de la Justice
 
-| (en millions d'euros) | 2018 › (crédits exécutés) › AE | 2018 › (crédits exécutés) › CP | (crédits › AE | 2019 › ouverts | en LFI) › CP | 2020 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de la Justice | 6,93 | 8,44 | 20,43 |  | 8,15 | 12,42 | 8,94 |
 | › Patrimoines | 2,13 | 3,06 | 16,12 |  | 3,84 | 8,11 | 4,63 |
@@ -2368,7 +2368,7 @@ que de la salle du Parlement et des salles d’audience historiques de la cour d
 <!-- tableau id=p081-t148 pages=81 -->
 Chapitre 12. Le ministère des Outre-mer
 
-| (en millions d'euros) | 2018 › (crédits exécutés) › AE | 2018 › (crédits exécutés) › CP | (crédits › AE | 2019 › ouverts | en LFI) › CP | 2020 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère des Outre-mer | 3,27 | 2,49 | 5,94 |  | 5,76 | 4,51 | 4,81 |
 | › Patrimoines | 0,95 | 0,30 | 4,41 |  | 4,23 | 4,41 | 4,70 |
@@ -2507,7 +2507,7 @@ Par ailleurs, le ministère des Outre-mer participe au Salon du livre (0,2 M€ 
 <!-- tableau id=p086-t144 pages=86 -->
 Chapitre 13. Les services du Premier ministre
 
-| (en millions d'euros) | 2018 › (crédits exécutés) › AE | 2018 › (crédits exécutés) › CP | (crédits › AE | 2019 › ouverts | en LFI) › CP | 2020 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | 2020 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services du Premier ministre | 2,12 | 3,00 | 6,12 |  | 2,45 | 1,62 | 4,19 |
 | › Patrimoines | 1,99 | 2,87 | 5,99 |  | 2,32 | 1,49 | 4,06 |
@@ -2636,7 +2636,7 @@ Enfin, la DGCS/SDFE coordonne et assure le suivi de l’expérimentation « Budg
 ## Chapitre 14. Le ministère des Sports
 
 <!-- tableau id=p090-t167 pages=90 -->
-| (en millions d'euros) | 2018 › (crédits exécutés) › AE | 2018 › (crédits exécutés) › CP | (crédits › AE | 2019 › ouverts | en LFI) › CP | (prévision › AE | 2020 › (prévision | PLF) › CP |
+| (en millions d'euros) | 2018 (crédits exécutés) › AE | 2018 (crédits exécutés) › CP | (crédits › AE | 2019 ouverts | en LFI) › CP | (prévision › AE | 2020 (prévision | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère des Sports | 3,78 | 3,78 | 2,94 |  | 2,94 | 3,02 |  | 3,02 |
 | › Patrimoines | 3,78 | 3,78 | 2,94 |  | 2,94 | 3,02 |  | 3,02 |
@@ -3145,7 +3145,7 @@ Le Centre national du livre (CNL) est un établissement public administratif (EP
 <!-- tableau id=p113-t139 pages=113 -->
 Chapitre 2. Les dépenses fiscales
 
-|  |  | Libellé | Libellé | Mission | Mission | Programme | Programme |  | Chiffrage › pour 2018 |  | Chiffrage pour 2019 | Chiffrage pour 2020 |
+|  |  | Libellé | Libellé | Mission | Mission | Programme | Programme |  | Chiffrage pour 2018 |  | Chiffrage pour 2019 | Chiffrage pour 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100102 |  |  | Déduction du revenu global des charges foncières supportées par les propriétaires d’immeubles classés ou inscrits au titre des monuments historiques ou labellisés Fondation du patrimoine et non productifs de revenus | Culture |  | Patrimoines |  | 40 |  | 40 |  | 40 |
 | 110248 |  |  | Réduction d’impôt sur le revenu au titre des travaux de conservation ou de restauration d’objets mobiliers classés monuments historiques | Culture |  | Patrimoines |  | 1 |  | 1 |  | 1 |

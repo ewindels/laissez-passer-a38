@@ -585,7 +585,7 @@ Les orientations stratégiques pour l'année 2012 s'inscrivent dans la continuit
 <!-- tableau id=p026-t255 pages=26 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental (libellé modifié) | Prévision LFI 2010 |  | 100 267 754 | 104 367 204 | 132 318 767 | 336 953 725 | 345 588 725 |
 | + |  | Consommation 2010 | 22 163 791 | 104 148 115 | 137 052 598 | 138 825 803 |  | 402 190 307 |
@@ -615,7 +615,7 @@ Les orientations stratégiques pour l'année 2012 s'inscrivent dans la continuit
 <!-- tableau id=p027-t254 pages=27 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental (libellé modifié) | Prévision LFI 2010 |  | 104 267 754 | 113 017 906 | 174 685 868 | 391 971 528 | 416 129 528 |
 | + |  | Consommation 2010 | 22 163 791 | 116 632 432 | 129 038 190 | 139 265 533 |  | 407 099 946 |
@@ -863,7 +863,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p033-t342 pages=33-35 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 100102 | Déduction des charges foncières afférentes aux monuments historiques dont la gestion ne procure pas de revenus | 35 | 30 | 35 |
 |  | Impôt sur le revenu |  |  |  |
@@ -960,7 +960,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 <!-- tableau id=p036-t236 pages=36 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Patrimoine monumental (libellé modifié) | 377 838 157 | 314 027 932 | 437 710 260 | 574 549 680 | 696 546 748 |
 | 02 | Architecture | 30 088 693 | 28 117 762 | 126 267 551 | 34 863 820 | 119 915 232 |
@@ -2636,7 +2636,7 @@ Les crédits versés en transferts sont destinés aux opérateurs suivants : CMN
 <!-- tableau id=p080-t461 pages=80-81 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 (3) › ETPT › rémunérés › par ce › programme | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2011 › ETPT › rémunérés › par ce › programme | Réalisation 2011 › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 (3) › ETPT rémunérés par ce programme | Prévision 2011 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2011 › ETPT rémunérés par ce programme | Réalisation 2011 › ETP rémunérés par les opérateurs › sous | Réalisation 2011 › ETP rémunérés par les opérateurs › hors | Réalisation 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -4535,7 +4535,7 @@ Cette ventilation s'effectue en deux temps :
 - Sous actions 75 et 80 imputées sur l’action 175.3 - Sous action 78 imputée sur l’action 175.4 - Sous-action 79 imputée sur l’action 175.1 * Imputation du reliquat (essentiellement crédits déconcentrés) : Imputation au prorata des crédits d'acquisition dits directs déterminés ci-dessus. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p124-t389 pages=124 -->
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Patrimoine monumental (libellé modifié) | 314 890 379 | \+122 819 881 | 437 710 260 | -124 770 383 | \+589 288 |
 | Architecture | 28 117 762 | \+98 149 789 | 126 267 551 | \+17 585 189 | \+75 377 579 |
@@ -4749,7 +4749,7 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 <!-- tableau id=p133-t255 pages=133 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |  |
@@ -4770,7 +4770,7 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 <!-- tableau id=p133-t481 pages=133 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |  |
@@ -4924,7 +4924,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p138-t342 pages=138-139 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 730301 | Taux de 2,10 % applicable aux droits d’entrée des 140 premières représentations de certains spectacles | 60 | 55 | 60 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -4985,7 +4985,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p139-t435 pages=139-140 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 320121 | Crédit d’impôt pour dépenses de production d’oeuvres cinématographiques | 51 | 45 | 58 |
 |  | Impôt sur les sociétés |  |  |  |
@@ -5030,7 +5030,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p141-t236 pages=141 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 800 183 674 | 702 667 507 | 732 742 798 | 1 033 066 083 | 1 057 461 738 |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 76 944 331 | 74 053 376 | 118 684 459 | 89 186 641 | 135 450 382 |
@@ -5984,7 +5984,7 @@ Les dépenses de transfert comprennent, outre les dépenses à destination des o
 <!-- tableau id=p174-t545 pages=174-175 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 (3) › ETPT › rémunérés › par ce › programme | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2011 › ETPT › rémunérés › par ce › programme | Réalisation 2011 › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 (3) › ETPT rémunérés par ce programme | Prévision 2011 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2011 › ETPT rémunérés par ce programme | Réalisation 2011 › ETP rémunérés par les opérateurs › sous | Réalisation 2011 › ETP rémunérés par les opérateurs › hors | Réalisation 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -7309,7 +7309,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p205-t259 pages=205 -->
-| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2011 › après › ventilation interne | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2011 après ventilation interne | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 702 667 507 | 0 | 702 667 507 | \+38 737 506 | \+41 706 657 |
 | Soutien à la création, à la production et à la diffusion des arts plastiques | 74 053 376 | 0 | 74 053 376 | \+825 471 | -20 526 294 |
@@ -7334,7 +7334,7 @@ DESCRIPTION DES DÉVERSEMENTS EN PROVENANCE DE PROGRAMMES DE LA MISSION OU D'AUT
 <!-- tableau id=p205-t622 pages=205 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 702 667 507 | \+30 075 291 | 732 742 798 | \+40 288 471 | \+63 183 816 |
 | Soutien à la création, à la production et à la diffusion des arts plastiques | 74 053 376 | \+44 631 083 | 118 684 459 | \+4 307 144 | -7 257 774 |
@@ -7365,7 +7365,7 @@ L'intégration au bilan des actifs de l'État, progressive depuis 2006, est aujo
 L'appropriation progressive de la comptabilité générale conditionne également la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir, à ce stade, qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p206-t410 pages=206 -->
-| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart › à l’exécution 2010 › Coûts complets |
+| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart à l’exécution 2010 › Coûts complets |
 | --- | --- | --- | --- | --- | --- |
 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 1 033 066 083 | 0 | \+24 395 655 | 1 057 461 738 | \+253 013 298 |
 | Soutien à la création, à la production et à la diffusion des arts plastiques | 89 186 641 | 0 | \+46 263 741 | 135 450 382 | -13 225 618 |
@@ -7565,7 +7565,7 @@ La démarche engagée pour l'élaboration d'une stratégie ministérielle de pol
 <!-- tableau id=p220-t255 pages=220 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2010 | 0 | 139 339 009 | 19 940 000 | 77 721 981 |  | 237 000 990 | 240 465 990 |
 | + |  | Consommation 2010 | 111 492 485 | 139 898 036 | 28 484 256 | 71 268 262 |  |  | 351 143 039 |
@@ -7588,7 +7588,7 @@ La démarche engagée pour l'élaboration d'une stratégie ministérielle de pol
 <!-- tableau id=p220-t514 pages=220 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2010 | 0 | 139 339 009 | 7 710 000 | 71 892 338 |  | 218 941 347 | 222 406 347 |
 | + |  | Consommation 2010 | 111 492 485 | 140 586 381 | 22 625 612 | 69 182 175 |  |  | 343 886 653 |
@@ -7795,7 +7795,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p225-t342 pages=225 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 320121 | Crédit d’impôt pour dépenses de production d’oeuvres cinématographiques | 51 | 45 | 58 |
 | › | Impôt sur les sociétés |  |  |  |
@@ -7845,7 +7845,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p227-t236 pages=227 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 263 864 863 | 221 124 910 | 364 892 806 | 241 508 012 | 397 141 966 |
 | 02 | Soutien à l’éducation artistique et culturelle | 30 810 440 | 30 333 965 | 33 094 366 | 35 673 123 | 37 890 034 |
@@ -8315,7 +8315,7 @@ Fongibilité Pour les crédits de titre 2, un mouvement de fongibilité a été 
 <!-- tableau id=p243-t143 pages=243 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI T › d › 2011 | Emplois (ETPT) › ransferts › e gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI 2011 | Emplois (ETPT) › Effet des › mesures de › décentralisation, › transferts et des | Emplois (ETPT) › Évolution des › effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI T d › 2011 | Emplois (ETPT) › ransferts e gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (après transferts) | corrections techniques |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | 5 - 4 - (2 - 1) - 6 |  |
@@ -8465,7 +8465,7 @@ Sont comptabilisés au titre des effectifs gérés : tous les agents gérés par
 <!-- tableau id=p246-t420 pages=246 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2010 retraitée | 459,9 |
 | › | Exécution 2010 hors CAS Pensions | 274,3 |
@@ -9704,7 +9704,7 @@ SCSP : 902 k€ en AE=CP imputés à tort en 32 (crédits déconcentrés d’int
 <!-- tableau id=p280-t511 pages=280-281 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 (3) › ETPT › rémunérés › par ce › programme | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2011 › ETPT › rémunérés › par ce › programme | Réalisation 2011 › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 (3) › ETPT rémunérés par ce programme | Prévision 2011 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2011 › ETPT rémunérés par ce programme | Réalisation 2011 › ETP rémunérés par les opérateurs › sous | Réalisation 2011 › ETP rémunérés par les opérateurs › hors | Réalisation 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -11178,7 +11178,7 @@ Deux programmes d'autres missions ont une incidence sur le programme 224
 <!-- tableau id=p316-t143 pages=316 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 363 454 881 | \+1 437 925 | 364 892 806 | -3 875 455 | -58 103 599 |
 | Soutien à l’éducation artistique et culturelle | 33 074 416 | \+19 950 | 33 094 366 | -3 816 690 | -2 890 988 |

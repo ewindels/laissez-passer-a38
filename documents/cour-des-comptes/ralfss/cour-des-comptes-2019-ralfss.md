@@ -1736,7 +1736,7 @@ AVIS DE LA COUR SUR LA COHÉRENCE DES TABLEAUX D’ÉQUILIBRE ET DU TABLEAU PATR
 <!-- tableau id=p079-t230 pages=79 -->
 Tableau n° 14 : opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2018 des régimes obligatoires de base et du FSV76
 
-|  |  | Branches/organismes › nationaux du régime › général | Autres régimes |  | En % des › charges › brutes 2018 |
+|  |  | Branches/organismes nationaux du régime général | Autres régimes |  | En % des charges brutes 2018 |
 | --- | --- | --- | --- | --- | --- |
 | Certification sans réserve(s) |  | - | 20 régimes, dont, pour la première fois, l’établissement national des invalides de la marine |  | 8,6 % |
 | › Absence de réserve (régimes sans personnalité morale distincte) |  | - | Régime des pensions des agents de l’État ; régime de retraite de l’Assemblée nationale |  | 9,2 % |
@@ -3597,7 +3597,7 @@ Une fois reconnu invalide, l'assuré est classé, en fonction de sa distance à 
 <!-- tableau id=p183-t361 pages=183 -->
 Tableau n° 23 : les catégories d'invalidité au régime général
 
-| Catégorie | Effectifs › (en | Dépenses › annuelles | Critères | Taux › d’ indem- | Minimum/ › maximum | Montant › mensuel | Part des › invalides | Var. › moyenne › annuelle des |
+| Catégorie | Effectifs (en | Dépenses annuelles | Critères | Taux d’ indem- | Minimum/ maximum | Montant mensuel | Part des invalides | Var. moyenne annuelle des |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | milliers, |  |  |  | mensuel | moyen |  |  |
 |  |  | (2018) |  | nisation |  |  | (2018) | admissions |
@@ -6948,7 +6948,7 @@ L’ASSISTANCE MÉDICALE À LA PROCRÉATION : UNE EFFICIENCE À RENFORCER 355
 <!-- tableau id=p355-t207 pages=355 -->
 Dépenses moyennes par patiente, prises en charge par l’assurance maladie, avant et après prélèvement d’ovocytes
 
-| Type d’établissement | Nombre de › patientes de › l’échantillon | 6 mois précédents | Dépenses moyennes (€) › 6 mois précédents | Dépenses moyennes (€) › 12 mois suivants |
+| Type d’établissement | Nombre de patientes de l’échantillon | 6 mois précédents | Dépenses moyennes (€) › 6 mois précédents | Dépenses moyennes (€) › 12 mois suivants |
 | --- | --- | --- | --- | --- |
 | Secteur privé lucratif | 3 037 |  | 3 146 | 7 509 |
 | Secteurs public et privé non lucratif | 3 483 |  | 3 632 | 8 153 |

@@ -2015,7 +2015,7 @@ La loi n° 2017-256 du 28 février 2017 de programmation relative à l’égalit
 <!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Infrastructures et services de transports Programme n° 203 63 -->
 
 <!-- tableau id=p063-t114 pages=63 -->
-| Action / Opérateur | Contrat de convergence 2019-2022 › (rappel du montant › contractualisé) | AE engagées › au 31/12/2019 | CP réalisés › au 31/12/2019 |
+| Action / Opérateur | Contrat de convergence 2019-2022 (rappel du montant contractualisé) | AE engagées au 31/12/2019 | CP réalisés au 31/12/2019 |
 | --- | --- | --- | --- |
 | 01 – Routes - Développement | 181 610 000 | 15 300 000 | 765 000 |
 | 42 – Voies navigables | 1 350 000 | 540 000 | 27 000 |
@@ -10526,7 +10526,7 @@ L’intégralité des emplois de l’ASN sont inscrits sur l’action 9. Nombre 
 <!-- tableau id=p301-t588 pages=301 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs partiellement gérés › (inclus dans le plafond d'emplois) |
+| Ratios effectifs gestionnaires / effectifs gérés | Ratios effectifs gestionnaires / effectifs gérés | Effectifs partiellement gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
 | (ETP ou effectifs physiques) |  | 435 |
 | Effectifs gérants | 9 | 2,07% |
@@ -12785,7 +12785,7 @@ La « Réalisation 2018 »correspond à l’inventaire provisoire dit « Prox
 <!-- tableau id=p360-t405 pages=360 -->
 Cet indicateur peut être utilement complété par les deux indicateurs suivants :
 
-| a) Émissions de gaz à effet de serre par | Unité › tCO2eq/hab | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2018 | 2019 Prévision actualisée | 2020 Prévision | 2022 Prévision |
+| a) Émissions de gaz à effet de serre par | Unité tCO2eq/hab | 2017 Réalisation | 2018 Réalisation | 2019 Prévision PAP 2018 | 2019 Prévision actualisée | 2020 Prévision | 2022 Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | habitant (hors usage des terres, leurs changements et la foresterie) non couvertes par le système communautaire d’échange de quotas d’émissions (ESD). |  | 5,31 | 5,12 | 5,07 | 4,99 | 4,91 | 4,61 |
 | b) Émissions de gaz à effet de serre par |  |  |  |  |  |  |  |

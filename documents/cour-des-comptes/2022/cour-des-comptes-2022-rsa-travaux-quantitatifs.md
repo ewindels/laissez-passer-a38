@@ -1486,7 +1486,7 @@ Le tableau n°3 présente le niveau de pauvreté (à travers les indicateurs de 
 <!-- tableau id=p028-t187 pages=28 -->
 Tableau n° 3 : Niveau de vie
 
-| Périmètre | Périmètre | Taux de pauvreté › à 60% | Taux de pauvreté › à 60% | Taux de pauvreté › à 50% | Taux de pauvreté › à 50% | Taux de pauvreté › à 40% | Taux de pauvreté › à 40% | Intensité de la pauvreté › à 60% | Intensité de la pauvreté › à 60% | Intensité de la pauvreté › à 50% | Intensité de la pauvreté › à 50% | Intensité de la pauvreté › à 40% | Intensité de la pauvreté › à 40% | Moyenne | Niveau de vie | Niveau de vie | Niveau de vie › 1 er › quartile | Niveau de vie › Médiane | Niveau de vie › Médiane | Niveau de vie › 3e quartile | Niveau de vie › 3e quartile |
+| Périmètre | Périmètre | Taux de pauvreté › à 60% | Taux de pauvreté › à 60% | Taux de pauvreté › à 50% | Taux de pauvreté › à 50% | Taux de pauvreté › à 40% | Taux de pauvreté › à 40% | Intensité de la pauvreté › à 60% | Intensité de la pauvreté › à 60% | Intensité de la pauvreté › à 50% | Intensité de la pauvreté › à 50% | Intensité de la pauvreté › à 40% | Intensité de la pauvreté › à 40% | Moyenne | Niveau de vie | Niveau de vie | Niveau de vie › 1 er quartile | Niveau de vie › Médiane | Niveau de vie › Médiane | Niveau de vie › 3e quartile | Niveau de vie › 3e quartile |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ménages (population générale) |  |  | 14,8 |  | 8,3 |  | 3,4 |  | 19,6 |  | 16,5 |  | 19,6 | 2054 |  |  | 1290 |  | 1771 |  | 2382 |
 |  | BRSA |  | 66,0 |  | 46,1 |  | 15,6 |  | 24,4 |  | 15,8 |  | 10,1 |  | 1074 |  | 754 |  | 920 |  | 1204 |
@@ -1999,7 +1999,7 @@ moins une fois un épisode de pauvreté en conditions de vie sur la période 201
 <!-- tableau id=p041-t253 pages=41 -->
 Tableau n° 9 : Caractéristiques des individus appartenant à chacune des trois classes de trajectoires
 
-| Caractéristiques des individus | Groupe 1 › Pas de RSA ni de › PCV | Groupe 2 PCV non BRSA | Groupe 2 PCV non BRSA | Groupe 3 Alternance | Groupe 3 Alternance | p.value |
+| Caractéristiques des individus | Groupe 1 › Pas de RSA ni de PCV | Groupe 2 PCV non BRSA | Groupe 2 PCV non BRSA | Groupe 3 Alternance | Groupe 3 Alternance | p.value |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | -88 % |  | -8 % |  | -3 % |  |
 | Sexe |  |  |  |  |  | 0,014 |
@@ -2099,7 +2099,7 @@ Tableau n° 10 : Niveau de vie mensuels et privations liées aux conditions de v
 <!-- tableau id=p043-t120 pages=43 -->
 du RSA
 
-|  | Nb ind | Nb ind | Moy | Niveau de vie mensuel › (en euros) › Moy | Niveau de vie mensuel › (en euros) › 1er › quart. | Niveau de vie mensuel › (en euros) › Méd. | Niveau de vie mensuel › (en euros) › Méd. | Niveau de vie mensuel › (en euros) › 3e › quart. | Taux PVC | Taux PVC | Moy | Nombre de privations liées aux › conditions de vie › Moy | Nombre de privations liées aux › conditions de vie › 1er › quart. | Nombre de privations liées aux › conditions de vie › Méd. | Nombre de privations liées aux › conditions de vie › Méd. | Nombre de privations liées aux › conditions de vie › 3e › quart. |
+|  | Nb ind | Nb ind | Moy | Niveau de vie mensuel › (en euros) › Moy | Niveau de vie mensuel › (en euros) › 1er quart. | Niveau de vie mensuel › (en euros) › Méd. | Niveau de vie mensuel › (en euros) › Méd. | Niveau de vie mensuel › (en euros) › 3e quart. | Taux PVC | Taux PVC | Moy | Nombre de privations liées aux conditions de vie › Moy | Nombre de privations liées aux conditions de vie › 1er quart. | Nombre de privations liées aux conditions de vie › Méd. | Nombre de privations liées aux conditions de vie › Méd. | Nombre de privations liées aux conditions de vie › 3e quart. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Un an ou moins au RSA |  | 234 |  | 1 344 | 945 |  | 1 292 | 1 498 |  | 27,8 |  | 5,9 | 3 |  | 5 | 9 |
 | Un à trois ans de suite au RSA |  | 235 |  | 1 149 | 831 |  | 1 057 | 1 370 |  | 37,8 |  | 5,9 | 2 |  | 5 | 9 |
@@ -2474,7 +2474,7 @@ Les caractéristiques sociodémographiques des individus présents dans les diff
 <!-- tableau id=p051-t412 pages=51 -->
 Tableau n° 11 : Caractéristiques des individus appartenant à chacune des cinq classes de trajectoires
 
-| Caractéristiques | Global | Classe 3 : › Sortie › rapide | Classe 4 : › Sortie 3-5 › ans | Classe 5 : › Sortie › lente | Classe 1 : › Pas de › sortie | Classe 2 : › Aller- › retour | p.value |
+| Caractéristiques | Global | Classe 3 : › Sortie rapide | Classe 4 : › Sortie 3-5 ans | Classe 5 : › Sortie lente | Classe 1 : › Pas de sortie | Classe 2 : › Aller-retour | p.value |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | -26 % | -24 % | -8 % | -31 % | -11 % |  |
 | Situation familiale (Année 1) |  |  |  |  |  |  | <0.001 |
@@ -2729,7 +2729,7 @@ Dans cette typologie, les caractéristiques sociodémographiques par classe sont
 <!-- tableau id=p055-t431 pages=55 -->
 Tableau n° 12 :  Caractéristiques des individus appartenant à chacune des six classes de trajectoires
 
-| Caractéristiques | Global | RSA | Classe 1 › RSA | Classe 2 › Sortie › rapide ss › emploi | Sortie lente ss emploi | Classe 3 › Sortie lente ss emploi | Sortie vers l'emploi | Classe 4 › Sortie vers l'emploi | PPA | Classe 5 › PPA | Classe 6 › RSA ou › Cumul › RSA PPA | p-value |
+| Caractéristiques | Global | RSA | Classe 1 › RSA | Classe 2 › Sortie rapide ss emploi | Sortie lente ss emploi | Classe 3 › Sortie lente ss emploi | Sortie vers l'emploi | Classe 4 › Sortie vers l'emploi | PPA | Classe 5 › PPA | Classe 6 › RSA ou Cumul › RSA PPA | p-value |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 35 % | 19 % |  | 15 % |  | 15 % |  | 10 % | 6 % |  |
 | › Situation familiale (Année 1) |  |  |  |  |  |  |  |  |  |  |  | <0.001 |
@@ -3898,7 +3898,7 @@ Une étude des caractéristiques individuelles est faite selon le type de trajec
 <!-- tableau id=p077-t192 pages=77 -->
 Tableau n° 23 :  Caractéristiques des bénéficiaires du RSA des sept classes
 
-| Caractéristiques | Global | Classe 1 › Renforcé › - Sortie › rapide | Classe 7 › Renforcé › - Sortie › lente | Classe 4 › Guidé - › Aller- › retour | Classe 3 › Guidé - › Sortie › rapide | Classe 5 › Guidé - › Sortie › lente | Classe 2 › Suivi - › Sortie › rapide | Classe 6 › Suivi - › Sortie › lente | p.value |
+| Caractéristiques | Global | Classe 1 › Renforcé › - Sortie rapide | Classe 7 › Renforcé › - Sortie lente | Classe 4 › Guidé - › Aller-retour | Classe 3 › Guidé - › Sortie rapide | Classe 5 › Guidé - › Sortie lente | Classe 2 › Suivi - › Sortie rapide | Classe 6 › Suivi - › Sortie lente | p.value |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 16 % | 10 % | 10 % | 33 % | 12 % | 13 % | 6 % |  |
 | › Sexe |  |  |  |  |  |  |  |  | <0,001 |
@@ -3963,7 +3963,7 @@ sont les prestations (hors formations). Ainsi, seuls 43 % des effectifs de la cl
 <!-- tableau id=p078-t582 pages=78 -->
 Tableau n° 24 : Occurrence d’actions d’accompagnement en 2014 (année d’entrée)
 
-| Critères | Global | Classe 1 › Renforcé › - Sortie › rapide | Classe 2 › Suivi - › Sortie › rapide | Classe 3 › Guidé - › Sortie › rapide | Classe 4 › Guidé - › Aller- › retour | Classe 5 › Guidé - › Sortie › lente | Classe 6 › Suivi - › Sortie › lente | Classe 7 › Renforcé › - Sortie › lente | p.value |
+| Critères | Global | Classe 1 › Renforcé › - Sortie rapide | Classe 2 › Suivi - › Sortie rapide | Classe 3 › Guidé - › Sortie rapide | Classe 4 › Guidé - › Aller-retour | Classe 5 › Guidé - › Sortie lente | Classe 6 › Suivi - › Sortie lente | Classe 7 › Renforcé › - Sortie lente | p.value |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 16 % | 13 % | 33 % | 10 % | 12 % | 6 % | 10 % |  |
 | › A eu au moins un entretien en 2014 |  |  |  |  |  |  |  |  | <0,001 |
@@ -3989,7 +3989,7 @@ Source : juridictions financières, d’après FH et SISP
 <!-- tableau id=p079-t143 pages=79 -->
 Tableau n° 25 :  Nombre d’actions d’accompagnement en 2014 (année d’entrée)
 
-| Critères | Global | Classe 1 › Renforcé › - Sortie › rapide | Classe 2 › Suivi - › Sortie › rapide | Classe 3 › Guidé - › Sortie › rapide | Classe 4 › Guidé - › Aller- › retour | Classe 5 › Guidé - › Sortie › lente | Classe 6 › Suivi - › Sortie › lente | Classe 7 › Renforcé › - Sortie › lente | p.value |
+| Critères | Global | Classe 1 › Renforcé › - Sortie rapide | Classe 2 › Suivi - › Sortie rapide | Classe 3 › Guidé - › Sortie rapide | Classe 4 › Guidé - › Aller-retour | Classe 5 › Guidé - › Sortie lente | Classe 6 › Suivi - › Sortie lente | Classe 7 › Renforcé › - Sortie lente | p.value |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 16 % | 13 % | 33 % | 10 % | 12 % | 6 % | 10 % |  |
 | › Nombre d'entretiens (2014) |  |  |  |  |  |  |  |  | <0,001 |
@@ -4026,7 +4026,7 @@ Enfin, pour les sorties lentes comme pour les sorties rapides, on peut vérifier
 <!-- tableau id=p080-t108 pages=80 -->
 Tableau n° 26 :  Occurrence d’actions d’accompagnement entre 2014 et 2019
 
-| Critères | Global | Classe 1 › Renforcé › - Sortie › rapide | Classe 2 › Suivi - › Sortie › rapide | Classe 3 › Guidé - › Sortie › rapide | Classe 4 › Guidé - › Aller- › retour | Classe 5 › Guidé - › Sortie › lente | Classe 6 › Suivi - › Sortie › lente | Classe 7 › Renforcé › - Sortie › lente | p.value |
+| Critères | Global | Classe 1 › Renforcé › - Sortie rapide | Classe 2 › Suivi - › Sortie rapide | Classe 3 › Guidé - › Sortie rapide | Classe 4 › Guidé - › Aller-retour | Classe 5 › Guidé - › Sortie lente | Classe 6 › Suivi - › Sortie lente | Classe 7 › Renforcé › - Sortie lente | p.value |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 16 % | 13 % | 33 % | 10 % | 12 % | 6 % | 10 % |  |
 | › A eu au moins un entretien |  |  |  |  |  |  |  |  | <0,001 |
@@ -4048,7 +4048,7 @@ Source : juridictions financières, d’après FH et SISP
 <!-- tableau id=p080-t335 pages=80 -->
 Tableau n° 27 : Nombre d’actions d’accompagnement entre 2014 et 2019
 
-| Critères | Global | Classe 1 › Renforcé › - Sortie › rapide | Classe 2 › Suivi - › Sortie › rapide | Classe 3 › Guidé - › Sortie › rapide | Classe 4 › Guidé - › Aller- › retour | Classe 5 › Guidé - › Sortie › lente | Classe 6 › Suivi - › Sortie › lente | Classe 7 › Renforcé › - Sortie › lente | p.value |
+| Critères | Global | Classe 1 › Renforcé › - Sortie rapide | Classe 2 › Suivi - › Sortie rapide | Classe 3 › Guidé - › Sortie rapide | Classe 4 › Guidé - › Aller-retour | Classe 5 › Guidé - › Sortie lente | Classe 6 › Suivi - › Sortie lente | Classe 7 › Renforcé › - Sortie lente | p.value |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 16 % | 13 % | 33 % | 10 % | 12 % | 6 % | 10 % |  |
 | › Nombre d'entretiens |  |  |  |  |  |  |  |  | <0,001 |
@@ -4810,7 +4810,7 @@ En juin 2016, les sortants en CDI représentaient une proportion des sortants en
 <!-- tableau id=p092-t173 pages=92 -->
 Tableau n° 34 :  Type de contrat des sortants en emploi en fonction du mois la sortie
 
-| Mois de › sortie | Type de contrat (% des sortants en emploi) › CDI › Non BRSA | Type de contrat (% des sortants en emploi) › CDI › BRS A | Type de contrat (% des sortants en emploi) › CDI › Ensembl e | Type de contrat (% des sortants en emploi) › Emplois saisonniers › Non BRSA | Type de contrat (% des sortants en emploi) › Emplois saisonniers › BRS A | Type de contrat (% des sortants en emploi) › Emplois saisonniers › Ensembl e | Type de contrat (% des sortants en emploi) › Missions d'intérim › Non BRSA | Type de contrat (% des sortants en emploi) › Missions d'intérim › BRS A | Type de contrat (% des sortants en emploi) › Missions d'intérim › Ensembl e |
+| Mois de sortie | Type de contrat (% des sortants en emploi) › CDI › Non BRSA | Type de contrat (% des sortants en emploi) › CDI › BRS A | Type de contrat (% des sortants en emploi) › CDI › Ensembl e | Type de contrat (% des sortants en emploi) › Emplois saisonniers › Non BRSA | Type de contrat (% des sortants en emploi) › Emplois saisonniers › BRS A | Type de contrat (% des sortants en emploi) › Emplois saisonniers › Ensembl e | Type de contrat (% des sortants en emploi) › Missions d'intérim › Non BRSA | Type de contrat (% des sortants en emploi) › Missions d'intérim › BRS A | Type de contrat (% des sortants en emploi) › Missions d'intérim › Ensembl e |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mars | 36,35 | 27,24 | 35,18 | 1,98 | 1,93 | 1,97 | 14,17 | 12,4 | 13,89 |
 | Juin | 38,43 | 26,15 | 30,09 | 4,28 | 5,05 | 4,4 | 17,65 | 17,94 | 17,69 |
@@ -5222,7 +5222,7 @@ sinon (variable qualif_indic).
 <!-- tableau id=p107-t108 pages=107 -->
 Tableau n° 40 : Régression sur l'échantillon complet
 
-| Variables › classe_age2 › classe_age3 › sexe › BRSA | Emploi › 0.018*** › -0.062*** › -0.038*** › -0.156*** | Emploi durable › 0.121*** › 0.179*** › 0.087*** › -0.071*** | Formation › -0.024*** › -0.047*** › 0.009*** › -0.008*** | Défaut d’actualisation › 0.003*** › 0.003* › -0.012*** › 0.102*** | Autres motifs › 0.003** › 0.106*** › 0.042*** › 0.062*** |
+| Variables classe_age2 classe_age3 sexe › BRSA | Emploi › 0.018*** › -0.062*** › -0.038*** › -0.156*** | Emploi durable › 0.121*** › 0.179*** › 0.087*** › -0.071*** | Formation › -0.024*** › -0.047*** › 0.009*** › -0.008*** | Défaut d’actualisation › 0.003*** › 0.003* › -0.012*** › 0.102*** | Autres motifs › 0.003** › 0.106*** › 0.042*** › 0.062*** |
 | --- | --- | --- | --- | --- | --- |
 | anci2 | 0.051*** | 0.023** | -0.006*** | -0.016*** | -0.028*** |
 | anci3 | 0.056*** | 0.085*** | -0.018*** | -0.030*** | -0.008*** |
@@ -5281,7 +5281,7 @@ Tableau n° 41 : Régression sur les BRSA
 <!-- tableau id=p108-t342 pages=108 -->
 Tableau n° 42 :  Régression sur l'échantillon complet
 
-| Variables › classe_age2 › classe_age3 › sexe | Délais de sortie (en mois) – tous motifs › 4.949*** › 11.617*** › 0.336*** | Délais de sortie (en mois) – emploi › 5.011*** › 9.066*** › 0.623*** | Délais de sortie (en mois) - formation › 4.520*** › 8.964*** › -0.888*** |
+| Variables classe_age2 classe_age3 sexe | Délais de sortie (en mois) – tous motifs › 4.949*** › 11.617*** › 0.336*** | Délais de sortie (en mois) – emploi › 5.011*** › 9.066*** › 0.623*** | Délais de sortie (en mois) - formation › 4.520*** › 8.964*** › -0.888*** |
 | --- | --- | --- | --- |
 | BRSA | -0.583*** | -0.026 | 1.592*** |
 | habitat | -2.616*** | -3.311*** | -2.381*** |
@@ -5300,7 +5300,7 @@ Tableau n° 42 :  Régression sur l'échantillon complet
 <!-- /tableau -->
 
 <!-- tableau id=p108-t663 pages=108 -->
-| Régression sur les BRSAVariables › classe_age2 › classe_age3 | Délais de sortie (en mois) – tous motifs › 4.647*** › 10.527*** | Délais de sortie (en mois) – emploi › 7.443*** › 12.459*** | Délais de sortie (en mois) - formation › 5.488*** › 10.841*** |
+| Régression sur les BRSAVariables classe_age2 classe_age3 | Délais de sortie (en mois) – tous motifs › 4.647*** › 10.527*** | Délais de sortie (en mois) – emploi › 7.443*** › 12.459*** | Délais de sortie (en mois) - formation › 5.488*** › 10.841*** |
 | --- | --- | --- | --- |
 | sexe | -0.665*** | -0.311 | -1.318*** |
 | › habitat | -4.649*** | -5.794*** | -6.029*** |
@@ -5311,7 +5311,7 @@ Tableau n° 42 :  Régression sur l'échantillon complet
 <!-- pied-page: 109 -->
 
 <!-- tableau id=p109-t085 pages=109 -->
-| formation_niv1 › formation_niv2 › formation_niv3 › ass_indic | 1.184*** › 1.344*** › 0.868*** › 15.467*** | 2.777** › 5.458*** › 1.723* › 12.039*** | 0.460** › 0.537** › 0.994*** › 12.280*** |
+| formation_niv1 formation_niv2 formation_niv3 ass_indic | 1.184*** › 1.344*** › 0.868*** › 15.467*** | 2.777** › 5.458*** › 1.723* › 12.039*** | 0.460** › 0.537** › 0.994*** › 12.280*** |
 | --- | --- | --- | --- |
 | qualif_indic | 1.088*** | -0.115 | 0.161 |
 | th_indic | 3.301*** | -0.425 | 1.890*** |

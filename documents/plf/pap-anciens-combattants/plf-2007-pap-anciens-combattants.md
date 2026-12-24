@@ -93,7 +93,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme |  | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme |  | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Liens entre la nation et son armée |  | Ministre de la défense |  | 275 285 672 |  | 270 539 692 |  | 3 634 |
 |  | Mémoire, reconnaissance et réparation en faveur du monde combattant | Ministre de la défense |  | 3 329 692 289 |  | 3 328 976 289 |  | 1 352 |  |
@@ -107,7 +107,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 167 | Liens entre la nation et son armée | 294 597 432 | 275 285 672 | 1 012 000 | 279 028 432 | 270 539 692 | 1 012 000 |
 | › 01 | Journée d’appel de préparation à la défense | 180 123 244 | 169 066 836 | 452 000 | 165 908 516 | 162 236 836 | 452 000 |
@@ -490,7 +490,7 @@ Précisions méthodologiques : il s'agit de poursuivre la démarche de réductio
 <!-- tableau id=p025-t221 pages=25 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée d’appel de préparation à la défense | 128 823 934 | 40 242 90 | 2 169 066 836 | 128 823 934 | 33 412 902 | 162 236 836 |
 | 02 | Politique de mémoire |  | 4 883 62 | 0 4 883 620 |  | 5 127 720 | 5 127 720 |
@@ -504,7 +504,7 @@ Précisions méthodologiques : il s'agit de poursuivre la démarche de réductio
 <!-- tableau id=p025-t412 pages=25 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  | 251 | 204 | -47 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) |  | 289 | 256 | -33 |  |
@@ -838,7 +838,7 @@ Paiements sur engagements antérieurs à 2007
 <!-- /tableau -->
 
 <!-- tableau id=p032-t560 pages=32 -->
-|  | 2006 | Titre 3 › 2007 | Après 2007 | 2006 | Titre 5 › 2007 | Paiements sur engagements 2007 › Après 2007 | Paiements sur engagements 2007 › 2006 | Paiements sur engagements 2007 › Titre 6 › 2007 | Après 2007 | 2006 | Titre 7 › 2007 | Après 2007 | Total › après 2007 |
+|  | 2006 | Titre 3 › 2007 | Après 2007 | 2006 | Titre 5 › 2007 | Paiements sur engagements 2007 › Après 2007 | Paiements sur engagements 2007 › 2006 | Paiements sur engagements 2007 › Titre 6 › 2007 | Après 2007 | 2006 | Titre 7 › 2007 | Après 2007 | Total après 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 |  |  |  |  | 0,16 | 0,05 |  |  |  |  |  |  | 0,05 |
 | Action 2 |  |  |  |  | 1,18 |  |  | 0,21 |  |  |  |  |  |
@@ -1619,7 +1619,7 @@ Communication
 <!-- tableau id=p049-t184 pages=49 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Journée d’appel de préparation à la défense | 162 688 836 |  | 0 |  | \+18 809 313 |  | \+181 498 149 |  | \+179 876 544 |  |
 | Politique de mémoire | 5 177 720 |  | 0 |  | 0 |  | \+5 177 720 |  | \+12 854 769 |  |
@@ -2251,7 +2251,7 @@ Précisions méthodologiques :Cet indicateur ne concerne que l'activité hôteli
 <!-- tableau id=p073-t143 pages=73 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  | 164 | 168 | \+4 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) |  | 214 | 219 | \+5 |  |
@@ -3364,7 +3364,7 @@ DÉFENSE
 <!-- tableau id=p098-t171 pages=98 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration de la dette viagère | 2 720 000 000 |  | \+20 232 745 |  | \+1 552 718 |  | \+2 741 785 463 |  | \+2 805 949 427 |  |
 | Gestion des droits liés aux pensions militaires d’invalidité | 258 103 309 |  | \+26 794 715 |  | \+2 021 151 |  | \+286 919 175 |  | \+291 779 452 |  |
@@ -3583,7 +3583,7 @@ Cette action concerne la mise en œuvre du décret n°2004-751 du 27 juillet 200
 <!-- tableau id=p109-t221 pages=109 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation |  | 85 956 700 | 85 956 700 |  | 88 956 700 | 88 956 700 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale |  | 61 043 300 | 61 043 300 |  | 61 043 300 | 61 043 300 |
@@ -3751,7 +3751,7 @@ COORDINATION DU TRAVAIL GOUVERNEMENTAL
 <!-- tableau id=p114-t184 pages=114 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 88 956 700 |  | 0 |  | \+4 356 499 |  | \+93 313 199 |  | \+83 404 782 |  |
 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 61 043 300 |  | 0 |  | \+390 000 |  | \+61 433 300 |  | \+126 702 000 |  |

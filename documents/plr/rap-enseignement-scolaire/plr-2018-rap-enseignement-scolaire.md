@@ -8045,7 +8045,7 @@ Le projet OPER@ (Outil de pilotage et de rémunération en EPLE)(ex- SI Paie en 
 <!-- tableau id=p217-t651 pages=217 -->
 Projets immobiliers
 
-| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) › a | Coût révisé du projet ( M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) a | Coût révisé du projet ( M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Schéma pluriannuel de stratégie immobilière – SPSI / Administration centrale du MEN | 2008 | 6 | 10 | 27,8 | 22 | - 5,8 |
 | Réhabilitation du site de Descartes | 2009 | 5 | 13 | 16,5 | 24,4 | 7,9 |

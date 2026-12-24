@@ -354,7 +354,7 @@ Ces écarts s’expliquent essentiellement par l’évolution des ressources bud
 <!-- tableau id=p018-t163 pages=18 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 180 – Presse et médias | 274 554 |  | \+4 549 | 279 103 | \+1,7 % | 299 332 | -6,8 % |
 | › 180_01 – Relations financières avec l'AFP | 139 476 |  | \+155 | 139 631 | \+0,1 % | 132 641 | \+5,3 % |

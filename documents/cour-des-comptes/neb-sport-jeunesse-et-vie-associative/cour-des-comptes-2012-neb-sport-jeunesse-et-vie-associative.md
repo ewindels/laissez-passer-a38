@@ -962,7 +962,7 @@ Les montants dus au titre de l’indemnité pour absence de club résident (IACR
 <!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 45 -->
 
 <!-- tableau id=p045-t164 pages=45 -->
-| tranches | (1) › indemnité avant redevance indice INSEE au 31/12/11 | (2) › Rattrapage indice INSEE redevance 2012 | (3) › à compenser par redevance | (1) + (2) – (3) › à verser par min des sports |
+| tranches | (1) indemnité avant redevance indice INSEE au 31/12/11 | (2) › Rattrapage indice INSEE redevance 2012 | (3) à compenser par redevance | (1) + (2) – (3) à verser par min des sports |
 | --- | --- | --- | --- | --- |
 | 15/02/2013 | 4 180 304,50 | 311 773,47 | 1 028 299,20 | 3 463 778,77 |
 | 15/05/2013 | 4 180 304,50 | 0 | 0,00 | 4 180 304,50 |

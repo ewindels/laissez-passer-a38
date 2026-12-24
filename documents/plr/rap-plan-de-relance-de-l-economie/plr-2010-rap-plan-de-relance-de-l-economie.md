@@ -609,7 +609,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Infrastructures et équipements civils | 0 | 413 000 000 | 413 000 000 |  |  |
 | 02 | Enseignement supérieur et recherche | 15 988 000 | 55 064 000 | 55 064 000 |  |  |
@@ -1014,7 +1014,7 @@ Le faible nombre de collectivités engagées dans le Plan de relance de l'écono
 <!-- tableau id=p039-t184 pages=39 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 18 088 999 |  |  |  |  |  |  |
 |  | 18 088 999 |  |  |  |  |  |  |
@@ -1233,7 +1233,7 @@ Programme 192 « Recherche et enseignement supérieur en matière économique et
 Dans le cadre du volet numérique du plan de relance, adopté lors du conseil des ministres du 6 mai 2009, deux appels à projets de R&D portant sur les services innovants du Web et le serious gaming ont permis de soutenir 92 projets (44 pour le Web innovant et 48 pour le serious gaming). 280 conventions ont été globalement signées, dont les 12 dernières ont été notifiées sur l’exercice 2010. En AE : Ont été engagées, pour un montant total de 1 249 702,71 €, les conventions décidées mais non engagées sur l’exercice 2009, pour lesquelles des reports d’AE ont été demandés à hauteur de 935 034 €, ainsi que les 12 conventions notifiées en 2010. Les AE du plan de relance ont été intégralement consommées. Le dépassement de l’enveloppe de 314 668,71 € est consécutif au changement de titulaire au sein d’un projet « serious gaming » notifié en 2009, l’engagement juridique effectué en 2009 n’ayant pu donner lieu à retrait ou réaffectation. En CP : Sur une enveloppe de crédits de paiement d’un montant global de 33 354 156,06 €, les paiements 2010 s’élèvent globalement à 11 372 761,14 € et correspondent au versement des avances à notification d’une partie des subventions notifiées et aux premiers acomptes prévus contractuellement.
 
 <!-- tableau id=p044-t431 pages=44 -->
-| Montant des › engagements 2009 | Dotations : › engagements 2010 | Avances 2010 | Reprise de provision : › paiements 2010 hors › Avances (acomptes et › soldes) | Nombre de › conventions |
+| Montant des engagements 2009 | Dotations : engagements 2010 | Avances 2010 | Reprise de provision : paiements 2010 hors › Avances (acomptes et soldes) | Nombre de conventions |
 | --- | --- | --- | --- | --- |
 | 18 826 976,22 | 613 581,89 | 4 673 361,96 | 1 364 744,71 | 155 |
 | 15 238 010,51 | 636 120,82 | 3 541 023,55 | 1 793 630,92 | 125 |
@@ -1555,7 +1555,7 @@ DÉPENSES D’INTERVENTION
 <!-- tableau id=p052-t126 pages=52-53 -->
 Voies navigables de France (VNF)
 
-| (en millions d'euros) › Région | (en millions d'euros) › Opérations | (en millions d'euros) › Voie › navigable › concernée | PLFR 2009 › AE | PLFR 2009 › CP | Exécution 2009 › Affecté | Exécution 2009 › Engagé | Exécution 2009 › Mandaté | Exécution 2010 › Affecté | Exécution 2010 › Engagé | Exécution 2010 › Mandaté | Exécution cumulée 2009+2010 (en M€) › Affecté | Exécution cumulée 2009+2010 (en M€) › Engagé | Exécution cumulée 2009+2010 (en M€) › Mandaté | Effet |
+| (en millions d'euros) › Région | (en millions d'euros) › Opérations | (en millions d'euros) › Voie navigable concernée | PLFR 2009 › AE | PLFR 2009 › CP | Exécution 2009 › Affecté | Exécution 2009 › Engagé | Exécution 2009 › Mandaté | Exécution 2010 › Affecté | Exécution 2010 › Engagé | Exécution 2010 › Mandaté | Exécution cumulée 2009+2010 (en M€) › Affecté | Exécution cumulée 2009+2010 (en M€) › Engagé | Exécution cumulée 2009+2010 (en M€) › Mandaté | Effet |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bourgogne - Franche-Comté | Barrages manuels de la Saône : Reconstruction des barrages de Gray, Apremont et Auxonne | Saone | 3,03 | 2,00 | 3,00 | 2,91 | 2,83 | 0,03 | 0,12 | 0,20 | 3,03 | 3,03 | 3,03 | A |
 | Bourgogne | Barrage de la Truchère | Seille canalisée | 0,90 | 0,84 | 0,90 | 0,90 | 0,84 | 0,00 | 0,00 | 0,06 | 0,90 | 0,90 | 0,90 | A |
@@ -1844,7 +1844,7 @@ Par ailleurs, dans le cadre du plan de relance de l’économie, des crédits bu
 Sur ces 72,5 M€, 56,5 M€ ont été versés en 2009 et 16,0 M€ en 2010 directement aux opérateurs par le programme 315. Le tableau ci-dessous retrace la situation et l’affectation de l’ensemble des moyens aux sites Campus :
 
 <!-- tableau id=p061-t177 pages=61 -->
-| t Etab › porteur | Dot° › Campus | Dot° budgétaire › P150 | Convention › de site | Participation des collectivités locales › Région | Participation des collectivités locales › Dépt | Participation des collectivités locales › Agglo | Participation des collectivités locales › Autre | Ingénierie › PR |
+| t Etab porteur | Dot° › Campus | Dot° budgétaire › P150 | Convention de site | Participation des collectivités locales › Région | Participation des collectivités locales › Dépt | Participation des collectivités locales › Agglo | Participation des collectivités locales › Autre | Ingénierie › PR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PRES | 500 |  | Convention signée | 33,0 |  | 2,0 | 5,0 | 6,545 |
 | PRES | 475 |  | Convention signée | 200,0 |  |  |  | 6,085 |
@@ -2522,7 +2522,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p078-t255 pages=78 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |
@@ -2547,7 +2547,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p078-t516 pages=78 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |
@@ -2666,7 +2666,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p082-t236 pages=82 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Financement des petites et moyennes entreprises | 10 000 000 | 10 000 000 | 10 000 000 |  |  |
 | 02 | Avances versées sur les marchés publics de l’Etat |  |  |  |  |  |
@@ -3078,7 +3078,7 @@ Les investissements décidés en 2010 par le FSI et les fonds qu’il finance on
 <!-- tableau id=p093-t184 pages=93 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 392 855 031 |  |  |  |  |  |  |
 |  | 1 392 855 031 |  |  |  |  |  |  |
@@ -4008,7 +4008,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p120-t255 pages=120 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |  |
@@ -4033,7 +4033,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p120-t518 pages=120 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |  |
@@ -4150,7 +4150,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p123-t342 pages=123 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110254 | Crédit d’impôt au titre des revenus de 2008 en faveur des contribuables imposables, avant imputation des réductions et crédits d’impôt, dont le revenu imposable par part n’excède pas certaines limites | 1 004 | 0 | - |
 | › | Impôt sur le revenu |  |  |  |
@@ -4173,7 +4173,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p124-t236 pages=124 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la construction et à l’accession sociale |  |  |  |  |  |
 | 02 | Accélération de la rénovation urbaine | 0 | 150 000 000 | 150 000 000 |  |  |
@@ -4501,7 +4501,7 @@ L’objectif principal des crédits du  plan de relance était de débloquer en 
 <!-- tableau id=p133-t184 pages=133 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 130 256 700 |  |  |  |  |  |  |
 |  | 130 256 700 |  |  |  |  |  |  |

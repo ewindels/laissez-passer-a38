@@ -679,7 +679,7 @@ D’une part, certaines corrections peuvent être liées au jugement porté par 
 <!-- tableau id=p027-t254 pages=27 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés | 100 000 |  | 410 055 608 | 410 155 608 |  |
 | 12 | Gestion des crises et des aléas de la production |  |  | 35 475 799 | 35 475 799 |  |
@@ -694,7 +694,7 @@ D’une part, certaines corrections peuvent être liées au jugement porté par 
 <!-- tableau id=p027-t478 pages=27 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés | 100 000 |  | 411 085 846 | 411 185 846 |  |
 | 12 | Gestion des crises et des aléas de la production |  |  | 35 475 865 | 35 475 865 |  |
@@ -714,7 +714,7 @@ D’une part, certaines corrections peuvent être liées au jugement porté par 
 <!-- tableau id=p028-t255 pages=28 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés | 100 000 |  | 473 933 150 | 474 033 150 |  |
 | 12 | Gestion des crises et des aléas de la production |  |  | 24 500 000 | 24 500 000 |  |
@@ -729,7 +729,7 @@ D’une part, certaines corrections peuvent être liées au jugement porté par 
 <!-- tableau id=p028-t479 pages=28 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Adaptation des filières à l’évolution des marchés | 100 000 |  | 469 649 043 | 469 749 043 |  |
 | 12 | Gestion des crises et des aléas de la production |  |  | 25 090 366 | 25 090 366 |  |
@@ -1839,7 +1839,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p056-t488 pages=56 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -1863,7 +1863,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p057-t150 pages=57 -->
 PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
-| LFI 2012* › Emplois sous › plafond › en ETP | Solde des transferts T2/T3 | Solde des › transferts internes | Solde des › transferts externes | Corrections techniques | Solde net des › créations ou › suppressions › d'emplois | PLF 2013 › Emplois sous › plafond › en ETP |
+| LFI 2012* › Emplois sous plafond en ETP | Solde des transferts T2/T3 | Solde des › transferts internes | Solde des › transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous plafond en ETP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 4 439 | -70 | -1 |  | \+51 | -154 | 4 265 |
 
@@ -2764,7 +2764,7 @@ l’agriculture
 <!-- tableau id=p081-t152 pages=81 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action |  | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de › au sein du programme | Ventilation des crédits de pilotage, › soutien et/ou › au sein du programme | Ventilation des crédits de pilotage, › de polyvalence › entre programmes | PLF 2013 › après ventilation › (y.c. FDC et ADP) | LFI 2012 › après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action |  | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de au sein du programme | Ventilation des crédits de pilotage, › soutien et/ou au sein du programme | Ventilation des crédits de pilotage, › de polyvalence entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 - Adaptation des filières à l’évolution des marchés |  | 411 185 846 |  | \+52 773 267 | \+30 649 323 | 494 608 436 | 554 728 410 |
 | 12 - Gestion des crises et des aléas de la production |  | 35 475 865 |  | \+2 823 825 | \+22 917 940 | 61 217 630 | 53 802 168 |
@@ -3508,7 +3508,7 @@ Les transferts sont destinés à l’agence de service et de paiement (ASP) et �
 <!-- tableau id=p104-t436 pages=104 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -3832,7 +3832,7 @@ l’agriculture
 <!-- tableau id=p113-t598 pages=113 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Gestion des forêts publiques et protection de la forêt | 213 776 631 |  | \+18 889 265 | 232 665 896 | 235 134 256 |
 | 12 - Développement économique de la filière et gestion durable | 101 645 212 |  | \+32 813 718 | 134 458 930 | 178 683 286 |
@@ -4102,7 +4102,7 @@ Explication des prévisions : Les services de restauration scolaire ont été in
 <!-- tableau id=p125-t254 pages=125 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 6 083 154 | 14 594 755 | 20 677 909 | 100 000 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 63 657 158 | 45 984 557 | 109 641 715 | 13 120 000 |
@@ -4119,7 +4119,7 @@ Explication des prévisions : Les services de restauration scolaire ont été in
 <!-- tableau id=p125-t512 pages=125 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale |  | 6 083 154 | 14 594 755 | 20 677 909 | 100 000 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 63 664 125 | 45 984 557 | 109 648 682 | 13 120 000 |
@@ -4141,7 +4141,7 @@ Explication des prévisions : Les services de restauration scolaire ont été in
 <!-- tableau id=p126-t255 pages=126 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | 0 | 6 811 324 | 13 357 028 | 20 168 352 | 170 000 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 81 892 571 | 22 652 923 | 104 545 494 | 39 090 000 |
@@ -4158,7 +4158,7 @@ Explication des prévisions : Les services de restauration scolaire ont été in
 <!-- tableau id=p126-t513 pages=126 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et gestion des risques inhérents à la production végétale | 0 | 6 811 324 | 13 357 028 | 20 168 352 | 170 000 |
 | 02 | Lutte contre les maladies animales et protection des animaux |  | 81 525 771 | 22 652 923 | 104 178 694 | 39 090 000 |
@@ -4268,7 +4268,7 @@ La direction générale de l’alimentation (DGAL) se trouve aujourd'hui à un c
 - l’intégration de l’ensemble de ces fonctionnalités au sein d’un portail unifié du système d’information de l’alimentation. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p130-t505 pages=130 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -5217,7 +5217,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p154-t405 pages=154 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -5478,7 +5478,7 @@ P113 Paysage, eau et biodiversité
 <!-- tableau id=p161-t175 pages=161 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou › au sein du programme | Ventilation des crédits de pilotage, › de polyvalence › entre programmes | PLF 2013 › après ventilation › (y.c. FDC et ADP) | LFI 2012 › après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou au sein du programme | Ventilation des crédits de pilotage, › de polyvalence entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- |
 | 01 - Prévention et gestion des risques 20 777 909 inhérents à la production végétale | \+33 350 390 | \+9 352 992 | 63 481 291 | 62 697 558 |
 | 02 - Lutte contre les maladies animales et 122 768 682 protection des animaux | \+78 120 746 | \+16 140 881 | 217 030 309 | 239 446 718 |
@@ -5893,7 +5893,7 @@ l'alimentation (SRAL) et les effectifs locaux de FranceAgrimer). Explication des
 <!-- tableau id=p173-t254 pages=173 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 171 532 098 | 34 727 621 | 200 000 | 150 000 | 206 609 719 | 137 200 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 14 950 000 | 3 934 063 | 100 000 |  | 18 984 063 | 1 520 000 |
@@ -5907,7 +5907,7 @@ l'alimentation (SRAL) et les effectifs locaux de FranceAgrimer). Explication des
 <!-- tableau id=p173-t474 pages=173 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 171 532 098 | 41 168 021 | 200 000 | 150 000 | 213 050 119 | 137 200 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 14 950 000 | 3 934 063 | 100 000 |  | 18 984 063 | 1 520 000 |
@@ -5926,7 +5926,7 @@ l'alimentation (SRAL) et les effectifs locaux de FranceAgrimer). Explication des
 <!-- tableau id=p174-t255 pages=174 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 176 440 150 | 54 311 436 | 300 000 | 151 000 | 231 202 586 | 524 800 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 13 750 000 | 4 037 500 | 100 000 |  | 17 887 500 | 1 650 000 |
@@ -5940,7 +5940,7 @@ l'alimentation (SRAL) et les effectifs locaux de FranceAgrimer). Explication des
 <!-- tableau id=p174-t474 pages=174 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Moyens de l’administration centrale | 176 440 150 | 41 691 840 | 300 000 | 151 000 | 218 582 990 | 524 800 |
 | 02 | Évaluation de l’impact des politiques publiques et information économique | 13 750 000 | 4 037 500 | 554 454 |  | 18 341 954 | 1 650 000 |
@@ -6002,7 +6002,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p176-t461 pages=176 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -6975,7 +6975,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p199-t423 pages=199 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -6990,7 +6990,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p199-t596 pages=199 -->
 PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
-| LFI 2012* › Emplois sous › plafond › en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections › techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous › plafond › en ETP |
+| LFI 2012* › Emplois sous plafond en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous plafond en ETP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 7 |  |  |  |  | 0 | 7 |
 
@@ -7189,7 +7189,7 @@ déconcentrées
 <!-- tableau id=p204-t158 pages=204 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Moyens de l’administration centrale | 213 187 319 | -11 773 841 | -159 216 937 | 42 196 541 | 42 224 302 |
 | 02 - Évaluation de l’impact des politiques publiques et information économique | 20 504 063 | \+46 895 183 | \+17 165 926 | 84 565 172 | 104 123 967 |

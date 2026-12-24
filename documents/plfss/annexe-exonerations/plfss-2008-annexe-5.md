@@ -5982,7 +5982,7 @@ Source : données des régimes pour 2006 et 2007 - Prévision du gouvernement po
 <!-- tableau id=p192-t133 pages=192 -->
 Tableau 4.1 : Compensation budgétaire 2006
 
-| En millions d'eu › n° de fiche | ros › MESURES ET LEUR IMPUTATION BUDGETAIRE › Mission "Travail" › Programme "Développement de l'emploi" (n°133) | ros › 2006 › Exécution › Mission "Travail" › Programme "Développement de l'emploi" (n°133) |
+| En millions d'eu n° de fiche | ros › MESURES ET LEUR IMPUTATION BUDGETAIRE › Mission "Travail" › Programme "Développement de l'emploi" (n°133) | ros › 2006 › Exécution › Mission "Travail" › Programme "Développement de l'emploi" (n°133) |
 | --- | --- | --- |
 |  | 16-17 Plan de développement des services à la personne | 132,0 |
 |  | 24/27/40 Création d'emploi en zones de revitalisation rurale (ZRR) ou de redynamisation urbaine (ZRU) | 0,1 |
@@ -6057,7 +6057,7 @@ En millions d'euros
 <!-- tableau id=p194-t133 pages=194 -->
 Tableau 4.2 : Compensation budgétaire 2007
 
-| En millions d'eur › n° de fiche | os › MESURES ET LEUR IMPUTATION BUDGETAIRE › Mission "Travail" › Programme "Développement de l'emploi" (n°133) | os › 2007 › LFI › Mission "Travail" › Programme "Développement de l'emploi" (n°133) |
+| En millions d'eur n° de fiche | os › MESURES ET LEUR IMPUTATION BUDGETAIRE › Mission "Travail" › Programme "Développement de l'emploi" (n°133) | os › 2007 › LFI › Mission "Travail" › Programme "Développement de l'emploi" (n°133) |
 | --- | --- | --- |
 | 16 | Aide à domicile employée par une association ou une entreprise auprès d'une personne non fragile | 5,0 |
 | 17 | Abattement de 15 points pour les particuliers employeurs cotisant sur l'assiette réelle | 155,0 |
@@ -6148,7 +6148,7 @@ Sources :  LFI 2007
 <!-- tableau id=p196-t133 pages=196 -->
 Tableau 4.3 : Compensation budgétaire 2008
 
-| En millions d'eur › n° de fiche | os › MESURES ET LEUR IMPUTATION BUDGETAIRE › Mission "Travail" › Programme "Accès et retour à l'emploi" (n°102) | os › 2008 › PLF › Mission "Travail" › Programme "Accès et retour à l'emploi" (n°102) |
+| En millions d'eur n° de fiche | os › MESURES ET LEUR IMPUTATION BUDGETAIRE › Mission "Travail" › Programme "Accès et retour à l'emploi" (n°102) | os › 2008 › PLF › Mission "Travail" › Programme "Accès et retour à l'emploi" (n°102) |
 | --- | --- | --- |
 | 43 | Volontariat pour l’insertion | 0,0 |
 | 54 | Entreprises d'insertion (y c. entreprises de travail temporaire d'insertion) | 21,82 |
@@ -6186,7 +6186,7 @@ Sources : Projet de loi de finances (PLF) pour 2008
 <!-- tableau id=p197-t128 pages=197 -->
 Tableau 4.3 : Compensation budgétaire 2008
 
-| En millions d'eur › n° de fiche | os › MESURES ET LEUR IMPUTATION BUDGETAIRE › Mission "Recherche et enseignement supérieur" (interministérielle) › Programme "Recherche industrielle" (n°192) | os › 2008 › PLF › Mission "Recherche et enseignement supérieur" (interministérielle) › Programme "Recherche industrielle" (n°192) |
+| En millions d'eur n° de fiche | os › MESURES ET LEUR IMPUTATION BUDGETAIRE › Mission "Recherche et enseignement supérieur" (interministérielle) › Programme "Recherche industrielle" (n°192) | os › 2008 › PLF › Mission "Recherche et enseignement supérieur" (interministérielle) › Programme "Recherche industrielle" (n°192) |
 | --- | --- | --- |
 | 32 | Jeunes entreprises innovantes | 115,0 |
 |  | Sous-total programme"Rechercheindustrielle" | 115,0 |

@@ -12650,7 +12650,7 @@ II.- (Sans modification)
 <!-- entete-page: — 322 — -->
 
 <!-- tableau id=p586-t116 pages=586 -->
-|  |  | Art. 1585 D.–. . . . . . | (1) TEXTE › EN › VIGUEUR › ___ › Art. 1585 D.–. . . . . . | Texte du projet de loi › ___ › Les 5° et 7° du tableau | Texte du projet de loi › ___ › Les 5° et 7° du tableau | Texte adopté par › l’Assemblée nationale › ___ › Les 5°... | Texte adopté par › l’Assemblée nationale | Texte adopté par › l’Assemblée nationale | Propositions › de la Commission › ___ › Supprimé |
+|  |  | Art. 1585 D.–. . . . . . | (1) TEXTE › EN VIGUEUR › ___ › Art. 1585 D.–. . . . . . | Texte du projet de loi › ___ › Les 5° et 7° du tableau | Texte du projet de loi › ___ › Les 5° et 7° du tableau | Texte adopté par l’Assemblée nationale › ___ › Les 5°... | Texte adopté par l’Assemblée nationale | Texte adopté par l’Assemblée nationale | Propositions de la Commission › ___ › Supprimé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | . |  |  |  | des valeurs figurant à l’article 1585 D du | forfaitaires |  |  |  |  |
 |  |  |  |  | code général des impôts sont |  |  | ... | sont |  |
@@ -14849,7 +14849,7 @@ Le projet de plan est soumis à l’avis du maire de la commune et à l’approb
 <!-- entete-page: — 428 — -->
 
 <!-- tableau id=p692-t116 pages=692 -->
-| Texte en vigueur › ___ |  | Texte du projet de loi › II.- Il est ajouté, entre › le premier et le second › alinéas, | Texte du projet de loi › ___ › II.- Il est ajouté, entre › le premier et le second › un alinéa ainsi | Texte du projet de loi › II.- Il est ajouté, entre › le premier et le second › un alinéa ainsi | Texte adopté par l’Assemblée nationale › ___ › 2° - Il est inséré, › après le premier alinéa, un › alinéa ainsi rédigé : | Texte adopté par l’Assemblée nationale › 2° - Il est inséré, › après le premier alinéa, un | Propositions de la Commission › ___ |
+| Texte en vigueur › ___ |  | Texte du projet de loi › II.- Il est ajouté, entre le premier et le second alinéas, | Texte du projet de loi › ___ › II.- Il est ajouté, entre le premier et le second un alinéa ainsi | Texte du projet de loi › II.- Il est ajouté, entre le premier et le second un alinéa ainsi | Texte adopté par l’Assemblée nationale › ___ › 2° - Il est inséré, après le premier alinéa, un alinéa ainsi rédigé : | Texte adopté par l’Assemblée nationale › 2° - Il est inséré, après le premier alinéa, un | Propositions de la Commission › ___ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | rédigé : |  |  |  |  |  |
 |  |  | « Lorsqu’un |  | schéma | (Alinéa | sans |  |
@@ -19152,7 +19152,7 @@ Champ d’application du présent titre
 <!-- entete-page: — 619 — -->
 
 <!-- tableau id=p883-t116 pages=883 -->
-| (3) TEXTE › EN › VIGUEUR › ___ | VIGUEUR | Texte du projet de loi › ___ | Texte adopté par › l’Assemblée nationale › ___ › 3° Le sixième alinéa de › l’article L. 553-4 est ainsi | Propositions › de la Commission › ___ |
+| (3) TEXTE › EN VIGUEUR › ___ | VIGUEUR | Texte du projet de loi › ___ | Texte adopté par l’Assemblée nationale › ___ › 3° Le sixième alinéa de l’article L. 553-4 est ainsi | Propositions de la Commission › ___ |
 | --- | --- | --- | --- | --- |
 |  |  |  | rédigé : |  |
 | Art. L. 553-4. | - |  | « L’allocation de |  |

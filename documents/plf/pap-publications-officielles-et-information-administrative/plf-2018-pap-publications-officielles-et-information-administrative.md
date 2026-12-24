@@ -493,7 +493,7 @@ Le programme 623 bénéficie quant à lui des déversements du programme 624 et 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p020-t288 pages=20 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P623 – Édition et diffusion | 52 835 | 0 | \+87 620 | 140 455 | \+165,8 % |
 | › P623_01 – Diffusion légale | 6 700 | \+4 100 | \+23 120 | 33 920 | \+406,3 % |
@@ -1759,7 +1759,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 <!-- tableau id=p056-t315 pages=56 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 › sur AE antérieures à 2018 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
 | 1 851 283 | 1 452 324 | 300 000 | 98 959 | 0 |
 | AE nouvelles pour 2018 | CP demandés sur AE nouvelles en 2018 | Estimation des CP 2019 sur AE nouvelles en 2018 | Estimation des CP 2020 sur AE nouvelles en 2018 | Estimation des CP au-delà de 2020 |

@@ -1044,7 +1044,7 @@ Avertissement
 La construction de coûts complets assis exclusivement sur des données de comptabilité générale (charges) a pour but de compléter l’information du Parlement en donnant une image plus fidèle de la consommation de l’ensemble des ressources, imputable à l’exercice, permettant l’atteinte des objectifs des politiques publiques. Il s’agit là d’un objectif à terme. En effet, s’agissant du premier exercice du genre, la présentation des coûts complets revêt nécessairement un aspect lacunaire, tant dans leur teneur que dans leur interprétation. La palette des données comptables à analyser est certes large en théorie : charges ayant donné lieu à opérations budgétaires (personnel, fonctionnement, subventions pour charges de service public, transferts aux ménages, entreprises et collectivités), rattachement de charges à l’exercice et charges n’ayant donné lieu à aucun décaissement (variations de stocks, dotations aux amortissements, aux dépréciations d’actifs, aux provisions …). Toutefois, les immobilisations ne sont pas encore prises en compte dans leur ensemble dans le bilan de l’État. Le périmètre des actifs intégrés est d’ailleurs variable selon les ministères. De même, seuls les stocks significatifs, en termes de volume et d’enjeu, figurent au bilan. En outre, cette première année de gestion et d’emploi des nouvelles nomenclatures n’a pas permis aux ministères de s’approprier pleinement les données de la comptabilité générale et d’appréhender leur signification. La non exhaustivité du bilan de l’État et les difficultés inhérentes à l’appropriation progressive de la comptabilité générale limitent donc de fait la portée de l’analyse des coûts appliquée aux charges, pour cette première édition. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. A fortiori, les commentaires qui s’y rattachent ne peuvent pas conduire à des conclusions significatives, aucune comparaison n’étant d’ailleurs possible avec des exercices antérieurs. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p037-t393 pages=37 -->
-| Intitulé de l’action |  | Exécution › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou › au sein du programme | Ventilation des coûts de pilotage, › de polyvalence › entre programmes | Exécution › Coûts complets | Écart › à la prévision › Coûts complets |
+| Intitulé de l’action |  | Exécution › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou au sein du programme | Ventilation des coûts de pilotage, › de polyvalence entre programmes | Exécution › Coûts complets | Écart à la prévision › Coûts complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dette négociable |  | 38 936 580 280 | 0 | \+3 041 229 | 38 939 621 509 |  |
 | Dette non négociable |  | 9 235 925 | 0 | \+2 308 692 | 11 544 617 |  |
@@ -2082,7 +2082,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p074-t274 pages=74 -->
 LOI DE FINANCES RECTIFICATIVE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/12/2006 |  | 220 000 000 |  | 220 000 000 |  |  |  |  |
 <!-- /tableau -->
@@ -2097,7 +2097,7 @@ Avertissement
 Il est indiqué de se référer au tome II de l’annexe au projet de loi de finances pour 2007 « Évaluation des voies et moyens » pour une information plus précise sur la méthode de chiffrage des dépenses fiscales renseignées. Il est précisé, en particulier, que l’évaluation initiale pour 2006 a été construite sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2006 et que, dès lors, elle peut, le cas échéant, ne pas être directement comparable à l’évaluation finalement réactualisée pour 2006. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p075-t331 pages=75-77 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation › définitive › pour 2005 | Évaluation › initiale › pour 2006 › (PLF) | Évaluation › actualisée › pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 100112 | Déduction des cotisations versées au titre de l’épargne retraite individuelle et facultative ( PERP ) | 370 | 430 | 450 |
 |  | Nombre de bénéficiaires 2005: 1.060.000 Ménages |  |  |  |
@@ -2837,7 +2837,7 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- tableau id=p100-t237 pages=100 -->
 PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › en 2006 (*) | Crédits de paiement › Consommés › en 2005 (*) | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › en 2006 (*) |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 6. Dépenses d’intervention |  | 237 000 000 | 233 297 509 |  | 237 000 000 | 233 297 509 |
 | › Transferts aux entreprises |  | 213 800 000 | 214 506 625 |  | 213 800 000 | 214 506 625 |
@@ -2871,7 +2871,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p101-t274 pages=101 -->
 ARRÊTÉS DE REPORT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 1 428 134 |  | 1 428 134 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -2881,7 +2881,7 @@ ARRÊTÉS DE REPORT
 <!-- tableau id=p101-t369 pages=101 -->
 LOI DE FINANCES RECTIFICATIVE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/12/2006 |  |  |  |  |  | 5 128 134 |  | 5 128 134 |
 <!-- /tableau -->
@@ -3052,7 +3052,7 @@ VERSEMENT À LA CAISSE NATIONALE D’ALLOCATIONS FAMILIALES MINISTRE CONCERNÉ :
 <!-- tableau id=p110-t254 pages=110 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Total › y.c. FDC et ADP › prévus |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Prestations et versements obligatoires relatifs au personnel en activité | 0 | 0 |
 | Totaux |  | 0 | 0 |
@@ -3071,7 +3071,7 @@ VERSEMENT À LA CAISSE NATIONALE D’ALLOCATIONS FAMILIALES MINISTRE CONCERNÉ :
 <!-- tableau id=p110-t467 pages=110 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Total › y.c. FDC et ADP › prévus |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Total y.c. FDC et ADP prévus |
 | --- | --- | --- | --- |
 | 01 | Prestations et versements obligatoires relatifs au personnel en activité | 0 | 0 |
 | Totaux |  | 0 | 0 |
@@ -3113,7 +3113,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p112-t335 pages=112 -->
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | 01 | Prestations et versements obligatoires relatifs au personnel en activité | 2 449 432 133 | 2 449 432 133 |
 | Totaux |  | 2 449 432 133 | 2 449 432 133 |
@@ -3211,7 +3211,7 @@ LOI DE FINANCES INITIALE
 <!-- tableau id=p116-t560 pages=116 -->
 CONSOMMATION
 
-| Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › de personnel | Autorisations d’engagement › Dépenses › de personnel | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres | Autorisations d’engagement › titres | Total › y.c. FDC et ADP |  |  | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement | Crédits de paiement › Autres titres | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › de personnel | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres | Autorisations d’engagement › titres | Total y.c. FDC et ADP |  |  | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement | Crédits de paiement › Autres titres | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 Prestations et versements obligatoires relatifs au personnel en activité |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Totaux |  |  |  |  |  |  |  |  |  |  |  |  |  |

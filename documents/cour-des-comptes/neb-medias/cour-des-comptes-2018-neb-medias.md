@@ -119,7 +119,7 @@ En 2015, le rattachement à la mission du Centre national du cinéma et de l’i
 <!-- tableau id=p009-t403 pages=9 -->
 Tableau n° 1 :  Évolution entre la LFI 2017 et la LFI 2018 (M€)
 
-| CP en € | LFI 2017 | Mesures de › périmètre et › de transfert | Tendanciel | Mesures nouvelles | LFI 2018 |
+| CP en € | LFI 2017 | Mesures de périmètre et de transfert | Tendanciel | Mesures nouvelles | LFI 2018 |
 | --- | --- | --- | --- | --- | --- |
 | T2 hors CAS |  |  |  |  |  |
 | CAS pensions |  |  |  |  |  |
@@ -700,7 +700,7 @@ Recommandation 4 : Supprimer les dépenses fiscales prévues par les articles 19
 <!-- tableau id=p038-t202 pages=38 -->
 Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
-| N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration |  | Appréciation › par la Cour › du degré de › mise en › œuvre* |
+| N° 2017 | Recommandation formulée au sein de la note d’exécution budgétaire 2017 | Réponse de l’administration |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- |
 | 1 | Rapatrier les crédits dédiés au soutien du transport postal de la presse dans la mission Médias, livre et industries culturelles. | Les négociations pour le prochain cadre tarifaire postal postérieur à 2020 doivent débuter courant 2019. Concernant le rapatriement des crédits sur la mission MLIC, cette demande est également soutenue par la rapporteure spéciale Marie-Ange MAGNE et des discussions ont été initiées dans ce sens à l’été 2018, pour la préparation du PLF 2019. Cependant, les arbitrages interministériels ont conclu en défaveur de ce transfert dans le cadre de la LFI 2019. | Non mise en œuvre |  |
 | 2 | Inclure dans un seul et même document budgétaire une estimation des transferts réalisés au bénéfice du secteur par l’ensemble des dispositions qui constituent des aides directes ou indirectes à la presse ou au pluralisme. | Dans le soutien de l’État au secteur de la presse existent d’autres leviers financiers que les seules aides à la presse du programme 180, pour lequel des tableaux retraçant les montants alloués aux titres aidés (et aux groupes de presse aidés depuis 2018) sont publiés annuellement depuis quelques années. Les crédits dédiés à l’aide au transport postal de la presse sont depuis 2014 intégralement inscrits sur le programme 134 de la mission « Économie ». En outre, les exonérations et exemptions fiscales sont identifiées dans l’annexe d’évaluation des moyens du projet de loi de finances pour les dépenses fiscales (dont la direction de la législation fiscale assure la gestion et fournit les données chiffrées), et les exonérations et exemptions sociales dans l’annexe V des lois de financement de la sécurité sociale. Il est à préciser que les dépenses fiscales principales sur impôts d’État ou sur impôts locaux prises en charge par l’État, comme celles subsidiaires sur impôts d’État, sont indiquées dans les projets et rapports annuels de performance à destination du Parlement (annexes aux projets de loi de finances et aux projets de loi de règlement). Cependant, même dans un souci de transparence, il apparaît difficile de regrouper tous ces soutiens financiers dans un seul et unique | Non mise en œuvre |  |

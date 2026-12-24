@@ -119,7 +119,7 @@ Ce compte, créé par l’article 21 de la loi n° 2012-958 du 16 août 2012 de 
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 | Prévision LFI |  |  |  |  |
 | › Exécution |  |  |  |  |
@@ -239,7 +239,7 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- tableau id=p017-t254 pages=17 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -258,7 +258,7 @@ Ce programme retrace le versement de la France à la Grèce, au titre de la rest
 <!-- tableau id=p017-t469 pages=17 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |

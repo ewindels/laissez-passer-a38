@@ -1583,7 +1583,7 @@ D’autres produits fiscaux ont été pénalisés par la crise sanitaire. Les re
 <!-- tableau id=p079-t415 pages=79 -->
 Tableau n° 13 : autres recettes fiscales brutes touchées par la crise sanitaire
 
-| Libellé | 2019 | 2020 | Évolution › En › Md€ | Évolution › En % |
+| Libellé | 2019 | 2020 | Évolution › En Md€ | Évolution › En % |
 | --- | --- | --- | --- | --- |
 | Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu | 1,0 | 0,8 | -0,3 | -26,7 % |
 | Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes | 4,7 | 3,2 | -1,4 | -30,9 % |
@@ -4086,7 +4086,7 @@ ANNEXES
 <!-- tableau id=p199-t208 pages=199 -->
 Annexe n° 8 : décaissements du plan de relance en 2020
 
-| Vecteur budgétaire | Vecteur budgétaire | Crédits consommés › en 2020 (en euros) |
+| Vecteur budgétaire | Vecteur budgétaire | Crédits consommés en 2020 (en euros) |
 | --- | --- | --- |
 |  | Missions du budget général | 2 103 927 091 |
 | Défense |  | 153 654 305 |

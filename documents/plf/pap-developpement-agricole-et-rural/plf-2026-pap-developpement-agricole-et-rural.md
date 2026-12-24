@@ -243,7 +243,7 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
 <!-- tableau id=p013-t159 pages=13 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 775 – Développement et transfert en agriculture | LFI 2025 | 67 930 000 |  |  | 67 930 000 |  |  |
 | + | PLF 2026 | 67 930 000 |  |  | 67 930 000 |  |  |
@@ -415,7 +415,7 @@ La poursuite de cette dynamique est étroitement corrélée au montant de subven
 <!-- tableau id=p020-t251 pages=20 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 01 – Développement et transfert | 0 | 67 855 600 | 67 855 600 | 0 |
@@ -431,7 +431,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p020-t395 pages=20 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 01 – Développement et transfert | 0 | 67 855 600 | 67 855 600 | 0 |
@@ -618,7 +618,7 @@ Les crédits de l’action 2 (30 000 € en AE = CP) financent les actions suppo
 <!-- tableau id=p026-t188 pages=26 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 43 228 293 | 43 228 293 | 51 361 975 | 51 361 975 |
 | › Transferts | 43 228 293 | 43 228 293 | 51 361 975 | 51 361 975 |
@@ -827,7 +827,7 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 <!-- tableau id=p036-t251 pages=36 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 01 – Recherche appliquée et innovation | 0 | 77 570 000 | 77 570 000 | 0 |
@@ -843,7 +843,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p036-t395 pages=36 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 01 – Recherche appliquée et innovation | 0 | 77 570 000 | 77 570 000 | 0 |
@@ -1089,7 +1089,7 @@ Le maintien des crédits de la fonction support à 500 000 € en AE = CP permet
 <!-- tableau id=p043-t188 pages=43 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | FranceAgriMer (P149) | 22 981 876 | 18 214 595 | 45 900 000 | 39 015 000 |
 | › Transferts | 22 981 876 | 18 214 595 | 45 900 000 | 39 015 000 |

@@ -9312,7 +9312,7 @@ Le projet OPER@ (Outil de pilotage et de rémunération en EPLE)(ex- SI Paie en 
 <!-- tableau id=p285-t326 pages=285 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) › a | Coût révisé du projet (M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet (M€) a | Coût révisé du projet (M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Schéma pluriannuel de stratégie immobilière – SPSI / Administration centrale du MEN | 2008 | 6 | 10 | 27,8 | 22 | - 5,8 |
 | Réhabilitation du site de Descartes | 2009 | 5 | 13 | 16,5 | 24,4 | 7,9 |
@@ -12594,7 +12594,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 <!-- tableau id=p366-t308 pages=366 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 › sur AE antérieures à 2019 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
 | 72 834 | 72 834 |  |  |  |
 | AE nouvelles pour 2019 | CP demandés sur AE nouvelles en 2019 | Estimation des CP 2020 sur AE nouvelles en 2019 | Estimation des CP 2021 sur AE nouvelles en 2019 | Estimation des CP au-delà de 2021 |

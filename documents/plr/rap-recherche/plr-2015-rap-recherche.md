@@ -914,7 +914,7 @@ Concernant les autres programmes de la mission, l’écart entre les dépenses c
 <!-- tableau id=p031-t163 pages=31-32 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 150 - Formations supérieures et recherche universitaire | 12 743 745 | 0 | \+1 328 234 | 14 071 979 | \+10,4 | 15 184 245 | -7,3 |
 | › 150_01 - Formation initiale et continue du baccalauréat à la licence | 2 876 111 | \+740 716 | \+1 823 809 | 5 440 636 | \+89,2 | 6 425 287 | -15,3 |
@@ -2073,7 +2073,7 @@ Les équipes de recherche des pays de l'Union et des pays associés se coordonne
 <!-- tableau id=p062-t138 pages=62 -->
 Historique des valeurs de l'indicateur :
 
-| Participations | 7e PCRD › (2007-2013) › actualisation 2009 | 7e PCRD › (2007-2013) › actualisation 2010 | 7e PCRD › (2007-2013) › actualisation 2011 | 7e PCRD › (2007-2013) › actualisation 2012 | 7e PCRD › (2007-2013) › actualisation 2013 | 7e PCRD › (2007-2013) › actualisation 2014 * | Progression › % |
+| Participations | 7e PCRD (2007-2013) › actualisation 2009 | 7e PCRD (2007-2013) › actualisation 2010 | 7e PCRD (2007-2013) › actualisation 2011 | 7e PCRD (2007-2013) › actualisation 2012 | 7e PCRD (2007-2013) › actualisation 2013 | 7e PCRD (2007-2013) › actualisation 2014 * | Progression › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Marie Curie) | 1,59 | 1,54 | 1,49 | 1,46 | 1,54 | 1,45 | -9 |
 | Nombre de participations des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Marie Curie) | 114 | 157 | 208 | 193 | 220 | 256 | 125 |
@@ -2081,7 +2081,7 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- tableau id=p062-t378 pages=62 -->
-| Coordination | 7e PCRD › (2007-2013) › actualisation 2009 | 7e PCRD › (2007-2013) › actualisation 2010 | 7e PCRD › (2007-2013) › actualisation 2011 | 7e PCRD › (2007-2013) › actualisation 2012 | 7e PCRD › (2007-2013) › actualisation 2013 | 7e PCRD › (2007-2013) › actualisation 2014 * | Progression › % |
+| Coordination | 7e PCRD (2007-2013) › actualisation 2009 | 7e PCRD (2007-2013) › actualisation 2010 | 7e PCRD (2007-2013) › actualisation 2011 | 7e PCRD (2007-2013) › actualisation 2012 | 7e PCRD (2007-2013) › actualisation 2013 | 7e PCRD (2007-2013) › actualisation 2014 * | Progression › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Curie) | 2,03 | 2,36 | 2,36 | 2,3 | 2,4 | 2,3 | 12 |
 | Nombre de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Curie) | 24 | 40 | 61 | 55 | 63 | 75 | 213 |
@@ -2846,7 +2846,7 @@ Trois mouvements de fongibilité asymétrique, pour un montant total de 81 070 7
 <!-- tableau id=p084-t322 pages=84 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 | Emplois (ETPT) |  | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 |  | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 | Emplois (ETPT) |  | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  | 2 |  | 3 |  |  | 4 |  | 5 |  | 5 - (3 + 4) |  |
 | Enseignants du 1er degré |  |  |  |  |  | 18 |  | 29 |  |  |  | 17 |  | -12 | 1 324 685 |
@@ -4083,7 +4083,7 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 <!-- tableau id=p115-t393 pages=115 -->
 VENTILATION DE LA DÉPENSE IMMOBILIÈRE
 
-|  | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Dépenses d’intervention › AE | Dépenses d’intervention › CP | Opérations financières › AE | Opérations financières › CP | TOTAL › exécution 2015 › AE | TOTAL › exécution 2015 › CP |
+|  | Fonctionnement › AE | Fonctionnement › CP | Investissement › AE | Investissement › CP | Dépenses d’intervention › AE | Dépenses d’intervention › CP | Opérations financières › AE | Opérations financières › CP | TOTAL exécution 2015 › AE | TOTAL exécution 2015 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | onstructions et 1er équipement CPER | 2,32 | 4,31 | 22,50 | 85,88 | -0,32 | 0,71 | 84,89 | 127,91 | 109,39 | 218,81 |
 | pérations hors CPER hors PPP | 0,46 | 10,99 | 0,37 | 1,57 | 0,00 | 0,00 | 16,58 | 16,75 | 17,41 | 29,31 |
@@ -7642,7 +7642,7 @@ Source Thomson Reuters, Web of Science, repérages par les établissements, ann�
 La présence de la science française au meilleur niveau international se manifeste principalement par sa capacité à publier dans les journaux internationaux les plus visibles pour les domaines couverts par les opérateurs du programme. Les réalisations enregistrées sur les sous-indicateurs de l’indicateur 1.1, qui mesurent la part mondiale et la part européenne des publications des opérateurs, sont en retrait par rapport aux valeurs cibles ambitieuses proposées initialement, mais dépassent les prévisions actualisées figurant au PAP 2016, dans un contexte où la position internationale de la France et de ses opérateurs dépend, au premier chef, de la dynamique de ses concurrents et partenaires. Certains pays à forte croissance économique et en émergence scientifique rapide, particulièrement la Chine, ont enregistré, ces dernières années, une évolution exceptionnelle de leurs résultats. Ainsi, s’agissant de l'espace mondial, on observe depuis plusieurs années la montée en puissance d’acteurs très dynamiques, (Chine, Inde, Corée, etc.) Cette concurrence exerce une pression sur tous les opérateurs des grands pays de tradition scientifique (États-Unis, Allemagne, Royaume-Uni, Japon...) – pays dont la part de publications est, comme celle de la France, en constante diminution depuis plusieurs années. Part mondiale de certains pays et évolution
 
 <!-- tableau id=p208-t572 pages=208 -->
-| Part mondiale (%) › de publications | 2010 | 2012 | évolution › 2012/2010 (%) | 2013 | évolution 2013/2010 › (%) | évolution 2013/2010 | 2014 | évolution › 2014/2010 › (%) |
+| Part mondiale (%) de publications | 2010 | 2012 | évolution › 2012/2010 (%) | 2013 | évolution 2013/2010 › (%) | évolution 2013/2010 | 2014 | évolution › 2014/2010 (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | France | 4,1 | 3,7 | -8 | 3,6 |  | -12 | 3,5 | -15 |
 | Allemagne | 5,5 | 5,2 | -6 | 5,0 |  | -10 | 4,9 | -12 |

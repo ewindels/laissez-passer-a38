@@ -2366,7 +2366,7 @@ Le premier indicateur présenté ci-après dans le PAP du programme 150 est déc
 <!-- tableau id=p068-t300 pages=68 -->
 Indicateur 1.1 - Pourcentage d'une classe d'âge titulaire d'un diplôme de l'enseignement supérieur par sexe :
 
-|  | unité de mesure | périodicité de mesure | 2009 › réalisé | 2012 › réalisé | 2013 › réalisé | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé | 2019 › réalisé |
+|  | unité de mesure | périodicité de mesure | 2009 réalisé | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | % | annuelle | 43,0 | 46,0 | 47,7 | 48,5 | 49,2 | 50,4 |  |  |  |
 | (hommes+femmes) |  |  |  |  |  |  |  |  | 51,3 | 52,9 | 53,3 |
@@ -2425,7 +2425,7 @@ DPT PROMOUVOIR L’ÉGALITÉ PROFESSIONNELLE ET L'AUTONOMISATION ÉCONOMIQUE
 <!-- tableau id=p070-t114 pages=70 -->
 DES FEMMES
 
-| ou profession in-termédiaire | unité de me-sure | périodicité de mesure | date d’interro-gation › à 30 mois | diplômés en 2016 › Hommes | diplômés en 2016 › Femmes | diplômés en 2016 › En-semble | diplômés en 2017 › Hommes | diplômés en 2017 › Femme s | diplômés en 2017 › En-semble | Diplômés en 2018 › Hommes | Diplômés en 2018 › Femme s | Diplômés en 2018 › Ensemble |
+| ou profession in-termédiaire | unité de me-sure | périodicité de mesure | date d’interro-gation à 30 mois | diplômés en 2016 › Hommes | diplômés en 2016 › Femmes | diplômés en 2016 › En-semble | diplômés en 2017 › Hommes | diplômés en 2017 › Femme s | diplômés en 2017 › En-semble | Diplômés en 2018 › Hommes | Diplômés en 2018 › Femme s | Diplômés en 2018 › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ….dont occupant un emploi stable | % | annuelle | Insertion à 30 mois | 82% | 73% | 77% | 82% | 74% | 77% |  |  |  |
 | SSI 5 « Insertion des jeunes diplô-més titulaires de Doctorat » (2) | % | biennale | Insertion à 3 ans |  |  |  |  |  |  |  |  |  |

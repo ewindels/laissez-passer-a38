@@ -446,7 +446,7 @@ Dans l'enseignement agricole, l'Éducation Socio-Culturelle (ESC), créée par E
 <!-- tableau id=p013-t162 pages=13 -->
 Chapitre 3. Le ministère des Armées
 
-| (en millions d'euros) |  |  | 2017 › (crédits exécutés) › AE | 2017 › (crédits exécutés) › CP | (crédits › AE | 2018 › ouverts en LFI) | 2018 › ouverts en LFI) › CP | 2019 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) |  |  | 2017 (crédits exécutés) › AE | 2017 (crédits exécutés) › CP | (crédits › AE | 2018 ouverts en LFI) | 2018 ouverts en LFI) › CP | 2019 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère des Armées |  |  | 63,16 | 62,53 | 71,07 |  | 78,42 | 68,16 | 85,24 |
 |  |  | Patrimoines | 61,25 | 60,80 | 68,61 |  | 75,96 | 65,92 | 83,12 |
@@ -1452,7 +1452,7 @@ Le programme soutient également le développement du Service Civique. Les missi
 <!-- tableau id=p049-t148 pages=49 -->
 Chapitre 8. Le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation
 
-| (en millions d'euros) | 2017 › (crédits exécutés) › AE | 2017 › (crédits exécutés) › CP | (crédits › AE | 2018 › ouverts en LFI) | 2018 › ouverts en LFI) › CP | 2019 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2017 (crédits exécutés) › AE | 2017 (crédits exécutés) › CP | (crédits › AE | 2018 ouverts en LFI) | 2018 ouverts en LFI) › CP | 2019 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation | 581,95 | 581,66 | 567,90 |  | 567,90 | 578,19 | 578,19 |
 | Patrimoines | 124,13 | 124,13 | 119,24 |  | 119,24 | 127,69 | 127,69 |
@@ -1593,7 +1593,7 @@ recherche et d’enseignement supérieur.  Le soutien aux actions spécifique
 <!-- tableau id=p054-t144 pages=54 -->
 Chapitre 9. Le ministère de l’Europe et des Affaires étrangères
 
-| (en millions d'euros) | 2017 › (crédits exécutés) › AE | 2017 › (crédits exécutés) › CP | (crédits › AE | 2018 › ouverts en LFI) | 2018 › ouverts en LFI) › CP | 2019 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2017 (crédits exécutés) › AE | 2017 (crédits exécutés) › CP | (crédits › AE | 2018 ouverts en LFI) | 2018 ouverts en LFI) › CP | 2019 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de l’Europe et des Affaires étrangères | 715,63 | 715,63 | 758,05 |  | 758,05 | 742,74 | 742,74 |
 | Patrimoines |  |  |  |  |  |  |  |
@@ -1830,7 +1830,7 @@ Le rapport rendu par Erik Orsenna en 2018 a rendu hommage à l’intense maillag
 <!-- tableau id=p061-t149 pages=61 -->
 Chapitre 11. Le ministère de la Justice
 
-| (en millions d'euros) | (crédits exécutés) › AE | 2017 › (crédits exécutés) | 2017 › (crédits exécutés) › CP | (crédits › AE | 2018 › ouverts | en LFI) › CP | (prévision › AE | 2019 › (prévision | PLF) › CP |
+| (en millions d'euros) | (crédits exécutés) › AE | 2017 (crédits exécutés) | 2017 (crédits exécutés) › CP | (crédits › AE | 2018 ouverts | en LFI) › CP | (prévision › AE | 2019 (prévision | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de la justice | 6,75 |  | 5,95 | 7,49 |  | 5,56 | 10,58 |  | 5,90 |
 | › Patrimoines | 1,36 |  | 1,00 | 3,25 |  | 1,31 | 6,34 |  | 1,65 |
@@ -1998,7 +1998,7 @@ Il est prévu de déléguer 59 000 € en CP aux travaux de rénovation de la Sa
 <!-- tableau id=p069-t148 pages=69 -->
 Chapitre 12. Le ministère des Outre-mer
 
-| (en millions d'euros) |  | (crédits exécutés) › AE | 2017 › (crédits exécutés) | 2017 › (crédits exécutés) › CP | (crédits › AE | 2018 › ouverts | en LFI) › CP | (prévision › AE | 2019 › (prévision | PLF) › CP |
+| (en millions d'euros) |  | (crédits exécutés) › AE | 2017 (crédits exécutés) | 2017 (crédits exécutés) › CP | (crédits › AE | 2018 ouverts | en LFI) › CP | (prévision › AE | 2019 (prévision | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère des Outre-mer |  | 2,15 |  | 13,11 | 4,48 |  | 7,77 | 2,81 |  | 5,90 |
 | › | Patrimoines | 0,54 |  | 11,44 | 2,84 |  | 6,22 | 2,72 |  | 5,76 |
@@ -2123,7 +2123,7 @@ Enfin, le ministère des Outre-mer participe au Salon du livre (213 738 € en A
 <!-- tableau id=p073-t144 pages=73 -->
 Chapitre 13. Les services du Premier ministre
 
-| (en millions d'euros) | (crédits exécutés) › AE | 2017 › (crédits exécutés) | 2017 › (crédits exécutés) › CP | (crédits › AE | 2018 › ouverts | en LFI) › CP | (prévision › AE | 2019 › (prévision | PLF) › CP |
+| (en millions d'euros) | (crédits exécutés) › AE | 2017 (crédits exécutés) | 2017 (crédits exécutés) › CP | (crédits › AE | 2018 ouverts | en LFI) › CP | (prévision › AE | 2019 (prévision | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services du Premier ministre | 4,36 |  | 3,40 | 0,59 |  | 3,28 | 6,57 |  | 4,69 |
 | › Patrimoines | 4,18 |  | 3,22 | 0,34 |  | 3,03 | 6,32 |  | 4,44 |
@@ -2217,7 +2217,7 @@ Les enjeux de l’égalité entre les femmes et les hommes sont essentiels à la
 <!-- tableau id=p076-t149 pages=76 -->
 Chapitre 14. Le ministère des Sports
 
-| (en millions d'euros) | 2017 › (crédits exécutés) › AE | 2017 › (crédits exécutés) › CP | (crédits › AE | 2018 › ouverts | en LFI) › CP | 2019 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2017 (crédits exécutés) › AE | 2017 (crédits exécutés) › CP | (crédits › AE | 2018 ouverts | en LFI) › CP | 2019 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère des Sports | 2,56 | 2,56 | 2,91 |  | 2,91 | 2,94 | 2,94 |
 | › Patrimoines | 2,56 | 2,56 | 2,91 |  | 2,91 | 2,94 | 2,94 |
@@ -2274,7 +2274,7 @@ Un contrat d’objectifs et de performance, couvrant la période 2015-2018, a é
 <!-- tableau id=p078-t149 pages=78 -->
 Chapitre 15. Le ministère de la Transition écologique et solidaire
 
-| (en millions d'euros) | 2017 › (crédits exécutés) › AE | 2017 › (crédits exécutés) › CP | (crédits › AE | 2018 › ouverts | en LFI) › CP | 2019 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2017 (crédits exécutés) › AE | 2017 (crédits exécutés) › CP | (crédits › AE | 2018 ouverts | en LFI) › CP | 2019 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de la Transition écologique et solidaire | 6,19 | 5,39 | 7,49 |  | 7,49 | 7,47 | 7,47 |
 | › Patrimoines | 5,92 | 5,13 | 7,16 |  | 7,16 | 7,21 | 7,21 |
@@ -2448,7 +2448,7 @@ Deuxième partie : Les crédits du compte de concours financiers « Avances à l
 <!-- /tableau -->
 
 <!-- tableau id=p085-t328 pages=85 -->
-| Par missions et programmes (en millions d’euros TTC) | 2017 › (crédits exécutés) AE CP | 2017 › (crédits exécutés) AE CP | 2018 › (crédits ouverts en LFI) AE CP | 2018 › (crédits ouverts en LFI) AE CP | 2019 › (prévision PLF) AE CP | 2019 › (prévision PLF) AE CP |
+| Par missions et programmes (en millions d’euros TTC) | 2017 (crédits exécutés) AE CP | 2017 (crédits exécutés) AE CP | 2018 (crédits ouverts en LFI) AE CP | 2018 (crédits ouverts en LFI) AE CP | 2019 (prévision PLF) AE CP | 2019 (prévision PLF) AE CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission « Avances à l’audiovisuel public » | 3 930,56 | 3 930,56 | 3 894,62 | 3 894,62 | 3 859,62 | 3 859,62 |
 | dont titre 2 |  |  |  |  |  |  |
@@ -2710,7 +2710,7 @@ Chapitre 2. Les dépenses fiscales
 <!-- entete-page: 98 Effort financier de l’État dans le domaine de la culture et de la communication PLF 2019 -->
 
 <!-- tableau id=p098-t115 pages=98 -->
-|  |  | Libellé | Libellé | Mission | Mission | Programme | Programme |  | Chiffrage › pour 2017 |  | Chiffrage › pour 2018 |  | Chiffrage › pour 2019 |
+|  |  | Libellé | Libellé | Mission | Mission | Programme | Programme |  | Chiffrage pour 2017 |  | Chiffrage pour 2018 |  | Chiffrage pour 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 320135 |  | Crédit d’impôt pour les entreprises de jeux vidéos |  | Culture |  | Création |  | 13 |  | nc |  | nc |
 |  | 320142 |  | Crédit d'impôt spectacle vivant |  | Cultre |  | Création |  | 10 |  | nc |  | nc |

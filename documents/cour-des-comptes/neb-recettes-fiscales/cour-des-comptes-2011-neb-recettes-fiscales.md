@@ -1261,7 +1261,7 @@ Cet écart est presque exclusivement imputable aux mesures prises après la LFI 
 <!-- tableau id=p042-t216 pages=42 -->
 Les encaissements de l’IS par acompte
 
-|  | Versement de solde | Versement de solde | Total | Acompte de décembre › Total | Acompte de décembre › dont 5e › acompte | Acompte de décembre › dont › autolimitation | Total acomptes | Total acomptes | Total | R&D › Total | R&D › dont › REIS | Total IS net pur | Total IS net pur | Total IS net total) | Total IS net total) |
+|  | Versement de solde | Versement de solde | Total | Acompte de décembre › Total | Acompte de décembre › dont 5e acompte | Acompte de décembre › dont autolimitation | Total acomptes | Total acomptes | Total | R&D › Total | R&D › dont › REIS | Total IS net pur | Total IS net pur | Total IS net total) | Total IS net total) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2007 |  | 12,9 |  | 13,6 | 3,3 | -0,7 |  | 47,5 |  | 12,1 | 11,7 |  | 48,3 |  | 50,8 |
 | 2008 |  | 13,7 |  | 10,1 | 1 | -3 |  | 46,7 |  | 13,3 | 11,1 |  | 47,1 |  | 49,2 |

@@ -299,7 +299,7 @@ Par rapport au PLF 2017, il est à noter une légère évolution dans le calcul 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p017-t332 pages=17 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P180 – Presse et médias | 284 904 |  | \+6 920 | 291 823 | \+2,4 % |
 | › P180_01 – Relations financières avec l'AFP | 131 476 |  | \+168 | 131 645 | \+0,1 % |
@@ -980,7 +980,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 <!-- tableau id=p039-t307 pages=39 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 › sur AE antérieures à 2018 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
 | 36 822 905 | 16 942 880 | 9 078 029 | 5 159 644 | 5 642 352 |
 | AE nouvelles pour 2018 | CP demandés sur AE nouvelles en 2018 | Estimation des CP 2019 sur AE nouvelles en 2018 | Estimation des CP 2020 sur AE nouvelles en 2018 | Estimation des CP au-delà de 2020 |
@@ -1946,7 +1946,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 <!-- tableau id=p069-t307 pages=69 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 › sur AE antérieures à 2018 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
 | 58 409 333 | 20 889 702 | 19 390 217 | 15 890 217 | 2 239 197 |
 | AE nouvelles pour 2018 | CP demandés sur AE nouvelles en 2018 | Estimation des CP 2019 sur AE nouvelles en 2018 | Estimation des CP 2020 sur AE nouvelles en 2018 | Estimation des CP au-delà de 2020 |

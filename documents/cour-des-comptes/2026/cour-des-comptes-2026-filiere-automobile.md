@@ -2147,7 +2147,7 @@ Au départ, le compte d’affectation spéciale Aides à l’acquisition de véh
 <!-- tableau id=p109-t394 pages=109 -->
 Tableau n° 21 : montants versés (M€) et nombre de bénéficiaires du bonus écologique, du leasing social et de la prime à la conversion
 
-| année › dispositif | 2018 › bénéficiaires | 2018 › montant | 2019 › bénéficiaires | 2019 › montant | 2020 › bénéficiaires | 2020 › montant | 2021 › bénéficiaires | 2021 › Montant | 2022 › bénéficiaires | 2022 › montant | 2023 › Bénéficiaires | 2023 › montant | 2024 › bénéficiaires | 2024 › montant | 16/06/2025 Bonus au › bénéficiaires | 16/06/2025 Bonus au › montant |
+| année dispositif | 2018 › bénéficiaires | 2018 › montant | 2019 › bénéficiaires | 2019 › montant | 2020 › bénéficiaires | 2020 › montant | 2021 › bénéficiaires | 2021 › Montant | 2022 › bénéficiaires | 2022 › montant | 2023 › Bénéficiaires | 2023 › montant | 2024 › bénéficiaires | 2024 › montant | 16/06/2025 Bonus au › bénéficiaires | 16/06/2025 Bonus au › montant |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | bonus | 33 366 | 177,8 | 43 741 | 261,1 | 96205 | 538,3 | 239068 | 1 016 | 270204 | 1 053,1 | 278099 | 1 195, | 234396 | 1 184,6 | 51048 | 220,7 |
 | prime à la conversion |  | 363,5 | 366 500 | 797,6 | 183 484 | 525,9 | 112 155 | 282,1 | 89 310 | 234,3 | 67 987 | 205,1 | 48 892 | 162 | 7 196 | 24,7 |

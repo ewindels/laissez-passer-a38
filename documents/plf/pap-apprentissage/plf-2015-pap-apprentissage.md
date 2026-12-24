@@ -282,7 +282,7 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- tableau id=p016-t254 pages=16 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 03 | Répartition régionale de la ressource consacrée au développement de l’apprentissage | 1 397 823 400 |  |
 |  | (nouveau) |  |  |
@@ -294,7 +294,7 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- tableau id=p016-t396 pages=16 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 03 | Répartition régionale de la ressource consacrée au développement de l’apprentissage | 1 397 823 400 |  |
 |  | (nouveau) |  |  |
@@ -311,7 +311,7 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- tableau id=p017-t255 pages=17 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 60 000 000 |  |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage | 430 773 990 |  |
@@ -323,7 +323,7 @@ Ce programme a pour objet de procéder, en complément de la fraction de TICPE, 
 <!-- tableau id=p017-t409 pages=17 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Péréquation des disparités de la taxe d’apprentissage | 60 000 000 |  |
 | 02 | Compensation au titre des compétences transférées aux régions en matière d’apprentissage | 430 773 990 |  |
@@ -379,7 +379,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p020-t313 pages=20 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 |  |  |  |
 | AE nouvelles pour 2015 | CP demandés sur AE nouvelles en 2015 | Estimation des CP 2016 sur AE nouvelles en 2015 | Estimation des CP 2017 sur AE nouvelles en 2015 | Estimation des CP au-delà de 2017 |
@@ -393,7 +393,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p020-t535 pages=20 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -519,7 +519,7 @@ Ces prévisions et cibles tiennent compte de l’objectif fixé dans le pacte de
 <!-- tableau id=p026-t254 pages=26 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage | 92 906 600 |  |
 |  | (nouveau) |  |  |
@@ -531,7 +531,7 @@ Ces prévisions et cibles tiennent compte de l’objectif fixé dans le pacte de
 <!-- tableau id=p026-t404 pages=26 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage | 92 906 600 |  |
 |  | (nouveau) |  |  |

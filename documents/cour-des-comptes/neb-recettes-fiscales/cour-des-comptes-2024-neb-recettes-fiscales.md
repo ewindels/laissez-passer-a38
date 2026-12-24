@@ -781,7 +781,7 @@ DES RECETTES FISCALES NETTES DE NOUVEAU TRÈS ÉLOIGNÉES DES PRÉVISIONS
 <!-- tableau id=p033-t151 pages=33-34 -->
 Tableau n° 7 :  décomposition de l’écart entre l’exécution et les prévisions de la LFI pour 2024 (en Md€, sauf indication contraire)
 
-|  | 2024 LFI 2024 (a) | 2024 Exécution (b) | Écart 2024 (c) = b - a | Écart 2024 › (c) en › valeur › absolue › rapporté à | Effet de la déviation 2023 (écart entre exécuté et révisé pour 2023) (d) | Écart 2024 hors déviation 2023 (e) = c - d |
+|  | 2024 LFI 2024 (a) | 2024 Exécution (b) | Écart 2024 (c) = b - a | Écart 2024 (c) en valeur absolue rapporté à | Effet de la déviation 2023 (écart entre exécuté et révisé pour 2023) (d) | Écart 2024 hors déviation 2023 (e) = c - d |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | l’exécution |  |  |
 |  |  |  |  | 2024 (b) |  |  |
@@ -876,7 +876,7 @@ L’écart supplémentaire enregistré en 2024 s’élève à - 13,6 Md€. Il s
 <!-- tableau id=p036-t151 pages=36 -->
 en Md€
 
-|  | Écart 2024 hors déviation 2023 (e) | Effet de la révision › des mesures › nouvelles, de › périmètre et de › transfert (h) | Effet de la révision de la croissance spontanée (i) = e - h |
+|  | Écart 2024 hors déviation 2023 (e) | Effet de la révision des mesures nouvelles, de périmètre et de transfert (h) | Effet de la révision de la croissance spontanée (i) = e - h |
 | --- | --- | --- | --- |
 | Impôt sur le revenu | -3,3 | 0,7 | -3,9 |
 | Impôt sur les sociétés | -10,2 | 0,0 | -10,2 |

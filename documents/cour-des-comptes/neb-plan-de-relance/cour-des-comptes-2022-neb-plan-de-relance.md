@@ -2237,7 +2237,7 @@ La Cour formule la recommandation suivante :
 <!-- tableau id=p084-t148 pages=84 -->
 Annexe n° 1. principaux opérateurs concourant à la mise en œuvre des mesures du programme 362
 
-| En M€ | Enveloppe actualisée à fin 2022 |  | Part des crédits › transférés aux › opérateurs (est.) | Détails des montants transférés aux principaux opérateurs (est.) | Détails des montants transférés aux principaux opérateurs (est.) |
+| En M€ | Enveloppe actualisée à fin 2022 |  | Part des crédits transférés aux opérateurs (est.) | Détails des montants transférés aux principaux opérateurs (est.) | Détails des montants transférés aux principaux opérateurs (est.) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Rénovation énergétique | 6341,0 | 33 % |  | 1 984 | ANAH |
 | + |  |  |  | 86 | ADEME |
@@ -2453,7 +2453,7 @@ ANNEXES
 <!-- tableau id=p091-t119 pages=91 -->
 Annexe n° 6. Taux de consommation des briques de la mission Plan de relance sur la période 2021-2022 (en M€)
 
-| Num. programm e | Montants en M€ › Num. programm e | Montants en M€ › Programme | Montants en M€ › Programme | Montants en M€ › Brique | Montants en M€ › Brique | Ressources AE 2021-2022 |  |  | AE › consommées › 2021-2022 › (dont | Taux consommation AE 2021-2022 | Ressource s CP 2021-2022 |  | CP › consommées › 2021-2022 › (dont | Taux consommation CP 2021-2022 |
+| Num. programm e | Montants en M€ › Num. programm e | Montants en M€ › Programme | Montants en M€ › Programme | Montants en M€ › Brique | Montants en M€ › Brique | Ressources AE 2021-2022 |  |  | AE consommées › 2021-2022 (dont | Taux consommation AE 2021-2022 | Ressource s CP 2021-2022 |  | CP consommées › 2021-2022 (dont | Taux consommation CP 2021-2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  | transferts) |  |  |  | transferts) |  |
 | 362 |  | Écologie |  |  | Rénovation énergétique - AAP | 1 345 |  | 1 578 |  | 117% | 926 | 788 |  | 85% |

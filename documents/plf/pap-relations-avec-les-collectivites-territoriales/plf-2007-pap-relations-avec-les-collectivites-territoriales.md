@@ -105,7 +105,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Concours financiers aux communes et |  | Ministre de l’intérieur et de l’aménagement | 727 440 521 |  | 656 753 521 |  |  |  |
 |  | groupements de communes |  | du territoire |  |  |  |  |  |  |
@@ -121,7 +121,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 119 | Concours financiers aux communes et groupements de communes | 792 006 832 | 727 440 521 |  | 723 672 832 | 656 753 521 |  |
 | › 01 | Soutien aux projets des communes et groupements de communes | 584 481 000 | 600 815 000 |  | 516 147 000 | 530 128 000 |  |
@@ -421,7 +421,7 @@ Précisions méthodologiques : Sources des données : Préfectures. Explications
 <!-- tableau id=p023-t221 pages=23 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes |  | 600 815 000 | 600 815 000 |  | 530 128 000 | 530 128 000 |
 | 02 | Dotation générale de décentralisation |  | 126 625 521 | 126 625 521 |  | 126 625 521 | 126 625 521 |
@@ -1078,7 +1078,7 @@ Cette action reprend une partie des dotations destinées à compenser les charge
 <!-- tableau id=p053-t221 pages=53 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des régions |  | 658 917 000 | 658 917 000 |  | 642 482 000 | 642 482 000 |
 | 02 | Dotation générale de décentralisation |  | 788 542 165 | 788 542 165 |  | 788 542 165 | 788 542 165 |
@@ -1578,7 +1578,7 @@ Précisions méthodologiques : Sources des données : mode de collecte des donn�
 <!-- tableau id=p071-t221 pages=71 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales |  | 15 200 000 | 15 200 000 |  | 6 200 000 | 6 200 000 |
 | 02 | Administration des relations avec les collectivités territoriales | 8 405 610 | 2 670 145 | 11 075 755 | 8 405 610 | 2 670 145 | 11 075 755 |
@@ -1591,7 +1591,7 @@ Précisions méthodologiques : Sources des données : mode de collecte des donn�
 <!-- tableau id=p071-t418 pages=71 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs |  | 153 |  | 168 |  | \+15 | 8 220 583 |
 | Personnels techniques |  | 5 |  | 5 |  | 0 | 185 027 |
@@ -1949,7 +1949,7 @@ DE L’INTÉRIEUR
 <!-- tableau id=p082-t171 pages=82 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aides exceptionnelles aux collectivités territoriales | 6 200 000 |  |  |  |  |  | \+6 200 000 |  | \+139 401 750 |  |
 | Administration des relations avec les collectivités territoriales | 11 656 132 |  |  |  | \+663 865 |  | \+12 319 997 |  | \+19 570 434 |  |
@@ -2215,7 +2215,7 @@ Précisions méthodologiques : La méthodologie appliquée est celle retenue par
 ## EFFORT FINANCIER DE L’ÉTAT EN FAVEUR DES COLLECTIVITÉS LOCALES
 
 <!-- tableau id=p095-t169 pages=95 -->
-|  | Crédits de paiement (en milliers d’euros) › Prévision › d’exécution › 2006 | Crédits de paiement (en milliers d’euros) › PLF › pour › 2007 |
+|  | Crédits de paiement (en milliers d’euros) › Prévision d’exécution › 2006 | Crédits de paiement (en milliers d’euros) › PLF pour 2007 |
 | --- | --- | --- |
 | Dotations sous enveloppe |  |  |
 | › Prélèvements sur les recettes de l’État : |  |  |
@@ -2310,7 +2310,7 @@ L’article 120 de la loi n° 84-1208 du 29 décembre 1984 portant loi de financ
 <!-- tableau id=p097-t524 pages=97-98 -->
 TAXES SUR LES CERTIFICATS D'IMMATRICULATION DES VÉHICULES [OU CARTES GRISES] (2 )
 
-| Régions (et départements) › pour 2005 | Rendement effectif › pour 2005 |
+| Régions (et départements) pour 2005 | Rendement effectif pour 2005 |
 | --- | --- |
 | France métropolitaine |  |
 | › Alsace (Bas-Rhin, Haut-Rhin) | 47.719.230 |

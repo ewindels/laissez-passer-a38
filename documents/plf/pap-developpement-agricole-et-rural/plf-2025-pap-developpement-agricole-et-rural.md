@@ -243,7 +243,7 @@ La mission « Développement agricole et rural » a pour objectif de favoriser e
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p015-t169 pages=15 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 775 – Développement et transfert en agriculture | LFI 2024 | 67 930 000 |  |  | 67 930 000 |  |  |
 | + | PLF 2025 | 67 930 000 |  |  | 67 930 000 |  |  |
@@ -610,7 +610,7 @@ Les crédits de cette sous-action (74 400 € en AE = CP) financent les actions 
 <!-- tableau id=p028-t199 pages=28 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 41 931 708 | 41 931 708 | 43 228 293 | 43 228 293 |
 | › Transferts | 41 931 708 | 41 931 708 | 43 228 293 | 43 228 293 |
@@ -1077,7 +1077,7 @@ Le maintien des crédits de la fonction support à 500 000 € en AE = CP permet
 <!-- tableau id=p045-t199 pages=45 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | FranceAgriMer (P149) | 18 400 000 | 15 640 000 | 22 981 876 | 18 214 595 |
 | › Transferts | 18 400 000 | 15 640 000 | 22 981 876 | 18 214 595 |

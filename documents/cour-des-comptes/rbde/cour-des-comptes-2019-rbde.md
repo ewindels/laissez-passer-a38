@@ -3944,7 +3944,7 @@ ANNEXES 195
 <!-- tableau id=p196-t223 pages=196 -->
 Annexe n° 12 : suivi des recommandations des RBDE pour 2017 et 2018
 
-| Numéro 2018 (n°2017) | Recommandation |  | Appréciation › RBDE pour › 2018 du › degré de › mise en |  | Appréciation › RBDE pour › 2019 du › degré de › mise en |
+| Numéro 2018 (n°2017) | Recommandation |  | Appréciation › RBDE pour 2018 du degré de mise en |  | Appréciation › RBDE pour 2019 du degré de mise en |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | œuvre |  | œuvre |
 |  | Sur les résultats |  |  |  |  |
@@ -3963,7 +3963,7 @@ Annexe n° 12 : suivi des recommandations des RBDE pour 2017 et 2018
 <!-- tableau id=p197-t176 pages=197-198 -->
 ANNEXES 197
 
-| Numéro 2018 (n°2017) | Recommandation |  | Appréciation › RBDE pour › 2018 du › degré de › mise en |  | Appréciation › RBDE pour › 2019 du › degré de › mise en |
+| Numéro 2018 (n°2017) | Recommandation |  | Appréciation › RBDE pour 2018 du degré de mise en |  | Appréciation › RBDE pour 2019 du degré de mise en |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | œuvre |  | œuvre |
 | › 7 (n° 4) | À l’image de la charte de budgétisation qui s’applique aux dépenses budgétaires sous norme, formaliser des règles précises de définition et de modification du périmètre des dépenses fiscales soumises au plafond de la LPFP (recommandation reformulée). | Non mise en œuvre |  | Non mise en œuvre |  |

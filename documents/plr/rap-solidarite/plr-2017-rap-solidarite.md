@@ -469,7 +469,7 @@ Il convient de rappeler que seule la moitié des dépenses du programme 124 a é
 <!-- tableau id=p018-t163 pages=18 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | 1 470 334 |  | -754 787 | 715 547 | -51,3 % | 772 831 | -7,4 % |
 | › 124_10 – Fonctionnement des services | 16 594 |  | -14 803 | 1 791 | -89,2 % | 1 859 | -3,7 % |

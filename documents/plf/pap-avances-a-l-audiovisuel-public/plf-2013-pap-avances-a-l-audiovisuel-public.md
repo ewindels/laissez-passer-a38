@@ -2265,7 +2265,7 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 <!-- tableau id=p069-t254 pages=69 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 169 243 179 |  |
 | Total |  | 169 243 179 |  |
@@ -2276,7 +2276,7 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 <!-- tableau id=p069-t387 pages=69 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 169 243 179 |  |
 | Total |  | 169 243 179 |  |
@@ -2292,7 +2292,7 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 <!-- tableau id=p070-t255 pages=70 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 169 243 179 |  |
 | Total |  | 169 243 179 |  |
@@ -2303,7 +2303,7 @@ Les objectifs et indicateurs de performance relatifs à l'AEF fusionnée et à T
 <!-- tableau id=p070-t387 pages=70 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 169 243 179 |  |
 | Total |  | 169 243 179 |  |

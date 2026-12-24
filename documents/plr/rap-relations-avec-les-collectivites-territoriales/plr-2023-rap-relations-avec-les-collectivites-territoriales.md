@@ -788,7 +788,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p028-t254 pages=28 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI |  | 1 864 538 930 | 1 864 538 930 |  | 1 741 842 730 | 1 741 842 730 |
 | + | Consommation |  | 1 970 753 162 | 1 970 753 162 |  | 1 763 258 888 | 1 763 258 888 |
@@ -1318,7 +1318,7 @@ L’écart entre le suivi DGCL et les données Chorus sur les AE est de 9,8 M€
 <!-- tableau id=p043-t199 pages=43 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) |  | 115 935 |  |  |  | 184 065 |
 | › Transferts |  | 115 935 |  |  |  | 184 065 |
@@ -1621,7 +1621,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p053-t254 pages=53 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Aides exceptionnelles aux collectivités territoriales | Prévision LFI |  | 99 500 000 | 99 500 000 |  | 143 908 563 | 143 908 563 |
 | + | Consommation |  | 78 588 556 | 78 588 556 |  | 135 793 169 | 135 793 169 |

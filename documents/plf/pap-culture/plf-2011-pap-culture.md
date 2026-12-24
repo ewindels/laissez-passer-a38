@@ -1379,7 +1379,7 @@ Total des crédits de paiement pour ce programme
 <!-- tableau id=p051-t173 pages=51 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 953 259 226 |  |  | 862 299 638 |  |
 |  | 953 259 226 |  |  | 862 299 638 |  |
@@ -2459,7 +2459,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p076-t423 pages=76 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -2486,7 +2486,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 175 Patrimoines 77 -->
 
 <!-- tableau id=p077-t113 pages=77 -->
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats aidés | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats aidés | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond |  |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -4267,7 +4267,7 @@ Patrimoine archéologique
 <!-- tableau id=p118-t171 pages=118 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Patrimoine monumental (libellé modifié) | 387 143 918 | \+3 654 739 | \+168 498 457 | 559 297 114 | 606 748 782 |
 | Architecture | 25 548 439 |  | \+81 787 734 | 107 336 173 | 49 261 385 |
@@ -4470,7 +4470,7 @@ Dans le domaine du marché de l’art, l’enjeu est d’achever et d’évaluer
 <!-- tableau id=p127-t254 pages=127 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 295 128 327 | 21 900 000 | 364 430 674 | 681 459 001 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 17 816 806 | 17 050 000 | 36 810 000 | 71 676 806 | 350 000 |
@@ -4482,7 +4482,7 @@ Dans le domaine du marché de l’art, l’enjeu est d’achever et d’évaluer
 <!-- tableau id=p127-t416 pages=127 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 293 128 327 | 7 800 000 | 362 430 674 | 663 359 001 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 17 816 806 | 18 130 000 | 37 560 000 | 73 506 806 | 350 000 |
@@ -4499,7 +4499,7 @@ Dans le domaine du marché de l’art, l’enjeu est d’achever et d’évaluer
 <!-- tableau id=p128-t255 pages=128 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 291 652 948 | 6 732 000 | 364 051 770 | 662 436 718 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 16 578 688 | 5 557 000 | 37 920 500 | 60 056 188 | 350 000 |
@@ -4511,7 +4511,7 @@ Dans le domaine du marché de l’art, l’enjeu est d’achever et d’évaluer
 <!-- tableau id=p128-t417 pages=128 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 291 652 948 | 5 580 000 | 369 258 606 | 666 491 554 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 16 578 688 | 5 317 000 | 35 169 664 | 57 065 352 | 350 000 |
@@ -5020,7 +5020,7 @@ Le rappel du montant initial des CPER 2007-2013 de l’action 2 comprend 120.000
 <!-- tableau id=p147-t173 pages=147 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 833 241 528 |  |  | 726 039 324 |  |
 |  | 833 241 528 |  |  | 726 039 324 |  |
@@ -5722,7 +5722,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p168-t423 pages=168 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -7162,7 +7162,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p202-t171 pages=202 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 663 359 001 |  | \+28 470 537 | 691 829 538 | 701 064 477 |
 | Soutien à la création, à la production et à la diffusion des arts plastiques | 73 856 806 |  | \+40 393 440 | 114 250 246 | 100 675 358 |
@@ -8292,7 +8292,7 @@ Total des crédits de paiement pour ce programme
 <!-- tableau id=p242-t173 pages=242 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 139 627 622 |  |  | 1 111 619 930 |  |
 |  | 510 735 784 |  |  | 482 728 092 |  |
@@ -9082,7 +9082,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p264-t423 pages=264-265 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -10627,7 +10627,7 @@ BUDGET, COMPTES PUBLICS ET RÉFORME DE L'ÉTAT
 <!-- tableau id=p297-t171 pages=297 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 230 861 227 | \+135 115 235 | \+1 213 557 | 367 190 019 | 370 395 515 |
 | Soutien à l’éducation artistique et culturelle | 31 424 643 | \+5 309 754 | \+36 634 | 36 771 031 | 39 741 419 |

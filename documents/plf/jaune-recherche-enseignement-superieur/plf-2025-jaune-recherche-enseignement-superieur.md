@@ -2973,7 +2973,7 @@ CII – Crédit impôt innovation » à 359 M€ et le « CIC – Crédit impôt
 <!-- tableau id=p079-t179 pages=79 -->
 dépenses et créances afférentes selon le type de dépenses déclarées en 2021
 
-| Type de › dépens › es | Nombre › de › déclarants | Dépenses › déclarées › (en M€) | % des › dépense | Nombe › de › bénéficiair | Créance › (en M€) | % de › créance |
+| Type de dépens es | Nombre de déclarants | Dépenses déclarées › (en M€) | % des dépense | Nombe de bénéficiair | Créance › (en M€) | % de créance |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | s |  |  |  |
 | déclaré es |  |  |  | es |  |  |
@@ -3018,7 +3018,7 @@ Tableau 2a. Distribution des dépenses et de la créance afférentes au CIR-rech
 <!-- pied-page: la catégorie des grandes entreprises (GE) est constituée des entreprises qui ne sont pas classées dans les catégories précédentes. -->
 
 <!-- tableau id=p080-t115 pages=80 -->
-|  | recherche |  | CIR- › recherche |  |  |  |  |  |
+|  | recherche |  | CIR-recherche |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PME | 13 665 | 84% | 7 052 | 30% | 2 120 | 31% | 155 | 30% |
 | ETI | 2 211 | 14% | 6 098 | 26% | 1 831 | 27% | 828 | 30% |
@@ -3053,7 +3053,7 @@ Le CII ne concerne que les PME au sens communautaire et bénéficie, en 2021, à
 <!-- tableau id=p080-t583 pages=80 -->
 Tableau 2b. Distribution des dépenses et de la créance afférentes au CII par taille des bénéficiaires en 2021
 
-| Effectif › salarié de › l'entreprise | Nbre › d'entrepris › es › bénéficaire | % des | Dépens › es › déclarée | % des | Créance › (enM€) | % › De créance | Créance › Moyenne › par › bénéficiair | Ta › ux › m › oy |
+| Effectif salarié de l'entreprise | Nbre d'entrepris es bénéficaire | % des | Dépens es déclarée | % des | Créance (enM€) | % › De créance | Créance › Moyenne par bénéficiair | Ta ux m oy |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | bénéficiaire | s | entreprises | s (en | dépenses | CII |  | e | en |
 |  |  |  | M€) CII |  |  |  | (en |  |
@@ -3153,7 +3153,7 @@ Sur l’année 2021, le taux moyen du CIR-recherche, 29 % en France métropolita
 <!-- tableau id=p083-t403 pages=83 -->
 Tableau 3. Distribution régionale du CIR-recherche et du CII, en 2021
 
-|  | CIR-recherche › (répartitions %) › Dépenses | CIR-recherche › (répartitions %) › déclarées | CIR-recherche › (répartitions %) › Nombre de | CIR-recherche › (répartitions %) › bénéficiaires | CIR-recherche › (répartitions %) › Créance | CIR-recherche › (répartitions %) › Taux moyen | CIR-recherche › (répartitions %) › observé | CI innovation (CII) › (répartitions %) › Dépenses | CI innovation (CII) › (répartitions %) › déclarées | CI innovation (CII) › (répartitions %) › Nombre de | CI innovation (CII) › (répartitions %) › bénéficiaires | CI innovation (CII) › (répartitions %) › Créance | CI innovation (CII) › (répartitions %) › Taux moyen | CI innovation (CII) › (répartitions %) › observé |
+|  | CIR-recherche (répartitions %) › Dépenses | CIR-recherche (répartitions %) › déclarées | CIR-recherche (répartitions %) › Nombre de | CIR-recherche (répartitions %) › bénéficiaires | CIR-recherche (répartitions %) › Créance | CIR-recherche (répartitions %) › Taux moyen | CIR-recherche (répartitions %) › observé | CI innovation (CII) (répartitions %) › Dépenses | CI innovation (CII) (répartitions %) › déclarées | CI innovation (CII) (répartitions %) › Nombre de | CI innovation (CII) (répartitions %) › bénéficiaires | CI innovation (CII) (répartitions %) › Créance | CI innovation (CII) (répartitions %) › Taux moyen | CI innovation (CII) (répartitions %) › observé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régions |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › ÎLE-DE-FRANCE | 57,4 |  | 36,0 |  | 64,5 | 28 |  | 39,6 |  | 33,7 |  | 39,9 | 20 |  |
@@ -10056,7 +10056,7 @@ Sources : MESR-SIES et Insee (PIB).
 <!-- tableau id=p329-t127 pages=329 -->
 Principaux agrégats financiers de la R&D des entreprises par branche de recherche en 2022
 
-|  | Dépenses intérieures de R&D › en M€ en % du total | Dépenses extérieures de R&D › en M€ en % du total | Financements publics › en M€ | Financements publics › en % du total |
+|  | Dépenses intérieures de R&D en M€ en % du total | Dépenses extérieures de R&D en M€ en % du total | Financements publics › en M€ | Financements publics › en % du total |
 | --- | --- | --- | --- | --- |
 | Agriculture, sylviculture et pêche | 679 1,7 | 183 1,3 | 94 | 2,5 |
 | Industries extractives | 229 0,6 | 19 0,1 | 5 | 0,1 |

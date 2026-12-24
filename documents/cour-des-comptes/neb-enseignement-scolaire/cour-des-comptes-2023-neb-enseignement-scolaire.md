@@ -968,7 +968,7 @@ La dépense en heures supplémentaires25 s’est élevée à 1 569,9 M€ (hors 
 <!-- tableau id=p039-t138 pages=39 -->
 Tableau n° 18 :  les heures supplémentaires au MENJ
 
-| Heures | 2021 › Dépenses en M€* | 2021 › Évaluation des contingents | 2022 › Dépenses en M€* | 2022 › Évaluation des contingents | 2023 › Dépenses en M€* | 2023 › Évaluation des contingents | Évolution › des dépenses 2021/2023 |
+| Heures | 2021 › Dépenses en M€* | 2021 › Évaluation des contingents | 2022 › Dépenses en M€* | 2022 › Évaluation des contingents | 2023 › Dépenses en M€* | 2023 › Évaluation des contingents | Évolution des dépenses 2021/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | HSA | 1 053,76 | 737 381 | 1 087,22 | 753 036 | 1 136,05 | 763 181 | 7,8% |
 | HSE | 272,12 | 6 367 310 | 326,15 | 7 470 307 | 333,00 | 7 508 689 | 22,4% |
@@ -2191,7 +2191,7 @@ ANNEXES
 <!-- tableau id=p097-t161 pages=97 -->
 Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2022
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré de › mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2022 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Ne jamais anticiper de dégel de la réserve de précaution au stade des documents prévisionnels de gestion soumis au visa du CBCM. | Le MENJ fait valoir que le budget de la MIES est caractérisé par une forte rigidité de la dépense (92,7 % des crédits étant destinés à rémunérer les personnels, tandis qu’une part importante des crédits HT2 est destinée à couvrir des dépenses « obligatoires et inéluctables »). Dans ce contexte, le MENJ juge « difficile » de mettre en œuvre cette recommandation, soulignant toutefois avoir effectué « une gestion plus fluide et un pilotage au plus juste de la demande de dégel des crédits dans ce cadre de la fin de gestion ». Le MASA indique que cette recommandation a été mise en place. | Compte tenu du caractère récurrent de cette recommandation, et des difficultés objectives de mise en œuvre pour le MENJ, il est proposé de ne pas reconduire cette recommandation en 2023, tout en maintenant une observation en ce sens dans le corps du texte | Non mise en œuvre (MENJ) Mise en œuvre (MASA) |  |
 | 2 | Veiller à ce que les crédits de fonctionnement et de personnel ouverts pour la formation continue des enseignants soient pleinement utilisés. | Le MENJ fait valoir que ces crédits font l’objet d’un suivi mensuel. S’agissant du P139, l’intégralité des 40,7 M€ HT2 ouverts en LFI ont été consommés. S’agissant du P140, 8,7 M€ de CP HT2 (sur 26,5 M€ ouverts en LFI) n’ont pas été consommés, sans que le MENJ n’explique cette sous-consommation. S’agissant du P141, 7,8 M€ de CP HT2 (sur 35,6 M€ ouverts en LFI) n’ont pas été consommés. Le MENJ n’a pas spécifié le détail des crédits T2 consommés. | Si le taux de consommation des crédits HT2 a progressé, il apparait que celui des crédits T2 a quant à lui régressé. Le montant total de crédits non-consommés reste important dans un contexte où les besoins de formation des enseignants est affichée comme une priorité ministérielle. | Partiellement mise en œuvre |  |
@@ -2738,7 +2738,7 @@ ANNEXES
 119
 
 <!-- tableau id=p119-t114 pages=119 -->
-| Prog. | Titre | Code › fonds | Libellé | AE | CP |
+| Prog. | Titre | Code fonds | Libellé | AE | CP |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | Total P214 | 6 696 328 | 7 186 812 |
 | › | T2 | 1-2-00690 | PIA 4 / France 2030 : participation aux dépenses de personnel | 10 000 | 10 000 |

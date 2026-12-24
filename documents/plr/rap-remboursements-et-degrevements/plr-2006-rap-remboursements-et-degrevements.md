@@ -361,7 +361,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p020-t274 pages=20 -->
 LOI DE FINANCES RECTIFICATIVE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/12/2006 |  | 4 685 744 000 |  | 4 685 744 000 |  |  |  |  |
 <!-- /tableau -->
@@ -856,7 +856,7 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- tableau id=p040-t237 pages=40 -->
 PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › en 2006 (*) | Crédits de paiement › Consommés › en 2005 (*) | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › en 2006 (*) |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 6. Dépenses d’intervention |  | 13 490 000 000 | 12 742 703 673 |  | 13 490 000 000 | 12 742 703 673 |
 | › Transferts aux ménages |  | 3 521 000 000 |  |  | 3 521 000 000 |  |
@@ -892,7 +892,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p041-t274 pages=41 -->
 LOI DE FINANCES RECTIFICATIVE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/12/2006 |  |  |  |  |  | 646 000 000 |  | 646 000 000 |
 <!-- /tableau -->

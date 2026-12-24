@@ -182,7 +182,7 @@ La mission s’est concentrée sur les aides relevant des ministères listés da
 <!-- tableau id=p008-t130 pages=8 -->
 Tableau 1 : Répartition des aides aux entreprises entre cinq ministères en 2022
 
-| Ministère chargé › de l’économie et des | Nombre de dispositifs d'aides › Aides › budgétaires | Nombre de dispositifs d'aides › Aides › fiscales | Montant des dispositifs d'aides › Aides › budgétaires | Montant des dispositifs d'aides › Aides › fiscales |
+| Ministère chargé de l’économie et des | Nombre de dispositifs d'aides › Aides › budgétaires | Nombre de dispositifs d'aides › Aides › fiscales | Montant des dispositifs d'aides › Aides › budgétaires | Montant des dispositifs d'aides › Aides › fiscales |
 | --- | --- | --- | --- | --- |
 |  | 42 | 39 | 3,1 | 7,9 |
 | finances |  |  |  |  |
@@ -1276,7 +1276,7 @@ Tableau 1 : Comparaison des distributions par effectif des entreprises bénéfic
 <!-- tableau id=p041-t101 pages=41 -->
 des dépenses de recherche en 2021
 
-| Type d’entreprise | Nombre › d'entreprises › bénéficiaires | Nombre › d'entreprises › bénéficiaires | Dépenses › déclarées | Dépenses › déclarées | Créance | Créance | Taux moyen du CIR (en %) |
+| Type d’entreprise | Nombre d'entreprises bénéficiaires | Nombre d'entreprises bénéficiaires | Dépenses déclarées | Dépenses déclarées | Créance | Créance | Taux moyen du CIR (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Nombre | Part | (en M€) | Part | (en M€) | Part |  |
 | Petites et moyennes entreprises |  |  |  |  |  |  | 30,1 |
@@ -1739,7 +1739,7 @@ Les lois de finances rectificatives pour 2015 et 2016 ainsi que la loi de financ
 <!-- tableau id=p055-t591 pages=55 -->
 Tableau 1 : Tarifs réduits d’accise applicables aux biocarburants en 2022
 
-| Catégorie | Part › d’énergie | Matière première › principale | Produit | Génération | Numéro › de › dépense | Tarif réduit › en 2022 |
+| Catégorie | Part d’énergie | Matière première principale | Produit | Génération | Numéro de dépense | Tarif réduit en 2022 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | renouvelable |  |  |  |  | (€/MWh) |
 |  |  |  |  |  | fiscale |  |
@@ -1759,7 +1759,7 @@ Tableau 1 : Tarifs réduits d’accise applicables aux biocarburants en 2022
 <!-- pied-page: - 2 - -->
 
 <!-- tableau id=p056-t071 pages=56 -->
-| Catégorie | Part d’énergie renouvelable | Matière première › principale | Produit | Génération | Numéro › de › dépense › fiscale | Tarif réduit en 2022 (€/MWh) |
+| Catégorie | Part d’énergie renouvelable | Matière première principale | Produit | Génération | Numéro de dépense fiscale | Tarif réduit en 2022 (€/MWh) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Biogazoles | 90-100 % | Huiles végétales | B100 | 1G |  | 12,91 |
 |  |  | brutes |  |  | 800215 |  |
@@ -2279,7 +2279,7 @@ Pour bénéficier de l’aide, l’entreprise peut alternativement :
 <!-- tableau id=p069-t089 pages=69 -->
 Tableau 1 : Montant et nombre de bénéficiaires personnes morales de la prime à la conversion
 
-| Type de véhicule | Prime à la conversion › Nombre de véhicules › bénéficiaires | Prime à la conversion › Coût en 2023(en M€) | Évolution en 2024 |
+| Type de véhicule | Prime à la conversion › Nombre de véhicules bénéficiaires | Prime à la conversion › Coût en 2023(en M€) | Évolution en 2024 |
 | --- | --- | --- | --- |
 | Voitures particulières | 1 175 | 3 | Barème abaissé |
 | Camionnettes | 2 273 | 16 | Barème abaissé |
@@ -2460,7 +2460,7 @@ Le CIBS fixe sept tarifs d’accise en fonction du niveau d’électro-intensit�
 <!-- tableau id=p073-t418 pages=73 -->
 Tableau 1 : Tarifs réduits d’accise sur l’électricité pour les entreprises électro-intensives
 
-| Catégorie › d’entreprises | Consommations › prises en compte › pour l’application › du tarif réduit | Niveau minimal d’électro-intensité | Tarif réduit › (€/MWh) | Coût pour l’État en 2022 (en M€) |
+| Catégorie d’entreprises | Consommations prises en compte pour l’application du tarif réduit | Niveau minimal d’électro-intensité | Tarif réduit (€/MWh) | Coût pour l’État en 2022 (en M€) |
 | --- | --- | --- | --- | --- |
 | Entreprises exerçant une | Ensemble des | 0,5 % | 7,5 | 314 |
 | › | consommations | 3,375 % | 5 |  |
@@ -3016,7 +3016,7 @@ Tableau 2 : Correspondances entre les missions d’intérêt général et les pr
 <!-- tableau id=p091-t298 pages=91 -->
 « mission A - Appui aux entreprises » des CCI
 
-| Missions d’intérêt général › Entreprendre et transmettre › Accompagner la transition écologique des entreprises et le développement durable des territoires | Correspond à un › programme de la › mission A (O/N) › O | Programme(s) de la mission A correspondant(s) › Création transmission reprise › Développement durable et environnement |
+| Missions d’intérêt général › Entreprendre et transmettre › Accompagner la transition écologique des entreprises et le développement durable des territoires | Correspond à un programme de la mission A (O/N) › O | Programme(s) de la mission A correspondant(s) › Création transmission reprise › Développement durable et environnement |
 | --- | --- | --- |
 | Accompagner les entreprises dans leurs transitions numériques, économiques et en matière de ressources humaines | O | Développement commercial et financement |
 | › |  | Développement des réseaux et filières pour les entreprises |
@@ -3294,7 +3294,7 @@ Source : Article 1600 du code général des impôts ; article 55 de la loi de fi
 <!-- tableau id=p098-t346 pages=98 -->
 Tableau 6 : Les deux taxes affectées aux CCI composant la taxe pour frais de chambre (TFC)
 
-| Taxes | Source juridique | Champ › d’application | Taux en 2023 | Montant affecté aux CCI en 2023 (en M€) |
+| Taxes | Source juridique | Champ d’application | Taux en 2023 | Montant affecté aux CCI en 2023 (en M€) |
 | --- | --- | --- | --- | --- |
 | TACVAE | Article 1600 du code général des | Fraction de la CVAE Part de CFE ajouté au montant initial de CFE | 6,92 % | 245 |
 | TACFE | impôts |  | 0,89 %* | 280 |
@@ -3330,7 +3330,7 @@ En sommant la TFC et la TFCMA, on observe que les ressources affectées aux miss
 <!-- tableau id=p099-t140 pages=99 -->
 Tableau 7 : Décomposition des ressources des CMA en 2021
 
-| Ressources | Ressources | Ressources | Ressources | Montant (en M€) | Part dans le total des › ressources |
+| Ressources | Ressources | Ressources | Ressources | Montant (en M€) | Part dans le total des ressources |
 | --- | --- | --- | --- | --- | --- |
 | Produits | d’ exploitation | Subventions d’exploitation | État | 13 | 3 % |
 | › |  |  | Collectivités territoriales | 32 | 3 % |
@@ -4067,7 +4067,7 @@ En 2022, le déficit net pour le groupe La Poste s’est élevé à 254 M€ con
 <!-- pied-page: - 31 - -->
 
 <!-- tableau id=p117-t101 pages=117 -->
-|  | Coûts attribuables › (A) | Chiffre d’affaires éditeurs › (B) | Déficit commercial › (C)=(B)+(A) | Compensation budgétaire › (D) | Déficit net › (C)+(D) |
+|  | Coûts attribuables (A) | Chiffre d’affaires éditeurs (B) | Déficit commercial (C)=(B)+(A) | Compensation budgétaire (D) | Déficit net (C)+(D) |
 | --- | --- | --- | --- | --- | --- |
 | 2012 | -946 | 433 | -513 | 232 | -281 |
 | › 2013 | -952 | 428 | -524 | 217 | -308 |
@@ -5164,7 +5164,7 @@ Ces aides au fonctionnement et à l’investissement figurent dans des contrats 
 Le protocole pour la période 2023-2027 a été signé le jeudi 19 janvier. Il prolonge sur cinq ans les aides aux buralistes pour un montant programmée de 301 M€, soit une baisse de 77 M€ par rapport à l’ancien protocole. Les aides au fonctionnement diminuent et sont désormais réservées aux plus petits débitants (CA tabac de moins de 400 k€). Les aides à la diversification sont en hausse de 50 M€ alors que l’aide à la sécurité voit son enveloppe diminuer de près de 45 M€. Outre les aides prévues par ce protocole, il indique également une hausse du taux de remise nette de 0,20 points entre 2023 et 2025, passant ainsi de 8,15 % à 8,35 %.
 
 <!-- tableau id=p141-t191 pages=141 -->
-| Tableau 31 : Synthèse des évolutions entre le protocole 2018-2022 et par type d’aide (en M€) › Type d’aide | Tableau 31 : Synthèse des évolutions entre le protocole 2018-2022 et par type d’aide (en M€) › Exécution › 2018-2022 › (en M€) › Total | Tableau 31 : Synthèse des évolutions entre le protocole 2018-2022 et par type d’aide (en M€) › Exécution › 2018-2022 › (en M€) › Moyenne annuelle | Tableau 31 : Synthèse des évolutions entre le protocole 2018-2022 et par type d’aide (en M€) › Programmation › 2023-2027 › (en M€) › Moyenne Total annuelle | le protocole 2023-2027 | le protocole 2023-2027 › Evolution entre les › deux protocoles › (en M€) › Moyenne Total annuelle |
+| Tableau 31 : Synthèse des évolutions entre le protocole 2018-2022 et par type d’aide (en M€) › Type d’aide | Tableau 31 : Synthèse des évolutions entre le protocole 2018-2022 et par type d’aide (en M€) › Exécution › 2018-2022 › (en M€) › Total | Tableau 31 : Synthèse des évolutions entre le protocole 2018-2022 et par type d’aide (en M€) › Exécution › 2018-2022 › (en M€) › Moyenne annuelle | Tableau 31 : Synthèse des évolutions entre le protocole 2018-2022 et par type d’aide (en M€) › Programmation › 2023-2027 › (en M€) › Moyenne Total annuelle | le protocole 2023-2027 | le protocole 2023-2027 › Evolution entre les deux protocoles › (en M€) › Moyenne Total annuelle |
 | --- | --- | --- | --- | --- | --- |
 | Fonctionnement | 195,9 | 39,2 | 119,2 23,8 |  | -76,7 -15,3 |
 | Diversification | 55,2 | 11,0 | 103,6 20,7 |  | 48,4 9,7 |
@@ -5654,7 +5654,7 @@ Tableau 2 : Coût du soutien à l’acquisition de véhicules propres au bénéf
 morales en 202320
 
 <!-- tableau id=p157-t213 pages=157 -->
-| Type de › véhicule › Voitures | Bonus écologique › Nombre de › véhicules › bénéficiaires | Bonus écologique › Coût › en 2023 (en › M€) | Évolution › en 2024 | Prime à la conversion › Nombre de › véhicules › bénéficiaires | Prime à la conversion › Coût › en 2023(en › M€) | Évolution › en 2024 › Barème |
+| Type de véhicule › Voitures | Bonus écologique › Nombre de véhicules bénéficiaires | Bonus écologique › Coût en 2023 (en › M€) | Évolution en 2024 | Prime à la conversion › Nombre de véhicules bénéficiaires | Prime à la conversion › Coût en 2023(en › M€) | Évolution en 2024 › Barème |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 71 644 | 199 | Suppression | 1 175 | 3 |  |
 | particulières |  |  |  |  |  | abaissé |
@@ -5798,7 +5798,7 @@ Ce soutien repose sur une grille de tarifs réduits d’accises sur les différe
 <!-- pied-page: - 14 - -->
 
 <!-- tableau id=p162-t101 pages=162 -->
-| Énergie | Numéro de dépense fiscale | Entreprises › ciblées | Consommations prises en compte pour l'application du tarif réduit | Niveau minimal d'intensité énergétique32 | Tarif › réduit | Coût pour › l'État (en › M€) | Coût pour › l'État (en › M€) |
+| Énergie | Numéro de dépense fiscale | Entreprises ciblées | Consommations prises en compte pour l'application du tarif réduit | Niveau minimal d'intensité énergétique32 | Tarif réduit | Coût pour l'État (en › M€) | Coût pour l'État (en › M€) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | (€/MWh) |  |  |
 |  |  |  |  |  |  | 2021 | 2022 |
@@ -5980,7 +5980,7 @@ Sur la période 2016-2022, le soutien aux biocarburants via les tarifs réduits 
 <!-- tableau id=p166-t573 pages=166-167 -->
 Tableau 4 : Tarifs réduits d’accise applicables aux biocarburants en 2022
 
-| Catégorie | Part d’énergie renouvelable | Matière › première | Produit | Génération | Numéro › de › dépense | Tarif › réduit › en 2022 | Dépenses › fiscales › en 2022 |
+| Catégorie | Part d’énergie renouvelable | Matière première | Produit | Génération | Numéro de dépense | Tarif réduit en 2022 | Dépenses fiscales en 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | principale |  |  |  |  |  |
 |  |  |  |  |  | fiscale | (€/MWh) | (en M€) |
@@ -6449,7 +6449,7 @@ Source : Articles 294 à 297 du code général des impôts ; Conseil des prélè
 <!-- tableau id=p179-t336 pages=179 -->
 Tableau 3 : Taux de TVA applicables en France au 1er janvier 2024
 
-| Territoire | Taux normal | Taux réduit* › Taux › Intermédiaire › (**) | Taux réduit* › Taux réduit (**) | Taux super-réduit* › Taux › particuliers › (**) | Taux super-réduit* › Taux zéro (**) |
+| Territoire | Taux normal | Taux réduit* › Taux › Intermédiaire (**) | Taux réduit* › Taux réduit (**) | Taux super-réduit* › Taux particuliers (**) | Taux super-réduit* › Taux zéro (**) |
 | --- | --- | --- | --- | --- | --- |
 | Métropole | 20 % | 10 % | 5,5 % | 2,1 % | 0 % |
 | › Corse | 20 % 13 % (produits pétroliers) | 10 % | 5,5 % 2,1 % | 0,9 % |  |
@@ -6599,7 +6599,7 @@ S’agissant des taux super réduits, l’annexe III de de la directive 2006/112
 <!-- tableau id=p183-t226 pages=183 -->
 Tableau 5 : Biens et services éligibles au taux super réduit en France
 
-| Numéro › d’item | Régime d’application | Biens et services éligibles au taux | Taux |
+| Numéro d’item | Régime d’application | Biens et services éligibles au taux | Taux |
 | --- | --- | --- | --- |
 | 1 | Item dit prioritaire au sens de la directive TVA | Vente par les pêcheurs du produit de leur pêche | 0 % |
 | › 3 |  | Médicaments remboursables | 2,1 % |
@@ -6965,7 +6965,7 @@ La suppression du taux réduit conduirait à une augmentation :
 <!-- tableau id=p193-t369 pages=193 -->
 Tableau 11 : Données sur le nombre et le prix moyen d’une nuitée d’hôtel
 
-| Catégorie d'hôtel | Nombre de › nuitées en › 2021 (en | Part des nuitées étrangères | Prix moyen HT en 2021 (en €) | Prix moyen › TTC (TVA à › 10%) en | Prix TTC › (TVA à 20%) |
+| Catégorie d'hôtel | Nombre de nuitées en 2021 (en | Part des nuitées étrangères | Prix moyen HT en 2021 (en €) | Prix moyen › TTC (TVA à 10%) en | Prix TTC (TVA à 20%) |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | (en €) |
 |  | millions) |  |  | 2021 (en €) |  |

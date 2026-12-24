@@ -3275,7 +3275,7 @@ La performance P1, qui mesure le taux d’affectation, est ici calculée de faç
 <!-- tableau id=p164-t220 pages=164-165 -->
 Tableau n° 22 : évolution de 2017 à 2019 du ratio du nombre d’affectés rapporté au nombre de candidats suivant les différents profils de candidats.
 
-|  | Catégories de candidats | APB 2017 | Effectifs annuels et performances › d’affectation associées | Effectifs annuels et performances › d’affectation associées › Parcoursup 2018 | Effectifs annuels et performances › d’affectation associées › Parcoursup 2019 (à jour) |
+|  | Catégories de candidats | APB 2017 | Effectifs annuels et performances d’affectation associées | Effectifs annuels et performances d’affectation associées › Parcoursup 2018 | Effectifs annuels et performances d’affectation associées › Parcoursup 2019 (à jour) |
 | --- | --- | --- | --- | --- | --- |
 | Nombre d’affectés (A’) – Calculs directs de la Cour | Nouveaux entrants dans le supérieur | 435 584 |  | 464 322 | 480 622 |
 | › | Réorientés du supérieur | 57 400 |  | 58 642 | 75 736 |
@@ -3580,7 +3580,7 @@ Source : Cour des comptes, par recoupements de données issues d’APB 2017 et d
 <!-- tableau id=p174-t137 pages=174 -->
 Tableau n° 30 : paramétrages des matières opérés par les CEV dans le cadre de l’OAD du MESRI et autres caractéristiques de ces matières influençant les classements
 
-| Matière au contrôle continu de première et terminale | Nombre de candidats triés pour lesquels au moins une moyenne est renseignée | Corrélation de rang entre la moyenne au contrôle continu dans la matière et la moyenne simple au bac pour toutes les matières314 | Disparités de notation entre les candidats au contrôle continu : écart interquartile – écart intercentile |  | Poids relatif déduit des › paramétrages de l’OAD du › MESRI (périmètre d’analyse › réduit car toutes les formations › n’utilisent pas cet outil) | Poids relatif déduit des › paramétrages de l’OAD du › MESRI (périmètre d’analyse › réduit car toutes les formations › n’utilisent pas cet outil) |
+| Matière au contrôle continu de première et terminale | Nombre de candidats triés pour lesquels au moins une moyenne est renseignée | Corrélation de rang entre la moyenne au contrôle continu dans la matière et la moyenne simple au bac pour toutes les matières314 | Disparités de notation entre les candidats au contrôle continu : écart interquartile – écart intercentile |  | Poids relatif déduit des paramétrages de l’OAD du MESRI (périmètre d’analyse réduit car toutes les formations n’utilisent pas cet outil) | Poids relatif déduit des paramétrages de l’OAD du MESRI (périmètre d’analyse réduit car toutes les formations n’utilisent pas cet outil) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | Poids relatif dans les moyennes intermédiaires (MI) relatives aux notes [rang] |  | Poids relatif dans les MI, en prenant en compte le poids de ces MI [rang] |
 | LV1 | 731 581 | \+ 0,64 | 4,2 – 13,2 | 0,15 [4e] |  | 0,1 [5e] |
@@ -3765,7 +3765,7 @@ Source : Cour des comptes
 <!-- tableau id=p184-t160 pages=184-185 -->
 Tableau n° 36 : évolution du résultat agrégé des universités
 
-| Intitulé de l'université | Résultat 2016 | Résultat › 2017 | Résultat 2018 | Évolution › 2017 - 2018 | Dotation › globale | Contribution › ORE au › redressement |
+| Intitulé de l'université | Résultat 2016 | Résultat › 2017 | Résultat 2018 | Évolution › 2017 - 2018 | Dotation globale | Contribution › ORE au redressement |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | ORE 2018 |  |
 |  |  |  |  |  |  | (2)/(1) |

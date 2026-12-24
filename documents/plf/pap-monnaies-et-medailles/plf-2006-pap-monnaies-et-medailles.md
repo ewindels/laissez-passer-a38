@@ -278,7 +278,7 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- tableau id=p012-t153 pages=12 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| Programme | Programme |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Activités régaliennes |  | 49.059.614 |  | 49.059.614 | 282 |
 |  | Activités commerciales |  | 63.795.000 |  | 63.595.000 | 377 |
@@ -314,7 +314,7 @@ Récapitulation des crédits par section et programme
 <!-- tableau id=p014-t182 pages=14 -->
 Section des opérations courantes
 
-| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 631 | Activités régaliennes | 35.810.338 | 41.354.614 |  | 35.810.338 | 41.354.614 |  |
 | › 01 | Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer | 28.090.215 | 33.885.614 |  | 28.090.215 | 33.885.614 |  |
@@ -342,7 +342,7 @@ Section des opérations courantes
 <!-- tableau id=p015-t181 pages=15 -->
 Section des opérations en capital
 
-| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 631 | Activités régaliennes | 770.000 | 7.705.000 |  | 770.000 | 7.705.000 |  |
 | › 01 | Frappe des monnaies métalliques en euros pour la métropole et les départements d’outre-mer | 570.000 | 6.780.000 |  | 570.000 | 6.780.000 |  |
@@ -714,7 +714,7 @@ Action n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
 <!-- tableau id=p029-t192 pages=29 -->
 Section des opérations courantes
 
-| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement | Crédits de paiement › Demandés › pour 2006 |
+| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision de fonds de concours |  |  |  |  |  |  |  |  |  |  |
 | Charges financières |  |  |  |  | 75.000 |  |  |  |  | 75.000 |
@@ -740,7 +740,7 @@ Section des opérations courantes
 <!-- tableau id=p030-t182 pages=30 -->
 Section des opérations en capital
 
-| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées › pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement | Crédits de paiement › Demandés › pour 2006 |
+| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision de fonds de concours |  |  |  |  |  |  |  |  |  |  |
 | Augmentation de stocks constatée en gestion |  |  |  |  | 6.500.000 |  |  |  |  | 6.500.000 |
@@ -1076,7 +1076,7 @@ Dès lors, la direction des Monnaies et médailles attache un intérêt tout par
 <!-- tableau id=p036-t618 pages=36 -->
 Indicateur n° 1 : Stocks de produits finis par rapport au carnet de commande
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | 3 | 3,3 | 2,7 | 2,5 | 2,5 |
 | % | ND | 3 | 3,3 | 2,7 | 2,5 | 2,5 |
@@ -1173,7 +1173,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p038-t593 pages=38 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  |  | 2 | 2 |  | 0 | 245.010 |
 | Catégorie A |  |  | 16 | 16 |  | 0 | 1.331.236 |
@@ -1963,7 +1963,7 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- tableau id=p051-t594 pages=51 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 49.059.614 |  | 49.059.614 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
@@ -2224,7 +2224,7 @@ Action n° 05 : Fabrication d’instruments de marque et de garantie
 <!-- tableau id=p060-t192 pages=60 -->
 Section des opérations courantes
 
-| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement | Crédits de paiement › Demandés › pour 2006 |
+| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision de fonds de concours |  |  |  |  |  |  |  |  |  |  |
 | Achats |  |  | 20.873.182 |  | 11.453.500 |  |  | 20.873.182 |  | 11.453.500 |
@@ -2251,7 +2251,7 @@ Section des opérations courantes
 <!-- tableau id=p061-t182 pages=61 -->
 Section des opérations en capital
 
-| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement | Crédits de paiement › Demandés › pour 2006 |
+| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision de fonds de concours |  |  |  |  |  |  |  |  |  |  |
 | Acquisition d’immobilisations |  |  | 2.171.000 |  | 1.145.000 |  |  | 2.171.000 |  | 945.000 |
@@ -2537,7 +2537,7 @@ Aussi, a-t-elle développé depuis plusieurs années la qualité de ses producti
 <!-- tableau id=p066-t694 pages=66 -->
 Indicateur n° 1 : Taux de respect des délais de fabrication
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | 100 | 100 | 100 | 100 | 100 |
 | jours de retard | ND | 5 | 8 | 6 | 5 | 0 |
@@ -2570,7 +2570,7 @@ Dès lors, la direction attache un intérêt tout particulier à la réduction d
 <!-- tableau id=p067-t372 pages=67 -->
 Indicateur n° 1 : Stocks de produits finis par rapport au carnet de commande
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | NS | 10 | 12 | 15 | 10 | 10 |
 | % | NS | 25 | 29,5 | 20 | 20 | 17 |
@@ -2615,7 +2615,7 @@ moyenne de l’écart, en nombre de jours, entre la date de livraison réelle pa
 <!-- tableau id=p068-t243 pages=68 -->
 Indicateur n° 2 : Nombre de retours en quantité et en montant
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | ND | 400 | 252 | 375 | 350 | 200 |
 | Euros | * | * | * | * | * | * |
@@ -2709,7 +2709,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p070-t523 pages=70 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  |  | 4 | 4 |  | 0 | 469.020 |
 | Catégorie A |  |  | 31 | 31 |  | 0 | 2.548.374 |
@@ -3634,7 +3634,7 @@ Les autres charges affectées (achat, autres charges extérieures..) sont le ré
 <!-- tableau id=p086-t125 pages=86 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 63.795.000 |  | 63.595.000 |  | 200.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |

@@ -647,7 +647,7 @@ En termes de mises à jour, cette année a été marquée notamment par la mise 
 <!-- tableau id=p027-t255 pages=27 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2011 |  | 7 800 000 |  | 99 130 000 | 106 930 000 | 106 930 000 |
 | + |  | Consommation 2011 |  | -2 498 583 |  | 110 949 501 |  | 108 450 918 |
@@ -664,7 +664,7 @@ En termes de mises à jour, cette année a été marquée notamment par la mise 
 <!-- tableau id=p027-t441 pages=27 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Attractivité économique et compétitivité des territoires | Prévision LFI 2011 |  | 7 800 000 |  | 103 150 000 | 110 950 000 | 110 950 000 |
 | + |  | Consommation 2011 |  | 1 239 439 |  | 110 823 800 |  | 112 063 239 |
@@ -838,7 +838,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p032-t342 pages=32-34 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (18)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 730306 | Taux particuliers applicables à divers produits et services consommés ou utilisés en Corse | 200 | 205 | 225 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -946,7 +946,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (18)
 <!-- tableau id=p035-t137 pages=35 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 040101 | Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | 12 | 12 | 6 |
 |  | Cotisation sur la valeur ajoutée des entreprises |  |  |  |
@@ -982,7 +982,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p035-t613 pages=35 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 420106 | Exonération de l’imposition forfaitaire annuelle des sociétés exonérées d’impôt sur les sociétés qui exercent la totalité de leur activité dans les zones franches urbaines ou en Corse | 1 | 1 | 1 |
 | › | Imposition forfaitaire annuelle |  |  |  |
@@ -1076,7 +1076,7 @@ Des crédits rattachés par voie d’attributions de produits sont venus abonder
 La mise en réserve initiale sur le programme 112, en début de gestion 2012, s’est élevée à 16 184 498 € en AE et 17 243 623 € en CP, dont 52 339 € en titre 2. Elle a fait l’objet d’un surgel de 5 100 000 € en AE et CP en hors titre 2 à la fin du mois de juillet 2012. L’ensemble des crédits mis en réserve, en début de gestion ou durant l’été, a été annulé en cours de gestion 2012, soit en loi de finances rectificative du mois d’août 2012, soit en décret d’avance de novembre 2012. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p038-t405 pages=38 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) |  |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -1184,7 +1184,7 @@ Les coûts moyens, y compris charges sociales (hors CAS Pensions) des personnels
 <!-- tableau id=p040-t324 pages=40 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale | 136 | 132 | 138 |
 | Services régionaux |  |  |  |
@@ -1235,7 +1235,7 @@ En plus de ces activités, le service des ressources humaines de la DATAR prend 
 <!-- tableau id=p041-t261 pages=41 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2011 retraitée | 8 |
 | › | Exécution 2011 hors CAS Pensions | 8,1 |
@@ -1717,7 +1717,7 @@ Les crédits versés à partir du programme 112 sur la catégorie 32 « Subventi
 <!-- tableau id=p052-t594 pages=52 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs (4) › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs (4) › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs (4) › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs (4) › contrats | Réalisation 2012 › ETPT › rémunérés › par ce › programme | Réalisation 2012 › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs (4) › contrats |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (4) › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs (4) › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs (4) › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs (4) › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2012 › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2012 › ETP rémunérés par les opérateurs (4) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -1813,7 +1813,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p056-t459 pages=56 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Attractivité économique et compétitivité des territoires | 107 189 | \+6 211 | 113 400 | -20 466 | -4 752 |
 | 02 - Développement solidaire et équilibré des territoires | 124 634 | \+7 123 | 131 758 | -22 995 | -12 197 |
@@ -1833,7 +1833,7 @@ Les crédits de l’action 4 « Instruments de pilotage et d’étude » sont ve
 <!-- tableau id=p057-t156 pages=57 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Attractivité économique et compétitivité des territoires | 113 400 |  | 113 400 | -20 466 | -4 752 |
 | 02 - Développement solidaire et équilibré des territoires | 131 758 |  | 131 758 | -22 995 | -12 197 |
@@ -2347,7 +2347,7 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 <!-- tableau id=p072-t255 pages=72 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | Prévision LFI 2011 | 1 378 886 | 19 984 | 9 993 596 | 11 392 466 | 11 392 466 |
 | + |  | Consommation 2011 | 1 014 265 | 27 987 | 10 284 120 |  | 11 326 372 |
@@ -2366,7 +2366,7 @@ Les 50 prélèvements réalisés en Guadeloupe dans le cadre du plan de surveill
 <!-- tableau id=p072-t470 pages=72 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Eau - Agriculture en Bretagne | Prévision LFI 2011 | 1 378 783 | 19 982 | 6 670 112 | 8 068 877 | 8 068 877 |
 | + |  | Consommation 2011 | 1 071 599 | 42 987 | 6 577 495 |  | 7 692 081 |
@@ -2732,7 +2732,7 @@ Les engagements au 31 décembre 2012 non couverts par des crédits de paiement s
 Ainsi, sur les 261 M€ de restes à payer constatés au 31 décembre 2012, 150 M€ seront couverts par l’AFITF, au titre du solde des opérations relevant du volet « Transports » du programme exceptionnel d’investissements en faveur de la Corse, dont les délais de réalisation (jusqu’à 6 ans entre la programmation et le solde de tous les paiements) sont intrinsèquement liés à leur volume et à leur complexité. Excepté ces engagements à couvrir par l’AFITF, les restes à payer sur crédits ouverts en LFI sont donc de 111 M€. Le montant de consommation d’AE s’élève à 73 734 628€, montant légèrement supérieur à la consommation affichée précédemment, compte tenu du fait que cette dernière intègre en consommation négative les retraits d’engagements sur années antérieures. La répartition de dépenses, corrigée des erreurs d’imputation et précisée dans la justification au premier euro de chaque action, est présentée pour information ci-après. En AE, la consommation des crédits est nette des retraits d’AE sur engagements des années antérieures.
 
 <!-- tableau id=p079-t426 pages=79 -->
-|  | Numéro et intitulé de l’action / sous-action › Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action › Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres |
+|  | Numéro et intitulé de l’action / sous-action › Prévision LFI Consommation | Numéro et intitulé de l’action / sous-action › Prévision LFI Consommation | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Crédits de paiement | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 |  | Eau - Agriculture en Bretagne |  | 10 701 636 |  |  | 9 238 957 |
 | + |  |  |  | 10 584 433 |  |  | 9 171 013 |

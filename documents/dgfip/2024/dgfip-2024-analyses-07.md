@@ -521,7 +521,7 @@ Champ : Ensemble des entreprises redevables de la TVA en 2019 Source : DGFiP
 ## 3.1.
 
 <!-- tableau id=p006-t338 pages=6 -->
-| Motif de redressement › Dissimulations d'opérations | Redressement › moyen › (en k€) | Redressement › total › (en M€) | Pour pouvoir extrapoler les contrôles fiscaux effectifs, il › faut sur les entreprises › non contrôlées. Par conséquent, on se restreint ici aux |
+| Motif de redressement › Dissimulations d'opérations | Redressement › moyen › (en k€) | Redressement › total › (en M€) | Pour pouvoir extrapoler les contrôles fiscaux effectifs, il faut sur les entreprises non contrôlées. Par conséquent, on se restreint ici aux |
 | --- | --- | --- | --- |
 | assujetties à la TVA | 24,8 | 281,5 | entreprises ayant effectué au moins une déclaration de Ainsi, les entreprises sous le régime de la franchise de TVA ne sont pas retenues. De même, les entreprises défaillantes -à-dire celles ne déposant aucune déclaration de TVA, ne sont pas incluses. Le manque à gagner mesuré ici donc pas exhaustif ; il se focalise sur la sous-déclaration des entreprises déposant une déclaration de TVA |
 | TVA déduite à tort | 18,7 | 158,8 |  |

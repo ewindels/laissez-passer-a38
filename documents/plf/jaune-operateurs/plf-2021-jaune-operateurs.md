@@ -4664,7 +4664,7 @@ LA TRÉSORERIE (2017 - 2019) DES OPÉRATEURS DE L'ÉTAT
 <!-- tableau id=p151-t194 pages=151 -->
 EVOLUTION DE LA SURFACE UTILE BRUTE DES OPÉRATEURS DE L’ÉTAT
 
-| Date › m² SUB* (en millions) | Au 31/12/2017 › 34,82 M | Au 31/12/2018 › 31,19 M | Au 31/12/2019 › 30,602 M |
+| Date m² SUB* (en millions) | Au 31/12/2017 › 34,82 M | Au 31/12/2018 › 31,19 M | Au 31/12/2019 › 30,602 M |
 | --- | --- | --- | --- |
 | Variation n-1 / n | \+ 13,3 % | - 10,4 % | -1,88 % |
 <!-- /tableau -->
@@ -4780,7 +4780,7 @@ Somme des 10 plus importantes rémunérations brutes totales de l’organisme (e
 <!-- tableau id=p154-t132 pages=154 -->
 Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
 
-| Opérateur | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 › détaché et un changement d’échelon en 2018 pour ce même fonctionnaire. | Montant 2019 | Commentaire 2019 |
+| Opérateur | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 détaché et un changement d’échelon en 2018 pour ce même fonctionnaire. | Montant 2019 | Commentaire 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AGENCE DE L'EAU LOIRE-BRETAGNE | EPA | 921 |  | 933 |  | 926 |  |
 | AGENCE DE L'EAU RHIN MEUSE | EPA | 853 |  | 873 | Cette augmentation de la rémunération des rémunérations d'agents fonctionnaires s’explique par des régularisations (au titre de 2015 et 2016) sur la paie du DG en 2017, qui ont entrainé une baisse de sa rémunération annuelle en 2017 et donc une augmentation « artificielle » en 2018, ainsi que le recrutement au 1/7/2017 d’un DGA au grade d’administrateur général. Sa rémunération n’a été prise en compte qu’à compter de 2018 parmi les dix rémunérations les plus importantes. | 893 |  |
@@ -4797,7 +4797,7 @@ Somme des 10 plus importantes rémunérations brutes totales de l’organisme (e
 <!-- tableau id=p155-t132 pages=155 -->
 Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
 
-| Opérateur | Statut | Montant 2017 | Commentaire 2017 › postes de directeurs d'unité territoriale. L | Montant 2018 | Commentaire 2018 › aux directeurs d'unité territoriale. | Montant 2019 | Commentaire 2019 › unités territoriales (Directeurs/directrices ). |
+| Opérateur | Statut | Montant 2017 | Commentaire 2017 postes de directeurs d'unité territoriale. L | Montant 2018 | Commentaire 2018 aux directeurs d'unité territoriale. | Montant 2019 | Commentaire 2019 unités territoriales (Directeurs/directrices ). |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | AGENCE DE SERVICES ET DE PAIEMENT | EPA | 1 067 |  | 1 155 |  | 1 121 |  |
 |  |  |  | L'écart sensible entre le chiffre mentionné pour l'exercice 2016 et celui de 2017 (-282) s'explique pour une part par la vacance de |  | La progression,entre 2017 et 2018, des plus importantes rémunérations s'explique par le caractère non représentatif de |  | L'écart entre 2018 et 2019 des plus importantes rémunérations de l'Agence du service |
@@ -4820,7 +4820,7 @@ Somme des 10 plus importantes rémunérations brutes totales de l’organisme (e
 <!-- tableau id=p156-t132 pages=156 -->
 Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
 
-| Opérateur › AGENCE NATIONALE DU | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 | Montant 2019 | Commentaire 2019 › années. 5 agents figurant dans le tableau pour 2018 y figurent encore en 2019. Pour l'un eux, l'écart s’explique par la part variable versée en 2018 calculée sur la base de la performance atteinte en 2017, alors que l'intéressé est arrivé en cours d'année. La part variable a été calculée sur la base d'une année complète en 2019 (écart de 8 k€). Un autre agent est arrivé à l'ANTS en mars 2018, augmentation mécanique 2019, s'agissant d'une année pleine (écart de 16 k€). Un agent a fait l'objet d'une régularisation positive suite régularisation indiciaire. Un agent a vu sa part variable revalorisée en 2019 au vu de ses résultats (2 k€). Enfin, un agent a perçu la même rémunération en 2019 qu'en 2018. › Etabli sur la base de l'ensemble des effectifs en date du 31 |
+| Opérateur › AGENCE NATIONALE DU | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 | Montant 2019 | Commentaire 2019 années. 5 agents figurant dans le tableau pour 2018 y figurent encore en 2019. Pour l'un eux, l'écart s’explique par la part variable versée en 2018 calculée sur la base de la performance atteinte en 2017, alors que l'intéressé est arrivé en cours d'année. La part variable a été calculée sur la base d'une année complète en 2019 (écart de 8 k€). Un autre agent est arrivé à l'ANTS en mars 2018, augmentation mécanique 2019, s'agissant d'une année pleine (écart de 16 k€). Un agent a fait l'objet d'une régularisation positive suite régularisation indiciaire. Un agent a vu sa part variable revalorisée en 2019 au vu de ses résultats (2 k€). Enfin, un agent a perçu la même rémunération en 2019 qu'en 2018. › Etabli sur la base de l'ensemble des effectifs en date du 31 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | NUMERIQUE DE LA SECURITE CIVILE | EPA | 0 |  | 0 |  | 621 | décembre 2019 soit 9 personnes (en fonction du niveau de recrutement atteint fin 2019). |
 |  |  |  |  |  |  |  | Ce montant ne couvre |
@@ -4837,7 +4837,7 @@ Somme des 10 plus importantes rémunérations brutes totales de l’organisme (e
 <!-- tableau id=p157-t132 pages=157-162 -->
 Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
 
-| Opérateur › RADIOACTIFS › AGENCE POUR | Statut | Montant 2017 | Commentaire 2017 › Les 10 plus hautes rémunérations concernent les personnels expatriés | Montant 2018 | Commentaire 2018 › indemnités de départ à la retraite, considérée comme une rémunération exceptionnelle. Le niveau plus élevé en 2017 s'explique par des soldes de tout compte (congés payés, CET) versés à trois directeurs. › Les 10 plus hautes rémunérations concernent les personnels expatriés | Montant 2019 | Commentaire 2019 › Les 10 plus hautes rémunérations ne concernent que des personnels expatriés en raison du niveau de l'indemnité d'expatriation des |
+| Opérateur › RADIOACTIFS › AGENCE POUR | Statut | Montant 2017 | Commentaire 2017 › Les 10 plus hautes rémunérations concernent les personnels expatriés | Montant 2018 | Commentaire 2018 indemnités de départ à la retraite, considérée comme une rémunération exceptionnelle. Le niveau plus élevé en 2017 s'explique par des soldes de tout compte (congés payés, CET) versés à trois directeurs. › Les 10 plus hautes rémunérations concernent les personnels expatriés | Montant 2019 | Commentaire 2019 › Les 10 plus hautes rémunérations ne concernent que des personnels expatriés en raison du niveau de l'indemnité d'expatriation des |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | L'ENSEIGNEMENT FRANCAIS A L'ETRANGER | EPA | 1 861 | en raison du niveau de l’indemnité d’expatriation des pays d’affectation ainsi que la composition familiale | 1 841 | en raison du niveau de l’indemnité d’expatriation des pays d’affectation ainsi que la composition familiale | 1 840 | pays d'affectation (Emirats-Arabes-Unis, Chine, Niger, Egypte, Argentine et Côte d'Ivoire) ainsi que de la composition familiale (majorations familiales). |
 | AGENCE PUBLIQUE POUR L IMMOBILIER DE LA JUSTICE | EPA | 945 |  | 926 | La baisse s'explique par le remplacement en cours d'année d'un directeur opérationnel, le salaire du nouvel arrivant étant inférieur à celui du sortant. | 908 |  |
@@ -4950,7 +4950,7 @@ Somme des 10 plus importantes rémunérations brutes totales de l’organisme (e
 <!-- tableau id=p163-t132 pages=163 -->
 Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
 
-| Opérateur | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 | Montant 2019 | Commentaire 2019 › directeur en 2019 (6 mois de vacance au total). |
+| Opérateur | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 | Montant 2019 | Commentaire 2019 directeur en 2019 (6 mois de vacance au total). |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CONSERVATOIRE NATIONAL DES ARTS ET METIERS | EPSCP | 0 |  | 0 |  | 1 038 |  |
 | CONSERVATOIRE NATIONAL SUPERIEUR D'ART DRAMATIQUE | EPA | 531 |  | 512 |  | 363 |  |
@@ -4976,7 +4976,7 @@ Somme des 10 plus importantes rémunérations brutes totales de l’organisme (e
 <!-- tableau id=p164-t132 pages=164-167 -->
 Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
 
-| Opérateur › ECOLE NATIONALE DE LA | Statut | Montant 2017 | Commentaire 2017 › brutes concernent les personnels navigants › L'augmentation s'explique en partie par | Montant 2018 | Commentaire 2018 › brutes concernent principalement les personnels navigants et du contrôle de la navigation aérienne › La baisse de 4 % est | Montant 2019 | Commentaire 2019 › L’augmentation s’explique par un rappel de rémunération à |
+| Opérateur › ECOLE NATIONALE DE LA | Statut | Montant 2017 | Commentaire 2017 brutes concernent les personnels navigants › L'augmentation s'explique en partie par | Montant 2018 | Commentaire 2018 brutes concernent principalement les personnels navigants et du contrôle de la navigation aérienne › La baisse de 4 % est | Montant 2019 | Commentaire 2019 › L’augmentation s’explique par un rappel de rémunération à |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | MAGISTRATURE | EPA | 1 054 | la prise en charge rétroactive du directeur nommé en juillet 2016 et par un GVT positif. | 1 011 | la conséquence de la régularisation effectuée en 2017. | 995 | plusieurs coordonnateurs de formation suite à une erreur de reclassement. |
 | ECOLE NATIONALE DE VOILE ET DES SPORTS NAUTIQUES | EPA | 551 |  | 565 | Evolution de la masse salariale, et notamment le GVT | 629 |  |
@@ -5042,7 +5042,7 @@ Somme des 10 plus importantes rémunérations brutes totales de l’organisme (e
 <!-- tableau id=p168-t132 pages=168-169 -->
 Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
 
-| Opérateur | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 › principalement par l'augmentation des rémunérations liées : - à la promotion de trois agents ; - au changement de statut du secrétaire | Montant 2019 | Commentaire 2019 |
+| Opérateur | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 principalement par l'augmentation des rémunérations liées : - à la promotion de trois agents ; - au changement de statut du secrétaire | Montant 2019 | Commentaire 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETABLISSEMENT NATIONAL DES INVALIDES DE LA MARINE | EPA | 910 |  | 898 |  | 902 |  |
 | ETABLISSEMENT NATIONAL DES PRODUITS DE L'AGRICULTURE ET DE LA MER FRANCEAGRIMER | EPA | 1 133 |  | 1 181 |  | 1 154 |  |
@@ -5088,7 +5088,7 @@ Somme des 10 plus importantes rémunérations brutes totales de l’organisme (e
 <!-- tableau id=p170-t132 pages=170 -->
 Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
 
-| Opérateur | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 | Montant 2019 | Commentaire 2019 › élévation d’échelon. |
+| Opérateur | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 | Montant 2019 | Commentaire 2019 élévation d’échelon. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | GROUPE DES ECOLES NATIONALES D'ECONOMIE ET DE STATISTIQUE | EPSCP | 1 126 |  | 1 098 | L’écart à la baisse s’explique notamment par la modification du |  | Le niveau est stable et correspond à la |
 |  |  |  |  |  | panel suite au départ d’un enseignant chercheur. | 1 105 | moyenne des trois exercices (2017, 2018, 2019). |
@@ -5115,7 +5115,7 @@ Somme des 10 plus importantes rémunérations brutes totales de l’organisme (e
 <!-- tableau id=p171-t132 pages=171 -->
 Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
 
-| Opérateur | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 › rémunérés de l'établissement sont exclus dans le calcul, d'où vient la baisse par rapport aux années précédentes. | Montant 2019 | Commentaire 2019 |
+| Opérateur | Statut | Montant 2017 | Commentaire 2017 | Montant 2018 | Commentaire 2018 rémunérés de l'établissement sont exclus dans le calcul, d'où vient la baisse par rapport aux années précédentes. | Montant 2019 | Commentaire 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | INSTITUT DES HAUTES ETUDES POUR LA DEFENSE NATIONALE | EPA | 880 |  | 680 | La diminution sensible entre 2017 et 2018 correspond à l'effet de Noria ainsi |  | 7 militaires sur 10. La diminution de la masse salariale en 2019 s’explique de la manière suivante : |
 |  |  |  |  |  | que par une réorganisation des services (fusion de deux postes de chefs de bureau) | 1 189 | départ d’un administrateur général en fin de carrière qui a quitté l’établissement le 1er septembre 2018. |
@@ -5133,7 +5133,7 @@ Somme des 10 plus importantes rémunérations brutes totales de l’organisme (e
 <!-- tableau id=p172-t132 pages=172 -->
 Somme des 10 plus importantes rémunérations brutes totales de l’organisme (en milliers d’euros)
 
-| Opérateur | Statut | Montant 2017 | Commentaire 2017 › A partir de 2017 et suite à l'intégration des écoles des mines, le seul opérateur retenu dans les documents budgétaires est le | Montant 2018 | Commentaire 2018 › concernent celles de 5 personnes hors grille de rémunérations (dont 2 commissaires et un agent comptable). › L'agrégation est désormais effectuée au niveau du seul opérateur Groupe | Montant 2019 | Commentaire 2019 |
+| Opérateur | Statut | Montant 2017 | Commentaire 2017 › A partir de 2017 et suite à l'intégration des écoles des mines, le seul opérateur retenu dans les documents budgétaires est le | Montant 2018 | Commentaire 2018 concernent celles de 5 personnes hors grille de rémunérations (dont 2 commissaires et un agent comptable). › L'agrégation est désormais effectuée au niveau du seul opérateur Groupe | Montant 2019 | Commentaire 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | INSTITUT MINES TELECOM | EPSCP | 1 666 | groupe Mines Télécom; les rémunérations ne font en conséquence plus l'objet d'une présentation distincte par école | 1 677 | Mines Télécom (IMT et MPT) pour se conformer à la présentation retenue dans les documents budgétaires. | 1 675 |  |
 | INSTITUT NATIONAL D' HISTOIRE DE L'ART | EPSCP | 690 |  | 661 |  | 693 |  |

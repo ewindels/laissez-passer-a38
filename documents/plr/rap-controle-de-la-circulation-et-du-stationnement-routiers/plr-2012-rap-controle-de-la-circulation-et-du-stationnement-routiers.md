@@ -202,7 +202,7 @@ Périmètre du CAS
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p010-t242 pages=10 lignes="Prévision LFI|Exécution" -->
-| Section / Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Section : Contrôle automatisé | Prévision LFI | 192 000 000 | 192 000 000 | 192 000 000 | 0 |
 | + | Exécution | 192 003 927 | 224 866 451 | 226 878 931 | -34 875 004 |
@@ -599,7 +599,7 @@ La disponibilité des radars présente une forte augmentation par rapport à 201
 <!-- tableau id=p024-t255 pages=24 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | Prévision LFI 2011 | 75 650 000 | 0 |  | 75 650 000 | 75 650 000 |
 | + |  | Consommation 2011 | 84 830 737 | 1 649 252 |  |  | 86 479 989 |
@@ -616,7 +616,7 @@ La disponibilité des radars présente une forte augmentation par rapport à 201
 <!-- tableau id=p024-t441 pages=24 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dispositifs de contrôle | Prévision LFI 2011 | 75 650 000 | 0 |  | 75 650 000 | 75 650 000 |
 | + |  | Consommation 2011 | 79 764 561 | 52 251 145 |  |  | 132 015 706 |
@@ -1620,7 +1620,7 @@ Pour l’année 2012, la prévision d’évolution à la hausse du nombre de ces
 <!-- tableau id=p051-t255 pages=51 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |  |  |
 | Consommation 2011 |  |  |  |  |  |
@@ -1635,7 +1635,7 @@ Pour l’année 2012, la prévision d’évolution à la hausse du nombre de ces
 <!-- tableau id=p051-t395 pages=51 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |  |  |
 | Consommation 2011 |  |  |  |  |  |
@@ -1956,7 +1956,7 @@ Le taux de procès-verbaux traités par les services de l’Etat par le biais de
 <!-- tableau id=p063-t255 pages=63 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -1971,7 +1971,7 @@ Le taux de procès-verbaux traités par les services de l’Etat par le biais de
 <!-- tableau id=p063-t395 pages=63 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -2167,7 +2167,7 @@ En 2012, le montant de la subvention pour charges de service public versée à l
 <!-- tableau id=p069-t620 pages=69 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs r › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs r › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs r › contrats p aidés | Réalisation 2012 › ETPT › émunérés › par ce › rogramme | Réalisation 2012 › ETP rémunérés › par les opérateurs › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs r › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs r › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs r › contrats p aidés | Réalisation 2012 › ETPT émunérés par ce rogramme | Réalisation 2012 › ETP rémunérés par les opérateurs › sous | Réalisation 2012 › ETP rémunérés par les opérateurs › hors | Réalisation 2012 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond |  |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -2388,7 +2388,7 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- tableau id=p077-t254 pages=77 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -2406,7 +2406,7 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- tableau id=p077-t461 pages=77 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -2429,7 +2429,7 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- tableau id=p078-t255 pages=78 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -2444,7 +2444,7 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 <!-- tableau id=p078-t417 pages=78 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -2730,7 +2730,7 @@ L’affectation au présent compte d’affectation spéciale de l’ensemble du 
 <!-- tableau id=p090-t255 pages=90 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -2745,7 +2745,7 @@ L’affectation au présent compte d’affectation spéciale de l’ensemble du 
 <!-- tableau id=p090-t395 pages=90 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |

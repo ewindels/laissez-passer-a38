@@ -2521,7 +2521,7 @@ Source : ONPE, 2021 * Écrêtement de MaPrimeRénov’ de façon que le montant 
 <!-- tableau id=p124-t509 pages=124 -->
 Avant distribution du chèque énergie
 
-| Revenu |  | Nombre | Répartition | Nombre › de › ménages | Répartition › des › ménages | Taux › de | Taux › d’effort | Distribution du taux d’effort › énergétique en % › (avant distribution du chèque énergie) | Distribution du taux d’effort › énergétique en % › (avant distribution du chèque énergie) | Distribution du taux d’effort › énergétique en % › (avant distribution du chèque énergie) | Distribution du taux d’effort › énergétique en % › (avant distribution du chèque énergie) | Distribution du taux d’effort › énergétique en % › (avant distribution du chèque énergie) |
+| Revenu |  | Nombre | Répartition | Nombre de ménages | Répartition des ménages | Taux › de | Taux › d’effort | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | des |  |  |  | précarité | énergétique |  |  |  |  |  |
 | › fiscal | Nombre |  | des | en précarité | en précarité |  |  |  |  |  |  |  |
@@ -2560,7 +2560,7 @@ Les revenus les plus faibles sont de mauvaise qualité et sous-estimés dans les
 <!-- tableau id=p125-t140 pages=125 -->
 Après distribution du chèque énergie
 
-|  |  | Montant | Nombre de ménages en précarité énergétique en milliers (après chèque) | Répartition › des › ménages | Taux › de | Taux › d’effort | Distribution du taux d’effort › énergétique en % › (avant distribution du chèque énergie) | Distribution du taux d’effort › énergétique en % › (avant distribution du chèque énergie) | Distribution du taux d’effort › énergétique en % › (avant distribution du chèque énergie) | Distribution du taux d’effort › énergétique en % › (avant distribution du chèque énergie) | Distribution du taux d’effort › énergétique en % › (avant distribution du chèque énergie) | Coût › total | Répar- |
+|  |  | Montant | Nombre de ménages en précarité énergétique en milliers (après chèque) | Répartition des ménages | Taux › de | Taux › d’effort | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Distribution du taux d’effort énergétique en % (avant distribution du chèque énergie) | Coût total | Répar- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenu |  | du |  |  |  |  |  |  |  |  |  | du chèque | tition |
 | › |  |  |  | en | précarité | énergétique |  |  |  |  |  |  |  |
@@ -2597,7 +2597,7 @@ Les revenus les plus faibles sont de mauvaise qualité et sous-estimés dans les
 <!-- tableau id=p125-t461 pages=125 -->
 Impact du chèque énergie
 
-| Revenu fiscal de référence | Diminution › du nombre | Diminution du nombre › de | Diminution | Diminution › du taux | Diminution du taux d’effort › énergétique en points | Diminution du taux d’effort › énergétique en points | Diminution du taux d’effort › énergétique en points | Diminution du taux d’effort › énergétique en points | Diminution du taux d’effort › énergétique en points |
+| Revenu fiscal de référence | Diminution du nombre | Diminution du nombre de | Diminution | Diminution › du taux | Diminution du taux d’effort énergétique en points | Diminution du taux d’effort énergétique en points | Diminution du taux d’effort énergétique en points | Diminution du taux d’effort énergétique en points | Diminution du taux d’effort énergétique en points |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | de ménages | ménages | du taux |  |  |  |  |  |  |
 |  |  |  |  | d’effort |  |  |  |  | 9e |

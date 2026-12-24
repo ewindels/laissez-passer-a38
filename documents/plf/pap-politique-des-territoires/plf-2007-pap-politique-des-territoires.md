@@ -108,7 +108,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Aménagement, urbanisme et ingénierie |  | Ministre des transports, de l’équipement, | 85 127 737 |  | 85 127 737 |  | 250 |  |
 |  | publique |  | du tourisme et de la mer |  |  |  |  |  |  |
@@ -126,7 +126,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9-10 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 222 | Stratégie en matière ’ déquipement (ancien) | 99 174 266 |  |  | 99 184 266 |  |  |
 | › 01 | Stratégie, observation, évaluation, prospective et soutien au programme (ancien) | 61 628 865 |  |  | 61 638 865 |  |  |
@@ -176,7 +176,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 <!-- tableau id=p011-t170 pages=11 -->
-| Numéro et intitulé du programme › et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 222 / Stratégie en matière d’équipement (ancien) | 99 174 266 |  |  | 99 184 266 |  |  |
 | Titre 2. Dépenses de personnel | 56 430 000 |  |  | 56 430 000 |  |  |
@@ -1235,7 +1235,7 @@ Soutien au programme
 <!-- tableau id=p043-t184 pages=43 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Urbanisme, planification et aménagement | 53 607 175 |  | \+24 130 245 |  | \+220 148 711 |  | \+297 886 131 |  | \+289 917 294 |  |
 | Appui technique de proximité aux collectivités territoriales et tiers |  |  | \+15 738 454 |  | \+853 622 166 |  | \+869 360 620 |  | \+834 356 644 |  |
@@ -1906,7 +1906,7 @@ Recherche dans le domaine de l’information géographique
 <!-- tableau id=p070-t184 pages=70 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Production de l’information géographique | 61 399 002 |  | 0 |  | \+13 107 |  | \+61 412 109 |  | \+62 768 492 |  |
 | Recherche dans le domaine de l’information géographique | 14 162 974 |  | 0 |  | \+3 019 |  | \+14 165 993 |  | \+12 020 336 |  |
@@ -2703,7 +2703,7 @@ Source de données : Extrait d’une enquête BVA pour le compte de l’ANCV.
 <!-- tableau id=p095-t221 pages=95 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | 6 240 473 | 34 886 986 | 41 127 459 | 6 240 473 | 34 800 000 | 41 040 473 |
 | 02 | Économie du tourisme | 11 310 320 | 17 107 032 | 28 417 352 | 11 310 320 | 17 272 500 | 28 582 820 |
@@ -2717,7 +2717,7 @@ Source de données : Extrait d’une enquête BVA pour le compte de l’ANCV.
 <!-- tableau id=p095-t412 pages=95 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A |  | 176 | 182 | \+6 | 16 568 693 |
 | Catégorie B |  | 46 | 51 | \+5 | 2 544 900 |
@@ -3652,7 +3652,7 @@ Soutien du programme
 <!-- tableau id=p117-t184 pages=117 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Promotion de l’image touristique de la France et de ses savoir-faire | 41 040 473 |  | \+1 669 388 |  | \+261 118 |  | \+42 970 979 |  | \+39 366 847 |  |
 | Économie du tourisme | 30 288 820 |  | \+6 620 427 |  | \+481 616 |  | \+37 390 863 |  | \+36 898 389 |  |
@@ -4754,7 +4754,7 @@ Instruments de pilotage et d’étude
 <!-- tableau id=p154-t561 pages=154 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein › du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre › programmes | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Attractivité économique et compétitivité des territoires (libellé modifié) | 81 800 000 |  | \+3 595 818 | \+839 385 | \+86 235 203 | \+75 933 474 |  |
 | Développement territorial et solidarité | 185 100 000 |  | \+4 301 663 | \+1 878 968 | \+191 280 631 | \+180 430 758 |  |
@@ -5321,7 +5321,7 @@ Précisions méthodologiques Cet indicateur traduit une amélioration de la qual
 <!-- tableau id=p175-t221 pages=175 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Le Rhin et la bande rhénane - Alsace |  | 625 000 | 625 000 |  | 525 000 | 525 000 |
 | 02 | Eau - Agriculture en Bretagne |  | 8 519 760 | 8 519 760 |  | 6 019 760 | 6 019 760 |

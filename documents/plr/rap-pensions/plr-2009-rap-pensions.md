@@ -166,7 +166,7 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p008-t511 pages=8 -->
-| Section / Programme - Ministre intéressé | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
+| Section / Programme - Ministre intéressé | Recettes constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- |
 | Section 1. Pensions civiles et militaires de retraite et allocations temporaires d’invalidité | 45 267 736 210 | 44 937 016 353 | \+330 719 857 |
 | Pensions civiles et militaires de retraite et allocations temporaires d’invalidité |  | 44 937 016 353 |  |
@@ -602,7 +602,7 @@ Concernant les dépenses, la création du Service des retraites de l'État en ao
 <!-- tableau id=p024-t255 pages=24 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2008 | 34 569 050 000 | 430 000 | 34 569 480 000 | 34 569 480 000 |
 | + |  | Consommation 2008 | 34 354 244 501 | 108 519 |  | 34 354 353 020 |
@@ -619,7 +619,7 @@ Concernant les dépenses, la création du Service des retraites de l'État en ao
 <!-- tableau id=p024-t452 pages=24 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI 2008 | 34 569 050 000 | 430 000 | 34 569 480 000 | 34 569 480 000 |
 | + |  | Consommation 2008 | 34 354 244 501 | 108 519 |  | 34 354 353 020 |
@@ -689,7 +689,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 35 692 592 460 | 35 692 592 460 | 35 692 592 460 |  |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 104 582 954 | 9 104 582 954 | 9 104 582 954 |  |  |
@@ -1039,7 +1039,7 @@ Ainsi, le niveau élevé de l’indicateur d’écart entre prévision LFI et ex
 <!-- tableau id=p038-t184 pages=38 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 45 785 563 223 |  |  |  |  |  |  |
 |  | 791 572 |  |  |  |  |  |  |
@@ -1309,7 +1309,7 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- tableau id=p046-t255 pages=46 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2008 | 1 617 058 445 |  | 1 617 058 445 | 1 617 058 445 |
 | + |  | Consommation 2008 | 1 697 437 729 |  |  | 1 697 437 729 |
@@ -1329,7 +1329,7 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- tableau id=p046-t493 pages=46 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | Prévision LFI 2008 | 1 617 058 445 |  | 1 617 058 445 | 1 617 058 445 |
 | + |  | Consommation 2008 | 1 697 437 729 |  |  | 1 697 437 729 |
@@ -1402,7 +1402,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p049-t236 pages=49 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prestations vieillesse et invalidité | 1 721 968 413 | 1 721 968 413 | 1 721 968 413 |  |  |
 | 02 | Cessations anticipées d’activité |  |  |  |  |  |
@@ -1869,7 +1869,7 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 <!-- tableau id=p064-t255 pages=64 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | Prévision LFI 2008 |  |  | 775 981 643 | 775 981 643 | 775 981 643 |
 | + |  | Consommation 2008 |  | 190 | 757 825 578 |  | 757 825 768 |
@@ -1894,7 +1894,7 @@ PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 <!-- tableau id=p064-t539 pages=64 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | Prévision LFI 2008 |  |  | 775 981 643 | 775 981 643 | 775 981 643 |
 | + |  | Consommation 2008 |  | 190 | 757 825 578 |  | 757 825 768 |
@@ -1985,7 +1985,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p067-t236 pages=67 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Reconnaissance de la Nation | 778 482 219 | 778 482 219 | 778 482 219 |  |  |
 | 02 | Réparation | 1 855 849 309 | 1 855 849 309 | 1 855 849 309 |  |  |
@@ -2122,7 +2122,7 @@ ACTION n° 07 : Pensions de l’ORTF
 <!-- tableau id=p071-t184 pages=71 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2 737 633 334 |  |  |  |  |  |  |
 |  | 2 722 819 324 |  |  |  |  |  |  |

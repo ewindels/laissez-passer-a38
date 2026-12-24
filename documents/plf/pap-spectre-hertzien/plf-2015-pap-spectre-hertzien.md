@@ -642,7 +642,7 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- tableau id=p031-t254 pages=31 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation des systèmes d’information et de communication de la police nationale |  | 0 | 0 |  |
 | 02 | Modernisation des systèmes d’information et de communication de la gendarmerie nationale | 0 |  | 0 |  |
@@ -655,7 +655,7 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- tableau id=p031-t453 pages=31 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation des systèmes d’information et de communication de la police nationale |  | 0 | 0 |  |
 | 02 | Modernisation des systèmes d’information et de communication de la gendarmerie nationale | 0 |  | 0 |  |
@@ -673,7 +673,7 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- tableau id=p032-t255 pages=32 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation des systèmes d’information et de communication de la police nationale | 0 | 0 | 0 |  |
 | 02 | Modernisation des systèmes d’information et de communication de la gendarmerie nationale | 0 |  | 0 |  |
@@ -686,7 +686,7 @@ Dans le cadre de l’optimisation de la gestion de ses réseaux de communication
 <!-- tableau id=p032-t454 pages=32 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2014 | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2014 | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation des systèmes d’information et de communication de la police nationale | 0 | 0 | 0 |  |
 | 02 | Modernisation des systèmes d’information et de communication de la gendarmerie nationale | 0 |  | 0 |  |

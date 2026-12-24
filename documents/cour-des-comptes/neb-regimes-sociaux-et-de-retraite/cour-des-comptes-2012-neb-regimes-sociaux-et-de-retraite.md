@@ -519,7 +519,7 @@ L’examen du respect du budget triennal 2011-2013 suppose de raisonner hors con
 <!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t173 pages=28 -->
-| hors crédits CAS Pensions et financement de la caisse de retraite des fonctionnaires de Mayotte › en Mds€ | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
+| hors crédits CAS Pensions et financement de la caisse de retraite des fonctionnaires de Mayotte en Mds€ | Autorisations d’engagement › 2011 | Autorisations d’engagement › 2012 | Crédits de paiement › 2011 | Crédits de paiement › 2012 |
 | --- | --- | --- | --- | --- |
 | Budget triennal | 6,03 | 6,24 | 6,03 | 6,24 |
 | LFI | 6,03 | 6,37 | 6,03 | 6,37 |

@@ -1129,7 +1129,7 @@ Les travaux à engager au centre d’éducation populaire et de sport (CREPS) de
 <!-- tableau id=p048-t173 pages=48 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 241 773 671 |  |  | 227 215 916 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -1589,7 +1589,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p061-t676 pages=61-62 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs › sous | Prévision 2010 › ETP rémunérés › par les opérateurs › hors | Prévision 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -2143,7 +2143,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p077-t168 pages=77 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Promotion du sport pour le plus grand nombre | 26 134 000 | 0 | \+114 477 787 | \+140 611 787 | \+142 908 138 |
 | Développement du sport de haut niveau | 186 505 201 | -10 209 413 | \+81 769 848 | \+258 065 636 | \+257 556 516 |
@@ -2308,7 +2308,7 @@ Le dynamisme et la grande diversité du monde associatif ne doivent pas faire ou
 <!-- tableau id=p085-t254 pages=85 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative et promotion de l’engagement citoyen (libellé modifié) | 680 000 | 50 882 400 | 51 562 400 |  |
 | 02 | Promotion des actions et expérimentations en faveur de la jeunesse (libellé modifié) | 3 597 893 | 88 630 953 | 92 228 846 |  |
@@ -2321,7 +2321,7 @@ Le dynamisme et la grande diversité du monde associatif ne doivent pas faire ou
 <!-- tableau id=p085-t461 pages=85 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative et promotion de l’engagement citoyen (libellé modifié) | 680 000 | 50 882 400 | 51 562 400 |  |
 | 02 | Promotion des actions et expérimentations en faveur de la jeunesse (libellé modifié) | 3 597 893 | 88 830 953 | 92 428 846 |  |
@@ -2339,7 +2339,7 @@ Le dynamisme et la grande diversité du monde associatif ne doivent pas faire ou
 <!-- tableau id=p086-t255 pages=86 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative et promotion de l’engagement citoyen (libellé modifié) | 680 000 |  | 15 266 100 | 15 946 100 |  |
 | 02 | Promotion des actions et expérimentations en faveur de la jeunesse (libellé modifié) | 4 556 000 |  | 45 185 500 | 49 741 500 |  |
@@ -2352,7 +2352,7 @@ Le dynamisme et la grande diversité du monde associatif ne doivent pas faire ou
 <!-- tableau id=p086-t462 pages=86 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative et promotion de l’engagement citoyen (libellé modifié) | 680 000 |  | 15 266 100 | 15 946 100 |  |
 | 02 | Promotion des actions et expérimentations en faveur de la jeunesse (libellé modifié) | 4 555 000 |  | 45 725 500 | 50 280 500 |  |
@@ -2866,7 +2866,7 @@ Les projets financés par le Fonds font l’objet d’une expérimentation, si p
 <!-- tableau id=p105-t173 pages=105 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 119 778 909 |  |  | 120 571 585 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -3219,7 +3219,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p115-t637 pages=115 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs › sous | Prévision 2010 › ETP rémunérés › par les opérateurs › hors | Prévision 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -3371,7 +3371,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p119-t648 pages=119 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Développement de la vie associative et promotion de l’engagement citoyen (libellé modifié) | 51 562 400 | 0 | \+9 264 539 | \+60 826 939 | \+25 246 017 |
 | Promotion des actions et expérimentations en faveur de la jeunesse (libellé modifié) | 92 428 846 | 0 | \+54 557 838 | \+146 986 684 | \+105 237 483 |
@@ -3546,7 +3546,7 @@ Le regroupement des moyens supports des administrations sociales avec ceux du se
 <!-- tableau id=p126-t254 pages=126 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 220 119 488 |  |  | 220 119 488 |  |
 | 02 | Personnels du programme | 36 990 816 |  |  | 36 990 816 |  |
@@ -3563,7 +3563,7 @@ Le regroupement des moyens supports des administrations sociales avec ceux du se
 <!-- tableau id=p126-t510 pages=126 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 220 119 488 |  |  | 220 119 488 |  |
 | 02 | Personnels du programme | 36 990 816 |  |  | 36 990 816 |  |
@@ -3585,7 +3585,7 @@ Le regroupement des moyens supports des administrations sociales avec ceux du se
 <!-- tableau id=p127-t255 pages=127 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 236 248 691 |  |  | 236 248 691 |  |
 | 02 | Personnels du programme | 36 463 778 |  |  | 36 463 778 |  |
@@ -3602,7 +3602,7 @@ Le regroupement des moyens supports des administrations sociales avec ceux du se
 <!-- tableau id=p127-t511 pages=127 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 236 248 691 |  |  | 236 248 691 |  |
 | 02 | Personnels du programme | 36 463 778 |  |  | 36 463 778 |  |
@@ -4182,7 +4182,7 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 <!-- tableau id=p146-t173 pages=146 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 484 591 488 |  |  | 446 271 160 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -4534,7 +4534,7 @@ Logistique, investissements et moyens généraux de l’administration centrale,
 <!-- tableau id=p156-t168 pages=156 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Personnels du programme "Sport" | 220 119 488 | -10 617 812 | -209 501 676 | 0 | 0 |
 | Personnels du programme "Jeunesse et vie associative" | 36 990 816 | \+10 617 812 | -47 608 628 | 0 | 0 |

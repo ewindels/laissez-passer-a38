@@ -193,7 +193,7 @@ Fondée sur les principes d’égalité de traitement, d’inconditionnalité de
 <!-- tableau id=p012-t178 pages=12 -->
 (du point de vue du citoyen)
 
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2012 Réalisation › s. o. | 2013 Réalisation › s. o. | 2014 Prévision PAP 2014 › s. o. | 2014 Prévision actualisée › s. o. | 2015 Prévision › s. o. | 2017 Cible › s. o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2012 Réalisation s. o. | 2013 Réalisation s. o. | 2014 Prévision PAP 2014 s. o. | 2014 Prévision actualisée s. o. | 2015 Prévision s. o. | 2017 Cible s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 12,1 | 7,3 | 8 | 8 | 7 | 6,5 |
 | En zone B1 | ratio | 6 | 4,4 | 4 | 4 | 3,5 | 3,7 |
@@ -786,7 +786,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p030-t313 pages=30 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 | 0 | 0 | 0 |
 | + | 0 |  |  |  |
@@ -802,7 +802,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p030-t535 pages=30 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -1065,7 +1065,7 @@ jeunesse et de la vie associative
 <!-- tableau id=p042-t640 pages=42 unite="(en milliers d’euros)" -->
 Se reporter au paragraphe « Objets et règles structurant la ventilation », infra. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Prévention de l’exclusion | 59 172 |  | \+3 957 | 63 130 | \+6,7 % |
 | 12 - Hébergement et logement adapté | 1 300 441 |  | \+32 672 | 1 333 113 | \+2,5 % |
@@ -1823,7 +1823,7 @@ Se reporter au paragraphe « Objets et règles structurant la ventilation », in
 <!-- tableau id=p065-t157 pages=65 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aides personnelles | 10 967 854 |  | \+1 784 | 10 969 638 | \+0 % |
 | 02 - Information relative au logement et accompagnement des publics en difficulté | 8 000 |  | \+58 865 | 66 865 | \+735,8 % |
@@ -2004,7 +2004,7 @@ Les aides accordées par l’État, qu'elles soient ciblées en direction de pop
 <!-- tableau id=p072-t652 pages=72-73 -->
 indicateur de la mission
 
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2012 Réalisation › s. o. | 2013 Réalisation › s. o. | 2014 Prévision PAP 2014 › s. o. | 2014 Prévision actualisée › s. o. | 2015 Prévision › s. o. | 2017 Cible › s. o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2012 Réalisation s. o. | 2013 Réalisation s. o. | 2014 Prévision PAP 2014 s. o. | 2014 Prévision actualisée s. o. | 2015 Prévision s. o. | 2017 Cible s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 12,1 | 7,3 | 8 | 8 | 7 | 6,5 |
 | En zone B1 | ratio | 6 | 4,4 | 4 | 4 | 3,5 | 3,7 |
@@ -2789,7 +2789,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2014
 <!-- tableau id=p097-t313 pages=97 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 2 036 925 446 | 173 644 438 | 338 141 630 | 146 240 754 | 1 139 531 424 |
 |  | 223 887 200 |  |  |  |
@@ -3333,7 +3333,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p116-t428 pages=116 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | › ANAH - Agence nationale de l’habitat |  | 119 119 |  |  |  | 118 118 | 0 | 0 0 |  |  |  |  |
@@ -3809,7 +3809,7 @@ jeunesse et de la vie associative
 <!-- tableau id=p129-t256 pages=129 unite="(en milliers d’euros)" -->
 Se reporter au paragraphe « Objets et règles structurant la ventilation », infra. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Construction locative et amélioration du parc | 395 400 | \+1 902 | \+159 190 | 556 493 | \+40,7 % |
 | 02 - Soutien à l’accession à la propriété | 3 895 | \+313 | \+5 357 | 9 565 | \+145,6 % |
@@ -3920,7 +3920,7 @@ Le programme 337 a été créé en 2013 à la suite de la recomposition, en mai 
 <!-- tableau id=p135-t254 pages=135 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Personnels oeuvrant pour les politiques de l’urbanisme, de l’aménagement, du logement et de l’habitat | 660 619 702 |  |
 | 02 | Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l’égalité des territoires " (libellé modifié) | 116 573 150 |  |
@@ -3932,7 +3932,7 @@ Le programme 337 a été créé en 2013 à la suite de la recomposition, en mai 
 <!-- tableau id=p135-t441 pages=135 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Personnels oeuvrant pour les politiques de l’urbanisme, de l’aménagement, du logement et de l’habitat | 660 619 702 |  |
 | 02 | Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l’égalité des territoires " (libellé modifié) | 116 573 150 |  |
@@ -3949,7 +3949,7 @@ Le programme 337 a été créé en 2013 à la suite de la recomposition, en mai 
 <!-- tableau id=p136-t255 pages=136 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Personnels oeuvrant pour les politiques de l’urbanisme, de l’aménagement, du logement et de l’habitat | 689 341 454 |  |
 | 02 | Personnels oeuvrant au soutien du programme Conduite et pilotage de l’égalité des territoires, du logement et de la ville | 114 745 887 |  |
@@ -3961,7 +3961,7 @@ Le programme 337 a été créé en 2013 à la suite de la recomposition, en mai 
 <!-- tableau id=p136-t433 pages=136 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Personnels oeuvrant pour les politiques de l’urbanisme, de l’aménagement, du logement et de l’habitat | 689 341 454 |  |
 | 02 | Personnels oeuvrant au soutien du programme Conduite et pilotage de l’égalité des territoires, du logement et de la ville | 114 745 887 |  |
@@ -4007,7 +4007,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p138-t420 pages=138 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés › pour 2015 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A | 2 751 | -71 | -48 | 6 | \+39 | 2 677 | 236 516 839 |
@@ -4268,7 +4268,7 @@ postérieurs au RAP 2013
 <!-- tableau id=p144-t313 pages=144 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 |  | 0 |  |  |  |
 | AE nouvelles pour 2015 | CP demandés sur AE nouvelles en 2015 | Estimation des CP 2016 sur AE nouvelles en 2015 | Estimation des CP 2017 sur AE nouvelles en 2015 | Estimation des CP au-delà de 2017 |
@@ -4282,7 +4282,7 @@ postérieurs au RAP 2013
 <!-- tableau id=p144-t535 pages=144 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 0 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -4402,7 +4402,7 @@ Se reporter au paragraphe « Objets et règles structurant la ventilation », in
 <!-- tableau id=p148-t157 pages=148 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Personnels oeuvrant pour les politiques de l’urbanisme, de l’aménagement, du logement et de l’habitat | 660 620 |  | -660 620 | 0 | -100 % |
 | 02 - Personnels oeuvrant au soutien du programme " Conduite et pilotage des politiques du logement et de l’égalité des territoires " (libellé modifié) | 116 573 |  | -116 573 | 0 | -100 % |

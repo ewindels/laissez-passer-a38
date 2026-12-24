@@ -183,7 +183,7 @@ parc (du point de vue du citoyen)
 <!-- tableau id=p011-t204 pages=11 -->
 Indicateur P135.1.1 : Fluidité du parc de logements sociaux (du point de vue du citoyen)
 
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2014 Réalisation › s.o. | 2015 Réalisation › s.o. | 2016 Prévision PAP 2016 › s.o. | 2016 Prévision actualisée › s.o. | 2017 Prévision › s.o. | 2017 Cible › s. o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2014 Réalisation s.o. | 2015 Réalisation s.o. | 2016 Prévision PAP 2016 s.o. | 2016 Prévision actualisée s.o. | 2017 Prévision s.o. | 2017 Cible s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,5 | 7,4 | 7 | 7,1 | 6,8 | 6,5 |
 | En zone B1 | ratio | 3,9 | 3,3 | 3,7 | 3,1 | 2,9 | 3,7 |
@@ -305,7 +305,7 @@ Inversement, les déversements nets reçus par le programme 135 représentent l�
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p016-t179 pages=16 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P109 – Aide à l'accès au logement | 15 439 300 |  | \+80 792 | 15 520 092 | \+0,5 % |
 | › P109_01 – Aides personnelles | 15 422 000 |  | \+1 696 | 15 423 696 | \+0 % |
@@ -2089,7 +2089,7 @@ Les aides accordées par l’État, qu'elles soient ciblées en direction de pop
 <!-- tableau id=p074-t676 pages=74-75 -->
 (du point de vue du citoyen)
 
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2014 Réalisation › s.o. | 2015 Réalisation › s.o. | 2016 Prévision PAP 2016 › s.o. | 2016 Prévision actualisée › s.o. | 2017 Prévision › s.o. | 2017 Cible › s. o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2014 Réalisation s.o. | 2015 Réalisation s.o. | 2016 Prévision PAP 2016 s.o. | 2016 Prévision actualisée s.o. | 2017 Prévision s.o. | 2017 Cible s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,5 | 7,4 | 7 | 7,1 | 6,8 | 6,5 |
 | En zone B1 | ratio | 3,9 | 3,3 | 3,7 | 3,1 | 2,9 | 3,7 |

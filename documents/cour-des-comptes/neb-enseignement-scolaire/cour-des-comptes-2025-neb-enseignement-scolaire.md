@@ -1054,7 +1054,7 @@ La dépense en heures supplémentaires32 du MEN s’est élevée à 1 492,14 M�
 <!-- tableau id=p040-t484 pages=40 -->
 Tableau n° 21 : les heures supplémentaires au MEN (dépense hors charges)
 
-| Heures | 2023 › Dépenses en M€ | 2023 › Évaluation des contingents | 2024 › Dépenses en M€ | 2024 › Évaluation des contingents | 2025 › Dépenses en M€ | 2025 › Évaluation des contingents | Évolution › des dépenses 24/25 |
+| Heures | 2023 › Dépenses en M€ | 2023 › Évaluation des contingents | 2024 › Dépenses en M€ | 2024 › Évaluation des contingents | 2025 › Dépenses en M€ | 2025 › Évaluation des contingents | Évolution des dépenses 24/25 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | HSA | 1 144,79 | 771 314 | 1 178,17 | 786 022 | 1 185,97 | 789 626 | 0,7 % |
 | HSE | 337,19 | 7 581 902 | 257,67 | 5 670 526 | 198,21 | 4 351 401 | -23,1 % |
@@ -2386,7 +2386,7 @@ ANNEXES
 <!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- tableau id=p094-t113 pages=94 -->
-| Transferts sortants › d'information des ministères chargés de l'éducation et de l'agriculture. | Prog. | T2 | HT2 CP | HT2 AE | ETP T |
+| Transferts sortants d'information des ministères chargés de l'éducation et de l'agriculture. | Prog. | T2 | HT2 CP | HT2 AE | ETP T |
 | --- | --- | --- | --- | --- | --- |
 | Transfert de crédits à destination du programme 131 - Création destiné au financement de l'évolution du site internet « Théâtre en actes » par Artcena. | 230 |  | -277,7 | -277,7 |  |
 | Total transferts sortants |  | -93,1 | -53 022 | -54 389 |  |

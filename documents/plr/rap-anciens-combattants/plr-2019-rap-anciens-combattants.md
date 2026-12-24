@@ -840,7 +840,7 @@ Le PLF 2019 a été construit sur une base de 792 745 jeunes. L’exécution des
 <!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 29 -->
 
 <!-- tableau id=p029-t126 pages=29 -->
-|  | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagement s hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ ADP du PAP › (2) | CP › Conso › (3) | CP › Écart Conso / Prévisions › (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
+|  | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ ADP du PAP (2) | CP › Conso (3) | CP › Écart Conso / Prévisions (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subvention et Transfert | 0 | 0 | 30 000 | 30 000 | 0 | 0 | 30 000 | 30 000 |  |  |  |
 | OB | Organisation de la JDC | 3 372 167 | 0 | 3 491 879 | 119 712 | 3 369 443 | 0 | 3 405 983 | 36 540 | 793 534 | Nombre de jeunes | 4 |
@@ -880,7 +880,7 @@ La réforme du code de la formation professionnelle, en 2019, a eu des conséque
 Ainsi, la formation professionnelle des VS, incorporés au 1er RSMV au cours de l’exercice 2019, est financée par des subventions versées par la région Grand-Est sur un fonds de concours (FdC) ouvert à cet effet.
 
 <!-- tableau id=p030-t240 pages=30 -->
-|  | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagement s hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) = (3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Conso › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+|  | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Écart Utilisation / Prévisions (4) = (3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Conso (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Formation et soutien formation | 1 800 000 | 3 300 000 | 3 218 385 | -1 881 615 | 1 800 000 | 3 300 000 | 2 382 071 | -2 717 929 |
 | OB | Rayonnement et recrutement | 700 000 | 0 | 628 913 | -71 087 | 700 000 | 0 | 737 307 | 37 307 |
@@ -917,7 +917,7 @@ Les écarts entre la prévision et la consommation s’élèvent respectivement 
 <!-- tableau id=p031-t136 pages=31 -->
 SYNTHÈSE ACTION 01
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Engagement hors TF › (3) | AE › Écart Utilisation / Prévision LFI › (4) = (3) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Engagement hors TF (3) | AE › Écart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | JDC | 15 292 623 | 0 | 16 092 433 | 799 810 | 15 289 899 | 0 | 15 996 480 | 706 581 |
 | OS SMV |  | 2 500 000 | 3 300 000 | 3 847 297 | -1 952 703 | 2 500 000 | 3 300 000 | 3 119 378 | -2 680 622 |
@@ -1096,7 +1096,7 @@ Le montant de l'indemnité annuelle due par le Gouvernement belge aux autorités
 <!-- tableau id=p035-t565 pages=35 -->
 SYNTHÈSE ACTION 02
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Engagement hors TF › (3) | AE › Ecart Utilisation / Prévision LFI › (4) = (3) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Engagement hors TF (3) | AE › Ecart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Mémoire (MEM) | 8 533 166 |  | 7 780 628 | -752 538 | 8 533 166 |  | 7 678 568 | -854 598 |
 | OS | Sépultures de guerre et lieux de mémoire (SEPU) | 7 380 000 | 56 902 | 6 894 466 | -542 436 | 7 380 000 | 56 902 | 7 357 371 | -79 531 |
@@ -1948,7 +1948,7 @@ La dépense constatée (990,7 M€) est plus importante que la prévision initi
 <!-- tableau id=p060-t642 pages=60-61 -->
 Évolution des effectifs et des crédits consacrés aux pensions militaires d'invalidité et des victimes de guerre
 
-| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés › (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre › (2) | Évolution effectifs (en %) | Ratio › (3) |
+| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2010 | 1 787 972 598 | - 2,90 % | 1 766 641 879 | - 4,80 % | 308 940 | - 8,20 % | 5 476 |
 | 2011 | 1 709 250 000 | - 4,40 % | 1 679 177 940 | - 4,95 % | 295 073 | - 4,49 % | 5 560 |
@@ -1986,7 +1986,7 @@ Par ailleurs, les retraites du combattant ont, comme les PMI, bénéficié de la
 La sous-action 11 recouvre les dépenses relatives au paiement de la retraite du combattant. Ces crédits sont versés au compte d’affectation spéciale « Pensions » dont le programme 743 assure le règlement des pensions par l’intermédiaire des centres régionaux des pensions et de la trésorerie générale pour l’étranger.
 
 <!-- tableau id=p061-t465 pages=61 -->
-| Nivea Description u | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagement s hors TF › (3) | AE › Ecart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Ecart Consommatio n / Prévisions › (4) = (3) - (1) - (2) | Volume | Unité d'œuvre | Ratio |
+| Nivea Description u | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Ecart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Ecart Consommatio n / Prévisions (4) = (3) - (1) - (2) | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Retraite du ACT combattant | 708 500 000 | 0 | 701 175 000 | -7 325 000 | 708 500 000 | 0 | 701 175 000 | -7 325 000 | 926 542 | Nb pensionnés (effectif moyen) | 769 |
 | Total | 708 |  |  |  | 708 |  |  |  |  |  |  |
@@ -2036,7 +2036,7 @@ Les effectifs réels au 31 décembre 2019 s’élèvent à 913 012, soit un �
 <!-- tableau id=p062-t512 pages=62 -->
 SYNTHÈSE ACTION 01
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissanc e et réparation | 1 673 800 000 | 0 | 1 676 153 185 | 2 353 185 | 1 673 800 000 | 0 | 1 676 153 185 | 2 353 185 |
 | Total |  | 1 673 800 000 | 0 | 1 676 153 185 | 2 353 185 | 1 673 800 000 | 0 | 1 676 153 185 | 2 353 185 |
@@ -2127,7 +2127,7 @@ Les articles L. 213-1 et R. 213-2 du CPMIVG disposent que les invalides pensio
 La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces prestations. Elle permet également de financer les frais de gestion de la CNMSS, les expertises médicales prescrites aux demandeurs de pensions militaires d’invalidité et les affections présumées imputables au service (APIAS).
 
 <!-- tableau id=p064-t478 pages=64 -->
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagement s hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Accidents ou Affections Présumés Imputables Au Service - APIAS | 10 400 000 | 0 | 12 936 255 | 2 536 255 | 10 400 000 | 0 | 12 936 255 | 2 536 255 | NC | Nb bénéficiaires | NC |
 | ACT | Appareillage et accessoires des mutilés | 7 000 000 | 230 000 | 5 357 249 | -1 872 751 | 7 000 000 | 230 000 | 5 357 249 | -1 872 751 | NC | NC | NC |
@@ -2229,7 +2229,7 @@ Il n’y a pas eu de mesure spécifique concernant cette prestation.
 Les réductions accordées par la SNCF représentent 50 % ou 75 % des tarifs de transport du réseau. Les bénéficiaires potentiels, pensionnés au titre de l’Afrique du Nord, victimes civiles de guerre, réformés pensionnés hors guerre, doivent être pensionnés au moins à 25 % et être titulaires d'une carte d'invalidité délivrée par l'ONAC-VG.
 
 <!-- tableau id=p067-t313 pages=67 -->
-| AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagement s hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2 200 000 | 0 | 1 780 109 | - 419 891 | 2 200 000 | 0 | 1 780 109 | - 419 891 |
 <!-- /tableau -->
@@ -2297,7 +2297,7 @@ Il n’y a pas eu de mesure particulière pour 2019.
 La sous-action 23 a vocation à financer la section « Invalides de guerre » du régime général de l’assurance maladie ouverte en faveur des pensionnés qui ne détiennent pas déjà la qualité d’assuré social, pour couvrir les affections dont ils sont atteints et qui ne relèvent pas d’une prise en charge par les soins médicaux gratuits ou au titre de l’appareillage.
 
 <!-- tableau id=p068-t328 pages=68 -->
-| AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) |
+| AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 76 900 000 | 0 | 81 050 134 | 4 150 134 | 76 900 000 | 0 | 81 050 134 | 4 150 134 |
 <!-- /tableau -->
@@ -2391,7 +2391,7 @@ N-1
 <!-- tableau id=p069-t186 pages=69 -->
 SYNTHÈSE ACTION 02
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 129 600 000 | 230 000 |  | 131 651 152 | 1 821 152 | 129 600 000 | 230 000 | 131 651 152 | 1 821 152 |
 <!-- /tableau -->
@@ -2522,7 +2522,7 @@ Ce dispositif leur ouvre droit à une majoration légale et, dans la limite d'un
 <!-- tableau id=p072-t167 pages=72 -->
 Les organismes mutualistes versent les majorations aux souscripteurs et sont remboursés l'année suivante par l'État.
 
-| Nivea u | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagement s hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) | Volume | Unité d'œuvre | Ratio |
+| Nivea u | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagement s hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Majoration | 234 |  |  |  | 234 |  |  |  |  | Nb bénéficiaires | 694 |
 | ACT | des rentes | 700 | 0 | 232 567 483 | -2 132 517 | 700 | 0 | 232 567 483 | -2 132 517 | 334 931 |  |  |
@@ -2732,7 +2732,7 @@ Cette sous-action finance la subvention pour charges de service public allouée 
 <!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p076-t126 pages=76 -->
-| Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Écart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévisions › (4) = (3) - (1) - (2) | Volume | Unité d'œuvre |
+| Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Écart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Écart Consommation / Prévisions (4) = (3) - (1) - (2) | Volume | Unité d'œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions de fonctionnement | 12 089 143 | 0 | 12 089 143 | 0 | 12 089 143 | 0 | 12 089 143 | 0 | 1 | SCSP |
 | Subventions d'investissement | 35 000 000 | 0 | 35 000 000 | 0 | 2 700 000 | 0 | 2 700 000 | 0 | 1 | SCSP |
@@ -2777,7 +2777,7 @@ L’exécution est conforme à la programmation 2019, la réserve de précaution
 <!-- tableau id=p076-t656 pages=76 -->
 SYNTHÈSE ACTION 03
 
-| Niveau | Description | Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissanc e et réparation | 367 836 311 | 0 |  | 359 366 632 | - 8 469 679 | 335 536 311 | 0 | 327 066 632 | - 8 469 679 |
 | Total |  | 367 836 311 | 0 | 0 | 359 366 632 | - 8 469 679 | 335 536 311 | 0 | 327 066 632 | - 8 469 679 |
@@ -2937,7 +2937,7 @@ L’enveloppe, dont l’exécution AE-CP est conforme aux crédits votés en LFI
 <!-- tableau id=p079-t136 pages=79 -->
 SYNTHÈSE ACTION 07
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommati on / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommati on / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 23 331 015 |  |  | 29 256 618 | 5 925 603 | 23 331 015 |  | 29 256 618 | 5 925 603 |
 <!-- /tableau -->

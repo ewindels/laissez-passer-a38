@@ -3936,7 +3936,7 @@ administrateurs nommés par l’AG.
 ### Annexe 3 Rémunérations 2023 des dirigeants des entreprises cotées
 
 <!-- tableau id=p128-t260 pages=128 -->
-| Entreprise › AÉROPORTS DE PARIS | Rémunéra­ tion fixe › annuelle › au titre de › l'exercice 2023 › (ADP) | Rémunération variable au titre de l'exercice 2023 › Montant maximal | Rémunération variable au titre de l'exercice 2023 › Montant attribué | Rémunération variable au titre de l'exercice 2023 › Critères d'attribution | Rémunéra­ tion excep­ › tionnelle › au titre de › 2023 | Indem­ nité de › départ | Clause de non › concur­ › rence | Régime de retraite › supplé­ › mentaire |  | Montant attribué › d'actions › de perfor­ › mance au cours de l'exercice 2023 | Rémunéra­ tions › Adminis­ › trateurs › au titre de l'exercice 2023 |
+| Entreprise › AÉROPORTS DE PARIS | Rémunéra­ tion fixe annuelle au titre de l'exercice 2023 (ADP) | Rémunération variable au titre de l'exercice 2023 › Montant maximal | Rémunération variable au titre de l'exercice 2023 › Montant attribué | Rémunération variable au titre de l'exercice 2023 › Critères d'attribution | Rémunéra­ tion excep­ tionnelle au titre de 2023 | Indem­ nité de départ | Clause de non concur­ rence | Régime de retraite supplé­ mentaire |  | Montant attribué d'actions de perfor­ mance au cours de l'exercice 2023 | Rémunéra­ tions › Adminis­ trateurs au titre de l'exercice 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Augustin de Romanet, président-directeur général | 350 000 | 100 000 | 100 000 | Objectifs quantitatifs (50%) et qualitatifs (50%) | Non | Non | Non | Non |  | Non | Non |
 | AIRBUS (société de droit néerlandais) |  |  |  |  |  |  |  |  |  |  |  |
@@ -3955,7 +3955,7 @@ administrateurs nommés par l’AG.
 <!-- entete-page: Annexes 133 -->
 
 <!-- tableau id=p129-t125 pages=129 -->
-| Entreprise | Rémunéra­ tion fixe › annuelle › au titre de › l'exercice › 2023 | Rémunération variable au titre de l'exercice 2023 › Montant | Rémunération variable au titre de l'exercice 2023 › Montant Critères | Rémunéra­ tion excep­ › tionnelle › au titre de › 2023 | Indem­ nité de › départ | Clause de non › concur­ › rence | Régime de retraite › supplé­ › mentaire | Montant attribué › d'actions › de perfor­ › mance au › cours de l'exercice 2023 | Rémunéra­ tions › Adminis­ › trateurs › au titre de › l'exercice 2023 |
+| Entreprise | Rémunéra­ tion fixe annuelle au titre de l'exercice › 2023 | Rémunération variable au titre de l'exercice 2023 › Montant | Rémunération variable au titre de l'exercice 2023 › Montant Critères | Rémunéra­ tion excep­ tionnelle au titre de 2023 | Indem­ nité de départ | Clause de non concur­ rence | Régime de retraite supplé­ mentaire | Montant attribué d'actions de perfor­ mance au cours de l'exercice 2023 | Rémunéra­ tions › Adminis­ trateurs au titre de l'exercice 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | maximal | attribué d'attribution |  |  |  |  |  |  |
 | ERAMET |  |  |  |  |  |  |  |  |  |
@@ -3976,7 +3976,7 @@ administrateurs nommés par l’AG.
 <!-- entete-page: 134 Rapport d’activité 2023-2024 de l’APE -->
 
 <!-- tableau id=p130-t125 pages=130 -->
-| Entreprise | Rémunéra­ tion fixe › annuelle › au titre de › l'exercice 2023 | Rémunération variable au titre de l'exercice 2023 › Montant maximal | Rémunération variable au titre de l'exercice 2023 › Montant attribué | Rémunération variable au titre de l'exercice 2023 › Critères d'attribution | Rémunéra­ tion excep­ › tionnelle › au titre de › 2023 | Indem­ nité de › départ | Clause de non › concur­ › rence | Régime de retraite › supplé­ › mentaire | Montant attribué › d'actions › de perfor­ › mance au cours de l'exercice 2023 | Rémunéra­ tions › Adminis­ › trateurs › au titre de l'exercice 2023 |
+| Entreprise | Rémunéra­ tion fixe annuelle au titre de l'exercice 2023 | Rémunération variable au titre de l'exercice 2023 › Montant maximal | Rémunération variable au titre de l'exercice 2023 › Montant attribué | Rémunération variable au titre de l'exercice 2023 › Critères d'attribution | Rémunéra­ tion excep­ tionnelle au titre de 2023 | Indem­ nité de départ | Clause de non concur­ rence | Régime de retraite supplé­ mentaire | Montant attribué d'actions de perfor­ mance au cours de l'exercice 2023 | Rémunéra­ tions › Adminis­ trateurs au titre de l'exercice 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SAFRAN |  |  |  |  |  |  |  |  |  |  |
 | Ross McInnes, président du conseil d'administration | 450 000 | Non | Non | Non | Non | Non | Non | Oui | Non | Non |
@@ -4063,7 +4063,7 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 ### Annexe 5 Principales opérations conduites par l’APE depuis 2014
 
 <!-- tableau id=p133-t260 pages=133-137 -->
-| 2014 | Cessions par l’État › – 1 % d’Airbus, via Sogepa, pour 451 M€ (janvier) › – 3,1 % de GDF SUEZ pour 1 513,5 M€ (juin) – Cession des 10 titres Technicolor détenus par l’État pour › 59 € (juillet) › – offre réservée aux salariés de Safran pour 72,6 M€ (octobre) | Principales augmentations de capital, souscriptions à des instruments de quasi fonds propres et prises de participations › – achat d’une action SNCM pour 23 € (janvier) › – achat de 2 actions Sogepa pour 6 € portant la participation de l’État à 100 % (mars) › – 14,1 % de PSA Peugeot Citroën, via Sogepa, pour 800 M€ (mai) › – prise de participation dans CDG Express Etudes à hauteur |
+| 2014 | Cessions par l’État › – 1 % d’Airbus, via Sogepa, pour 451 M€ (janvier) › – 3,1 % de GDF SUEZ pour 1 513,5 M€ (juin) – Cession des 10 titres Technicolor détenus par l’État pour 59 € (juillet) › – offre réservée aux salariés de Safran pour 72,6 M€ (octobre) | Principales augmentations de capital, souscriptions à des instruments de quasi fonds propres et prises de participations › – achat d’une action SNCM pour 23 € (janvier) › – achat de 2 actions Sogepa pour 6 € portant la participation de l’État à 100 % (mars) › – 14,1 % de PSA Peugeot Citroën, via Sogepa, pour 800 M€ (mai) › – prise de participation dans CDG Express Etudes à hauteur |
 | --- | --- | --- |
 |  | – offre réservée aux salariés de DCNS pour 26,7 M€ | de 33 % pour 3 K€ (mai) |
 |  | (novembre) | – 60 % de l’Aéroport Marseille Provence pour 89 K€ (juin) |

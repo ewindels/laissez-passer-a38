@@ -650,7 +650,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p028-t254 pages=28 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières | Prévision LFI 2009 |  |  | 0 |  | 0 | 965 000 000 |
 | + |  | Consommation 2009 |  | -600 631 107 | 1 090 931 345 | 240 207 296 | 730 507 534 |  |
@@ -681,7 +681,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p029-t254 pages=29 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières | Prévision LFI 2009 |  |  | 0 |  | 0 | 1 200 000 000 |
 | + |  | Consommation 2009 |  | 36 803 626 | 1 025 243 314 | 272 596 589 | 1 334 643 529 |  |
@@ -714,7 +714,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p030-t255 pages=30 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières | Prévision LFI 2008 |  | 1 000 000 |  |  | 1 000 000 | 1 436 000 000 |
 | + |  | Consommation 2008 | 20 085 566 | 929 891 190 | 195 230 955 |  |  | 1 145 207 711 |
@@ -744,7 +744,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p031-t254 pages=31 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières | Prévision LFI 2008 |  | 1 000 000 |  |  | 1 000 000 | 1 594 100 000 |
 | + |  | Consommation 2008 | 35 671 157 | 1 038 370 865 | 201 089 413 |  |  | 1 275 131 435 |
@@ -1055,7 +1055,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p038-t342 pages=38 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 800403 | Remboursement d’une fraction de taxe intérieure de consommation sur le gazole utilisé par certains véhicules routiers | 295 | 230 | 330 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -1092,7 +1092,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p039-t162 pages=39 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 080201 | Dégrèvement en faveur des entreprises disposant de véhicules routiers ou de bateaux | 282 | 321 | 290 |
 |  | Taxe professionnelle |  |  |  |
@@ -1107,7 +1107,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p039-t338 pages=39 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 120113 | Exonération partielle de la prise en charge par l’employeur des frais de transport entre le domicile et le lieu de travail | 60 | 60 | 60 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1129,7 +1129,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p040-t236 pages=40 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement des infrastructures routières | 730 507 534 | 1 334 643 529 | 1 559 979 866 | 940 495 427 | 1 150 605 151 |
 | 10 | Infrastructures de transports collectifs et ferroviaires (nouveau) | 4 829 312 180 | 4 003 079 924 | 4 029 557 005 | 4 342 383 015 | 4 371 542 872 |
@@ -2142,7 +2142,7 @@ Outre le programme fonctionnel, et en cohérence avec la procédure HQE retenue,
 <!-- tableau id=p068-t184 pages=68 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 9 227 886 602 |  |  |  |  |  |  |
 |  | 9 227 886 602 |  |  |  |  |  |  |
@@ -2987,7 +2987,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p090-t165 pages=90 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -3482,7 +3482,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p100-t259 pages=100 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Développement des infrastructures routières | 1 334 643 529 | \+22 462 123 | 1 357 105 652 | \+148 927 644 | \+59 227 304 |
 | Infrastructures de transports collectifs et ferroviaires (nouveau) | 4 003 079 924 | \+7 977 596 | 4 011 057 520 | -288 206 839 | \+1 320 029 863 |
@@ -3499,7 +3499,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p100-t502 pages=100 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Développement des infrastructures routières | 1 357 105 652 | \+202 874 214 | 1 559 979 866 | \+148 927 644 | \+64 916 521 |
 | Infrastructures de transports collectifs et ferroviaires (nouveau) | 4 011 057 520 | \+18 499 485 | 4 029 557 005 | -288 206 839 | \+1 320 342 709 |
@@ -3722,7 +3722,7 @@ C'est à la suite de ces premiers travaux réalisés au cours de l’exercice 20
 <!-- tableau id=p109-t255 pages=109 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au | Prévision LFI 2008 | 5 565 921 |  | 1 500 000 | 7 065 921 | 7 065 921 |
 | + |  | Consommation 2008 | 4 376 240 | 651 877 | 421 174 |  | 5 449 291 |
@@ -3741,7 +3741,7 @@ C'est à la suite de ces premiers travaux réalisés au cours de l’exercice 20
 <!-- tableau id=p109-t470 pages=109 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au | Prévision LFI 2008 | 5 565 921 |  | 1 500 000 | 7 065 921 | 7 065 921 |
 | + |  | Consommation 2008 | 4 165 250 | 45 941 | 920 370 |  | 5 131 561 |
@@ -3902,7 +3902,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p114-t236 pages=114 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation, prospective, réglementation et soutien au programme | 3 646 481 | 5 600 117 | 73 885 949 | 5 382 679 | 73 482 755 |
 | 02 | Démarches interministérielles et communication | 27 881 495 | 28 187 540 | 59 155 149 | 27 666 684 | 58 388 783 |
@@ -4172,7 +4172,7 @@ La réserve de précaution, réduite en cours d’exercice par LFR et décrets d
 <!-- tableau id=p121-t365 pages=121 -->
 Fongibilité mise en œuvre
 
-| UB | Intitulé | LFI › AE › (1) | LFI › CP › (1) | Dotation nette en fin d'exercice › AE | Dotation nette en fin d'exercice › (2) | Dotation nette en fin d'exercice › CP › (2) | Mouvements en gestion / Fongibilité › AE › (3) = (2) - (1) | Mouvements en gestion / Fongibilité › CP › (3) = (2) - (1) |
+| UB | Intitulé | LFI › AE (1) | LFI › CP (1) | Dotation nette en fin d'exercice › AE | Dotation nette en fin d'exercice › (2) | Dotation nette en fin d'exercice › CP (2) | Mouvements en gestion / Fongibilité › AE (3) = (2) - (1) | Mouvements en gestion / Fongibilité › CP (3) = (2) - (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Etudes et observation | 5 576 711 € | 5 576 711 € | 3 138 | 867 € | 4 746 946 € | -2 437 844 € | -829 765 € |
 | 2 | Fonctionnement courant du programme | 1 413 953 € | 1 413 953 € | 698 | 258 € | 984 581 € | -715 695 € | -429 372 € |
@@ -4908,7 +4908,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p137-t259 pages=137 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Observation, prospective, réglementation et soutien au programme | 5 600 117 | -1 100 922 | 4 499 195 | -1 105 669 | \+468 978 |
 | Démarches interministérielles et communication | 28 187 540 | \+579 300 | 28 766 840 | -997 391 | \+695 409 |
@@ -4927,7 +4927,7 @@ L’écart global entre prévision et exécution s’élève à 1,4 M€ et s’
 - la non-consommation de crédits délégués aux services déconcentrés à hauteur de 0,5 M€. Les écarts entre actions s’expliquent par la mobilisation du programme en faveur de l’éducation routière avec le renforcement des moyens de l’action 3 permis par la fongibilité des crédits des actions 1 et 2. Concernant le montant du déversement interne de l’action 1 (action support du programme) vers les autres actions, il s’élevait à 1,1 M€ contre 1,385 M€ prévu en LFI 2009. Cet écart s’explique par une réduction des frais de fonctionnement courant du programme et du budget alloué aux études. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p137-t675 pages=137 -->
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Observation, prospective, réglementation et soutien au programme | 4 499 195 | \+69 386 754 | 73 885 949 | \+4 568 275 | \+9 946 924 |
 | Démarches interministérielles et communication | 28 766 840 | \+30 388 309 | 59 155 149 | \+3 980 489 | \+5 463 854 |
@@ -5111,7 +5111,7 @@ INDICATEUR 3.2 Nombre de navires de commerce sous pavillon français armés par 
 <!-- tableau id=p146-t255 pages=146 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | Prévision LFI 2008 | 9 332 327 | 14 725 358 | 2 173 000 | 26 230 685 | 28 696 204 |
 | + |  | Consommation 2008 | 11 266 814 | 12 015 923 | 2 985 792 |  | 26 268 529 |
@@ -5132,7 +5132,7 @@ INDICATEUR 3.2 Nombre de navires de commerce sous pavillon français armés par 
 <!-- tableau id=p146-t488 pages=146 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | Prévision LFI 2008 | 10 332 327 | 16 275 338 | 2 173 000 | 28 780 665 | 31 703 534 |
 | + |  | Consommation 2008 | 14 126 114 | 6 263 187 | 3 973 773 |  | 24 363 074 |
@@ -5361,7 +5361,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p152-t342 pages=152 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 320119 | Détermination du résultat imposable des entreprises de transport maritime en fonction du tonnage de leurs navires | 200 | nc | nc |
 |  | Impôt sur les sociétés |  |  |  |
@@ -5375,7 +5375,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p152-t526 pages=152 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 080203 | Dégrèvement en faveur des entreprises d’armement au commerce | 39 | 37 | 42 |
 |  | Taxe professionnelle |  |  |  |
@@ -5397,7 +5397,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p153-t236 pages=153 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Sécurité et sûreté maritimes | 24 167 105 | 28 071 448 | 150 693 623 | 22 105 917 | 144 266 572 |
 | 02 | Gens de mer et enseignement maritime | -11 306 234 | -11 437 328 | 50 489 417 | 12 619 794 | 73 785 281 |
@@ -6528,7 +6528,7 @@ Le montant global des déversements internes est proche de la prévision faite p
 <!-- tableau id=p182-t156 pages=182 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Sécurité et sûreté maritimes | 31 240 781 | \+119 452 842 | 150 693 623 | \+5 104 984 | \+37 100 375 |
 | Gens de mer et enseignement maritime | -9 468 034 | \+59 957 451 | 50 489 417 | -20 362 299 | -43 224 508 |
@@ -6776,7 +6776,7 @@ Une première liste de centres à fermer (18 sur 53) a été définie et soumise
 <!-- tableau id=p191-t255 pages=191 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | Prévision LFI 2008 | 155 190 296 | 155 190 296 |
 | + |  | Consommation 2008 | 164 839 415 | 164 839 415 |
@@ -6791,7 +6791,7 @@ Une première liste de centres à fermer (18 sur 53) a été définie et soumise
 <!-- tableau id=p191-t418 pages=191 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | Prévision LFI 2008 | 155 190 296 | 155 190 296 |
 | + |  | Consommation 2008 | 164 839 415 | 164 839 415 |
@@ -6865,7 +6865,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p194-t236 pages=194 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Observation et prévision météorologiques | 164 060 001 | 164 060 001 | 164 060 001 |  |  |
 | 02 | Recherche dans le domaine météorologique | 20 239 999 | 20 239 999 | 20 239 999 |  |  |
@@ -7174,7 +7174,7 @@ Concernant le nombre de contrats de recherche en tant que chef de file, les rés
 <!-- tableau id=p203-t184 pages=203 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 187 500 000 |  |  |  |  |  |  |
 |  | 187 500 000 |  |  |  |  |  |  |
@@ -7310,7 +7310,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p206-t653 pages=206 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -7821,7 +7821,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p224-t342 pages=224-225 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 530202 | Exonération des acquisitions d’actions de sociétés d’économie mixte par les collectivités locales | 1 | 3 | 5 |
 |  | Droits d’enregistrement et de timbre |  |  |  |
@@ -7867,7 +7867,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p225-t298 pages=225 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 060106 | Exonération en faveur des parcelles NATURA 2000 | 1 | 1 | 1 |
 | › | Taxe foncière sur les propriétés non bâties |  |  |  |
@@ -7901,7 +7901,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p226-t236 pages=226 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Urbanisme, aménagement et sites - planification (libellé modifié) | 94 619 234 | 89 713 971 | 456 562 072 | 190 426 698 | 556 983 156 |
 | 02 | Appui technique |  |  | 706 799 422 |  | 706 189 525 |
@@ -8728,7 +8728,7 @@ L’évolution des emplois concourant à la mise en œuvre de l’action 1 du pr
 <!-- tableau id=p253-t122 pages=253 -->
 Répartition des ETP dans les services déconcentrés (1) (en ETP)
 
-| Sous-actions | Sous-actions | ETP | Réalisation 2008 › au 31/12/200 | Réalisation 2008 › au 31/12/200 › dont grenelle | ETP | Réalisation 2009 › au 31/12/2009 | Réalisation 2009 › au 31/12/2009 | Réalisation 2009 › au 31/12/2009 › dont › grenelle | ETP | Evolution › 2008 - 2009 › ETP | Evolution › 2008 - 2009 › dont grenelle | Missions Grenelle |
+| Sous-actions | Sous-actions | ETP | Réalisation 2008 au 31/12/200 | Réalisation 2008 au 31/12/200 › dont grenelle | ETP | Réalisation 2009 au 31/12/2009 | Réalisation 2009 au 31/12/2009 | Réalisation 2009 au 31/12/2009 › dont grenelle | ETP | Evolution › 2008 - 2009 › ETP | Evolution › 2008 - 2009 › dont grenelle | Missions Grenelle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 107 Ville durable | Développer durablement les territoires (conseils, études expertise, émergence de projets) | 1 980 |  | 1 072 | 2 056 |  | 1 102 |  | 76 |  | 30 | Réalisation et mise en œuvre d'EcoQuartiers et EcoCités en fournissant référentiels et assistance technique, conseil et appui opérationnel |
 |  | Appui à l'urbanisme, élaborer des documents d'urbanisme (CC, PLU) | 490 |  | 274 | 531 |  | 282 |  | 41 |  | 8 | Intégration de la trame verte et bleue dans les documents d'urbanisme |
@@ -9174,7 +9174,7 @@ L’évolution des emplois concourant à la mise en œuvre de l’action 7 du pr
 <!-- tableau id=p266-t234 pages=266 -->
 Répartition des ETP dans les services déconcentrés (1) (en ETP)
 
-| Sous-actions | ETP | Réalisation 2008 › au 31/12/200 (2) › ETP | Réalisation 2008 › au 31/12/200 (2) | Réalisation 2008 › au 31/12/200 (2) › dont › grenelle | ETP | Réalisation 2009 › au 31/12/2009 › ETP | Réalisation 2009 › au 31/12/2009 | Réalisation 2009 › au 31/12/2009 › dont › grenelle | ETP | Evolution › 2008 - 2009 › ETP | Evolution › 2008 - 2009 | Evolution › 2008 - 2009 › dont › grenelle | Missions Grenelle |
+| Sous-actions | ETP | Réalisation 2008 au 31/12/200 (2) › ETP | Réalisation 2008 au 31/12/200 (2) | Réalisation 2008 au 31/12/200 (2) › dont grenelle | ETP | Réalisation 2009 au 31/12/2009 › ETP | Réalisation 2009 au 31/12/2009 | Réalisation 2009 au 31/12/2009 › dont grenelle | ETP | Evolution › 2008 - 2009 › ETP | Evolution › 2008 - 2009 | Evolution › 2008 - 2009 › dont grenelle | Missions Grenelle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 701 Police de l'eau (hors effectif MAAP) | 1 323 |  | 561 |  | 561 |  | 561 |  | 866 |  |  |  | Réglementations territoriales des usages (directive nitrates, captages, prévention des pollutions, etc.) |
 | 702 Bon état des eaux souterraines et superficielles |  |  | 177 |  | 187 |  | 193 |  |  |  | 16 |  | Connaissance et suivi de la qualité écologique des eaux souterraines et superficielles |
@@ -9295,7 +9295,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p268-t640 pages=268-269 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -9324,7 +9324,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p269-t366 pages=269 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › Total |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -10189,7 +10189,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p288-t259 pages=288 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Urbanisme, aménagement et sites - planification (libellé modifié) | 89 713 971 |  | 89 713 971 | \+7 287 861 | \+19 700 270 |
 | Appui technique |  |  |  |  |  |
@@ -10202,7 +10202,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p288-t411 pages=288 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Urbanisme, aménagement et sites - planification (libellé modifié) | 89 713 971 | \+366 848 101 | 456 562 072 | -43 854 809 | \+2 718 183 |
 | Appui technique |  | \+706 799 422 | 706 799 422 | -98 644 857 | -29 621 828 |
@@ -10406,7 +10406,7 @@ La stratégie ministérielle pour le développement des usages et la qualité de
 <!-- tableau id=p297-t255 pages=297 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | Prévision LFI 2008 | 55 395 103 | 55 000 | 55 450 103 | 55 450 103 |
 | + |  | Consommation 2008 | 48 685 350 | 25 000 |  | 48 710 350 |
@@ -10421,7 +10421,7 @@ La stratégie ministérielle pour le développement des usages et la qualité de
 <!-- tableau id=p297-t418 pages=297 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | Prévision LFI 2008 | 55 395 103 | 55 000 | 55 450 103 | 55 450 103 |
 | + |  | Consommation 2008 | 49 275 032 | 0 |  | 49 275 032 |
@@ -10500,7 +10500,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p300-t236 pages=300 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Production de l’information géographique | 66 318 903 | 66 682 880 | 66 682 880 |  |  |
 | 02 | Recherche dans le domaine de l’information géographique | 13 621 133 | 13 621 133 | 13 621 133 |  |  |
@@ -10754,7 +10754,7 @@ Concernant le nombre de publications, on constate un retour à l’objectif pour
 <!-- tableau id=p308-t184 pages=308 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 79 964 664 |  |  |  |  |  |  |
 |  | 79 964 664 |  |  |  |  |  |  |
@@ -10925,7 +10925,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p312-t640 pages=312 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -11212,7 +11212,7 @@ Sur le plan de la performance, les résultats enregistrés en 2009 sont satisfai
 <!-- tableau id=p325-t254 pages=325 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions (libellé modifié) | Prévision LFI 2009 |  | 76 934 611 | 878 739 | 40 271 968 | 118 085 318 | 118 085 318 |
 | + |  | Consommation 2009 |  | 5 587 950 | 7 195 158 | 8 216 440 | 20 999 548 |  |
@@ -11234,7 +11234,7 @@ Sur le plan de la performance, les résultats enregistrés en 2009 sont satisfai
 <!-- tableau id=p325-t521 pages=325 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions (libellé modifié) | Prévision LFI 2009 |  | 71 634 611 | 878 739 | 8 271 968 | 80 785 318 | 80 785 318 |
 | + |  | Consommation 2009 |  | 82 906 835 | 617 155 | 5 798 837 | 89 322 827 |  |
@@ -11261,7 +11261,7 @@ Sur le plan de la performance, les résultats enregistrés en 2009 sont satisfai
 <!-- tableau id=p326-t255 pages=326 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions (libellé modifié) | Prévision LFI 2008 |  | 66 105 000 | 590 000 | 16 335 000 | 83 030 000 | 83 030 000 |
 | + |  | Consommation 2008 |  | -108 250 945 | 520 119 | 4 258 592 |  | -103 472 234 |
@@ -11282,7 +11282,7 @@ Sur le plan de la performance, les résultats enregistrés en 2009 sont satisfai
 <!-- tableau id=p326-t507 pages=326 lignes="Prévision LFI 2008|Consommation 2008" -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions (libellé modifié) | Prévision LFI 2008 |  | 68 185 000 | 1 290 000 | 8 165 000 | 77 640 000 | 77 640 000 |
 | + |  | Consommation 2008 |  | 48 575 042 | 1 028 562 | 3 903 577 |  | 53 507 181 |
@@ -11516,7 +11516,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p332-t342 pages=332-333 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 200213 | Amortissement exceptionnel des immeubles destinés à l’épuration des eaux industrielles ou à la lutte contre la pollution atmosphérique et des constructions destinées à la mise aux normes des installations de production agricole classées | 40 | 30 | 40 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -11575,7 +11575,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p333-t561 pages=333 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 050203 | Dépenses engagées à raison de travaux dans le cadre de la prévention des risques technologiques | nc | nc | nc |
 | › | Taxe foncière sur les propriétés bâties |  |  |  |
@@ -11595,7 +11595,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p334-t137 pages=334 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 130201 | Déduction des dépenses de grosses réparations et d’amélioration | 850 | 800 | 850 |
 |  | Impôt sur le revenu |  |  |  |
@@ -11615,7 +11615,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p335-t236 pages=335 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention des risques technologiques et des pollutions (libellé modifié) | 20 999 548 | 89 322 827 | 270 831 767 | 98 337 207 | 277 539 166 |
 | 09 | Contrôle de la sûreté nucléaire et de la radioprotection | 42 303 554 | 43 010 755 | 52 038 553 | 42 418 601 | 51 224 103 |
@@ -12124,7 +12124,7 @@ Le respect des coûts et des délais des chantiers de mise en sécurité permet 
 <!-- tableau id=p350-t558 pages=350 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 10 394 808 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT | 2009 | LFI › 2009 | LFI › 2009 | LFI › 2009 | Transferts › de gestion › 2009 | Réalisation › 2009 | Écart › à la LFI › 2009 › (après transferts) | Évolution des › effectifs entre › 2008 et 2009 › (périmètre | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT | 2009 | LFI › 2009 | LFI › 2009 | LFI › 2009 | Transferts de gestion › 2009 | Réalisation › 2009 | Écart à la LFI › 2009 (après transferts) | Évolution des effectifs entre › 2008 et 2009 (périmètre | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |  | constant 2009) |  |
 |  | 1 | 2 |  |  |  | 3 |  | 4 | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -12398,7 +12398,7 @@ Consommation 2009 (synthèse)
 <!-- tableau id=p357-t184 pages=357 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 300 557 662 |  |  |  |  |  |  |
 |  | 264 430 674 |  |  |  |  |  |  |
@@ -13349,7 +13349,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p376-t640 pages=376-377 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -13375,7 +13375,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p377-t370 pages=377 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › Total |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -13999,7 +13999,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p392-t461 pages=392 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Prévention des risques technologiques et des pollutions (libellé modifié) | 89 322 827 |  | 89 322 827 | \+8 537 509 | \+35 815 646 |
 | Contrôle de la sûreté nucléaire et de la radioprotection | 43 010 755 |  | 43 010 755 | -5 460 704 | \+5 633 679 |
@@ -14013,7 +14013,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p392-t658 pages=392 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Prévention des risques technologiques et des pollutions (libellé modifié) | 89 322 827 | \+181 508 940 | 270 831 767 | \+33 011 431 | -285 960 124 |
 | Contrôle de la sûreté nucléaire et de la radioprotection | 43 010 755 | \+9 027 798 | 52 038 553 | -4 657 962 | \+7 370 477 |
@@ -14243,7 +14243,7 @@ En 2009, l’agence a poursuivi ses activités de gestion des prestations dues a
 <!-- tableau id=p401-t255 pages=401 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |  |
@@ -14266,7 +14266,7 @@ En 2009, l’agence a poursuivi ses activités de gestion des prestations dues a
 <!-- tableau id=p401-t493 pages=401 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |  |
@@ -14403,7 +14403,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p405-t342 pages=405-406 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (9)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 110222 | Crédit d’impôt pour dépenses d’équipements de l’habitation principale en faveur des économies d’énergie et du développement durable | 2 100 | 1 500 | 2 800 |
 |  | Impôt sur le revenu |  |  |  |
@@ -14467,7 +14467,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (9)
 <!-- tableau id=p406-t512 pages=406 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 800103 | Taux réduit de taxe intérieure de consommation pour les carburants utilisés par les taxis | 17 | 27 | 28 |
 |  | Taxe intérieure de consommation sur les produits énergétiques |  |  |  |
@@ -14493,7 +14493,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p407-t236 pages=407 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie (libellé modifié) | -21 771 778 | 39 705 173 | 88 780 892 | -10 305 250 | 38 245 379 |
 | 04 | Gestion économique et sociale de l’après-mines (libellé modifié) | 765 706 273 | 779 076 166 | 780 798 121 | 775 751 165 | 777 454 696 |
@@ -15188,7 +15188,7 @@ Compte Epargne Temps (CET) ou en DPA = 149 414 019 € ;
 <!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et après-mines 427 -->
 
 <!-- tableau id=p427-t113 pages=427 -->
-| PRESTATIONS 2009 | PRESTATIONS 2009 | Nombre de bénéf. › (moyenne annuelle) | Montant en € | Montant en € |
+| PRESTATIONS 2009 | PRESTATIONS 2009 | Nombre de bénéf. (moyenne annuelle) | Montant en € | Montant en € |
 | --- | --- | --- | --- | --- |
 |  | Prestations servies aux anciens mineurs de CDF17 |  |  | 636 090 334 |
 | Médailles |  |  |  | 86 078 |
@@ -15518,7 +15518,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p437-t640 pages=437 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -15538,7 +15538,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p438-t161 pages=438 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs (3) › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs (3) › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs (3) › Total |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs (3) › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs (3) › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs (3) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -15814,7 +15814,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p445-t259 pages=445 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Politique de l’énergie (libellé modifié) | 39 705 173 |  | 39 705 173 | \+15 961 173 | \+19 757 151 |
 | Gestion économique et sociale de l’après-mines (libellé modifié) | 779 076 166 |  | 779 076 166 | -14 666 427 | -19 743 801 |
@@ -15827,7 +15827,7 @@ Modalités de déversement
 <!-- tableau id=p445-t444 pages=445 -->
 Le programme n’ayant pas d’action support ou de polyvalence, il n’y a pas de déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action |  | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action |  | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2009 | Écart › à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Politique de l’énergie (libellé modifié) |  | 39 705 173 | \+49 075 719 | 88 780 892 | \+8 135 734 | \+26 918 683 |
 | Gestion économique et sociale de l’après-mines (libellé modifié) |  | 779 076 166 | \+1 721 955 | 780 798 121 | -19 323 362 | -19 492 520 |
@@ -15979,7 +15979,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p454-t254 pages=454-455 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |  |  |
@@ -16059,7 +16059,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p456-t254 pages=456-457 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2009 |  |  |  |  |  |  |  |
 | Consommation 2009 |  |  |  |  |  |  |  |
@@ -16141,7 +16141,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p458-t255 pages=458-459 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |  |  |
@@ -16230,7 +16230,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p460-t254 pages=460-461 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2008 |  |  |  |  |  |  |  |
 | Consommation 2008 |  |  |  |  |  |  |  |
@@ -16581,7 +16581,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p468-t342 pages=468-469 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 730218 | Application du taux réduit de la TVA à la fourniture par réseaux d’énergie d’origine renouvelable | 10 | 20 | 20 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -16630,7 +16630,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p469-t298 pages=469 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 050204 | Dégrèvement égal au quart des dépenses à raison des travaux d’économie d’énergie, sur la cotisation de taxe foncière sur les propriétés bâties pour les organismes HLM et les SEM | nc | nc | nc |
 | › | Taxe foncière sur les propriétés bâties |  |  |  |
@@ -16645,7 +16645,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p469-t474 pages=469 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2008 | Chiffrage › initial › pour 2009 | Chiffrage › actualisé › pour 2009 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2008 | Chiffrage › initial pour 2009 | Chiffrage › actualisé pour 2009 |
 | --- | --- | --- | --- | --- |
 | 140104 | Exonération des intérêts des CODEVI puis des livrets de développement durable | 130 | 150 | 130 |
 |  | Impôt sur le revenu |  |  |  |
@@ -16666,7 +16666,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p470-t236 pages=470 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Stratégie, expertise et études en matière de développement durable (libellé modifié) | 58 568 930 | 62 032 312 | 0 | 64 443 970 | 0 |
 | 02 | Fonction juridique | 2 302 056 | 2 297 704 | 0 | 5 621 038 | 0 |
@@ -17191,7 +17191,7 @@ Le renouvellement du parc se poursuit, les véhicules sur le marché sont largem
 <!-- tableau id=p483-t461 pages=483 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 15 001 608 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -17224,7 +17224,7 @@ Dans la répartition des dépenses par action, il convient de signaler qu’en g
 <!-- tableau id=p484-t137 pages=484 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties | dont départs › en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 977 | 389 | 1 244 | 0 | 267 |
 | Catégorie B | 1 410 | 623 | 1 012 | 0 | -398 |
@@ -17535,7 +17535,7 @@ Le GVT positif a été de 1,6 %, représentant une dépense de 27,94 M€, hors 
 <!-- tableau id=p495-t213 pages=495 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés | Mois d’entrée › en vigueur de › la mesure | Coût 2009 | Coût en année pleine | Coût en année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés | Mois d’entrée en vigueur de la mesure | Coût 2009 | Coût en année pleine | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Mesures statutaires |  |  |  |  |  | 365 000 |
 | › | Réforme interministérielle du statut des militaires |  | 310 |  |  |  | 365 000 |
@@ -17658,7 +17658,7 @@ Les actions de soutien à la réalisation des projets territoriaux de développe
 <!-- tableau id=p499-t184 pages=499 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2009 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2009 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 3 935 849 049 |  |  |  |  |  |  |
 |  | 575 092 988 |  |  |  |  |  |  |
@@ -18622,7 +18622,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p525-t622 pages=525 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les › opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les › opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les › opérateurs › Total |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › Rémunérés par ce programme › ETPT | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › Total | Prévision 2009 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › Total | Réalisation 2009 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (Compte financier) › ETP rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  | (2) | plafond | plafond |  |
 |  |  |  |  |  |  | LFI | LFI |  |  |  |  |  |
@@ -19291,7 +19291,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p534-t259 pages=534 -->
-| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 › après › ventilation interne | Écart à la prévision 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2009 | Écart à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Stratégie, expertise et études en matière de développement durable (libellé modifié) | 62 032 312 |  | 62 032 312 | -14 172 661 | \+14 433 097 |
 | Fonction juridique | 2 297 704 |  | 2 297 704 | -3 746 715 | -2 792 831 |
@@ -19324,7 +19324,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p535-t156 pages=535 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2009 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2009 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2009 | Écart › à l’exécution › 2008 |
+| Intitulé de l’action | Exécution 2009 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2009 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2009 | Écart › à l’exécution › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Stratégie, expertise et études en matière de développement durable (libellé modifié) | 62 032 312 | -62 032 312 | 0 | 0 | 0 |
 | Fonction juridique | 2 297 704 | -2 297 704 | 0 | 0 | 0 |

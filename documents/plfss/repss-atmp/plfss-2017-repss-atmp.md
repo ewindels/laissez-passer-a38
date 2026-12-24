@@ -1971,7 +1971,7 @@ En comparant le tableau des coûts moyens 2016 (ci-après) avec celui de l’ann
 <!-- pied-page: 50 • Programme "AT-MP" -->
 
 <!-- tableau id=p050-t055 pages=50 -->
-| Comité technique national (CTN) | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Sans arrêt de › travail ou | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts de | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts › de | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts › de | COÛTS MOYENS (en euros) › Catégories d’incapacité permanente (IP) › IP de moins de 10 % | COÛTS MOYENS (en euros) › Catégories d’incapacité permanente (IP) | COÛTS MOYENS (en euros) › Catégories d’incapacité permanente (IP) | COÛTS MOYENS (en euros) › Catégories d’incapacité permanente (IP) › IP de |
+| Comité technique national (CTN) | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Sans arrêt de travail ou | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts de | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts › de | COÛTS MOYENS (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts › de | COÛTS MOYENS (en euros) › Catégories d’incapacité permanente (IP) › IP de moins de 10 % | COÛTS MOYENS (en euros) › Catégories d’incapacité permanente (IP) | COÛTS MOYENS (en euros) › Catégories d’incapacité permanente (IP) | COÛTS MOYENS (en euros) › Catégories d’incapacité permanente (IP) › IP de |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | de | de |  |  |  | IP de | IP de | 40 % et |
 |  | arrêts de | travail de |  |  | travail | travail |  |  |  |  |
@@ -2111,7 +2111,7 @@ Finalité : l’objet de cet indicateur est de mesurer les écarts entre les cai
 <!-- tableau id=p054-t219 pages=54 -->
 Résultats : les données relatives aux taux de reconnaissance sont présentées pour les années 2007 à 2015 :
 
-| Accidents du travail | Moyenne (en %) › Accidents du travail | Écart-type › Accidents du travail | Accidents du travail | Moyenne › pondérée 1er › décile › Accidents du travail | Accidents du travail | Moyenne › pondérée 9ème › décile › Accidents du travail | Écart D1-D9 › Accidents du travail | Objectif › Réduction de la dispersion |
+| Accidents du travail | Moyenne (en %) › Accidents du travail | Écart-type › Accidents du travail | Accidents du travail | Moyenne pondérée 1er décile › Accidents du travail | Accidents du travail | Moyenne pondérée 9ème décile › Accidents du travail | Écart D1-D9 › Accidents du travail | Objectif › Réduction de la dispersion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2007 | 82,0 | 4,3 | 74,2 |  | 89,0 |  | 14,8 |  |
 | 2008 | 81,2 | 4,3 | 72,6 |  | 87,7 |  | 15,1 |  |

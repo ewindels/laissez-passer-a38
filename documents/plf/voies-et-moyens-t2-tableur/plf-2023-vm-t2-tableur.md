@@ -1928,7 +1928,7 @@ Bénéficiaires
 <!-- tableau id=p005-t001 feuille=Méthodologie plage=A1:H467 -->
 Méthodologie
 
-| Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Fiabilité du réalisé | Méthode › de chiffrage | Changement de méthode de chiffrage |
+| Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Fiabilité du réalisé | Méthode de chiffrage | Changement de méthode de chiffrage |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040101 | Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | Très bonne | Reconstitution de base taxable à partir de données déclaratives fiscales |  |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040107 | Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2006 dans les ZFU de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de zones franches urbaines peuvent être exonérés de cotisation foncière des entreprises en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale | Très bonne | Reconstitution de base taxable à partir de données déclaratives fiscales |  |
@@ -2402,7 +2402,7 @@ Méthodologie
 <!-- tableau id=p006-t001 feuille="Références juridiques" plage=A1:H467 -->
 Références juridiques
 
-| Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Norme fiscale › de référence | Référence juridique › Code | Référence juridique › Référence |
+| Catégorie | Sous catégorie | Sous sous catégorie | Dépense fiscale › Numéro | Dépense fiscale › Libellé législatif | Norme fiscale de référence | Référence juridique › Code | Référence juridique › Référence |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040101 | Exonération en faveur des entreprises réalisant certaines opérations en ZRR pouvant ouvrir droit à une exonération de CFE en l’absence de délibération contraire d’une commune ou d’un EPCI | Absence d'exonération | code général des impôts | 1465 A, 1586 nonies-III |
 | Impôts locaux | Cotisation sur la valeur ajoutée des entreprises | Exonérations compensées par l'Etat | 040107 | Exonération en faveur des entreprises dont les établissements existants au 1er janvier 2006 dans les ZFU de troisième génération ou créés ou étendus entre le 1er janvier 2006 et le 31 décembre 2014 dans les trois générations de zones franches urbaines peuvent être exonérés de cotisation foncière des entreprises en l'absence de délibération contraire d'une commune ou d'un établissement public de coopération intercommunale | Absence d'exonération | code général des impôts | 1466 A-I sexies, 1586 nonies-III |

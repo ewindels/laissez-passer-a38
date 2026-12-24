@@ -2783,7 +2783,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p077-t186 pages=77 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Promotion du sport pour le plus grand nombre | 33 913 |  | \+133 655 | 167 568 | \+394,1 % |
 | 02 - Développement du sport de haut niveau | 177 452 | -19 840 | \+74 542 | 232 154 | \+30,8 % |
@@ -2799,7 +2799,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p077-t433 pages=77 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Promotion du sport pour le plus grand nombre | 29 126 |  | \+125 969 | 155 095 | \+432,5 % |
 | 02 - Développement du sport de haut niveau | 170 052 | -18 606 | \+70 811 | 222 257 | \+30,7 % |
@@ -4211,7 +4211,7 @@ P333 Moyens mutualisés des administrations déconcentrées
 <!-- tableau id=p117-t186 pages=117 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Développement de la vie associative | 15 370 |  | \+14 733 | 30 103 | \+95,9 % |
 | 02 - Actions en faveur de la jeunesse et de l'éducation populaire | 71 877 |  | \+86 028 | 157 905 | \+119,7 % |
@@ -4226,7 +4226,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p117-t428 pages=117 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Développement de la vie associative | 12 919 |  | \+13 936 | 26 856 | \+107,9 % |
 | 02 - Actions en faveur de la jeunesse et de l'éducation populaire | 61 725 |  | \+78 817 | 140 542 | \+127,7 % |

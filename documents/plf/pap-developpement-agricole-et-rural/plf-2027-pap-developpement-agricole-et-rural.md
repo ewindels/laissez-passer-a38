@@ -243,7 +243,7 @@ La prévision de recettes de la taxe sur le chiffre d’affaires des exploitatio
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p015-t169 pages=15 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 775 – Développement et transfert en agriculture | LFI 2026 | 67 930 000 |  |  | 67 930 000 |  |  |
 | + | PLF 2027 | 67 930 000 |  |  | 67 930 000 |  |  |
@@ -606,7 +606,7 @@ Les crédits de l’action 2 (30 000 € en AE = CP) financent les actions suppo
 <!-- tableau id=p028-t199 pages=28 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 51 361 975 | 51 361 975 | 44 606 890 | 44 606 890 |
 | › Transferts | 51 361 975 | 51 361 975 | 44 606 890 | 44 606 890 |
@@ -1074,7 +1074,7 @@ Le maintien des crédits de la fonction support à 500 000 € en AE = CP permet
 <!-- tableau id=p046-t199 pages=46 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 0 | 0 | 1 000 000 | 1 000 000 |
 | › Transferts | 0 | 0 | 1 000 000 | 1 000 000 |

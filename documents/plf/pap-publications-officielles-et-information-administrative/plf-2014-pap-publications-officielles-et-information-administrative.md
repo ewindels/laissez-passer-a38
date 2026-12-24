@@ -837,7 +837,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p031-t310 pages=31 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | LFI 2013 › Autorisations › d’engagement | LFI 2013 › Crédits de › paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de › paiement |
+| Intitulé du compte | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Achats | 13 214 288 | 13 214 288 | 15 852 642 | 15 845 600 |
 | Services extérieurs | 11 783 501 | 11 658 574 | 26 486 496 | 15 102 367 |
@@ -856,7 +856,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p031-t580 pages=31 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Intitulé du compte | LFI 2013 › Autorisations › d’engagement | LFI 2013 › Crédits de › paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de › paiement |
+| Intitulé du compte | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations | 8 835 000 | 8 819 780 | 3 688 462 | 4 888 462 |
 | Total hors variation du fonds de roulement et hors FDC et ADP | 8 835 000 | 8 819 780 | 3 688 462 | 4 888 462 |
@@ -923,7 +923,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p033-t368 pages=33 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des mesures de transfert pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des mesures de transfert pour 2014 | Emplois (ETPT) › Effet des corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A+ | 1 |  |  |  | 0 | 1 | 132 970 |
@@ -1369,7 +1369,7 @@ publications
 <!-- tableau id=p042-t530 pages=42 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Diffusion légale | 34 549 |  | \+19 056 | 53 605 | \+55,2 % |
 | 02 - Edition et information administrative | 67 690 |  | \+37 336 | 105 025 | \+55,2 % |
@@ -1722,7 +1722,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p053-t310 pages=53 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | LFI 2013 › Autorisations › d’engagement | LFI 2013 › Crédits de › paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de › paiement |
+| Intitulé du compte | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Achats | 720 372 | 720 372 | 838 000 | 831 086 |
 | Services extérieurs | 112 704 | 112 704 | 14 618 | 21 532 |
@@ -1792,7 +1792,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p055-t384 pages=55 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A+ | 4 |  |  |  | 0 | 4 | 676 519 |
@@ -1815,7 +1815,7 @@ Les dépenses suivantes ne sont pas prises en compte dans le montant total des c
 <!-- tableau id=p056-t137 pages=56 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 3 | 3 | 2 | 2 | 2 |  | 1 | -1 |
 | Catégorie B | 2 | 2 | 1 | 1 | 1 |  | 1 | -1 |
@@ -2169,7 +2169,7 @@ publications
 <!-- tableau id=p064-t532 pages=64 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage, modernisation et activités numériques | 93 559 | -2 172 | -51 021 | 40 366 | -56,9 % |
 | 02 - Promotion et distribution des publications | 9 723 | \+2 172 | -5 371 | 6 524 | -32,9 % |

@@ -483,7 +483,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Circulation des étrangers (nouveau) | 778 | 478 | 22 046 548 | 186 460 | 22 314 839 |
 | 02 | Garantie de l’exercice du droit d’asile (nouveau) | 340 333 005 | 340 090 783 | 359 554 236 | 343 606 118 | 363 123 538 |
@@ -764,7 +764,7 @@ La mise en place progressive d'un cadre de gestion spécifique aux CRA conformé
 <!-- tableau id=p028-t504 pages=28 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 | Transferts › gestion › 2008 |  | Réalisation | Réalisation › 2008 | Réalisation |  | Écart › à la LFI › 2008 › (après transferts) | Évolution des › effectifs entre › 2007 et 2008 | Évolution des › effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 | Transferts › gestion › 2008 |  | Réalisation | Réalisation › 2008 | Réalisation |  | Écart à la LFI › 2008 (après transferts) | Évolution des effectifs entre › 2007 et 2008 | Évolution des effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | constant 2008) |  |  |  |
 |  | 1 | 2 |  | 3 |  |  |  |  | 4 |  |  | 5 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |  |  |
@@ -788,7 +788,7 @@ La mise en place progressive d'un cadre de gestion spécifique aux CRA conformé
 <!-- tableau id=p029-t137 pages=29 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Catégorie A+ | 2 | 1 | 13 | 0 |
 | Catégorie A | 6 | 1 | 53 | 0 |
@@ -1399,7 +1399,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p046-t643 pages=46 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | OFPRA - Office français de protection des réfugiés et apatrides | 31 |  | 596 |  | 31 | 633 |  | 633 | 30 | 609 |  | 609 |
@@ -1611,7 +1611,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p050-t259 pages=50 -->
-| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2008 › après › ventilation interne | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2008 après ventilation interne | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Circulation des étrangers (nouveau) | 478 | \+14 761 791 | 14 762 269 | \+7 506 727 | \+14 762 269 |
 | Garantie de l’exercice du droit d’asile (nouveau) | 340 090 783 | \+7 626 925 | 347 717 708 | \+41 589 825 | \+347 717 708 |
@@ -1630,7 +1630,7 @@ Remarque liminaire : La création de l’administration centrale du nouveau mini
 "police des étrangers" s'avérant inférieurs aux effectifs prévus, ceci se traduit par une augmentation des montants du soutien attribuée à l'action "circulation des étrangers". DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p051-t181 pages=51 -->
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Circulation des étrangers (nouveau) | 14 762 269 | \+7 284 279 | 22 046 548 | \+7 535 007 | \+22 046 548 |
 | Garantie de l’exercice du droit d’asile (nouveau) | 347 717 708 | \+11 836 528 | 359 554 236 | \+40 729 613 | \+359 554 236 |
@@ -1991,7 +1991,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p064-t342 pages=64 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2007 | Chiffrage › initial › pour 2008 | Chiffrage › actualisé › pour 2008 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2007 | Chiffrage › initial pour 2008 | Chiffrage › actualisé pour 2008 |
 | --- | --- | --- | --- | --- |
 | 120208 | Exonération d’impôt sur le revenu de l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine | - | ε | ε |
 | › | Impôt sur le revenu |  |  |  |
@@ -2013,7 +2013,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p065-t236 pages=65 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil des étrangers primo-arrivants (nouveau) | 9 358 | 9 358 | 9 903 | 23 500 | 24 773 |
 | 12 | Intégration et lutte contre les discriminations (nouveau) | 124 350 659 | 124 326 757 | 132 775 827 | 123 438 312 | 131 336 129 |
@@ -2159,7 +2159,7 @@ L'objectif de 2100 dossiers par agent a été fixé pour 2008 sur la base des bo
 <!-- tableau id=p070-t533 pages=70 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 |  | Réalisation › 2008 | Réalisation |  | Écart › à la LFI › 2008 › (après transferts) | (après transferts) | Évolution des › effectifs entre › 2007 et 2008 | Évolution des › effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2007 | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › LFI › 2008 |  |  | Transferts › de | Transferts › gestion › 2008 |  | Réalisation › 2008 | Réalisation |  | Écart à la LFI › 2008 (après transferts) | (après transferts) | Évolution des effectifs entre › 2007 et 2008 | Évolution des effectifs entre › 2007 et 2008 › (périmètre | Dépenses › Réalisation | Dépenses › Réalisation › 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | constant 2008) |  |  |  |
 |  | 1 | 2 |  | 3 |  |  |  |  | 4 | 5 |  |  | 5 – (3 + 4) |  | (5 – 4) – (2 – 1) |  |  |  |
@@ -2183,7 +2183,7 @@ L'objectif de 2100 dossiers par agent a été fixé pour 2008 sur la base des bo
 <!-- tableau id=p071-t137 pages=71 -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs › en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements › entre programmes › du ministère |
+| Catégorie d’emploi | Sorties exprimées en ETP › Réalisation | Sorties exprimées en ETP › dont départs en retraite | Entrées exprimées en ETP › Réalisation | Entrées exprimées en ETP › dont mouvements entre programmes du ministère |
 | --- | --- | --- | --- | --- |
 | Catégorie A+ | 3 | 1 | 4 |  |
 | Catégorie A | 4 | 2 | 4 |  |
@@ -2769,7 +2769,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p089-t165 pages=89 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | ANAEM - Agence nationale de l’accueil des étrangers et des migrations |  | 882 |  |  |  | 920 |  | 920 |  | 890 |  | 890 |
@@ -2785,7 +2785,7 @@ A la fin de l'exercice 2008, les effectifs réalisés par l'ANAEM ont atteint le
 <!-- tableau id=p089-t377 pages=89 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2007 (RAP) › Rémunérés › par ce › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par ce › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés › par ce › programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › Total |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2007 (RAP) › Rémunérés par ce programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs * › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par ce programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs * › ETP (2) › Total | Réalisation 2008 (Compte financier) › Rémunérés par ce programme › ETPT | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › sous | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › hors | Réalisation 2008 (Compte financier) › Rémunérés par les opérateurs * › ETP (2) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond | plafond |  | (1) | plafond | plafond |  |
 | ACSE - Agence nationale pour la cohésion sociale et l’égalité des chances 147 Équité sociale et territoriale et soutien |  | 314 |  |  |  | 323 |  | 323 |  | 313 |  | 313 |
@@ -2988,7 +2988,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p093-t259 pages=93 -->
-| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2008 › après › ventilation interne | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2008 après ventilation interne | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Accueil des étrangers primo-arrivants (nouveau) | 9 358 | \+545 | 9 903 | -50 091 692 | \+9 903 |
 | Intégration et lutte contre les discriminations (nouveau) | 124 326 757 | \+7 679 271 | 132 006 028 | -4 982 823 | \+132 006 028 |
@@ -3008,7 +3008,7 @@ Remarque liminaire : La création de l’administration centrale du nouveau mini
 De plus, l'augmentation des dépenses de l'action de soutien d’environ 2,5 millions d'euros, du fait de l’abondement en crédits dont elle a bénéficié, a comme effet une augmentation mécanique des déversements. Cette augmentation correspond à des dépenses de fonctionnement, d'investissement et de personnel. L'augmentation des ETPT (246 au lieu de 231 prévus initialement) et du titre 2 correspondant a été gagée sur le programme 303 dans le respect du plafond d’emploi ministériel. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p094-t217 pages=94 -->
-| Intitulé de l’action | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Population et participation à la régulation des migrations (ancien) |  |  |  |  | -14 390 931 |
 | Prise en charge sociale des demandeurs d’asile (ancien) |  |  |  |  | -12 594 914 |

@@ -141,7 +141,7 @@ La seconde section correspond aux « Prêts pour le développement économique e
 ### ÉQUILIBRE DU COMPTE CONSTATÉ EN EXÉCUTION
 
 <!-- tableau id=p008-t474 pages=8 -->
-| Section / Programme - Ministre intéressé | Recettes › constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
+| Section / Programme - Ministre intéressé | Recettes constatées | Crédits consommés › Autorisations d’engagement › Crédits de paiement | Solde |
 | --- | --- | --- | --- |
 | Section 1. Prêts et avances à des particuliers ou à des associations | 1 095 789 | 775 347 | \+320 442 |
 | Prêts et avances à des particuliers ou à des associations |  | 770 944 |  |
@@ -295,7 +295,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2007 | 260 000 | 260 000 |
@@ -314,7 +314,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p017-t525 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  | 110 000 | 110 000 |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2007 | 260 000 | 260 000 |
@@ -338,7 +338,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p018-t255 pages=18 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2006 |  |  | 150 000 | 150 000 | 150 000 |
 | + |  | Consommation 2006 |  |  | 26 109 |  | 26 109 |
@@ -360,7 +360,7 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2006 |  |  | 150 000 | 150 000 | 150 000 |
 | + |  | Consommation 2006 |  |  | 26 109 |  | 26 109 |
@@ -408,7 +408,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p021-t236 pages=21 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport |  |  |  |  |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 69 644 | 74 047 | 74 047 |  |  |
@@ -720,7 +720,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p033-t236 pages=33 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social (nouveau) | 9 100 000 | 9 100 000 | 9 100 000 |  |  |
 | Totaux |  | 9 100 000 | 9 100 000 | 9 100 000 |  |  |
@@ -811,7 +811,7 @@ L’indicateur mesurant la pérennité des entreprises soutenues s’établit à
 <!-- tableau id=p037-t173 pages=37 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2007 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2007 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 10 000 000 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2007 |  |  |  |  |  |

@@ -2520,7 +2520,7 @@ Enfin, l’AAH peut être complétée par deux dispositifs visant à permettre �
 <!-- tableau id=p081-t427 pages=81 -->
 Le tableau ci-dessous détaille l’évolution du nombre de bénéficiaires et du montant moyen mensuel de l’allocation (hors compléments) :
 
-| Déterminants de dépenses | 2012* › (constaté) | 2013* › (constaté) | 2014* › (constaté) | 2015* › (constaté) | 2016* › (constaté) | 2017* › (constaté) | 2018* › (constaté) | 2019 › (prévision |
+| Déterminants de dépenses | 2012* (constaté) | 2013* (constaté) | 2014* (constaté) | 2015* (constaté) | 2016* (constaté) | 2017* (constaté) | 2018* (constaté) | 2019 (prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires | 996 957 | 1 023 286 | 1 041 775 | 1 063 323 | 1 091 896 | 1 130 585 | 1 161 279 | 1 189 600+ |
 | Montant moyen mensuel de l'allocation (en €) | 622 | 640 | 653 | 666 | 666 | 666 | 670 | 690^ |

@@ -511,7 +511,7 @@ Le résultat global de la mission « Défense » laisse apparaître un différen
 <!-- tableau id=p019-t163 pages=19-20 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 144 - Environnement et prospective de la politique de défense | 1 344 837 |  | \+742 021 | 2 086 858 | \+55,2 | 2 103 118 | -0,8 |
 | › 144_03 - Recherche et exploitation du renseignement intéressant la sécurité de la France | 288 154 |  | \+527 348 | 815 502 | \+183 | 785 697 | \+3,8 |
@@ -4383,7 +4383,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 <!-- tableau id=p118-t162 pages=118 -->
 AU TITRE DES EXERCICES ANTÉRIEURS À 2015 ET AU TITRE DE 2015 – PÉRIMÈTRE HORS T2
 
-| OS | AE › Prévision LFI › (1) | AE › Prévision FDC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) -(1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FDC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) -(2) |
+| OS | AE › Prévision LFI (1) | AE › Prévision FDC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) -(1) - (2) | CP › Prévision LFI (1) | CP › Prévision FDC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (AOP) | 1 221 387 759 | 163 164 290 |  | 1 364 017 907 | -20 534 142 | 1 115 035 075 | 163 164 290 | 1 338 865 142 | 60 665 777 |
 | Dissuasion (DIS) | 461 250 000 |  |  | 491 282 579 | 30 032 579 | 450 000 000 |  | 389 807 950 | -60 192 050 |
@@ -5038,7 +5038,7 @@ OB « EPM des SIC » La moindre consommation de cette OB s’explique par le dé
 <!-- tableau id=p134-t135 pages=134 -->
 SYNTHESE ACTION 1
 
-| OS | AE › Prév ision LFI › (1) | AE › Prév ision FdC/ADP du PLF › (2) | AE › Aff ectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prév ision LFI › (5) = (3) + (4) -(1) - (2) | CP › Prév ision LFI › (1) | CP › Prév ision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prév ision LFI › (4) = (3) - (1) -(2) |
+| OS | AE › Prév ision LFI (1) | AE › Prév ision FdC/ADP du PLF (2) | AE › Aff ectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prév ision LFI (5) = (3) + (4) -(1) - (2) | CP › Prév ision LFI (1) | CP › Prév ision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prév ision LFI (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activ ités opérationnelles (AOP) | 66 012 746 |  |  | 59 234 632 | -6 778 114 | 64 409 368 |  | 59 716 075 | -4 693 293 |
 | Équipements d'accompagneme nt (EAC) | 270 727 470 |  |  | 251 010 378 | -19 717 092 | 257 493 045 |  | 254 498 657 | -2 994 388 |
@@ -5723,7 +5723,7 @@ L’écart résulte de l’obtention de ressources supplémentaires notamment au
 <!-- tableau id=p151-t135 pages=151 -->
 SYNTHÈSE ACTION 3
 
-| OS | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) -(1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) -(2) |
+| OS | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) -(1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activités opérationnelles (AOP) | 282 012 847 | 16 870 000 | 0 | 251 721 34 | 2 -47 161 505 | 278 712 750 | 16 870 000 | 251 775 050 | -43 807 700 |
 | Dissuasion (DIS) | 348 500 000 | 0 | 0 | 394 506 77 | 4 46 006 774 | 340 000 000 | 0 | 278 556 652 | -61 443 348 |
@@ -6138,7 +6138,7 @@ L’OS AOP concerne l’essentiel de l’activité « cœur de métier » du SSA
 Autorisations d’engagement et crédits de paiement (en €) Compte tenu de la part importante des attributions de produits dans la dotation globale du SSA, et conformément à ce qui a été retenu lors des précédents exercices budgétaires, le tableau ci-dessus intègre à la fois la dotation budgétaire et les attributions de produits.
 
 <!-- tableau id=p161-t393 pages=161 -->
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Ecart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévisions › (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Ecart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévisions (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | activité et entraînement des forces | 2 000 000 |  | 4 831 268 | 2 831 268 | 2 000 000 |  | 3 254 361 | 1 254 361 | ND | ND | ND |
 |  | alimentation | 6 608 225 |  | 4 682 714 | -1 925 511 | 6 608 225 |  | 4 787 676 | -1 820 549 | Nombre de repas | 1 111 000 | 4 |
@@ -6269,7 +6269,7 @@ Cet agrégat regroupe les crédits destinés au fonctionnement du SEA. Il financ
 <!-- tableau id=p165-t454 pages=165 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Ecart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévisions › (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Ecart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévisions (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | alimentation | 650 000 |  | 182 281 | -467 719 | 650 000 |  | 201 604 | -448 396 | Effectif militaire nourri |  |  |
 | AOP |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -6614,7 +6614,7 @@ Les dépenses concernées par l’OS « activités opérationnelles » (AOP) de 
 <!-- tableau id=p175-t551 pages=175 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Ecart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévisions › (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Ecart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévisions (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | soutien munitions activités | 5 340 126 | 206 553 | 4 747 007 | -799 672 | 5 199 983 | 206 553 | 6 453 812 | 1 047 276 | ND | ND | ND |
 | AOP |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -6710,7 +6710,7 @@ L’agrégat fonctionnement courant comprend l’OS AOP (activité opérationnel
 <!-- tableau id=p177-t611 pages=177 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Niveau | Description | AE › LFI › (1) | AE › Prévision FDC/ADP du PAP › (2) | AE › Engagements hors TF › (3) | AE › Ecart Utilisation / Prévisions › (4) =(3) - (1) - (2) | CP › LFI › (1) | CP › Prévision FDC/ADP du PAP › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévisions › (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
+| Niveau | Description | AE › LFI (1) | AE › Prévision FDC/ADP du PAP (2) | AE › Engagements hors TF (3) | AE › Ecart Utilisation / Prévisions (4) =(3) - (1) - (2) | CP › LFI (1) | CP › Prévision FDC/ADP du PAP (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévisions (4) = (3) - (1) -(2) | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AOP | activité et entrainement des forces |  |  | 3 420 744 | 3 420 744 |  |  | 3 209 536 | 3 209 536 | ND | ND | ND |
 |  | déplacement et transports | 1 669 975 |  | 18 079 915 | 16 409 940 | 1 629 000 |  | 17 266 196 | 15 637 196 | Effectifs |  |  |
@@ -7136,7 +7136,7 @@ La répartition des fonds de concours, des attributions de produits réalisés e
 <!-- tableau id=p186-t572 pages=186 -->
 SYNTHÈSE ACTION 6
 
-| OS | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) -(1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) -(2) |
+| OS | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) -(1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OPEX | 280 000 000 | 30 000 000 |  | 451 995 364 | 141 995 364 | 280 000 000 | 30 000 000 | 448 245 757 | 138 245 757 |
 | total | 280 000 000 | 30 000 000 | 0 | 451 995 364 | 141 995 364 | 280 000 000 | 30 000 000 | 448 245 757 | 138 245 757 |
@@ -14949,7 +14949,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p362-t230 pages=362 -->
 4.1 - Calendrier
 
-| Opération › Adaptation M51 | Événements › Dossier de lancement de la réalisation programme Adaptation M51 approuvé par le ministre de la défense › Premier tir de qualification de la composante embarquée du système d’arme de dissuasion › Fin du développement de l’adaptation M51 › Commande de la réalisation de la première adaptation | PLF › 2000 › avril 2007 › juillet 2009 › juillet 2010 | PLR › 2000 › avril 2007 › juillet 2009 › juillet 2010 | Ecart en mois |
+| Opération › Adaptation M51 | Événements › Dossier de lancement de la réalisation programme Adaptation M51 approuvé par le ministre de la défense › Premier tir de qualification de la composante embarquée du système d’arme de dissuasion › Fin du développement de l’adaptation M51 › Commande de la réalisation de la première adaptation | PLF › 2000 avril 2007 juillet 2009 juillet 2010 | PLR › 2000 avril 2007 juillet 2009 juillet 2010 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Première capacité opérationnelle significative (sur SNLE-NG n° 4) | décembre 2010 | décembre 2010 |  |
 |  | Commande de la réalisation de l’adaptation du « Triomphant » | juillet 2012 | juillet 2012 |  |
@@ -15336,7 +15336,7 @@ Conforme au projet annuel de performances 2015, il n’y a pas eu en 2015 d’é
 <!-- tableau id=p370-t152 pages=370 -->
 III - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 
-| Opérations › TRANSOUM › SYDEREC NG | Évènements › Lancement du stade de réalisation › Lancement du stade d’orientation | PLF › avril 2013 › août 2012 | PLR › avril 2013 › août 2012 | Ecart en mois |
+| Opérations › TRANSOUM › SYDEREC NG | Évènements › Lancement du stade de réalisation › Lancement du stade d’orientation | PLF avril 2013 août 2012 | PLR avril 2013 août 2012 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Lancement du stade d’élaboration | décembre 2014 | juillet 2015 | \+ 7 |
 | › TRANSAERO | Lancement du stade d’orientation | décembre 2014 | juillet 2015 | \+ 7 |
@@ -15569,7 +15569,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p375-t166 pages=375 -->
 4.1 – Calendrier
 
-| Opérations › SCCOA3 | Évènements › Début déploiement du CLA 2000 › Début déploiement SRSA | PLF › septembre 2006 › décembre 2006 | PLR › septembre 2006 › décembre 2006 | Ecart en mois |
+| Opérations › SCCOA3 | Évènements › Début déploiement du CLA 2000 › Début déploiement SRSA | PLF septembre 2006 décembre 2006 | PLR septembre 2006 décembre 2006 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Mise en service des derniers sites du CLA 2000 | 2018 | 2019 | \+ 6 |
 |  | Mise en service des derniers sites SRSA | 2016 | 2017 | \+ 10 |
@@ -15851,7 +15851,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p380-t369 pages=380 -->
 4.1 - Calendrier
 
-| Opérations › GEOGRAPHIE NUMERIQUE GEODE 4D | Évènements › Commande des travaux d’ingénierie système › Lancement du stade d’orientation › Lancement du stade d’élaboration | PLF › décembre 2010 › août 2011 › avril 2014 | PLR › décembre 2010 › août 2011 › avril 2014 | Ecart en mois |
+| Opérations › GEOGRAPHIE NUMERIQUE GEODE 4D | Évènements › Commande des travaux d’ingénierie système › Lancement du stade d’orientation › Lancement du stade d’élaboration | PLF décembre 2010 août 2011 avril 2014 | PLR décembre 2010 août 2011 avril 2014 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Lancement du stade de réalisation | septembre 2015 | septembre 2016 | \+ 12 |
 <!-- /tableau -->
@@ -16044,7 +16044,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p384-t166 pages=384 -->
 4.1 - Calendrier
 
-| Opérations › SIA | Évènements › Lancement du stade de réalisation › Livraison du STC IA | PLF › avril 2012 › décembre 2013 | PLR › avril 2012 › décembre 2013 | Ecart en mois |
+| Opérations › SIA | Évènements › Lancement du stade de réalisation › Livraison du STC IA | PLF avril 2012 décembre 2013 | PLR avril 2012 décembre 2013 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison d’un premier niveau de capacité (SIA Terre NC1) | 2016 | 2018 | \+ 24 |
 |  | Livraison du SIA V1 | 2017 | 2018 | \+ 12 |
@@ -16259,7 +16259,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p388-t166 pages=388 -->
 4.1 - Calendrier
 
-| Opérations › MELCHIOR | Évènements › Qualification de la version système VS1.1 MELCHIOR › Cumul de livraison des 675 stations VS1 MELCHIOR | PLF › mai 2009 › mars 2011 | PLR › mai 2009 › mars 2011 | Ecart en mois |
+| Opérations › MELCHIOR | Évènements › Qualification de la version système VS1.1 MELCHIOR › Cumul de livraison des 675 stations VS1 MELCHIOR | PLF mai 2009 mars 2011 | PLR mai 2009 mars 2011 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Cumul de livraison des 66 stations VS2 MELCHIOR | 2016 | 2018 | \+ 24 |
 <!-- /tableau -->
@@ -16631,7 +16631,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p396-t166 pages=396 -->
 4.1 - Calendrier
 
-| Opérations › CONTACT | Évènements › Lancement du stade d’élaboration de la première étape › Lancement des travaux de réalisation de la première étape › Livraison des premiers équipements de préséries terrestres › Livraison des premiers postes terrestres | PLF › janvier 2010 › juin 2012 › 2016 › 2018 | PLR › janvier 2010 › juin 2012 › 2016 › 2018 | Ecart en mois |
+| Opérations › CONTACT | Évènements › Lancement du stade d’élaboration de la première étape › Lancement des travaux de réalisation de la première étape › Livraison des premiers équipements de préséries terrestres › Livraison des premiers postes terrestres | PLF janvier 2010 juin 2012 › 2016 › 2018 | PLR janvier 2010 juin 2012 › 2016 › 2018 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 | CONTACT intégration véhicules | Lancement de la réalisation | décembre 2015 | décembre 2016 | \+ 12 |
 <!-- /tableau -->
@@ -16825,7 +16825,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p401-t166 pages=401 -->
 4.1 - Calendrier
 
-| Opérations › C160G Rénovation › SDCA Rénovation | Évènements › Livraison d’un avion rénové › Livraison du deuxième avion rénové › Notification de la phase 2 du contrat de rénovation mi-vie SDCA (LoA) › Livraison du premier SDCA rénové | PLF › juillet 2012 › septembre 2013 › décembre 2009 › juillet 2014 | PLR › juillet 2012 › septembre 2013 › décembre 2009 › juillet 2014 | Ecart en mois |
+| Opérations › C160G Rénovation › SDCA Rénovation | Évènements › Livraison d’un avion rénové › Livraison du deuxième avion rénové › Notification de la phase 2 du contrat de rénovation mi-vie SDCA (LoA) › Livraison du premier SDCA rénové | PLF juillet 2012 septembre 2013 décembre 2009 juillet 2014 | PLR juillet 2012 septembre 2013 décembre 2009 juillet 2014 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 | HAWKEYE : Mise à niveau | Commande de la rénovation ESM | décembre 2012 | décembre 2012 |  |
 | › | Commande de la mise à niveau OACI de l’avionique a minima | novembre 2015 | décembre 2015 | \+ 1 |
@@ -17047,7 +17047,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p405-t732 pages=405 -->
 4.1 - Calendrier
 
-| Opérations › MUSIS | Évènements › Lancement du stade de conception › Lancement de la réalisation | PLF › février 2009 › octobre 2010 | PLR › février 2009 › octobre 2010 | Ecart en mois |
+| Opérations › MUSIS | Évènements › Lancement du stade de conception › Lancement de la réalisation | PLF février 2009 octobre 2010 | PLR février 2009 octobre 2010 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Mise en orbite du premier satellite | 2017 | 2018 | \+ 7 |
 |  | Mise en orbite du deuxième satellite | 2018 | 2019 | \+ 11 |
@@ -18341,7 +18341,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p431-t585 pages=431 -->
 4.1 - Calendrier
 
-| Opérations › MDCN | Évènements › Lancement du programme › Lancement du stade de réalisation › Notification du contrat de réalisation | PLF › février 2002 › novembre 2006 › décembre 2006 | PLR › février 2002 › novembre 2006 › décembre 2006 | Ecart en mois |
+| Opérations › MDCN | Évènements › Lancement du programme › Lancement du stade de réalisation › Notification du contrat de réalisation | PLF février 2002 novembre 2006 décembre 2006 | PLR février 2002 novembre 2006 décembre 2006 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Réception du premier lot de missile de série FREMM | mai 2015 | décembre 2016* | \+ 19 |
 
@@ -18725,7 +18725,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p439-t450 pages=439 -->
 4.1 - Calendrier
 
-| Opérations › LRU | Évènements › Lancement du programme › Commande de 252 roquettes de série › Commande du premier LRU de série › Livraison de la 252ème roquette de série | PLF › décembre 2009 › septembre 2011 › novembre 2013 | PLR › décembre 2009 › septembre 2011 › novembre 2013 | Ecart en mois |
+| Opérations › LRU | Évènements › Lancement du programme › Commande de 252 roquettes de série › Commande du premier LRU de série › Livraison de la 252ème roquette de série | PLF décembre 2009 septembre 2011 novembre 2013 | PLR décembre 2009 septembre 2011 novembre 2013 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison du premier LRU | juin 2014 | juin 2014 |  |
 |  | Livraison du dernier LRU | décembre 2014 | décembre 2014 |  |
@@ -18892,7 +18892,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p443-t166 pages=443 -->
 4.1 - Calendrier
 
-| Opérations › VBCI | Évènements › Lancement du programme › Livraison 1er de série | PLF › décembre 2000 › juillet 2008 | PLR › décembre 2000 › juillet 2008 | Ecart en mois |
+| Opérations › VBCI | Évènements › Lancement du programme › Livraison 1er de série | PLF décembre 2000 juillet 2008 | PLR décembre 2000 juillet 2008 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Dernière livraison | juin 2015 | mars 2015 | - 3 |
 <!-- /tableau -->
@@ -19105,7 +19105,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p447-t230 pages=447 -->
 4.1 - Calendrier
 
-| Opérations › ARTEMIS | Évènements › Lancement de la réalisation › Revue de conception détaillée | PLF › janvier 2008 › juillet 2013 | PLR › janvier 2008 › juillet 2013 | Ecart en mois |
+| Opérations › ARTEMIS | Évènements › Lancement de la réalisation › Revue de conception détaillée | PLF janvier 2008 juillet 2013 | PLR janvier 2008 juillet 2013 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison de la 1ère torpille F21 | 2016 | 2017 | \+ 12 |
 <!-- /tableau -->
@@ -19581,7 +19581,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p457-t166 pages=457 -->
 4.1 - Calendrier
 
-| Opérations › FELIN › Véhicules Forces Spéciales | Évènements › Lancement du programme › Réception des équipements de série › Dernier équipement de série › Lancement de la réalisation | PLF › octobre 2003 › décembre 2008 › janvier 2015 › décembre 2015 | PLR › octobre 2003 › décembre 2008 › janvier 2015 › décembre 2015 | Ecart en mois |
+| Opérations › FELIN › Véhicules Forces Spéciales | Évènements › Lancement du programme › Réception des équipements de série › Dernier équipement de série › Lancement de la réalisation | PLF octobre 2003 décembre 2008 janvier 2015 décembre 2015 | PLR octobre 2003 décembre 2008 janvier 2015 décembre 2015 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison du premier VLFS | Non défini | 2018 |  |
 |  | Livraison du premier PLFS | Non défini | 2016 |  |
@@ -20208,7 +20208,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p469-t358 pages=469 -->
 4.1 - Calendrier
 
-| Opérations › MIDE | Évènements › Notification du contrat de développement › Qualification du missile › Livraison du premier missile de production › Livraison du dernier missile de production | PLF › décembre 2002 › janvier 2014 › 2018 › 2019 | PLR › décembre 2002 › janvier 2014 › 2018 › 2019 | Ecart en mois |
+| Opérations › MIDE | Évènements › Notification du contrat de développement › Qualification du missile › Livraison du premier missile de production › Livraison du dernier missile de production | PLF décembre 2002 janvier 2014 › 2018 › 2019 | PLR décembre 2002 janvier 2014 › 2018 › 2019 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 | M2000D Rénovation à « mi-vie » | Notification d’un contrat de définition et de levée de risques | novembre 2011 | 2011 |  |
 | › | Lancement de la réalisation | décembre 2015 | décembre 2015 |  |
@@ -20402,7 +20402,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p473-t571 pages=473 -->
 4.1 - Calendrier
 
-| Opérations › FSAF | Évènements › Lancement du développement › Lancement de la production › Fin des tirs de qualification SAMP/T et d’ASTER 30 (phase 3) › Livraison du premier SAMP/T de série | PLF › avril 1990 › mai 1997 › 2ème trimestre 2006 › mars 2007 | PLR › avril 1990 › mai 1997 › 2ème trimestre 2006 › mars 2007 | Ecart en mois |
+| Opérations › FSAF | Évènements › Lancement du développement › Lancement de la production › Fin des tirs de qualification SAMP/T et d’ASTER 30 (phase 3) › Livraison du premier SAMP/T de série | PLF avril 1990 mai 1997 › 2ème trimestre 2006 mars 2007 | PLR avril 1990 mai 1997 › 2ème trimestre 2006 mars 2007 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Première section opérationnelle | mai 2009 | mai 2009 |  |
 |  | Livraison du 10ème SAMP/T de série | décembre 2014 | juin 2016 | \+ 18 |
@@ -20539,7 +20539,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p476-t562 pages=476 -->
 4.1 - Calendrier
 
-| Opérations › RMV Mistral | Évènements › Première livraison de série | PLF › janvier 2012 | PLR › janvier 2012 | Ecart en mois |
+| Opérations › RMV Mistral | Évènements › Première livraison de série | PLF janvier 2012 | PLR janvier 2012 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | 850éme livraison de série | décembre 2015 | novembre 2015 | - 1 |
 <!-- /tableau -->

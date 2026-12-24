@@ -1610,7 +1610,7 @@ Les CEE contribuent également à la rénovation énergétique des bâtiments vi
 Clef de lecture : Les rénovations énergétiques financées avec le dispositif MaPrimeRénov’ Parcours accompagné en 2024 permettent d’économiser la production de 1,3 TWh/an d’énergie pour le parc de logement résidentiel. Ce résultat représente une moyenne de 25,6 MWh/an par logement financé.
 
 <!-- tableau id=p053-t264 pages=53 -->
-|  |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |  | 2026 › (prev) |
+|  |  | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |  | 2026 (prev) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rénovation énergétique du parc privé |  |  |  |  |  |  |  |  |  |
 | › | CITE | 1,4 | 0,6 | / | / | / | / | / |  |

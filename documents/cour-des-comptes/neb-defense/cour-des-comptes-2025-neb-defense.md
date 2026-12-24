@@ -708,7 +708,7 @@ L’analyse des déterminants de la dépense par opération stratégique (OS)32 
 <!-- tableau id=p028-t203 pages=28 -->
 Tableau n° 6 : évolution des crédits exécutés par opération stratégique (CP, M€)
 
-| Agrégat |  |  | Opération stratégiques › (tous programmes confondus) |  | CP exécutés › 2024 |  | CP exécutés › 2025 |  | Évolution › 2025/2024 |
+| Agrégat |  |  | Opération stratégiques (tous programmes confondus) |  | CP exécutés › 2024 |  | CP exécutés › 2025 |  | Évolution › 2025/2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Équipement |  | DIS – Dissuasion |  | 6 185,2 |  | 6 998,3 |  | 13,1% |  |
 | › |  |  | RENS – Renseignement | 620,5 |  | 534,7 |  | -13,8% |  |
@@ -1370,7 +1370,7 @@ En 2025, les surcoûts opérationnels supportés par le programme 178 se sont é
 <!-- tableau id=p054-t148 pages=54 -->
 Tableau n° 13 :  surcoûts opérationnels portés par le programme 178 en 2025 (M€, hors titre 2)
 
-|  |  | Principales composantes | Surcoût total › 2025 | Évolution › vs. 2024 |
+|  |  | Principales composantes | Surcoût total › 2025 | Évolution vs. 2024 |
 | --- | --- | --- | --- | --- |
 | OPEX |  | Opérations dont Sahel, Levant (Chammal) | 682,4 | -4 % |
 | › MISSINT |  | Mission Sentinelle | 50,5 | -79 % |

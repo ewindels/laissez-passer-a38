@@ -96,7 +96,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration territoriale |  | Ministre de l’intérieur, de l’outre-mer et des collectivités territoriales | 1 771 550 484 |  | 1 657 078 484 | 28 473 |  |
 | Administration territoriale : |  | Ministre de l’intérieur, de l’outre-mer et des | 105 365 714 |  | 105 365 714 | 2 086 |  |
@@ -276,7 +276,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p016-t254 pages=16 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2008 | FDC et ADP › attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 197 988 919 | 6 851 508 |  | 204 840 427 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 522 179 461 | 226 358 489 | 4 600 000 | 753 137 950 | 288 000 |
@@ -292,7 +292,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p016-t486 pages=16 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2008 | FDC et ADP › attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 197 988 919 | 6 851 508 |  | 204 840 427 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 522 179 461 | 109 993 489 | 7 200 000 | 639 372 950 | 288 000 |
@@ -313,7 +313,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p017-t255 pages=17 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 191 447 107 | 7 716 791 | 350 000 | 199 513 898 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 508 828 322 | 82 292 433 | 13 129 895 | 604 250 650 | 257 000 |
@@ -329,7 +329,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p017-t487 pages=17 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 191 447 107 | 6 810 446 | 300 000 | 198 557 553 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 508 828 322 | 69 644 650 | 11 079 895 | 589 552 867 | 257 000 |
@@ -348,7 +348,7 @@ CNI/passeports - INDICATEUR 2.2 : Proportion de préfectures qui délivrent dans
 <!-- tableau id=p018-t237 pages=18 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel |  | 1 266 721 062 | 1 298 563 088 |  | 1 266 721 062 | 1 298 563 088 |
 | › Rémunérations d’activité |  | 830 011 629 | 833 639 677 |  | 830 011 629 | 833 639 677 |
@@ -828,7 +828,7 @@ Précisions méthodologiques Source de données : Préfectures / SDAT Le résult
 <!-- tableau id=p033-t469 pages=33 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hauts fonctionnaires |  |  | 584 |  | 584 | 0 | 71 206 684 |
 | Personnels administratifs |  |  | 23 310 |  | 22 817 | -493 | 1 043 697 257 |
@@ -1112,7 +1112,7 @@ Modification du périmètre du programme « Administration territoriale » Trois
 <!-- tableau id=p040-t173 pages=40 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 632 166 882 |  |  | 1 583 860 476 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -1418,7 +1418,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p048-t527 pages=48 -->
 EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par › le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par › le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANTS - Agence nationale des titres sécurisés |  |  |  |  | 26 | 5 |  |  |
 | Totaux |  |  |  |  | 26 | 5 |  |  |
@@ -1571,7 +1571,7 @@ L’INTÉRIEUR
 <!-- tableau id=p052-t184 pages=52 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Coordination de la sécurité des personnes et des biens | 204 840 427 | \+41 296 356 | \+83 272 000 | \+329 408 783 | \+319 774 580 |
 | Garantie de l’identité et de la nationalité, délivrance de titres | 639 660 950 | \+109 318 547 | \+64 213 032 | \+813 192 529 | \+754 329 469 |
@@ -1653,7 +1653,7 @@ La candidature du ministère de l’intérieur, de l’outre-mer et des collecti
 <!-- tableau id=p057-t254 pages=57 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2008 | FDC et ADP › attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens (nouveau) | 13 164 038 | 570 901 |  | 13 734 939 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 36 984 677 | 2 514 496 |  | 39 499 173 |  |
@@ -1671,7 +1671,7 @@ La candidature du ministère de l’intérieur, de l’outre-mer et des collecti
 <!-- tableau id=p057-t494 pages=57 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2008 | FDC et ADP › attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens (nouveau) | 13 164 038 | 570 901 |  | 13 734 939 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 36 984 677 | 2 514 496 |  | 39 499 173 |  |
@@ -1694,7 +1694,7 @@ La candidature du ministère de l’intérieur, de l’outre-mer et des collecti
 <!-- tableau id=p058-t255 pages=58 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 14 034 890 | 643 001 |  | 14 677 891 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 35 258 608 | 3 758 493 |  | 39 017 101 |  |
@@ -1710,7 +1710,7 @@ La candidature du ministère de l’intérieur, de l’outre-mer et des collecti
 <!-- tableau id=p058-t487 pages=58 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 14 034 890 | 567 480 |  | 14 602 370 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 35 258 608 | 3 181 276 |  | 38 439 884 |  |
@@ -1931,7 +1931,7 @@ Le programme 307 « Administration territoriale : expérimentations Chorus » ne
 <!-- tableau id=p066-t469 pages=66 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs |  |  | 1 746 |  | 1 720 | -26 | 73 839 019 |
 | Personnels techniques |  |  | 383 |  | 366 | -17 | 15 712 256 |
@@ -2055,7 +2055,7 @@ Le programme « Administration territoriale – Expérimentations Chorus » regr
 <!-- tableau id=p069-t173 pages=69 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 104 377 152 |  |  | 102 364 686 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -2300,7 +2300,7 @@ L’INTÉRIEUR
 <!-- tableau id=p075-t184 pages=75 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Coordination de la sécurité des personnes et des biens (nouveau) | 13 734 939 | \+1 746 697 | \+6 100 706 | \+21 582 342 | \+22 085 791 |
 | Garantie de l’identité et de la nationalité, délivrance de titres (nouveau) | 39 499 173 | \+4 623 806 | \+4 704 400 | \+48 827 379 | \+47 005 602 |
@@ -2486,7 +2486,7 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- tableau id=p082-t237 pages=82 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel | 54 159 988 | 104 538 990 | 80 665 000 | 54 159 988 | 104 538 990 | 80 665 000 |
 | › Rémunérations d’activité | 33 902 795 | 81 087 000 | 60 286 062 | 33 902 795 | 81 087 000 | 60 286 062 |
@@ -2705,7 +2705,7 @@ Précisions méthodologiques : Source des données : ministère de l’intérieu
 <!-- tableau id=p091-t417 pages=91 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Hauts fonctionnaires | 1 | 1 | 1 | 0 | 160 858 |
 | Personnels administratifs | 61 | 74 | 40 | -34 | 2 483 090 |
@@ -2784,7 +2784,7 @@ Les prestations sociales (congés de fin d’activité, congés longue durée, a
 <!-- tableau id=p094-t173 pages=94 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 546 994 727 |  |  | 382 058 990 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -3102,7 +3102,7 @@ L’INTÉRIEUR
 <!-- tableau id=p102-t171 pages=102 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Financement des partis | 80 264 408 |  |  | \+80 264 408 | \+73 283 613 |
 | Organisation des élections | 223 050 000 | \+162 800 |  | \+223 212 800 | \+244 593 726 |
@@ -3284,7 +3284,7 @@ Les orientations du programme Conduite et Pilotage des Politiques de l’Intéri
 <!-- tableau id=p110-t237 pages=110 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel |  | 235 733 357 | 245 134 311 |  | 235 733 357 | 245 134 311 |
 | › Rémunérations d’activité |  | 151 545 434 | 158 751 492 |  | 151 545 434 | 158 751 492 |
@@ -3568,7 +3568,7 @@ Précisions méthodologiques : L’indicateur est fondé sur le coût réel des 
 <!-- tableau id=p119-t454 pages=119 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Hauts fonctionnaires |  | 457 | 452 | -5 | 65 589 651 |
 | Personnels administratifs |  | 1 687 | 1 854 | \+167 | 102 202 981 |
@@ -3887,7 +3887,7 @@ Le programme « Conduite et pilotage des politiques de l’intérieur » est dot
 <!-- tableau id=p125-t173 pages=125 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 546 855 149 |  |  | 536 969 568 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -4325,7 +4325,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p135-t527 pages=135 -->
 EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par › le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par › le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | INHES - Institut national des hautes études de sécurité | 46 | 23 |  |  | 46 | 24 |  |  |
 | Totaux | 46 | 23 |  |  | 46 | 24 |  |  |
@@ -4509,7 +4509,7 @@ EMPLOI OUTRE-MER
 <!-- tableau id=p139-t171 pages=139 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | État-major | 31 977 015 | \+953 241 | \+1 679 083 | \+34 609 339 | \+43 490 742 |
 | Expertise, audit, prévision, études | 17 051 461 | \+257 878 | -5 516 950 | \+11 792 389 | \+12 670 349 |

@@ -9837,7 +9837,7 @@ exhaustif des flux financiers entre régimes de base, régimes complémentaires 
 <!-- tableau id=p225-t079 pages=225 -->
 en milliards d'euros
 
-| Transferts | Régimes de base de sécurité sociale › versés reçus | Régimes de base de sécurité sociale › versés reçus | Régimes complémentaires › versés reçus | Fonds de solidarité vieillesse › versés reçus |
+| Transferts | Régimes de base de sécurité sociale versés reçus | Régimes de base de sécurité sociale versés reçus | Régimes complémentaires versés reçus | Fonds de solidarité vieillesse versés reçus |
 | --- | --- | --- | --- | --- |
 | Prise en charge de prestations | 8,3 | 13,7 | 1,4 | 4,4 |
 | Prise en charge de cotisations | 10,8 | 24,3 | 0,1 3,7 | 14,7 |
@@ -12389,7 +12389,7 @@ M. Jean-Pierre LABOUREIX Conseiller-maître à la Cour des comptes
 <!-- tableau id=p287-t088 pages=287 -->
 ADMINISTRATIONS INVITÉES
 
-| M. Gilles de MARGERIE › M. Philippe BOUYOUX › Mme Mélanie JODER | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère › de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › la | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère › de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère › de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère › de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique |
+| M. Gilles de MARGERIE › M. Philippe BOUYOUX › Mme Mélanie JODER | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › la | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique | Commissaire général France Stratégie – Premier Ministre › Président du Comité économique des produits de santé – ministère de la Santé et de la Prévention › Directrice du Budget – Ministère de l'Économie, des Finances et de › Souveraineté industrielle et numérique |
 | --- | --- | --- | --- | --- |
 | Mme Fabienne LEBON | Experte en droit social à la direction générale des entreprises – |  |  |  |
 |  | SCIDE – Directrice du Budget – Ministère de l'Économie, des |  |  |  |

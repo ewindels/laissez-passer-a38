@@ -109,7 +109,7 @@ Le périmètre retenu pour cette première phase est le suivant :
 Les objectifs de réduction des dépenses dans le cadre d’AP2022 pour les réseaux de l’État à l’étranger ont été validés lors de la réunion interministérielle du 25 janvier 2019. Ils se décomposent de la manière suivante selon les administrations concernées :
 
 <!-- tableau id=p006-t169 pages=6 -->
-|  |  |  | Recensement des effectifs 2018 › Total ETPT | Economies sur le réseau 2018-2022 › 2022 (en M€) | Taux d'effort proposé › en % |
+|  |  |  | Recensement des effectifs 2018 › Total ETPT | Economies sur le réseau 2018-2022 › 2022 (en M€) | Taux d'effort proposé en % |
 | --- | --- | --- | --- | --- | --- |
 | MINISTÈRES | Trésoreries |  | 110 | -7,9 | -94,5% |
 | › | Attachés fiscaux |  | 13 | -0,4 | -23,3% |

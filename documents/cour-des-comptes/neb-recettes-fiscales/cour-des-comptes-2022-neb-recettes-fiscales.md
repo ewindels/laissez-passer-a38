@@ -378,7 +378,7 @@ Près de la moitié de la croissance spontanée des recettes fiscales en 2022 r�
 <!-- tableau id=p016-t147 pages=16 -->
 Tableau n° 3 : croissance des principaux impôts en 2022 (en Md€ sauf indication contraire)
 
-|  | 2021 | 2021 | Évolution spontanée › Md€ | Évolution spontanée › % | Mesures › nouvelles | 2022 | 2022 |
+|  | 2021 | 2021 | Évolution spontanée › Md€ | Évolution spontanée › % | Mesures nouvelles | 2022 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | IR |  | 78,7 | 11,2 | 14,2% | -0,8 |  | 89,0 |
 | IS |  | 46,3 | 14,6 | 31,5% | 1,2 |  | 62,1 |
@@ -996,7 +996,7 @@ La Cour formule les recommandations suivantes :
 <!-- tableau id=p040-t162 pages=40 -->
 Tableau n° 11 : prévision et exécution de l’impôt sur le revenu en 2021 (Md€)
 
-| Exéc. 2021 | PLF 2022 | LFI 2022 | LFR | LFR | Exéc. 2022 | Écart › à la | En % | Écart › à la | En % | Écart › 2022/202 | En % |
+| Exéc. 2021 | PLF 2022 | LFI 2022 | LFR | LFR | Exéc. 2022 | Écart à la | En % | Écart à la | En % | Écart › 2022/202 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | I | II |  | LFI |  | LFR2 |  | 1 |  |
 | 78,7 | 82,4 | 82,4 | 85,3 | 87,4 | 89,0 | 6,6 | 8,0% | 1,6 | 1,9% | 10,3 | 13,1% |
@@ -1139,7 +1139,7 @@ Source : documents budgétaires, synthèse Cour des comptes
 <!-- tableau id=p045-t162 pages=45 -->
 Tableau n° 14 :  prévision et exécution de l’impôt sur les sociétés en 2021 (Md€)
 
-| Exéc. 2021 | PLF 2022 | LFI 2022 | LFR › I | LFR › II | Exéc. 2022 | Écart › à la › LFI | En % | Écart à la LFR2 | En % | Écart 2022/2021 | En % |
+| Exéc. 2021 | PLF 2022 | LFI 2022 | LFR › I | LFR › II | Exéc. 2022 | Écart à la LFI | En % | Écart à la LFR2 | En % | Écart 2022/2021 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 46,3 | 39,5 | 40,0 | 56,8 | 59,0 | 62,1 | 22,1 | 55,3% | 3,2 | 5,4% | 15,8 | 34,1% |
 <!-- /tableau -->
@@ -1484,7 +1484,7 @@ Source : documents budgétaires, synthèse Cour des comptes
 <!-- tableau id=p054-t188 pages=54 -->
 Tableau n° 24 :  prévision et exécution des autres recettes fiscales en 2021
 
-| Exéc. 2021 | PLF 2022 | LFI 2022 | LFR › I | LFR › II | Exéc. 2021 | Écart à la LFI | En % | Écart › à la › LFR2 | En % | Écart › 2021 › /2020 | En % |
+| Exéc. 2021 | PLF 2022 | LFI 2022 | LFR › I | LFR › II | Exéc. 2021 | Écart à la LFI | En % | Écart à la LFR2 | En % | Écart › 2021 › /2020 | En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 56,9 | 54,4 | 48,6 | 50,2 | 50,8 | 53,4 | 4,7 | 9,7% | 2,5 | 4,9 % | -3,6 | -6,2% |
 <!-- /tableau -->
@@ -1569,7 +1569,7 @@ A contrario, les droits de succession augmentent spontanément (+4,8 %), tirés 
 <!-- tableau id=p057-t202 pages=57 -->
 Tableau n° 27 :  principales autres recettes fiscales (en Md€ sauf indication contraire)
 
-| Libellé | Libellé | 2021 | 2021 | 2022 | 2022 |  | Évolution spontanée › En › Md€ | Évolution spontanée › En % | Évolution spontanée › En % |
+| Libellé | Libellé | 2021 | 2021 | 2022 | 2022 |  | Évolution spontanée › En Md€ | Évolution spontanée › En % | Évolution spontanée › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Retenues à la source sur certains bénéfices non commerciaux et de l'impôt sur le revenu | 1,0 |  | 1,0 |  | 0 |  | 0 % |  |
 |  | Retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes | 5,2 |  | 4,0 |  | -1,2 |  | -22,3 % |  |

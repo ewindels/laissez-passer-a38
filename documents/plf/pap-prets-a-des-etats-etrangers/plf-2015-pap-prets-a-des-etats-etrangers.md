@@ -332,7 +332,7 @@ La prévision 2014 est maintenue à 100%. La prévision 2015 est portée à 85%,
 <!-- tableau id=p016-t254 pages=16 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 330 000 000 |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -344,7 +344,7 @@ La prévision 2014 est maintenue à 100%. La prévision 2015 est portée à 85%,
 <!-- tableau id=p016-t403 pages=16 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 440 000 000 |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -361,7 +361,7 @@ La prévision 2014 est maintenue à 100%. La prévision 2015 est portée à 85%,
 <!-- tableau id=p017-t255 pages=17 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 360 000 000 |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -373,7 +373,7 @@ La prévision 2014 est maintenue à 100%. La prévision 2015 est portée à 85%,
 <!-- tableau id=p017-t403 pages=17 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Prêts à des États étrangers, de la | 420 000 000 |  |
 |  | Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure |  |  |
@@ -589,7 +589,7 @@ Dans des conditions de volatilité importante des situations d’endettement, il
 <!-- tableau id=p027-t254 pages=27 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 652 100 000 |  |
 | Total |  | 652 100 000 |  |
@@ -600,7 +600,7 @@ Dans des conditions de volatilité importante des situations d’endettement, il
 <!-- tableau id=p027-t411 pages=27 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 652 100 000 |  |
 | Total |  | 652 100 000 |  |
@@ -616,7 +616,7 @@ Dans des conditions de volatilité importante des situations d’endettement, il
 <!-- tableau id=p028-t255 pages=28 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 703 694 000 |  |
 | Total |  | 703 694 000 |  |
@@ -627,7 +627,7 @@ Dans des conditions de volatilité importante des situations d’endettement, il
 <!-- tableau id=p028-t411 pages=28 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | 703 694 000 |  |
 | Total |  | 703 694 000 |  |
@@ -809,7 +809,7 @@ Les dépenses du programme 853 contribuent, à travers le financement de l’Age
 <!-- tableau id=p035-t254 pages=35 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 760 000 000 |  |
 | Total |  | 760 000 000 |  |
@@ -820,7 +820,7 @@ Les dépenses du programme 853 contribuent, à travers le financement de l’Age
 <!-- tableau id=p035-t403 pages=35 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 390 000 000 |  |
 | Total |  | 390 000 000 |  |
@@ -836,7 +836,7 @@ Les dépenses du programme 853 contribuent, à travers le financement de l’Age
 <!-- tableau id=p036-t255 pages=36 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 447 000 000 |  |
 | Total |  | 447 000 000 |  |
@@ -847,7 +847,7 @@ Les dépenses du programme 853 contribuent, à travers le financement de l’Age
 <!-- tableau id=p036-t403 pages=36 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 370 000 000 |  |
 | Total |  | 370 000 000 |  |
@@ -1052,7 +1052,7 @@ Numéro et intitulé de l’action / sous-action FDC et ADP attendus en 2015
 <!-- tableau id=p046-t255 pages=46 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Soutien financier aux États membres de l’Union européenne | 0 |  |
 |  | dont la monnaie est l’euro |  |  |
@@ -1064,7 +1064,7 @@ Numéro et intitulé de l’action / sous-action FDC et ADP attendus en 2015
 <!-- tableau id=p046-t395 pages=46 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Soutien financier aux États membres de l’Union européenne | 0 |  |
 |  | dont la monnaie est l’euro |  |  |

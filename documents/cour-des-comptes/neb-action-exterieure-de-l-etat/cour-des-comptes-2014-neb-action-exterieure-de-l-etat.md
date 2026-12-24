@@ -861,7 +861,7 @@ c) Catégories de dépenses :
 <!-- tableau id=p038-t410 pages=38 -->
 Source : MAEDI
 
-| catégorie › dotations réglementées | liste | 2014 › AE=CP en million d'€ |
+| catégorie dotations réglementées | liste | 2014 › AE=CP en million d'€ |
 | --- | --- | --- |
 |  | AMISOM | 27,12 |
 | › Opérations de maintien de la paix | FINUL | 28,00 |

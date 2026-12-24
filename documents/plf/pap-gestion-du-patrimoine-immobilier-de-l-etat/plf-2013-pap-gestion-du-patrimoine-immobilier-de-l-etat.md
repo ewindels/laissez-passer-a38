@@ -900,7 +900,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p038-t303 pages=38 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures › à 2013 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
 | 31/12/2012 |  |  |  |  |
 | › 350 824 087 | 175 412 043 | 175 412 044 | 0 | 0 |
@@ -1022,7 +1022,7 @@ Il est estimé que les AE nouvelles sont consommées par tiers. L’estimation d
 <!-- tableau id=p041-t517 pages=41 -->
 Programmation des dépenses 2013 du ministère de l’éducation nationale.
 
-| Nature de la dépense | Lieu | Commentaires | AE nouvelles › 2013 | Prévisions › d'engagements › juridiques (AE) | CP › 2013 |
+| Nature de la dépense | Lieu | Commentaires | AE nouvelles › 2013 | Prévisions d'engagements juridiques (AE) | CP › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Acquisitions et constructions | Dijon | Dijon - construction du rectorat et |  |  |  |
 | › |  |  | 0 | 0 | 59 440 |
@@ -1040,7 +1040,7 @@ Programmation des dépenses 2013 du ministère de l’éducation nationale.
 <!-- tableau id=p041-t671 pages=41 -->
 Programmation des dépenses 2013 du ministère de la culture
 
-| Nature de la dépense | Lieu | Commentaires | AE nouvelles › 2013 | Prévisions › d'engagements › juridiques (AE) | CP › programmés › 2013 |
+| Nature de la dépense | Lieu | Commentaires | AE nouvelles › 2013 | Prévisions d'engagements juridiques (AE) | CP programmés › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | Travaux structurants | Guadeloupe | Relogement de la direction des |  |  |  |
 | › |  |  | 1 300 000 | 1 300 000 | 300 000 |

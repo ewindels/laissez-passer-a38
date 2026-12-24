@@ -468,7 +468,7 @@ L’objectif visant à sensibiliser chaque classe d’âge à l’esprit de déf
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée défense et citoyenneté | Prévision LFI 2012 | 86 049 719 | 30 842 855 | 68 000 | 31 500 | 116 992 074 | 116 992 074 |
 | + |  | Consommation 2012 | 82 757 571 | 25 114 035 | 0 | 31 500 |  | 107 903 106 |
@@ -483,7 +483,7 @@ L’objectif visant à sensibiliser chaque classe d’âge à l’esprit de déf
 <!-- tableau id=p019-t418 pages=19 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée défense et citoyenneté | Prévision LFI 2012 | 86 049 719 | 19 842 855 | 68 000 | 31 500 | 105 992 074 | 105 992 074 |
 | + |  | Consommation 2012 | 82 757 571 | 18 669 793 | 15 330 | 31 500 |  | 101 474 194 |
@@ -720,7 +720,7 @@ Les rattachements de fonds de concours et d’attributions de produits s’élè
 Titre 2 La réserve de précaution (0,4 M€ en AE et CP) a été levée intégralement et les crédits annulés dans le cadre du décret d’avance et de la LFR de fin de gestion. Autres titres La réserve de précaution (1,9 M€ en AE et 2,2 M€ en CP avant mise en réserve complémentaire de 0,2 M€ en début de gestion) a fait l’objet d’une levée partielle de 1,7 M€ en AE et 2 M€ en CP le 25 novembre. Le reliquat de la réserve a été levé et les crédits annulés dans le cadre de la LFR de fin de gestion (0,4 M€ en AE et CP). DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p026-t333 pages=26 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -801,7 +801,7 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- tableau id=p028-t126 pages=28 -->
 1 - Réalisation de sorties en 2013
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2013 | Sorties définitives (1) › Total des sorties › définitives › RAP 2013 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2013 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2013 | Sorties définitives (1) › Total des sorties définitives › RAP 2013 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2013 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 90 | 49 | 58 | 36 | 64,4 % | 73,5 % | 115 | 136 | 205 | 185 |
 | › Catégorie A | 7 | 3 | 3 | 3 | 42,9 % | 100,0 % | 3 | 8 | 10 | 11 |
@@ -825,7 +825,7 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- tableau id=p028-t549 pages=28 -->
 2 - Réalisation d’entrées en 2013
 
-| Personnes physiques | Recrutements › PAP 2013 | Recrutements › RAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › RAP 2013 | Autres entrées (1) › Dont changement de › programmes › PAP 2013 | Autres entrées (1) › Dont changement de › programmes › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
+| Personnes physiques | Recrutements › PAP 2013 | Recrutements › RAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › RAP 2013 | Autres entrées (1) › Dont changement de programmes › PAP 2013 | Autres entrées (1) › Dont changement de programmes › RAP 2013 | Total › PAP 2013 | Total › RAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 42 | 18 | 113 | 117 |  |  | 155 | 135 |
 | › Catégorie A | 5 | 3 | 6 | 3 |  |  | 11 | 6 |
@@ -957,7 +957,7 @@ La dépense de prestations d'action sociale (crédits relevant de la catégorie 
 <!-- tableau id=p031-t636 pages=31 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale | 91 | 91 | 80 |
 | Services régionaux |  |  |  |
@@ -991,7 +991,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p032-t370 pages=32 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2012 retraitée | 54,9 |
 | › Exécution 2012 hors CAS Pensions | 55,7 |
@@ -1574,7 +1574,7 @@ P309 Entretien des bâtiments de l'État
 <!-- tableau id=p044-t643 pages=44 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Journée défense et citoyenneté | 102 168 |  | \+41 976 | 144 144 | \+41,1 % |
 | 02 - Politique de mémoire | 17 497 |  | \+5 368 | 22 865 | \+30,7 % |
@@ -1591,7 +1591,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p045-t218 pages=45 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Journée défense et citoyenneté | 94 634 |  | \+43 227 | 137 861 | \+45,7 % |
 | 02 - Politique de mémoire | 18 291 |  | \+5 449 | 23 740 | \+29,8 % |
@@ -1660,7 +1660,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p046-t699 pages=46 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Journée défense et citoyenneté | 94 334 |  | \+42 786 | 137 120 | \+45,4 % | 141 528 | -4 408 | -3,1 % |
@@ -2228,7 +2228,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p064-t342 pages=64-65 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 110103 | Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 75 ans titulaires de la carte du combattant | 295 | 270 | 330 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2286,7 +2286,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p066-t221 pages=66 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI | Numéro et intitulé de l’action › / sous-action › Prévision LFI | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI | Numéro et intitulé de l’action › / sous-action › Prévision LFI | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consommation |  |  |  |  |  |  |  |
 | › 01 | Administration de la dette viagère |  | 2 312 000 000 | 2 312 000 000 |  | 2 312 000 000 | 2 312 000 000 |
@@ -3216,7 +3216,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p085-t423 pages=85 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | INI - Institution nationale des |  | 445 | 1 |  |  | 453 | 1 |  |  | 438 | 2 |  |
@@ -3504,7 +3504,7 @@ P309 Entretien des bâtiments de l'État
 <!-- tableau id=p092-t555 pages=92 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Administration de la dette viagère | 2 312 000 |  | \+1 276 | 2 313 276 | \+0,1 % |
 | 02 - Gestion des droits liés aux pensions militaires d’invalidité | 162 619 |  | \+732 | 163 351 | \+0,4 % |
@@ -3523,7 +3523,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p093-t218 pages=93 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Administration de la dette viagère | 2 298 652 |  | \+1 296 | 2 299 948 | \+0,1 % |
 | 02 - Gestion des droits liés aux pensions militaires d’invalidité | 159 397 |  | \+749 | 160 146 | \+0,5 % |
@@ -3586,7 +3586,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p094-t652 pages=94 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Administration de la dette viagère | 2 298 652 |  | \+1 292 | 2 299 944 | \+0,1 % | 2 396 424 | -96 481 | -4 % |
@@ -3718,7 +3718,7 @@ Avant que le programme n’ait été doté d’un indicateur de performance, le 
 <!-- tableau id=p100-t254 pages=100 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2013 | 1 883 503 | 523 124 | 53 417 587 | 55 824 214 | 55 824 214 |
 | + |  | Consommation 2013 | 1 480 216 | 398 049 | 43 293 000 | 45 171 265 |  |
@@ -3736,7 +3736,7 @@ Avant que le programme n’ait été doté d’un indicateur de performance, le 
 <!-- tableau id=p100-t483 pages=100 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2013 | 1 883 503 | 823 124 | 53 417 587 | 56 124 214 | 56 124 214 |
 | + |  | Consommation 2013 | 1 480 216 | 680 189 | 44 693 000 | 46 853 405 |  |
@@ -3759,7 +3759,7 @@ Avant que le programme n’ait été doté d’un indicateur de performance, le 
 <!-- tableau id=p101-t255 pages=101 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2012 | 2 027 110 | 640 017 | 57 559 196 | 60 226 323 | 60 226 323 |
 | + |  | Consommation 2012 | 1 604 536 | 1 438 887 | 48 170 000 |  | 51 213 423 |
@@ -3774,7 +3774,7 @@ Avant que le programme n’ait été doté d’un indicateur de performance, le 
 <!-- tableau id=p101-t445 pages=101 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2012 | 2 027 110 | 964 337 | 57 559 196 | 60 550 643 | 60 550 643 |
 | + |  | Consommation 2012 | 1 604 536 | 984 924 | 46 770 000 |  | 49 359 460 |
@@ -3867,7 +3867,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p105-t342 pages=105 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 120126 | Exonération de la retraite du combattant, des pensions militaires d’invalidité, des retraites mutuelles servies aux anciens combattants et aux victimes de guerre et de l’allocation de reconnaissance servie aux anciens membres des formations supplétives de l’armée française en | 200 | 200 | 200 |
 |  | Algérie (harkis) et à leurs veuves |  |  |  |
@@ -3941,7 +3941,7 @@ Aucune mesure de fongibilité asymétrique n’a été mise en place sur la gest
 <!-- tableau id=p107-t382 pages=107 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -4276,7 +4276,7 @@ P129 Coordination du travail gouvernemental
 <!-- tableau id=p117-t539 pages=117 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 56 124 |  | \+551 | 56 675 | \+1 % |
 | 02 - Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 53 884 |  |  | 53 884 | 0 % |
@@ -4293,7 +4293,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p118-t218 pages=118 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 46 853 |  | \+423 | 47 277 | \+0,9 % |
 | 02 - Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 51 571 |  |  | 51 571 | 0 % |
@@ -4313,7 +4313,7 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- tableau id=p118-t484 pages=118 unite="(en milliers d’euros)" -->
 TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
-| Intitulé de l’action | LFI › 2013 › Crédits › complets | Exécution › 2013 › Dépenses › complètes | Exécution › 2012 › Dépenses › complètes | Variation entre › LFI directe et › LFI complète › 2013 | Variation entre › Dépenses › directes et › complètes 2013 | Écart entre › LFI complète › et dépenses › complètes 2013 | Variation entre › LFI complète › et dépenses › complètes 2013 | Variation entre › dépenses › complètes › 2012-2013 |
+| Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | [(1) et (2)] | [(4) et (5)] | [(2) et (5)] | [(2) et (5)] | [(7) et (5)] |
 |  | (2) | (5) | (7) | (3) | (6) |  |  |  |
@@ -4350,7 +4350,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p119-t625 pages=119 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 46 868 |  | \+423 | 47 291 | \+0,9 % | -27 832 | \+75 123 | -269,9 % |

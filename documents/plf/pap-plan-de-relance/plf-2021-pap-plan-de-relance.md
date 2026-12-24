@@ -3390,7 +3390,7 @@ La création d’activité est un vecteur d’inclusion sociale et professionnel
 Cette aide financière est destinée à l’accompagnement des créateurs d’entreprises. Elle consiste à financer 50% du coût de l’accompagnement par les réseaux, spécialisés dans l’accompagnement à l’entrepreneuriat et à la création d’activité des demandeurs d’emplois, de 15 000 jeunes travailleurs indépendants par an à compter de 2021. Cette mesure complétera le programme d’accélérateur « entrepreneuriat pour tous » 2019-2022 porté par la BPI et financé par le PIC qui vise à soutenir les structures d’aide à la création d’activité des résidents des QPV.
 
 <!-- tableau id=p100-t597 pages=100 -->
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 15 000 | 1 000 € | 0,00 % | 15 M€ |
 <!-- /tableau -->
@@ -3409,7 +3409,7 @@ Le projet CAP’JEUNES apporte un accompagnement et un soutien financier aux jeu
 <!-- tableau id=p101-t145 pages=101 -->
 Dans le cadre du plan de relance, une prime renforcée de 10 000€ sera octroyée à 2500 jeunes en difficulté souhaitant créer leur entreprise.
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 2 500 | 10 000 € | 0,00 % | 25 M€ |
 <!-- /tableau -->

@@ -1072,7 +1072,7 @@ S’agissant des emplois d’avenir, les premières données communiquées à la
 <!-- tableau id=p050-t257 pages=50 -->
 Tableau n° 7 : Caractéristiques des entrées en contrats aidés
 
-|  | 2012 › réalisé | 2013 › réalisé | 2014 › réalisé | 2015 › réalisé | 2016 › LFI | 2016 › réalisé |
+|  | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 › LFI | 2016 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- |
 | CUI-CAE (hors SIAE) | 344 556 | 312 899 | 267 568 | 288 008 | 200 000 | 301 878 |
 | durée moyenne du contrat | 6,57 | 8,84 | 10,05 | 10,09 | 10,6 | 10,46 |

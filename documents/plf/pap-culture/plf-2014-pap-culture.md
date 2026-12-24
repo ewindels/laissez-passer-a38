@@ -1130,7 +1130,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (14)
 La construction du centre de conservation et de ressources (CCR) du Musée des civilisations de l’Europe et de la Méditerranée (MuCEM), dédié au stockage et à l'étude des collections, a fait l'objet d'un partenariat public-privé (PPP) avec la société civile immobilière 2C Marseille (ICADE) conclu le 9 décembre 2009, pour une durée de 25 ans à compter de la prise de possession du bâtiment. Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet a été revu à la hausse suite à la livraison du bâtiment et l’échéancier du PPP a été actualisé afin de prendre en compte les dépenses réellement effectuées. Le versement des loyers a débuté en 2012. Le montant du loyer prend en compte le financement de l’investissement et du dédit (34,7 M€ en AE et 29,9 M€ en CP), des frais financiers (21,9 M€) et du fonctionnement pendant les 25 années du contrat (35,6 M€), soit un coût total de 92,2 M€ à l'issue de celui-ci en 2037.
 
 <!-- tableau id=p037-t634 pages=37 unite="(en millions d’euros)" -->
-| Autorisations d’engagement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Crédits de paiement |  |  |  |  |
 | › Investissement | 35 |  |  | 35 |
@@ -2272,7 +2272,7 @@ Le montant 2014 des subventions pour charges de service public intègre 4,1 M€
 <!-- tableau id=p073-t701 pages=73 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | CAPA - Cité de l’architecture et du patrimoine |  | 133 |  |  |  | 132 | 1 | 1 |  | 133 | 4 | 4 |
@@ -2283,7 +2283,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- entete-page: 74 Patrimoines Programme n° 175 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p074-t113 pages=74 -->
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT nationaux | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | CNAC-GP - Centre national d’art et de culture - Georges Pompidou |  | 1 018 | 5 |  |  | 1 047 |  |  |  | 1 038 | 18 | 13 |
@@ -3880,7 +3880,7 @@ de la culture
 <!-- tableau id=p111-t180 pages=111 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Patrimoine monumental | 336 837 |  | \+176 760 | 513 597 | \+52,5 % |
 | 02 - Architecture | 27 845 |  | \+28 405 | 56 250 | \+102 % |
@@ -4347,7 +4347,7 @@ Intégré au PAP 2014, l’indicateur 4.3 mesure la durée d’exploitation moye
 <!-- tableau id=p130-t254 pages=130 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 263 769 210 | 16 300 000 | 375 005 989 | 9 178 187 | 664 253 386 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 14 534 575 | 1 926 834 | 42 181 185 | 2 898 679 | 61 541 273 | 350 000 |
@@ -4359,7 +4359,7 @@ Intégré au PAP 2014, l’indicateur 4.3 mesure la durée d’exploitation moye
 <!-- tableau id=p130-t423 pages=130 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 263 769 210 | 7 578 338 | 402 598 085 | 9 178 187 | 683 123 820 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 14 534 575 | 1 864 770 | 44 051 809 | 2 898 679 | 63 349 833 | 350 000 |
@@ -4376,7 +4376,7 @@ Intégré au PAP 2014, l’indicateur 4.3 mesure la durée d’exploitation moye
 <!-- tableau id=p131-t255 pages=131 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 270 114 470 | 3 630 000 | 395 819 918 | 9 770 003 | 679 334 391 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 11 056 536 | 1 585 868 | 54 515 868 | 5 408 273 | 72 566 545 | 350 000 |
@@ -4388,7 +4388,7 @@ Intégré au PAP 2014, l’indicateur 4.3 mesure la durée d’exploitation moye
 <!-- tableau id=p131-t424 pages=131 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | 270 114 470 | 7 413 894 | 423 050 504 | 12 290 003 | 712 868 871 |  |
 | 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | 11 056 536 | 1 542 468 | 44 484 764 | 5 408 273 | 62 492 041 | 350 000 |
@@ -5326,7 +5326,7 @@ Parmi les subventions pour charges de service public (titre3-2) versées depuis 
 <!-- tableau id=p166-t484 pages=166 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | Centre national de la danse |  | 93 | 1 | 1 |  | 105 |  |  |  | 105 | 1 | 1 |
@@ -5346,7 +5346,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- entete-page: PLF 2014 OPÉRATEURS Programme n° 131 Création 167 -->
 
 <!-- tableau id=p167-t113 pages=167 -->
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | Théâtre national de Chaillot |  | 131 |  |  |  | 140 |  |  |  | 140 |  |  |
@@ -6506,7 +6506,7 @@ déconcentrés
 <!-- tableau id=p194-t194 pages=194 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Soutien à la création, à la production et à la diffusion du spectacle vivant | 683 124 |  | \+27 383 | 710 507 | \+4 % |
 | 02 - Soutien à la création, à la production et à la diffusion des arts plastiques | 63 700 |  | \+49 513 | 113 213 | \+77,7 % |
@@ -7218,7 +7218,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (5)
 <!-- tableau id=p218-t449 pages=218 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Filière administrative | 4 281 | 0 | 16 | 0 | -35 | 4 262 | 256 564 926 |
@@ -7552,7 +7552,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p226-t311 pages=226 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 80 571 403 | 28 199 991 | 17 952 850 | 18 531 423 | 13 697 139 |
 | + | 2 190 000 |  |  |  |
@@ -7564,7 +7564,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- /tableau -->
 
 <!-- tableau id=p226-t511 pages=226 -->
-| CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2015 sur AE nouvelles en 2014 / AE 2014 | CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014 › CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- | --- |
 |  | 95,3 % | 2,6 % | 1,2 % | 0,9 % |
 <!-- /tableau -->
@@ -8375,7 +8375,7 @@ Comme en LFI 2013, Les subventions pour charges de service public intègrent une
 <!-- tableau id=p258-t612 pages=258-259 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | AFR - Académie de France à Rome |  | 48 |  |  |  | 48 |  |  |  | 48 |  |  |
@@ -9479,7 +9479,7 @@ L'évolution entre la LFI 2013 et le PLF 2014 s'explique par une baisse de 1 ETP
 <!-- tableau id=p285-t242 pages=285 unite="(en milliers d’euros)" -->
 FINANCEMENT DE L’ÉTAT
 
-| Programme intéressé › ou nature de la dépense | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement | LFI 2013 › Autorisations › d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits › de paiement |
+| Programme intéressé ou nature de la dépense | Réalisation 2012 › Autorisations d’engagement | Réalisation 2012 › Crédits de paiement | LFI 2013 › Autorisations d’engagement | LFI 2013 › Crédits de paiement | PLF 2014 › Autorisations d’engagement | PLF 2014 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Programme 224 : Transmission des savoirs et démocratisation de la culture | 6 592 | 6 592 | 6 390 | 6 390 | 6 039 | 6 039 |
 | Subventions pour charges de service public | 6 398 | 6 398 | 6 291 | 6 291 | 5 941 | 5 941 |
@@ -9721,7 +9721,7 @@ déconcentrés
 <!-- tableau id=p290-t180 pages=290 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Soutien aux établissements d’enseignement supérieur et insertion professionnelle | 251 130 | \+157 815 | \+1 072 | 410 016 | \+63,3 % |
 | 02 - Soutien à la démocratisation et à l’éducation artistique et culturelle | 78 984 | \+13 692 | \+476 | 93 152 | \+17,9 % |

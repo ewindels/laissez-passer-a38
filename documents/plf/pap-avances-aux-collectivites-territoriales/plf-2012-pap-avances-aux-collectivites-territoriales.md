@@ -259,7 +259,7 @@ AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDO
 <!-- tableau id=p017-t254 pages=17 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 6 000 000 |  |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -278,7 +278,7 @@ AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDO
 <!-- tableau id=p017-t497 pages=17 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 6 000 000 |  |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -302,7 +302,7 @@ AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDO
 <!-- tableau id=p018-t255 pages=18 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 6 000 000 |  |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -321,7 +321,7 @@ AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, ET À LA NOUVELLE-CALÉDO
 <!-- tableau id=p018-t497 pages=18 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Avances de l’article 70 de la loi du | 6 000 000 |  |
 |  | 31 mars 1932 et de l’article L. 2336- |  |  |
@@ -489,7 +489,7 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 M€.
 <!-- tableau id=p025-t173 pages=25 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 6 000 000 |  |  | 6 000 000 |  |
 |  | 6 000 000 |  |  | 6 000 000 |  |
@@ -708,7 +708,7 @@ OBJECTIF 3 Assurer aux collectivités une recette certaine correspondant à la t
 <!-- tableau id=p033-t254 pages=33 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 84 307 603 557 |  |
 | 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | 5 929 396 443 |  |
@@ -720,7 +720,7 @@ OBJECTIF 3 Assurer aux collectivités une recette certaine correspondant à la t
 <!-- tableau id=p033-t448 pages=33 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2012 |
 | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 84 307 603 557 |  |
 | 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | 5 929 396 443 |  |
@@ -737,7 +737,7 @@ OBJECTIF 3 Assurer aux collectivités une recette certaine correspondant à la t
 <!-- tableau id=p034-t255 pages=34 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 80 831 303 191 |  |
 | 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | 5 856 896 809 |  |
@@ -749,7 +749,7 @@ OBJECTIF 3 Assurer aux collectivités une recette certaine correspondant à la t
 <!-- tableau id=p034-t448 pages=34 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2011 |
 | --- | --- | --- | --- |
 | 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 80 831 303 191 |  |
 | 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | 5 856 896 809 |  |
@@ -980,7 +980,7 @@ Source des données : DGFiP / Comptabilité générale de l’État (Infocentre 
 <!-- tableau id=p045-t173 pages=45 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 86 688 200 000 |  |  | 86 | 688 200 000 |  |
 |  | 86 688 200 000 |  |  | 86 | 688 200 000 |  |

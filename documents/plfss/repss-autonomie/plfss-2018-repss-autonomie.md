@@ -451,7 +451,7 @@ L’allocation personnalisée d’autonomie (APA), s’adresse aux personnes âg
 <!-- pied-page: 16 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 <!-- tableau id=p016-t055 pages=16 -->
-| AEEH |  | Age › < 20 ans | Conditions d’accès | Conditions d’accès › Taux d'incapacité ≥ 80 % | Conditions d’accès › Niveau de › handicap/taux › d’incapacité › Taux d'incapacité ≥ 80 % | Conditions d’accès › Non | Conditions d’accès › Conditions › de › ressources › Non | Type d’aide › Allocation mensuelle forfaitaire | Oui | Montant › variable › selon les › ressources › Oui | Non | Montant › variable › selon › l’incapacité › Non | Prestations complémentaires › Complément d'AEEH ou PCH | Financeur › Sécurité sociale |
+| AEEH |  | Age › < 20 ans | Conditions d’accès | Conditions d’accès › Taux d'incapacité ≥ 80 % | Conditions d’accès › Niveau de handicap/taux d’incapacité › Taux d'incapacité ≥ 80 % | Conditions d’accès › Non | Conditions d’accès › Conditions de ressources › Non | Type d’aide › Allocation mensuelle forfaitaire | Oui | Montant variable selon les ressources › Oui | Non | Montant variable selon l’incapacité › Non | Prestations complémentaires › Complément d'AEEH ou PCH | Financeur › Sécurité sociale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | De 20 ans |  | Taux d'incapacité ≥ |  | Oui | Allocation |  | Oui |  | Non | Complément de | État |
 |  | AAH |  | à l’âge de départ en retraite |  | 80 % |  |  | mensuelle forfaitaire |  |  |  |  | ressources / majoration pour la vie autonome |  |

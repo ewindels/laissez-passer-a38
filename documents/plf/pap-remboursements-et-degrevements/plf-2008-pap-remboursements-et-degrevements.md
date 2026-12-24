@@ -72,7 +72,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement | Crédits de paiement |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Remboursements et dégrèvements |  | Ministre du budget, des comptes publics et | 67 132 000 000 |  | 67 132 000 000 |
 | d’impôts d’État (crédits évaluatifs) |  | de la fonction publique |  |  |  |
@@ -363,7 +363,7 @@ La stratégie du  programme est de permettre aux usagers de bénéficier de leur
 <!-- tableau id=p022-t237 pages=22 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 3. Dépenses de fonctionnement | 2 484 655 005 |  | 2 186 500 000 | 2 484 655 005 |  | 2 186 500 000 |
 | › Dépenses de fonctionnement autres que celles de personnel | 2 484 655 005 |  | 2 186 500 000 | 2 484 655 005 |  | 2 186 500 000 |
@@ -986,7 +986,7 @@ La stratégie du programme est de permettre aux usagers de bénéficier de leurs
 <!-- tableau id=p044-t237 pages=44 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 6. Dépenses d’intervention | 12 742 703 673 | 14 088 000 000 | 16 030 000 000 | 12 742 703 673 | 14 088 000 000 | 16 030 000 000 |
 | › Transferts aux ménages |  | 3 773 000 000 |  |  | 3 773 000 000 |  |

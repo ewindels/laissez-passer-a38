@@ -816,7 +816,7 @@ Les versements effectués au titre des années antérieures n’ont ainsi pas é
 <!-- tableau id=p034-t107 pages=34-36 -->
 Tableau 16 : Etat semestriel par dispositif actualisé au 30 juin 2018 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2017
 
-| DISPOSITIFS | P r o g r a m m e s | Situation nette au 31/12/2016 actualisée au 30/06/2017 › (a) | Versements pour 2016 et antérieurs effectués entre le 1 janvier et le 31 décembre 2017 › (b) | Coût total de la mesure en 2017 › [c] | Versements de l'Etat pour 2017 comptabilisés entre le 1er janvier et le 31 décembre 2017 › (d) | Situation nette au 31 décembre 2017 › [e]=(a-b)+(c-d) | Correction de solde › (f) | Situation actualisée au 30 juin 2018 › (g)=(e+f) |
+| DISPOSITIFS | P r o g r a m m e s | Situation nette au 31/12/2016 actualisée au 30/06/2017 (a) | Versements pour 2016 et antérieurs effectués entre le 1 janvier et le 31 décembre 2017 (b) | Coût total de la mesure en 2017 › [c] | Versements de l'Etat pour 2017 comptabilisés entre le 1er janvier et le 31 décembre 2017 (d) | Situation nette au 31 décembre 2017 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2018 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS |  | 644 785 615,55 € | 279 034 334,69 € | 34 826 692 629,68 € | 34 420 944 696,39 € | 771 499 214,15 € | 0,00 € | 771 499 214,15 € |
 | › MISSION SANTE |  | 11 508 211,40 € | 0,00 € | 801 675 511,40 € | 763 344 604,00 € | 49 839 118,80 € | 0,00 € | 49 839 118,80 € |
@@ -1053,7 +1053,7 @@ En millions d’euros
 <!-- tableau id=p043-t136 pages=43 -->
 Annexe 3 : Etat semestriel par régime actualisé au 30 juin 2018 des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2017
 
-| NOM DU REGIME | r o g r a m › m e | Situation nette au 31/12/2016 actualisée au 30/06/2017 › (a) | Versements pour 2016 et antérieurs effectués entre le 1 janvier et le 31 décembre 2017 › (b) | Coût total de la mesure en 2017 › [c] | Versements de l'Etat pour 2017 comptabilisés entre le 1er janvier et le 31 décembre 2017 › (d) | Situation nette au 31 décembre 2017 › [e]=(a-b)+(c-d) | Correction de solde › (f) | Situation actualisée au 30 juin 2018 › (g)=(e+f) |
+| NOM DU REGIME | r o g r a m m e | Situation nette au 31/12/2016 actualisée au 30/06/2017 (a) | Versements pour 2016 et antérieurs effectués entre le 1 janvier et le 31 décembre 2017 (b) | Coût total de la mesure en 2017 › [c] | Versements de l'Etat pour 2017 comptabilisés entre le 1er janvier et le 31 décembre 2017 (d) | Situation nette au 31 décembre 2017 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2018 (g)=(e+f) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CNAMTS AM |  | -185 072 012,79 € | -5 623 707,33 € | 3 364 991 576,20 € | 3 206 333 334,75 € | -20 790 064,01 € | 0,00 € | -20 790 064,01 € |
 | › CNAMTS AT |  | -47 923 934,84 € | -22 781,30 € | 45 351 252,48 € | 94 681 540,61 € | -97 231 441,67 € | 0,00 € | -97 231 441,67 € |

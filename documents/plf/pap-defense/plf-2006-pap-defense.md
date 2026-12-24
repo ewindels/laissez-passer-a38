@@ -127,7 +127,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Environnement et prospective de la politique de défense | Ministre de la défense |  | 1.793.965.537 |  | 1.642.974.537 |  | 9.381 |  |
 |  | Préparation et emploi des forces |  | Ministre de la défense |  | 21.605.878.083 |  | 20.900.058.963 |  | 297.497 |
@@ -145,7 +145,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique |  |  |  |  |  |  |
 |  |  | 1.464.705.143 | 1.793.965.537 | 285.600 | 1.618.005.143 | 1.642.974.537 | 285.600 |
@@ -188,7 +188,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique |  |  |  |  |  |  |
 | › |  | 1.464.705.143 | 1.793.965.537 | 285.600 | 1.618.005.143 | 1.642.974.537 | 285.600 |
@@ -246,7 +246,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 5.784.102 |  |  | 5.784.102 | 0 |
 | 02 | Prospective des systèmes de forces | 16.931.251 | 26.043.465 |  | 4.585.500 | 47.560.216 | 105.600 |
@@ -270,7 +270,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t529 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 0 | 4.570.379 |  |  | 4.570.379 | 0 |
 | 02 | Prospective des systèmes de forces | 16.931.251 | 19.301.886 |  | 4.582.500 | 40.815.637 | 105.600 |
@@ -938,7 +938,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p026-t125 pages=26 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés › pour 2006 (y c. › charges › sociales)** |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 |  | Crédits demandés pour 2006 (y c. charges sociales)** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  |  |  | 1.281 | 1.293 |  | \+12 |  | 104.742.840 |
 | Catégorie B (personnels civils titulaires et non titulaires) |  |  |  | 998 | 999 |  | \+1 |  | 53.354.394 |
@@ -1130,7 +1130,7 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 51
 <!-- tableau id=p030-t171 pages=30 -->
 Les principales mesures générales affectant le programme se décomposent comme suit :
 
-| Mesures générales | Mesures générales | Montant › (en milliers › d'euros) |
+| Mesures générales | Mesures générales | Montant (en milliers d'euros) |
 | --- | --- | --- |
 | Valeur du point fonction publique 53,711 euros (progressions de 1,8% par rapport au montant prévu par la LFI pour 2005) |  | 3 307 |
 | Réforme de la grille des agents de catégorie C intervenue au 1er octobre 2005 |  | 105 |
@@ -1732,7 +1732,7 @@ Ces crédits correspondent à l'aide versée au gouvernement de la République d
 <!-- tableau id=p043-t415 pages=43 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 1.793.965.537 | n.d.** n.d.** |  |  |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |
@@ -1878,7 +1878,7 @@ Diplomatie de défense
 <!-- tableau id=p047-t136 pages=47 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique |  |  | 4.570.379 | 0 | \+6.637.825 |  | 11.208.204 |
 | Prospective des systèmes de forces |  |  | 40.815.637 | 0 | \+4.472.854 |  | 45.288.491 |
@@ -1947,7 +1947,7 @@ La contribution de ce programme est calculée selon les modalités précisées d
 <!-- tableau id=p050-t244 pages=50-51 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite |  |  |  |  |  |  |
 |  | des opérations | 628.476.114 | 66.739.868 | 55.694.000 | 114.641.595 | 865.551.577 |  |
@@ -2088,7 +2088,7 @@ Crédits de paiement
 <!-- tableau id=p054-t174 pages=54 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite |  |  |  |  |  |  |
 |  | des opérations | 375.851.943 | 17.123.010 | 37.648.111 |  | 430.623.064 |  |
@@ -2107,7 +2107,7 @@ Autorisations d’engagement
 <!-- tableau id=p054-t386 pages=54 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite |  |  |  |  |  |  |
 |  | des opérations | 375.851.943 | 19.263.010 | 36.148.111 |  | 431.263.064 |  |
@@ -2599,7 +2599,7 @@ Il s'agit de satisfaire, dans une dimension politique et stratégique, aux oblig
 <!-- tableau id=p066-t107 pages=66 -->
 Indicateur n° 1 : Niveau de certification selon les critères de l’Union Européenne d’un poste de commandement interalliés et interarmées, et capacités de ce dernier
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | ND | 79 | 96 | 100 |
 | % | ND | ND | ND | 36 | 80 | 100 |
@@ -2627,7 +2627,7 @@ En ce qui concerne le troisième sous-indicateur, les valeurs seront renseignée
 <!-- tableau id=p066-t571 pages=66 -->
 Indicateur n° 2 : Niveau de certification par l’OTAN des postes de commandements projetables (terre, air, mer), et capacités de ces derniers
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | 26 | 35 | 60 | 95 |
 | % | ND | ND | 62 | 95 | 96 | 97 |
@@ -2665,7 +2665,7 @@ La projection des forces et l’action extérieure ont structuré la conception 
 <!-- tableau id=p067-t384 pages=67 -->
 Indicateur n° 1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière d’intervention extérieure
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible › 100 = 5000 |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible › 100 = 5000 |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | 100 | 100 | 100 | hommes |
 |  |  |  |  |  |  | 100 = 5000 hommes [dispositif Guépard (2) |
@@ -2712,7 +2712,7 @@ Le résultat présenté est une moyenne sur l’année qui permet de traduire le
 <!-- tableau id=p068-t361 pages=68 -->
 Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière d’intervention extérieure
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | 100 | 70 | 100 | 100 |
 | % | ND | ND | 92 | 100 | 100 | 100 |
@@ -2749,7 +2749,7 @@ Pour le groupe aéronaval, ce résultat est pondéré par le taux de disponibili
 <!-- tableau id=p069-t097 pages=69 -->
 Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière d’intervention extérieure
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | 86 | 100 | 100 | 100 |
 | % | ND | ND | 40 | 40 | 40 | 60 |
@@ -2783,7 +2783,7 @@ Un objectif seuil de disponibilité technique des aéronefs permet d'assurer les
 <!-- tableau id=p069-t540 pages=69 -->
 Indicateur n° 4 : Niveau de réalisation, par le service de santé des armées (SSA), des capacités de soutien nécessaires aux contrats opérationnels
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | 69 | 77 | 85 | 100 |
 | % | ND | ND | 33 | 67 | 100 | 100 |
@@ -2818,7 +2818,7 @@ La protection sur le territoire et dans les approches aéromaritimes concerne la
 <!-- tableau id=p070-t328 pages=70 -->
 Indicateur n° 1 : Niveau de réalisation par l’armée de terre de son contrat opérationnel en matière de protection
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | 100 | 100 | 100 | 100 |
 | Nombre d’hommes | ND | ND | 19 960 | ND | ND | ND |
@@ -2849,7 +2849,7 @@ Pour rendre plus lisible la réalité recouverte par ces indicateurs, les taux d
 <!-- tableau id=p071-t107 pages=71 -->
 Indicateur n° 2 : Niveau de réalisation par la marine de son contrat opérationnel en matière de protection et d’action de l’Etat en mer
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | ND | 100 | 100 | 100 |
 | Nombre | ND | ND | ND | 15 | 15 | 15 |
@@ -2876,7 +2876,7 @@ Celui lié à la surveillance est un taux de présence qui donne le nombre de b�
 <!-- tableau id=p071-t432 pages=71 -->
 Indicateur n° 3 : Niveau de réalisation par l’armée de l’air de son contrat opérationnel en matière de posture permanente de sûreté aérienne
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | 2,78 | <5 | <5 | <5 |
 <!-- /tableau -->
@@ -2916,7 +2916,7 @@ En prévision du PAP 2007, un indicateur mesurant le taux de personnes projetabl
 <!-- tableau id=p072-t186 pages=72 -->
 Indicateur n° 1 : Effort de reconversion
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Euro |  |  | 7 392 | 7 450 | 6 530 | 6 530 |
 | Euro |  |  | 6 991 | 5 209 | 6 392 | 6 878 |
@@ -2969,7 +2969,7 @@ Pour la marine, compte tenu des données disponibles, la part des militaires aya
 <!-- tableau id=p073-t327 pages=73 -->
 Indicateur n° 2 : Coût annuel de recrutement par personnel ayant été recruté
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € | 3 679 | NC | 5 263 | 4 637 | 5 131 | 5 000 |
 | nombre de recrutés | 19 457 | ND | 14 512 | 15 870 | 14 500 | 15 000 |
@@ -3010,7 +3010,7 @@ Cet indicateur, déjà disponible dans le tableau de bord RH du ministre, permet
 <!-- tableau id=p074-t097 pages=74 -->
 Indicateur n° 3 : Taux de fidélisation du personnel militaire
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 93,35 | 93,97 | 93,96 | 93,61 | 93,8 | 94 |
 | % | 93,85 | 95,00 | 95,48 | 94,96 | 94,50 | 95,00 |
@@ -3038,7 +3038,7 @@ Les objectifs de préparation opérationnelle ont étés fixés par le CEMA et t
 <!-- tableau id=p074-t465 pages=74 -->
 Indicateur n° 1 : Niveau de réalisation des objectifs de préparation et d’activité opérationnelle fixés à chaque armée
 
-| Unités › jours | 2003 › Réalisation › 95 (40) | 2004 › Prévision › 90 (45) | 2004 › Réalisation › 90 (40) | 2005 › Prévision › 96 (46) | 2006 › Prévision › 96 (46) | 2008 › cible › 100 (50) |
+| Unités jours | 2003 › Réalisation › 95 (40) | 2004 › Prévision › 90 (45) | 2004 › Réalisation › 90 (40) | 2005 › Prévision › 96 (46) | 2006 › Prévision › 96 (46) | 2008 cible › 100 (50) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Heures | 160 | 160 | 147 | 160 | 160 | 180 |
 | Heures | 178 | 180 | 168 | 180 | 180 | 180 |
@@ -3097,7 +3097,7 @@ La restauration du niveau de disponibilité des équipements constitue l’un de
 <!-- tableau id=p075-t531 pages=75 -->
 Indicateur n° 1 : Taux global de disponibilité technique par armée
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 57 | 63 | 60 | 62 | 62 | 75 |
 | % | 74 | 74 | 73 | 74 | 75 | 75 |
@@ -3143,7 +3143,7 @@ De la qualité du soutien  des forces dépend en grande partie l’efficacité o
 <!-- tableau id=p076-t448 pages=76 -->
 Indicateur n° 1 : Taux de satisfaction global du soutien pétrolier
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | 90 | 90 | 90 | 95 |
 | % | ND | ND | 0,20 | 0,20 | 0,20 | 0,15 |
@@ -3296,7 +3296,7 @@ Emplois exprimés en ETPT et répartis par catégorie
 <!-- pied-page: 80 -->
 
 <!-- tableau id=p080-t078 pages=80 -->
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges › sociales)** |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales)** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ouvriers de l’Etat |  |  |  | 25.745 | 25.481 |  | -264 | 1.202.424.437 |
 | Officiers |  |  |  | 31.454 | 31.481 |  | \+27 | 2.820.818.827 |
@@ -4075,7 +4075,7 @@ Cette sous action regroupe les deux brigades logistiques qui assurent l'achemine
 <!-- tableau id=p097-t108 pages=97 -->
 . Les crédits activité (titre 3)
 
-| Type de prestation | Prévisions crédits 2006 |  | Effectif › concerné | Volume | Unité de référence | Coût unitaire |
+| Type de prestation | Prévisions crédits 2006 |  | Effectif concerné | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- |
 | Carburant opérationnel | 8 178 846 9 468 690 | 12 946 |  | 82 | Journée de préparation des forces /homme | 16,66 |
 | Préparation opérationnelle |  |  |  |  |  |  |
@@ -4126,7 +4126,7 @@ Cette sous action regroupe les régiments et bataillons prépositionnés (Séné
 <!-- tableau id=p098-t124 pages=98 -->
 . Les crédits activité (titre 3)
 
-| Type de prestation | Prévisions crédits 2006 | Effectif › concerné | Volume | Unité de › référence | Coût unitaire |
+| Type de prestation | Prévisions crédits 2006 | Effectif concerné | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- |
 | Carburant opérationnel | 669 975 |  | 186 | Heure de vol/pilote | 80,16 |
 | + | 8 492 280 | 8 710 dont 45 pilotes |  | Journée de préparation des forces /homme |  |
@@ -4227,7 +4227,7 @@ Cette sous-action regroupe un centre d'enseignement supérieur, une école d'ét
 <!-- tableau id=p100-t124 pages=100 -->
 . Les crédits activité (titre 3)
 
-| Type de › prestation | Prévisions crédits 2006 | Effectif › concerné | Volume |  | Unité de › référence | Coût unitaire |
+| Type de prestation | Prévisions crédits 2006 | Effectif concerné | Volume |  | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- |
 | Carburant opérationnel | 3 552 281 10 455 124 21 781 627 | 11 504 militaires dont 153 pilotes | 290 | Heure de vol/pilote |  | 80,16 |
 | › |  |  | 204 | Journée de formation /élève |  | 8,74 |
@@ -4267,7 +4267,7 @@ Cette sous-action regroupe une direction centrale, un centre militaire de format
 <!-- tableau id=p100-t646 pages=100 -->
 . Les crédits "activité" (titre 3)
 
-| Nature de l'activité | Prévisions crédits 2006 | Effectif concerné | Volume |  | Unité de › référence | Coût unitaire |
+| Nature de l'activité | Prévisions crédits 2006 | Effectif concerné | Volume |  | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- |
 | Recrutement | 7 981 785 3 361 987 56 466 860 | 2869 militaires | 27 000 | Candidats au recrutement |  | 295,62 |
 | Reconversion |  |  | 7 175 | Candidats à la reconversion |  | 468,57 |
@@ -4335,7 +4335,7 @@ III -  Activités principales des forces incluses dans la sous action prévues e
 <!-- tableau id=p102-t124 pages=102 -->
 . Les crédits activité (titre 3 et titre 5) : entretien du matériel terrestre
 
-|  | Nature du › soutien |  | Prévision crédits 2006 |  |  | Effectif › concerné | Volume | Unité de référence | Coût unitaire |
+|  | Nature du soutien |  | Prévision crédits 2006 |  |  | Effectif concerné | Volume | Unité de référence | Coût unitaire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | EPM |  | 330 726 000 |  | Dont T 3 : 322 961 000 | 1861 militaires |  | 25783 | Matériel majeur | 12 827 |
 |  |  |  |  | Dont T 5 : 7765 000 |  |  |  |  |  |
@@ -6165,7 +6165,7 @@ Crédits demandés pour 2006
 <!-- tableau id=p138-t268 pages=138 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 21.605.878.083 | n.d.** n.d.** |  |  |  |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
@@ -6271,7 +6271,7 @@ Surcoûts liés aux opérations intérieures
 <!-- tableau id=p141-t136 pages=141 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations |  |  | 855.953.191 | \+34.756.707 | \+12.704.156 |  | 903.414.054 |
 | Préparation des forces terrestres |  |  | 9.292.188.830 | \+83.416.098 | \+876.620.726 |  | 10.252.225.654 |
@@ -6354,7 +6354,7 @@ Les crédits du programme « Soutien de la politique de défense » reversés su
 <!-- tableau id=p144-t244 pages=144 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 144.380.785 | 12.234.645 |  | 265.000 | 156.880.430 | 19.400.000 |
 | 02 | Fonction de contrôle | 31.241.058 | 1.394.534 |  |  | 32.635.592 | 2.350.000 |
@@ -6375,7 +6375,7 @@ Autorisations d’engagement
 <!-- tableau id=p144-t487 pages=144 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 144.380.785 | 11.262.753 |  | 265.000 | 155.908.538 | 19.400.000 |
 | 02 | Fonction de contrôle | 31.241.058 | 1.314.546 |  |  | 32.555.604 | 2.350.000 |
@@ -6616,7 +6616,7 @@ Cet objectif s’attache à mesurer la qualité des services rendus par l’admi
 <!-- tableau id=p150-t208 pages=150 -->
 Indicateur n° 1 : Proportion des décrets, dont la préparation incombe aux services responsables du ministère, pris ou modifiés dans le délai de six mois.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 100 | 100 | 100 | 100 |
 | % |  |  | 9 | 5 | < 6 mois | < 6 mois |
@@ -6897,7 +6897,7 @@ Le respect de cet objectif est mesuré au moyen de deux indicateurs. Ces indicat
 <!-- tableau id=p154-t620 pages=154 -->
 Indicateur n° 1 : Proportion des aides accordées dans un délai inférieur à 14 jours.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 33,5 | 40 | 39,44 | 42 | 44 | 50 |
 <!-- /tableau -->
@@ -7877,7 +7877,7 @@ Les principales opérations d’infrastructure (bâtiment de maintenance et de r
 <!-- tableau id=p174-t263 pages=174 -->
 II- CALENDRIER - DATES CLES
 
-| Evénements › Dossier de lancement de la réalisation › Dossier de suivi n°4 | Dates › 5 octobre 2000 › 15 mars 2004 | Référence › initiale |
+| Evénements › Dossier de lancement de la réalisation › Dossier de suivi n°4 | Dates › 5 octobre 2000 › 15 mars 2004 | Référence initiale |
 | --- | --- | --- |
 | Dossier de suivi n°5 | - | sept-05 |
 <!-- /tableau -->
@@ -8404,7 +8404,7 @@ Coûts synthétiques
 <!-- tableau id=p183-t367 pages=183 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 3.044.312.093 | n.d.** n.d.** |  |  |  |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
@@ -8428,7 +8428,7 @@ Coûts synthétiques
 <!-- tableau id=p184-t241 pages=184 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 5.052.078 | 5.029.078 | 7.209.991 | 6.848.991 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -8500,7 +8500,7 @@ PRÉPARATION ET EMPLOI DES FORCES
 <!-- tableau id=p186-t136 pages=186 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage |  |  | 155.908.538 | 0 | -59.486.538 |  | 96.422.000 |
 | Fonction de contrôle |  |  | 32.555.604 | 0 | -32.555.604 |  | 0 |
@@ -8600,7 +8600,7 @@ Les crédits de cette action sont ventilés au prorata des effectifs des actions
 <!-- tableau id=p190-t244 pages=190-192 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante |  |  |  |  |  |
 |  | interarmées | 0 | 392.007.606 | 1.866.404.629 | 2.258.412.235 | 1.000.000 |
@@ -9234,7 +9234,7 @@ Afin de disposer d’une vue complète sur la réalisation des équipements de c
 <!-- tableau id=p205-t097 pages=205 -->
 Indicateur n° 1 : Taux de réalisation des équipements principaux de la composante interarmées
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | ND | 85 | 85 | 90 |
 | % | ND | ND | ND | 3 | 2 | 2 |
@@ -9319,7 +9319,7 @@ Explications : A partir de 2007, ce sous-indicateur traduira l'évolution des pe
 <!-- tableau id=p206-t444 pages=206 -->
 Indicateur n° 2 : Taux de réalisation des équipements principaux de l’armée de terre
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | 100 | 76 | 85 | 85 | 90 |
 | % | ND | ND | ND | 3 | 3 | 2 |
@@ -9374,7 +9374,7 @@ Explications : A partir  de 2007, ce sous-indicateur traduira l'évolution des p
 <!-- tableau id=p207-t572 pages=207 -->
 Indicateur n° 3 : Taux de réalisation des équipements principaux de la marine
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | ND | 85 | 85 | 90 |
 | % | ND | ND | ND | 3 | 3 | 2 |
@@ -9507,7 +9507,7 @@ Explications : A partir de 2007, ce sous-indicateur  traduira l'évolution des p
 <!-- tableau id=p209-t582 pages=209 -->
 Indicateur n° 4 : Taux de réalisation des équipements principaux de l’armée de l’air
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | ND | ND | ND | 85 | 85 | 90 |
 | % | ND | ND | ND | 3 | 3 | 2 |
@@ -9562,7 +9562,7 @@ Explications : à partir de 2007, ce sous-indicateur  traduira l'évolution des 
 <!-- tableau id=p210-t648 pages=210 -->
 Indicateur n° 5 : Qualité de la dépense pour l’équipement des forces
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | M€ | ND | ND | ND | 20 | 20 | 20 |
 | % | ND | ND | ND | 0,30 | 0,30 | 0,30 |
@@ -9990,7 +9990,7 @@ Volontaires
 <!-- tableau id=p219-t182 pages=219 -->
 Les principales mesures générales affectant le programme se décomposent comme suit :
 
-| Mesures générales | Mesures générales | Montant › (en milliers › d'euros) |
+| Mesures générales | Mesures générales | Montant (en milliers d'euros) |
 | --- | --- | --- |
 | Valeur du point fonction publique 53,711 euros (progressions de 1,8% par rapport au montant prévu par la LFI pour 2005) |  | 6 579 |
 | Réforme de la grille des agents de catégorie C intervenue au 1er octobre 2005 |  | 102 |
@@ -18468,7 +18468,7 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- tableau id=p363-t545 pages=363 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 10.528.048.031 | n.d.** n.d.** |  |  |  |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
@@ -18492,7 +18492,7 @@ Les montants d’AE 2006 ne tiennent pas compte des reports qui interviendront e
 <!-- tableau id=p364-t241 pages=364 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 2.003.939 | 2.003.939 |  |  |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -18614,7 +18614,7 @@ SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 <!-- tableau id=p367-t136 pages=367 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Équipement de la composante interarmées |  |  | 1.894.726.761 | \+215.079.768 | \+20.751.480 |  | 2.130.558.009 |
 | Équipement des forces terrestres |  |  | 1.770.068.140 | \+200.929.154 | \+20.836.901 |  | 1.991.834.195 |

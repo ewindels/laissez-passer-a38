@@ -147,7 +147,7 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
-| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | France Télévisions | Prévision LFI |  | 2 131 399 421 | 2 131 399 421 |  |
 | + | Exécution |  | 2 135 483 421 | 2 135 483 421 |  |
@@ -666,7 +666,7 @@ L’évolution à la baisse (- 9,5 M€ par rapport à 2011) des ressources prop
 <!-- tableau id=p027-t255 pages=27 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -681,7 +681,7 @@ L’évolution à la baisse (- 9,5 M€ par rapport à 2011) des ressources prop
 <!-- tableau id=p027-t402 pages=27 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -750,7 +750,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p030-t342 pages=30 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (4)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 950101 | Dégrèvement en faveur des personnes de condition modeste | 438 | 477 | 462 |
 |  | Contribution à l’audiovisuel public |  |  |  |
@@ -1022,7 +1022,7 @@ Au stade de la prévision, la masse salariale de l’entreprise unique (c'est-à
 <!-- entete-page: 38 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p038-t125 pages=38 -->
-| Compte de résultat métier prévisionnel de France Télévisions › (en millions d’euros Hors Taxes) | Réel 2011 | Budget 2012 › CA 5/01/2013 | Prévision › 2012 › CA › 21/12/2012 | Évolution 2012/2011 › Écart | Évolution 2012/2011 › Évolution | Évolution › prév/budget 2012 › Écart | Évolution › prév/budget 2012 › Évolution |
+| Compte de résultat métier prévisionnel de France Télévisions › (en millions d’euros Hors Taxes) | Réel 2011 | Budget 2012 › CA 5/01/2013 | Prévision › 2012 › CA › 21/12/2012 | Évolution 2012/2011 › Écart | Évolution 2012/2011 › Évolution | Évolution prév/budget 2012 › Écart | Évolution prév/budget 2012 › Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ressources issues de la contribution à l'audiovisuel public | 2 102,6 | 2 087,6 | 2 091,6 | -11,0 | -0,5% | \+4,0 | \+0,2% |
 | Ressources issues du budget général | 361,9 | 451,9 | 435,9 | \+74,0 | \+20,4% | -16,0 | -3,5% |
@@ -1455,7 +1455,7 @@ Les frais de structure sont en diminution sensible. ARTE France a notamment proc
 <!-- tableau id=p050-t255 pages=50 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -1470,7 +1470,7 @@ Les frais de structure sont en diminution sensible. ARTE France a notamment proc
 <!-- tableau id=p050-t402 pages=50 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -2323,7 +2323,7 @@ Il est toutefois à noter que, malgré une diminution des recettes publicitaires
 <!-- tableau id=p073-t255 pages=73 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -2338,7 +2338,7 @@ Il est toutefois à noter que, malgré une diminution des recettes publicitaires
 <!-- tableau id=p073-t402 pages=73 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -2417,7 +2417,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p076-t342 pages=76 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 165 | 200 | 170 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 % |  |  |  |
@@ -2827,7 +2827,7 @@ Le programme 844 « Contribution au financement de l’action audiovisuelle ext�
 <!-- tableau id=p088-t255 pages=88 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -2842,7 +2842,7 @@ Le programme 844 « Contribution au financement de l’action audiovisuelle ext�
 <!-- tableau id=p088-t402 pages=88 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -3648,7 +3648,7 @@ Le taux des frais de personnels rapportés aux dépenses totales réalisé en 20
 <!-- tableau id=p111-t255 pages=111 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -3663,7 +3663,7 @@ Le taux des frais de personnels rapportés aux dépenses totales réalisé en 20
 <!-- tableau id=p111-t402 pages=111 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -3732,7 +3732,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p114-t342 pages=114 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 740106 | Déduction intégrale de la TVA par les organismes du service public de la communication | 165 | 200 | 170 |
 |  | audiovisuelle consécutive à la soumission de la redevance au taux de TVA de 2,10 % |  |  |  |

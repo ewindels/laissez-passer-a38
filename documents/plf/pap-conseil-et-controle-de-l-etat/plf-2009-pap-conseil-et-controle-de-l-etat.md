@@ -842,7 +842,7 @@ Les cibles fixées lors de l’élaboration du PAP 2008 (soit 80% pour les lois 
 <!-- tableau id=p034-t478 pages=34 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2008 | Demandés › pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés › pour 2009 › (y.c. charges sociales) |
+| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Demandés pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Membres du Conseil d’Etat |  |  | 219 | 219 | 0 | 34 564 270 |
 | Magistrats de l’ordre administratif |  |  | 1 019 | 1 058 | \+39 | 120 628 514 |
@@ -1043,7 +1043,7 @@ Le montant total des prestations sociales et allocations diverses prises en char
 <!-- tableau id=p040-t173 pages=40 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 271 076 699 |  |  |  | 267 287 790 |  |
 | Engagements sur années antérieures | AE demandées pour 2009 | CP demandés sur AE antérieures | CP demandés sur AE nouvelles | Total des CP demandés |  | Prévision du solde des engagements |
@@ -1580,7 +1580,7 @@ Cours nationale du droit d’asile
 <!-- tableau id=p051-t184 pages=51 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Fonction juridictionnelle : Conseil d’État | 22 284 957 | \+10 311 802 |  | \+32 596 759 | \+31 889 298 |
 | Fonction juridictionnelle : Cours administratives d’appel | 46 758 172 | \+9 416 760 | \+125 519 | \+56 300 451 | \+55 033 493 |
@@ -2075,7 +2075,7 @@ L'ensemble des crédits de titre 2 est composé, à hauteur de 18.043.584 €, d
 <!-- tableau id=p070-t173 pages=70 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 36 451 406 |  |  | 36 451 406 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -2763,7 +2763,7 @@ Le coût bureautique par poste a été déterminé en intégrant au numérateur 
 <!-- tableau id=p094-t173 pages=94 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 196 563 861 |  |  |  | 200 970 678 |  |
 | Engagements sur années antérieures | AE demandées pour 2009 | CP demandés sur AE antérieures | CP demandés sur AE nouvelles | Total des CP demandés |  | Prévision du solde des engagements |
@@ -2997,7 +2997,7 @@ Soutien aux activités des juridictions financières
 <!-- tableau id=p100-t604 pages=100 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Contrôle externe et indépendant des comptes publics | 47 786 866 | \+19 773 142 | \+37 871 | \+67 597 879 | \+63 744 083 |
 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | 90 466 810 | \+32 031 732 | \+61 349 | \+122 559 891 | \+115 281 581 |

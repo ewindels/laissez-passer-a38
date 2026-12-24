@@ -259,7 +259,7 @@ Le projet de budget de l’Assemblée nationale présente pour la quatrième ann
 - le prélèvement sur les disponibilités serait de 8 831 970 € en diminution de 40,39 % par rapport au budget 2010. Le tableau suivant retrace l’évolution détaillée des prévisions de charges et de ressources d’une année sur l’autre :
 
 <!-- tableau id=p019-t443 pages=19 -->
-|  |  | Budget › 2009 |  | Exécuté › 2009 |  | Taux › d’exécution |  | Budget › 2010 |  | Budget › 2011 | Variations 2011 / 2010 › en valeur | Variations 2011 / 2010 › en % |
+|  |  | Budget › 2009 |  | Exécuté › 2009 |  | Taux d’exécution |  | Budget › 2010 |  | Budget › 2011 | Variations 2011 / 2010 › en valeur | Variations 2011 / 2010 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES |  |  |  |  |  |  |  |  |  |  |  |  |
 | I – Section de fonctionnement | 521 033 100 |  | 512 245 796 |  | 98,3% |  | 521 520 200 |  | 521 520 200 |  | 0 | 0,00% |
@@ -424,7 +424,7 @@ Les crédits prévus en 2011 pour le Jardin du Luxembourg, qui fait partie du do
 Le budget du Musée du Luxembourg a été construit, pour 2011, dans l’attente du choix du titulaire de la délégation de service public comme des conditions particulières de cette délégation, le Bureau du Sénat ayant finalement porté son choix, le 23 juin 2010, sur la Réunion des musées nationaux. En investissement, il est prévu le ravalement de la salle Caillebotte pour un montant de 100 000 €. En fonctionnement, les crédits augmentent de 180,59 % et traduisent une reprise de l’activité, notamment à travers des dépenses de communication et des honoraires pour les contentieux à venir. En produits divers, il est inscrit 432 000 €, essentiellement au titre de redevance d’exploitation. Au total, le montant des crédits demandés s’établit à 51 000 € contre 136 500 € en 2010, soit une diminution de 62,64 %. Le tableau qui suit expose cette situation :
 
 <!-- tableau id=p027-t297 pages=27 -->
-|  |  | Budget › 2009 |  | Exécuté › 2009 |  | Taux › d’exécution | Budget 2010 |  | Budget › 2011 | Variation 2011 / 2010 › en valeur | Variation 2011 / 2010 › en % |
+|  |  | Budget › 2009 |  | Exécuté › 2009 |  | Taux d’exécution | Budget 2010 |  | Budget › 2011 | Variation 2011 / 2010 › en valeur | Variation 2011 / 2010 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Section de fonctionnement |  |  |  |  |  |  |  |  |  |  |  |
 | I – Charges | 907 000 |  | 296 381 |  | 32,7 % |  | 136 500 | 383 000 |  | \+246 500 | \+180,59 % |

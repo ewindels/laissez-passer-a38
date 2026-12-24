@@ -1446,7 +1446,7 @@ LES PRINCIPAUX LEVIERS DE RÉFORME SUR L’ÉQUILIBRE FINANCIER DU SYSTÈME DES 
 <!-- tableau id=p075-t151 pages=75 -->
 Tableau n° 7 : effet annuel complet d’une modification de la durée d’assurance requise sur les finances publiques de l’exercice 2035 (en Md€ constants 2024)
 
-| Scénarios | DAR › 168 trimestres › génération 1966 | DAR 176 trimestres › générations › 1969 à 1973 |
+| Scénarios | DAR › 168 trimestres génération 1966 | DAR 176 trimestres générations › 1969 à 1973 |
 | --- | --- | --- |
 | Dépenses de retraite régimes de base | - 2,5 | \+ 2,9 |
 | Dépenses de retraite régimes complémentaires | -0,6 | \+ 1,0 |

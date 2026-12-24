@@ -921,7 +921,7 @@ Source : Direction du Budget
 PARTIE 1 : LA SITUATION DES FINANCES PUBLIQUES LOCALES EN 2022 L’objectif d’évolution du besoin de financement des collectivités fixé par l’article 13 de la LPFP n’a en revanche pas été atteint. Le besoin de financement des collectivités a certes diminué de 2,5 Md€ en 2021, soit un niveau proche de l’objectif de réduction fixé par la LPFP : les emprunts souscrits par les collectivités locales ont en effet diminué en 2021 (16,2 Md€) par rapport à 2020 (18,3 Md€) alors que les remboursements d’emprunts ont été stables (+ 0,2 %, à 14,2 Md€), leur capacité d’autofinancement étant en forte progression (+ 19,3 % en 2021 par rapport à 2020). La cible fixée par la LPFP n’a en revanche été atteinte ni en 2018, ni en 2019, ni en 2020.
 
 <!-- tableau id=p030-t173 pages=30 -->
-| Besoin de › financement › des | 2018 | 2019 | 2020 | 2021 | 2022 |
+| Besoin de financement des | 2018 | 2019 | 2020 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- |
 | collectivités et GFP (Md€) |  |  |  |  |  |
 | › Objectif | -2,6 | -2,6 | -2,6 | -2,6 | -2,6 |

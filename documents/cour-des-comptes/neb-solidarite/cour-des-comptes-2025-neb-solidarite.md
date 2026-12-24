@@ -438,7 +438,7 @@ Les charges à payer de la mission demeurent faibles à l’échelle de la missi
 <!-- tableau id=p020-t209 pages=20 -->
 Tableau n° 3 :  les charges à payer de la mission
 
-| Programmes | 2024 | Charges à payer automatiques au 31 › décembre en € › 2024 | Charges à payer automatiques au 31 › décembre en € › 2025 | Évol. 2024/2025 |
+| Programmes | 2024 | Charges à payer automatiques au 31 décembre en € › 2024 | Charges à payer automatiques au 31 décembre en € › 2025 | Évol. 2024/2025 |
 | --- | --- | --- | --- | --- |
 | 304 |  | 1 903 698 | 3 308 611 | 74 % |
 | 157 |  | 80 117 | 419 225 | 423 % |

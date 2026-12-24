@@ -116,7 +116,7 @@ Les masses budgétaires en jeu : la mission représente 3,15 Md€ de crédits d
 <!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 7 -->
 
 <!-- tableau id=p007-t173 pages=7 -->
-| Md€ › programme | Mission Anciens combattants, mémoire et liens avec la nation › Intitulé du programme |  | Mission Anciens combattants, mémoire et liens avec la nation › AE | Mission Anciens combattants, mémoire et liens avec la nation › % de la mission | Mission Anciens combattants, mémoire et liens avec la nation › CP | Mission Anciens combattants, mémoire et liens avec la nation › % de la mission |
+| Md€ programme | Mission Anciens combattants, mémoire et liens avec la nation › Intitulé du programme |  | Mission Anciens combattants, mémoire et liens avec la nation › AE | Mission Anciens combattants, mémoire et liens avec la nation › % de la mission | Mission Anciens combattants, mémoire et liens avec la nation › CP | Mission Anciens combattants, mémoire et liens avec la nation › % de la mission |
 | --- | --- | --- | --- | --- | --- | --- |
 | 167 | Liens entre la nation et son armée |  | 0,13 | 4% | 0,12 | 4% |
 | › |  | Reconnaissance et répartition |  |  |  |  |

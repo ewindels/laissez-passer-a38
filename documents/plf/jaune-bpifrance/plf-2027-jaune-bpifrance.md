@@ -589,7 +589,7 @@ En 2025, la Direction Fonds de fonds poursuit sa gamme de solutions d’investis
 <!-- tableau id=p022-t369 pages=22 -->
 Participations de Bpifrance au 31 décembre 2025 par de taille au bilan de Bpifrance Participation
 
-| Ligne › détention | Véhicule › d'investissement | Secteur GICS | Secteur GICS | 2025 › # | 2025 › Taux détention › Bpifrance | # | 2024 › # | 2024 › Taux › détention |
+| Ligne détention | Véhicule d'investissement | Secteur GICS | Secteur GICS | 2025 › # | 2025 › Taux détention › Bpifrance | # | 2024 › # | 2024 › Taux détention |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  | Bpifrance |
 | ORANGE | BPIFRANCE |  | Communication | 1 |  | 2 |  |  |
@@ -3157,7 +3157,7 @@ Situation comptable des fonds de garantie au 31 décembre 2025 (k€)
 <!-- tableau id=p089-t349 pages=89 -->
 Résultats des fonds de garantie au 31 décembre 2025 (k€)
 
-| Fonds de garantie | Fonds de garantie › Fonds de réserve | Produits financiers et › honoraires nets | Participations aux plus-values et › récupérations | Commissions |  | Provisions › contentieuses | Charges contentieuses nettes | Provisons Pré- › contentieuses | Résultats |  |
+| Fonds de garantie | Fonds de garantie › Fonds de réserve | Produits financiers et honoraires nets | Participations aux plus-values et récupérations | Commissions |  | Provisions contentieuses | Charges contentieuses nettes | Provisons Pré-contentieuses | Résultats |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | FONDS DE RESERVE | 13 326 | 0 |  | 0 | 0 | 0 | 0 |  | 13 326 |
 |  | FONDS DE MUTUALISATION DES FONDS DE GARANTIE | 5 572 | 0 |  | 0 | 0 | 0 | 0 |  | 5 572 |

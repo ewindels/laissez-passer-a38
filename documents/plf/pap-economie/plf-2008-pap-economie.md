@@ -82,7 +82,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p007-t239 pages=7 -->
-| Programme | Ministre intéressé |  |  | Autorisations › d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| Programme | Ministre intéressé |  |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement des entreprises, des services et de l’activité touristique | Ministre de l’économie, des finances et de l’emploi |  | 982 057 571 |  | 953 120 137 | 2 946 |  |
 | (libellé modifié) |  |  |  |  |  |  |  |
@@ -270,7 +270,7 @@ DRIRE.
 <!-- tableau id=p015-t254 pages=15 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2008 | FDC et ADP › attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 15 441 408 |  | 143 288 264 |  | 158 729 672 |  |
 | 03 | Environnement et compétitivité des entreprises industrielles | 30 976 533 | 53 538 100 | 68 778 111 |  | 153 292 744 |  |
@@ -297,7 +297,7 @@ DRIRE.
 <!-- tableau id=p016-t254 pages=16 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2008 | FDC et ADP › attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 15 441 408 |  | 125 445 390 |  | 140 886 798 |  |
 | 03 | Environnement et compétitivité des entreprises industrielles | 30 976 533 | 53 538 100 | 58 281 697 |  | 142 796 330 |  |
@@ -326,7 +326,7 @@ DRIRE.
 <!-- tableau id=p017-t255 pages=17 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie et des matières premières (ancien) |  |  |  |  |  |  |
 | 02 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 14 945 264 |  |  | 263 031 614 | 277 976 878 | 1 500 000 |
@@ -352,7 +352,7 @@ DRIRE.
 <!-- tableau id=p018-t254 pages=18 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Politique de l’énergie et des matières premières (ancien) |  |  |  |  |  |  |
 | 02 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 14 945 264 |  |  | 265 188 640 | 280 133 904 | 1 500 000 |
@@ -1753,7 +1753,7 @@ Source de données : Extrait d’une enquête BVA pour le compte de l’ANCV.
 <!-- tableau id=p063-t597 pages=63 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  | 425 | 560 | \+135 | 65 000 492 |
 | Catégorie A |  | 981 | 1 014 | \+33 | 74 879 760 |
@@ -1952,7 +1952,7 @@ pour 2008
 <!-- tableau id=p069-t173 pages=69 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 122 382 536 |  |  | 1 095 960 962 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -2810,7 +2810,7 @@ Les chiffres présentés dans le tableau ci-dessus correspondent aux emplois (ET
 <!-- tableau id=p097-t583 pages=97-98 -->
 EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par › le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par › le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AFII - Agence française pour les investissements internationaux | 2 | 124 |  |  | 2 | 126 |  |  |
 | UBIFRANCE - Agence française pour le développement international des entreprises |  | 504 |  |  |  | 501 |  |  |
@@ -3662,7 +3662,7 @@ PREVENTION DES RISQUES
 <!-- tableau id=p121-t168 pages=121 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Politique de l’énergie et des matières premières (ancien) |  |  |  |  | 0 |
 | Développement des PME, du commerce, de l’artisanat et des professions libérales | 140 886 798 | 0 | \+9 104 340 | \+149 991 138 | \+297 572 425 |
@@ -3877,7 +3877,7 @@ Les principales finalités de ce programme s’articulent autour des deux axes s
 <!-- tableau id=p130-t237 pages=130 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel |  | 264 011 641 | 258 268 992 |  | 264 011 641 | 258 268 992 |
 | › Rémunérations d’activité |  | 182 534 000 | 176 687 812 |  | 182 534 000 | 176 687 812 |
@@ -4300,7 +4300,7 @@ Précisions méthodologiques : Source des données : les données sont issues de
 <!-- tableau id=p145-t486 pages=145 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  | 452 |  | 424 | -28 | 45 124 268 |
 | Catégorie A |  | 1 632 |  | 1 557 | -75 | 107 723 582 |
@@ -4451,7 +4451,7 @@ Dans le contexte de la mise en œuvre de la loi organique relative aux lois de f
 <!-- tableau id=p151-t173 pages=151 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 322 552 213 |  |  | 322 789 286 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -5087,7 +5087,7 @@ Soutien
 <!-- tableau id=p165-t171 pages=165 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Régulation concurrentielle des marchés | 61 935 243 | \+22 800 265 | \+15 678 748 | \+100 414 256 | \+90 170 543 |
 | Protection économique du consommateur | 102 014 790 | \+33 529 802 | \+23 056 982 | \+158 601 574 | \+152 564 352 |

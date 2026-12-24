@@ -415,7 +415,7 @@ Les reports de fonds de concours de 2022 sur 2023 resteront élevés mais devrai
 <!-- tableau id=p020-t182 pages=20 -->
 Tableau n° 3 : annulations et ouvertures par programme en LFR (1 et 2)
 
-| En M€ et | Annulation ou ouverture › (HT2) | Annulation ou ouverture › (HT2) | Taux d'annulation ou › d'ouverture/LFI | Taux d'annulation ou › d'ouverture/LFI | Taux d’annulation ou › d’ouverture /crédits › disponibles | Taux d’annulation ou › d’ouverture /crédits › disponibles |
+| En M€ et | Annulation ou ouverture (HT2) | Annulation ou ouverture (HT2) | Taux d'annulation ou d'ouverture/LFI | Taux d'annulation ou d'ouverture/LFI | Taux d’annulation ou d’ouverture /crédits disponibles | Taux d’annulation ou d’ouverture /crédits disponibles |
 | --- | --- | --- | --- | --- | --- | --- |
 | en % |  |  | (HT2) |  |  |  |
 | › |  |  |  |  | (HT2) |  |
@@ -934,7 +934,7 @@ L’exécution 2022 de la mission ÉDMD a été marquée par les dispositifs de 
 <!-- tableau id=p039-t546 pages=39 -->
 Tableau n° 12 : ouvertures de crédits sur les programmes 174 et 345 au titre des dispositifs de soutien aux ménages et entreprises dans le cadre des boucliers tarifaires (en AE, en Md€)
 
-|  | Véhicule › juridique | Mesure de soutien | Mesure de soutien | P. 174 | P. 174 | P. 345 | P. 345 |
+|  | Véhicule juridique | Mesure de soutien | Mesure de soutien | P. 174 | P. 174 | P. 345 | P. 345 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Décret d’avance | Remise carburant |  |  |  | 2,99 |  |
 | LFR 1 |  |  |  | 4,6 |  |  |  |
@@ -1821,7 +1821,7 @@ Au regard du nombre, du coût ou de l’absence d’évaluation des dépenses fi
 <!-- tableau id=p082-t161 pages=82 -->
 Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré › de mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | (MTE) : Compléter le projet annuel de performance (PAP) et le rapport annuel de performance (RAP) de la mission EDMD par un état des investissements en faveur des transports financés sur crédits budgétaires et sur crédits de l’AFITF. | Comme le mentionne la LOM, la DGITM considère que les investissements dans les transports relèvent essentiellement de l’AFITF. En effet les crédits budgétaires issus de la loi de finances (LF) servent principalement à financer des dépenses d’intervention ou de fonctionnement. C’est le cas des concours versés à SNCF Réseau, des subventions pour charges de service public (SCSP) pour Voies navigables de France (VN), l’Autorité de régulation des transports (ART) et l’Etablissement public de sécurité ferroviaire (EPSF) ou encore pour le financement du dragage des accès des grands ports maritimes. Pour le mode routier, les crédits budgétaires financent également la partie entretien courant du réseau routier national (RRN) qui peut être assimilé à du fonctionnement. Si l’AFITF verse des crédits fonds de concours au P203 qui sont exécutés, pour l’essentiel, au niveau local par les services déconcentrés du ministère, il ne s’agit pour autant que de crédits provenant initialement de l’agence. Ainsi, le périmètre de cette recommandation recouvre concrètement celui de l’AFITF. S’agissant de l’AFITF, je tiens à vous préciser que les PAP et RAP actuels du P203 contiennent, au moins partiellement, les éléments demandés. En effet la partie « opérateur » des PAP et RAP donne un compte rendu des financements prévus (PAP) et mis en place (RAP) par l’agence. Le bilan détaillé de l’exercice pour l’AFITF est un document public disponible : https://www.afit-france.fr/rapports-dactivite-40. Par ailleurs, s’agissant des crédits fonds de concours du P203 versés par l’agence, les PAP et les RAP actuels donnent également des éléments de prévision et de réalisation. Enfin, en application de l’article 3.II de la Loi d’Orientation des Mobilités, un rapport annuel présentant ces éléments doit être élaboré et remis au Parlement. Pour 2021, ce rapport a été constitué par la DGITM et remis au Secrétariat Général du Gouvernement. Cependant afin de clarifier le rôle de l’AFITF dans le cadre de PAP/RAP, cette recommandation sera mise en œuvre pour le prochain RAP concernant l’année 2022. Dans la partie opérateur de l’AFITF un tableau de synthèse reprendra de façon exhaustive les investissements mis en place par l’agence. | La recommandation vise à compléter l’information donnée et non à se substituer à l’existant. Il n’est pas ignoré que des éléments sont déjà disponibles. Ces éléments sont insuffisants pour comprendre la répartition entre opérations « en propre » de l’AFITF et apports au P. 203. Cette recommandation, déjà formulée en 2022 avait donné lieu à l’annonce d’une mise en œuvre plus avancée pour le RAP concernant l’année 2021. Pour ce nouvel exercice, la réponse du ministère s’est limitée à décaler la date, annonçant désormais une prise en compte pour 2022. | Mise en œuvre en cours (depuis deux exercices) |  |
 <!-- /tableau -->
@@ -2190,7 +2190,7 @@ De ce rapport, il ressort les éléments présentés ci-après.
 <!-- tableau id=p101-t152 pages=101 -->
 Tableau n° 21 : évaluation de l’impact financier des engagements existants à fin 2021
 
-| M€ (euros courants) | Paiements passés à fin 2021 | Reste à payer | Scénario › haut › Reste à payer | Reste à payer | Scénario › PPE 56 haut › Reste à payer | Reste à payer | Scénario › PPE 56 › Reste à payer | Reste à payer | Scénario › PPE 42 › Reste à payer |
+| M€ (euros courants) | Paiements passés à fin 2021 | Reste à payer | Scénario haut › Reste à payer | Reste à payer | Scénario › PPE 56 haut › Reste à payer | Reste à payer | Scénario › PPE 56 › Reste à payer | Reste à payer | Scénario › PPE 42 › Reste à payer |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Solaire pré-moratoire | 20 119 | 15 232 |  | 15 875 |  | 17 035 |  | 17 381 |  |
 | Solaire post-moratoire | 4 560 | 8 672 |  | 13 279 |  | 16 596 |  | 20 197 |  |

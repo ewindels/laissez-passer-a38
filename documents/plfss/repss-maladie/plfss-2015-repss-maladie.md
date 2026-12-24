@@ -1411,7 +1411,7 @@ Précisions méthodologiques Le taux de recours annuel aux soins (ville ou hôpi
 <!-- tableau id=p041-t114 pages=41 -->
 Honoraires totaux des médecins libéraux (issue de l’activité libérale)
 
-|  | Honoraires totaux (en euros courants) › 2010 | Honoraires totaux (en euros courants) › 2011 | Honoraires totaux (en euros courants) › 2012 | Honoraires totaux (en euros courants) › 2013 | Évolution › annuelle › moyenne › 2010-2013 | Effectifs › et › structure › en 2013 | Part des › dépassements › en 2013 › (en %) |
+|  | Honoraires totaux (en euros courants) › 2010 | Honoraires totaux (en euros courants) › 2011 | Honoraires totaux (en euros courants) › 2012 | Honoraires totaux (en euros courants) › 2013 | Évolution annuelle moyenne › 2010-2013 | Effectifs et structure en 2013 | Part des dépassements en 2013 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Omnipraticiens secteur 1 | 131 277 | 138 473 | 137 691 | 143 620 | 3,0% | 59 757 | 4% |
 | + | 132 484 | 139 990 | 139 082 | 145 272 | 3,1% | 89% | 0% |
@@ -2161,7 +2161,7 @@ En 2013, la prévalence des ALD a augmenté en moyenne 2% par rapport à 2012. L
 <!-- tableau id=p059-t280 pages=59 -->
 Prévalence des ALD 30 par affection en 2013
 
-| ' › Nature de lALD | * › 2012 | 2013 | Évolution › 2013/2012 | % dans le › total des ALD 2013 | Contribution à la croissance | Contribution à la croissance › 2013 | Contribution à la croissance › 2013 hors ALD 12 |
+| ' › Nature de lALD | * › 2012 | 2013 | Évolution › 2013/2012 | % dans le total des ALD 2013 | Contribution à la croissance | Contribution à la croissance › 2013 | Contribution à la croissance › 2013 hors ALD 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30 Tumeur maligne | 1 988 252 | 1 992 378 | 0,2% | 17,4% |  | 2,0% | 1,2% |
 | 8 Diabète | 2 142 682 | 2 250 757 | 5,0% | 19,6% |  | 52,0% | 31,5% |
@@ -2309,7 +2309,7 @@ Pour les autres pathologies, traitement/épisode de soins identifiés le coût m
 <!-- tableau id=p064-t085 pages=64 -->
 Couts moyens annuels, décomposés par grands postes de dépenses, en 2012 pour différentes pathologies et évolution sur la période 2010-2012
 
-|  |  | Coût total › moyen en | Structure des coûts moyens | Structure des coûts moyens › soins de | Structure des coûts moyens › hospitali- | Structure des coûts moyens › prestations | Évolution annuelle › moyenne du coût |
+|  |  | Coût total moyen en | Structure des coûts moyens | Structure des coûts moyens › soins de | Structure des coûts moyens › hospitali- | Structure des coûts moyens › prestations | Évolution annuelle moyenne du coût |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 21012 |  |  |  |  | moyen 2010-2012 |
 |  |  |  |  | ville | sations | en espèces |  |
@@ -3119,7 +3119,7 @@ Le programme s’appuie entre autres sur des actions de communication menées pa
 <!-- tableau id=p094-t294 pages=94 -->
 Résultats : la prévalence de l’obésité et du surpoids chez les jeunes évolue comme suit :
 
-|  |  | Année de l'enquête |  | Surcharge › pondérale a+b |  | Surpoids a |  | Obésité b | Objectif |
+|  |  | Année de l'enquête |  | Surcharge pondérale a+b |  | Surpoids a |  | Obésité b | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enfants de grande section de maternelle | 1999-2000 |  | 14,4 |  | 10,5 |  | 3,9 |  |  |
 | › | 2005-2006 |  | 12,2 |  | 9,1 |  | 3,1 |  |  |
@@ -3899,7 +3899,7 @@ En 2006, 2337 établissements publics et privés français, représentant 94% de
 Les résultats de l’enquête nationale de prévalence 2012 ont été comparés, à périmètre constant, à ceux de la précédente enquête, menée en 2006, sur les 1 718 établissements de santé ayant participé aux deux enquêtes. Cette analyse montre une forte diminution de 21% dans les services de type soins de suite et de réadaptation (SSR), les unités de soins de longue durée (USLD) ou psychiatrie. Des évolutions plus contrastées sont observées selon le type d’établissement et de séjour, notamment en court séjour où la prévalence des patients infectés est restée stable entre 2006 et 2012.
 
 <!-- tableau id=p119-t384 pages=119 -->
-|  | Catégorie › d'établissement de › santé | 2006* › Patients | 2006* › Patients › Effectif | 2006* › Infectés (toutes IN) | 2006* › Infectés (toutes IN) › Effectif | 2006* › Infectés (toutes IN) | 2006* › Infectés (toutes IN) › % | 2012 › Patients | 2012 › Patients › Effectif | 2012 › Infectés (toutes IN) | 2012 › Infectés (toutes IN) › Effectif | 2012 › Infectés (toutes IN) | 2012 › Infectés (toutes IN) › % |  | Évolution › (%) | Objectif | Objectif |
+|  | Catégorie d'établissement de santé | 2006* › Patients | 2006* › Patients › Effectif | 2006* › Infectés (toutes IN) | 2006* › Infectés (toutes IN) › Effectif | 2006* › Infectés (toutes IN) | 2006* › Infectés (toutes IN) › % | 2012 › Patients | 2012 › Patients › Effectif | 2012 › Infectés (toutes IN) | 2012 › Infectés (toutes IN) › Effectif | 2012 › Infectés (toutes IN) | 2012 › Infectés (toutes IN) › % |  | Évolution (%) | Objectif | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHR/CHU |  | 52 129 |  | 3 424 |  | 6,6 |  | 49 534 |  | 3 716 |  | 7,5 |  | 14,2 |  |  |  |
 | CH/CHG |  | 114 172 |  | 5 776 |  | 5,1 |  | 103 613 |  | 5 238 |  | 5,1 |  | -0,1 |  |  |  |
@@ -3994,7 +3994,7 @@ Cette année, le recueil de l’indicateur en 2ème génération (ICATB.2) en li
 <!-- tableau id=p122-t072 pages=122 -->
 Distribution nationale des classes par catégorie
 
-| Catégories › d'établissements/classes | ICATB 2012 › A | ICATB 2012 › B | ICATB 2012 › C | ICATB 2012 › D | ICATB 2012 › E | ICATB 2012 › Effectif |
+| Catégories d'établissements/classes | ICATB 2012 › A | ICATB 2012 › B | ICATB 2012 › C | ICATB 2012 › D | ICATB 2012 › E | ICATB 2012 › Effectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | CHR-CHU | 79,2% | 6,9% | 8,3% | 5,6% | 0,0% | 72 |
 | CH INF 300 LP* | 72,5% | 17,3% | 8,6% | 1,5% | 0,0% | 324 |
@@ -4377,7 +4377,7 @@ Actualisation des dispositifs pour 2014 : le 21 mai 2014, ont été signés par 
 <!-- tableau id=p132-t429 pages=132 -->
 Résultats : les taux de pénétration des génériques en nombre de boîtes sont retracés dans le tableau ci-dessous :
 
-| Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2008 › juin-08 › au 31 déc. | 2009 › juin-09 › au 31 déc. | 2010 › juin-09 › au 31 déc. | 2011 › juin-10 › au 31 déc. | 2012 › juin-11 › au 31 déc. | 2013 › juin-12 › au 31 déc. |
+| Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2008 juin-08 au 31 déc. | 2009 juin-09 au 31 déc. | 2010 juin-09 au 31 déc. | 2011 juin-10 au 31 déc. | 2012 juin-11 au 31 déc. | 2013 juin-12 au 31 déc. |
 | --- | --- | --- | --- | --- | --- | --- |
 | Objectif de substitution conventionnel | 82,9% | 82,0% | 80,0% | 80,0% | 85,0% | 85,0% |
 | › Part des génériques dans le répertoire | 82,0% | 77,2% | 78,9% | 76,3% | 83,4% | 81,8% |
@@ -5284,7 +5284,7 @@ Compte tenu de la distinction entre les fraudes et les activités fautives d’u
 Le redressement des résultats financiers 2012 constatés est principalement la conséquence de la reprise progressive de l’activité de contrôle de la tarification à l’activité des établissements au cours de 2012 qui avait été suspendue, sur instruction ministérielle, au cours de 2011.
 
 <!-- tableau id=p163-t484 pages=163 -->
-| Thè › mes | Fraudes détectées | Fraudes détectées › Résultats | Fraudes détectées › Objectif | Économies réalisées | Économies réalisées › Résultats | Économies réalisées › Objectif |
+| Thè mes | Fraudes détectées | Fraudes détectées › Résultats | Fraudes détectées › Objectif | Économies réalisées | Économies réalisées › Résultats | Économies réalisées › Objectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | Obtention de droits | 3,7 |  |  | 101,6 |  |  |
 | Prestations en espèces (arrêts de travail, rentes AT, invalidité, …) | 16,1 |  |  |  |  |  |

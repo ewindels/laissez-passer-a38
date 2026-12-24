@@ -289,7 +289,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- tableau id=p017-t254 pages=17 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 0 |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 70 000 |  |
@@ -303,7 +303,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- tableau id=p017-t473 pages=17 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 0 |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 70 000 |  |
@@ -322,7 +322,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- tableau id=p018-t255 pages=18 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 25 000 |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 75 000 |  |
@@ -336,7 +336,7 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- tableau id=p018-t473 pages=18 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | 25 000 |  |
 | 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | 75 000 |  |
@@ -526,7 +526,7 @@ Source des données : Ministère du budget : DGFiP.
 <!-- tableau id=p026-t173 pages=26 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 800 000 |  |  | 800 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -697,7 +697,7 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- tableau id=p033-t254 pages=33 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Total |  | 10 000 000 |  |
@@ -708,7 +708,7 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- tableau id=p033-t387 pages=33 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Total |  | 10 000 000 |  |
@@ -724,7 +724,7 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- tableau id=p034-t255 pages=34 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Total |  | 10 000 000 |  |
@@ -735,7 +735,7 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- tableau id=p034-t387 pages=34 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Prêts pour le développement économique et social | 10 000 000 |  |
 | Total |  | 10 000 000 |  |
@@ -870,7 +870,7 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 <!-- tableau id=p041-t173 pages=41 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 12 820 000 |  |  | 15 320 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -973,7 +973,7 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- tableau id=p047-t254 pages=47 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Prêts aux constructeurs automobiles | 0 |  |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | 100 000 000 |  |
@@ -985,7 +985,7 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- tableau id=p047-t407 pages=47 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Prêts aux constructeurs automobiles | 0 |  |
 | 02 | Prêts pour le soutien à l’innovation de la filière automobile | 100 000 000 |  |
@@ -1133,7 +1133,7 @@ Source des données : DGCIS.
 <!-- tableau id=p055-t173 pages=55 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 › (3) | AE LFI 2009 + reports 2008 vers 2009 › (1) › AE demandées pour 2010 › (4) | CP demandés sur AE antérieures à 2010* › (5) | CP demandés sur AE nouvelles en 2010 › (6) | CP LFI 2009+ reports 2008 vers 2009 › (2) › Total des CP demandés pour 2010 › (7) = (5) + (6) | Prévision du solde des engagements non couverts par des CP au 31/12/2010 › (8) |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2008 (3) | AE LFI 2009 + reports 2008 vers 2009 (1) › AE demandées pour 2010 (4) | CP demandés sur AE antérieures à 2010* (5) | CP demandés sur AE nouvelles en 2010 (6) | CP LFI 2009+ reports 2008 vers 2009 (2) › Total des CP demandés pour 2010 (7) = (5) + (6) | Prévision du solde des engagements non couverts par des CP au 31/12/2010 (8) |
 | --- | --- | --- | --- | --- | --- |
 |  | 100 000 000 | 0 | 100 000 000 | 100 000 000 | 0 |
 |  |  |  |  |  | Estimation des CP 2011 sur engagements non couverts au 31/12/2010 |

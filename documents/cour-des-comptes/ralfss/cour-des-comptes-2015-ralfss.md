@@ -1128,7 +1128,7 @@ Tableau n° 13 :  soldes du régime général et du FSV
 <!-- tableau id=p052-t450 pages=52 -->
 En Md€
 
-|  | 2014 | 2015 › LFRSS › août 2014 | 2015 › LFSS › 2015 | 2015 › Prév. juin › 2015 | 2015 › Variation prév. › 2015 /2014 |
+|  | 2014 | 2015 › LFRSS août 2014 | 2015 › LFSS › 2015 | 2015 › Prév. juin › 2015 | 2015 › Variation prév. › 2015 /2014 |
 | --- | --- | --- | --- | --- | --- |
 | Maladie | -6,5 | -4,9 | -6,9 | -7,2 | -0,6 |
 | AT-MP | \+0,7 | \+0,7 | \+0,2 | \+0,5 | -0,2 |
@@ -1191,7 +1191,7 @@ du secteur privé en 2015
 <!-- tableau id=p054-t267 pages=54 -->
 En %
 
-|  | LFRSS › août 2014 › 2014 | LFRSS › août 2014 › 2015 | Programme de › stabilité 2015 › 2014 | Programme de › stabilité 2015 › 2015 |
+|  | LFRSS août 2014 › 2014 | LFRSS août 2014 › 2015 | Programme de stabilité 2015 › 2014 | Programme de stabilité 2015 › 2015 |
 | --- | --- | --- | --- | --- |
 | Croissance du PIB en valeur | \+2,2 | \+3,2 | \+1,3 | \+2,0 |
 | Croissance du PIB en volume | \+1,0 | \+1,7 | \+0,4 | \+1,0 |
@@ -2477,7 +2477,7 @@ Tableau n° 33 : structure de l’ONDAM 2014 voté en loi de financement
 <!-- tableau id=p108-t196 pages=108 -->
 2014 et taux d’évolution cible des sous-objectifs et postes de dépenses
 
-| Sous-Objectifs |  | Composantes |  |  | LFSS 2014 › Montant de › dépenses voté › (Md€) | LFSS 2014 › Montant de › dépenses voté › (Md€) | LFSS 2014 | LFSS 2014 › Taux › d’évolution › voté (%) | LFSS 2014 › Taux › d’évolution › voté (%) |  | LFSS 2013 › Taux › d’évolution › voté (%) |
+| Sous-Objectifs |  | Composantes |  |  | LFSS 2014 › Montant de dépenses voté (Md€) | LFSS 2014 › Montant de dépenses voté (Md€) | LFSS 2014 | LFSS 2014 › Taux d’évolution voté (%) | LFSS 2014 › Taux d’évolution voté (%) |  | LFSS 2013 › Taux d’évolution voté (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Soins de ville |  | Honoraires médicaux |  | 21,0 |  | 81,1 | 2,7 |  | \+2,4 | \+2,6 |  |
 | › |  | Honoraires paramédicaux |  | 11,1 |  |  | 5,0 |  |  |  |  |
@@ -3130,7 +3130,7 @@ Tableau n° 43 : exécution de l’ONDAM 2014 par rapport aux prévisions
 <!-- tableau id=p130-t357 pages=130 -->
 En Md€
 
-| Sous-objectifs 2014 | LFSSR 2014 | LFSS 2015 › (partie relative › à 2014) | ONDAM 2014 › (exécution › provisoire) | Sur/sous exécution en M€ › par rapport › à LFSSR | Sur/sous exécution en M€ › par rapport à › LFSS 2015 |
+| Sous-objectifs 2014 | LFSSR 2014 | LFSS 2015 (partie relative à 2014) | ONDAM 2014 (exécution provisoire) | Sur/sous exécution en M€ › par rapport à LFSSR | Sur/sous exécution en M€ › par rapport à LFSS 2015 |
 | --- | --- | --- | --- | --- | --- |
 | Soins de ville | 80 653 | 80 932 | 80 829 | 176 | -103 |
 | Établissements de santé tarifés à l'activité | 55 560 | 55 480 | 55 379 | -181 | -101 |
@@ -6203,7 +6203,7 @@ Tableau n° 60 : répartition des accouchements par tranche d’activité
 <!-- tableau id=p257-t382 pages=257 -->
 des maternités
 
-| Nombre d’accouchements | 2002 › Nombre d’établissements | 2002 › Accouchements | 2002 › % | 2012 › Nombre d’établissements | 2012 › Accouchements | 2012 › % | Variation du › nombre d’accouchements |
+| Nombre d’accouchements | 2002 › Nombre d’établissements | 2002 › Accouchements | 2002 › % | 2012 › Nombre d’établissements | 2012 › Accouchements | 2012 › % | Variation du nombre d’accouchements |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | >= 4 000 | 5 | 24 965 | 3 | 16 | 73 944 | 9 | \+196 % |
 | 3 000-3 999 | 11 | 36 640 | 5 | 33 | 110 713 | 14 | \+202 % |
@@ -6496,7 +6496,7 @@ Tableau n° 63 : répartition des maternités selon les taux d’occupation
 <!-- tableau id=p270-t446 pages=270 -->
 moyens en obstétrique en 2012
 
-|  | Taux › d’occupation › moyen | Répartition des maternités | Répartition des maternités › ≤ 60 % | Répartition des maternités › > 60 % et < 80 % | Répartition des maternités › ≥ 80 % |
+|  | Taux d’occupation moyen | Répartition des maternités | Répartition des maternités › ≤ 60 % | Répartition des maternités › > 60 % et < 80 % | Répartition des maternités › ≥ 80 % |
 | --- | --- | --- | --- | --- | --- |
 | Type I | 57,2 % |  | 57,3 % | 32,5 % | 10,2 % |
 | › Type II | 72,2 % |  | 15,7 % | 57,4 % | 26,9 % |
@@ -7945,7 +7945,7 @@ Tableau n° 73 : exemples de disparités départementales en matière de
 <!-- tableau id=p335-t362 pages=335 -->
 dépenses liées à l’activité des auxiliaires médicaux
 
-| Département | % dépenses › totales › infirmiers | % dépenses totales MK | % population › France › métropolitaine | % population › âgée de plus de › 75 ans | Taux › d’équipement › en SSIAD | Taux › d’équipement › en EHPAD |
+| Département | % dépenses totales infirmiers | % dépenses totales MK | % population › France métropolitaine | % population › âgée de plus de 75 ans | Taux d’équipement › en SSIAD | Taux d’équipement › en EHPAD |
 | --- | --- | --- | --- | --- | --- | --- |
 | Bouches-du-Rhône | 9,0 | 7,4 | 3,1 % | 9,3 | 17,6 | 85 |
 | Var | 3,3 | 2,6 | 1,6 % | 11,7 | 14,2 | 84 |
@@ -10280,7 +10280,7 @@ de la gestion de la CMU-C par l’assurance maladie
 <!-- tableau id=p448-t335 pages=448 -->
 En M€
 
-|  | 2013 › réel | 2014 › réel | 2015 › prév. | 2016 › prév. | 2017 › prév. | 2018 › prév. | 2019 › prév. |
+|  | 2013 réel | 2014 réel | 2015 prév. | 2016 prév. | 2017 prév. | 2018 prév. | 2019 prév. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits, dont : | 2 434 | 2 493 | 2 538 | 2 585 | 2 642 | 2 709 | 2 765 |
 | › TSA | 2 082 | 2 139 | 2 193 | 2 247 | 2 303 | 2 361 | 2 420 |
@@ -12190,7 +12190,7 @@ LES SYSTÈMES DE RETRAITES EN FRANCE ET EN ALLEMAGNE
 <!-- tableau id=p547-t212 pages=547 -->
 3 millions 1,9 million
 
-|  | Pour une partie des salariés 24 Md€ | Pour une partie des salariés 24 Md€ | Pour tous les › contractuels | Pour tous les › contractuels | Régime des fonctionnaires 44 Md€ | Régimes des libéraux 4,7 Md€ | Régime des agriculteurs 2,8 Md€ |
+|  | Pour une partie des salariés 24 Md€ | Pour une partie des salariés 24 Md€ | Pour tous les contractuels | Pour tous les contractuels | Régime des fonctionnaires 44 Md€ | Régimes des libéraux 4,7 Md€ | Régime des agriculteurs 2,8 Md€ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 11 Md€ |  |  |  |  |
 | › DRV : régime des salariés* 226 Md€ |  |  |  | Contractuels de la FP |  |  |  |

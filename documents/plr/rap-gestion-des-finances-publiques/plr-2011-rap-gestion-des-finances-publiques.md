@@ -1109,7 +1109,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p039-t342 pages=39 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 110211 | Réduction d’impôt pour frais de comptabilité et d’adhésion à un centre de gestion ou une association agréés | 30 | 30 | 34 |
 |  | Impôt sur le revenu |  |  |  |
@@ -1140,7 +1140,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p040-t236 pages=40 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Fiscalité des grandes entreprises | 79 359 942 | 71 699 114 | 87 540 106 | 71 304 099 | 89 687 921 |
 | 02 | Fiscalité des PME | 2 024 241 104 | 2 026 974 462 | 2 928 007 739 | 2 033 557 589 | 2 787 445 215 |
@@ -1751,7 +1751,7 @@ En gestion 2011, -2 947 € ont fait l’objet d’une annulation sur fonds de c
 La réserve nette de précaution s’est élevée initialement à 72,49 M€ en AE et 71,73 M€ en CP. Elle a donné lieu à des annulations dans les LFR n° 2011-900 du 19 juillet et n° 2011-1117 du 19 septembre à hauteur de -9,8 M€ au total en AE=CP. L’annulation par décret d’avance n° 2011-1695 du 30 novembre de -43,10 M€ en AE et en CP a mobilisé les crédits de la réserve à hauteur de -41,39 M€ en AE et -42,38 M€ en CP. En outre, des levées de réserve sont intervenues en faveur du projet de réforme des pensions de l’Etat (pour 4,8 M€ en AE et 3,05 M€ en CP), de diverses opérations immobilières (pour 15,3 M€ en AE=CP) et d’une transaction financière (1,2 M€ en AE=CP). DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p060-t416 pages=60 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart › à la LFI › 2011 | Emplois (ETPT) › Effet des › mesures de › décentralisation, › transferts et des | Emplois (ETPT) › Évolution des › effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI › 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (après transferts) | corrections techniques |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | 5 - 4 - (2 - 1) - 6 |  |
@@ -1956,7 +1956,7 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 <!-- tableau id=p065-t294 pages=65 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2010 retraitée | 4 994,3 |
 | › | Exécution 2010 hors CAS Pensions | 5 032 |
@@ -3502,7 +3502,7 @@ Le déversement des crédits de la sous-action « Soutien » 09-02 selon des cl�
 <!-- tableau id=p102-t143 pages=102 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Fiscalité des grandes entreprises | 83 992 171 | \+3 547 935 | 87 540 106 | -9 318 607 | \+3 641 176 |
 | Fiscalité des PME | 2 833 180 654 | \+94 827 085 | 2 928 007 739 | \+69 329 790 | \+25 754 861 |
@@ -3570,7 +3570,7 @@ L'intégration au bilan des actifs de l'État, progressive depuis 2006, est aujo
 L'appropriation progressive de la comptabilité générale conditionne également la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir, à ce stade, qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p104-t297 pages=104 -->
-| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart › à l’exécution 2010 › Coûts complets |
+| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart à l’exécution 2010 › Coûts complets |
 | --- | --- | --- | --- | --- | --- |
 | Fiscalité des grandes entreprises | 71 304 099 | \+16 201 443 | \+2 182 379 | 89 687 921 | \+387 848 |
 | Fiscalité des PME | 2 033 557 589 | \+664 881 074 | \+89 006 552 | 2 787 445 215 | \+30 904 282 |
@@ -3753,7 +3753,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p112-t255 pages=112 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2010 | 34 501 855 | 2 875 328 |  |  | 37 377 183 | 37 377 183 |
 | + |  | Consommation 2010 | 34 025 571 | 2 230 411 |  |  |  | 36 255 982 |
@@ -3776,7 +3776,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p112-t499 pages=112 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2010 | 34 501 855 | 2 881 413 |  |  | 37 383 268 | 37 383 268 |
 | + |  | Consommation 2010 | 34 025 571 | 1 591 189 |  |  |  | 35 616 760 |
@@ -3924,7 +3924,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p116-t236 pages=116 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 37 891 091 | 37 518 558 | 52 461 931 | 38 516 157 | 53 701 921 |
 | 04 | Modernisation de l’Etat | 50 483 388 | 58 729 991 | 67 400 218 | 62 351 536 | 71 194 132 |
@@ -4212,7 +4212,7 @@ Les dotations du programme 221 pour l’année 2011 ont fait l’objet de mises 
 - 0,47 M€ (AE=CP) pour les dotations de crédits de titre 2. Ces mises en réserve ont fait l’objet de déblocages dans les conditions suivantes : 1) Dotations de crédits hors titre 2 : Une diminution de la réserve est intervenue dès le début de la gestion correspondant à l’amendement présenté par le Gouvernement et adopté par l’Assemblée nationale visant à diminuer les crédits demandés dans le cadre du PLF 2011 (crédits hors titre 2) pour un montant de 159 295 € en AE et de 221 184 € en CP. Ces crédits ont fait l’objet d’annulations en lois de finances rectificatives à hauteur de 1 596 697 € (LFR du 29 juillet 2011) et de 1 844 000 € (LFR du 19 septembre 2011). Enfin un surgel, d’un montant net de 102 308 € (AE=CP) a été mis en place sur le programme au titre du « fonds Etat exemplaire ». DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p125-t551 pages=125 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart › à la LFI › 2011 | Emplois (ETPT) › Effet des › mesures de › décentralisation, › transferts et des | Emplois (ETPT) › Évolution des › effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI › 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (après transferts) | corrections techniques |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | 5 - 4 - (2 - 1) - 6 |  |
@@ -4246,7 +4246,7 @@ Entre 2010 et 2011, l’évolution de la consommation à périmètre constant es
 <!-- tableau id=p126-t318 pages=126 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ | 44 | 1 | 6 | 36 | 20 |  | 6,1 | -8 |
 | Catégorie A | 123 | 6 | 6,6 | 132 | 89 |  | 7,2 | 9 |
@@ -4354,7 +4354,7 @@ La consommation des emplois du programme, soit 964 ETPT, se ventile comme suit e
 <!-- tableau id=p128-t428 pages=128 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2010 retraitée | 71,9 |
 | › Exécution 2010 hors CAS Pensions | 71,4 |
@@ -5344,7 +5344,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p153-t143 pages=153 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Politique des finances publiques et analyse de la performance des politiques publiques | 37 518 558 | \+14 943 373 | 52 461 931 | \+888 166 | \+4 487 682 |
 | Modernisation de l’Etat | 58 729 991 | \+8 670 227 | 67 400 218 | \+4 233 074 | \+6 560 030 |
@@ -5383,7 +5383,7 @@ L'intégration au bilan des actifs de l'État, progressive depuis 2006, est aujo
 L'appropriation progressive de la comptabilité générale conditionne également la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir, à ce stade, qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p154-t515 pages=154 -->
-| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart › à l’exécution 2010 › Coûts complets |
+| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart à l’exécution 2010 › Coûts complets |
 | --- | --- | --- | --- | --- | --- |
 | Politique des finances publiques et analyse de la performance des politiques publiques | 38 516 157 |  | \+15 185 764 | 53 701 921 | \+3 880 602 |
 | Modernisation de l’Etat | 62 351 536 |  | \+8 842 596 | 71 194 132 | \+3 419 734 |
@@ -5570,7 +5570,7 @@ Cette activité s’est traduite par l’organisation d’une dizaine de campagn
 <!-- tableau id=p161-t255 pages=161 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |  |  |
@@ -5596,7 +5596,7 @@ Cette activité s’est traduite par l’organisation d’une dizaine de campagn
 <!-- tableau id=p161-t514 pages=161 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |  |  |
@@ -5894,7 +5894,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p169-t236 pages=169 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Etat-major, médiation et politiques transversales | 350 803 834 | 349 950 311 | 220 080 717 | 364 930 055 | 228 841 419 |
 | 02 | Expertise, audit, évaluation et contrôle | 64 239 585 | 62 542 053 | 80 862 855 | 67 080 504 | 85 248 864 |
@@ -6357,7 +6357,7 @@ Hors titre 2, 4,01 M€ ont été annulés sur la réserve dans le cadre des loi
 Un mouvement de fongibilité asymétrique est intervenu en gestion à hauteur de 6,2 M€ en AE=CP, afin de permettre notamment à des organismes extérieurs à l’État de rémunérer les agents qui intègrent ces structures par la voie du détachement. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p183-t600 pages=183 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart › à la LFI › 2011 | Emplois (ETPT) › Effet des › mesures de › décentralisation, › transferts et des | Emplois (ETPT) › Évolution des › effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI › 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (après transferts) | corrections techniques |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | 5 - 4 - (2 - 1) - 6 |  |
@@ -6391,7 +6391,7 @@ En LFI 2011, la prévision de consommation d’emplois du programme s’élevait
 <!-- tableau id=p184-t385 pages=184 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ | 170 | 31 | 7,7 | 133 | 9 |  | 4,4 | -37 |
 | Catégorie A | 385 | 31 | 6,3 | 461 | 239 |  | 7,5 | 77 |
@@ -6503,7 +6503,7 @@ La consommation des emplois du programme, soit 5 048 ETPT, se ventile comme suit
 <!-- tableau id=p187-t137 pages=187 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2010 retraitée | 305,3 |
 | › | Exécution 2010 hors CAS Pensions | 312,9 |
@@ -7864,7 +7864,7 @@ Les déversements tant internes qu’externes se concentrent sur les fonctions s
 le secrétariat général des ministères économique et financier et le service commun des laboratoires. La prévision des dépenses relatives aux différentes fonctions support exercées par le secrétariat général des ministères économique et financier à destination des différentes structures du programme s’est affinée sensiblement au fil des exercices budgétaires, ce qui explique le moindre écart entre prévision et exécution 2011. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p215-t570 pages=215 -->
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Etat-major, médiation et politiques transversales | 439 517 804 | -219 437 087 | 220 080 717 | \+8 608 899 | -34 156 513 |
 | Expertise, audit, évaluation et contrôle | 80 862 855 |  | 80 862 855 | \+521 116 | \+2 488 188 |
@@ -8090,7 +8090,7 @@ La DGDDI vise le maintien à un haut niveau de sa réactivité et de son dynamis
 <!-- tableau id=p224-t254 pages=224 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. (libellé modifié) | Prévision LFI 2011 | 398 665 360 | 33 862 389 | 6 194 993 |  | 438 722 742 | 439 068 742 |
 | + |  | Consommation 2011 | 411 647 868 | 11 037 209 | 1 730 241 | 5 665 | 424 420 983 |  |
@@ -8119,7 +8119,7 @@ La DGDDI vise le maintien à un haut niveau de sa réactivité et de son dynamis
 <!-- tableau id=p225-t254 pages=225 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. (libellé modifié) | Prévision LFI 2011 | 398 665 360 | 33 859 867 | 7 031 793 |  | 439 557 020 | 439 903 020 |
 | + |  | Consommation 2011 | 411 647 868 | 9 676 944 | 4 463 351 | 5 665 | 425 793 828 |  |
@@ -8150,7 +8150,7 @@ La DGDDI vise le maintien à un haut niveau de sa réactivité et de son dynamis
 <!-- tableau id=p226-t255 pages=226 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |  |
@@ -8178,7 +8178,7 @@ La DGDDI vise le maintien à un haut niveau de sa réactivité et de son dynamis
 <!-- tableau id=p226-t535 pages=226 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |  |
@@ -8440,7 +8440,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p232-t236 pages=232 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. (libellé modifié) | 424 420 983 | 425 793 828 | 622 867 541 | 429 518 483 | 606 069 223 |
 | 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | 173 621 680 | 159 596 258 | 230 267 233 | 156 865 791 | 221 565 310 |
@@ -8861,7 +8861,7 @@ Aucun mouvement de fongibilité asymétrique n’est intervenu sur le programme 
 <!-- tableau id=p245-t565 pages=245 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart › à la LFI › 2011 | Emplois (ETPT) › Effet des › mesures de › décentralisation, › transferts et des | Emplois (ETPT) › Évolution des › effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI › 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (après transferts) | corrections techniques |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | 5 - 4 - (2 - 1) - 6 |  |
@@ -8895,7 +8895,7 @@ Par ailleurs, pour retracer l’évolution au regard de la précédente gestion,
 <!-- tableau id=p246-t317 pages=246 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 210 | 151 | 6,3 | 192 | 101 |  | 7,8 | -18 |
 | Catégorie B | 417 | 292 | 6,5 | 333 | 146 |  | 8 | -84 |
@@ -9030,7 +9030,7 @@ Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
 <!-- tableau id=p249-t449 pages=249 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2010 retraitée | 795,8 |
 | › | Exécution 2010 hors CAS Pensions | 759,6 |
@@ -9235,7 +9235,7 @@ Afin d’inscrire la stratégie de la douane dans la durée et préciser les moy
 <!-- tableau id=p255-t218 pages=255 -->
 INDICATEURS IMMOBILIERS
 
-| Nature | Repère | Libellé | Unité |  | Administration › centrale (*) | Administration › centrale (*) |  | Services › déconcentrés | Services › déconcentrés | Total | Total |
+| Nature | Repère | Libellé | Unité |  | Administration centrale (*) | Administration centrale (*) |  | Services déconcentrés | Services déconcentrés | Total | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indicateurs et ratios de surface (1) | 1 | SHON du parc (1) | m2 | s.o. |  |  | 525 036 |  |  | 525 036 |  |
 | + | 2 | SHON du parc domanial | m2 | s.o. |  |  | 330 641 |  |  | 330 641 |  |
@@ -9284,7 +9284,7 @@ Néanmoins, les services de gestion ont dû faire face en priorité au cours de 
 Au terme de ces dispositifs, la DGDDI est ainsi capable d’apprécier le coût de chacune des actions du programme 302 indépendamment de l’imputation comptable par action donnée lors de l’exécution de la dépense. Il est enfin précisé que les traitements réalisés permettent également de corriger les erreurs d’imputation ayant pu intervenir lors de l’exécution.
 
 <!-- tableau id=p256-t432 pages=256 -->
-| Action 1 : Surveillance douanière des flux | LFI y compris FDC et ADP › Titre 2 › Action 1 : Surveillance douanière des flux | LFI y compris FDC et ADP › Hors titre 2 › Action 1 : Surveillance douanière des flux | Total › de personnes et de marchandises, lutte contre la grande fraude douanière | Total avec FDC & ADP › de personnes et de marchandises, lutte contre la grande fraude douanière | Crédits consommés en 2011 › T2 › de personnes et de marchandises, lutte contre la grande fraude douanière | Crédits consommés en 2011 › Hors titre 2 › de personnes et de marchandises, lutte contre la grande fraude douanière | Total › de personnes et de marchandises, lutte contre la grande fraude douanière | Exécution retraitée › T2 Hors titre 2 | Total |
+| Action 1 : Surveillance douanière des flux | LFI y compris FDC et ADP › Titre 2 › Action 1 : Surveillance douanière des flux | LFI y compris FDC et ADP › Hors titre 2 › Action 1 : Surveillance douanière des flux | Total de personnes et de marchandises, lutte contre la grande fraude douanière | Total avec FDC & ADP de personnes et de marchandises, lutte contre la grande fraude douanière | Crédits consommés en 2011 › T2 de personnes et de marchandises, lutte contre la grande fraude douanière | Crédits consommés en 2011 › Hors titre 2 de personnes et de marchandises, lutte contre la grande fraude douanière | Total de personnes et de marchandises, lutte contre la grande fraude douanière | Exécution retraitée › T2 Hors titre 2 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AE | 398,67 | 40,06 | 438,73 | 439,07 |  | 12,77 | 12,77 | 411,65 43,79 | 455,43 |
 | CP | 398,67 | 40,89 | 439,56 | 439,90 |  | 14,15 | 14,15 | 411,65 44,66 | 456,31 |
@@ -10384,7 +10384,7 @@ La répartition des dépenses de l’action « Soutien » du programme sur chacu
 S’agissant des résultats de l’analyse des coûts il peut être observé que les ventilations des dépenses de soutien ou polyvalentes au sein du programme au prorata des ressources affectées à la réalisation de chaque action politique paraît pertinente. Les écarts de montants constatés en analyse des coûts s’expliquent en gestion mais ne sont pas imputables à des évolutions des modalités de déversements. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p283-t339 pages=283 -->
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. (libellé modifié) | 600 473 068 | \+22 394 473 | 622 867 541 | \+30 908 356 | \+206 376 333 |
 | Lutte contre la grande fraude douanière (ancien) |  |  |  |  | -194 983 272 |
@@ -10431,7 +10431,7 @@ L'intégration au bilan des actifs de l'État, progressive depuis 2006, est aujo
 L'appropriation progressive de la comptabilité générale conditionne également la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir, à ce stade, qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p285-t300 pages=285 -->
-| Intitulé de l’action |  | Exécution › 2011 › Coûts directs |  | Ventilation des coûts de pilotage, › de soutien et/ou › au sein du programme | Ventilation des coûts de pilotage, › de polyvalence › entre programmes | Exécution › 2011 › Coûts complets | Écart › à l’exécution 2010 › Coûts complets |
+| Intitulé de l’action |  | Exécution › 2011 › Coûts directs |  | Ventilation des coûts de pilotage, › de soutien et/ou au sein du programme | Ventilation des coûts de pilotage, › de polyvalence entre programmes | Exécution › 2011 › Coûts complets | Écart à l’exécution 2010 › Coûts complets |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. (libellé modifié) |  | 429 518 483 |  | \+154 256 333 | \+22 294 407 | 606 069 223 | \+182 132 698 |
 | Lutte contre la grande fraude douanière (ancien) |  |  |  |  |  |  | -202 676 733 |
@@ -10564,7 +10564,7 @@ Depuis 2009, le programme n°309 « Entretien des bâtiments de l’État » reg
 <!-- tableau id=p292-t255 pages=292 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |
@@ -10579,7 +10579,7 @@ Depuis 2009, le programme n°309 « Entretien des bâtiments de l’État » reg
 <!-- tableau id=p292-t395 pages=292 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2010 |  |  |  |  |  |  |
 | Consommation 2010 |  |  |  |  |  |  |
@@ -10690,7 +10690,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p296-t236 pages=296 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Entretien immobilier | 191 931 612 | 176 554 906 | 0 | 87 151 674 | 0 |
 | Total |  | 191 931 612 | 176 554 906 | 0 | 87 151 674 | 0 |
@@ -11272,7 +11272,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p315-t397 pages=315 -->
-| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2011 › après › ventilation interne | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2011 après ventilation interne | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Entretien immobilier | 176 554 906 | 0 | 176 554 906 | -38 608 019 | -63 003 149 |
 | Total | 176 554 906 | 0 | 176 554 906 | -38 608 019 | -63 003 149 |
@@ -11283,7 +11283,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p315-t516 pages=315 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Entretien immobilier | 176 554 906 | -176 554 906 | 0 | 0 | 0 |
 | Total | 176 554 906 | -176 554 906 | 0 | 0 | 0 |
@@ -11358,7 +11358,7 @@ L'intégration au bilan des actifs de l'État, progressive depuis 2006, est aujo
 L'appropriation progressive de la comptabilité générale conditionne également la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir, à ce stade, qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p317-t596 pages=317 -->
-| Intitulé de l’action Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou › au sein du programme | Ventilation des coûts de pilotage, › de polyvalence › entre programmes | Exécution › 2011 › Coûts complets | Écart › à l’exécution 2010 › Coûts complets | à l’exécution 2010 |
+| Intitulé de l’action Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou au sein du programme | Ventilation des coûts de pilotage, › de polyvalence entre programmes | Exécution › 2011 › Coûts complets | Écart à l’exécution 2010 › Coûts complets | à l’exécution 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Entretien immobilier 87 151 674 | 0 | -87 151 674 | 0 |  | 0 |
 | Total 87 151 674 | 0 | -87 151 674 | 0 |  | 0 |
@@ -11551,7 +11551,7 @@ Enfin, conformément à l’objectif d’amélioration des politiques sociales p
 <!-- tableau id=p325-t255 pages=325 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | Prévision LFI 2010 | 350 000 | 80 068 291 |  | 2 414 647 | 82 832 938 | 82 832 938 |
 | + |  | Consommation 2010 | 177 491 | 79 146 165 | 19 136 | 4 591 824 |  | 83 934 616 |
@@ -11566,7 +11566,7 @@ Enfin, conformément à l’objectif d’amélioration des politiques sociales p
 <!-- tableau id=p325-t418 pages=325 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | Prévision LFI 2010 | 350 000 | 80 068 291 |  | 2 414 647 | 82 832 938 | 82 832 938 |
 | + |  | Consommation 2010 | 177 491 | 78 679 890 | 0 | 4 906 917 |  | 83 764 298 |
@@ -11747,7 +11747,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p330-t236 pages=330 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 83 650 152 | 84 065 967 | 87 462 818 | 85 071 524 | 88 528 238 |
 | 02 | Action sociale interministérielle | 109 507 795 | 123 784 617 | 126 478 921 | 117 181 501 | 119 923 286 |
@@ -12468,7 +12468,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p351-t423 pages=351 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 (3) › ETPT › rémunérés › par ce › programme | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2011 › ETPT › rémunérés › par ce › programme | Réalisation 2011 › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 (3) › ETPT rémunérés par ce programme | Prévision 2011 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2011 › ETPT rémunérés par ce programme | Réalisation 2011 › ETP rémunérés par les opérateurs › sous | Réalisation 2011 › ETP rémunérés par les opérateurs › hors | Réalisation 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -12773,7 +12773,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p358-t259 pages=358 -->
-| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2011 › après › ventilation interne | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2011 après ventilation interne | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Formation des fonctionnaires | 84 065 967 |  | 84 065 967 | \+1 637 062 | \+301 669 |
 | Action sociale interministérielle | 123 784 617 |  | 123 784 617 | -14 814 405 | \+7 768 065 |
@@ -12785,7 +12785,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p358-t394 pages=358 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action |  |  | Exécution 2011 › après ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après ventilation externe › Dépenses complètes | Écart › à la prévision 2011 | Écart › à l’exécution 2010 |
+| Intitulé de l’action |  |  | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart › à la prévision 2011 | Écart › à l’exécution 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formation des fonctionnaires |  |  | 84 065 967 | \+3 396 851 | 87 462 818 | \+1 798 136 | \+68 723 |
 | Action sociale interministérielle |  |  | 123 784 617 | \+2 694 304 | 126 478 921 | -14 686 646 | \+7 583 298 |

@@ -621,7 +621,7 @@ Par ailleurs, comme il avait été signalé dans la note d’analyse de l’exé
 <!-- tableau id=p030-t261 pages=30 -->
 Tableau n° 7 :  les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
 
-| Dépense fiscale | Dépense fiscale › Numéro | Dépense fiscale | Dépense fiscale › Libellé législatif | Prévision 2022 | Prévision 2022 › (M€) |  | Nombrede › ménages › bénéficiaires | Dernière modificatio n | Échéance | Catégorie | Fiabilité du réalisé | Méthode de chiffrage | Méthode de chiffrage |
+| Dépense fiscale | Dépense fiscale › Numéro | Dépense fiscale | Dépense fiscale › Libellé législatif | Prévision 2022 | Prévision 2022 › (M€) |  | Nombrede ménages bénéficiaires | Dernière modificatio n | Échéance | Catégorie | Fiabilité du réalisé | Méthode de chiffrage | Méthode de chiffrage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 100101 |  | Déduction des versements effectués en vue de la retraite mutualiste du combattant Finalité : aider les anciens combattants |  | 24 |  | 133 000 |  | 2001 | Non bornée | Impôt sur le revenu (déductions) | Bonne |  | Reconstitutio |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | n de base taxable à partir de données autres que fiscales |

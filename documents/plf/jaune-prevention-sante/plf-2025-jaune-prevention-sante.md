@@ -1904,7 +1904,7 @@ Les dispositifs relatifs à la pollution de l’air extérieur se retrouvent au 
 <!-- tableau id=p104-t180 pages=104 -->
 2.5.1. Les dispositifs de prévention relatifs aux déterminants environnementaux financés par la Sécurité sociale
 
-| Entités administratives | Exécution 2023 (AE) | Exécution 2023 (CP) | 5.1 Environnement › extérieur et produits chimiques 5.2 Environnement |  |  |
+| Entités administratives | Exécution 2023 (AE) | Exécution 2023 (CP) | 5.1 Environnement extérieur et produits chimiques 5.2 Environnement |  |  |
 | --- | --- | --- | --- | --- | --- |
 | Agences régionales de santé | NR | 26,4 M€ | intérieur non-industriel |  |  |
 | › Via le FIR | NR | 26,4 M€ | 5.3 Qualité des eaux |  |  |

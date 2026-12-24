@@ -361,7 +361,7 @@ La consommation totale du programme, de 20,3 M€, est en retrait par rapport à
 <!-- tableau id=p019-t313 pages=19 -->
 Tableau n° 2 :  arrêtés portant répartition de crédits en 2025 (en €)
 
-|  | Programme cible |  | Montant › (AE=CP) | Motif |
+|  | Programme cible |  | Montant (AE=CP) | Motif |
 | --- | --- | --- | --- | --- |
 | Arrêté du 28 juillet 2025 | Programme 232- Vie politique (mission Vie politique) | 1 000 000 |  | Paiements restants des indemnités dues aux agents mobilisés pour les scrutins de 2024, en raison de retards de paiement et mouvements en cours d’année. |
 | Arrêté du 22 octobre 2025. |  | 676 934 |  |  |

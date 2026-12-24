@@ -1647,7 +1647,7 @@ Cette consommation n’inclut pas, de même que les années précédentes, les 2
 <!-- tableau id=p060-t698 pages=60 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas › d'emplois pour 2024 | dont extension dont impact en année pleine du schéma › du schéma d'emplois 2023 sur 2024 | dont extension dont impact en année pleine du schéma › d'emplois 2024 sur 2024 |
+| Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2024 | dont extension dont impact en année pleine du schéma › du schéma d'emplois 2023 sur 2024 | dont extension dont impact en année pleine du schéma › d'emplois 2024 sur 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 484,42 | 456,33 | 0,00 | 0,00 | -0,94 | -21,45 | -9,89 | -11,56 |
 | Total | 484,42 | 456,33 | 0,00 | 0,00 | -0,94 | -21,45 | -9,89 | -11,56 |

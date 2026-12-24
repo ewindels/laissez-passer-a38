@@ -332,7 +332,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p017-t255 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI 2007 |  | 600 815 000 | 600 815 000 | 600 815 000 |
 | + |  | Consommation 2007 | 1 110 | 595 424 533 |  | 595 425 643 |
@@ -347,7 +347,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p017-t418 pages=17 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI 2007 |  | 530 128 000 | 530 128 000 | 530 128 000 |
 | + |  | Consommation 2007 |  | 531 451 436 |  | 531 451 436 |
@@ -427,7 +427,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | 599 276 686 | 565 261 395 | 565 261 395 |  |  |
 | 02 | Dotation générale de décentralisation | 128 718 327 | 128 640 776 | 128 640 776 |  |  |
@@ -593,7 +593,7 @@ La principale caractéristique de la mission « Relations avec les collectivité
 <!-- tableau id=p027-t173 pages=27 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2008 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 746 359 330 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2008 |  |  |  |  |  |
@@ -874,7 +874,7 @@ Parallèlement à l’effort réalisé en vue de garantir leur autonomie financi
 <!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | Prévision LFI 2007 | 545 982 000 | 545 982 000 |
 | + |  | Consommation 2007 | 301 352 405 | 301 352 405 |
@@ -889,7 +889,7 @@ Parallèlement à l’effort réalisé en vue de garantir leur autonomie financi
 <!-- tableau id=p036-t418 pages=36 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | Prévision LFI 2007 | 532 871 000 | 532 871 000 |
 | + |  | Consommation 2007 | 527 345 877 | 527 345 877 |
@@ -965,7 +965,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p039-t236 pages=39 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | 200 323 683 | 202 733 256 | 202 733 256 |  |  |
 | 02 | Dotation générale de décentralisation | 272 394 558 | 271 200 951 | 271 200 951 |  |  |
@@ -1049,7 +1049,7 @@ La consommation des crédits en 2008 : Au final, 28 509 371 € en AE et 24 871 
 <!-- tableau id=p043-t173 pages=43 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2008 (**) |  |  |  |  |  |
+|  | AE ouvertes en 2008 (**) |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 503 134 143 |  |  |  |  |  |
 |  | AE non affectées au 31/12/2008 |  |  |  |  |  |
@@ -1280,7 +1280,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p052-t255 pages=52 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des régions | Prévision LFI 2007 |  | 658 917 000 | 658 917 000 | 658 917 000 |
 | + |  | Consommation 2007 | -5 225 978 | 205 751 872 |  | 200 525 894 |
@@ -1295,7 +1295,7 @@ Parallèlement à l’effort effectué en vue de garantir leur autonomie financi
 <!-- tableau id=p052-t418 pages=52 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des régions | Prévision LFI 2007 |  | 642 482 000 | 642 482 000 | 642 482 000 |
 | + |  | Consommation 2007 |  | 643 321 485 |  | 643 321 485 |
@@ -1372,7 +1372,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p055-t236 pages=55 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Dotation générale de décentralisation | 837 246 691 | 837 246 691 | 837 246 691 |  |  |
 | Total |  | 837 246 691 | 837 246 691 | 837 246 691 |  |  |
@@ -1640,7 +1640,7 @@ OBJECTIF 1 Soutenir un rétablissement rapide des collectivités déstabilisées
 <!-- tableau id=p067-t255 pages=67 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2007 |  |  |  | 136 523 400 | 136 523 400 | 136 523 400 |
 | + |  | Consommation 2007 |  | 122 350 |  | 197 887 348 |  | 198 009 698 |
@@ -1657,7 +1657,7 @@ OBJECTIF 1 Soutenir un rétablissement rapide des collectivités déstabilisées
 <!-- tableau id=p067-t441 pages=67 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2007 |  |  |  | 127 523 400 | 127 523 400 | 127 523 400 |
 | + |  | Consommation 2007 |  |  |  | 168 965 003 |  | 168 965 003 |
@@ -1819,7 +1819,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p072-t236 pages=72 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales | 137 801 850 | 164 313 835 | 164 313 835 | 118 881 608 | 118 881 608 |
 | 02 | Administration des relations avec les collectivités territoriales | 6 818 567 | 6 788 988 | 15 065 559 | 6 471 908 | 14 778 383 |
@@ -2449,7 +2449,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p093-t259 pages=93 -->
-| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2008 › après › ventilation interne | Écart à la prévision 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action | Exécution 2008 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2008 après ventilation interne | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- |
 | Aides exceptionnelles aux collectivités territoriales | 164 313 835 |  | 164 313 835 | \+31 375 865 | -4 651 168 |
 | Administration des relations avec les collectivités territoriales | 6 788 988 |  | 6 788 988 | \+4 798 693 | -20 643 998 |
@@ -2462,7 +2462,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p093-t489 pages=93 -->
 Ill n’y a pas de ventilation interne au programme. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action |  | Exécution 2008 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2008 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2008 | Écart › à l’exécution › 2007 |
+| Intitulé de l’action |  | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2008 | Écart › à l’exécution › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Aides exceptionnelles aux collectivités territoriales |  | 164 313 835 |  | 164 313 835 | \+31 375 865 | -4 651 168 |
 | Administration des relations avec les collectivités territoriales |  | 6 788 988 | \+8 276 571 | 15 065 559 | \+4 293 572 | -21 056 823 |

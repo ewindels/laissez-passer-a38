@@ -593,7 +593,7 @@ Dans un environnement morose tant pour la diffusion de la presse que pour les ve
 <!-- tableau id=p024-t259 pages=24 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action |  |  | Opérations Opérations › courantes en capital | Opérations Opérations › courantes en capital | Opérations Opérations › courantes en capital |  | Total |  | Prévisions › FDC et ADP |
+| Numéro et intitulé de l’action |  |  | Opérations Opérations courantes en capital | Opérations Opérations courantes en capital | Opérations Opérations courantes en capital |  | Total |  | Prévisions › FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 Diffusion légale (nouveau) |  |  | 38 244 663 |  |  |  |  | 38 244 663 |  |
 | 02 Edition et information administratives (nouveau) |  |  | 50 593 505 12 195 000 |  |  |  |  | 62 788 505 |  |
@@ -728,7 +728,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p028-t274 pages=28 -->
 DÉCRET DE VIREMENT
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 17/11/2010 | 600 000 |  | 600 000 |  |  |  |  |  |
 <!-- /tableau -->
@@ -738,7 +738,7 @@ DÉCRET DE VIREMENT
 <!-- tableau id=p028-t390 pages=28 -->
 ARRÊTÉ DE REPORT
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2010 |  | 11 574 118 |  | 1 694 337 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -763,7 +763,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p029-t236 pages=29 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Diffusion légale (nouveau) | 30 714 095 | 29 323 861 | 29 323 861 |  |  |
 | 02 | Edition et information administratives (nouveau) | 68 313 933 | 58 582 967 | 58 582 967 |  |  |
@@ -973,7 +973,7 @@ JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- tableau id=p036-t264 pages=36 -->
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (5 – 4) – (2 – 1) |  |
 |  | 1 |  | 3 |  | 5 | 5 – (3 + 4) |  |  |
@@ -1048,7 +1048,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p037-t472 pages=37 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions › Socle Exécution retraitée Exécution hors CAS Pensions Changements de périmètre du programme / Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois de l’année n-1 Schéma d'emplois de l’année n | (en millions d’euros) › 29,4 29,7 -0,3 › -1,3 -1,1 -0,1 |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions › Socle Exécution retraitée Exécution hors CAS Pensions Changements de périmètre du programme / Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois de l’année n-1 Schéma d'emplois de l’année n | (en millions d’euros) › 29,4 29,7 -0,3 › -1,3 -1,1 -0,1 |
 | --- | --- |
 | Mesures catégorielles | 0,9 |
 | Mesures générales EAP augmentation du point d'indice de l’année n-1 Augmentation du point d'indice de l’année n GIPA Mesures bas salaires | 0,1 0,1 |
@@ -1153,7 +1153,7 @@ PRESTATIONS SOCIALES
 <!-- tableau id=p040-t184 pages=40 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 113 207 286 |  |  |  |  |  |  |
 |  | 112 607 286 |  |  |  |  |  |  |
@@ -1633,7 +1633,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p054-t274 pages=54 -->
 DÉCRET DE VIREMENT
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 17/11/2010 |  |  |  |  | 600 000 |  | 600 000 |  |
 <!-- /tableau -->
@@ -1643,7 +1643,7 @@ DÉCRET DE VIREMENT
 <!-- tableau id=p054-t390 pages=54 -->
 ARRÊTÉ DE REPORT
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2010 |  | 2 534 533 |  | 1 875 854 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -1668,7 +1668,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p055-t236 pages=55 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage, modernisation et activités numériques (nouveau) | 74 273 042 | 68 732 846 | 68 732 846 |  |  |
 | 02 | Promotion et distribution des publications (nouveau) | 15 712 814 | 14 573 888 | 14 573 888 |  |  |
@@ -1781,7 +1781,7 @@ JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- tableau id=p060-t264 pages=60 -->
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) | (5 – 4) – (2 – 1) |  |
 |  | 1 |  | 3 |  | 5 | 5 – (3 + 4) |  |  |
@@ -1858,7 +1858,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p061-t485 pages=61 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions › Socle Exécution retraitée Exécution hors CAS Pensions Changements de périmètre du programme / Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois de l’année n-1 Schéma d'emplois de l’année n | (en millions d’euros) › 37,7 37,7 › -1,5 -2,2 0,7 |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions › Socle Exécution retraitée Exécution hors CAS Pensions Changements de périmètre du programme / Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois de l’année n-1 Schéma d'emplois de l’année n | (en millions d’euros) › 37,7 37,7 › -1,5 -2,2 0,7 |
 | --- | --- |
 | Mesures catégorielles | 0,8 |
 | Mesures générales EAP augmentation du point d'indice de l’année n-1 Augmentation du point d'indice de l’année n GIPA Mesures bas salaires | 0,1 0,1 |
@@ -2004,7 +2004,7 @@ L’action sociale en fonctionnement en 2010 représente d’une part, la prise 
 <!-- tableau id=p065-t184 pages=65 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 100 328 788 |  |  |  |  |  |  |
 |  | 100 928 788 |  |  |  |  |  |  |

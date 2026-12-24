@@ -294,7 +294,7 @@ S’agissant des redevances domaniales, la loi de finances pour 2024 prévoyait 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
 <!-- tableau id=p015-t159 pages=15 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 723 – Opérations immobilières et entretien des bâtiments de l'État | LFI 2025 | 299 700 000 |  |  | 299 700 000 |  |  |
 | + | PLF 2026 | 210 000 000 | -29,93 % |  | 321 500 000 | \+7,27 % |  |
@@ -359,7 +359,7 @@ Aucune programmation de crédits n’est envisagée pour 2026. Il n’est donc p
 <!-- tableau id=p019-t251 pages=19 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2025 |  |
 | PLF 2026 |  |
@@ -372,7 +372,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p019-t354 pages=19 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2025 |  |
 | PLF 2026 |  |
@@ -404,7 +404,7 @@ PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- tableau id=p020-t446 pages=20 -->
 PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | LFI 2025 |  |  |  |  |
 | PLF 2026 |  |  |  |  |
@@ -610,7 +610,7 @@ L’objectif de diminution se fonde sur les éléments de contexte suivants :
 <!-- tableau id=p030-t251 pages=30 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 11 – Opérations structurantes et cessions | 20 000 000 | 79 700 000 | 99 700 000 | 0 |
@@ -630,7 +630,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p030-t436 pages=30 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 11 – Opérations structurantes et cessions | 26 000 000 | 73 700 000 | 99 700 000 | 0 |

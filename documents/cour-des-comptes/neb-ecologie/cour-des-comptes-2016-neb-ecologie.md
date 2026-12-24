@@ -853,7 +853,7 @@ Source : Cour des comptes, d’après données Chorus.
 <!-- tableau id=p039-t512 pages=39 -->
 Tableau n° 5 : Comparaison LPFP – exécution 2016
 
-| En CP (Md€) | Total › mission |
+| En CP (Md€) | Total mission |
 | --- | --- |
 | Norme LPFP (a) | 6,55 |
 | Périmètre et transferts (b) | 2,02 |
@@ -1785,7 +1785,7 @@ Le suivi du dispositif réalisé par la CDC en lien avec une cellule dédiée pl
 <!-- tableau id=p079-t425 pages=79-80 -->
 Tableau n° 19 : Bilan des emplois de l’ESTE au 31 décembre 2016
 
-| En M€ | TOTAL › "Affecté" › au › 31/12/2016 | TOTAL Engagé au 31/12/2016 | Reste à engager au 31/12/2016 | TOTAL Payé au 31/12/2016 | Reste à payer sur "affectation" | Reste à payer sur engagement |
+| En M€ | TOTAL › "Affecté" au 31/12/2016 | TOTAL Engagé au 31/12/2016 | Reste à engager au 31/12/2016 | TOTAL Payé au 31/12/2016 | Reste à payer sur "affectation" | Reste à payer sur engagement |
 | --- | --- | --- | --- | --- | --- | --- |
 | TEPCV | 566,80 | 317,78 | 249,02 | 58,62 | 508,18 | 296,11 |
 | - dont plateformes de rénovation (PTRE) | 5,00 | 0,21 | 4,79 | 0,03 | 4,97 | 0,18 |

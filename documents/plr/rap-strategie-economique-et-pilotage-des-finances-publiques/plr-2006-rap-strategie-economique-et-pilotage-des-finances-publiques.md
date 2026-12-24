@@ -250,7 +250,7 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 <!-- tableau id=p014-t254 pages=14 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP › prévus |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 46 041 282 | 153 181 745 |  |  | 199 223 027 | 199 223 027 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 27 569 035 | 1 083 214 |  |  | 28 652 249 | 28 652 249 |
@@ -273,7 +273,7 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 <!-- tableau id=p014-t527 pages=14 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP › prévus |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP | Total › y.c. FDC et ADP prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 46 041 282 | 153 181 745 |  |  | 199 223 027 | 199 223 027 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 27 569 035 | 1 083 214 |  |  | 28 652 249 | 28 652 249 |
@@ -301,7 +301,7 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 <!-- tableau id=p015-t255 pages=15 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 43 574 029 | 184 853 174 |  | 236 552 | 228 663 755 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 25 405 677 | 153 274 |  |  | 25 558 951 |
@@ -316,7 +316,7 @@ Ces travaux, conduits en 2006, ont également permis d’affiner, dès le PAP 20
 <!-- tableau id=p015-t470 pages=15 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 43 574 029 | 179 944 607 |  | 236 552 | 223 755 188 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 25 405 677 | 2 011 916 |  |  | 27 417 593 |
@@ -356,7 +356,7 @@ Avertissement
 Les données des dépenses exécutées en 2005, limitées aux seuls crédits de paiement sur le périmètre du budget général à l’exclusion des budgets annexes et des comptes spéciaux, sont issues d’une table de correspondance entre la nomenclature d’exécution de la loi de finances pour 2005, établie selon les principes de l’ordonnance du 2 janvier 1959, et de la nomenclature d’exécution de la loi de finances pour 2006, établie selon les principes de la loi organique du 1er août 2001. Des conventions dans la répartition des crédits, établies avec les ministères, ont dû être retenues dans certains cas. Les dépenses de pension, précédemment retracées sur le budget des charges communes, n’ont pas fait l’objet d’une ventilation selon les programmes. 2005 / CRÉDITS DE PAIEMENT
 
 <!-- tableau id=p017-t335 pages=17 -->
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | 33 166 767 | 176 546 791 |  | 209 713 558 |
 | 02 | Politique des finances publiques et analyse de la performance des politiques publiques | 23 255 187 | 418 727 |  | 23 673 914 |
@@ -374,7 +374,7 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- tableau id=p018-t237 pages=18 -->
 PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › en 2006 (*) | Crédits de paiement › Consommés › en 2005 (*) | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › en 2006 (*) |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel |  | 112 958 403 | 102 481 356 |  | 112 958 403 | 102 481 356 |
 | › Rémunérations d’activité |  | 84 779 404 | 73 312 145 |  | 84 779 404 | 73 312 145 |
@@ -417,7 +417,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p019-t274 pages=19 -->
 DÉCRETS DE DÉPENSES ACCIDENTELLES
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/11/2006 |  | 3 367 520 |  |  |  |  |  |  |
 <!-- /tableau -->
@@ -427,7 +427,7 @@ DÉCRETS DE DÉPENSES ACCIDENTELLES
 <!-- tableau id=p019-t369 pages=19 -->
 DÉCRETS DE TRANSFERT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/06/2006 | 0 | 16 100 000 | 0 | 5 511 000 |  |  |  |  |
 | 07/12/2006 |  |  |  |  |  | 150 000 |  | 150 000 |
@@ -438,7 +438,7 @@ DÉCRETS DE TRANSFERT
 <!-- tableau id=p019-t477 pages=19 -->
 DÉCRETS D’AVANCE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2006 |  |  |  |  |  | 554 239 |  | 554 239 |
 | 02/08/2006 |  |  |  |  |  | 1 587 514 |  | 1 608 053 |
@@ -450,7 +450,7 @@ DÉCRETS D’AVANCE
 <!-- tableau id=p019-t596 pages=19 -->
 ARRÊTÉS DE REPORT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 1 210 027 |  | 62 481 451 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -460,7 +460,7 @@ ARRÊTÉS DE REPORT
 <!-- tableau id=p019-t692 pages=19 -->
 LOI DE FINANCES RECTIFICATIVE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/12/2006 |  | 62 358 425 |  |  | 8 462 958 |  | 8 462 958 | 16 588 531 |
 <!-- /tableau -->
@@ -477,7 +477,7 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 Les dépenses fiscales présentées dans le tableau ci-dessous constituent, pour la plupart, des mesures de politique économique générale (par exemple en faveur de la consommation ou de la circulation du patrimoine), qui ne pourraient par conséquent être rattachées à d'autres programmes. DÉPENSES FISCALES D’ÉTAT DONT L’OBJET PRINCIPAL CONTRIBUE AU PROGRAMME
 
 <!-- tableau id=p020-t355 pages=20 unite="(En millions d’euros)" -->
-| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation › définitive › pour 2005 | Évaluation › initiale › pour 2006 › (PLF) | Évaluation › actualisée › pour 2006 |
+| Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Numéro et intitulé de la mesure › Commentaire des écarts et nombre de bénéficiaires | Estimation définitive pour 2005 | Évaluation › initiale pour 2006 (PLF) | Évaluation › actualisée pour 2006 |
 | --- | --- | --- | --- | --- |
 | 110231 | Réduction d’impôt au titre des intérêts payés en 2004 et 2005 au titre de prêts à la consommation conclus entre le 1er mai 2004 et le 31 mai 2005 | 80 | 310 | 200 |
 |  | Dans le cadre du PLF pour 2006, la dépense a été calculée sur la base des données du rapport BABEAU pour le comité consultatif du secteur financier sur le crédit à la consommation (durée moyenne des crédits comprise entre douze et dix-huit mois notamment). Ces hypothèses, non consubstantielles à la mesure, se sont avérées trop volontaristes à l’examen. Nombre de bénéficiaires 2005: 2.300.000 |  |  |  |
@@ -611,7 +611,7 @@ L’écart entre la prévision et la réalisation trouve plusieurs explications 
 <!-- tableau id=p025-t220 pages=25 -->
 INDICATEUR 2.1 : Délais de codification et de production des textes d’application.
 
-| Date d’achèvement du code applicable au 1er janvier | Unité › date | 2004 Réalisation › 30 mars 2004 | 2005 Réalisation | 2006 Prévision PAP 2006 › 1er avril 2006 | 2006 Prévision PAP 2007 › 8 avril 2006 | 2006 Réalisation › 26 mars 2006 | 2007 Cible PAP 2006 › 1er avril 2007 |
+| Date d’achèvement du code applicable au 1er janvier | Unité date | 2004 Réalisation › 30 mars 2004 | 2005 Réalisation | 2006 Prévision PAP 2006 › 1er avril 2006 | 2006 Prévision PAP 2007 › 8 avril 2006 | 2006 Réalisation › 26 mars 2006 | 2007 Cible PAP 2006 › 1er avril 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de textes d’application publiés dans le délai de 6 mois après l’entrée en vigueur du texte appliqué | % | ND |  | 55 | 45 | 33 | 55 |
 <!-- /tableau -->
@@ -740,7 +740,7 @@ Commentaires techniques : L’indice est établi par la TNS Sofres à partir d�
 - la seconde évaluation a servi à l’élaboration de l’indicateur de performance pour l’année 2006 sur la base des modalités de calcul ainsi définies. Résultats de l’enquête : Le taux de participation est passé de 7% lors de la première vague à 18% pour la seconde vague. Cette forte augmentation a été enregistrée auprès de l’ensemble des catégories de bénéficiaires. Elle est liée principalement à une forte mobilisation des ministères dans la préparation et la réalisation de l’enquête.
 
 <!-- tableau id=p028-t562 pages=28 -->
-|  | Vague 2 › Contacts › effectifs | Vague 2 › Répondants › effectifs | Vague 2 › T d é › aux e r ponse | Vague 1 › Contacts › effectifs | Vague 1 › Répondants T d é › effectifs | Vague 1 › Répondants T d é › aux e r ponse |
+|  | Vague 2 › Contacts effectifs | Vague 2 › Répondants effectifs | Vague 2 › T d é aux e r ponse | Vague 1 › Contacts effectifs | Vague 1 › Répondants T d é › effectifs | Vague 1 › Répondants T d é › aux e r ponse |
 | --- | --- | --- | --- | --- | --- | --- |
 | Utilisateurs | 5289 | 814 | 15% | 5593 | 219 | 4% |
 | Gouvernance | 245 | 81 | 33% | 219 | 65 | 30% |
@@ -1314,7 +1314,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p046-t530 pages=46 -->
 EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Prévision › Rémunérés par › le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par › le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
+| Intitulé de l’opérateur | Prévision › Rémunérés par le programme › ETPT (1) | Prévision › Rémunérés par les opérateurs › ETPT (2) | Prévision › Rémunérés par les opérateurs › ETP (3) | Prévision › Rémunérés par les opérateurs › Effectifs (4) | Réalisation › Rémunérés par le programme › ETPT (1) | Réalisation › Rémunérés par les opérateurs › ETPT (2) | Réalisation › Rémunérés par les opérateurs › ETP (3) | Réalisation › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autorité des marchés financiers (AMF) |  | 356 |  |  |  |  | 347 |  |
 | Autorité de contrôle des assurances et des mutuelles (ACAM) |  |  |  | 205 |  |  |  | 181 |
@@ -1804,7 +1804,7 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- tableau id=p062-t237 pages=62 -->
 PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › en 2006 (*) | Crédits de paiement › Consommés › en 2005 (*) | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › en 2006 (*) |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2005 (*) | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées en 2006 (*) | Crédits de paiement › Consommés en 2005 (*) | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés en 2006 (*) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel |  | 382 759 916 | 366 231 523 |  | 382 759 916 | 366 231 523 |
 | › Rémunérations d’activité |  | 261 798 954 | 246 932 179 |  | 261 798 954 | 246 932 179 |
@@ -1856,7 +1856,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p064-t274 pages=64 -->
 DÉCRETS DE TRANSFERT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 23/09/2006 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 659 365 |
 | 05/12/2006 | 0 | 5 549 | 0 | 5 549 |  |  |  |  |
@@ -1867,7 +1867,7 @@ DÉCRETS DE TRANSFERT
 <!-- tableau id=p064-t381 pages=64 -->
 DÉCRETS D’AVANCE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 28/03/2006 |  |  |  |  |  | 123 134 |  | 123 134 |
 | 02/08/2006 |  |  |  |  |  | 354 706 |  | 359 295 |
@@ -1878,7 +1878,7 @@ DÉCRETS D’AVANCE
 <!-- tableau id=p064-t489 pages=64 -->
 ARRÊTÉS DE REPORT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 1 688 995 |  | 1 688 995 | 0 | 0 | 0 | 0 |
 | 31/03/2006 |  | 8 278 875 |  | 8 278 875 | 0 | 0 | 0 | 0 |
@@ -1889,7 +1889,7 @@ ARRÊTÉS DE REPORT
 <!-- tableau id=p064-t596 pages=64-65 -->
 OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 18/05/2006 | 0 | 126 690 | 0 | 126 690 |  |  |  |  |
 | 18/05/2006 | 0 | 928 | 0 | 928 |  |  |  |  |
@@ -1969,7 +1969,7 @@ OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
 <!-- tableau id=p066-t137 pages=66 -->
 LOI DE FINANCES RECTIFICATIVE
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Titre 2 | Ouvertures › Autorisations d’engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d’engagement › Titre 2 | Annulations › Autorisations d’engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/12/2006 |  | 8 264 197 |  |  | 12 222 760 |  | 12 222 760 | 2 686 117 |
 <!-- /tableau -->

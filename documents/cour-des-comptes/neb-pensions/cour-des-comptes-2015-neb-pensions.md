@@ -945,7 +945,7 @@ Cet impact a été révisé à la baisse par rapport à l’estimation de l’an
 <!-- tableau id=p033-t573 pages=33 -->
 Tableau n° 10 : Les effets de la réforme de 2010
 
-| Impact réforme de 2010 * › en Md€ courants | Réalisé › 2011 | Réalisé › 2012 | Réalisé › 2013 | 2014 | Projections actualisées › 2015 | Projections actualisées › 2016 | Projections actualisées › 2017 |
+| Impact réforme de 2010 * en Md€ courants | Réalisé › 2011 | Réalisé › 2012 | Réalisé › 2013 | 2014 | Projections actualisées › 2015 | Projections actualisées › 2016 | Projections actualisées › 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FPE | 0,05 | 0,41 | 0,87 | 1,26 | 1,71 | 2,17 | 2,47 |
 | Impacts en dépense | 0,12 | -0,09 | -0,4 | -0,62 | -0,91 | -1,2 | -1,51 |

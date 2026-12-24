@@ -579,7 +579,7 @@ Au RAP 2016, les dépenses complètes de la mission « Gestion des finances publ
 <!-- tableau id=p022-t163 pages=22 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 148 - Fonction publique | 190 711 |  | \+6 058 | 196 770 | \+3,2 | 241 473 | -18,5 |
 | › 148_01 - Formation des fonctionnaires | 77 715 |  | \+3 331 | 81 047 | \+4,3 | 81 360 | -0,4 |

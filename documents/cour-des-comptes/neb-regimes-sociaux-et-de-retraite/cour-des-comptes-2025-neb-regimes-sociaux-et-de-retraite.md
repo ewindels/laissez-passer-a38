@@ -941,7 +941,7 @@ Du point de vue de ce régime, l’État a une créance envers la sécurité soc
 <!-- tableau id=p038-t136 pages=38 -->
 Tableau n° 14 : compte de résultat simplifié de la CRP RATP en 2025 (en M€)
 
-|  | Charges | Charges › PLF 2025 + › correction › revalorisation | Charges › Exécution | Charges › Écart |  | Produits | Produits | Produits › PLF 2025 + › correction › revalorisation | Produits › Exécution | Produits › Écart |
+|  | Charges | Charges › PLF 2025 + correction revalorisation | Charges › Exécution | Charges › Écart |  | Produits | Produits | Produits › PLF 2025 + correction revalorisation | Produits › Exécution | Produits › Écart |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pensions |  | 1 431,1 | 1 413,8 | - 17,3 | Cotisations |  |  | 525,1 | 515,1 | - 10,0 |
 | Gestion administrative |  | 0,0 | 0,0 | 0,0 | Subvention de la CNAV (dont crédits budgétaires pour la Cnav) |  | 905,9 (920,7) |  | 897,9 (886,3) | - 8,0 (- 34,4) |

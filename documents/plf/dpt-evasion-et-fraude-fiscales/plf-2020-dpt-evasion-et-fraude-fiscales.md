@@ -2394,7 +2394,7 @@ RECOUVREMENT SELON L’ANNÉE DE MISE EN RECOUVREMENT DES RAPPELS DE TAXES SUR L
 <!-- tableau id=p069-t220 pages=69 unite="(Montants en millions €)" -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2015 à 2018.
 
-| Année de mise en recouvre-ment | Sommes mises en recouvremen t | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvremen t | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2015 | 2 655 | 134 | 2 521 | a) 670 | a) 224 | a) 45 | a) 52 | a) 991 | 39,3 | 1 048 |
@@ -2414,7 +2414,7 @@ RECOUVREMENT DES RAPPELS D’IS ET DE TS FAISANT SUITE À DES VÉRIFICATIONS (DR
 <!-- tableau id=p069-t524 pages=69 unite="(Montants en millions €)" -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2015 à 2018.
 
-| Année de mise en recouvre-ment | Sommes mises en recouvremen t | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2014 | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvremen t | Dégrèvement s | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2014 | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › 2016 | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2015 | 3 748 | 367 | 3 381 | a) 2 085 | a) 507 | a) 50 | a) 49 | a) 2 691 | 79,6 | 575 |

@@ -372,7 +372,7 @@ Enfin, le déversement des crédits indirects permet de valoriser l’action 4 �
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p018-t594 pages=18-19 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P102 – Accès et retour à l'emploi | 7 881 014 |  | \+106 158 | 7 987 172 | \+1,3 % |
 | › P102_01 – Amélioration de l’efficacité du service public de l’emploi | 4 077 713 |  | \+36 982 | 4 114 694 | \+0,9 % |
@@ -1323,7 +1323,7 @@ Il est prévu un montant de dépenses pour 2018 de8,2 M€ en autorisations d’
 <!-- tableau id=p049-t372 pages=49 -->
 Le coût exposé se répartit par cohorte de la manière suivante :
 
-|  | Effectifs › (1) | Taux journalier moyen › (2) | Montant des allocations M€ › (3) = (1) x (2) x 365 |
+|  | Effectifs (1) | Taux journalier moyen (2) | Montant des allocations M€ (3) = (1) x (2) x 365 |
 | --- | --- | --- | --- |
 | AER (stock 2009) | 267 | 33,9 | 3,3 |
 | AER (stock 2010) | 393 | 34,2 | 4,9 |
@@ -1354,7 +1354,7 @@ Un montant de 6,3 M€ en autorisations d’engagement et en crédits de paiemen
 <!-- tableau id=p050-t178 pages=50 -->
 ATA 2
 
-| Effectifs (sur la base de 365 jours) › (1) | Taux journalier moyen › (2) | Montant des allocations › (3) = (1) x (2) x 365 | Frais de gestion › (4) | Coût total ATA 2 › (5) = (3) + (4) |
+| Effectifs (sur la base de 365 jours) (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 | Frais de gestion (4) | Coût total ATA 2 (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 1 493 | 11,6 | 6,3 | 0,3 | 6,6 |
 <!-- /tableau -->
@@ -1782,7 +1782,7 @@ Les coûts unitaires incluent une modulation moyenne de 5 % ainsi qu'une revalor
 <!-- tableau id=p061-t214 pages=61 -->
 AI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 20 158 | 1 350 | 5 % | 28,57 M€ |
 <!-- /tableau -->
@@ -1816,7 +1816,7 @@ EI
 <!-- tableau id=p061-t639 pages=61 -->
 ETTI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 8 714 | 4 413 | 5 % | 40,38 M€ |
 <!-- /tableau -->
@@ -1956,7 +1956,7 @@ En 2017, les missions locales se sont engagées pour l’accompagnement d’envi
 <!-- tableau id=p065-t632 pages=65 -->
 Garantie jeunes : coût 2018 de l'accompagnement – AE uniquement
 
-| Nombre de jeunes accompagnés › (1) | Coût unitaire d'un accompagnement › (2) | Total › (1) x (2) |
+| Nombre de jeunes accompagnés (1) | Coût unitaire d'un accompagnement (2) | Total (1) x (2) |
 | --- | --- | --- |
 | 100 000 | 1 600 € | 160 M€ |
 <!-- /tableau -->
@@ -3287,7 +3287,7 @@ La justification des crédits prévus au titre de ce dispositif est la suivante 
 <!-- tableau id=p105-t239 pages=105 -->
 ASFNE
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Coût brut des allocations › (3) = (1) x (2) x 365 | Frais de gestion de Pôle emploi (1 %) › (4) | Coût brut des ASFNE › (5) = (3) + (4) |
+| Effectifs (1) | Taux journalier moyen (2) | Coût brut des allocations (3) = (1) x (2) x 365 | Frais de gestion de Pôle emploi (1 %) (4) | Coût brut des ASFNE (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 118 | 50,93 | 2,19 | 0,02 | 2,22 |
 <!-- /tableau -->
@@ -3295,7 +3295,7 @@ ASFNE
 - Financement de la mesure :
 
 <!-- tableau id=p105-t338 pages=105 -->
-| Contribution totale des tiers › (6) | Participation de l’État en 2018 › (7) = (5) - (6) | dont frais de gestion versé par l’État à Pôle emploi (8) = (7) x 1 % › (8) = (7) x 1 % |
+| Contribution totale des tiers (6) | Participation de l’État en 2018 (7) = (5) - (6) | dont frais de gestion versé par l’État à Pôle emploi (8) = (7) x 1 % (8) = (7) x 1 % |
 | --- | --- | --- |
 | 0,02 | 2,2 | 0,02 |
 <!-- /tableau -->
@@ -3315,7 +3315,7 @@ La justification des crédits 2018 prévus au titre de ce dispositif, soit 0,5 M
 <!-- tableau id=p105-t676 pages=105 -->
 CATS
 
-| Effectifs › (1) | Taux moyen journalier › (2) | Coût brut des allocations › (3) = (1) x (2) x 365 | Prise en charge des cotisations de retraite complémentaire › (4) = 3,05 % x (3) | Crédits prévus en PLF 2018 › (5) = (3) + (4) | Frais de gestion versé par l’État à Pôle emploi › (6) = (5) x 1 % |
+| Effectifs (1) | Taux moyen journalier (2) | Coût brut des allocations (3) = (1) x (2) x 365 | Prise en charge des cotisations de retraite complémentaire (4) = 3,05 % x (3) | Crédits prévus en PLF 2018 (5) = (3) + (4) | Frais de gestion versé par l’État à Pôle emploi (6) = (5) x 1 % |
 | --- | --- | --- | --- | --- | --- |
 | 36 | 37 € | 0,49 M€ | 0,01 M € | 0,5 M€ | 0,01 M€ |
 <!-- /tableau -->
@@ -3342,7 +3342,7 @@ Les crédits inscrits au titre du contrat de génération servent donc uniquemen
 <!-- tableau id=p106-t436 pages=106 -->
 La dotation prévue en PLF 2018 est ainsi de 67,68 M€ en crédits de paiementet concerne le coût des entrées 2015, 2016 et 2017.
 
-|  | Entrées › (1) | Effectif moyen trimestriel › (1') | Coût unitaire trimestriel › (2) | Crédits de paiement 2018 › (3) = (1') x (2) x 4 |
+|  | Entrées (1) | Effectif moyen trimestriel (1') | Coût unitaire trimestriel (2) | Crédits de paiement 2018 (3) = (1') x (2) x 4 |
 | --- | --- | --- | --- | --- |
 | 2015 | 14 918 | 2 974 | 1 000 € | 11,90 M€ |
 | 2016 | 11 589 | 6 746 | 1 000 € | 26,98 M€ |
@@ -3456,7 +3456,7 @@ Le coût prévisionnel pour l’État en 2018 est de 69 M€ en autorisations d�
 <!-- tableau id=p109-t156 pages=109 -->
 CSP : volet allocation
 
-| Coût allocation › (1) | Contribution employeur ( M€) › (2) | Solde pour l’État ( M€) › (3) = (1) - (2) |
+| Coût allocation (1) | Contribution employeur ( M€) (2) | Solde pour l’État ( M€) (3) = (1) - (2) |
 | --- | --- | --- |
 | 40 M€ | 43 M€ CSP : volet accompagnement | -3 M€ |
 | › Participation État s/ l’accompagnement | coût des cellules d'appui CSP Coût total de l'accompagnement ( M€) ( M€) |  |
@@ -4984,7 +4984,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2017
 <!-- tableau id=p152-t315 pages=152 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 › sur AE antérieures à 2018 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2017 | CP 2018 › CP demandés sur AE antérieures à 2018 › CP PLF / CP FDC et ADP | CP 2019 › Estimation des CP 2019 sur AE antérieures à 2018 | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2018 | CP au-delà de 2020 › Estimation des CP au-delà de 2020 sur AE antérieures à 2018 |
 | --- | --- | --- | --- | --- |
 | 4 632 883 | 4 632 883 |  |  |  |
 | AE nouvelles pour 2018 | CP demandés sur AE nouvelles en 2018 | Estimation des CP 2019 sur AE nouvelles en 2018 | Estimation des CP 2020 sur AE nouvelles en 2018 | Estimation des CP au-delà de 2020 |
@@ -5696,7 +5696,7 @@ Pour la période 2017-2020, la SDADD a mis en place un recueil des programmation
 <!-- tableau id=p173-t553 pages=173 -->
 (du point de vue du contribuable)
 
-| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2015 Réalisation › s.o. | 2016 Réalisation › s.o. | 2017 Prévision PAP 2017 › s.o. | 2017 Prévision actualisée › s.o. | 2018 Prévision › s.o. | 2020 Cible › s.o. |
+| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2015 Réalisation s.o. | 2016 Réalisation s.o. | 2017 Prévision PAP 2017 s.o. | 2017 Prévision actualisée s.o. | 2018 Prévision s.o. | 2020 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart calendaire agrégé (projets informatiques) | % | n.d. | 43 | 10 | 0 | 0 | 0 |
 | Taux d'écart budgétaire agrégé (projets informatiques) | % | n.d. | 12.6 | 5 | 0 | 0 | 0 |

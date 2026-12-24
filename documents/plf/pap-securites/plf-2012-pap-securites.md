@@ -1202,7 +1202,7 @@ L'indicateur mesure la performance de la direction des ressources et des compét
 <!-- tableau id=p043-t446 pages=43 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés › pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Personnels administratifs | 12 767 | 12 676 | -91 | 581 300 555 |
 | Personnels techniques | 4 081 | 3 864 | -217 | 162 260 379 |
@@ -1589,7 +1589,7 @@ Les opérations lancées en AOT/LOA permettent, dans un contexte budgétaire con
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 16,5 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
 <!-- tableau id=p053-t505 pages=53 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | + | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
@@ -1609,7 +1609,7 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 <!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p054-t123 pages=54 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 5 | 0 | 0 | 0 | 0 | 0 | 5 |
 | + | 0 | 0 | 0 | 0 | 0 | 5 | 5 |
@@ -1624,7 +1624,7 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique pour 257 agents et d’un cantonnement de CRS de 155 chambres. Cette opération d’un coût global de 63 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), a été livrée en septembre 2008. La LOA est conclue jusqu’en 2026.
 
 <!-- tableau id=p054-t329 pages=54 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 34 | 0 | 0 | 0 | 0 | 0 | 34 |
 | + | 3 | 1 | 1 | 1 | 2 | 26 | 34 |
@@ -1639,7 +1639,7 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 L’opération de Montereau dont le coût global est de 19 M€ TTC recouvre la construction d’un commissariat de police de 2 154 m² de SHON pour un effectif de 96 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Château-Thierry concerne la construction d’un commissariat de police de 1 879 m² pour 77 agents pour un montant global de 18 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Voiron pour un montant total de 15,3 M€ TTC comprend la construction d’un commissariat de police de 1 590 m² de SHON pour 90 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Meyzieu comprend la construction d’un commissariat de police de 2 324 m² de SHON pour 90 agents pour une dépense totale de 16,3 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
 <!-- tableau id=p054-t673 pages=54 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 41 | 0 | 0 | 0 | 0 | 0 | 41 |
 | + | 3 | 1 | 2 | 2 | 2 | 31 | 41 |
@@ -1657,7 +1657,7 @@ L’opération de Montereau dont le coût global est de 19 M€ TTC recouvre la 
 L’opération de Saint-Cyr-au-Mont-d’Or, d’une surface totale de 1 962 m² SHON comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
 <!-- tableau id=p055-t220 pages=55 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 9 | 0 | 0 | 0 | 0 | 0 | 9 |
 | + | 1 |  |  |  | 1 | 7 | 9 |
@@ -1672,7 +1672,7 @@ L’opération de Saint-Cyr-au-Mont-d’Or, d’une surface totale de 1 962 m² 
 L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8 383 m2 de SHON est prévue au 4ème trimestre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
 <!-- tableau id=p055-t439 pages=55 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 24 | 0 | 0 | 0 | 0 | 0 | 24 |
 | + | 0 | 0 | 0 | 0 | 1 | 23 | 24 |
@@ -1734,7 +1734,7 @@ Clermont Ferrand (32,7 M€).
 <!-- tableau id=p058-t173 pages=58 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 9 389 599 778 |  |  | 9 132 772 926 |  |
 |  | 1 271 532 514 |  |  | 1 014 705 662 |  |
@@ -2219,7 +2219,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p071-t415 pages=71 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2011 › ETPT › rémunérés › par ce › programme | LFI 2011 › ETP rémunérés › par les opérateurs › sous | LFI 2011 › ETP rémunérés › par les opérateurs › hors | LFI 2011 › ETP rémunérés › par les opérateurs › dont | PLF 2012 › ETPT › rémunérés › par ce › programme | PLF 2012 › ETP rémunérés › par les opérateurs › sous | PLF 2012 › ETP rémunérés › par les opérateurs › hors | PLF 2012 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › dont | LFI 2011 › ETPT rémunérés par ce programme | LFI 2011 › ETP rémunérés par les opérateurs › sous | LFI 2011 › ETP rémunérés par les opérateurs › hors | LFI 2011 › ETP rémunérés par les opérateurs › dont | PLF 2012 › ETPT rémunérés par ce programme | PLF 2012 › ETP rémunérés par les opérateurs › sous | PLF 2012 › ETP rémunérés par les opérateurs › hors | PLF 2012 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -2518,7 +2518,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- tableau id=p078-t171 pages=78 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Ordre public et protection de la souveraineté | 1 179 243 640 | \+181 527 479 | \+48 087 293 | 1 408 858 412 | 1 471 201 768 |
 | Sécurité et paix publiques | 3 033 289 327 | \+483 817 997 | \+90 534 952 | 3 607 642 276 | 3 490 134 147 |
@@ -3584,7 +3584,7 @@ Source des données: recensement réalisé par le Commandement de la Gendarmerie
 <!-- tableau id=p113-t417 pages=113 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés › pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2011 | Emplois (ETPT) › Demandés pour 2012 | Emplois (ETPT) › Variation 2012/ 2011 | Crédits › Demandés pour 2012 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Personnels administratifs | 1 629 | 1 794 | \+165 | 69 132 974 |
 | Personnels techniques | 802 | 768 | -34 | 27 463 746 |
@@ -3913,7 +3913,7 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 Date de signature des documents contractuels : 19 décembre 2007. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 90,83 M€ courants. Mise à disposition du bien immobilier : 19 janvier 2010.
 
 <!-- tableau id=p121-t422 pages=121 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 35 | 0 | 0 | 0 | 0 | 0 | 35 |
 | + | 0 | 0 | 0 | 0 | 0 | 35 | 35 |
@@ -3930,7 +3930,7 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 Date de signature des documents contractuels : 18 février 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 64 M€ courants. Mise à disposition du bien immobilier : 12 janvier 2010.
 
 <!-- tableau id=p121-t671 pages=121 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 37 | 0 | 0 | 0 | 0 | 0 | 37 |
 | + | 0 | 1 | 1 | 1 | 1 | 33 | 37 |
@@ -3950,7 +3950,7 @@ Libellé du contrat : conception, financement, construction, entretien et mainte
 Date de signature des documents contractuels : 18 juillet 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 145,80 M€ courants. Mise à disposition du bien immobilier : 6 mai 2011.
 
 <!-- tableau id=p122-t251 pages=122 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 68 | 0 | 0 | 0 |  | 0 | 68 |
 | + | 0 | 1 | 1 | 1 | 1 | 64 | 68 |
@@ -3969,7 +3969,7 @@ La gendarmerie implantera son nouveau pôle régional sur l’emprise du quartie
 Date de signature des documents contractuels : 27 mai 2009. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 396,59 M€ courants. Mise à disposition du bien immobilier : juillet 2012.
 
 <!-- tableau id=p122-t536 pages=122 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 158 | 20 | 0 | 0 | 0 | 0 | 178 |
 | + | 0 | 0 | 2 | 3 | 3 | 170 | 178 |
@@ -3989,7 +3989,7 @@ Cette opération porte sur le financement, la conception, la construction, l’e
 Date de signature des documents contractuels : 24 mars 2010. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 55,01 M€ courants. Mise à disposition du bien immobilier : 2013.
 
 <!-- tableau id=p123-t186 pages=123 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 21 | 0 | 0 | 0 | 0 | 0 | 21 |
 | + | 0 | 0 | 0 | 0 | 0 | 21 | 21 |
@@ -4006,7 +4006,7 @@ Cette opération porte sur le financement, la conception, la construction, l'ent
 Date de signature des documents contractuels : septembre 2012. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 113 M€ courants. Mise à disposition du bien immobilier : 2014.
 
 <!-- tableau id=p123-t484 pages=123 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2010 › (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2010 (réalisé) | 2011 | 2012 | 2013 | 2014 | 2015 et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 0 | 0 | 40 | 0 | 0 | 0 | 40 |
 | + | 0 | 0 | 1 | 1 | 1 | 37 | 40 |
@@ -4030,7 +4030,7 @@ Le programme 216 « Conduite et pilotage des politiques de l’intérieur » sup
 <!-- tableau id=p124-t173 pages=124 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC › (2) |  |
+|  | AE LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (1) |  |  | CP LFI 2011 + reports 2010 vers 2011 + LFR 2011–1 + prévision de FDC (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 8 028 103 273 |  |  | 7 782 819 068 |  |
 |  | 1 533 937 332 |  |  | 1 288 653 127 |  |
@@ -4419,7 +4419,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES DE L’INTÉRIEUR
 <!-- tableau id=p135-t167 pages=135 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2012 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation › (y.c. FDC et ADP) | LFI 2011 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2012 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2012 après ventilation (y.c. FDC et ADP) | LFI 2011 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Ordre et sécurité publics | 3 077 461 538 | \+1 160 262 768 | \+123 795 398 | 4 361 519 704 | 4 272 270 814 |
 | Sécurité routière | 785 965 514 | \+310 038 493 | \+33 079 868 | 1 129 083 875 | 1 137 888 531 |

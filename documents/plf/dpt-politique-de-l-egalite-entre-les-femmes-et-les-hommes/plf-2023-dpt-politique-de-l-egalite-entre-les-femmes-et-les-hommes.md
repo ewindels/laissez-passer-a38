@@ -2644,7 +2644,7 @@ Le premier indicateur présenté ci-après dans le PAP du programme 150 est déc
 <!-- tableau id=p089-t652 pages=89 -->
 Indicateur 1.1 - Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur par sexe :
 
-|  | unité de mesure | périodicité de mesure | 2010 › réalisé | 2013 › réalisé | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé | 2019 › réalisé | 2020* › réalisé |
+|  | unité de mesure | périodicité de mesure | 2010 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020* réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble |  |  |  |  |  |  |  |  |  |  |  |
 | (hommes+ | % | annuelle | 43,3 | 47,7 | 48,5 | 49,2 | 50,4 |  |  |  |  |

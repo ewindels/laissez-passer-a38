@@ -359,7 +359,7 @@ L’écart de +121 % entre les dépenses complètes et les crédits LFI complets
 <!-- tableau id=p016-t212 pages=16 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 167 - Liens entre la Nation et son armée | 41 551 |  | \+103 707 | 145 258 | \+249,6 | 158 771 | -8,5 |
 | › 167_01 - Journée défense et citoyenneté | 18 850 |  | \+103 707 | 122 557 | \+550,2 | 135 320 | -9,4 |

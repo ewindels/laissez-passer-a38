@@ -363,7 +363,7 @@ Comme en 2015, environ 8% du montant des crédits disponibles ont été gelés p
 <!-- tableau id=p021-t318 pages=21 -->
 Tableau n° 5 :  Mise en réserve et levée de réserve par programme, en €
 
-|  | Taux de mise › en réserve | Montant › gelé |  | Levée de la › réserve | Réserve › résiduelle |
+|  | Taux de mise en réserve | Montant gelé |  | Levée de la réserve | Réserve résiduelle |
 | --- | --- | --- | --- | --- | --- |
 | P195 |  | 99 410 774 |  | 14/09/2016 25/11/2016 | 0 |
 | › | 8% |  |  |  |  |

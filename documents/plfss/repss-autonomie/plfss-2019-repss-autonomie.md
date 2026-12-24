@@ -2400,7 +2400,7 @@ Les montants des plans d’aide notifiés aux bénéficiaires de l’APA à domi
 <!-- tableau id=p065-t533 pages=65 -->
 Au  1er mars 2016, dans le cadre de la loi sur l’adaptation de la société au vieillissement (ASV), les montants maximum des plans d’aide ont été fortement revalorisés:
 
-| Plafonds | 2015 › (avant réforme) | 2016 | 2017 | 2018 |
+| Plafonds | 2015 (avant réforme) | 2016 | 2017 | 2018 |
 | --- | --- | --- | --- | --- |
 | GIR 1 | 1 312,67€ | 1 713,08€ | 1 714,79€ | 1 719,93€ |
 | › GIR 2 | 1 125,14€ | 1 375,54€ | 1 376,91€ | 1 381,04€ |

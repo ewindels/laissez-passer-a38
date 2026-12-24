@@ -4348,7 +4348,7 @@ MESURES CATÉGORIELLES
 EXPADON 2 est un projet qui vise à permettre la demande en ligne des certificats sanitaires ou phytosanitaires nécessaires à l’exportation afin, d’une part, d’en accélérer la délivrance et, d’autre part, de fiabiliser leur conformité avec les exigences des pays-tiers importateurs.
 
 <!-- tableau id=p124-t315 pages=124 -->
-| Année de lancement du projet › Financement › Zone fonctionnelle principale › COÛT ET DURÉE DU › Coût détaillé par nature | Année de lancement du projet › Zone fonctionnelle principale › PROJET › Coût détaillé par nature | 2013 › Programme 149 (FAM)/Programme 206 › Alimentation | Programme 149 (FAM)/Programme 206 › Alimentation | Programme 149 (FAM)/Programme 206 | Programme 149 (FAM)/Programme 206 |  |  |  |  | (en millions d'euros) | (en millions d'euros) |
+| Année de lancement du projet › Financement › Zone fonctionnelle principale › COÛT ET DURÉE DU Coût détaillé par nature | Année de lancement du projet › Zone fonctionnelle principale › PROJET › Coût détaillé par nature | 2013 › Programme 149 (FAM)/Programme 206 › Alimentation | Programme 149 (FAM)/Programme 206 › Alimentation | Programme 149 (FAM)/Programme 206 | Programme 149 (FAM)/Programme 206 |  |  |  |  | (en millions d'euros) | (en millions d'euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2021 et années précédentes |  | 2022 Exécution |  | 2023 Prévision |  | 2024 Prévision |  | 2025 et années suivantes |  | Total |  |
 | AE | CP | AE | CP | AE | CP | AE | CP | AE | CP | AE | CP |

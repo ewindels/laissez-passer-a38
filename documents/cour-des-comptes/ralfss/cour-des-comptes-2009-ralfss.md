@@ -694,7 +694,7 @@ Données issues des tableaux d’équilibre
 <!-- tableau id=p028-t226 pages=28 -->
 En M€
 
-|  | 2007 | Tableaux d'équilibre › réalisés › 2007 | Tableaux d'équilibre › réalisés › 2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 › en % | Tableau d'équilibre prévisionnel 2008 (LFSS 2009) | Ecart › réalisation / › prévision |
+|  | 2007 | Tableaux d'équilibre réalisés › 2007 | Tableaux d'équilibre réalisés › 2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 › en % | Tableau d'équilibre prévisionnel 2008 (LFSS 2009) | Ecart réalisation / prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Charges nettes |  | 10 630 | 10 530 | -100 | -0,9% | 10 593 | -63 |
 | Produits nets |  | 10 175 | 10 770 | 596 | 5,9% | 10 942 | -172 |
@@ -722,7 +722,7 @@ Données issues des tableaux d’équilibre
 <!-- tableau id=p029-t226 pages=29 -->
 En M€
 
-|  | Tableaux d'équilibre › réalisés › 2007 | Tableaux d'équilibre › réalisés › 2008 | Variation 2007/2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 › en % | Tableau d'équilibre › prévisionnel › (LFSS 2009) | Ecart › réalisation / › prévision24 |
+|  | Tableaux d'équilibre réalisés › 2007 | Tableaux d'équilibre réalisés › 2008 | Variation 2007/2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 › en % | Tableau d'équilibre prévisionnel (LFSS 2009) | Ecart réalisation / prévision24 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES NETTES | 90 302 | 95 105 |  | 4 803 | 5,3% | 95 559 | -454 |
 | › Prestations | 82 613 | 87 180 |  | 4 567 | 5,5% | 87 393 | -213 |
@@ -771,7 +771,7 @@ Données issues des tableaux d’équilibre
 <!-- tableau id=p031-t202 pages=31 -->
 En M€
 
-|  | Tableaux d’équilibre › réalisés › 2007 | Tableaux d’équilibre › réalisés › 2008 | Variation 2007/2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 | Variation 2007/2008 › en % | Tableau › d'équilibre › prévisionnel (LFSS 2009) | Ecart › réalisation / › prévision26 |
+|  | Tableaux d’équilibre réalisés › 2007 | Tableaux d’équilibre réalisés › 2008 | Variation 2007/2008 | Variation 2007/2008 › en valeur | Variation 2007/2008 | Variation 2007/2008 › en % | Tableau d'équilibre prévisionnel (LFSS 2009) | Ecart réalisation / prévision26 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES NETTES | 54 461 | 57 512 |  | 3 051 |  | 5,6% | 56 427 | 1 085 |
 | › Prestations | 42 231 | 44 224 |  | 1 993 |  | 4,7% | 43 471 | 753 |
@@ -808,7 +808,7 @@ Evolution des prestations légales
 <!-- tableau id=p032-t199 pages=32 -->
 En M€
 
-|  | Tableau d'équilibre 2007 | Tableau d'équilibre 2008 | en valeur | Variation 2007/2008 › en valeur | Variation 2007/2008 › en % |  | Tableau › d'équilibre › prévisionnel › (LFSS 2009) | Ecart réalisation /prévision | Ecart réalisation /prévision |
+|  | Tableau d'équilibre 2007 | Tableau d'équilibre 2008 | en valeur | Variation 2007/2008 › en valeur | Variation 2007/2008 › en % |  | Tableau d'équilibre prévisionnel (LFSS 2009) | Ecart réalisation /prévision | Ecart réalisation /prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prestations légales | 38 574 | 39 923 |  | 1 349 | 3,5% |  | 39 396 |  | 527 |
 | Allocations en faveur de la famille | 16 196 | 16 177 |  | -21 | -0,1% |  | 16 223 |  | -46 |
@@ -1560,7 +1560,7 @@ ONDAM 2008– Réalisations
 <!-- tableau id=p061-t460 pages=61 -->
 En Md€
 
-| Sous-objectifs | Réalisations |  | Taux d’évolution › 64 constatés |  | Ecart par rapport › à l’objectif |
+| Sous-objectifs | Réalisations |  | Taux d’évolution › 64 constatés |  | Ecart par rapport à l’objectif |
 | --- | --- | --- | --- | --- | --- |
 | Dépenses de soins de ville | 71,4 |  | 2,5 % |  | 0,8 |
 | Dépenses relatives aux établissements de santé tarifés à l’activité | 67,7 | 3,8 % |  | 0,1 |  |
@@ -2161,7 +2161,7 @@ Il y avait fin 2008 733 organismes de sécurité sociale contre 1 077 en 1998. L
 <!-- tableau id=p088-t202 pages=88 -->
 Les organismes de sécurité sociale en 2009
 
-|  |  |  | Organismes › de sécurité sociale › Fin 2007 | Organismes › de sécurité sociale › Fin 2008 | Organismes de › regroupement › Fin 2007 |  | Organismes de › regroupement › Fin 2008 | Organismes › conventionnés › Fin 2007 | Organismes › conventionnés › Fin 2008 |
+|  |  |  | Organismes de sécurité sociale › Fin 2007 | Organismes de sécurité sociale › Fin 2008 | Organismes de regroupement › Fin 2007 |  | Organismes de regroupement › Fin 2008 | Organismes conventionnés › Fin 2007 | Organismes conventionnés › Fin 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | UCANSS |  | 1 | 1 |  |  |  |  |  |
 |  | Têtes de réseau |  | 4 | 4 |  |  |  |  |  |
@@ -4356,7 +4356,7 @@ Ces multiples incertitudes conduisent l’ATIH à calculer plusieurs taux de cou
 <!-- tableau id=p185-t259 pages=185 -->
 Taux de couverture des charges par les tarifs en 2006
 
-|  | Etablissements ENCC | Etablissements ENCC › Secteur privé | Etablissements ENCC › Secteur public | Ensemble des › 179 établissements › Secteur public |
+|  | Etablissements ENCC | Etablissements ENCC › Secteur privé | Etablissements ENCC › Secteur public | Ensemble des 179 établissements › Secteur public |
 | --- | --- | --- | --- | --- |
 | Ratio 1 : Tarifs / Coûts (hors charges de structures) |  | 1,13 | 1,05 | 1,025 |
 | Ratio 2 : Tarifs / Coûts+charges de structures |  | 1,02 | 1,016 | 0,99 |
@@ -6891,7 +6891,7 @@ La dispersion du coût d’un trimestre selon la modalité d’acquisition
 <!-- tableau id=p294-t377 pages=294 -->
 En €
 
-| Dispositif › Période reconnue équivalente | 0 (1) | Coût d’un trimestre › pour l’assuré › 0 (1) |
+| Dispositif › Période reconnue équivalente | 0 (1) | Coût d’un trimestre pour l’assuré › 0 (1) |
 | --- | --- | --- |
 | Régularisation d’une période d’apprentissage antérieure à 1972 non-rémunérée |  | 159 |
 | Rachat « aide familial agricole » pour une durée d’affiliation au régime égale ou inférieure à 17,5 années |  | 297 |
@@ -7234,7 +7234,7 @@ d’assurance servis par les régimes de base
 <!-- tableau id=p309-t323 pages=309 -->
 En M€
 
-| Dispositif |  | Financement › externe au régime | Contribution › versée | Estimation du › coût |
+| Dispositif |  | Financement externe au régime | Contribution versée | Estimation du coût |
 | --- | --- | --- | --- | --- |
 | Chômage indemnisé | FSV |  | 5 700 |  |
 | Chômage non-indemnisé | FSV |  | 1 100 |  |
@@ -7925,7 +7925,7 @@ Pension moyenne du régime général en fonction du nombre d’années
 <!-- tableau id=p341-t432 pages=341 -->
 d’AVPF (champ : flux de monopensionnées 2020)
 
-|  | Monopensionnées › Nombre d'années › d'AVPF | Effectifs | Part dans les effectifs | Pension moyenne mensuelle | Durée d’assurance flux 2020 (chiffres du flux 2005) | Durée AVPF (trimestres) | Durée MDA (trimestres) | Age de départ |
+|  | Monopensionnées › Nombre d'années d'AVPF | Effectifs | Part dans les effectifs | Pension moyenne mensuelle | Durée d’assurance flux 2020 (chiffres du flux 2005) | Durée AVPF (trimestres) | Durée MDA (trimestres) | Age de départ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 0 | 88 794 | 41 % | 571 € | 123 (133) | 0 | 12 | 62,3 |
 |  | 0-3 ans | 40 624 | 19 % | 559 € | 131 (130) | 8 | 17 | 62,1 |

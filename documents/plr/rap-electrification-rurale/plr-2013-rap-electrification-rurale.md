@@ -125,7 +125,7 @@ b) Les frais liés à la gestion de ces aides.
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
-| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Électrification rurale | Prévision LFI |  | 369 600 000 | 369 600 000 |  |
 | + | Exécution |  | 401 785 074 | 346 352 133 |  |
@@ -399,7 +399,7 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 <!-- tableau id=p022-t255 pages=22 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides pour l’électrification rurale | Prévision LFI 2012 |  | 367 600 000 | 367 600 000 | 367 600 000 |
 | + |  | Consommation 2012 | -485 254 | 697 034 283 |  | 696 549 029 |
@@ -414,7 +414,7 @@ Sur l’ensemble de ces deux indicateurs, après une année de plein exercice de
 <!-- tableau id=p022-t418 pages=22 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides pour l’électrification rurale | Prévision LFI 2012 |  | 367 600 000 | 367 600 000 | 367 600 000 |
 | + |  | Consommation 2012 | -486 133 | 239 317 594 |  | 238 831 461 |
@@ -884,7 +884,7 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 <!-- tableau id=p036-t254 pages=36 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2013 |  |  |  |
 | Consommation 2013 |  |  |  |
@@ -912,7 +912,7 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 <!-- tableau id=p036-t528 pages=36 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2013 |  |  |  |
 | Consommation 2013 |  |  |  |
@@ -945,7 +945,7 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 <!-- tableau id=p037-t255 pages=37 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -960,7 +960,7 @@ La mesure de cet indicateur est basée sur l’enveloppe prévisionnelle qui est
 <!-- tableau id=p037-t441 pages=37 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |

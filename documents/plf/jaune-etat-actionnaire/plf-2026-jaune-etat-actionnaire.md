@@ -4266,7 +4266,7 @@ Le trafic 2024 d’ATMB a été affecté par la fermeture du tunnel et la fermet
 ### Annexe 3 Rémunérations 2024 des dirigeants des entreprises cotées
 
 <!-- tableau id=p131-t260 pages=131-132 -->
-| Entreprise | Rémuné- › ration fixe › annuelle › au titre de › l'exercice 2024 | Rémunération variable › au titre de l'exercice 2024 › Montant maximal | Rémunération variable › au titre de l'exercice 2024 › Montant attribué | Rémunération variable › au titre de l'exercice 2024 › Critères d'attri-bution | Rémunéra- › tion excep- › tionnelle › au titre › de 2024 | Indem- › nité de › départ | Clause › de non › concur- › rence | Régime › de re- › traite › supplé- › mentaire | Montant › attribué › d'actions › de perfor- › mance au cours de l'exercice 2024 | Rémuné- › rations › Adminis- › trateurs › au titre de l'exer-cice 2024 |
+| Entreprise | Rémuné-ration fixe annuelle au titre de l'exercice 2024 | Rémunération variable au titre de l'exercice 2024 › Montant maximal | Rémunération variable au titre de l'exercice 2024 › Montant attribué | Rémunération variable au titre de l'exercice 2024 › Critères d'attri-bution | Rémunéra-tion excep-tionnelle au titre de 2024 | Indem-nité de départ | Clause de non concur-rence | Régime de re-traite supplé-mentaire | Montant attribué d'actions de perfor-mance au cours de l'exercice 2024 | Rémuné-rations › Adminis-trateurs au titre de l'exer-cice 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AÉROPORTS DE PARIS | (ADP) |  |  |  |  |  |  |  |  |  |
 | Augustin de |  |  |  | Objectifs |  |  |  |  |  |  |
@@ -4386,7 +4386,7 @@ Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en
 ### Annexe 5 Principales opérations conduites par l’APE depuis 2015
 
 <!-- tableau id=p135-t260 pages=135-139 -->
-| 2015 | Cessions par l’État › – offre réservée aux salariés de GDF SUEZ pour 26,6 M€ › (février) › – 3,96 % de Safran pour 1 033 M€ (mars) › – 49,99 % du capital de l’aéroport de Toulouse Blagnac pour | Principales augmentations de capital, souscriptions à des instruments de quasi fonds propres et prises de participations › – 50 % de Lyon Turin Ferroviaire pour 434 K€ (février) › – 4,73 % de Renault et 1,7 % d’Air France-KLM pour 1 254 M€ › (avril et mai) › – souscription au capital de SLI pour 750 M€ et 2 libérations pour |
+| 2015 | Cessions par l’État › – offre réservée aux salariés de GDF SUEZ pour 26,6 M€ (février) › – 3,96 % de Safran pour 1 033 M€ (mars) › – 49,99 % du capital de l’aéroport de Toulouse Blagnac pour | Principales augmentations de capital, souscriptions à des instruments de quasi fonds propres et prises de participations › – 50 % de Lyon Turin Ferroviaire pour 434 K€ (février) › – 4,73 % de Renault et 1,7 % d’Air France-KLM pour 1 254 M€ (avril et mai) › – souscription au capital de SLI pour 750 M€ et 2 libérations pour |
 | --- | --- | --- |
 |  | 308 M€ (avril) | 7,11 M€ |
 |  | – 0,48 % de GDF SUEZ sur le marché pour 206 M€ (juillet août) | – augmentation de capital du LFB pour 230 M€ avec une première |

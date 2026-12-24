@@ -3597,7 +3597,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p089-t706 pages=89 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 03 - Recherche et exploitation du renseignement intéressant la sécurité de la France | 743 417 |  | \+35 614 | 779 031 | \+4,8 % |
 | 07 - Prospective de défense | 1 117 307 |  | \+123 491 | 1 240 798 | \+11,1 % |
@@ -3615,7 +3615,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p090-t262 pages=90 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 03 - Recherche et exploitation du renseignement intéressant la sécurité de la France | 747 876 |  | \+36 551 | 784 427 | \+4,9 % |
 | 07 - Prospective de défense | 999 222 |  | \+111 848 | 1 111 070 | \+11,2 % |
@@ -5645,7 +5645,7 @@ La rubrique « autres prestations sociales » comprend les éléments suivants :
 <!-- tableau id=p140-t159 pages=140 -->
 AU TITRE DES EXERCICES ANTÉRIEURS À 2014 ET AU TITRE DE 2014 – PÉRIMÈTRE HORS T2
 
-| OS | AE (en M€) › Prévision LFI › (1) | AE (en M€) › Prévision ADP/FDC du PAP › (2) | AE (en M€) › Affectation sur TF › (3) | AE (en M€) › Engagement hors TF › (4) | AE (en M€) › Ecart Consommation / prévision LFI › (5) = (4) + (3) - (2) - (1) | CP (en M€) › Prévision LFI › (6) | CP (en M€) › Prévision ADP/FDC du PAP › (7) | CP (en M€) › Consommation › (8) | CP (en M€) › Ecart Consommation / prévision LFI › (9) = (8) - (7)-(6) |
+| OS | AE (en M€) › Prévision LFI (1) | AE (en M€) › Prévision ADP/FDC du PAP (2) | AE (en M€) › Affectation sur TF (3) | AE (en M€) › Engagement hors TF (4) | AE (en M€) › Ecart Consommation / prévision LFI (5) = (4) + (3) - (2) - (1) | CP (en M€) › Prévision LFI (6) | CP (en M€) › Prévision ADP/FDC du PAP (7) | CP (en M€) › Consommation (8) | CP (en M€) › Ecart Consommation / prévision LFI (9) = (8) - (7)-(6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activités opérationnelles | 1 210,09 | 22,25 | 0,00 | 1 339,50 | 107,16 | 1 119,09 | 22,25 | 1 342,19 | 200,86 |
 | EPP | 174,26 | 2,30 | 0,00 | 239,09 | 62,54 | 171,59 | 2,30 | 215,21 | 41,33 |
@@ -8144,7 +8144,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p211-t159 pages=211 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Planification des moyens et conduite des opérations | 1 579 743 | \+147 810 | \+163 222 | 1 890 774 | \+19,7 % |
 | 02 - Préparation des forces terrestres | 7 539 074 | \+1 447 524 | \+1 308 283 | 10 294 881 | \+36,6 % |
@@ -8163,7 +8163,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p211-t439 pages=211 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Planification des moyens et conduite des opérations | 1 532 220 | \+158 825 | \+160 926 | 1 851 971 | \+20,9 % |
 | 02 - Préparation des forces terrestres | 7 697 225 | \+1 525 767 | \+1 280 217 | 10 503 209 | \+36,5 % |
@@ -11465,7 +11465,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p291-t652 pages=291 -->
 4.1 - Calendrier
 
-| Opérations › SCORPION ETAPE 1 | Évènements › expression initiale du besoin EMAT › dossier d’orientation infrastructure › accueil des 3 premiers VBMR › accueil des 89 premiers VBMR en unités de combat | Dates › Novembre 2011 › Février 2013 › 2018 › 2019 | Références initiales › 2011 › 2012 › 2016 |
+| Opérations › SCORPION ETAPE 1 | Évènements expression initiale du besoin EMAT dossier d’orientation infrastructure accueil des 3 premiers VBMR accueil des 89 premiers VBMR en unités de combat | Dates › Novembre 2011 › Février 2013 › 2018 › 2019 | Références initiales › 2011 › 2012 › 2016 |
 | --- | --- | --- | --- |
 |  | Dossier de lancement de la réalisation | 2015 | - |
 <!-- /tableau -->
@@ -13698,7 +13698,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p345-t159 pages=345 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 04 - Politique immobilière | 1 238 366 | -268 277 | -970 090 | 0 | -100 % |
 | 05 - Systèmes d'information, d'administration et de gestion | 132 191 | -49 016 | -83 174 | 0 | -100 % |
@@ -13716,7 +13716,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p345-t439 pages=345 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 04 - Politique immobilière | 1 252 483 | -275 471 | -977 012 | 0 | -100 % |
 | 05 - Systèmes d'information, d'administration et de gestion | 118 866 | -44 076 | -74 791 | 0 | -100 % |
@@ -15737,7 +15737,7 @@ AUTORISATIONS D'ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2014
 <!-- tableau id=p393-t354 pages=393 -->
 Ce tableau, réalisé sur le périmètre du seul programme 146, présente les écarts en AE et en CP entre les prévisions (LFI + prévision FDC/ADP du PAP 2014) et les données d'exécution :
 
-| OS | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) -(2) |
+| OS | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dissuasion (DIS) | 2 415 487 104,00 | 0,00 | 2 167 921 467,92 | 1 225 572 257,64 | 978 006 621,56 | 1 900 743 819,00 | 0,00 | 1 595 275 064,04 | -305 468 754,96 |
 | Total | 2 415 487 104,00 | 0,00 | 2 167 921 467,92 | 1 225 572 257,64 | 978 006 621,56 | 1 900 743 819,00 | 0,00 | 1 595 275 064,04 | -305 468 754,96 |
@@ -16419,7 +16419,7 @@ AUTORISATIONS D'ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2014
 <!-- tableau id=p407-t466 pages=407 -->
 Ce tableau, réalisé sur le périmètre du seul programme 146, présente les écarts en AE et en CP entre les prévisions (LFI + prévision FDC/ADP du PAP 2014) et les données d’exécution :
 
-| OS | AE › Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Affectation sur TF › (3) | Engagement hors TF › (4) | Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Consommation › (3) | Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| OS | AE › Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Affectation sur TF (3) | Engagement hors TF (4) | Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommation (3) | Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres opérations d'armement (AOA) | 348 805 813,00 | 37 573 312,27 | 0,00 | 399 570 990,33 | 13 191 865,06 | 358 479 422,00 | 37 573 312,27 | 425 031 128,99 | 28 978 394,72 |
 | Programmes à effet majeur (PEM) 1 | 248 460 000,00 | 750 000,00 | 788 953 785,56 | 0,00 | -460 256 214,44 | 917 479 505,00 | 750 000,00 | 746 139 280,82 | -172 090 224,18 |
@@ -18362,7 +18362,7 @@ AUTORISATIONS D'ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2014
 <!-- tableau id=p445-t296 pages=445 -->
 Ce tableau, réalisé sur le périmètre du seul programme 146, présente les écarts en AE et en CP entre les prévisions (LFI + prévision FDC/ADP du PAP 2014) et les données d'exécution :
 
-| OS | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| OS | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres opérations d'armement (AOA) | 105 882 589,00 | 520 000,00 | 0,00 | 94 318 893,82 | -12 083 695,18 | 93 499 209,00 | 520 000,00 | 78 692 751,83 | -15 326 457,17 |
 | Programmes à effet majeur (PEM) | 1 597 369 159,00 | 0,00 | 757 689 395,69 | 137 027 104,11 | -702 652 659,20 | 832 100 757,00 | 0,00 | 719 242 269,27 | -112 858 487,73 |
@@ -18591,7 +18591,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 <!-- tableau id=p449-t430 pages=449 -->
 4.1 – Calendrier
 
-| Opération › TLRA | Événements › Mise en service du 1er appareil › Mise en service du 2ème appareil | PLF › juillet 2006 › janvier 2007 | PLR › juillet 2006 › janvier 2007 | Ecart en mois |
+| Opération › TLRA | Événements › Mise en service du 1er appareil › Mise en service du 2ème appareil | PLF juillet 2006 janvier 2007 | PLR juillet 2006 janvier 2007 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Acquisition des 2 appareils | mars 2014 | avril 2014 | 1 |
 |  | Livraison des 2 appareils | 2015 | juin 2015 |  |
@@ -18949,7 +18949,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 <!-- tableau id=p456-t166 pages=456 -->
 4.1 - Calendrier
 
-| Opération › SPRAT | Événements › Lancement de la réalisation › Première livraison SPRAT | PLF › juillet 2003 › janvier 2011 | PLR › juillet 2003 › janvier 2011 | Ecart en mois |
+| Opération › SPRAT | Événements › Lancement de la réalisation › Première livraison SPRAT | PLF juillet 2003 janvier 2011 | PLR juillet 2003 janvier 2011 | Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Dernière livraison SPRAT | août 2013 | septembre 2013 | \+1 |
 | › PVP | Première livraison | mars 2008 | mars 2008 |  |
@@ -19306,7 +19306,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES - LIVRAISONS
 <!-- tableau id=p462-t318 pages=462 -->
 4.1 - Calendrier
 
-| Opération › MRTT Lancement de la réalisation 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR | Événements › MRTT Lancement de la réalisation 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR | Événements › MRTT Lancement de la réalisation 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR › PLF | septembre 2014 Avant 2013 2013 | PLF › septembre 2014 Avant 2013 2013 | PLR › octobre 2014 2014 › Non défini | Ecart en mois › Après 2014 › Non défini | Ecart en mois › 1 mois Cible totale › Non défini |
+| Opération › MRTT Lancement de la réalisation 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR | Événements › MRTT Lancement de la réalisation 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR | Événements › MRTT Lancement de la réalisation 4.2 - Echéancier commandes-livraisons Opérations C/L PLF/PLR › PLF | septembre 2014 Avant 2013 2013 | PLF septembre 2014 Avant 2013 2013 | PLR octobre 2014 2014 › Non défini | Ecart en mois › Après 2014 › Non défini | Ecart en mois › 1 mois Cible totale › Non défini |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Commandes | PLR |  |  | 1 | 11 | 12 |
 | › MRTT |  | PLF |  |  | Non défini | Non défini | Non défini |
@@ -19364,7 +19364,7 @@ AUTORISATIONS D'ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2014
 <!-- tableau id=p463-t414 pages=463 -->
 Ce tableau, réalisé sur le périmètre du seul programme 146, présente les écarts en AE et en CP entre les prévisions (LFI + prévision FDC/ADP du PAP 2014) et les données d'exécution :
 
-| OS | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) -(2) |
+| OS | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) -(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres opérations d'armement (AOA) | 514 542 140,00 | 300 000,00 | 0,00 | 548 237 227,99 | 33 395 087,99 | 649 690 123,00 | 300 000,00 | 519 878 573,75 | -130 111 549,25 |
 | Programmes à effet majeur (PEM) | 3 354 099 176,00 | 0,00 | 3 327 248 289,84 | 0,00 | -26 850 886,16 | 3 045 648 786,00 | 0,00 | 3 378 753 507,25 | 333 104 721,25 |
@@ -21337,7 +21337,7 @@ AUTORISATIONS D'ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2014 (EN €) :
 <!-- tableau id=p499-t306 pages=499 -->
 Ce tableau, réalisé sur le périmètre du seul programme 146, présente les écarts en AE et en CP entre les prévisions (LFI + prévision FDC/ADP du PAP 2014) et les données d'exécution :
 
-| OS | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | Ecart Utilisation / Prévision LFI › (5) = (3) + (4) -(1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| OS | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | Ecart Utilisation / Prévision LFI (5) = (3) + (4) -(1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres opérations d'armement (AOA) | 142 964 500,00 | 6 198 000,00 | 0,00 | 114 334 599,33 | -34 827 900,67 | 152 147 587,00 | 6 198 000,00 | 101 738 477,46 | -56 607 109,54 |
 | Programmes à effet majeur (PEM) | 310 600 000,00 | 0,00 | 56 938 886,64 | 0,00 | -253 661 113,36 | 184 626 080,00 | 0,00 | 171 203 554,03 | -13 422 525,97 |
@@ -22016,7 +22016,7 @@ AUTORISATIONS D'ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2014
 <!-- tableau id=p511-t313 pages=511 -->
 Ce tableau, réalisé sur le périmètre du seul programme 146, présente les écarts en AE et en CP entre les prévisions (LFI + prévision FDC/ADP du PAP 2014) et les données d'exécution :
 
-| OS | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| OS | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Activités opérationnelles (AOP) | 16 668 516,00 | 150 000,00 | 0,00 | 16 777 147,03 | -41 368,97 | 16 799 399,00 | 150 000,00 | 16 002 914,92 | -946 484,08 |
 | Dépenses hors dotation budgétaire (DHDB) | 0,00 | 10 237 130,00 | 0,00 | 10 672 417,03 | 435 287,03 | 0,00 | 10 237 130,00 | 8 623 242,33 | -1 613 887,67 |
@@ -22600,7 +22600,7 @@ AUTORISATIONS D'ENGAGEMENTS ET CREDITS DE PAIEMENT ANNEE 2014
 <!-- tableau id=p523-t300 pages=523 -->
 Ce tableau, réalisé sur le périmètre du seul programme 146, présente les écarts en AE et en CP entre les prévisions (LFI + prévision FDC/ADP du PAP 2014) et les données d'exécution :
 
-| OS | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| OS | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses hors dotation budgétaire (DHDB) | 0,00 | 0,00 | 17 621 125,36 | 0,00 | 17 621 125,36 | 0,00 | 0,00 | 10 081 877,02 | 10 081 877,02 |
 | Total | 0,00 | 0,00 | 17 621 125,36 | 0,00 | 17 621 125,36 | 0,00 | 0,00 | 10 081 877,02 | 10 081 877,02 |
@@ -22715,7 +22715,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p527-t159 pages=527 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 06 - Dissuasion | 1 900 744 | \+268 942 | \+21 038 | 2 190 724 | \+15,3 % |
 | 07 - Commandement et maîtrise de l'information | 1 314 282 | \+196 954 | \+16 371 | 1 527 607 | \+16,2 % |
@@ -22734,7 +22734,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p527-t452 pages=527 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 06 - Dissuasion | 1 382 356 | \+217 316 | \+19 538 | 1 619 210 | \+17,1 % |
 | 07 - Commandement et maîtrise de l'information | 1 151 980 | \+190 510 | \+18 408 | 1 360 897 | \+18,1 % |

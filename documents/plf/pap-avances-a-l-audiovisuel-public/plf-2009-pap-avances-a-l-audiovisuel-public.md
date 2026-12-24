@@ -1277,7 +1277,7 @@ Précisions méthodologiques : somme du budget permanent et du budget renfort et
 <!-- tableau id=p051-t173 pages=51 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 223 333 540 |  |  | 223 333 540 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -1845,7 +1845,7 @@ Précisions méthodologiques : les ressources propres, constituées des ressourc
 <!-- tableau id=p072-t173 pages=72 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 539 455 560 |  |  | 539 455 560 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -2047,7 +2047,7 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- tableau id=p079-t254 pages=79 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’Audiovisuel Extérieur de la | 65 288 200 |  |
 |  | France (libellé modifié) |  |  |
@@ -2059,7 +2059,7 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- tableau id=p079-t395 pages=79 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’Audiovisuel Extérieur de la | 65 288 200 |  |
 |  | France (libellé modifié) |  |  |
@@ -2238,7 +2238,7 @@ Le nouveau plan stratégique de la chaîne sera soumis à la conférence des min
 <!-- tableau id=p088-t173 pages=88 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 58 717 000 |  |  | 58 717 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -2754,7 +2754,7 @@ Précisions méthodologiques : recettes commerciales rapportées aux recettes to
 <!-- tableau id=p107-t173 pages=107 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 83 313 600 |  |  | 83 313 600 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -2912,7 +2912,7 @@ L’article 99 de la loi n° 86-1067 du 30 septembre 1986 relative à la libert�
 <!-- tableau id=p113-t254 pages=113 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Passage à la télévision tout numérique (nouveau) | 15 000 000 |  |
 | Totaux |  | 15 000 000 |  |
@@ -2923,7 +2923,7 @@ L’article 99 de la loi n° 86-1067 du 30 septembre 1986 relative à la libert�
 <!-- tableau id=p113-t387 pages=113 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- |
 | 01 | Passage à la télévision tout numérique (nouveau) | 15 000 000 |  |
 | Totaux |  | 15 000 000 |  |
@@ -3069,7 +3069,7 @@ Précisions méthodologiques : L’information de la population est recueillie g
 <!-- tableau id=p121-t173 pages=121 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 › (3) | AE LFI 2008 + reports 2007 vers 2008 › (1) › AE demandées pour 2009 › (4) | CP demandés sur AE antérieures à 2009 * › (5) | CP demandés sur AE nouvelles en 2009 › (6) | CP LFI 2008 + reports 2007 vers 2008 › (2) › Total des CP demandés pour 2009 › (7) = (5) + (6) | Prévision du solde des engagements non couverts par des CP au 31/12/2009 › (8) |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2007 (3) | AE LFI 2008 + reports 2007 vers 2008 (1) › AE demandées pour 2009 (4) | CP demandés sur AE antérieures à 2009 * (5) | CP demandés sur AE nouvelles en 2009 (6) | CP LFI 2008 + reports 2007 vers 2008 (2) › Total des CP demandés pour 2009 (7) = (5) + (6) | Prévision du solde des engagements non couverts par des CP au 31/12/2009 (8) |
 | --- | --- | --- | --- | --- | --- |
 |  | 15 000 000 | 0 | 15 000 000 | 15 000 000 | 0 |
 |  |  |  |  |  | Estimation des CP 2010 sur engagements non couverts au 31/12/2009 |

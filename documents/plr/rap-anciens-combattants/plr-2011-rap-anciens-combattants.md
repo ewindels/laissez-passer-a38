@@ -412,7 +412,7 @@ Après une phase d’expérimentation, ce projet, dont les résultats sont encor
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée défense et citoyenneté (libellé modifié) | Prévision LFI 2010 | 119 676 401 | 20 625 685 | 34 693 | 45 000 | 140 381 779 | 140 383 779 |
 | + |  | Consommation 2010 | 106 672 729 | 12 434 965 | -15 000 | 46 989 |  | 119 139 683 |
@@ -427,7 +427,7 @@ Après une phase d’expérimentation, ce projet, dont les résultats sont encor
 <!-- tableau id=p019-t418 pages=19 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée défense et citoyenneté (libellé modifié) | Prévision LFI 2010 | 119 676 401 | 25 576 445 | 34 693 | 45 000 | 145 332 539 | 145 334 539 |
 | + |  | Consommation 2010 | 106 672 729 | 20 722 771 | 0 | 46 683 |  | 127 442 183 |
@@ -593,7 +593,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p024-t236 pages=24 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Journée défense et citoyenneté (libellé modifié) | 110 723 328 | 120 053 226 | 149 941 084 | 119 365 097 | 145 532 230 |
 | 02 | Politique de mémoire | 12 661 986 | 12 603 045 | 12 687 562 | 12 782 260 | 12 862 972 |
@@ -747,7 +747,7 @@ Les attributions de produits rattachées (0,07 M€ en AE et en CP) corresponden
 La réserve de précaution sur le titre 2 a fait l'objet d'une levée globale en fin de gestion pour couvrir les dépenses de personnel. La réserve sur les autres titres a été diminuée de 0,097 M€ (en AE et en CP) dans le cadre des annulations de la LFR du 19 septembre 2011. La réserve résiduelle a été levée en fin de gestion. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p029-t407 pages=29 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart › à la LFI › 2011 | Emplois (ETPT) › Effet des › mesures de › décentralisation, › transferts et des | Emplois (ETPT) › Évolution des › effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI › 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (après transferts) | corrections techniques |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | 5 - 4 - (2 - 1) - 6 |  |
@@ -779,7 +779,7 @@ La réserve de précaution sur le titre 2 a fait l'objet d'une levée globale en
 <!-- tableau id=p030-t137 pages=30 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 14 | 3 | 6,6 | 15 | 6 | 8 | 6,8 | 3 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 19 | 7 | 6,8 | 42 | 13 | 14 | 7,6 | 41 |
@@ -830,7 +830,7 @@ Toutes les données sur les flux sont issues des systèmes d'information des res
 <!-- tableau id=p031-t450 pages=31 -->
 1 - Réalisation de sorties en 2011
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2011 | Sorties définitives (1) › Total des sorties › définitives › RAP 2011 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2011 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › RAP 2011 | Total › PAP 2011 | Total › RAP 2011 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2011 | Sorties définitives (1) › Total des sorties définitives › RAP 2011 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2011 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › RAP 2011 | Total › PAP 2011 | Total › RAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 51 | 108 | 34 | 74 | 66 ,7 % | 68,5% | 193 | 146 | 244 | 254 |
 | › Catégorie A | 2 | 5 | 1 | 3 | 50,0 % | 60,0% | 6 | 9 | 8 | 14 |
@@ -861,7 +861,7 @@ Pour le personnel civil : Les volumes de départs à la retraite sont exprimés 
 <!-- tableau id=p032-t220 pages=32 -->
 2 - Réalisation d’entrées en 2011
 
-| Personnes physiques | Recrutements › PAP 2011 | Recrutements › RAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › RAP 2011 | Autres entrées (1) › Dont changement de › programmes › PAP 2011 | Autres entrées (1) › Dont changement de › programmes › RAP 2011 | Total › PAP 2011 | Total › RAP 2011 |
+| Personnes physiques | Recrutements › PAP 2011 | Recrutements › RAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › RAP 2011 | Autres entrées (1) › Dont changement de programmes › PAP 2011 | Autres entrées (1) › Dont changement de programmes › RAP 2011 | Total › PAP 2011 | Total › RAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 33 | 85 | 59 | 125 | 32 | 83 | 92 | 210 |
 | › Catégorie A | 1 | 6 | 1 | 9 | 0 | 8 | 2 | 15 |
@@ -1008,7 +1008,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p035-t564 pages=35 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2010 retraitée | 69,5 |
 | › Exécution 2010 hors CAS Pensions | 72,2 |
@@ -1657,7 +1657,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p049-t259 pages=49 -->
-| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2011 › après › ventilation interne | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2011 après ventilation interne | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Journée défense et citoyenneté (libellé modifié) | 120 053 226 | 0 | 120 053 226 | -2 507 429 | -7 388 957 |
 | Politique de mémoire | 12 603 045 | 0 | 12 603 045 | \+780 678 | \+1 660 165 |
@@ -1669,7 +1669,7 @@ Modalités de déversement
 Le programme « Lien entre la nation et son armée » est constitué de deux actions de politique publique et par conséquent aucune ventilation interne au programme n’existe : égalité entre l’exécution en dépenses directes et dépenses après ventilation interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p049-t430 pages=49 -->
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Journée défense et citoyenneté (libellé modifié) | 120 053 226 | \+29 887 858 | 149 941 084 | -6 158 386 | \+3 862 293 |
 | Politique de mémoire | 12 603 045 | \+84 517 | 12 687 562 | \+759 020 | -47 932 310 |
@@ -2224,7 +2224,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p066-t342 pages=66-67 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2010 | Chiffrage › initial › pour 2011 | Chiffrage › actualisé › pour 2011 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2010 | Chiffrage › initial pour 2011 | Chiffrage › actualisé pour 2011 |
 | --- | --- | --- | --- | --- |
 | 110103 | Demi-part supplémentaire pour les contribuables (et leurs veuves) de plus de 75 ans titulaires de la carte du combattant | 220 | 195 | 230 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2282,7 +2282,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p068-t236 pages=68 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Administration de la dette viagère | 2 489 573 913 | 2 489 573 913 | 2 507 654 483 | 2 489 573 913 | 2 507 390 507 |
 | 02 | Gestion des droits liés aux pensions militaires d’invalidité | 174 207 927 | 174 268 599 | 174 477 884 | 174 266 459 | 174 471 122 |
@@ -2560,7 +2560,7 @@ Les attributions de produits rattachées (0,05 M€ en AE et en CP) corresponden
 La réserve de précaution sur le titre 2 a fait l'objet d'une levée globale en fin de gestion pour couvrir les dépenses de personnel. La réserve sur les autres titres a été diminuée de 11,6 M€ en AE et en CP dans le cadre des annulations de la LFR du 19 septembre 2011. La réserve résiduelle a été levée en fin de gestion. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p075-t631 pages=75 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart › à la LFI › 2011 | Emplois (ETPT) › Effet des › mesures de › décentralisation, › transferts et des | Emplois (ETPT) › Évolution des › effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI › 2011 | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI › 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (après transferts) | corrections techniques |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | 5 - 4 - (2 - 1) - 6 |  |
@@ -2588,7 +2588,7 @@ La réserve de précaution sur le titre 2 a fait l'objet d'une levée globale en
 <!-- tableau id=p076-t261 pages=76 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 66 | 6 | 9,2 | 0 | 0 | 0 | 6,4 | -47 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 87 | 16 | 8,2 | 0 | 0 | 0 | 5,6 | -52 |
@@ -2633,7 +2633,7 @@ Toutes les données sur les flux sont issues des systèmes d'information des res
 <!-- tableau id=p077-t432 pages=77 -->
 Réalisation de sorties en 2011
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2011 | Sorties définitives (1) › Total des sorties › définitives › RAP 2011 | Sorties définitives (1) › dont départs › en retraite › PAP 2011 | Sorties définitives (1) › dont départs › en retraite › RAP 2011 | Sorties définitives (1) › dont % de départs en retraite) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite) › RAP 2011 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › RAP 2011 | Total › PAP 2011 | Total › RAP 2011 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2011 | Sorties définitives (1) › Total des sorties définitives › RAP 2011 | Sorties définitives (1) › dont départs en retraite › PAP 2011 | Sorties définitives (1) › dont départs en retraite › RAP 2011 | Sorties définitives (1) › dont % de départs en retraite) › PAP 2011 | Sorties définitives (1) › dont % de départs en retraite) › RAP 2011 | Autres sorties (2) › PAP 2011 | Autres sorties (2) › RAP 2011 | Total › PAP 2011 | Total › RAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A |  |  |  |  |  |  |  |  |  |  |
 |  | 14 | 11 | 11 | 6 | 78,6% | 54,5% | 58 | 55 | 72 | 66 |
@@ -2657,7 +2657,7 @@ Réalisation de sorties en 2011
 <!-- tableau id=p078-t139 pages=78 -->
 Réalisation d’entrées en 2011
 
-| Personnes physiques | Recrutements › PAP 2011 | Recrutements › RAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › RAP 2011 | Autres entrées (1) › Dont changement de › programmes › PAP 2011 | Autres entrées (1) › Dont changement de › programmes › RAP 2011 | Total › PAP 2011 | Total › RAP 2011 |
+| Personnes physiques | Recrutements › PAP 2011 | Recrutements › RAP 2011 | Autres entrées (1) › Total des autres entrées › PAP 2011 | Autres entrées (1) › Total des autres entrées › RAP 2011 | Autres entrées (1) › Dont changement de programmes › PAP 2011 | Autres entrées (1) › Dont changement de programmes › RAP 2011 | Total › PAP 2011 | Total › RAP 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Catégorie B | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -2774,7 +2774,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p081-t137 pages=81 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2010 retraitée | 15,6 |
 | › | Exécution 2010 hors CAS Pensions | 23,6 |
@@ -3804,7 +3804,7 @@ Les crédits de titre 6 correspondent à l’abondement par l’État de l’act
 <!-- tableau id=p100-t461 pages=100 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 (3) › ETPT › rémunérés › par ce › programme | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2011 › ETPT › rémunérés › par ce › programme | Réalisation 2011 › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2010 (1) › ETPT rémunérés par ce programme | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2010 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 (3) › ETPT rémunérés par ce programme | Prévision 2011 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2011 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2011 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2011 › ETPT rémunérés par ce programme | Réalisation 2011 › ETP rémunérés par les opérateurs › sous | Réalisation 2011 › ETP rémunérés par les opérateurs › hors | Réalisation 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -4100,7 +4100,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p107-t272 pages=107 -->
-| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2011 › après › ventilation interne | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2011 après ventilation interne | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Administration de la dette viagère | 2 489 573 913 | \+13 735 975 | 2 503 309 888 | -12 611 940 | -92 046 432 |
 | Gestion des droits liés aux pensions militaires d’invalidité | 174 268 599 | 0 | 174 268 599 | -24 404 249 | -56 370 312 |
@@ -4133,7 +4133,7 @@ Dans le cadre de la révision générale des politiques publiques (RGPP), les ac
 <!-- tableau id=p108-t143 pages=108 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart à la prévision 2011 | Écart à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Administration de la dette viagère | 2 503 309 888 | \+4 344 595 | 2 507 654 483 | -12 718 176 | -92 356 749 |
 | Gestion des droits liés aux pensions militaires d’invalidité | 174 268 599 | \+209 285 | 174 477 884 | -24 440 351 | -58 079 161 |
@@ -4261,7 +4261,7 @@ du 13 juillet 2000) ;
 <!-- tableau id=p113-t254 pages=113 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2011 | 2 001 165 | 1 290 653 | 60 947 321 | 64 239 139 | 64 239 139 |
 | + |  | Consommation 2011 | 1 567 674 | 153 804 | 52 800 000 | 54 521 478 |  |
@@ -4279,7 +4279,7 @@ du 13 juillet 2000) ;
 <!-- tableau id=p113-t483 pages=113 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2011 | 2 001 165 | 606 632 | 60 947 321 | 63 555 118 | 63 555 118 |
 | + |  | Consommation 2011 | 1 567 674 | 312 259 | 52 800 000 | 54 679 933 |  |
@@ -4302,7 +4302,7 @@ du 13 juillet 2000) ;
 <!-- tableau id=p114-t255 pages=114 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2010 | 2 050 000 | 300 000 | 49 444 237 | 51 794 237 | 51 794 237 |
 | + |  | Consommation 2010 | 1 803 212 | 306 198 | 48 773 533 |  | 50 882 943 |
@@ -4317,7 +4317,7 @@ du 13 juillet 2000) ;
 <!-- tableau id=p114-t445 pages=114 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | Prévision LFI 2010 | 2 050 000 | 600 000 | 49 592 255 | 52 242 255 | 52 242 255 |
 | + |  | Consommation 2010 | 1 803 212 | 600 341 | 48 773 533 |  | 51 177 086 |
@@ -4426,7 +4426,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p118-t236 pages=118 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 54 521 478 | 54 679 933 | 55 120 302 | 29 755 801 | 30 195 153 |
 | 02 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 51 538 129 | 51 538 129 | 51 538 129 | -10 255 008 | -10 255 008 |
@@ -4587,7 +4587,7 @@ Aucune mesure de fongibilité asymétrique n’a été mise en place sur la gest
 <!-- tableau id=p124-t143 pages=124 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI T › d › 2011 | Emplois (ETPT) › ransferts › e gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI 2011 | Emplois (ETPT) › Effet des › mesures de › décentralisation, › transferts et des | Emplois (ETPT) › Évolution des › effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2010 | Emplois (ETPT) › Réalisation › 2010 | Emplois (ETPT) › LFI T d › 2011 | Emplois (ETPT) › ransferts e gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › Écart à la LFI 2011 | Emplois (ETPT) › Effet des mesures de décentralisation, transferts et des | Emplois (ETPT) › Évolution des effectifs entre › 2010et 2011 | Dépenses › Réalisation › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (après transferts) | corrections techniques |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | 5 - 4 - (2 - 1) - 6 |  |
@@ -4624,7 +4624,7 @@ L’ensemble des crédits de titre 2, destinés à rémunérer les personnels de
 <!-- tableau id=p124-t564 pages=124 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes du ministère | Mois moyen › des entrées | Schéma › d’emplois du programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie B | 1 |  | 8 |  |  |  |  | -1 |
 | Catégorie C | 2 |  | 2 | 2 |  |  | 5 | 0 |
@@ -4683,7 +4683,7 @@ L’ensemble des emplois du programme 158 est regroupé sur l’action 01 et cor
 <!-- tableau id=p125-t499 pages=125 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2010 retraitée | 1,6 |
 | › Exécution 2010 hors CAS Pensions | 1,7 |
@@ -5186,7 +5186,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p135-t259 pages=135 -->
-| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2011 › après › ventilation interne | Écart › à la prévision › 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2011 après ventilation interne | Écart › à la prévision › 2011 | Écart › à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 54 679 933 |  | 54 679 933 | -8 875 185 | \+3 502 847 |
 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 51 538 129 |  | 51 538 129 | \+127 184 | -6 337 807 |
@@ -5198,7 +5198,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p135-t423 pages=135 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2011 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2011 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2011 | Écart › à l’exécution › 2010 |
+| Intitulé de l’action | Exécution 2011 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2011 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2011 | Écart › à l’exécution › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 54 679 933 | \+440 369 | 55 120 302 | -8 547 997 | \+3 848 212 |
 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | 51 538 129 |  | 51 538 129 | \+127 184 | -6 337 807 |
@@ -5236,7 +5236,7 @@ L'intégration au bilan des actifs de l'État, progressive depuis 2006, est aujo
 L'appropriation progressive de la comptabilité générale conditionne également la portée de l’analyse des coûts appliquée aux charges. Les données comptables elles-mêmes et les traitements analytiques ne permettent pas encore d’évaluer avec suffisamment de précision les coûts complets des politiques publiques. Le coût économique et le lien avec les activités, lorsqu’ils auront pu être établis, ne sauraient donc avoir, à ce stade, qu’un caractère indicatif, au mieux illustratif.
 
 <!-- tableau id=p136-t593 pages=136 -->
-| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, › de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart › à l’exécution 2010 › Coûts complets |
+| Intitulé de l’action | Exécution › 2011 › Coûts directs | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des coûts de pilotage, de soutien et/ou de polyvalence › entre programmes | Exécution 2011 › Coûts complets | Écart à l’exécution 2010 › Coûts complets |
 | --- | --- | --- | --- | --- | --- |
 | Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l’Occupation | 29 755 801 |  | \+439 352 | 30 195 153 | \+35 049 528 |
 | Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale | -10 255 008 |  |  | -10 255 008 | -41 275 122 |

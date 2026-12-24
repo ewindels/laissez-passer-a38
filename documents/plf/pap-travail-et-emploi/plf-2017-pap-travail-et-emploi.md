@@ -361,7 +361,7 @@ Enfin, on notera que le déversement des crédits indirects permet de valoriser 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p017-t179 pages=17 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P102 – Accès et retour à l’emploi | 7 656 748 |  | \+122 394 | 7 779 142 | \+1,6 % |
 | › P102_01 – Amélioration de l’efficacité du service public de l’emploi | 3 012 500 |  | \+33 046 | 3 045 546 | \+1,1 % |
@@ -1253,7 +1253,7 @@ Les prévisions de dépenses du fonds de solidarité retenues pour la constructi
 <!-- tableau id=p046-t151 pages=46 -->
 ASS
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Montant des allocations › (3) = (1) x (2) x 365 |
+| Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
 | 461 602 | 15,8 | 2 662M€ |
 <!-- /tableau -->
@@ -1271,7 +1271,7 @@ Cette règle de non-cumul ne sera appliquée que pour les futurs ayant droits au
 <!-- tableau id=p046-t493 pages=46 -->
 AER
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Montant des allocations › (3) = (1) x (2) x 365 |
+| Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
 | 1 330 | 34 | 16,5 M€ |
 <!-- /tableau -->
@@ -1285,7 +1285,7 @@ La loi de finances initiale pour 2002 a institué, sous conditions de ressources
 <!-- tableau id=p046-t744 pages=46 -->
 ASS – F
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Montant des allocations › (3) = (1) x (2) x 365 |
+| Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
 | 2 860 | 15,8 | 16,5 M€ |
 <!-- /tableau -->
@@ -1304,7 +1304,7 @@ L’Allocation de Solidarité Spécifique-Formation (ASS-F) est versée au bén�
 <!-- tableau id=p047-t337 pages=47 -->
 ASS-ACCRE
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Montant des allocations › (3) = (1) x (2) x 365 |
+| Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
 | 6 353 | 16,3 | 37,8 M€ |
 <!-- /tableau -->
@@ -1320,7 +1320,7 @@ L’ASS-ACCRE permet aux bénéficiaires de l’ASS créateurs ou repreneurs d�
 <!-- tableau id=p047-t612 pages=47 -->
 Intéressement ASS
 
-| Effectifs › (1) | Montant forfaitaire mensuel › (2) | Montant des allocations › (3) = (1) x (2) x 12 |
+| Effectifs (1) | Montant forfaitaire mensuel (2) | Montant des allocations (3) = (1) x (2) x 12 |
 | --- | --- | --- |
 | 31 565 | 150 | 56,8 M€ |
 <!-- /tableau -->
@@ -1407,7 +1407,7 @@ Le coût exposé se répartit par cohorte de la manière suivante :
 <!-- tableau id=p050-t164 pages=50 -->
 AER (stock 2009)
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Montant des allocations › (3) = (1) x (2) x 365 |
+| Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
 | 569 | 33,7 | 7 |
 <!-- /tableau -->
@@ -1417,7 +1417,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 <!-- tableau id=p050-t355 pages=50 -->
 AER (stock 2010)
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Montant des allocations › (3) = (1) x (2) x 365 |
+| Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 |
 | --- | --- | --- |
 | 967 | 34 | 12 |
 <!-- /tableau -->
@@ -1450,7 +1450,7 @@ Le taux journalier moyen (2) est fourni par Pôle emploi. Les effectifs (nombre 
 <!-- tableau id=p051-t430 pages=51 -->
 PTS
 
-| Effectifs › (1) | Prime mensuelle › (2) | Montant des allocations › (3) = (1) x (2) x12 | Frais de gestion › (4) | Coût total PTS › (5) = (3) + (4) |
+| Effectifs (1) | Prime mensuelle (2) | Montant des allocations (3) = (1) x (2) x12 | Frais de gestion (4) | Coût total PTS (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 12 577 | 300 | 45,28 | 0,92 | 46,2 M€ |
 <!-- /tableau -->
@@ -1481,7 +1481,7 @@ Un montant de 45,2 M€ en autorisations d’engagement et en crédits de paieme
 <!-- tableau id=p052-t249 pages=52 -->
 ATA 2
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Montant des allocations › (3) = (1) x (2) x 365 | Frais de gestion › (4) | Coût total ATA 2 › (5) = (3) + (4) |
+| Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (3) = (1) x (2) x 365 | Frais de gestion (4) | Coût total ATA 2 (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 10 316 | 11,5 | 43,3 M€ | 1,9 M€ | 45,2 M€ |
 <!-- /tableau -->
@@ -1699,7 +1699,7 @@ Le calcul du coût en 2017 des entrées de 2015 repose sur une durée moyenne co
 <!-- tableau id=p058-t380 pages=58 -->
 CUI – CAE : coût en 2017 des entrées du 1er semestre 2015 – CP uniquement
 
-| Entrées du premier semestre 2015 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Dont part Conseil général › (3) | Dont part État › (4) = (3) – (2) | Taux de rupture › (5) | Crédits prévus en PLF 2017 › (6) = (1') x (4) x (100 % – (5)) x 12 |
+| Entrées du premier semestre 2015 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) – (2) | Taux de rupture (5) | Crédits prévus en PLF 2017 (6) = (1') x (4) x (100 % – (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 122 461 | 2 647 | 682,44 € | 59,75 € | 622,69 € | 27,50 % | 14,34 M€ |
 <!-- /tableau -->
@@ -1707,7 +1707,7 @@ CUI – CAE : coût en 2017 des entrées du 1er semestre 2015 – CP uniquement
 <!-- tableau id=p058-t466 pages=58 -->
 CUI – CAE : coût en 2017 des entrées du 2nd semestre 2015 – CP uniquement
 
-| Entrées du second semestre 2015 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Dont part Conseil général › (3) | Dont part État › (4) = (3) – (2) | Taux de rupture › (5) | Crédits prévus en PLF 2017 › (6) = (1') x (4) x (100 % – (5)) x 12 |
+| Entrées du second semestre 2015 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) – (2) | Taux de rupture (5) | Crédits prévus en PLF 2017 (6) = (1') x (4) x (100 % – (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 166 773 | 14 110 | 663,79 € | 50,74 € | 613,05 € | 27,50 % | 75,25 M€ |
 <!-- /tableau -->
@@ -1717,7 +1717,7 @@ Le calcul du coût en 2017 des entrées de 2016 suppose la conclusion de 182 000
 <!-- tableau id=p058-t645 pages=58 -->
 CUI – CAE : coût en 2017 des entrées du 1er semestre 2016 – CP uniquement
 
-| Entrées du premier semestre 2016 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Dont part Conseil général › (3) | Dont part État › (4) = (3) – (2) | Taux de rupture › (5) | Crédits prévus en PLF 2017 › (6) = (1') x (4) x (100 % – (5)) x 12 |
+| Entrées du premier semestre 2016 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) – (2) | Taux de rupture (5) | Crédits prévus en PLF 2017 (6) = (1') x (4) x (100 % – (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 136 317 | 21 143 760,48 € 42,70 € 717,77 € 15,13 % CUI – CAE : coût en 2017 des entrées du 2nd semestre 2016 – CP uniquement |  |  |  |  | 154,56 M€ |
 | › Entrées prévisionnelles du second semestre 2016 | Effectif moyen mensuel | Coût unitaire moyen mensuel total | Dont part Conseil général | Dont part État | Taux de rupture | Crédits prévus en PLF 2017 |
@@ -1735,7 +1735,7 @@ Le montant de l’aide totale versée en 2017 pour ces contrats s’élève à 6
 <!-- tableau id=p059-t222 pages=59 -->
 CUI – CAE : coût en 2017 des entrées 2017 – AE ≠CP
 
-| Entrées prévisionnelles 2017 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Dont part Conseil général › (3) | Dont part État › (4) = (3) – (2) | Durée moyenne › (5) | Taux de rupture › (6) | Autorisations d’engagement prévues en PLF 2017 › (7) = (1) x (4) x (5) | Crédits de paiement prévus en PLF 2017 › (8) = (1') x (4) x (100 % – (6)) x 12 |
+| Entrées prévisionnelles 2017 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) – (2) | Durée moyenne (5) | Taux de rupture (6) | Autorisations d’engagement prévues en PLF 2017 (7) = (1) x (4) x (5) | Crédits de paiement prévus en PLF 2017 (8) = (1') x (4) x (100 % – (6)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 000 | 95 963 | 616,44 € | 94,84 € | 521,60 € | 10,20 | 8,50 % | 1 064,06M€ | 549,60M€ |
 <!-- /tableau -->
@@ -1753,7 +1753,7 @@ Le calcul du coût en 2017 des entrées de 2016 suppose la conclusion de près d
 <!-- tableau id=p059-t560 pages=59 -->
 CUI – CIE : coût en 2017 des entrées du 1er semestre 2016 – CP uniquement
 
-| Entrées du premier semestre 2016 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Dont part Conseil général › (3) | Dont part État › (4) = (3) – (2) | Taux de rupture › (5) | Crédits prévus en PLF 2017 › (6) = (1') x (4) x (100 % – (5)) x 12 |
+| Entrées du premier semestre 2016 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) – (2) | Taux de rupture (5) | Crédits prévus en PLF 2017 (6) = (1') x (4) x (100 % – (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 57 245 | 5 953 | 499,70 € | 21,79 € | 477,91 € | 33,00 % | 22,88 M€ |
 <!-- /tableau -->
@@ -1761,7 +1761,7 @@ CUI – CIE : coût en 2017 des entrées du 1er semestre 2016 – CP uniquement
 <!-- tableau id=p059-t658 pages=59 -->
 CUI – CIE : coût en 2017 des entrées du 2nd semestre 2016 – CP uniquement
 
-| Entrées prévisionnelles du second semestre 2016 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Dont part Conseil général › (3) | Dont part État › (4) = (3) – (2) | Taux de rupture › (5) | Crédits prévus en PLF 2017 › (6) = (1') x (4) x (100 % – (5)) x 12 |
+| Entrées prévisionnelles du second semestre 2016 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) – (2) | Taux de rupture (5) | Crédits prévus en PLF 2017 (6) = (1') x (4) x (100 % – (5)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 15 000 | 8 466 | 493,49 € | 14,23 € | 479,26 € | 33,00 % | 32,62 M€ |
 <!-- /tableau -->
@@ -1774,7 +1774,7 @@ Le coût des entrées 2017 repose sur une hypothèse de durée moyenne prévisio
 <!-- tableau id=p060-t151 pages=60 -->
 CUI – CIE : coût en 2017 des entrées 2017 – AE ≠CP
 
-| Entrées prévisionnelles 2017 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Dont part Conseil général › (3) | Dont part État › (4) = (3) – (2) | Durée moyenne › (5) | Taux de rupture › (6) | Autorisations d’engagement prévues en PLF 2017 › (7) = (1) x (4) x (5) | Crédits de paiement prévus en PLF 2017 › (8) = (1') x (4) x (100 % – (6)) x 12 |
+| Entrées prévisionnelles 2017 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Dont part Conseil général (3) | Dont part État (4) = (3) – (2) | Durée moyenne (5) | Taux de rupture (6) | Autorisations d’engagement prévues en PLF 2017 (7) = (1) x (4) x (5) | Crédits de paiement prévus en PLF 2017 (8) = (1') x (4) x (100 % – (6)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 45 000 | 19 787 | 464,24 € | 21,34 € | 442,90 € | 8,50 | 18,50 % | 169,41M€ | 85,71M€ |
 <!-- /tableau -->
@@ -1798,7 +1798,7 @@ Le coût en 2017 des entrées 2014est de 109,36 M€ en CP. Il repose sur la con
 <!-- tableau id=p060-t576 pages=60 -->
 EAv : coût en 2017 des entrées du 1er semestre 2015 – CP uniquement
 
-| Entrées du premier semestre 2015 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel › (2) | Taux de rupture › (3) | Crédits prévus en PLF 2017 › (4) = (1') x (2) x (100 % – (3)) x 12 |
+| Entrées du premier semestre 2015 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel (2) | Taux de rupture (3) | Crédits prévus en PLF 2017 (4) = (1') x (2) x (100 % – (3)) x 12 |
 | --- | --- | --- | --- | --- |
 | 38 476 | 14 942 | 925,46 € | 27,50 % | 120,31M€ |
 <!-- /tableau -->
@@ -1806,7 +1806,7 @@ EAv : coût en 2017 des entrées du 1er semestre 2015 – CP uniquement
 <!-- tableau id=p060-t683 pages=60 -->
 EAv : coût en 2017 des entrées du 2nd semestre 2015 – CP uniquement
 
-| Entrées du second semestre 2015 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Taux de rupture › (3) | Crédits prévus en PLF 2017 › (4) = (1') x (2) x (100 % – (3)) x 12 |
+| Entrées du second semestre 2015 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Taux de rupture (3) | Crédits prévus en PLF 2017 (4) = (1') x (2) x (100 % – (3)) x 12 |
 | --- | --- | --- | --- | --- |
 | 44 353 | 18 194 | 935,62 € | 27,50 % | 148,10M€ |
 <!-- /tableau -->
@@ -1821,7 +1821,7 @@ Le taux de prise en charge moyen est de 64,7 % du SMIC horaire brut. Ce taux de 
 <!-- tableau id=p061-t236 pages=61 -->
 EAv : coût en 2017 des entrées du 1er semestre 2016 – CP uniquement
 
-| Entrées du premier semestre 2016 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Taux de rupture › (3) | Crédits prévus en PLF 2017 › (4) = (1') x (2) x (100 % – (3)) x 12 |
+| Entrées du premier semestre 2016 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Taux de rupture (3) | Crédits prévus en PLF 2017 (4) = (1') x (2) x (100 % – (3)) x 12 |
 | --- | --- | --- | --- | --- |
 | 38 175 | 19 691 | 928,76 € | 15,13 % | 186,26M€ |
 <!-- /tableau -->
@@ -1829,7 +1829,7 @@ EAv : coût en 2017 des entrées du 1er semestre 2016 – CP uniquement
 <!-- tableau id=p061-t340 pages=61 -->
 EAv : coût en 2017 des entrées du 2nd semestre 2016 – CP uniquement
 
-| Entrées du second semestre 2016 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Taux de rupture › (3) | Crédits prévus en PLF 2017 › (4) = (1') x (2) x (100 % – (3)) x 12 |
+| Entrées du second semestre 2016 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Taux de rupture (3) | Crédits prévus en PLF 2017 (4) = (1') x (2) x (100 % – (3)) x 12 |
 | --- | --- | --- | --- | --- |
 | 30 000 | 24 402 | 902,12 € | 15,13 % | 224,21M€ |
 <!-- /tableau -->
@@ -1839,7 +1839,7 @@ Le coût des entrées 2017 repose sur une hypothèse de durée moyenne prévisio
 <!-- tableau id=p061-t519 pages=61 -->
 EAv : coût en 2017 des entrées 2017 – AE ≠CP
 
-| Entrées prévisionnelles 2017 › (1) | Effectif moyen mensuel › (1') | Coût unitaire moyen mensuel total › (2) | Durée moyenne › (3) | Taux de rupture › (4) | Autorisations d’engagement prévues en PLF 2017 › (5) = (1) x (2) x (3) | Crédits de paiement prévus en PLF 2017 › (6) = (1') x (2) x (100 % – (4)) x 12 |
+| Entrées prévisionnelles 2017 (1) | Effectif moyen mensuel (1') | Coût unitaire moyen mensuel total (2) | Durée moyenne (3) | Taux de rupture (4) | Autorisations d’engagement prévues en PLF 2017 (5) = (1) x (2) x (3) | Crédits de paiement prévus en PLF 2017 (6) = (1') x (2) x (100 % – (4)) x 12 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 35 000 | 15 354 | 879,32 € | 19,5 | 10,3 % | 600,14 M€ | 145,34 M€ |
 <!-- /tableau -->
@@ -1922,7 +1922,7 @@ Le coût total du dispositif pour 2017 est de 553,44 M€ en autorisations d’e
 <!-- tableau id=p064-t158 pages=64 -->
 Garantie jeunes : coût 2017 de l’accompagnement – AE uniquement
 
-| Nombre de jeunes accompagnés › (1) | Coût unitaire d’un accompagnement › (2) | Total › (1) x (2) |
+| Nombre de jeunes accompagnés (1) | Coût unitaire d’un accompagnement (2) | Total (1) x (2) |
 | --- | --- | --- |
 | 150 000 | 1 600 € | 240 M€ |
 <!-- /tableau -->
@@ -2090,7 +2090,7 @@ Les AI bénéficient également d’une exonération de cotisations patronales d
 <!-- tableau id=p067-t465 pages=67 -->
 AI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 16 542 | 1 327 | 5 % | 23,05 M€ |
 <!-- /tableau -->
@@ -3762,7 +3762,7 @@ La justification des crédits prévus au titre de ce dispositif est la suivante 
 <!-- tableau id=p120-t216 pages=120 -->
 ASFNE
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Coût brut des allocations › (3) = (1) x (2) x 365 | Frais de gestion de Pôle emploi (1 %) › (4) | Coût brut des ASFNE › (5) = (3) + (4) |
+| Effectifs (1) | Taux journalier moyen (2) | Coût brut des allocations (3) = (1) x (2) x 365 | Frais de gestion de Pôle emploi (1 %) (4) | Coût brut des ASFNE (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 350 | 51,8 | 6,62 | 0,07 | 6,68 |
 <!-- /tableau -->
@@ -3790,7 +3790,7 @@ La justification des crédits 2017 prévus au titre de ce dispositif, soit 3,2 M
 <!-- tableau id=p120-t725 pages=120 -->
 CATS
 
-| Effectifs › (1) | Taux moyen journalier › (2) | Coût brut des allocations › (3) = (1) x (2) x 365 | Prise en charge des cotisations de retraite complémentaire › (4) = 3,05 % x (3) | Crédits prévus en PLF 2017 › (5) = (3) + (4) | Frais de gestion versé par l’Etat à Pôle emploi › (6) = (5) x 1 % |
+| Effectifs (1) | Taux moyen journalier (2) | Coût brut des allocations (3) = (1) x (2) x 365 | Prise en charge des cotisations de retraite complémentaire (4) = 3,05 % x (3) | Crédits prévus en PLF 2017 (5) = (3) + (4) | Frais de gestion versé par l’Etat à Pôle emploi (6) = (5) x 1 % |
 | --- | --- | --- | --- | --- | --- |
 | 230 | 37 € | 3,11 M€ | 0,09 M € | 3,2 M€ | 0,03M€ |
 <!-- /tableau -->
@@ -3983,7 +3983,7 @@ CSP : volet allocation
 
 Le coût pour l’État se décompose de la manière suivante :
 
-| Effectif moyen mensuel › (1) | Coût unitaire moyen mensuel État (€) › (2) | Coût total annuel État (M€) › (3) = (1)*(2) | Contribution employeur (M€) › (4) | Coût total de l’allocation (M€) › (5) = (4) – (3) |
+| Effectif moyen mensuel (1) | Coût unitaire moyen mensuel État (€) (2) | Coût total annuel État (M€) (3) = (1)*(2) | Contribution employeur (M€) (4) | Coût total de l’allocation (M€) (5) = (4) – (3) |
 | --- | --- | --- | --- | --- |
 | 98 072 | 542,5 | 53,2 | 64,0 | 10,8 |
 <!-- /tableau -->
@@ -6200,7 +6200,7 @@ Pour le plan triennal 2016-2019, la DFAS a mis en place un recueil des programma
 <!-- tableau id=p193-t292 pages=193 -->
 (du point de vue du contribuable)
 
-| Taux d’écart calendaire agrégé (projets immobiliers) › Taux d’écart budgétaire agrégé (projets immobiliers) | Unité › % | 2014 Réalisation › s.o. | 2015 Réalisation › s.o. | 2016 Prévision PAP 2016 › s.o. | 2016 Prévision actualisée › s.o. | 2017 Prévision › s.o. | 2017 Cible › s.o. |
+| Taux d’écart calendaire agrégé (projets immobiliers) › Taux d’écart budgétaire agrégé (projets immobiliers) | Unité › % | 2014 Réalisation s.o. | 2015 Réalisation s.o. | 2016 Prévision PAP 2016 s.o. | 2016 Prévision actualisée s.o. | 2017 Prévision s.o. | 2017 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d’écart calendaire agrégé (projets informatiques) | % | n.d. | n.d. | 20 | 35 | 10 | 10 |
 | Taux d’écart budgétaire agrégé (projets informatiques) | % | n.d. | n.d. | 10 | 20 | 5 | 5 |

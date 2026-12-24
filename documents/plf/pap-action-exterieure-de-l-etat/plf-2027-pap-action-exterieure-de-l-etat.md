@@ -275,7 +275,7 @@ L’activité du réseau consulaire se maintient à un niveau soutenu. La déliv
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p013-t169 pages=13 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 – Action de la France en Europe et dans le monde | LFI 2026 | 2 685 599 416 |  | 14 916 330 | 2 690 168 428 |  | 14 916 330 |
 | + | PLF 2027 | 2 681 809 076 | -0,14 % | 19 416 200 | 2 691 569 457 | \+0,05 % | 19 416 200 |
@@ -359,7 +359,7 @@ L’activité du réseau consulaire se maintient à un niveau soutenu. La déliv
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p015-t541 pages=15 -->
-| Programme | LFI 2026 › ETPT | LFI 2026 › dont ETPT opérateurs rémunérés par le › programme | LFI 2026 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › Total | PLF 2027 › ETPT | PLF 2027 › dont ETPT opérateurs rémunérés par le › programme | PLF 2027 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2026 › ETPT | LFI 2026 › dont ETPT opérateurs rémunérés par le programme | LFI 2026 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › Total | PLF 2027 › ETPT | PLF 2027 › dont ETPT opérateurs rémunérés par le programme | PLF 2027 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 – Action de la France en Europe et dans le monde | 13 941 |  |  |  |  | 13 909 |  |  |  |  |
 | 185 – Diplomatie culturelle et d'influence |  |  | 5 947 | 5 205 | 11 152 |  |  | 5 813 | 5 128 | 10 941 |
@@ -1037,7 +1037,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p035-t236 pages=35 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 1 385 974 708 |  | 1 385 974 708 |  |
 | + | PLF 2027 | 1 393 024 599 |  | 1 393 024 599 |  |
@@ -3068,7 +3068,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p092-t236 pages=92 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 475 520 542 | 2 000 000 | 475 520 542 | 2 000 000 |
 | + | PLF 2027 | 476 634 727 | 2 000 000 | 476 634 727 | 2 000 000 |
@@ -3581,7 +3581,7 @@ Ces crédits sont principalement mis en œuvre sous forme de subventions octroy�
 <!-- tableau id=p108-t199 pages=108 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à l'étranger (P185) | 403 087 965 | 403 087 965 | 402 587 965 | 402 587 965 |
 | › Subvention pour charges de service public | 398 637 965 | 398 637 965 | 398 637 965 | 398 637 965 |
@@ -3603,7 +3603,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p108-t508 pages=108 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à l'étranger |  |  | 5 561 | 5 161 |  |  |  |  | 5 437 | 5 096 |  |
 | CAMPUS France |  |  | 233 | 25 |  |  |  |  | 228 | 25 |  |
@@ -3703,7 +3703,7 @@ Les 16 instituts régionaux de formation (IRF), créés pour former le personnel
 <!-- tableau id=p112-t409 pages=112 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P185 Diplomatie culturelle et d'influence | 403 088 | 403 088 | 402 588 | 402 588 |
 | Subvention pour charges de service public | 398 638 | 398 638 | 398 638 | 398 638 |
@@ -3801,7 +3801,7 @@ Les chantiers principaux pour l’année 2027 concerneront :
 <!-- tableau id=p115-t204 pages=115 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P185 Diplomatie culturelle et d'influence | 58 483 | 58 483 | 56 706 | 56 706 |
 | Subvention pour charges de service public | 3 383 | 3 383 | 3 383 | 3 383 |
@@ -3885,7 +3885,7 @@ Enfin, l’opérateur s’attachera à poursuivre la modernisation de ses procé
 <!-- tableau id=p118-t230 pages=118 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P185 Diplomatie culturelle et d'influence | 25 522 | 25 522 | 25 522 | 25 522 |
 | Subvention pour charges de service public | 25 522 | 25 522 | 25 522 | 25 522 |
@@ -4220,7 +4220,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p130-t236 pages=130 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 26 302 357 |  | 26 706 057 |  |
 | + | PLF 2027 | 40 289 000 |  | 40 460 000 |  |
@@ -4593,7 +4593,7 @@ Ce budget tient compte de l’économie importante réalisée grâce à la déma
 <!-- tableau id=p141-t544 pages=141 -->
 DÉPENSES D’INTERVENTION
 
-| Activité › Adoption internationale | Volume › 2 OAA, le GIP FEP, la FFOAA, | Dotation 2027 AE#CP › (titre 6) › 250 000 € en CP (210 000 € en AE) |
+| Activité › Adoption internationale | Volume › 2 OAA, le GIP FEP, la FFOAA, | Dotation 2027 AE#CP (titre 6) › 250 000 € en CP (210 000 € en AE) |
 | --- | --- | --- |
 |  | 4 associations de personnes adoptées, 1 association de parents adoptants, 1 ONG | 240 000 € |
 |  | 11 projets de coopération issus de 8 pays d’origine des enfants |  |
@@ -4729,7 +4729,7 @@ En surcroît de cette dotation, le programme 151 reçoit chaque année en cours 
 <!-- tableau id=p146-t199 pages=146 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à l'étranger (P185) | 107 024 743 | 107 024 743 | 106 144 620 | 106 144 620 |
 | › Transferts | 107 024 743 | 107 024 743 | 106 144 620 | 106 144 620 |

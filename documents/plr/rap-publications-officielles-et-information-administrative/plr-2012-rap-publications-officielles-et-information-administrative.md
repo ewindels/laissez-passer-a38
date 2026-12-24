@@ -893,7 +893,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p032-t274 pages=32 -->
 DÉCRET DE VIREMENT
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20/11/2012 | 500 000 |  | 500 000 |  |  |  |  |  |
 <!-- /tableau -->
@@ -903,7 +903,7 @@ DÉCRET DE VIREMENT
 <!-- tableau id=p032-t390 pages=32 -->
 ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2012 |  | 2 582 386 |  | 2 293 475 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -933,7 +933,7 @@ JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- tableau id=p033-t326 pages=33 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) |  |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -975,7 +975,7 @@ Les mouvements entre programmes concernent 13 agents sortants du programme 624 e
 <!-- tableau id=p034-t162 pages=34 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale | 436 | 411 | 408 |
 | Services régionaux |  |  |  |
@@ -1003,7 +1003,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p034-t449 pages=34 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2011 retraitée | 29,6 |
 | › Exécution 2011 hors CAS Pensions | 29,6 |
@@ -1165,7 +1165,7 @@ Les engagements non couverts par des paiements au 31 décembre 2012 se chiffrent
 <!-- tableau id=p039-t204 pages=39 -->
 ACTION n° 01 : Diffusion légale
 
-| (y.c. FDC et ADP) | Prévision LFI › Dépenses › de personnel | Prévision LFI › Autres › dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres › dépenses | Réalisation › Total |
+| (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Autorisations d’engagement | 7 094 411 | 28 884 126 | 35 978 537 | 6 615 517 | 29 095 938 | 35 711 455 |
 | Crédits de paiement | 7 094 411 | 29 062 547 | 36 156 958 | 6 615 517 | 27 742 845 | 34 358 362 |
@@ -1370,7 +1370,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p044-t260 pages=44 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Diffusion légale | 34 358 |  | 34 358 | -1 799 | \+1 980 |
 | 02 - Edition et information administrative | 57 950 |  | 57 950 | -4 053 | -7 161 |
@@ -1395,7 +1395,7 @@ L'écart constaté entre les éléments portés au PAP 2012  et au RAP 2012 sur 
 <!-- tableau id=p045-t144 pages=45 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart à la prévision 2012 | Écart à l’exécution 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart à la prévision 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Diffusion légale | 34 358 | \+13 351 | 47 709 | -3 182 | \+15 331 |
 | 02 - Edition et information administrative | 57 950 | \+22 518 | 80 468 | -6 803 | \+15 357 |
@@ -1791,7 +1791,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p058-t274 pages=58 -->
 DÉCRET DE VIREMENT
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 20/11/2012 |  |  |  |  | 500 000 |  | 500 000 |  |
 <!-- /tableau -->
@@ -1801,7 +1801,7 @@ DÉCRET DE VIREMENT
 <!-- tableau id=p058-t390 pages=58 -->
 ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2012 |  | 1 789 541 |  | 1 276 543 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -1831,7 +1831,7 @@ JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- tableau id=p059-t326 pages=59 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) |  |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -2369,7 +2369,7 @@ Le projet ETALAB consistant en la réalisation d’un portail unique (datagouv.f
 <!-- tableau id=p069-t160 pages=69 -->
 ACTION n° 02 : Promotion et distribution des publications
 
-| (y.c. FDC et ADP) | Prévision LFI › Dépenses › de personnel | Prévision LFI › Autres › dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres › dépenses | Réalisation › Total |
+| (y.c. FDC et ADP) | Prévision LFI › Dépenses de personnel | Prévision LFI › Autres dépenses | Prévision LFI › Total | Réalisation › Dépenses de personnel | Réalisation › Autres dépenses | Réalisation › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Autorisations d’engagement | 6 591 899 | 3 901 500 | 10 493 399 | 5 601 860 | 3 437 709 | 9 039 569 |
 | Crédits de paiement | 6 591 899 | 3 856 500 | 10 448 399 | 5 601 860 | 3 167 120 | 8 768 980 |
@@ -2468,7 +2468,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p071-t260 pages=71 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage, modernisation et activités numériques | 72 503 | -1 455 | 71 047 | -5 309 | -2 138 |
 | 02 - Promotion et distribution des publications | 8 769 | \+1 455 | 10 224 | -2 373 | \+744 |
@@ -2497,7 +2497,7 @@ L'écart constaté entre les éléments portés au PAP 2012  et au RAP 2012 sur 
 Si on intègre cette variable, le schéma de répartition de ces dépenses est quant à lui identique entre le PAP et le RAP sauf pour le total des déversements externes au programme 624 dont la ventilation entre action de ce même programme diffère légèrement. Cet écart se justifie par la diminution des dépenses du département de la distribution dont l'activité a été externalisée mi-2012 impactant la ventilation des dépenses entre action de ce programme ainsi que les déversements CAC. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p072-t534 pages=72 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage, modernisation et activités numériques | 71 047 | -31 381 | 39 667 | -1 194 | -33 519 |
 | 02 - Promotion et distribution des publications | 10 224 | -4 488 | 5 736 | -2 354 | -3 744 |

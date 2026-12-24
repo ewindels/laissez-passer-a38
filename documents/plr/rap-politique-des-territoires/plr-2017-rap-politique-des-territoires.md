@@ -512,7 +512,7 @@ En ce qui concerne le programme 147 « Politique de la ville » :
 <!-- tableau id=p021-t163 pages=21 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 112 – Impulsion et coordination de la politique d'aménagement du territoire | 214 948 | 0 | -17 151 | 197 796 | -8 % | 238 176 | -17 % |
 | › 112_01 – Attractivité économique et compétitivité des territoires | 67 286 | \+3 508 |  | 70 794 | \+5,2 % | 87 428 | -19 % |

@@ -2789,7 +2789,7 @@ Annexe 1 : Principales taxes à caractère environnemental
 <!-- pied-page: - 80 - -->
 
 <!-- tableau id=p086-t088 pages=86 -->
-| finale d’électricité › (TCFE) › Taxe départementale sur | CGCT art. | souscrite inférieure ou égale › à 250 kVA › Quantités d’électricité consommée par les usagers | Tarifs de |  |  |  |  |
+| finale d’électricité (TCFE) › Taxe départementale sur | CGCT art. | souscrite inférieure ou égale à 250 kVA › Quantités d’électricité consommée par les usagers | Tarifs de |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | la consommation finale d’électricité (TDFE) | L. 3333-3 | pour une puissance souscrite inférieure ou égale à 250 kVA | référence actualisés chaque année | 714 (2017) | DGFiP | N.D. | Départements |
 |  |  | Éolienne |  | 78 (2017 ?) |  | 5052 |  |
@@ -2818,7 +2818,7 @@ Annexe 1 : Principales taxes à caractère environnemental
 <!-- pied-page: - 81 - -->
 
 <!-- tableau id=p087-t088 pages=87-88 -->
-|  |  | substances émises dans › l’atmosphère |  |  |  | Service de la › TGAP |  |  |
+|  |  | substances émises dans l’atmosphère |  |  |  | Service de la TGAP |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Huiles et lubrifiants - Poids net des lubrifiants, huiles et préparations lubrifiantes |  |  | 24,5 (2017) |  | 327 |  |
 |  |  | Lessives - Poids net des lessives et préparations assimilées |  |  | 44,8 (2017) |  | 273 |  |

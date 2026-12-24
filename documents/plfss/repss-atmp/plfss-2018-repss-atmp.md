@@ -1706,7 +1706,7 @@ Source des données : Les données présentées portent sur le champ de la CNAMT
 <!-- pied-page: Programme "AT-MP" • 37 -->
 
 <!-- tableau id=p037-t062 pages=37 -->
-| Nombre de salariés de › l'entreprise | Mode de tarification › applicable | Fraction du taux réel propre à › l'établissement | Fraction du taux collectif correspondant à › l'activité de l'établissement |
+| Nombre de salariés de l'entreprise | Mode de tarification applicable | Fraction du taux réel propre à l'établissement | Fraction du taux collectif correspondant à l'activité de l'établissement |
 | --- | --- | --- | --- |
 | Moins de 20 salariés | Collectif | 0 | 1 |
 | 20 à 149 salariés | Mixte | (E-19)/131 | 1-[(E-9)/131] |
@@ -1977,7 +1977,7 @@ Construction de l’indicateur : le pourcentage d’AFS (respectivement de CP) a
 Finalité : la convention d’objectifs et de gestion (COG) conclue entre l’État et l’assurance maladie pour la période 2014-2017 a défini des plans d’action nationaux pour renforcer la prévention de trois risques : les troubles musculo-squelettiques (TMS), l’exposition à certains facteurs cancérigènes et le risque de chute dans la construction. Ces plans définissent un socle d’actions communes, au niveau régional. Leur mise en œuvre s’appuie sur des partenariats renforcés avec les autres acteurs de la prévention.
 
 <!-- tableau id=p050-t184 pages=50 -->
-| P › rogramme | I di t › n caeur › Données | I di t › n caeur › Données | Réalisée | Valeur de l’indicateur › 2014 | Valeur de l’indicateur › 2014 | Valeur de l’indicateur › 2014 › Cible | Valeur de l’indicateur › Réalisée | Valeur de l’indicateur › 2015 › Réalisée | Valeur de l’indicateur › 2015 | Valeur de l’indicateur › 2015 › Cibles | Valeur de l’indicateur › Réalisée | Valeur de l’indicateur › 2016 › Réalisée | Valeur de l’indicateur › 2016 | Valeur de l’indicateur › 2016 › Cible | Valeur de l’indicateur | Valeur de l’indicateur › 2017 › Cible | Objectif | Objectif |
+| P rogramme | I di t n caeur › Données | I di t n caeur › Données | Réalisée | Valeur de l’indicateur › 2014 | Valeur de l’indicateur › 2014 | Valeur de l’indicateur › 2014 › Cible | Valeur de l’indicateur › Réalisée | Valeur de l’indicateur › 2015 › Réalisée | Valeur de l’indicateur › 2015 | Valeur de l’indicateur › 2015 › Cibles | Valeur de l’indicateur › Réalisée | Valeur de l’indicateur › 2016 › Réalisée | Valeur de l’indicateur › 2016 | Valeur de l’indicateur › 2016 › Cible | Valeur de l’indicateur | Valeur de l’indicateur › 2017 › Cible | Objectif | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réduire les troubles musculo-squelettiques (TMS) | % d’établissements inscrits |  | 53 |  |  |  | 82 |  |  |  | 89 |  |  |  |  |  |  |  |
 | + |  |  |  |  |  | 30 |  |  |  | 75 |  |  |  | 90 |  |  |  |  |
@@ -2172,7 +2172,7 @@ Cependant, à eux seuls, ces coûts —certes intrinsèquement dissuasifs— ne 
 <!-- pied-page: Programme "AT-MP" • 55 -->
 
 <!-- tableau id=p055-t055 pages=55 -->
-| Comité technique national (CTN) | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Sans arrêt de › travail ou | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts de travail de 4 à 15 jours | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts de travail de 16 à 45 jours | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts › de | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts › de | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité permanente (IP) | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité permanente (IP) | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité permanente (IP) | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité permanente (IP) › IP de 40 % et plus ou décès de la victime |
+| Comité technique national (CTN) | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Sans arrêt de travail ou | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts de travail de 4 à 15 jours | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts de travail de 16 à 45 jours | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts › de | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité temporaire (IT) › Arrêts › de | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité permanente (IP) | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité permanente (IP) | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité permanente (IP) | COÛTS MOYENS 2017 (en euros) › Catégories d’incapacité permanente (IP) › IP de 40 % et plus ou décès de la victime |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | de |  |  | IP de | IP de | IP de 20 % à 39 % |  |
 |  | arrêts de |  |  |  | travail | travail |  |  |  |  |

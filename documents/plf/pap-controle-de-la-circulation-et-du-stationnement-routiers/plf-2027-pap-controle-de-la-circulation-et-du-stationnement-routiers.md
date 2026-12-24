@@ -259,7 +259,7 @@ Comme observé depuis plusieurs années, la prévision de recettes affectées au
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p013-t169 pages=13 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 751 – Structures et dispositifs de sécurité routière | LFI 2026 | 344 340 107 |  |  | 344 340 107 |  |  |
 | + | PLF 2027 | 303 540 107 | -11,85 % |  | 303 540 107 | -11,85 % |  |
@@ -337,7 +337,7 @@ Comme observé depuis plusieurs années, la prévision de recettes affectées au
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p014-t573 pages=14 -->
-| Programme | LFI 2026 › ETPT | LFI 2026 › dont ETPT opérateurs rémunérés par le › programme | LFI 2026 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › Total | PLF 2027 › ETPT | PLF 2027 › dont ETPT opérateurs rémunérés par le › programme | PLF 2027 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2026 › ETPT | LFI 2026 › dont ETPT opérateurs rémunérés par le programme | LFI 2026 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › Total | PLF 2027 › ETPT | PLF 2027 › dont ETPT opérateurs rémunérés par le programme | PLF 2027 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 751 – Structures et dispositifs de sécurité routière |  |  |  |  |  |  |  |  |  |  |
 | 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers |  |  | 61 | 15 | 76 |  |  | 62 | 16 | 78 |
@@ -988,7 +988,7 @@ La modernisation du système d’information de l’éducation routière et du p
 <!-- tableau id=p034-t199 pages=34 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANTAI - Agence nationale de traitement automatisé des infractions (P753) | 98 301 893 | 98 301 893 | 57 501 893 | 57 501 893 |
 | › Subvention pour charges de service public | 83 301 893 | 83 301 893 | 42 501 893 | 42 501 893 |
@@ -1283,7 +1283,7 @@ En 2027, l’ANTAI bénéficiera de 83,7 millions d’euros versés depuis les p
 <!-- tableau id=p045-t199 pages=45 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANTAI - Agence nationale de traitement automatisé des infractions (P753) | 26 180 665 | 26 180 665 | 26 180 665 | 26 180 665 |
 | › Subvention pour charges de service public | 25 180 665 | 25 180 665 | 25 180 665 | 25 180 665 |
@@ -1304,7 +1304,7 @@ Cette dotation est versée pour partie sous la forme d’une subvention pour cha
 <!-- tableau id=p045-t505 pages=45 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANTAI - Agence nationale de traitement automatisé des infractions |  |  | 61 | 15 |  | 4 |  |  | 62 | 16 |  | 5 |
 | Total ETPT |  |  | 61 | 15 |  | 4 |  |  | 62 | 16 |  | 5 |
@@ -1410,7 +1410,7 @@ Dans le cadre fixé par la loi n° 2019-1428 du 24 décembre 2019 d’Orientatio
 <!-- tableau id=p049-t599 pages=49-50 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P751 Structures et dispositifs de sécurité routière | 98 302 | 98 302 | 57 502 | 57 502 |
 | Subvention pour charges de service public | 83 302 | 83 302 | 42 502 | 42 502 |
@@ -1519,7 +1519,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p054-t236 pages=54 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2026 | 806 735 047 |  | 806 735 047 |  |
 | + | PLF 2027 | 836 914 974 |  | 836 914 974 |  |
@@ -1698,7 +1698,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p062-t236 pages=62 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 751 444 288 |  | 751 444 288 |  |
 | + | PLF 2027 | 778 207 619 |  | 778 207 619 |  |

@@ -125,7 +125,7 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p009-t242 pages=9 -->
-| Programme | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- |
 | Prévision LFI |  |  |  |  |
 | › Exécution |  |  |  |  |
@@ -158,7 +158,7 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 Équilibre et synthèse des opérations du compte en 2013 : La ré-imputation comptable d’une recette, intervenue à l’occasion de la réduction de capital de la société française d’exportation de systèmes avancés (SOFRESA), a entrainé une majoration artificielle de 499,1 k€ des recettes (sur la ligne 03 « Reversement de dotations en capital et de produits de réduction de capital ou de liquidation ») et des dépenses (sur l’action 01 « Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés »), sans impact sur le solde du compte. L’équilibre réel du compte s’établit dès lors comme suit :
 
 <!-- tableau id=p010-t522 pages=10 -->
-|  | Programme › Prévision LFI › Exécution | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+|  | Programme › Prévision LFI › Exécution | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 |  | Opérations en capital intéressant les participations financières de l’État |  | 9 140 491 000 | 9 140 491 000 |  |
 | + |  |  | 9 871 323 659 | 9 871 323 659 |  |
@@ -487,7 +487,7 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- tableau id=p022-t254 pages=22 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2013 |  | 2 089 003 000 | 2 089 003 000 | 2 089 003 000 |
 | + |  | Consommation 2013 |  | 2 410 505 915 | 2 410 505 915 |  |
@@ -511,7 +511,7 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- tableau id=p022-t572 pages=22 lignes="Prévision LFI 2013|Consommation 2013" -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2013 |  | 2 089 003 000 | 2 089 003 000 | 2 089 003 000 |
 | + |  | Consommation 2013 |  | 2 410 505 915 | 2 410 505 915 |  |
@@ -548,7 +548,7 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- tableau id=p024-t255 pages=24 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2012 |  | 620 000 000 | 620 000 000 | 620 000 000 |
 | + |  | Consommation 2012 |  | 3 480 680 245 |  | 3 480 680 245 |
@@ -567,7 +567,7 @@ En 2011 et 2012, aucune cession n’a été effectuée en raison des conditions 
 <!-- tableau id=p024-t507 pages=24 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Augmentations de capital, dotations en fonds propres, avances d’actionnaire et prêts assimilés | Prévision LFI 2012 |  | 620 000 000 | 620 000 000 | 620 000 000 |
 | + |  | Consommation 2012 |  | 3 480 680 245 |  | 3 480 680 245 |
@@ -1082,7 +1082,7 @@ En l’absence d’opérations de désendettement, les réalisations 2013 des de
 <!-- tableau id=p037-t255 pages=37 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |
@@ -1096,7 +1096,7 @@ En l’absence d’opérations de désendettement, les réalisations 2013 des de
 <!-- tableau id=p037-t402 pages=37 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |
 | Consommation 2012 |  |  |  |

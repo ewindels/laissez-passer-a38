@@ -1479,7 +1479,7 @@ financement d’« Ariane 6 » fléché sur l’ESA (39,335 M€), enfin, les pr
 <!-- tableau id=p070-t247 pages=70 -->
 Tableau n°20 : Programmation présentée au CA du CNES (actualisation 2013-2018 des programmes souscrits par la France)
 
-| PMT ESA : › thèmes et secteurs ( M€ ; HT ) | 2013 › M€ | 2014 › M€ | 2015 › M€ | 2016 › M€ | 2017 › M€ | 2018 › M€ |
+| PMT ESA : thèmes et secteurs ( M€ ; HT ) | 2013 › M€ | 2014 › M€ | 2015 › M€ | 2016 › M€ | 2017 › M€ | 2018 › M€ |
 | --- | --- | --- | --- | --- | --- | --- |
 | > Total des programmes engagés | 749,377 | 801,756 | 953,195 | 936,611 | 863,931 | 830,573 |
 | > Dette ESA antérieure ( M€ ) | 220,106 | 131,148 | 69,271 | 142,298 | 227,136 | 241,271 |
@@ -1652,7 +1652,7 @@ Enfin, la réserve de précaution constituée sur le programme 186 a été total
 <!-- tableau id=p079-t216 pages=79 -->
 Annexe n°3 : Budget alloué aux opérateurs de recherche
 
-| Subventions pour charges de service public aux › opérateurs de l'Etat | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP | Exécution/LFI › AE | Exécution/LFI › CP |
+| Subventions pour charges de service public aux opérateurs de l'Etat | LFI 2013 › AE | LFI 2013 › CP | Exécution 2013 › AE | Exécution 2013 › CP | Exécution/LFI › AE | Exécution/LFI › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | CNRS | 2 609 626 051 € | 2 609 626 051 € | 2 591 488 728 € | 2 591 488 728 € | 99,30% | 99,30% |
 | › INSERM | 620 451 785 € | 620 451 785 € | 614 309 374 € | 614 309 374 € | 99,01% | 99,01% |

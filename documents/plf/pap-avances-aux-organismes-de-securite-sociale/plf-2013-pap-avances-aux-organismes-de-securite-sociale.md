@@ -229,7 +229,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p016-t254 pages=16 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 8 803 340 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -242,7 +242,7 @@ L’article L. 241-2 du code de la sécurité sociale modifié prévoit l’affe
 <!-- tableau id=p016-t395 pages=16 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 8 803 340 000 |  |
 |  | TVA prévue au 3° de l’article L. 241- |  |  |
@@ -510,7 +510,7 @@ L’objectif du compte de concours financiers est de retracer les avances à l�
 <!-- tableau id=p026-t254 pages=26 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 500 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |
@@ -523,7 +523,7 @@ L’objectif du compte de concours financiers est de retracer les avances à l�
 <!-- tableau id=p026-t419 pages=26 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Avance à l’ACOSS de la fraction de | 500 000 000 |  |
 |  | TVA affectée aux organismes de sécurité sociale en compensation des exonérations de cotisations sur les heures supplémentaires |  |  |

@@ -1839,7 +1839,7 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- tableau id=p055-t531 pages=55-56 -->
 (du point de vue du contribuable)
 
-| 1.1.1 - Municipales 2014 › Part du coût de la propagande - Élections municipales | Unité › €/électeur inscrit | 2016 Réalisation › s.o. | 2017 Réalisation › s.o. | 2018 Prévision PAP 2018 › s.o. | 2018 Prévision actualisée › s.o. | 2019 Prévision › s.o. | 2020 Cible › s.o. |
+| 1.1.1 - Municipales 2014 › Part du coût de la propagande - Élections municipales | Unité › €/électeur inscrit | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée s.o. | 2019 Prévision s.o. | 2020 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.2 - Départementales 2015 | €/électeur inscrit | 3,42 | s.o. | s.o. | s.o. | s.o. | s.o. |
 | Part du coût de la propagande par électeur - Élections départementales | €/électeur inscrit | 1,84 | s.o. | s.o. | s.o. | s.o. | s.o. |
@@ -2214,7 +2214,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 <!-- tableau id=p064-t308 pages=64 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 › sur AE antérieures à 2019 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
 | 6 576 087 | 2 938 055 | 3 638 032 |  |  |
 | AE nouvelles pour 2019 | CP demandés sur AE nouvelles en 2019 | Estimation des CP 2020 sur AE nouvelles en 2019 | Estimation des CP 2021 sur AE nouvelles en 2019 | Estimation des CP au-delà de 2021 |
@@ -3988,7 +3988,7 @@ Ces crédits recouvrent les dépenses de contentieux relevant directement de la 
 <!-- entete-page: Programme n° 216 106 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p106-t117 pages=106 -->
-| Domaines d’intervention de la dépense | Prévisions 2019 › (AE=CP) |
+| Domaines d’intervention de la dépense | Prévisions 2019 (AE=CP) |
 | --- | --- |
 | Refus de concours de la force publique | 34 000 000 |
 | Attroupements | 2 000 000 |

@@ -4012,7 +4012,7 @@ Résultats : le tableau suivant donne la proportion d’assurés ayant validé, 
 <!-- tableau id=p094-t279 pages=94 -->
 Proportion d’assurés ayant validé des trimestres l’année même ou l’année précédant le départ en retraite, selon le type de validation (en %)
 
-| Validation › au titre | Ensemble › 2007 | Ensemble › 2008 | Ensemble › 2009 | Ensemble › 2010 | Ensemble › 2011 | Ensemble › 2012 | Ensemble › 2013 | Ensemble › 2014 | Objectif |
+| Validation au titre | Ensemble › 2007 | Ensemble › 2008 | Ensemble › 2009 | Ensemble › 2010 | Ensemble › 2011 | Ensemble › 2012 | Ensemble › 2013 | Ensemble › 2014 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | de salaires | 33,0 | 34,8 | 31,5 | 34,0 | 32,6 | 34,8 | 36,8 | 39,9 |  |
 | d’un autre régime | 16,0 | 15,8 | 14,6 | 16,0 | 16,9 | 15,9 | 16,3 | 15,5 |  |
@@ -4024,7 +4024,7 @@ Proportion d’assurés ayant validé des trimestres l’année même ou l’ann
 <!-- /tableau -->
 
 <!-- tableau id=p094-t405 pages=94 -->
-| Validation › au titre | Hommes › 2007 | Hommes › 2008 | Hommes › 2009 | Hommes › 2010 | Hommes › 2011 | Hommes › 2012 | Hommes › 2013 | Hommes › 2014 | Femmes › 2007 | Femmes › 2008 | Femmes › 2009 | Femmes › 2010 | Femmes › 2011 | Femmes › 2012 | Femmes › 2013 | Femmes › 2014 |
+| Validation au titre | Hommes › 2007 | Hommes › 2008 | Hommes › 2009 | Hommes › 2010 | Hommes › 2011 | Hommes › 2012 | Hommes › 2013 | Hommes › 2014 | Femmes › 2007 | Femmes › 2008 | Femmes › 2009 | Femmes › 2010 | Femmes › 2011 | Femmes › 2012 | Femmes › 2013 | Femmes › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | de salaires | 37,7 | 40,4 | 35,5 | 38,0 | 36,3 | 39,4 | 41,8 | 44,2 | 29,0 | 27,9 | 30,2 | 29,4 | 30,5 | 32,2 | 35,8 | 30,2 |
 | d’un autre régime | 17,8 | 17,5 | 16,8 | 17,8 | 20,0 | 19,1 | 18,9 | 18,2 | 13,9 | 12,7 | 14,4 | 14,2 | 12,9 | 13,8 | 12,9 | 13,6 |

@@ -4562,7 +4562,7 @@ La prévalence des patients infectés est la plus élevée dans les centres de l
 <!-- tableau id=p124-t554 pages=124 -->
 Tableau 1 ● Prévalence des patients infectés par catégorie d'établissement de santé lors des 4 dernières ENP
 
-| Catégorie d’établissement de santé › CHR/CHU CH/CHG * Établissements psychiatriques Cliniques (MCO) Hôpitaux d'instruction des armées (HIA) Soins de suite et de réadaptation Soins de longue durée Centres de lutte contre le cancer | 2001 › n=305 656 › Prévalence › 8,79% 7,04% 2,51% 4,62% 6,91% 8,95% ** 10,66% | 2006 › n=358 353 › Prévalence › 6,73% 5,17% 1,84% 3,63% 5,87% 5,90% ** 9,34% | 2012 › n=300 330 › Prévalence › 7,50% 5,13% 1,30% 4,00% 7,30% 5,30% 5,10% 10,00% | 2017 › n=80 988 › Prévalence › 7,41% 4,95% 1,10% 5,02% 7,47% 4,63% 2,32% 15,18% | 2017 › n=80 988 › IC 95 % › [6,51-8,43] [4,61-5,32] [0,77-1,57] [3,91-6,43] [5,63-9,85] [3,94-5,42] [1,04-5,07] [12,95-17,7] |
+| Catégorie d’établissement de santé › CHR/CHU CH/CHG * Établissements psychiatriques Cliniques (MCO) Hôpitaux d'instruction des armées (HIA) Soins de suite et de réadaptation Soins de longue durée Centres de lutte contre le cancer | 2001 n=305 656 › Prévalence › 8,79% 7,04% 2,51% 4,62% 6,91% 8,95% ** 10,66% | 2006 n=358 353 › Prévalence › 6,73% 5,17% 1,84% 3,63% 5,87% 5,90% ** 9,34% | 2012 n=300 330 › Prévalence › 7,50% 5,13% 1,30% 4,00% 7,30% 5,30% 5,10% 10,00% | 2017 n=80 988 › Prévalence › 7,41% 4,95% 1,10% 5,02% 7,47% 4,63% 2,32% 15,18% | 2017 n=80 988 › IC 95 % › [6,51-8,43] [4,61-5,32] [0,77-1,57] [3,91-6,43] [5,63-9,85] [3,94-5,42] [1,04-5,07] [12,95-17,7] |
 | --- | --- | --- | --- | --- | --- |
 | Total | 6,87% | 4,97% | 5,10% | 4,98% | [4,62-5,36] |
 
@@ -5313,7 +5313,7 @@ Actualisation des dispositifs pour 2018 Le 28 février 2018 ont été signés pa
 <!-- tableau id=p143-t502 pages=143 -->
 Résultats Les taux de pénétration des génériques en nombre de boîtes sont retracés dans le tableau ci-dessous :
 
-| Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2007 › juin-07 › au 31 déc. | 2008 › juin-08 › au 31 déc. | 2009 › juin-09 › au 31 déc. | 2010 › juin-09 › au 31 déc. | 2011 › juin-10 › au 31 déc. | 2012 › juin-11 › au 31 déc. | 2013 › juin-12 › au 31 déc. | 2014 › juin-13 › au 31 déc. | 2015 › juin-14 › au 31 déc. | 2016 › juin-15 › au 31 déc. | 2017 › juin-16 › au 31 déc. |
+| Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2007 juin-07 au 31 déc. | 2008 juin-08 au 31 déc. | 2009 juin-09 au 31 déc. | 2010 juin-09 au 31 déc. | 2011 juin-10 au 31 déc. | 2012 juin-11 au 31 déc. | 2013 juin-12 au 31 déc. | 2014 juin-13 au 31 déc. | 2015 juin-14 au 31 déc. | 2016 juin-15 au 31 déc. | 2017 juin-16 au 31 déc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif de substitution conventionnel | 80,0%* | 82,9% | 82,0% | 80,0% | 80,0% | 85,0% | 85,0% | 85,0% | 85,0% | 86,0% | 86,0% |
 | › Part des génériques dans le répertoire | 81,7% | 82,0% | 77,2% | 78,9% | 76,3% | 83,4% | 81,8% | 83,2% | 83,2% | 84,3% | 88,9% |

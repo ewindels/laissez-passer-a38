@@ -514,7 +514,7 @@ Pour leur part, les recettes de fonds de concours et d’attributions de produit
 1.2 Les recettes fiscales, hors R&D, s’établissent à 268,4 milliards € contre 255 milliards € en 2011 (+ 5,3 %). (En milliards €)
 
 <!-- tableau id=p024-t498 pages=24 -->
-|  | Total des › prévisions › au › 31/12/2012 | Exécution › au 31 décembre | Exécution › au 31 décembre | Variations en % | Variations en % |
+|  | Total des prévisions au 31/12/2012 | Exécution au 31 décembre | Exécution au 31 décembre | Variations en % | Variations en % |
 | --- | --- | --- | --- | --- | --- |
 | En milliards € |  |  |  |  |  |
 |  |  |  |  | Exécution | Exécution |
@@ -1041,7 +1041,7 @@ L’ajustement structurel de 2012 (1,1 point de PIB d’écart entre le solde st
 -la révision à la hausse du déficit 2011, qui se reporte à hauteur de - 0,1 pt de PIB sur le solde 2012 ; - l’enregistrement en dépense par Eurostat de la recapitalisation de Dexia et la contribution supplémentaire de la France au budget de l’UE (-0,15 pt de PIB). La contribution supplémentaire fut versée en janvier 2013 mais rattachée à l’année 2012, suite à une décision d’Eurostat en fin d’année 2012 modifiant la date d’enregistrement comptable ; - une croissance économique en 2012 inférieure à la prévision (0,0 % contre 0,3 %), ce qui a pesé sur les finances publiques à hauteur de -0,15 pt de PIB ; - un coût des contentieux fiscaux exceptionnels (précompte mobilier et OPCVM) plus faible qu’attendu (+ 0,1 pt), permettant de compenser en partie les effets mentionnés ci-dessus. La méthodologie utilisée pour estimer le solde structurel est celle explicitée dans la loi de programmation des finances publiques. Conformément aux dispositions de l’article 23, I de la loi organique précitée, la croissance du PIB potentiel retenue pour 2012 est celle qui figure dans le rapport annexé à la loi de programmation des finances publiques, soit 1,3 %. Son estimation est détaillée dans le rapport annexé à la LPFP. Les calculs sont effectués sur la base du compte provisoire de l’année 2012 publié par l’Insee le 15 mai 2013. Conformément à l’article 23 de la loi organique, le Haut Conseil des finances publiques (HCFP) s’est prononcé sur le respect des objectifs fixés pour l’année 2012 par la loi n° 2012-1558 du 31 décembre 2012 de programmation des finances publiques. Le HCFP a pris acte du fait que l’ajustement structurel 2012 avait été en ligne avec les prévisions.
 
 <!-- tableau id=p042-t488 pages=42 -->
-|  | Exécution 2011 › (A) | LPFP pour 2011 › (B) | Ecart › (A-B) | Exécution 2012 › (C) | LPFP pour 2012 › (D) | Ecart › (C-D) |
+|  | Exécution 2011 (A) | LPFP pour 2011 (B) | Ecart (A-B) | Exécution 2012 (C) | LPFP pour 2012 (D) | Ecart (C-D) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Solde structurel (1) | -5,1 | -4,8 | -0,3 | -3,9 | -3,6 | -0,3 |
 | Solde conjoncturel (2) | -0,3 | -0,4 | 0,2 | -0,8 | -0,8 | 0,1 |
@@ -1213,7 +1213,7 @@ Le montant des autorisations d’engagement engagées sur le budget général au
 <!-- tableau id=p051-t188 pages=51 -->
 1
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagement non › consommées et non › reportées |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | (en euros) |
 |  | Action extérieure de l'État |  | 2 716 558 139,16 |  |  |  | 112 915 311,15 |
@@ -1245,7 +1245,7 @@ Le montant des autorisations d’engagement engagées sur le budget général au
 <!-- entete-page: 52 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p052-t091 pages=52-54 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagement non › consommées et non › reportées |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non reportées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | (en euros) |
 |  | Culture |  | 2 546 433 463,63 |  |  |  | 18 095 275,46 |
@@ -1384,7 +1384,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- entete-page: 56 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p056-t091 pages=56-59 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non › consommés et non › reportés › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agriculture, pêche, alimentation, forêt et affaires rurales |  |  | 3 838 809 643,91 |  | 1,49 |  | 3 180 826,50 |
 | - Économie et développement durable de l'agriculture, de la pêche et des territoires - Forêt - Sécurité et qualité sanitaires de l'alimentation - Conduite et pilotage des politiques de l'agriculture |  | 2 196 134 550,49 348 048 867,09 544 286 995,76 750 339 230,57 |  | 0,21 1,28 |  | 0,40 86 701,46 3 094 124,64 |  |
@@ -1533,7 +1533,7 @@ I. Le montant des autorisations d’engagement engagées sur les budgets annexes
 <!-- tableau id=p061-t206 pages=61 -->
 2
 
-| Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations › d'autorisations › d'engagement non › engagées et non |
+| Désignation des budgets annexes | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | reportées |
 |  |  |  |  | (en euros) |
@@ -1596,7 +1596,7 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 <!-- tableau id=p063-t222 pages=63 -->
 1
 
-| Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations › d'autorisations ' › dengagement non › consommées et non |
+| Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations ' dengagement non consommées et non |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | reportées |
 |  |  |  |  | (en euros) |
@@ -1635,7 +1635,7 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 <!-- entete-page: 64 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p064-t091 pages=64 -->
-| Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations › d'autorisations › d'engagement non › consommées et non |
+| Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | reportées |
 |  |  |  |  |  | (en euros) |
@@ -1682,7 +1682,7 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 <!-- entete-page: PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 65 -->
 
 <!-- tableau id=p065-t097 pages=65 -->
-| Désignation des comptes spéciaux | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations › d'autorisations › d'engagement non › consommées et non |
+| Désignation des comptes spéciaux | Désignation des comptes spéciaux | Autorisations d'engagement consommées (en euros) | Autorisations d'engagement consommées (en euros) | Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non consommées et non |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | reportées |
 |  |  |  |  |  |  |  | (en euros) |
@@ -1708,7 +1708,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- entete-page: 66 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p066-t088 pages=66 -->
-| Désignation des comptes spéciaux | Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de › crédits non › consommés et non › reportés |
+| Désignation des comptes spéciaux | Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (en euros) |
 | Financement l'électrification rurale des aides aux collectivités pour |  | 241 345 399,96 | 367 457 966,79 |  |  | 11 215 700,04 |
@@ -1779,7 +1779,7 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- entete-page: 68 PROJET DE LOI DE RÈGLEMENT DU BUDGET ET D’APPROBATION DES COMPTES DE L’ANNÉE 2012 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p068-t088 pages=68 -->
-| Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi › de règlement › Majorationsdu › découvert › (en euros) |
+| Désignation des comptes spéciaux | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Majorationsdu découvert › (en euros) |
 | --- | --- | --- | --- | --- | --- |
 | Comptes de commerce |  |  |  |  |  |
 | - Approvisionnement des armées en produits pétroliers |  | 760 398 908,99 |  | 683 390 797,72 |  |

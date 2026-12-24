@@ -286,7 +286,7 @@ Ces surfaces ventilées, pour l’État et ses opérateurs et/ou établissements
 <!-- tableau id=p012-t395 pages=12 -->
 Évolution entre 2020 et 2024 des surfaces de bureaux occupées par l’État et les établissements publics nationaux/opérateurs :
 
-| Superficies bureaux occupées par ministère › (m²SUB) | Occupation 2020 par… › l’État | Occupation 2020 par… › les opérateurs | Occupation 2020 par… › Total | Occupation 2021 par… › l’État | Occupation 2021 par… › les opérateurs | Occupation 2021 par… › Total | Occupation 2022 par… › l’État | Occupation 2022 par… › les opérateurs | Occupation 2022 par… › Total |
+| Superficies bureaux occupées par ministère (m²SUB) | Occupation 2020 par… › l’État | Occupation 2020 par… › les opérateurs | Occupation 2020 par… › Total | Occupation 2021 par… › l’État | Occupation 2021 par… › les opérateurs | Occupation 2021 par… › Total | Occupation 2022 par… › l’État | Occupation 2022 par… › les opérateurs | Occupation 2022 par… › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Affaires étrangères | 492 034 | 23 119 | 515 153 | 582 537 | 15 514 | 598 051 | 582 475 | 15 245 | 597 720 |
 | Affaires sociales | 275 084 | 1 346 768 | 1 621 852 | 283 425 | 2 226 977 | 2 510 402 | 291 249 | 1 600 522 | 1 891 772 |
@@ -308,7 +308,7 @@ Ces surfaces ventilées, pour l’État et ses opérateurs et/ou établissements
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
-| Superficies bureaux occupées par ministère › (m²SUB) | Occupation 2023 par… › l’État | Occupation 2023 par… › les opérateurs | Occupation 2023 par… › Total | Occupation 2024 par… › l’État | Occupation 2024 par… › les opérateurs | Occupation 2024 par… › Total |
+| Superficies bureaux occupées par ministère (m²SUB) | Occupation 2023 par… › l’État | Occupation 2023 par… › les opérateurs | Occupation 2023 par… › Total | Occupation 2024 par… › l’État | Occupation 2024 par… › les opérateurs | Occupation 2024 par… › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Affaires étrangères | 596 460 | 14 703 | 611 163 | 599 215 | 14 693 | 613 908 |
 | Affaires sociales | 256 609 | 1 588 799 | 1 845 408 | 247 527 | 1 579 366 | 1 826 893 |
@@ -463,7 +463,7 @@ Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaqu
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 <!-- tableau id=p017-t114 pages=17 -->
-| Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › Opérateurs › des rivages lacustres | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2019 | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2020 | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2021 | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2022 | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2023 | 2024 |
+| Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › Opérateurs des rivages lacustres | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2019 | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2020 | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2021 | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2022 | Superficie des terrains occupés par les principaux opérateurs et/ou établissements publics nationaux en hectare (contenance cadastrale terrain) › 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Voies navigables de France | 7 335 | 7 098 | 7 093 | 7 126 | 7 231 | 7 187 |
 | Office français pour la biodiversité | 6 534 | 1 752 | 1 831 | 1 831 | 1 831 | 1 832 |
@@ -610,7 +610,7 @@ Entre 2014 et 2023, les dépenses immobilières d’investissement des programme
 Les dépenses d’investissement immobilisées (projets immobiliers structurants, acquisitions, constructions, gros entretien-renouvellement) représentent l’effort d’investissement annuel de l’État. L’augmentation des dépenses d’investissement est le fruit de plusieurs mesures qui intègrent un double volet de rattrapage en matière d’entretien lourd et de transition énergétique : rénovation des cités administratives, plan d’investissement immobilier du ministère des armées dans le cadre de la loi de programmation militaire, rénovation énergétique des bâtiments de l’État dans le cadre du plan de relance,..avec un pic en 2022-2023 lié au plan de relance notamment. L’effort d’investissement supporté par le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État » (CAS immobilier) représente 7 % des dépenses d’investissement de l’État.
 
 <!-- tableau id=p020-t513 pages=20 -->
-| Investissement › en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
+| Investissement en M€ | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (décaissements |  |  |  |  |  |  |  |  |  |  |  |
 | ) |  |  |  |  |  |  |  |  |  |  |  |
@@ -1395,7 +1395,7 @@ La convention d’utilisation (CDU) est un dispositif juridique encadrant les re
 <!-- tableau id=p049-t343 pages=49 -->
 Déploiement des conventions d’utilisation par ministère
 
-| Affaires étrangères (hors biens à l’étranger) Agriculture Économie et Finances Culture Armées Transition écologique, transports, aménagement du territoire Éducation nationale - Enseignement supérieur Intérieur Justice Sociaux Services du premier ministre Multi-occupants / divers | Déploiement des conventions d’utilisation par ministère au 31 décembre 2024 › Ministère | Déploiement des conventions d’utilisation par ministère au 31 décembre 2024 › Surfaces non couvertes par › une CDU (antérieurement › affectées ou remises aux › administrations) | Déploiement des conventions d’utilisation par ministère au 31 décembre 2024 › Surfaces couvertes par une › CDU (signée et enregistrée › dans l’inventaire › immobilier) | Déploiement des conventions d’utilisation par ministère au 31 décembre 2024 › Total des surfaces | Déploiement des conventions d’utilisation par ministère au 31 décembre 2024 › % |
+| Affaires étrangères (hors biens à l’étranger) Agriculture Économie et Finances Culture Armées Transition écologique, transports, aménagement du territoire Éducation nationale - Enseignement supérieur Intérieur Justice Sociaux Services du premier ministre Multi-occupants / divers | Déploiement des conventions d’utilisation par ministère au 31 décembre 2024 › Ministère | Déploiement des conventions d’utilisation par ministère au 31 décembre 2024 › Surfaces non couvertes par une CDU (antérieurement affectées ou remises aux administrations) | Déploiement des conventions d’utilisation par ministère au 31 décembre 2024 › Surfaces couvertes par une › CDU (signée et enregistrée dans l’inventaire immobilier) | Déploiement des conventions d’utilisation par ministère au 31 décembre 2024 › Total des surfaces | Déploiement des conventions d’utilisation par ministère au 31 décembre 2024 › % |
 | --- | --- | --- | --- | --- | --- |
 |  |  | 0 | 28 | 28 | 100,00 % |
 |  |  | 5 | 3 745 | 3 750 | 99,87 % |
@@ -1681,7 +1681,7 @@ Au sein de la mission « transformation et fonction publiques », le programme 3
 <!-- tableau id=p059-t563 pages=59-60 -->
 Au 1er juillet 2025, la situation de la mesure est la suivante :
 
-| Cité | Datede › sélection | Naturedes › travaux | Montantdu › projet | Modalités › contractuelles | PROJET EN › MGP OU › MCR › Date de | PROJET EN LOI MOP › Date de | PROJET EN LOI MOP › Datedenotification | Datederéce tioneffective › p (E) ou prévisionnelle (P) |
+| Cité | Datede sélection | Naturedes travaux | Montantdu projet | Modalités contractuelles | PROJET EN MGP OU MCR › Date de | PROJET EN LOI MOP › Date de | PROJET EN LOI MOP › Datedenotification | Datederéce tioneffective p (E) ou prévisionnelle (P) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | sign. du | sign. des | des marchés de |  |
 |  |  |  |  |  | MGP ou | marchés de |  |  |

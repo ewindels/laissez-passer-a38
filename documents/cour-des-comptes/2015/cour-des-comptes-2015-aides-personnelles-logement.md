@@ -1065,7 +1065,7 @@ Une simulation réalisée par la Cour pour un allocataire seul acquittant un loy
 <!-- tableau id=p048-t556 pages=48 -->
 Tableau n° 10 : effets de la nature des revenus sur le montant des aides personnelle et du reste à vivre
 
-| Ressources mensuelles › Revenus d’activité | Ressources mensuelles › Allocations chômage | Ressources mensuelles › RSA | Ressources mensuelles › AAH | Ressources mensuelles › Total | Allocation › logement simulée | Reste à › vivre mensuel | Reste à › vivre / Ress. |
+| Ressources mensuelles › Revenus d’activité | Ressources mensuelles › Allocations chômage | Ressources mensuelles › RSA | Ressources mensuelles › AAH | Ressources mensuelles › Total | Allocation logement simulée | Reste à › vivre mensuel | Reste à › vivre / Ress. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 790,00 € | 0,00 € | 148,00 € | 0,00€ | 938,00 € | 68,58 € | 606,58 € | 64,7 % |
 | 560,00 € | 0,00 € | 235,00 € | 0,00€ | 795,00 € | 68,58 € | 463,58 € | 58,3 % |

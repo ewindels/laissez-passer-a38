@@ -1324,7 +1324,7 @@ De plus, la norme d’activité guide la trajectoire de dépenses d’indemnité
 <!-- tableau id=p078-t202 pages=78 -->
 Tableau n° 11 : Indicateurs concourant à la norme d’activité du ministère des armées
 
-| Indicateur 5.1 " Niveau de réalisation des activités › et de l'entraînement" › détail indicateur | Normes › LPM 2014- › 2019 | Résultats fin de LPM › (année 2018) › Cible initiale | Résultats fin de LPM › (année 2018) › Résultat | Normes › LPM 2019- › 2025 | 2019 › Cible initiale | 2019 › Résultat | Cible initiale | Cible initiale | 2020 › Résultat | Résultat | 2021 › Cible initiale | 2021 › Résultat | Cible 2023 › (issue du PAP › 2021) |
+| Indicateur 5.1 " Niveau de réalisation des activités et de l'entraînement" détail indicateur | Normes › LPM 2014-2019 | Résultats fin de LPM (année 2018) › Cible initiale | Résultats fin de LPM (année 2018) › Résultat | Normes › LPM 2019-2025 | 2019 › Cible initiale | 2019 › Résultat | Cible initiale | Cible initiale | 2020 › Résultat | Résultat | 2021 › Cible initiale | 2021 › Résultat | Cible 2023 (issue du PAP › 2021) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jours d'activités par homme Terre "JPO" (j) | 90 | 81 | 81 | 90 | 81 | 82 |  | 81 | 79 |  | 81 |  | 83 |
 | Journées de formation et d'entraînement (J) |  |  |  |  |  |  |  | 120 | 118 | ** | 120 |  | 120 |

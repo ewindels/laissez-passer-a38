@@ -133,7 +133,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement de l’emploi |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 880.534.000 |  | 880.534.000 |  |  |  |
 | › Accès et retour à l’emploi |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 7.516.090.000 |  | 7.102.404.500 |  |  |  |
@@ -154,7 +154,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 133 | Développement de l’emploi | 18.028.543.074 | 880.534.000 |  | 18.028.543.074 | 880.534.000 |  |
 | › 01 | Allégement de cotisations sociales | 17.833.640.000 | 569.090.000 |  | 17.833.640.000 | 569.090.000 |  |
@@ -194,7 +194,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 133 | Développement de l’emploi | 18.028.543.074 | 880.534.000 |  | 18.028.543.074 | 880.534.000 |  |
 | › | Titre 3. Dépenses de fonctionnement | 10.715.250 | 28.142.000 |  | 10.715.250 | 28.142.000 |  |
@@ -251,7 +251,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Allégement de cotisations sociales | 7.842.000 | 561.248.000 | 569.090.000 |  |
 | › 01-01 Allégements généraux |  |  |  |  |  |
@@ -265,7 +265,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t392 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Allégement de cotisations sociales | 7.842.000 | 561.248.000 | 569.090.000 |  |
 | › 01-01 Allégements généraux |  |  |  |  |  |
@@ -962,7 +962,7 @@ Ces crédits relèvent des transferts aux ménages pour la compensation de la r�
 <!-- tableau id=p026-t472 pages=26 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 880.534.000 |  | 880.534.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
@@ -984,7 +984,7 @@ Ces crédits relèvent des transferts aux ménages pour la compensation de la r�
 <!-- tableau id=p027-t241 pages=27 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  |  |  | 20.300.000 | 20.300.000 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -1042,7 +1042,7 @@ Promotion de l’emploi
 <!-- tableau id=p028-t671 pages=28 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allégement de cotisations sociales |  |  | 569.090.000 | 0 | \+26.324.988 |  | 595.414.988 |
 | Promotion de l’emploi |  |  | 311.444.000 | 0 | \+26.324.989 |  | 337.768.989 |
@@ -1087,7 +1087,7 @@ une clé de répartition a été établie en première approximation pour cette 
 <!-- tableau id=p032-t244 pages=32 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et |  |  |  |  |
 |  | de la demande d’emploi | 1.488.426.078 | 1.398.979.000 | 2.887.405.078 |  |
@@ -1105,7 +1105,7 @@ Autorisations d’engagement
 <!-- tableau id=p032-t475 pages=32 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et |  |  |  |  |
 |  | de la demande d’emploi | 1.488.426.078 | 1.377.479.000 | 2.865.905.078 |  |
@@ -1129,7 +1129,7 @@ Crédits de paiement
 <!-- tableau id=p033-t174 pages=33 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et |  |  |  |  |  |
 |  | de la demande d’emploi | 1.439.711.481 | 0 | 1.576.748.814 | 3.016.460.295 |  |
@@ -1143,7 +1143,7 @@ Autorisations d’engagement
 <!-- tableau id=p033-t320 pages=33 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et |  |  |  |  |  |
 |  | de la demande d’emploi | 1.445.092.481 | 300.000 | 1.321.748.814 | 2.767.141.295 |  |
@@ -1445,7 +1445,7 @@ Le service public de l’emploi, ainsi que les organismes qui y participent ou p
 <!-- tableau id=p042-t306 pages=42 -->
 comprenant moins de 2, entre 2 et 6, et plus de 6 partenaires associés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  | Sans objet | 10 | 5 |
 | % |  |  |  | Sans objet | 20 | 15 |
@@ -1471,7 +1471,7 @@ Il s’agit de favoriser la reprise d’activité (plus ou moins rapide selon le
 <!-- tableau id=p042-t635 pages=42 -->
 Indicateur n° 1 : Part des allocataires de l’ASS bénéficiant de l’intéressement; de contrats d’avenir; de CI-RMA
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 20 |  | 20 | 22 | 25 | 30 |
 | % |  |  |  |  | 20 | 25 |
@@ -1512,7 +1512,7 @@ Indicateur à construire. Les premières données, relatives à l'année 2006, s
 <!-- tableau id=p043-t323 pages=43 -->
 Indicateur n° 3 : Taux de contrôles des demandeurs d’emploi indemnisés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 0,32 |  | 0,40 | 0,42 | 0,60 | 0,94 |
 | % | 1,31 |  | 1,00 | 0,93 | 1,20 | 2,72 |
@@ -1627,7 +1627,7 @@ Indicateur n° 3 : Taux de satisfaction des offres d’emploi à 6 mois
 <!-- tableau id=p045-t217 pages=45 -->
 Indicateur n° 4 : Taux de sorties durables (supérieures à 6 mois) de la liste des demandeurs d’emploi (DE), dont demandeurs d’emploi inscrits depuis 12 mois, 18 mois
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 35,5 | 37 | 38 |  | 41 | 43 |
 | % | 52,5 | 54 | 55 |  | 57 | 59 |
@@ -1734,7 +1734,7 @@ La variété des situations individuelles et des possibilités d'embauche condui
 <!-- tableau id=p047-t107 pages=47 -->
 Indicateur n° 1 : Part des demandeurs d’emploi de longue durée (plus de deux ans) et des seniors dans les bénéficiaires des contrats aidés CIE et CAE
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 38 |  | 34 | 37 | 40 | 40 |
 | % | 26 |  | 26 | 23 | 20 | 20 |
@@ -1757,7 +1757,7 @@ Pour le nouveau CIE, les prévisions 2005-2006 et la cible pour les seniors sont
 <!-- tableau id=p047-t419 pages=47 -->
 Indicateur n° 2 : Taux d’insertion dans l’emploi durable, 3 mois après la sortie des contrats aidés CIE et CAE, pour les demandeurs d’emploi de longue durée et les seniors
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  |  | 58 | 65 |
 | % |  |  |  |  | 59 | 65 |
@@ -1778,7 +1778,7 @@ CIE : Demandeurs d’emploi de longue durée sortis d’un CIE et ayant retrouv�
 <!-- tableau id=p048-t107 pages=48 -->
 Indicateur n° 3 : Taux d’insertion dans l’emploi durable 18 mois après la sortie des contrats aidés CIE et CAE, pour les demandeurs d’emploi de longue durée et les seniors, comparativement à une population témoin
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | En points |  |  |  |  |  | \+10 |
 | En points |  |  |  |  |  | \+ 5 |
@@ -1793,7 +1793,7 @@ Ecart CIE / population témoin Ecart CAE / population témoin Précisions métho
 <!-- tableau id=p048-t318 pages=48 -->
 Indicateur n° 4 : Taux d’insertion dans l’emploi durable, 3 mois après la sortie du contrat d’avenir et du CI-RMA, pour les bénéficiaires de l’ASS et du RMI
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  |  | 25 | 40 |
 | % |  |  |  |  | 50 | 70 |
@@ -1811,7 +1811,7 @@ Précisions méthodologiques : Cet indicateur est à construire pour les bénéf
 <!-- tableau id=p048-t505 pages=48 -->
 Indicateur n° 5 : Taux d’insertion dans l’emploi durable 18 mois après la sortie des mesures du contrat d’avenir et du CI- RMA, pour les bénéficiaires de l’ASS et du RMI, comparativement à une population témoin
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | En points |  |  |  |  |  | \+5 |
 | En points |  |  |  |  |  | \+10 |
@@ -1826,7 +1826,7 @@ Ecart Contrat d’avenir / population témoin Ecart CI-RMA / population témoin 
 <!-- tableau id=p048-t683 pages=48 -->
 Indicateur n° 6 : Taux de rupture des contrats aidés, dont taux de rupture pour reprise d’emploi durable (CDI, CDD)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 20 |  |  |  | 21 |  |
 | % | 7 |  |  |  | 8 |  |
@@ -1887,7 +1887,7 @@ Ratio entre le nombre de jeunes sans qualification (VI et Vbis) en CIVIS (numér
 <!-- tableau id=p049-t665 pages=49 -->
 Indicateur n° 2 : Taux d’accès à l’emploi durable (sens BIT) à la sortie d’un contrat d’insertion dans la vie sociale ; dont taux d’accès à l’emploi durable des jeunes sans qualification
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | Sans objet |  | Sans objet | Sans objet | 60 |  |
 | % | Sans objet |  | Sans objet | Sans objet | 50 | 100 |
@@ -1906,7 +1906,7 @@ Ensemble Jeunes sans qualification Précisions méthodologiques : Ratio entre le
 <!-- tableau id=p050-t149 pages=50 -->
 Indicateur n° 3 : Part des bénéficiaires du contrat d’insertion dans la vie sociale accédant à un emploi durable dans un délai inférieur à un an ; dont jeunes sans qualification
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | Sans objet |  | Sans objet | Sans objet | 50 | 80 |
 | % | Sans objet |  | Sans objet | Sans objet | 40 | 60 |
@@ -1987,7 +1987,7 @@ Les SIAE sont financièrement dépendantes. Leur viabilité économique et leur 
 <!-- tableau id=p051-t675 pages=51 -->
 Indicateur n° 1 : Taux d’insertion dans l’emploi durable des personnes sortant d’une structure d’insertion, par catégorie de structure (EI, ETTI, AI, ACI)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | nd |  | nd | nd | 30 | 30 |
 | % | nd |  | nd | nd | 40 | 40 |
@@ -2012,7 +2012,7 @@ Pour 2005, aucune prévision ne peut être établie à ce stade : pour les assoc
 <!-- tableau id=p052-t236 pages=52 -->
 Indicateur n° 2 : Ciblage des publics en dispositif d’insertion par l’activité économique (titulaires du RMI, de l’ASS ou de l’API ; demandeurs d’emploi de longue durée (plus de deux ans) ; jeunes non qualifiés)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 34 |  |  |  | 40 | 40 |
 | % | 34 |  |  |  | 25 | 25 |
@@ -3131,7 +3131,7 @@ Au total, 223,44  M€ en autorisations d’engagement et en crédits de paiemen
 <!-- tableau id=p074-t125 pages=74 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 7.516.090.000 | n.d.** n.d.** |  |  |  |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
@@ -3155,7 +3155,7 @@ Au total, 223,44  M€ en autorisations d’engagement et en crédits de paiemen
 <!-- tableau id=p075-t241 pages=75 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 1.544.716.481 | 1.550.097.481 | 1.629.643.580 | 1.629.643.580 |
 | Transferts ou dotations |  |  |  | 4.040.983.544 | 4.040.983.544 | 4.721.246.542 | 4.329.061.042 |
@@ -3527,7 +3527,7 @@ Mise en situation des publics fragiles
 <!-- tableau id=p083-t106 pages=83 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi |  |  | 2.865.905.078 | 0 | \+86.114.338 |  | 2.952.019.416 |
 | Mise en situation d’emploi des publics fragiles |  |  | 4.236.499.422 | 0 | \+79.445.584 |  | 4.315.945.006 |
@@ -3570,7 +3570,7 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- tableau id=p086-t244 pages=86 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation des mutations et développement de la mobilité |  |  |  |  |
 |  | professionnelle | 6.160.000 | 533.363.857 | 539.523.857 | 168.420.000 |
@@ -3589,7 +3589,7 @@ Autorisations d’engagement
 <!-- tableau id=p086-t536 pages=86 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation des mutations et développement de la mobilité |  |  |  |  |
 |  | professionnelle | 6.160.000 | 523.423.857 | 529.583.857 | 168.420.000 |
@@ -3614,7 +3614,7 @@ Crédits de paiement
 <!-- tableau id=p088-t174 pages=88 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation des mutations et développement de la mobilité |  |  |  |  |
 |  | professionnelle | 8.300.000 | 619.377.799 | 627.677.799 |  |
@@ -3628,7 +3628,7 @@ Autorisations d’engagement
 <!-- tableau id=p088-t320 pages=88 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation des mutations et développement de la mobilité |  |  |  |  |
 |  | professionnelle | 8.300.000 | 619.377.799 | 627.677.799 |  |
@@ -3993,7 +3993,7 @@ Sources des données : Collecte manuelle des informations à partir des conventi
 <!-- tableau id=p098-t107 pages=98 -->
 Indicateur n° 2 : Part des bas niveaux de qualification (BNQ) et des salariés expérimentés (seniors) dans les publics bénéficiaires de ce dispositif
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | nd |  |  |  | 70 | 80 |
 | % | nd |  |  |  | 30 | 35 |
@@ -4300,7 +4300,7 @@ Les indicateurs de performance retenus mesurent à la fois l’attractivité de 
 <!-- tableau id=p103-t380 pages=103 -->
 Indicateur n° 1 : Proportion de titres délivrés correspondant à des métiers en tension (service à la personne, ...)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 30,4 |  | nd |  | 34 | 37 |
 | % | 21 |  | nd |  | 25 | nd |
@@ -4334,7 +4334,7 @@ Sources des données : Système d'information de l'AFPA, à partir de 2006 une e
 <!-- tableau id=p104-t107 pages=104 -->
 Indicateur n° 3 : Taux d’insertion dans l’emploi durable (CDI ou CDD de plus de 6 mois) des personnes ayant obtenu un titre professionnel correspondant à des métiers en tension
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 70 |  | nd |  | 70 | 75 |
 | % | 75 |  | nd |  |  |  |
@@ -5057,7 +5057,7 @@ Enfin, la compensation des charges résultant de l’application de la loi n°83
 <!-- tableau id=p118-t508 pages=118 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 4.395.467.921 | n.d.** n.d.** |  |  |  |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
@@ -5081,7 +5081,7 @@ Enfin, la compensation des charges résultant de l’application de la loi n°83
 <!-- tableau id=p119-t241 pages=119 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 560.669.513 | 548.669.513 | 555.721.513 | 555.721.513 |
 | Transferts ou dotations |  |  |  | 312.441.000 | 312.441.000 | 239.027.768 | 239.027.768 |
@@ -5225,7 +5225,7 @@ e) Justification au premier euro :
 <!-- tableau id=p121-t373 pages=121 -->
 Financements de l’État
 
-| Programme ou action intéressé / › nature de la dépense |  | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 | PLF 2006 › Crédits de › paiement |
+| Programme ou action intéressé / nature de la dépense |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 102 « Accès et retour à l’emploi » | 276 132 |  | 276 132 |  | 206 927 |  | 206 927 |  | 204 390 |  | 204 390 |  |
 | Action n° 01 : Indemnisation des demandeurs d’emploi et rapprochement de l’offre et de la demande d’emploi |  | 194 121 |  | 194 121 |  | 129 487 |  | 129 487 |  | 134 380 |  | 134 380 |
@@ -5345,7 +5345,7 @@ Amélioration de l’action des actifs à la qualification
 <!-- tableau id=p124-t106 pages=124 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Anticipation des mutations et développement de la mobilité professionnelle |  |  | 529.583.857 | 0 | \+84.447.150 |  | 614.031.007 |
 | Amélioration de l’accès des actifs à la qualification |  |  | 3.855.944.064 | 0 | \+81.112.772 |  | 3.937.056.836 |
@@ -5388,7 +5388,7 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- tableau id=p126-t244 pages=126 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 20.650.000 | 9.070.000 | 29.720.000 | 50.000 |
 | 02 | Qualité et effectivité du droit | 33.436.000 | 10.288.000 | 43.724.000 |  |
@@ -5402,7 +5402,7 @@ Autorisations d’engagement
 <!-- tableau id=p126-t392 pages=126 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 20.650.000 | 6.250.000 | 26.900.000 | 50.000 |
 | 02 | Qualité et effectivité du droit | 15.221.000 | 9.632.000 | 24.853.000 |  |
@@ -6578,7 +6578,7 @@ Cette action ne comporte pas de crédits relevant du programme 111. Elle corresp
 <!-- tableau id=p150-t451 pages=150 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 129.254.000 | n.d.** n.d.** |  |  |  |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | n.d.** n.d.** |  |  |  |
@@ -6602,7 +6602,7 @@ Cette action ne comporte pas de crédits relevant du programme 111. Elle corresp
 <!-- tableau id=p151-t241 pages=151 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 17.560.000 | 17.560.000 | 20.650.000 | 20.650.000 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -6669,7 +6669,7 @@ Un troisième indicateur évalue la notoriété des travaux édités ou suscité
 <!-- tableau id=p152-t514 pages=152 -->
 Financements de l’État
 
-| Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement |  | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+| Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 02 : Santé et sécurité au travail |  | 11.684.942 |  | 11.684.942 |  | 11.860.000 |  |  | 11.860.000 |  | 12.040.000 |  | 12.040.000 |  |
 | Subventions pour charges de service public |  | 11.684.942 |  | 11.684.942 |  | 11.860.000 |  |  | 11.860.000 |  | 12.040.000 |  | 12.040.000 |  |
@@ -6771,7 +6771,7 @@ Lutte contre le travail illégal
 <!-- tableau id=p155-t106 pages=155 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Santé et sécurité au travail |  |  | 26.900.000 | 0 | \+102.038.352 |  | 128.938.352 |
 | Qualité et effectivité du droit |  |  | 24.853.000 | 0 | \+102.038.352 |  | 126.891.352 |
@@ -6818,7 +6818,7 @@ Les modalités de déversement du programme 155 "Conception, gestion et évaluat
 <!-- tableau id=p158-t244 pages=158 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion du programme « |  |  |  |  |  |  |
 |  | développement de l’emploi » | 26.015.000 |  |  |  | 26.015.000 |  |
@@ -6839,7 +6839,7 @@ Autorisations d’engagement
 <!-- tableau id=p158-t483 pages=158 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion du programme « |  |  |  |  |  |  |
 |  | développement de l’emploi » | 26.015.000 |  |  |  | 26.015.000 |  |
@@ -6866,7 +6866,7 @@ Crédits de paiement
 <!-- tableau id=p159-t174 pages=159 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion du programme « |  |  |  |  |  |  |
 |  | développement de l’emploi » | 26.545.130 |  |  |  | 26.545.130 |  |
@@ -6887,7 +6887,7 @@ Autorisations d’engagement
 <!-- tableau id=p159-t413 pages=159 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Gestion du programme « |  |  |  |  |  |  |
 |  | développement de l’emploi » | 26.545.130 |  |  |  | 26.545.130 |  |
@@ -7196,7 +7196,7 @@ Par ailleurs, la mission Travail et emploi est caractérisée par l’importance
 <!-- tableau id=p166-t164 pages=166 -->
 Indicateur n° 1 : Part, par programme, des crédits disponibles délégués à l’ensemble des BOP régionaux dans les deux premiers mois de l’année
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  |  | 65 | 85 |
 | % |  |  |  |  | 65 | 85 |
@@ -7554,7 +7554,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p172-t544 pages=172 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emplois fonctionnels |  |  | 298 | 298 |  | 0 | 28.626.571 |
 | A administratifs |  |  | 942 | 1.007 |  | \+65 | 68.309.381 |
@@ -8088,7 +8088,7 @@ IL est prévu une subvention pour charge de service public au Centre d’études
 <!-- tableau id=p183-t638 pages=183 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 741.867.662 |  | 711.116.000 |  | 30.751.662 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 26.120.000 |  | 12.781.662 |  | 13.338.338 |
@@ -8122,7 +8122,7 @@ Les dépenses annuelles correspondent :
 <!-- tableau id=p185-t241 pages=185 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 18.217.811 | 18.217.811 | 18.570.000 | 18.570.000 |
 | Transferts ou dotations |  |  |  | 582.300 | 582.300 |  |  |
@@ -8242,7 +8242,7 @@ Soutien
 <!-- tableau id=p188-t106 pages=188 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gestion du programme « développement de l’emploi » |  |  | 26.015.000 | \+26.634.977 | -52.649.977 |  | 0 |
 | Gestion du programme « accès et retour à l’emploi » |  |  | 78.045.000 | \+87.514.922 | -165.559.922 |  | 0 |

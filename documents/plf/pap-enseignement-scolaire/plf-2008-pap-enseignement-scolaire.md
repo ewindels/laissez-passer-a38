@@ -117,7 +117,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p009-t239 pages=9 -->
-| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
+| Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement | Crédits de paiement | ETPT (*) | ETPT (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement scolaire public du premier degré | Ministre de l’éducation nationale |  | 16 660 680 025 |  | 16 660 680 025 | 333 617 |  |
 | Enseignement scolaire public du second degré | Ministre de l’éducation nationale |  | 28 349 404 032 |  | 28 349 404 032 | 465 892 |  |
@@ -1243,7 +1243,7 @@ Précisions méthodologiques :
 <!-- tableau id=p043-t454 pages=43 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois |  |  | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Exécution | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Demandés › pour 2008 | Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois |  |  | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Exécution | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés pour 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  |  | 316 | 409 | 318 760 | 319 243 | \+483 | 15 825 513 996 |
 | Enseignants du 2nd degré |  |  |  | 161 | 257 | 257 | 0 | 15 143 468 |
@@ -1408,7 +1408,7 @@ Répartition par action (en M€)
 <!-- tableau id=p049-t173 pages=49 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 16 129 661 728 |  |  | 16 130 726 295 |  |
 | Engagements sur années antérieures | AE demandées pour 2008 | CP demandés sur AE antérieures | CP demandés sur AE nouvelles | Total des CP demandés | Prévision du solde des engagements |
@@ -1775,7 +1775,7 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p058-t168 pages=58 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 4 157 560 686 | \+714 741 010 | \+171 282 000 | \+5 043 583 696 | \+4 859 006 715 |
 | Enseignement élémentaire | 7 963 887 032 | \+1 368 644 458 | \+328 070 726 | \+9 660 602 216 | \+9 249 332 111 |
@@ -3619,7 +3619,7 @@ Précisions méthodologiques :
 <!-- tableau id=p111-t574 pages=111 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 10 331 | 9 949 | 10 288 | \+339 | 509 996 736 |
 | Enseignants du 2nd degré | 398 969 | 394 540 | 388 907 | -5 633 | 22 915 956 068 |
@@ -3827,7 +3827,7 @@ Droits d’auteur : 0,6 M€ - Dépenses de fonctionnement Des conventions sur l
 <!-- tableau id=p119-t173 pages=119 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 27 879 180 149 |  |  | 27 880 763 471 |  |
 | Engagements sur années antérieures | AE demandées pour 2008 | CP demandés sur AE antérieures | CP demandés sur AE nouvelles | Total des CP demandés | Prévision du solde des engagements |
@@ -4431,7 +4431,7 @@ UNIVERSITAIRE
 <!-- tableau id=p133-t168 pages=133 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement en collège | 10 173 014 386 | \+2 078 343 924 | \+434 804 162 | \+12 686 162 472 | \+12 360 763 962 |
 | Enseignement général et technologique en lycée | 6 261 400 816 | \+1 318 879 332 | \+269 430 337 | \+7 849 710 485 | \+7 789 959 710 |
@@ -5253,7 +5253,7 @@ Précisions méthodologiques :
 <!-- tableau id=p161-t417 pages=161 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignants stagiaires | 283 | 411 | 411 | 0 | 15 561 693 |
 | Personnels d’accompagnement et de suivi des élèves et étudiants | 37 350 | 34 321 | 31 079 | -3 242 | 1 271 323 216 |
@@ -5395,7 +5395,7 @@ Cette dotation est constituée afin de permettre la mise en place en 2008 de 1 0
 <!-- tableau id=p166-t173 pages=166 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 4 795 308 316 |  |  | 4 799 953 513 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -5837,7 +5837,7 @@ L’ÉDUCATION NATIONALE
 <!-- tableau id=p179-t168 pages=179 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Vie scolaire et éducation à la responsabilité | 2 074 152 921 |  | \+101 939 899 | \+2 176 092 820 | \+2 052 241 852 |
 | Santé scolaire | 278 966 212 |  | \+13 234 276 | \+292 200 488 | \+361 864 469 |
@@ -6099,7 +6099,7 @@ La révision pluriannuelle de certains programmes d’enseignement du collège (
 <!-- tableau id=p192-t237 pages=192 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 
-| Titre et catégorie | Autorisations d’engagement › Consommées › en 2006 | Autorisations d’engagement › Ouvertes en LFI › pour 2007 | Autorisations d’engagement › Demandées › pour 2008 | Crédits de paiement › Consommés › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2007 | Crédits de paiement › Demandés › pour 2008 |
+| Titre et catégorie | Autorisations d’engagement › Consommées en 2006 | Autorisations d’engagement › Ouvertes en LFI pour 2007 | Autorisations d’engagement › Demandées pour 2008 | Crédits de paiement › Consommés en 2006 | Crédits de paiement › Ouverts en LFI pour 2007 | Crédits de paiement › Demandés pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2. Dépenses de personnel | 6 028 249 278 | 6 105 536 940 | 6 156 989 678 | 6 028 249 278 | 6 105 536 940 | 6 156 989 678 |
 | › Rémunérations d’activité | 4 262 235 335 | 4 269 962 667 | 4 301 144 535 | 4 262 235 335 | 4 269 962 667 | 4 301 144 535 |
@@ -7264,7 +7264,7 @@ Précisions méthodologiques :
 <!-- tableau id=p222-t548 pages=222 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois |  |  | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Demandés › pour 2008 | Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois |  |  | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés pour 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  |  | 44 476 | 43 982 | 44 106 | \+124 | 1 728 778 776 |
 | Enseignants du 2nd degré |  |  | 89 166 | 84 783 | 83 774 | -1 009 | 3 817 246 084 |
@@ -7387,7 +7387,7 @@ Le montant des dépenses de personnel de ce programme s’élève à 6 156,99 M�
 <!-- tableau id=p227-t173 pages=227 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 6 835 903 116 |  |  | 6 838 912 693 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -7638,7 +7638,7 @@ L’enseignement primaire à Wallis et Futuna est confié, par convention, à la
 - Financement des droits de reproduction d’œuvres protégées dans le second degré.
 
 <!-- tableau id=p232-t407 pages=232 -->
-| Types d’établissement | Prévision de dépense | Effectifs d’élèves | Coût moyen par élève | Dépenses couvertes par la subvention › manuels scolaires, carnet de correspondance, Technologie |
+| Types d’établissement | Prévision de dépense | Effectifs d’élèves | Coût moyen par élève | Dépenses couvertes par la subvention manuels scolaires, carnet de correspondance, Technologie |
 | --- | --- | --- | --- | --- |
 | Collèges | 8,2 M€ | 646 800 | 12,7 € | de l’information et de la communication pour l’enseignement (TICE), droits de reproduction |
 | Lycées | 0,7 M€ | 303 800 | 2,3 € | TICE et droits de reproduction |
@@ -7872,7 +7872,7 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p237-t168 pages=237 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 426 104 075 | \+37 493 165 | \+18 187 666 | \+481 784 906 | \+633 948 278 |
 | Enseignement élémentaire | 1 122 406 788 | \+94 535 897 | \+47 668 831 | \+1 264 611 516 | \+1 131 045 530 |
@@ -8821,7 +8821,7 @@ Précisions méthodologiques
 <!-- tableau id=p263-t504 pages=263 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 52 | 128 | 123 | -5 | 6 097 356 |
 | Enseignants du 2nd degré | 148 | 311 | 269 | -42 | 15 850 556 |
@@ -9027,7 +9027,7 @@ SHON : Surface hors œuvre nette SUB : Surface utile brute Les surfaces du parc 
 <!-- tableau id=p270-t173 pages=270 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 2 160 559 506 |  |  | 2 083 591 827 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |
@@ -9874,7 +9874,7 @@ Budget prévisionnel 2007 (hors INRP, 254 ETP) : dont 169 emplois (ETPT) corresp
 <!-- tableau id=p292-t143 pages=292 -->
 EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par › le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par › le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CEREQ - Centre d’étude et de recherche sur les qualifications (CEREQ) |  |  | 170 |  |  |  | 169 |  |
 | CIEP - Centre international d’études pédagogiques (CIEP) |  |  | 219 |  |  |  | 229 |  |
@@ -10423,7 +10423,7 @@ RECHERCHE SPATIALE
 <!-- tableau id=p305-t171 pages=305 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 411 690 515 |  | -384 660 986 | \+27 029 529 | 0 |
 | Évaluation et contrôle | 69 605 568 |  | -69 605 568 | 0 | 0 |
@@ -10555,7 +10555,7 @@ Ministère de l’agriculture et de la pêche
 <!-- tableau id=p312-t254 pages=312 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2008 | FDC et ADP › attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 626 087 674 | 1 740 000 | 28 670 000 | 656 497 674 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 211 163 030 |  | 348 709 000 | 559 872 030 |  |
@@ -10571,7 +10571,7 @@ Ministère de l’agriculture et de la pêche
 <!-- tableau id=p312-t470 pages=312 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2008 | FDC et ADP › attendus en 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | FDC et ADP attendus en 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 626 087 674 | 1 740 000 | 28 670 000 | 656 497 674 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 211 163 030 |  | 306 649 000 | 517 812 030 |  |
@@ -10592,7 +10592,7 @@ Ministère de l’agriculture et de la pêche
 <!-- tableau id=p313-t255 pages=313 -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 647 579 185 | 5 551 702 | 23 598 192 | 676 729 079 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 211 753 775 |  | 604 580 905 | 816 334 680 |  |
@@ -10608,7 +10608,7 @@ Ministère de l’agriculture et de la pêche
 <!-- tableau id=p313-t470 pages=313 -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2007 | Prévisions › FDC et ADP › 2007 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2007 | Prévisions › FDC et ADP › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 647 579 185 | 5 542 458 | 23 526 935 | 676 648 578 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 211 753 775 |  | 299 409 471 | 511 163 246 |  |
@@ -10629,7 +10629,7 @@ Ministère de l’agriculture et de la pêche
 <!-- tableau id=p314-t255 pages=314 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 638 183 991 | 5 276 474 |  | 33 396 178 | 676 856 643 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 184 561 569 | 8 045 912 |  | 299 667 150 | 492 274 631 |
@@ -10645,7 +10645,7 @@ Ministère de l’agriculture et de la pêche
 <!-- tableau id=p314-t470 pages=314 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 638 183 991 | 4 917 441 |  | 33 525 724 | 676 627 156 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 184 561 569 | 64 370 |  | 308 082 075 | 492 708 014 |
@@ -11042,7 +11042,7 @@ Précisions méthodologiques :
 <!-- tableau id=p328-t469 pages=328 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Demandés › pour | Demandés › 2008 | Variation › 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | A administratifs | 574 | 567 |  | 572 | \+5 | 46 029 250 |
 | A techniques | 552 | 533 |  | 510 | -23 | 32 696 081 |
@@ -11779,7 +11779,7 @@ Les emplois rémunérés par les opérateurs sont des agents contractuels de dro
 <!-- tableau id=p347-t676 pages=347 -->
 EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par › le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par › le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT (1) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT (2) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP (3) | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs (4) | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT (1) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT (2) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (3) | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs (4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CEZ Rambouillet | 0 | 116 |  |  | 35 | 113 |  |  |
 | Totaux | 0 | 116 |  |  | 35 | 113 |  |  |
@@ -11937,7 +11937,7 @@ RECHERCHE AGRICOLE
 <!-- tableau id=p351-t184 pages=351 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2008 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation › (y.c. FDC et ADP) | LFI 2007 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2008 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2008 après ventilation (y.c. FDC et ADP) | LFI 2007 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre de l’enseignement dans les établissements publics | 656 497 674 | -57 788 719 | \+34 401 827 | \+633 110 782 | \+657 952 600 |
 | Mise en oeuvre des enseignements dans les établissements privés | 517 812 030 | \+2 892 000 | \+13 782 254 | \+534 486 284 | \+528 888 364 |

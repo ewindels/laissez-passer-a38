@@ -884,7 +884,7 @@ ARRETES DE RATTACHEMENT DE ADP
 <!-- tableau id=p031-t136 pages=31 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2025 |  | 32 944 541 |  | 32 944 541 |  |  |  |  |
 | 03/2025 |  | 4 195 |  | 4 195 |  |  |  |  |
@@ -972,7 +972,7 @@ DECRETS DE TRANSFERT
 <!-- tableau id=p032-t522 pages=32 -->
 DECRETS DE VIREMENT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11/07/2025 |  | 1 400 000 |  | 1 400 000 |  |  |  |  |
 | 03/12/2025 |  | 661 866 |  | 661 866 |  |  |  |  |
@@ -1878,7 +1878,7 @@ Les dépenses de fonctionnement de l’autorité responsable au titre de la gest
 <!-- tableau id=p057-t199 pages=57 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANTS - Agence nationale des titres sécurisés (P354) |  |  |  |  | 9 289 280 | 9 289 280 |
 | › Subventions pour charges de service public |  |  |  |  | 9 289 280 | 9 289 280 |
@@ -1929,7 +1929,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- tableau id=p058-t180 pages=58 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | OFPRA - Office français de protection des réfugiés et apatrides | 0 | 1 031 | 0 | 0 | 0 | 0 |
 | + | 0 | 1 065 | 0 | 0 | 0 | 0 |
@@ -2019,7 +2019,7 @@ Enfin, plusieurs chantiers stratégiques ont été menés en 2025, dont l’ouve
 <!-- tableau id=p061-t165 pages=61 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P303 – Immigration et asile | 101 735 | 101 735 | 96 925 | 96 925 | 100 803 | 100 803 |
 | › Subventions pour charges de service public | 99 596 | 99 596 | 96 083 | 96 083 | 95 501 | 95 501 |
@@ -2633,7 +2633,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p077-t669 pages=77-78 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2025 |  | 130 756 |  | 130 756 |  |  |  |  |
 | 03/2025 |  | 26 189 |  | 26 189 |  |  |  |  |
@@ -2689,7 +2689,7 @@ DECRETS D'ANNULATION DE FDC OU DE ADP
 <!-- tableau id=p078-t669 pages=78 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/07/2025 |  | 3 000 000 |  | 3 000 000 |  |  |  |  |
 | 03/12/2025 |  | 3 310 000 |  | 3 310 000 |  |  |  |  |
@@ -2732,7 +2732,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p080-t254 pages=80 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Accueil des étrangers primo arrivants | Prévision LFI |  | 268 040 009 | 268 040 009 |  | 268 040 009 | 268 040 009 |
 | + | Consommation |  | 238 902 843 | 238 902 843 |  | 238 902 843 | 238 902 843 |
@@ -3038,7 +3038,7 @@ Un virement de crédits a eu lieu en gestion, transférant 0,20 M€ en AE et 0,
 <!-- tableau id=p089-t199 pages=89 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | CMN - Centre des monuments nationaux (P175) | 20 000 | 20 000 |  |  | 20 000 | 20 000 |
 | › Transferts | 20 000 | 20 000 |  |  | 20 000 | 20 000 |
@@ -3092,7 +3092,7 @@ Le niveau de financement des opérateurs (hors OFII) par le programme 104 a dimi
 <!-- tableau id=p090-t425 pages=90 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | OFII - Office français de l'immigration et de l'intégration | 0 | 1 209 | 54 | 0 | 0 | 0 |
 | + | 0 | 1 193 | 0 | 0 | 0 | 0 |
@@ -3191,7 +3191,7 @@ L’enveloppe a été revue en AE (-2,1 M€) et en CP (-1 M€), lors de l’ad
 <!-- tableau id=p093-t388 pages=93 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P303 – Immigration et asile | 375 026 | 375 026 | 359 558 | 359 558 | 320 766 | 320 766 |
 | › Subventions pour charges de service public | 7 903 | 7 903 | 6 000 | 6 000 | 5 363 | 5 363 |

@@ -571,7 +571,7 @@ Pour le programme 310 «Conduite et pilotage de la politique de la justice », l
 <!-- tableau id=p020-t505 pages=20-21 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 - Justice judiciaire | 3 089 387 | 0 | \+102 776 | 3 192 162 | \+3,3 | 3 154 140 | \+1,2 |
 | › 166_01 - Traitement et jugement des contentieux civils | 921 423 | \+465 777 | \+35 816 | 1 423 016 | \+54,4 | 1 427 408 | -0,3 |
@@ -2349,7 +2349,7 @@ Le montant de la réserve de précaution avant la mise en place du schéma de fi
 <!-- tableau id=p061-t448 pages=61 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 | Emplois (ETPT) |  | Réalisation › 2014 | Réalisation |  | LFI + LFR › 2015 | LFI + LFR |  | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 |  | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 | Emplois (ETPT) |  | Réalisation › 2014 | Réalisation |  | LFI + LFR › 2015 | LFI + LFR |  | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  | 2 |  |  | 3 |  |  |  | 4 |  | 5 |  | 5 - (3 + 4) |  |
 | Magistrats de l'ordre judiciaire |  |  |  |  |  | 8 690 |  | 9 | 125 |  |  |  |  | 8 664 |  | -461 | 989 534 236 |
@@ -5083,7 +5083,7 @@ Le schéma de fin de gestion a permis le dégel d’une partie de la réserve de
 <!-- tableau id=p128-t314 pages=128 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 | Emplois (ETPT) |  | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR | Transferts › de | Transferts › gestion 2015 |  |  | Réalisation › 2015 |  | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 | Emplois (ETPT) |  | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR | Transferts › de | Transferts › gestion 2015 |  |  | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  | 2 |  | 3 |  |  | 4 |  |  | 5 |  | 5 - (3 + 4) |  |
 | Magistrats de l'ordre judiciaire |  |  |  |  |  | 17 |  | 17 |  |  |  |  | 16 |  | -1 | 1 759 179 |
@@ -7582,7 +7582,7 @@ Concernant les mesures de réparation pénale, la légère hausse de l’activit
 <!-- tableau id=p190-t140 pages=190 -->
 Exécution des crédits de paiement 2015
 
-| Euros/ En CP | Estimation des charges 2015 › (1) | Activité 2015 payée sur 2015 › (2) | Report de charges 2014 sur 2015 › (3) | Dépenses mandatées › (4) | Estimation report de charges 2015 sur 2016 › (5) | Dépenses mandatées |
+| Euros/ En CP | Estimation des charges 2015 (1) | Activité 2015 payée sur 2015 (2) | Report de charges 2014 sur 2015 (3) | Dépenses mandatées (4) | Estimation report de charges 2015 sur 2016 (5) | Dépenses mandatées |
 | --- | --- | --- | --- | --- | --- | --- |
 | Centres Éducatifs Fermés | 65 111 896 | 65 111 896 | 395 916 | 65 507 812 | -1 | 65 507 813 |
 | Centres Éducatifs Renforcés | 41 971 898 | 41 224 709 | 430 945 | 41 655 654 | 747 189 | 41 655 655 |
@@ -9791,7 +9791,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p246-t311 pages=246 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › 1917 |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › 1917 |
 | --- | --- | --- |
 | Effectifs gérants | 41,59 | 2,17 % |
 | administrant et gérant | 24,15 | 1,26 % |
@@ -11653,7 +11653,7 @@ La réserve de précaution a évolué de la manière suivante avant l'interventi
 <!-- tableau id=p295-t148 pages=295 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 |  |  | Réalisation › 2014 | Réalisation › 2014 |  | LFI › 2015 | \+ LFR › 2015 | \+ LFR | Transferts › de | Transferts › gestion 2015 |  | Réalisation | Réalisation › 2015 |  | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 | Réalisation › 2014 |  | LFI › 2015 | \+ LFR › 2015 | \+ LFR | Transferts › de | Transferts › gestion 2015 |  | Réalisation | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  |  | 2 |  |  | 3 |  |  | 4 |  |  | 5 |  | 5 - (3 + 4) |  |
 | Magistrats de l'ordre judiciaire |  |  |  |  |  |  | 3 |  |  | 3 |  |  |  |  |  | 3 | 0 | 182 323 |

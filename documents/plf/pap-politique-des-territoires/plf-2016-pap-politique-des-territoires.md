@@ -383,7 +383,7 @@ A l'issue des déversements, le programme 147 présente une augmentation de 14 %
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p018-t628 pages=18-19 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P112 – Impulsion et coordination de la politique d'aménagement du territoire | 262 289 | 0 | -18 807 | 243 482 | -7,2 % |
 | › P112_01 – Attractivité économique et compétitivité des territoires | 91 417 | \+4 397 |  | 95 814 | \+4,8 % |

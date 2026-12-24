@@ -223,7 +223,7 @@ Si le financement de la mesure est à la charge des banques centrales nationales
 <!-- tableau id=p015-t254 pages=15 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | 149 000 000 |  |
 | Total |  | 149 000 000 |  |
@@ -234,7 +234,7 @@ Si le financement de la mesure est à la charge des banques centrales nationales
 <!-- tableau id=p015-t411 pages=15 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Versement de la France à la Grèce au titre de la restitution à cet État des revenus perçus par la Banque de France sur les titres grecs détenus en compte propre | 149 000 000 |  |
 | Total |  | 149 000 000 |  |
@@ -460,7 +460,7 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 <!-- tableau id=p023-t254 pages=23 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la | 0 |  |
 |  | Banque de France |  |  |
@@ -472,7 +472,7 @@ Ce programme vise, le cas échéant, à permettre le reversement à la Banque de
 <!-- tableau id=p023-t387 pages=23 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Rétrocessions de trop-perçus à la | 0 |  |
 |  | Banque de France |  |  |

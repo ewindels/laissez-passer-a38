@@ -1371,7 +1371,7 @@ Finalité : cet indicateur vise à mesurer les écarts de niveau de vie selon la
 <!-- tableau id=p054-t200 pages=54 -->
 Résultats : les niveaux de vie après impôt sur le revenu, prestations familiales, aide au logement et minima sociaux varient en 2012 comme suit :
 
-|  |  | Niveau | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation › Avant | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation | Niveau de vie de référence médian après impôt |  | Impact des prestations | Impact des prestations | Impact des prestations › Impact › supplémen- |  | Niveau de |  |
+|  |  | Niveau | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation › Avant | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation | Impact de l’impôt sur le revenu et de la taxe d’habitation | Niveau de vie de référence médian après impôt |  | Impact des prestations | Impact des prestations | Impact des prestations › Impact supplémen- |  | Niveau de |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | de vie de |  |  |  | Impact |  | Impact |  |  |  |  | taire des |  |  |  |
 |  |  |  |  | prise en |  |  |  |  |  |  |  |  |  |  | vie final | Objectif |
@@ -1478,7 +1478,7 @@ Résultats : pour chaque catégorie de ménage, le rapport entre le niveau de vi
 <!-- tableau id=p057-t314 pages=57 -->
 Rapport inter-déciles des distributions de niveaux de vie avant et après transferts (D9/D1)
 
-|  | couples | couples › avec 1 › enfant | couples | couples › avec 2 › enfants | couples | couples › avec 3 enfants › ou plus |  | parent isolé | Objectif |
+|  | couples | couples › avec 1 enfant | couples | couples › avec 2 enfants | couples | couples › avec 3 enfants ou plus |  | parent isolé | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau de vie primaire | 3,7 |  | 4,1 |  | 7,2 |  | 27,4 |  |  |
 | Après IR sans quotient familial Après IR y.c. quotient familial Après PPE et TH | 3,4 3,5 3,4 |  | 3,7 3,8 3,8 |  | 6,4 6,9 6,6 |  | 25,0 26,7 26,6 |  |  |
@@ -1664,7 +1664,7 @@ Finalité : évaluer dans quelle mesure les allocations logement compensent les 
 Résultats : le taux d’effort médian des ménages après prise en compte de l’allocation logement, ainsi que la réduction du taux d’effort permise par cette prestation, sont fournis dans le tableau ci-dessous.
 
 <!-- tableau id=p063-t191 pages=63 -->
-|  |  | Taux d'effort net médian | Taux d'effort net médian | Taux d'effort net médian |  | ImpactdesAL › sur le taux |  | % allocataires › avec un loyer › réel > loyer | Objectif |
+|  |  | Taux d'effort net médian | Taux d'effort net médian | Taux d'effort net médian |  | ImpactdesAL sur le taux |  | % allocataires avec un loyer réel > loyer | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2102 |  | 2013 |  | d’effort en 2013 |  |  |  |
 |  |  |  |  |  |  |  |  | plafond (2013)* |  |

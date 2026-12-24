@@ -9900,7 +9900,7 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 <!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 235 -->
 
 <!-- tableau id=p235-t114 pages=235 -->
-| Opérateur Réalisation 2021 Prévision 2022 Réalisation2022 | ETPT rémunérés par ce programme ou d'autres › programmes 0 0 | ETPT rémunérés par les opérateurs › sous plafond * › 1 507 1 450 | ETPT rémunérés par les opérateurs › hors plafond › 73 68 0 50 48 0 | ETPT rémunérés par les opérateurs › dont contrats aidés › 73 68 0 50 48 0 | ETPT rémunérés par les opérateurs › dont apprentis › 73 68 0 50 48 0 | ETPT rémunérés par d'autres collectivités › 0 0 |
+| Opérateur Réalisation 2021 Prévision 2022 Réalisation2022 | ETPT rémunérés par ce programme ou d'autres programmes 0 0 | ETPT rémunérés par les opérateurs › sous plafond * › 1 507 1 450 | ETPT rémunérés par les opérateurs › hors plafond › 73 68 0 50 48 0 | ETPT rémunérés par les opérateurs › dont contrats aidés › 73 68 0 50 48 0 | ETPT rémunérés par les opérateurs › dont apprentis › 73 68 0 50 48 0 | ETPT rémunérés par d'autres collectivités › 0 0 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Chaillot – Théâtre national de la Danse | 0 | 132 | 6 | 4 | 0 | 0 |
 | + | 0 | 137 | 4 | 4 | 0 | 0 |

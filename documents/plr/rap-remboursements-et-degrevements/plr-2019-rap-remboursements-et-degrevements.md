@@ -1296,7 +1296,7 @@ Remboursements et dégrèvements liés à la gestion des produits de l'Etat
 <!-- entete-page: 38 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p038-t114 pages=38 -->
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 154 021 747 39 169 039 847 |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation 154 021 747 39 169 039 847 |
 | --- | --- | --- | --- | --- |
 | 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat |  | 154 088 939 |  |  |
 | 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'Etat - Dations en paiement, intérêts moratoires, remises de débets |  | 39 |  |  |

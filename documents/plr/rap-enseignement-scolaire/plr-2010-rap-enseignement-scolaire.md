@@ -743,7 +743,7 @@ Apprendre Réfléchir Lire Ensemble pour Réussir qui concerne les académies de
 <!-- tableau id=p030-t255 pages=30 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2009 | 4 313 372 690 | 5 067 437 |  | 51 200 | 4 318 491 327 | 4 318 491 327 |
 | + |  | Consommation 2009 | 4 436 983 967 | 4 897 000 | 14 149 | 109 217 |  | 4 442 004 333 |
@@ -768,7 +768,7 @@ Apprendre Réfléchir Lire Ensemble pour Réussir qui concerne les académies de
 <!-- tableau id=p030-t534 pages=30 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2009 | 4 313 372 690 | 5 067 437 |  | 51 200 | 4 318 491 327 | 4 318 491 327 |
 | + |  | Consommation 2009 | 4 436 983 967 | 4 728 405 | 14 149 | 115 267 |  | 4 441 841 788 |
@@ -919,7 +919,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p035-t236 pages=35 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 4 606 118 098 | 4 606 157 306 | 5 559 722 898 | 4 607 145 525 | 5 569 078 669 |
 | 02 | Enseignement élémentaire | 8 873 392 110 | 8 873 524 229 | 10 723 031 902 | 8 873 938 321 | 10 739 594 641 |
@@ -1414,7 +1414,7 @@ Le double objectif de la promotion d’un aménagement équilibré du territoire
 <!-- tableau id=p048-t594 pages=48 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 18 821 411 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) |  |  |
 |  | 1 |  | 3 |  | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -1443,7 +1443,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p049-t241 pages=49 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 11 416 | 9 477 | 9 | 16 563 | 7 165 |  | 9 | 5 147 |
 | Enseignants stagiaires | 9 795 |  | 9 |  |  |  |  | -9 795 |
@@ -1540,7 +1540,7 @@ Il convient de souligner qu'en 2010 la consommation en ETPT de ce programme est 
 <!-- tableau id=p051-t476 pages=51 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2009 retraitée | 11 788 |
 | › | Exécution 2009 hors CAS Pensions | 11 726,8 |
@@ -1644,7 +1644,7 @@ Le montant de la cotisation au titre du Fonds national d’aide au logement (FNA
 <!-- tableau id=p054-t150 pages=54 -->
 PRESTATIONS SOCIALES
 
-| Type de dépenses | Nombre de › bénéficiaires | Prévision | Réalisation |
+| Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | Congés de longue durée | 1 880 | 44 000 000 | 46 888 634 |
 | Accidents de service, de travail et maladies professionnelles |  | 6 000 000 | 6 933 748 |
@@ -2224,7 +2224,7 @@ Ventilation des dépenses de l’action « Personnels en situations diverses » 
 <!-- tableau id=p068-t275 pages=68 -->
 L’exécution 2010 du programme avant ventilation des dépenses est supérieure de 1,2% à la prévision inscrite en loi de finances. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 5 373 567 764 | \+186 155 134 | 5 559 722 898 | \+138 961 946 | \+221 127 536 |
 | Enseignement élémentaire | 10 365 075 129 | \+357 956 773 | 10 723 031 902 | \+349 337 691 | \+467 976 241 |
@@ -2510,7 +2510,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p080-t255 pages=80 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | Prévision LFI 2009 | 10 095 706 340 | 3 595 096 |  | 67 733 874 | 10 167 035 310 | 10 167 035 310 |
 | + |  | Consommation 2009 | 10 071 989 671 | 8 020 416 | 234 651 | 65 592 929 |  | 10 145 837 667 |
@@ -2550,7 +2550,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p081-t254 pages=81 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | Prévision LFI 2009 | 10 095 706 340 | 3 595 096 |  | 67 733 874 | 10 167 035 310 | 10 167 035 310 |
 | + |  | Consommation 2009 | 10 071 989 671 | 5 938 711 | 520 927 | 65 658 930 |  | 10 144 108 239 |
@@ -2752,7 +2752,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p086-t342 pages=86 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 30 | 30 | 30 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2766,7 +2766,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p086-t518 pages=86-87 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération du salaire des apprentis | 255 | 350 | 265 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2799,7 +2799,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p088-t236 pages=88 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | 10 297 987 930 | 10 298 179 825 | 12 992 798 923 | 10 305 877 050 | 13 024 889 205 |
 | 02 | Enseignement général et technologique en lycée | 7 785 099 160 | 7 785 173 076 | 9 767 050 868 | 7 791 932 879 | 9 791 482 380 |
@@ -3667,7 +3667,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p112-t143 pages=112 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) | (5 – 4) – (2 – 1) |  |
 |  | 1 |  | 3 |  |  | 5 – (3 + 4) |  |  |
@@ -3798,7 +3798,7 @@ En ce qui concerne les personnels ATOS, le surnombre constaté (232 ETPT) est au
 <!-- tableau id=p115-t347 pages=115 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2009 retraitée | 20 193,1 |
 | › | Exécution 2009 hors CAS Pensions | 20 208,2 |
@@ -4849,7 +4849,7 @@ L’exécution 2010 du programme avant ventilation des dépenses est supérieure
 <!-- tableau id=p138-t143 pages=138 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2010 | Écart › à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement en collège | 12 554 458 563 | \+438 340 360 | 12 992 798 923 | \+84 483 894 | \+243 403 297 |
 | Enseignement général et technologique en lycée | 9 437 502 711 | \+329 548 157 | 9 767 050 868 | \+1 374 918 774 | \+572 434 019 |
@@ -5069,7 +5069,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p148-t255 pages=148 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | Prévision LFI 2009 | 954 614 113 | 27 971 672 |  | 1 392 780 281 | 2 375 366 066 | 2 375 366 066 |
 | + |  | Consommation 2009 | 839 744 764 | 40 576 555 |  | 1 381 559 195 |  | 2 261 880 514 |
@@ -5090,7 +5090,7 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- tableau id=p148-t488 pages=148 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | Prévision LFI 2009 | 954 614 113 | 27 971 672 |  | 1 392 780 281 | 2 375 366 066 | 2 375 366 066 |
 | + |  | Consommation 2009 | 839 744 764 | 28 685 874 |  | 1 393 592 724 |  | 2 262 023 362 |
@@ -5273,7 +5273,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p153-t342 pages=153 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 230 | 230 | 240 |
 |  | Impôt sur le revenu |  |  |  |
@@ -5288,7 +5288,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p153-t510 pages=153 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | 860 | 830 | 870 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -5309,7 +5309,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p154-t236 pages=154 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 2 243 157 623 | 2 242 193 527 | 2 346 545 177 | 2 266 583 411 | 2 374 184 873 |
 | 02 | Santé scolaire | 463 686 811 | 463 720 798 | 481 313 559 | 465 529 751 | 483 923 461 |
@@ -5604,7 +5604,7 @@ L’accompagnement individuel a fortement progressé ces dernières années : 30
 <!-- tableau id=p165-t549 pages=165 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 1 341 804 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) |  |  |
 |  | 1 |  | 3 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -5709,7 +5709,7 @@ L’exécution 2010 des emplois montre une faible sous-consommation des moyens d
 <!-- tableau id=p168-t137 pages=168 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2009 retraitée | 1 294,6 |
 | › Exécution 2009 hors CAS Pensions | 1 293,1 |
@@ -5803,7 +5803,7 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 <!-- tableau id=p170-t150 pages=170 -->
 PRESTATIONS SOCIALES
 
-| Type de dépenses | Nombre de › bénéficiaires | Prévision | Réalisation |
+| Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | Congés de longue durée | 210 | 5 000 000 | 4 768 124 |
 | Accidents de service, de travail et maladies professionnelles |  | 4 000 000 | 3 016 450 |
@@ -5878,7 +5878,7 @@ La surconsommation de ce poste s’explique par la prise en charge en 2010 de re
 <!-- tableau id=p173-t184 pages=173 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 3 749 891 448 |  |  |  |  |  |  |
 |  | 2 033 282 464 |  |  |  |  |  |  |
@@ -6427,7 +6427,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p186-t259 pages=186 -->
-| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2010 › après › ventilation interne | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2010 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Vie scolaire et éducation à la responsabilité | 2 242 193 527 |  | 2 242 193 527 | -132 641 141 | -19 829 835 |
 | Santé scolaire | 463 720 798 |  | 463 720 798 | \+102 661 885 | \+31 453 101 |
@@ -6442,7 +6442,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p186-t428 pages=186 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Vie scolaire et éducation à la responsabilité | 2 242 193 527 | \+104 351 650 | 2 346 545 177 | -138 485 399 | -21 172 331 |
 | Santé scolaire | 463 720 798 | \+17 592 761 | 481 313 559 | \+104 108 587 | \+32 487 771 |
@@ -6713,7 +6713,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p196-t255 pages=196 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2009 | 426 968 362 |  |  | 426 968 362 | 426 968 362 |
 | + |  | Consommation 2009 | 375 408 814 |  |  |  | 375 408 814 |
@@ -6751,7 +6751,7 @@ INDICATEUR 4.3 Rapport de la proportion de jeunes en situation d’emploi 7 mois
 <!-- tableau id=p197-t254 pages=197 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2009 | 426 968 362 |  |  | 426 968 362 | 426 968 362 |
 | + |  | Consommation 2009 | 375 408 814 |  |  |  | 375 408 814 |
@@ -6912,7 +6912,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p202-t236 pages=202 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 387 085 948 | 387 085 948 | 441 991 404 | 387 191 156 | 441 918 183 |
 | 02 | Enseignement élémentaire | 1 140 860 566 | 1 140 852 459 | 1 304 175 710 | 1 143 476 738 | 1 306 343 721 |
@@ -7649,7 +7649,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p222-t143 pages=222 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) | (5 – 4) – (2 – 1) |  |
 |  | 1 |  | 3 |  |  | 5 – (3 + 4) |  |  |
@@ -7750,7 +7750,7 @@ Le programme présente un écart au plafond corrigé de -254 ETPT, sensiblement 
 <!-- tableau id=p224-t150 pages=224 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2009 retraitée | 6 234,5 |
 | › Exécution 2009 hors CAS Pensions | 6 240,2 |
@@ -7854,7 +7854,7 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 <!-- tableau id=p226-t534 pages=226 -->
 PRESTATIONS SOCIALES
 
-|  | Type de dépenses | Nombre de › bénéficiaires | Prévision | Réalisation |
+|  | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- | --- |
 | Congés de longue durée |  | 830 | 19 000 000 | 21 168 232 |
 | Accidents de service, de travail et maladies professionnelles |  |  | 1 700 000 | 1 813 589 |
@@ -8543,7 +8543,7 @@ Ventilation des dépenses de l’action « Fonctionnement des établissements »
 L’exécution 2010 du programme avant ventilation des crédits correspond globalement (à 0,8 % près) à la prévision inscrite en loi de finances. Toutefois, en raison de l’impossibilité technique d’imputer des personnels sur plusieurs actions dans l’application Paye, le montant de la dépense imputée sur l’action 6 « Enseignement post-baccalauréat en lycée » est considérablement sous évalué au profit de l’action 4 « Enseignement général et technologique en lycée ». De la même manière, les dépenses de l’action 7 « Dispositifs spécifiques de scolarisation » ont été sous évaluées. On retrouve donc les mêmes écarts entre actions après ventilation interne de la dépense. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p244-t424 pages=244 -->
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 425 628 967 | \+16 362 437 | 441 991 404 | -56 629 260 | \+13 406 876 |
 | Enseignement élémentaire | 1 255 876 920 | \+48 298 790 | 1 304 175 710 | -4 287 267 | \+7 661 589 |
@@ -8804,7 +8804,7 @@ Consommations sur le titre 4 : 1278
 <!-- tableau id=p256-t255 pages=256 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2009 | 349 226 065 | 984 218 |  | 58 980 400 | 409 190 683 | 409 190 683 |
 | + |  | Consommation 2009 | 360 998 797 | 1 195 969 | 84 254 | 118 887 765 |  | 481 166 785 |
@@ -8838,7 +8838,7 @@ Consommations sur le titre 4 : 1278
 <!-- tableau id=p257-t254 pages=257 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2009 | 349 226 065 | 984 218 |  | 58 980 400 | 409 190 683 | 409 190 683 |
 | + |  | Consommation 2009 | 360 998 797 | 680 420 | 0 | 101 170 625 |  | 462 849 842 |
@@ -9111,7 +9111,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p264-t236 pages=264 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | 440 582 831 | 455 377 202 | 26 909 735 | 556 192 776 | 26 909 735 |
 | 02 | Évaluation et contrôle | 78 897 072 | 88 955 409 | 0 | 88 717 433 | 0 |
@@ -9672,7 +9672,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p278-t143 pages=278 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) |  |  |
 |  | 1 |  | 3 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -9772,7 +9772,7 @@ Au niveau du programme, la sous-consommation des moyens (-259 ETPT) s'explique p
 <!-- tableau id=p280-t150 pages=280 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2009 retraitée | 983 |
 | › Exécution 2009 hors CAS Pensions | 985,5 |
@@ -9869,7 +9869,7 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 <!-- tableau id=p282-t150 pages=282 -->
 PRESTATIONS SOCIALES
 
-| Type de dépenses | Nombre de › bénéficiaires | Prévision | Réalisation |
+| Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | Congés de longue durée | 230 | 4 000 000 | 4 198 020 |
 | Accidents de service, de travail et maladies professionnelles |  | 1 500 000 | 1 095 770 |
@@ -9945,7 +9945,7 @@ Compte tenu de ces différents mouvements, le montant des crédits disponibles e
 <!-- tableau id=p285-t184 pages=285 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2 237 064 707 |  |  |  |  |  |  |
 |  | 911 124 200 |  |  |  |  |  |  |
@@ -10977,7 +10977,7 @@ Le montant des subventions pour charges de service public versées en 2010 au Ce
 <!-- tableau id=p308-t184 pages=308 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -11749,7 +11749,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p326-t143 pages=326 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Pilotage et mise en oeuvre des politiques éducatives | 455 377 202 | -428 467 467 | 26 909 735 | -119 795 | -2 851 758 |
 | Évaluation et contrôle | 88 955 409 | -88 955 409 | 0 | 0 | 0 |
@@ -11965,7 +11965,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p335-t255 pages=335 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | Prévision LFI 2009 | 594 292 056 | 1 730 000 | 38 988 000 | 635 010 056 | 635 010 056 |
 | + |  | Consommation 2009 | 593 366 826 | 11 192 595 | 37 466 713 |  | 642 026 134 |
@@ -11986,7 +11986,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p335-t493 pages=335 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | Prévision LFI 2009 | 594 292 056 | 1 730 000 | 37 988 000 | 634 010 056 | 634 010 056 |
 | + |  | Consommation 2009 | 593 366 826 | 5 269 168 | 42 626 564 |  | 641 262 558 |
@@ -12152,7 +12152,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p340-t342 pages=340 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 230 | 230 | 240 |
 |  | Impôt sur le revenu |  |  |  |
@@ -12174,7 +12174,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p341-t236 pages=341 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 639 683 849 | 639 775 560 | 598 469 911 | 638 735 044 | 597 077 019 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 531 591 648 | 545 722 753 | 559 596 290 | 546 289 927 | 559 820 143 |
@@ -12397,7 +12397,7 @@ L’impact effectivement lié au pilotage du programme (évolution du plafond d�
 <!-- tableau id=p348-t567 pages=348 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 20 617 548 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) |  |  |
 |  | 1 |  | 3 |  | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -12430,7 +12430,7 @@ Le premier tableau ne tient pas compte d'un mouvement de fongibilité asymétriq
 <!-- tableau id=p349-t501 pages=349 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A administratifs | 27 | 16 | 8,5 | 11 |  |  | 8,7 | -16 |
 | A techniques | 21 | 14 | 7,8 | 1 |  |  | 9 | -20 |
@@ -12493,7 +12493,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p351-t137 pages=351 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2009 retraitée | 616,9 |
 | › | Exécution 2009 hors CAS Pensions | 620,6 |
@@ -12543,7 +12543,7 @@ Le montant des dépenses de personnel hors cotisations au CAS pensions s'établi
 <!-- tableau id=p352-t135 pages=352 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés |  | Mois d’entrée › en vigueur de › la mesure | Coût 2010 | Coût 2010 | Coût en année pleine | Coût en année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés |  | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût 2010 | Coût en année pleine | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2009 |  | 323 |  |  |  | 290 573 |  |  |
 |  | Mesures statutaires |  |  |  |  |  | 531 742 |  | 1 454 140 |
@@ -13498,7 +13498,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p376-t272 pages=376 -->
-| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2010 › après › ventilation interne | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2010 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre de l’enseignement dans les établissements publics | 639 775 560 | -67 780 411 | 571 995 149 | -2 164 854 | \+26 690 |
 | Mise en oeuvre des enseignements dans les établissements privés | 545 722 753 | \+3 615 774 | 549 338 527 | \+8 121 205 | -5 200 851 |
@@ -13522,7 +13522,7 @@ Les dépenses des actions après ventilation interne sont supérieures aux prév
 Par rapport à l'exécution 2009, les dépenses des actions après ventilation interne diminuent à l’exception de l’action « Mise en œuvre de l'enseignement dans les établissements publics » en légère hausse du fait d’un montant de déversement hors de l’action inférieur au montant déversé en 2009. La diminution de la dépense après ventilation interne de l’action « Mise en œuvre de l'enseignement dans les établissements privés » est due à la diminution de la dépense directe tandis que celle de l’action « Évolution des compétences et dynamiques territoriale » résulte essentiellement de déversements en baisse par rapport à 2009. La dépense après ventilation interne de l’action « Moyens communs à l'enseignement technique agricole, public et privé » décroît faiblement majoritairement en raison de la baisse du déversement. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p377-t425 pages=377 -->
-| Intitulé de l’action |  |  | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action |  |  | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2010 | Écart › à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre de l’enseignement dans les établissements publics |  |  | 571 995 149 | \+26 474 762 | 598 469 911 | -6 381 200 | -3 129 504 |
 | Mise en oeuvre des enseignements dans les établissements privés |  |  | 549 338 527 | \+10 257 763 | 559 596 290 | \+6 405 660 | -7 015 748 |
@@ -13763,7 +13763,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p388-t236 pages=388 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Création, extension et revitalisation d’internats d’excellence (nouveau) | 298 901 147 | 294 416 245 | 294 416 245 |  |  |
 | 02 | Développement de la culture scientifique et égalité des chances, notamment dans les quartiers de la politique de la ville (nouveau) | 200 000 000 | 200 000 000 | 200 000 000 |  |  |
@@ -13963,7 +13963,7 @@ La loi n°2010-237 du 9 mars 2010 de finances rectificative relative aux investi
 <!-- tableau id=p395-t184 pages=395 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 500 000 000 |  |  |  |  |  |  |
 |  | 500 000 000 |  |  |  |  |  |  |

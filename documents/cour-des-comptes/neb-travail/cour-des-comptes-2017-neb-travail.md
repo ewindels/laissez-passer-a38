@@ -1221,7 +1221,7 @@ Or, la mission menée conjointement par l’inspection générale des affaires s
 <!-- tableau id=p051-t193 pages=51 -->
 Tableau n° 7 : Insertion par l’activité économique
 
-|  | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › LFI | 2017 › réalisé |
+|  | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 › LFI | 2017 › réalisé |
 | --- | --- | --- | --- | --- | --- |
 | Ateliers et chantiers d'insertion (ACI) |  |  |  |  |  |
 | Coût budgétaire pour l'Etat (CP en M€) au titre des exonérations de charges | s.o | s.o | s.o | 107,9 | 103,2 |
@@ -1284,7 +1284,7 @@ Les missions locales ont pour objet de favoriser l’insertion sociale et profes
 <!-- tableau id=p052-t499 pages=52 -->
 sur le programme 102
 
-| En CP (M€) | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › LFI | 2017 › réalisé |
+| En CP (M€) | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 › LFI | 2017 › réalisé |
 | --- | --- | --- | --- | --- | --- |
 | Crédits alloués aux missions locales | 242,2 | 266,0 | 280,9 | 377,7 | 323,3 |
 | Subvention de fonctionnement | 191,9 | 192,8 | 196,5 | 206,1 | 208,3 |
@@ -1797,7 +1797,7 @@ La SCSP versée en 2017 au titre du programme 102 s’élève à 51 M€, auxque
 <!-- tableau id=p070-t346 pages=70 -->
 Tableau n° 17 : Financement, activité et résultats de l’EPIDE
 
-| En M€ | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › LFI | 2017 › réalisé |
+| En M€ | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 › LFI | 2017 › réalisé |
 | --- | --- | --- | --- | --- | --- |
 | SCSP mission "Travail et emploi" | 46,0 | 45,0 | 52,3 | 54,6 | 50,9 |
 | SCSP mission "Politique de la ville" | 21,3 | 23,7 | 25,0 | 28,9 | 25,3 |

@@ -2581,7 +2581,7 @@ La carte de la région Centre-Val de Loire montre des défis élevés au regard 
 <!-- tableau id=p127-t163 pages=127 -->
 par département, le 13 juin 2025, pour les assurés sociaux du régime général de moins de 16 ans
 
-| Départements et Région | Part des assurés sous ALD sans MT › (%) |
+| Départements et Région | Part des assurés sous ALD sans MT (%) |
 | --- | --- |
 | Cher | 2,1 |
 | Eure-et-Loir | 1,4 |

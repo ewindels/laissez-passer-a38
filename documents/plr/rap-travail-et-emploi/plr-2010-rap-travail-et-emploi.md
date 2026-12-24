@@ -763,7 +763,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p031-t342 pages=31-32 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110227 | Prime pour l’emploi en faveur des contribuables modestes déclarant des revenus d’activité | 3 936 | 3 200 | 3 560 |
 |  | Impôt sur le revenu |  |  |  |
@@ -820,7 +820,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (6)
 <!-- tableau id=p033-t236 pages=33 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Amélioration de l’efficacité du service public de l’emploi | 2 853 539 527 | 2 849 847 163 | 2 898 439 228 | 2 858 444 878 | 2 907 756 852 |
 | 02 | Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | 4 598 889 752 | 4 604 749 744 | 4 736 128 292 | 4 562 250 556 | 4 695 575 525 |
@@ -2613,7 +2613,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p089-t423 pages=89 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -2630,7 +2630,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p089-t620 pages=89 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › contrats |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -3177,7 +3177,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p099-t428 pages=99 -->
-| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2010 › après › ventilation interne | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2010 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Amélioration de l’efficacité du service public de l’emploi | 2 849 847 163 |  | 2 849 847 163 | -290 016 837 | -246 151 396 |
 | Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | 4 604 749 744 |  | 4 604 749 744 | \+1 841 168 244 | \+1 518 684 400 |
@@ -3189,7 +3189,7 @@ Modalités de déversement
 <!-- tableau id=p099-t615 pages=99 -->
 Le programme ne comporte pas de déversements internes. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Amélioration de l’efficacité du service public de l’emploi | 2 849 847 163 | \+48 592 065 | 2 898 439 228 | -296 485 264 | -249 387 816 |
 | Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail | 4 604 749 744 | \+131 378 548 | 4 736 128 292 | \+1 823 752 195 | \+1 508 258 960 |
@@ -3791,7 +3791,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p120-t342 pages=120-122 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (18)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 110246 | Crédit d’impôt au titre de l’emploi d’un salarié à domicile pour les contribuables exerçant une activité professionnelle ou demandeurs d’emploi depuis au moins trois mois | 1 682 | 1 750 | 1 750 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3899,7 +3899,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (18)
 <!-- tableau id=p122-t605 pages=122-123 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 420105 | Exonération de l’imposition forfaitaire annuelle des associations qui participent à l’animation de la vie sociale locale, des centres de gestion et associations agréés et des groupements d’employeurs | nc | nc | nc |
 | › | Imposition forfaitaire annuelle |  |  |  |
@@ -3931,7 +3931,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p124-t236 pages=124 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 934 322 589 | 840 911 474 | 890 006 382 | 1 042 893 402 | 1 092 595 036 |
 | 02 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences | 3 650 960 106 | 3 642 094 543 | 3 677 860 979 | 3 481 838 859 | 3 518 030 003 |
@@ -4619,7 +4619,7 @@ Génération CPER 2007-2013
 <!-- tableau id=p148-t184 pages=148 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 6 122 260 858 |  |  |  |  |  |  |
 |  | 6 122 260 858 |  |  |  |  |  |  |
@@ -5671,7 +5671,7 @@ Les crédits de transferts sont ceux versés par le programme 103 à l’Agence 
 <!-- tableau id=p178-t418 pages=178 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -5867,7 +5867,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p180-t448 pages=180 -->
-| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2010 › après › ventilation interne | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2010 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 840 911 474 |  | 840 911 474 | \+460 647 474 | \+78 835 176 |
 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences | 3 642 094 543 |  | 3 642 094 543 | \+538 044 537 | -187 036 662 |
@@ -5880,7 +5880,7 @@ Modalités de déversement
 <!-- tableau id=p180-t647 pages=180 -->
 Le programme ne présente pas de déversements internes. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Anticipation et accompagnement des conséquences des mutations économiques sur l’emploi | 840 911 474 | \+49 094 908 | 890 006 382 | \+462 894 577 | \+80 627 293 |
 | Amélioration de l’insertion dans l’emploi par l’adaptation des qualifications et la reconnaissance des compétences | 3 642 094 543 | \+35 766 436 | 3 677 860 979 | \+541 017 509 | -186 411 521 |
@@ -6093,7 +6093,7 @@ Au sein des Direccte, les chantiers de la Révision Générale des Politiques Pu
 <!-- tableau id=p191-t255 pages=191 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | Prévision LFI 2009 |  | 18 710 586 |  | 5 943 927 | 24 654 513 | 24 654 513 |
 | + |  | Consommation 2009 |  | 18 950 026 |  | 5 653 046 |  | 24 603 072 |
@@ -6110,7 +6110,7 @@ Au sein des Direccte, les chantiers de la Révision Générale des Politiques Pu
 <!-- tableau id=p191-t441 pages=191 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | Prévision LFI 2009 |  | 18 710 586 |  | 6 713 927 | 25 424 513 | 25 424 513 |
 | + |  | Consommation 2009 |  | 19 134 020 |  | 5 887 909 |  | 25 021 929 |
@@ -6235,7 +6235,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p195-t342 pages=195-196 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5 % pour les recettes provenant de la fourniture des repas par les cantines d’entreprises ou d’administrations, ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA | 860 | 830 | 870 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -6298,7 +6298,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (8)
 <!-- tableau id=p197-t236 pages=197 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Santé et sécurité au travail | 31 340 814 | 30 201 520 | 186 354 853 | 35 460 725 | 193 783 568 |
 | 02 | Qualité et effectivité du droit | 7 727 643 | 8 994 779 | 189 547 070 | 12 125 807 | 195 205 356 |
@@ -6725,7 +6725,7 @@ La mobilisation de l’inspection du travail en matière de lutte contre le trav
 <!-- tableau id=p209-t184 pages=209 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 52 769 259 |  |  |  |  |  |  |
 |  | 52 719 259 |  |  |  |  |  |  |
@@ -6921,7 +6921,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p213-t405 pages=213 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -6937,7 +6937,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p213-t613 pages=213 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › contrats |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -7181,7 +7181,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p219-t424 pages=219 -->
-| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2010 › après › ventilation interne | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2010 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Santé et sécurité au travail | 30 201 520 |  | 30 201 520 | -209 066 | \+5 179 591 |
 | Qualité et effectivité du droit | 8 994 779 |  | 8 994 779 | -1 969 640 | -21 502 930 |
@@ -7195,7 +7195,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p219-t581 pages=219 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Santé et sécurité au travail | 30 201 520 | \+156 153 333 | 186 354 853 | \+1 267 198 | \+12 142 902 |
 | Qualité et effectivité du droit | 8 994 779 | \+180 552 291 | 189 547 070 | -262 710 | -13 451 602 |
@@ -7347,7 +7347,7 @@ Le programme 155, programme support des politiques publiques de la mission « Tr
 <!-- tableau id=p226-t254 pages=226 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2010 | 103 201 768 |  |  | 3 500 | 103 205 268 | 103 205 268 |
 | + |  | Consommation 2010 | 89 197 953 |  |  |  | 89 197 953 |  |
@@ -7376,7 +7376,7 @@ Le programme 155, programme support des politiques publiques de la mission « Tr
 <!-- tableau id=p227-t254 pages=227 lignes="Prévision LFI 2010|Consommation 2010" -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2010 | 103 201 768 |  |  | 3 500 | 103 205 268 | 103 205 268 |
 | + |  | Consommation 2010 | 89 197 953 |  |  |  | 89 197 953 |  |
@@ -7407,7 +7407,7 @@ Le programme 155, programme support des politiques publiques de la mission « Tr
 <!-- tableau id=p228-t255 pages=228 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2009 | 107 028 781 |  |  |  | 107 028 781 | 107 028 781 |
 | + |  | Consommation 2009 | 93 708 772 |  |  |  |  | 93 708 772 |
@@ -7430,7 +7430,7 @@ Le programme 155, programme support des politiques publiques de la mission « Tr
 <!-- tableau id=p228-t530 pages=228 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | Prévision LFI 2009 | 107 028 781 |  |  |  | 107 028 781 | 107 028 781 |
 | + |  | Consommation 2009 | 93 708 772 |  |  |  |  | 93 708 772 |
@@ -7635,7 +7635,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p233-t236 pages=233 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Gestion du programme « accès et retour à l’emploi » | 89 197 953 | 89 197 953 | 0 | 89 847 577 | 0 |
 | 03 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 81 185 639 | 81 185 639 | 0 | 81 458 464 | 0 |
@@ -7979,7 +7979,7 @@ Le taux national de satisfaction des travaux d’études, statistiques et de rec
 <!-- tableau id=p242-t600 pages=242 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 4 300 000 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 |  | (après transferts) |  |  |
 |  | 1 |  | 3 |  | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -8009,7 +8009,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p243-t241 pages=243 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Emplois fonctionnels | 11 | 7 | 6,2 | 2 | 0 | 0 | 3 | -9 |
 | A administratifs | 177 | 33 | 6,1 | 179 | 81 | 0 | 6,2 | 2 |
@@ -8112,7 +8112,7 @@ En 2010, la mission Travail et Emploi a bénéficié d’une ressource humaine d
 <!-- tableau id=p246-t137 pages=246 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions › Socle Exécution 2009 retraitée Exécution 2009 hors CAS Pensions Changements de périmètre du programme 2010/2009 Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois de l’année n-1 Schéma d'emplois de l’année n | (en millions d’euros) › 428,5 429,9 -0 -1,3 › -5,4 -1,6 -3,8 |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions › Socle Exécution 2009 retraitée Exécution 2009 hors CAS Pensions Changements de périmètre du programme 2010/2009 Débasage/rebasage dépenses non reconductibles › Impact du schéma d'emplois EAP schéma d'emplois de l’année n-1 Schéma d'emplois de l’année n | (en millions d’euros) › 428,5 429,9 -0 -1,3 › -5,4 -1,6 -3,8 |
 | --- | --- |
 | Mesures catégorielles | 2,2 |
 | Mesures générales EAP augmentation du point d'indice de l’année n-1 Augmentation du point d'indice de l’année n GIPA Mesures bas salaires | 3,7 2 1,2 0,4 |
@@ -8198,7 +8198,7 @@ En 2010, le montant de la contribution employeur au compte d’affectation spéc
 <!-- tableau id=p248-t150 pages=248 -->
 PRESTATIONS SOCIALES
 
-|  | Type de dépenses | Nombre de › bénéficiaires | Prévision | Réalisation |
+|  | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- | --- |
 | Congés de longue durée |  |  | 1 471 365 | 1 446 705 |
 | Accidents de service, de travail et maladies professionnelles |  |  | 269 916 | 265 393 |
@@ -8780,7 +8780,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p263-t423 pages=263 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -8796,7 +8796,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p263-t615 pages=263 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › contrats |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -9191,7 +9191,7 @@ Les crédits de l’assistance technique du Fonds social européen ne sont pas v
 Les écarts à la prévision après ventilation interne sont faibles et s’expliquent notamment par les modifications dans l’affectation fonctionnelle des agents entre les programmes de politique publique. La ventilation interne des dépenses de l’action « Soutien » vers les autres actions ne concerne pas celles exécutées au titre de l’assistance technique du Fonds social européen. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p271-t594 pages=271 -->
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Gestion du programme « accès et retour à l’emploi » | 168 001 528 | -168 001 528 | 0 | 0 | 0 |
 | Gestion du programme « accompagnement des mutations économiques et développement de l’emploi » | 149 551 655 | -149 551 655 | 0 | 0 | 0 |
@@ -9424,7 +9424,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p280-t236 pages=280 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Modernisation de l’appareil de formation en alternance (nouveau) | 250 000 000 | 250 000 000 | 250 000 000 |  |  |
 | 02 | Création ou consolidation de solutions d’hébergement (nouveau) | 250 000 000 | 250 000 000 | 250 000 000 |  |  |

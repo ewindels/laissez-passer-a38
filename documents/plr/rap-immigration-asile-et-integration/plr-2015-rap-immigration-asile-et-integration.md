@@ -348,7 +348,7 @@ Le montant en dépenses complètes de la mission s’établit à 737,6 M€, con
 <!-- tableau id=p017-t348 pages=17 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 303 - Immigration et asile | 617 893 | 0 | \+39 128 | 657 020 | \+6,3 | 660 364 | -0,5 |
 | › 303_01 - Circulation des étrangers et politique des visas | 1 016 | \+10 553 | \+23 145 | 34 714 | \+3 317,6 | 22 113 | \+57 |

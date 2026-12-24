@@ -1873,7 +1873,7 @@ Le plan national « petites villes de demain » (PVD), lancé le 1er octobre 2
 <!-- /tableau -->
 
 <!-- tableau id=p051-t554 pages=51 -->
-| Titre et catégorie | Autorisations › d’engagement | Crédits › de paiement |
+| Titre et catégorie | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Dépenses de fonctionnement | 19 382 195 | 19 382 195 |
 | › Dépenses de fonctionnement autres que celles de personnel | 366 172 | 366 172 |
@@ -4742,7 +4742,7 @@ La France est aujourd’hui bien équipée en lieux de diffusion. En partenariat
 <!-- tableau id=p126-t461 pages=126 -->
 (du point de vue du citoyen)
 
-| Spectacle vivant : taux de représentations en tournée hors les murs des structures de production et de diffusion subventionnées | Unité › % | 2021 › Non déterminé | 2022 › non déterminé | 2023 (Cible PAP 2023) › >35 | 2024 (Cible) › >37 | 2025 (Cible) › >38 | 2026 (Cible) › >38 |
+| Spectacle vivant : taux de représentations en tournée hors les murs des structures de production et de diffusion subventionnées | Unité › % | 2021 › Non déterminé | 2022 non déterminé | 2023 (Cible PAP 2023) › >35 | 2024 (Cible) › >37 | 2025 (Cible) › >38 | 2026 (Cible) › >38 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Arts visuels : taux des manifestations hors les murs réalisées par les FRAC | % | 68 | 67 | >75 | >80 | >82 | >82 |
 <!-- /tableau -->

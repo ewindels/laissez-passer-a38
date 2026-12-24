@@ -1798,7 +1798,7 @@ Les mesures antérieures à la LFI ont conduit à abaisser les recettes de 1,7 M
 <!-- tableau id=p076-t198 pages=76 -->
 Tableau n° 17 : principales mesures antérieures
 
-| Impôt |  | Mesures antérieures |  | Exécution › 2017 › (Md€) |
+| Impôt |  | Mesures antérieures |  | Exécution › 2017 (Md€) |
 | --- | --- | --- | --- | --- |
 | IR |  | Révision des aides à l’amélioration de la performance énergétique et mise en place du CITE |  | \+1,9 |
 | IR |  | Prorogation et aménagement du CITE |  | -1,7 |
@@ -4686,7 +4686,7 @@ En effet, sur les 50 recommandations, 3 sont totalement mises en œuvre, 13 sont
 <!-- tableau id=p193-t429 pages=193 -->
 Tableau n° 36 : suivi des recommandations issues du référé des 50 recommandations issues des NEB
 
-| Recommandations | Référé 50 › recommandations- › suivi 2017 |
+| Recommandations | Référé 50 recommandations-suivi 2017 |
 | --- | --- |
 | Totalement mises en œuvre | 3 |
 | Mise en œuvre en cours | 4 |

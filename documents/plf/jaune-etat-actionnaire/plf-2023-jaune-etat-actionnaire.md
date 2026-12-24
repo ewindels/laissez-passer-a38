@@ -3403,7 +3403,7 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 ## Annexe 3 Rémunérations 2021 des dirigeants des entreprises cotées
 
 <!-- tableau id=p115-t260 pages=115-116 -->
-| Entreprise | Rémunéra- › tion fixe › annuelle › au titre de › l'exercice 2021 | Rémunération variable › Montant maximal | l'exercice 2021 | Rémunération variable › l'exercice 2021 › Montant attribué | au titre de › l'exercice 2021 › Critères d'attribution | Rémunéra- › tion excep- › tionnelle › au titre de › 2021 | Indem- › nité de › départ | Clause de › non con- › currence | Régime de › retraite › supplé- › mentaire | Montant › attribué › d'actions › de perfor- › mance au cours de l'exercice 2021 | Montant › attribué › d'actions › de perfor- › mance au cours de l'exercice 2021 | Rémunéra- › tions › Adminis- › trateurs › au titre de l'exercice 2021 |
+| Entreprise | Rémunéra-tion fixe annuelle au titre de l'exercice 2021 | Rémunération variable › Montant maximal | l'exercice 2021 | Rémunération variable l'exercice 2021 › Montant attribué | au titre de l'exercice 2021 › Critères d'attribution | Rémunéra-tion excep-tionnelle au titre de 2021 | Indem-nité de départ | Clause de non con-currence | Régime de retraite supplé-mentaire | Montant attribué d'actions de perfor-mance au cours de l'exercice 2021 | Montant attribué d'actions de perfor-mance au cours de l'exercice 2021 | Rémunéra-tions › Adminis-trateurs au titre de l'exercice 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aéroports de Paris (ADP) |  |  |  |  |  |  |  |  |  |  |  |  |
 | Augustin de Romanet, président-directeur général | 350 000 | 100 000 |  | 100 000 | Objectifs quantitatifs (55 %) et qualitatifs (50 %) | Non | Non | Non | Non | Non |  | Non |
@@ -3436,7 +3436,7 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 <!-- entete-page: Annexes 117 -->
 
 <!-- tableau id=p117-t125 pages=117 -->
-| Entreprise | Rémunéra- › tion fixe › annuelle › au titre de › l'exercice 2021 | Rémunération variable › Montant maximal | l'exercice 2021 | Rémunération variable › l'exercice 2021 › Montant attribué | au titre de › l'exercice 2021 › Critères d'attribution | Rémunéra- › tion excep- › tionnelle › au titre de › 2021 | Indem- › nité de › départ | Clause de › non con- › currence | Régime de › retraite › supplé- › mentaire | Montant › attribué › d'actions › de perfor- › mance au cours de l'exercice 2021 | Rémunéra- › tions › Adminis- › trateurs › au titre de l'exercice 2021 |
+| Entreprise | Rémunéra-tion fixe annuelle au titre de l'exercice 2021 | Rémunération variable › Montant maximal | l'exercice 2021 | Rémunération variable l'exercice 2021 › Montant attribué | au titre de l'exercice 2021 › Critères d'attribution | Rémunéra-tion excep-tionnelle au titre de 2021 | Indem-nité de départ | Clause de non con-currence | Régime de retraite supplé-mentaire | Montant attribué d'actions de perfor-mance au cours de l'exercice 2021 | Rémunéra-tions › Adminis-trateurs au titre de l'exercice 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gervais Pellissier, directeur général délégué | 600 000 | 360 000 |  | 353 520 | Croissance du chiffre d'affaire (15 %), Cash Flow organique des activités télécoms (15 %), Qualité de service B2C et B2B (17 %), Performance sociale (33 %), EBITDAaL (20 %) | Non | Non | Non | Non | 18 000 actions valorisées à 113 940 € | NA |
 | Renault |  |  |  |  |  |  |  |  |  |  |  |

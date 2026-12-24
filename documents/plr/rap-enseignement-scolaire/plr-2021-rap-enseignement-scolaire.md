@@ -9889,7 +9889,7 @@ Le projet OPER@ (Outil de pilotage et de rémunération en EPLE) (ex- SI Paie en
 <!-- tableau id=p255-t134 pages=255 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) › a | Coût révisé du projet ( M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) a | Coût révisé du projet ( M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Réhabilitation du site de Descartes | 2009 | 5 | 15 | 16,5 | 24 | 7,5 |
 | Regroupement des services du rectorat de l’académie de Nancy-Metz et du service départemental de Meurthe et Moselle | 2011 | 5 | 11 | 21 | 34,1 | 13,1 |
@@ -13342,7 +13342,7 @@ Au-delà des financements alloués par le MENJS à ses opérateurs, le programme
 <!-- tableau id=p332-t189 pages=332 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CEREQ - Centre d'Etudes et de Recherches sur les Qualifications | Réalisation 2020 | 0 | 91 | 3 | 0 | 2 | 1 |
 | + | Prévision 2021 | 0 | 110 | 6 | 0 | 3 | 1 |

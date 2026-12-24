@@ -370,7 +370,7 @@ La stratégie du programme « Sport », présentée dans le cadre du Projet annu
 <!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | Prévision LFI 2006 | 1 821 197 |  | 52 787 401 | 54 608 598 | 55 918 598 |
 | + |  | Consommation 2006 | 3 914 158 | 430 920 | 50 291 715 |  | 54 636 793 |
@@ -389,7 +389,7 @@ La stratégie du programme « Sport », présentée dans le cadre du Projet annu
 <!-- tableau id=p016-t464 pages=16 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | Prévision LFI 2006 | 1 821 197 |  | 53 047 899 | 54 869 096 | 56 179 096 |
 | + |  | Consommation 2006 | 2 175 271 | 755 253 | 48 676 470 |  | 51 606 994 |
@@ -560,7 +560,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
 <!-- tableau id=p021-t336 pages=21 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 160205 | Exonération, dans la limite de 14,5% d’un plafond révisable chaque année, des sommes perçues par les arbitres et juges sportifs | - | - | - |
 |  | Impôt sur le revenu |  |  |  |
@@ -586,7 +586,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion du sport pour le plus grand nombre | 50 949 192 | 50 989 632 | 159 481 747 | 59 507 114 | 172 278 688 |
 | 02 | Développement du sport de haut niveau | 106 020 665 | 113 647 169 | 208 431 536 | 122 319 905 | 220 161 030 |
@@ -1446,7 +1446,7 @@ Malgré les efforts du MSJS, des difficultés techniques ont empêché la restit
 <!-- tableau id=p051-t586 pages=51 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | INSEP - Institut national du sport et de l’éducation physique |  | 9 |  |  |  | 19 |  |  |  | 24 |  |  |
@@ -1790,7 +1790,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p060-t456 pages=60 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Promotion du sport pour le plus grand nombre | 50 989 632 |  | 50 989 632 | \+7 610 151 | -617 362 |
 | Développement du sport de haut niveau | 113 647 169 |  | 113 647 169 | -24 791 491 | \+19 490 808 |
@@ -1804,7 +1804,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p060-t620 pages=60 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Promotion du sport pour le plus grand nombre | 50 989 632 | \+108 492 115 | 159 481 747 | \+5 964 439 | \+431 484 |
 | Développement du sport de haut niveau | 113 647 169 | \+94 784 367 | 208 431 536 | -23 677 000 | \+37 529 983 |
@@ -2051,7 +2051,7 @@ La stratégie du programme « jeunesse et vie associative » s’est organisée 
 <!-- tableau id=p070-t255 pages=70 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | Prévision LFI 2006 | 989 000 |  | 13 494 200 | 14 483 200 | 14 483 200 |
 | + |  | Consommation 2006 | 732 579 |  | 12 877 901 |  | 13 610 480 |
@@ -2072,7 +2072,7 @@ La stratégie du programme « jeunesse et vie associative » s’est organisée 
 <!-- tableau id=p070-t488 pages=70 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | Prévision LFI 2006 | 989 000 |  | 13 231 700 | 14 220 700 | 14 220 700 |
 | + |  | Consommation 2006 | 720 458 |  | 12 010 605 |  | 12 731 063 |
@@ -2215,7 +2215,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (16)
 
 <!-- tableau id=p074-t336 pages=74-76 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 110201 | Réduction d’impôt au titre des dons | 820 | 800 | 880 |
 |  | Impôt sur le revenu |  |  |  |
@@ -2317,7 +2317,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p076-t600 pages=76-77 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 720106 | Exonération des associations intermédiaires conventionnées, visées à l’article L. 322-4-16-3 du code du travail dont la gestion est désintéressée | 70 | 40 | 70 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -2459,7 +2459,7 @@ Le coût moyen par bénéficiaire s’élève à environ 23 000 € en 2006. La 
 <!-- tableau id=p080-t236 pages=80 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative | 15 992 303 | 15 343 425 | 24 983 399 | 17 039 168 | 26 952 250 |
 | 02 | Promotion des actions en faveur de la jeunesse | 56 363 380 | 56 505 398 | 96 136 402 | 75 366 245 | 116 120 031 |
@@ -3117,7 +3117,7 @@ L’écart de l’exécution 2007 avec le tableau de financement de l’État de
 <!-- tableau id=p102-t557 pages=102 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | INJEP - Institut national de la jeunesse et de l’éducation populaire |  | 116 |  |  |  | 116 |  |  |  | 116 |  |  |
@@ -3304,7 +3304,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p107-t484 pages=107 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Développement de la vie associative | 15 343 425 |  | 15 343 425 | -1 219 221 | \+2 612 362 |
 | Promotion des actions en faveur de la jeunesse | 56 505 398 |  | 56 505 398 | -778 269 | -1 133 363 |
@@ -3322,7 +3322,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- tableau id=p108-t143 pages=108 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Développement de la vie associative | 15 343 425 | \+9 639 974 | 24 983 399 | -1 444 499 | \+2 658 619 |
 | Promotion des actions en faveur de la jeunesse | 56 505 398 | \+39 631 004 | 96 136 402 | -1 704 409 | -943 195 |
@@ -3502,7 +3502,7 @@ Dans le domaine de la modernisation et de la maîtrise du fonctionnement des ser
 <!-- tableau id=p116-t254 pages=116 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | Prévision LFI 2007 | 188 966 642 |  |  |  | 188 966 642 | 188 966 642 |
 | + |  | Consommation 2007 | 182 726 187 |  |  |  | 182 726 187 |  |
@@ -3531,7 +3531,7 @@ Dans le domaine de la modernisation et de la maîtrise du fonctionnement des ser
 <!-- tableau id=p117-t254 pages=117 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | Prévision LFI 2007 | 188 966 642 |  |  |  | 188 966 642 | 188 966 642 |
 | + |  | Consommation 2007 | 182 726 187 |  |  |  | 182 726 187 |  |
@@ -3562,7 +3562,7 @@ Dans le domaine de la modernisation et de la maîtrise du fonctionnement des ser
 <!-- tableau id=p118-t255 pages=118 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | Prévision LFI 2006 | 188 466 586 |  |  |  | 188 466 586 | 188 466 586 |
 | + |  | Consommation 2006 | 179 922 079 |  |  |  |  | 179 922 079 |
@@ -3586,7 +3586,7 @@ Dans le domaine de la modernisation et de la maîtrise du fonctionnement des ser
 <!-- tableau id=p119-t254 pages=119 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | Prévision LFI 2006 | 188 466 586 |  |  |  | 188 466 586 | 188 466 586 |
 | + |  | Consommation 2006 | 179 922 079 |  |  |  |  | 179 922 079 |
@@ -3752,7 +3752,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p124-t236 pages=124 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 182 726 187 | 182 726 187 | 0 | 194 664 407 | 0 |
 | 02 | Personnels du programme "Jeunesse et vie associative" | 34 674 388 | 34 674 388 | 0 | 36 731 404 | 0 |
@@ -4027,7 +4027,7 @@ L’augmentation « optique » du coût unitaire constaté de 2005 à 2006 résu
 <!-- tableau id=p132-t618 pages=132 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Personnels d’encadrement et d’inspection | 426 | 872 |  | 956 | \+84 | 61 767 934 |
 | Personnels techniques et pédagogiques | 3 223 | 3 716 |  | 3 233 | -483 | 189 594 181 |
@@ -4966,7 +4966,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p156-t538 pages=156 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | Centres d’éducation populaire et de sport | 938 | 439 |  |  | 930 | 460 |  |  | 915 | 486 |  |  |
@@ -5173,7 +5173,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p162-t542 pages=162 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Personnels du programme "Sport" | 182 726 187 | -8 536 364 | 174 189 823 | -6 074 876 | \+2 649 589 |
 | Personnels du programme "Jeunesse et vie associative" | 34 674 388 | \+8 536 364 | 43 210 752 | -3 149 123 | \+350 619 |
@@ -5211,7 +5211,7 @@ Pour les actions 1, 2 et 3, les écarts et évolutions constatés entre l’exé
 Cet écart est atténué par rapport à 2006 (- 1,79 M€, soit – 37 %). Une meilleure appréciation de l’action 5 en LFI 2007 par rapport à la LFI 2006, a permis d’améliorer l’exécution 2007 : - 4,17 M€ (- 6,91 M€ en 2006). L’écart relevé en 2007 trouve, pour l’essentiel, son origine : au niveau de la réserve de précaution de 2,25 M€, par l’annulation de 0,62 M€ de crédits fin 2007, par le report de près de 1,34 M€ sur 2008. Les réserves de précaution des actions 4 et 5 ont été partiellement utilisées pour améliorer l’exécution de l’action 6, nouvelle en 2007, pour un montant de 2,29 M€. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p164-t310 pages=164 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Personnels du programme "Sport" | 174 189 823 | -174 189 823 | 0 | 0 | 0 |
 | Personnels du programme "Jeunesse et vie associative" | 43 210 752 | -43 210 752 | 0 | 0 | 0 |

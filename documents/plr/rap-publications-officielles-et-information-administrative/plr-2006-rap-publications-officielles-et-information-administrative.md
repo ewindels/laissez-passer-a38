@@ -178,7 +178,7 @@ Les recettes supplémentaires escomptées pour le BALO (Bulletin des annonces l�
 <!-- tableau id=p009-t261 pages=9 -->
 TABLEAU DES RECETTES
 
-| n° de compte | LIBELLE › compte 70.00 | Réel 2005 (constaté) | LFI 2005 | LFI 2006 | Réel 2006 (encaissements) |
+| n° de compte | LIBELLE compte 70.00 | Réel 2005 (constaté) | LFI 2005 | LFI 2006 | Réel 2006 (encaissements) |
 | --- | --- | --- | --- | --- | --- |
 | 7011 | VENTES AU N° | 3 114 206 | 3 407 580 | 3 500 000 | 1 030 192,12 |
 | 7012 | ABONNEMENTS | 4 817 669 | 5 505 000 | 4 500 000 | 9 324 734,69 |
@@ -446,7 +446,7 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 <!-- tableau id=p020-t252 pages=20 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Nature de dépenses | Autorisations d’engagement › Consommées › en 2005 | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › pour 2006 | Crédits de paiement › Consommés › en 2005 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › pour 2006 |
+| Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées pour 2006 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Achats |  | 68 816 260 | 61 300 034 |  | 68 816 260 | 58 691 494 |
 | Services extérieurs |  | 5 515 823 | 5 787 667 |  | 5 515 823 | 4 643 317 |
@@ -465,7 +465,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p020-t490 pages=20 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Nature de dépenses | Autorisations d’engagement › Consommées › en 2005 | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Consommées › pour 2006 | Crédits de paiement › Consommés › en 2005 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Consommés › pour 2006 |
+| Nature de dépenses | Autorisations d’engagement › Consommées en 2005 | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Consommées pour 2006 | Crédits de paiement › Consommés en 2005 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Consommés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations |  | 11 490 358 | 7 528 794 |  | 12 250 358 | 9 321 067 |
 | Totaux hors variation du fonds de roulement |  | 11 490 358 | 7 528 794 |  | 12 250 358 | 9 321 067 |
@@ -497,7 +497,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p022-t274 pages=22 -->
 ARRÊTÉS DE REPORT
 
-| Date de publication › au journal officiel | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de publication au journal officiel | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 31/03/2006 |  | 3 128 110 |  | 3 291 460 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->

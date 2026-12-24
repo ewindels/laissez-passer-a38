@@ -485,7 +485,7 @@ Au sein du programme 307, les crédits inscrits à l’action 05 « Animation et
 <!-- tableau id=p019-t266 pages=19 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 216 – Conduite et pilotage des politiques de l'intérieur | 943 503 |  | -859 068 | 84 435 | -91,1 % | 111 059 | -24 % |
 | › 216_01 – État-major et services centraux | 345 274 |  | -339 363 | 5 911 | -98,3 % | 10 597 | -44,2 % |
@@ -2619,7 +2619,7 @@ Au 31 décembre 2017, l’effectif de l’agence compte 131,40 ETP (effectif phy
 <!-- tableau id=p067-t141 pages=67 -->
 CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
-| En tant qu'opérateur intermédiaire PIA 1 › Consommation réalisée cumulée au 31/12/2016 (2) Crédits reçus en 2010 au titre › des dépenses d’avenir (1) Crédits Crédits engagés consommés | Prévision de consommation en 2017 (2) › Crédits Crédits engagés consommés | (en milliers d’euros) › Consommation réalisée en 2017 (3) › Crédits Crédits engagés consommés |
+| En tant qu'opérateur intermédiaire PIA 1 › Consommation réalisée cumulée au 31/12/2016 (2) Crédits reçus en 2010 au titre des dépenses d’avenir (1) Crédits Crédits engagés consommés | Prévision de consommation en 2017 (2) › Crédits Crédits engagés consommés | (en milliers d’euros) › Consommation réalisée en 2017 (3) › Crédits Crédits engagés consommés |
 | --- | --- | --- |
 | 680 000 750 | 0 379 250 | 0 0 |
 | 1) Sur la base des conventions d’attribution signées du CGI. |  |  |
@@ -2696,7 +2696,7 @@ OBJECTIFS ET INDICATEURS DE PERFORMANCE
 <!-- /tableau -->
 
 <!-- tableau id=p072-t308 pages=72 -->
-| 1.1.1 - Municipales 2014 › Part du coût de la propagande - Élections municipales | Unité › €/électeur inscrit | 2015 Réalisation › s.o. | 2016 Réalisation › s.o. | 2017 Prévision PAP 2017 › s.o. | 2017 Prévision actualisée PAP 2018 › s.o. | 2017 Réalisation › s.o. | 2017 Cible PAP 2017 › s.o. |
+| 1.1.1 - Municipales 2014 › Part du coût de la propagande - Élections municipales | Unité › €/électeur inscrit | 2015 Réalisation s.o. | 2016 Réalisation s.o. | 2017 Prévision PAP 2017 s.o. | 2017 Prévision actualisée PAP 2018 s.o. | 2017 Réalisation s.o. | 2017 Cible PAP 2017 s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1.1.2 - Départementales 2015 | €/électeur inscrit | 3,55 | 3,42 | s.o. | s.o. | s.o. | s.o. |
 | Part du coût de la propagande par électeur - Élections départementales | €/électeur inscrit | 1,95 | 1,84 | s.o. | s.o. | s.o. | s.o. |

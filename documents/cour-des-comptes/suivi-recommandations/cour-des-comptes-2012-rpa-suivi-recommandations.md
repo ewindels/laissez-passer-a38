@@ -7983,7 +7983,7 @@ Outre le faible impact de la prime « recherche » comparé au crédit d’impô
 <!-- tableau id=p416-t204 pages=416 -->
 « recherche » instruits en 2008-2009
 
-| Dossiers PAT RDI (2008-2009) | Créations › d'emploi › prévues › (3 à 5 ans › min) | Maintiens d'emploi | Nombre | Dossiers ayant fait › l'objet d'un › versement d'avance | Dossiers ayant fait › l'objet d'un › versement d'avance › Emplois prévus | Société étrangère › Nombre | Société étrangère › Emplois prévus |
+| Dossiers PAT RDI (2008-2009) | Créations d'emploi prévues (3 à 5 ans min) | Maintiens d'emploi | Nombre | Dossiers ayant fait l'objet d'un versement d'avance | Dossiers ayant fait l'objet d'un versement d'avance › Emplois prévus | Société étrangère › Nombre | Société étrangère › Emplois prévus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 18 | 682 | 1307 |  | 10 | 329 | 6 | 242 |
 <!-- /tableau -->

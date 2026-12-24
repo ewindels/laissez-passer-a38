@@ -1469,7 +1469,7 @@ AE = CP
 <!-- tableau id=p052-t730 pages=52 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées › prévues | dont primo- › recrutements | Sorties prévues | dont départs › en retraite | dont autres départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 3 100 | 3 100 | 12 067 | 9 600 | 2 467 | -8 967 |
 | Personnels d’encadrement | 140 |  | 140 | 130 | 10 |  |
@@ -1736,7 +1736,7 @@ Répartition par action de la prévision de dépense
 <!-- tableau id=p060-t173 pages=60 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 17 610 279 561 |  |  | 17 610 362 261 |  |
 |  | 54 154 990 |  |  | 54 237 690 |  |
@@ -2124,7 +2124,7 @@ Personnels en situations diverses
 <!-- tableau id=p069-t168 pages=69 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 4 652 478 757 | \+787 292 744 | \+184 422 709 | 5 624 194 210 | 5 415 411 050 |
 | Enseignement élémentaire | 8 896 791 711 | \+1 512 241 233 | \+352 941 059 | 10 761 974 003 | 10 363 456 148 |
@@ -2633,7 +2633,7 @@ Source : MEN-DEPP Champ : Public. France métropolitaine + DOM
 <!-- tableau id=p088-t506 pages=88 -->
 Les enseignants* dans le programme du second degré public en janvier 2010 :
 
-| France métropolitaine et DOM | France métropolitaine et DOM | Collèges | Collèges | LEGT & post-bac | LEGT & post-bac | LP & apprentissage | LP & apprentissage | Besoins › éducatifs › particuliers | Remplacement | Divers second degré | Total › second › degré |
+| France métropolitaine et DOM | France métropolitaine et DOM | Collèges | Collèges | LEGT & post-bac | LEGT & post-bac | LP & apprentissage | LP & apprentissage | Besoins éducatifs particuliers | Remplacement | Divers second degré | Total second degré |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agrégés et chaires supérieures |  |  | 8 702 |  | 38 304 |  | 261 | 80 | 1 377 | 487 | 49 211 |
 | Certifiés et assimilés |  |  | 146 865 |  | 77 713 |  | 4 495 | 867 | 11 036 | 1 992 | 242 968 |
@@ -4141,7 +4141,7 @@ Source : MEN – DEPP Champ : Enseignement public, France métropolitaine + DOM 
 <!-- tableau id=p139-t574 pages=139 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés › pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 10 313 | 10 311 | -2 | 566 620 383 |
 | Enseignants du 2nd degré | 378 648 | 384 003 | \+5 355 | 25 005 418 208 |
@@ -4169,7 +4169,7 @@ DÉPENSES DE PERSONNEL
 <!-- tableau id=p140-t246 pages=140 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées › prévues | dont primo- › recrutements | Sorties › prévues | dont départs en retraite | dont autres › départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 200 | 200 | 200 | 200 |  |  |
 | Enseignants du 2nd degré | 11 720 | 10 390 | 16 520 | 14 320 | 2 200 | -4 800 |
@@ -4512,7 +4512,7 @@ De nouveaux accords couvrant la période 2009-2011 ont été signés le 4 décem
 <!-- tableau id=p149-t173 pages=149 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 29 044 882 366 |  |  | 29 045 426 527 |  |
 |  | 156 719 795 |  |  | 157 263 956 |  |
@@ -5143,7 +5143,7 @@ Personnels en situations diverses
 <!-- tableau id=p162-t171 pages=162 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement en collège | 10 603 290 515 | \+2 084 729 012 | \+429 393 464 | 13 117 412 991 | 12 895 576 777 |
 | Enseignement général et technologique en lycée | 6 660 541 865 | \+1 604 478 183 | \+282 384 590 | 8 547 404 638 | 8 383 853 167 |
@@ -5857,7 +5857,7 @@ Source : MEN-DEPP Champ : Enseignement public, France métropolitaine Mode de ca
 <!-- tableau id=p193-t148 pages=193 -->
 (du point de vue du citoyen)
 
-| Unité › ‰ | 2008 Réalisation | 2009 Réalisation › (*) | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
+| Unité › ‰ | 2008 Réalisation | 2009 Réalisation (*) | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision |
 | --- | --- | --- | --- | --- | --- |
 | ‰ | 13,1 | 12 | 10 | 10 | 8,5 |
 | ‰ | 4 | 3,6 | 3 | 3 | 2,5 |
@@ -6007,7 +6007,7 @@ AE = CP
 <!-- tableau id=p196-t692 pages=196 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées › prévues | dont primo- › recrutements | Sorties prévues | dont départs › en retraite | dont autres départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Personnels d’accompagnement et de suivi des élèves et étudiants | 865 | 760 | 865 | 650 | 215 |  |
 | Total | 865 | 760 | 865 | 650 | 215 |  |
@@ -6244,7 +6244,7 @@ Par ailleurs, en 2011, il est prévu de financer les frais de déplacement des a
 <!-- tableau id=p202-t173 pages=202 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 3 756 088 818 |  |  | 3 760 379 704 |  |
 |  | 2 046 479 834 |  |  | 2 050 770 720 |  |
@@ -6697,7 +6697,7 @@ Actions partenariales
 <!-- tableau id=p215-t168 pages=215 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Vie scolaire et éducation à la responsabilité | 2 282 742 229 |  | \+102 488 333 | 2 385 230 562 | 2 481 443 014 |
 | Santé scolaire | 441 552 619 |  | \+16 177 239 | 457 729 858 | 376 832 323 |
@@ -8534,7 +8534,7 @@ Le chiffre mentionné sur la ligne allocations pour perte d'emploi recouvre éga
 <!-- tableau id=p277-t173 pages=277 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 7 041 784 988 |  |  | 7 043 138 138 |  |
 |  | 754 838 626 |  |  | 756 191 776 |  |
@@ -8675,7 +8675,7 @@ Les élèves inscrits dans les collèges et lycées privés sous contrat bénéf
 <!-- tableau id=p279-t583 pages=279 -->
 Les crédits prévus par dispositif se répartissent ainsi :
 
-| Dispositif de bourses | Effectifs prévisionnels | Montant des bourses à la rentrée 2010 |  | Coût prévisionnel pour › l’année 2011 y.c. › revalorisations prévues › à la rentrée 2011 |
+| Dispositif de bourses | Effectifs prévisionnels | Montant des bourses à la rentrée 2010 |  | Coût prévisionnel pour l’année 2011 y.c. revalorisations prévues à la rentrée 2011 |
 | --- | --- | --- | --- | --- |
 | Bourses de collège | 75 700 soit 11 % des effectifs d’élèves privés (hors TOM) | Les trois taux de bourses de collèges à la rentrée scolaire 2010 sont les suivants : taux 1 = 79,71 €, taux 2 = 220,80 €, taux 3 = 344,85 € | 13,1 M€ |  |
 | › |  | Les taux de bourses de collège augmenteront à la rentrée 2011 en fonction de l’évolution de la base mensuelle des allocations familiales, après une hausse importante à la rentrée 2009, soit +3%, les taux sont restés stables à la rentrée 2010. |  |  |
@@ -8775,7 +8775,7 @@ La dotation couvre :
 - la participation de l’État à l’achat des manuels scolaires en collège, des documents pédagogiques à usages collectifs, des carnets de correspondance, des logiciels et des documents liés à l’apprentissage des nouvelles technologies (TICE) dans les établissements d’enseignement privés du second degré, - la participation aux frais de stages en entreprise dans les lycées professionnels, - le financement des droits de reproduction d’œuvres protégées dans le second degré.
 
 <!-- tableau id=p282-t600 pages=282 -->
-| Types d’établissement | Prévision de dépense | Effectifs d’élèves (*) | Coût moyen par élève | Dépenses couvertes par la subvention › manuels scolaires, carnet de correspondance, Technologie |
+| Types d’établissement | Prévision de dépense | Effectifs d’élèves (*) | Coût moyen par élève | Dépenses couvertes par la subvention manuels scolaires, carnet de correspondance, Technologie |
 | --- | --- | --- | --- | --- |
 | Collèges | 4,64 M€ | 661 198 | 7,02 € | de l’information et de la communication pour l’enseignement (TICE), droits de reproduction |
 | Lycées | 0,4 M€ | 305 655 | 1,3 € | TICE et droits de reproduction |
@@ -8999,7 +8999,7 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p287-t178 pages=287 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 443 151 246 | \+42 157 212 | \+18 354 764 | 503 663 222 | 498 129 596 |
 | Enseignement élémentaire | 1 167 486 190 | \+106 251 555 | \+48 090 365 | 1 321 828 110 | 1 307 174 347 |
@@ -9929,7 +9929,7 @@ Sources : SG-Directions MOA/STSI, SG – SAAM
 <!-- tableau id=p313-t133 pages=313 -->
 Cet indicateur a été calculé à partir d’un panel de projets informatiques et immobiliers prioritaires dont la description est présentée ci-après :
 
-| Désignation des projets | Année d’initialisation du projet › Année | Durée initiale du projet › Nb années | Durée révisée du projet › Nb années | Coût initial du projet (M€) › a | Coût révisé (M€) › b | Écart entre coût révisé et coût initial (M€) › c=b-a |
+| Désignation des projets | Année d’initialisation du projet › Année | Durée initiale du projet › Nb années | Durée révisée du projet › Nb années | Coût initial du projet (M€) a | Coût révisé (M€) b | Écart entre coût révisé et coût initial (M€) c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Projets informatiques : |  |  |  |  |  |  |
 | › SIRHEN | 2009 | 7 | - | 80.0 | - | - |
@@ -10303,7 +10303,7 @@ Les surfaces du parc immobilier de l’administration centrale couvrent 11 sites
 <!-- tableau id=p322-t173 pages=322 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 2 232 638 935 |  |  | 2 110 222 008 |  |
 |  | 905 424 121 |  |  | 783 007 194 |  |
@@ -11117,7 +11117,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p341-t423 pages=341 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Prévision 2011 › ETPT › rémunérés › par ce › programme | Prévision 2011 › ETP rémunérés › par les opérateurs › sous | Prévision 2011 › ETP rémunérés › par les opérateurs › hors | Prévision 2011 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision actualisée 2010 (3) › ETPT rémunérés par ce programme | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision actualisée 2010 (3) › ETP rémunérés par les opérateurs › contrats | Prévision 2011 › ETPT rémunérés par ce programme | Prévision 2011 › ETP rémunérés par les opérateurs › sous | Prévision 2011 › ETP rémunérés par les opérateurs › hors | Prévision 2011 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -11848,7 +11848,7 @@ VIE ÉTUDIANTE
 <!-- tableau id=p356-t171 pages=356 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Pilotage et mise en oeuvre des politiques éducatives | 361 059 002 |  | -334 029 472 | 27 029 530 | 83 824 530 |
 | Évaluation et contrôle | 72 588 097 |  | -72 588 097 | 0 | 0 |
@@ -11993,7 +11993,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p362-t254 pages=362 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 606 077 731 | 617 500 | 43 285 537 | 649 980 768 | 600 000 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 213 566 256 |  | 342 360 475 | 555 926 731 |  |
@@ -12009,7 +12009,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p362-t470 pages=362 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 606 077 731 | 617 500 | 43 789 691 | 650 484 922 | 600 000 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 213 566 256 |  | 336 096 321 | 549 662 577 |  |
@@ -12030,7 +12030,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p363-t255 pages=363 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 586 598 166 | 930 000 | 43 674 000 | 631 202 166 | 500 000 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 215 945 529 |  | 335 191 712 | 551 137 241 |  |
@@ -12046,7 +12046,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p363-t470 pages=363 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 586 598 166 | 930 000 | 42 844 000 | 630 372 166 | 500 000 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 215 945 529 |  | 321 521 712 | 537 467 241 |  |
@@ -12737,7 +12737,7 @@ Dans le cadre de l’évolution du CEZ de Rambouillet, l'État s'est engagé pou
 <!-- tableau id=p383-t173 pages=383 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 286 899 673 |  |  | 1 269 140 395 |  |
 |  | 484 355 978 |  |  | 466 596 700 |  |
@@ -13328,7 +13328,7 @@ AGRICOLES
 <!-- tableau id=p399-t171 pages=399 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2011 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation › (y.c. FDC et ADP) | LFI 2010 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2011 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2011 après ventilation (y.c. FDC et ADP) | LFI 2010 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre de l’enseignement dans les établissements publics | 651 084 922 | -70 174 760 | \+30 682 972 | 611 593 134 | 604 851 110 |
 | Mise en oeuvre des enseignements dans les établissements privés | 549 662 577 | \+3 366 814 | \+11 368 835 | 564 398 226 | 553 190 630 |

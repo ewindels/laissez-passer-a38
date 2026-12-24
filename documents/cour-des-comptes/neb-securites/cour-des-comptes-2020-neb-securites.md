@@ -986,7 +986,7 @@ La différence entre les crédits programmés et exécutés a été compensée p
 <!-- tableau id=p051-t533 pages=51 -->
 Tableau n° 15 :  éxécution des crédits d’investissement
 
-| En M€ | Exécution 2019 › AE | Exécution 2019 › CP | Exécution 2019 Format 2020 › AE | Exécution 2019 Format 2020 › CP | LFI pour 2020 › AE | LFI pour 2020 › CP | Exécution 2020 › AE | Exécution 2020 › CP | Taux d’exécution des CP ouverts en › LFI |
+| En M€ | Exécution 2019 › AE | Exécution 2019 › CP | Exécution 2019 Format 2020 › AE | Exécution 2019 Format 2020 › CP | LFI pour 2020 › AE | LFI pour 2020 › CP | Exécution 2020 › AE | Exécution 2020 › CP | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 152 | 136,52 | 148,03 | 135,51 | 147,07 | 139,33 | 163,75 | 168,17 | 170,80 | 104,31% |
 | P 176 | 267,24 | 219,81 | 238,00 | 187,80 | 217,30 | 200,87 | 187,61 | 218,04 | 108,55% |
@@ -1570,7 +1570,7 @@ L’exonération d’impôt sur les revenus de l’indemnité journalière d’a
 <!-- tableau id=p078-t192 pages=78 -->
 Tableau n° 30 :  évolution des dépenses fiscales de la mission
 
-|  | Nature |  | N° de › dépense | Fondement | 2016 | 2017 | 2018 | 2019 | 2020 |
+|  | Nature |  | N° de dépense | Fondement | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 176 et 152 | Exonération de droits de mutation des successions des personnels décédés dans l’accomplissement de leur mission | 520122 |  | CGI art.796-I-9° | ns91 | ns | ns | ns | ns |
 | P161 |  | 520116 |  | CGI art.796-I-8° | ns | ns | ns | ns | ns |

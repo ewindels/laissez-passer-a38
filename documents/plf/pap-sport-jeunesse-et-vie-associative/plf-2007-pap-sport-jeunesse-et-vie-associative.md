@@ -95,7 +95,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme |  | Ministre intéressé |  | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme |  | Ministre intéressé |  | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sport |  |  | Ministre de la jeunesse, des sports et de la vie associative | 191 836 122 |  | 205 118 158 |  |  |  |
 | › Jeunesse et vie associative |  |  | Ministre de la jeunesse, des sports et de la vie associative | 131 844 447 |  | 135 635 101 |  |  |  |
@@ -109,7 +109,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 219 | Sport | 273 047 900 | 191 836 122 | 4 927 454 | 200 487 508 | 205 118 158 | 5 909 151 |
 | › 01 | Promotion du sport pour le plus grand nombre | 54 608 598 | 35 579 681 | 1 650 000 | 54 869 096 | 35 847 181 | 1 650 000 |
@@ -1368,7 +1368,7 @@ Promotion des métiers du sport
 <!-- tableau id=p055-t552 pages=55 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein › du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre › programmes | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Promotion du sport pour le plus grand nombre | 37 497 181 |  |  | \+110 225 088 | \+147 722 269 | \+168 374 537 |  |
 | Développement du sport de haut niveau | 139 770 372 |  |  | \+93 732 205 | \+233 502 577 | \+192 439 381 |  |
@@ -1987,7 +1987,7 @@ Précisions méthodologiques L’indicateur est toujours en construction. Il ser
 <!-- tableau id=p079-t221 pages=79 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Développement de la vie associative |  | 16 089 350 | 16 089 350 |  | 16 042 004 | 16 042 004 |
 | 02 | Promotion des actions en faveur de la jeunesse |  | 56 712 167 | 56 712 167 |  | 56 712 167 | 56 712 167 |
@@ -2509,7 +2509,7 @@ Promotion de l’animation et de l’encadrement associatif
 <!-- tableau id=p096-t171 pages=96 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Développement de la vie associative | 16 042 004 |  |  |  | \+9 875 810 |  | \+25 917 814 |  | \+22 651 351 |  |
 | Promotion des actions en faveur de la jeunesse | 56 712 167 |  |  |  | \+40 600 554 |  | \+97 312 721 |  | \+93 054 639 |  |
@@ -2953,7 +2953,7 @@ Précisions méthodologiques Dans un contexte qui reste marqué par une forte pr
 <!-- tableau id=p113-t221 pages=113 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | 188 966 642 | 0 | 188 966 642 | 188 966 642 | 0 | 188 966 642 |
 | 02 | Personnels du programme "Jeunesse et vie associative" | 37 657 932 | 0 | 37 657 932 | 37 657 932 | 0 | 37 657 932 |
@@ -2969,7 +2969,7 @@ Précisions méthodologiques Dans un contexte qui reste marqué par une forte pr
 <!-- tableau id=p113-t534 pages=113 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Personnels d’encadrement et d’inspection |  | 856 | 872 | \+16 | 61 022 294 |
 | Personnels techniques et pédagogiques |  | 3 720 | 3 716 | -4 | 210 664 435 |
@@ -3466,7 +3466,7 @@ Contribution aux exonérations de charges sociales sur la rémunération du droi
 <!-- tableau id=p129-t184 pages=129 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels du programme "Sport" | 188 966 642 |  | -8 701 943 |  | -180 264 699 |  | 0 |  | 0 |  |
 | Personnels du programme "Jeunesse et vie associative" | 37 657 932 |  | \+8 701 943 |  | -46 359 875 |  | 0 |  | 0 |  |

@@ -504,7 +504,7 @@ L’écart entre les crédits complets de la LFI et les dépenses complètes est
 <!-- tableau id=p019-t163 pages=19 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 - Action de la France en Europe et dans le monde | 1 846 947 | 0 | -231 633 | 1 615 314 | -12,5 | 1 566 203 | \+3,1 |
 | › 105_01 - Coordination de l'action diplomatique | 82 123 | \+80 805 | \+446 | 163 374 | \+98,9 | 162 708 | \+0,4 |
@@ -1747,7 +1747,7 @@ La fongibilité est régulièrement mise en œuvre en cours de gestion pour ajus
 <!-- tableau id=p055-t148 pages=55 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 |  |  | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR |  | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR |  | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  | 2 |  | 3 |  |  |  | 4 |  | 5 | 5 - (3 + 4) |  |
 | Titulaires et CDI en administration centrale |  |  |  |  |  | 2 227 | 2 | 233 |  |  |  | \+5 | 2 226 | -12 | 160 056 607 |

@@ -115,7 +115,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations › d’engagement › pour 2006 | Crédits de › paiement › pour 2006 | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement pour 2006 | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Coordination du travail gouvernemental |  | Premier ministre | 397.238.051 | 396.518.051 | 2.954 |
 |  | Fonction publique |  | Premier ministre | 138.404.749 | 138.404.749 | 0 |
@@ -131,7 +131,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 129 | Coordination du travail gouvernemental | 392.228.705 | 397.238.051 | 279.800 | 394.525.704 | 396.518.051 | 279.800 |
 | › 01 | Coordination du travail gouvernemental | 72.106.172 | 70.272.499 | 200.000 | 75.982.172 | 74.148.499 | 200.000 |
@@ -159,7 +159,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 129 | Coordination du travail gouvernemental | 392.228.705 | 397.238.051 | 279.800 | 394.525.704 | 396.518.051 | 279.800 |
 |  | Titre 2. Dépenses de personnel | 179.772.175 | 181.002.499 | 4.000 | 179.772.175 | 181.002.499 | 4.000 |
@@ -201,7 +201,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail |  |  |  |  |  |  |
 |  | gouvernemental | 32.873.617 | 10.048.507 | 17.500.000 | 9.850.375 | 70.272.499 | 200.000 |
@@ -225,7 +225,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t508 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail |  |  |  |  |  |  |
 |  | gouvernemental | 32.873.617 | 10.048.507 | 21.376.000 | 9.850.375 | 74.148.499 | 200.000 |
@@ -806,7 +806,7 @@ Cet objectif vise à mesurer la performance du Service d’Information du Gouver
 <!-- tableau id=p020-t524 pages=20 -->
 Indicateur n° 1 : Visibilité des campagnes de communication gouvernementales
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 58 |  | 59 | 60 | 60 | 70 |
 <!-- /tableau -->
@@ -882,7 +882,7 @@ Ces dépenses, dont la seule progression prévue aura lieu en 2007 (+ 200 000 �
 <!-- tableau id=p022-t097 pages=22 -->
 Indicateur n° 2 : Coût unitaire du renseignement administratif sur "Allô 3939"
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € |  |  | 3,65 | 4,45 | 3,61 | 3,4 |
 <!-- /tableau -->
@@ -938,7 +938,7 @@ L’indicateur « nombre total de visites satisfaites » est calculé selon les 
 <!-- tableau id=p023-t107 pages=23 -->
 Indicateur n° 1 : Pourcentage de visiteurs satisfaits du portail "Service-public.fr" - Nombre de "visites satisfaites" sur le portail "Service-public.fr"
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 96 | 96 | 96 | 96 | 96 | 97 |
 | millions | 20,9 | 24 | 26,4 | 29,1 | 34,4 | 41 |
@@ -1032,7 +1032,7 @@ En vue d’apprécier l’efficience de la gestion assurée par la DSAF, trois i
 <!-- tableau id=p024-t661 pages=24 -->
 Indicateur n° 1 : Economies réalisées par la globalisation des achats
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  |  |  | 15 |
 <!-- /tableau -->
@@ -1404,7 +1404,7 @@ Concernant les tableaux ci-dessous, le socle 2005 a été calculé sur la base d
 <!-- pied-page: 34 -->
 
 <!-- tableau id=p034-t078 pages=34 -->
-| 2) (NT=non titulaire) › administratifs | A+ | PLAFOND 2006 en ETPT | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › Vacat aires | PLAFOND 2006 en ETPT › Vacat aires | Total 2006 | Total 2006 |
+| 2) (NT=non titulaire) administratifs | A+ | PLAFOND 2006 en ETPT | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › A | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › B | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › C | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur emplois | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › NT sur crédits | PLAFOND 2006 en ETPT › Vacat aires | PLAFOND 2006 en ETPT › Vacat aires | Total 2006 | Total 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 06 : Instances indépendantes |  |  |  | 4 |  | 6 |  | 6 |  | 2 |  | 35 |  |  |  | 53 |
 | › Commission d’indemnisation des victimes de spoliation |  |  |  | 2 |  |  |  | 2 |  |  |  | 34 |  |  |  | 38 |
@@ -2128,7 +2128,7 @@ Ces dépenses recouvrent le fonctionnement des services soutenus par la directio
 <!-- tableau id=p048-t633 pages=48 -->
 Le tableau joint détaille ces dépenses par nature et les rapporte aux effectifs.
 
-| 1/ | Fonctionnement › courant | AE 2006 | CP 2006 | Effectif › moyen | Dépense › / effectifs | Budgétisation › AE - CP |
+| 1/ | Fonctionnement courant | AE 2006 | CP 2006 | Effectif moyen | Dépense › / effectifs | Budgétisation › AE - CP |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Total 1 | 12 603 992 | 10 898 592 | 2 200 | 4 954 | ae # cp |
 | 2/ | Petit |  | Dépenses | Effectif | Dépense |  |
@@ -2244,7 +2244,7 @@ Le Protocole d’ethnologie des organisations souscrit avec la Maison des Scienc
 <!-- tableau id=p051-t125 pages=51 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 397.238.051 |  | 356.353.708 |  | 40.884.343 |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 40.164.343 n.d.** |  |  |  |
@@ -2268,7 +2268,7 @@ Le Protocole d’ethnologie des organisations souscrit avec la Maison des Scienc
 <!-- tableau id=p052-t241 pages=52 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 4.214.536 | 4.214.536 | 6.153.830 | 6.153.830 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -2387,7 +2387,7 @@ AMENAGEMENT DU TERRITOIRE
 <!-- tableau id=p055-t135 pages=55 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coordination du travail gouvernemental |  |  | 74.148.499 | \+23.928.758 | -180.000 |  | 97.897.257 |
 | Coordination de la sécurité et de la défense |  |  | 119.977.023 |  |  |  | 119.977.023 |
@@ -2517,7 +2517,7 @@ La méthode de ventilation sur le programme « Fonction publique » peut être c
 <!-- tableau id=p058-t244 pages=58 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 67.916.432 |  | 2.650.031 | 70.566.463 | 0 |
 | 02 | Action sociale interministérielle | 65.838.286 | 2.000.000 |  | 67.838.286 |  |
@@ -2529,7 +2529,7 @@ Autorisations d’engagement
 <!-- tableau id=p058-t366 pages=58 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 67.916.432 |  | 2.650.031 | 70.566.463 | 0 |
 | 02 | Action sociale interministérielle | 65.838.286 | 2.000.000 |  | 67.838.286 |  |
@@ -2712,7 +2712,7 @@ La DGAFP a notamment pour mission d’assurer, en liaison avec l’observatoire 
 <!-- tableau id=p064-t242 pages=64 -->
 Indicateur n° 1 : Transparence de l’emploi public pour les administrations de l’Etat.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Indice | 15 | 17 | Non disponible | 10 | 12 | 18 |
 <!-- /tableau -->
@@ -2768,7 +2768,7 @@ Il est donc nécessaire de favoriser la constitution de CAP locales. Pour y parv
 <!-- tableau id=p065-t206 pages=65 -->
 Indicateur n° 1 : Pourcentage d’agents dont plus de la moitié des actes de gestion soumis à CAP sont déconcentrés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 68 | 68 | 68 | 70 | 70 | 75 |
 <!-- /tableau -->
@@ -2820,7 +2820,7 @@ La DGAFP verse une subvention de fonctionnement à l’ENA et aux IRA qui permet
 <!-- tableau id=p066-t226 pages=66 -->
 Indicateur n° 1 : Dépenses consacrées à la formation initiale dans les IRA.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € | sans objet | 44 200 | 44 200 | 44 200 | 44 200 | 44 000 |
 <!-- /tableau -->
@@ -2858,7 +2858,7 @@ La DGAFP souhaite disposer d’outils qui lui permettent d’apprécier la quali
 <!-- tableau id=p066-t660 pages=66 -->
 Indicateur n° 1 : Enquête annuelle externe auprès des administrations et des anciens élèves des IRA.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | Sans objet | Sans objet | 94 | 90 | 93 | 95 |
 <!-- /tableau -->
@@ -2886,7 +2886,7 @@ Entre le moment où l’administration lance un concours de recrutement et le mo
 <!-- tableau id=p067-t306 pages=67 -->
 Indicateur n° 1 : Délai entre l’inscription au concours et le début de la formation.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mois | 15 | 15 | 13 | 12 | 10 | 9 |
 <!-- /tableau -->
@@ -2956,7 +2956,7 @@ Cette action, lancée en 2004 et qui devrait s’achever en 2007, vise à décon
 <!-- tableau id=p068-t454 pages=68 -->
 Indicateur n° 1 : Part des crédits d’action sociale gérée par les préfets de région.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 2,00 | 2,50 | 2,50 | 3,00 | 6,50 | 8,00 |
 <!-- /tableau -->
@@ -2986,7 +2986,7 @@ La DGAFP fait appel à un prestataire extérieur, la mutualité fonction publiqu
 <!-- tableau id=p069-t097 pages=69 -->
 Indicateur n° 1 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 7,83 | 7,50 | 7,03 | 8,14 | 7,97 | 7,90 |
 <!-- /tableau -->
@@ -3246,7 +3246,7 @@ CREDITS DE PAIEMENT  (CP)
 <!-- tableau id=p075-t147 pages=75 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  |  | 138.404.749 |  | 138.404.749 |  | 0 |
 | › Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | n.d.** |  | 0 n.d.** |  |  |  |
@@ -3270,7 +3270,7 @@ CREDITS DE PAIEMENT  (CP)
 <!-- tableau id=p076-t241 pages=76 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 63.714.010 | 63.714.010 | 63.420.627 | 63.420.627 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -3336,7 +3336,7 @@ L’ENA est un service du Premier ministre, dont la DGAFP assure la tutelle. Ell
 <!-- tableau id=p077-t720 pages=77-78 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de paiement |
+|  | Action intéressée / nature de la dépense |  | LFI 2005 › Autorisations d’engagement | LFI 2005 | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 01 : Formation des fonctionnaires – subventions pour charges de service public |  |  | 30.900.000 |  | 30.900.000 |  | 30.900.000 | 30.900.000 |
 |  | Total | 30.900.000 |  | 30.900.000 |  | 30.900.000 |  | 30.900.000 |
@@ -3448,7 +3448,7 @@ Parmi ceux-ci, peuvent être cités les objectifs suivants :
 <!-- tableau id=p080-t289 pages=80 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- |
 | Action n° 01 : Formation des fonctionnaires – subventions pour charges de service public |  | 32.714.210 | 32.714.210 | 32.520.627 | 32.520.627 |
 |  | Total | 32.714.210 | 32.714.210 | 32.520.627 | 32.520.627 |
@@ -3546,7 +3546,7 @@ Action sociale interministérielle
 <!-- tableau id=p083-t146 pages=83 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Formation des fonctionnaires |  |  | 70.566.463 |  | \+2.520.979 |  | 73.087.442 |
 | Action sociale interministérielle |  |  | 67.838.286 |  | \+1.217.024 |  | 69.055.310 |

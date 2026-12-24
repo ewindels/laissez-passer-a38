@@ -87,7 +87,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Crédits ouverts par dotation
 
-| Dotation | Dotation | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |
+| Dotation | Dotation | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Provision relative aux rémunérations |  | Ministre de l’économie, des finances | 0 |  | 0 |  |
 |  | publiques |  | et de l’industrie |  |  |  |  |
@@ -104,7 +104,7 @@ Crédits ouverts par dotation
 <!-- tableau id=p007-t163 pages=7 -->
 Récapitulation des crédits par dotation et action
 
-| Numéro et intitulé de la dotation et de l’action | Numéro et intitulé de la dotation et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé de la dotation et de l’action | Numéro et intitulé de la dotation et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 551 | Provision relative aux rémunérations |  |  |  |  |  |  |
 |  |  | 0 | 0 |  | 0 | 0 |  |
@@ -123,7 +123,7 @@ Récapitulation des crédits par dotation et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par dotation et titre
 
-| Numéro et intitulé de la dotation et du titre | Numéro et intitulé de la dotation et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé de la dotation et du titre | Numéro et intitulé de la dotation et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 551 | Provision relative aux rémunérations |  |  |  |  |  |  |
 |  |  | 0 | 0 |  | 0 | 0 |  |
@@ -158,7 +158,7 @@ Présentation des crédits par dotation et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-|  |  | Titre 2 › Dépenses de › personnel | Fonds › de concours › attendus en 2006 |
+|  |  | Titre 2 › Dépenses de personnel | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Provision relative aux rémunérations |  |  |
 |  | publiques | 0 |  |
@@ -170,7 +170,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t361 pages=10 -->
 Crédits de paiement
 
-|  |  | Titre 2 › Dépenses de › personnel | Fonds › de concours › attendus en 2006 |
+|  |  | Titre 2 › Dépenses de personnel | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Provision relative aux rémunérations |  |  |
 |  | publiques | 0 |  |
@@ -286,7 +286,7 @@ répartition par programme ne peut être déterminée avec précision au moment 
 <!-- tableau id=p016-t244 pages=16 -->
 Autorisations d’engagement
 
-|  |  | Titre 3 › Dépenses de › fonctionnement | Fonds › de concours › attendus en 2006 |
+|  |  | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Dépenses accidentelles et |  |  |
 |  | imprévisibles | 487.000.000 |  |
@@ -298,7 +298,7 @@ Autorisations d’engagement
 <!-- tableau id=p016-t361 pages=16 -->
 Crédits de paiement
 
-|  |  | Titre 3 › Dépenses de › fonctionnement | Fonds › de concours › attendus en 2006 |
+|  |  | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Dépenses accidentelles et |  |  |
 |  | imprévisibles | 135.000.000 |  |

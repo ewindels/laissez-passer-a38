@@ -2490,7 +2490,7 @@ programme (555,1M€).
 <!-- tableau id=p080-t102 pages=80 -->
 Détail des contributions internationales dans le domaine culturel :
 
-| Organisations internationales › (en euros) | Organisations internationales › (en euros) | Exécution 2025 › (AE=CP) | Exécution 2025 › (AE=CP) | LFI 2026 › (AE = CP) | LFI 2026 › (AE = CP) | PLF 2027 › (AE = CP) | PLF 2027 › (AE = CP) |
+| Organisations internationales › (en euros) | Organisations internationales › (en euros) | Exécution 2025 (AE=CP) | Exécution 2025 (AE=CP) | LFI 2026 (AE = CP) | LFI 2026 (AE = CP) | PLF 2027 (AE = CP) | PLF 2027 (AE = CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture |  |  |  |  |  |  |  |
 | › International Holocaust Remembrance Alliance (IHRA) |  |  | 60 000,00 € |  | 60 000,00 € |  | 120 000,00 € |
@@ -2813,7 +2813,7 @@ Pour l’année 2027, les récurrences des projets culture validés en 2026 sont
 <!-- pied-page: 90 -->
 
 <!-- tableau id=p090-t074 pages=90 -->
-| (en millions d'euros) | 2025 › (crédits exécutés) › AE | 2025 › (crédits exécutés) › CP | 2026 › (crédits ouverts en LFI) › AE | 2026 › (crédits ouverts en LFI) › CP | 2027* › (prévision PLF) › AE | 2027* › (prévision PLF) › CP |
+| (en millions d'euros) | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027* (prévision PLF) › AE | 2027* (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 354 – Administration territoriale | 8,1 | 8,8 | 19,0 | 18,0 | 22.4 | 49.9 |
 | › Patrimoines | 8,1 | 8,8 | 19,0 | 18,0 | 22,4 | 49,9 |
@@ -3458,7 +3458,7 @@ Le soutien des projets en faveur de la culture de l’égalité sera poursuivi e
 <!-- tableau id=p109-t129 pages=109 -->
 Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
 
-| (en millions d'euros TTC) |  | 2025 › (crédits exécutés) › AE | 2025 › (crédits exécutés) › CP | 2026 › (crédits ouverts en LFI) › AE | 2026 › (crédits ouverts en LFI) › CP | 2027 › (prévision PLF) › AE | 2027 › (prévision PLF) › CP |
+| (en millions d'euros TTC) |  | 2025 (crédits exécutés) › AE | 2025 (crédits exécutés) › CP | 2026 (crédits ouverts en LFI) › AE | 2026 (crédits ouverts en LFI) › CP | 2027 (prévision PLF) › AE | 2027 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mission « Avances à l’audiovisuel public » |  | 3949,0 | 3949,0 | 3863,4 | 3863,3 | 3816,51 | 3816,51 |
 |  | Patrimoines |  |  |  |  |  |  |
@@ -3472,7 +3472,7 @@ Deuxième partie : Les crédits du compte de concours financiers « Avances à l
 <!-- /tableau -->
 
 <!-- tableau id=p109-t294 pages=109 -->
-| Par missions et programmes (en millions d’euros TTC) | 2025 › (crédits exécutés) AE CP | 2025 › (crédits exécutés) AE CP | 2026 › (crédits ouverts en LFI) AE CP | 2026 › (crédits ouverts en LFI) AE CP | 2027 › (prévision PLF) AE CP | 2027 › (prévision PLF) AE CP |
+| Par missions et programmes (en millions d’euros TTC) | 2025 (crédits exécutés) AE CP | 2025 (crédits exécutés) AE CP | 2026 (crédits ouverts en LFI) AE CP | 2026 (crédits ouverts en LFI) AE CP | 2027 (prévision PLF) AE CP | 2027 (prévision PLF) AE CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mission « Avances à l’audiovisuel public » | 3949,0 | 3949,0 | 3863,4 | 3863,3 | 3816,51 | 3816,51 |
 | dont titre 2 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |

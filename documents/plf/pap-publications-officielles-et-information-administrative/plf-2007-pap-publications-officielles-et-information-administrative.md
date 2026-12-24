@@ -297,7 +297,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p013-t187 pages=13 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Numéro et intitulé du programme › ou de l’action | Numéro et intitulé du programme › ou de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Accès au droit, publications officielles | 11 490 358 | 7 420 000 |  | 12 250 358 | 14 145 000 |  |
 | 621 | et annonces légales |  |  |  |  |  |  |
@@ -450,7 +450,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p020-t515 pages=20 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Intitulé du compte | Exécution 2005 › Autorisations › d’engagement | Exécution 2005 › Crédits de › paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations › d’engagement | PLF 2007 › Crédits de paiement |
+| Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations |  |  | 3 205 358 | 2 585 358 | 350 000 | 4 559 000 |
 | Totaux hors variation du fonds de roulement |  |  | 3 205 358 | 2 585 358 | 350 000 | 4 559 000 |
@@ -467,7 +467,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p021-t173 pages=21 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | Exécution 2005 › Autorisations › d’engagement | Exécution 2005 › Crédits de › paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations › d’engagement | PLF 2007 › Crédits de paiement |
+| Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Achats |  |  | 19 478 060 | 19 478 060 | 14 819 709 | 14 819 709 |
 | Services extérieurs |  |  | 2 015 900 | 2 015 900 | 2 674 572 | 2 674 572 |
@@ -483,7 +483,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p021-t391 pages=21 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Intitulé du compte | Exécution 2005 › Autorisations › d’engagement | Exécution 2005 › Crédits de › paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations › d’engagement | PLF 2007 › Crédits de paiement |
+| Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations |  |  | 5 675 000 | 5 055 000 | 5 820 000 | 5 196 000 |
 | Totaux hors variation du fonds de roulement |  |  | 5 675 000 | 5 055 000 | 5 820 000 | 5 196 000 |
@@ -518,7 +518,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p022-t445 pages=22 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Intitulé du compte | Exécution 2005 › Autorisations › d’engagement | Exécution 2005 › Crédits de › paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de › paiement | PLF 2007 › Autorisations › d’engagement | PLF 2007 › Crédits de › paiement |
+| Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations |  |  | 2 610 000 | 4 610 000 | 1 250 000 | 4 390 000 |
 | Totaux hors variation du fonds de roulement |  |  | 2 610 000 | 4 610 000 | 1 250 000 | 4 390 000 |
@@ -1297,7 +1297,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p044-t540 pages=44 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Intitulé du compte | Exécution 2005 › Autorisations › d’engagement | Exécution 2005 › Crédits de › paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de › paiement | PLF 2007 › Autorisations › d’engagement | PLF 2007 › Crédits de › paiement |
+| Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations |  |  |  |  | 1 200 000 | 1 200 000 |
 | Totaux hors variation du fonds de roulement |  |  |  |  | 1 200 000 | 1 200 000 |
@@ -1314,7 +1314,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p045-t173 pages=45 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | Exécution 2005 › Autorisations › d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations › d’engagement | PLF 2007 › Crédits de paiement |
+| Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Achats |  |  |  |  | 200 000 | 200 000 |
 | Services extérieurs |  |  |  |  | 9 500 000 | 9 500 000 |
@@ -1347,7 +1347,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p046-t173 pages=46 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | Exécution 2005 › Autorisations › d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations › d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations › d’engagement | PLF 2007 › Crédits de paiement |
+| Intitulé du compte | Exécution 2005 › Autorisations d’engagement | Exécution 2005 › Crédits de paiement | LFI 2006 › Autorisations d’engagement | LFI 2006 › Crédits de paiement | PLF 2007 › Autorisations d’engagement | PLF 2007 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de personnel, y compris impôts, taxes et versements assimilés basés sur la rémunération des agents |  |  |  |  | 3 734 800 | 3 734 800 |
 | Totaux hors résultat d’exploitation et hors fonds de concours |  |  |  |  | 3 734 800 | 3 734 800 |
@@ -1607,7 +1607,7 @@ L’indicateur relatif au résultat annuel d’exploitation du compte de commerc
 <!-- tableau id=p056-t221 pages=56 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses › de personnel | Autorisations d’engagement › Autres › dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses › de personnel | Crédits de paiement › Autres › dépenses | Crédits de paiement › Total |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement › Dépenses de personnel | Autorisations d’engagement › Autres dépenses | Autorisations d’engagement › Total | Crédits de paiement › Dépenses de personnel | Crédits de paiement › Autres dépenses | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 14 939 200 | 17 300 00 | 0 32 239 200 | 14 939 200 | 17 300 000 | 32 239 200 |
 | 02 | Renseignement administratif | 2 491 000 | 9 750 00 | 0 12 241 000 | 2 491 000 | 9 750 000 | 12 241 000 |
@@ -1782,7 +1782,7 @@ ACTION n° 02 : Renseignement administratif
 <!-- tableau id=p061-t300 pages=61 -->
 VENTILATION DES EFFECTIF DE L’ACTION 2
 
-| CATEGORIE › D’EMPLOIS | DEMANDE › POUR 2007 › (ETPT) |
+| CATEGORIE › D’EMPLOIS | DEMANDE › POUR 2007 (ETPT) |
 | --- | --- |
 | CATEGORIE A | 14 |
 | CATEGORIE B | 7 |
@@ -1814,7 +1814,7 @@ Les achats et les services extérieurs de l’action 2 pour 2007, d’un montant
 <!-- tableau id=p062-t173 pages=62 -->
 VENTILATION DES EFFECTIFS DE L’ACTION 3
 
-| CATEGORIE › D’EMPLOIS | DEMANDE › POUR 2007 › (ETPT) |
+| CATEGORIE › D’EMPLOIS | DEMANDE › POUR 2007 (ETPT) |
 | --- | --- |
 | CATEGORIE A+ | 2 |
 | CATEGORIE A | 9 |

@@ -904,7 +904,7 @@ Le montant de la subvention d’équilibre inscrit en LFI au titre du régime sp
 Le montant de la dotation d’équilibre versée par l’État est calculé sur la base du compte de résultat prévisionnel de la caisse figurant ci-dessous. Les charges de pensions et les produits de cotisations sont les éléments principaux de ce compte de résultat.
 
 <!-- tableau id=p028-t726 pages=28-29 -->
-| Charges | Charges › LFI 2021 (A) | Charges › Exécution (B) | Charges › Écarts › (A – B) | Produits | Produits › LFI 2021 (A) | Produits › Exécution (B) | Produits › Écarts › (A – B) |
+| Charges | Charges › LFI 2021 (A) | Charges › Exécution (B) | Charges › Écarts (A – B) | Produits | Produits › LFI 2021 (A) | Produits › Exécution (B) | Produits › Écarts (A – B) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Masse des pensions | 5 246,1 | 5 218 | 28,1 | Masse des cotisations | 1 919,7 | 1911,6 | 8.1 |
 | Gestion administrative | 26 | 25.4 | 0,6 | Subvention de l’État | 3 290,4 | 3 252,4 | 38 |
@@ -1467,7 +1467,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p045-t465 pages=45 lignes="Réalisation 2020|Prévision 2021|Réalisation 2021" -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur |  | ETPT rémunéréspar ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENIM - Etablissement national des invalides de la marine | Réalisation 2020 | 0 | 288 | 2 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 293 | 0 | 0 | 0 | 0 |

@@ -379,7 +379,7 @@ Dans l’ensemble des chiffrages des scénarios, la complémentaire santé solid
 <!-- tableau id=p016-t478 pages=16 -->
 Tableau 2 : Synthèse des résultats des scénarios
 
-| Scé-nario | Scé-nario | Montant du bouclier | Montant du bouclier |  | TM |  | Impact sur les consommants › (millions de personnes et variation moyenne du › RAC AMO par individu) › bALD12 › dont le | Impact sur les consommants › (millions de personnes et variation moyenne du › RAC AMO par individu) › bALD dont le RAC baisse | Impact sur les consommants › (millions de personnes et variation moyenne du › RAC AMO par individu) › Non ALD dont le RAC baisse | Impact sur les consommants › (millions de personnes et variation moyenne du › RAC AMO par individu) › Non ALD › dont le | Gain › pour |
+| Scé-nario | Scé-nario | Montant du bouclier | Montant du bouclier |  | TM |  | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › bALD12 dont le | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › bALD dont le RAC baisse | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › Non ALD dont le RAC baisse | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › Non ALD dont le | Gain pour |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | RAC |  |  | RAC | l’AMO |
 |  |  |  |  |  |  |  | augmente |  |  | augmente | (M€) |
@@ -400,7 +400,7 @@ Tableau 2 : Synthèse des résultats des scénarios
 <!-- pied-page: - 9 - -->
 
 <!-- tableau id=p017-t071 pages=17 -->
-| Scé-nario |  | Montant du bouclier | TM |  | Impact sur les consommants › (millions de personnes et variation moyenne du › RAC AMO par individu) › bALD12 › dont le | Impact sur les consommants › (millions de personnes et variation moyenne du › RAC AMO par individu) › bALD dont le RAC baisse | Impact sur les consommants › (millions de personnes et variation moyenne du › RAC AMO par individu) › Non ALD dont le RAC baisse | Impact sur les consommants › (millions de personnes et variation moyenne du › RAC AMO par individu) | Impact sur les consommants › (millions de personnes et variation moyenne du › RAC AMO par individu) › Non ALD › dont le | Gain › pour |
+| Scé-nario |  | Montant du bouclier | TM |  | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › bALD12 dont le | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › bALD dont le RAC baisse | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › Non ALD dont le RAC baisse | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) | Impact sur les consommants (millions de personnes et variation moyenne du RAC AMO par individu) › Non ALD dont le | Gain pour |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | RAC |  |  |  | RAC | l’AMO |
 |  |  |  |  |  | augmente |  |  |  | augmente | (M€) |
@@ -3679,7 +3679,7 @@ Source :  INES-OMAR 2023 (DREES) ; calculs : pôle Science des données de l’I
 <!-- tableau id=p120-t668 pages=120 -->
 Tableau 77 : RAC AMC pré et post réforme (TM à 40 %, bouclier à 460 €)
 
-| Pré réforme › RAC AMO (Md €) | Pré réforme › Remboursements › des OC › (Md €) | Pré réforme › RAC AMC (Md €) | Post réforme › RAC AMO (Md €) | Post réforme › Remboursements › des OC › (Md €) | Post réforme › RAC AMC (Md €) |
+| Pré réforme › RAC AMO (Md €) | Pré réforme › Remboursements des OC (Md €) | Pré réforme › RAC AMC (Md €) | Post réforme › RAC AMO (Md €) | Post réforme › Remboursements des OC (Md €) | Post réforme › RAC AMC (Md €) |
 | --- | --- | --- | --- | --- | --- |
 | 37,66 | 27,78 | 9,88 | 37,74 | 27,01 | 10,73 |
 <!-- /tableau -->
@@ -3907,7 +3907,7 @@ Annexe II
 <!-- tableau id=p131-t089 pages=131 -->
 Tableau 5 : Montant moyen des primes, simulées dans INES-OMAR
 
-|  |  | Montant des primes et de la › TSA acquittée dans le modèle › INES-OMAR, en € › Hors taxe | Montant des primes et de la › TSA acquittée dans le modèle › INES-OMAR, en € › TSA | Impact d’une baisse de la TSA sur le › montant des primes acquittées par les › ménages › Scénario 1 | Impact d’une baisse de la TSA sur le › montant des primes acquittées par les › ménages › Scénario 2 | Impact d’une baisse de la TSA sur le › montant des primes acquittées par les › ménages › Scénario 3 |
+|  |  | Montant des primes et de la TSA acquittée dans le modèle › INES-OMAR, en € › Hors taxe | Montant des primes et de la TSA acquittée dans le modèle › INES-OMAR, en € › TSA | Impact d’une baisse de la TSA sur le montant des primes acquittées par les ménages › Scénario 1 | Impact d’une baisse de la TSA sur le montant des primes acquittées par les ménages › Scénario 2 | Impact d’une baisse de la TSA sur le montant des primes acquittées par les ménages › Scénario 3 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble |  | 1114 | 135 | -103 | -26 | -111 |
 | › Décile de niveau de vie | D1 | 455 | 59 | -46 | -14 | -49 |

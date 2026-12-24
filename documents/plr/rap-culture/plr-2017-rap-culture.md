@@ -459,7 +459,7 @@ L’écart au niveau de la mission entre les dépenses complètes et les crédit
 <!-- tableau id=p020-t410 pages=20 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 131 – Création | 784 206 |  | \+78 024 | 862 230 | \+9,9 % | 855 155 | \+0,8 % |
 | › 131_01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | 701 860 |  | \+26 976 | 728 836 | \+3,8 % | 726 415 | \+0,3 % |

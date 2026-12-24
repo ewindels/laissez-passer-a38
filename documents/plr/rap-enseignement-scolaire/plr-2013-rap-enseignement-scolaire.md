@@ -1338,7 +1338,7 @@ L’indicateur 4.2 mesure la part du potentiel enseignant en responsabilité eff
 <!-- tableau id=p044-t255 pages=44 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2012 | 4 677 097 057 | 495 605 |  | 194 500 | 4 677 787 162 | 4 677 787 162 |
 | + |  | Consommation 2012 | 4 773 118 253 | 712 236 |  | 243 573 |  | 4 774 074 062 |
@@ -1363,7 +1363,7 @@ L’indicateur 4.2 mesure la part du potentiel enseignant en responsabilité eff
 <!-- tableau id=p044-t534 pages=44 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2012 | 4 677 097 057 | 495 605 |  | 194 500 | 4 677 787 162 | 4 677 787 162 |
 | + |  | Consommation 2012 | 4 773 118 253 | 723 952 |  | 243 573 |  | 4 774 085 778 |
@@ -1643,7 +1643,7 @@ Plusieurs mouvements de fongibilité asymétrique pour un montant total 7 159 40
 -le remboursement exceptionnel, à hauteur de 86 400 €, de la rémunération de 120 étudiants ayant participé à une étude ponctuelle relative à l’évaluation des élèves de CP (en début et en fin d’année scolaire). Cette étude a été menée dans le cadre d’une convention d’objectifs et de moyens signée le 23 novembre 2011 entre le ministère de l’éducation nationale et l’ENS de Lyon pour la réalisation d’actions de recherche, d’expertise, de formation et de diffusion des savoirs sur la période 2011-2015. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p051-t335 pages=51 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -1725,7 +1725,7 @@ Les sorties du programme sont inférieures à la prévision : 9 671 départs ré
 <!-- tableau id=p053-t507 pages=53 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale |  |  |  |
 | Services régionaux | 318 429 | 317 104 | 316 308 |
@@ -1764,7 +1764,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p054-t321 pages=54 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2012 retraitée | 11 875,1 |
 | › Exécution 2012 hors CAS Pensions | 11 838,3 |
@@ -2275,7 +2275,7 @@ déconcentrées
 <!-- tableau id=p068-t157 pages=68 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement pré-élémentaire | 4 860 944 | \+830 026 | \+198 572 | 5 889 542 | \+21,2 % |
 | 02 - Enseignement élémentaire | 9 291 111 | \+1 573 855 | \+378 980 | 11 243 946 | \+21 % |
@@ -2307,7 +2307,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p068-t638 pages=68 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement pré-élémentaire | 4 883 050 | \+780 393 | \+206 089 | 5 869 531 | \+20,2 % |
 | 02 - Enseignement élémentaire | 9 475 311 | \+1 521 729 | \+399 138 | 11 396 178 | \+20,3 % |
@@ -2381,7 +2381,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p071-t606 pages=71 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Enseignement pré-élémentaire | 4 882 989 | \+780 263 | \+203 848 | 5 867 100 | \+20,2 % | 5 797 443 | \+69 657 | \+1,2 % |
@@ -3346,7 +3346,7 @@ La poursuite des efforts afin d’optimiser les moyens alloués permet désormai
 <!-- tableau id=p102-t255 pages=102 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | Prévision LFI 2012 | 10 617 688 623 | 3 680 998 |  | 54 153 579 | 10 675 523 200 | 10 675 523 200 |
 | + |  | Consommation 2012 | 10 506 582 102 | 7 972 787 | 14 793 | 52 327 028 |  | 10 566 896 710 |
@@ -3386,7 +3386,7 @@ La poursuite des efforts afin d’optimiser les moyens alloués permet désormai
 <!-- tableau id=p103-t254 pages=103 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement en collège | Prévision LFI 2012 | 10 617 688 623 | 3 680 998 |  | 54 153 579 | 10 675 523 200 | 10 675 523 200 |
 | + |  | Consommation 2012 | 10 506 582 102 | 8 043 798 | 14 793 | 52 314 001 |  | 10 566 954 694 |
@@ -3621,7 +3621,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p108-t342 pages=108 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 120110 | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 38 | 35 | 38 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3635,7 +3635,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p108-t518 pages=108-109 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 120109 | Exonération du salaire des apprentis | 305 | 305 | 315 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3757,7 +3757,7 @@ Des arrêtés de rattachement de fonds de concours et d’attribution de produit
 La réserve de précaution, déterminée sur la base d’un taux de 0,5 % sur les crédits du titre 2, s’est élevée à 151 332 568 € en AE et CP (100 428 318 € hors CAS et 50 904 250 € sur le CAS « pensions »). Elle a été intégralement annulée par le décret n° 2013-1252 du 23 décembre 2013. La réserve de précaution, déterminée sur la base d’un taux de 6 % sur les crédits hors titre 2, s’est élevée à 8 114 127 € en AE et CP. Elle a été complétée par une mise en réserve complémentaire appliquée sur les crédits ouverts en loi de finances initiale à hauteur de 12 950 000 € en AE=CP. L’intégralité de ces crédits mis en réserve, soit 21 064 127 €, a été levée le 14 novembre 2013. Une mesure de fongibilité asymétrique a été mise en œuvre pour un montant de 146 000 € au titre de l’opération « La main à la pâte » pour la Fondation pour l’éducation à la science. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p112-t431 pages=112 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -3849,7 +3849,7 @@ Les sorties du programme 141 réalisées en 2013 (16 667 ETP) sont supérieures 
 <!-- tableau id=p115-t162 pages=115 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale |  |  |  |
 | Services régionaux | 446 581 | 438 646 | 442 785 |
@@ -3889,7 +3889,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 ### ÉLÉMENTS SALARIAUX
 
 <!-- tableau id=p116-t113 pages=115-116 -->
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 | Socle Exécution 2012 retraitée |  | 20 026,8 |
 | Exécution 2012 hors CAS Pensions |  | 20 102,4 |
@@ -4892,7 +4892,7 @@ déconcentrées
 <!-- tableau id=p136-t182 pages=136 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement en collège | 10 938 565 | \+2 121 317 | \+457 415 | 13 517 298 | \+23,6 % |
 | 02 - Enseignement général et technologique en lycée | 6 874 800 | \+1 669 070 | \+301 533 | 8 845 403 | \+28,7 % |
@@ -4933,7 +4933,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p137-t218 pages=137 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement en collège | 10 682 699 | \+2 193 292 | \+450 219 | 13 326 211 | \+24,7 % |
 | 02 - Enseignement général et technologique en lycée | 7 912 826 | \+1 719 684 | \+336 335 | 9 968 845 | \+26 % |
@@ -4979,7 +4979,7 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- tableau id=p138-t143 pages=138 unite="(en milliers d’euros)" -->
 TABLEAU DE SYNTHÈSE DES RÉSULTATS
 
-| Intitulé de l’action | LFI › 2013 › Crédits › complets | Exécution › 2013 › Dépenses › complètes | Exécution › 2012 › Dépenses › complètes | Variation entre › LFI directe et › LFI complète › 2013 | Variation entre › Dépenses › directes et › complètes 2013 | Écart entre › LFI complète › et dépenses › complètes 2013 | Variation entre › LFI complète › et dépenses › complètes 2013 | Variation entre › dépenses › complètes › 2012-2013 |
+| Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | [(1) et (2)] | [(4) et (5)] | [(2) et (5)] | [(2) et (5)] | [(7) et (5)] |
 |  | (2) | (5) | (7) | (3) | (6) |  |  |  |
@@ -5088,7 +5088,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p142-t456 pages=142 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Enseignement en collège | 10 717 530 | \+2 212 467 | \+446 725 | 13 376 721 | \+24,8 % | 13 306 414 | \+70 307 | \+0,5 % |
@@ -5518,7 +5518,7 @@ L’indicateur 3.1 mesure la qualité de vie perçue des élèves de classes de 
 <!-- tableau id=p159-t255 pages=159 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | Prévision LFI 2012 | 942 951 154 | 25 933 892 | 1 223 112 529 | 2 191 997 575 | 2 191 997 575 |
 | + |  | Consommation 2012 | 848 575 114 | 18 592 553 | 1 264 661 481 |  | 2 131 829 148 |
@@ -5541,7 +5541,7 @@ L’indicateur 3.1 mesure la qualité de vie perçue des élèves de classes de 
 <!-- tableau id=p159-t516 pages=159 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | Prévision LFI 2012 | 942 951 154 | 25 933 892 | 1 223 112 529 | 2 191 997 575 | 2 191 997 575 |
 | + |  | Consommation 2012 | 848 575 114 | 18 634 425 | 1 264 668 619 |  | 2 131 878 158 |
@@ -5731,7 +5731,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p164-t342 pages=164 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 230 | 235 | 235 |
 |  | Impôt sur le revenu |  |  |  |
@@ -5746,7 +5746,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p164-t510 pages=164 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 730207 | Taux de 5,5% (7% à compter du 1er janvier 2012) pour les recettes provenant de la fourniture des | 675 | 790 | 675 |
 |  | repas par les cantines d’entreprises ou d’administrations, et taux de 5,5% pour la fourniture de repas par des prestataires dans les établissements publics ou privés d’enseignement du premier et du second degré ainsi que pour les repas livrés par des fournisseurs extérieurs aux cantines, scolaires et universitaires notamment, qui restent exonérées de TVA |  |  |  |
@@ -5838,7 +5838,7 @@ Concernant le titre 2, la réserve de précaution, calculée sur la base d’un 
 <!-- tableau id=p167-t143 pages=167 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -5911,7 +5911,7 @@ Les sorties du programme sont supérieures aux prévisions LFI (écart de +76 ET
 <!-- tableau id=p169-t162 pages=169 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale |  |  |  |
 | Services régionaux | 35 795 | 35 227 | 35 981 |
@@ -5945,7 +5945,7 @@ Le plafond d’emplois de 35 795 ETPT, voté en LFI 2013, intègre la création 
 ### ÉLÉMENTS SALARIAUX
 
 <!-- tableau id=p170-t113 pages=169-170 -->
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 | Socle Exécution 2012 retraitée |  | 1 320,4 |
 | Exécution 2012 hors CAS Pensions |  | 1 319,2 |
@@ -6795,7 +6795,7 @@ déconcentrées
 <!-- tableau id=p190-t182 pages=190 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Vie scolaire et éducation à la responsabilité | 2 295 870 |  | \+98 398 | 2 394 268 | \+4,3 % |
 | 02 - Santé scolaire | 454 573 |  | \+16 644 | 471 217 | \+3,7 % |
@@ -6827,7 +6827,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p190-t703 pages=190-191 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Vie scolaire et éducation à la responsabilité | 2 221 025 |  | \+96 914 | 2 317 939 | \+4,4 % |
 | 02 - Santé scolaire | 512 955 |  | \+19 203 | 532 157 | \+3,7 % |
@@ -6918,7 +6918,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p193-t270 pages=193 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Vie scolaire et éducation à la responsabilité | 2 233 242 |  | \+96 177 | 2 329 419 | \+4,3 % | 2 221 997 | \+107 422 | \+4,8 % |
@@ -7955,7 +7955,7 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- tableau id=p218-t255 pages=218 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2012 | 442 476 299 |  |  | 442 476 299 | 442 476 299 |
 | + |  | Consommation 2012 | 392 176 082 | 75 |  |  | 392 176 157 |
@@ -7993,7 +7993,7 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- tableau id=p219-t254 pages=219 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | Prévision LFI 2012 | 442 476 299 |  |  | 442 476 299 | 442 476 299 |
 | + |  | Consommation 2012 | 392 176 082 | 75 |  |  | 392 176 157 |
@@ -8238,7 +8238,7 @@ Hors titre 2, la réserve de précaution s’est élevée à 11 109 876 € en A
 Une mesure de fongibilité asymétrique a été mise en œuvre pour un montant de 43 719 € en AE=CP. Cette mesure était destinée au remboursement des organismes gestionnaires des écoles chargées de l’accueil des élèves au titre du droit d’accueil prévu par la loi du 20 août 2008 sur le service minimum d’accueil. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p226-t193 pages=226 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -8312,7 +8312,7 @@ Les départs en retraite sont légèrement inférieurs aux prévisions (écart d
 <!-- tableau id=p228-t162 pages=228 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale |  |  |  |
 | Services régionaux | 130 779 | 129 743 | 130 402 |
@@ -8349,7 +8349,7 @@ Certains enseignants interviennent au titre de plusieurs actions. Les systèmes 
 ### ÉLÉMENTS SALARIAUX
 
 <!-- tableau id=p229-t113 pages=228-229 -->
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 | Socle Exécution 2012 retraitée |  | 6 283,1 |
 | Exécution 2012 hors CAS Pensions |  | 6 288,6 |
@@ -9100,7 +9100,7 @@ déconcentrées
 <!-- tableau id=p246-t157 pages=246 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement pré-élémentaire | 442 312 | \+37 091 | \+18 780 | 498 183 | \+12,6 % |
 | 02 - Enseignement élémentaire | 1 167 123 | \+104 141 | \+49 601 | 1 320 865 | \+13,2 % |
@@ -9137,7 +9137,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p246-t717 pages=246-247 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement pré-élémentaire | 392 947 | \+29 498 | \+16 285 | 438 730 | \+11,7 % |
 | 02 - Enseignement élémentaire | 1 192 974 | \+84 160 | \+49 499 | 1 326 633 | \+11,2 % |
@@ -9196,7 +9196,7 @@ TABLEAU DE SYNTHÈSE DES RÉSULTATS
 <!-- entete-page: 248 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLR 2013 -->
 
 <!-- tableau id=p248-t113 pages=248 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | LFI › 2013 › Crédits › complets | Exécution › 2013 › Dépenses › complètes | Exécution › 2012 › Dépenses › complètes | Variation entre › LFI directe et › LFI complète › 2013 | Variation entre › Dépenses › directes et › complètes 2013 | Écart entre › LFI complète › et dépenses › complètes 2013 | Variation entre › LFI complète › et dépenses › complètes 2013 | Variation entre › dépenses › complètes › 2012-2013 |
+| Intitulé de l’action | LFI › 2013 › Crédits complets | Exécution › 2013 › Dépenses complètes | Exécution › 2012 › Dépenses complètes | Variation entre › LFI directe et LFI complète › 2013 | Variation entre › Dépenses directes et complètes 2013 | Écart entre › LFI complète et dépenses complètes 2013 | Variation entre › LFI complète et dépenses complètes 2013 | Variation entre › dépenses complètes › 2012-2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | [(1) et (2)] | [(4) et (5)] | [(2) et (5)] | [(2) et (5)] | [(7) et (5)] |
 |  | (2) | (5) | (7) | (3) | (6) |  |  |  |
@@ -9272,7 +9272,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p250-t686 pages=250-251 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Enseignement pré-élémentaire | 394 221 | \+30 417 | \+16 263 | 440 900 | \+11,8 % | 490 689 | -49 789 | -10,1 % |
@@ -9530,7 +9530,7 @@ Pour les concours de recrutement des personnels enseignants, les coûts par cand
 <!-- tableau id=p261-t513 pages=261 -->
 indicateur transversal
 
-| Enseignants › Non enseignants | Unité › % | 2011 Réalisation › n.d | 2012 Réalisation › n.d | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 › n.d | 2013 Réalisation › n.d | 2015 Cible PAP 2013 |
+| Enseignants › Non enseignants | Unité › % | 2011 Réalisation n.d | 2012 Réalisation n.d | 2013 Prévision PAP 2013 | 2013 Prévision actualisée PAP 2014 n.d | 2013 Réalisation n.d | 2015 Cible PAP 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tous personnels | % | 1,9 | 2,16 | 2,1 | 2,44 | n.d | 2,9 |
 <!-- /tableau -->
@@ -9912,7 +9912,7 @@ La fonction achat ministérielle s’articule autour de trois axes : la rational
 <!-- tableau id=p276-t255 pages=276 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2012 | 360 250 765 | 220 000 |  | 610 500 |  | 361 081 265 | 361 081 265 |
 | + |  | Consommation 2012 | 396 501 436 | 59 711 |  | 10 500 |  |  | 396 571 647 |
@@ -9946,7 +9946,7 @@ La fonction achat ministérielle s’articule autour de trois axes : la rational
 <!-- tableau id=p277-t254 pages=277 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage et mise en oeuvre des politiques éducatives | Prévision LFI 2012 | 360 250 765 | 220 000 |  | 610 500 |  | 361 081 265 | 361 081 265 |
 | + |  | Consommation 2012 | 396 501 436 | 653 850 |  | 21 300 |  |  | 397 176 586 |
@@ -10263,7 +10263,7 @@ Une mise en réserve complémentaire a été appliquée sur les crédits ouverts
 La réserve de précaution et la mise en réserve complémentaire effectuée en gestion (soit 47 463 077 € en AE et 42 169 904 € en CP) ont été intégralement dégelées en fin de gestion pour couvrir les dépenses du programme. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p285-t296 pages=285 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -10344,7 +10344,7 @@ Les sorties sont supérieures aux prévisions de 43 ETP. Le nombre de départs �
 <!-- tableau id=p287-t162 pages=287 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale | 2 683 | 2 657 | 2 661 |
 | Services régionaux | 20 948 | 20 811 | 20 987 |
@@ -10379,7 +10379,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 ### ÉLÉMENTS SALARIAUX
 
 <!-- tableau id=p288-t113 pages=287-288 -->
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 | Socle Exécution 2012 retraitée |  | 1 004,3 |
 | Exécution 2012 hors CAS Pensions |  | 1 002,6 |
@@ -11520,7 +11520,7 @@ La consolidation des subventions pour charges de service public (SCSP) des créd
 <!-- tableau id=p318-t184 pages=318 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT › rémunérés › par ce › programme | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | Réalisation 2013 › ETPT › rémunérés › par ce › programme | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Prévision 2013 (3) › ETPT rémunérés par ce programme | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Prévision 2013 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats | Réalisation 2013 › ETPT rémunérés par ce programme | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f nd | Réalisation 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | pao | pao | aidés | (2) | pao | pao | aidés | (2) | pao | pao | aidés |
 | CEREQ - Centre d’Etudes et de Recherches sur les Qualifications |  | 94 | 0 |  |  | 130 129 | 4 4 | 4 4 |  | 102 102 | 0 |  |
@@ -12223,7 +12223,7 @@ P193 Recherche spatiale
 <!-- tableau id=p334-t157 pages=334 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage et mise en oeuvre des politiques éducatives | 372 865 |  | -342 190 | 30 675 | -91,8 % |
 | 02 - Évaluation et contrôle | 75 992 |  | -75 992 | 0 | -100 % |
@@ -12258,7 +12258,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p334-t692 pages=334-335 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage et mise en oeuvre des politiques éducatives | 410 140 |  | -376 379 | 33 761 | -91,8 % |
 | 02 - Évaluation et contrôle | 88 091 |  | -88 091 | 0 | -100 % |
@@ -12336,7 +12336,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p337-t257 pages=337 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Pilotage et mise en oeuvre des politiques éducatives | 416 078 |  | -382 317 | 33 761 | -91,9 % | 29 604 | \+4 157 | \+14 % |
@@ -12679,7 +12679,7 @@ L’augmentation du coût unitaire de formation par élève (CUFE) de 559 € en
 <!-- tableau id=p348-t255 pages=348 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | Prévision LFI 2012 | 617 790 238 |  | 40 893 766 | 658 684 004 | 658 684 004 |
 | + |  | Consommation 2012 | 612 893 362 | 640 526 | 40 628 551 |  | 654 162 439 |
@@ -12700,7 +12700,7 @@ L’augmentation du coût unitaire de formation par élève (CUFE) de 559 € en
 <!-- tableau id=p348-t493 pages=348 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | Prévision LFI 2012 | 617 790 238 |  | 40 893 766 | 658 684 004 | 658 684 004 |
 | + |  | Consommation 2012 | 612 893 362 | 641 163 | 40 594 002 |  | 654 128 527 |
@@ -12835,7 +12835,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p352-t342 pages=352 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2012 | Chiffrage › initial › pour 2013 | Chiffrage › actualisé › pour 2013 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2012 | Chiffrage › initial pour 2013 | Chiffrage › actualisé pour 2013 |
 | --- | --- | --- | --- | --- |
 | 110215 | Réduction d’impôt pour frais de scolarité dans l’enseignement secondaire | 230 | 235 | 235 |
 |  | Impôt sur le revenu |  |  |  |
@@ -12900,7 +12900,7 @@ Concernant les dépenses hors personnel, des reports de crédits de 2012 sur 201
 La mise en réserve initiale opérée sur les crédits ouverts en LFI en hors titre 2 était de 27 245 861 € en AE et en CP. La totalité de la mise en réserve a été levée. La réserve de précaution initiale du titre 2 s’élevait à 4 223 844 € en AE/CP, dont 992 461 € de CAS pensions. La totalité du montant hors CAS a été dégelé en fin de gestion en prévision des opérations de paie de décembre 2013. Les 992 461 € de réserve CAS pensions ont été annulés par la LFR n° 2013-1279 du 29 décembre 2013, suite à l’abattement technique exceptionnel de 30 points du taux de CAS pensions au mois de décembre 2013. Des mouvements de fongibilité ont été opérés abondant les crédits hors titre 2 de 25 909 128 € en AE et 25 494 948 € en CP. Les établissements privés du temps plein ont bénéficié d’une subvention complémentaire, dite de l’« article 44 » qui leur a permis de financer : - des personnels enseignants et documentalistes, salariés de droit privé, recrutés directement par les chefs d’établissement dans la limite de 15 % des dotations en postes notifiées par les autorités académiques, ce qui constitue la part structurelle de la subvention ; - le remplacement des personnels absents, ce qui constitue la part conjoncturelle de la subvention. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p354-t587 pages=354 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts › de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart › à LFI › 2013 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2013 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › LFI › 2013 | Emplois (ETPT) › Transferts de gestion › 2013 | Emplois (ETPT) › Réalisation › 2013 | Emplois (ETPT) › Écart à LFI › 2013 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -12974,7 +12974,7 @@ En 2013, le nombre d'entrées réalisées s’est élevé à 955 ETP, soit un vo
 <!-- tableau id=p356-t162 pages=356 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP › au 31/12/2013 |
+| Service | LFI 2013 › ETPT | Réalisation 2013 › ETPT | ETP au 31/12/2013 |
 | --- | --- | --- | --- |
 | Administration centrale |  |  |  |
 | Services régionaux |  |  |  |
@@ -13007,7 +13007,7 @@ Les agents rémunérés sur le programme 143 sont tous affectés dans des établ
 <!-- tableau id=p356-t511 pages=356 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2012 retraitée | 620,3 |
 | › Exécution 2012 hors CAS Pensions | 619,6 |
@@ -13748,7 +13748,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p376-t196 pages=376 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) › (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2013 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2013 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Mise en oeuvre de l’enseignement dans les établissements publics | 674 518 | -71 040 | \+18 009 | 621 486 | -7,9 % |
 | 02 - Mise en oeuvre des enseignements dans les établissements privés | 558 061 | \+3 932 | \+2 471 | 564 463 | \+1,1 % |
@@ -13765,7 +13765,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p376-t503 pages=376 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2013 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2013 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Mise en oeuvre de l’enseignement dans les établissements publics | 669 422 | -74 569 | \+36 413 | 631 267 | -5,7 % |
 | 02 - Mise en oeuvre des enseignements dans les établissements privés | 569 081 | \+3 564 | \+9 994 | 582 640 | \+2,4 % |
@@ -13832,7 +13832,7 @@ La restitution des coûts complets vise à enrichir l’information budgétaire 
 L'objectif constitutionnel de transparence et de qualité des comptes publics a abouti en 2012 au basculement de la comptabilité générale dans CHORUS. Cette trajectoire de progrès se poursuit au RAP 2013 par le déploiement de la CAC dans CHORUS. À titre d’information, la démarche s’accompagne d’un dispositif progressif d’homogénéisation des pratiques et de renforcement des critères de sélection automatique des données à intégrer dans le périmètre des coûts directs. Dans ce contexte de transition, la comparaison entre les coûts complets des exercices 2012 et 2013 peut faire apparaître des écarts de résultats liés au passage d’une production manuelle bureautique à une production industrialisée et traçable dans CHORUS.
 
 <!-- tableau id=p378-t257 pages=378 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Coûts › directs › 2013 | Ventilation des indirects* › au sein du › programme | Ventilation des indirects* › entre › programmes | Coûts › complets › 2013 | Variation › entre › (a) et (b) | Coûts › complets › 2012 | Écart › entre n et n-1 › coûts complets › [(c) et (b)] | Variation › entre n et n-1 › coûts complets › [(c) et (b)] |
+| Intitulé de l’action | Coûts directs › 2013 | Ventilation des indirects* › au sein du programme | Ventilation des indirects* › entre programmes | Coûts complets › 2013 | Variation entre (a) et (b) | Coûts complets › 2012 | Écart entre n et n-1 coûts complets › [(c) et (b)] | Variation entre n et n-1 coûts complets › [(c) et (b)] |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (a) |  |  | (b) |  | (c) |  |  |
 | 01 - Mise en oeuvre de l’enseignement dans les établissements publics | 667 277 | -74 569 | \+36 074 | 628 782 | -5,8 % | 613 787 | \+14 994 | \+2,4 % |

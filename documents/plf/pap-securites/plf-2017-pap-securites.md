@@ -384,7 +384,7 @@ Le montant total des crédits de la mission « Sécurités », après déverseme
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p016-t681 pages=16-17 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P152 – Gendarmerie nationale | 8 706 302 | 0 | \+261 928 | 8 968 230 | \+3 % |
 | P152_01 – Ordre et sécurité publics | 3 347 381 | \+1 314 413 | \+140 946 | 4 802 740 | \+43,5 % |

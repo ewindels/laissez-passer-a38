@@ -2004,7 +2004,7 @@ ARRETES DE RATTACHEMENT DE ADP
 <!-- tableau id=p053-t399 pages=53 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2025 | 99 565 | 893 057 | 99 565 | 893 057 |  |  |  |  |
 | 02/2025 |  | 4 413 562 |  | 4 413 562 |  |  |  |  |
@@ -2085,7 +2085,7 @@ DECRETS D'ANNULATION DE FDC OU DE ADP
 <!-- tableau id=p054-t650 pages=54 -->
 DECRETS DE DEPENSES ACCIDENTELLES
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 29/01/2025 |  | 3 000 000 |  | 3 000 000 |  |  |  |  |
 | 18/06/2025 |  | 40 000 000 |  | 40 000 000 |  |  |  |  |
@@ -2506,7 +2506,7 @@ Le schéma d’emplois exécuté en 2025 s’élève à +32,8 ETP, inférieur de
 <!-- tableau id=p065-t309 pages=65 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2025 | dont extension › en année pleine › du schéma › d'emplois › 2024 sur 2025 | dont impact › du schéma › d'emplois › 2025 sur 2025 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 3 211,40 | 3 064,30 | \+43,00 | 0,00 | \+0,01 | -17,46 | \+50,27 | -67,73 |
 | Total | 3 211,40 | 3 064,30 | \+43,00 | 0,00 | \+0,01 | -17,46 | \+50,27 | -67,73 |
@@ -3636,7 +3636,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p093-t544 pages=93-94 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 2 : Dépenses de personnel | 26 000 545 | 23 182 198 | 26 000 545 | 23 182 198 |
 | Rémunérations d’activité | 18 714 558 | 16 426 391 | 18 714 558 | 16 426 391 |
@@ -3885,7 +3885,7 @@ L’action de l’Institut national du service public (INSP), à qui le programm
 <!-- tableau id=p100-t199 pages=100-101 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) |  |  |  |  |  | 135 000 |
 | › Transferts |  |  |  |  |  | 135 000 |
@@ -3960,7 +3960,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- tableau id=p101-t727 pages=101-102 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | Grande Chancellerie de la Légion d'Honneur | 4 | 340 | 0 | 0 | 0 | 0 |
 | + | 3 | 361 | 0 | 0 | 0 | 0 |
@@ -4223,7 +4223,7 @@ La mise en œuvre de ces trois axes stratégiques se décline en 11 objectifs, 3
 <!-- tableau id=p108-t402 pages=108 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P105 – Action de la France en Europe et dans le monde | 259 | 141 |  |  | 389 | 534 |
 | › Transferts | 259 | 141 |  |  | 389 | 534 |
@@ -4500,7 +4500,7 @@ La gouvernance et la gestion de l’établissement s’exercent dans le respect 
 <!-- tableau id=p114-t386 pages=114 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P129 – Coordination du travail gouvernemental | 2 821 | 2 821 | 2 811 | 2 811 | 2 707 | 2 707 |
 | › Subventions pour charges de service public | 2 821 | 2 821 | 2 811 | 2 811 | 2 707 | 2 707 |
@@ -4755,7 +4755,7 @@ En partenariat avec sa tutelle, la DIESE, et la DB, l’INSP a travaillé en 202
 <!-- tableau id=p119-t448 pages=119 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 9 |  |  |  | 3 |
 | › Transferts |  | 9 |  |  |  | 3 |
@@ -6285,7 +6285,7 @@ Alors que la loi accorde un délai de deux mois, le délai moyen réel de transm
 <!-- tableau id=p154-t560 pages=154-155 -->
 2024 / CREDITS DE PAIEMENT
 
-| Numéro et intitulé de l'action › ou de la sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FdC et AdP › prévus en LFI |  | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total hors FdC et AdP prévus en LFI |  | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | PrévisionLFI2024 |  |  |  |  |  |  |  |
 | Consommation 2024 |  |  |  |  |  |  |  |
@@ -6359,7 +6359,7 @@ PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
 <!-- tableau id=p156-t157 pages=156 -->
 FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
-| Nature de dépenses | Autorisations d'engagement › Ouvertes › en 2024 | Autorisations d'engagement › Prévues en LFI › pour 2025 | Autorisations d'engagement › Ouvertes › en 2025 | Crédits de paiement › Ouverts › en 2024 | Crédits de paiement › Prévus en LFI › pour 2025 | Crédits de paiement › Ouverts › en 2025 |
+| Nature de dépenses | Autorisations d'engagement › Ouvertes en 2024 | Autorisations d'engagement › Prévues en LFI pour 2025 | Autorisations d'engagement › Ouvertes en 2025 | Crédits de paiement › Ouverts en 2024 | Crédits de paiement › Prévus en LFI pour 2025 | Crédits de paiement › Ouverts en 2025 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses de personnel |  |  | 25 845 |  |  | 25 845 |
 | Autres natures de dépenses |  |  | 146 454 |  |  | 146 454 |
@@ -6625,7 +6625,7 @@ Ce schéma d’emplois a été réduit à +13 ETP en LFI 2025, par amendement du
 <!-- tableau id=p163-t566 pages=163 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas › d'emplois pour 2025 | dont extension dont impact en année pleine du schéma › du schéma d'emplois 2024 sur 2025 | dont extension dont impact en année pleine du schéma › d'emplois 2025 sur 2025 |
+| Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension dont impact en année pleine du schéma › du schéma d'emplois 2024 sur 2025 | dont extension dont impact en année pleine du schéma › d'emplois 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 750,00 | 723,07 | 0,00 | 0,00 | \+0,02 | \+27,47 | \+21,30 | \+6,17 |
 | Total | 750,00 | 723,07 | 0,00 | 0,00 | \+0,02 | \+27,47 | \+21,30 | \+6,17 |
@@ -7096,7 +7096,7 @@ CONTRIBUTION AU PLAN DE RELANCE
 <!-- tableau id=p176-t157 pages=176 -->
 ÉLEMENTS DE LA DEPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 2 : Dépenses de personnel | 3 621 434 | 3 530 935 | 3 621 434 | 3 530 935 |
 | Rémunérations d’activité | 2 569 064 | 2 479 017 | 2 569 064 | 2 479 017 |

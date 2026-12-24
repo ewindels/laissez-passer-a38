@@ -71,7 +71,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR DOTATION
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Dotation | Dotation | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement |  | Crédits › de paiement |
+| Dotation | Dotation | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement |  | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Provision relative aux rémunérations |  | Ministre de l’économie, des finances et de | 0 |  | 0 |  |
 |  | publiques |  | l’industrie |  |  |  |  |
@@ -99,7 +99,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÉSENTATION DES CRÉDITS PAR DOTATION ET TITRE
 
 <!-- tableau id=p011-t170 pages=11 -->
-| Numéro et intitulé de la dotation › et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé de la dotation et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 551 / Provision relative aux rémunérations publiques | 0 | 0 |  | 0 | 0 |  |
 | › Titre 2. Dépenses de personnel | 0 | 0 |  | 0 | 0 |  |
@@ -374,7 +374,7 @@ ACTION n° 01 : Dépenses accidentelles et imprévisibles
 <!-- tableau id=p027-t221 pages=27 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dépenses accidentelles et imprévisibles |  | 80 000 000 | 80 000 000 |  | 80 000 000 | 80 000 000 |
 | Totaux |  |  | 80 000 000 | 80 000 000 |  | 80 000 000 | 80 000 000 |

@@ -884,7 +884,7 @@ Précisions méthodologiques
 <!-- tableau id=p034-t673 pages=34 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emploi | Entrées › prévues | dont primo- › recrutements | Sorties prévues | dont départs › en retraite | dont autres départs définitifs | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Entrées prévues | dont primo-recrutements | Sorties prévues | dont départs en retraite | dont autres départs définitifs | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 2 | 2 | 8 | 4 | 4 | -6 |
 | Catégorie B | 1 | 1 | 3 | 1 | 2 | -2 |
@@ -1036,7 +1036,7 @@ Les projets touchant aux systèmes d’information étant essentiellement concen
 <!-- tableau id=p038-t173 pages=38 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 112 607 286 |  |  | 101 287 763 |  |
 |  | 81 247 619 |  |  | 69 928 096 |  |
@@ -1620,7 +1620,7 @@ Le chantier engagé par la DJO et la DDF, suite à la fusion des deux entités, 
 <!-- tableau id=p057-t384 pages=57 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés › pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés › pour 2011 › (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2010 | Emplois (ETPT) › Demandés pour 2011 | Emplois (ETPT) › Variation 2011/ 2010 | Crédits › Demandés pour 2011 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Catégorie A+ | 5 | 4 | -1 | 582 426 |
 | Catégorie A | 131 | 134 | \+3 | 11 246 387 |
@@ -1728,7 +1728,7 @@ La DILA réalisera en 2011 des économies de 1,2 M€ sur ses dépenses de perso
 <!-- tableau id=p059-t570 pages=59 -->
 COÛTS ENTRÉE-SORTIE
 
-| Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie › (1) |
+| Catégorie d’emploi | Coût d’entrée (1) | Coût de sortie (1) |
 | --- | --- | --- |
 | Catégorie A+ | 147 708 | 166 404 |
 | Catégorie A | 46 416 | 115 411 |
@@ -1834,7 +1834,7 @@ Programme 624- toutes opérations informatiques
 <!-- tableau id=p062-t173 pages=62 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 100 928 788 |  |  | 95 148 633 |  |
 |  | 59 672 778 |  |  | 53 892 623 |  |

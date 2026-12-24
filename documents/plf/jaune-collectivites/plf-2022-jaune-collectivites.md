@@ -350,7 +350,7 @@ VUE D’ENSEMBLE SUR L’EVOLUTION DES FINANCES LOCALES
 Ces dernières années, la revalorisation importante des bases fiscales de certains impôts a largement contribué au dynamisme des recettes fiscales des collectivités territoriales. La taxe d’habitation (TH), la taxe foncière sur les propriétés bâties (TFPB) et la taxe foncière sur les propriétés non bâties (TFPNB), sont basées sur la valeur locative cadastrale. Or, cette valeur locative cadastrale a particulièrement augmenté ces dernières années. Par exemple, la revalorisation forfaitaire des bases d’imposition des locaux d’habitation a atteint + 0,9 %18 en 202019 après + 1,2% en 2018 et + 2,2% en 2019. En 2021, elle serait de + 0,3 %. En résumé, comme indiqué dans le tableau ci-dessous, cette revalorisation explique pour 58 % l’augmentation du produit de la taxe d’habitation communale, pour 51 % celle de la taxe sur le foncier bâti et pour près de 90 % celle de la taxe sur le foncier non bâti. Plus globalement, la part de la revalorisation forfaitaire dans l’évolution du produit total s’élève à 66 % en 2020.
 
 <!-- tableau id=p017-t297 pages=17 -->
-| En Md€ | Produit en 2020 | Evolution 2019-2020 | Part de la revalorisation › forfaitaire des bases dans l'évolution du › produit |
+| En Md€ | Produit en 2020 | Evolution 2019-2020 | Part de la revalorisation forfaitaire des bases dans l'évolution du produit |
 | --- | --- | --- | --- |
 | Bloc communal |  |  |  |
 | › Taxe d'habitation | 23,79 | 1,5% | 58% |

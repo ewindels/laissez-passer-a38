@@ -671,7 +671,7 @@ Ce constat peut par ailleurs être mis en perspective en comparant la part des a
 <!-- tableau id=p032-t089 pages=32 -->
 Tableau 10 : Subventions aux véhicules par le bonus écologique et la PAC en 2022 (en M€)
 
-|  | Montant de › l’aide › en 2022 | Montant de l’aide à des véhicules › importés › UE | Montant de l’aide à des véhicules › importés › Hors UE | Montant de l’aide à des véhicules › importés › Total | Part de l’aide à des véhicules importés |
+|  | Montant de l’aide en 2022 | Montant de l’aide à des véhicules importés › UE | Montant de l’aide à des véhicules importés › Hors UE | Montant de l’aide à des véhicules importés › Total | Part de l’aide à des véhicules importés |
 | --- | --- | --- | --- | --- | --- |
 | Bonus écologique | 1 040 | 558 | 283 | 841 | 81 % |
 | Prime à la conversion | 142 | 64 | 58 | 122 | 86 % |
@@ -691,7 +691,7 @@ Le bonus écologique et la PAC ont également financé 5 M€ de vélos importé
 <!-- tableau id=p032-t526 pages=32 -->
 Tableau 11 : Subventions aux vélos par le bonus écologique et la PAC en 2022 (en K€)
 
-|  | Total de › l'aide | Montant importés Total importations › Montant importé UE80 | Montant |  | Montant France | Montant › non › identifié | Part importations |
+|  | Total de l'aide | Montant importés Total importations › Montant importé UE80 | Montant |  | Montant France | Montant non identifié | Part importations |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | importé hors UE |  |  |  |  |
 | Bonus écologique |  | 2 409 |  | 3 178 | 1 904 |  | 41 % |
@@ -1035,7 +1035,7 @@ Tableau 3 : Évaluation de la part des aides MaPrimeRénov et les CEE finançant
 <!-- tableau id=p053-t101 pages=53 -->
 et matériaux importés en 2022
 
-| Équipement et matériau | Équipement et matériau | Part des produits importés estimée (1) | Part des produits importés estimée (1) | Part de l’équipement dans le montant des travaux (2)1 | Part de l’équipement dans le montant des travaux (2)1 |  | MaPrimeRénov › Part dans › le prix | MaPrimeRénov › Financement › de matériels | CEE › Part dans › le prix des | CEE › Financement › de matériels |
+| Équipement et matériau | Équipement et matériau | Part des produits importés estimée (1) | Part des produits importés estimée (1) | Part de l’équipement dans le montant des travaux (2)1 | Part de l’équipement dans le montant des travaux (2)1 |  | MaPrimeRénov › Part dans le prix | MaPrimeRénov › Financement de matériels | CEE › Part dans le prix des | CEE › Financement de matériels |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | des |  |  |  |
 |  |  |  |  |  |  |  |  | importés | travaux | importés |

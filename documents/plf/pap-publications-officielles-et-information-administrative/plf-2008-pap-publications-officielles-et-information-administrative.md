@@ -475,7 +475,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p021-t310 pages=21 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | Exécution 2006 › Autorisations › d’engagement | Exécution 2006 › Crédits de › paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de › paiement | PLF 2008 › Autorisations › d’engagement | PLF 2008 › Crédits de › paiement |
+| Intitulé du compte | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Achats | 17 227 688 | 15 763 460 | 14 819 709 | 14 819 709 | 15 081 680 | 15 081 680 |
 | Services extérieurs | 2 021 359 | 1 743 708 | 2 674 572 | 2 674 572 | 3 862 320 | 3 862 320 |
@@ -494,7 +494,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p021-t588 pages=21 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Intitulé du compte | Exécution 2006 › Autorisations › d’engagement | Exécution 2006 › Crédits de › paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de › paiement | PLF 2008 › Autorisations › d’engagement | PLF 2008 › Crédits de › paiement |
+| Intitulé du compte | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations | 482 959 | 2 538 343 | 5 820 000 | 5 196 000 | 3 996 000 | 5 506 000 |
 | Totaux hors variation du fonds de roulement et hors FDC et ADP |  |  | 5 820 000 | 5 196 000 | 3 996 000 | 5 506 000 |
@@ -926,7 +926,7 @@ CONTRIBUTIONS ET COTISATIONS EMPLOYEURS ; PRESTATIONS ET ACTION SOCIALES
 <!-- tableau id=p036-t173 pages=36 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | 149 021 948 |  |  |  | 152 131 049 |  |
 | Engagements sur années antérieures | AE demandées pour 2008 | CP demandés sur AE antérieures | CP demandés sur AE nouvelles | Total des CP demandés |  | Prévision du solde des engagements |
@@ -1192,7 +1192,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p045-t310 pages=45 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | Exécution 2006 › Autorisations › d’engagement | Exécution 2006 › Crédits de › paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de › paiement | PLF 2008 › Autorisations › d’engagement | PLF 2008 › Crédits de › paiement |
+| Intitulé du compte | Exécution 2006 › Autorisations d’engagement | Exécution 2006 › Crédits de paiement | LFI 2007 › Autorisations d’engagement | LFI 2007 › Crédits de paiement | PLF 2008 › Autorisations d’engagement | PLF 2008 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Achats |  |  | 200 000 | 200 000 | 220 000 | 220 000 |
 | Services extérieurs |  |  | 9 500 000 | 9 500 000 | 9 000 000 | 8 740 000 |
@@ -1513,7 +1513,7 @@ Avertissement
 <!-- tableau id=p057-t412 pages=57 -->
 Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement et en crédits de paiement de même montant.
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés › pour 2008 › (y.c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2006 | Emplois exprimés en ETPT › Plafond autorisé pour 2007 | Emplois exprimés en ETPT › Demandés pour 2008 | Emplois exprimés en ETPT › Variation 2008 / 2007 | Crédits › Demandés pour 2008 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  | 4 | 4 | 0 | 664 570 |
 | Catégorie A |  | 111 | 108 | -3 | 7 424 520 |
@@ -1589,7 +1589,7 @@ EFFECTIFS ET ACTIVITÉS DES SERVICES
 <!-- tableau id=p059-t173 pages=59 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2007 + reports 2006 vers 2007 › (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 › (2) |  |
+|  | AE LFI 2007 + reports 2006 vers 2007 (1) |  |  | CP LFI 2007 + reports 2006 vers 2007 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 49 389 739 |  |  | 48 626 275 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2006 | AE demandées pour 2008 | CP demandés sur AE antérieures à 2008 * | CP demandés sur AE nouvelles en 2008 | Total des CP demandés pour 2008 | Prévision du solde des engagements non couverts par des CP au 31/12/2008 |

@@ -1828,7 +1828,7 @@ Sur le montant total collecté de 1988,62 millions d’euros, 59,71% des fonds r
 <!-- tableau id=p068-t308 pages=68 -->
 En milliers d’euros
 
-| Collecteurs | FNDMA | Concours financiers obligatoires | Subventions CFA/SA/écoles › d’entreprises › Versements › affectés | Subventions CFA/SA/écoles › d’entreprises › Versements non affectés | TOTAL |
+| Collecteurs | FNDMA | Concours financiers obligatoires | Subventions CFA/SA/écoles d’entreprises › Versements affectés | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | Nationaux | 238 077 | 219 296 | 94 662 | 85 011 | 637 046 |
 | Alsace | 769 | 1 364 | 508 | 809 | 3 450 |
@@ -1920,7 +1920,7 @@ Le montant des fonds répartis au titre du “quota” et du “hors-quota” s�
 <!-- tableau id=p070-t254 pages=70 -->
 En milliers d’euros
 
-| Collecteurs | FNDMA | Concours financiers obligatoires | Subventions CFA/SA/écoles › d’entreprises › Versements › affectés | Subventions CFA/SA/écoles › d’entreprises › Versements non affectés | TOTAL |
+| Collecteurs | FNDMA | Concours financiers obligatoires | Subventions CFA/SA/écoles d’entreprises › Versements affectés | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | Nationaux | 238 077 | 217 287 | 93 328 | 82 559 | 631 251 |
 | Alsace | 769 | 1 344 | 500 | 747 | 3 360 |
@@ -2558,7 +2558,7 @@ Extrapro couvrait environ 90% des remontées des OPCA), il reste utilisé pour l
 En 2014, 158 600 jeunes de moins de 26 ans ont bénéficié d’une formation financée par les Conseils régionaux, hors Ile-de-France, Champagne-Ardenne, Poitou-Charentes, Guyane. Ils représentent 37,4 % des effectifs des stages financés par les Régions et leur part est supérieure à 60 % en Guadeloupe et à la Réunion.
 
 <!-- tableau id=p090-t241 pages=90 -->
-| Régions › Ile-de-France Champagne-Ardenne Picardie Haute-Normandie Centre-Val de Loire Basse-Normandie Bourgogne Nord-Pas-de-Calais Lorraine Alsace Franche-Comté Pays-de-la-Loire Bretagne Poitou-Charentes Aquitaine Midi-Pyrénées Limousin Rhône-Alpes Auvergne Languedoc-Roussillon Provence-Alpes-Côte-d’Azur Corse Guadeloupe Martinique Guyane Réunion Mayotte | Ensemble des entrées › * * 12 176 12 726 44 049 17 144 13 564 55 646 20 735 12 460 7 259 18 291 19 385 ** 27 102 27 791 14 324 34 493 10 012 32 546 26 644 1 435 4 509 4 482 ** 5 092 2 447 | dont effectifs jeunes de - 26 ans › n-d n-d 5 623 6 186 9 333 6 422 4 163 24 434 7 164 4 484 2 897 8 106 9 043 n-d 6 999 8 177 3 521 13 407 4 297 9 356 15 614 613 2 759 1 298 n-d 3 536 1 215 | dont jeunes de - 26 ans en % › n-d n-d 46,2 48,6 21,2 37,5 30,7 43,9 34,6 36,0 39,9 44,3 46,6 n-d 25,8 29,4 24,6 38,9 42,9 28,7 58,6 42,7 61,2 29,0 n-d 69,4 49,7 |
+| Régions › Ile-de-France Champagne-Ardenne Picardie Haute-Normandie Centre-Val de Loire Basse-Normandie Bourgogne Nord-Pas-de-Calais Lorraine Alsace Franche-Comté Pays-de-la-Loire Bretagne Poitou-Charentes Aquitaine Midi-Pyrénées Limousin Rhône-Alpes Auvergne Languedoc-Roussillon Provence-Alpes-Côte-d’Azur Corse Guadeloupe Martinique Guyane Réunion Mayotte | Ensemble des entrées › * * 12 176 12 726 44 049 17 144 13 564 55 646 20 735 12 460 7 259 18 291 19 385 ** 27 102 27 791 14 324 34 493 10 012 32 546 26 644 1 435 4 509 4 482 ** 5 092 2 447 | dont effectifs jeunes de - 26 ans n-d n-d 5 623 6 186 9 333 6 422 4 163 24 434 7 164 4 484 2 897 8 106 9 043 n-d 6 999 8 177 3 521 13 407 4 297 9 356 15 614 613 2 759 1 298 n-d 3 536 1 215 | dont jeunes de - 26 ans en % n-d n-d 46,2 48,6 21,2 37,5 30,7 43,9 34,6 36,0 39,9 44,3 46,6 n-d 25,8 29,4 24,6 38,9 42,9 28,7 58,6 42,7 61,2 29,0 n-d 69,4 49,7 |
 | --- | --- | --- | --- |
 | Total Métropole (hors Ile-de-France, Champagne-Ardenne, Poitou-Charentes) | 407 782 | 149 839 | 36,7 |
 | Total DOM (hors Guyane) | 16 530 | 8 808 | 53,3 |
@@ -2583,7 +2583,7 @@ Jeunes entrés en formation et rémunérés dans le cadre des stages des Conseil
 <!-- tableau id=p091-t223 pages=91 -->
 régionaux en 2014
 
-| Régions › Ile-de-France Champagne-Ardenne Picardie Haute-Normandie Centre-Val de Loire Basse-Normandie Bourgogne Nord-Pas-de-Calais Lorraine Alsace Franche-Comté Pays-de-la-Loire Bretagne Poitou-Charentes Aquitaine Midi-Pyrénées Limousin Rhône-Alpes Auvergne Languedoc-Roussillon Provence-Alpes-Côte-d’Azur Corse Guadeloupe Martinique Guyane Réunion Mayotte | Ensemble des stagiaires rémunérés › * ** 7 458 6 259 10 537 6 778 4 875 22 023 7 024 3 763 2 569 7 397 10 537 ** 8 676 12 229 3 089 21 877 6 327 14 549 18 056 1 363 3 806 824 ** 4 217 2 447 | dont jeunes de moins de 26 ans › n-d n-d 4 206 3 279 6 455 3 147 2 424 14 664 4 390 1 893 1 186 4 478 6 455 n-d 5 145 5 261 1 301 11 062 3 099 8 147 13 281 582 2 726 252 n-d 2 761 1 215 | % › n-d n-d 56,4 52,4 61,3 46,4 49,7 66,6 62,5 50,3 46,2 60,5 61,3 n-d 59,3 43,0 42,1 50,6 49,0 56,0 73,6 42,7 71,6 30,6 n-d 65,5 49,7 |
+| Régions › Ile-de-France Champagne-Ardenne Picardie Haute-Normandie Centre-Val de Loire Basse-Normandie Bourgogne Nord-Pas-de-Calais Lorraine Alsace Franche-Comté Pays-de-la-Loire Bretagne Poitou-Charentes Aquitaine Midi-Pyrénées Limousin Rhône-Alpes Auvergne Languedoc-Roussillon Provence-Alpes-Côte-d’Azur Corse Guadeloupe Martinique Guyane Réunion Mayotte | Ensemble des stagiaires rémunérés › * ** 7 458 6 259 10 537 6 778 4 875 22 023 7 024 3 763 2 569 7 397 10 537 ** 8 676 12 229 3 089 21 877 6 327 14 549 18 056 1 363 3 806 824 ** 4 217 2 447 | dont jeunes de moins de 26 ans n-d n-d 4 206 3 279 6 455 3 147 2 424 14 664 4 390 1 893 1 186 4 478 6 455 n-d 5 145 5 261 1 301 11 062 3 099 8 147 13 281 582 2 726 252 n-d 2 761 1 215 | % n-d n-d 56,4 52,4 61,3 46,4 49,7 66,6 62,5 50,3 46,2 60,5 61,3 n-d 59,3 43,0 42,1 50,6 49,0 56,0 73,6 42,7 71,6 30,6 n-d 65,5 49,7 |
 | --- | --- | --- | --- |
 | Total Métropole (hors Ile-de-France, Champagne-Ardenne, Poitou-Charentes) | 172 466 | 98 250 | 57,0 |
 | Total DOM (hors Guyane) | 11 294 | 6 954 | 61,6 |
@@ -3668,7 +3668,7 @@ En 2014, 424 300 personnes ont bénéficié d’une formation financée par les 
 <!-- tableau id=p128-t252 pages=128 -->
 La formation en faveur des personnes sans emploi financée par les Conseils régionaux en 2014
 
-| Régions › Ile-de-France Champagne-Ardenne Picardie Haute-Normandie Centre-Val de Loire Basse-Normandie Bourgogne Nord-Pas-de-Calais Lorraine Alsace Franche-Comté Pays-de-la-Loire Bretagne Poitou-Charentes Aquitaine Midi-Pyrénées Limousin Rhône-Alpes Auvergne Languedoc-Roussillon Provence-Alpes-Côte-d’Azur Corse Guadeloupe Martinique Guyane Réunion Mayotte | Ensemble des entrées en formation › * ** 12 176 12 726 44 049 17 144 13 564 55 646 20 735 12 460 7 259 18 291 19 385 ** 27 102 27 791 14 324 34 493 10 012 32 546 26 644 1 435 4 509 4 482 ** 5 092 2 447 | dont personnes sans emploi › n-d n-d 11 374 12 223 28 246 13 253 8 260 49 597 20 052 10 284 7 162 17 039 19 385 n-d 16 178 23 010 9 398 30 280 9 788 23 582 26 230 1 435 4 196 4 018 n-d 5 092 2 447 | Part des personnes sans emploi (en %) › n-d n-d 93,4 96,0 64,1 77,3 60,9 89,1 96,7 82,5 98,7 93,2 100,0 n-d 59,7 82,8 65,6 87,8 97,8 72,5 98,4 100,0 93,1 89,6 n-d 100,0 100,0 |
+| Régions › Ile-de-France Champagne-Ardenne Picardie Haute-Normandie Centre-Val de Loire Basse-Normandie Bourgogne Nord-Pas-de-Calais Lorraine Alsace Franche-Comté Pays-de-la-Loire Bretagne Poitou-Charentes Aquitaine Midi-Pyrénées Limousin Rhône-Alpes Auvergne Languedoc-Roussillon Provence-Alpes-Côte-d’Azur Corse Guadeloupe Martinique Guyane Réunion Mayotte | Ensemble des entrées en formation › * ** 12 176 12 726 44 049 17 144 13 564 55 646 20 735 12 460 7 259 18 291 19 385 ** 27 102 27 791 14 324 34 493 10 012 32 546 26 644 1 435 4 509 4 482 ** 5 092 2 447 | dont personnes sans emploi n-d n-d 11 374 12 223 28 246 13 253 8 260 49 597 20 052 10 284 7 162 17 039 19 385 n-d 16 178 23 010 9 398 30 280 9 788 23 582 26 230 1 435 4 196 4 018 n-d 5 092 2 447 | Part des personnes sans emploi (en %) n-d n-d 93,4 96,0 64,1 77,3 60,9 89,1 96,7 82,5 98,7 93,2 100,0 n-d 59,7 82,8 65,6 87,8 97,8 72,5 98,4 100,0 93,1 89,6 n-d 100,0 100,0 |
 | --- | --- | --- | --- |
 | Total Métropole (hors Ile-de-France, Champagne-Ardenne, Poitou-Charentes) | 407 782 | 336 776 | 82,6 |
 | Total DOM (hors Guyane) | 16 530 | 15 753 | 95,3 |
@@ -4064,7 +4064,7 @@ En 2014, l’Éducation nationale reste le principal certificateur avec 52 % des
 En 2014, le nombre de candidats présentés à un titre du ministère en charge de l’emploi a diminué de 10 %. Dans ce ministère, le taux de réussite totale est quasi-identique en 2013 et en 2014 (77 % en 2013 et 78% en 2014). Candidats à la VAE dans les différents ministères
 
 <!-- tableau id=p144-t386 pages=144 -->
-|  | Candidats à la VAE dans les différents ministères › certificateurs | Nombre de candidats recevables › 2013 | Nombre de candidats recevables › 2014 | Nombre de candidats recevables › Δ 2013/2014 | Nombre de candidats recevables › Δ 2009/2014 | Nombres de candidats présentés › 2013 | Nombres de candidats présentés › 2014 | Nombres de candidats présentés › Δ 2013/2014 | Nombres de candidats présentés › Δ 2009/2014 |
+|  | Candidats à la VAE dans les différents ministères certificateurs | Nombre de candidats recevables › 2013 | Nombre de candidats recevables › 2014 | Nombre de candidats recevables › Δ 2013/2014 | Nombre de candidats recevables › Δ 2009/2014 | Nombres de candidats présentés › 2013 | Nombres de candidats présentés › 2014 | Nombres de candidats présentés › Δ 2013/2014 | Nombres de candidats présentés › Δ 2009/2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de l’éducation nationale (CAP au BTS) |  | 31 400 | 30 260 | -4% | -7% | 20 682 | 19 900 | -4% | -10% |
 | Ministère de l'enseignement supérieur et de la recherche (4) |  | 7 285 | 5 514 | -24% | -18% | 4 298 | 3 439 | -20% | -23% |

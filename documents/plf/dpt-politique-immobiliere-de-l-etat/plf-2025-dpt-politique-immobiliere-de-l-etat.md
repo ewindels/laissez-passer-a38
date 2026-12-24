@@ -304,7 +304,7 @@ Ces chiffres doivent être analysés avec le périmètre global intéressant l�
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
-| Superficies bureaux occupées par ministère › (m²SUB) | Occupation 2020 par… › l’État | Occupation 2020 par… › les opérateurs | Occupation 2020 par… › Total | Occupation 2021 par… › l’État | Occupation 2021 par… › les opérateurs | Occupation 2021 par… › Total |
+| Superficies bureaux occupées par ministère (m²SUB) | Occupation 2020 par… › l’État | Occupation 2020 par… › les opérateurs | Occupation 2020 par… › Total | Occupation 2021 par… › l’État | Occupation 2021 par… › les opérateurs | Occupation 2021 par… › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Affaires étrangères | 492 034 | 23 119 | 515 153 | 582 537 | 15 514 | 598 051 |
 | Affaires sociales | 275 084 | 1 346 768 | 1 621 852 | 283 425 | 2 226 977 | 2 510 402 |
@@ -323,7 +323,7 @@ Ces chiffres doivent être analysés avec le périmètre global intéressant l�
 <!-- /tableau -->
 
 <!-- tableau id=p013-t374 pages=13 -->
-| Superficies bureaux occupées par ministère › (m²SUB) | Occupation 2022 par… › l’État | Occupation 2022 par… › les opérateurs | Occupation 2022 par… › Total | Occupation 2023 par… › l’État | Occupation 2023 par… › les opérateurs | Occupation 2023 par… › Total |
+| Superficies bureaux occupées par ministère (m²SUB) | Occupation 2022 par… › l’État | Occupation 2022 par… › les opérateurs | Occupation 2022 par… › Total | Occupation 2023 par… › l’État | Occupation 2023 par… › les opérateurs | Occupation 2023 par… › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Affaires étrangères | 582 475 | 15 245 | 597 720 | 596 460 | 14 703 | 611 163 |
 | Affaires sociales | 291 249 | 1 600 522 | 1 891 772 | 256 609 | 1 588 799 | 1 845 408 |
@@ -757,7 +757,7 @@ Prises à bail dont le loyer est supérieur à 1 M € dans la région Île-de-F
 <!-- tableau id=p025-t225 pages=25 -->
 Source de données : PAB Web – extraction du 4 juin 2024 Emphytéoses et baux à construction dont l’État est titulaire
 
-| Emphytéoses et › bauxà › construction | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
+| Emphytéoses et bauxà construction | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | dont l’État est titulaire |  |  |  |  |  |  |  |
 | Nombre | 155 | 148 | 156 | 154 | 156 | 208 | 213 |
@@ -1757,7 +1757,7 @@ Au 31 août 2024, la situation de la mesure est la suivante :
 <!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p062-t114 pages=62-63 -->
-| Cité | D t d › ae e sélection | N t r d › aue es travaux | M nt ntd › o a u projet | M d lité › o a s contractuelles | PROJET EN › MGP OU MCR › Date de sign. | PROJET EN LOI MOP › Date de sign. | PROJET EN LOI MOP › Date de notification | Date de › réception › effective (E) ou |
+| Cité | D t d ae e sélection | N t r d aue es travaux | M nt ntd o a u projet | M d lité o a s contractuelles | PROJET EN MGP OU MCR › Date de sign. | PROJET EN LOI MOP › Date de sign. | PROJET EN LOI MOP › Date de notification | Date de réception effective (E) ou |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | du MGP ou | des marchés | des marchés de | prévisionnelle (P) |
 |  |  |  |  |  | MCR | de MOE | travaux |  |
@@ -3445,7 +3445,7 @@ Contenance cadastrale des terrains (surface de terrains non bâtis) : 553 202 m�
 <!-- tableau id=p105-t450 pages=105 -->
 \1. Surface occupée par les services ministériels (biens propriété de l’État et mises à disposition) : 290 092 m² SUB.
 
-| Gestionnaires | Bâtiment culturel | Bâtiment › d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
+| Gestionnaires | Bâtiment culturel | Bâtiment d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jeunesse et Sports (équipements sportifs et socio-éducatifs) |  | 635 |  |  |  |  | 635 |
 | Enseignement du second degré | 1 038 | 119 916 | 5 002 | 165 | 21 203 | 25 094 | 172 418 |
@@ -3477,7 +3477,7 @@ Total 137 895
 <!-- tableau id=p106-t209 pages=106 -->
 Valeur comptable du parc d’administration centrale : 1 278 199 327 €.
 
-| Gestionnaires | Valorisation ou › travaux non › rattachés à un bien | Bâtiment › culturel | Bâtiment › d’enseignemen t | Bureau | Infrastructur e | Local › d’activité | Logement | Terrain | Total › en euros |
+| Gestionnaires | Valorisation ou travaux non rattachés à un bien | Bâtiment › culturel | Bâtiment › d’enseignemen t | Bureau | Infrastructur e | Local d’activité | Logement | Terrain | Total en euros |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jeunesse et Sports (équipements sportifs et socio-éducatifs) |  |  | 9 |  |  |  |  |  | 9 |
 | Enseignement du second degré | 16 134 384 | 602 686 | 180 580 437 | 2 203 149 | 12 004 297 | 76 832 019 | 39 915 219 | 464 183 | 328 736 374 |
@@ -3497,7 +3497,7 @@ Valeur comptable du parc d’administration centrale : 1 278 199 327 €.
 <!-- tableau id=p106-t672 pages=106 -->
 Surface occupée par les services ministériels : 137 582 m² SUB
 
-| Gestionnaires | Bâtiment › culturel | Bâtiment › d’enseignement | Bureau | Infrastructure | Local › d’activité | Logement | Total (m² SUB) |
+| Gestionnaires | Bâtiment › culturel | Bâtiment › d’enseignement | Bureau | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Jeunesse et Sports (équipements sportifs et socio-éducatifs) |  |  | 977 |  |  |  | 977 |
 | Enseignement du second degré | 2 940 | 90 839 | 1 145 |  | 3 984 | 5 540 | 104 448 |
@@ -4024,7 +4024,7 @@ L’immobilier « Culture » se caractérise par une forte majorité de biens sp
 \1. Surfaces occupées par les services ministériels (biens propriété de l’État et mises à disposition) : 810 230 m2  SUB. Par exception, le parc présenté ci-dessous intègre notamment des biens culturels gérés par les services déconcentrés (DRAC) du ministère de la culture, comme notamment des monuments historiques, des grottes ou des cathédrales qui ne sont pas administrés par l’administration centrale. Une des caractéristiques majeures du parc immobilier du ministère de la culture est la prédominance de biens propriétés de l’État.
 
 <!-- tableau id=p118-t524 pages=118 -->
-| Gestionnaires | Bâtiment culturel | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total › (m² SUB) |
+| Gestionnaires | Bâtiment culturel | Bureau | Culte et monument | Infrastructure | Local d’activité | Logement | Total (m² SUB) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Culture-Service Livre et Lecture | 2 503 |  |  |  |  |  | 2 503 |
 | Culture-Création artistique | 33 437 |  |  |  |  | 114 | 33 551 |

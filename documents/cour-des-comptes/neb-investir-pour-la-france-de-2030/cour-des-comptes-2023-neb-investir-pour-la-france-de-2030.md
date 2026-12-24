@@ -591,7 +591,7 @@ Au 31 décembre 2023, 47,61 Md€ d’AE ont été ouvertes au titre des program
 <!-- tableau id=p024-t474 pages=24 -->
 Tableau n° 2 :  AE restant à couvrir par des CP au 31 décembre 2023 (Md€)
 
-| Programme | Action | Enveloppe › pluriannuelle › France 2030 › au 31/12/2023 | Total des › AE › ouvertes au › 31/12/2023 | CP › versés › 2021- › 2023 | AE restant › à couvrir › par des › CP |
+| Programme | Action | Enveloppe pluriannuelle › France 2030 au 31/12/2023 | Total des AE ouvertes au 31/12/2023 | CP versés › 2021-2023 | AE restant à couvrir par des CP |
 | --- | --- | --- | --- | --- | --- |
 | 424.1 | Programmes et équipements prioritaires de recherche | 3,00 | 3,00 | 0,70 | 2,30 |
 | 424.2 | Maturations de technologies | 3,00 | 2,87 | 0,69 | 2,18 |
@@ -682,7 +682,7 @@ En 2022, le recours aux prises de participation était en net recul depuis le la
 <!-- tableau id=p027-t511 pages=27 -->
 Tableau n° 4 :  crédits de paiement ouverts en LFI pour les PIA 3 et PIA 4 (en Md€ et %)
 
-| Année | Total des CP ouverts en LFI › hors transferts (Md€) | Dont crédits maastrichtiens › en Md€ | Dont crédits maastrichtiens › en % | Dont crédits non maastrichtiens › en Md€ | Dont crédits non maastrichtiens › en % |
+| Année | Total des CP ouverts en LFI hors transferts (Md€) | Dont crédits maastrichtiens › en Md€ | Dont crédits maastrichtiens › en % | Dont crédits non maastrichtiens › en Md€ | Dont crédits non maastrichtiens › en % |
 | --- | --- | --- | --- | --- | --- |
 | 2018 | 1,08 | 0,33 | 30,52 | 0,75 | 69,48 |
 | 2019 | 1,05 | 0,70 | 66,65 | 0,35 | 33,35 |
@@ -1294,7 +1294,7 @@ Le quatrième levier du plan France 2030 est consacré à la souveraineté numé
 <!-- tableau id=p052-t265 pages=52 -->
 Tableau n° 13 : montant total des engagements par stratégie et pour les trois plus importantes procédures (M€)
 
-| Procédure | Total des crédits › engagés (M€) |
+| Procédure | Total des crédits engagés (M€) |
 | --- | --- |
 | SA Quantique | 297 |
 | Contractualisation directe | 112 |
@@ -1645,7 +1645,7 @@ En 2023, les retours financiers présentés dans le rapport relatif aux investis
 <!-- tableau id=p064-t203 pages=64 -->
 Tableau n° 20 : retours financiers réalisés et prévisionnels par nature pour tous les PIA et France 2030 (en M€)
 
-| Type de retour | Nature des retours |  | Retours › réalisés › 2010-2022 | 2023 | Retours prévisionnels | Retours prévisionnels › 2024 | Retours prévisionnels › 2025 | Retours prévisionnels › 202 6 | Retours prévisionnels › Après 2026 | Total |
+| Type de retour | Nature des retours |  | Retours réalisés › 2010-2022 | 2023 | Retours prévisionnels | Retours prévisionnels › 2024 | Retours prévisionnels › 2025 | Retours prévisionnels › 202 6 | Retours prévisionnels › Après 2026 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prêts | Prêts | 1934 |  | 48 2 |  | 18 3 | 324 | 14 3 | 372 | 3 438 |
 | › | dont remboursement du principal | 1 501 |  | 47 8 |  | 17 9 | 320 | 14 0 | 366 | 2 984 |
@@ -1729,7 +1729,7 @@ Tableau n° 21 :  indicateurs de performance du programme 424
 <!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t114 pages=68 -->
-| Objectifs | Indicateur | Sous-indicateur › rapport à la cible d'apprenants visée à l'horizon 2030 | 2023 | Cible | Cible › 2024 | Cible › 2025 | Cible › 2026 |
+| Objectifs | Indicateur | Sous-indicateur rapport à la cible d'apprenants visée à l'horizon 2030 | 2023 | Cible | Cible › 2024 | Cible › 2025 | Cible › 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Favoriser les transferts de technologies et la valorisation de la recherche dans les filières d'avenir | Transfert de technologies dans les filières d'avenir | Nombre de brevets déposés par les projets soutenus par M€ dépensé en R&D au sein de France 2030 | Non applicable en 2023 |  | 0,8 | 0,9 | 1 |
 | Accélérer les démonstrateurs et le déploiement des innovations technologiques | Taux de réussite commerciale des projets soutenus | Part d’avances remboursables remboursées par rapport aux avances remboursables versées aux porteurs de projets dans les filières d'avenir | Non déterminé |  | 3% | 8% | 12% |
@@ -2251,7 +2251,7 @@ ANNEXES
 <!-- tableau id=p087-t181 pages=87-88 -->
 Annexe n° 8 : flux extra-budgétaire par opérateur et par programme au 31 décembre 2023 (en Md€)
 
-| Progra mme › P424 - Financement des investissements stratégiques | Mission Investir pour la France 2030 › P424 - Financement des investissements stratégiques | Ademe › E › 2,2 2 | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) › Ademe › D › 0,1 8 | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) › ANR › E › 3,6 2 | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) › ANR › D › 0,7 2 | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) › BPI › E › 13, 41 | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) › BPI › D › 1,8 3 | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) › CDC › E › 0,9 7 | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) › CDC › D › 0,3 4 | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) › Total › E › 20, 22 | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) › Total › Rest e à enga ger › 20,1 9 | Cycle opérationnel engagements et décaissements au 31 › décembre 2023 (opérateurs-bénéficiaires finaux) › Total › D › 3,0 7 |
+| Progra mme › P424 - Financement des investissements stratégiques | Mission Investir pour la France 2030 › P424 - Financement des investissements stratégiques | Ademe › E › 2,2 2 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › Ademe › D › 0,1 8 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › ANR › E › 3,6 2 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › ANR › D › 0,7 2 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › BPI › E › 13, 41 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › BPI › D › 1,8 3 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › CDC › E › 0,9 7 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › CDC › D › 0,3 4 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › Total › E › 20, 22 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › Total › Rest e à enga ger › 20,1 9 | Cycle opérationnel engagements et décaissements au 31 décembre 2023 (opérateurs-bénéficiaires finaux) › Total › D › 3,0 7 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 424.1 | Programmes et équipements prioritaires de recherche | - |  | - | 1,8 6 | 0,1 9 | - | - | - | - | 1,8 6 | 1,14 | 0,1 9 |
 | 424.2 | Maturation de technologies, R&D, |  | 0,0 | 0,0 | 0,6 | 0,1 | 0,9 | 0,0 | - | - | 1,5 | 1,44 | 0,2 |
@@ -2318,7 +2318,7 @@ ANNEXES
 <!-- entete-page: 92 COUR DES COMPTES -->
 
 <!-- tableau id=p092-t114 pages=92 -->
-| Nom de la mesure | Dénomination | Objectif quantitatif / indicateur qualitatif | Description | Calendri er | Demand e de paiemen t n° |  | Mécanisme de vérification › projet ; b) les destinataires ; et c) le lieu. |
+| Nom de la mesure | Dénomination | Objectif quantitatif / indicateur qualitatif | Description | Calendri er | Demand e de paiemen t n° |  | Mécanisme de vérification projet ; b) les destinataires ; et c) le lieu. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | C9.I8 PIA4 - Soutien aux écosystèmes d’enseigneme nt, de recherche, de valorisation et d’innovation | Attribution des marchés – décision d’exécution du Premier ministre | Rapport du secrétariat général pour l’investissement (SGPI) | Décision d’exécution de la Première ministre à l’issue des appels à propositions/app els à manifestation d’intérêt lancés dans le cadre du jalon 9-18; autorisant la contractualisatio n avec les bénéficiaires au moyen de conventions d’octroi de fonds à signer pour tous les bénéficiaires. | T4 2023 |  | 3 | Décision d’exécution signée par le Premier ministre à l’issue des appels à propositions/app els à manifestation d’intérêt lancés dans le cadre du jalon 9-18, en vue de permettre la contractualisatio n avec les destinataires au moyen de conventions d’octroi de fonds signées avec tous les destinataires. Pour chaque appel, la liste des projets retenus, assortie des indications et éléments suivants : a) la description du projet; b) les destinataires; et c) le lieu. |
 <!-- /tableau -->

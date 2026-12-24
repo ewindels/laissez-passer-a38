@@ -453,7 +453,7 @@ Le coût complet est l’agrégat de ces deux coûts. Le même principe s’appl
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
 <!-- tableau id=p017-t169 pages=17 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 129 – Coordination du travail gouvernemental | LFI 2025 | 872 527 877 |  | 57 282 000 | 886 959 056 |  | 57 282 000 |
 | + | PLF 2026 | 888 184 418 | \+1,79 % | 72 046 828 | 918 455 523 | \+3,55 % | 72 046 828 |
@@ -1583,7 +1583,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p045-t209 pages=45 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 299 011 709 |  | 299 011 709 |  |
 | + | PLF 2026 | 319 889 793 | 75 600 | 319 889 793 | 75 600 |
@@ -1900,7 +1900,7 @@ Le schéma d’emplois du programme 129 est fixé à +3 ETP en 2026 et intègre 
 <!-- tableau id=p054-t470 pages=54 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2026 | dont extension › en année pleine › du schéma › d'emplois › 2025 sur 2026 | dont impact › du schéma › d'emplois › 2026 sur 2026 |
+| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 3 211,40 | 3 266,00 | \+25,00 | 0,00 | 40,00 | -10,40 | -11,40 | \+1,00 |
 | Total | 3 211,40 | 3 266,00 | \+25,00 | 0,00 | 40,00 | -10,40 | -11,40 | \+1,00 |
@@ -3243,7 +3243,7 @@ Les principales activités de l’INSP sont détaillées dans le volet Opérateu
 <!-- tableau id=p091-t199 pages=91 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Grande Chancellerie de la Légion d'Honneur (P129) | 31 298 985 | 31 298 985 | 30 959 316 | 30 959 316 |
 | › Subvention pour charges de service public | 28 506 693 | 28 506 693 | 28 167 024 | 28 167 024 |
@@ -3268,7 +3268,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p091-t553 pages=91 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Grande Chancellerie de la Légion d'Honneur | 3 |  | 361 |  |  |  | 3 |  | 360 |  |  |  |
 | IHEDN - Institut des hautes études de Défense nationale | 15 |  | 66 | 2 |  | 2 | 14 |  | 66 | 8 |  | 8 |
@@ -3373,7 +3373,7 @@ Les évolutions fonctionnelles engagées par la grande chancellerie de la Légio
 <!-- tableau id=p094-t589 pages=94 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P129 Coordination du travail gouvernemental | 31 299 | 31 299 | 30 959 | 30 959 |
 | Subvention pour charges de service public | 28 507 | 28 507 | 28 167 | 28 167 |
@@ -3462,7 +3462,7 @@ En 2026, l’IHEDN poursuivra la consolidation du modèle de son offre de format
 <!-- tableau id=p096-t698 pages=96-97 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P129 Coordination du travail gouvernemental | 7 200 | 7 200 | 6 700 | 6 700 |
 | Subvention pour charges de service public | 7 200 | 7 200 | 6 700 | 6 700 |
@@ -3535,7 +3535,7 @@ L’INSP s’attachera en 2026 à poursuivre :
 <!-- tableau id=p098-t337 pages=98 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P129 Coordination du travail gouvernemental | 39 822 | 39 822 | 39 770 | 39 770 |
 | Subvention pour charges de service public | 39 822 | 39 822 | 39 770 | 39 770 |
@@ -3552,7 +3552,7 @@ FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
 <!-- tableau id=p098-t623 pages=98 unite="(en ETPT)" -->
-|  | LFI 2025 › (1) | PLF 2026 |
+|  | LFI 2025 (1) | PLF 2026 |
 | --- | --- | --- |
 | Emplois rémunérés par l'opérateur : | 469 | 457 |
 | › – sous plafond | 454 | 442 |
@@ -3595,7 +3595,7 @@ La SCSP 2026 de l’OFDT est fixée à 2 781 198 € en AE et en CP (contre 2,81
 <!-- tableau id=p100-t151 pages=100 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P129 Coordination du travail gouvernemental | 2 811 | 2 811 | 2 881 | 2 881 |
 | Subvention pour charges de service public | 2 811 | 2 811 | 2 781 | 2 781 |
@@ -4836,7 +4836,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p129-t415 pages=129 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 67 813 519 |  | 67 813 519 |  |
 | + | PLF 2026 | 70 496 998 |  | 70 496 998 |  |
@@ -4975,7 +4975,7 @@ Le schéma d’emplois prévu en PLF 2026 est nul.
 <!-- tableau id=p134-t193 pages=134 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2026 | dont extension › en année pleine › du schéma › d'emplois › 2025 sur 2026 | dont impact › du schéma › d'emplois › 2026 sur 2026 |
+| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 750,00 | 757,00 | 0,00 | 0,00 | 0,00 | \+7,00 | \+7,00 | 0,00 |
 | Total | 750,00 | 757,00 | 0,00 | 0,00 | 0,00 | \+7,00 | \+7,00 | 0,00 |

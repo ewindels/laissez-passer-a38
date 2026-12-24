@@ -6957,7 +6957,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 10 -->
 
 <!-- tableau id=p172-t073 pages=172 -->
-| Article | Objet de l’article | Consultations obligatoires › et de la recherche Conseil national de l'enseignement agricole Conseil national de l'enseignement supérieur et de la recherche agricole, agro-alimentaire et vétérinaire | Consultations facultatives |
+| Article | Objet de l’article | Consultations obligatoires et de la recherche Conseil national de l'enseignement agricole Conseil national de l'enseignement supérieur et de la recherche agricole, agro-alimentaire et vétérinaire | Consultations facultatives |
 | --- | --- | --- | --- |
 | 15 | Rôle des acteurs et organisation institutionnelle en matière d’apprentissage et de formation professionnelle des demandeurs d’emploi | Conseil national de l’emploi, de la formation et de l’orientation professionnelles Conseil supérieur de l'éducation Conseil national de l’enseignement supérieur et de la recherche Conseil national de l'enseignement agricole Conseil national de l'enseignement supérieur et de la recherche agricole, agro-alimentaire et vétérinaire Conseil national d’évaluation des normes |  |
 | 16 | Gouvernance et France compétences | Conseil national de l’emploi, de la formation et de l’orientation professionnelles Conseil supérieur de l'éducation Conseil national de l’enseignement supérieur et de la recherche Conseil national de l'enseignement agricole Conseil national de l'enseignement supérieur et de la recherche agricole, agro-alimentaire et vétérinaire Conseil national d’évaluation des normes Commission nationale de la négociation collective |  |
@@ -7001,7 +7001,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 13 -->
 
 <!-- tableau id=p175-t073 pages=175 -->
-| Article | Objet de l’article | Consultations obligatoires › et de l’orientation professionnelles | Consultations facultatives |
+| Article | Objet de l’article | Consultations obligatoires et de l’orientation professionnelles | Consultations facultatives |
 | --- | --- | --- | --- |
 | 39 | Entrée en vigueur | Conseil national de l’emploi, de la formation et de l’orientation professionnelles Conseil national d’évaluation des normes Conseil d’administration de Pôle emploi Conseil départemental de Mayotte |  |
 | 40 | Dispositions relatives à l’obligation d’emploi des travailleurs handicapés pour les employeurs | Conseil national de l’emploi, de la formation et de l’orientation professionnelles | Conseil national consultatif des personnes handicapées |
@@ -7018,7 +7018,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 14 -->
 
 <!-- tableau id=p176-t073 pages=176 -->
-| Article | Objet de l’article › relative à la participation des missions locales aux maisons de l’emploi | Consultations obligatoires › et de l’orientation professionnelles | Consultations facultatives |
+| Article | Objet de l’article relative à la participation des missions locales aux maisons de l’emploi | Consultations obligatoires et de l’orientation professionnelles | Consultations facultatives |
 | --- | --- | --- | --- |
 | 49 | Gouvernance de Pôle emploi | Conseil national de l’emploi, de la formation et de l’orientation professionnelles Conseil d’administration de de Pôle emploi |  |
 | 52 à 55 | Renforcement des outils de contrôle et de l’effectivité des sanctions administratives. | Conseil national d’évaluation des normes |  |
@@ -7061,7 +7061,7 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- pied-page: 16 -->
 
 <!-- tableau id=p178-t073 pages=178 -->
-| Article | Objet de l’article › l’apprentissage | Textes d’application | Administration compétente |
+| Article | Objet de l’article l’apprentissage | Textes d’application | Administration compétente |
 | --- | --- | --- | --- |
 | 18 | Contributions spécifiques pour certaines catégories d’employeurs | - Décret en Conseil d’État - Décrets | Ministère du travail |
 | 19 | Opérateurs de compétences | Décrets | Ministère du travail |
@@ -7086,7 +7086,7 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- pied-page: 17 -->
 
 <!-- tableau id=p179-t073 pages=179 -->
-| Article | Objet de l’article › ligne des organismes du secteur public | Textes d’application › les critères de la charge disproportionnée. | Administration compétente › handicapées Secrétariat d’État chargé du numérique |
+| Article | Objet de l’article ligne des organismes du secteur public | Textes d’application les critères de la charge disproportionnée. | Administration compétente handicapées Secrétariat d’État chargé du numérique |
 | --- | --- | --- | --- |
 | 45 | Amélioration de la disponibilité de documents adaptés | Décret en Conseil d’État |  |
 | 47 | Création du comité d’orientation de l’inclusion dans l’emploi | Décret d’application fixant les règles de composition et de fonctionnement | Ministère du travail |
@@ -7103,7 +7103,7 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- pied-page: 18 -->
 
 <!-- tableau id=p180-t073 pages=180 -->
-| Article | Objet de l’article › période de disponibilité dans le déroulement de carrière des fonctionnaires de la fonction publique territoriale | Textes d’application › du 13 janvier 1986 relatif aux positions de détachement, hors cadres, de disponibilité, de congé parental des fonctionnaires territoriaux et à l'intégration - Décret en Conseil d’État afin de modifier les décrets portant statuts particuliers des corps qui possèdent un grade à accès fonctionnel | Administration compétente |
+| Article | Objet de l’article période de disponibilité dans le déroulement de carrière des fonctionnaires de la fonction publique territoriale | Textes d’application du 13 janvier 1986 relatif aux positions de détachement, hors cadres, de disponibilité, de congé parental des fonctionnaires territoriaux et à l'intégration - Décret en Conseil d’État afin de modifier les décrets portant statuts particuliers des corps qui possèdent un grade à accès fonctionnel | Administration compétente |
 | --- | --- | --- | --- |
 | 65 | Prise en compte l’exercice d’une activité professionnelle lors d’une période de disponibilité dans le déroulement de carrière des fonctionnaires de la fonction publique hospitalière | - Décret en Conseil d’État afin de modifier le titre IV du décret 88-976 du 13 octobre 1988 relatif au régime particulier de certaines positions des fonctionnaires hospitaliers, à l'intégration et à certaines modalités de mise à disposition - Décret en Conseil d’État afin de modifier les décrets portant statuts particuliers des corps qui possèdent un grade à accès fonctionnel | Ministère de l’action et des comptes publics |
 | 66 | Habilitation : mise en cohérence, correction et adaptation outre-mer | Ordonnance |  |
@@ -10748,7 +10748,7 @@ Par ailleurs, le cadre de collecte de la formation professionnelle continue a é
 Ainsi, de nouvelles obligations légales de contribution à la formation professionnelle continue selon la taille de l'entreprise ont été établies : un taux unique de contribution de 0,55 % de la masse salariale pour les entreprises de moins de 11 salariés et de 1 % pour les entreprises de 11 salariés et plus, ventilées ensuite par dispositif. Toutes les contributions au titre de la collecte légale sont mutualisées au sein de sections financières spécifiques à chaque dispositif.
 
 <!-- tableau id=p340-t245 pages=340 -->
-|  | Effectif des entreprises › 1 à moins de 11 › salarié(s) | Effectif des entreprises › 11 à moins de › 50 salariés | Effectif des entreprises › de 50 à moins › de 300 salariés | Effectif des entreprises › plus de 300 › salariés |
+|  | Effectif des entreprises › 1 à moins de 11 salarié(s) | Effectif des entreprises › 11 à moins de 50 salariés | Effectif des entreprises › de 50 à moins de 300 salariés | Effectif des entreprises › plus de 300 salariés |
 | --- | --- | --- | --- | --- |
 | Plan de formation | 0,40 % | 0,20% | 0,10 % | - |
 | › Professionnalisation | 0,15 % | 0,30% | 0,30 % | 0,40 % |
@@ -10941,7 +10941,7 @@ In fine, en 2024, les entreprises de moins de 11 salariés devront ainsi s’acq
 <!-- pied-page: 187 -->
 
 <!-- tableau id=p349-t074 pages=349 -->
-| Système actuellement en vigueur | Effectif des entreprises › 1 à moins de 11 salarié(s) | Effectif des entreprises › 11 à moins de 50 › salariés | Effectif des entreprises › de 50 à moins de 300 › salariés | Effectif des entreprises › plus de 300 salariés |
+| Système actuellement en vigueur | Effectif des entreprises › 1 à moins de 11 salarié(s) | Effectif des entreprises › 11 à moins de 50 salariés | Effectif des entreprises › de 50 à moins de 300 salariés | Effectif des entreprises › plus de 300 salariés |
 | --- | --- | --- | --- | --- |
 |  | 0,40 % | 0,20 % | 0,10 % | - |
 | Plan de formation |  |  |  |  |
@@ -10967,7 +10967,7 @@ In fine, en 2024, les entreprises de moins de 11 salariés devront ainsi s’acq
 <!-- tableau id=p349-t396 pages=349 -->
 Réforme
 
-| Nouveau système après réforme 2024 | Effectif des entreprises › Inférieure à 11 › salariés › Taux (%) | Effectif des entreprises › 11 à moins de 250 salariés › Taux (%) | Effectif des entreprises › 250 salariés et › plus › Taux (%) |
+| Nouveau système après réforme 2024 | Effectif des entreprises › Inférieure à 11 salariés › Taux (%) | Effectif des entreprises › 11 à moins de 250 salariés › Taux (%) | Effectif des entreprises › 250 salariés et plus › Taux (%) |
 | --- | --- | --- | --- |
 | Formation | 0,35 % | 0,75 % | 0,75 % |
 | › Alternance | 0,64 % | 0,73 % | 0,85 % |
@@ -10989,7 +10989,7 @@ Trois minorations de cette contribution sont prévues pour certains employeurs :
 · pour les établissements situés dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, quel que soit le siège du principal établissement de l’entreprise : il s’agit de la reprise du régime spécifique actuellement en vigueur au titre de la taxe d’apprentissage qui prévoit une diminution d’un montant équivalent à 0,24% de la masse salariale de ces entreprises.
 
 <!-- tableau id=p350-t295 pages=350 -->
-| Système après réforme 2024 | Effectif des entreprises › Inférieure à 11 › salariés › Taux (%) | Effectif des entreprises › 11 à moins de › 250 salariés › Taux (%) | Effectif des entreprises › 250 salariés › et plus › Taux (%) |
+| Système après réforme 2024 | Effectif des entreprises › Inférieure à 11 salariés › Taux (%) | Effectif des entreprises › 11 à moins de 250 salariés › Taux (%) | Effectif des entreprises › 250 salariés et plus › Taux (%) |
 | --- | --- | --- | --- |
 | Régime général | 0,99 % | 1,56 % | 1,68 % |
 | › Employeurs de moins de 11 salariés et employant un apprenti Employeurs soumis à l'imposition sur les bénéfices non commerciaux | 0,55 % | 1,08 % | 1,08 % |
@@ -11006,21 +11006,21 @@ L’année 2019 fera en outre l’objet d’un traitement particulier. En effet,
 <!-- pied-page: 189 -->
 
 <!-- tableau id=p351-t143 pages=351 -->
-| 2019 : neutralisation d’une part équivalente à la taxe d’apprentissage | Effectif des entreprises › Inférieure à 11 salariés | Effectif des entreprises › 11 à moins de 250 › salariés | Effectif des entreprises › 250 salariés et › plus |
+| 2019 : neutralisation d’une part équivalente à la taxe d’apprentissage | Effectif des entreprises › Inférieure à 11 salariés | Effectif des entreprises › 11 à moins de 250 salariés | Effectif des entreprises › 250 salariés et plus |
 | --- | --- | --- | --- |
 |  | Taux (%) | Taux (%) | Taux (%) |
 | › Toutes les entreprises | 0,55 % | 1,00 % | 1,00 % |
 <!-- /tableau -->
 
 <!-- tableau id=p351-t215 pages=351 -->
-| 2020-2021 | Effectif des entreprises › Inférieure à 11 salariés › Taux (%) | Effectif des entreprises › 11 à moins de 250 › salariés › Taux (%) | Effectif des entreprises › 250 salariés et › plus › Taux (%) |
+| 2020-2021 | Effectif des entreprises › Inférieure à 11 salariés › Taux (%) | Effectif des entreprises › 11 à moins de 250 salariés › Taux (%) | Effectif des entreprises › 250 salariés et plus › Taux (%) |
 | --- | --- | --- | --- |
 | Entreprises auparavant soumises à la taxe d'apprentissage | 1,12 % | 1,64 % | 1,68 % |
 | › Entreprises auparavant exonérées de la taxe d'apprentissage | 0,66 % | 1,27 % | 1,38 % |
 <!-- /tableau -->
 
 <!-- tableau id=p351-t334 pages=351 -->
-| 2022-2023 | Effectif des entreprises › Inférieure à 11 salariés › Taux (%) | Effectif des entreprises › 11 à moins de 250 › salariés › Taux (%) | Effectif des entreprises › 250 salariés et › plus › Taux (%) |
+| 2022-2023 | Effectif des entreprises › Inférieure à 11 salariés › Taux (%) | Effectif des entreprises › 11 à moins de 250 salariés › Taux (%) | Effectif des entreprises › 250 salariés et plus › Taux (%) |
 | --- | --- | --- | --- |
 | Entreprises auparavant soumises à la taxe d'apprentissage | 1,05 % | 1,60 % | 1,68 % |
 | › Entreprises auparavant exonérées de la taxe d'apprentissage | 0,83 % | 1,42 % | 1,53 % |

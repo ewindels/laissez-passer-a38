@@ -1620,7 +1620,7 @@ Sources : DGESIP ; bureau des masters Toutes les disciplines sont cependant lo
 <!-- tableau id=p096-t102 pages=96 -->
 Figure 20 : Répartition des saisines par domaines et sous-domaines
 
-| Domaine | Nombre de saisines › (statuts « Vérifiée » et « Abandonnée ») |
+| Domaine | Nombre de saisines (statuts « Vérifiée » et « Abandonnée ») |
 | --- | --- |
 | Arts, Lettres, Langues | 450 |
 | Droit, Économie, Gestion | 3231 |

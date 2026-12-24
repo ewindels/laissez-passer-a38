@@ -1300,7 +1300,7 @@ Le ratio réalisé en 2023 (118,6 €/m²) est porté par le développement des 
 <!-- tableau id=p035-t517 pages=35 -->
 (du point de vue du contribuable)
 
-| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) › Taux d'écart calendaire agrégé (projets informatiques) › Taux d'écart budgétaire agrégé (projets informatiques) | Unité › % | 2021 Réalisation › Sans objet | 2022 Réalisation › Sans objet | 2023 Cible › Non déterminé | 2023 Réalisation › Non déterminé | Atteinte de la cible › donnée non renseignée | 2024 Cible › Non déterminé |
+| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) › Taux d'écart calendaire agrégé (projets informatiques) › Taux d'écart budgétaire agrégé (projets informatiques) | Unité › % | 2021 Réalisation › Sans objet | 2022 Réalisation › Sans objet | 2023 Cible › Non déterminé | 2023 Réalisation › Non déterminé | Atteinte de la cible donnée non renseignée | 2024 Cible › Non déterminé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage de glissements budgétaire et calendaire des projets SI de l’État | % | 19 | 25,2 | 20 | 14,95 | cible atteinte | 20 |
 <!-- /tableau -->
@@ -1634,7 +1634,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p042-t589 pages=42 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 54 525 |  | 54 525 |  |  |  |  |
 | 03/2023 |  | 7 400 |  | 7 400 |  |  |  |  |
@@ -1722,7 +1722,7 @@ DÉCRETS DE DÉPENSES ACCIDENTELLES
 <!-- tableau id=p044-t264 pages=44 -->
 DÉCRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/06/2023 | 1 455 452 | 14 398 846 | 1 455 452 | 14 220 489 |  |  |  |  |
 | 27/06/2023 |  |  |  |  |  | 77 994 883 |  | 77 290 883 |
@@ -2104,7 +2104,7 @@ Cette sous-exécution de -46,5 ETP par rapport à la LFI 2023 concerne principal
 <!-- tableau id=p054-t205 pages=54 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2023 | dont extension › en année pleine › du schéma › d'emplois › 2022 sur 2023 | dont impact › du schéma › d'emplois › 2023 sur 2023 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois › 2022 sur 2023 | dont impact du schéma d'emplois › 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 3 027,00 | 2 868,92 | -4,00 | 0,00 | -0,19 | \+144,53 | \+164,75 | -20,22 |
 | Total | 3 027,00 | 2 868,92 | -4,00 | 0,00 | -0,19 | \+144,53 | \+164,75 | -20,22 |
@@ -3360,7 +3360,7 @@ Le projet « Opérer des outils numériques mutualisés de qualité et de confia
 <!-- tableau id=p087-t199 pages=87-88 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ONAC-VG - Office national des anciens combattants et victimes de guerre (P169) | 15 000 | 15 000 |  |  | 15 000 | 15 000 |
 | › Transferts | 15 000 | 15 000 |  |  | 15 000 | 15 000 |
@@ -3427,7 +3427,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- tableau id=p088-t544 pages=88 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | Grande Chancellerie de la Légion d'Honneur | 5 | 344 | 0 | 0 | 0 | 0 |
 | + | 5 | 377 | 0 | 0 | 0 | 0 |
@@ -3516,7 +3516,7 @@ Il a, par ailleurs, été répondu à un peu plus 3 500 demandes pour les recher
 <!-- tableau id=p091-t191 pages=91 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 295 | 295 |  |  |  |  |
 | › Dotations en fonds propres | 295 | 295 |  |  |  |  |
@@ -3733,7 +3733,7 @@ L’exécution budgétaire 2023 marquée par une réévaluation de la SCSP a ét
 <!-- tableau id=p096-t552 pages=96 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P105 – Action de la France en Europe et dans le monde | 409 | 616 |  |  | 407 | 382 |
 | › Transferts | 409 | 616 |  |  | 407 | 382 |
@@ -3971,7 +3971,7 @@ L’OFDT a poursuivi la mise en œuvre de son programme de travail 2022-2024, av
 <!-- tableau id=p102-t165 pages=102 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P129 – Coordination du travail gouvernemental | 2 526 | 2 526 | 2 848 | 2 848 | 2 792 | 2 792 |
 | › Subventions pour charges de service public | 2 526 | 2 526 | 2 848 | 2 848 | 2 792 | 2 792 |
@@ -5361,7 +5361,7 @@ Le schéma d’emplois réalisé (hors transfert) s’élève à 32,3 ETP, soit 
 <!-- tableau id=p137-t486 pages=137 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas › d'emplois pour 2023 | dont extension dont impact en année pleine du schéma › du schéma d'emplois 2022 sur 2023 | dont extension dont impact en année pleine du schéma › d'emplois 2023 sur 2023 |
+| Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension dont impact en année pleine du schéma › du schéma d'emplois 2022 sur 2023 | dont extension dont impact en année pleine du schéma › d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 694,00 | 677,99 | 0,00 | 0,00 | -0,02 | \+33,04 | \+2,23 | \+30,81 |
 | Total | 694,00 | 677,99 | 0,00 | 0,00 | -0,02 | \+33,04 | \+2,23 | \+30,81 |

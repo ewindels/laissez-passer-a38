@@ -121,7 +121,7 @@ sociale est la simplification des procédures en la matière. La convention d’
 ## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FINANCEMENT »
 
 <!-- tableau id=p009-t170 pages=9-11 -->
-| Partie II - Objectifs / résultats | Partie II - Objectifs / résultats | Cibles | Producteurs › techniques | Responsables › administratifs › portantles › politiques à | Page |
+| Partie II - Objectifs / résultats | Partie II - Objectifs / résultats | Cibles | Producteurs techniques | Responsables administratifs portantles politiques à | Page |
 | --- | --- | --- | --- | --- | --- |
 | Objectif | Indicateurs |  |  |  |  |
 | › |  |  |  | titre principal |  |
@@ -1648,7 +1648,7 @@ Finalité : une réglementation complexe du calcul des cotisations sociales peut
 Résultats : en 2007, chaque BRC compte en moyenne 4,5 codes-types, dont 1,43 code-type d’exonération pour les entreprises bénéficiaires. Le nombre de codes-types d’exonération par BRC est en augmentation de 0,2 point en 2007, en raison de la nouvelle mesure d’exonération sur les heures supplémentaires (de la loi TEPA) mise en place en octobre 2007. Entre 2005 et 2007, la part des BRC avec code-type d’exonération est de près de 87 %. Elle est relativement stable. Par contre, le nombre de lignes BRC avec code-type d’exonération a augmenté de 30 % en 2 ans (soit 1,35 fois plus vite que le nombre de BRC total).
 
 <!-- tableau id=p078-t578 pages=78 -->
-| Année | Nombre de BRC (*) › en millions › (1) | Nombre de lignes BRC total › en millions › (2) | Nb codes-types / BRC › (2) / (1) | Nombre de BRC avec codes-types exonération › en millions › (3) | Nombre de lignes BRC avec des codes-types exonération › en millions › (4) | Nombre de codes-types exo/BRC avec exo. › (4) / (3) | % BRC avec code-type exonération › (3) / (1) | % lignes BRC avec des codes-types exonération › (4) / (2) | Objectif › Diminution du |
+| Année | Nombre de BRC (*) en millions (1) | Nombre de lignes BRC total en millions (2) | Nb codes-types / BRC (2) / (1) | Nombre de BRC avec codes-types exonération en millions (3) | Nombre de lignes BRC avec des codes-types exonération en millions (4) | Nombre de codes-types exo/BRC avec exo. (4) / (3) | % BRC avec code-type exonération (3) / (1) | % lignes BRC avec des codes-types exonération (4) / (2) | Objectif › Diminution du |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2005 | 10,0 | 42,8 | 4,26 | 8,7 | 11,1 | 1,28 | 86,3 | 25,9 | nombre de codes-type |
 | 2006 | 10,6 | 45,4 | 4,29 | 9,2 | 11,3 | 1,23 | 86,6 | 24,8 | par BRC |
@@ -1798,7 +1798,7 @@ Objectif n°5 : Améliorer l’efficience de la gestion financière et du recouv
 Finalité : le taux de reste à recouvrer permet de déterminer la part des cotisations non recouvrées par les URSSAF. Cet indicateur reflète à la fois les évolutions de la conjoncture économique - le nombre de cotisants faisant face à des difficultés financières augmente généralement en période de ralentissement conjoncturel – et la qualité de la gestion du recouvrement par les URSSAF. Le taux de reste à recouvrer de l’exercice n observé au 31 mars n+1 permet de tenir compte du fait que les restes à recouvrer générés au titre d’un exercice diminuent fortement au cours des mois qui suivent la fin de cet exercice, particulièrement pour les petites structures économiques : ainsi, environ un quart des cotisations restant à recouvrer des employeurs et travailleurs indépendants (ETI) au titre de l’exercice 2007 a été récupéré entre 1er janvier et le 31 mars 2008. Résultats : les taux de restes à recouvrer sont présentés, de manière séparée, pour les entreprises du secteur privé et pour les employeurs et travailleurs indépendants :
 
 <!-- tableau id=p086-t337 pages=86 -->
-|  | Secteur privé (hors contrôle)* › 2004 | Secteur privé (hors contrôle)* › 2005 | Secteur privé (hors contrôle)* › 2006 | Secteur privé (hors contrôle)* › 2007 | Objectif en › moyenne › sur 2006- › 2009 | ETI › 2004 | ETI › 2005 | ETI › 2006 | ETI › 2007 | Objectif › 2007 |
+|  | Secteur privé (hors contrôle)* › 2004 | Secteur privé (hors contrôle)* › 2005 | Secteur privé (hors contrôle)* › 2006 | Secteur privé (hors contrôle)* › 2007 | Objectif en moyenne sur 2006-2009 | ETI › 2004 | ETI › 2005 | ETI › 2006 | ETI › 2007 | Objectif › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | France entière | 0,82 % | 0,72 % | 0,72 % | 0,67 % |  | 4,92 % | 4,52 % | 4,37 % | 4,96 % |  |
 | › |  |  |  |  | 0,75 % |  |  |  |  | 3,2 % |

@@ -2898,7 +2898,7 @@ Proportion d’assurés ayant validé des trimestres l’année même ou l’ann
 <!-- /tableau -->
 
 <!-- tableau id=p083-t446 pages=83 -->
-| Validation au › titre : | Hommes › 2007 | Hommes › 2008 | Hommes › 2009 | Hommes › 2010 | Hommes › 2011 | Hommes › 2012 | Hommes › 2013 | Femmes › 2007 | Femmes › 2008 | Femmes › 2009 | Femmes › 2010 | Femmes › 2011 | Femmes › 2012 | Femmes › 2013 |
+| Validation au titre : | Hommes › 2007 | Hommes › 2008 | Hommes › 2009 | Hommes › 2010 | Hommes › 2011 | Hommes › 2012 | Hommes › 2013 | Femmes › 2007 | Femmes › 2008 | Femmes › 2009 | Femmes › 2010 | Femmes › 2011 | Femmes › 2012 | Femmes › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | de salaires | 33,6 | 36,4 | 31,7 | 36,7 | 33,9 | 37,1 | 40,8 | 24,3 | 25,8 | 25,0 | 28,9 | 26,9 | 28,7 | 31,7 |
 | d’un autre régime | 17,1 | 17,1 | 15,9 | 16,7 | 18,6 | 18,0 | 16,8 | 13,1 | 13,2 | 12,3 | 12,9 | 13,3 | 12,2 | 12,1 |

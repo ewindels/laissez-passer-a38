@@ -1537,7 +1537,7 @@ A partir de la réalisation 2014, les données présentées seront celles du hui
 Commentaires : Pour interpréter les résultats, Il convient de souligner la spécificité française : alors que dans les autres pays de l’Union Européenne et du monde, la recherche se fait essentiellement, voire uniquement dans les universités, en France, la recherche se fait dans les universités et les organismes de recherche. Les valeurs 2014, présentées dans le tableau ci-dessous, représentent le bilan consolidé du 7ème PCRD (2007-2013), après l’entrée en base d’un grand nombre de projets.
 
 <!-- tableau id=p047-t448 pages=47 -->
-| Participations | 7e PCRD › actualisation 2009 | 7e PCRD › actualisation 2010 | 7e PCRD › actualisation 2011 | 7e PCRD › actualisation 2012 | 7e PCRD › actualisation 2013 | 7e PCRD › bilan consolidé 2014 | Progression › en % |
+| Participations | 7e PCRD › actualisation 2009 | 7e PCRD › actualisation 2010 | 7e PCRD › actualisation 2011 | 7e PCRD › actualisation 2012 | 7e PCRD › actualisation 2013 | 7e PCRD › bilan consolidé 2014 | Progression en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Marie Curie) | 1,59 | 1,54 | 1,49 | 1,46 | 1,54 | 1,45 | -9 |
 | Nombre de participations des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Marie Curie) | 114 | 157 | 208 | 193 | 220 | 256 | 125 |
@@ -1545,7 +1545,7 @@ Commentaires : Pour interpréter les résultats, Il convient de souligner la sp�
 <!-- /tableau -->
 
 <!-- tableau id=p047-t618 pages=47 -->
-| Coordination | 7e PCRD › actualisation 2009 | 7e PCRD › actualisation 2010 | 7e PCRD › actualisation 2011 | 7e PCRD › actualisation 2012 | 7e PCRD › actualisation 2013 | 7e PCRD › bilan consolidé 2014 | Progression › en % |
+| Coordination | 7e PCRD › actualisation 2009 | 7e PCRD › actualisation 2010 | 7e PCRD › actualisation 2011 | 7e PCRD › actualisation 2012 | 7e PCRD › actualisation 2013 | 7e PCRD › bilan consolidé 2014 | Progression en % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’union européenne (avec actions Curie) | 2,03 | 2,36 | 2,36 | 2,3 | 2,4 | 2,3 | 12 |
 | Nombre de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’union européenne (avec actions Curie) | 24 | 40 | 61 | 55 | 63 | 75 | 213 |
@@ -2339,7 +2339,7 @@ Un mouvement de fongibilité asymétrique a été effectué le 12 décembre 2013
 <!-- tableau id=p068-t370 pages=68 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 | Emplois (ETPT) | Réalisation › 2013 | Réalisation › 2013 | Réalisation |  | LFI › 2014 |  | Transferts › de gestion 2014 | Transferts › de gestion 2014 | Réalisation › 2014 | Réalisation | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 | Emplois (ETPT) | Réalisation › 2013 | Réalisation › 2013 | Réalisation |  | LFI › 2014 |  | Transferts de gestion 2014 | Transferts de gestion 2014 | Réalisation › 2014 | Réalisation | Écart à LFI › 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  | 2 |  |  | 3 |  | 4 |  | 5 |  | 5 - (3 + 4) |  |  |
 | Enseignants du 1er degré |  |  |  |  |  | 20 |  |  | 29 |  |  |  | 18 |  | -11 | 1 337 191 |
@@ -5349,7 +5349,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p153-t172 pages=153 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Formation initiale et continue du baccalauréat à la licence | 2 842 804 | \+766 554 | \+2 772 558 | 6 381 917 | \+124,5 % |
 | 02 - Formation initiale et continue de niveau master | 2 375 790 | \+640 396 | \+9 730 | 3 025 915 | \+27,4 % |
@@ -5376,7 +5376,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p153-t638 pages=153-154 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Formation initiale et continue du baccalauréat à la licence | 2 876 924 | \+753 639 | \+1 723 043 | 5 353 606 | \+86,1 % |
 | 02 - Formation initiale et continue de niveau master | 2 356 769 | \+617 672 | \+10 175 | 2 984 616 | \+26,6 % |
@@ -7524,7 +7524,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p211-t159 pages=211 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aides directes | 2 045 546 | \+78 191 | \+180 587 | 2 304 324 | \+12,7 % |
 | 02 - Aides indirectes | 260 495 | \+9 958 | \+59 491 | 329 944 | \+26,7 % |
@@ -7540,7 +7540,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p211-t414 pages=211 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aides directes | 2 049 487 | \+78 720 | \+186 913 | 2 315 120 | \+13 % |
 | 02 - Aides indirectes | 252 915 | \+9 719 | \+55 643 | 318 277 | \+25,8 % |
@@ -11457,7 +11457,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p314-t159 pages=314 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage et animation | 142 743 | -24 976 | -117 768 | 0 | -100 % |
 | 02 - Agence nationale de la recherche | 605 154 | -273 221 | -331 934 | 0 | -100 % |
@@ -11481,7 +11481,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p314-t587 pages=314-315 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage et animation | 135 739 | -22 552 | -113 187 | 0 | -100 % |
 | 02 - Agence nationale de la recherche | 448 358 | -207 529 | -240 829 | 0 | -100 % |
@@ -13890,7 +13890,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p378-t159 pages=378 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 280 507 | \+87 418 | \+40 303 | 408 228 | \+45,5 % |
 | 02 - Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 281 417 | \+87 691 | \+40 360 | 409 468 | \+45,5 % |
@@ -13910,7 +13910,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p378-t529 pages=378 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Recherches scientifiques et technologiques sur les ressources, les milieux et leur biodiversité | 280 788 | \+83 005 | \+35 932 | 399 725 | \+42,4 % |
 | 02 - Recherches scientifiques et technologiques sur les systèmes de production et de transformation associés | 281 549 | \+83 236 | \+35 976 | 400 761 | \+42,3 % |
@@ -15227,7 +15227,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p416-t159 pages=416 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Développement de la technologie spatiale au service de la science | 181 326 | \+11 374 | \+16 780 | 209 479 | \+15,5 % |
 | 02 - Développement de la technologie spatiale au service de l'observation de la terre | 277 760 | \+17 421 | \+25 663 | 320 844 | \+15,5 % |
@@ -15246,7 +15246,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p416-t484 pages=416 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Développement de la technologie spatiale au service de la science | 180 280 | \+8 385 | \+17 189 | 205 854 | \+14,2 % |
 | 02 - Développement de la technologie spatiale au service de l'observation de la terre | 275 334 | \+12 809 | \+26 205 | 314 348 | \+14,2 % |
@@ -18596,7 +18596,7 @@ pluridisciplinaires
 <!-- tableau id=p507-t186 pages=507 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 10 - Recherche dans le domaine de l'énergie | 654 685 |  | \+15 174 | 669 859 | \+2,3 % |
 | 11 - Recherche dans le domaine des risques | 192 608 |  | \+4 471 | 197 080 | \+2,3 % |
@@ -18614,7 +18614,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p507-t490 pages=507 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 10 - Recherche dans le domaine de l'énergie | 645 640 |  | \+10 001 | 655 641 | \+1,5 % |
 | 11 - Recherche dans le domaine des risques | 182 910 |  | \+2 926 | 185 836 | \+1,6 % |
@@ -19886,7 +19886,7 @@ Aucun mouvement de fongibilité asymétrique n’a été réalisé en 2014.
 <!-- tableau id=p545-t174 pages=545 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts › de gestion 2014 |  | Réalisation › 2014 | Réalisation | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 |  |  | Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts de gestion 2014 |  | Réalisation › 2014 | Réalisation | Réalisation | 2014 (après transferts de gestion) | Écart à LFI › 2014 (après transferts de gestion) | Dépenses | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  |  | 2 |  | 3 |  | 4 |  |  | 5 |  |  | 5 - (3 + 4) |  |  |
 | Catégorie A+ |  |  |  |  |  |  | 513 |  | 533 |  |  |  |  | 518 |  | -15 |  | 53 103 121 |
@@ -21172,7 +21172,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p576-t673 pages=576 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Organismes de formation supérieure et de recherche | 305 615 |  | \+28 631 | 334 247 | \+9,4 % |
 | 02 - Soutien et diffusion de l'innovation technologique | 380 943 |  | \+37 050 | 417 993 | \+9,7 % |
@@ -21190,7 +21190,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p577-t236 pages=577 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Organismes de formation supérieure et de recherche | 299 058 |  | \+19 355 | 318 413 | \+6,5 % |
 | 02 - Soutien et diffusion de l'innovation technologique | 345 787 |  | \+38 911 | 384 699 | \+11,3 % |
@@ -22164,7 +22164,7 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 <!-- tableau id=p604-t620 pages=604 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Recherche duale en sciences du vivant | 11 808 |  |  | 11 808 | 0 % |
 | 02 - Recherche duale en sciences et techniques de l'information et de la communication | 3 512 |  |  | 3 512 | 0 % |
@@ -22183,7 +22183,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p605-t223 pages=605 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Recherche duale en sciences du vivant | 3 800 |  |  | 3 800 | 0 % |
 | 02 - Recherche duale en sciences et techniques de l'information et de la communication | 2 318 |  |  | 2 318 | 0 % |
@@ -23263,7 +23263,7 @@ P309 Entretien des bâtiments de l’État
 <!-- tableau id=p632-t698 pages=632 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Recherche culturelle | 8 866 |  | \+12 398 | 21 264 | \+139,8 % |
 | 03 - Culture scientifique et technique | 105 753 |  | \+1 064 | 106 817 | \+1 % |
@@ -23280,7 +23280,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p633-t236 pages=633 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Recherche culturelle | 8 824 |  | \+12 593 | 21 417 | \+142,7 % |
 | 03 - Culture scientifique et technique | 101 732 |  | \+514 | 102 245 | \+0,5 % |
@@ -24879,7 +24879,7 @@ pluridisciplinaires
 <!-- tableau id=p675-t199 pages=675 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement supérieur | 276 120 |  | -4 452 | 271 668 | -1,6 % |
 | 02 - Recherche, développement et transfert de technologie | 35 887 |  | \+7 923 | 43 809 | \+22,1 % |
@@ -24893,7 +24893,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p675-t429 pages=675 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Enseignement supérieur | 282 414 | -84 256 | -5 528 | 192 630 | -31,8 % |
 | 02 - Recherche, développement et transfert de technologie | 33 506 | \+84 256 | \+8 171 | 125 933 | \+275,9 % |

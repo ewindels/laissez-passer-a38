@@ -1674,7 +1674,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p052-t236 pages=52 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 3 237 994 681 |  | 3 237 994 681 |  |
 | + | PLF 2027 | 3 311 159 651 |  | 3 311 159 651 |  |
@@ -2321,7 +2321,7 @@ Marchés de partenariat
 <!-- tableau id=p067-t183 pages=67 -->
 MARCHÉ DE PARTENARIAT / CONSTRUCTION DU PALAIS DE JUSTICE DE CAEN
 
-| Autorisations › d’engagement | Années | 2025 | 2026 | 2027 | 2028 | 2029 et années | Total |
+| Autorisations d’engagement | Années | 2025 | 2026 | 2027 | 2028 | 2029 et années | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits de |  |  |  |  |  |  |  |
 |  | antérieures |  |  |  |  | postérieures |  |
@@ -2345,7 +2345,7 @@ Au total, le loyer du contrat de partenariat du palais de justice de Caen s’é
 <!-- tableau id=p067-t636 pages=67 -->
 MARCHÉ DE PARTENARIAT / CONSTRUCTION DU TRIBUNAL DE PARIS
 
-| Autorisations › d’engagement › Crédits de paiement | Années › antérieures | 2025 | 2026 | 2027 | 2028 | 2029 et années › postérieures | Total |
+| Autorisations d’engagement › Crédits de paiement | Années antérieures | 2025 | 2026 | 2027 | 2028 | 2029 et années postérieures | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 924,9 | -6,7 | -6,9 | - | - | - | 911,2 |
 | + | 135,1 | 21,1 | 22,0 | 22,1 | 22,7 | 501,7 | 724,8 |
@@ -2658,7 +2658,7 @@ Depuis 2007, les personnels du service de l’accès au droit et à la justice (
 <!-- tableau id=p077-t199 pages=77 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ENM - Ecole nationale de la magistrature (P166) | 48 913 866 | 48 913 866 | 47 000 000 | 47 000 000 |
 | › Subvention pour charges de service public | 48 913 866 | 48 913 866 | 47 000 000 | 47 000 000 |
@@ -2673,7 +2673,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p077-t420 pages=77 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENM - Ecole nationale de la magistrature |  | 1 317 | 283 |  |  |  |  | 1 317 | 283 | 6 |  |
 | Total ETPT |  | 1 317 | 283 |  |  |  |  | 1 317 | 283 | 6 |  |
@@ -2753,7 +2753,7 @@ L’entretien patrimonial, la modernisation numérique, l’intégration de l’
 <!-- tableau id=p081-t151 pages=81 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P166 Justice judiciaire | 48 914 | 48 914 | 47 000 | 47 000 |
 | Subvention pour charges de service public | 48 914 | 48 914 | 47 000 | 47 000 |
@@ -3461,7 +3461,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p102-t236 pages=102 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 3 577 268 990 |  | 3 577 268 990 |  |
 | + | PLF 2027 | 3 653 929 610 |  | 3 653 929 610 |  |
@@ -3718,7 +3718,7 @@ Le nombre prévisionnel d’apprentis est fixé à 222 pour l’année scolaire 
 <!-- tableau id=p108-t512 pages=108 -->
 Le ratio gérants/gérés s’établit à 2,02 %, soit un niveau comparable au PLF 2026 (1,99 %).
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) › (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | (ETP) |  | 46 290 |
 | Effectifs gérants | 934 | 2,02 % |
@@ -4732,7 +4732,7 @@ L’établissement, opérateur de l’État, reçoit une subvention pour charges
 <!-- tableau id=p136-t199 pages=136 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ENAP - Ecole nationale de l'administration pénitentiaire (P107) | 36 198 783 | 36 198 783 | 34 500 000 | 34 500 000 |
 | › Subvention pour charges de service public | 36 198 783 | 36 198 783 | 34 500 000 | 34 500 000 |
@@ -4747,7 +4747,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p136-t420 pages=136 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENAP - Ecole nationale de l'administration pénitentiaire |  |  | 275 |  |  |  |  |  | 275 | 7 |  | 7 |
 | Total ETPT |  |  | 275 |  |  |  |  |  | 275 | 7 |  | 7 |
@@ -4818,7 +4818,7 @@ Par ailleurs, les travaux de réalisation de la phase 3 du projet d’extension 
 <!-- tableau id=p139-t151 pages=139 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P107 Administration pénitentiaire | 36 199 | 36 199 | 34 500 | 34 500 |
 | Subvention pour charges de service public | 36 199 | 36 199 | 34 500 | 34 500 |
@@ -5188,7 +5188,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p152-t236 pages=152 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 709 749 261 |  | 709 749 261 |  |
 | + | PLF 2027 | 728 284 568 |  | 728 284 568 |  |
@@ -5609,7 +5609,7 @@ L’action sociale de la mission « Justice » est entièrement financée par le
 <!-- tableau id=p162-t295 pages=162 -->
 INDICATEURS IMMOBILIERS
 
-| Nature | Repère | Libellé | Unité | Services › déconcentrés › Exécution 2024 | Services › déconcentrés › Exécution 2024 | Services › déconcentrés › Exécution 2025 | Services › déconcentrés › Exécution 2025 | Services déconcentrés › Prévision 2027 | Services déconcentrés › Prévision 2027 |
+| Nature | Repère | Libellé | Unité | Services déconcentrés › Exécution 2024 | Services déconcentrés › Exécution 2024 | Services déconcentrés › Exécution 2025 | Services déconcentrés › Exécution 2025 | Services déconcentrés › Prévision 2027 | Services déconcentrés › Prévision 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Surface | 1 | SUB du parc | m² | 307 798 |  | 311 304 |  | 306 097 |  |
 | + | 2 | SUN du parc | m² | 172 367 |  | 175 692 |  | 171 414 |  |
@@ -6407,7 +6407,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p184-t236 pages=184 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 13 675 510 | 15 326 | 13 849 761 | 15 326 |
 | + | PLF 2027 | 16 683 807 | 18 889 | 16 763 598 | 18 889 |
@@ -7368,7 +7368,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p214-t236 pages=214 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 260 250 459 |  | 260 250 459 |  |
 | + | PLF 2027 | 286 490 788 |  | 286 490 788 |  |
@@ -9426,7 +9426,7 @@ L’exercice 2027 se caractérise par un maintien de l’engagement du secrétar
 <!-- tableau id=p267-t199 pages=267 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués (P310) | 13 043 183 | 13 043 183 | 11 310 000 | 11 310 000 |
 | › Subvention pour charges de service public | 12 618 183 | 12 618 183 | 10 885 000 | 10 885 000 |
@@ -9453,7 +9453,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p267-t578 pages=267 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués |  |  | 69 |  |  |  |  |  | 71 |  |  |  |
 | APIJ - Agence publique pour l'immobilier de la Justice |  |  | 164 | 5 |  | 5 |  |  | 164 | 5 |  | 5 |
@@ -9586,7 +9586,7 @@ Les perspectives 2027 de l’Agence sont les suivantes :
 <!-- tableau id=p271-t466 pages=271 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P310 Conduite et pilotage de la politique de la justice | 13 043 | 13 043 | 11 310 | 11 310 |
 | Subvention pour charges de service public | 12 618 | 12 618 | 10 885 | 10 885 |
@@ -9691,7 +9691,7 @@ En complément des opérations relevant des programmes 107, 166 et 182, l’APIJ
 <!-- tableau id=p274-t322 pages=274 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P310 Conduite et pilotage de la politique de la justice | 18 120 | 18 120 | 18 900 | 18 900 |
 | Subvention pour charges de service public | 17 650 | 17 650 | 18 430 | 18 430 |
@@ -9763,7 +9763,7 @@ L’Institut ne cesse d’œuvrer pour mieux faire connaître les recherches qu�
 <!-- tableau id=p276-t307 pages=276 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P310 Conduite et pilotage de la politique de la justice | 1 276 | 1 276 | 1 149 | 1 149 |
 | Subvention pour charges de service public | 781 | 781 | 654 | 654 |
@@ -9953,7 +9953,7 @@ Le Conseil devra proposer au minimum la nomination de 2 postes de premiers prés
 <!-- tableau id=p285-t267 pages=285 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2026 | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2026 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2027 |  |  |  |  |
 | 01 – Conseil supérieur de la magistrature | 3 978 491 | 1 483 551 | 5 462 042 | 0 |
@@ -9967,7 +9967,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p285-t398 pages=285 -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2026 | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2026 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2027 |  |  |  |  |
 | 01 – Conseil supérieur de la magistrature | 3 978 491 | 2 455 357 | 6 433 848 | 0 |
@@ -9984,7 +9984,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p286-t236 pages=286 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 3 978 491 |  | 3 978 491 |  |
 | + | PLF 2027 | 3 860 818 |  | 3 860 818 |  |
@@ -10085,7 +10085,7 @@ Le repyramidage d’un emploi de greffier (cat B) vers la catégorie « personne
 <!-- tableau id=p289-t404 pages=289 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2026 | PLF 2027 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2027 | dont extension › en année pleine › du schéma › d'emplois › 2026 sur 2027 | dont impact › du schéma › d'emplois › 2027 sur 2027 |
+| Service | LFI 2026 | PLF 2027 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2027 | dont extension en année pleine du schéma d'emplois › 2026 sur 2027 | dont impact du schéma d'emplois › 2027 sur 2027 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres | 28,00 | 28,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 | Total | 28,00 | 28,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |

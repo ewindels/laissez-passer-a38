@@ -3049,7 +3049,7 @@ Les départements perçoivent la TFPB dont ils votent chaque année le taux.
 Des taux additionnels aux taxes directes locales (TH, TFPB, TFPNB et CFE) des communes sont calculés au profit de certains EPCI sans fiscalité propre (syndicats) et au titre de diverses taxes additionnelles.
 
 <!-- tableau id=p065-t340 pages=65 -->
-| Impositions 2018 perçues › par | TH (tous locaux) en › Mds € | TFPB en Mds € | TFPNB en Mds € | CFE en Mds € |
+| Impositions 2018 perçues par | TH (tous locaux) en Mds € | TFPB en Mds € | TFPNB en Mds € | CFE en Mds € |
 | --- | --- | --- | --- | --- |
 | Communes | 15,4 | 17,5 | 0,8 | 0,6 |
 | EPCI sans fiscalité propre | 0,09 | 0,10 | 0,004 | 0,002 |
@@ -24875,7 +24875,7 @@ La disposition proposée n’a pas d’impact sur la jeunesse.
 <!-- tableau id=p530-t135 pages=530 -->
 4.2.1 Incidences budgétaires (coûts (-)/économies (+) nets de la mesure proposée)
 
-| En M€ en comptabilité budgétaire | 2020 |  | 2021 | 2021 |  | 2022 |  | 2023 | 2023 |  | Coût pérenne (-) › ou économie pérenne (+) |
+| En M€ en comptabilité budgétaire | 2020 |  | 2021 | 2021 |  | 2022 |  | 2023 | 2023 |  | Coût pérenne (-) ou économie pérenne (+) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | État |  |  |  |  |  |  |  |  |  |  |  |
 | › Dépenses de personnel (AE=CP) [1] |  | 0 |  | 0 |  |  | 0 |  |  | 0 |  |

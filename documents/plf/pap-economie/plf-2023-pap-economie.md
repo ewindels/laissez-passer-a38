@@ -1319,7 +1319,7 @@ Avant 2009, la restauration à emporter bénéficiait d’un taux de TVA à 5,5
 <!-- tableau id=p047-t700 pages=47-48 -->
 Tableau n° 2 : Mesures de soutien à la restauration et le tourisme
 
-| N° | Libellé | Fiabilité › du chiffrage | Réalisé › 2020 | Chiffrag e › 2021 | Chiffrage › 2022 | Chiffrage › 2023 |
+| N° | Libellé | Fiabilité du chiffrage | Réalisé › 2020 | Chiffrag e › 2021 | Chiffrage › 2022 | Chiffrage › 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 110264 | Réduction d’impôt sur le revenu au titre des travaux de réhabilitation effectués dans une résidence de tourisme classée | Très bonne | 1 | 1 | 1 | - |
 | 120112 | Exonération de la contribution patronale et de la participation financière du comité d’entreprise et des organismes à caractère social au financement des chèques vacances | Bonne | 60 | 90 | 94 | 94 |
@@ -1373,7 +1373,7 @@ Dans le contexte de hausse significative des prix de l’énergie, la loi de fin
 <!-- tableau id=p048-t706 pages=48-49 -->
 Tableau n° 3 : Mesures de soutien pour les entreprises consommatrices d’énergie ( M€)
 
-| N° | Libellé | Fiabilité › du chiffrage | Réalisé › 2020 | Chiffrage › 2021 | Chiffrage › 2022 |
+| N° | Libellé | Fiabilité du chiffrage | Réalisé › 2020 | Chiffrage › 2021 | Chiffrage › 2022 |
 | --- | --- | --- | --- | --- | --- |
 | 820201 | Tarif réduit d’accise sur l’électricité consommée par les installations industrielles électro-intensives exposées à un risque important de fuite de carbone en raison des coûts des émissions indirectes | Ordre de grandeur | 226 | 228 | 19 |
 | 820206 | Tarif réduit d’accise sur l’électricité pour les centres de stockage de données numériques exploité par une entreprise | Ordre de grandeur | 18 | 22 | 2 |
@@ -1419,7 +1419,7 @@ Concernant le plan d’épargne actions, les actions détenues par les ménages 
 <!-- tableau id=p050-t144 pages=50 -->
 Tableau n° 4 : Mesures visant à soutenir le développement des fonds propres des entreprises et les jeunes entreprises ( M€)
 
-| N° | Libellé | Fiabilité › du chiffrage | Réalisé › 2020 | Chiffrag e › 2021 | Chiffrag e › 2022 | Chiffrage › 2023 |
+| N° | Libellé | Fiabilité du chiffrage | Réalisé › 2020 | Chiffrag e › 2021 | Chiffrag e › 2022 | Chiffrage › 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Sous objectif 1 : Développement de l’actionnariat des dirigeants et salariés, notamment dans les jeunes entreprises |  |  |  |  |  |  |
 | › 120402 | Abattements des articles 150-0 D ou 150-0 D ter du CGI au gain d’acquisition d’actions gratuites dont l’autorisation d’attribution par l’assemblée générale intervient du 8 août 2015 au 31 décembre 2017 et abattement de 50 % (ou le cas échéant de l’article 150-0 D ter) lorsque cette autorisation d’attribution intervient à compter du 1er janvier 2018. (« AGA ») | Très bonne | 43 | 49 | 79 | 79 |
@@ -1470,7 +1470,7 @@ Les dépenses fiscales en faveur de la transmission d’entreprise visent un obj
 <!-- tableau id=p051-t268 pages=51 -->
 Tableau n° 5 : Mesures favorisant la transmission d’entreprises ( M€)
 
-| N° | Libellé | Fiabilité › du chiffrage | Réalisé › 2020 | Chiffrage › 2021 | Chiffrage › 2022 | Chiffrage › 2023 |
+| N° | Libellé | Fiabilité du chiffrage | Réalisé › 2020 | Chiffrage › 2021 | Chiffrage › 2022 | Chiffrage › 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 110229 | Réduction d’impôt au titre des intérêts d’emprunts souscrits par une personne physique en vue de financer la reprise d’une entreprise exploitée sous forme de société soumise à l’impôt sur les sociétés | Très bonne | Epsilon | Epsilon | Epsilon |  |
 | 150515[ 1] | Abattement fixe applicable aux cessions de titres ou droits | Bonne | 64 | 59 | 73 | n.c. |
@@ -1511,7 +1511,7 @@ Les allègements fiscaux en faveur des impatriés visent à attirer les cadres e
 <!-- tableau id=p052-t202 pages=52 -->
 Tableau n° 5 : Régime fiscal en faveur des impatriès ( M€)
 
-| N° | Libellé | Fiabilité › du chiffrage | Réalisé › 2020 | Chiffrage › 2021 | Chiffrage › 2022 | Chiffrage › 2023 |
+| N° | Libellé | Fiabilité du chiffrage | Réalisé › 2020 | Chiffrage › 2021 | Chiffrage › 2022 | Chiffrage › 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 440103 | Limitation de l’imposition à l’IFI à raison des seuls biens situés en France des personnes qui n’ont pas été fiscalement domiciliées en France au cours des cinq années civiles précédant celle au cours de laquelle elles ont élu domicile en France (impatriés) | Ordre de grandeur | 8 | 8 | 8 | 8 |
 | 120131 | Exonération temporaire des suppléments de rémunération versés aux salariés et mandataires sociaux au titre de l’exercice d’une activité professionnelle en France (primes d’impatriation), de la fraction de leur rémunération correspondant à l’activité exercée à l’étranger et de la rémunération des salariés et dirigeants de la Chambre de commerce internationale (impatriés) | Très bonne | 229 | 208 | 188 | n.c. |
@@ -1545,7 +1545,7 @@ Source  : Tome II Voies et moyens PLF 2023
 <!-- tableau id=p052-t653 pages=52-53 -->
 Tableau n° 7 : Mesures poursuivant un objectif isolé (18 mesures)
 
-| N° | Libellé | Fiabilité › du chiffrage | Réalisé › 2020 | Chiffrage › 2021 | Chiffrage › 2022 | Chiffrage › 2023 |
+| N° | Libellé | Fiabilité du chiffrage | Réalisé › 2020 | Chiffrage › 2021 | Chiffrage › 2022 | Chiffrage › 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Politique publique : Aide à l’investissement des PME dans les installations de gestion du gazole |  |  |  |  |  |  |
 | 230106 | Déduction exceptionnelle en faveur de l’investissement des PME de commerce de détail de gazole non routier dans des installations de stockage, matériels de manutention et de distribution de gazole | Très bonne | 0 | Epsilon | Epsilon | Epsilon |
@@ -5323,7 +5323,7 @@ Outre les agents de corps directionnel (attachés économiques ; décret n° 9
 - les volontaires internationaux en administration (VIA) et les agents de droit local (ADL), affectés dans les réseaux régional et international de la DG Trésor, y compris pour ceux de l’EPIC Business France.
 
 <!-- tableau id=p148-t462 pages=148 -->
-| Effectifs inclus dans le plafond › d’emploi › Intégralement gérés | Effectifs inclus dans le plafond › d’emploi › Partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | Effectifs hors plafond d’emplois › Intégralement gérés (CLD, disponibilité, etc.) | Effectifs hors plafond d’emplois › Partiellement gérés (agents en détachement sortant et en MAD entrante) |  |
+| Effectifs inclus dans le plafond d’emploi › Intégralement gérés | Effectifs inclus dans le plafond d’emploi › Partiellement gérés (agents en détachement entrant, en MAD sortante et PNA) | Effectifs hors plafond d’emplois › Intégralement gérés (CLD, disponibilité, etc.) | Effectifs hors plafond d’emplois › Partiellement gérés (agents en détachement sortant et en MAD entrante) |  |
 | --- | --- | --- | --- | --- |
 | 360 | 159 | 6 | 106 | 631 |
 | 57,05 % | 25,20 % | 0,95 % | 16,80 % | 100 % |

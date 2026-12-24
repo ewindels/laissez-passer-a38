@@ -2809,7 +2809,7 @@ RECOUVREMENT SELON L’ANNÉE DE MISE EN RECOUVREMENT DES RAPPELS DE TAXES SUR L
 <!-- tableau id=p079-t230 pages=79 unite="(Montants en M€)" -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2017 à 2020.
 
-| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › 2020 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › 2020 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2017 | 2 317 | 180 | 2 137 | a) 546 | a) 214 | a) 48 | a) 44 | a) 852 | 39,9 | 999 |
@@ -2827,7 +2827,7 @@ RECOUVREMENT DES RAPPELS D’IS ET DE TS FAISANT SUITE À DES VÉRIFICATIONS (DR
 <!-- tableau id=p079-t514 pages=79 unite="(Montants en M€)" -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2017 à 2020.
 
-| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) (*) | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › 2020 | Apurement a) encaissements b) admissions en non-valeurs › Total (*) | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) (*) |
+| Année de mise en recouvre-ment | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) (*) | Apurement a) encaissements b) admissions en non-valeurs › 2017 | Apurement a) encaissements b) admissions en non-valeurs › 2018 | Apurement a) encaissements b) admissions en non-valeurs › 2019 | Apurement a) encaissements b) admissions en non-valeurs › 2020 | Apurement a) encaissements b) admissions en non-valeurs › Total (*) | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2017 | 3 752 | 686 | 3 065 | a) 1661 | a) 159 | a) 80 | a) 23 | a) 1 923 | 62,7 | 1 023 |
@@ -4726,7 +4726,7 @@ Son action est relayée au niveau régional par des cellules régionales avoirs 
 <!-- tableau id=p129-t221 pages=129 -->
 Ci-dessous, l’approche statistique de la cellule nationale des avoirs criminels de la DGGN s’agissant de la délinquance en matière de travail illégal au niveau national.
 
-| Travail illégal › en France › métropolitaine | Total |  | 2018 | 2018 | 2018 |  |  | Total Index | Total Index | 2019 |  |  |  | Total Index › 93, | Total Index › 94, 95 |  | 2020 |  |  |  |
+| Travail illégal en France métropolitaine | Total |  | 2018 | 2018 | 2018 |  |  | Total Index | Total Index | 2019 |  |  |  | Total Index › 93, | Total Index › 94, 95 |  | 2020 |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Index | Index 93 |  |  | Index 94 | Index | 95 | 93, 94, 95 |  | Index 93 | Index 94 | Index |  | 95 |  | Index 93 |  | Index 94 |  | Index |
 |  | 93, 94, 95 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 95 |

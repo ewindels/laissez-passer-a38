@@ -314,7 +314,7 @@ augmenter de manière significative, la nomenclature comptable devrait être ada
 <!-- tableau id=p015-t192 pages=15 -->
 Tableau n° 2 : Consommations de crédits prévues pour 2014 et 2015 dans la LFI 2015 - programme 200 (CP, Md€)
 
-|  | Intitulé | Prévision révisée › pour 2014 (PLF › 2015) | Prévision pour 2015 (LFI 2015) |
+|  | Intitulé | Prévision révisée pour 2014 (PLF › 2015) | Prévision pour 2015 (LFI 2015) |
 | --- | --- | --- | --- |
 | Action 11 - mécanique de l'impôt |  |  |  |
 | › 11-01 | Remboursements d’excédents d’IS | 13,97 | 14,73 |

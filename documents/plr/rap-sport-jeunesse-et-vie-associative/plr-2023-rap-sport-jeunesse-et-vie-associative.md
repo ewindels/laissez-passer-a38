@@ -985,7 +985,7 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 <!-- tableau id=p032-t693 pages=32 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 07/2023 |  | 10 000 |  | 10 000 |  |  |  |  |
 | 12/2023 |  | 5 000 |  | 5 000 |  |  |  |  |
@@ -1011,7 +1011,7 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 <!-- tableau id=p033-t264 pages=33 -->
 DÉCRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/06/2023 |  |  |  |  |  | 170 431 |  | 170 431 |
 | 20/11/2023 |  |  |  |  |  | 809 495 |  | 809 495 |
@@ -1187,7 +1187,7 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 <!-- /tableau -->
 
 <!-- tableau id=p038-t621 pages=38 unite="(en ETPT)" -->
-| Catégorie d'emplois | Mesures › de périmètre › en LFI › (6) | Mesures › de transfert › en LFI › (7) | Corrections › techniques › (8) | Impact des › schémas d'emplois › pour 2023 › (5-4)-(2-1)-(6+7+8) | dont extension en › année pleine du › schéma d'emplois › 2022 sur 2023 | dont impact du › schéma d'emplois › 2023 sur 2023 |
+| Catégorie d'emplois | Mesures › de périmètre en LFI (6) | Mesures › de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2023 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois › 2022 sur 2023 | dont impact du schéma d'emplois › 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1390 – Personnels de la jeunesse et des sports | 0,00 | 0,00 | \+0,57 | -4,16 | \+10,67 | -14,83 |
 | Total | 0,00 | 0,00 | \+0,57 | -4,16 | \+10,67 | -14,83 |
@@ -1373,7 +1373,7 @@ Génération 2019 - 2022
 Pour la Nouvelle-Calédonie : il s’agit d’un Contrat de Développement (CDEV). A noter que la Polynésie Française, qui ne se trouve pas dans le tableau ci-dessus, n’a pas fait l’objet d’un CCT, mais a signé le 14 avril 2021 un Contrat de Développement et Transformation (CDT) de 750 000 € sur la période 2021-2023.
 
 <!-- tableau id=p042-t711 pages=42 -->
-| Action / Opérateur › Territoire | Rappel › du montant | Prévision 2023 › Autorisations › d’engagement | Prévision 2023 › Crédits › de paiement | Consommation 2023 › Autorisations › d’engagement | Consommation 2023 › Crédits › de paiement | Consommation cumulée (2021-2023) › Autorisations › d’engagement | Consommation cumulée (2021-2023) › Crédits › de paiement |
+| Action / Opérateur › Territoire | Rappel du montant | Prévision 2023 › Autorisations d’engagement | Prévision 2023 › Crédits de paiement | Consommation 2023 › Autorisations d’engagement | Consommation 2023 › Crédits de paiement | Consommation cumulée (2021-2023) › Autorisations d’engagement | Consommation cumulée (2021-2023) › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | contractualisé |  |  |  |  |  |  |
 | Polynésie Française | 750 000 |  |  | 492 400 | 221 145 | 900 086 | 371 553 |
@@ -1885,7 +1885,7 @@ Ces dépenses, au niveau déconcentré, ont permis de subventionner des organism
 <!-- tableau id=p056-t199 pages=56 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 60 000 000 | 60 000 000 | 97 175 000 | 97 175 000 | 74 150 000 | 74 150 000 |
 | › Transferts | 60 000 000 | 60 000 000 | 97 175 000 | 97 175 000 | 74 150 000 | 74 150 000 |
@@ -1946,7 +1946,7 @@ Les dotations allouées aux opérateurs relevant du programme 219 sont détaill�
 <!-- tableau id=p057-t323 pages=57 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANS - Agence nationale du sport | 0 | 66 | 4 | 4 | 0 | 0 |
 | + | 0 | 70 | 0 | 0 | 0 | 0 |
@@ -2028,7 +2028,7 @@ Au niveau de la gouvernance territoriale, en 2023, l’ensemble des conférences
 <!-- tableau id=p059-t612 pages=59 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P362 – Écologie | 50 000 | 37 750 |  |  |  | 18 223 |
 | › Transferts | 50 000 | 37 750 |  |  |  | 18 223 |
@@ -2273,7 +2273,7 @@ En ce qui concerne l’ENSM, l’activité de la formation professionnelle est l
 <!-- tableau id=p065-t165 pages=65 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P205 – Affaires maritimes, pêche et aquaculture | 144 |  |  |  | 290 | 188 |
 | › Subventions pour charges de service public | 144 |  |  |  |  | 101 |
@@ -2493,7 +2493,7 @@ L’établissement a poursuivi son travail d’accompagnement des 600 sportifs d
 <!-- tableau id=p069-t476 pages=69 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  |  |  |  |  | 6 |
 | › Transferts |  |  |  |  |  | 6 |
@@ -2744,7 +2744,7 @@ Le MNS collabore ainsi avec le comité d’organisation des Jeux olympiques et p
 <!-- tableau id=p074-t409 pages=74 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P175 – Patrimoines | 15 | 15 |  |  |  |  |
 | › Dotations en fonds propres | 15 | 15 |  |  |  |  |
@@ -3442,7 +3442,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p092-t374 pages=92 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2023 |  | 5 000 |  | 5 000 |  |  |  |  |
 | 03/2023 |  | 13 859 261 |  | 13 859 261 |  |  |  |  |
@@ -3671,7 +3671,7 @@ EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 <!-- /tableau -->
 
 <!-- tableau id=p098-t710 pages=98 unite="(en ETPT)" -->
-| Catégorie d'emplois | Mesures › de périmètre › en LFI › (6) | Mesures › de transfert › en LFI › (7) | Corrections › techniques › (8) | Impact des › schémas d'emplois › pour 2023 › (5-4)-(2-1)-(6+7+8) | dont extension en › année pleine du › schéma d'emplois › 2022 sur 2023 | dont impact du › schéma d'emplois › 2023 sur 2023 |
+| Catégorie d'emplois | Mesures › de périmètre en LFI (6) | Mesures › de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2023 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois › 2022 sur 2023 | dont impact du schéma d'emplois › 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1114 – Personnels de la jeunesse et des sports | 0,00 | 0,00 | 0,00 | -3,79 | -335,75 | \+331,96 |
 | Total | 0,00 | 0,00 | 0,00 | -3,79 | -335,75 | \+331,96 |
@@ -3718,7 +3718,7 @@ La durée moyenne des contrats a été de 23 jours.
 <!-- tableau id=p099-t680 pages=99 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2023 | dont extension › en année pleine › du schéma › d'emplois › 2022 sur 2023 | dont impact › du schéma › d'emplois › 2023 sur 2023 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension en année pleine du schéma d'emplois › 2022 sur 2023 | dont impact du schéma d'emplois › 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services régionaux | 754,00 | 331,96 | 0,00 | 0,00 | 0,00 | -3,79 | -335,75 | \+331,96 |
 | Total | 754,00 | 331,96 | 0,00 | 0,00 | 0,00 | -3,79 | -335,75 | \+331,96 |
@@ -4231,7 +4231,7 @@ Inversement, sur le T2, la mobilisation du reliquat de 5,6 M€ détenu par l’
 <!-- tableau id=p116-t199 pages=116 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) |  |  |  |  | 1 000 000 | 1 000 000 |
 | › Transferts |  |  |  |  | 1 000 000 | 1 000 000 |
@@ -4276,7 +4276,7 @@ Cet écart par rapport aux crédits ouverts en LFI 2023 s’explique essentielle
 <!-- tableau id=p117-t180 pages=117 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASC - Agence du service civique | 0 | 68 | 47 | 0 | 3 | 0 |
 | + | 0 | 69 | 48 | 0 | 4 | 0 |
@@ -4334,7 +4334,7 @@ S’agissant des recrutements de volontaires, le nombre de jeunes en service civ
 <!-- tableau id=p118-t569 pages=118 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P209 – Solidarité à l'égard des pays en développement |  |  |  |  | 500 | 500 |
 | › Transferts |  |  |  |  | 500 | 500 |
@@ -4881,7 +4881,7 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 <!-- tableau id=p134-t373 pages=134 -->
 DÉCRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 27/06/2023 |  | 2 500 000 |  | 2 500 000 |  |  |  |  |
 | 20/11/2023 |  | 2 500 000 |  | 2 500 000 |  |  |  |  |
@@ -4921,7 +4921,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p135-t254 pages=135 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI |  | 81 300 000 | 81 300 000 |  | 269 800 000 | 269 800 000 |
 | + | Consommation |  | 87 300 000 | 87 300 000 |  | 275 800 000 | 275 800 000 |
@@ -5199,7 +5199,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- tableau id=p142-t603 pages=142 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | SOLIDEO - Société de livraison des équipements olympiques et paralympiques | 0 | 128 | 15 | 0 | 0 | 0 |
 | + | 0 | 139 | 0 | 0 | 0 | 0 |
@@ -5273,7 +5273,7 @@ L’année 2023 a constitué un pic dans l’activité de l’établissement et 
 <!-- tableau id=p145-t150 pages=145 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P176 – Police nationale |  |  |  |  | 2 040 | 840 |
 | › Subventions pour charges de service public |  |  |  |  | 2 040 | 840 |

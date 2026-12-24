@@ -371,7 +371,7 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 <!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | Prévision LFI 2006 | 32 873 617 | 9 995 116 | 17 386 422 | 11 293 537 | 71 548 692 | 71 748 692 |
 | + |  | Consommation 2006 | 31 591 517 | 10 032 519 | 37 310 271 | 11 871 250 |  | 90 805 557 |
@@ -407,7 +407,7 @@ Consacré au soutien du Premier ministre dans l’exercice de sa fonction de dir
 <!-- tableau id=p017-t254 pages=17 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | Prévision LFI 2006 | 32 873 617 | 9 995 116 | 21 262 422 | 11 293 537 | 75 424 692 | 75 624 692 |
 | + |  | Consommation 2006 | 31 591 517 | 8 011 785 | 22 148 310 | 11 887 500 |  | 73 639 112 |
@@ -615,7 +615,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 59 387 622 | 57 704 012 | 99 775 859 | 58 833 157 | 100 575 495 |
 | 02 | Coordination de la sécurité et de la défense | 101 573 415 | 104 437 254 | 104 437 254 | 95 785 706 | 95 785 706 |
@@ -981,7 +981,7 @@ La fongibilité entre actions a été mise en œuvre ponctuellement en fin de ge
 -le transfert des crédits ouverts précédemment sur le programme « coordination du travail gouvernemental » au titre des dépenses de personnel (2 570 000 €) et de fonctionnement (315 000 €) de la commission d’indemnisation des victimes de spoliations, vers le programme 158 « indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ». L’exécution de ces dépenses est retracée dans le rapport annuel de performances pour 2007 de ce dernier programme ; - l’ouverture de crédits au titre de la réserve parlementaire (2 103 500 €) destinés aux fondations et associations œuvrant en faveur des droits de l’Homme ou du développement de la citoyenneté, agissant dans le domaine des relations internationales (IFRI), de la recherche stratégique (IRIS) ou de la recherche économique et sociale (IRES) subventionnées par le Premier ministre (1 963 500 €), ainsi qu’à l’abondement des crédits du Médiateur de la République. Ces crédits ont été mis à disposition de leurs bénéficiaires sans application de la réserve de précaution. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p034-t467 pages=34 -->
-| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 › (après transferts) | Dépenses › Réalisation › 2007 |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation › 2006 | Emplois exprimés en ETPT › LFI › 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation › 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A + | 202 | 238 |  | 195 | -43 | 23 785 611 |
 | Catégorie A | 475 | 408 |  | 419 | \+11 | 28 624 509 |
@@ -1083,7 +1083,7 @@ Le solde des entrées-sorties (38) s’explique par de nombreux accueils en dét
 
 480 entrées sont intervenues en 2007, dont 126 recrutements de titulaires et 354 de non titulaires. Ces entrées ont eu lieu à la date moyenne du 13/07/2007.
 
-| le recrutement de 160 › estivale. › Réalisé en ETPE | contractuels occasionnels employés un mois en moyenne, essentiellement pendant la période › Sorties | contractuels occasionnels employés un mois en moyenne, essentiellement pendant la période › Entrées |
+| le recrutement de 160 estivale. › Réalisé en ETPE | contractuels occasionnels employés un mois en moyenne, essentiellement pendant la période › Sorties | contractuels occasionnels employés un mois en moyenne, essentiellement pendant la période › Entrées |
 | --- | --- | --- |
 | A+ | 29 | 24 |
 | A | 38 | 32 |
@@ -1913,7 +1913,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p060-t538 pages=60 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | IHEDN - Institut des hautes études de Défense nationale |  | 70 |  |  |  | 77 |  |  |  | 75 |  |  |
@@ -2140,7 +2140,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p064-t548 pages=64 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Coordination du travail gouvernemental | 57 704 012 | \+42 071 847 | 99 775 859 | \+9 879 928 | -6 474 927 |
 | Coordination de la sécurité et de la défense | 104 437 254 |  | 104 437 254 | -15 091 655 | \+4 432 875 |
@@ -2191,7 +2191,7 @@ L’exercice 2007 laisse apparaître une sous-consommation de l’ordre de 30 M�
 - Enfin, l’action 09 « conseil supérieur de l’audiovisuel » présente un écart imputable à des annulations de crédit pour un montant de - 2,8 M€. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p066-t231 pages=66 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Coordination du travail gouvernemental | 99 775 859 |  | 99 775 859 | \+9 879 928 | -6 294 927 |
 | Coordination de la sécurité et de la défense | 104 437 254 |  | 104 437 254 | -15 091 655 | \+4 432 875 |
@@ -2405,7 +2405,7 @@ En 2007, sur la base du volet social des accords du 25 janvier 2006, diverses di
 <!-- tableau id=p075-t255 pages=75 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | Prévision LFI 2006 | 67 181 041 |  | 2 655 031 | 69 836 072 | 69 836 072 |
 | + |  | Consommation 2006 | 66 845 265 |  | 2 178 207 |  | 69 023 472 |
@@ -2420,7 +2420,7 @@ En 2007, sur la base du volet social des accords du 25 janvier 2006, diverses di
 <!-- tableau id=p075-t418 pages=75 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | Prévision LFI 2006 | 67 181 041 |  | 2 655 031 | 69 836 072 | 69 836 072 |
 | + |  | Consommation 2006 | 65 857 369 |  | 2 178 207 |  | 68 035 576 |
@@ -2590,7 +2590,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p080-t236 pages=80 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 73 118 246 | 72 305 568 | 75 519 701 | 72 883 682 | 75 998 606 |
 | 02 | Action sociale interministérielle | 125 497 387 | 107 039 492 | 108 711 886 | 133 907 569 | 135 528 342 |
@@ -3213,7 +3213,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p098-t538 pages=98 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | ENA - Ecole nationale d’administration | 0 | 581 |  |  | 0 | 610 |  |  |  | 622 |  |  |
@@ -3496,7 +3496,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p106-t259 pages=106 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Formation des fonctionnaires | 72 305 568 | 0 | 72 305 568 | \+1 267 328 | \+4 269 992 |
 | Action sociale interministérielle | 107 039 492 | 0 | 107 039 492 | \+6 073 977 | \+50 838 849 |
@@ -3508,7 +3508,7 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 L’écart positif provient notamment de dépenses supplémentaires effectuées, d’une part, dans le domaine de la formation – qui ont été permises par un ajustement des dotations aux IRA et à l’ENA intervenu en cours d’année et par un transfert de crédits destinés à financer au titre de 2007 l’allocation pour la diversité dans la fonction publique – et, d’autre part, dans le domaine de l’action sociale interministérielle (réservation de logements sociaux et réservations de berceaux dans les crèches) financées par virements et transferts de crédits. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p106-t508 pages=106 -->
-| Intitulé de l’action |  | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action |  | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2007 | Écart › à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Formation des fonctionnaires |  | 72 305 568 | \+3 214 133 | 75 519 701 | \+1 457 056 | \+4 650 621 |
 | Action sociale interministérielle |  | 107 039 492 | \+1 672 394 | 108 711 886 | \+6 362 321 | \+51 042 701 |

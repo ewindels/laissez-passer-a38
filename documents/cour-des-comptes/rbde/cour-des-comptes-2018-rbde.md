@@ -2428,7 +2428,7 @@ En 2018, les dépenses nettes du budget général (325,2 Md€) ont été exécu
 <!-- tableau id=p109-t455 pages=109 -->
 Tableau n° 25 : dépenses nettes du budget général
 
-| En Md€ | En Md€ | Exéc. 2017 | Exéc. 2017 |  | 2017 › format › 2018 | Exéc. 2018 | Exéc. 2018 | Md€ | 2017-2018 | 2017-2018 › % | 2017-2018 › % |
+| En Md€ | En Md€ | Exéc. 2017 | Exéc. 2017 |  | 2017 format › 2018 | Exéc. 2018 | Exéc. 2018 | Md€ | 2017-2018 | 2017-2018 › % | 2017-2018 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 1 : Pouvoirs publics |  | 1,0 |  | 1,0 |  | 1,0 |  | 0,0 |  | 0,0% |  |
 | Titre 2 : Personnel |  | 127,6 |  | 127,6 |  | 129,6 |  | 2,0 |  | 1,6% |  |

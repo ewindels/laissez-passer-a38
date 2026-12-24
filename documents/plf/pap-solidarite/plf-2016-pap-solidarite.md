@@ -350,7 +350,7 @@ Il en découle les variations suivantes entre crédits directs et crédits compl
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p020-t179 pages=20-21 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P304 – Inclusion sociale et protection des personnes | 5 129 864 |  | \+62 311 | 5 192 175 | \+1,2 % |
 | › P304_11 – Prime d'activité et autres dispositifs (libellé modifié) | 4 376 000 |  | \+1 193 | 4 377 193 | \+0 % |
@@ -2513,7 +2513,7 @@ L’allocation supplémentaire d’invalidité vise à compléter les ressources
 <!-- tableau id=p088-t463 pages=88 -->
 Le tableau ci-dessous détaille l’évolution du nombre de bénéficiaires et du montant moyen mensuel de l’allocation (hors compléments) :
 
-| Déterminants de dépenses | 2008 › (constaté) | 2009 › (constaté) | 2010 › (constaté) | 2011 › (constaté) | 2012 › (constaté) | 2013 › (constaté) | 2014 › (constaté) | 2015 › (prévision) |
+| Déterminants de dépenses | 2008 (constaté) | 2009 (constaté) | 2010 (constaté) | 2011 (constaté) | 2012 (constaté) | 2013 (constaté) | 2014 (constaté) | 2015 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires au |  |  |  |  |  | 1 023 300 | 1 041 775 | 1 064 600 |
 | 31/12 | 848 806 | 883 330 | 915 000 | 956 589 | 996 957 |  |  |  |

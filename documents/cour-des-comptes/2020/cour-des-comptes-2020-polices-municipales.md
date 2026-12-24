@@ -547,7 +547,7 @@ L’ESSOR DES POLICES MUNICIPALES
 <!-- tableau id=p033-t210 pages=33 -->
 Tableau n° 1 : taux d’effort et effectifs des 15 communes comptant le plus de policiers municipaux (2018)
 
-| Position |  | Commune › (département) | Effectif | Nombre › de policiers/1 000 habitants |
+| Position |  | Commune (département) | Effectif | Nombre de policiers/1 000 habitants |
 | --- | --- | --- | --- | --- |
 | 1 | Cannes (06) |  | 191 | 2,58 |
 | 2 | Perpignan (66) |  | 147 | 1,19 |
@@ -3521,7 +3521,7 @@ Nombre de caméras sur Argenteuil : 180
 <!-- tableau id=p192-t200 pages=192 -->
 Synthèse du coût annuel du CSU :
 
-| Étiquettes de ligne | Somme de coût annuel › pour Argenteuil |
+| Étiquettes de ligne | Somme de coût annuel pour Argenteuil |
 | --- | --- |
 | Aménagement de l'espace | 156 789 € |
 | › Génie-civil pour réseau fibre + 200V | 102 164 € |

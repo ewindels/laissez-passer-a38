@@ -403,7 +403,7 @@ Enfin, les programmes 166, 107 et 182 bénéficient du versement de crédits ext
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p016-t320 pages=16 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P166 – Justice judiciaire | 3 092 931 | 0 | \+81 714 | 3 174 645 | \+2,6 % |
 | › P166_01 – Traitement et jugement des contentieux civils | 946 667 | \+449 403 | \+35 052 | 1 431 122 | \+51,2 % |
@@ -7782,7 +7782,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- entete-page: 210 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p210-t114 pages=210 -->
-| Ratios effectifs gestionnaires / effectifs gérés › (ETP ou effectifs physiques) | Ratios effectifs gestionnaires / effectifs gérés › (ETP ou effectifs physiques) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) › 1909 |
+| Ratios effectifs gestionnaires / effectifs gérés (ETP ou effectifs physiques) | Ratios effectifs gestionnaires / effectifs gérés (ETP ou effectifs physiques) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) › 1909 |
 | --- | --- | --- |
 | Effectifs gérants | 43,90 | 2,30 % |
 | administrant et gérant | 25,27 | 1,32 % |

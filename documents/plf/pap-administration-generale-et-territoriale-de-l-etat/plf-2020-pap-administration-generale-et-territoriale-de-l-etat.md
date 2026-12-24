@@ -2059,7 +2059,7 @@ Les crédits de titre 3 de l’action 05 s’élèvent à 211,38 M€ en AE et 2
 <!-- tableau id=p057-t314 pages=57 -->
 Le tableau ci-dessous détaille l’évolution de l’action 05 par nature de dépenses :
 
-| LFI 2019 › AE | LFI 2019 › CP | PLF 2020 › AE | PLF 2020 › CP | Variation en CP › (Valeur) |
+| LFI 2019 › AE | LFI 2019 › CP | PLF 2020 › AE | PLF 2020 › CP | Variation en CP (Valeur) |
 | --- | --- | --- | --- | --- |
 | 15 319 926 | 15 327 017 | 16 073 407 | 16 052 936 | 725 919 |
 | 25 354 308 | 25 361 720 | 26 615 889 | 26 745 827 | 1 384 107 |
@@ -2154,7 +2154,7 @@ L'enveloppe consacrée aux dépenses informatiques sera mobilisée pour financer
 <!-- tableau id=p058-t358 pages=58 -->
 Les crédits d’investissement concernent principalement le renouvellement du parc automobile et des équipements téléphoniques et informatiques. Elles représentent 23,54 M€, soit 10,1 % de l'action 05.
 
-| LFI 2019 › AE | LFI 2019 › CP | PLF 2020 › AE | PLF 2020 › CP | Variation en CP › (Valeur) |
+| LFI 2019 › AE | LFI 2019 › CP | PLF 2020 › AE | PLF 2020 › CP | Variation en CP (Valeur) |
 | --- | --- | --- | --- | --- |
 | 7 655 306 | 7 655 306 | 7 841 257 | 7 847 511 | 185 951 |
 | 2 651 827 | 2 651 827 | 1 534 412 | 1 509 601 | -1 117 414 |
@@ -2274,7 +2274,7 @@ Les crédits de titre 3 de l’action 6 s’élèvent 389,33 M€ en AE et 258,7
 <!-- tableau id=p060-t399 pages=60 -->
 Le tableau ci-dessous détaille l’évolution de l’action 6 par nature de dépenses :
 
-| LFI 2019 › AE | LFI 2019 › CP | PLF 2020 › AE | PLF 2020 › CP | Variation en CP › (Valeur) |
+| LFI 2019 › AE | LFI 2019 › CP | PLF 2020 › AE | PLF 2020 › CP | Variation en CP (Valeur) |
 | --- | --- | --- | --- | --- |
 | 117 457 134 | 88 397 252 | 222 768 853 | 95 256 245 | 6 858 993 |
 | 494 165 | 494 165 | 1 219 203 | 1 219 424 | 725 259 |
@@ -2361,7 +2361,7 @@ Les crédits de titre 5 de l’action 6 s’élèvent 48,31 M€ en AE et 48,06 
 <!-- tableau id=p061-t472 pages=61 -->
 Le tableau ci-dessous détaille l’évolution de l’action 6 par nature de dépenses :
 
-| LFI 2019 › AE | LFI 2019 › CP | PLF 2020 › AE | PLF 2020 › CP | Variation en CP › (Valeur) |
+| LFI 2019 › AE | LFI 2019 › CP | PLF 2020 › AE | PLF 2020 › CP | Variation en CP (Valeur) |
 | --- | --- | --- | --- | --- |
 | 10 622 628 | 3 200 947 | 6 122 319 | 11 361 601 | 8 160 654 |
 | 12 275 935 | 15 018 522 | 10 679 499 | 7 607 130 | -7 411 392 |

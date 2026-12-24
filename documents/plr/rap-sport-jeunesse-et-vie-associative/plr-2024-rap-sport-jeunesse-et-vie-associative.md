@@ -1081,7 +1081,7 @@ DECRETS D'ANNULATION
 <!-- tableau id=p034-t522 pages=34 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  |  |  |  |  | 6 726 000 |  | 6 726 000 |
 | 28/11/2024 |  |  |  |  |  | 60 000 |  | 60 000 |
@@ -1312,7 +1312,7 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 <!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t127 pages=42 unite="(en ETPT)" -->
-| Catégorie d'emplois | Mesures › de périmètre › en LFI › (6) | Mesures › de transfert › en LFI › (7) | Corrections › techniques › (8) | Impact des › schémas d'emplois › pour 2024 › (5-4)-(2-1)-(6+7+8) | dont extension en › année pleine du › schéma d'emplois › 2023 sur 2024 | dont impact du › schéma d'emplois › 2024 sur 2024 |
+| Catégorie d'emplois | Mesures › de périmètre en LFI (6) | Mesures › de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2024 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois › 2023 sur 2024 | dont impact du schéma d'emplois › 2024 sur 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1390 – Personnels de la jeunesse et des sports | 0,00 | 0,00 | -2,22 | \+10,27 | \+12,83 | -2,56 |
 | Total | 0,00 | 0,00 | -2,22 | \+10,27 | \+12,83 | -2,56 |
@@ -2079,7 +2079,7 @@ Le montant des dépenses d’intervention est supérieur au montant de la LFI (1
 <!-- tableau id=p061-t199 pages=61 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 74 150 000 | 74 150 000 | 83 213 000 | 83 213 000 | 76 618 250 | 76 618 250 |
 | › Transferts | 74 150 000 | 74 150 000 | 83 213 000 | 83 213 000 | 76 618 250 | 76 618 250 |
@@ -2133,7 +2133,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024
 <!-- tableau id=p062-t180 pages=62 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANS - Agence nationale du sport | 0 | 69 | 8 | 7 | 0 | 0 |
 | + | 0 | 71 | 0 | 0 | 0 | 0 |
@@ -2208,7 +2208,7 @@ En 2024, l’agence a continué à participer au développement des pratiques pa
 <!-- tableau id=p063-t531 pages=63 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P362 – Écologie |  | 18 223 |  |  |  | 15 482 |
 | › Transferts |  | 18 223 |  |  |  | 15 482 |
@@ -2435,7 +2435,7 @@ Le Contrat d’objectifs et de performance (COP) actuel de l’ENSM, couvre la p
 <!-- tableau id=p068-t165 pages=68 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P205 – Affaires maritimes, pêche et aquaculture | 290 | 188 |  |  |  | 150 |
 | › Subventions pour charges de service public |  | 101 |  |  |  |  |
@@ -2663,7 +2663,7 @@ L’établissement a poursuivi son travail d’accompagnement de 785 sportifs de
 <!-- tableau id=p073-t165 pages=73 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 6 |  |  |  | 3 |
 | › Transferts |  | 6 |  |  |  | 3 |
@@ -2902,7 +2902,7 @@ L’année 2024 marque une activité soutenue du Musée national du sport (MNS),
 <!-- tableau id=p077-t620 pages=77 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P224 – Soutien aux politiques du ministère de la culture | 6 | 6 |  |  |  |  |
 | › Transferts | 6 | 6 |  |  |  |  |
@@ -3579,7 +3579,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p097-t175 pages=97 -->
 ARRETES DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2024 |  | 1 559 944 |  | 1 559 944 |  |  |  |  |
 | 02/2024 |  | 2 366 531 |  | 2 366 531 |  |  |  |  |
@@ -3648,7 +3648,7 @@ DECRETS DE TRANSFERT
 <!-- tableau id=p098-t264 pages=98 -->
 DECRETS DE VIREMENT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 26/06/2024 |  |  |  |  |  | 1 127 000 |  | 1 127 000 |
 | 22/11/2024 |  |  |  |  |  | 1 246 000 |  | 1 246 000 |
@@ -3879,7 +3879,7 @@ EMPLOIS REMUNERES PAR LE PROGRAMME
 <!-- /tableau -->
 
 <!-- tableau id=p104-t398 pages=104 unite="(en ETPT)" -->
-| Catégorie d'emplois | Mesures › de périmètre › en LFI › (6) | Mesures › de transfert › en LFI › (7) | Corrections › techniques › (8) | Impact des › schémas d'emplois › pour 2024 › (5-4)-(2-1)-(6+7+8) | dont extension en › année pleine du › schéma d'emplois › 2023 sur 2024 | dont impact du › schéma d'emplois › 2024 sur 2024 |
+| Catégorie d'emplois | Mesures › de périmètre en LFI (6) | Mesures › de transfert en LFI (7) | Corrections techniques (8) | Impact des schémas d'emplois pour 2024 (5-4)-(2-1)-(6+7+8) | dont extension en année pleine du schéma d'emplois › 2023 sur 2024 | dont impact du schéma d'emplois › 2024 sur 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1114 – Personnels de la jeunesse et des sports | 0,00 | 0,00 | \+19,25 | -22,15 | -331,96 | \+309,81 |
 | Total | 0,00 | 0,00 | \+19,25 | -22,15 | -331,96 | \+309,81 |
@@ -3934,7 +3934,7 @@ Les CEE ont représenté 314,8 ETPT pour 4 980 contrats établis et les CDD 14,2
 <!-- tableau id=p105-t532 pages=105 unite="(en ETPT)" -->
 REPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2024 | dont extension › en année pleine › du schéma › d'emplois › 2023 sur 2024 | dont impact › du schéma › d'emplois › 2024 sur 2024 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2024 | dont extension en année pleine du schéma d'emplois › 2023 sur 2024 | dont impact du schéma d'emplois › 2024 sur 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services régionaux | 859,00 | 329,06 | 0,00 | 0,00 | \+19,25 | -22,15 | -331,96 | \+309,81 |
 | Total | 859,00 | 329,06 | 0,00 | 0,00 | \+19,25 | -22,15 | -331,96 | \+309,81 |
@@ -4587,7 +4587,7 @@ Sur le T2, le différentiel de 1,2 M€ s’explique par le reliquat de 0,1 M€
 <!-- tableau id=p125-t199 pages=125 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 1 000 000 | 1 000 000 |  |  |  |  |
 | › Transferts | 1 000 000 | 1 000 000 |  |  |  |  |
@@ -4634,7 +4634,7 @@ Cet écart par rapport aux crédits ouverts en LFI 2024 s’explique essentielle
 <!-- tableau id=p126-t180 pages=126 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASC - Agence du service civique | 0 | 68 | 49 | 0 | 4 | 0 |
 | + | 0 | 69 | 53 | 0 | 4 | 0 |
@@ -4692,7 +4692,7 @@ Sur l’ensemble de l’année 2024, la durée moyenne des contrats avant ruptur
 <!-- tableau id=p127-t593 pages=127 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P209 – Solidarité à l'égard des pays en développement | 500 | 500 |  |  |  |  |
 | › Transferts | 500 | 500 |  |  |  |  |
@@ -5593,7 +5593,7 @@ En 2024, 0,09 M€ en AE=CP ont été mobilisés pour compenser le préjudice su
 <!-- tableau id=p152-t199 pages=152 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | SOLIDEO - Société de livraison des équipements olympiques et paralympiques (P350) | 77 163 587 | 260 613 109 | 42 760 000 | 103 500 000 | 15 264 816 | 62 879 755 |
 | › Subventions pour charges de service public | 22 000 000 | 22 000 000 | 18 500 000 | 18 500 000 | 13 526 513 | 13 526 513 |
@@ -5616,7 +5616,7 @@ Les transferts, qui constituent l’essentiel des dépenses de la SOLIDEO, corre
 <!-- tableau id=p152-t655 pages=152 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2023 › Prévision 2024 Réalisation 2024 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | SOLIDEO - Société de livraison des équipements olympiques et paralympiques | 0 | 138 | 17 | 0 | 0 | 0 |
 | + | 0 | 114 | 0 | 0 | 0 | 0 |
@@ -5702,7 +5702,7 @@ Le CA de décembre a permis de tirer un bilan très positif de la mise en œuvre
 <!-- tableau id=p155-t165 pages=155 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement | Prévision LFI 2024 › Autorisations › d'engagement | Prévision LFI 2024 › Crédits › de paiement | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement | Prévision LFI 2024 › Autorisations d'engagement | Prévision LFI 2024 › Crédits de paiement | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P176 – Police nationale | 2 040 | 840 |  | 600 |  | 600 |
 | › Subventions pour charges de service public | 2 040 | 840 |  | 600 |  | 600 |

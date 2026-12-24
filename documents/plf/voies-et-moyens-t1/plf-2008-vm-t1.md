@@ -169,7 +169,7 @@ Avant d'être affectée aux organismes de sécurité sociale, la contribution su
 <!-- tableau id=p010-t114 pages=10 unite="(en millions d'euros)" -->
 Evolution des recettes du budget général
 
-| Désignation des recettes | Évaluations › initiales pour 2007 | Évaluations › révisées pour 2007 | Écarts entre les évaluations › proposées pour 2008 › Effet de * l'évolution spontanée | Écarts entre les évaluations › proposées pour 2008 › Autres facteurs de variation | pour 2007 et › proposées pour 2008 › Aménagement des droits | Évaluations › proposées pour 2008 |
+| Désignation des recettes | Évaluations › initiales pour 2007 | Évaluations › révisées pour 2007 | Écarts entre les évaluations proposées pour 2008 › Effet de * l'évolution spontanée | Écarts entre les évaluations proposées pour 2008 › Autres facteurs de variation | pour 2007 et proposées pour 2008 › Aménagement des droits | Évaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Recettes fiscales | 342 193 | 347 421 | 16 283 | -712 | -7 748 | 355 244 |
 | 1. Impôt sur le revenu | 57 057 | 56 764 | 5 134 | -424 | -979 | 60 495 |
@@ -673,7 +673,7 @@ Effet de l'évolution spontanée -260 000
 <!-- tableau id=p032-t122 pages=32 unite="(en milliers d'euros)" -->
 \3. Impôt sur les sociétés et contribution sociale sur les bénéfices des sociétés
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Impôt sur les sociétés et contribution sociale sur les bénéfices des sociétés | 55 400 000 | 63 360 000 | 941 000 | -145 000 -386 000 | 63 770 000 |
 | 1301 | Impôt sur les sociétés | 55 205 000 | 63 010 000 | 841 000 | -145 000 64 000 | 63 770 000 |
@@ -909,7 +909,7 @@ Aménagement des droits -450 000
 <!-- tableau id=p040-t122 pages=40 unite="(en milliers d'euros)" -->
 \4. Autres impôts directs et taxes assimilées
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Autres impôts directs et taxes assimilées | 10 592 000 | 11 225 000 | 885 000 | 0 | -660 000 | 11 450 000 |
 | 1401 | Retenues à la source sur certains bénéfices non commerciaux et de l’impôt sur le revenu | 571 000 | 551 000 | 19 000 |  |  | 570 000 |
@@ -1146,7 +1146,7 @@ Mesures de la loi portant engagement national pour le logement
 <!-- tableau id=p052-t104 pages=52-53 unite="(en milliers d'euros)" -->
 \7. Enregistrement, timbre, autres contributions et taxes indirectes
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Enregistrement, timbre, autres contributions et taxes indirectes | 20 153 207 | 18 786 964 | 953 762 | -99 000 | -2 791 426 | 16 850 300 |
 | 1701 | Mutations à titre onéreux de créances, rentes, prix d’offices | 451 000 | 531 000 | 15 000 |  |  | 546 000 |
@@ -1488,7 +1488,7 @@ Aménagement des droits 10 000
 <!-- tableau id=p060-t100 pages=60-61 unite="(en milliers d'euros)" -->
 Remboursements et dégrèvements
 
-| Groupe › Ligne Ss-ligne | Intitulé | Evaluations › initiales pour 2007 | Evaluations › révisées pour 2007 | Ecarts entre les › et proposées pour 2008 › Effet de l'évolution spontanée | évaluations révisées pour 2007 › et proposées pour 2008 › Autres facteurs de variation | évaluations révisées pour 2007 › et proposées pour 2008 › Aménagements des droits | Evaluations › proposées pour 2008 |
+| Groupe › Ligne Ss-ligne | Intitulé | Evaluations › initiales pour 2007 | Evaluations › révisées pour 2007 | Ecarts entre les et proposées pour 2008 › Effet de l'évolution spontanée | évaluations révisées pour 2007 et proposées pour 2008 › Autres facteurs de variation | évaluations révisées pour 2007 et proposées pour 2008 › Aménagements des droits | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 | Remboursements et dégrèvements d’impôts d’État | 62 372 000 | 65 603 000 | 276 500 | 199 500 | 1 053 000 | 67 132 000 |
 | 01 | Prime pour l’emploi | 3 283 000 | 3 175 000 | -250 000 |  | 175 000 | 3 100 000 |
@@ -1847,7 +1847,7 @@ Mesures de la loi de finances pour 2005
 <!-- tableau id=p070-t100 pages=70 unite="(en milliers d'euros)" -->
 Récapitulation des recettes non fiscales
 
-|  | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
+|  | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Exploitations industrielles et commerciales et établissements publics à caractère financier | 9 899 000 | 9 581 350 | -286 750 | -30 000 | 9 264 600 |
 | 2 | Produits et revenus du domaine de l’État | 659 080 | 706 580 | -23 000 | 426 090 | 1 109 670 |
@@ -1911,7 +1911,7 @@ Après prise en compte des changements de périmètre proposés dans le cadre du
 <!-- tableau id=p074-t136 pages=74 unite="(en milliers d'euros)" -->
 \1. Exploitations industrielles et commerciales et établissements publics à caractère financier
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Exploitations industrielles et commerciales et établissements publics à caractère financier | 9 899 000 | 9 581 350 | -286 750 | -30 000 | 9 264 600 |
 | 2107 | Produits de l’exploitation du service des constructions aéronautiques au titre de ses activités à l’exportation | 0 | 0 | 0 |  | 0 |
@@ -1973,7 +1973,7 @@ Effet de l'évolution spontanée -416 400
 <!-- tableau id=p076-t107 pages=76 unite="(en milliers d'euros)" -->
 \2. Produits et revenus du domaine de l’État
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Produits et revenus du domaine de l’État | 659 080 | 706 580 | -23 000 | 426 090 | 1 109 670 |
 | 2202 | Recettes des transports aériens par moyens militaires | 1 200 | 1 200 | 0 |  | 1 200 |
@@ -2044,7 +2044,7 @@ Cette ligne retrace la part du produit de la vente d’éléments du patrimoine 
 <!-- tableau id=p080-t122 pages=80-81 unite="(en milliers d'euros)" -->
 \3. Taxes, redevances et recettes assimilées
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Taxes, redevances et recettes assimilées | 9 319 870 | 9 628 856 | 160 144 | 116 000 | 9 905 000 |
 | 2301 | Redevances, taxes ou recettes assimilées de protection sanitaire et d’organisation des marchés de viandes | 58 700 | 58 700 | 300 |  | 59 000 |
@@ -2250,7 +2250,7 @@ Effet de l'évolution spontanée 2 000
 <!-- tableau id=p086-t122 pages=86 unite="(en milliers d'euros)" -->
 \4. Intérêts des avances, des prêts et dotations en capital
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- |
 |  | Intérêts des avances, des prêts et dotations en capital | 520 350 | 315 650 | 328 900 | 644 550 |
 | 2401 | Récupération et mobilisation des créances de l’État | 37 300 | 20 000 | 0 | 20 000 |
@@ -2285,7 +2285,7 @@ Effet de l'évolution spontanée 313 000
 <!-- tableau id=p088-t122 pages=88 unite="(en milliers d'euros)" -->
 \5. Retenues et cotisations sociales au profit de l’État
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- |
 |  | Retenues et cotisations sociales au profit de l’État | 595 000 | 554 000 | -1 000 | 553 000 |
 | 2503 | Retenues de logement effectuées sur les émoluments de fonctionnaires et officiers logés dans des immeubles appartenant à l’État ou loués par l’État | 500 | 1 000 | 0 | 1 000 |
@@ -2311,7 +2311,7 @@ Les évolutions des marchés immobiliers (niveaux et volume des transactions) d�
 <!-- tableau id=p090-t122 pages=90 unite="(en milliers d'euros)" -->
 \6. Recettes provenant de l’extérieur
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- |
 |  | Recettes provenant de l’extérieur | 653 000 | 658 000 | 136 000 | 794 000 |
 | 2601 | Produits des chancelleries diplomatiques et consulaires | 95 000 | 85 000 | 0 | 85 000 |
@@ -2353,7 +2353,7 @@ Effet de l'évolution spontanée 20 000
 <!-- tableau id=p092-t122 pages=92 unite="(en milliers d'euros)" -->
 \7. Opérations entre administrations et services publics
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- |
 |  | Opérations entre administrations et services publics | 79 000 | 85 000 | 0 | 85 000 |
 | 2702 | Redevances et remboursements divers dus par les compagnies de chemins de fer d’intérêt local et entreprises similaires | 0 | 0 | 0 | 0 |
@@ -2379,7 +2379,7 @@ Les reversements de fonds sont affectés à des dépenses au profit d'un ordonna
 <!-- tableau id=p094-t114 pages=94 unite="(en milliers d'euros)" -->
 \8. Divers
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2007 et proposées pour 2008 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Divers | 5 230 900 | 5 208 000 | 467 000 | 20 000 | 5 695 000 |
 | 2801 | Recettes en contrepartie des dépenses de reconstruction | 15 000 | 1 000 | 0 |  | 1 000 |
@@ -2468,7 +2468,7 @@ En 2008, les recettes de cette ligne s’établiraient à un montant identique �
 <!-- tableau id=p098-t107 pages=98 unite="(en milliers d'euros)" -->
 \1. Prélèvements sur les recettes de l’État au profit des collectivités territoriales
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 › et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2007 | Evaluations révisées pour 2007 | Ecarts entre les et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2007 et proposées pour 2008 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2008 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Prélèvements sur les recettes de l’État au profit des collectivités territoriales | 49 451 400 | 49 368 188 | 850 174 | 830 047 | 130 000 | 51 178 409 |
 | 3101 | Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement | 39 250 863 | 39 321 798 | 818 489 | -84 213 |  | 40 056 074 |
@@ -2778,7 +2778,7 @@ Effet de l'évolution spontanée 1 562 300
 <!-- tableau id=p110-t121 pages=110-114 unite="(en euros)" -->
 Fonds de concours et recettes assimilées
 
-| Mission / Programme | Autorisations d’engagement › LFI 2007 | Autorisations d’engagement › PLF 2008 | Crédits de › LFI 2007 | paiement › PLF 2008 |
+| Mission / Programme | Autorisations d’engagement › LFI 2007 | Autorisations d’engagement › PLF 2008 | Crédits de LFI 2007 | paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l’État | 14 676 000 | 6 350 000 | 14 676 000 | 6 350 000 |
 | › Action de la France en Europe et dans le monde | 12 346 000 | 5 690 000 | 12 346 000 | 5 690 000 |

@@ -2788,7 +2788,7 @@ Source: Poids économique du sport – Édition 2024, INJEP-MEDES, à partir des
 <!-- tableau id=p093-t594 pages=93 -->
 Évolutions des dépenses en faveur du sport des régions et départements
 
-| Rémunération des salariés (D1) Consommations intermédiaires (P2) Transferts courants (D7) (*) Transferts en capital (D9) (*) Acquisition nette d'actifs non financiers (P5+NP) Autres dépenses (1)(*) | 2017 › ns ns ns ns ns ns | 2018 › ns ns ns ns ns ns | 2019 › ns ns ns ns ns ns | 2020 › ns ns ns ns ns ns | 2021 › ns ns ns ns ns ns | 2022 › ns ns ns ns ns ns |
+| Rémunération des salariés (D1) Consommations intermédiaires (P2) Transferts courants (D7) (*) Transferts en capital (D9) (*) Acquisition nette d'actifs non financiers (P5+NP) Autres dépenses (1)(*) | 2017 ns ns ns ns ns ns | 2018 ns ns ns ns ns ns | 2019 ns ns ns ns ns ns | 2020 ns ns ns ns ns ns | 2021 ns ns ns ns ns ns | 2022 ns ns ns ns ns ns |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total des dépenses (*) | 3,9 | -1,4 | 13,6 | 6,2 | 0,3 | 65,2 |
 <!-- /tableau -->

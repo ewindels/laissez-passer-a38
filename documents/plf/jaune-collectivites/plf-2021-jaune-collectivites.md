@@ -806,7 +806,7 @@ Près des deux tiers des recettes fiscales des collectivités proviennent des im
 <!-- entete-page: 22 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2021 -->
 
 <!-- tableau id=p022-t133 pages=22 -->
-| en Md€ | Produit en 2019 | Evolution 2018-2019 | Part de la revalorisation › forfaitaire des bases dans l'évolution du › produit |
+| en Md€ | Produit en 2019 | Evolution 2018-2019 | Part de la revalorisation forfaitaire des bases dans l'évolution du produit |
 | --- | --- | --- | --- |
 | Bloc communal |  |  |  |
 | › Taxe d'habitation | 23,31 | 2,9% | 68% |
@@ -3373,7 +3373,7 @@ Pour le programme 137 « Égalité entre les femmes et les hommes », 350 000 �
 <!-- tableau id=p113-t176 pages=113 -->
 \8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2021 : 44,0 M€ en AE et 44,9 M€ en CP destinés aux collectivités.
 
-| Objet de la mission › La mission « Agriculture, alimentation, forêt et affaires rurales » a pour finalité l’accompagnement de l'agriculture dans ses évolutions en conciliant cet objectif avec la viabilité économique des exploitations et le cadre communautaire dans lequel ce secteur s’insère, l'équilibre écologique et la vitalité des territoires ruraux, ainsi que le développement économique et qualitatif des filières agricole et agroalimentaire, le développement équilibré et durable des forêts et › l’amélioration de la qualité des productions agricoles et de la santé des consommateurs. | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Programmes | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Montants versés aux collectivités locales en 2019 (CP en M€) | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Montants estimés des subventions en 2021 (CP en M€) | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Part dans le total des crédits du programme prévus pour 2021 |
+| Objet de la mission › La mission « Agriculture, alimentation, forêt et affaires rurales » a pour finalité l’accompagnement de l'agriculture dans ses évolutions en conciliant cet objectif avec la viabilité économique des exploitations et le cadre communautaire dans lequel ce secteur s’insère, l'équilibre écologique et la vitalité des territoires ruraux, ainsi que le développement économique et qualitatif des filières agricole et agroalimentaire, le développement équilibré et durable des forêts et l’amélioration de la qualité des productions agricoles et de la santé des consommateurs. | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Programmes | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Montants versés aux collectivités locales en 2019 (CP en M€) | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Montants estimés des subventions en 2021 (CP en M€) | Récapitulatif des crédits en exécution 2019 › P206 P215 P149 › Part dans le total des crédits du programme prévus pour 2021 |
 | --- | --- | --- | --- | --- |
 |  | P149 | 5,9 | 43,5 | 2,5 % |
 |  | P206 | 1,8 | 0,5 | 0,1 % |

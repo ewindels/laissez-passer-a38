@@ -573,7 +573,7 @@ Source : MESRI-DGRI-Sittar, GECIR novembre 2020 (données provisoires) et Insee,
 <!-- tableau id=p026-t456 pages=26 -->
 Tableau 3 – Distribution des bénéficiaires, des dépenses déclarées et du CIR au titre des dépenses de recherche, par taille d’entreprise (2009-2018, en pourcentage)
 
-| Effectif | 2009* › Part des › bénéficiaires | 2009* › Dépenses › déclarées | 2009* › Montant › du CIR | 2018 › Part des › bénéficiaires | 2018 › Dépenses › déclarées | 2018 › Montant › du CIR |
+| Effectif | 2009* › Part des bénéficiaires | 2009* › Dépenses déclarées | 2009* › Montant du CIR | 2018 › Part des bénéficiaires | 2018 › Dépenses déclarées | 2018 › Montant du CIR |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 à 249 | 85,9 | 24,5 | 29,8 | 90 | 32 | 34 |
 | 250 à 4 999 | 9,8 | 35,9 | 36,2 | 9 | 28 | 30 |
@@ -3074,7 +3074,7 @@ Seul le croisement de ces différentes sources d’information permet en pratiqu
 <!-- tableau id=p127-t145 pages=127 -->
 \3. Les 80 plus grands groupes mondiaux par l’ampleur de leurs dépenses annuelles de R & D
 
-| Rang | Rang | Groupe | Pays | Secteur | R & D › 2019 › (millions €) | Chiffre d’affaires (millions €) | Intensité › en R & D › (%) |
+| Rang | Rang | Groupe | Pays | Secteur | R & D › 2019 (millions €) | Chiffre d’affaires (millions €) | Intensité en R & D (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 | Alphabet (Google) | États-Unis | Software & Computer Services | 23 160,1 | 144 077,8 | 16,1 |
 |  | 2 | Microsoft | États-Unis | Software & Computer Services | 17 152,4 | 127 305,5 | 13,5 |

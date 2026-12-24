@@ -2354,7 +2354,7 @@ figurant sur la liste mentionnée au second alinéa de l'article L. 138-19-1 don
 <!-- tableau id=p075-t301 pages=75 -->
 modification
 
-| Le montant total de la contribution est calculé comme suit : › MONTANT DU CHIFFRE D'AFFAIRES de l'ensemble des › entreprises redevables (S) | Le montant total de la contribution est calculé comme suit : › TAUX DE LA CONTRIBUTION (exprimé en % de la part du chiffre › d'affaires concernée) | Le montant total de la contribution est calculé comme suit : MONTANT DU CHIFFRE TAUX DE LA › D'AFFAIRES de l'ensemble des entreprises redevables (S) | Le montant total de la contribution est calculé comme suit : MONTANT DU CHIFFRE TAUX DE LA › CONTRIBUTION (exprimé en % de la part du chiffre d'affaires concernée) |
+| Le montant total de la contribution est calculé comme suit : › MONTANT DU CHIFFRE D'AFFAIRES de l'ensemble des entreprises redevables (S) | Le montant total de la contribution est calculé comme suit : › TAUX DE LA CONTRIBUTION (exprimé en % de la part du chiffre d'affaires concernée) | Le montant total de la contribution est calculé comme suit : MONTANT DU CHIFFRE TAUX DE LA › D'AFFAIRES de l'ensemble des entreprises redevables (S) | Le montant total de la contribution est calculé comme suit : MONTANT DU CHIFFRE TAUX DE LA › CONTRIBUTION (exprimé en % de la part du chiffre d'affaires concernée) |
 | --- | --- | --- | --- |
 |  |  | S supérieur à W | 50 % |
 | › S supérieur à W et inférieur ou égal à W + | 50 % | et inférieur ou égal à W + |  |

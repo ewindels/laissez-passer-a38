@@ -572,7 +572,7 @@ Pour le programme 310 « Conduite et pilotage de la politique de la justice », 
 <!-- tableau id=p020-t400 pages=20-21 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 101 - Accès au droit et à la justice | 338 963 |  | \+30 020 | 368 984 | \+8,9 | 401 276 | -8 |
 | › 101_01 - Aide juridictionnelle | 305 236 |  | \+20 541 | 325 777 | \+6,7 | 355 513 | -8,4 |
@@ -7734,7 +7734,7 @@ S’agissant des mesures de réparation pénale, la très légère hausse de l�
 <!-- tableau id=p193-t512 pages=193 -->
 Exécution des crédits de paiement 2016
 
-| En CP | Estimation des charges 2016 (1) | Activité 2016 › payée sur 2016 (2) | Report de charge 2015 sur 2016 (3) | Dépenses mandatées (4) | Estimation Report de charge 2016 sur 2017 (5) |
+| En CP | Estimation des charges 2016 (1) | Activité 2016 payée sur 2016 (2) | Report de charge 2015 sur 2016 (3) | Dépenses mandatées (4) | Estimation Report de charge 2016 sur 2017 (5) |
 | --- | --- | --- | --- | --- | --- |
 | Centres Éducatifs Fermés | 67 036 491 | 67 016 491 | 177 827 | 67 191 397 |  |
 | Centres Éducatifs Renforcés | 41 858 106 | 41 084 812 | 968 557 | 42 559 894 | 773 294 |

@@ -3010,7 +3010,7 @@ En effet, l’activité du programme 176 contribue à l’action des programmes 
 <!-- tableau id=p076-t159 pages=76 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre public et protection de la souveraineté | 1 139 287 | \+268 126 | \+62 833 | 1 470 246 | \+29 % |
 | 02 - Sécurité et paix publiques | 3 078 707 | \+702 417 | \+101 068 | 3 882 192 | \+26,1 % |
@@ -3028,7 +3028,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p076-t455 pages=76 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre public et protection de la souveraineté | 1 207 952 | \+324 387 | \+59 684 | 1 592 023 | \+31,8 % |
 | 02 - Sécurité et paix publiques | 2 354 654 | \+840 893 | \+96 419 | 3 291 966 | \+39,8 % |
@@ -5218,7 +5218,7 @@ Le schéma ci-dessus présente les déversements du programme 152 « Gendarmerie
 <!-- tableau id=p129-t159 pages=129 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre et sécurité publics | 3 349 793 | \+1 047 147 | \+98 071 | 4 495 011 | \+34,2 % |
 | 02 - Sécurité routière | 810 924 | \+264 527 | \+25 315 | 1 100 766 | \+35,7 % |
@@ -5235,7 +5235,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p129-t435 pages=129 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre et sécurité publics | 3 151 984 | \+1 140 916 | \+87 433 | 4 380 333 | \+39 % |
 | 02 - Sécurité routière | 746 986 | \+279 847 | \+21 542 | 1 048 375 | \+40,3 % |
@@ -5886,7 +5886,7 @@ Crédits hors titre 2 : Les crédits de la réserve de précaution initiale se s
 <!-- tableau id=p148-t148 pages=148 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2013 | Emplois (ETPT) › Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts › de gestion 2014 |  | Réalisation › 2014 | Réalisation |  | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2013 | Emplois (ETPT) › Réalisation › 2013 | Réalisation › 2013 | Réalisation | LFI › 2014 |  | Transferts de gestion 2014 |  | Réalisation › 2014 | Réalisation |  | Écart à LFI › 2014 (après transferts de gestion) | Dépenses › Réalisation › 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  | 2 |  | 3 |  | 4 |  |  | 5 |  | 5 - (3 + 4) |  |
 | Hauts fonctionnaires |  |  |  |  | 15 |  | 15 |  |  |  |  | 14 | -1 | 1 458 201 |
@@ -6744,7 +6744,7 @@ La flèche rouge épaisse « entrante » formalise ici les déversements dont b�
 <!-- tableau id=p166-t159 pages=166 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Observation, prospective, réglementation et soutien au programme | 85 008 | -160 639 | \+75 630 | 0 | -100 % |
 | 02 - Démarches interministérielles et communication | 19 900 | \+7 154 | \+22 883 | 49 937 | \+150,9 % |
@@ -6759,7 +6759,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p166-t402 pages=166 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Observation, prospective, réglementation et soutien au programme | 85 355 | -72 414 | \+61 232 | 74 173 | -13,1 % |
 | 02 - Démarches interministérielles et communication | 21 856 | \+2 956 | \+18 902 | 43 714 | \+100 % |
@@ -8929,7 +8929,7 @@ La flèche rouge épaisse « entrante » formalise ici les déversements dont b�
 <!-- tableau id=p218-t159 pages=218 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS PRÉVISIONNELS COMPLETS
 
-| Numéro et intitulé de l’action | LFI 2014 Crédits directs › (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets › (2) | Variation entre (1) et (2) › (3) |
+| Numéro et intitulé de l’action | LFI 2014 Crédits directs (y.c. FDC et ADP) (1) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | LFI 2014 Crédits complets (2) | Variation entre (1) et (2) (3) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Prévention et gestion de crises | 30 643 | \+5 207 | \+818 | 36 669 | \+19,7 % |
 | 12 - Préparation et interventions spécialisées des moyens nationaux | 260 045 | \+1 363 | \+14 387 | 275 795 | \+6,1 % |
@@ -8945,7 +8945,7 @@ Note explicative
 Les dépenses complètes par action du programme présentées ci-après incluent les déversements internes et externes au programme. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses indirectes résultant de la gestion du responsable de programme. Les déversements externes au programme rendent compte par action de politique publique de la contribution d’autres programmes.
 
 <!-- tableau id=p218-t414 pages=218 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes › (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes › (5) | Variation entre (4) et (5) › (6) |
+| Numéro et intitulé de l’action | Exécution 2014 Dépenses directes (4) | Ventilations des dépenses indirectes * › au sein du programme | Ventilations des dépenses indirectes * › entre programmes | Exécution 2014 Dépenses complètes (5) | Variation entre (4) et (5) (6) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Prévention et gestion de crises | 34 115 | \+88 170 | \+704 | 122 990 | \+260,5 % |
 | 12 - Préparation et interventions spécialisées des moyens nationaux | 237 577 | \+11 826 | \+12 360 | 261 762 | \+10,2 % |

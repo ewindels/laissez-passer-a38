@@ -1277,7 +1277,7 @@ La réserve sur les autres titres a évolué comme suit :
 <!-- tableau id=p038-t495 pages=38 -->
 La levée complète de la réserve résiduelle est intervenue en fin de gestion. DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -1368,7 +1368,7 @@ Le programme 144 rassemble 3 % des effectifs du ministère de la défense. Il se
 <!-- tableau id=p040-t448 pages=40 -->
 FLUX DE SORTIES ET D’ENTRÉES
 
-| Personnes › physiques | Sorties › Prévision PAP 2012 | Sorties › Réalisation RAP 2012 | Entrées › Prévision PAP 2012 | Entrées › Réalisation RAP 2012 |
+| Personnes physiques | Sorties › Prévision PAP 2012 | Sorties › Réalisation RAP 2012 | Entrées › Prévision PAP 2012 | Entrées › Réalisation RAP 2012 |
 | --- | --- | --- | --- | --- |
 | Civils | 115 | 370 | 208 | 419 |
 | › Catégorie A | 25 | 112 | 127 | 204 |
@@ -1397,7 +1397,7 @@ Concernant le personnel civil, les mêmes évolutions sont constatées. Les flux
 <!-- tableau id=p041-t140 pages=41 -->
 1 - Réalisation de sorties en 2012
 
-| Personnes › physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2012 | Sorties définitives (1) › Total des sorties › définitives › RAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2012 | Sorties définitives (1) › dont % de départs › en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs › en retraite (3) › RAP 2012 | Autres sorties (2) › PAP 2012 | Autres sorties (2) › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › Total des sorties définitives › RAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2012 | Autres sorties (2) › PAP 2012 | Autres sorties (2) › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 49 | 107 | 34 | 17 | 69,4 % | 15,9 % | 66 | 263 | 115 | 370 |
 | › Catégorie A | 20 | 56 | 14 | 8 | 70,0 % | 14,3 % | 5 | 56 | 25 | 112 |
@@ -1419,7 +1419,7 @@ Concernant le personnel civil, les mêmes évolutions sont constatées. Les flux
 <!-- tableau id=p041-t564 pages=41 -->
 2 - Réalisation d’entrées en 2012
 
-| Personnes ph siques › y | Recrutements › PAP 2012 | Recrutements › RAP 2012 | Autres entrées (1) › Totaldesautresentrées › PAP 2012 | Autres entrées (1) › Totaldesautresentrées › RAP 2012 | Autres entrées (1) › Dont changement de › programmes › PAP 2012 | Autres entrées (1) › Dont changement de › programmes › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
+| Personnes ph siques y | Recrutements › PAP 2012 | Recrutements › RAP 2012 | Autres entrées (1) › Totaldesautresentrées › PAP 2012 | Autres entrées (1) › Totaldesautresentrées › RAP 2012 | Autres entrées (1) › Dont changement de programmes › PAP 2012 | Autres entrées (1) › Dont changement de programmes › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 48 | 162 | 160 | 257 | 0 | 36 | 208 | 419 |
 | › Catégorie A | 38 | 95 | 89 | 109 | 0 | 13 | 127 | 204 |
@@ -1564,7 +1564,7 @@ Les autres dépenses d'action sociale sont inscrites en titre 3 (98,18 M€). Le
 <!-- tableau id=p045-t225 pages=45 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale | 2 015 | 7 352 | 7 359 |
 | Services régionaux | 0 | 622 | 622 |
@@ -1606,7 +1606,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p046-t137 pages=46 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2011 retraitée | 427,1 |
 | › | Exécution 2011 hors CAS Pensions | 427,2 |
@@ -1856,7 +1856,7 @@ AUTORISATIONS D'ENGAGEMENTS SUR TRANCHE FONCTIONNELLE
 <!-- tableau id=p051-t135 pages=51 -->
 ÉCHEANCIER DES PAIEMENTS
 
-| OS | PLF/PLR |  | Engagements › Eng restant à › payer à fin 2011 | Engagements › Eng 2012 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
+| OS | PLF/PLR |  | Engagements › Eng restant à payer à fin 2011 | Engagements › Eng 2012 | Paiements › 2012 | Paiements › 2013 | Paiements › 2014 | Paiements › >2014 | Paiements › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | PLF |  | 128,96 | 252,44 | 238,57 | 102,06 | 28,62 | 12,16 | 381,40 |
 | ADM |  |  |  |  |  |  |  |  |  |
@@ -2082,7 +2082,7 @@ Cette volonté de contribuer au développement du CSFRS s'intègre par ailleurs 
 Enfin, dans le cadre de sa mission de soutien à la recherche et de promotion de la réflexion stratégique, la DAS sélectionne chaque année un certain nombre d’organismes candidats à l’attribution d’une subvention dédiée à la réalisation de travaux de publication et de recherche revêtant une plus-value sur les sujets de politique de défense et de sécurité, de prospective et d’influence.
 
 <!-- tableau id=p055-t570 pages=55 -->
-| Niveau | Description | AE › Prévision › LFI | AE › Affectation › sur TF | AE › Engagement › hors TF | AE › Écart › Utilisation / › prévision LFI | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation / | Volume | Unité › d'œuvre | Ratio |
+| Niveau | Description | AE › Prévision › LFI | AE › Affectation sur TF | AE › Engagement hors TF | AE › Écart › Utilisation / prévision LFI | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation / | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | (1) | (2) | (3) |  |  |  | prévision LFI |  |  |  |
 |  |  |  |  |  | (2)+(3)-(1) |  |  |  |  |  |  |
@@ -2202,7 +2202,7 @@ Ces mouvements portent la ressource disponible à  26,76 M€ en AE et  24,59 M�
 Cette opération stratégique couvre le fonctionnement des services chargés, au sein de la direction de la stratégie (DS) de la direction générale de l’armement (DGA), du pilotage des systèmes de forces (service d’architecture des systèmes de force - SASF) et du centre d’analyse technico-opérationnel de défense (CATOD), ainsi que le financement du budget administratif de l’agence européenne de défense (AED).
 
 <!-- tableau id=p058-t197 pages=58 -->
-| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation › sur TF › (2) | AE › Engagement › hors TF › (3) | AE › Écart › Utilisation / › prévision LFI › (2)+(3)-(1) | CP › Prévision LFI | CP › Consommation | CP › Écart › Consommation / › prévision LFI | Volume | Unité › d'œuvre | Ratio |
+| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation sur TF (2) | AE › Engagement hors TF (3) | AE › Écart › Utilisation / prévision LFI (2)+(3)-(1) | CP › Prévision LFI | CP › Consommation | CP › Écart › Consommation / prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subventions et transferts | 4 200 000 |  | 4 671 191 | 471 191 | 4 200 000 | 4 671 191 | 471 191 | ND | ND | ND |
 | OB | Communication et prestations | 133 840 |  | 125 762 | -8 078 | 133 840 | 95 427 | -38 413 | ND | ND | ND |
@@ -2434,7 +2434,7 @@ Ces mouvements portent la ressource disponible à 266,01 M€ en AE et 261,56 M�
 L’opération stratégique ADM de la sous-action 31 vise à développer les capacités de collecte et de traitement du renseignement en vue d’améliorer l’évaluation des menaces et de fournir aux autorités gouvernementales le meilleur niveau possible d’aide à la décision, afin de prévenir et d’anticiper des menaces protéiformes, qui empruntent et profitent des flux d’échanges et de circulation propres à la mondialisation.
 
 <!-- tableau id=p063-t197 pages=63 -->
-| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation › sur TF › (2) | AE › Engagement › hors TF › (3) | AE › Écart › Utilisation / › prévision › LFI | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation › / prévision LFI | Unité › d’œuvre | Volume | Ratio |
+| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation sur TF (2) | AE › Engagement hors TF (3) | AE › Écart › Utilisation / prévision › LFI | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation › / prévision LFI | Unité d’œuvre | Volume | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | (2)+(3)-(1) |  |  |  |  |  |  |
 | OB | Fonctionnement courant | 11 135 822 |  | 10 497 375 | - 638 447 | 11 135 822 | 10 356 335 | -779 487 | Effectifs (ETPT) | 4 898 | 2 114,40 |
@@ -2507,7 +2507,7 @@ Ces mouvements portent la ressource disponible à 11,52 M€ en AE et 11,40 M€
 L’opération stratégique ADM regroupe les crédits de fonctionnement permettant à la DPSD d’assumer ses responsabilités en matière de sécurité du personnel, des informations, du matériel et des installations sensibles.
 
 <!-- tableau id=p065-t325 pages=65 -->
-| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation › sur TF | AE › Engagement › hors TF | AE › Écart › Utilisation / › prévision | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation | Volume | Unité › d'œuvre | Ratio |
+| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation sur TF | AE › Engagement hors TF | AE › Écart › Utilisation / prévision | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | (2) | (3) | LFI |  |  | / prévision LFI |  |  |  |
 |  |  |  |  |  | (2)+(3)-(1) |  |  |  |  |  |  |
@@ -2687,7 +2687,7 @@ Le dispositif RAPID – Régime d’appui aux PME pour l’innovation duale – 
 <!-- tableau id=p069-t696 pages=69-70 -->
 Les études amont relevant de cette opération stratégique répondent aux priorités identifiées hors « dissuasion ».
 
-| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation › sur TF › (2) | AE › Engagement › hors TF › (3) | AE › Écart › Utilisation / › prévision LFI › (2)+(3)-(1) | CP › Prévision LFI | CP › Consommation | CP › Écart › Consommation / › prévision LFI | CP › Volume › Consommation / › prévision LFI | Unité › d'œuvre | Ratio › d'œuvre |
+| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation sur TF (2) | AE › Engagement hors TF (3) | AE › Écart › Utilisation / prévision LFI (2)+(3)-(1) | CP › Prévision LFI | CP › Consommation | CP › Écart › Consommation / prévision LFI | CP › Volume › Consommation / prévision LFI | Unité d'œuvre | Ratio d'œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Commandement et maîtrise de l’information - Classique | 99 654 521 |  | 36 851 473 | -62 803 048 | 124 100 000 | 98 059 157 | -26 040 843 | ND | ND | ND |
 | ACT | Commandement et maîtrise de l’information - Espace | 2 700 000 |  | 17 854 549 | 15 154 549 | 10 284 329 | 10 917 145 | 632 816 | ND | ND | ND |
@@ -2773,7 +2773,7 @@ Les études amont du domaine nucléaire du ministère de la défense, incluses d
 <!-- entete-page: PLR 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 73 -->
 
 <!-- tableau id=p073-t127 pages=73 -->
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Affectation › sur TF › (2) | AE › Engagement › hors TF › (3) | AE › Écart › Utilisation / › prévision LFI › (2)+(3)-(1) | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation / › prévision LFI | Volume | Unité › d'œuvre | Ratio |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Affectation sur TF (2) | AE › Engagement hors TF (3) | AE › Écart › Utilisation / prévision LFI (2)+(3)-(1) | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation / prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Dissuasion - Technologies communes | 124 000 000 |  | 119 155 100 | -4 844 900 | 60 800 000 | 49 785 941 | -11 014 059 | ND | ND | ND |
 | ACT | Dissuasion - Technologies spécifiques | 94 800 000 |  | 111 098 058 | 16 298 058 | 65 740 868 | 87 676 818 | 21 935 950 | ND | ND | ND |
@@ -2817,7 +2817,7 @@ L’activité déployée par la direction de la stratégie (DS) de la DGA porte 
 <!-- tableau id=p073-t699 pages=73-74 -->
 Stockholm, ainsi qu’auprès de l’OTAN et de l’UE.
 
-| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation › sur TF › (2) | AE › Engagement › hors TF › (3) | AE › Écart › Utilisation / › prévision › LFI | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation › / prévision LFI | Volume | Unité d'œuvre | Ratio |
+| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation sur TF (2) | AE › Engagement hors TF (3) | AE › Écart › Utilisation / prévision › LFI | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation › / prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | (2)+(3)-(1) |  |  |  |  |  |  |
 | OB | Communication et prestations | 1 430 578 |  | 801 372 | -629 206 | 1 518 647 | 852 800 | -665 847 | ND | ND | ND |
@@ -2858,7 +2858,7 @@ La part de la sous-action supportée par l’opération stratégique « Prospect
 <!-- entete-page: PLR 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 75 -->
 
 <!-- tableau id=p075-t126 pages=75 -->
-| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation › sur TF › (2) | AE › Engagement › hors TF › (3) | AE › Écart › Utilisation / prévision LFI (2)+(3)-(1) | CP › Prévision LFI | CP › Consommation | CP › Écart › Consommation › / prévision LFI | Volume | Unité › d'œuvre | Ratio |
+| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation sur TF (2) | AE › Engagement hors TF (3) | AE › Écart › Utilisation / prévision LFI (2)+(3)-(1) | CP › Prévision LFI | CP › Consommation | CP › Écart › Consommation › / prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subventions de fonctionnement | 222 280 400 |  | 222 312 483 | 32 083 | 222 280 400 | 222 312 483 | 32 083 | ND | ND | ND |
 | OB | Subventions d’investissement | 42 066 001 |  | 42 066 001 | 0 | 42 066 001 | 42 066 001 | 0 | ND | ND | ND |
@@ -2914,7 +2914,7 @@ Ces mouvements portent la ressource disponible à 5,63 M€ en AE et à 4,73 M�
 L’action 5 « soutien aux exportations » a pour finalité de développer les exportations d’armement et, à cet effet, de soutenir les industriels exportateurs dans leurs actions. Pour animer cette politique, la DGA s’appuie sur la direction du développement international (DI).
 
 <!-- tableau id=p076-t255 pages=76 -->
-| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation › sur TF › (2) | AE › Engagement › hors TF › (3) | AE › Écart › Utilisation / › prévision LFI › (2)+(3)-(1) | CP › Prévision › LFI | CP › Consommati › on | CP › Écart › Consommation / › prévision LFI | Volume | Unité › d'œuvre | Ratio |
+| Niveau | Description | AE › Prévision › LFI (1) | AE › Affectation sur TF (2) | AE › Engagement hors TF (3) | AE › Écart › Utilisation / prévision LFI (2)+(3)-(1) | CP › Prévision › LFI | CP › Consommati on | CP › Écart › Consommation / prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Promotion des exportations | 5 479 353 |  | 4 689 050 | -790 303 | 5 922 191 | 4 450 364 | -1 471 827 | ND | ND | ND |
 | OB | Relations |  |  |  |  |  |  |  | 20 | Postes à l’étranger | 11 429 |
@@ -3067,7 +3067,7 @@ Les crédits d’activités et de fonctionnement des armées, pour cette action,
 <!-- entete-page: PLR 2012 Environnement et prospective de la politique de défense JUSTIFICATION AU PREMIER EURO Programme n° 144 79 -->
 
 <!-- tableau id=p079-t126 pages=79 -->
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Affectation › sur TF › (2) | AE › Engagement › hors TF › (3) | AE › Écart › Utilisation / › prévision LFI | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation / › prévision LFI | Volume | Unité › d'œuvre | Ratio |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Affectation sur TF (2) | AE › Engagement hors TF (3) | AE › Écart › Utilisation / prévision LFI | CP › Prévision › LFI | CP › Consommation | CP › Écart › Consommation / prévision LFI | Volume | Unité d'œuvre | Ratio |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | (2)+(3)-(1) |  |  |  |  |  |  |
 | OB | Relations internationales | 23 962 160 |  | 23 691 166 | -270 994 | 23 961 066 | 23 670 203 | -290 863 |  |  |  |
@@ -3111,7 +3111,7 @@ Les crédits de l’action 6 « Diplomatie de défense » supportés par l’op�
 <!-- tableau id=p080-t279 pages=80 -->
 SYNTHÈSE ACTION 6
 
-| OS | Prévision LFI › (1) | Affectation sur TF › (2) |  | AE › Écart Engagement Consommation / hors TF prévision LFI › (3) | Écart Engagement Consommation / hors TF prévision LFI › (3) | Écart Engagement Consommation / hors TF prévision LFI › (2)+(3)-(1) | Prévision LFI › (4) | Consommation › (5) | CP › Consommation | Écart Consommation / prévision LFI | Écart Consommation / prévision LFI › (5)-(4) |
+| OS | Prévision LFI (1) | Affectation sur TF (2) |  | AE › Écart Engagement Consommation / hors TF prévision LFI (3) | Écart Engagement Consommation / hors TF prévision LFI › (3) | Écart Engagement Consommation / hors TF prévision LFI › (2)+(3)-(1) | Prévision LFI (4) | Consommation (5) | CP › Consommation | Écart Consommation / prévision LFI | Écart Consommation / prévision LFI › (5)-(4) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AFA | 25,62 |  |  |  | 25,52 | -0,09 | 25,61 |  | 25,50 |  | -0,11 |
 | Prospective et préparation de l'avenir | 5,74 |  |  |  | 8,60 | 2,86 | 5,74 |  | 8,60 |  | 2,86 |
@@ -3152,7 +3152,7 @@ Par ailleurs, l’écart entre les AE-CP inscrits en loi de finances initiale (L
 <!-- tableau id=p081-t491 pages=81 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2012 › ETPT › rémunérés › par ce › programme | Réalisation 2012 › ETP rémunérés › par les opérateurs › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs › sous | Réalisation 2012 › ETP rémunérés par les opérateurs › hors | Réalisation 2012 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -3701,7 +3701,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p094-t492 pages=94 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Analyse stratégique | 3 507 | 0 | 3 507 | -1 389 | -602 |
 | 02 - Prospective des systèmes de forces | 40 759 | 0 | 40 759 | \+8 105 | \+2 006 |
@@ -3717,7 +3717,7 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- tableau id=p094-t691 pages=94-95 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Analyse stratégique | 3 507 | \+9 191 | 12 698 | -2 479 | -7 086 |
 | 02 - Prospective des systèmes de forces | 40 759 | \+6 572 | 47 331 | \+8 910 | \+3 283 |
@@ -5202,7 +5202,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p136-t342 pages=136 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux personnes accomplissant un service civique ou une autre forme de volontariat | 22 | 20 | 22 |
 |  | Impôt sur le revenu |  |  |  |
@@ -5223,7 +5223,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p137-t221 pages=137-139 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation |  | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 072 470 116 | 611 143 000 | 1 683 613 116 | 1 072 470 116 | 431 143 000 | 1 503 613 116 |
 | + |  | 1 114 412 275 | 388 869 106 | 1 503 281 381 | 1 114 412 275 | 401 874 904 | 1 516 287 179 |
@@ -5401,7 +5401,7 @@ Titre 2 : Le rattachement des fonds de concours et attributions de produits s’
 La réserve sur le titre 2 a fait l’objet d’une levée globale en fin de gestion. La réserve sur les autres titres a fait l’objet d’une annulation de -50,92 M€ en AE/CP au titre de la LFR du 14 mars 2012. La levée de la réserve résiduelle est intervenue au cours du dernier trimestre 2012. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p141-t521 pages=141 -->
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -5561,7 +5561,7 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- tableau id=p145-t139 pages=145 -->
 1 – Réalisation de sorties en 2012
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2012 | Sorties définitives (1) › Total des sorties › définitives › RAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2012 | Autres sorties (2) › PAP 2012 | Autres sorties (2) › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › Total des sorties définitives › RAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2012 | Autres sorties (2) › PAP 2012 | Autres sorties (2) › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 2 287 | 2 257 | 1 488 | 949 | 65,1 % | 42,0 % | 1 993 | 2 048 | 4 280 | 4 305 |
 | › Catégorie A | 157 | 191 | 114 | 76 | 72,6 % | 39,8 % | 112 | 127 | 269 | 318 |
@@ -5585,7 +5585,7 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- tableau id=p145-t558 pages=145 -->
 2 – Réalisation d’entrées en 2012
 
-| Personnes physiques | Recrutements › PAP 2012 | Recrutements › RAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Total des autres entrées › RAP 2012 | Autres entrées (1) › Dont changement de › programmes › PAP 2012 | Autres entrées (1) › Dont changement de › programmes › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
+| Personnes physiques | Recrutements › PAP 2012 | Recrutements › RAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Total des autres entrées › RAP 2012 | Autres entrées (1) › Dont changement de programmes › PAP 2012 | Autres entrées (1) › Dont changement de programmes › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 1072 | 1 376 | 1 662 | 1 282 | - | 442 | 2 734 | 2 658 |
 | › Catégorie A | 204 | 168 | 729 | 547 | - | 74 | 933 | 715 |
@@ -5733,7 +5733,7 @@ La dépense de prestations d'action sociale (crédits relevant de la catégorie 
 <!-- tableau id=p150-t200 pages=150 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale | 7 887 | 7 917 | 7 644 |
 | Services régionaux |  |  |  |
@@ -5812,7 +5812,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p151-t580 pages=151-152 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2011 retraitée | 10 205,8 |
 | › Exécution 2011 hors CAS Pensions | 10 345,6 |
@@ -8438,7 +8438,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p220-t473 pages=220 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Planification des moyens et conduite des opérations | 1 516 287 | \+121 408 | 1 637 695 | \+3 331 | \+43 318 |
 | 02 - Préparation des forces terrestres | 8 091 891 | \+1 304 453 | 9 396 344 | \+369 316 | -85 653 |
@@ -8490,7 +8490,7 @@ La LFI 2012 après ventilation externe est de 26 055 M€, le PLF 2012 après ve
 <!-- tableau id=p221-t320 pages=221 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Planification des moyens et conduite des opérations | 1 637 695 | \+176 687 | 1 814 382 | -11 241 | \+67 807 |
 | 02 - Préparation des forces terrestres | 9 396 344 | \+1 441 356 | 10 837 701 | \+363 438 | \+68 547 |
@@ -9577,7 +9577,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p255-t342 pages=255 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 120140 | Exonération du pécule modulable d’incitation à une seconde carrière qui fait suite à un service au sein du ministère de la défense | 10 | 11 | 12 |
 |  | Impôt sur le revenu |  |  |  |
@@ -9605,7 +9605,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p256-t137 pages=256 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 090201 | Crédit d’impôt pour les micro entreprises implantées en zone de restructuration de la défense | 1 | 1 | 1 |
 | › | Cotisation foncière des entreprises |  |  |  |
@@ -9730,7 +9730,7 @@ La réserve sur le titre 2 a fait l’objet d’une levée globale en fin de ges
 <!-- tableau id=p260-t143 pages=260 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -9854,7 +9854,7 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- tableau id=p263-t139 pages=263 -->
 1 - Réalisation de sorties en 2012
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2012 | Sorties définitives (1) › Total des sorties › définitives › RAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2012 | Autres sorties (2) › PAP 2012 | Autres sorties (2) › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › Total des sorties définitives › RAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2012 | Autres sorties (2) › PAP 2012 | Autres sorties (2) › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 393 | 497 | 256 | 235 | 65,1 % | 47,3 % | 246 | 749 | 639 | 1 246 |
 | › Catégorie A | 68 | 145 | 48 | 49 | 70,6 % | 33,8 % | 48 | 166 | 116 | 311 |
@@ -9880,7 +9880,7 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- tableau id=p263-t571 pages=263 -->
 2 - Réalisation d’entrées en 2012
 
-| Personnes physiques | Recrutements › PAP 2012 | Recrutements › RAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Total des autres entrées › RAP 2012 | Autres entrées (1) › Dont changement de › programmes › PAP 2012 | Autres entrées (1) › Dont changement de › programmes › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
+| Personnes physiques | Recrutements › PAP 2012 | Recrutements › RAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Total des autres entrées › RAP 2012 | Autres entrées (1) › Dont changement de programmes › PAP 2012 | Autres entrées (1) › Dont changement de programmes › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 250 | 349 | 908 | 1 093 | 0 | 617 | 1 158 | 1 442 |
 | › Catégorie A | 82 | 159 | 272 | 313 | 0 | 33 | 354 | 472 |
@@ -10019,7 +10019,7 @@ La dépense de prestations d'action sociale (crédits relevant de la catégorie 
 <!-- tableau id=p267-t386 pages=267 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale | 5 771 | 6 411 | 6 480 |
 | Services régionaux |  |  |  |
@@ -14225,7 +14225,7 @@ Les crédits de subvention pour charges de service public comprennent le finance
 <!-- tableau id=p358-t534 pages=358 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2012 › ETPT › rémunérés › par ce › programme | Réalisation 2012 › ETP rémunérés › par les opérateurs › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs › sous | Réalisation 2012 › ETP rémunérés par les opérateurs › hors | Réalisation 2012 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -14247,7 +14247,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p359-t150 pages=359 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs (4) › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs (4) › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs (4) › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs (4) › contrats | Réalisation 2012 › ETPT › rémunérés › par ce › programme | Réalisation 2012 › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs (4) › contrats |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs (4) › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs (4) › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs (4) › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs (4) › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2012 › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2012 › ETP rémunérés par les opérateurs (4) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -14263,7 +14263,7 @@ EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 <!-- tableau id=p359-t402 pages=359 -->
 PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
-|  | 2011 (*) › Emplois sous › plafond › au 31 décembre › en ETP | Solde des transferts T2/T3 | Solde des › transferts internes | Solde des transferts externes | Corrections techniques | Solde net des › créations ou › suppressions › d'emplois | 2012 › Emplois sous › plafond › au 31 décembre › en ETP |
+|  | 2011 (*) › Emplois sous plafond au 31 décembre en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | 2012 › Emplois sous plafond au 31 décembre en ETP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision | 1 198 | 1 |  |  |  | -4 | 1 195 |
 | Réalisation | 1 131 | 1 |  |  |  | -4 | 1 128 |
@@ -14973,7 +14973,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p375-t521 pages=375 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Direction et pilotage | 75 451 | \+650 | 76 101 | \+8 523 | \+7 223 |
 | 02 - Fonction de contrôle | 22 087 | \+685 | 22 772 | -5 310 | \+707 |
@@ -14999,7 +14999,7 @@ Les déversements réalisés au sein du programme 212 « Soutien de la politique
 L'écart entre l'exécution 2012 et celle de 2011, après ventilation interne, est de 159 M€, soit 5 % des dépenses directes, essentiellement supporté par l’action 06 « Accompagnement de la politique des ressources humaines » du programme 212 « Soutien de la politique de la défense ». L’écart à la prévision est de 50 M€, soit 1.6 % des dépenses directes. Il résulte de surconsommations de crédits pour 185 M€ (dont 143 M€ pour l’action 04 « Politique immobilière » du programme 212 « Soutien de la politique de la défense ») et de sous-consommation pour 135 M€ sur le reste des actions (dont 120 M€ pour l’action 10 « Restructuration » du programme 212 « Soutien de la politique de la défense »). DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p376-t301 pages=376 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 après › ventilation externe › Dépenses complètes | Écart à la prévision › 2012 | Écart à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart à la prévision › 2012 | Écart à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Direction et pilotage | 76 101 | \+527 | 76 628 | \+8 905 | \+7 484 |
 | 02 - Fonction de contrôle | 22 772 | \+376 | 23 149 | -5 443 | \+818 |
@@ -15657,7 +15657,7 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 <!-- entete-page: 394 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p394-t113 pages=394 -->
-| Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |  |  |  |
 | Consommation 2012 |  |  |  |  |  |  |
@@ -15827,7 +15827,7 @@ S’agissant des intérêts moratoires (IM), les résultats 2012 montrent pour l
 <!-- entete-page: 398 Équipement des forces Programme n° 146 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p398-t113 pages=398 -->
-| Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prévision LFI 2012 |  |  |  |  |  |  |
 | Consommation 2012 |  |  |  |  |  |  |
@@ -16396,7 +16396,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p412-t221 pages=412-414 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 3 120 372 237 | 3 120 372 237 |  | 2 605 509 352 | 2 605 509 352 |
 | + |  |  | 2 050 764 059 | 2 050 764 059 |  | 2 544 565 425 | 2 544 565 425 |
@@ -16615,7 +16615,7 @@ La réserve sur le titre 2 a fait l’objet d’une levée globale en fin de ges
 <!-- tableau id=p417-t143 pages=417 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) › Transferts › de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts › de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart › à LFI + LFR › 2012 › (après transferts | Emplois (ETPT) › Mesures › diverses › (cf. tableau | Emplois (ETPT) › Impact des › schémas › d’emploi | Dépenses › Réalisation › 2012 |
+| Catégorie d’emplois | Emplois (ETPT) › Transferts de gestion › 2011 | Emplois (ETPT) › Réalisation › 2011 | Emplois (ETPT) › LFI + LFR › 2012 | Emplois (ETPT) › Transferts de gestion › 2012 | Emplois (ETPT) › Réalisation › 2012 | Emplois (ETPT) › Écart à LFI + LFR › 2012 (après transferts | Emplois (ETPT) › Mesures diverses (cf. tableau | Emplois (ETPT) › Impact des schémas d’emploi | Dépenses › Réalisation › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | de gestion) | suivant) |  |  |
 |  | 1 | 2 | 3 | 4 | 5 | 5 - (3 + 4) | 6 | (5 - 4) - (2 - 1) - 6 |  |
@@ -16743,7 +16743,7 @@ Toutes les données de flux sont issues des systèmes d'information des ressourc
 <!-- tableau id=p420-t139 pages=420 -->
 Réalisation de sorties en 2012
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2012 | Sorties définitives (1) › Total des sorties › définitives › RAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2012 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2012 | Autres sorties (2) › PAP 2012 | Autres sorties (2) › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2012 | Sorties définitives (1) › Total des sorties définitives › RAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2012 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2012 | Autres sorties (2) › PAP 2012 | Autres sorties (2) › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 584 | 434 | 408 | 276 | 69,9 % | 63,6 % | 586 | 642 | 1 170 | 1 076 |
 | › Catégorie A | 119 | 148 | 100 | 90 | 84,0 % | 60,8 % | 41 | 119 | 160 | 267 |
@@ -16769,7 +16769,7 @@ Pour le personnel civil : Les volumes de départs à la retraite sont exprimés 
 <!-- tableau id=p420-t544 pages=420 -->
 Réalisation d’entrées en 2012
 
-| Personnes physiques | Recrutements › PAP 2012 | Recrutements › RAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Total des autres entrées › RAP 2012 | Autres entrées (1) › Dont changement de › programmes › PAP 2012 | Autres entrées (1) › Dont changement de › programmes › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
+| Personnes physiques | Recrutements › PAP 2012 | Recrutements › RAP 2012 | Autres entrées (1) › Total des autres entrées › PAP 2012 | Autres entrées (1) › Total des autres entrées › RAP 2012 | Autres entrées (1) › Dont changement de programmes › PAP 2012 | Autres entrées (1) › Dont changement de programmes › RAP 2012 | Total › PAP 2012 | Total › RAP 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 328 | 236 | 405 | 399 | 0 | 121 | 733 | 635 |
 | › Catégorie A | 205 | 159 | 307 | 297 | 0 | 35 | 512 | 456 |
@@ -16901,7 +16901,7 @@ La dépense de prestations d'action sociale (crédits relevant de la catégorie 
 <!-- tableau id=p424-t250 pages=424 -->
 RÉPARTITION DES EMPLOIS PAR SERVICE
 
-| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP › au 31/12/2012 |
+| Service | LFI 2012 › ETPT | Réalisation 2012 › ETPT | ETP au 31/12/2012 |
 | --- | --- | --- | --- |
 | Administration centrale | 622 | 653 | 636 |
 | Services régionaux |  |  |  |
@@ -16936,7 +16936,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p424-t674 pages=424-425 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2011 retraitée | 671,1 |
 | › Exécution 2011 hors CAS Pensions | 676,1 |
@@ -24501,7 +24501,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p604-t509 pages=604 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 06 - Dissuasion | 2 544 565 | \+377 560 | 2 922 126 | -40 932 | \+200 662 |
 | 07 - Commandement et maîtrise de l’information | 449 317 | \+71 646 | 520 963 | \+13 482 | -749 101 |
@@ -24541,7 +24541,7 @@ L’action 11 « Préparation et conduite des opérations d’armement » du pro
 L’écart à la prévision 2012, après ventilation interne, est de -508 M€, soit -4,8 % des dépenses directes ; il n’appelle aucun commentaire particulier. L’écart à l’exécution 2011 est, quant à lui, de -81 M€ soit une variation de -0,8 % des dépenses directes. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p605-t664 pages=605-606 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 › après › ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 06 - Dissuasion | 2 922 126 | \+27 529 | 2 949 655 | -40 620 | \+218 904 |
 | 07 - Commandement et maîtrise de l’information | 520 963 | \+4 861 | 525 824 | \+13 723 | -753 939 |

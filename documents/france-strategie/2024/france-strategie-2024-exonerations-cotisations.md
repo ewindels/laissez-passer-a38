@@ -2558,7 +2558,7 @@ contrats dont la nature est autre que CDI ou CDD du secteur privé) et des diff�
 <!-- tableau id=p075-t140 pages=75 -->
 Tableau 1.2 – Cotisations exonérées, masse salariale et taux d’exonération apparent en fonction de la taille d’entreprise en 2022
 
-|  | Cotisations exonérées › (M€) | Cotisations exonérées › (%) | Masse salariale › (M€) | Masse salariale › (%) | Taux › d’exonération apparent |
+|  | Cotisations exonérées › (M€) | Cotisations exonérées › (%) | Masse salariale › (M€) | Masse salariale › (%) | Taux d’exonération apparent |
 | --- | --- | --- | --- | --- | --- |
 | 0 à 9 salariés | 16 030 | 22,1% | 99 073 | 14,9% | 16,2% |
 | 10 à 49 salariés | 18 183 | 25,0% | 135 914 | 20,4% | 13,4% |
@@ -6063,7 +6063,7 @@ Ainsi, le modèle donne une diminution de l’emploi entre 1 et 1,2 Smic de 0,65
 <!-- tableau id=p200-t436 pages=200 -->
 Tableau 4.6 – Principaux résultats issus d’un modèle avec fonction de demande multi-facteurs et courbes d’offre, scénario central, avec capital endogène
 
-|  | Variation › moyenne du taux de › cotisation (en %) | Variation de l’emploi (en %) | Effets emploi (en ETP) › Avec › effets croisés | Effets emploi (en ETP) › Sans › effets croisés | Effets emploi (en ETP) › Avec effets de marge intensive | Effets emploi (en ETP) › Avec effets demar e |
+|  | Variation moyenne du taux de cotisation (en %) | Variation de l’emploi (en %) | Effets emploi (en ETP) › Avec effets croisés | Effets emploi (en ETP) › Sans effets croisés | Effets emploi (en ETP) › Avec effets de marge intensive | Effets emploi (en ETP) › Avec effets demar e |
 | --- | --- | --- | --- | --- | --- | --- |
 | Emploi groupe 1 (1 à 1,2 Smic) | \+1,75 | -0,65 | -25 110 | -3 280 |  | -22 030 |
 | Emploi groupe 2 (1,2 à 1,6) | -2,93 | \+0,63 | \+36 610 | \+32 310 |  | \+46 390 |
@@ -6639,7 +6639,7 @@ Un autre fait important à relever est que, comme pour le scénario central, les
 <!-- tableau id=p214-t308 pages=214 -->
 Tableau 4.14 – Principaux résultats issus d’un modèle avec fonction de demande multi-facteurs et courbes d’offre, recyclage des bandeaux, capital endogène
 
-|  | Variation › moyenne du taux de › cotisation (en %) | Variation de l’emploi (en %) | Effets emploi (en ETP) › Avec › effets croisés | Effets emploi (en ETP) › Sans › effets croisés | Effets emploi (en ETP) › Avec effets de marge intensive | Effets emploi (en ETP) › Avec effets demar e |
+|  | Variation moyenne du taux de cotisation (en %) | Variation de l’emploi (en %) | Effets emploi (en ETP) › Avec effets croisés | Effets emploi (en ETP) › Sans effets croisés | Effets emploi (en ETP) › Avec effets de marge intensive | Effets emploi (en ETP) › Avec effets demar e |
 | --- | --- | --- | --- | --- | --- | --- |
 | Emploi groupe 1 (1 à 1,2 Smic) | -1,11 | \+0,84 | \+32 490 | \+2 080 |  | \+29 740 |
 | Emploi groupe 2 (1,2 à 1,6) | -3,38 | \+0,86 | \+50 390 | \+37 275 |  | \+52 550 |
@@ -6668,7 +6668,7 @@ En synthèse, les principaux indicateurs permettant de comparer ces quatre scén
 <!-- tableau id=p215-t109 pages=215 -->
 Tableau 4.15 – Comparaison des quatre principaux scénarios sans financement par un autre prélèvement obligatoire
 
-|  | Effets sur l’emploi (en ETP) › Effet global | Effets sur l’emploi (en ETP) › Emploi industriel | Effets sur l’emploi (en ETP) › Emploi à salaire > 1,2 Smic | Variation de recettes de sécurité sociale › Dont ex ante | Variation de recettes de sécurité sociale › Dont ex post | Incitations à augmenter les salaires › Coût employeur d’une hausse de 100 € du salaire net › À 1 Smic | Incitations à augmenter les salaires › Coût employeur d’une hausse de 100 € du salaire net › À 2 Smic | Incitations à augmenter les salaires › Coût employeur d’une hausse de 100 € du salaire net › À 2,5 Smic | Incitations à augmenter les salaires › Élasticité de 0,25 | Incitations à augmenter les salaires › Variation de la masse › salariale (marge › intensive) › Élasticité de 0,25 | Incitations à augmenter les salaires › Variation de la masse › salariale (marge › intensive) › Élasticité de 0,5 |
+|  | Effets sur l’emploi (en ETP) › Effet global | Effets sur l’emploi (en ETP) › Emploi industriel | Effets sur l’emploi (en ETP) › Emploi à salaire > 1,2 Smic | Variation de recettes de sécurité sociale › Dont ex ante | Variation de recettes de sécurité sociale › Dont ex post | Incitations à augmenter les salaires › Coût employeur d’une hausse de 100 € du salaire net › À 1 Smic | Incitations à augmenter les salaires › Coût employeur d’une hausse de 100 € du salaire net › À 2 Smic | Incitations à augmenter les salaires › Coût employeur d’une hausse de 100 € du salaire net › À 2,5 Smic | Incitations à augmenter les salaires › Élasticité de 0,25 | Incitations à augmenter les salaires › Variation de la masse salariale (marge intensive) › Élasticité de 0,25 | Incitations à augmenter les salaires › Variation de la masse salariale (marge intensive) › Élasticité de 0,5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Scénario central | \+9 460 | \+3 960 | \+37 630 | \+124 M€ | \+177 M€ | Avant : 242 € Après : 215 € | Avant : 176 € Après : 213 € | Avant : 3 872 € Après : 196 € | \+2 790 M€ (+0,5 %) |  | \+5 581 M€ (+1,0 %) |
 | Scénario central (année 2023) | \+9 090 | \+4 420 | \+ 36 600 | \+60 M€ | \+183 M€ | Avant : 242 € Après : 215 € | Avant : 176 € Après : 213 € | Avant : 3 872 € Après : 196 € | \+3 069 M€ (+0,5 %) |  | \+6 138 M€ (+1,1 %) |
@@ -6950,7 +6950,7 @@ Les principaux indicateurs permettant de comparer ces deux scénarios de réform
 <!-- tableau id=p223-t135 pages=223 -->
 Tableau 4.18 – Comparaison des scénarios avec bascule du financement sur la fiscalité
 
-|  | Variation du taux marginal de prélèvement (salaire net) › À 1 Smic | Variation du taux marginal de prélèvement (salaire net) › À 2 Smic | Variation du taux marginal de prélèvement (salaire net) › À 2,5 Smic | Variation de la masse salariale (marge intensive) | Variation de la masse salariale (marge intensive) › Élasticité › de 0,25 | Variation de la masse salariale (marge intensive) | Variation de la masse salariale (marge intensive) › Élasticité › de 0,5 | Effet sur le solde budgétaire à long terme (points de PIB) | Effets emploi à long terme (ETP) | Effet sur le pouvoir d’achat à long terme | Effet sur le PIB à long terme |
+|  | Variation du taux marginal de prélèvement (salaire net) › À 1 Smic | Variation du taux marginal de prélèvement (salaire net) › À 2 Smic | Variation du taux marginal de prélèvement (salaire net) › À 2,5 Smic | Variation de la masse salariale (marge intensive) | Variation de la masse salariale (marge intensive) › Élasticité de 0,25 | Variation de la masse salariale (marge intensive) | Variation de la masse salariale (marge intensive) › Élasticité de 0,5 | Effet sur le solde budgétaire à long terme (points de PIB) | Effets emploi à long terme (ETP) | Effet sur le pouvoir d’achat à long terme | Effet sur le PIB à long terme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Bascule pro-pente | Avant : 242 € Après : 202 € | Avant : 176 € Après : 202 € | Avant : 3 872 € Après : 201 € | \+7 218 M€ (+1,3 %) |  | \+14 435 M€ (+2,6 %) |  | 0,3 | \+112 000 | -0,4 | 0,2 |
 | Bascule pro-AG | Avant : 242 € Après : 205 € | Avant : 176 € Après : 206 € | Avant : 3 872 € Après : 207 € | \+5 792 M€ (+1,0 %) |  | \+11 584 M€ (+2,1 %) |  | 0,4 | \+277 000 | 0,5 | 0,9 |
@@ -7463,7 +7463,7 @@ Si on omet les cas du versement mobilité qui dépend de la localisation de l’
 <!-- tableau id=p241-t126 pages=241 -->
 Tableau 5.6 – Dénombrement des barèmes des prélèvements sociaux sur les salaires
 
-|  | Modalités |  | Nombre de › modalités |
+|  | Modalités |  | Nombre de modalités |
 | --- | --- | --- | --- |
 | Taille de l’entreprise | Tranches conditionnant certaines modalités d’assujettissement : - 0 à moins de 11 salariés ; - 11 à moins de 20 salariés ; - 20 à moins de 50 salariés ; - 50 à moins de 150 salariés ; - 150 à moins de 250 salariés ; - 250 salariés ou plus. |  | 6 |
 | › Régime | Régime général (cadre ou non-cadre) Alsace-Moselle (cadre ou non-cadre) Régimes spéciaux |  | 5 |

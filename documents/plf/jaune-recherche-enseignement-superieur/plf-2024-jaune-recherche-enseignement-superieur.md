@@ -5746,7 +5746,7 @@ Les entreprises pèsent pour 61 % de l’emploi total affecté à la R&D en 2021
 <!-- entete-page: PLF 2024 LES PRINCIPALES ORIENTATIONS ET PRIORITÉS DE LA POLITIQUE DE RECHERCHE ET D’ENSEIGNEMENT SUPERIEUR Rapport sur les politiques nationales de recherche et de formations supérieures 207 -->
 
 <!-- tableau id=p207-t095 pages=207 -->
-| Emploi scientifique par secteur et type d'établissement en 2021 › Type d'établissement | Emploi scientifique par secteur et type d'établissement en 2021 › Type d'établissement | Emploi scientifique par secteur et type d'établissement en 2021 › Effectifs | Emploi scientifique par secteur et type d'établissement en 2021 › Chercheurs (dont › ingénieurs de recherche › et doctorants financés) › Effectifs | Emploi scientifique par secteur et type d'établissement en 2021 › Chercheurs (dont › ingénieurs de recherche › et doctorants financés) › En % |  | Emploi scientifique par secteur et type d'établissement en 2021 › Personnels de soutien › Effectifs |  | Emploi scientifique par secteur et type d'établissement en 2021 › Personnels de soutien › En % |  | Ensemble › Effectifs |  | en ETP recherche › Ensemble › En % |  |
+| Emploi scientifique par secteur et type d'établissement en 2021 › Type d'établissement | Emploi scientifique par secteur et type d'établissement en 2021 › Type d'établissement | Emploi scientifique par secteur et type d'établissement en 2021 › Effectifs | Emploi scientifique par secteur et type d'établissement en 2021 › Chercheurs (dont ingénieurs de recherche et doctorants financés) › Effectifs | Emploi scientifique par secteur et type d'établissement en 2021 › Chercheurs (dont ingénieurs de recherche et doctorants financés) › En % |  | Emploi scientifique par secteur et type d'établissement en 2021 › Personnels de soutien › Effectifs |  | Emploi scientifique par secteur et type d'établissement en 2021 › Personnels de soutien › En % |  | Ensemble › Effectifs |  | en ETP recherche › Ensemble › En % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SECTEUR DES ENTREPRISES |  | 205 942 118 529 6 545 80 869 |  | 62 % 36 % 2 % 24 % |  | 96 437 58 334 5 397 32 707 |  | 59 % 36 % 3 % 20 % |  | 302 380 176 863 11 942 113 575 |  | 61 % 36 % 2 % 23 % |  |
 | › | Industrie manufacturière |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -6248,7 +6248,7 @@ Les bourses sur critères sociaux (BCS) sont l’élément central du dispositif
 <!-- tableau id=p230-t464 pages=230 -->
 Évolution du montant annuel des bourses sur critères sociaux
 
-|  | 2012- › 2013 | 2013- › 2014 | 2014- › 2015 | 2015- › 2016 | 2016- › 2017 | 2017- › 2018 | 2018- › 2019 | 2019- › 2020 | 2020- › 2021 | 2021- › 2022 | 2022- › 2023 | 2023-2024 |
+|  | 2012-2013 | 2013-2014 | 2014-2015 | 2015-2016 | 2016-2017 | 2017-2018 | 2018-2019 | 2019-2020 | 2020-2021 | 2021-2022 | 2022-2023 | 2023-2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0bis échelon |  | 1 000 | 1 007 | 1 008 | 1 009 | 1 009 | 1 009 | 1020 | 1032 | 1042 | 1084 | 1454 |
 | 1er échelon | 1 640 | 1 653 | 1 665 | 1 667 | 1 669 | 1 669 | 1 669 | 1687 | 1707 | 1724 | 1793 | 2163 |

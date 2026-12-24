@@ -2404,7 +2404,7 @@ Au titre de 2023, la consommation du plafond d’emplois du programme 214 dans l
 Un plan de requalification ministériel pluriannuel de la filière administrative mis en œuvre à compter de 2021 permet d’accompagner la transformation des compétences au regard de l’évolution des métiers de la filière administrative. Ainsi, 16 requalifications d’emplois en 2021, 33 en 2022 et 33 en 2023 ont été réalisées dans les services déconcentrés des outre-mer. Au total, sur 3 ans, 82 emplois de catégorie C ont été requalifiés dont 32 en B et 50 en A.
 
 <!-- tableau id=p093-t627 pages=93 -->
-| Nb de requalifications | 2021 › de C en B | 2022 › de C en B | 2022 › de C en A | 2022 › Total | 2023 › de C en B | 2023 › de C en A | 2023 › Total | 2021-2023 › de C en B | 2021-2023 › de C en A | 2021-2023 › TOTAL |
+| Nb de requalifications | 2021 de C en B | 2022 › de C en B | 2022 › de C en A | 2022 › Total | 2023 › de C en B | 2023 › de C en A | 2023 › Total | 2021-2023 › de C en B | 2021-2023 › de C en A | 2021-2023 › TOTAL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Guadeloupe | 5 | 1 |  | 1 | -1 | 1 | 0 | 5 | 1 | 6 |
 | Guyane |  |  | 2 | 2 | 3 | 1 | 4 | 3 | 3 | 6 |
@@ -6536,7 +6536,7 @@ Source : DGFIP, service des retraites de l’État nd : non disponible ; so : sa
 <!-- tableau id=p232-t514 pages=232 -->
 Tableaux K et L : nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2024
 
-| Effectif au 31/12 › (sauf pour 2024 : › au 01/07) | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juillet 2024 › Nouvelle-Calédonie et îles Wallis-et-Futuna | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juillet 2024 › Polynésie française | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juillet 2024 › La Réunion | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juillet 2024 › Saint-Pierre-et-Miquelon | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juillet 2024 › Mayotte | Évolution du nombre de pensions assorties de l’ITR › entre 2010 et le 1er juillet 2024 › Total |
+| Effectif au 31/12 (sauf pour 2024 : au 01/07) | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2024 › Nouvelle-Calédonie et îles Wallis-et-Futuna | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2024 › Polynésie française | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2024 › La Réunion | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2024 › Saint-Pierre-et-Miquelon | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2024 › Mayotte | Évolution du nombre de pensions assorties de l’ITR entre 2010 et le 1er juillet 2024 › Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2010 | 5 170 | 6 782 | 21 222 | 293 | 505 | 33 972 |
 | 2011 | 5 054 | 6 708 | 21 780 | 306 | 459 | 34 307 |

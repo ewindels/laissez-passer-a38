@@ -1803,7 +1803,7 @@ Au regard de la structure de ses effectifs et de leurs qualifications, du secteu
 En 2016, une étude a été menée afin de mesurer le positionnement des salariés de l’AFD par rapport à ses homologues publics et privés au sein du secteur bancaire (BPI France investissement, BNP, Crédit Agricole, Deutsche Bank, Natixis, Société Générale, etc.), et plus particulièrement les équipes financières, juridiques et risques, afin de mieux appréhender les conditions de rémunération de ces profils spécifiques. Les résultats de l’étude montrent un décrochage important des agents de l’AFD :
 
 <!-- tableau id=p098-t398 pages=98 -->
-| Secteur | Écart rémunération avec › panel bancaire |
+| Secteur | Écart rémunération avec panel bancaire |
 | --- | --- |
 | Équipes financières | -32% |
 | Équipes juridique | -16% |
@@ -7219,7 +7219,7 @@ L’indicateur de suivi des recommandations connaît, lui aussi, une légère ba
 <!-- tableau id=p364-t193 pages=364 -->
 Tableau n° 2 : cotation des recommandations suivies en 2018
 
-| Cotation | 2016 › (suivi des › recommandations › formulées en 2013, › 2014 et 2015) | 2016 › (suivi des › recommandations › formulées en 2013, › 2014 et 2015) | 2017 › (suivi des › recommandations › formulées en 2014, › 2015 et 2016) | 2017 › (suivi des › recommandations › formulées en 2014, › 2015 et 2016) | 2018 › (suivi des › recommandations › formulées en 2015, › 2016 et 2017) | 2018 › (suivi des › recommandations › formulées en 2015, › 2016 et 2017) |
+| Cotation | 2016 (suivi des recommandations formulées en 2013, › 2014 et 2015) | 2016 (suivi des recommandations formulées en 2013, › 2014 et 2015) | 2017 (suivi des recommandations formulées en 2014, › 2015 et 2016) | 2017 (suivi des recommandations formulées en 2014, › 2015 et 2016) | 2018 (suivi des recommandations formulées en 2015, › 2016 et 2017) | 2018 (suivi des recommandations formulées en 2015, › 2016 et 2017) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Nombre | % | Nombre | % | Nombre | % |
 | Totalement mise en œuvre | 405 | 25,0 % | 399 | 24,2 % | 377 | 24,0 % |

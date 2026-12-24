@@ -4800,7 +4800,7 @@ Sous-total des mesures de la LFI 2014 [3]
 <!-- entete-page: 148 Produit des impôts affectés à des personnes morales autres que l’État Voies et Moyens I PLF 2017 -->
 
 <!-- tableau id=p148-t143 pages=148 -->
-| En milliers d'euros › Taxe | En milliers d'euros › Affectataire | PLF 2017 - Prévision 2016 › Prévision › du produit 2016 | PLF 2017 - Prévision 2016 › Plafond | PLF 2017 - Prévision 2016 › Reversements › prévisionnels 2016 | PLF 2017 - Prévision 2017 › Prévision › du produit 2017 | PLF 2017 - Prévision 2017 › Plafond | PLF 2017 - Prévision 2017 › Reversements › prévisionnels 2017 |
+| En milliers d'euros › Taxe | En milliers d'euros › Affectataire | PLF 2017 - Prévision 2016 › Prévision du produit 2016 | PLF 2017 - Prévision 2016 › Plafond | PLF 2017 - Prévision 2016 › Reversements prévisionnels 2016 | PLF 2017 - Prévision 2017 › Prévision du produit 2017 | PLF 2017 - Prévision 2017 › Plafond | PLF 2017 - Prévision 2017 › Reversements prévisionnels 2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Droit de timbre pour la délivrance du permis de conduire en cas de perte ou de vol | ANTS - Agence nationale des titres sécurisés | 7 000 | 7 000 | 0 | 8 500 | 7 000 | 1 500 |
 | Contribution visée au II de l'article 8 de l'ordonnance n° 2003-1213 du 18 décembre 2003 | Fonds d'assurance formation (FAF) des chefs d'entreprise inscrits au répertoire des métiers | 54 000 | 54 000 | 0 | 54 000 | 54 000 | 0 |
@@ -5960,7 +5960,7 @@ Les résultats en matière de mise en recouvrement des créances issues du contr
 <!-- tableau id=p204-t261 pages=204 unite="(Montants en millions €)" -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2012 à 2015.
 
-| Année de mise en recouvrement | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2012 | Apurement a) encaissements b) admissions en non-valeurs › 2013 | Apurement a) encaissements b) admissions en non-valeurs › 2014 | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvrement | Sommes mises en recouvrement | Dégrèvements | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2012 | Apurement a) encaissements b) admissions en non-valeurs › 2013 | Apurement a) encaissements b) admissions en non-valeurs › 2014 | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2012 | 3889 | 307 | 3582 | a) 704 b) 151 | a) 189 b) 197 | a) 41 b) 179 | a) 28 b) 146 | 962 673 | 26,9 | 1 947 |
@@ -5978,7 +5978,7 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 <!-- tableau id=p204-t575 pages=204 unite="(Montants en millions €)" -->
 Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge de 2012 à 2015
 
-| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2012 | Apurement a) encaissements b) admissions en non-valeurs › 2013 | Apurement a) encaissements b) admissions en non-valeurs › 2014 | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2012 | Apurement a) encaissements b) admissions en non-valeurs › 2013 | Apurement a) encaissements b) admissions en non-valeurs › 2014 | Apurement a) encaissements b) admissions en non-valeurs › 2015 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2012 | 2827 | 311 | 2516 | a) 1 535 b) 20 | a) 151 b) 70 | a) 41 b) 69 | a) 116 b) 62 | 1843 221 | 73,3 | 452 |

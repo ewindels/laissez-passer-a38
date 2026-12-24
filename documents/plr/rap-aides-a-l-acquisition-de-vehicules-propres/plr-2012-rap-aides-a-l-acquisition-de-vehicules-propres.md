@@ -119,7 +119,7 @@ Le compte retrace :
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
-| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres | Prévision LFI |  | 226 000 000 | 226 000 000 |  |
 | + | Exécution |  | 225 999 627 | 225 999 627 |  |

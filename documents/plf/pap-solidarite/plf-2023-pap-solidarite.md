@@ -2836,7 +2836,7 @@ L’article 10 de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urg
 <!-- tableau id=p086-t569 pages=86 -->
 Le tableau ci-dessous détaille l’évolution du nombre de bénéficiaires et du montant moyen mensuel de l’allocation (hors complément ) :
 
-| Déterminants de dépenses | 2012* › (constaté) | 2013* › (constaté) | 2014* › (constaté) | 2015* › (constaté) | 2016* › (constaté) | 2017* › (constaté) | 2018* › (constaté) | 2019* › (constaté) | 2020 › (constaté) | 2021 › (constaté) |
+| Déterminants de dépenses | 2012* (constaté) | 2013* (constaté) | 2014* (constaté) | 2015* (constaté) | 2016* (constaté) | 2017* (constaté) | 2018* (constaté) | 2019* (constaté) | 2020 (constaté) | 2021 (constaté) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires | 996 957 | 1 023 286 | 1 041 775 | 1 063 323 | 1 091 896 | 1 130 585 | 1 161 279 | 1 222 999 | 1 238 871 | 1 254 570 |
 | Montant moyen mensuel de l’allocation (en €) | 622 | 640 | 653 | 666 | 666 | 666 | 670 | 723 | 726 | 726 € |

@@ -1021,7 +1021,7 @@ Précisions méthodologiques : Le taux de recours annuel aux soins est défini c
 <!-- tableau id=p040-t092 pages=40 -->
 Indicateur n°10 : Honoraires totaux des médecins libéraux
 
-|  | Honoraires totaux (en euros courants) › 2010 | Honoraires totaux (en euros courants) › 2011 | Honoraires totaux (en euros courants) › 2012 | Effectifs en 2012 | Taux de croissance (en %) › entre 2010 et 2011 › en euros courants | Taux de croissance (en %) › entre 2010 et 2011 › en euros constants | Taux de croissance (en %) › entre 2011 et 2012 › en euros courants | Taux de croissance (en %) › entre 2011 et 2012 › en euros constants | Taux de croissance (en %) › annuel moyen 2002-2012 › en euros constants | Part des dépassements (en %) › 2012 |
+|  | Honoraires totaux (en euros courants) › 2010 | Honoraires totaux (en euros courants) › 2011 | Honoraires totaux (en euros courants) › 2012 | Effectifs en 2012 | Taux de croissance (en %) › entre 2010 et 2011 › en euros courants | Taux de croissance (en %) › entre 2010 et 2011 › en euros constants | Taux de croissance (en %) › entre 2011 et 2012 › en euros courants | Taux de croissance (en %) › entre 2011 et 2012 › en euros constants | Taux de croissance (en %) › annuel moyen 2002-2012 en euros constants | Part des dépassements (en %) › 2012 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Omnipraticien | 131 277 | 138 473 | 137 684 | 60 043 | 5,50 | 3,30 | -0,60 | -2,50 | 0,20 | 3,90 |
 | Anesthésiste | 301 303 | 312 912 | 316 072 | 3 483 | 3,90 | 1,70 | 1,00 | -0,90 | 2,00 | 18,30 |
@@ -2322,7 +2322,7 @@ Finalité : cet indicateur vise à mesurer si la réponse au besoin de soins urg
 er octobre 2013. Les actions seront effectives dès 2014, ce qui permettra l’actualisation de l’indicateur proposé ci-dessous. Résultats : la répartition 2011 de la population selon le temps d’accès aux soins urgents est présentée dans le tableau suivant :
 
 <!-- tableau id=p074-t398 pages=74 -->
-| Moins de 30 minutes dont moins de 15 min dont de 15 à 30 min | 2011 › 97,1% 75,0% 22,1% | objectif › 100%* › en tenant compte de toutes les › organisations territoriales possibles › au-delà des SMUR et services |
+| Moins de 30 minutes dont moins de 15 min dont de 15 à 30 min | 2011 › 97,1% 75,0% 22,1% | objectif › 100%* en tenant compte de toutes les organisations territoriales possibles au-delà des SMUR et services |
 | --- | --- | --- |
 |  |  | d’urgence |
 | › De 30 à 45 minutes | 2,8% |  |
@@ -2962,7 +2962,7 @@ Distribution nationale des classes par catégorie d’établissements des classe
 <!-- tableau id=p115-t102 pages=115 -->
 2009-2011
 
-| Catégories › d'établissements/classes | Classes › A | Classes › B | Classes › C | Classes › D | Classes › E | Classes › Effectif |
+| Catégories d'établissements/classes | Classes › A | Classes › B | Classes › C | Classes › D | Classes › E | Classes › Effectif |
 | --- | --- | --- | --- | --- | --- | --- |
 | CHR-CHU | 28,2% | 35,2% | 29,6% | 4,2% | 2,8% | 71 |
 | CH INF 300 LP | 11,2% | 30,8% | 39,3% | 13,6% | 5,1% | 214 |
@@ -3298,7 +3298,7 @@ e derrière la Grèce (673 $) et l’Irlande (648 $). Contrairement à 2010, la 
 Finalité : combinée à un recours accru au répertoire, l’utilisation de génériques constitue un gisement d’économies important pour l’assurance maladie. La France a longtemps affiché, en matière de génériques, un retard prononcé qu’une politique volontariste, amorcée en 1999, a permis de réduire. Les génériques représentent désormais une boîte vendue sur quatre contre une boîte sur vingt en 2000. Précisions sur le dispositif : après le droit de substitution accordé aux pharmaciens en 1999, l’accord relatif à la fixation d’objectifs de délivrance de spécialités génériques, signé le 6 janvier 2006 entre l’Union nationale des caisses d’assurance maladie (UNCAM) et les syndicats représentatifs des pharmaciens d’officines, a constitué un puissant catalyseur du développement des génériques. La nouvelle convention pharmaceutique conclue le 4 avril 2012 et rentrée en vigueur le 7 mai 2012 a notamment mis en place une rémunération sur objectifs de santé publique (ROSP) pour les pharmaciens. Le champ « Efficience de la pratique » de la ROSP porte sur le taux de substitution générique, dans le but de favoriser et de valoriser l’effort des pharmaciens dans ce domaine. Conjointement a été décidée avec les parties signataires la généralisation et le renforcement du dispositif dit « tiers payant contre génériques » subordonnant le bénéfice de la dispense d’avance des frais à l’acceptation des médicaments génériques par les assurés sociaux. En lien avec la mise en place de ces deux leviers, le taux de pénétration des génériques a ainsi augmenté de plus de 12 points depuis avril 2012, atteignant le taux historique de 83,4% au 31 décembre 2012 sur la base du répertoire de référence au 30 juin 2011 hors tarif forfaitaire de responsabilité (TFR). Actualisation des dispositifs pour 2013 : le 21 mai 2012, ont été signés par les syndicats des pharmaciens et l’UNCAM : - l’avenant n°2 à la convention nationale du 4 avril 2012 qui actualise les paramètres du dispositif pour l’année 2013 ; - l’avenant n°7 à l’accord relatif à la fixation d’objectifs de délivrance de spécialités génériques, fixant quant à lui les objectifs annuels pour décembre 2013 dans la continuité de ceux des années précédentes et avec un objectif national fixé à 85% de taux de génériques au 31 décembre 2013. Résultats : les taux de pénétration des génériques en nombre de boîtes sont retracés dans le tableau ci-dessous :
 
 <!-- tableau id=p130-t540 pages=130 -->
-| Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2007 › juin 2007 › au 31 déc. | 2008 › juin 2008 › au 31 déc. | 2009 › juin 2009 › au 31 déc. | 2010 › juin 2009 › au 31 déc. | 2011 › juin 2010 › au 31 déc. | 2012 › juin 2011 › au 31 déc. |
+| Répertoire en vigueur à fin… › Date d'observation de l'objectif | 2007 juin 2007 au 31 déc. | 2008 juin 2008 au 31 déc. | 2009 juin 2009 au 31 déc. | 2010 juin 2009 au 31 déc. | 2011 juin 2010 au 31 déc. | 2012 juin 2011 au 31 déc. |
 | --- | --- | --- | --- | --- | --- | --- |
 | Objectif de substitution conventionnel | 80,0%* | 82,9% | 82,0% | 80,0% | 80,0% | 85,0% |
 | › Part des génériques dans le répertoire | 81,7% | 82,0% | 77,2% | 78,9% | 76,3% | 83,4% |

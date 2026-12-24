@@ -403,7 +403,7 @@ On notera que la méthode de calcul des dépenses de personnels, présentées da
 <!-- tableau id=p019-t390 pages=19 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 219 - Sport | 238 754 | 0 | \+337 977 | 576 731 | \+141,6 | 596 272 | -3,3 |
 | › 219_01 - Promotion du sport pour le plus grand nombre | 29 687 |  | \+126 688 | 156 376 | \+426,7 | 162 772 | -3,9 |

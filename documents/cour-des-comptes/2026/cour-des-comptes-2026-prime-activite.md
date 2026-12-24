@@ -1506,7 +1506,7 @@ DES EFFETS SIGNIFICATIFS SUR LES REVENUS DES MÉNAGES MODESTES MAIS PEU OBSERVAB
 <!-- tableau id=p069-t163 pages=69 -->
 Tableau n° 10 : montants mensuels moyens des différents transferts sociaux et fiscaux vers les ménages et des revenus avant et après transferts, en 2021, selon la position des ménages dans la distribution du niveau de vie des personnes
 
-|  |  | Ensemble des ménages | Ensemble des ménages | Modestes | Catégories de ménages › Modestes | Catégories de ménages › Dont pauvres | Catégories de ménages › Dont pauvres | Catégories de ménages | Catégories de ménages › Dont › modestes › non pauvres |
+|  |  | Ensemble des ménages | Ensemble des ménages | Modestes | Catégories de ménages › Modestes | Catégories de ménages › Dont pauvres | Catégories de ménages › Dont pauvres | Catégories de ménages | Catégories de ménages › Dont modestes non pauvres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenu initial (revenu avant transferts) |  |  | 3 757 |  | 1 679 |  | 920 |  | 2 097 |
 | Transferts sociaux et fiscaux (prestations sociales reçues moins impôts versés) |  |  | - 404 |  | 159 |  | 327 |  | 65 |
@@ -1741,7 +1741,7 @@ Source : DREES, Minima sociaux et prestations de solidarité, 2024, tableau 1 de
 <!-- tableau id=p076-t222 pages=76 -->
 Tableau n° 16 : pauvreté monétaire et part des personnes modestes non pauvres, selon la prestation perçue, en 2018
 
-|  | Taux de pauvreté › monétaire › France métropolitaine, en 2018 | Intensité de la pauvreté › monétaire › France métropolitaine, en 2018 | Part de modestes › non pauvres › France métropolitaine, en 2018 |
+|  | Taux de pauvreté monétaire › France métropolitaine, en 2018 | Intensité de la pauvreté monétaire › France métropolitaine, en 2018 | Part de modestes non pauvres › France métropolitaine, en 2018 |
 | --- | --- | --- | --- |
 | RSA | 74 | 26 | 19 |
 | AAH | 31 | 20 | 45 |

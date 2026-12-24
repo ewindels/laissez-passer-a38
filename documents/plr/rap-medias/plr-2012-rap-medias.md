@@ -606,7 +606,7 @@ S’agissant des aides directes, 96 % des aides sont attribuées aux quotidiens 
 <!-- tableau id=p028-t255 pages=28 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | Prévision LFI 2011 | 115 428 200 |  |  |  | 115 428 200 | 115 428 200 |
 | + |  | Consommation 2011 | 115 428 168 |  |  |  |  | 115 428 168 |
@@ -621,7 +621,7 @@ S’agissant des aides directes, 96 % des aides sont attribuées aux quotidiens 
 <!-- tableau id=p028-t425 pages=28 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Abonnement de l’État à l’AFP | Prévision LFI 2011 | 115 428 200 |  |  |  | 115 428 200 | 115 428 200 |
 | + |  | Consommation 2011 | 115 428 168 |  |  |  |  | 115 428 168 |
@@ -714,7 +714,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p032-t342 pages=32 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 730305 | Taux de 2,10 % applicable aux publications de presse | 180 | 195 | 265 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -744,7 +744,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p033-t137 pages=33 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 720203 | Exonération des publications des collectivités publiques et des organismes à but non lucratif | 1 | 1 | 1 |
 | › | Taxe sur la valeur ajoutée |  |  |  |
@@ -1367,7 +1367,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p050-t446 pages=50 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Abonnement de l’État à l’AFP | 117 903 |  | 117 903 | \+397 | \+2 475 |
 | 02 - Aides à la presse | 267 014 |  | 267 014 | -5 800 | -31 119 |
@@ -1379,7 +1379,7 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- tableau id=p050-t589 pages=50 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 après › ventilation externe › Dépenses complètes | Écart à la prévision › 2012 | Écart à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart à la prévision › 2012 | Écart à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Abonnement de l’État à l’AFP | 117 903 | \+488 | 118 391 | \+762 | \+2 424 |
 | 02 - Aides à la presse | 267 014 | \+1 057 | 268 071 | -9 151 | -31 875 |
@@ -1679,7 +1679,7 @@ S'agissant de l'indicateur 3.1 (évolution du nombre de nouvelles productions so
 <!-- tableau id=p064-t255 pages=64 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture | Prévision LFI 2011 | 216 301 460 | 0 | 31 517 510 | 247 818 970 | 247 818 970 |
 | + |  | Consommation 2011 | 212 543 372 | 9 028 900 | 31 365 012 |  | 252 937 284 |
@@ -1694,7 +1694,7 @@ S'agissant de l'indicateur 3.1 (évolution du nombre de nouvelles productions so
 <!-- tableau id=p064-t418 pages=64 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Livre et lecture | Prévision LFI 2011 | 216 301 460 | 5 000 000 | 31 517 510 | 252 818 970 | 252 818 970 |
 | + |  | Consommation 2011 | 212 416 684 | 22 833 000 | 31 336 213 |  | 266 585 897 |
@@ -2263,7 +2263,7 @@ Les subventions d'investissements auparavant versées sous forme de subventions 
 <!-- tableau id=p081-t448 pages=81 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2012 (3) › ETPT › rémunérés › par ce › programme | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2012 › ETPT › rémunérés › par ce › programme | Réalisation 2012 › ETP rémunérés › par les opérateurs › sous | Réalisation 2012 › ETP rémunérés › par les opérateurs › hors | Réalisation 2012 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2012 (3) › ETPT rémunérés par ce programme | Prévision 2012 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2012 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2012 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2012 › ETPT rémunérés par ce programme | Réalisation 2012 › ETP rémunérés par les opérateurs › sous | Réalisation 2012 › ETP rémunérés par les opérateurs › hors | Réalisation 2012 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -2872,7 +2872,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p097-t446 pages=97 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart à l’exécution 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart à la prévision › 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Livre et lecture | 246 603 |  | 246 603 | -26 713 | -19 982 |
 | 02 - Industries culturelles | 15 489 |  | 15 489 | \+3 808 | -2 168 |
@@ -2884,7 +2884,7 @@ Les dépenses complètes sont présentées en deux étapes. Les déversements in
 <!-- tableau id=p097-t589 pages=97 unite="(en milliers d’euros)" -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2012 après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2012 après › ventilation externe › Dépenses complètes | Écart à la prévision › 2012 | Écart à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2012 après ventilation externe › Dépenses complètes | Écart à la prévision › 2012 | Écart à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Livre et lecture | 246 603 | \+21 067 | 267 670 | -38 963 | -20 389 |
 | 02 - Industries culturelles | 15 489 | \+1 378 | 16 867 | \+4 282 | -2 226 |
@@ -3088,7 +3088,7 @@ La part moyenne des ressources des radios autres que celles provenant du FSER da
 <!-- tableau id=p105-t255 pages=105 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions | Prévision LFI 2011 |  | 389 900 000 | 389 900 000 | 389 900 000 |
 | + |  | Consommation 2011 |  | 361 900 000 |  | 361 900 000 |
@@ -3105,7 +3105,7 @@ La part moyenne des ressources des radios autres que celles provenant du FSER da
 <!-- tableau id=p105-t441 pages=105 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | France Télévisions | Prévision LFI 2011 |  | 389 900 000 | 389 900 000 | 389 900 000 |
 | + |  | Consommation 2011 |  | 361 900 000 |  | 361 900 000 |
@@ -3209,7 +3209,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p109-t342 pages=109 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (2)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 920202 | Taux réduit de la taxe sur la publicité diffusée par les chaînes de télévision applicable aux services de télévision autres que ceux diffusés par voie hertzienne terrestre en mode analogique | ε | ε | ε |
 | › | Taxes sur le chiffre d’affaires des opérateurs du secteur audiovisuel et de communications électroniques |  |  |  |
@@ -3640,7 +3640,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p118-t459 pages=118 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart › à la prévision › 2012 | Écart › à l’exécution › 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - France Télévisions | 433 508 |  | 433 508 | \+9 619 | \+71 608 |
 | 02 - Passage à la télévision tout numérique | 661 |  | 661 | \+657 | -9 407 |
@@ -4063,7 +4063,7 @@ Source des données : TV5 Monde.
 <!-- tableau id=p131-t336 pages=131 -->
 (du point de vue du contribuable)
 
-| Audiovisuel Extérieur de la France | Unité › % | 2010 Réalisation › 45,1* | 2011 Réalisation › 45,3* | 2012 Prévision PAP 2012 › n.a (*) | 2012 Prévision mi 2012 › 47,2* | 2012 Réalisation › 49,3* | 2013 Cible PAP 2012 › n.a (*) |
+| Audiovisuel Extérieur de la France | Unité › % | 2010 Réalisation › 45,1* | 2011 Réalisation › 45,3* | 2012 Prévision PAP 2012 n.a (*) | 2012 Prévision mi 2012 › 47,2* | 2012 Réalisation › 49,3* | 2013 Cible PAP 2012 n.a (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France 24 | % | 35,5 | 35,2 | diminution | 36,5 | (nd)* | stabilité |
 | RFI | % | 52,6 | 53,1 | stabilité | 58,3 | (nd)* | stabilité |
@@ -4209,7 +4209,7 @@ Après la baisse de 2011, le ratio des frais de fonctionnement de TV5 Monde est 
 <!-- tableau id=p135-t255 pages=135 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -4224,7 +4224,7 @@ Après la baisse de 2011, le ratio des frais de fonctionnement de TV5 Monde est 
 <!-- tableau id=p135-t395 pages=135 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -4519,7 +4519,7 @@ Les comptes de la SA TV5 Monde dégagent un résultat net comptable positif de 3
 <!-- tableau id=p144-t454 pages=144 -->
 Le budget 2012 consolidé de TV5 Monde, incluant les filiales TV5 USA et TV5 Argentina, qui s’élevait à 109,3 M€ a été exécuté à l’équilibre.
 
-| Compte de résultat par métier de TV5 Monde | Compte de résultat par métier de TV5 Monde › (en millions d’euros Hors Taxes) | Réalisé › 2011 | Budget › 2012 | Réalisé › 2012 | Évolution 2012/2011 | Évolution 2012/2011 › Écart | Évolution 2012/2011 › Évolution | Évolution › réalisé/budget 2012 › Écart | Évolution › réalisé/budget 2012 › Évolution |
+| Compte de résultat par métier de TV5 Monde | Compte de résultat par métier de TV5 Monde › (en millions d’euros Hors Taxes) | Réalisé › 2011 | Budget › 2012 | Réalisé › 2012 | Évolution 2012/2011 | Évolution 2012/2011 › Écart | Évolution 2012/2011 › Évolution | Évolution réalisé/budget 2012 › Écart | Évolution réalisé/budget 2012 › Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PRODUITS D'EXPLOITATION |  | 103,9 | 106,6 | 107,1 |  | \+3,2 | \+3,1 % | \+0,5 | \+0,5 % |
 | › Ressources publiques d'exploitation |  | 75,0 | 75,0 | 75,0 |  | \+0,1 | \+0,1 % | \+0,0 | \+0,0 % |

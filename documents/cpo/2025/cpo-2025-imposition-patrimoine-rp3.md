@@ -1776,7 +1776,7 @@ Tableau 9 : Estimation des effets en termes de recettes fiscales d’une baisse 
 <!-- tableau id=p063-t493 pages=63 -->
 DMTO, en 2023
 
-| Montants en Md€ pour 2023 | Scénario 1 | Scénario 2 | Source / › commentaire |
+| Montants en Md€ pour 2023 | Scénario 1 | Scénario 2 | Source / commentaire |
 | --- | --- | --- | --- |
 | DMTO Bruts | 13,0142 |  | Source : CGDD |
 | Part des transactions taxées au taux maximum | 100 % |  | Hypothèse |
@@ -1800,7 +1800,7 @@ Source : Rapporteurs d’après CGDD, comptes du logement et IGEDD, séries temp
 <!-- tableau id=p064-t108 pages=64 -->
 Tableau 10 : Estimation des effets en termes de recettes fiscales d’une extension de l’assiette de l’impôt, des prélèvements et des taxes sur les plus-values sur les résidences principales, en 2023
 
-| Montants en Md€ pour 2023 | Scénario 1 | Scénario 2 | Source / › commentaire |
+| Montants en Md€ pour 2023 | Scénario 1 | Scénario 2 | Source / commentaire |
 | --- | --- | --- | --- |
 | Impôts, prélèvements et taxe sur les plus-values | 2,2 |  | Source : CGDD |
 | Part des transactions exonérées au titre des | 86 % |  | Hypothèses d’après |
@@ -1906,7 +1906,7 @@ Tableau 11 : Cas-types illustratif du gain fiscal résultant de l’absence de l
 <!-- tableau id=p068-t107 pages=68 -->
 sa transmission
 
-|  |  | 1. Déductibilité des versements à l'entrée | 1. Déductibilité des versements à l'entrée › Sortie en capital à › 70 ans | 1. Déductibilité des versements à l'entrée › Pas de › liquidation | 2. Non déductibilité à l'entrée | 2. Non déductibilité à l'entrée › Sortie en capital › à 70 ans | 2. Non déductibilité à l'entrée › Pas de › liquidation |
+|  |  | 1. Déductibilité des versements à l'entrée | 1. Déductibilité des versements à l'entrée › Sortie en capital à 70 ans | 1. Déductibilité des versements à l'entrée › Pas de liquidation | 2. Non déductibilité à l'entrée | 2. Non déductibilité à l'entrée › Sortie en capital à 70 ans | 2. Non déductibilité à l'entrée › Pas de liquidation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Versements initiaux |  |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
 | Plus-value |  |  | 200 000 | 200 000 |  | 200 000 | 200 000 |
@@ -2641,7 +2641,7 @@ Tableau 16 : Taux moyen implicite d’imposition selon la valeur du bien immobil
 <!-- tableau id=p084-t108 pages=84 -->
 transmission (en %)
 
-|  | Donation en › démembrement à 55 › ans | Donation en › démembrement à 75 › ans | Succession à 80 ans |
+|  | Donation en › démembrement à 55 ans | Donation en › démembrement à 75 ans | Succession à 80 ans |
 | --- | --- | --- | --- |
 | Cas-type 1 : 200 000 € | 0% | 0% | 7% |
 | › Cas-type 2 : 500 000 € | 1% | 10% | 15% |

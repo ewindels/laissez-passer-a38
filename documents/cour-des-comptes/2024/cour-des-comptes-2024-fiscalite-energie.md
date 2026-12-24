@@ -569,7 +569,7 @@ En tout, et en croisant les données DG Trésor avec celles transmises par le SD
 <!-- tableau id=p025-t104 pages=25 -->
 Tableau n° 4 :  Rendement de la TVA assise sur l’énergie en 2021 (Md€)
 
-| Taxe | Montant en › Md€ |
+| Taxe | Montant en Md€ |
 | --- | --- |
 | TVA sur l’énergie dans les transports45 | 6,9 |
 | dont continent | 6,9 |
@@ -1264,7 +1264,7 @@ d'infrastructure M (debatpublic.fr). Voir également l’étude de Laurent Meuni
 <!-- tableau id=p051-t104 pages=51 -->
 Tableau n° 6 : Les cinq principales dépenses fiscales liées à l’énergie (en 2021)
 
-| Dépense fiscale | Dépense fiscale | Impôt concerné | Évaluation (Md€) |  | Émissions › de CO 2 › associées › (Mt) | Soutien en €/tonne de CO 2 |
+| Dépense fiscale | Dépense fiscale | Impôt concerné | Évaluation (Md€) |  | Émissions de CO 2 associées (Mt) | Soutien en €/tonne de CO 2 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | « Outre-mer » (DF 800401) : | Ancienne TICPE | 1,51 | 4132 |  | 377,5 |
 |  | Taxe spéciale sur la consommation appliquée à l’outre-mer |  |  |  |  |  |
@@ -1348,7 +1348,7 @@ Tableau n° 7 : Les principales dépenses fiscales déclassées ou non-calculée
 <!-- tableau id=p055-t149 pages=55 -->
 budgétaires (estimation 2021 – hors TVA)
 
-| Dépense fiscale | Impôt concerné | Évaluation (Md€) › d’après la méthode › de calcul de › l’administration | Évaluation › (Md€) › Méthode › Cour |
+| Dépense fiscale | Impôt concerné | Évaluation (Md€) d’après la méthode de calcul de l’administration | Évaluation (Md€) › Méthode › Cour |
 | --- | --- | --- | --- |
 | « Maritime » : | TICPE |  |  |
 |  |  | 0,36153 | 1,07 |

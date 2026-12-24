@@ -373,7 +373,7 @@ Au total, l’écart entre les crédits complets de la LFI et les dépenses comp
 <!-- tableau id=p017-t309 pages=17 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 110 - Aide économique et financière au développement | 988 996 |  | \+4 541 | 993 538 | \+0,5 | 1 031 005 | -3,6 |
 | › 110_01 - Aide économique et financière multilatérale | 639 903 |  | \+1 226 | 641 129 | \+0,2 | 636 588 | \+0,7 |
@@ -2502,7 +2502,7 @@ Les principaux mouvements de fongibilité en cours de gestion concernent des cr�
 <!-- tableau id=p072-t412 pages=72 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 |  |  | Réalisation › 2014 | Réalisation |  | LFI + LFR › 2015 |  |  | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 | Réalisation |  | LFI + LFR › 2015 |  |  | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  | 2 |  |  | 3 |  |  |  | 4 |  | 5 | 5 - (3 + 4) |  |
 | Titulaires et CDI en administration centrale |  |  |  |  |  | 182 |  |  | 192 |  |  |  |  | 175 | -17 | 15 118 181 |

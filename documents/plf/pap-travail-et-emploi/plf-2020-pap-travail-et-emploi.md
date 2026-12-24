@@ -1957,7 +1957,7 @@ PLF 2020 - montant des aides au poste
 <!-- tableau id=p059-t752 pages=59 -->
 AI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x [(2) x (1+ (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x [(2) x (1+ (3)] |
 | --- | --- | --- | --- |
 | 17 500 | 1 390,5 € | 5% | 25,55 M€ |
 <!-- /tableau -->
@@ -1978,7 +1978,7 @@ Ce sont 32 000 aides au poste qui sont financées dans le PLF 2020.
 <!-- tableau id=p060-t282 pages=60 -->
 ACI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 32 000 | 20 541 € | 5% | 690,19 |
 <!-- /tableau -->
@@ -1994,7 +1994,7 @@ Les entreprises d’insertion bénéficient d’une aide au poste (article R. 51
 <!-- tableau id=p060-t461 pages=60 -->
 EI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 16 000 | 10 699 € | 5% | 179,73 M€ |
 <!-- /tableau -->
@@ -2008,7 +2008,7 @@ Les entreprises de travail temporaire d’insertion bénéficient d’une aide a
 <!-- tableau id=p060-t612 pages=60 -->
 ETTI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 13 000 | 4 093 € | 5% | 55,86 M€ |
 <!-- /tableau -->
@@ -2027,7 +2027,7 @@ La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel 
 <!-- tableau id=p061-t132 pages=61 -->
 ETTI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 500 | 5 373 € | 5% | 2,82 M€ |
 <!-- /tableau -->
@@ -2041,7 +2041,7 @@ Le Pacte d’ambition prévoit également des innovations permettant un élargis
 Les contrats de professionnalisation inclusion sont des dispositifs expérimentaux qui bénéficient d'une aide Etat/Pôle emploi de 4 000 € par contrat. Le contrat de professionnalisation fournira une solution de qualification aujourd’hui difficilement accessible pour une personne en parcours.
 
 <!-- tableau id=p061-t388 pages=61 -->
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 1 500 | 4 000 € | 0,00 % | 6,00 M€ |
 <!-- /tableau -->
@@ -2051,7 +2051,7 @@ Les contrats de professionnalisation inclusion sont des dispositifs expérimenta
 Ils reposent sur la mise à disposition, par la SIAE, de salariés en insertion en fin de parcours au sein d’entreprises de droit commun. Le maintien d’un accompagnement de la personne pendant 6 mois maximum une fois celle-ci recrutée en entreprise sera un élément de réassurance pour les recruteurs. Les personnes restant actuellement en moyenne onze mois en SIAE pourront potentiellement sortir plus tôt, grâce à cette sécurité supplémentaire. Cette personne sera donc toujours accompagnée mais à un coût adapté, plus faible (coût budgétaire de 2 000€ par ETP de 6 mois).
 
 <!-- tableau id=p061-t587 pages=61 -->
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 1 800 | 4 100 € | 0,00 % | 7,38 M€ |
 <!-- /tableau -->
@@ -2064,7 +2064,7 @@ Avec une aide au poste réduite en remplacement du dispositif actuel de renouvel
 <!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p062-t114 pages=62 -->
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 700 | 12 764 € | 0,00 % | 8,93 M€ |
 <!-- /tableau -->

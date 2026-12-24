@@ -3000,7 +3000,7 @@ Un plan de requalification ministériel de la filière administrative mis en œu
 <!-- tableau id=p100-t349 pages=100 -->
 Ainsi, 16 requalifications d’emplois en 2021 et 33 requalifications d’emplois en 2022 ont été réalisées dans les services déconcentrés en outre-mer.
 
-| Nb de requalifications | 2021 › de C en B | 2022 › de C en B | 2022 › de C en A | 2022 › Total |
+| Nb de requalifications | 2021 de C en B | 2022 › de C en B | 2022 › de C en A | 2022 › Total |
 | --- | --- | --- | --- | --- |
 | Guadeloupe | 5 | 1 |  | 1 |
 | Guyane |  |  | 2 | 2 |
@@ -7239,7 +7239,7 @@ Le dispositif a été modifié, en vue de sa mise en extinction, par l’article
 <!-- tableau id=p230-t331 pages=230 -->
 Tableau G : Pensions de retraite versées en 2022 (exécution)* : 2 270 894 227 euros
 
-| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 › (PCMR, ATI, PMI et RC) |
+| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Saint-Martin Saint-Barthélémy | 1 016 785 280 | 0 | 3 319 325 | 0 | 1 561 863 | 4 881 188 | 1 021 666 467 |
 | Guadeloupe |  |  |  |  |  |  |  |
@@ -7265,7 +7265,7 @@ Source : DGFIP, service des retraites de l’État nd : non disponible
 <!-- tableau id=p230-t660 pages=230-231 -->
 Tableau H : Pensions de retraite versées en 2023 (prévision)* : 2 357 700 000 euros
 
-| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 › (PCMR, ATI, PMI et RC) |
+| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Saint-Martin Saint-Barthélémy | 1 064 030 000 | 0 | 3 260 000 | 0 | 1 310 000 | 4 570 000 | 1 068 600 000 |
 | Guadeloupe |  |  |  |  |  |  |  |
@@ -7294,7 +7294,7 @@ Source : DGFIP, service des retraites de l’État nd : non disponible ns : n
 <!-- tableau id=p231-t316 pages=231 -->
 Tableau I : Pensions de retraite versées en 2024 (prévision)* : 2 392 390 000 euros
 
-| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 › (PCMR, ATI, PMI et RC) |
+| En euros | Programme 741 (PCMR et ATI) › dépense de pension | Programme 741 (PCMR et ATI) › dont ITR | Programme 743 (PMI et retraite du combattant) › dépense de PMI | Programme 743 (PMI et retraite du combattant) › dont ITR | Programme 743 (PMI et retraite du combattant) › RC | Programme 743 (PMI et retraite du combattant) › PMI+RC | Total 741 + 743 (PCMR, ATI, PMI et RC) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Saint-Martin Saint-Barthélémy | 1 089 320 000 | 0 | 3 170 000 | 0 | 1 290 000 | 4 460 000 | 1 093 780 000 |
 | Guadeloupe |  |  |  |  |  |  |  |

@@ -5480,7 +5480,7 @@ Les erreurs liées aux propres opérations des Caf et non corrigées au bout de 
 <!-- tableau id=p302-t210 pages=302 -->
 Tableau n° 24 : erreurs définitives affectant les prestations versées par les caisses du régime général de sécurité sociale
 
-| Domaine | Domaine | Fréquence › des erreurs › (en % du › nombre de › prestations) | En Md€ | Portée financière des erreurs (en agrégeant les erreurs en › faveur et au détriment des bénéficiaires des prestations) | Portée financière des erreurs (en agrégeant les erreurs en › faveur et au détriment des bénéficiaires des prestations) › En % du › montant des › prestations | Portée financière des erreurs (en agrégeant les erreurs en › faveur et au détriment des bénéficiaires des prestations) › Sens global des erreurs | Portée financière des erreurs (en agrégeant les erreurs en › faveur et au détriment des bénéficiaires des prestations) › Sens global des erreurs |
+| Domaine | Domaine | Fréquence des erreurs (en % du nombre de prestations) | En Md€ | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › En % du montant des prestations | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › Sens global des erreurs | Portée financière des erreurs (en agrégeant les erreurs en faveur et au détriment des bénéficiaires des prestations) › Sens global des erreurs |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Branche famille |  |  | 3,3 * |  |  |  |
 | › Erreurs liées aux données déclaratives prises en compte pour attribuer les prestations (non corrigées 24 mois après leur versement en 2018**) |  | - |  | 3,3 | 4,9 % | Essentiellement en faveur des bénéficiaires |  |
@@ -6744,7 +6744,7 @@ LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHAN
 <!-- tableau id=p369-t210 pages=369 -->
 Tableau n° 33 : prélèvements liquidés, restes à recouvrer (Rar) et taux de Rar à 15 mois par catégorie de cotisants au niveau national
 
-|  | Prélèvements liquidés en 2019 (en M€) | Restes à › recouvrer y c. › taxations › d’office568 en › 2019 (en M€) | 2015 | Taux de Rar y c. › taxations › d’office (en %) › 2015 | Taux de Rar y c. › taxations › d’office (en %) › 2019 | 2015 | Taux de Rar › hors taxations › d’office (en %) | Taux de Rar › hors taxations › d’office (en %) › 2019 |
+|  | Prélèvements liquidés en 2019 (en M€) | Restes à recouvrer y c. taxations d’office568 en 2019 (en M€) | 2015 | Taux de Rar y c. taxations d’office (en %) › 2015 | Taux de Rar y c. taxations d’office (en %) › 2019 | 2015 | Taux de Rar hors taxations d’office (en %) | Taux de Rar hors taxations d’office (en %) › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Employeurs de salariés du secteur privé | 269 260 | 1 949 |  | 0,9 % | 0,7 % |  | 0,8 % | 0,6 % |
 | Employeurs publics | 51 352 | 153 |  | 0,2 % | 0,3 % |  | 0,2 % | 0,3 % |

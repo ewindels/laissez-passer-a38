@@ -1747,7 +1747,7 @@ Précisions méthodologiques : utilisation de pondérations longitudinales redre
 <!-- tableau id=p082-t495 pages=82 -->
 Tableau n° 14 : privations liées aux conditions de vie pour les bénéficiaires du RSA en fonction de leur ancienneté dans le dispositif
 
-|  | Taux PCV | Moy | Nombre de privations liées › aux conditions de vie | Nombre de privations liées › aux conditions de vie › 1er quart. | Nombre de privations liées › aux conditions de vie › Méd. | Nombre de privations liées › aux conditions de vie › 3e quart. |
+|  | Taux PCV | Moy | Nombre de privations liées aux conditions de vie | Nombre de privations liées aux conditions de vie › 1er quart. | Nombre de privations liées aux conditions de vie › Méd. | Nombre de privations liées aux conditions de vie › 3e quart. |
 | --- | --- | --- | --- | --- | --- | --- |
 | Un an ou moins au RSA | 27,8 |  | 5,9 | 3 | 5 | 9 |
 | Un à trois ans de suite au RSA | 37,8 |  | 5,9 | 2 | 5 | 9 |
@@ -1809,7 +1809,7 @@ DANS QUELLE MESURE LE RSA PERMET-IL DE SORTIR DE LA PAUVRETÉ ?
 <!-- tableau id=p085-t210 pages=85 -->
 Tableau n° 15 : effet de la redistribution sur le taux de pauvreté, l’intensité de la pauvreté et le seuil de pauvreté à 50 % et 40 % (2018)
 
-|  |  | Taux de | Effet en › niveau | Intensité › de la | Effet en › niveau › sur | Seuil de | Effet en › niveau |
+|  |  | Taux de | Effet en niveau | Intensité de la | Effet en niveau sur | Seuil de | Effet en niveau |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | pauvreté: | sur le |  |  | pauvreté | sur le |
 |  |  |  |  | pauvreté | l'intensité |  |  |

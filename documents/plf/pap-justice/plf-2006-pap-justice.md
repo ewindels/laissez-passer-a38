@@ -132,7 +132,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Justice judiciaire |  |  | Garde des sceaux, ministre de la justice | 2.671.509.329 |  | 2.476.269.329 |  | 29.475 |  |
 | Administration pénitentiaire |  |  | Garde des sceaux, ministre de la justice | 2.823.146.261 |  | 2.134.836.260 |  | 31.020 |  |
@@ -152,7 +152,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 | Justice judiciaire | 2.169.266.360 | 2.671.509.329 | 510.000 | 2.157.665.360 | 2.476.269.329 | 510.000 |
 | › 01 | Traitement et jugement des contentieux civils | 601.575.793 | 706.972.545 | 120.000 | 601.575.793 | 706.972.545 | 120.000 |
@@ -199,7 +199,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 | Justice judiciaire | 2.169.266.360 | 2.671.509.329 | 510.000 | 2.157.665.360 | 2.476.269.329 | 510.000 |
 |  | Titre 2. Dépenses de personnel | 1.381.147.832 | 1.664.483.717 |  | 1.381.147.832 | 1.664.483.717 |  |
@@ -262,7 +262,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des |  |  |  |  |  |  |
 |  | contentieux civils | 641.926.571 | 63.014.893 |  | 2.031.081 | 706.972.545 | 120.000 |
@@ -282,7 +282,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t456 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Traitement et jugement des |  |  |  |  |  |  |
 |  | contentieux civils | 641.926.571 | 63.014.893 |  | 2.031.081 | 706.972.545 | 120.000 |
@@ -601,7 +601,7 @@ La qualité des décisions rendues sera appréhendée par un indicateur relatif 
 <!-- tableau id=p018-t365 pages=18 -->
 Indicateur n° 1 : Délai moyen de traitement des procédures, par type de juridiction.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | mois | 22,92 |  | 21,91 | 20 | 18 | 16 |
 | Mois | 16,1 |  | 15,4 | 15 | 15 | 12 |
@@ -641,7 +641,7 @@ L’évolution de la durée moyenne des affaires terminées doit s’interpréte
 <!-- tableau id=p019-t170 pages=19 -->
 Indicateur n° 2 : Dispersion de la durée moyenne de traitement des affaires, par type de juridiction
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | mois | 21,4 |  |  | 21 | 21 | 20 |
 | mois | 10,8 |  |  | 10,8 | 10,8 | 10 |
@@ -661,7 +661,7 @@ Explications sur la construction de l’indicateur : les données sont disponibl
 <!-- tableau id=p019-t390 pages=19 -->
 Indicateur n° 3 : Ancienneté moyenne du stock par type de juridiction.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | mois | 12,71 |  | 12,09 | 10,7 | 9,4 | 8 |
 | Mois | 14,9 |  | 12 | 12 | 11,8 | 11 |
@@ -693,7 +693,7 @@ Cet indicateur mesure l’ancienneté du stock au 31 décembre, par type de juri
 <!-- tableau id=p020-t097 pages=20 -->
 Indicateur n° 4 : Délai moyen de délivrance de la copie revêtue de la formule exécutoire.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | jours | 28 |  | 28 | 28 | 21 | 12 |
 | Jours | Nd |  | 41 | 40 | 39 | 25 |
@@ -718,7 +718,7 @@ L’indicateur ne sera disponible pour les tribunaux d’instance et les tribuna
 <!-- tableau id=p020-t377 pages=20 -->
 Indicateur n° 5 : Taux de requêtes en interprétation, en rectification d’erreurs matérielles et en omission de statuer.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 2,50 |  | 2,82 | 2,8 | 2,7 | 2,6 |
 | % | 2,30 |  | 2,30 | 2,30 | 2,30 | 2,20 |
@@ -760,7 +760,7 @@ Explication sur la construction de l’indicateur : il s’agit du nombre de dé
 <!-- tableau id=p021-t107 pages=21 -->
 Indicateur n° 7 : Nombre d’affaires traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 97 |  | 105 | 127 | 127 | 127 |
 | Nombre |  |  |  |  |  |  |
@@ -785,7 +785,7 @@ Pour les autres juridictions, le numérateur correspond au nombre total d’affa
 <!-- tableau id=p021-t400 pages=21 -->
 Indicateur n° 8 : Nombre d’affaires traitées par fonctionnaire (en emplois équivalent temps plein).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre | 310 |  | 312 | 312 | 315 | 318 |
 | Nombre |  |  |  |  |  |  |
@@ -818,7 +818,7 @@ La réalisation de cet objectif sera évaluée grâce à l’évolution de l’i
 <!-- tableau id=p022-t153 pages=22 -->
 Indicateur n° 1 : Délai moyen de traitement des procédures pénales.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | jours | 136 |  | 131 | 131 | 131 | 131 |
 | Mois | 34,8 | 35 | Nd | 35 | 35 | 35 |
@@ -920,7 +920,7 @@ Cet indicateur d’efficience paraît avoir atteint un niveau satisfaisant.
 <!-- tableau id=p023-t524 pages=23 -->
 Indicateur n° 6 : Nombre d’affaires pénales traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalent temps plein)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Nombre | 162 |  | 170 | 170 | 170 | 170 |
 | Nombre |  |  |  |  |  |  |
@@ -996,7 +996,7 @@ La mesure de l’indicateur est annuelle : une mesure évaluative est faite en j
 <!-- tableau id=p024-t671 pages=24 -->
 Indicateur n° 2 : Taux d’alternatives aux poursuites (TGI)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 24,8 | 27,6 | 28,5 | 29,5 | 30 | 32 |
 | % | 12,5 | 13,7 | 14,4 | 14,5 | 14,7 | 16 |
@@ -1025,7 +1025,7 @@ Le bureau de l’exécution immédiate des peines évitant toute discontinuité 
 <!-- tableau id=p025-t279 pages=25 -->
 Indicateur n° 1 : Taux de mise à exécution.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 73,1 |  | 76,3 | 77 | 78 | 78 |
 | % | 96 |  | 95,1 | 95 | 95 | 95 |
@@ -1046,7 +1046,7 @@ Cet indicateur n’est pour l’instant disponible que partiellement, pour les j
 <!-- tableau id=p025-t519 pages=25 -->
 Indicateur n° 2 : Délai moyen de mise à exécution.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mois | 7,8 |  | 7,2 | 7 | 6,8 | 6,5 |
 | Mois | 5,1 |  | 4,4 | 4,2 | 4 | 3,8 |
@@ -1136,7 +1136,7 @@ Source des données : Casier judiciaire national.
 <!-- tableau id=p027-t217 pages=27 -->
 Indicateur n° 2 : Taux d’informatisation des demandes de bulletin
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 7,2 | 15 | 20 | 50 |
 | % |  |  | 93,3 | 95 | 96 | 98 |
@@ -1181,7 +1181,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p028-t516 pages=28 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire |  |  | 7.507 | 7.600 |  | \+93 | 764.548.148 |
 | Personnels d’encadrement |  |  | 1.986 | 1.992 |  | \+6 | 116.400.282 |
@@ -1763,7 +1763,7 @@ Les dépenses informatiques se sont élevées en 2004, pour l’ENG, à 332 379 
 <!-- tableau id=p043-t214 pages=43 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 2.671.509.329 |  | 2.364.769.329 |  | 306.740.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.060.710.000 |  | 111.500.000 |  | 1.949.210.000 |
@@ -1785,7 +1785,7 @@ Les dépenses informatiques se sont élevées en 2004, pour l’ENG, à 332 379 
 <!-- tableau id=p044-t241 pages=44 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 45.521.946 | 45.521.946 | 46.972.763 | 46.972.763 |
 | Transferts ou dotations |  |  |  | 154.962.000 | 5.582.000 | 582.000 | 582.000 |
@@ -1809,7 +1809,7 @@ Consolidation des emplois
 <!-- tableau id=p044-t540 pages=44 -->
 Tableau des emplois des opérateurs – année 2004
 
-| Détail des emplois 2004 rémunérés par les opérateurs › ou catégories d’opérateurs | Emplois en ETPT |
+| Détail des emplois 2004 rémunérés par les opérateurs ou catégories d’opérateurs | Emplois en ETPT |
 | --- | --- |
 | École nationale de la Magistrature | 175 |
 | Établissement public Palais de justice de Paris | 2 |
@@ -2027,7 +2027,7 @@ Formation (ENM, ENG)
 <!-- tableau id=p049-t129 pages=49 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Traitement et jugement des contentieux civils |  |  | 706.972.545 | \+327.594.301 | \+48.096.338 |  | 1.082.663.184 |
 | Conduite de la politique pénale et jugement des affaires pénales |  |  | 978.416.462 | \+402.436.398 | \+54.478.027 |  | 1.435.330.887 |
@@ -2124,7 +2124,7 @@ La part de ces crédits est évaluée à hauteur de 1.033.011 euros. La réparti
 <!-- tableau id=p052-t244 pages=52 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes |  |  |  |  |  |  |
 |  | placées sous main de justice | 956.510.436 | 606.088.031 | 356.977.475 | 6.000.000 | 1.925.575.942 |  |
@@ -2141,7 +2141,7 @@ Autorisations d’engagement
 <!-- tableau id=p052-t430 pages=52 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes |  |  |  |  |  |  |
 |  | placées sous main de justice | 956.510.436 | 44.986.455 | 231.467.475 | 5.200.000 | 1.238.164.366 |  |
@@ -2484,7 +2484,7 @@ La projection sur 2010 est très difficile à fixer compte tenu de la survenance
 <!-- tableau id=p060-t474 pages=60 -->
 Indicateur n° 1 : Nombre d’évasions (sous garde pénitentiaire/hors de l’établissement).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ratio | 3,6 |  | 3,6 | 3,6 | 3,6 | 3,4 |
 | Ratio | 2,2 |  | 0,4 | 1,2 | 1,2 | 1,1 |
@@ -2531,7 +2531,7 @@ Sources de données : Sous-direction de l’état major de sécurité.
 <!-- tableau id=p061-t246 pages=61 -->
 Indicateur n° 2 : Taux d’incidents.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ratio | 154,6 |  | 164,4 | 164,4 | 161 | 148 |
 | Ratio | 36,6 |  | 44,8 | 50 | 54 | 54 |
@@ -3788,7 +3788,7 @@ Il s’agit de dépenses de matériel et de mobilier immobilisé.
 <!-- tableau id=p083-t223 pages=83 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 2.823.146.261 |  | 1.923.586.260 |  | 899.560.001 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 2.719.706.000 |  | 211.250.000 |  | 2.508.456.000 |
@@ -3810,7 +3810,7 @@ Il s’agit de dépenses de matériel et de mobilier immobilisé.
 <!-- tableau id=p084-t241 pages=84 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 26.754.891 | 26.754.891 | 26.754.891 | 26.754.891 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -3891,7 +3891,7 @@ Le décret n°2000-1328 du 26 décembre 2000 prévoit les modalités de cette tu
 <!-- tableau id=p085-t410 pages=85 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits d › paiemen | e t |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits d paiemen | e t |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 05 : |  |  |  |  |  |  |  |  |  |
 | › Subventions pour charges de service public |  |  |  | 26 754 891 26 754 891 |  |  | 26 754 891 26 754 891 |  |  |
@@ -3988,7 +3988,7 @@ Formation (ENAP)
 <!-- tableau id=p088-t129 pages=88 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Garde et contrôle des personnes placées sous main de justice |  |  | 1.238.164.366 | \+108.461.325 | \+70.146.769 |  | 1.416.772.460 |
 | Accueil des personnes en détention |  |  | 508.658.439 | \+19.512.420 | \+12.619.550 |  | 540.790.409 |
@@ -4141,7 +4141,7 @@ Les crédits correspondants ont été répartis avec la même clé que les dépe
 <!-- tableau id=p092-t244 pages=92 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures |  |  |  |  |  |  |
 |  | judiciaires : mineurs délinquants | 174.813.305 | 158.191.910 | 2.822.790 |  | 335.828.005 |  |
@@ -4158,7 +4158,7 @@ Autorisations d’engagement
 <!-- tableau id=p092-t424 pages=92 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures |  |  |  |  |  |  |
 |  | judiciaires : mineurs délinquants | 174.813.305 | 158.191.910 | 2.822.790 |  | 335.828.005 |  |
@@ -4449,7 +4449,7 @@ Cet objectif répond à l’obligation qu’a la PJJ de développer et de divers
 <!-- tableau id=p099-t660 pages=99 -->
 Indicateur n° 1 : Taux de suivi éducatif continu auprès des mineurs incarcérés (taux de couverture des places en quartiers mineurs)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 17 | 62 | 60 | 90 | 100 | 100 |
 <!-- /tableau -->
@@ -4473,7 +4473,7 @@ Explications sur la construction de l’indicateur n° 1 : L’objectif de la lo
 <!-- tableau id=p100-t324 pages=100 -->
 Indicateur n° 2 : Délais de prise en charge (secteur public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | jours |  |  | 21.16 | 19.10 | 12 | 12 |
 | jours |  |  | 21.85 | 13.91 | 12 | 12 |
@@ -4506,7 +4506,7 @@ Précision méthodologique : le réalisé pour l’ année 2003 ne figure pas da
 <!-- tableau id=p101-t138 pages=101 -->
 Indicateur n° 3 : Taux de départements ayant mis en place un dispositif d’accueil d’urgence
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 42 | 55 | 70 | 100 |
 <!-- /tableau -->
@@ -4526,7 +4526,7 @@ Mode de calcul : ratio entre le nombre de départements ayant mis en place un pr
 <!-- tableau id=p101-t467 pages=101 -->
 Indicateur n° 4 : Taux de pluridisciplinarité des services et établissements (secteur public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 92.27 | 89.78 | 90 | 95 |
 | % |  |  | 57.02 | 54.92 | 57 | 70 |
@@ -4637,7 +4637,7 @@ En second lieu, il convient de comparer, par l’instauration de normes national
 <!-- tableau id=p104-t097 pages=104 -->
 Indicateur n° 1 : Taux d’occupation des établissements
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 41.10 |  | 54.80 | 56.44 | 58.70 | 75 |
 | % | 36.11 |  | 50.88 | 51.90 | 55 | 75 |
@@ -4663,7 +4663,7 @@ Sources des données : Logiciel d’activité PJJ SP (GAME (journées réalisée
 <!-- tableau id=p104-t527 pages=104 -->
 Indicateur n° 2 : Taux d’activité par catégorie de personnel pour chaque type de mesure (secteur public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | jeunes |  |  | 23 | 25 | 25 | 25 |
 | mesures |  |  | 27.34 | 40 | 47 | 54 |
@@ -4923,7 +4923,7 @@ Il convient de noter que cet indicateur est interdépendant entre les services j
 <!-- tableau id=p110-t500 pages=110 -->
 Indicateur n° 1 : Part des jeunes pris en charge au pénal pour lesquels une démarche envers la victime ou la société a été mise en oeuvre (secteur public)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 21.15 |  | 21.34 | 21.47 | 23 | 30 |
 <!-- /tableau -->
@@ -5654,7 +5654,7 @@ Echéancier des crédits de paiement associés aux autorisations d'engagement
 <!-- tableau id=p125-t125 pages=125 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 741.736.053 |  | 722.638.053 |  | 19.098.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 96.008.000 |  | 15.098.000 |  | 80.910.000 |
@@ -5706,7 +5706,7 @@ Formation (CNFE)
 <!-- tableau id=p127-t130 pages=127 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre des mesures judiciaires : mineurs délinquants |  |  | 335.828.005 | \+80.324.421 | \+15.173.721 |  | 431.326.147 |
 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs |  |  | 259.502.282 | \+62.081.345 | \+11.730.040 |  | 333.313.667 |
@@ -5803,7 +5803,7 @@ Le montant de l’action soutien du programme PJJ est réparti au prorata des d�
 <!-- tableau id=p130-t244 pages=130 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 17.972.370 |  | 304.714.000 | 322.686.370 |  |
 | 02 | Développement de l’accès au droit et |  |  |  |  |  |
@@ -5817,7 +5817,7 @@ Autorisations d’engagement
 <!-- tableau id=p130-t387 pages=130 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | 17.972.370 |  | 304.714.000 | 322.686.370 |  |
 | 02 | Développement de l’accès au droit et |  |  |  |  |  |
@@ -6191,7 +6191,7 @@ Cet indicateur traduit la performance des CDAD dans la mesure où l’institutio
 <!-- tableau id=p141-t206 pages=141 -->
 Indicateur n° 1 : Enquête de satisfaction.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  |  |  | 85 |
 | % |  |  |  |  |  | 85 |
@@ -6309,7 +6309,7 @@ Cet indicateur est subdivisé en deux sous-indicateurs (nombre de victimes reçu
 <!-- tableau id=p143-t439 pages=143 -->
 Indicateur n° 1 : Evolution N/N-1 du nombre de victimes accueillies par les associations et du nombre de dossiers suivis par les associations.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 9 | nd | 4.5 | nd | nd | 3 |
 | % | 19.65 | nd | 8 | nd | nd | 10 |
@@ -6788,7 +6788,7 @@ Le ministère de la justice entend poursuivre, pour la quatrième année conséc
 <!-- tableau id=p154-t125 pages=154 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 345.840.885 |  | 345.840.885 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
@@ -6810,7 +6810,7 @@ Le ministère de la justice entend poursuivre, pour la quatrième année conséc
 <!-- tableau id=p155-t241 pages=155 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 3.973.355 | 3.973.355 | 3.975.000 | 3.975.000 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -6866,7 +6866,7 @@ JUSTICE JUDICIAIRE
 <!-- tableau id=p156-t535 pages=156 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aide juridictionnelle |  |  | 322.686.370 |  | \+1.595.906 |  | 324.282.276 |
 | Développement de l’accès au droit et du réseau judiciaire de proximité |  |  | 12.364.340 |  | \+487.001 |  | 12.851.341 |
@@ -6947,7 +6947,7 @@ Les crédits relatifs au programme 213 « Conduite et pilotage de la politique d
 <!-- tableau id=p160-t244 pages=160 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major : ministres, cabinets, bureau |  |  |  |  |  |  |
 |  | du cabinet, communication | 8.155.356 | 3.495.266 |  |  | 11.650.622 |  |
@@ -6969,7 +6969,7 @@ Autorisations d’engagement
 <!-- tableau id=p160-t477 pages=160 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | État major : ministres, cabinets, bureau |  |  |  |  |  |  |
 |  | du cabinet, communication | 8.155.356 | 3.495.266 |  |  | 11.650.622 |  |
@@ -7362,7 +7362,7 @@ L’objectif de performance s’applique pour les textes d’initiative Chancell
 <!-- tableau id=p169-t097 pages=169 -->
 Indicateur n° 1 : Taux de publication des décrets d’application des lois.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 33 | 40 | 44 | 45 | 50 | 70 |
 | % |  | 70 | 81 | 80 | 90 | 100 |
@@ -7412,7 +7412,7 @@ L’indicateur choisi permet d’adosser l’objectif à la dépense budgétaire
 <!-- tableau id=p169-t678 pages=169 -->
 Indicateur n° 1 : Dépense moyenne, pour le bureau du personnel, de la gestion d’un agent de l’administration centrale
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € | 126,09 |  | 128,57 | 120,94 | 115 | 100 |
 | € | 179,34 |  | 153,21 | 170,60 | 160 | 140 |
@@ -7443,7 +7443,7 @@ Des d’indicateurs simples et facilement mesurables, au nombre de trois, permet
 <!-- tableau id=p170-t285 pages=170 -->
 Indicateur n° 1 : Dépassement de la durée de livraison des opérations pour les opérations livrées dans l’année, en valeur absolue et en pourcentage (pour les opérations supérieures à 1 M€)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mois | 19 |  | 65 | 73 | 39 | 10 |
 | % | 126,67 |  | 16,17 | 15,60 | 5,28 | 5 |
@@ -7466,7 +7466,7 @@ Valeurs 2006 = 30 opérations (25 judiciaires et 5 pénitentiaires) pour un mont
 <!-- tableau id=p170-t617 pages=170 -->
 Indicateur n° 2 : Coût du m2 judiciaire et pénitentiaire construit et rénové des opérations supérieures à 1 M€
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € | 4 143 |  | 1 699 | 3 126 | 1 762 | 1 700 |
 | € | n.s. |  | 1 521 | 1 156 | n.s. | 1 100 |
@@ -7503,7 +7503,7 @@ Valeurs 2006 = 30 opérations (25 judiciaires et 5 pénitentiaires) représentan
 <!-- tableau id=p171-t325 pages=171 -->
 Indicateur n° 3 : Dépassement du coût pour les opérations livrées dans l’année en valeur absolue et en pourcentage.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € | 900 000 |  | 10 860 000 | 12 332 396 | 19 502 207 | 10 000 000 |
 | % | 45 |  | 4,13 | 8,21 | 12,46 | 8 |
@@ -7648,7 +7648,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p174-t536 pages=174 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Magistrats de l’ordre judiciaire |  |  | 196 | 194 |  | -2 | 22.611.306 |
 | Personnels d’encadrement |  |  | 554 | 575 |  | \+21 | 43.579.882 |
@@ -8590,7 +8590,7 @@ Il est prévu une subvention pour charges de service public à la Chancellerie d
 <!-- tableau id=p193-t125 pages=193 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 322.710.080 |  | 262.688.790 |  | 60.021.290 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 29.580.000 |  | 2.000.000 |  | 27.580.000 |
@@ -8612,7 +8612,7 @@ Il est prévu une subvention pour charges de service public à la Chancellerie d
 <!-- tableau id=p194-t241 pages=194 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 26.050.992 | 26.050.992 | 32.961.345 | 32.961.345 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -8670,7 +8670,7 @@ Dans le programme conduite et pilotage des politiques publiques, n'est comprise 
 <!-- tableau id=p195-t430 pages=195 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense |  | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense |  | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 04 : |  |  |  |  |  |  |  |  |  |  |  |
 | › Subventions pour charges de service public |  | 6 649 261 |  | 6 649 261 |  | 7 502 795 7 502 795 |  |  | 8 002 795 8 002 795 |  |  |
@@ -8742,7 +8742,7 @@ Il lui appartient de favoriser la constitution et la mobilisation d’un potenti
 <!-- tableau id=p196-t587 pages=196 -->
 Financements de l’État
 
-| Action n° 3 Mission de recherche › "Droit et Justice" | Exécution 2004 › Autorisations › d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement |  | PLF 2006 | PLF 2006 › Crédits de › paiement | Crédits de › paiement |
+| Action n° 3 Mission de recherche › "Droit et Justice" | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subvention pour charges de service public |  | 815 983 |  | 815 983 | 783 887 |  |  | 783 887 |  | 783 887 |  | 783 887 |  |
 | Total |  | 815 983 |  | 815 983 | 783 887 |  |  | 783 887 |  | 783 887 |  | 783 887 |  |
@@ -8998,7 +8998,7 @@ Ordre de la Libération
 <!-- tableau id=p202-t129 pages=202 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | État major : ministres, cabinets, bureau du cabinet, communication |  |  | 11.650.622 | \+7.895.204 | -19.545.826 |  | 0 |
 | Activité normative |  |  | 20.709.001 | \+16.898.158 | -37.607.159 |  | 0 |

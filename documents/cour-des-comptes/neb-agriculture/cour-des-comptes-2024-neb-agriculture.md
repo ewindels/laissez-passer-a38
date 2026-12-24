@@ -596,7 +596,7 @@ En 2024, la gestion a à nouveau été soumises à des crises sanitaires, dont l
 <!-- tableau id=p030-t149 pages=30 -->
 Tableau n° 7 :  évolution des crédits disponibles et consommés du programme 206 en 2024, par action, hors titre 2 (en M€)
 
-| En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | AE | Crédits › consommés › AE | Crédits › consommés › CP |
+| En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | AE | Crédits consommés › AE | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 – Santé, qualité et protection des végétaux | 36,18 | 34,95 | 33,56 | 33,40 |  | 33,17 | 31,04 |
 | Action 2 – Santé et protection des animaux | 128,97 | 125,35 | 327,89 | 342,85 |  | 274,31 | 246,13 |
@@ -633,7 +633,7 @@ Le montant d’annulation de crédits en CP (21 M€) est ainsi supérieur à la
 <!-- tableau id=p031-t292 pages=31 -->
 Tableau n° 8 :  évolution des crédits disponibles et consommés du programme 215 en 2024,  par action, hors titre 2 (en M€)
 
-| En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | AE | Crédits › consommés | Crédits › consommés › CP |
+| En M€ | Crédits LFI › AE | Crédits LFI › CP | Crédits ouverts › AE | Crédits ouverts › CP | AE | Crédits consommés | Crédits consommés › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 – Moyens de l’administration centrale | 19,43 | 25,53 | 24,28 | 26,42 |  | 24,28 | 28,73 |
 | Action 2 – Évaluation de l'impact des politiques publiques et information économique | 3,55 | 3,55 | 12,33 | 12,58 |  | 5,95 | 6,03 |

@@ -497,7 +497,7 @@ La situation apparaît différenciée entre les régimes. L’Etat est ainsi cr�
 <!-- tableau id=p018-t054 pages=18 -->
 Tableau 3 - Situation arrêtée au 30 juin 2016 au titre des exercices 2015 et antérieurs, par caisse ou
 
-| régime (en M€) | régime (en M€) › CNAMTS AM CNAMTS AT CNAVTS CNAF | régime (en M€) › Situation nette au 31 décembre 2015 › (a) › -242 731 086,80 € -45 153 239,60 € -14 846 146,97 € 268 998 630,52 € | régime (en M€) › Versements effectués entre le 1er janvier et le 30 juin 2016 et se rattachant aux exercices 2015 et antérieurs › (b) › 0,00 € 0,00 € 0,00 € -14 885 632,00 € | régime (en M€) › Situation au 30 juin 2016 › (c)=(a-b) › -242 731 086,80 € -45 153 239,60 € -14 846 146,97 € 283 884 262,52 € |
+| régime (en M€) | régime (en M€) › CNAMTS AM CNAMTS AT CNAVTS CNAF | régime (en M€) › Situation nette au 31 décembre 2015 (a) › -242 731 086,80 € -45 153 239,60 € -14 846 146,97 € 268 998 630,52 € | régime (en M€) › Versements effectués entre le 1er janvier et le 30 juin 2016 et se rattachant aux exercices 2015 et antérieurs (b) › 0,00 € 0,00 € 0,00 € -14 885 632,00 € | régime (en M€) › Situation au 30 juin 2016 (c)=(a-b) › -242 731 086,80 € -45 153 239,60 € -14 846 146,97 € 283 884 262,52 € |
 | --- | --- | --- | --- | --- |
 |  | REGIME GENERAL | -33 731 842,84 € | -14 885 632,00 € | -18 846 210,84 € |
 |  | BANQUE DE FRANCE CAMIEG | 0,00 € 0,00 € | 0,00 € 0,00 € | 0,00 € 0,00 € |
@@ -566,7 +566,7 @@ A l’inverse, on peut observer des créances de l’Etat sur les dispositifs su
 <!-- tableau id=p020-t103 pages=20-23 -->
 Tableau 4 - Situation arrêtée au 30 juin 2016 au titre des exercices 2015 et antérieurs, par dispositif (en M€)
 
-| DISPOSITIFS | P r o g r a m m e | Situation nette au 31 décembre 2015 › (a) | Versements effectués entre le 1er janvier et le 30 juin 2016 et se rattachant aux exercices 2015 et antérieurs › (b) | Situation au 30 juin 2016 › (c)=(a-b) |
+| DISPOSITIFS | P r o g r a m m e | Situation nette au 31 décembre 2015 (a) | Versements effectués entre le 1er janvier et le 30 juin 2016 et se rattachant aux exercices 2015 et antérieurs (b) | Situation au 30 juin 2016 (c)=(a-b) |
 | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS | s | 504 195 215,73 € | -10 154 528,21 € | 514 349 743,94 € |
 | 2/ EXONERATIONS COMPENSEES PAR CREDITS BUDGETAIRES |  | -77 029 932,64 € | 0,00 € | -77 029 932,64 € |

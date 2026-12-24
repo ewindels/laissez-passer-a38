@@ -2699,7 +2699,7 @@ D’autres dispositions ont également été prévues afin de garantir le mainti
 <!-- tableau id=p082-t416 pages=82 -->
 Le tableau ci-dessous détaille l’évolution du nombre de bénéficiaires et du montant moyen mensuel de l’allocation (hors complément) :
 
-| Déterminants de dépenses | 2012* › (constaté) | 2013* › (constaté) | 2014* › (constaté) | 2015* › (constaté) | 2016* › (constaté) | 2017* › (constaté) | 2018* › (constaté) | 2019* › (constaté) | 2020 › (prévision) |
+| Déterminants de dépenses | 2012* (constaté) | 2013* (constaté) | 2014* (constaté) | 2015* (constaté) | 2016* (constaté) | 2017* (constaté) | 2018* (constaté) | 2019* (constaté) | 2020 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires | 996 957 | 1 023 286 | 1 041 775 | 1 063 323 | 1 091 896 | 1 130 585 | 1 161 279 | 1 222 999 | 1 253 800 |
 | Montant moyen mensuel de l'allocation (en €) | 622 | 640 | 653 | 666 | 666 | 666 | 670 | 723 | 731 |

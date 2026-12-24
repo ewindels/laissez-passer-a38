@@ -113,7 +113,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régimes sociaux et de retraite des transports terrestres |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 3.001.040.000 |  | 3.001.040.000 |  |
 | › Régimes de retraite et de sécurité sociale des marins |  |  | Ministre des transports, de l’équipement, du tourisme et de la mer | 684.180.000 |  | 684.180.000 |  |
@@ -131,7 +131,7 @@ Récapitulation des crédits par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 198 | Régimes sociaux et de retraite des transports |  |  |  |  |  |  |
 |  |  | 2.679.640.300 | 3.001.040.000 |  | 2.679.640.300 | 3.001.040.000 |  |
@@ -163,7 +163,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 198 | Régimes sociaux et de retraite des transports |  |  |  |  |  |  |
 | › |  | 2.679.640.300 | 3.001.040.000 |  | 2.679.640.300 | 3.001.040.000 |  |
@@ -204,7 +204,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports |  |  |
 |  | terrestres | 93.880.285 |  |
@@ -218,7 +218,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t382 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Régimes sociaux des transports |  |  |
 |  | terrestres | 93.880.285 |  |
@@ -455,7 +455,7 @@ A l’échéance Dans le délai d’un mois suivant l’échéance Dans le déla
 <!-- tableau id=p017-t097 pages=17 -->
 Indicateur n° 2 : Pourcentage de jeunes conducteurs embauchés grâce au CFA par rapport aux recrutements totaux
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 506 | 559 | 556 |  |
 |  |  |  | 1690 | 1890 | 1880 |  |
@@ -485,7 +485,7 @@ Le montant de la subvention de l’Etat, qui s’est élevée en 2004 à 2,431 m
 <!-- tableau id=p017-t516 pages=17 -->
 Indicateur n° 1 : Dépenses de gestion pour 1 € de prestations servies.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | M€ | 21,7 |  | 22,2 | 23,2 |  |  |
 | M€ | 4 484 |  | 4 545 | 4 639,1 |  |  |
@@ -517,7 +517,7 @@ Indicateur n° 2 : Coût unitaire d’une primo liquidation de pensions retraite
 <!-- tableau id=p018-t185 pages=18 -->
 Indicateur n° 3 : Pourcentage de pensions payées aux retraités suivant la date du premier paiement dû : au jour du paiement ; dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois suivant l’échéance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 87,8 |  | 93,8 | 95 | 95 | 95 |
 | % |  |  | 98 | 99 | 99 | 99 |
@@ -720,7 +720,7 @@ La dotation se décompose de la façon suivante :
 <!-- tableau id=p022-t585 pages=22 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 3.001.040.000 |  | 3.001.040.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
@@ -750,7 +750,7 @@ La dotation se décompose de la façon suivante :
 <!-- tableau id=p024-t244 pages=24 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 675.180.000 |  |
 | 02 | Prévoyance des marins | 0 |  |
@@ -763,7 +763,7 @@ Autorisations d’engagement
 <!-- tableau id=p024-t379 pages=24 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Pensions de retraite des marins | 675.180.000 |  |
 | 02 | Prévoyance des marins | 0 |  |
@@ -1031,7 +1031,7 @@ Enfin, la réponse aux situations de détresse, de fragilité et/ou d’urgence 
 <!-- tableau id=p032-t107 pages=32 -->
 Indicateur n° 1 : Pourcentage de pensions payées aux marins : dans le délai d’un mois suivant l’échéance ; dans le délai de deux mois.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 34,15 | 39,95 | 38,33 | 39 | 40 | 50 |
 | % | 53,97 | 55,6 | 53,61 | 54 | 55 | 70 |
@@ -1100,7 +1100,7 @@ La mesure de l’efficacité du recouvrement (hors départements d’outre-mer) 
 <!-- tableau id=p033-t180 pages=33 -->
 Indicateur n° 1 : Taux de recouvrement « global ».
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 88 | 89 | 89 | 90 | 91 | 94 |
 | % | 89 | 90 | 91 | 92 | 93 | 96 |
@@ -1113,7 +1113,7 @@ Echéance : 3 mois Echéance : 1 an
 <!-- tableau id=p033-t279 pages=33 -->
 Indicateur n° 2 : Taux de recouvrement « amiable » (sans action contentieuse).
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 88 | 89 | 89 | 90 | 91 | 94 |
 <!-- /tableau -->
@@ -1161,7 +1161,7 @@ Indicateur n° 1 : Coût unitaire d’une primo liquidation de pension retraite.
 <!-- tableau id=p034-t185 pages=34 -->
 Indicateur n° 2 : Dépenses de gestion pour 1 € de dépenses de prestations obligatoires maladie, maternité, accidents du travail-maladies  professionnelles, action sanitaire et sociale.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | M€ | 310,47 | 309,49 | 312,87 | 319,92 | 316,63 | 325,65 |
 | M€ | 21,11 | 24,3 | 21,2 | 27,11 | 22 | 20 |
@@ -1265,7 +1265,7 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- tableau id=p036-t460 pages=36 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 684.180.000 |  | 684.180.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -1287,7 +1287,7 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- tableau id=p037-t241 pages=37 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 822.000.000 | 822.000.000 | 684.180.000 | 684.180.000 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -1399,7 +1399,7 @@ Présentation sommaire du projet de budget 2006 de l’ENIM (à titre indicatif)
 <!-- tableau id=p039-t500 pages=39 -->
 Financements de l’État
 
-| En millions d’€ › Action du programme | En millions d’€ › Action du programme | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiemen | t |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| En millions d’€ › Action du programme | En millions d’€ › Action du programme | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiemen | t |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme Régime de retraite et de sécurité sociale des marins |  |  |  | 822 |  |  |  | 684 684 |  |  |
 | Action 1 : Pension de retraite des marins |  |  |  | 630 |  |  |  | 675 675 |  |  |
@@ -1515,7 +1515,7 @@ Action sanitaire et sociale des marins
 <!-- tableau id=p041-t573 pages=41 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pensions de retraite des marins |  |  | 675.180.000 | 0 | \+9.140.518 |  | 684.320.518 |
 | Prévoyance des marins |  |  | 0 | 0 |  |  | 0 |
@@ -1600,7 +1600,7 @@ Totaux 806.240.000
 <!-- tableau id=p044-t454 pages=44 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les |  |  |
 |  | mines | 680.000.000 |  |
@@ -1645,7 +1645,7 @@ Totaux 699.331.551
 <!-- tableau id=p045-t384 pages=45 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- |
 | 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les |  |  |
 |  | mines | 576.000.000 |  |
@@ -1803,7 +1803,7 @@ Une préoccupation majeure des usagers, au moment de la liquidation de leurs dro
 <!-- tableau id=p050-t290 pages=50 -->
 Indicateur n° 1 : Pourcentage de pensions payées aux retraités des mines (droits propres) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 33,4 | ND | 52,7 | ND | ND | ND |
 | % | 74,3 | 83 | 88,3 | 84 | 84 | 88 |
@@ -1817,7 +1817,7 @@ Indicateur n° 1 : Pourcentage de pensions payées aux retraités des mines (dro
 <!-- tableau id=p050-t411 pages=50 -->
 Indicateur n° 2 : Pourcentage de pensions payées aux retraités des mines (droits dérivés) à l’échéance, un mois après l’échéance et deux mois après l’échéance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 32,9 | ND | 64,1 | ND | ND | ND |
 | % | 88,1 | 92 | 94,3 | 92 | 92 | 95 |
@@ -1831,7 +1831,7 @@ Indicateur n° 2 : Pourcentage de pensions payées aux retraités des mines (dro
 <!-- tableau id=p050-t532 pages=50 -->
 Indicateur n° 3 : Pourcentage de pensions payées (régime SEITA droits directs), un mois après l’échéance et deux mois après l’échéance
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 76,5 | 78 | 71,05 | 75 | 80 | 90 |
 | % | 91,35 | 92 | 84,21 | 90 | 95 | 98 |
@@ -1872,7 +1872,7 @@ Toutefois, dans le cas de régimes comme ceux des mines ou de la SEITA, fermés 
 <!-- tableau id=p051-t343 pages=51 -->
 Indicateur n° 1 : Taux de récupération des indus et trop versés
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 51,37 | ND | 54,68 | 56 | 56 | 60 |
 | % | ND | ND | ND | 90 | 95 | 95 |
@@ -1897,7 +1897,7 @@ Par ailleurs, le régime des mines et celui de la SEITA ont délégué par conve
 <!-- tableau id=p051-t710 pages=51 -->
 Indicateur n° 1 : Coût unitaire d’une primoliquidation de pensions (tous droits)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € | ND | ND | ND | ND | ND | ND |
 | € | ND | 288,76 | 288,76 | 295 | 300 | 325 |
@@ -1920,7 +1920,7 @@ Mode de calcul : montant des rémunérations versées à l’institution gestion
 <!-- tableau id=p052-t208 pages=52 -->
 Indicateur n° 2 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (caisse des mines)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | M€ | ND | 29,05 | 29,05 | 28,55 | 27,25 | 19,9 |
 | M€ | ND | 1 810 | 1 890,8 | 1 854,6 | 1 796 | 1 668,2 |
@@ -1934,7 +1934,7 @@ Rémunération de la caisse des dépôts pour la gestion Masse des prestations s
 <!-- tableau id=p052-t329 pages=52 -->
 Indicateur n° 3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | € | 319 000 | 286 000 | 289 000 | 286 000 | 280 000 | 250 000 |
 | € | 151 934 | 153 400 | 150 613 | 153 400 | 160 700 | 135 620 |
@@ -2130,7 +2130,7 @@ Les crédits demandés au titre de cette action correspondent aux rentes d’acc
 <!-- tableau id=p056-t388 pages=56 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 806.240.000 |  | 806.240.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |

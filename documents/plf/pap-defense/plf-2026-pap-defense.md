@@ -1219,7 +1219,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p035-t209 pages=35 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 1 787 152 754 |  | 1 644 954 917 |  |
 | + | PLF 2026 | 2 259 713 209 |  | 1 824 597 513 |  |
@@ -1435,7 +1435,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 <!-- tableau id=p041-t314 pages=41 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 › sur AE antérieures à 2026 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- | --- |
 | 31/12/2025 |  |  |  |  |  |
 | › 3 548 759 675 | 1 193 450 437 |  | 745 065 199 | 490 892 527 | 1 119 351 512 |
@@ -2345,7 +2345,7 @@ ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS (M€)
 <!-- tableau id=p064-t186 pages=64 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ENSTA - Ecole nationale supérieure de techniques avancées (P144) | 42 313 195 | 42 313 195 | 50 756 010 | 50 756 010 |
 | › Subvention pour charges de service public | 40 803 706 | 40 803 706 | 41 624 886 | 41 624 886 |
@@ -2375,7 +2375,7 @@ La subvention pour charges de service public (SCSP) versée aux écoles sous tut
 <!-- tableau id=p064-t603 pages=64 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENSTA - Ecole nationale supérieure de techniques avancées | 1 |  | 181 | 80 |  | 5 |  |  | 368 | 170 |  |  |
 | IPP - Institut Polytechnique de Paris |  |  | 32 |  |  |  |  |  | 34 | 71 |  | 5 |
@@ -2468,7 +2468,7 @@ L’ENSTA est aussi engagée dans des programmes d’investissement d’envergur
 <!-- tableau id=p068-t347 pages=68 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P144 Environnement et prospective de la politique de défense | 42 313 | 42 313 | 50 756 | 50 756 |
 | Subvention pour charges de service public | 40 804 | 40 804 | 41 625 | 41 625 |
@@ -2566,7 +2566,7 @@ En 2026, l’IP Paris entend poursuivre son développement conformément aux gra
 <!-- tableau id=p071-t396 pages=71 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P144 Environnement et prospective de la politique de défense | 4 465 | 4 465 | 5 672 | 5 672 |
 | Subvention pour charges de service public | 4 465 | 4 465 | 5 672 | 5 672 |
@@ -2640,7 +2640,7 @@ L’année 2026 sera également marquée par les travaux autour des projets AMI 
 <!-- tableau id=p073-t320 pages=73 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P144 Environnement et prospective de la politique de défense | 54 220 | 54 220 | 51 916 | 51 916 |
 | Subvention pour charges de service public | 45 500 | 45 500 | 46 786 | 46 786 |
@@ -2715,7 +2715,7 @@ Ainsi l’ONERA poursuit ses recherches sur la réduction de la consommation en 
 <!-- tableau id=p075-t151 pages=75 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P144 Environnement et prospective de la politique de défense | 129 422 | 129 422 | 181 260 | 181 260 |
 | Subvention pour charges de service public | 118 246 | 118 246 | 118 246 | 118 246 |
@@ -2783,7 +2783,7 @@ La modernisation de la fonction financière va se poursuivre en 2026 avec des ob
 <!-- tableau id=p077-t536 pages=77 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P144 Environnement et prospective de la politique de défense | 135 761 | 135 761 | 137 357 | 137 357 |
 | Subvention pour charges de service public | 110 603 | 110 603 | 111 774 | 111 774 |
@@ -3838,7 +3838,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p102-t510 pages=102 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 11 405 411 786 | 407 080 654 | 11 387 334 802 | 407 080 654 |
 | + | PLF 2026 | 14 123 729 475 | 411 719 532 | 12 623 071 600 | 411 719 532 |
@@ -4170,7 +4170,7 @@ ESTIMATION DES RESTES A PAYER AU 31/12/2025
 <!-- tableau id=p111-t314 pages=111 -->
 ÉCHEANCIER DES CP A OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 › sur AE antérieures à 2026 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- |
 | 31/12/2025 |  |  |  |  |
 | › 35 355 436 877 | 10 111 121 284 | 5 896 125 558 | 4 438 010 343 | 14 910 179 692 |
@@ -7740,7 +7740,7 @@ SYNTHÈSE PAR OS ET PAR TITRE
 <!-- tableau id=p189-t199 pages=189 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Ecole de l'air et de l'espace (P178) | 29 506 843 | 29 506 843 | 31 602 756 | 31 602 756 |
 | › Subvention pour charges de service public | 29 006 843 | 29 006 843 | 29 119 424 | 29 119 424 |
@@ -7764,7 +7764,7 @@ Pour l’École navale, la hausse de la subvention pour charges de service publi
 <!-- tableau id=p189-t620 pages=189 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ecole de l'air et de l'espace | 1 |  | 300 | 19 |  | 3 | 1 |  | 300 | 19 |  | 3 |
 | Ecole navale | 6 |  | 370 | 40 |  |  | 6 |  | 372 | 40 |  | 7 |
@@ -7841,7 +7841,7 @@ Participation de l’opérateur au plan de relance Aucun projet concerné
 <!-- tableau id=p192-t284 pages=192 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P178 Préparation et emploi des forces | 29 507 | 29 507 | 31 603 | 31 603 |
 | Subvention pour charges de service public | 29 007 | 29 007 | 29 119 | 29 119 |
@@ -7908,7 +7908,7 @@ Compte-tenu de l’embasement de l’École navale, sa contribution au plan de r
 <!-- tableau id=p194-t151 pages=194 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P178 Préparation et emploi des forces | 38 181 | 38 181 | 38 440 | 38 440 |
 | Subvention pour charges de service public | 36 426 | 36 426 | 37 135 | 37 135 |
@@ -8677,7 +8677,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p213-t344 pages=213 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 23 170 451 277 | 259 483 933 | 23 170 451 277 | 259 483 933 |
 | + | PLF 2026 | 23 831 227 901 |  | 23 831 227 901 |  |
@@ -9349,7 +9349,7 @@ L’estimation de dépenses 2026 relatives aux « prestations sociales et alloca
 <!-- tableau id=p229-t142 pages=229 -->
 RÉFÉRENTIEL D’OPÉRATIONS BUDGÉTAIRES
 
-| OPÉRATION STRATÉGIQUE › (OS) | OPÉRATION PROGRAMMÉE › (OP) | OPÉRATION BUDGÉTAIRE › (OB) | LFI 2025 | PAP 2026 |
+| OPÉRATION STRATÉGIQUE (OS) | OPÉRATION PROGRAMMÉE (OP) | OPÉRATION BUDGÉTAIRE (OB) | LFI 2025 | PAP 2026 |
 | --- | --- | --- | --- | --- |
 | Masse salariale socle - hors CAS pensions | Socle - personnels civils |  | 3 227 917 065 | 3 311 663 882 |
 |  | Socle - personnels militaires |  | 9 443 694 130 | 9 652 577 053 |
@@ -11579,7 +11579,7 @@ SYNTHÈSE ACTION 11
 <!-- tableau id=p279-t199 pages=279 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ECPAD - Etablissement de communication et de production audiovisuelle de la défense (P212) | 24 721 583 | 22 681 583 | 25 993 316 | 26 833 316 |
 | › Subvention pour charges de service public | 21 221 583 | 21 221 583 | 23 293 316 | 23 293 316 |
@@ -11619,7 +11619,7 @@ mais en hausse en CP (+2,1 M€) en raison de la poursuite des travaux d’infra
 <!-- tableau id=p280-t244 pages=280 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2026 › ETPT rémunérés par les opérateurs › dont apprentis |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | PLF 2026 › ETPT rémunérés par les opérateurs › dont apprentis |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ECPAD - Etablissement de communication et de production audiovisuelle de la défense |  |  | 257 | 6 |  | 6 |  |  | 257 | 6 |  | 6 |
 | Musée de l'air et de l'espace |  |  | 104 | 7 | 7 |  |  |  | 104 | 7 |  | 7 |
@@ -11702,7 +11702,7 @@ L’établissement ne bénéficiera pas de financement au titre du plan de relan
 <!-- tableau id=p282-t257 pages=282 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P212 Soutien de la politique de la défense | 24 722 | 22 682 | 25 993 | 26 833 |
 | Subvention pour charges de service public | 21 222 | 21 222 | 23 293 | 23 293 |
@@ -11766,7 +11766,7 @@ Le musée ne bénéficiera pas de financement au titre du plan de relance pour l
 <!-- tableau id=p284-t205 pages=284 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P212 Soutien de la politique de la défense | 21 947 | 21 211 | 11 430 | 11 430 |
 | Subvention pour charges de service public | 11 391 | 11 391 | 11 430 | 11 430 |
@@ -11821,7 +11821,7 @@ Le musée ne bénéficiera pas de financement au titre du plan de relance pour l
 <!-- tableau id=p285-t570 pages=285 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P212 Soutien de la politique de la défense | 23 865 | 23 865 | 21 393 | 17 418 |
 | Subvention pour charges de service public | 11 365 | 11 365 | 10 313 | 10 313 |
@@ -11882,7 +11882,7 @@ Le musée ne bénéficiera pas de financement au titre du plan de relance pour l
 <!-- tableau id=p287-t205 pages=287 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P212 Soutien de la politique de la défense | 21 041 | 21 041 | 20 798 | 18 600 |
 | Subvention pour charges de service public | 11 511 | 11 511 | 11 503 | 11 503 |
@@ -11948,7 +11948,7 @@ L’établissement ne bénéficiera pas de financement au titre du plan de relan
 <!-- tableau id=p289-t151 pages=289 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P212 Soutien de la politique de la défense | 49 815 | 50 041 | 54 899 | 49 445 |
 | Subvention pour charges de service public | 46 500 | 46 500 | 47 655 | 47 655 |
@@ -12589,7 +12589,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p306-t152 pages=306 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 11 194 634 689 | 54 505 016 | 3 957 746 237 | 54 505 016 |
 | + | PLF 2026 | 5 840 528 378 | 12 060 263 | 2 784 846 003 | 12 060 263 |
@@ -15546,7 +15546,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p369-t234 pages=369 -->
 4.1 - Calendrier
 
-| Opérations › OMEGA | Événements › Lancement du premier incrément de réalisation › Lancement du second incrément de réalisation › Premier prototype de récepteur bi-constellation | Dates › mai 2019 › mai 2021 › 2025 | Références initiales › mai 2019 › mai 2021 › juillet 2023 |
+| Opérations › OMEGA | Événements › Lancement du premier incrément de réalisation › Lancement du second incrément de réalisation › Premier prototype de récepteur bi-constellation | Dates mai 2019 mai 2021 › 2025 | Références initiales mai 2019 mai 2021 juillet 2023 |
 | --- | --- | --- | --- |
 |  | Lancement du troisième incrément de réalisation | 2026 | - |
 <!-- /tableau -->
@@ -16067,7 +16067,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p380-t193 pages=380 -->
 4.1 - Calendrier
 
-| Opérations › HAWKEYE : Mise à niveau | Événements › Commande de la rénovation ESM › Commande de la mise à niveau OACI de l’avionique a minima | Dates › 2012 › novembre 2015 | Références initiales › 2012 › novembre 2015 |
+| Opérations › HAWKEYE : Mise à niveau | Événements › Commande de la rénovation ESM › Commande de la mise à niveau OACI de l’avionique a minima | Dates › 2012 novembre 2015 | Références initiales › 2012 novembre 2015 |
 | --- | --- | --- | --- |
 |  | Livraison du dernier avion avec mise à niveau des moyens de communication | 2024 | - |
 | HAWKEYE : Remplacement E-2C par E-2D | Lancement de la réalisation | novembre 2020 | 2020 |
@@ -16215,7 +16215,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p382-t696 pages=382 -->
 4.1 - Calendrier
 
-| Opérations › ROEM stratégique | Événements › Lancement en réalisation du 6e incrément | Dates › juillet 2023 | Références initiales › 2023 |
+| Opérations › ROEM stratégique | Événements › Lancement en réalisation du 6e incrément | Dates juillet 2023 | Références initiales › 2023 |
 | --- | --- | --- | --- |
 |  | Lancement en réalisation de la suite du programme | 2026 | - |
 | › ROEM tactique | Lancement en réalisation du 1er incrément phase A | janvier 2018 | 2018 |
@@ -17389,7 +17389,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p408-t167 pages=408 -->
 4.1 - Calendrier
 
-| Opérations › NH90 | Événements › Lancement du développement du programme › Livraison du 1er NFH Français › Livraison du 1er TTH Français › Commande de 34 TTH | Dates › juillet 1992 › avril 2010 › décembre 2011 › mai 2013 | Références initiales › 1992 › 2005 › 2011 › 2012 |
+| Opérations › NH90 | Événements › Lancement du développement du programme › Livraison du 1er NFH Français › Livraison du 1er TTH Français › Commande de 34 TTH | Dates juillet 1992 avril 2010 décembre 2011 mai 2013 | Références initiales › 1992 › 2005 › 2011 › 2012 |
 | --- | --- | --- | --- |
 |  | Commande de 6 TTH | décembre 2015 | décembre 2015 |
 |  | Commande de 8 TTH | décembre 2023 | - |
@@ -18364,7 +18364,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p428-t154 pages=428 -->
 4.1 - Calendrier
 
-| Opérations › RAFALE | Événements › Premier vol avion de série › MSO flottille 12F › Inauguration du premier escadron Air à Saint-Dizier › Qualification du standard F3 | Dates › 1998 (air) -1999 (marine) › juin 2004 › juin 2006 › juillet 2008 | Références initiales |
+| Opérations › RAFALE | Événements › Premier vol avion de série › MSO flottille 12F › Inauguration du premier escadron Air à Saint-Dizier › Qualification du standard F3 | Dates › 1998 (air) -1999 (marine) juin 2004 juin 2006 juillet 2008 | Références initiales |
 | --- | --- | --- | --- |
 |  | Livraison du 1er avion équipé des capteurs de nouvelle génération | septembre 2012 | 2012 |
 |  | Livraison du premier avion mis à hauteur au standard F3 | novembre 2014 | 2014 |
@@ -18584,7 +18584,7 @@ IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p432-t449 pages=432 -->
 4.1 - Calendrier
 
-| Opérations › PDL NG › AASM | Évènements › Livraison 1er PDL NG de série › Livraison du dernier PDL NG de série › Notification du contrat de réalisation › Première livraison de la version inertie-GPS | Dates › 2018 › 2029 › septembre 2000 › octobre 2007 | Références initiales › 2018 › 2027 › 2000 › 2006 |
+| Opérations › PDL NG › AASM | Évènements › Livraison 1er PDL NG de série › Livraison du dernier PDL NG de série › Notification du contrat de réalisation › Première livraison de la version inertie-GPS | Dates › 2018 › 2029 septembre 2000 octobre 2007 | Références initiales › 2018 › 2027 › 2000 › 2006 |
 | --- | --- | --- | --- |
 |  | Première livraison de la version infrarouge | février 2009 | 2008 |
 |  | Première livraison de la version laser | décembre 2012 | 2012 |
@@ -19108,7 +19108,7 @@ Le maître d’œuvre industriel est Airbus Helicopters Tiger GmbH.
 <!-- tableau id=p444-t167 pages=444 -->
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
-| Opérations › TIGRE | Événements › Livraison du 1er HAP de série › Livraison du 1er HAD de série › Commande de 7 HAD supplémentaires › Début des rétrofits | Dates › mars 2005 › avril 2013 › décembre 2015 › novembre 2015 | Références initiales › 2009 › novembre 2015 |
+| Opérations › TIGRE | Événements › Livraison du 1er HAP de série › Livraison du 1er HAD de série › Commande de 7 HAD supplémentaires › Début des rétrofits | Dates mars 2005 avril 2013 décembre 2015 novembre 2015 | Références initiales › 2009 novembre 2015 |
 | --- | --- | --- | --- |
 | Rénovation à mi-vie TIGRE | Lancement du stade d’orientation | avril 2015 | Avril 2015 |
 | › | Lancement du stade d’élaboration | mai 2018 | - |
@@ -20202,7 +20202,7 @@ IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p467-t435 pages=467 -->
 4.1 - Calendrier
 
-| Opérations › Véhicules Forces Spéciales › VBL | Événements › Lancement de la réalisation › Livraison du 1er PLFS standard 1 › Livraison du 1er VLFS › Lancement de la réalisation de l’opération de régénération | Dates › 2015 › février 2017 › 2025 › décembre 2016 | Références initiales › 2015 › décembre 2016 › 2018 › décembre 2016 |
+| Opérations › Véhicules Forces Spéciales › VBL | Événements › Lancement de la réalisation › Livraison du 1er PLFS standard 1 › Livraison du 1er VLFS › Lancement de la réalisation de l’opération de régénération | Dates › 2015 février 2017 › 2025 décembre 2016 | Références initiales › 2015 décembre 2016 › 2018 décembre 2016 |
 | --- | --- | --- | --- |
 |  | Qualification du VBL régénéré | mai 2019 | juin 2018 |
 |  | Livraison du 50e VBL régénéré | juin 2021 | décembre 2019 |
@@ -20781,7 +20781,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p479-t346 pages=479 -->
 4.1 - Calendrier
 
-| Opération s › MMP | Événements › Notification marché d’acquisition › Premières livraisons | Dates › décembre 2013 › 2017 | Références initiales › 2009 › 2017 |
+| Opération s › MMP | Événements › Notification marché d’acquisition › Premières livraisons | Dates décembre 2013 › 2017 | Références initiales › 2009 › 2017 |
 | --- | --- | --- | --- |
 |  | Décision d’anticipation de commandes et d’accélération de livraisons | mars 2023 | - |
 <!-- /tableau -->
@@ -21135,7 +21135,7 @@ L’organisation industrielle retenue pour les patrouilleurs hauturiers (PH, ex-
 <!-- tableau id=p486-t572 pages=486 -->
 IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
-| Opérations › Patrouilleur futur BSAOM (Bâtiment de soutien et d’assistance outre-mer) › Patrouilleur futur PAG (patrouilleurs Antilles Guyane) | Événements › Lancement de la réalisation › Livraison du premier bâtiment › Livraison du 4e BSAOM › Notification du marché | Dates › décembre 2013 › mars 2016 › avril 2019 › décembre 2014 | Références initiales › décembre 2013 › mars 2016 › décembre 2017 › décembre 2014 |
+| Opérations › Patrouilleur futur BSAOM (Bâtiment de soutien et d’assistance outre-mer) › Patrouilleur futur PAG (patrouilleurs Antilles Guyane) | Événements › Lancement de la réalisation › Livraison du premier bâtiment › Livraison du 4e BSAOM › Notification du marché | Dates décembre 2013 mars 2016 avril 2019 décembre 2014 | Références initiales décembre 2013 mars 2016 décembre 2017 décembre 2014 |
 | --- | --- | --- | --- |
 |  | Livraison du premier bâtiment | février 2017 | 2016 |
 |  | Livraison du 3e PAG | octobre 2019 | 2019 |
@@ -21255,7 +21255,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p489-t219 pages=489 -->
 4.1 - Calendrier
 
-| Opérations › Successeur MICA | Évènements › Lancement du stade de réalisation › Commande complémentaire de MICA NG › Livraison du premier missile MICA rénové › Commande complémentaire de MICA rénovés | Dates › août 2018 › mars 2021 › septembre 2022 › décembre 2024 | Références initiales › décembre 2017 › 2021 › 2022 › décembre 2024 |
+| Opérations › Successeur MICA | Évènements › Lancement du stade de réalisation › Commande complémentaire de MICA NG › Livraison du premier missile MICA rénové › Commande complémentaire de MICA rénovés | Dates août 2018 mars 2021 septembre 2022 décembre 2024 | Références initiales décembre 2017 › 2021 › 2022 décembre 2024 |
 | --- | --- | --- | --- |
 | MIDE | Notification du contrat de développement | décembre 2002 | 2002 |
 | › | Qualification du missile | janvier 2014 | 2010 |
@@ -21833,7 +21833,7 @@ La maîtrise d’œuvre est attribuée à la société KNDS Ammo France qui prod
 <!-- tableau id=p502-t140 pages=502 -->
 4.1 - Calendrier
 
-| Opérations › CINABRE | Événements › Identification biologique :Livraison initiale pour test › Identification biologique :Livraison coupe du monde de rugby › Identification biologique :Livraison JO › AMM CMM 1 | Dates › mars 2022 › juin 2023 › Juin 2024 › 2028 | Références initiales › 2022 › 2023 › 2024 › 2023 |
+| Opérations › CINABRE | Événements › Identification biologique :Livraison initiale pour test › Identification biologique :Livraison coupe du monde de rugby › Identification biologique :Livraison JO › AMM CMM 1 | Dates mars 2022 juin 2023 › Juin 2024 › 2028 | Références initiales › 2022 › 2023 › 2024 › 2023 |
 | --- | --- | --- | --- |
 |  | AMM CMM 2 à 3 | 2026 | 2024 |
 |  | Preuve de concept CMM 4 | 2027 | 2024 |
@@ -22677,7 +22677,7 @@ RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 <!-- tableau id=p520-t339 pages=520 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 |  | 5 143 |  |  |  | 5 |  | 5 173 |  |  |
 | Total ETPT | 1 |  | 5 143 |  |  |  | 5 |  | 5 173 |  |  |

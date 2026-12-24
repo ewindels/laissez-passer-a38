@@ -523,7 +523,7 @@ Avertissement : Les deux tableaux ci-dessous présentent la restitution comptabl
 <!-- tableau id=p022-t295 pages=22 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2009 | 959 650 895 | 75 164 968 | 10 000 000 | 2 000 | 1 044 817 863 | 1 054 217 863 |
 | + |  | Consommation 2009 | 914 163 405 | 56 825 647 | 7 099 888 |  |  | 978 088 940 |
@@ -546,7 +546,7 @@ Avertissement : Les deux tableaux ci-dessous présentent la restitution comptabl
 <!-- tableau id=p022-t551 pages=22 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | Prévision LFI 2009 | 959 650 895 | 75 164 968 | 10 000 000 | 2 000 | 1 044 817 863 | 1 054 217 863 |
 | + |  | Consommation 2009 | 914 163 405 | 57 691 682 | 7 184 340 |  |  | 979 039 427 |
@@ -862,7 +862,7 @@ Avertissement Le tableau ci-dessous présente l’exécution 2010 après reventi
 <!-- tableau id=p029-t476 pages=29 -->
 Avertissement Le tableau ci-dessous présente la restitution comptable brute.
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre public et protection de la souveraineté | 1 134 081 917 | 1 133 705 044 | 1 453 100 963 | 1 108 831 212 | 1 412 127 531 |
 | 02 | Sécurité et paix publiques | 2 257 240 508 | 2 256 731 596 | 3 067 394 775 | 2 220 679 258 | 2 985 607 912 |
@@ -1563,7 +1563,7 @@ Avertissement Les données ci-dessous présentent la restitution comptable brute
 <!-- tableau id=p046-t506 pages=46 -->
 Total des autorisations de fongibilité asymétrique délivrées au programme : 9 076 688 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | 4 |  | (après transferts) |  |  |
 |  | 1 | 2 | 3 |  | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -1594,7 +1594,7 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- tableau id=p047-t241 pages=47 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs | 871 | 228 | 7,1 | 919 | 487 |  | 7,9 | 48 |
 | Personnels techniques | 194 | 47 | 6,6 | 282 | 223 |  | 8,7 | 88 |
@@ -1651,7 +1651,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p048-t248 pages=48 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2009 retraitée | 5 441,1 |
 | › Exécution 2009 hors CAS Pensions | 5 441,1 |
@@ -1717,7 +1717,7 @@ Dans la catégorie « Autres », figurent notamment l’évolution des dépenses
 <!-- tableau id=p049-t468 pages=49 -->
 PRINCIPALES MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés |  | Mois d’entrée › en vigueur de › la mesure | Coût 2010 | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | ETPT concernés | ETPT concernés |  | Mois d’entrée en vigueur de la mesure | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Mesures statutaires |  |  |  |  | 21 760 000 | 21 760 000 |
 |  | modification grille corps d’encadrement et d’application |  | 104 146 |  | 01 | 15 790 000 | 15 790 000 |
@@ -1775,7 +1775,7 @@ En 2010 les versements au titre du fond national d’aide au logement (FNAL) se 
 <!-- tableau id=p050-t576 pages=50 -->
 PRESTATIONS SOCIALES
 
-|  | Type de dépenses | Nombre de › bénéficiaires | Prévision | Réalisation |
+|  | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- | --- |
 | Congés de longue durée |  | 571 | 8 670 190 | 8 637 597 |
 | Accidents de service, de travail et maladies professionnelles |  | 10 336 | 14 000 000 | 14 032 359 |
@@ -1943,7 +1943,7 @@ Lecture automatique des plaques d'immatriculation (LAPI) : 5,1 M€ en AE et 5,1
 <!-- tableau id=p057-t184 pages=57 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 9 178 205 629 |  |  |  |  |  |  |
 |  | 1 345 501 661 |  |  |  |  |  |  |
@@ -2446,7 +2446,7 @@ Les montants de la subvention pour charges de service public figurant dans le ta
 <!-- tableau id=p071-t467 pages=71 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -2900,7 +2900,7 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 <!-- tableau id=p082-t166 pages=82 -->
 Le tableau ci-dessous vient en remplacement du tableau précédent qui présentait la restitution comptable brute :
 
-| Intitulé de l’action | Exécution 2010 CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution 2009 |
+| Intitulé de l’action | Exécution 2010 CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2009 après ventilation interne | Écart à la prévision 2010 | Écart à l’exécution 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Ordre public et protection de la souveraineté | 1 173 815 231 | 235 788 242 | 1 409 603 473 | 104 076 339 | 196 299 906 |
 | Sécurité et paix publiques | 2 336 816 784 | 636 545 193 | 2 973 361 977 | -392 015 334 | -371 864 236 |
@@ -2914,7 +2914,7 @@ Le tableau ci-dessous vient en remplacement du tableau précédent qui présenta
 Sur le total du programme, les écarts observés entre les dépenses directes exécutées et la prévision, et les écarts observés après ventilation interne, reflètent l’évolution des ressources budgétaires disponibles (mises en réserve effectuées, tant en titre 2 qu’en hors titre 2, mouvements de crédits ayant affecté les dotations des programmes en cours d’année), tandis que les évolutions par action traduisent l’écart et le poids de l’action «commandement, ressources humaines et logistique» dans l’exécution 2010 par rapport à la LFI 2010. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p082-t526 pages=82 -->
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Ordre public et protection de la souveraineté | 1 400 724 363 | \+52 376 600 | 1 453 100 963 | \+102 372 288 | \+207 619 795 |
 | Sécurité et paix publiques | 2 982 540 721 | \+84 854 054 | 3 067 394 775 | -377 769 371 | -368 212 511 |
@@ -2966,7 +2966,7 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 <!-- tableau id=p084-t166 pages=84 -->
 Le tableau ci-dessous vient en remplacement du tableau précédent qui présentait la restitution comptable brute :
 
-| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Ordre public et protection de la souveraineté | 1 409 603 473 | 52 483 490 | 1 462 086 963 | 111 358 287 | 198 907 522 |
 | Sécurité et paix publiques | 2 973 361 977 | 84 854 054 | 3 058 216 031 | -386 948 115 | -366 883 338 |
@@ -3179,7 +3179,7 @@ Consommations sur le titre 4 : 89204
 <!-- tableau id=p093-t255 pages=93 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 4 › Charges de la › dette de l’État | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 4 › Charges de la dette de l’État | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | Prévision LFI 2009 | 2 951 834 618 |  |  |  |  | 2 951 834 618 | 2 951 834 618 |
 | + |  | Consommation 2009 | 2 854 143 667 |  |  |  |  |  | 2 854 143 667 |
@@ -3200,7 +3200,7 @@ Consommations sur le titre 4 : 89204
 <!-- tableau id=p093-t481 pages=93 lignes="Prévision LFI 2009|Consommation 2009" -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 4 › Charges de la › dette de l’État | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 4 › Charges de la dette de l’État | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | Prévision LFI 2009 | 2 951 834 618 |  |  |  |  | 2 951 834 618 | 2 951 834 618 |
 | + |  | Consommation 2009 | 2 854 143 667 |  |  |  |  |  | 2 854 143 667 |
@@ -3485,7 +3485,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p100-t342 pages=100 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Dépenses fiscales sur impôts d’État contribuant au programme de manière subsidiaire | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -3506,7 +3506,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p101-t236 pages=101 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Ordre et sécurité publics | 2 906 216 013 | 2 906 216 013 | 4 177 464 850 | 2 946 332 381 | 4 248 509 993 |
 | 02 | Sécurité routière | 758 859 080 | 758 859 080 | 1 083 607 079 | 766 253 763 | 1 101 544 919 |
@@ -4195,7 +4195,7 @@ La gendarmerie participe activement à l’efficacité de l’action civile et m
 <!-- tableau id=p123-t524 pages=123 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) |  |  |
 |  | 1 |  | 3 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -4288,7 +4288,7 @@ Reflétant les priorités gouvernementales fixées, la répartition des effectif
 <!-- tableau id=p125-t471 pages=125 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2009 retraitée | 3 635,6 |
 | › Exécution 2009 hors CAS Pensions | 3 636,5 |
@@ -4440,7 +4440,7 @@ Le montant de la cotisation au Fonds national d’aide au logement (FNAL) a ét�
 <!-- tableau id=p128-t434 pages=128 -->
 PRESTATIONS SOCIALES
 
-|  | Type de dépenses | Nombre de › bénéficiaires | Prévision | Réalisation |
+|  | Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- | --- |
 | Congés de longue durée |  | 0 | 251 674 | 236 473 |
 | Accidents de service, de travail et maladies professionnelles |  | 0 | 0 | 0 |
@@ -4700,7 +4700,7 @@ Cette opération porte sur le financement, la conception, la construction, l’e
 <!-- tableau id=p135-t184 pages=135 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 7 718 207 885 |  |  |  |  |  |  |
 |  | 1 410 121 585 |  |  |  |  |  |  |
@@ -5082,7 +5082,7 @@ Sur le total du programme, les écarts observés entre les dépenses directes ex
 <!-- tableau id=p147-t156 pages=147 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Ordre et sécurité publics | 4 060 803 110 | \+116 661 740 | 4 177 464 850 | -140 330 855 | -60 760 117 |
 | Sécurité routière | 1 060 507 961 | \+23 099 118 | 1 083 607 079 | -49 953 387 | -54 014 261 |

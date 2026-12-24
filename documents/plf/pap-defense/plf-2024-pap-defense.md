@@ -13594,7 +13594,7 @@ Les travaux liés aux infrastructures sont confiés au Service d’Infrastructur
 <!-- tableau id=p316-t241 pages=316 -->
 III - CALENDRIER - DATES CLÉS
 
-| Opérations › TRANSOUM › SYDEREC NG | Événements › Lancement du stade de réalisation › Lancement du stade d’orientation › Lancement du stade d’élaboration › Lancement du stade de réalisation | Dates › avril 2013 › août 2012 › août 2015 › décembre 2018 | Références initiales › avril 2013 › août 2012 › décembre 2014 › Décembre 2018 |
+| Opérations › TRANSOUM › SYDEREC NG | Événements › Lancement du stade de réalisation › Lancement du stade d’orientation › Lancement du stade d’élaboration › Lancement du stade de réalisation | Dates avril 2013 août 2012 août 2015 décembre 2018 | Références initiales avril 2013 août 2012 décembre 2014 › Décembre 2018 |
 | --- | --- | --- | --- |
 | TRANSAERO | Lancement du stade d’orientation | août 2015 | août 2014 |
 | › | Lancement du stade d’élaboration des incréments ultérieurs | décembre 2018 | 4e trimestre 2017 |
@@ -14098,7 +14098,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p326-t170 pages=326 -->
 4.1 - Calendrier
 
-| Événements › Livraison du premier radar SATAM rétrofité › Lancement en réalisation de l’incrément 2022 | Dates › 2025 › octobre 2022 | Références initiales › 2025 › 2022 |
+| Événements › Livraison du premier radar SATAM rétrofité › Lancement en réalisation de l’incrément 2022 | Dates › 2025 octobre 2022 | Références initiales › 2025 › 2022 |
 | --- | --- | --- |
 | Lancement en réalisation de l’incrément suivant SCCOA 5 | 2025 | - |
 <!-- /tableau -->
@@ -14613,7 +14613,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p335-t241 pages=335 -->
 4.1 - Calendrier
 
-| Opérations › SIA v1 | Événements › Lancement du stade de réalisation › Livraison du STC IA › Livraison d’un premier niveau de capacité (SIA Terre NC1) › Livraison du SIA V1 | Dates › avril 2012 › décembre 2013 › Mai 2020 › juin 2019 | Références initiales › 2012 › septembre 2013 › 2015 › 2017 |
+| Opérations › SIA v1 | Événements › Lancement du stade de réalisation › Livraison du STC IA › Livraison d’un premier niveau de capacité (SIA Terre NC1) › Livraison du SIA V1 | Dates avril 2012 décembre 2013 › Mai 2020 juin 2019 | Références initiales › 2012 septembre 2013 › 2015 › 2017 |
 | --- | --- | --- | --- |
 | SIA v2 | Lancement du stade de réalisation | 2025 | - |
 <!-- /tableau -->
@@ -14876,7 +14876,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p340-t364 pages=340 -->
 4.1 - Calendrier
 
-| Opération s › RDIP › RIFAN étape 2 | Évènements › Notification du contrat › Début d’exploitation du réseau densifié › Lancement réalisation › Livraison du 1er bâtiment | Dates › 2011 › décembre 2015 › novembre 2009 › avril 2012 | Références initiales › 2011 › 2015 › 2009 › 2012 |
+| Opération s › RDIP › RIFAN étape 2 | Évènements › Notification du contrat › Début d’exploitation du réseau densifié › Lancement réalisation › Livraison du 1er bâtiment | Dates › 2011 décembre 2015 novembre 2009 avril 2012 | Références initiales › 2011 › 2015 › 2009 › 2012 |
 | --- | --- | --- | --- |
 |  | Livraison du dernier bâtiment | août 2017 | 2016 |
 | RIFAN incrément 2.1 | Fin des mises à niveau des 48 premiers bâtiments | 2024 | 2022 |
@@ -15198,7 +15198,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p347-t228 pages=347 -->
 4.1 – Calendrier
 
-| Opérations › DESCARTES Étape 1 › DESCARTES Étape 2 Incrément 1 | Événements › Décision de lancement du stade d’orientation › Décision de lancement du stade d’élaboration › Décision de lancement du stade de réalisation › Lancement en réalisation | Dates › novembre 2010 › juin 2014 › novembre 2015 › avril 2023 | Références initiales › 2010 › novembre 2013 › novembre 2015 › septembre 2022 |
+| Opérations › DESCARTES Étape 1 › DESCARTES Étape 2 Incrément 1 | Événements › Décision de lancement du stade d’orientation › Décision de lancement du stade d’élaboration › Décision de lancement du stade de réalisation › Lancement en réalisation | Dates novembre 2010 juin 2014 novembre 2015 avril 2023 | Références initiales › 2010 novembre 2013 novembre 2015 septembre 2022 |
 | --- | --- | --- | --- |
 | DESCARTES Étape 2 Incrément 2 | Lancement en réalisation | 2024 | - |
 | INFRA DESCARTES Étape 1 | Décision de lancement du stade de réalisation | juillet 2015 | juillet 2015 |
@@ -15856,7 +15856,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p360-t241 pages=360 -->
 4.1 - Calendrier
 
-| Événements › Lancement du premier incrément de réalisation › Lancement du second incrément de réalisation › Premier prototype de récepteur bi-constellation | Dates › mai 2019 › mai 2021 › 2025 | Références initiales › mai 2019 › mai 2021 › juillet 2023 |
+| Événements › Lancement du premier incrément de réalisation › Lancement du second incrément de réalisation › Premier prototype de récepteur bi-constellation | Dates mai 2019 mai 2021 › 2025 | Références initiales mai 2019 mai 2021 juillet 2023 |
 | --- | --- | --- |
 | Lancement du troisième incrément de réalisation | 2024 | - |
 <!-- /tableau -->
@@ -15965,7 +15965,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p362-t258 pages=362 -->
 4.1 - Calendrier
 
-| Opérations › ASTRIDE incrément 3 | Évènements › Lancement de la réalisation › Livraison de la première station T0 › Qualification de la version système 9 | Dates › juillet 2022 › 2024 › 2026 | Références initiales › juillet 2022 › 2024 › 2026 |
+| Opérations › ASTRIDE incrément 3 | Évènements › Lancement de la réalisation › Livraison de la première station T0 › Qualification de la version système 9 | Dates juillet 2022 › 2024 › 2026 | Références initiales juillet 2022 › 2024 › 2026 |
 | --- | --- | --- | --- |
 | Radio HF Futur | Lancement de la réalisation incrément 1 | 2024 | - |
 <!-- /tableau -->
@@ -16310,7 +16310,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p368-t467 pages=368 -->
 4.1 - Calendrier
 
-| Opérations › SDT › MALE REAPER | Évènements › Lancement du stade d’orientation du SDT › Lancement du stade d’élaboration du SDT › Lancement de la réalisation › Commande d’un système de drones MALE Reaper | Dates › 2012 › 2014 › février 2016 › août 2013 | Références initiales › 2012 › 2014 › 2015 › août 2013 |
+| Opérations › SDT › MALE REAPER | Évènements › Lancement du stade d’orientation du SDT › Lancement du stade d’élaboration du SDT › Lancement de la réalisation › Commande d’un système de drones MALE Reaper | Dates › 2012 › 2014 février 2016 août 2013 | Références initiales › 2012 › 2014 › 2015 août 2013 |
 | --- | --- | --- | --- |
 |  | Commande de systèmes supplémentaires de drones MALE Reaper | 2015-2016 | 2015-2016 |
 | MALE EUROPEEN | Lancement de la réalisation | décembre 2021 | 2019 |
@@ -16621,7 +16621,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p374-t450 pages=374 -->
 4.1 - Calendrier
 
-| Opérations › ROEM STRATEGIQUE inc 5 | Évènements › Lancement de la réalisation › Fin de la livraison de la composante PARADOS › Fin de la livraison de la composante CLOVIS | Dates › 2010 › septembre 2021 | Références initiales › 2010 › 2015 › 2016 |
+| Opérations › ROEM STRATEGIQUE inc 5 | Évènements › Lancement de la réalisation › Fin de la livraison de la composante PARADOS › Fin de la livraison de la composante CLOVIS | Dates › 2010 septembre 2021 | Références initiales › 2010 › 2015 › 2016 |
 | --- | --- | --- | --- |
 | ROEM STRATEGIQUE inc 6 | Lancement de la réalisation | 2023 | - |
 | ROEM TACTIQUE | Lancement en réalisation du 1er incrément phase A | janvier 2018 | 2018 |
@@ -17107,7 +17107,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p383-t460 pages=383 -->
 4.1 - Calendrier
 
-| Opérations › A400M | Événements › Signature du contrat d’acquisition › Démarrage de la ligne d’assemblage › Premier vol › Commande du soutien initial | Dates › mai 2003 › août 2007 › décembre 2009 › février 2013 | Références initiales › 2001 › 2007 › 2005 › 2009 |
+| Opérations › A400M | Événements › Signature du contrat d’acquisition › Démarrage de la ligne d’assemblage › Premier vol › Commande du soutien initial | Dates mai 2003 août 2007 décembre 2009 février 2013 | Références initiales › 2001 › 2007 › 2005 › 2009 |
 | --- | --- | --- | --- |
 |  | Livraison du premier avion français | août 2013 | 2007 |
 |  | Livraison du dernier avion français | 2030 (*) | 2017 |
@@ -17415,7 +17415,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p389-t474 pages=389 -->
 4.1 - Calendrier
 
-| Opérations › VLTP NP commandement/liaison | Événements › Lancement de la réalisation › Livraison des 500 véhicules std1 › Livraison du 3200e véhicule std 2 | Dates › décembre 2016 › décembre 2018 › Juin 2022 | Références initiales › 2017 › 2018 › 2022 |
+| Opérations › VLTP NP commandement/liaison | Événements › Lancement de la réalisation › Livraison des 500 véhicules std1 › Livraison du 3200e véhicule std 2 | Dates décembre 2016 décembre 2018 › Juin 2022 | Références initiales › 2017 › 2018 › 2022 |
 | --- | --- | --- | --- |
 | VLTP P segment haut | Lancement de la réalisation | 2024 | - |
 <!-- /tableau -->
@@ -17687,7 +17687,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p395-t142 pages=395 -->
 4.1 - Calendrier
 
-| Événements › Lancement du développement du programme › Livraison du 1er NFH Français › Livraison du 1er TTH Français › Commande de 34 TTH | Dates › juillet1992 › avril 2010 › décembre 2011 › mai 2013 | Références initiales › 1992 › 2005 › 2011 › 2012 |
+| Événements › Lancement du développement du programme › Livraison du 1er NFH Français › Livraison du 1er TTH Français › Commande de 34 TTH | Dates juillet1992 avril 2010 décembre 2011 mai 2013 | Références initiales › 1992 › 2005 › 2011 › 2012 |
 | --- | --- | --- |
 | Commande de 6 TTH | décembre 2015 | décembre 2015 |
 | › Commande de 8 TTH | décembre 2023 | - |
@@ -18123,7 +18123,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p403-t422 pages=403 -->
 4.1 - Calendrier
 
-| Opération s › FOMEDEC | Événements › Lancement du stade de réalisation › Livraison des derniers vecteurs aériens › Livraison simulateur FMS › Livraison simulateur PTT (entraîneurs ) | Dates › décembre 2016 › janvier 2019 › mai 2019 | Références initiales › décembre 2016 › 2018 |
+| Opération s › FOMEDEC | Événements › Lancement du stade de réalisation › Livraison des derniers vecteurs aériens › Livraison simulateur FMS › Livraison simulateur PTT (entraîneurs ) | Dates décembre 2016 janvier 2019 mai 2019 | Références initiales décembre 2016 › 2018 |
 | --- | --- | --- | --- |
 | MENTOR étape 1 | Lancement de la phase de préparation | juillet 2019 | juillet 2019 |
 | › | Lancement de la phase de réalisation | mai 2021 | 2021 |
@@ -18259,7 +18259,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p406-t354 pages=406 -->
 4.1 - Calendrier
 
-| Opérations › MRTT | Événements › Lancement de la réalisation › Livraison du 1er avion › Livraison du 12e avion | Dates › octobre 2014 › 2018 › 2023 | Références initiales › 2013 › 2018 › 2023 |
+| Opérations › MRTT | Événements › Lancement de la réalisation › Livraison du 1er avion › Livraison du 12e avion | Dates octobre 2014 › 2018 › 2023 | Références initiales › 2013 › 2018 › 2023 |
 | --- | --- | --- | --- |
 |  | Lancement de la réalisation du standard 2 | 2023 | - |
 | › Infra MRTT | Lancement en réalisation de l’ensemble 1 | 2015 | 2015 |
@@ -18685,7 +18685,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p414-t293 pages=414 -->
 4.1 - Calendrier
 
-| Opérations › RAFALE | Événements › Premier vol avion de série › MSO flottille 12F › Inauguration du premier escadron Air à Saint-Dizier › Qualification du standard F3 | Dates › 1998 (air) -1999 (marine) › juin 2004 › juin 2006 › juillet 2008 | Références initiales |
+| Opérations › RAFALE | Événements › Premier vol avion de série › MSO flottille 12F › Inauguration du premier escadron Air à Saint-Dizier › Qualification du standard F3 | Dates › 1998 (air) -1999 (marine) juin 2004 juin 2006 juillet 2008 | Références initiales |
 | --- | --- | --- | --- |
 |  | Livraison du 1er avion équipé des capteurs de nouvelle génération | septembre 2012 | 2012 |
 |  | Livraison du premier avion mis à hauteur au standard F3 | novembre 2014 | 2014 |
@@ -18914,7 +18914,7 @@ IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p418-t344 pages=418 -->
 4.1 - Calendrier
 
-| Opérations › PDL NG › AASM | Évènements › Livraison 1er PDL NG de série › Livraison du dernier PDL NG de série › Notification du contrat de réalisation › Première livraison de la version inertie-GPS | Dates › 2018 › 2025 › septembre 2000 › octobre 2007 | Références initiales › 2018 › 2022 › 2000 › 2006 |
+| Opérations › PDL NG › AASM | Évènements › Livraison 1er PDL NG de série › Livraison du dernier PDL NG de série › Notification du contrat de réalisation › Première livraison de la version inertie-GPS | Dates › 2018 › 2025 septembre 2000 octobre 2007 | Références initiales › 2018 › 2022 › 2000 › 2006 |
 | --- | --- | --- | --- |
 |  | Première livraison de la version infrarouge | février 2009 | 2008 |
 |  | Première livraison de la version laser | décembre 2012 | 2012 |
@@ -19482,7 +19482,7 @@ IV - CALENDRIER - DATES CLéS - éCHéANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p429-t458 pages=429 -->
 4.1 - Calendrier
 
-| Opérations › TIGRE | Événements › Livraison du 1er HAP de série › Livraison du 1er HAD de série › Commande de 7 HAD supplémentaires › Début des rétrofits | Dates › mars 2005 › avril 2013 › décembre 2015 › novembre 2015 | Références initiales › 2009 › Novembre 2015 |
+| Opérations › TIGRE | Événements › Livraison du 1er HAP de série › Livraison du 1er HAD de série › Commande de 7 HAD supplémentaires › Début des rétrofits | Dates mars 2005 avril 2013 décembre 2015 novembre 2015 | Références initiales › 2009 › Novembre 2015 |
 | --- | --- | --- | --- |
 | Rénovation à mi-vie TIGRE | Lancement du stade d’orientation | avril 2015 | Avril 2015 |
 | › | Lancement du stade d’élaboration | mai 2018 | - |
@@ -19730,7 +19730,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p434-t357 pages=434 -->
 4.1 - Calendrier
 
-| Opérations › EXOCET | Événements › Commande de 40 kits d’adaptation pour AM39 Block 2 Mod 2 › Commande de la transformation de 45 MM40 Block 2 en MM40 Block 3 et de 7 kits d’adaptation ’Block 3’ pour ITL 50 › Premières livraisons de munitions MM40 Block 3 › Commande de 35 MM40 Block 3c * | Dates › octobre 2009 › décembre 2008 › décembre 2010 › décembre 2011 | Références initiales › 2009 › 2008 › 2010 › 2011 |
+| Opérations › EXOCET | Événements › Commande de 40 kits d’adaptation pour AM39 Block 2 Mod 2 › Commande de la transformation de 45 MM40 Block 2 en MM40 Block 3 et de 7 kits d’adaptation ’Block 3’ pour ITL 50 › Premières livraisons de munitions MM40 Block 3 › Commande de 35 MM40 Block 3c * | Dates octobre 2009 décembre 2008 décembre 2010 décembre 2011 | Références initiales › 2009 › 2008 › 2010 › 2011 |
 | --- | --- | --- | --- |
 |  | Commande de 40 kits SM39 Block 2 Mod 2 | novembre 2013 | juillet 2013 |
 |  | Livraison de la 1re munition MM40 Block 3c | décembre 2023 | 2018 |
@@ -20702,7 +20702,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p453-t142 pages=453 -->
 4.1 - Calendrier
 
-| Opérations › Véhicules Forces Spéciales › VBL | Événements › Lancement de la réalisation › Livraison du 1er PLFS standard 1 › Livraison du 1er VLFS › Lancement de la réalisation de l’opération de régénération | Dates › 2015 › février 2017 › décembre 2024 › décembre 2016 | Références initiales › 2015 › décembre 2016 › 2018 › décembre 2016 |
+| Opérations › Véhicules Forces Spéciales › VBL | Événements › Lancement de la réalisation › Livraison du 1er PLFS standard 1 › Livraison du 1er VLFS › Lancement de la réalisation de l’opération de régénération | Dates › 2015 février 2017 décembre 2024 décembre 2016 | Références initiales › 2015 décembre 2016 › 2018 décembre 2016 |
 | --- | --- | --- | --- |
 |  | Qualification du VBL régénéré | mai 2019 | juin 2018 |
 |  | Livraison du 50e VBL régénéré | juin 2021 | décembre 2019 |
@@ -21269,7 +21269,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p463-t631 pages=463 -->
 4.1 - Calendrier
 
-| Événements › Notification marché d’acquisition › Premières livraisons | Dates › décembre 2013 › 2017 | Références initiales › 2009 › 2017 |
+| Événements › Notification marché d’acquisition › Premières livraisons | Dates décembre 2013 › 2017 | Références initiales › 2009 › 2017 |
 | --- | --- | --- |
 | Décision d’anticipation de commandes et d’accélération de livraisons | 2023 | - |
 <!-- /tableau -->
@@ -21816,7 +21816,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p474-t185 pages=474 -->
 4.1 - Calendrier
 
-| Opérations › Successeur MICA | Évènements › Lancement du stade de réalisation › Commande complémentaire de MICA NG › Livraison du premier missile MICA rénové › Livraison du premier missile MICA NG | Dates › août 2018 › mars 2021 › septembre2022 › 2026 | Références initiales › décembre 2017 › 2021 › 2022 › 2026 |
+| Opérations › Successeur MICA | Évènements › Lancement du stade de réalisation › Commande complémentaire de MICA NG › Livraison du premier missile MICA rénové › Livraison du premier missile MICA NG | Dates août 2018 mars 2021 septembre2022 › 2026 | Références initiales décembre 2017 › 2021 › 2022 › 2026 |
 | --- | --- | --- | --- |
 |  | Livraison du dernier missile MICA NG | 2031 | 2031 |
 | › MIDE | Notification du contrat de développement | décembre 2002 | 2002 |
@@ -22381,7 +22381,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p486-t185 pages=486 -->
 4.1 - Calendrier
 
-| Opérations › CINABRE | Événements › Identification biologique :Livraison initiale pour test › Identification biologique :Livraison coupe du monde de rugby › Identification biologique :Livraison JO › AMM CMM 1 | Dates › mars 2022 › 2023 › 2024 › 2023 | Références initiales › 2022 › 2023 › 2024 › 2023 |
+| Opérations › CINABRE | Événements › Identification biologique :Livraison initiale pour test › Identification biologique :Livraison coupe du monde de rugby › Identification biologique :Livraison JO › AMM CMM 1 | Dates mars 2022 › 2023 › 2024 › 2023 | Références initiales › 2022 › 2023 › 2024 › 2023 |
 | --- | --- | --- | --- |
 |  | AMM CMM 2 à 3 | 2024 | 2024 |
 |  | Preuve de concept CMM 4 | 2024 | 2024 |
@@ -22708,7 +22708,7 @@ IV - CALENDRIER - DATES CLÉS - ÉCHÉANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p492-t537 pages=492 -->
 4.1 - Calendrier
 
-| Opérations › Lutte anti-drones | Événements › Lancement en réalisation incrément 0 › Lancement en réalisation incrément 1 | Dates › mars 2021 › avril 2022 | Références initiales › mars 2021 › avril 2022 |
+| Opérations › Lutte anti-drones | Événements › Lancement en réalisation incrément 0 › Lancement en réalisation incrément 1 | Dates mars 2021 avril 2022 | Références initiales mars 2021 avril 2022 |
 | --- | --- | --- | --- |
 | Lutte anti-drones | Lancement en réalisation incrément 2 | 2024 | - |
 <!-- /tableau -->

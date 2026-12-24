@@ -216,7 +216,7 @@ Les "Autres travaux" (3,47 M€) progressent sensiblement en raison des accords 
 <!-- tableau id=p009-t220 pages=9 unite="(en euros)" -->
 TABLEAU DES RECETTES
 
-| n° de compte | LIBELLE › compte 70.00 | Réel 2004 | LFI 2005 | LFI 2006 |
+| n° de compte | LIBELLE compte 70.00 | Réel 2004 | LFI 2005 | LFI 2006 |
 | --- | --- | --- | --- | --- |
 | 7011 | VENTES AU N° | 3 984 202 | 3 407 580 | 3 500 000 |
 | 7012 | ABONNEMENTS | 5 595 175 | 5 505 000 | 4 500 000 |
@@ -253,7 +253,7 @@ TABLEAU DES RECETTES
 <!-- tableau id=p010-t097 pages=10 -->
 Tableau des estimations de recettes 2005 et 2006 des annonces officielles
 
-| Recettes 2005 | Recettes 2005 | 1 LFI › année 2004 | 2 Réel › année 2004 | 3 Ratio › 2 sur 1 | 4 LFI › année 2005 | 5 Projection › année 2005 | 6 Ratio › 5 sur 2 | 7 Évolution des recettes › 2005 sur 2004 | 8 Ratio › 5 sur 4 |
+| Recettes 2005 | Recettes 2005 | 1 LFI année 2004 | 2 Réel année 2004 | 3 Ratio › 2 sur 1 | 4 LFI année 2005 | 5 Projection année 2005 | 6 Ratio › 5 sur 2 | 7 Évolution des recettes › 2005 sur 2004 | 8 Ratio › 5 sur 4 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 7013 | ANNONCES | 142 320 000 | 166 179 749 | 117% | 132 002 186 | 150 170 450 | 90,37% | -15 721 219 | 114% |
 | 7013100 | ASSOCIATIONS | 3 200 000 | 3 371 735 | 105% | 3 535 300 | 3 188 184 | 94,56% | -183 551 | 90% |
@@ -293,7 +293,7 @@ Tableau des estimations de recettes 2005 et 2006 des annonces officielles
 <!-- tableau id=p012-t153 pages=12 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
+| Programme | Programme |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Journaux officiels |  | 170.421.902 |  | 171.181.902 | 574 |
 |  | Totaux hors résultat d’exploitation et hors variation du fonds de roulement | 170.421.902 |  | 171.181.902 |  | 574 |
@@ -552,7 +552,7 @@ Action n° 03 : Soutien technique, administratif et commercial
 <!-- tableau id=p024-t192 pages=24 -->
 Section des opérations courantes
 
-| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement | Crédits de paiement › Demandés › pour 2006 |
+| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision de fonds de concours |  |  |  |  |  |  |  |  |  |  |
 | Autres charges de gestion courante |  |  | 108.125 |  | 244.700 |  |  | 108.125 |  | 244.700 |
@@ -576,7 +576,7 @@ Section des opérations courantes
 <!-- tableau id=p025-t182 pages=25 -->
 Section des opérations en capital
 
-| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées › pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement | Crédits de paiement › Demandés › pour 2006 |
+| Nature de dépenses | Autorisations d’engagement › Exécution › 2004 | Autorisations d’engagement | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement | Autorisations d’engagement › Demandées pour 2006 | Crédits de paiement › Exécution › 2004 | Crédits de paiement | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement | Crédits de paiement › Demandés pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévision de fonds de concours |  |  |  |  |  |  |  |  |  |  |
 | Acquisition d’immobilisations |  |  | 6.710.000 |  | 11.490.358 |  |  | 5.445.000 |  | 12.250.358 |
@@ -811,7 +811,7 @@ S'agissant de la pertinence et de la qualité des outils de diffusion dématéri
 <!-- tableau id=p031-t257 pages=31 -->
 Indicateur n° 1 : nombre de visiteurs uniques sur les sites
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | milliers |  |  | 10298 | 10500 | 10700 | 10800 |
 | milliers |  |  | 3082 | 3200 | 3400 | 3500 |
@@ -977,7 +977,7 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- tableau id=p034-t466 pages=34 -->
 Emplois exprimés en ETPT et répartis par catégorie
 
-| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés › pour 2006 (y c. › charges sociales) |
+| Catégorie d’emplois | Catégorie d’emplois | Exécution 2004 | Estimation* pour 2005 | Demandé pour 2006 | Variation 2006 / 2005 | Variation 2006 / 2005 | Crédits demandés pour 2006 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  |  | 3 | 3 |  | 0 |  |
 | Catégorie A |  |  | 141 | 140 |  | -1 |  |
@@ -1970,7 +1970,7 @@ DÉPENSES D’IMMOBILIER
 <!-- tableau id=p053-t339 pages=53 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 170.421.902 |  | 170.381.902 |  | 40.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 10.830.000 |  | 800.000 |  | 10.030.000 |

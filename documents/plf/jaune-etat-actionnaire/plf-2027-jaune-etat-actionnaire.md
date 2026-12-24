@@ -4660,7 +4660,7 @@ En mai 2026, l’État et la Caisse des Dépôts ont conclu un accord portant 
 #### Annexe 3 Rémunérations 2025 des dirigeants des entreprises cotées
 
 <!-- tableau id=p145-t260 pages=145-146 -->
-| Entreprise | Rémuné­ › ration fixe › annuelle › au titre de › l'exercice 2025 | Rémunération variable › au titre de l'exercice 2025 › Montant maximal | Rémunération variable › au titre de l'exercice 2025 › Montant attribué | Rémunération variable › au titre de l'exercice 2025 › Critères d'attribution | Rémunéra­ › tion excep­ › tionnelle › au titre › de 2025 | Indem­ › nité de › départ | Clause › de non › concur­ › rence | Régime › de re­ › traite › supplé­ › mentaire |  | Montant › attribué › d'actions › de perfor­ › mance au cours de l'exercice 2025 | Rémuné­ › rations › Adminis­ › trateurs › au titre de l'exercice 2025 |
+| Entreprise | Rémuné­ ration fixe annuelle au titre de l'exercice 2025 | Rémunération variable au titre de l'exercice 2025 › Montant maximal | Rémunération variable au titre de l'exercice 2025 › Montant attribué | Rémunération variable au titre de l'exercice 2025 › Critères d'attribution | Rémunéra­ tion excep­ tionnelle au titre de 2025 | Indem­ nité de départ | Clause de non concur­ rence | Régime de re­ traite supplé­ mentaire |  | Montant attribué d'actions de perfor­ mance au cours de l'exercice 2025 | Rémuné­ rations › Adminis­ trateurs au titre de l'exercice 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AÉROPORTS DE PARIS | (ADP) |  |  |  |  |  |  |  |  |  |  |
 | Augustin de Romanet, président-directeur général (jusqu'au 18 février 2025) | 112 500 | NA | NA | NA | Non | Non | Non | Non |  | Non | Non |
@@ -4699,7 +4699,7 @@ En mai 2026, l’État et la Caisse des Dépôts ont conclu un accord portant 
 <!-- entete-page: Annexes 145 -->
 
 <!-- tableau id=p147-t125 pages=147 -->
-| Entreprise | Rémuné­ › ration fixe › annuelle › au titre de › l'exercice 2025 | Rémunération variable › au titre de l'exercice 2025 › Montant maximal | Rémunération variable › au titre de l'exercice 2025 › Montant attribué | Rémunération variable › au titre de l'exercice 2025 › Critères d'attribution | Rémunéra­ › tion excep­ › tionnelle › au titre › de 2025 | Indem­ › nité de › départ | Clause › de non › concur­ › rence | Régime › de re­ › traite › supplé­ › mentaire | Montant › attribué › d'actions › de perfor­ › mance au cours de l'exercice 2025 | Rémuné­ › rations › Adminis­ › trateurs › au titre de l'exercice 2025 |
+| Entreprise | Rémuné­ ration fixe annuelle au titre de l'exercice 2025 | Rémunération variable au titre de l'exercice 2025 › Montant maximal | Rémunération variable au titre de l'exercice 2025 › Montant attribué | Rémunération variable au titre de l'exercice 2025 › Critères d'attribution | Rémunéra­ tion excep­ tionnelle au titre de 2025 | Indem­ nité de départ | Clause de non concur­ rence | Régime de re­ traite supplé­ mentaire | Montant attribué d'actions de perfor­ mance au cours de l'exercice 2025 | Rémuné­ rations › Adminis­ trateurs au titre de l'exercice 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Christel Heydemann, |  |  |  | Croissance du chiffre d'affaire (10%), Cash Flow organique des activités télécoms |  |  |  |  | 68 460 actions valorisées à |  |
 | directrice générale | 900 000 | 1 350 000 | 1 114 200 | (20%),EBITDAaL (20%) Qualité de service B2C et B2B (17%), Performance sociale (33%) | Non | Oui | Oui | Oui | 742 106 euros (valorisation au 28/07/2025) | Non |

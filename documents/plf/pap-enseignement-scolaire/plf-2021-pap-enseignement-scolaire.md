@@ -12116,7 +12116,7 @@ Le projet OPER@ (Outil de pilotage et de rémunération en EPLE)(ex- SI Paie en 
 <!-- tableau id=p320-t288 pages=320 -->
 Projets immobiliers :
 
-| Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) › a | Coût révisé du projet ( M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) a | Coût révisé du projet ( M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Réhabilitation du site de Descartes | 2009 | 5 | 15 | 16,5 | 24 | 7,5 |
 | Regroupement des services du rectorat de l’académie de Nancy-Metz et du service départemental de Meurthe et Moselle | 2011 | 5 | 10 | 21 | 33,35 | 12,35 |
@@ -13694,7 +13694,7 @@ La dotation hors titre 2 prévue pour 2021 couvre  les dépenses induites notam
 <!-- tableau id=p355-t480 pages=355 -->
 (hors dépenses de rémunération des personnels chargés de l'organisation des concours)
 
-| session 2019 | Coût des concours (y c. T2 › indemnités de jury) | Nombre de candidats inscrits | Coût par candidat inscrit |
+| session 2019 | Coût des concours (y c. T2 indemnités de jury) | Nombre de candidats inscrits | Coût par candidat inscrit |
 | --- | --- | --- | --- |
 | Concours administratifs * | 2 631 667 € | 92 251 | 28,5 € |
 | Concours 1er degré (**) | 8 950 995 € | 121 464 | 73,7 € |

@@ -4698,7 +4698,7 @@ Tableau n° 40 : suivi des recommandations 2015
 <!-- tableau id=p197-t176 pages=197 -->
 SUIVI DES RECOMMANDATIONS DES ANNÉES PRÉCÉDENTES 197
 
-| N° | Libellé recommandation › taxes affectées aux administrations publiques hors collectivités territoriales et leurs groupements et organismes de sécurité sociale, sans en soustraire les prélèvements effectués par l’État sur les fonds de roulement de ces organismes | Suivi 2016 |
+| N° | Libellé recommandation taxes affectées aux administrations publiques hors collectivités territoriales et leurs groupements et organismes de sécurité sociale, sans en soustraire les prélèvements effectués par l’État sur les fonds de roulement de ces organismes | Suivi 2016 |
 | --- | --- | --- |
 | 10 | S'agissant de la norme globale (ancienne norme « en volume »), ajuster, à l’occasion de la prochaine programmation pluriannuelle, son périmètre en incluant au sein de cette dernière, au-delà des éléments de la norme de gestion, la charge de la dette, les contributions de l’État et des opérateurs au CAS Pensions, les crédits d’impôts d’État et le prélèvement sur recettes au profit de l’Union européenne | Non mise en œuvre |
 <!-- /tableau -->

@@ -489,7 +489,7 @@ Services du Premier ministre
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 25 -->
 
 <!-- tableau id=p025-t120 pages=25 -->
-| Dépenses de fonctionnement : Objet des financements › (1§ de la JPE) | Le programme 164 « Cour des comptes et autres juridictions › financières » accorde, dans le cadre de sa politique de soutien et › d’accompagnement des agents, des aides à des associations de › restauration collective ainsi qu’à des associations promouvant les › activités culturelles, sociales et sportives au profit des personnels des |
+| Dépenses de fonctionnement : Objet des financements (1§ de la JPE) | Le programme 164 « Cour des comptes et autres juridictions financières » accorde, dans le cadre de sa politique de soutien et d’accompagnement des agents, des aides à des associations de restauration collective ainsi qu’à des associations promouvant les activités culturelles, sociales et sportives au profit des personnels des |
 | --- | --- |
 |  | juridictions financières. |
 | Total commandes publiques versées (CP données Chorus) | 692 745 € |
@@ -1780,7 +1780,7 @@ Action et comptes publics
 <!-- entete-page: Annexe au projet de loi de finances : Effort financier de l’État en faveur des associations 57 -->
 
 <!-- tableau id=p057-t120 pages=57 -->
-| Option : 1 ou 2 exemples › Dépenses de fonctionnement : Objet des financements › de la JPE) | (1§ | L’Association Internationale des Services du Trésor (AIST) › Ces charges comprennent le financement de l’action sociale, qui inclut des › travaux urgents de mise en conformité des restaurants administratifs, le respect de la loi Égalim, mais également la poursuite du plan directionnel en faveur de › l’inclusion des agents en situation de handicap, et plus généralement des › dépenses en faveur de l’amélioration des conditions de vie au travail de |
+| Option : 1 ou 2 exemples › Dépenses de fonctionnement : Objet des financements de la JPE) | (1§ | L’Association Internationale des Services du Trésor (AIST) › Ces charges comprennent le financement de l’action sociale, qui inclut des travaux urgents de mise en conformité des restaurants administratifs, le respect de la loi Égalim, mais également la poursuite du plan directionnel en faveur de l’inclusion des agents en situation de handicap, et plus généralement des dépenses en faveur de l’amélioration des conditions de vie au travail de |
 | --- | --- | --- |
 |  |  | l’ensemble des agents de la DGFiP. |
 | Total commandes publiques versées (CP données Chorus) |  | 16 437 706 € |

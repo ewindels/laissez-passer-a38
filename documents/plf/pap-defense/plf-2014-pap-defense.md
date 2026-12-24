@@ -917,7 +917,7 @@ Le programme 144 se compose de trois actions :
 - Relations internationales (action n° 08). La maquette du programme ne connaît pas d’évolution en 2014. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p030-t273 pages=30 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A (personnels civils titulaires et non titulaires) | 1 634 | 0 | 0 | 0 | \+33 | 1 667 | 139 993 564 |
@@ -1013,7 +1013,7 @@ FLUX DE SORTIES ET D’ENTREES
 <!-- tableau id=p032-t375 pages=32 -->
 1 - Prévisions de sorties en 2014
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2013 | Sorties définitives (1) › Total des sorties › définitives › PAP 2014 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2014 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2014 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2013 | Sorties définitives (1) › Total des sorties définitives › PAP 2014 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2014 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2014 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 52 | 118 | 27 | 66 | 51,9% | 55,9% | 86 | 74 | 138 | 192 |
 | › Catégorie A | 20 | 53 | 11 | 25 | 55,0% | 47,2% | 13 | 22 | 33 | 75 |
@@ -1038,7 +1038,7 @@ FLUX DE SORTIES ET D’ENTREES
 <!-- tableau id=p033-t139 pages=33 -->
 2 - Prévisions d’entrées en 2014
 
-| Personnes physiques | Recrutements › PAP 2013 | Recrutements › PAP 2014 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2014 | Autres entrées (1) › Dont changement de › programmes › PAP 2013 | Autres entrées (1) › Dont changement de › programmes › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
+| Personnes physiques | Recrutements › PAP 2013 | Recrutements › PAP 2014 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2014 | Autres entrées (1) › Dont changement de programmes › PAP 2013 | Autres entrées (1) › Dont changement de programmes › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 71 | 180 | 113 | 17 | 7 |  | 184 | 197 |
 | › Catégorie A | 50 | 75 | 53 | 0 | 6 |  | 103 | 75 |
@@ -1393,7 +1393,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p042-t311 pages=42 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 1 361 312 103 | 749 861 978 | 393 396 144 | 121 422 907 | 96 631 074 |
 |  | 0 |  |  |  |
@@ -1409,7 +1409,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p042-t533 pages=42 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 43,8 % | 27,4 % | 18,6 % | 10,2 % |
 <!-- /tableau -->
@@ -1601,7 +1601,7 @@ L’OB « Soutien des ressources humaines » supporte les dépenses de formation
 <!-- tableau id=p046-t637 pages=46 -->
 L’OS « renseignement » finance les investissements et les dépenses opérationnelles de la DGSE. Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
-| Niveau | Description | Prévision de crédits 2014 › AE affectées | Prévision de crédits 2014 › AE engagées › hors TF | Prévision de crédits 2014 › Total | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Niveau | Description | Prévision de crédits 2014 › AE affectées | Prévision de crédits 2014 › AE engagées hors TF | Prévision de crédits 2014 › Total | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Appui au renseignement |  | 62 416 888 | 62 275 689 | 81 002 085 | ND | ND | ND |
 | OB | Renseignement | 23 000 000 | 65 242 944 | 88 242 944 | 131 775 000 | ND | ND | ND |
@@ -1887,7 +1887,7 @@ La sous-action n°01 « analyse stratégique » est supportée par les crédits 
 - Recherche stratégique Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- tableau id=p052-t654 pages=52 -->
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2013 › AE | Prévision de crédits 2013 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2013 › AE | Prévision de crédits 2013 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPS | 5 582 299 | 6 310 449 | Nombre d'études | ND | ND |
 | OB | Programmes personnalités d’avenir et post-doctorat | 152 250 | 237 104 | Nombre d'invités | 24 | 10 000 |
@@ -1944,7 +1944,7 @@ Les orientations s’appuient également sur le Plan Prospectif à 30 ans et les
 L’OS « activités opérationnelles » comprend les dépenses de déplacement et transport du service d’architecture des systèmes de forces (SASF) et du centre d’analyse technico-opérationnelle de défense (CATOD) de la DGA. Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- tableau id=p054-t482 pages=54 -->
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | U itéd’ › n œuvre | V l › oume | R ti CP › a o (en ) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | U itéd’ n œuvre | V l oume | R ti CP a o (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Déplacement et transport | 145 994 | 145 994 | ND | ND | ND |
 | Total |  | 145 994 | 145 994 |  |  |  |
@@ -1957,7 +1957,7 @@ Cette opération budgétaire couvre les dépenses de billetterie aérienne et de
 Cette OS comprend les dépenses de fonctionnement du service d’architecture des systèmes de forces (SASF) et du centre d’analyse technico-opérationnelle de défense (CATOD) de la DGA, ainsi que la subvention pour l’AED. Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- tableau id=p054-t676 pages=54 -->
-| Ni › veau | D i i › escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | U iéd’ › nt œuvre | V l › oume | R i CP › ato (en ) |
+| Ni veau | D i i escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | U iéd’ nt œuvre | V l oume | R i CP ato (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et relations publiques | 52 199 | 52 199 | ND | ND | ND |
 | OB | Fonctionnement courant | 42 548 | 42 550 | ND | ND | ND |
@@ -2374,7 +2374,7 @@ Les crédits de l’opération stratégique « activités opérationnelles » so
 <!-- tableau id=p065-t140 pages=65 -->
 Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Déplacement et transport | 1 320 796 | 1 320 796 | Effectifs | 182 | 7 257 |
 | Total |  | 1 320 796 | 1 320 796 |  |  |  |
@@ -2397,7 +2397,7 @@ Les crédits de l’opération stratégique « fonctionnement et activités spé
 - les dépenses de changement de résidence « Mobilité des personnels » du personnel en poste permanent à l’étranger hors pays membres de l’OTAN. Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- tableau id=p065-t452 pages=65 -->
-| Ni › veau | D i i › escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | U iéd’ › nt œuvre | V l › oume | R i CP › ato (en ) |
+| Ni veau | D i i escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | U iéd’ nt œuvre | V l oume | R i CP ato (en ) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Compensatrice SNCF | 36 488 | 36 488 | Effectifs | 50 | 730 |
 | OB | Fonctionnement courant | 51 113 | 51 113 | Effectifs | 160 | 319 |
@@ -2494,7 +2494,7 @@ Les crédits de fonctionnement et d’activités spécifiques, pour cette sous-a
 - l’indemnité compensatrice SNCF des personnels de la sous-action. Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- tableau id=p067-t462 pages=67 -->
-| Ni › veau | D i i › escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Compensatrice SNCF | 217 041 | 217 041 | ND | ND | ND |
 | OB | Relations internationales | 25 331 487 | 25 331 487 | ND | ND | ND |
@@ -2581,7 +2581,7 @@ Une contribution exceptionnelle de 5,5 M€ à l’école Polytechnique est éga
 <!-- tableau id=p069-t515 pages=69 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | ENSTA Bretagne - Ecole nationale supérieure de techniques avancées |  | 169 | 39 |  |  | 168 | 45 |  |  | 168 | 45 |  |
@@ -3149,7 +3149,7 @@ P309 Entretien des bâtiments de l'État
 <!-- tableau id=p084-t194 pages=84 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 03 - Recherche et exploitation du renseignement intéressant la sécurité de la France | 744 006 |  | \+35 812 | 779 818 | \+4,8 % |
 | 07 - Prospective de défense | 1 119 206 |  | \+124 597 | 1 243 803 | \+11,1 % |
@@ -4404,7 +4404,7 @@ Dans le cadre du projet de loi de finances pour 2014, les ressources mises en pl
 - dans le domaine de l’alimentation, les travaux se poursuivront pour faire converger les pratiques sur cette fonction, marquées par des spécificités fortes d’armées. En particulier les études se poursuivront pour établir une tarification unique pour les repas pris au sein des bases de défense en métropole. L’objectif est d’établir un coût moyen annuel du repas (coût denrées) de l’ordre de 3,20 € (les repas pris dans des circonstances opérationnelles particulières faisant l’objet d’un traitement spécifique). DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p119-t505 pages=119 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A (personnels civils titulaires et non titulaires) | 3 511 | 0 | -34 | 31 | -65 | 3 443 | 216 749 678 |
@@ -4443,7 +4443,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p120-t260 pages=120 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 502 | 85 | 7 | 450 | 20 | 0 | 7 | -52 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 687 | 124 | 7 | 492 | 117 | 0 | 7 | -195 |
@@ -4529,7 +4529,7 @@ FLUX DE SORTIES ET D’ENTRÉES
 <!-- tableau id=p122-t336 pages=122 -->
 Prévisions de sorties en 2014
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2013 | Sorties définitives (1) › Total des sorties › définitives › PAP 2014 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2014 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2014 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2013 | Sorties définitives (1) › Total des sorties définitives › PAP 2014 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2014 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2014 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 2 471 | 1 838 | 1 176 | 1 042 | 47,6% | 56,7 % | 1 630 | 1 384 | 4 101 | 3 222 |
 | Catégorie A | 160 | 165 | 90 | 85 | 56,3% | 51,5 % | 334 | 337 | 494 | 502 |
@@ -4556,7 +4556,7 @@ Prévisions de sorties en 2014
 <!-- tableau id=p123-t139 pages=123 -->
 Prévisions d’entrées en 2014
 
-| Personnes physiques | Recrutements › PAP 2013 | Recrutements › PAP 2014 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2014 | Autres entrées (1) › dont changement de › programmes › PAP 2013 | Autres entrées (1) › dont changement de › programmes › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
+| Personnes physiques | Recrutements › PAP 2013 | Recrutements › PAP 2014 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2014 | Autres entrées (1) › dont changement de programmes › PAP 2013 | Autres entrées (1) › dont changement de programmes › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 1 017 | 866 | 1 871 | 1 056 | 36 | 0 | 2 888 | 1 922 |
 | Catégorie A | 84 | 34 | 547 | 416 | 5 |  | 631 | 450 |
@@ -4968,7 +4968,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p132-t311 pages=132 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 6 567 818 680 | 3 391 575 517 | 1 668 139 295 | 601 307 352 | 906 796 516 |
 |  | 0 |  |  |  |
@@ -4984,7 +4984,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p132-t533 pages=132 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 50,1 % | 31,4 % | 10,5 % | 8,1 % |
 <!-- /tableau -->
@@ -5282,7 +5282,7 @@ Soutien des ressources humaines Dans cette catégorie sont regroupées les dépe
 Les crédits d’équipements d’accompagnement et de cohérence de la sous-action 10 correspondent aux subventions versées à l’OTAN pour ses opérations d’investissement, ainsi qu’aux dépenses d’équipement de l’EMA et des OIA. Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- tableau id=p138-t252 pages=138 -->
-| Ni › veau | D i i › escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC-AFAIA | 120 336 610 | 118 750 619 |  |  |  |
 <!-- /tableau -->
@@ -5388,7 +5388,7 @@ Soutien des ressources humaines Cette opération budgétaire regroupe les dépen
 Cette nouvelle opération stratégique, qui reprend les crédits anciennement affectés à l’OS EAC, finance l’acquisition et l’entretien des matériels spécifiques pour le renseignement d’intérêt militaire. Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- tableau id=p140-t595 pages=140 -->
-| Ni › veau | D i i › escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Renseignement d'intérêt militaire | 32 798 143 | 32 331 758 | ND | ND | ND |
 <!-- /tableau -->
@@ -5533,7 +5533,7 @@ MICROSOFT ;
 <!-- tableau id=p144-t140 pages=144 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Délivrer SIC | 33 911 239 | 41 000 000 | NC | NC | NC |
 | + |  |  | 15 500 000 | NC | NC | NC |
@@ -6468,7 +6468,7 @@ L’opération stratégique « fonctionnement et activités spécifiques » regr
 <!-- tableau id=p164-t139 pages=164 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Description | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité › d'œuvre | Volume |
+| Description | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d'œuvre | Volume |
 | --- | --- | --- | --- | --- |
 | Mobilité des personnels | 19 095 809 | 19 095 809 | Nb mutations | 19 000 |
 | Subventions et transferts | 800 000 | 800 000 | ND | ND |
@@ -6524,7 +6524,7 @@ Ces ressources proviennent, pour le fonctionnement courant, de la mise à dispos
 L’opération stratégique « dissuasion » regroupe les ressources destinées au maintien en condition opérationnelle des équipements de la force océanique stratégique. Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- tableau id=p165-t203 pages=165 -->
-| Niveau | Description | Prévision de › AE | crédits 2014 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
+| Niveau | Description | Prévision de AE | crédits 2014 › CP | Unité d'œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | EPM flotte navale | 284 235 659 | 336 000 000 | ND | ND | ND |
 <!-- /tableau -->
@@ -6643,7 +6643,7 @@ Ces ressources proviennent de la cession d’effets d’habillement au profit de
 L’opération stratégique « EAC » regroupe l’ensemble des ressources destinées à l’acquisition et au suivi des petits équipements ou véhicules spécialisés des forces, et au recomplètement des stocks de munitions. Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- tableau id=p167-t546 pages=167 -->
-| Niveau | Description | Prévision de crédits 2014 › AE › affectées | Prévision de crédits 2014 › AEengagées › hors TF | Prévision de crédits 2014 › Total | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Niveau | Description | Prévision de crédits 2014 › AE affectées | Prévision de crédits 2014 › AEengagées hors TF | Prévision de crédits 2014 › Total | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OP | EAC-AFAM | 0 | 122 596 684 | 122 596 684 | 120 853 376 | ND | ND | ND |
 |  | Total | 0 | 122 596 684 | 122 596 684 | 120 853 376 |  |  |  |
@@ -6947,7 +6947,7 @@ Les recettes extrabudgétaires proviennent des prestations de restauration à ti
 L’opération stratégique « Fonctionnement et activités spécifiques» regroupe les ressources destinées au soutien spécifique des forces et du commandement, distinct du soutien commun et de la préparation à l’activité opérationnelle (le soutien général des forces, dont les carburants non opérationnels est réalisé par les bases de défense et financé par la chaîne interarmées du soutien). Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- tableau id=p175-t312 pages=175 -->
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 17 994 538 | Nombre de mutations | 5373 | 3349 |
 | OB | Mobilité des personnels | 17 994 538 |  |  |  |  |
@@ -6994,7 +6994,7 @@ La part consacrée aux Mirage 2000N (et leurs moteurs M53) est de 50,01 M€ (49
 <!-- tableau id=p176-t505 pages=176 -->
 Autorisations d'engagement et crédits de paiement (en €).
 
-| Niveau | Description | Prévision de crédits 2014 › AE affectées | Prévision de crédits 2014 › AEen a ées › g g hors TF | Prévision de crédits 2014 › Total | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Niveau | Description | Prévision de crédits 2014 › AE affectées | Prévision de crédits 2014 › AEen a ées g g hors TF | Prévision de crédits 2014 › Total | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Démantèlement milieu aérien | 0 | 3 123 775 | 3 123 775 | 901 761 | ND | ND | ND |
 | OB | EPM flottes aériennes* | 269 000 000 | 714 353 170 | 983 353 170 | 875 158 656 | ND | ND | ND |
@@ -7789,7 +7789,7 @@ La seconde activité comprend la formation continue et promotionnelle du personn
 Cette opération budgétaire supporte les dépenses du service lui permettant le maintien à niveau de son parc d’équipements et la montée en puissance de ses équipements opérationnels. Elle représente 19,5 % du total des ressources prévisionnelles du BOP SSA. Autorisations d'engagement et crédits de paiement (en €)
 
 <!-- tableau id=p195-t499 pages=195 -->
-| Niveau | Description | Prévision de › AE | crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Niveau | Description | Prévision de AE | crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Soutien santé - Equipement | 63 089 127 | 62 192 008 | Nb de matériels | 9 100 | 6 834,29 |
 <!-- /tableau -->
@@ -8539,7 +8539,7 @@ L’autre mesure phare de l’année est l’adaptation du dispositif français 
 <!-- tableau id=p213-t556 pages=213 -->
 L’ensemble des crédits de l’action 6 relève de la seule opération stratégique « OPEX ». Autorisations d'engagement et crédits de paiement (en €)
 
-| Niveau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Niveau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Externalisation | 40 000 000 | 40 000 000 | Nombre de militaires déployés | 3000 | 1 100 €/homme/mois |
 | OB | Soutien aux forces | 73 400 000 | 73 400 000 | ND | ND | ND |
@@ -8716,7 +8716,7 @@ P309 Entretien des bâtiments de l'État
 <!-- tableau id=p217-t194 pages=217 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Planification des moyens et conduite des opérations | 1 580 382 | \+148 327 | \+164 048 | 1 892 757 | \+19,8 % |
 | 02 - Préparation des forces terrestres | 7 544 473 | \+1 452 785 | \+1 320 675 | 10 317 933 | \+36,8 % |
@@ -9851,7 +9851,7 @@ Arcueil Le marché FM au profit du site d’Arcueil a été notifié le 15 févr
 <!-- tableau id=p247-t311 pages=247 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A (personnels civils titulaires et non titulaires) | 1 977 | 0 | 30 | -10 | -7 | 1 990 | 162 708 759 |
@@ -9890,7 +9890,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p248-t137 pages=248 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 129 | 45 | 7 | 126 | 48 | 0 | 7 | -3 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 222 | 70 | 7 | 212 | 31 | 0 | 7 | -10 |
@@ -9975,7 +9975,7 @@ FLUX DE SORTIES ET D’ENTRÉES
 <!-- tableau id=p250-t152 pages=250 -->
 1 - Prévisions de sorties en 2014.
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP | Sorties définitives (1) › Total des sorties › définitives › PAP | Sorties définitives (1) › dont départs › en retraite (3) › PAP | Sorties définitives (1) › dont départs › en retraite (3) › PAP | Sorties définitives (1) › dont % de départs en retraite (3) › PAP | Sorties définitives (1) › dont % de départs en retraite (3) › PAP | Autres sorties (2) › PAP | Autres sorties (2) › PAP | Total › PAP | Total › PAP |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP | Sorties définitives (1) › Total des sorties définitives › PAP | Sorties définitives (1) › dont départs en retraite (3) › PAP | Sorties définitives (1) › dont départs en retraite (3) › PAP | Sorties définitives (1) › dont % de départs en retraite (3) › PAP | Sorties définitives (1) › dont % de départs en retraite (3) › PAP | Autres sorties (2) › PAP | Autres sorties (2) › PAP | Total › PAP | Total › PAP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2013 | 2014 | 2013 | 2014 | 2013 | 2014 | 2013 | 2014 | 2013 | 2014 |
 | Civils | 422 | 397 | 202 | 230 | 47,9 % | 57,9% | 236 | 239 | 658 | 636 |
@@ -9994,7 +9994,7 @@ FLUX DE SORTIES ET D’ENTRÉES
 (1) Pour le personnel civil, les sorties définitives autres que les départs en retraites correspondent aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat, aux fins de détachement d’agents d’un autre ministère et aux départs du ministère à la suite de la réussite à un concours hors Défense. Pour le personnel militaire, les sorties définitives autres que les départs en retraite correspondent généralement aux démissions, aux décès, aux départs par mesure disciplinaire ou par inaptitude, aux non-renouvellements ou aux résiliations de contrat et aux départs intervenant en application des dispositions de l’article L4139-2 du code de la Défense. (2) Pour le personnel civil, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés et en congés de fin d’activité. Pour le personnel militaire, les autres sorties correspondent à des départs en détachement, en congés de non-activité, en congés non rémunérés, aux mobilités entre programmes du ministère et, surtout, à des recrutements internes, notamment d’officiers parmi les sous-officiers. (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. Les prévisions de sorties sont supérieures à celles du PAP 2013, essentiellement en ce qui concerne les "autres sorties" du personnel militaire (départs hors du périmètre ministériel et vers des positions autres que l’activité, par nature difficilement prévisibles et quantifiables). Les sorties définitives demeurent en revanche stables. 2 - Prévisions d’entrées en 2014.
 
 <!-- tableau id=p250-t562 pages=250-251 -->
-| Personnes physiques | Recrutements › PAP 2013 | Recrutements › PAP 2014 | Autres entrées (1) › Total des autres › entrées › PAP 2013 | Autres entrées (1) › Total des autres › entrées › PAP 2014 | Autres entrées (1) › Dont changement de › programmes › PAP 2013 | Autres entrées (1) › Dont changement de › programmes › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
+| Personnes physiques | Recrutements › PAP 2013 | Recrutements › PAP 2014 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2014 | Autres entrées (1) › Dont changement de programmes › PAP 2013 | Autres entrées (1) › Dont changement de programmes › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 249 | 262 | 428 | 307 | 224 | 0 | 677 | 569 |
 | › Catégorie A | 77 | 89 | 64 | 37 | 19 | 0 | 141 | 126 |
@@ -10849,7 +10849,7 @@ Première annuité de la loi de programmation militaire 2014-2019, le budget 201
 Cette opération stratégique retrace les opérations hors titre 5 relevant de la politique immobilière : entretien courant des infrastructures, logement familial, loyers et locations. Elle comporte également les crédits de fonctionnement du SID. Le SID assure le soutien et l’adaptation de l’ensemble de l’infrastructure et du domaine immobilier de la Défense aussi bien sur le sol national qu’à l’étranger. Il demeure ainsi le référent unique du ministère de la défense pour les questions de construction, de maintenance et de gestion du patrimoine immobilier au profit de toutes les armées, les directions et services. Son budget global hors titre 2 s’établit à 9,69 M€ soit une diminution de 1,85 M€ par rapport à la LFI 2013. Cette évolution résulte notamment d’un effort de rationalisation des dépenses, recentrées sur les besoins « cœur de métier ». La DMPA gère les crédits consacrés à la politique de logement familial du personnel du ministère de la défense. Son objectif est de répondre au besoin en logement de ses ressortissants militaires soumis aux contraintes de mobilité géographique ainsi que de l'ensemble de ses ressortissants aux revenus modestes. 2. ASPECTS FINANCIERS 2.1 Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- tableau id=p269-t618 pages=269 -->
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Communication et relations publiques | 640 000 | 640 000 | ND | ND | ND |
 | OB | Prestations intellectuelles | 200 000 | 200 000 | ND | ND | ND |
@@ -11053,7 +11053,7 @@ L’opération stratégique « infrastructures de défense » comprend les créd
 <!-- tableau id=p275-t153 pages=275 -->
 \2. ASPECTS FINANCIERS 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
-| Nniveau | Libellé | Prévision de crédits 2014 › AE › affectées | Prévision de crédits 2014 › AE › engagées › hors TF | Prévision de crédits 2014 › Total | CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Nniveau | Libellé | Prévision de crédits 2014 › AE › affectées | Prévision de crédits 2014 › AE › engagées hors TF | Prévision de crédits 2014 › Total | CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OP | Réalisation de logements familiaux |  | 28 300 000 | 28 300 000 | 45 600 000 |  |  |  |
 |  | Maintien en condition de logements |  |  |  | 17 400 000 |  |  |  |
@@ -12146,7 +12146,7 @@ Les caractéristiques techniques des nouveaux engins et l’exigence de maintena
 - maître d’œuvre : ESID Bordeaux, Lyon, Metz et Rennes, maîtrise d’œuvre privée. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
 <!-- tableau id=p299-t577 pages=299 -->
-| Opérations › SCORPION ETAPE 1 | Évènements › expression initiale du besoin EMAT › dossier d’orientation infrastructure › accueil des 24 premiers VBMR | Dates › Novembre 2011 › Février 2013 › 2018 | Références initiales › 2011 › 2012 › 2016 |
+| Opérations › SCORPION ETAPE 1 | Évènements expression initiale du besoin EMAT dossier d’orientation infrastructure accueil des 24 premiers VBMR | Dates › Novembre 2011 › Février 2013 › 2018 | Références initiales › 2011 › 2012 › 2016 |
 | --- | --- | --- | --- |
 |  | Dossier de lancement de la réalisation | 2015 | - |
 <!-- /tableau -->
@@ -12665,7 +12665,7 @@ Les principales mesures de l'année intéressent:
 Le financement de cette action par l’opération stratégique EAC est subdivisé en activités budgétaires (ACT) qui sont des regroupements cohérents de projets de systèmes d'information relevant d'un même domaine métier du schéma directeur des SIAG. Le tableau ci-dessous retrace les 18 zones fonctionnelles dotées, déclinées en activités. 2- ASPECTS FINANCIERS 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- tableau id=p311-t290 pages=311 -->
-| Niveau | Libellé | Prévision de crédits 2014 › AE affectées | Prévision de crédits 2014 › AEengagées › hors TF | Prévision de crédits 2014 › Total AE | Prévision de crédits 2014 › CP |
+| Niveau | Libellé | Prévision de crédits 2014 › AE affectées | Prévision de crédits 2014 › AEengagées hors TF | Prévision de crédits 2014 › Total AE | Prévision de crédits 2014 › CP |
 | --- | --- | --- | --- | --- | --- |
 | ACT | Achat public |  | 9 338 451 | 9 338 451 | 3 485 088 |
 | ACT | Archives, bibliothèques, documentation, musées |  | 4 886 147 | 4 886 147 | 2 941 161 |
@@ -12961,7 +12961,7 @@ Les crédits de l'action sociale recouvrent principalement les dépenses suivant
 <!-- tableau id=p320-t451 pages=320 -->
 Autorisations d’engagement et crédits de paiement (en €)
 
-| Ni › veau | D i i › escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i i escrpton | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Fonctionnement courant | 943 259 | 943 259 | Nombre de personnels soutenus | 670 | 1407,8 |
 | › OB | Formation et instruction | 8 627 115 | 8 627 115 | Nombre de jours de formation | 119 821 | 72 |
@@ -13170,7 +13170,7 @@ Les principales mesures sont :
 <!-- tableau id=p325-t753 pages=325 -->
 Autorisations d'engagement et crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | ’ › Unité dœuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Actions culturelles | 741 122 | 741 122 | ND |  |  |
 <!-- /tableau -->
@@ -13491,7 +13491,7 @@ Autorisations d’engagement et des crédits de paiement (en €)
 L’opération stratégique (OS) comprend les crédits destinés à la mise en œuvre du plan de stationnement issu des réformes de 2008. Pour 2014, l’OS comprend les crédits de réorganisation induits par le Livre Blanc de 2013 et la loi de programmation militaire 2014-2019. 2- ASPECTS FINANCIERS 2.1 – Tableau des Autorisations d’engagement et des crédits de paiement (en €)
 
 <!-- tableau id=p334-t241 pages=334 -->
-| Niveau | Libellé | Prévision de crédits 2014 › AE affectées | Prévision de crédits 2014 › AE engagées › hors TF | Prévision de crédits 2014 › Total | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Niveau | Libellé | Prévision de crédits 2014 › AE affectées | Prévision de crédits 2014 › AE engagées hors TF | Prévision de crédits 2014 › Total | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OB | Restructurations - créations d'infrastructures | 30 694 000 | 150 306 000 | 181 000 000 | 205 320 000 |  |  |  |
 | OB | Restructurations - modification d'infrastructures |  |  |  |  |  |  |  |
@@ -13740,7 +13740,7 @@ Les principales mesures de l’année concernent :
 <!-- tableau id=p339-t551 pages=339-340 -->
 Autorisations d’engagement et des crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Accompagnement des restructurations | 0 | 670 924 | NP | NP | NP |
 | OB | Alimentation | 4 292 356 | 3 710 067 | NP | NP | NP |
@@ -13871,7 +13871,7 @@ L’opération stratégique « Dissuasion » comprend les crédits des études e
 <!-- tableau id=p344-t493 pages=344 -->
 Autorisations d’engagement et des crédits de paiement (en €)
 
-| Ni › veau | D i ti › escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
+| Ni veau | D i ti escrp on | Prévision de crédits 2014 › AE | Prévision de crédits 2014 › CP | Unité d’œuvre | Volume | Ratio (en CP) |
 | --- | --- | --- | --- | --- | --- | --- |
 | OB | Subventions IRSN | 3 611 522 | 3 611 522 | Nb de subvention | 1 | 3 611 522 |
 | OB | Etudes du DSND | 374 109 | 374 109 | Nb d’études | 11 | 34 010 |
@@ -13958,7 +13958,7 @@ Les subventions pour charge de services publics sont destinées au CEA (7,5 M€
 <!-- tableau id=p346-t460 pages=346 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | › ECPAD - Etablissement de communication et de production |  | 257 | 1 |  |  | 290 | 1 |  |  | 283 | 1 |  |
@@ -13986,7 +13986,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p347-t150 pages=347 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| opérateur / programme chef de file | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › sous lafond | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › hors lafond | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs (3) › dont contrats |
+| opérateur / programme chef de file | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | LFI 2013 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › sous lafond | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › hors lafond | PLF 2014 › ETP / ETPT rémunérés par les opérateurs (3) › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | p | p | aidés | (2) | p | p | aidés | (2) | p | p | aidés |
 | CEA - Commissariat à l’énergie atomique et aux énergies alternatives / 172 Recherches scientifiques et technologiques pluridisciplinaires |  | 11 519 | 1 984 |  |  | 11 631 | 1 706 |  |  | 11 630 | 1 706 |  |
@@ -14654,7 +14654,7 @@ P152 Gendarmerie nationale P309 Entretien des bâtiments de l'État
 <!-- tableau id=p365-t157 pages=365 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 04 - Politique immobilière | 1 274 746 | -276 595 | -998 151 | 0 | -100 % |
 | 05 - Systèmes d’information, d’administration et de gestion | 132 191 | -49 016 | -83 174 | 0 | -100 % |
@@ -15623,7 +15623,7 @@ Activités opérationnelles
 <!-- tableau id=p394-t457 pages=394 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A (personnels civils titulaires et non titulaires) | 3 464 |  | 3 | -36 | \+8 | 3 439 | 252 880 251 |
@@ -15739,7 +15739,7 @@ FLUX DE SORTIES ET D’ENTRÉES
 <!-- tableau id=p396-t594 pages=396 -->
 1 - Prévisions de sorties en 2014
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2013 | Sorties définitives (1) › Total des sorties › définitives › PAP 2014 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2014 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2014 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2013 | Sorties définitives (1) › Total des sorties définitives › PAP 2014 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2014 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2013 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2014 | Autres sorties (2) › PAP 2013 | Autres sorties (2) › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 607 | 353 | 322 | 278 | 53,0 % | 78,8 % | 587 | 604 | 1 194 | 957 |
 | › Catégorie A | 111 | 101 | 79 | 77 | 71,2 % | 76,2 % | 179 | 189 | 290 | 290 |
@@ -15767,7 +15767,7 @@ Total 705 468 408 368 57,9 % 78,6 % 661 697 1 366 1 165 (1) Pour le personnel ci
 <!-- tableau id=p397-t328 pages=397 -->
 2 - Prévisions d’entrées en 2014.
 
-| Personnes physiques | Recrutements › PAP 2013 | Recrutements › PAP 2014 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2014 | Autres entrées (1) › dont changement de › programmes › PAP 2013 | Autres entrées (1) › dont changement de › programmes › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
+| Personnes physiques | Recrutements › PAP 2013 | Recrutements › PAP 2014 | Autres entrées (1) › Total des autres entrées › PAP 2013 | Autres entrées (1) › Total des autres entrées › PAP 2014 | Autres entrées (1) › dont changement de programmes › PAP 2013 | Autres entrées (1) › dont changement de programmes › PAP 2014 | Total › PAP 2013 | Total › PAP 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 344 | 101 | 349 | 500 | 8 | 0 | 693 | 601 |
 | › Catégorie A | 208 | 77 | 146 | 199 | 8 |  | 354 | 276 |
@@ -16114,7 +16114,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p406-t311 pages=406 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 34 285 076 509 | 7 799 372 319 | 5 444 523 313 | 3 534 874 272 | 17 506 306 605 |
 |  | 0 |  |  |  |
@@ -16130,7 +16130,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p406-t533 pages=406 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 6,4 % | 22,8 % | 15,6 % | 55,2 % |
 <!-- /tableau -->
@@ -18083,7 +18083,7 @@ Les opérations de cette sous-action sont :
 - Au titre des autres opérations, MINREM : Moyen Interarmées Naval de Recherche Électromagnétique. L’opération CERES, initialement intégrée au titre de cette sous-action, est maintenant suivie dans la sous-action 146-07-42 créée au titre du PLF 2014. 1.2 - Cible
 
 <!-- tableau id=p451-t520 pages=451 -->
-| Matériels › HELIOS II › SSO | Initiale › 2 satellites › 3 segments sol, 66 stations d’exploitation | Actuelle › 2 satellites › 3 segments sol, 82 stations d’exploitation et 1 système de fédération | Raison de la modification › mise en cohérence avec les travaux de programmation |
+| Matériels › HELIOS II › SSO | Initiale › 2 satellites › 3 segments sol, 66 stations d’exploitation | Actuelle › 2 satellites › 3 segments sol, 82 stations d’exploitation et 1 système de fédération | Raison de la modification mise en cohérence avec les travaux de programmation |
 | --- | --- | --- | --- |
 | RECO NG sous Rafale | 20 | 20 |  |
 | C160 G Rénovation | 2 | 2 |  |
@@ -20627,7 +20627,7 @@ Les engagements 2014 couvrent des hausses économiques.
 I - BESOINS OPERATIONNELS 1.1 - Nature Cette sous-action regroupe les travaux et opérations participant au maintien de la capacité des unités de la marine nationale à lutter contre des menaces maritimes. 1.2 - Cible
 
 <!-- tableau id=p510-t368 pages=510 -->
-| Matériels › Missiles MM40 Block 3 | Initiale › 45 retrofits | Actuelle › 45 retrofits | Raison de la modification › mise en cohérence avec les |
+| Matériels › Missiles MM40 Block 3 | Initiale › 45 retrofits | Actuelle › 45 retrofits | Raison de la modification mise en cohérence avec les |
 | --- | --- | --- | --- |
 | Missiles MM40 Block 3c | 35 | 15 | travaux de programmation 2014-2019. |
 | Kits AM39 Block 2 Mod 2 | 40 kits | 40 kits |  |
@@ -20935,7 +20935,7 @@ I - BESOINS OPERATIONNELS 1.1 - Nature Cette sous-action regroupe des opération
 - assurer la recherche et le sauvetage au combat, l’hélitransport des unités des opérations spéciales, le contre-terrorisme maritime, le transport tactique et le transport de matériel ou le secours aux civils dans le cas de conflits ou de catastrophes naturelles dans des zones peu accessibles par la route (hélicoptère de manœuvre dernière génération CARACAL) L’opération EC 725 CARACAL, initialement suivie au titre de la sous action 09-76, est désormais intégrée à cette sous-action. L’opération MMP, initialement suivie au titre de cette sous-action, est intégrée à la sous-action 09-88 pour le PAP 2014. 1.2 - Cible
 
 <!-- tableau id=p517-t384 pages=517 -->
-| Matériels | Initiale | Actuelle | Raison de la modification › mise en cohérence avec les |
+| Matériels | Initiale | Actuelle | Raison de la modification mise en cohérence avec les |
 | --- | --- | --- | --- |
 | ATL2 Rénovation | 22 | 15 | travaux de programmation 2014 à 2019 (passage de 18 à 15) |
 | VBL / VB2L PC / VB2L PRB | 210 / 198 / 92 | 207 / 201 / 92 |  |
@@ -22712,7 +22712,7 @@ P309 Entretien des bâtiments de l'État
 <!-- tableau id=p559-t194 pages=559 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 06 - Dissuasion | 1 900 744 | \+263 489 | \+20 948 | 2 185 180 | \+15 % |
 | 07 - Commandement et maîtrise de l’information | 1 314 282 | \+198 090 | \+16 559 | 1 528 931 | \+16,3 % |

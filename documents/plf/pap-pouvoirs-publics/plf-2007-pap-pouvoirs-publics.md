@@ -105,7 +105,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÉSENTATION DES CRÉDITS PAR DOTATION ET TITRE
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé de la dotation › et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé de la dotation et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 501 / Présidence de la République | 32 465 683 | 31 783 605 |  | 32 465 683 | 31 783 605 |  |
 | › Titre 1. Dotations des pouvoirs publics | 32 465 683 | 31 783 605 |  | 32 465 683 | 31 783 605 |  |

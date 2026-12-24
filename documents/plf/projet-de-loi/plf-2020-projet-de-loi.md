@@ -9394,7 +9394,7 @@ BUDGET GÉNÉRAL
 <!-- entete-page: 268 Projet de loi de finances ÉTATS LÉGISLATIFS ANNEXÉS PLF 2020 -->
 
 <!-- tableau id=p268-t117 pages=268 unite="(en euros)" -->
-| Numéro de ligne | Intitulé de la recette › vacants | Évaluation pour 2020 |
+| Numéro de ligne | Intitulé de la recette vacants | Évaluation pour 2020 |
 | --- | --- | --- |
 | 3131 | Dotation de compensation liée au processus de départementalisation de Mayotte | 107 000 000 |
 | 3133 | Fonds de compensation des nuisances aéroportuaires | 6 822 000 |
@@ -10131,7 +10131,7 @@ Missions interministérielles
 <!-- entete-page: 292 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p292-t117 pages=292-293 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Mission / Programme | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | d'aménagement du territoire |  |  |  |  |
 | Interventions territoriales de l'État | 35 569 445 | 43 552 072 | 25 669 445 | 36 721 223 |
@@ -10221,7 +10221,7 @@ Missions ministérielles
 <!-- entete-page: 294 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p294-t117 pages=294-295 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Mission / Programme | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Transmission des savoirs et démocratisation de la culture | 1 268 058 803 | 1 175 772 051 | 1 239 590 023 | 1 169 802 758 |
 | Défense | 54 494 386 400 | 65 346 874 671 | 44 354 203 916 | 46 075 273 560 |
@@ -10514,7 +10514,7 @@ Missions interministérielles
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 301 -->
 
 <!-- tableau id=p301-t130 pages=301 unite="(en euros)" -->
-| Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2019 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2019 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Vie de l'élève | 51 972 507 | 46 713 099 | 51 972 507 | 46 713 099 |
 | Enseignement privé du premier et du second degrés | 3 993 091 | 2 993 091 | 3 993 091 | 2 993 091 |
@@ -10561,7 +10561,7 @@ Missions ministérielles
 <!-- entete-page: 302 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p302-t117 pages=302-304 unite="(en euros)" -->
-| Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2019 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations › LFI 2019 | Titre 3. Dépenses de fonctionnement › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 839 217 191 | 841 630 055 | 838 980 124 | 834 512 100 |
 | › Action de la France en Europe et dans le monde | 307 336 507 | 312 785 250 | 304 699 440 | 305 667 295 |
@@ -10731,7 +10731,7 @@ Missions ministérielles
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 307 -->
 
 <!-- tableau id=p307-t130 pages=307 unite="(en euros)" -->
-| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2019 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2019 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Conduite et pilotage des politiques de l'intérieur | 69 513 142 | 107 265 436 | 84 946 126 | 127 111 840 |
 | Agriculture, alimentation, forêt et affaires rurales | 17 903 216 | 23 514 491 | 19 824 063 | 25 656 398 |
@@ -10772,7 +10772,7 @@ Missions ministérielles
 <!-- entete-page: 308 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p308-t117 pages=308 unite="(en euros)" -->
-| Titre 5. Dépenses › Mission / Programme | Titre 5. Dépenses › Autorisations › LFI 2019 | d’investissement › Autorisations | d’investissement › d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Titre 5. Dépenses › Mission / Programme | Titre 5. Dépenses › Autorisations › LFI 2019 | d’investissement › Autorisations | d’investissement › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- | --- |
 | Protection judiciaire de la jeunesse | 38 030 | 000 | 43 960 000 | 18 111 742 | 24 043 818 |
 | Conduite et pilotage de la politique de la justice | 77 045 | 903 | 71 670 328 | 130 759 789 | 142 170 591 |
@@ -10844,7 +10844,7 @@ Missions interministérielles
 <!-- entete-page: 310 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p310-t130 pages=310 unite="(en euros)" -->
-| Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations › LFI 2019 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations › LFI 2019 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Enseignement technique agricole | 484 146 621 | 487 279 072 | 484 146 621 | 487 279 072 |
 | Recherche et enseignement supérieur | 5 502 258 652 | 5 869 309 489 | 5 611 756 103 | 5 853 962 629 |
@@ -10892,7 +10892,7 @@ Missions ministérielles
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 311 -->
 
 <!-- tableau id=p311-t130 pages=311-313 unite="(en euros)" -->
-| Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations › LFI 2019 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations › LFI 2019 | Titre 6. Dépenses d’intervention › d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Conduite et pilotage des politiques de l'intérieur | 70 218 869 | 69 118 869 | 70 218 869 | 69 118 869 |
 | Agriculture, alimentation, forêt et affaires rurales | 1 023 155 921 | 1 189 446 546 | 1 104 001 079 | 1 130 567 424 |
@@ -11028,7 +11028,7 @@ Missions ministérielles
 <!-- entete-page: PLF 2020 INFORMATIONS ANNEXES Projet de loi de finances 315 -->
 
 <!-- tableau id=p315-t130 pages=315 unite="(en euros)" -->
-| Titre 7. Dépenses d’opérations financières › Mission / Programme › l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2019 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Titre 7. Dépenses d’opérations financières › Mission / Programme l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2019 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Culture | 152 354 520 | 88 854 520 | 91 354 520 | 108 154 520 |
 | › Patrimoines | 130 331 939 | 66 331 939 | 69 331 939 | 85 631 939 |
@@ -11064,7 +11064,7 @@ Missions ministérielles
 <!-- tableau id=p316-t194 pages=316 unite="(en euros)" -->
 \3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2020 à ceux votés pour 2019 (budget général ; hors fonds de concours)
 
-| Titre / Catégorie | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Titre / Catégorie | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Titre. 1er. Dotations des pouvoirs publics | 991 344 491 | 994 455 491 | 991 344 491 | 994 455 491 |
 | Titre. 2. Dépenses de personnel | 131 700 451 626 | 133 694 023 042 | 131 700 451 626 | 133 694 023 042 |
@@ -11236,7 +11236,7 @@ Missions interministérielles
 <!-- entete-page: 320 Projet de loi de finances INFORMATIONS ANNEXES PLF 2020 -->
 
 <!-- tableau id=p320-t117 pages=320-321 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de › LFI 2019 | paiement › PLF 2020 |
+| Mission / Programme | Autorisations › LFI 2019 | d’engagement › PLF 2020 | Crédits de LFI 2019 | paiement › PLF 2020 |
 | --- | --- | --- | --- | --- |
 | Solidarité, insertion et égalité des chances | 0 | 475 000 | 0 | 475 000 |
 | › Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative |  | 475 000 |  | 475 000 |

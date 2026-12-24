@@ -8640,7 +8640,7 @@ RÈGLES ET TAUX DE COMPENSATION DES EXONÉRATIONS CIBLÉES
 <!-- tableau id=p314-t097 pages=314 -->
 PAR LE PRÉSENT ARTICLE
 
-| COMPENSATIONS VERSÉES AU › TITRE DE L’EXONÉRATION | COMPENSATIONS VERSÉES AU › TITRE DE L’EXONÉRATION | COMPENSATIONS VERSÉES AU › TITRE DE L’EXONÉRATION | COMPENSATIONS VERSÉES AU › TITRE DE L’EXONÉRATION | MODALITÉS DE CALCUL DE › LA COMPENSATION | COLLECTIVITÉS › BÉNÉFICIAIRES | TAUX DE › COMPENSATION › 2016 |
+| COMPENSATIONS VERSÉES AU TITRE DE L’EXONÉRATION | COMPENSATIONS VERSÉES AU TITRE DE L’EXONÉRATION | COMPENSATIONS VERSÉES AU TITRE DE L’EXONÉRATION | COMPENSATIONS VERSÉES AU TITRE DE L’EXONÉRATION | MODALITÉS DE CALCUL DE LA COMPENSATION | COLLECTIVITÉS › BÉNÉFICIAIRES | TAUX DE COMPENSATION › 2016 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | TAXE FONCIÈRE SUR LES PROPRIÉTÉS BÂTIES |  |  |  |  |  |
 | › |  |  | Exonération des personnes de condition | Bases N – 1 × taux de TFPB de | Communes, EPCI |  |
@@ -9547,7 +9547,7 @@ BAISSES DE TAUX DE TAXES PROPOSÉES PAR LE PRÉSENT ARTICLE
 <!-- entete-page: — 348 — -->
 
 <!-- tableau id=p348-t071 pages=348 -->
-| Taxe › Taxe pour le développement des industries des matériaux de construction regroupant : | Taux actuel | Taux proposé › intervalle compris entre |
+| Taxe › Taxe pour le développement des industries des matériaux de construction regroupant : | Taux actuel | Taux proposé intervalle compris entre |
 | --- | --- | --- |
 | – les industries du béton, | 0,35 | 0,30 et 0,35 intervalle compris entre 0,38 et 0,40 intervalle compris entre 0,18 et 0,20 |
 | – de la terre cuite, | 0,40 |  |

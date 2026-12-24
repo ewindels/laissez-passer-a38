@@ -3571,7 +3571,7 @@ La mesure devrait inciter des installations de combustion de taille moyenne à s
 Pour les entreprises, cela représentera un coût. Le coût potentiel pour l’année 2013 que cette modification de quotité et seuil d’assujettissement est susceptible d'engendrer sur la base des émissions de l’année 2010 (source IREP données 2010) est présenté dans le tableau suivant (dernière colonne).
 
 <!-- tableau id=p099-t333 pages=99 -->
-|  | Taux (€/T) | Taux (€/T) | Seuil TGAP (T/an) | Seuil TGAP (T/an) | Emissions taxées › (T/an) | Emissions taxées › (T/an) | Nombre › d’installations | Nombre › d’installations | Cotisation › moyenne / › installation | Cotisation › moyenne / › installation | Estimation › des | Recettes |
+|  | Taux (€/T) | Taux (€/T) | Seuil TGAP (T/an) | Seuil TGAP (T/an) | Emissions taxées (T/an) | Emissions taxées (T/an) | Nombre d’installations | Nombre d’installations | Cotisation moyenne / installation | Cotisation moyenne / installation | Estimation des | Recettes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | assujettis |  |  |  | recettes | supplémentaires |
 |  |  |  |  |  |  |  |  |  | (€/installation) |  | actuelles | (M€/an) |
@@ -9143,7 +9143,7 @@ Par ailleurs, l’article procède à la rationalisation de l’affectation de p
 Il est ainsi proposé de supprimer la part de droits consommation sur les tabacs qui était jusque là attribuée aux administrations publiques centrales, qu’il s’agisse de la part dédiée jusqu’en 2012 à la compensation des exonérations sur les heures supplémentaires ou celle fléchée pour le financement du Fonds national d’aide au logement. L’évolution proposée, qui redirige vers la couverture des dépenses de santé ce prélèvement portant sur les tabacs, porterait à près de 79 % la part des droits tabacs affectée à la branche maladie.
 
 <!-- tableau id=p249-t514 pages=249 -->
-| Répartition du produit des droits de consommation › sur les tabacs | LFSS 2012 | LFSS 2012 › 2012 | LFSS 2012 › 2013 | PLF 2013 | PLF 2013 › 2013 |
+| Répartition du produit des droits de consommation sur les tabacs | LFSS 2012 | LFSS 2012 › 2012 | LFSS 2012 › 2013 | PLF 2013 | PLF 2013 › 2013 |
 | --- | --- | --- | --- | --- | --- |
 | CNAMTS |  | 52,33% | 58,10% |  | 63,47% |
 | CCMSA exploitants agricoles (maladie) |  | 15,44% | 15,44% |  | 15,44% |

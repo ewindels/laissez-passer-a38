@@ -773,7 +773,7 @@ Dans le détail, s’il est difficile de rattacher avec précision les retours a
 <!-- tableau id=p042-t171 pages=42 -->
 Tableau n° 4 : Détail des retours financiers PIA en 2020 – en M€
 
-| opérateur | Action › PIA actions « Véhicules et transports du futur », « Démonstrateurs de la transition | montant | retours prévisionnels › démonstrateurs : en remboursement d'avances, 39 M€ de 2011 à 2019, 44 | rappel des fonds investis › 654 M€ au 30/6/2020 pour démonstrateurs PIA 1-2-3, 607 M€ au 30/6/2020 pour véhicules |
+| opérateur | Action › PIA actions « Véhicules et transports du futur », « Démonstrateurs de la transition | montant | retours prévisionnels démonstrateurs : en remboursement d'avances, 39 M€ de 2011 à 2019, 44 | rappel des fonds investis › 654 M€ au 30/6/2020 pour démonstrateurs PIA 1-2-3, 607 M€ au 30/6/2020 pour véhicules |
 | --- | --- | --- | --- | --- |
 | ADEME | écologique et énergétique ». | 40,9 | prévus en 2020 | du futurs, |
 | Bpifrance | 23ème, 24ème, 25ème ,26ème, 27ème, 28ème, 29ème et 30ème distributions |  | pas de | 587 M€ au |

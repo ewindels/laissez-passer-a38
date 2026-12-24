@@ -617,7 +617,7 @@ La DRP 2014-2020 diminuait le taux de retenue sur les RPT de 25 % à 20 %, ce qu
 <!-- tableau id=p026-t126 pages=26 -->
 Tableau comparatif des rabais accordés selon la DRP 2014-2020 et la DRP 2021-2027
 
-| Correction britannique et "rabais sur le › rabais" › Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) | Version négociée pour 2000-2006 inchangée | DRP 2014-2020 › Version négociée pour 2000-2006 inchangée › Pays-Bas et Suède gardent leurs rabais : › Pays-Bas : 695 M€ | Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ | DRP 2021-2027 › Départ du Royaume-Uni : disparition du › mécanisme › Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ |
+| Correction britannique et "rabais sur le rabais" › Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) | Version négociée pour 2000-2006 inchangée | DRP 2014-2020 › Version négociée pour 2000-2006 inchangée › Pays-Bas et Suède gardent leurs rabais : › Pays-Bas : 695 M€ | Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ | DRP 2021-2027 › Départ du Royaume-Uni : disparition du mécanisme › Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ |
 | --- | --- | --- | --- | --- |
 |  |  | Suède : 185 M€ |  |  |
 |  |  | 2 autres États membres obtiennent un rabais : |  |  |
@@ -2215,7 +2215,7 @@ Les crédits de la rubrique 4 ont été exécutés à hauteur de 71% en engageme
 <!-- tableau id=p072-t551 pages=72 -->
 Le RAL de la rubrique 4 connait une baisse notable par rapport à 2020 (- 20 %) en raison de la forte baisse du RAL du FAMI (- 24 %) et du FGIF – gestion des frontières et des visas (- 21 %).
 
-| E M€ › n | 2021 › Au 31/12/2021 |
+| E M€ n | 2021 › Au 31/12/2021 |
 | --- | --- |
 | Fonds Asile, Migration et Intégration (FAMI) | 2 363 |
 | Agences décentralisées Projets pilotes et actions préparatoires | 20 |
@@ -2265,7 +2265,7 @@ Exécution de la rubrique 5 « Sécurité et défense » en 2021
 Le RAL de la rubrique 5 est en forte hausse par rapport à 2021 (+ 60 % - 1503 M€ au 1er janvier 2021) essentiellement en raison du lancement du Fonds européen de défense (FEDEF) qui représente à lui seul 46% du RAL.
 
 <!-- tableau id=p073-t433 pages=73 -->
-| E M€ › n | 2021 › Au 31/12/2021 |
+| E M€ n | 2021 › Au 31/12/2021 |
 | --- | --- |
 | Fonds pour la sécurité intérieure (FSI) Déclassement d’installations nucléaires (Lituanie) Sûreté nucléaire et déclassement d’installations (y compris pour la Bulgarie et la Slova Organismes décentralisés | 360 |
 | + | 377 |
@@ -2325,7 +2325,7 @@ Toutefois, la part du RAL de la rubrique 6 dans le montant du RAL total est de 9
 <!-- tableau id=p074-t455 pages=74 -->
 Le RAL de la rubrique 6 « L’Europe dans le monde » en 2021
 
-| E M€ › n | 2021 › Au 31/12/2021 |
+| E M€ n | 2021 › Au 31/12/2021 |
 | --- | --- |
 | Instrument de voisinage, de coopération au développement et de coopération internationale — L’Europe dans le monde | 23 453 |
 | Instrument européen relatif à la coopération internationale en matière de sûreté |  |

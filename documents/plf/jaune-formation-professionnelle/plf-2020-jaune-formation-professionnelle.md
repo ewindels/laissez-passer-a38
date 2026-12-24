@@ -1872,7 +1872,7 @@ Sur le montant total collecté de 3 226,21 millions d’euros, 52% des fonds rel
 <!-- tableau id=p062-t222 pages=62 -->
 Ventilation du « Quota » au titre de la collecte 2018 de la taxe d’apprentissage En euros
 
-| Collecteurs | Concours financiers obligatoires | Subventions CFA/SA/écoles d’entreprises › Versements affectés | Subventions CFA/SA/écoles d’entreprises | Subventions CFA/SA/écoles d’entreprises › Versements › non › affectés | TOTAL |
+| Collecteurs | Concours financiers obligatoires | Subventions CFA/SA/écoles d’entreprises › Versements affectés | Subventions CFA/SA/écoles d’entreprises | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | Collecteurs régionaux | 139 630 978 | 87 747 322 | 41 633 695 |  | 269 011 995 |
 | Collecteurs nationaux | 320 233 022 | 163 920 862 | 121 768 009 |  | 605 921 893 |
@@ -2865,7 +2865,7 @@ l’année 2019)
 Le financement de l’EPIDE est essentiellement assuré par l’État (ministère en charge de l’emploi, et ministère chargé de la politique de la ville) et par un cofinancement du Fonds social européen (FSE).
 
 <!-- tableau id=p092-t186 pages=92 -->
-|  |  |  |  | LFI | LFI |  | Subvention › complément › aire | Total versé | Total versé | Total Tutelles hors FSE | FSE programmé | Total Tutelles avec FSE |
+|  |  |  |  | LFI | LFI |  | Subvention complément aire | Total versé | Total versé | Total Tutelles hors FSE | FSE programmé | Total Tutelles avec FSE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2016 |  |  | DGEFP |  | 50 811 064 |  | 4 841 333 |  | 55 652 397 | 81 701 397 | ND | 81 701 397 |
 | + |  | CGET |  | 26 049 000 |  | 0 |  | 26 049 000 |  |  |  |  |
@@ -4758,7 +4758,7 @@ En 2017, 127 groupements d’établissements qui constituent le réseau national
 <!-- tableau id=p150-t133 pages=150 -->
 Répartition des produits financiers et pédagogiques par région académique et académie en 2017
 
-| Académies et régions académiques | Produits financiers (en milliers d'euros) | Produits financiers (en milliers d'euros) | Part des financements › publics sur les › prestations réalisées › (hors formation › agents) (en %) |
+| Académies et régions académiques | Produits financiers (en milliers d'euros) | Produits financiers (en milliers d'euros) | Part des financements publics sur les prestations réalisées (hors formation agents) (en %) |
 | --- | --- | --- | --- |
 | Clermont-Ferrand |  | 15 729 | 63,5 |
 | Grenoble |  | 28 173 | 59,7 |

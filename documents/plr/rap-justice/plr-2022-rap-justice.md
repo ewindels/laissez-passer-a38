@@ -5361,7 +5361,7 @@ Les apprentis sont recrutés en grande majorité dans la filière administrative
 <!-- tableau id=p136-t519 pages=136 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) › (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | (ETP) |  | 42 948 |
 | Effectifs gérants | 973 | 2,27 % |
@@ -8025,7 +8025,7 @@ Le coût moyen annuel chargé, en masse salariale, est de 15 856 €.
 <!-- tableau id=p201-t585 pages=201 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés |  | Effectifs gérés en physiques › (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés |  | Effectifs gérés en physiques (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 |  | ETP | 9 499 |
 | Effectifs gérants administrant et gérant | 299,01 | 3,15 % |

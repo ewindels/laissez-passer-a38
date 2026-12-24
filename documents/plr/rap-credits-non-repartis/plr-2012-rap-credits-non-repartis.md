@@ -217,7 +217,7 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- tableau id=p016-t255 pages=16 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Dotation |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Dotation |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -231,7 +231,7 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- tableau id=p016-t395 pages=16 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Dotation |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Dotation |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |

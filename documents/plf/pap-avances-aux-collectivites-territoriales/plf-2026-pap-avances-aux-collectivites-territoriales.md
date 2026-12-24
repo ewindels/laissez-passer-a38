@@ -180,7 +180,7 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 ##### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p011-t239 pages=11 lignes=2026|2027|2028 -->
-| Section / Programme |  | Recettes | Autorisations › d'engagement | Crédits › de paiement | Solde |
+| Section / Programme |  | Recettes | Autorisations d'engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Section : Avances aux collectivités et établissements publics, et aux collectivités régies par l’article 74 de la Constitution | 2026 |  | 206 000 000 | 206 000 000 | -206 000 000 |
 | + | 2027 |  | 106 000 000 | 106 000 000 | -106 000 000 |
@@ -269,7 +269,7 @@ Le compte de concours financiers « Avances aux collectivités territoriales »,
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
 <!-- tableau id=p014-t169 pages=14 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution | LFI 2025 | 206 000 000 |  |  | 206 000 000 |  |  |
 | + | PLF 2026 | 206 000 000 |  |  | 206 000 000 |  |  |
@@ -379,7 +379,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p020-t236 pages=20 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 7 - Dépenses d’opérations financières | LFI 2025 | 206 000 000 |  | 206 000 000 |  |
 | + | PLF 2026 | 206 000 000 |  | 206 000 000 |  |
@@ -720,7 +720,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p033-t236 pages=33 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 7 - Dépenses d’opérations financières | LFI 2025 | 134 087 586 081 |  | 134 087 586 081 |  |
 | + | PLF 2026 | 135 395 446 995 |  | 135 395 446 995 |  |
@@ -997,7 +997,7 @@ Le taux de remboursement projeté pour 2025 dépendra de l’évolution effectiv
 <!-- tableau id=p042-t266 pages=42 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2025 |  |
 | PLF 2026 |  |
@@ -1010,7 +1010,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p042-t376 pages=42 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | FdC et AdP › attendus |
+| Action / Sous-action | FdC et AdP attendus |
 | --- | --- |
 | LFI 2025 |  |
 | PLF 2026 |  |

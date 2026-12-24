@@ -345,7 +345,7 @@ Tableau 2 : Analyse de la répartition de l’activité juridictionnelle en 2014
 <!-- tableau id=p012-t280 pages=12 -->
 dossiers)
 
-|  | IR | IS et › autres | TVA et taxes assimilées | Total tous | Part de l’IR | Part de › l’IS et › autres | Part de la TVA et des taxes assimilées |
+|  | IR | IS et autres | TVA et taxes assimilées | Total tous | Part de l’IR | Part de l’IS et autres | Part de la TVA et des taxes assimilées |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Année 2014 |  | impôts |  | impôt et |  |  |  |
 |  |  |  |  |  |  | impôts |  |

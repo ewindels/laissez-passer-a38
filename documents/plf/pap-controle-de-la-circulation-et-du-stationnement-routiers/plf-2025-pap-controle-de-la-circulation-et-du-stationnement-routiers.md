@@ -277,7 +277,7 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de la 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p015-t169 pages=15 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 751 – Structures et dispositifs de sécurité routière | LFI 2024 | 339 640 000 |  |  | 339 640 000 |  |  |
 | + | PLF 2025 | 336 340 107 | -0,97 % |  | 336 340 107 | -0,97 % |  |
@@ -355,7 +355,7 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de la 
 ##### RECAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p016-t573 pages=16 -->
-| Programme | LFI 2024 › ETPT | LFI 2024 › dont ETPT opérateurs rémunérés par le › programme | LFI 2024 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › Total | PLF 2025 › ETPT | PLF 2025 › dont ETPT opérateurs rémunérés par le › programme | PLF 2025 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2024 › ETPT | LFI 2024 › dont ETPT opérateurs rémunérés par le programme | LFI 2024 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › Total | PLF 2025 › ETPT | PLF 2025 › dont ETPT opérateurs rémunérés par le programme | PLF 2025 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 751 – Structures et dispositifs de sécurité routière |  |  |  |  |  |  |  |  |  |  |
 | 753 – Contrôle et modernisation de la politique de la circulation et du stationnement routiers |  |  | 60 | 14 | 74 |  |  | 61 | 15 | 76 |
@@ -1016,7 +1016,7 @@ Enfin, et dans l’attente de l’achèvement de la refonte du SI ERPC, les cré
 <!-- tableau id=p036-t184 pages=36 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANTAI - Agence nationale de traitement automatisé des infractions (P753) | 89 501 893 | 89 501 893 | 98 301 893 | 98 301 893 |
 | › Subvention pour charges de service public | 74 501 893 | 74 501 893 | 83 301 893 | 83 301 893 |
@@ -1335,7 +1335,7 @@ En 2025, l’ANTAI bénéficiera de 124,5 millions d’euros versés depuis les 
 <!-- tableau id=p047-t199 pages=47 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ANTAI - Agence nationale de traitement automatisé des infractions (P753) | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
 | › Subvention pour charges de service public | 25 200 000 | 25 200 000 | 25 200 000 | 25 200 000 |
@@ -1356,7 +1356,7 @@ Cette dotation est versée pour partie sous la forme d’une subvention pour cha
 <!-- tableau id=p047-t505 pages=47 -->
 EMPLOIS EN FONCTION AU SEIN DES OPERATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes › (1) | LFI 2024 › ETPT rémunérés par ce programme › (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes › (1) | PLF 2025 › ETPT rémunérés par ce programme › (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2024 › ETPT rémunérés par d’autres programmes (1) | LFI 2024 › ETPT rémunérés par ce programme (1) | LFI 2024 › sous plafond | LFI 2024 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2024 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2024 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2025 › ETPT rémunérés par d’autres programmes (1) | PLF 2025 › ETPT rémunérés par ce programme (1) | PLF 2025 › sous plafond | PLF 2025 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2025 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ANTAI - Agence nationale de traitement automatisé des infractions |  |  | 60 | 14 |  | 3 |  |  | 61 | 15 |  | 4 |
 | Total ETPT |  |  | 60 | 14 |  | 3 |  |  | 61 | 15 |  | 4 |
@@ -1484,7 +1484,7 @@ Dans le cadre du plan de relance – volet « mise à niveau numérique de l’�
 <!-- tableau id=p052-t680 pages=52-53 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations › d’engagement | LFI 2024 › Crédits › de paiement | PLF 2025 › Autorisations › d’engagement | PLF 2025 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2024 › Autorisations d’engagement | LFI 2024 › Crédits de paiement | PLF 2025 › Autorisations d’engagement | PLF 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P751 Structures et dispositifs de sécurité routière | 89 502 | 89 502 | 98 302 | 98 302 |
 | Subvention pour charges de service public | 74 502 | 74 502 | 83 302 | 83 302 |
@@ -1588,7 +1588,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p057-t599 pages=57 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2024 | 666 844 266 |  | 666 844 266 |  |
 | + | PLF 2025 | 776 777 533 |  | 776 777 533 |  |
@@ -1769,7 +1769,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p065-t599 pages=65 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2024 | 627 390 199 |  | 627 390 199 |  |
 | + | PLF 2025 | 724 878 191 |  | 724 878 191 |  |

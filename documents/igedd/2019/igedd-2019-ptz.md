@@ -625,7 +625,7 @@ Au gré des évolutions réglementaires, la part des logements neufs dans le tot
 <!-- tableau id=p026-t332 pages=26 -->
 Tableau 6 : Répartition des PTZ par catégorie de logement financé entre 2012 et 2019
 
-| Année | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Individuel › ancien | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Individuel › neuf | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Collectif › ancien | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Collectif › neuf | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Total › individuel | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Total › neuf | Nombre de › PTZ |
+| Année | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Individuel › ancien | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Individuel › neuf | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Collectif › ancien | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Collectif › neuf | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Total › individuel | Proportion des PTZ (en %) consacrés à l’acquisition de logements › Total › neuf | Nombre de PTZ |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2012 | 0 | 77 | 0 | 22 | 78 | 99 | 79 199 |
 | 2013 | 0 | 63 | 0 | 36 | 64 | 99 | 42 948 |
@@ -672,7 +672,7 @@ Tableau 7 : nombre de PTZ et de permis de construire octroyés entre 2012 et 201
 <!-- tableau id=p027-t378 pages=27 -->
 logement
 
-| Année | Individuel › Nombre de › permis de › construire › octroyés | Individuel › Nombre › de PTZ › accordés | Individuel › PTZ rapportés › aux permis de › construire › (en %) | Collectif › Nombre de › permis de › construire › octroyés | Collectif › Nombre › de PTZ › accordés | Collectif › PTZ rapportés › aux permis de › construire › (en %) |
+| Année | Individuel › Nombre de permis de construire octroyés | Individuel › Nombre de PTZ accordés | Individuel › PTZ rapportés aux permis de construire › (en %) | Collectif › Nombre de permis de construire octroyés | Collectif › Nombre de PTZ accordés | Collectif › PTZ rapportés aux permis de construire › (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2012 | 217 823 | 61 002 | 28 | 229 976 | 17 557 | 8 |
 | 2013 | 193 012 | 27 258 | 14 | 204 274 | 15 343 | 8 |
@@ -1232,7 +1232,7 @@ Tableau 15 : Évolution annuelle de la production de PTZ en métropole de 2015 �
 <!-- tableau id=p042-t231 pages=42 -->
 zone, et par type de logement
 
-|  | Type de logement |  | Évolution annuelle (en %) du › nombre de PTZ | Évolution annuelle (en %) du › nombre de PTZ | Évolution annuelle (en %) du › nombre de PTZ | Effet de la réforme de 2018 | Effet de la réforme de 2018 |
+|  | Type de logement |  | Évolution annuelle (en %) du nombre de PTZ | Évolution annuelle (en %) du nombre de PTZ | Évolution annuelle (en %) du nombre de PTZ | Effet de la réforme de 2018 | Effet de la réforme de 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Neuf ou |  |  |  |  |  |  |  |
 | › |  | Zone |  |  |  | Quotité réduite |  |
@@ -1307,7 +1307,7 @@ Tableau 17 : Évolution annuelle du nombre de permis de construire octroyés par
 <!-- tableau id=p043-t360 pages=43 -->
 relatifs à des logements individuels purs
 
-| Zone | Évolution par rapport à l’année précédente (en %) › 2016 | Évolution par rapport à l’année précédente (en %) › 2017 | Évolution par rapport à l’année précédente (en %) › 2018 | Évolution par rapport au › niveau de 2016 (en %) › 2017 | Évolution par rapport au › niveau de 2016 (en %) › 2018 | Évolution par rapport au niveau › de 2015 (en %) › 2016 | Évolution par rapport au niveau › de 2015 (en %) › 2017 | Évolution par rapport au niveau › de 2015 (en %) › 2018 |
+| Zone | Évolution par rapport à l’année précédente (en %) › 2016 | Évolution par rapport à l’année précédente (en %) › 2017 | Évolution par rapport à l’année précédente (en %) › 2018 | Évolution par rapport au niveau de 2016 (en %) › 2017 | Évolution par rapport au niveau de 2016 (en %) › 2018 | Évolution par rapport au niveau de 2015 (en %) › 2016 | Évolution par rapport au niveau de 2015 (en %) › 2017 | Évolution par rapport au niveau de 2015 (en %) › 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A | 9 | 2 | -6 | 2 | -4 | 9 | 11 | 5 |
 | B1 | 11 | 7 | -13 | 7 | -8 | 11 | 18 | 2 |
@@ -1332,7 +1332,7 @@ Tableau 18 : Évolution du nombre de permis de construire octroyés en métropol
 <!-- tableau id=p044-t101 pages=44 -->
 premiers mois de l’année et relatifs aux logements individuels purs
 
-| Zone | Variation (en %) du nombre de permis de construire octroyé sur › les cinq premiers mois de l’année en 2019 par rapport aux cinq › premiers mois de l’année › 2015 | Variation (en %) du nombre de permis de construire octroyé sur › les cinq premiers mois de l’année en 2019 par rapport aux cinq › premiers mois de l’année › 2016 | Variation (en %) du nombre de permis de construire octroyé sur › les cinq premiers mois de l’année en 2019 par rapport aux cinq › premiers mois de l’année › 2017 |
+| Zone | Variation (en %) du nombre de permis de construire octroyé sur les cinq premiers mois de l’année en 2019 par rapport aux cinq premiers mois de l’année › 2015 | Variation (en %) du nombre de permis de construire octroyé sur les cinq premiers mois de l’année en 2019 par rapport aux cinq premiers mois de l’année › 2016 | Variation (en %) du nombre de permis de construire octroyé sur les cinq premiers mois de l’année en 2019 par rapport aux cinq premiers mois de l’année › 2017 |
 | --- | --- | --- | --- |
 | A | -4% | -17% | -15% |
 | › B1 | -4% | -24% | -13% |

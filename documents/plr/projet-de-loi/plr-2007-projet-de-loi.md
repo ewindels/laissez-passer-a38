@@ -128,7 +128,7 @@ réglementaires ; . l’analyse détaillée des opérations exécutées.
 <!-- tableau id=p009-t340 pages=9 unite="(En millions €)" -->
 A   Prévisions et résultats
 
-|  | Loi de finances initiale | Loi de finances initiale › (I) |  | Loi de finances › rectificative n° › 2007-1824 du › 25-12-2007 › (II) | Total des prévisions | Total des prévisions › III = (I+II) | Exécution Projet de loi de règlement | Exécution Projet de loi de règlement › (IV) | Ecart exécution - prévisions | Ecart exécution - prévisions › (IV-III) |
+|  | Loi de finances initiale | Loi de finances initiale › (I) |  | Loi de finances rectificative n° › 2007-1824 du 25-12-2007 (II) | Total des prévisions | Total des prévisions › III = (I+II) | Exécution Projet de loi de règlement | Exécution Projet de loi de règlement › (IV) | Ecart exécution - prévisions | Ecart exécution - prévisions › (IV-III) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DÉPENSES DU BUDGET GENERAL BRUTES |  |  |  |  |  |  |  | 351 632 |  |  |
 | Dépenses brutes hors fonds de concours |  | 343 310 |  | 3 633 |  | 346 943 |  | 347 799 |  | 856 |
@@ -720,7 +720,7 @@ DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
 <!-- tableau id=p024-t182 pages=24 -->
 MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 
-| Désignation | Prévisions › des lois de finances initiale et rectificative (a) | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
+| Désignation | Prévisions des lois de finances initiale et rectificative (a) | Reports de la gestion précédente | Virements › Ouvertures | Virements › Annulations | Transferts › Ouvertures | Transferts › Annulations |
 | --- | --- | --- | --- | --- | --- | --- |
 | I. Autorisations d’engagement Budget général : Dépenses brutes A déduire : Remboursements et dégrèvements d’impôts | 350 271 - 80 093 | 13 078 | 180 | - 180 | 642 | -642 |
 | › Dépenses nettes | 270 178 | 13 078 | 180 | - 180 | 642 | - 642 |
@@ -752,7 +752,7 @@ MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
 (En millions €)
 
 <!-- tableau id=p025-t184 pages=25 -->
-| Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours | Modifications › de crédits liées à des plus-values de recettes | Autres modifications réglementaires (b) | Crédits ouverts | Reports à la gestion suivante | Situation › avant l’intervention du projet de loi de règlement |
+| Répartitions › Ouvertures | Répartitions › Annulations | Fonds de concours | Modifications de crédits liées à des plus-values de recettes | Autres modifications réglementaires (b) | Crédits ouverts | Reports à la gestion suivante | Situation avant l’intervention du projet de loi de règlement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 33 | - 33 | 3 779 |  |  | 367 128 | - 11 597 | 355 531 |
 | + |  |  |  |  | - 80 093 |  | - 80 093 |
@@ -898,7 +898,7 @@ Les recettes nettes des R&D et des prélèvements sur recettes du budget génér
 a) Les mesures fiscales prises en 2005 et 2006 contribuent à infléchir la progression des recettes fiscales en 2007 : Les recettes fiscales, hors R&D, s'établissent à 266,7 milliards € au lieu de 267,9 milliards € en 2006 (- 0,4 %). Elles se décomposent en 347,7 milliards € de recettes brutes desquelles il faut déduire 81 milliards € de remboursements et dégrèvements.
 
 <!-- tableau id=p030-t217 pages=30 -->
-|  | LFI | LFR(4) | Niveau à la fin › décembre | Niveau à la fin › décembre | Variations › Exécution › 2007 | Variations › Exécution › 2007 |
+|  | LFI | LFR(4) | Niveau à la fin décembre | Niveau à la fin décembre | Variations › Exécution › 2007 | Variations › Exécution › 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | en milliards € |  |  |  |  | / | / |
 |  | 2007 | 2007 | 2006 | 2007 | exécution | exécution |
@@ -1195,7 +1195,7 @@ L’écart entre la consommation des emplois et l’autorisation parlementaire e
 <!-- tableau id=p041-t185 pages=41-42 unite="(En millions €)" -->
 III. SYNTHESE GENERALE
 
-| Grandes rubriques budgétaires | Prévisions budgétaires › Loi de finances initiale (1) | Prévisions budgétaires › Lois de finances initiale et rectificative (2) | Modifications réglementaires (3) | Situation avant › l'intervention du projet de loi de règlement | Projet de loi de règlement › Recettes et dépenses | Projet de loi de règlement › Ajustements de crédits |
+| Grandes rubriques budgétaires | Prévisions budgétaires › Loi de finances initiale (1) | Prévisions budgétaires › Lois de finances initiale et rectificative (2) | Modifications réglementaires (3) | Situation avant l'intervention du projet de loi de règlement | Projet de loi de règlement › Recettes et dépenses | Projet de loi de règlement › Ajustements de crédits |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ressources |  |  |  |  |  |  |
 | Budget général net des prélèvements, hors fonds de concours (4) | 301 002 | 308 560 |  | 308 560 | 309 608 |  |
@@ -1608,7 +1608,7 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- tableau id=p057-t277 pages=57-61 -->
 1
 
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) |  | Ajustements de la loi de règlement › Ouvertures d'autorisations › d'engagement › complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations › d'engagement non › engagées et non reportées › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Autorisations d'engagement engagées (en euros) | Autorisations d'engagement engagées (en euros) |  | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires › (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 446 484 860,52 |  | 1 375,45 |  | 76 117 050,93 |
 | › | 105- Action de la France en Europe et dans le monde |  | 1 636 694 287,96 |  | 0,00 |  | 71 854 197,04 |
@@ -1790,7 +1790,7 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 2
 
 <!-- tableau id=p062-t172 pages=62-66 -->
-| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommésetnon › reportés › (en euros) |
+| Désignation des missions et des programmes | Désignation des missions et des programmes | Dépenses (en euros) | Dépenses (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations de crédits non consommésetnon reportés › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Action extérieure de l'État |  | 2 367 890 832,47 |  | 0,41 |  | 22 280 241,94 |
 | › | 105- Action de la France en Europe et dans le monde |  | 1 560 156 869,95 |  | 0,40 |  | 18 429 082,45 |
@@ -2017,7 +2017,7 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2007 sont
 2
 
 <!-- tableau id=p070-t538 pages=70 -->
-| Désignation des budgets annexes | Désignation des budgets annexes | Dépenses (en euros) | Dépenses (en euros) | Recettes (en euros) | Recettes (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations des crédits non › consommés et non reportes › (en euros) |
+| Désignation des budgets annexes | Désignation des budgets annexes | Dépenses (en euros) | Dépenses (en euros) | Recettes (en euros) | Recettes (en euros) | Ouvertures de crédits complémentaires (en euros) | Ajustements de la loi de règlement | Ajustements de la loi de règlement | Ajustements de la loi de règlement › Annulations des crédits non consommés et non reportes › (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Contrôle et exploitation aériens |  | 1 693 770 423,31 |  | 1 693 770 423,31 |  | 0,00 |  | 29 009 632,97 |
 | › | 613- Soutien aux prestations de l'aviation civile |  | 296 476 986,94 |  |  |  | 0,00 |  | 16 529 735,06 |

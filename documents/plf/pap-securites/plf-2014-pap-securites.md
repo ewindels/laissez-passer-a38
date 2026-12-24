@@ -1187,7 +1187,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 <!-- tableau id=p038-t446 pages=38 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Personnels administratifs | 12 641 |  | -62 |  | \+226 | 12 805 | 644 011 995 |
@@ -1565,7 +1565,7 @@ Certains investissements s’avèrent nécessaires en 2014 pour pouvoir ré-inte
 L’opération de Sélestat concerne la construction d’un hôtel de police pour un montant de 16,5 M€. Cette construction de 675 m2 de surface hors œuvre nette a été livrée le 31 mars 2011. La convention cadre a été signée en 2006 et la LOA est conclue jusqu’en 2049.
 
 <!-- tableau id=p047-t424 pages=47 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 5 | 0 | 0 | 5 |
 | + | 0 | 0 | 5 | 5 |
@@ -1580,7 +1580,7 @@ L’opération de Sélestat concerne la construction d’un hôtel de police pou
 L’opération de Saint Louis correspond à la construction d’un hôtel de police pour 65 agents. Cet immeuble de 1 700 m² de surface hors œuvre nette, pour un montant total de 11,6 M€, a été livré le 1er mars 2011. La convention cadre a été signée en 2007 et la LOA est conclue jusqu’en 2041.
 
 <!-- tableau id=p047-t633 pages=47 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 4 | 0 | 0 | 4 |
 | + | 0 | 0 | 4 | 4 |
@@ -1598,7 +1598,7 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique, pour 257 agents, et d’un cantonnement de CRS de 155 chambres. Les bâtiments, d’un coût global de 63 M€ TTC, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008. La LOA est conclue jusqu’en 2026.
 
 <!-- tableau id=p048-t185 pages=48 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Investissement | 24 | 0 | 0 |  | 24 |
 | + | 1 | 0 | 23 |  | 24 |
@@ -1613,7 +1613,7 @@ L’opération de Meaux comprend la construction d’une annexe des services de 
 L’opération de Montereau, dont le coût global est de 19 M€ TTC, correspond à la construction d’un commissariat de police de 2 154 m² de SHON, pour un effectif de 96 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Château Thierry concerne la construction d’un commissariat de police de 1 879 m² pour 77 agents, pour un montant global de 18 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Voiron, pour un montant total de 15,3 M€ TTC, comprend la construction d’un commissariat de police de 1 590 m² de SHON, pour 90 agents. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027. L’opération de Meyzieu concerne la construction d’un commissariat de police de 2 324 m² de SHON, pour 90 agents, pour une dépense totale de 16,3 M€ TTC. Le bâtiment a été livré le 17 mars 2009. La LOA est conclue jusqu’au 17 juillet 2027.
 
 <!-- tableau id=p048-t543 pages=48 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Investissement | 40 | 0 | 0 |  | 40 |
 | + | 8 | 2 | 31 |  | 41 |
@@ -1631,7 +1631,7 @@ L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² 
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 176 Police nationale 49 -->
 
 <!-- tableau id=p049-t113 pages=49 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 9 | 0 | 0 | 9 |
 | + | 2 | 0 | 6 | 8 |
@@ -1646,7 +1646,7 @@ L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² 
 L’opération de Mulhouse, dont le coût global est de 76,5 M€, correspond à la construction d’un hôtel de police pour 424 agents (sécurité publique et police judiciaire). La livraison de cette construction de 8.383 m2 de surface hors œuvre nette (SHON) a été effectuée le 3 octobre 2011. La convention cadre a été signée en 2006. La LOA est conclue jusqu’en 2054.
 
 <!-- tableau id=p049-t334 pages=49 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 24 | 0 | 0 | 24 |
 | + | 1 | 0 | 23 | 24 |
@@ -1674,7 +1674,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p050-t311 pages=50 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 892 056 114 | 180 330 000 | 133 058 781 | 18 074 218 | 560 593 115 |
 |  | 0 |  |  |  |
@@ -1690,7 +1690,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p050-t533 pages=50 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 86,2 % | 6,6 % | 5,3 % | 2 % |
 <!-- /tableau -->
@@ -2023,7 +2023,7 @@ Par ailleurs, le programme 176 verse aussi une subvention de 801 000 € au fond
 <!-- tableau id=p061-t569 pages=61 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2013 › ETPT › rémunérés › par ce › programme | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2014 › ETPT › rémunérés › par ce › programme | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2012 (1) › ETPT rémunérés par ce programme | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2012 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2013 › ETPT rémunérés par ce programme | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2013 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2014 › ETPT rémunérés par ce programme | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | ENSPolice - Ecole nationale supérieure de la police |  | 125 | 0 0 | 0 0 |  | 308 | 1 | 0 0 |  | 307 | 1 | 0 0 |
@@ -2409,7 +2409,7 @@ P216 Conduite et pilotage des politiques de l’intérieur
 <!-- tableau id=p071-t653 pages=71-72 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre public et protection de la souveraineté | 1 139 287 | \+268 623 | \+53 599 | 1 461 508 | \+28,3 % |
 | 02 - Sécurité et paix publiques | 3 083 441 | \+703 761 | \+87 036 | 3 874 238 | \+25,6 % |
@@ -3404,7 +3404,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (2)
 <!-- tableau id=p101-t417 pages=101 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Personnels administratifs | 1 862 |  | -36 |  | \+185 | 2 011 | 83 489 398 |
@@ -3437,7 +3437,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p102-t137 pages=102 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs | 112 | 21 | 7,1 | 394 | 214 |  | 6,2 | 282 |
 | Personnels techniques | 39 | 9 | 7,3 | 130 | 86 |  | 6,2 | 91 |
@@ -3707,7 +3707,7 @@ Date de signature des documents contractuels : 19 décembre 2007. Durée du cont
 <!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 109 -->
 
 <!-- tableau id=p109-t113 pages=109 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 37 | 1 | 18 | 56 |
 | + | 2 | 1 | 53 | 56 |
@@ -3724,7 +3724,7 @@ L’AOT concerne le groupement de gendarmerie départementale et ses unités sub
 Date de signature des documents contractuels : 18 février 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 64 M€ courants. Mise à disposition du bien immobilier : 8 janvier 2010.
 
 <!-- tableau id=p109-t370 pages=109 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 37 | 0 | 2 | 39 |
 | + | 3 | 1 | 35 | 39 |
@@ -3741,7 +3741,7 @@ L’AOT concerne un ensemble immobilier à usage de locaux de service et techniq
 Date de signature des documents contractuels : 18 juillet 2008. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 140 M€ courants. Mise à disposition du bien immobilier : 6 mai 2011.
 
 <!-- tableau id=p109-t620 pages=109 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 68 | 0 | 6 | 74 |
 | + | 4 | 2 | 68 | 74 |
@@ -3761,7 +3761,7 @@ Date de signature des documents contractuels : 18 juillet 2008. Durée du contra
 L’AOT concerne un ensemble immobilier au profit du nouveau pôle régional de la gendarmerie sur l’emprise du quartier Maréchal de Castellane à Sathonay-Camp (Rhône). Cet ensemble comprend des zones de bureaux, de locaux techniques (ateliers, magasins de stockage, station de carburants, stand de tir, station de lavage, stationnement, cabine de peinture, soute à munitions, chenil), des logements (422 logements et 102 hébergements pour les gendarmes adjoints volontaires) et des locaux d’environnement (centre médical, gymnase, pôle alimentation, hôtellerie, aires de sports). Date de signature des documents contractuels : 27 mai 2009. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 415 M€ courants. Mise à disposition du bien immobilier : 27 juillet 2012.
 
 <!-- tableau id=p110-t272 pages=110 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Investissement | 185 | 0 | 54 |  | 239 |
 | + | 6 | 5 | 228 |  | 239 |
@@ -3776,7 +3776,7 @@ L’AOT concerne un ensemble immobilier au profit du nouveau pôle régional de 
 L’AOT concerne une caserne comprenant notamment le groupe de commandement de la compagnie de gendarmerie et de ses unités subordonnées (brigade territoriale, brigade de recherches, brigade motorisée, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires), la construction de logements (67 logements et 24 hébergements pour les gendarmes adjoints volontaires), des zones de bureaux et de locaux techniques (garage, magasins de stockage, station de carburants, station de lavage, stationnement, soute à munitions, chenil). Date de signature des documents contractuels : 24 mars 2010. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 60 M€ courants. Mise à disposition du bien immobilier : Mai 2012
 
 <!-- tableau id=p110-t555 pages=110 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |  |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Investissement | 21 | 0 | 7 |  | 28 |
 | + | 1 | 1 | 26 |  | 28 |
@@ -3794,7 +3794,7 @@ L’AOT concerne une caserne comprenant notamment le groupe de commandement de l
 L’AOT concerne une caserne de la gendarmerie nationale comprenant notamment le commandement du groupement de gendarmerie départementale du Var et ses unités subordonnées (brigade de recherches, peloton de surveillance et d’intervention de la gendarmerie, brigade départementale de renseignements et d’investigations judiciaires, brigade de prévention de la délinquance juvénile, escadron départementale de sécurité routière). Les locaux de service et techniques correspondants ainsi que 120 logements y seront construits. Date de signature des documents contractuels : septembre 2012. Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier. Coût total de l’opération sur la durée du contrat : 130 M€ courants. Mise à disposition du bien immobilier : 2015
 
 <!-- tableau id=p111-t248 pages=111 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2013 › et avant | 2014 | 2015 › et après | Total |
+| Autorisations d’engagement › Crédits de paiement | 2013 et avant | 2014 | 2015 et après | Total |
 | --- | --- | --- | --- | --- |
 | Investissement | 45 | 0 | 18 | 63 |
 | + | 0 | 0 | 63 | 63 |
@@ -3822,7 +3822,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p112-t311 pages=112 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 › sur AE antérieures à 2014 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2013 | CP 2014 › CP demandés sur AE antérieures à 2014 › CP PLF / CP FDC et ADP | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2014 | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2014 | CP au-delà de 2016 › Estimation des CP au-delà de 2016 sur AE antérieures à 2014 |
 | --- | --- | --- | --- | --- |
 | 684 593 248 | 247 739 443 | 60 981 332 | 21 937 110 | 353 935 363 |
 |  | 0 |  |  |  |
@@ -3838,7 +3838,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p112-t533 pages=112 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2014
 
-| CP 2014 demandés sur AE › nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles › en 2014 / AE 2014 | CP 2016 sur AE nouvelles › en 2014 / AE 2014 | CP au-delà de 2016 sur AE › nouvelles en 2014 / AE 2014 |
+| CP 2014 demandés sur AE nouvelles en 2014 / AE 2014 | CP 2015 sur AE nouvelles en 2014 / AE 2014 | CP 2016 sur AE nouvelles en 2014 / AE 2014 | CP au-delà de 2016 sur AE nouvelles en 2014 / AE 2014 |
 | --- | --- | --- | --- |
 | 85,3 % | 13,4 % | 1,1 % | 0,2 % |
 <!-- /tableau -->
@@ -4181,7 +4181,7 @@ Entretien des bâtiments de l’Etat
 <!-- tableau id=p120-t644 pages=120 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Ordre et sécurité publics | 3 351 246 | \+1 049 754 | \+91 531 | 4 492 531 | \+34,1 % |
 | 02 - Sécurité routière | 811 276 | \+265 185 | \+23 641 | 1 100 102 | \+35,6 % |
@@ -4759,7 +4759,7 @@ Dans le cadre de la réorganisation de l’administration centrale du ministère
 <!-- tableau id=p136-t143 pages=136 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés › pour 2014 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Hauts fonctionnaires | 23 |  |  | -8 | 0 | 15 | 1 400 372 |
@@ -5674,7 +5674,7 @@ mer
 <!-- tableau id=p153-t602 pages=153 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Observation, prospective, réglementation et soutien au programme | 85 060 | -148 627 | \+75 618 | 12 051 | -85,8 % |
 | 02 - Démarches interministérielles et communication | 20 300 | \+6 066 | \+22 877 | 49 243 | \+142,6 % |
@@ -6289,7 +6289,7 @@ La prévision actualisée 2013, la prévision 2014 et la cible 2015 (identique �
 <!-- tableau id=p170-t254 pages=170 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 488 094 | 11 850 638 | 820 000 | 3 377 251 |  | 23 535 983 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 148 908 041 | 263 619 439 | 15 931 967 |  |  | 428 459 447 | 213 500 |
@@ -6303,7 +6303,7 @@ La prévision actualisée 2013, la prévision 2014 et la cible 2015 (identique �
 <!-- tableau id=p170-t443 pages=170 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2014 | FDC et ADP › attendus en 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2014 | FDC et ADP attendus en 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 488 094 | 11 850 638 | 7 932 256 | 3 377 251 |  | 30 648 239 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 148 908 041 | 96 619 439 | 15 267 764 |  |  | 260 795 244 | 213 500 |
@@ -6322,7 +6322,7 @@ La prévision actualisée 2013, la prévision 2014 et la cible 2015 (identique �
 <!-- tableau id=p171-t255 pages=171 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 440 713 | 13 562 000 | 1 615 000 | 3 481 119 |  | 26 098 832 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 147 245 616 | 92 171 422 | 11 064 774 | 1 000 |  | 250 482 812 |  |
@@ -6336,7 +6336,7 @@ La prévision actualisée 2013, la prévision 2014 et la cible 2015 (identique �
 <!-- tableau id=p171-t444 pages=171 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › pour 2013 | Prévisions › FDC et ADP › 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total pour 2013 | Prévisions › FDC et ADP › 2013 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | Prévention et gestion de crises | 7 440 713 | 13 635 642 | 11 428 750 | 3 481 119 |  | 35 986 224 |  |
 | 12 | Préparation et interventions spécialisées des moyens nationaux | 147 245 616 | 92 097 780 | 17 611 236 | 1 000 |  | 256 955 632 |  |
@@ -6452,7 +6452,7 @@ Les moyens de la direction générale de la sécurité civile et de la gestion d
 - la participation de l'Etat aux pensions, prestations rattachées et indemnités aux sapeurs-pompiers volontaires ; L’action 4 « Fonctionnement, soutien et logistique » se limite désormais aux dépenses d’état major, afférentes au siège d’Asnières. Enfin, à chaque action du programme correspond une sous-action portant les dépenses des personnels affectés à leur réalisation. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p175-t396 pages=175 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2014 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2014 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2014 | Emplois (ETPT) › Plafond › demandé › pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2014 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2014 | Emplois (ETPT) › Effet des › corrections techniques pour 2014 | Emplois (ETPT) › Impact des schémas d’emploi pour 2014 | Emplois (ETPT) › Plafond demandé pour 2014 | Crédits › Demandés pour 2014 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Personnels administratifs | 132 |  | -5 |  | -4 | 123 | 7 605 824 |
@@ -6485,7 +6485,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p176-t137 pages=176 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Personnels administratifs | 5 | 1 | 2,8 |  |  |  |  | -5 |
 | Personnels techniques | 11 | 7 | 5,9 | 8 | 4 |  | 4,8 | -3 |
@@ -7225,7 +7225,7 @@ P216 Conduite et pilotage des politiques de l’intérieur
 <!-- tableau id=p196-t660 pages=196 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2014 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2014 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 11 - Prévention et gestion de crises | 30 648 | \+100 465 | \+590 | 131 703 | \+329,7 % |
 | 12 - Préparation et interventions spécialisées des moyens nationaux | 261 009 | \+22 227 | \+10 356 | 293 591 | \+12,5 % |

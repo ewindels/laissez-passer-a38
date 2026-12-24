@@ -977,7 +977,7 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 <!-- tableau id=p042-t254 pages=42 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
 | + |  | Consommation 2012 | 6 828 502 306 |  |
@@ -999,7 +999,7 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 <!-- tableau id=p042-t538 pages=42 lignes="Prévision LFI 2012|Consommation 2012" -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) | Prévision LFI 2012 | 5 610 000 000 | 5 610 000 000 |
 | + |  | Consommation 2012 | 6 829 144 917 |  |
@@ -1026,7 +1026,7 @@ Au 31 décembre 2012, l’indicateur 1.1 affiche un taux de 98,17 %, sensiblemen
 <!-- tableau id=p043-t241 pages=43 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle (libellé modifié) | Prévision LFI 2011 | 6 458 000 000 |  | 6 458 000 000 | 6 458 000 000 |
 | + |  | Consommation 2011 | 6 122 455 566 | 620 908 653 |  | 6 743 364 219 |

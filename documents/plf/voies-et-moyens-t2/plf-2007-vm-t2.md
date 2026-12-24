@@ -13664,7 +13664,7 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 <!-- tableau id=p259-t224 pages=259 unite="(Montants en millions €)" -->
 Les créances concernées sont globales (brutes), elles comprennent les créances faisant l’objet de procédures collectives (redressement ou liquidation judiciaires) et contestées.
 
-| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2002 | Apurement a) encaissements b) admissions en non-valeurs › 2003 | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › 2005 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2002 | Apurement a) encaissements b) admissions en non-valeurs › 2003 | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › 2005 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2002 | 2 733 | 222 | 2 511 | a) 745 b) 188 | a) 264 b) 222 | a) 53 b) 188 | a) 27 b) 185 | a) 1 089 b) 783 | 43,4 | 639 |
@@ -13680,7 +13680,7 @@ A la fin 2005, les sommes prises en charge au cours de cette même année sont r
 Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge à compter de 2005 par la DGI. Il est précisé que le recouvrement de l’IS incombe à la DGI depuis le 1er novembre 2004, celui de la TS depuis le 1er février 2004.
 
 <!-- tableau id=p259-t537 pages=259 -->
-| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2002 | Apurement a) encaissements b) admissions en non-valeurs › 2003 | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › 2005 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2002 | Apurement a) encaissements b) admissions en non-valeurs › 2003 | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › 2005 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2005 | 3 091 | 56 | 3 035 |  |  |  | a) 1 600 b) 40 | a) 1 600 b) 40 | 52,7 | 1 395 |

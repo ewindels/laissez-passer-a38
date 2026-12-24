@@ -847,7 +847,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p030-t236 pages=30 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Analyse stratégique | 3 297 176 | 3 681 973 | 14 285 781 | 3 688 635 | 430 410 |
 | 02 | Prospective des systèmes de forces | 34 688 436 | 34 797 757 | 39 246 131 | 33 502 179 | 33 695 687 |
@@ -1175,7 +1175,7 @@ Pour l’année 2011, ce niveau est au mieux maintenu dans la mesure où les con
 <!-- tableau id=p041-t143 pages=41 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  |  | 5 | (après transferts) | (5 – 4) – (2 – 1) |  |
 |  | 1 |  | 3 | 4 |  | 5 – (3 + 4) |  |  |
@@ -1208,7 +1208,7 @@ Les données présentées relatives à la réalisation des effectifs sont issues
 <!-- tableau id=p041-t540 pages=41 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 137 | 5 | 6,1 | 227 | 164 | 20 | 6,1 | 105 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 114 | 3 | 5,2 | 104 | 49 | 11 | 6,6 | 3 |
@@ -1280,7 +1280,7 @@ Toutes les données sur les flux sont issues des systèmes d’information des r
 <!-- tableau id=p043-t412 pages=43 -->
 Réalisation de sorties en 2010
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2010 | Sorties définitives (1) › Total des sorties › définitives › RAP 2010 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2010 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2010 | Autres sorties (2) › PAP 2010 | Autres sorties (2) › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2010 | Sorties définitives (1) › Total des sorties définitives › RAP 2010 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2010 | Autres sorties (2) › PAP 2010 | Autres sorties (2) › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 42 | 115 | 33 | 21 | 78,6% | 18,3% | 190 | 284 | 232 | 399 |
 | › Catégorie A | 17 | 59 | 13 | 5 | 76,5% | 8,5% | 61 | 78 | 78 | 137 |
@@ -1305,7 +1305,7 @@ Réalisation de sorties en 2010
 <!-- tableau id=p044-t152 pages=44 -->
 Réalisation d’entrées en 2010
 
-| Personnes physiques | Recrutements › PAP 2010 | Recrutements › RAP 2010 | Autres entrées (1) › Total des autres entrées › PAP 2010 | Autres entrées (1) › Total des autres entrées › RAP 2010 | Autres entrées (1) › Dont changement de › programmes › PAP 2010 | Autres entrées (1) › Dont changement de › programmes › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
+| Personnes physiques | Recrutements › PAP 2010 | Recrutements › RAP 2010 | Autres entrées (1) › Total des autres entrées › PAP 2010 | Autres entrées (1) › Total des autres entrées › RAP 2010 | Autres entrées (1) › Dont changement de programmes › PAP 2010 | Autres entrées (1) › Dont changement de programmes › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 147 | 266 | 120 | 190 | 0 | 40 | 267 | 456 |
 | › Catégorie A | 67 | 164 | 93 | 63 | 0 | 20 | 160 | 227 |
@@ -1535,7 +1535,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p048-t137 pages=48 -->
 ÉLÉMENTS SALARIAUX
 
-| Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+| Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- |
 | Socle Exécution 2009 retraitée | 396,6 |
 | › Exécution 2009 hors CAS Pensions | 398,3 |
@@ -1669,7 +1669,7 @@ Par ailleurs, le montant prévisionnel de la cotisation employeur est de :
 <!-- tableau id=p050-t355 pages=50 -->
 PRESTATIONS SOCIALES
 
-| Type de dépenses | Nombre de › bénéficiaires | Prévision | Réalisation |
+| Type de dépenses | Nombre de bénéficiaires | Prévision | Réalisation |
 | --- | --- | --- | --- |
 | Congés de longue durée | 473 | 300 000 | 351 511 |
 | Accidents de service, de travail et maladies professionnelles | 10 902 | 0 | 52 330 |
@@ -3141,7 +3141,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p081-t423 pages=81 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -3359,7 +3359,7 @@ Le programme "Environnement et prospective de la politique de défense" est excl
 <!-- tableau id=p086-t143 pages=86 -->
 DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique | 3 681 973 | \+10 603 808 | 14 285 781 | -2 195 617 | -18 667 274 |
 | Prospective des systèmes de forces | 34 797 757 | \+4 448 374 | 39 246 131 | \+324 095 | -9 056 939 |
@@ -4385,7 +4385,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p113-t342 pages=113 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 120127 | Exonération des indemnités versées aux réservistes en période d’instruction, aux volontaires civils et aux personnes accomplissant un volontariat de solidarité internationale ou un volontariat associatif | 20 | 20 | 20 |
 |  | Impôt sur le revenu |  |  |  |
@@ -4415,7 +4415,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p114-t236 pages=114 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 1 260 618 587 | 1 371 246 147 | 1 578 292 866 | 1 551 754 517 | 1 705 837 272 |
 | 02 | Préparation des forces terrestres | 8 834 258 919 | 9 089 153 108 | 10 720 183 111 | 12 852 169 964 | 14 073 433 591 |
@@ -5126,7 +5126,7 @@ Armée de l’air Par rapport à 2009, les dépenses 2010 liées au MCO sont en 
 <!-- tableau id=p133-t221 pages=133-135 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 959 576 266 | 377 946 129 | 1 337 612 395 | 959 576 266 | 379 695 348 | 1 339 361 614 |
 | + |  | 1 006 904 458 | 253 714 129 | 1 260 618 587 | 1 006 904 458 | 364 341 689 | 1 371 246 147 |
@@ -5261,7 +5261,7 @@ Armée de l’air Par rapport à 2009, les dépenses 2010 liées au MCO sont en 
 <!-- tableau id=p135-t566 pages=135 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | 4 |  | (après transferts) |  |  |
 |  | 1 | 2 | 3 |  | 5 | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -5388,7 +5388,7 @@ Toutes les données sur les flux sont issues des systèmes d’information des r
 <!-- tableau id=p138-t437 pages=138 -->
 1 – Réalisation de sorties en 2010
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2010 | Sorties définitives (1) › Total des sorties › définitives › RAP 2010 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2010 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2010 | Autres sorties (2) › PAP 2010 | Autres sorties (2) › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2010 | Sorties définitives (1) › Total des sorties définitives › RAP 2010 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2010 | Autres sorties (2) › PAP 2010 | Autres sorties (2) › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 2 056 | 2 311 | 1 624 | 1 290 | 79,0% | 55,8% | 1 279 | 4 210 | 3 335 | 6 521 |
 | › Catégorie A | 95 | 134 | 71 | 60 | 74,7% | 44,8% | 160 | 146 | 255 | 280 |
@@ -5415,7 +5415,7 @@ Pour le personnel civil : Pour le personnel civil, les volumes de départs à la
 <!-- tableau id=p139-t252 pages=139 -->
 2 – Réalisation d’entrées en 2010
 
-| Personnes physiques | Recrutements › PAP 2010 | Recrutements › RAP 2010 | Autres entrées (1) › Total des autres entrées › PAP 2010 | Autres entrées (1) › Total des autres entrées › RAP 2010 | Autres entrées (1) › Dont changement de › programmes › PAP 2010 | Autres entrées (1) › Dont changement de › programmes › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
+| Personnes physiques | Recrutements › PAP 2010 | Recrutements › RAP 2010 | Autres entrées (1) › Total des autres entrées › PAP 2010 | Autres entrées (1) › Total des autres entrées › RAP 2010 | Autres entrées (1) › Dont changement de programmes › PAP 2010 | Autres entrées (1) › Dont changement de programmes › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 816 | 1 516 | 865 | 3 446 | 120 | 351 | 1 681 | 4 962 |
 | › Catégorie A | 94 | 228 | 187 | 156 | 54 | 54 | 281 | 384 |
@@ -5658,7 +5658,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p145-t137 pages=145 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2009 retraitée | 10 240,9 |
 | › | Exécution 2009 hors CAS Pensions | 10 354,2 |
@@ -6081,7 +6081,7 @@ Les surcouts OPEX du programme sont récapitulés à la fin de l’action 6.
 <!-- tableau id=p154-t184 pages=154 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 24 173 222 063 |  |  |  |  |  |  |
 |  | 8 226 633 381 |  |  |  |  |  |  |
@@ -8427,7 +8427,7 @@ Les crédits de catégorie 32 en exécution 2010 se décomposent comme suit :
 <!-- tableau id=p203-t488 pages=203 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -8651,7 +8651,7 @@ La sous action ''fonction pétrolière'' correspond au Service des essences des 
 <!-- tableau id=p206-t496 pages=206 -->
 Ces résultats n’appellent aucune analyse particulière. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations | 1 413 048 477 | \+165 244 389 | 1 578 292 866 | \+118 300 095 | \+142 568 425 |
 | Préparation des forces terrestres | 9 407 120 328 | \+1 313 062 783 | 10 720 183 111 | \+52 510 263 | \+172 186 641 |
@@ -9348,7 +9348,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p228-t342 pages=228 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 220103 | Exonération du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense | - | 5 | 5 |
 |  | Impôt sur le revenu et impôt sur les sociétés |  |  |  |
@@ -9378,7 +9378,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (3)
 <!-- tableau id=p229-t137 pages=229 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif › pour 2009 | Chiffrage › initial › pour 2010 | Chiffrage › actualisé › pour 2010 |
+| Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Dépenses fiscales sur impôts locaux, prises en charge par l’État, contribuant au programme de manière principale | Chiffrage › définitif pour 2009 | Chiffrage › initial pour 2010 | Chiffrage › actualisé pour 2010 |
 | --- | --- | --- | --- | --- |
 | 080208 | Crédit d’impôt pour les micro entreprises implantées en zone de restructuration de la défense | 2 | 5 | - |
 | › | Taxe professionnelle |  |  |  |
@@ -9398,7 +9398,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTA
 <!-- tableau id=p230-t236 pages=230 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Direction et pilotage | 66 482 011 | 68 331 673 | 69 073 634 | 65 129 617 | 65 703 921 |
 | 02 | Fonction de contrôle | 22 739 793 | 22 749 483 | 23 393 994 | 23 854 922 | 24 395 848 |
@@ -9768,7 +9768,7 @@ L’indicateur confirme la tendance baissière constatée par rapport aux année
 <!-- tableau id=p241-t221 pages=241 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI |  | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI |  | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Consommation |  |  |  |  |  |  |  |
 | › 01 | Direction et pilotage | 52 264 092 | 13 226 249 | 65 490 341 | 52 264 092 | 13 226 249 | 65 490 341 |
@@ -9834,7 +9834,7 @@ L’indicateur confirme la tendance baissière constatée par rapport aux année
 <!-- tableau id=p242-t303 pages=242 -->
 (*) hors FDC et ADP pour les montants de la LFI DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  | 4 | 5 | (après transferts) |  |  |
 |  | 1 |  | 3 |  |  | 5 – (3 + 4) | (5 – 4) – (2 – 1) |  |
@@ -9870,7 +9870,7 @@ Les données présentées relatives à la réalisation des effectifs sont issues
 <!-- tableau id=p243-t137 pages=243 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs › en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 238 | 48 | 6,4 | 361 | 144 | 65 | 5,8 | 128 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 222 | 38 | 6,2 | 476 | 75 | 115 | 5,8 | 83 |
@@ -9943,7 +9943,7 @@ Toutes les données sur les flux sont issues des systèmes d’information des r
 <!-- tableau id=p244-t514 pages=244 -->
 Réalisation de sorties en 2010
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2010 | Sorties définitives (1) › Total des sorties › définitives › RAP 2010 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2010 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2010 | Autres sorties (2) › PAP 2010 | Autres sorties (2) › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2010 | Sorties définitives (1) › Total des sorties définitives › RAP 2010 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2010 | Autres sorties (2) › PAP 2010 | Autres sorties (2) › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 436 | 433 | 331 | 236 | 75,92% | 54,5% | 366 | 564 | 802 | 997 |
 | › Catégorie A | 89 | 117 | 66 | 48 | 74,2% | 41,0% | 109 | 121 | 198 | 238 |
@@ -9972,7 +9972,7 @@ Pour le personnel civil Pour le personnel civil, le volume des départs à la re
 <!-- tableau id=p245-t258 pages=245 -->
 Réalisation d’entrées en 2010
 
-| Personnes physiques | Recrutements › PAP 2010 | Recrutements › RAP 2010 | Autres entrées (1) › Total des autres entrées › PAP 2010 | Autres entrées (1) › Total des autres entrées › RAP 2010 | Autres entrées (1) › Dont changement de › programmes › PAP 2010 | Autres entrées (1) › Dont changement de › programmes › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
+| Personnes physiques | Recrutements › PAP 2010 | Recrutements › RAP 2010 | Autres entrées (1) › Total des autres entrées › PAP 2010 | Autres entrées (1) › Total des autres entrées › RAP 2010 | Autres entrées (1) › Dont changement de programmes › PAP 2010 | Autres entrées (1) › Dont changement de programmes › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 235 | 432 | 1 210 | 1 222 | 803 | 402 | 1445 | 1 654 |
 | › Catégorie A | 80 | 193 | 168 | 168 | 74 | 65 | 248 | 361 |
@@ -10196,7 +10196,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p250-t150 pages=250 -->
 ÉLÉMENTS SALARIAUX
 
-|  | Principaux facteurs d’évolution de la masse salariale › hors CAS Pensions | (en millions d’euros) |
+|  | Principaux facteurs d’évolution de la masse salariale hors CAS Pensions | (en millions d’euros) |
 | --- | --- | --- |
 |  | Socle Exécution 2009 retraitée | 667,1 |
 | › | Exécution 2009 hors CAS Pensions | 672 |
@@ -10718,7 +10718,7 @@ PLAN DE RELANCE
 <!-- tableau id=p262-t184 pages=262 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 3 297 129 831 |  |  |  |  |  |  |
 |  | 2 337 709 218 |  |  |  |  |  |  |
@@ -13238,7 +13238,7 @@ Un mouvement  en gestion de 0,2 M€ a été effectué au titre d’une avance d
 <!-- tableau id=p318-t184 pages=318 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs › sous | Réalisation 2010 › ETP rémunérés par les opérateurs › hors | Réalisation 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -13261,7 +13261,7 @@ Les écarts constatés entre les effectifs réalisés et les plafonds d’emploi
 <!-- tableau id=p318-t495 pages=318 -->
 EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
 
-| Intitulé de l’opérateur › Programme chef de file | Réalisation 2009 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2009 (1) › ETP rémunérés › par les opérateurs (4) › contrats | Prévision 2010 (3) › ETPT › rémunérés › par ce › programme | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › sous | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › hors | Prévision 2010 (3) › ETP rémunérés › par les opérateurs (4) › contrats | Réalisation 2010 › ETPT › rémunérés › par ce › programme | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › sous | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › hors | Réalisation 2010 › ETP rémunérés › par les opérateurs (4) › contrats |
+| Intitulé de l’opérateur › Programme chef de file | Réalisation 2009 (1) › ETPT rémunérés par ce programme | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2009 (1) › ETP rémunérés par les opérateurs (4) › contrats | Prévision 2010 (3) › ETPT rémunérés par ce programme | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › sous | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › hors | Prévision 2010 (3) › ETP rémunérés par les opérateurs (4) › contrats | Réalisation 2010 › ETPT rémunérés par ce programme | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › sous | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › hors | Réalisation 2010 › ETP rémunérés par les opérateurs (4) › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | aidés |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  |  | (2) | LFI | LFI |  | (2) |  |  |  |
@@ -13505,7 +13505,7 @@ Les déversements, réalisés au sein du programme, sont effectués essentiellem
 L'écart à la prévision 2010 après ventilation interne est de 206 M€ pour le programme "Soutien de la politique de la défense", par rapport à un niveau d'exécution de 2 691 M€. Cet écart s'explique essentiellement par les mouvements de gestion qui ont dû être opérés pour abonder l'action "Politique immobilière" afin de ne pas compromettre la réalisation de l'annuité 2010 de la LPM. L'écart entre l'exécution 2010 et celle de 2009, après ventilation interne, est de 503 M€, soit 18,7 %. Les dépenses budgétaires ont augmentées de 18,9 % sur l'action "Politique immobilière" entre ces deux années. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p322-t288 pages=322 -->
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage | 68 773 332 | \+300 302 | 69 073 634 | \+2 689 000 | \+979 976 |
 | Fonction de contrôle | 23 136 591 | \+257 403 | 23 393 994 | -5 180 474 | -866 029 |
@@ -14593,7 +14593,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p349-t236 pages=349 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion | 3 783 758 116 | 2 965 385 265 | 3 364 522 736 | 1 637 288 959 | 1 889 459 565 |
 | 07 | Commandement et maîtrise de l’information | 1 051 682 752 | 1 136 818 047 | 1 301 505 683 | 692 770 327 | 818 509 190 |
@@ -14982,7 +14982,7 @@ Le montant des intérêts moratoires est très supérieur au montant de 2009. Le
 <!-- tableau id=p358-t221 pages=358-360 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses › de personnel › (*) | Autorisations d’engagement › Autres titres › (*) | Autorisations d’engagement › Total › y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses › de personnel › (*) | Crédits de paiement › Autres titres › (*) | Crédits de paiement › Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Numéro et intitulé de l’action › / sous-action › Prévision LFI › Consommation | Autorisations d’engagement › Titre 2 › Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 › Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06 | Dissuasion |  | 3 074 821 987 | 3 074 821 987 |  | 3 053 163 748 | 3 053 163 748 |
 | + |  |  | 3 783 758 116 | 3 783 758 116 |  | 2 965 385 265 | 2 965 385 265 |
@@ -15152,7 +15152,7 @@ Le montant des intérêts moratoires est très supérieur au montant de 2009. Le
 <!-- tableau id=p361-t168 pages=361 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts › de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart › à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › LFI › 2010 | Emplois exprimés en ETPT › Transferts de gestion › 2010 | Emplois exprimés en ETPT › Réalisation › 2010 | Emplois exprimés en ETPT › Écart à la LFI › 2010 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2009 et 2010 | Dépenses › Réalisation › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 2 |  |  | 5 | (après transferts) | (5 – 4) – (2 – 1) |  |
 |  | 1 |  | 3 | 4 |  | 5 – (3 + 4) |  |  |
@@ -15185,7 +15185,7 @@ Les données présentées relatives à la réalisation des effectifs sont issues
 <!-- tableau id=p361-t574 pages=361 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
 
-| Catégorie d’emplois | Sorties | dont › départs en retraite | Mois moyen › des sorties | Entrées | dont primo › recrutements | dont mouvements › entre programmes › du ministère | Mois moyen › des entrées | Schéma › d’emplois du programme |
+| Catégorie d’emplois | Sorties | dont départs en retraite | Mois moyen des sorties | Entrées | dont primo recrutements | dont mouvements entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) | 305 | 81 | 5,6 | 323 | 267 | 32 | 6,8 | 174 |
 | Catégorie B (personnels civils titulaires et non titulaires) | 311 | 56 | 5 | 164 | 74 | 39 | 7,2 | -115 |
@@ -15257,7 +15257,7 @@ Toutes les données sur les flux sont issues des systèmes d’information des r
 <!-- tableau id=p363-t413 pages=363 -->
 Réalisation de sorties en 2010
 
-| Personnes physiques | Sorties définitives (1) › Total des sorties › définitives › PAP 2010 | Sorties définitives (1) › Total des sorties › définitives › RAP 2010 | Sorties définitives (1) › dont départs › en retraite (3) › PAP 2010 | Sorties définitives (1) › dont départs › en retraite (3) › RAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2010 | Autres sorties (2) › PAP 2010 | Autres sorties (2) › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
+| Personnes physiques | Sorties définitives (1) › Total des sorties définitives › PAP 2010 | Sorties définitives (1) › Total des sorties définitives › RAP 2010 | Sorties définitives (1) › dont départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont départs en retraite (3) › RAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › PAP 2010 | Sorties définitives (1) › dont % de départs en retraite (3) › RAP 2010 | Autres sorties (2) › PAP 2010 | Autres sorties (2) › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 564 | 546 | 437 | 341 | 77,5% | 62,5% | 797 | 977 | 1 361 | 1 523 |
 | › Catégorie A | 118 | 111 | 88 | 81 | 74,6% | 73,0% | 151 | 194 | 269 | 305 |
@@ -15286,7 +15286,7 @@ Pour le personnel civil Au regard des prévisions, les départs constatés en ge
 <!-- tableau id=p364-t215 pages=364 -->
 Réalisation d’entrées en 2010
 
-| Personnes physiques | Recrutements › PAP 2010 | Recrutements › RAP 2010 | Autres entrées (1) › Total des autres entrées › PAP 2010 | Autres entrées (1) › Total des autres entrées › RAP 2010 | Autres entrées (1) › Dont changement de › programmes › PAP 2010 | Autres entrées (1) › Dont changement de › programmes › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
+| Personnes physiques | Recrutements › PAP 2010 | Recrutements › RAP 2010 | Autres entrées (1) › Total des autres entrées › PAP 2010 | Autres entrées (1) › Total des autres entrées › RAP 2010 | Autres entrées (1) › Dont changement de programmes › PAP 2010 | Autres entrées (1) › Dont changement de programmes › RAP 2010 | Total › PAP 2010 | Total › RAP 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Civils | 169 | 409 | 191 | 275 | 5 | 181 | 360 | 684 |
 | › Catégorie A | 100 | 269 | 62 | 54 | 1 | 32 | 162 | 323 |
@@ -15716,7 +15716,7 @@ ECHEANCIER DES PAIEMENTS
 <!-- tableau id=p374-t184 pages=374 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE ouvertes › en 2010 (**) |  |  |  |  |  |  |
+|  | AE ouvertes en 2010 (**) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 13 918 659 921 |  |  |  |  |  |  |
 |  | 12 083 516 996 |  |  |  |  |  |  |
@@ -15994,7 +15994,7 @@ Maître d'œuvre industriel : ASTRIUM SAS. Propulsion : G2P, en co-traitance pou
 <!-- tableau id=p379-t246 pages=379 -->
 4.1 – Calendrier
 
-| Opérations › M51 | Evènements › Définition du vecteur M5, Réorientation du programme: définition du vecteur M51. › 1er essai en vol du M51 | Dates › PLF › 1992 1996 › novembre 2006 | Dates › PLR › 2006 | Dates › Ecart en mois |
+| Opérations › M51 | Evènements › Définition du vecteur M5, Réorientation du programme: définition du vecteur M51. › 1er essai en vol du M51 | Dates › PLF › 1992 1996 novembre 2006 | Dates › PLR › 2006 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Tir de synthèse M51 | fin 2009 | Janvier 2010 | 1 |
 |  | Tir d’acceptation M51 | 2ème trimestre 2010 | Juillet 2010 |  |
@@ -16934,7 +16934,7 @@ Maîtrise d’œuvre système SCCOA : groupement industriel (Thales, EADS, CS Co
 <!-- tableau id=p395-t405 pages=395 -->
 4.1 – Calendrier
 
-| Opérations › SCCOA3 | Evènements › Début de déploiement des PAR › Livraison de la version logicielle V3 du SLPRM › Début déploiement du CLA 2000 | Dates › PLF › septembre 2006 › août 2006 › septembre 2006 | Dates › PLR › septembre 2006 › août 2006 › septembre 2006 | Dates › Ecart en mois |
+| Opérations › SCCOA3 | Evènements › Début de déploiement des PAR Livraison de la version logicielle V3 du SLPRM › Début déploiement du CLA 2000 | Dates › PLF septembre 2006 août 2006 septembre 2006 | Dates › PLR septembre 2006 août 2006 septembre 2006 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Début déploiement SRSA | décembre 2006 | décembre 2006 |  |
 |  | Intégration du CARS de Lyon Mont Verdun au SCCOA | 2011 | 2012 | 12 |
@@ -17396,7 +17396,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p403-t667 pages=403 -->
 4.1 – Calendrier
 
-| Opérations › DNG3D | Evènements › Première Capacité Opérationnelle (GeoBase, TopoBase, APM3D intérimaire) Livraison APM3D version étendue | Dates › PLF › mai 2006 janvier 2008 | Dates › PLR › mai 2006 janvier 2008 | Dates › Ecart en mois |
+| Opérations › DNG3D | Evènements › Première Capacité Opérationnelle (GeoBase, TopoBase, APM3D intérimaire) Livraison APM3D version étendue | Dates › PLF mai 2006 janvier 2008 | Dates › PLR mai 2006 janvier 2008 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison complète des équipements « Kheper » | juillet 2010 | juin 2011 | 11 |
 | › Données géographiques et CGP | Lancement du développement des modules MGP Livraison des premiers modules MGP en version prototype Livraison des premiers modules MGP en version série | décembre 2009 2011 2012 | décembre 2009 août 2011 2012 |  |
@@ -17518,7 +17518,7 @@ Les maîtres d’œuvre seront choisis lors du lancement de la réalisation des 
 <!-- tableau id=p406-t302 pages=406 -->
 4.1 – Calendrier
 
-| Opérations › SIA | Evènements › Décision de lancement de conception | Dates › PLF › décembre 2009 | Dates › PLR › décembre 2009 | Dates › Ecart en mois |
+| Opérations › SIA | Evènements › Décision de lancement de conception | Dates › PLF décembre 2009 | Dates › PLR décembre 2009 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Décision de lancement de réalisation | 2011 | 2012 | 5 |
 | › OMEGA | Décision de lancement d’orientation | 2010 | 2012 | 24 |
@@ -17649,7 +17649,7 @@ Les satellites SYRACUSE 3A et 3B permettent à la France de continuer à remplir
 <!-- tableau id=p408-t576 pages=408 -->
 4.1 – Calendrier
 
-| Opérations › SYRACUSE III | Evènements › Première capacité opérationnelle SYRACUSE 3A › Mise en service de SYRACUSE 3B › Livraison première station | Dates › PLF › décembre 2005 › octobre 2006 › décembre 2006 | Dates › PLR › décembre 2005 › octobre 2006 › décembre 2006 | Dates › Ecart en mois |
+| Opérations › SYRACUSE III | Evènements › Première capacité opérationnelle SYRACUSE 3A › Mise en service de SYRACUSE 3B › Livraison première station | Dates › PLF décembre 2005 octobre 2006 décembre 2006 | Dates › PLR décembre 2005 octobre 2006 décembre 2006 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison version système SV2 | juin 2008 | juin 2008 |  |
 |  | Livraison version système SV3.1 | juin 2009 | juillet 2009 | 1 |
@@ -17777,7 +17777,7 @@ Maître d’œuvre industriel : THALES Communications SA IV - CALENDRIER - DATES
 <!-- tableau id=p411-t214 pages=411 -->
 4.1 – Calendrier
 
-| Opérations › MELCHIOR | Evènements › Qualification de la version système VS1.1 MELCHIOR › Cumul de livraison des 675 stations VS1 MELCHIOR | Dates › PLF › mai 2009 › 2011 | Dates › PLR › mai 2009 › juin 2011 | Dates › Ecart en mois |
+| Opérations › MELCHIOR | Evènements › Qualification de la version système VS1.1 MELCHIOR › Cumul de livraison des 675 stations VS1 MELCHIOR | Dates › PLF mai 2009 › 2011 | Dates › PLR mai 2009 juin 2011 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Qualification de la VS2 MELCHIOR | 2013 | 2014 | 10 |
 |  | Cumul de livraison des 425 stations VS2 MELCHIOR | 2014 | 2015 | 12 |
@@ -17889,7 +17889,7 @@ Maître d’œuvre industriel : THALES Communications SA. IV - CALENDRIER - DATE
 <!-- tableau id=p413-t188 pages=413 -->
 4.1 – Calendrier
 
-| Opérations › PR4G-VS4-IP | Evènements › Livraison des premières stations de série › Présentation aux opérations de vérification de la version logicielle VS4.3 | Dates › PLF › juillet 2005 › décembre 2008 | Dates › PLR › juillet 2005 › décembre 2008 | Dates › Ecart en mois |
+| Opérations › PR4G-VS4-IP | Evènements › Livraison des premières stations de série › Présentation aux opérations de vérification de la version logicielle VS4.3 | Dates › PLF juillet 2005 décembre 2008 | Dates › PLR juillet 2005 décembre 2008 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Fin de livraison | juin 2010 | août 2010 | 2 |
 <!-- /tableau -->
@@ -18073,7 +18073,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p417-t621 pages=417-418 -->
 4.1 – Calendrier
 
-| Opérations › ASTRIDE phase 2 | Evènements › Notification du contrat | Dates › PLF › décembre 2009 | Dates › PLR › décembre 2009 | Dates › Ecart en mois |
+| Opérations › ASTRIDE phase 2 | Evènements › Notification du contrat | Dates › PLF décembre 2009 | Dates › PLR décembre 2009 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Qualification* | 2012 | 2014 | 14 |
 |  | Lancement de réalisation de la première série | 2012 | 2012 |  |
@@ -18290,7 +18290,7 @@ a) nationaux principaux : Reosc, Saft, Safran, Sextant Avionique, Sodern, Sofrad
 <!-- tableau id=p422-t253 pages=422 -->
 4.1 – Calendrier
 
-| Opérations › Programme Hélios II | Evènements › Lancement du programme › Première capacité : satellite Hélios IIA › Disponibilité du second satellite au sol | Dates › PLF › avril 1994 › mai 2005 › mars 2006 | Dates › PLR › avril 1994 › mai 2005 › mars 2006 | Dates › Ecart en mois |
+| Opérations › Programme Hélios II | Evènements › Lancement du programme › Première capacité : satellite Hélios IIA › Disponibilité du second satellite au sol | Dates › PLF avril 1994 mai 2005 mars 2006 | Dates › PLR avril 1994 mai 2005 mars 2006 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Lancement du second satellite Hélios IIB après période de stockage de 2,5 ans | novembre 2009 | décembre 2009 | 1 |
 |  | Réception du satellite Hélios IIB après recette en orbite | février 2010 | mars 2010 | 1 |
@@ -19028,7 +19028,7 @@ Le contrat EPC a été notifié à la société Airborne Systems Ltd. IV - CALEN
 <!-- tableau id=p437-t347 pages=437 -->
 4.1 – Calendrier
 
-| Opérations › TLRA | Evènements › Notification du contrat › Mise en service du 1er appareil › Mise en service du 2ème appareil | Dates › PLF › juillet 2005 › juillet 2006 › janvier 2007 | Dates › PLR › juillet 2005 › juillet 2006 › janvier 2007 | Dates › Ecart en mois |
+| Opérations › TLRA | Evènements › Notification du contrat › Mise en service du 1er appareil › Mise en service du 2ème appareil | Dates › PLF juillet 2005 juillet 2006 janvier 2007 | Dates › PLR juillet 2005 juillet 2006 janvier 2007 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 | Avions gouvernementaux (AUG) | Notification des contrats | juillet 2008 | juillet 2008 |  |
 | › | Réception du 1er Falcon 7X | juillet 2009 | juillet 2009 |  |
@@ -19174,7 +19174,7 @@ La maîtrise d’œuvre industrielle est assurée par Eurocopter. IV - CALENDRIE
 <!-- tableau id=p440-t304 pages=440 -->
 4.1 – Calendrier
 
-| Opérations › COUGAR FAR et GAM | Evènements › Commande des études et de la rénovation des 2 premiers COUGAR | Dates › PLF › décembre-2007 | Dates › PLR › décembre-2007 | Dates › Ecart en mois |
+| Opérations › COUGAR FAR et GAM | Evènements › Commande des études et de la rénovation des 2 premiers COUGAR | Dates › PLF décembre-2007 | Dates › PLR décembre-2007 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 | COUGAR FAR | Commande de la rénovation de 3 appareils | septembre-2010 | octobre-2010 | 1 |
 | › | Livraison du 1er appareil | 2012 | 2012 |  |
@@ -19289,7 +19289,7 @@ Le programme est réalisé sous l’égide de l’organisation OTAN NAHEMO (NATO
 <!-- tableau id=p442-t535 pages=442 -->
 4.1 – Calendrier
 
-| Opérations › NH90 | Evènements › Lancement du développement du programme | Dates › PLF › juillet-1992 | Dates › PLR › juillet-1992 | Dates › Ecart en mois |
+| Opérations › NH90 | Evènements › Lancement du développement du programme | Dates › PLF juillet-1992 | Dates › PLR juillet-1992 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison du 1er NFH Français | mai-2010 | avril-2010 | -1 |
 |  | Livraison du 1er TTH Français | 2011 | décembre-2011 |  |
@@ -19748,7 +19748,7 @@ CPE Dax : le contrat a été confié à la société HELIDAX. IV - CALENDRIER - 
 <!-- tableau id=p450-t656 pages=450 -->
 4.1 – Calendrier
 
-| Opérations | Evènements › Approbation du Dossier de Lancement de la Conception (DLC) | Dates › PLF › décembre 2009 | Dates › PLR › décembre 2009 | Dates › Ecart en mois |
+| Opérations | Evènements › Approbation du Dossier de Lancement de la Conception (DLC) | Dates › PLF décembre 2009 | Dates › PLR décembre 2009 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Approbation du Dossier de Lancement de la Réalisation (DLR) | 2013 | 2014 | 12 |
 | Flotte Logistique |  |  |  |  |
@@ -21141,7 +21141,7 @@ En l’absence d’accord entre les industries française et italienne, la torpi
 <!-- tableau id=p475-t225 pages=475 -->
 4.1 – Calendrier
 
-| Opérations › ARTEMIS | Evènements › Lancement de la réalisation | Dates › PLF › janvier 2008 | Dates › PLR › Janvier 2008 | Dates › Ecart en mois |
+| Opérations › ARTEMIS | Evènements › Lancement de la réalisation | Dates › PLF janvier 2008 | Dates › PLR › Janvier 2008 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Revue de conception détaillée | avril 2010 | décembre 2012 | 32 |
 |  | Livraison de la 1ere torpille F21 | 2015 | 2015 |  |
@@ -21251,7 +21251,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p477-t149 pages=477 -->
 4.1 – Calendrier
 
-| Opérations › MU 90 | Evènements › Lancement du développement du programme › Livraison de 50 torpilles (1ers lots) › Première capacité opérationnelle significative | Dates › PLF › août 1991 › décembre 2007 | Dates › PLR › août 1991 › décembre 2007 | Dates › Ecart en mois |
+| Opérations › MU 90 | Evènements › Lancement du développement du programme › Livraison de 50 torpilles (1ers lots) › Première capacité opérationnelle significative | Dates › PLF août 1991 décembre 2007 | Dates › PLR août 1991 décembre 2007 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison de la 300° torpille | 2011 | 2014 | 36 |
 <!-- /tableau -->
@@ -21714,7 +21714,7 @@ Capacité de mise en œuvre du MdCN, du SM 39 et de la F21 Capacité de stockage
 <!-- tableau id=p485-t432 pages=485 -->
 4.1 – Calendrier
 
-| Opérations › BARRACUDA | Evènements › Dossier d'orientation validé › Notification du marché de réalisation › Commande du deuxième sous-marin | Dates › PLF › novembre 2001 › décembre 2006 › juin 2009 | Dates › PLR › novembre 2001 › décembre 2006 › juin 2009 | Dates › Ecart en mois |
+| Opérations › BARRACUDA | Evènements › Dossier d'orientation validé › Notification du marché de réalisation › Commande du deuxième sous-marin | Dates › PLF novembre 2001 décembre 2006 juin 2009 | Dates › PLR novembre 2001 décembre 2006 juin 2009 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Revue de conception détaillée du sous-marin | janvier 2010 | décembre 2009 | -1 |
 |  | Commande du troisième sous-marin | 2011 | 2011 |  |
@@ -21911,7 +21911,7 @@ VBL : la maîtrise d'œuvre est assurée par Panhard General Defense. EGACOD - M
 <!-- tableau id=p489-t494 pages=489 -->
 4.1 – Calendrier
 
-| Opérations › EGACOD-MAC | Evènements › Lancement des marchés de définition › Lancement d’un marché de réalisation › Livraison des premiers engins de série | Dates › PLF › décembre 2010 › 2014 › 2020 | Dates › PLR › SO › 2014 › 2020 | Dates › Ecart en mois |
+| Opérations › EGACOD-MAC | Evènements › Lancement des marchés de définition › Lancement d’un marché de réalisation › Livraison des premiers engins de série | Dates › PLF décembre 2010 › 2014 › 2020 | Dates › PLR › SO › 2014 › 2020 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison des derniers engins | 2027 | 2027 |  |
 | › SCORPION-EBRC | Lancement du marché de levée de risques | décembre 2010 | - |  |
@@ -22094,7 +22094,7 @@ Le maître d’œuvre industriel est Eurocopter. IV - CALENDRIER - DATES CLES - 
 <!-- tableau id=p492-t743 pages=492 -->
 4.1 – Calendrier
 
-| Opérations › EC725 Caracal | Evènements › Commande de 5 EC725 | Dates › PLF › avril-2009 | Dates › PLR › avril-2009 | Dates › Ecart en mois |
+| Opérations › EC725 Caracal | Evènements › Commande de 5 EC725 | Dates › PLF avril-2009 | Dates › PLR avril-2009 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Livraison du 1er appareil | 2011 | mars-2012 | 6 |
 <!-- /tableau -->
@@ -22458,7 +22458,7 @@ IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS
 <!-- tableau id=p500-t157 pages=500 -->
 4.1 – Calendrier
 
-| Opérations › MIDE | Evènements › Notification du contrat de développement | Dates › PLF › décembre 2002 | Dates › PLR › décembre 2002 | Dates › Ecart en mois |
+| Opérations › MIDE | Evènements › Notification du contrat de développement | Dates › PLF décembre 2002 | Dates › PLR décembre 2002 | Dates › Ecart en mois |
 | --- | --- | --- | --- | --- |
 |  | Qualification du missile | novembre 2011 | 2012 | 13 |
 |  | Livraison du premier missile pour la France | 2018 | 2018 |  |
@@ -24068,7 +24068,7 @@ Elle est ventilée sur toutes les actions utilisant des moyens de la DGA, qu'ell
 L’écart à la prévision 2010, après ventilation interne, est de 605 M€, soit 5,03 % ; il n’appelle aucun commentaire particulier. Les variations notables sont constatées sur les actions "Commandement et maîtrise de l’information" (31,1 %) et "Projection – mobilité - soutien" (15,9 %). L’écart par rapport à l’exécution 2009 est de 1 539,8 M€, il s’explique par l’utilisation prévue en PLF 2009 de ressources exceptionnelles, l’anticipation de commandes, la mise en œuvre du plan de relance et une norme de paiement favorable en 2009. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p529-t491 pages=529 -->
-| Intitulé de l’action | Exécution 2010 › après › ventilation interne | Ventilation externe › (entre programmes) | Exécution 2010 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart › à l’exécution › 2009 |
+| Intitulé de l’action | Exécution 2010 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2010 après ventilation externe › Dépenses complètes | Écart à la prévision 2010 | Écart à l’exécution › 2009 |
 | --- | --- | --- | --- | --- | --- |
 | Dissuasion | 3 337 543 322 | \+26 979 414 | 3 364 522 736 | -125 260 272 | -395 624 405 |
 | Commandement et maîtrise de l’information | 1 290 602 140 | \+10 903 543 | 1 301 505 683 | \+407 129 655 | -244 922 844 |

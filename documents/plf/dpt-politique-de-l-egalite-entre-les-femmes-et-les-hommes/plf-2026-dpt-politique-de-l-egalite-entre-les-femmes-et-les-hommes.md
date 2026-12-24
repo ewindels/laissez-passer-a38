@@ -1917,7 +1917,7 @@ Mission : Justice Responsable du programme : Sébastien CAUWEL, Directeur de l'a
 <!-- tableau id=p073-t164 pages=73 -->
 EVALUATION DES CREDITS CONSACRES A LA POLITIQUE TRANSVERSALE
 
-| Numéro et intitulé du programme › ou de l’action | Numéro et intitulé du programme › ou de l’action | Exécution 2024 › Autorisations › d’engagement | Exécution 2024 › Crédits › de paiement | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Numéro et intitulé du programme ou de l’action | Numéro et intitulé du programme ou de l’action | Exécution 2024 › Autorisations d’engagement | Exécution 2024 › Crédits de paiement | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Bracelet anti-rapprochement – BAR | 14 104 597 | 14 047 570 | 10 597 442 | 10 597 442 | 10 597 442 | 10 597 442 |
 |  | Prévention de la précarité menstruelle | 337 206 | 337 206 | 341 590 | 341 590 | 341 590 | 341 590 |
@@ -3010,7 +3010,7 @@ Précisions méthodologiques
 <!-- tableau id=p116-t584 pages=116 -->
 Années antérieures
 
-|  | Unité de › mesure | Périodicité › de mesure | 2010 › réalisé | 2013 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé | 2019 › réalisé | 2020 › réalisé | 2021 › réalisé | 2022* › réalisé | 2023 › réalisé | 2024 › réalisé |
+|  | Unité de mesure | Périodicité de mesure | 2010 réalisé | 2013 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 réalisé | 2022* réalisé | 2023 réalisé | 2024 réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble (hommes+ femmes) | En % | annuelle | 43,3 | 47,7 | 49,2 | 50,4 | 51,3 | 52,9 | 53,3 | 56,2 | 57,0 | 50,7 | 59,2 | Non connu |
 | Étudiants | En % | annuelle | 37,6 | 41,3 | 42,4 | 43,8 | 45,0 | 46,1 | 46,6 | 49,4 | 49,8 | 43,9 | 55,7 | Non connu |

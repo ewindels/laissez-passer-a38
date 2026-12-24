@@ -156,7 +156,7 @@ personnalisée au logement).
 ## LISTE DES OBJECTIFS ET INDICATEURS DU PROGRAMME DE QUALITÉ ET D’EFFICIENCE « FAMILLE »
 
 <!-- tableau id=p009-t206 pages=9 -->
-| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteurs techniques |  | Responsables › administratifs › portant les › politiques à › titre principal | Page |
+| Partie II - Objectifs / résultats › Objectif | Partie II - Objectifs / résultats › Indicateur | Cibles | Producteurs techniques |  | Responsables administratifs portant les politiques à titre principal | Page |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 - Contribuer à la compensation financière des charges de famille | Redistribution horizontale |  |  |  |  |  |
 | › | 1-1 - Niveau de vie initial des ménages avant et après impôt sur le revenu, prestations familiales, aides au logement et minima sociaux, en fonction de la configuration familiale. | réduction des écarts de niveau de vie | DREES | DSS |  | 48 |
@@ -848,7 +848,7 @@ Indicateur n° 1-1 : Niveau de vie des ménages avant et après impôt sur le re
 Finalité : cet indicateur vise à mesurer les écarts de niveau de vie selon la configuration familiale ainsi que l’importance de la compensation financière des coûts liés à la présence d’enfants dans le ménage induite par le quotient familial, les prestations familiales, les aides au logement et les minima sociaux. Résultats : les niveaux de vie après impôt sur le revenu, prestations familiales, aide au logement et minima sociaux varient en 2008 comme suit :
 
 <!-- tableau id=p048-t249 pages=48 -->
-|  | Niveau de vie de référence médian | Impact de l’impôt sur le revenu et de la taxe d’habitation › avant prise en compte du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémentaire du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › impact supplémen-taire de la PPE et de la TH | Niveau › de vie de référence médian après impôt | Impact des prestations › impact des prestations familiales | Impact des prestations › impact supplémentaire des aides au logement et des minima sociaux | Niveau de vie final médian | Objectif |
+|  | Niveau de vie de référence médian | Impact de l’impôt sur le revenu et de la taxe d’habitation › avant prise en compte du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › Impact supplémentaire du quotient familial | Impact de l’impôt sur le revenu et de la taxe d’habitation › impact supplémen-taire de la PPE et de la TH | Niveau de vie de référence médian après impôt | Impact des prestations › impact des prestations familiales | Impact des prestations › impact supplémentaire des aides au logement et des minima sociaux | Niveau de vie final médian | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Couples |  |  |  |  |  |  |  |  |  |
 | › sans enfant | 100 |  |  |  | 95,0 |  |  | 95,1 |  |
@@ -897,7 +897,7 @@ Résultats : pour chaque catégorie de ménage, le rapport entre le niveau de vi
 <!-- tableau id=p052-t375 pages=52 -->
 Rapport inter-déciles des distributions de niveaux de vie avant et après transferts
 
-|  | avec 1 enfant | couples › avec 2 enfants | avec 3 enfants ou plus | parent isolé › avec 1 enfant | Objectif |
+|  | avec 1 enfant | couples avec 2 enfants | avec 3 enfants ou plus | parent isolé avec 1 enfant | Objectif |
 | --- | --- | --- | --- | --- | --- |
 | Niveau de vie de référence | 3,5 | 3,8 | 6,8 | 12,3 |  |
 | Niveau de vie après IR sans quotient familial | 3,2 | 3,4 | 5,9 | 11,0 | Réduction |
@@ -1024,7 +1024,7 @@ Les allocations logement entraînent une forte baisse du taux d’effort médian
 Indicateur n°3-1 : Indicateur sur l’offre en modes de garde. 1er sous-indicateur : Offre de garde « formelle »  pour 100 enfants de moins de 6 ans. Finalité : l’indicateur cherche à mesurer l’offre en modes de garde « formelle » pour les enfants âgés de moins de six ans. L’un des objectifs européens des lignes directrices intégrées pour la croissance et l’emploi est de permettre à davantage de femmes de rejoindre le marché du travail. Afin de permettre cette conciliation entre vie familiale et vie professionnelle, un objectif en matière de garde d’enfants est proposé dans le chapitre emploi. Il est prévu de rendre les structures de garde disponibles pour au moins 90 % des enfants âgés de trois à six ans à l’âge de la scolarité obligatoire, et pour au moins un tiers des enfants de moins de trois ans. Résultats : les indicateurs sont présentés pour des enfants âgés de moins de 3 ans et pour des enfants âgés de 3 à 6 ans (âge de la scolarisation obligatoire en France).
 
 <!-- tableau id=p060-t314 pages=60 -->
-| Nombre de places d'accueil pour 100 enfants | Ancienne série › 2002 | Ancienne série › 2003 | Ancienne série › 2004 | Ancienne série › 2005 | Ancienne série › 2006 | Nouvelle série › 2006 | Nouvelle série › 2007 | Objectif 2010 › (Union | Objectif 2011 › (France) |
+| Nombre de places d'accueil pour 100 enfants | Ancienne série › 2002 | Ancienne série › 2003 | Ancienne série › 2004 | Ancienne série › 2005 | Ancienne série › 2006 | Nouvelle série › 2006 | Nouvelle série › 2007 | Objectif 2010 (Union | Objectif 2011 (France) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |  | européenne) * |  |
 | de moins de 3 ans (hors jardins d'enfants) | 41,0 | 41,6 | 43,0 | 44,6 |  |  |  |  |  |
@@ -1147,7 +1147,7 @@ Source : Calculs CNAF-DSS. La mise en place de la PAJE en 2004, accompagnée de 
 <!-- pied-page: 69 -->
 
 <!-- tableau id=p069-t513 pages=69 -->
-| garde effectuée en… › législation fiscale › Garde à l'extérieur du domicile | garde effectuée en… › législation fiscale › type d'avantage fiscal | 2004 › 2005 › Réduction d'impôt | 2005 › 2006 › Crédit d'impôt | 2006 › 2007 › Crédit d'impôt | 2007 › 2008 › Crédit d'impôt | 2008 › 2009 › Crédit d'impôt |
+| garde effectuée en… législation fiscale › Garde à l'extérieur du domicile | garde effectuée en… législation fiscale › type d'avantage fiscal | 2004 › 2005 › Réduction d'impôt | 2005 › 2006 › Crédit d'impôt | 2006 › 2007 › Crédit d'impôt | 2007 › 2008 › Crédit d'impôt | 2008 › 2009 › Crédit d'impôt |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | taux accordé | 25% |  | 50% |  |  |
 | › Garde à domicile | type d'avantage fiscal | Réduction d'impôt |  |  | Réduction d'impôt ou Crédit d’impôt en cas d’utilisation du CESU (couple bi-actif) |  |

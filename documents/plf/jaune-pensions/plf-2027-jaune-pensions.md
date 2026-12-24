@@ -886,7 +886,7 @@ Source : traitement Direction du Budget.
 <!-- tableau id=p026-t298 pages=26 -->
 Tableau 4 : Onze régimes spéciaux de retraite, et autres régimes de retraite obligatoires
 
-| Régime de retraite › 42 situations › complémentaire › en termes de › retraite | Professions ou statuts | Régime de retraite › Régime de base › complémentaire › Régime de base dit « intégré » ou | Régime de base › Régime de base dit « intégré » ou | Régime de retraite › complémentaire › Régime de base dit « intégré » ou | Régime de retraite › complémentaire › Régime de base dit « intégré » ou | Régime de retraite › complémentaire › Régime de base dit « intégré » ou | Régime de › retraite › additionnel |
+| Régime de retraite › 42 situations complémentaire en termes de retraite | Professions ou statuts | Régime de retraite › Régime de base complémentaire › Régime de base dit « intégré » ou | Régime de base › Régime de base dit « intégré » ou | Régime de retraite complémentaire › Régime de base dit « intégré » ou | Régime de retraite complémentaire › Régime de base dit « intégré » ou | Régime de retraite complémentaire › Régime de base dit « intégré » ou | Régime de retraite additionnel |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | « complet » |  |  |  |  |  |  |  |
 | › | agents civils titulaires de la FPE |  |  | Régime du CPCMR |  |  |  |
@@ -928,7 +928,7 @@ Tableau 4 : Onze régimes spéciaux de retraite, et autres régimes de retraite 
 <!-- pied-page: 27 -->
 
 <!-- tableau id=p027-t040 pages=27 -->
-| Régime de retraite › 42 situations › complémentaire › en termes de › retraite | Professions ou statuts | Régime de base › Régime de base dit « intégré » ou | Régime de retraite › complémentaire › Régime de base dit « intégré » ou | Régime de retraite › complémentaire › Régime de base dit « intégré » ou | Régime de retraite › complémentaire › Régime de base dit « intégré » ou | Régime de retraite › complémentaire › Régime de base dit « intégré » ou | Régime de › retraite › additionnel |
+| Régime de retraite › 42 situations complémentaire en termes de retraite | Professions ou statuts | Régime de base › Régime de base dit « intégré » ou | Régime de retraite complémentaire › Régime de base dit « intégré » ou | Régime de retraite complémentaire › Régime de base dit « intégré » ou | Régime de retraite complémentaire › Régime de base dit « intégré » ou | Régime de retraite complémentaire › Régime de base dit « intégré » ou | Régime de retraite additionnel |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | « complet » |  |  |  |  |  |  |  |
 | › 9 | agents titulaires du Sénat | Régime des agents du Sénat |  |  |  |  |  |
@@ -1399,7 +1399,7 @@ Tableau 13 : Taux de cotisation salariale des fonctionnaires et des ouvriers d�
 <!-- pied-page: 44 -->
 
 <!-- tableau id=p044-t077 pages=44 -->
-| Année › détachés49 | Taux des employeurs de fonctionnaires de l’État › civils, et agents › détachés49 | Taux des employeurs de fonctionnaires de l’État › au titre des ATI | Taux des employeurs de fonctionnaires de l’État › militaires | Taux patronal › CNRACL | Taux patronal › FSPOEIE | Taux régime de droit commun › (Cnav + Arrco) pour un non- › cadre |
+| Année détachés49 | Taux des employeurs de fonctionnaires de l’État › civils, et agents détachés49 | Taux des employeurs de fonctionnaires de l’État › au titre des ATI | Taux des employeurs de fonctionnaires de l’État › militaires | Taux patronal › CNRACL | Taux patronal › FSPOEIE | Taux régime de droit commun (Cnav + Arrco) pour un non-cadre |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2000 |  |  |  | 25,60 % | 24,00 % | 15,50 % |
 | 2001 |  |  |  | 26,10 % | 24,00 % | 15,50 % |
@@ -1641,7 +1641,7 @@ Tableau 19 : Solde cumulé du CAS Pensions au 31/12 de l’année (en M€)
 <!-- tableau id=p053-t229 pages=53 -->
 Récapitulatif : Régime de retraite et d’invalidité des fonctionnaires civils et militaires de l’État
 
-| I. Données juridiques › Textes de › référence › Type de régime | I. Données juridiques › Code des pensions civiles et militaires de retraite (CPCMR). › Loi organique relative aux lois de finances du 1er août 2001, loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. › Article L. 824-1 du code général de la fonction publique. › Régime de retraite de base par annuités, obligatoire, fonctionnant par répartition. |  |
+| I. Données juridiques › Textes de référence › Type de régime | I. Données juridiques › Code des pensions civiles et militaires de retraite (CPCMR). › Loi organique relative aux lois de finances du 1er août 2001, loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006. › Article L. 824-1 du code général de la fonction publique. › Régime de retraite de base par annuités, obligatoire, fonctionnant par répartition. |  |
 | --- | --- | --- |
 |  | Porté par le budget de l’État, dans le cadre du programme 741 du compte d’affectation spéciale « Pensions » |  |
 |  | Affiliés : fonctionnaires civils de l’État et de ses établissements publics, d’Orange et de La Poste, magistrats de l’ordre judiciaire, militaires. |  |
@@ -1755,7 +1755,7 @@ Solde de l’exercice 2025 du régime (P741) : -2,02 Md€ (solde cumulé du CAS
 <!-- tableau id=p057-t192 pages=57 -->
 Tableau 20 : Évolution de la démographie de la CNRACL
 
-| Année | Nombre de cotisants | Âge moyen des › cotisants | Nombre de pensionnés | dont droits directs | Ratio démographique › corrigé |
+| Année | Nombre de cotisants | Âge moyen des cotisants | Nombre de pensionnés | dont droits directs | Ratio démographique corrigé |
 | --- | --- | --- | --- | --- | --- |
 | 1990 | 1 459 396 | 39,6 ans | 413 069 | 311 209 | 4,09 |
 | 2025 | 2 145 845 | 46,9 ans | 1 668 446 | 1 470 310 | 1,37 |
@@ -2315,7 +2315,7 @@ I. Données juridiques
 <!-- tableau id=p073-t495 pages=73 -->
 Le FSPOEIE compte, au 31 décembre 2025, 347 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
-| Armées | Transition écologique | Anciens › combattants | Intérieur | Industrie | Economie et finances | Autres |
+| Armées | Transition écologique | Anciens combattants | Intérieur | Industrie | Economie et finances | Autres |
 | --- | --- | --- | --- | --- | --- | --- |
 | 142 | 174 | 2 | 14 | 2 | 8 | 5 |
 <!-- /tableau -->
@@ -2897,7 +2897,7 @@ Tableau 33 : Durée d’assurance requise pour atteindre le taux plein, pour les
 <!-- tableau id=p090-t282 pages=90 -->
 Tableau 34 : Durée d’assurance requise pour atteindre le taux plein par génération née à partir de 1958 (hors départs anticipés)
 
-| Année de naissance | Année de naissance | De 1958 à › 1960 | Du 1er janvier 1961 › au 31 août › 1961 | Du 1er septembre › 1961 au 31 › décembre 1962 | Du 1er Janvier 1963 › au 31 mars 1965 | Du 1er avril 1965 › au 31 décembre › 1965 | 1966 et › suivantes |
+| Année de naissance | Année de naissance | De 1958 à 1960 | Du 1er janvier 1961 au 31 août › 1961 | Du 1er septembre › 1961 au 31 décembre 1962 | Du 1er Janvier 1963 au 31 mars 1965 | Du 1er avril 1965 au 31 décembre › 1965 | 1966 et suivantes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Durée minimale | en annuités | 41,75 | 42 | 42,25 | 42,5 | 42,75 | 43 |
 | › | en trimestres | 167 | 168 | 169 | 170 | 171 | 172 |
@@ -2928,7 +2928,7 @@ Tableau 34 : Durée d’assurance requise pour atteindre le taux plein par gén�
 <!-- tableau id=p091-t174 pages=91 -->
 Tableau 35 : Évolution du taux de cotisation salariale de la fonction publique de 2010 à 2020
 
-|  | 2010 | 2011 | du › 01/01/12 › au | du 01/11/12 › au | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+|  | 2010 | 2011 | du 01/01/12 au | du 01/11/12 au | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | 31/12/12 |  |  |  |  |  |  |  |  |
 |  |  |  | 31/10/12 |  |  |  |  |  |  |  |  |  |
@@ -3422,7 +3422,7 @@ S’agissant des catégories actives, l’âge
 <!-- tableau id=p101-t359 pages=101 -->
 Tableau 38 : Taux de décote selon le régime et la génération
 
-| Année d’atteinte de | Taux de décote par trimestre manquant et › nombre maximum de trimestres de décote | Taux de décote par trimestre manquant et › nombre maximum de trimestres de décote | Exemple : taux de décote pour une pension › liquidée à l'âge légal avec 5 années manquantes › par rapport à la durée d’assurance taux plein | Exemple : taux de décote pour une pension › liquidée à l'âge légal avec 5 années manquantes › par rapport à la durée d’assurance taux plein |
+| Année d’atteinte de | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote | Taux de décote par trimestre manquant et nombre maximum de trimestres de décote | Exemple : taux de décote pour une pension liquidée à l'âge légal avec 5 années manquantes par rapport à la durée d’assurance taux plein | Exemple : taux de décote pour une pension liquidée à l'âge légal avec 5 années manquantes par rapport à la durée d’assurance taux plein |
 | --- | --- | --- | --- | --- |
 | l’âge légal de la retraite |  |  |  |  |
 |  |  |  | Régime des |  |
@@ -3859,7 +3859,7 @@ fonction publique ou dans un autre régime de base obligatoire
 <!-- tableau id=p113-t540 pages=113 -->
 Tableau 41 : Les conditions d’âge et de durée d’assurance applicables aux fonctionnaires sédentaires
 
-| Agents sédentaires nés : |  | Année au cours de › laquelle sont › réunies les › conditions d’âge › d’ouverture des | Age d'ouverture des droits (liquidation avant le 1er septembre 2026) | Age d'ouverture des droits (liquidation après le 1er septembre 2026) | Durée de référence (en T) Avant / après le 1er septembre 2026 | Age d'annulation de la décote | Limite d’âge |
+| Agents sédentaires nés : |  | Année au cours de laquelle sont réunies les conditions d’âge d’ouverture des | Age d'ouverture des droits (liquidation avant le 1er septembre 2026) | Age d'ouverture des droits (liquidation après le 1er septembre 2026) | Durée de référence (en T) Avant / après le 1er septembre 2026 | Age d'annulation de la décote | Limite d’âge |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | droits |  |  |  |  |  |
 | Du 1er janvier 1951 au 30 juin 1951 | 2011 |  | 60 ans | 60 ans | 163 | 62 ans 9 mois | 65 ans |
@@ -4028,7 +4028,7 @@ N.B. : le minimum garanti est complété par un autre dispositif pour les foncti
 <!-- tableau id=p118-t319 pages=118 -->
 du MIGA de nouvelles périodes. Il est désormais prévu
 
-| Années de services : › maximal (pour 40 annuités et | Montant mensuel : |
+| Années de services : maximal (pour 40 annuités et | Montant mensuel : |
 | --- | --- |
 |  | 1 366,35 € |
 | plus) |  |
@@ -4358,7 +4358,7 @@ Sources : DGFiP, Service des retraites de l’Etat, base des pensions – CNRACl
 <!-- tableau id=p126-t459 pages=126 -->
 Tableau 51 : Bénéficiaires de la majoration de pension des parents d’au moins 3 enfants parmi les pensions civiles et militaires entrées en paiement en 2025
 
-| Civils › Nombre › d'enfants 3 | Civils › Majoration › pour enfant 10% | Civils › Effectif 4 205 | Civils › Hommes › Coût moyen de la majoration 265 | Civils › Effectif 4 742 | Femmes › Coût moyen de la majoration 221 | Effectif 883 | Militaires › Hommes › Coût moyen de la majoration 269 | Militaires › Effectif 66 | Militaires › Femmes › Coût moyen de la majoration 229 |
+| Civils › Nombre d'enfants 3 | Civils › Majoration pour enfant 10% | Civils › Effectif 4 205 | Civils › Hommes › Coût moyen de la majoration 265 | Civils › Effectif 4 742 | Femmes › Coût moyen de la majoration 221 | Effectif 883 | Militaires › Hommes › Coût moyen de la majoration 269 | Militaires › Effectif 66 | Militaires › Femmes › Coût moyen de la majoration 229 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 4 | 15% | 1 009 | 401 | 850 | 317 | 209 | 434 | 11 | 274 |
 | 5 | 20% | 270 | 510 | 160 | 419 | 70 | 622 | 1 | 677 |
@@ -4839,7 +4839,7 @@ Tableau 57 : Âges d’ouverture des droits et limites d’âge des principaux e
 <!-- tableau id=p139-t095 pages=139 -->
 Tableau 58 : Taux de départs anticipés dans la fonction publique (flux 2023)
 
-|  |  | Pour › services | Pour › carrières | Pour › invalidité | Pour motifs › familiaux et | Pour 3 › enfants | Ensemble de › départs réalisés › réellement avant | Total des › effectifs |
+|  |  | Pour › services | Pour › carrières | Pour › invalidité | Pour motifs familiaux et | Pour 3 enfants | Ensemble de départs réalisés réellement avant | Total des effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | actifs (a) | longues |  | handicap |  | âge légal des sédentaires (b) |  |
 |  | FPE Civils | 18,9% | 10,0% | 5,8% | 1,0% | 4,4% | 32,7% | 47 104 |
@@ -5296,7 +5296,7 @@ Note : La légende est commune aux deux graphes.
 <!-- tableau id=p154-t568 pages=154 -->
 Tableau 75 : Évolution de la pension moyenne du stock entre 2000 et 2025
 
-| Année | Année | Fonctionnaires › civils de l'État | Militaires |  | Fonctionnaires › territoriaux |  | Fonctionnaires › hospitaliers | CNRACL |  | Ouvriers › d'État |
+| Année | Année | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2000 (en € 2000) |  | 1 438 € | 1 092 € |  | 913 € |  | 977 € | 942 € |  | 1 069 € |
 | › 2000 (en € 2025) |  | 2 133 € | 1 619 € |  | 1 354 € |  | 1 449 € | 1 397 € |  | 1 585 € |
@@ -5335,7 +5335,7 @@ Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et co
 <!-- tableau id=p155-t402 pages=155 -->
 Tableau 76 : Pension moyenne de droit direct des flux 2000, 2010 et 2025 (montant mensuel brut en € courants)
 
-| Année | Année | Fonctionnaires › civils de l'État | Militaires | Militaires | Fonctionnaires › territoriaux | Fonctionnaires hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
+| Année | Année | Fonctionnaires civils de l'État | Militaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2000 | 1 765 |  | 1 464 | 1 049 | 1 105 |  | 1 076 |  | 1 425 |
 |  | 2000 (en € 2025) | 2 617 |  | 2 171 | 1 556 | 1 638 |  | 1 596 |  | 2 113 |
@@ -5372,7 +5372,7 @@ Lecture : La légende est commune aux deux graphes.
 <!-- tableau id=p156-t420 pages=156 -->
 Tableau 78 : Pension moyenne des départs pour ancienneté (montant mensuel brut en € courant)
 
-| Année | Année | Fonctionnaires › civils | Militaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Fonctionnaires hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
+| Année | Année | Fonctionnaires civils | Militaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Fonctionnaires hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2024 | 2 485 |  | 2 009 |  | 1 384 |  | 1 653 |  | 1 472 |  | n.d. |
 <!-- /tableau -->
@@ -5399,7 +5399,7 @@ Sources : DGFiP (Service des retraites de l’État) ; Caisse des dépôts et co
 <!-- tableau id=p157-t085 pages=157 -->
 Tableau 79 : Durée validée sur le flux de liquidations 2025
 
-|  |  | Fonctionnaires › civils de l’État | Militaires | Militaires |  | Fonctionnaires › territoriaux |  | Fonctionnaires › hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
+|  |  | Fonctionnaires civils de l’État | Militaires | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Services effectifs | 34 ans et 9 mois |  | 24 ans et 6 mois |  | 26 ans et 12 mois |  | 28 ans et 1 mois |  | 27 ans et 4 mois |  | n.d. |
 | › Bonifications |  |  | 8 ans et 6 mois |  | 1 ans et 2 mois |  | 1 ans et 5 mois |  | 1 ans et 3 mois |  | n.d. |  |
@@ -5653,7 +5653,7 @@ Champ : Pensions d’ayants droit entrées en paiement en 2025. Montant de pensi
 <!-- pied-page: 165 -->
 
 <!-- tableau id=p165-t066 pages=165 -->
-|  | Pensions civiles › Effectifs › Droit direct | Pensions civiles › Effectifs › Droit dérivé | Pensions civiles › Effectifs › Droit dérivé | Pensions civiles › Montants * › Droit direct | Pensions civiles › Montants * › Droit direct | Pensions civiles › Montants * › Droit dérivé | Pensions civiles › Montants * › Droit dérivé | Pensions militaires › Effectifs › Droit direct | Pensions militaires › Effectifs › Droit direct | Pensions militaires › Effectifs › Droit dérivé | Pensions militaires › Effectifs › Droit dérivé | Pensions militaires › Montants * › Droit direct | Pensions militaires › Montants * › Droit direct | Pensions militaires › Montants * › Droit dérivé | Pensions militaires › Montants * › Droit dérivé | Effectifs › Ensemble | Pensions civiles et › militaires de retraite › Effectifs › Ensemble | Pensions civiles et › militaires de retraite › Montants* › Ensemble | Pensions civiles et › militaires de retraite › Montants* › Ensemble |
+|  | Pensions civiles › Effectifs › Droit direct | Pensions civiles › Effectifs › Droit dérivé | Pensions civiles › Effectifs › Droit dérivé | Pensions civiles › Montants * › Droit direct | Pensions civiles › Montants * › Droit direct | Pensions civiles › Montants * › Droit dérivé | Pensions civiles › Montants * › Droit dérivé | Pensions militaires › Effectifs › Droit direct | Pensions militaires › Effectifs › Droit direct | Pensions militaires › Effectifs › Droit dérivé | Pensions militaires › Effectifs › Droit dérivé | Pensions militaires › Montants * › Droit direct | Pensions militaires › Montants * › Droit direct | Pensions militaires › Montants * › Droit dérivé | Pensions militaires › Montants * › Droit dérivé | Effectifs › Ensemble | Pensions civiles et militaires de retraite › Effectifs › Ensemble | Pensions civiles et militaires de retraite › Montants* › Ensemble | Pensions civiles et militaires de retraite › Montants* › Ensemble |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pensions décristallisées du point |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Surcoût sur l'année 2016 | 8 |  | 182 |  | 18 599 |  | 399 425 |  | 2 208 |  | 10 151 |  | 6 857 334 |  | 17 301 936 |  | 12 549 |  | 24 577 294 |
@@ -6440,7 +6440,7 @@ Source : DGFiP (Service des retraites de l'État). Champ : Flux de nouveaux retr
 <!-- tableau id=p183-t354 pages=183 -->
 Tableau 108 : Montant brut de la pension à la liquidation et taux de liquidation des nouvelles pensions de droit direct par versant et catégorie statutaire
 
-| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen › à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux Moyen de liquidation (2) | Taux moyen de liquidation › hors décote et surcote (2) |
+| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Fonction publique de l'État - civils | 47 104 | 2 453 |  | 67,1% | 65,5% |
 | › | Catégorie A | 26 714 | 2 948 |  | 66,4% | 65,2% |
@@ -6592,7 +6592,7 @@ Source : direction du Budget et Service des retraites de l’État (SRE) de la D
 <!-- pied-page: 188 -->
 
 <!-- tableau id=p188-t069 pages=188 -->
-| Date d'effet de la › revalorisation des › pensions de retraite | Taux de revalorisation des pensions de › retraite | Date d'effet de la › revalorisation des › pensions d'invalidité | Taux de revalorisation des pensions › d'invalidité |
+| Date d'effet de la revalorisation des pensions de retraite | Taux de revalorisation des pensions de retraite | Date d'effet de la revalorisation des pensions d'invalidité | Taux de revalorisation des pensions d'invalidité |
 | --- | --- | --- | --- |
 | 01/04/2010 | 0,90% | 01/04/2010 | 0,90% |
 | 01/04/2011 | 2,10% | 01/04/2011 | 2,10% |
@@ -7351,7 +7351,7 @@ Sources : DGFiP (Service des retraites de l'État), Caisse des dépôts et consi
 <!-- tableau id=p207-t127 pages=207 -->
 Pensions de droit direct entrées en paiement en 2025 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL
 
-|  | régime des PCMR de la fonction publique de l'État | régime des PCMR de la fonction publique de l'État › Pensions › civiles hors › La Poste et › Orange | régime des PCMR de la fonction publique de l'État › Pensions civiles | régime des PCMR de la fonction publique de l'État › Pensions civiles | régime des PCMR de la fonction publique de l'État › Pensions militaires | régime des PCMR de la fonction publique de l'État › Pensions militaires | régime des PCMR de la fonction publique de l'État › pensions civiles et militaires de l'État | régime des ouvriers d'État (1) | régime de la CNRACL | régime de la CNRACL › Fonction › publique › territoriale › (2) | régime de la CNRACL | régime de la CNRACL › Fonction › publique › hospitalière › (2) | régime de la CNRACL › total | régime de la CNRACL › total |
+|  | régime des PCMR de la fonction publique de l'État | régime des PCMR de la fonction publique de l'État › Pensions civiles hors › La Poste et Orange | régime des PCMR de la fonction publique de l'État › Pensions civiles | régime des PCMR de la fonction publique de l'État › Pensions civiles | régime des PCMR de la fonction publique de l'État › Pensions militaires | régime des PCMR de la fonction publique de l'État › Pensions militaires | régime des PCMR de la fonction publique de l'État › pensions civiles et militaires de l'État | régime des ouvriers d'État (1) | régime de la CNRACL | régime de la CNRACL › Fonction publique territoriale (2) | régime de la CNRACL | régime de la CNRACL › Fonction publique hospitalière (2) | régime de la CNRACL › total | régime de la CNRACL › total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble des départs |  | 39 146 |  | 47 104 |  | 10 691 | 57 795 | 1 382 |  | 46 897 |  | 22 753 |  | 69 650 |
 | Hommes (en %) |  | 41,8% |  | 43,8% |  | 83,4% | 51,1% | 84,5% |  | 40,7% |  | 19,3% |  | 33,7% |
@@ -7442,7 +7442,7 @@ significatif
 <!-- tableau id=p208-t361 pages=208 -->
 Pensions de droit direct entrées en paiement en 2025 dans les régimes des pensions civiles et militaires de l'État, des ouvriers d'État et de la CNRACL : détail par genre
 
-| régime des ouvriers d'État | régime des PCMR de la fonction publique de l'État › PensionscivileshorsLa › Poste et Orange › hommes | régime des PCMR de la fonction publique de l'État › PensionscivileshorsLa › Poste et Orange › femmes | régime des PCMR de la fonction publique de l'État › Pensions civiles › hommes | régime des PCMR de la fonction publique de l'État › Pensions civiles › femmes | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › hommes | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › femmes | régime des ouvriers d'État › (1) › hommes | régime des ouvriers d'État › (1) › femmes | régime de la CNRACL › Fonctionpublique › territoriale (2) › hommes | régime de la CNRACL › Fonctionpublique › territoriale (2) › femmes | régime de la CNRACL › Fonctionpublique › hospitalière (2) › hommes | régime de la CNRACL › Fonctionpublique › hospitalière (2) › femmes | régime de la CNRACL › total › hommes | régime de la CNRACL › total › femmes |
+| régime des ouvriers d'État | régime des PCMR de la fonction publique de l'État › PensionscivileshorsLa › Poste et Orange › hommes | régime des PCMR de la fonction publique de l'État › PensionscivileshorsLa › Poste et Orange › femmes | régime des PCMR de la fonction publique de l'État › Pensions civiles › hommes | régime des PCMR de la fonction publique de l'État › Pensions civiles › femmes | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › hommes | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › femmes | régime des ouvriers d'État (1) › hommes | régime des ouvriers d'État (1) › femmes | régime de la CNRACL › Fonctionpublique › territoriale (2) › hommes | régime de la CNRACL › Fonctionpublique › territoriale (2) › femmes | régime de la CNRACL › Fonctionpublique › hospitalière (2) › hommes | régime de la CNRACL › Fonctionpublique › hospitalière (2) › femmes | régime de la CNRACL › total › hommes | régime de la CNRACL › total › femmes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble des départs | 16 361 | 22 785 | 20 629 | 26 475 | 8 920 | 1 771 | 1 168 | 214 | 19 089 | 27 808 | 4 393 | 18 360 | 23 482 | 46 168 |
 | Départs pour invalidité | 761 | 1 545 | 983 | 1 764 | 1 534 | 484 | 17 | 2 | 3 179 | 5 337 | 606 | 2 740 | 3 785 | 8 077 |
@@ -7554,7 +7554,7 @@ Sources : DGFiP (Service des retraites de l'État), Caisse des dépôts et consi
 <!-- tableau id=p209-t443 pages=209 -->
 Pensions de droit direct entrées en paiement en 2025 dans les régimes des pensions civiles et militaires de l'État : détail par motif de départ
 
-|  | régime des PCMR de la fonction publique de l'État › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et › Orange › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et › Orange | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et › Orange › pour › motifs | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et › Orange › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et › Orange › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour › motifs | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour › motifs | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour invalidité |
+|  | régime des PCMR de la fonction publique de l'État › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › pour motifs | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour motifs | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions civiles › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour ancien-neté (1) | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour motifs | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour invalidité | régime des PCMR de la fonction publique de l'État › Pensions militaires (1) › pour invalidité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | familiaux |  |  |  |  |  | familiaux |  |  |  |  | familiaux |  |  |
 |  |  |  |  | (2) |  |  |  |  |  | (2) |  |  |  |  | (2) |  |  |
@@ -7638,7 +7638,7 @@ Source : DGFiP (Service des retraites de l'État) ; n.s. = non significatif
 <!-- tableau id=p210-t553 pages=210 -->
 Pensions de droit direct entrées en paiement en 2025 dans le régime de la CNRACL : détail par motif de départ
 
-| régime de la CNRACL | régime de la CNRACL › Fonction publique territoriale (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique territoriale (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique territoriale (1) › pour › motifs › familiaux | régime de la CNRACL › Fonction publique territoriale (1) › pour invalidité | régime de la CNRACL › Fonction publique territoriale (1) › pour invalidité | régime de la CNRACL › Fonction publique hospitalière (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique hospitalière (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique hospitalière (1) › pour › motifs › familiaux | régime de la CNRACL › Fonction publique hospitalière (1) › pour invalidité | régime de la CNRACL › Fonction publique hospitalière (1) › pour invalidité | régime de la CNRACL › Total › pour ancien-neté (2) | régime de la CNRACL › Total › pour ancien-neté (2) | régime de la CNRACL › Total › pour motifs familiaux (3) | régime de la CNRACL › Total › pour invalidité |
+| régime de la CNRACL | régime de la CNRACL › Fonction publique territoriale (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique territoriale (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique territoriale (1) › pour motifs familiaux | régime de la CNRACL › Fonction publique territoriale (1) › pour invalidité | régime de la CNRACL › Fonction publique territoriale (1) › pour invalidité | régime de la CNRACL › Fonction publique hospitalière (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique hospitalière (1) › pour ancien-neté (2) | régime de la CNRACL › Fonction publique hospitalière (1) › pour motifs familiaux | régime de la CNRACL › Fonction publique hospitalière (1) › pour invalidité | régime de la CNRACL › Fonction publique hospitalière (1) › pour invalidité | régime de la CNRACL › Total › pour ancien-neté (2) | régime de la CNRACL › Total › pour ancien-neté (2) | régime de la CNRACL › Total › pour motifs familiaux (3) | régime de la CNRACL › Total › pour invalidité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | (3) |  |  |  |  | (3) |  |  |  |  |  |  |
 | Ensemble des départs |  | 35 952 | 2 401 |  | 8 544 |  | 17 657 | 1 746 |  | 3 350 |  | 53 609 | 4 147 | 11 894 |
@@ -7722,7 +7722,7 @@ Source: Caisse des dépôts et consignations (CNRACL). n.s. = non significatif
 <!-- tableau id=p212-t103 pages=212 -->
 Pensions de droit direct entrées en paiement en 2025 dans le régime de retraite de la fonction publique d'État : détail des départs pour ancienneté pour les civils et par armée pour les militaires
 
-|  | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange : départs pour ancienneté › Catégorie sédentaire (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange : départs pour ancienneté › Catégorie active (2) › Départ à 57 ans | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange : départs pour ancienneté › Catégorie active (2) › Départ à 52 ans | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange : départs pour ancienneté › Carrières longues | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie sédentaire (1) | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie active (2) | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie active (2) › Départ à 57 ans | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie active (2) | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie active (2) › Départ à 52 ans | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Carrières longues | régime des PCMR de la fonction publique de l'État › Terre, Mer et Air › Non officiers | régime des PCMR de la fonction publique de l'État › Pensions militaires : › tous motifs de départ | régime des PCMR de la fonction publique de l'État › Pensions militaires : › tous motifs de départ › Terre, Mer et Air › Officiers | régime des PCMR de la fonction publique de l'État › Pensions militaires : › tous motifs de départ › Gendarmerie › Non officiers | régime des PCMR de la fonction publique de l'État › Pensions militaires : › tous motifs de départ › Gendarmerie › Officiers |
+|  | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange : départs pour ancienneté › Catégorie sédentaire (1) | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange : départs pour ancienneté › Catégorie active (2) › Départ à 57 ans | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange : départs pour ancienneté › Catégorie active (2) › Départ à 52 ans | régime des PCMR de la fonction publique de l'État › Pensions civiles hors La Poste et Orange : départs pour ancienneté › Carrières longues | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie sédentaire (1) | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie active (2) | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie active (2) › Départ à 57 ans | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie active (2) | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Catégorie active (2) › Départ à 52 ans | régime des PCMR de la fonction publique de l'État › toutes les pensions civiles : départs pour ancienneté › Carrières longues | régime des PCMR de la fonction publique de l'État › Terre, Mer et Air › Non officiers | régime des PCMR de la fonction publique de l'État › Pensions militaires : tous motifs de départ | régime des PCMR de la fonction publique de l'État › Pensions militaires : tous motifs de départ › Terre, Mer et Air › Officiers | régime des PCMR de la fonction publique de l'État › Pensions militaires : tous motifs de départ › Gendarmerie › Non officiers | régime des PCMR de la fonction publique de l'État › Pensions militaires : tous motifs de départ › Gendarmerie › Officiers |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble des départs | 23 780 | 4 780 | 3 347 | 2 617 | 28 209 | 5 552 |  | 3 347 |  | 4 704 | 6 471 |  | 1 281 | 2 709 | 230 |
 | Hommes (en %) | 41,5% | 31,7% | 86,7% | 43,0% | 43,3% | 36,5% |  | 86,7% |  | 48,8% | 80,4% |  | 88,1% | 87,9% | 91,7% |
@@ -8143,7 +8143,7 @@ Remarque : Comptabilisation La Poste-Orange : certaines années, la somme des li
 <!-- tableau id=p218-t309 pages=218 -->
 principales caractéristiques
 
-|  | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions civiles hors La Poste et Orange › Décès | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions civiles hors La Poste et Orange › Décès | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions civiles › Décès en activité | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions civiles › Décès | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions militaires › Décès › en | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions militaires › Décès | régime des PCMR de la fonction publique de l'État E bl d éi › nsem e u rgme des pensions civiles et militaires de l'Etat › Décès › en | régime des PCMR de la fonction publique de l'État E bl d éi › nsem e u rgme des pensions civiles et militaires de l'Etat › Décès | régimedesouvriers › d'État › Décès › en | régimedesouvriers › d'État › Décès | Fonction publique › territoriale (1) › Décès › en | Fonction publique › territoriale (1) › Décès | Fonction publique › hospitalière (1) › Décès › en | Fonction publique › hospitalière (1) › Décès | Ensembledurégime › de la CNRACL (1) › Décès | Ensembledurégime › de la CNRACL (1) › Décès › en |
+|  | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions civiles hors La Poste et Orange › Décès | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions civiles hors La Poste et Orange › Décès | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions civiles › Décès en activité | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions civiles › Décès | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions militaires › Décès › en | régime des PCMR de la fonction publique de l'État E bl d éi › Pensions militaires › Décès | régime des PCMR de la fonction publique de l'État E bl d éi › nsem e u rgme des pensions civiles et militaires de l'Etat › Décès › en | régime des PCMR de la fonction publique de l'État E bl d éi › nsem e u rgme des pensions civiles et militaires de l'Etat › Décès | régimedesouvriers d'État › Décès › en | régimedesouvriers d'État › Décès | Fonction publique › territoriale (1) › Décès › en | Fonction publique › territoriale (1) › Décès | Fonction publique › hospitalière (1) › Décès › en | Fonction publique › hospitalière (1) › Décès | Ensembledurégime de la CNRACL (1) › Décès | Ensembledurégime de la CNRACL (1) › Décès › en |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | en activité | en retraite |  | en retraite |  | en retraite |  | en retraite |  | en retraite |  | en retraite |  | en retraite | en activité |  |
 |  |  |  |  |  | activité |  | activité |  | activité |  | activité |  | activité |  |  | retraite |
@@ -8182,7 +8182,7 @@ Note : Les pensions de droit dérivé (ou pensions de réversion) sont attribué
 <!-- tableau id=p219-t097 pages=219 -->
 2025
 
-|  |  | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 |  | évolution › 2025/2020 |  | moyenne › annuelle |
+|  |  | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2022 | 2023 | 2023 | 2024 | 2024 | 2025 | 2025 |  | évolution › 2025/2020 |  | moyenne annuelle |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | é i | Pensions civiles hors La Poste et | 58 892 |  | 62 395 |  | 60 527 |  | 58 351 | 59 341 |  | 63 097 |  | 63 645 |  | 65 191 |  | 56 474 |  | 55 681 |  | -6,2% |  | -1,3% |  |
 | Orange |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -8291,7 +8291,7 @@ NB : La détermination du montant de la pension pour le premier mois (avantage p
 <!-- tableau id=p221-t221 pages=221 -->
 Pensions de droit direct
 
-|  | FPE - Pensions civiles hors La Poste et Orange › 2024 | FPE - Pensions civiles hors La Poste et Orange › 2025 | FPE - Toutes › pensions civiles › 2024 | FPE - Toutes › pensions civiles | FPE - Toutes › pensions civiles › 2025 | FPE - Pensions militaires | FPE - Pensions militaires › 2024 | FPE - Pensions militaires | FPE - Pensions militaires › 2025 | régime des ouvriers d'État (FSPOEIE) (1) | régime des ouvriers d'État (FSPOEIE) (1) › 2024 | régime des ouvriers d'État (FSPOEIE) (1) | régime des ouvriers d'État (FSPOEIE) (1) › 2025 | régime de la FPT (CNRACL) (2) | régime de la FPT (CNRACL) (2) › 2024 | régime de la FPT (CNRACL) (2) › 2025 | régime de la FPH (CNRACL) (2) › 2024 | régime de la FPH (CNRACL) (2) › 2025 |
+|  | FPE - Pensions civiles hors La Poste et Orange › 2024 | FPE - Pensions civiles hors La Poste et Orange › 2025 | FPE - Toutes pensions civiles › 2024 | FPE - Toutes pensions civiles | FPE - Toutes pensions civiles › 2025 | FPE - Pensions militaires | FPE - Pensions militaires › 2024 | FPE - Pensions militaires | FPE - Pensions militaires › 2025 | régime des ouvriers d'État (FSPOEIE) (1) | régime des ouvriers d'État (FSPOEIE) (1) › 2024 | régime des ouvriers d'État (FSPOEIE) (1) | régime des ouvriers d'État (FSPOEIE) (1) › 2025 | régime de la FPT (CNRACL) (2) | régime de la FPT (CNRACL) (2) › 2024 | régime de la FPT (CNRACL) (2) › 2025 | régime de la FPH (CNRACL) (2) › 2024 | régime de la FPH (CNRACL) (2) › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Effectifs | 38 791 | 39 146 | 46 932 |  | 47 104 |  | 11 817 |  | 10 691 |  | 1 326 |  | 1 382 |  | 42 981 | 46 897 | 19 767 | 22 753 |
 | Montant mensuel moyen de l'avantage principal de droit direct (en euros) | 2 396 | 2 415 |  | 2 363 |  | 1 668 |  | 1 698 |  | 1 713 |  | 2 231 |  | 1 324 |  | 1 304 | 1 448 | 1 424 |
@@ -8349,7 +8349,7 @@ Sources : DGFiP (Service des retraites de l'État), Caisse des dépôts et consi
 <!-- tableau id=p222-t103 pages=222 -->
 Montant mensuel moyen des pensions de droit direct entrées en paiement en 2025 selon la catégorie hiérarchique et le sexe (hors pensions d'invalidité)
 
-|  | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Pension › moyenne › totale (en › euros) (2) | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Pension moyenne totale (en euros) (2) | Pensions de la FPT (CNRACL) (1) › Effectif | Pensions de la FPT (CNRACL) (1) › Pension moyenne totale (en euros) | Pensions de la FPH (CNRACL) (1) › Effectif | Pensions de la FPH (CNRACL) (1) › Pension moyenne totale (en euros) | Ensemble des pensions de la CNRACL › Effectif | Ensemble des pensions de la CNRACL › Pension › moyenne › totale (en › euros) |
+|  | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Pension moyenne totale (en euros) (2) | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Pension moyenne totale (en euros) (2) | Pensions de la FPT (CNRACL) (1) › Effectif | Pensions de la FPT (CNRACL) (1) › Pension moyenne totale (en euros) | Pensions de la FPH (CNRACL) (1) › Effectif | Pensions de la FPH (CNRACL) (1) › Pension moyenne totale (en euros) | Ensemble des pensions de la CNRACL › Effectif | Ensemble des pensions de la CNRACL › Pension moyenne totale (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble |  | 36 840 | 2 550 |  | 44 357 | 2 485 | 38 279 | 1 420 | 19 391 | 1 702 | 57 670 | 1 515 |
 | › Hommes |  | 15 600 | 2 762 |  | 19 646 | 2 656 | 15 855 | 1 482 | 3 778 | 1 754 | 19 633 | 1 535 |
@@ -8381,7 +8381,7 @@ Sources : DGFiP (Service des retraites de l'État), Caisse des dépôts et consi
 <!-- tableau id=p222-t456 pages=222 -->
 Montant mensuel moyen des pensions de droit direct entrées en paiement pour invalidité en 2025 selon la catégorie hiérarchique et le sexe
 
-|  | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Pension moyenne totale (en euros) (2) | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Pension moyenne totale (en euros) (2) | Pensions de la FPT (CNRACL) (1) › Effectif | Pensions de la FPT (CNRACL) (1) › Pension moyenne totale (en euros) | Pensions de la FPH (CNRACL) (1) › Effectif | Pensions de la FPH (CNRACL) (1) › Pension moyenne totale (en euros) | Ensemble des pensions de la CNRACL › Effectif | Ensemble des pensions de la CNRACL › Pension › moyenne › totale (en › euros) |
+|  | FPE - Pensions civiles hors La Poste et Orange › Effectif | FPE - Pensions civiles hors La Poste et Orange › Pension moyenne totale (en euros) (2) | FPE - Toutes pensions civiles › Effectif | FPE - Toutes pensions civiles › Pension moyenne totale (en euros) (2) | Pensions de la FPT (CNRACL) (1) › Effectif | Pensions de la FPT (CNRACL) (1) › Pension moyenne totale (en euros) | Pensions de la FPH (CNRACL) (1) › Effectif | Pensions de la FPH (CNRACL) (1) › Pension moyenne totale (en euros) | Ensemble des pensions de la CNRACL › Effectif | Ensemble des pensions de la CNRACL › Pension moyenne totale (en euros) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | 2 306 | 1 915 | 2 747 | 1 929 | 8 516 | 1 170 | 3 346 | 1 409 | 11 862 | 1 237 |
 | › Hommes | 761 | 2 038 | 983 | 2 037 | 3 179 | 1 246 | 606 | 1 461 | 3 785 | 1 280 |
@@ -8445,7 +8445,7 @@ Source : DGFiP (Service des retraites de l'État).
 <!-- tableau id=p223-t428 pages=223 -->
 Montant mensuel moyen des pensions militaires de droit direct entrées en paiement pour invalidité en 2025 selon le grade et le sexe
 
-|  | Pensions militaires Effectif | Avantage principal moyen (en euros par mois) | Pension totale moyenne (en › euros par mois) |
+|  | Pensions militaires Effectif | Avantage principal moyen (en euros par mois) | Pension totale moyenne (en euros par mois) |
 | --- | --- | --- | --- |
 | Ensemble | 2 018 | 649 | 654 |
 | Officiers généraux | 0 | 0 | 0 |
@@ -8497,7 +8497,7 @@ Pensions de droit direct
 <!-- tableau id=p224-t286 pages=224 -->
 Pensions de droit dérivé
 
-|  | Pensions civiles de la FPE hors › La Poste et Orange | Pensions civiles de la FPE hors › La Poste et Orange | Pensions civiles de la FPE hors › La Poste et Orange | Ensemble des pensions civiles › de la FPE | Ensemble des pensions civiles › de la FPE | Ensemble des pensions civiles › de la FPE | Pensions militaires de la FPE | Pensions militaires de la FPE › Hommes | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) › (1) | Pensions de la FPT (CNRACL) › (1) › Hommes | Pensions de la FPT (CNRACL) › (1) › Femmes | Pensions de la FPH (CNRACL) (1) › total | Pensions de la FPH (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) › Femmes | Ensemble des pensions de la CNRACL › total | Ensemble des pensions de la CNRACL › Hommes | Ensemble des pensions de la CNRACL |
+|  | Pensions civiles de la FPE hors › La Poste et Orange | Pensions civiles de la FPE hors › La Poste et Orange | Pensions civiles de la FPE hors › La Poste et Orange | Ensemble des pensions civiles de la FPE | Ensemble des pensions civiles de la FPE | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions militaires de la FPE › Hommes | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPT (CNRACL) (1) › Hommes | Pensions de la FPT (CNRACL) (1) › Femmes | Pensions de la FPH (CNRACL) (1) › total | Pensions de la FPH (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) › Femmes | Ensemble des pensions de la CNRACL › total | Ensemble des pensions de la CNRACL › Hommes | Ensemble des pensions de la CNRACL |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | total | Hommes | Femmes | total | Hommes | Femmes | total |  | Femmes | total |  |  |  | Hommes |  |  |  | Femmes |
 | Effectifs | 14 143 | 3 947 | 10 196 | 17 530 | 4 607 | 12 923 | 5 360 | 202 | 5 158 | 4 99 | 8 1 15 | 2 3 846 | 2 690 | 1 329 | 1 361 | 7 688 | 2 481 | 5 207 |
@@ -8549,7 +8549,7 @@ Champ : pensions civiles et militaires, ayants droit, entrées en paiement chaqu
 <!-- tableau id=p225-t103 pages=225 -->
 Nombre de bénéficiaires de bonifications, et durée moyenne acquise, parmi les pensions civiles et militaires de l'État et de la CNRACL entrées en paiement en 2025
 
-| Pour les pensions de droits directs | Pour les pensions de droits directs | Pensions › civiles de la › FPE hors La | Ensemble des pensions civiles de la FPE | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
+| Pour les pensions de droits directs | Pour les pensions de droits directs | Pensions civiles de la FPE hors La | Ensemble des pensions civiles de la FPE | Ensemble des pensions civiles de la FPE | Pensions militaires de la FPE | Pensions de la FPT (CNRACL) (1) | Pensions de la FPT (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) | Pensions de la FPH (CNRACL) (1) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Poste et |  |  |  |  |  |  |  |  |  |
 | Orange |  |  |  |  |  |  |  |  |  |
@@ -9125,7 +9125,7 @@ NB : Les données des années 2011 à 2015 sont disponibles dans les rapports pr
 <!-- tableau id=p234-t127 pages=234 -->
 Dépenses de pension et recettes de cotisations des régimes des trois versants de la fonction publique et du régime des ouvriers d'État
 
-|  | 'É › Régime des PCMR de la fonction publique d tat › P i iil ATI › ensons cves et › Montant en | 'É › Régime des PCMR de la fonction publique d tat › P i iil ATI › ensons cves et › Progression | 'É › Régime des PCMR de la fonction publique d tat › P i ili i › ensons m tares › Montant en | 'É › Régime des PCMR de la fonction publique d tat › P i ili i › ensons m tares › Progression | 'É › Régime des PCMR de la fonction publique d tat › E bl › nsem e › Dépenses de | 'É › Régime des PCMR de la fonction publique d tat › E bl › nsem e › Progression | 'É › Régime des PCMR de la fonction publique d tat › E bl › nsem e › Poids de la 'É | 'É › Régime des ouvriers d tat › P i › ensons › Montant en | 'É › Régime des ouvriers d tat › P i › ensons › Progression | 'É › Régime des ouvriers d tat › Cotisations salariales et › employeurs › Montant en | 'É › Régime des ouvriers d tat › Cotisations salariales et › employeurs › Progression | Fonctions publiques territoriale et hospitalière (régime de la › CNRACL) (1) › P i › ensons › Montant en | Fonctions publiques territoriale et hospitalière (régime de la › CNRACL) (1) › P i › ensons › Progression | Fonctions publiques territoriale et hospitalière (régime de la › CNRACL) (1) › Cotisations salariales et › employeurs (3) › Montant en | Fonctions publiques territoriale et hospitalière (régime de la › CNRACL) (1) › Cotisations salariales et › employeurs (3) › Progression |
+|  | 'É › Régime des PCMR de la fonction publique d tat › P i iil ATI ensons cves et › Montant en | 'É › Régime des PCMR de la fonction publique d tat › P i iil ATI ensons cves et › Progression | 'É › Régime des PCMR de la fonction publique d tat › P i ili i ensons m tares › Montant en | 'É › Régime des PCMR de la fonction publique d tat › P i ili i ensons m tares › Progression | 'É › Régime des PCMR de la fonction publique d tat › E bl nsem e › Dépenses de | 'É › Régime des PCMR de la fonction publique d tat › E bl nsem e › Progression | 'É › Régime des PCMR de la fonction publique d tat › E bl nsem e › Poids de la 'É | 'É › Régime des ouvriers d tat › P i ensons › Montant en | 'É › Régime des ouvriers d tat › P i ensons › Progression | 'É › Régime des ouvriers d tat › Cotisations salariales et employeurs › Montant en | 'É › Régime des ouvriers d tat › Cotisations salariales et employeurs › Progression | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › P i ensons › Montant en | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › P i ensons › Progression | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › Cotisations salariales et employeurs (3) › Montant en | Fonctions publiques territoriale et hospitalière (régime de la CNRACL) (1) › Cotisations salariales et employeurs (3) › Progression |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | M€ | annuelle en % | M€ | annuelle en % | pensions en M€ | annuelle en % | contrib. de l tat dans le BG (2) | M€ | annuelle en % | M€ | annuelle en % | M€ | annuelle en % | M€ | annuelle en % |
 | 1990 | 12 434 |  | 5 613 |  | 18 045 |  | 8,0% | 1 049 |  | 283 |  | 3 643 |  | 5 437 |  |
@@ -9329,7 +9329,7 @@ Les données précédant 2015 sont disponibles dans le Jaune Pensions 2025.
 <!-- tableau id=p238-t090 pages=238 -->
 Évolution démographique de la branche des pensions civiles et militaires de l'État
 
-|  | FPE - Pensions civiles › Nombre de › cotisants | FPE - Pensions civiles › Nombre de › pensionnés › total | FPE - Pensions civiles › Nombre de › retraités | FPE - Pensions civiles › Nombre de › pensions de | FPE - Pensions civiles › dont pensions › temporaires | FPE - Pensions civiles › Ratio | FPE - Pensions civiles › Ratio › démogra- | FPE - Pensions militaires › Nombre de › cotisants | FPE - Pensions militaires › Nombre de › pensionnés | FPE - Pensions militaires › Nombre de › retraités | FPE - Pensions militaires › Nombre de › pensions | FPE - Pensions militaires › dont pensions › temporaires | FPE - Pensions militaires › Ratio | FPE - Pensions militaires › Ratio › démogra- |
+|  | FPE - Pensions civiles › Nombre de › cotisants | FPE - Pensions civiles › Nombre de › pensionnés total | FPE - Pensions civiles › Nombre de › retraités | FPE - Pensions civiles › Nombre de › pensions de | FPE - Pensions civiles › dont pensions temporaires | FPE - Pensions civiles › Ratio | FPE - Pensions civiles › Ratio › démogra- | FPE - Pensions militaires › Nombre de › cotisants | FPE - Pensions militaires › Nombre de › pensionnés | FPE - Pensions militaires › Nombre de › retraités | FPE - Pensions militaires › Nombre de › pensions | FPE - Pensions militaires › dont pensions temporaires | FPE - Pensions militaires › Ratio | FPE - Pensions militaires › Ratio › démogra- |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (au 31 | (au 31 | (droit direct) | droit | d'orphelins | démogra- | phique | (au 31 | (au 31 | (droit | de droit | d'orphelins | démogra- | phique |
 |  |  |  |  |  |  | phique (2) |  | décembre) |  |  |  |  | phique (2) |  |
@@ -9409,7 +9409,7 @@ Cette donnée (approximation) est obtenue par comparaison et rapprochement des d
 <!-- tableau id=p239-t090 pages=239-240 -->
 Évolution démographique de la branche des pensions de la CNRACL et du FSPOEIE
 
-|  | Régime des ouvriers d'Etat (FSPOEIE) › Nombre de › cotisants | Régime des ouvriers d'Etat (FSPOEIE) › Nombre de › pensionnés | Régime des ouvriers d'Etat (FSPOEIE) › dont › pensionnés | Régime des ouvriers d'Etat (FSPOEIE) › Nombre › de retraités | Régime des ouvriers d'Etat (FSPOEIE) › Nombre › de pensions | Régime des ouvriers d'Etat (FSPOEIE) › Ratio démo-graphique | Régime des ouvriers d'Etat (FSPOEIE) › Ratio démo-graphique | Régime de la CNRACL › Nombre de cotisants › (au 31 décembre) (3) | Régime de la CNRACL › Nombre de cotisants › (au 31 décembre) (3) | Régime de la CNRACL › Nombre de pensionnés › (au 31 décembre) | Régime de la CNRACL › Nombre de pensionnés › (au 31 décembre) | Régime de la CNRACL › Nombre de › retraités | Régime de la CNRACL › Nombre de › pensions de droit | Régime de la CNRACL › Ratio démo-graphique | Régime de la CNRACL › Ratio démo-graphique |
+|  | Régime des ouvriers d'Etat (FSPOEIE) › Nombre de › cotisants | Régime des ouvriers d'Etat (FSPOEIE) › Nombre de › pensionnés | Régime des ouvriers d'Etat (FSPOEIE) › dont pensionnés | Régime des ouvriers d'Etat (FSPOEIE) › Nombre › de retraités | Régime des ouvriers d'Etat (FSPOEIE) › Nombre › de pensions | Régime des ouvriers d'Etat (FSPOEIE) › Ratio démo-graphique | Régime des ouvriers d'Etat (FSPOEIE) › Ratio démo-graphique | Régime de la CNRACL › Nombre de cotisants (au 31 décembre) (3) | Régime de la CNRACL › Nombre de cotisants (au 31 décembre) (3) | Régime de la CNRACL › Nombre de pensionnés (au 31 décembre) | Régime de la CNRACL › Nombre de pensionnés (au 31 décembre) | Régime de la CNRACL › Nombre de › retraités | Régime de la CNRACL › Nombre de › pensions de droit | Régime de la CNRACL › Ratio démo-graphique | Régime de la CNRACL › Ratio démo-graphique |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (au 31 | total (au 31 | en état |  |  |  |  |  |  |  |  | (droit direct) |  |  |  |
 |  |  |  |  | (droit | dedroit | (1) | corrigé(2) |  |  |  |  |  | dérivés | (1) | corrigé(2) |

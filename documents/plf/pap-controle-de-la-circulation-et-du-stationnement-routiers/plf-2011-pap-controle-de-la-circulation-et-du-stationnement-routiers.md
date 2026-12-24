@@ -659,7 +659,7 @@ Source des données : DPICA.
 <!-- tableau id=p027-t173 pages=27 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 203 720 117 |  |  | 328 864 430 |  |
 |  | 203 720 117 |  |  | 328 864 430 |  |
@@ -1439,7 +1439,7 @@ Le chiffre mentionné pour 2009 correspond donc à cette comptabilisation.
 <!-- tableau id=p053-t173 pages=53 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 30 402 022 |  |  | 37 912 114 |  |
 |  | 30 402 022 |  |  | 37 912 114 |  |
@@ -1750,7 +1750,7 @@ Source des données : Direction générale des collectivités territoriales (DGC
 <!-- tableau id=p066-t173 pages=66 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * › (3) | AE LFI 2010 + reports 2009 vers 2010 › (1) › AE demandées pour 2011 › (4) | CP demandés sur AE antérieures à 2011 ** › (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 › (6) | CP LFI 2010 + reports 2009 vers 2010 › (2) › Total des CP demandés pour 2011 › (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 › (8) |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * (3) | AE LFI 2010 + reports 2009 vers 2010 (1) › AE demandées pour 2011 (4) | CP demandés sur AE antérieures à 2011 ** (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 (6) | CP LFI 2010 + reports 2009 vers 2010 (2) › Total des CP demandés pour 2011 (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 (8) |
 | --- | --- | --- | --- | --- | --- |
 |  | 21 220 455 | 21 220 455 |  | 21 220 455 | 0 |
 |  | 21 220 455 | 21 220 455 | 0 | 21 220 455 | 0 |
@@ -1900,7 +1900,7 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- tableau id=p073-t254 pages=73 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières (nouveau) | 627 091 719 |  |
 | Total |  | 627 091 719 |  |
@@ -1911,7 +1911,7 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- tableau id=p073-t404 pages=73 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- |
 | 01 | Contribution à l’équipement des collectivités territoriales pour l’amélioration des transports en commun, de la sécurité et de la circulation routières (nouveau) | 627 091 719 |  |
 | Total |  | 627 091 719 |  |
@@ -2008,7 +2008,7 @@ Par ailleurs, une fraction d’un montant de 130 M€ du produit des amendes « 
 <!-- tableau id=p079-t173 pages=79 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * › (3) | AE LFI 2010 + reports 2009 vers 2010 › (1) › AE demandées pour 2011 › (4) | CP demandés sur AE antérieures à 2011 ** › (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 › (6) | CP LFI 2010 + reports 2009 vers 2010 › (2) › Total des CP demandés pour 2011 › (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 › (8) |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * (3) | AE LFI 2010 + reports 2009 vers 2010 (1) › AE demandées pour 2011 (4) | CP demandés sur AE antérieures à 2011 ** (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 (6) | CP LFI 2010 + reports 2009 vers 2010 (2) › Total des CP demandés pour 2011 (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 (8) |
 | --- | --- | --- | --- | --- | --- |
 |  | 627 091 719 | 0 | 627 091 719 | 627 091 719 | 0 |
 |  | 627 091 719 | 0 | 627 091 719 | 627 091 719 | 0 |
@@ -2211,7 +2211,7 @@ La présentation du programme vaut pour l’unique action qui lui est attachée.
 <!-- tableau id=p091-t173 pages=91 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * › (3) | AE LFI 2010 + reports 2009 vers 2010 › (1) › AE demandées pour 2011 › (4) | CP demandés sur AE antérieures à 2011 ** › (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 › (6) | CP LFI 2010 + reports 2009 vers 2010 › (2) › Total des CP demandés pour 2011 › (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 › (8) |
+| Engagements sur années antérieures non couverts par des paiements au 31/12/2009 * (3) | AE LFI 2010 + reports 2009 vers 2010 (1) › AE demandées pour 2011 (4) | CP demandés sur AE antérieures à 2011 ** (5) = (7) – (6) | CP demandés sur AE nouvelles en 2011 (6) | CP LFI 2010 + reports 2009 vers 2010 (2) › Total des CP demandés pour 2011 (7) | Prévision du solde des engagements non couverts par des CP au 31/12/2011 (8) |
 | --- | --- | --- | --- | --- | --- |
 |  | 440 817 185 | 0 | 440 817 185 | 440 817 185 | 0 |
 |  | 440 817 185 | 0 | 440 817 185 | 440 817 185 | 0 |

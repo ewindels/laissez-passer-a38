@@ -1447,7 +1447,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p052-t313 pages=52 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 |  | 0 |  |  |  |
 | AE nouvelles pour 2015 | CP demandés sur AE nouvelles en 2015 | Estimation des CP 2016 sur AE nouvelles en 2015 | Estimation des CP 2017 sur AE nouvelles en 2015 | Estimation des CP au-delà de 2017 |
@@ -1461,7 +1461,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p052-t535 pages=52 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 100 % | 0 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -2548,7 +2548,7 @@ Cet indicateur devrait être en légère baisse sur 2014 et 2015 du fait de la p
 <!-- tableau id=p085-t254 pages=85 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | France Médias Monde (libellé modifié) | 247 082 000 |  |
 | Total |  | 247 082 000 |  |
@@ -2559,7 +2559,7 @@ Cet indicateur devrait être en légère baisse sur 2014 et 2015 du fait de la p
 <!-- tableau id=p085-t387 pages=85 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- |
 | 01 | France Médias Monde (libellé modifié) | 247 082 000 |  |
 | Total |  | 247 082 000 |  |
@@ -2575,7 +2575,7 @@ Cet indicateur devrait être en légère baisse sur 2014 et 2015 du fait de la p
 <!-- tableau id=p086-t255 pages=86 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 169 857 945 |  |
 | Total |  | 169 857 945 |  |
@@ -2586,7 +2586,7 @@ Cet indicateur devrait être en légère baisse sur 2014 et 2015 du fait de la p
 <!-- tableau id=p086-t387 pages=86 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 169 857 945 |  |
 | Total |  | 169 857 945 |  |
@@ -3318,7 +3318,7 @@ LES COMPTES PREVISIONNELS DE L’INA EN 2015 (sous réserve de l’approbation d
 1/ Les produits d’exploitation : Progression de 18.0 M€ entre le budget 2014 et la PLF 2015, cette augmentation s’explique par un retour de la dotation publique de l’établissement à un niveau proche de 2013, après une diminution exceptionnelle de 19,8 M€ en 2014. Les recettes d’exploitation s’élèveraient à 40 M€, soit une estimation en très léger retrait par rapport au Budget 2014.
 
 <!-- tableau id=p107-t502 pages=107 -->
-| Évolution de la ressource publique (En M€) | Évolution de la ressource publique (En M€) | Évolution de la ressource publique (En M€) › Ré li é2013 › a s | Évolution de la ressource publique (En M€) › B d t2014 › u ge | Évolution de la ressource publique (En M€) › PLF 2015 iti › (propos on ) | Évolution de la ressource publique (En M€) › PLF 2015 / Budget 2014 › M€ | Évolution de la ressource publique (En M€) › PLF 2015 / Budget 2014 › Évolution | Évolution de la ressource publique (En M€) › PLF 2015 / Réalisé 2013 › M€ | Évolution de la ressource publique (En M€) › PLF 2015 / Réalisé 2013 › Évolution |
+| Évolution de la ressource publique (En M€) | Évolution de la ressource publique (En M€) | Évolution de la ressource publique (En M€) › Ré li é2013 a s | Évolution de la ressource publique (En M€) › B d t2014 u ge | Évolution de la ressource publique (En M€) › PLF 2015 iti (propos on ) | Évolution de la ressource publique (En M€) › PLF 2015 / Budget 2014 › M€ | Évolution de la ressource publique (En M€) › PLF 2015 / Budget 2014 › Évolution | Évolution de la ressource publique (En M€) › PLF 2015 / Réalisé 2013 › M€ | Évolution de la ressource publique (En M€) › PLF 2015 / Réalisé 2013 › Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | C A P Fonctionnement | 85,3 | 69,5 | 88,0 | 18,5 | 26,64% | 2,7 | 3,16% |
 |  | C A P Investissement | 4,6 | 0,0 | 1,0 | 1,0 | n/a | -3,6 | -78,22% |

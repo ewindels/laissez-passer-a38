@@ -2093,7 +2093,7 @@ Tableau n° 13 : Synthèse financière des recommandations (chapitre II)
 <!-- pied-page: https://www.ccomptes.fr/fr/institutions-associees/conseil-des-prelevements-obligatoires-cpo Conforter l'égalité des citoyens devant l'imposition des revenus - octobre 2024 Conseil des prélèvements obligatoires -->
 
 <!-- tableau id=p112-t176 pages=112 -->
-| Capital | Introduction d’un taux de CSG supplémentaire à 9,2% pour les retraites élevées › Suppression pour l’avenir de l’amortissement du bien loué pour les locations meublées › Âge limite de liquidation des PER › Durcissement des conditions de l’apport-cession | De +0,1 à +0,5 en fonction du seuil › ɛ à court terme, jusqu’à +0,7 à long terme › Non chiffrable |
+| Capital | Introduction d’un taux de CSG supplémentaire à 9,2% pour les retraites élevées › Suppression pour l’avenir de l’amortissement du bien loué pour les locations meublées › Âge limite de liquidation des PER › Durcissement des conditions de l’apport-cession | De +0,1 à +0,5 en fonction du seuil ɛ à court terme, jusqu’à +0,7 à long terme › Non chiffrable |
 | --- | --- | --- |
 | Toutes catégories | Élargissement du RFR | 0 |
 <!-- /tableau -->

@@ -589,7 +589,7 @@ La lutte contre la criminalité organisée doit conduire la PJJ à réexaminer s
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p020-t170 pages=20 -->
-| Programme | LFI 2025 › ETPT | LFI 2025 › dont ETPT opérateurs rémunérés par le › programme | LFI 2025 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › Total | PLF 2026 › ETPT | PLF 2026 › dont ETPT opérateurs rémunérés par le › programme | PLF 2026 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › Total |
+| Programme | LFI 2025 › ETPT | LFI 2025 › dont ETPT opérateurs rémunérés par le programme | LFI 2025 › ETPT rémunérés par les opérateurs › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › Total | PLF 2026 › ETPT | PLF 2026 › dont ETPT opérateurs rémunérés par le programme | PLF 2026 › ETPT rémunérés par les opérateurs › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 166 – Justice judiciaire | 38 408 | 1 298 | 283 |  | 283 | 39 482 | 1 317 | 283 |  | 283 |
 | 107 – Administration pénitentiaire | 45 342 |  | 275 |  | 275 | 46 295 |  | 275 |  | 275 |
@@ -1770,7 +1770,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p047-t222 pages=47 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 3 055 505 768 |  | 3 055 505 768 |  |
 | + | PLF 2026 | 3 225 994 681 |  | 3 225 994 681 |  |
@@ -1802,7 +1802,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- tableau id=p048-t143 pages=48 lignes="LFI 2025|PLF 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 – Dépenses de personnel | LFI 2025 | 3 055 505 768 | 0 | 3 055 505 768 | 0 |
 | + | PLF 2026 | 3 225 994 681 | 0 | 3 225 994 681 | 0 |
@@ -1939,7 +1939,7 @@ Ce transfert vers le P176 traduit un transfert en base issu d’un accord entre 
 <!-- tableau id=p051-t340 pages=51 unite="(en ETPT)" -->
 EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
-| Catégorie d'emplois | Plafond › autorisé › pour 2025 › (1) | Effet des › mesures de › périmètre › pour 2026 › (2) | Effet des › mesures de › transfert › pour 2026 › (3) | Effet des › corrections › techniques › pour 2026 › (4) | Impact des › schémas › d’emplois › pour 2026 › (5) = 6-1-2-3-4 | dont extension › en année pleine des › schémas d'emplois › 2025 sur 2026 | dont impact › des schémas › d'emplois › 2026 sur 2026 | Plafond › demandé › pour 2026 › (6) |
+| Catégorie d'emplois | Plafond autorisé pour 2025 (1) | Effet des › mesures de › périmètre pour 2026 (2) | Effet des › mesures de › transfert pour 2026 (3) | Effet des › corrections techniques pour 2026 (4) | Impact des schémas d’emplois pour 2026 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois › 2025 sur 2026 | dont impact des schémas d'emplois › 2026 sur 2026 | Plafond demandé pour 2026 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1036 - Magistrats de l'ordre judiciaire | 10 594,20 | 0,00 | 0,00 | 0,00 | \+276,47 | -56,20 | \+332,67 | 10 870,67 |
 | 1037 - Personnels d'encadrement | 5 229,42 | 0,00 | 0,00 | \+3 200,00 | \+186,38 | \+187,58 | -1,20 | 8 615,80 |
@@ -2730,7 +2730,7 @@ Depuis 2007, les personnels du service de l’accès au droit et à la justice (
 <!-- tableau id=p070-t188 pages=70 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ENM - École nationale de la magistrature (P166) | 48 827 732 | 48 827 732 | 48 913 866 | 48 913 866 |
 | › Subvention pour charges de service public | 48 827 732 | 48 827 732 | 48 913 866 | 48 913 866 |
@@ -2745,7 +2745,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p070-t395 pages=70 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENM - École nationale de la magistrature |  | 1 298 | 283 |  |  |  |  | 1 317 | 283 |  |  |
 | Total ETPT |  | 1 298 | 283 |  |  |  |  | 1 317 | 283 |  |  |
@@ -2814,7 +2814,7 @@ Néant.
 <!-- tableau id=p072-t325 pages=72 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P166 Justice judiciaire | 48 828 | 48 828 | 48 914 | 48 914 |
 | Subvention pour charges de service public | 48 828 | 48 828 | 48 914 | 48 914 |
@@ -3631,7 +3631,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p096-t222 pages=96 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 3 342 663 294 |  | 3 342 663 294 |  |
 | + | PLF 2026 | 3 577 268 990 |  | 3 577 268 990 |  |
@@ -3660,7 +3660,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- tableau id=p096-t588 pages=96-97 -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie › LFI 2025 › PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie › LFI 2025 › PLF 2026 | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | 2 – Dépenses de personnel | 3 342 663 294 | 0 | 3 342 663 294 | 0 |
 | + | 3 577 268 990 | 0 | 3 577 268 990 | 0 |
@@ -3767,7 +3767,7 @@ Les transferts suivants sont inscrits au projet de loi de finances pour 2026 :
 <!-- tableau id=p099-t475 pages=99 unite="(en ETPT)" -->
 EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
-| Catégorie d'emplois | Plafond › autorisé › pour 2025 › (1) | Effet des › mesures de › périmètre › pour 2026 › (2) | Effet des › mesures de › transfert › pour 2026 › (3) | Effet des › corrections › techniques › pour 2026 › (4) | Impact des › schémas › d’emplois › pour 2026 › (5) = 6-1-2-3-4 | dont extension › en année pleine des › schémas d'emplois › 2025 sur 2026 | dont impact › des schémas › d'emplois › 2026 sur 2026 | Plafond › demandé › pour 2026 › (6) |
+| Catégorie d'emplois | Plafond autorisé pour 2025 (1) | Effet des › mesures de › périmètre pour 2026 (2) | Effet des › mesures de › transfert pour 2026 (3) | Effet des › corrections techniques pour 2026 (4) | Impact des schémas d’emplois pour 2026 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois › 2025 sur 2026 | dont impact des schémas d'emplois › 2026 sur 2026 | Plafond demandé pour 2026 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1036 - Magistrats de l'ordre judiciaire | 15,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 15,00 |
 | 1037 - Personnels d'encadrement | 5 197,10 | 0,00 | 0,00 | 0,00 | \+29,30 | \+22,30 | \+7,00 | 5 226,40 |
@@ -3881,7 +3881,7 @@ Le nombre prévisionnel d’apprentis est fixé à 202 pour l’année scolaire 
 <!-- tableau id=p102-t165 pages=102 -->
 Le ratio gérants/gérés s’établit à 1,99 %, soit un niveau inférieur au PLF 2025 (2,09 %) en raison du maintien des effectifs gérants et de l’augmentation des effectifs gérés.
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) › (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | (ETP) |  | 45 630 |
 | Effectifs gérants | 909 | 1,99 % |
@@ -4865,7 +4865,7 @@ L’établissement, opérateur de l’État, reçoit une subvention pour charges
 <!-- tableau id=p129-t188 pages=129 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | ENAP - École nationale de l'administration pénitentiaire (P107) | 36 198 783 | 36 198 783 | 36 198 783 | 36 198 783 |
 | › Subvention pour charges de service public | 36 198 783 | 36 198 783 | 36 198 783 | 36 198 783 |
@@ -4880,7 +4880,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p129-t395 pages=129 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ENAP - École nationale de l'administration pénitentiaire |  |  | 275 |  |  |  |  |  | 275 |  |  |
 | Total ETPT |  |  | 275 |  |  |  |  |  | 275 |  |  |
@@ -4953,7 +4953,7 @@ Participation de l’opérateur au plan de relance Sans objet.
 <!-- tableau id=p131-t142 pages=131 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P107 Administration pénitentiaire | 36 199 | 36 199 | 36 199 | 36 199 |
 | Subvention pour charges de service public | 36 199 | 36 199 | 36 199 | 36 199 |
@@ -5339,7 +5339,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p144-t222 pages=144 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 686 195 265 |  | 686 195 265 |  |
 | + | PLF 2026 | 709 749 261 |  | 709 749 261 |  |
@@ -5867,7 +5867,7 @@ L’action sociale de la mission « Justice » est entièrement financée par le
 <!-- tableau id=p156-t183 pages=156 -->
 INDICATEURS IMMOBILIERS
 
-| Nature | Repèr › e | Libellé | Unité | Services › déconcentrés › Exécution 2023 | Services › déconcentrés › Exécution 2023 | Services › déconcentrés › Exécution 2024 | Services › déconcentrés › Exécution 2024 | Services déconcentrés › Prévision 2026 | Services déconcentrés › Prévision 2026 |
+| Nature | Repèr e | Libellé | Unité | Services déconcentrés › Exécution 2023 | Services déconcentrés › Exécution 2023 | Services déconcentrés › Exécution 2024 | Services déconcentrés › Exécution 2024 | Services déconcentrés › Prévision 2026 | Services déconcentrés › Prévision 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Surface | 1 | SUB du parc | m² | 306 334 |  | 307 798 |  | 313 735 |  |
 | + | 2 | SUN du parc | m² | 171 547 |  | 172 367 |  | 175 692 |  |
@@ -6706,7 +6706,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p182-t222 pages=182 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 13 065 021 | 25 000 | 13 065 021 | 25 000 |
 | + | PLF 2026 | 13 849 761 | 15 326 | 13 849 761 | 15 326 |
@@ -6727,7 +6727,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- tableau id=p182-t517 pages=182 lignes="LFI 2025|PLF 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 – Dépenses de fonctionnement | LFI 2025 | 13 065 021 | 25 000 | 13 065 021 | 25 000 |
 | + | PLF 2026 | 13 849 761 | 15 326 | 13 849 761 | 15 326 |
@@ -7596,7 +7596,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p209-t222 pages=209 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 247 504 314 |  | 247 504 314 |  |
 | + | PLF 2026 | 260 250 459 |  | 260 250 459 |  |
@@ -7628,7 +7628,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 <!-- tableau id=p210-t143 pages=210 lignes="LFI 2025|PLF 2026" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2025 ET 2026
 
-| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre / Catégorie |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 – Dépenses de personnel | LFI 2025 | 247 504 314 | 0 | 247 504 314 | 0 |
 | + | PLF 2026 | 260 250 459 | 0 | 260 250 459 | 0 |
@@ -8288,7 +8288,7 @@ Le projet ECRIS-TCN (european criminal records information system-third country 
 <!-- tableau id=p224-t669 pages=224 -->
 Coût détaillé par nature (en millions d'euros)
 
-|  | 2023 › et années › précédentes › AE | 2023 › et années › précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+|  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 13,12 | 9,87 | 4,92 | 5,91 | 6,19 | 5,70 | 4,64 | 5,40 | 2,78 | 4,77 | 31,65 | 31,65 |
 | Titre 2 | 2,23 | 2,23 | 1,10 | 1,10 | 1,10 | 1,10 | 1,10 | 1,10 | 0,40 | 0,40 | 5,93 | 5,93 |
@@ -8390,7 +8390,7 @@ ECRIS-TCN a également comme objectif principal de rendre plus efficace le syst�
 <!-- tableau id=p226-t636 pages=226 -->
 Coût détaillé par nature (en millions d'euros)
 
-|  | 2023 › et années › précédentes › AE | 2023 › et années › précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+|  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 2,99 | 1,87 | 3,11 | 1,82 | 3,36 | 4,00 | 1,80 | 3,30 | 1,77 | 2,04 | 13,03 | 13,03 |
 | Titre 2 | 0,90 | 0,90 | 0,47 | 0,47 | 0,47 | 0,47 | 0,15 | 0,15 | 0,15 | 0,15 | 2,14 | 2,14 |
@@ -8456,7 +8456,7 @@ Il a été lancé afin d’améliorer la gestion en détention de plus de 84 000
 <!-- tableau id=p228-t207 pages=228 -->
 Coût détaillé par nature (en millions d'euros)
 
-|  | 2023 › et années › précédentes › AE | 2023 › et années › précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+|  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 41,97 | 31,31 | 12,94 | 19,38 | 15,54 | 15,52 | 13,23 | 13,25 | 22,95 | 27,17 | 106,63 | 106,63 |
 | Titre 2 | 2,12 | 2,12 | 0,34 | 0,34 | 0,34 | 0,34 | 0,34 | 0,34 | 0,34 | 0,34 | 3,48 | 3,48 |
@@ -8538,7 +8538,7 @@ En 2026, il est prévu :
 <!-- tableau id=p230-t143 pages=230 -->
 Coût détaillé par nature (en millions d'euros)
 
-|  | 2023 › et années › précédentes › AE | 2023 › et années › précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+|  | 2023 et années précédentes › AE | 2023 et années précédentes › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Prévision › AE | 2025 › Prévision › CP | 2026 › Prévision › AE | 2026 › Prévision › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 0,00 | 0,00 | 9,55 | 3,56 | 10,44 | 12,99 | 16,37 | 13,26 | 44,00 | 50,55 | 80,36 | 80,36 |
 | Titre 2 | 0,00 | 0,00 | 2,26 | 2,26 | 2,56 | 2,56 | 2,59 | 2,59 | 7,20 | 7,20 | 14,61 | 14,61 |
@@ -8874,7 +8874,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2025
 <!-- tableau id=p238-t296 pages=238 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements › non couverts par › des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 › sur AE antérieures à 2026 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2025 | CP 2026 › CP demandés sur AE antérieures à 2026 › CP PLF › CP FdC et AdP |  | CP 2027 › Estimation des CP 2027 sur AE antérieures à 2026 | CP 2028 › Estimation des CP 2028 sur AE antérieures à 2026 | CP au-delà de 2028 › Estimation des CP au-delà de 2028 sur AE antérieures à 2026 |
 | --- | --- | --- | --- | --- | --- |
 | 361 630 405 | 243 782 344 |  | 27 848 330 | 5 122 057 | 84 877 674 |
 |  | 0 |  |  |  |  |
@@ -9468,7 +9468,7 @@ Par ailleurs le renforcement de la démarche en matière de qualité de vie et c
 <!-- tableau id=p254-t188 pages=254 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués (P310) | 12 193 183 | 12 193 183 | 13 043 183 | 13 043 183 |
 | › Subvention pour charges de service public | 11 768 183 | 11 768 183 | 12 618 183 | 12 618 183 |
@@ -9493,7 +9493,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p254-t527 pages=254 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes › (1) | LFI 2025 › ETPT rémunérés par ce programme › (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes › (1) | PLF 2026 › ETPT rémunérés par ce programme › (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2025 › ETPT rémunérés par d’autres programmes (1) | LFI 2025 › ETPT rémunérés par ce programme (1) | LFI 2025 › sous plafond | LFI 2025 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2025 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2025 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2026 › ETPT rémunérés par d’autres programmes (1) | PLF 2026 › ETPT rémunérés par ce programme (1) | PLF 2026 › sous plafond | PLF 2026 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2026 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués |  |  | 69 |  |  |  |  |  | 69 |  |  |  |
 | APIJ - Agence publique pour l'immobilier de la Justice |  |  | 164 | 5 |  | 5 |  |  | 164 | 5 |  | 5 |
@@ -9648,7 +9648,7 @@ Participation de l’opérateur au plan de relance Sans objet.
 <!-- tableau id=p259-t573 pages=259 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P310 Conduite et pilotage de la politique de la justice | 12 193 | 12 193 | 13 043 | 13 043 |
 | Subvention pour charges de service public | 11 768 | 11 768 | 12 618 | 12 618 |
@@ -9772,7 +9772,7 @@ En plus des opérations dont elle a la charge au titre des programmes 107, 166 e
 <!-- tableau id=p262-t398 pages=262 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P310 Conduite et pilotage de la politique de la justice | 17 970 | 17 970 | 18 120 | 18 120 |
 | Subvention pour charges de service public | 17 500 | 17 500 | 17 650 | 17 650 |
@@ -9844,7 +9844,7 @@ Sans objet.
 <!-- tableau id=p264-t468 pages=264 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations › d’engagement | LFI 2025 › Crédits › de paiement | PLF 2026 › Autorisations › d’engagement | PLF 2026 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2025 › Autorisations d’engagement | LFI 2025 › Crédits de paiement | PLF 2026 › Autorisations d’engagement | PLF 2026 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P310 Conduite et pilotage de la politique de la justice | 1 276 | 1 276 | 1 276 | 1 276 |
 | Subvention pour charges de service public | 781 | 781 | 781 | 781 |
@@ -10068,7 +10068,7 @@ Le Conseil devra proposer a minima la nomination de cinq postes de présidents d
 <!-- tableau id=p274-t251 pages=274 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 01 – Conseil supérieur de la magistrature | 3 632 164 | 1 562 523 | 5 194 687 | 0 |
@@ -10082,7 +10082,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p274-t374 pages=274 -->
 CRÉDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | PLF 2026 |  |  |  |  |
 | 01 – Conseil supérieur de la magistrature | 3 632 164 | 2 645 316 | 6 277 480 | 0 |
@@ -10099,7 +10099,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p275-t222 pages=275 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2025 | 3 632 164 |  | 3 632 164 |  |
 | + | PLF 2026 | 3 978 491 |  | 3 978 491 |  |
@@ -10187,7 +10187,7 @@ Le renseignement des « extensions en année pleines du schéma d’emploi 2025 
 <!-- tableau id=p277-t182 pages=277 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2026 | dont extension › en année pleine › du schéma › d'emplois › 2025 sur 2026 | dont impact › du schéma › d'emplois › 2026 sur 2026 |
+| Service | LFI 2025 | PLF 2026 | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2026 | dont extension en année pleine du schéma d'emplois › 2025 sur 2026 | dont impact du schéma d'emplois › 2026 sur 2026 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres | 27,00 | 28,00 | 0,00 | 0,00 | -1,51 | \+2,51 | \+2,51 | 0,00 |
 | Total | 27,00 | 28,00 | 0,00 | 0,00 | -1,51 | \+2,51 | \+2,51 | 0,00 |

@@ -1649,7 +1649,7 @@ Ce projet étant financé par la LOPPSI 2, il est décrit à la rubrique : LOPPS
 <!-- tableau id=p057-t173 pages=57 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 8 709 969 611 |  |  | 8 620 272 895 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -2060,7 +2060,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p068-t619 pages=68 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs › sous | Prévision 2010 › ETP rémunérés › par les opérateurs › hors | Prévision 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -2364,7 +2364,7 @@ OPERATIONNELS
 <!-- tableau id=p075-t171 pages=75 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Ordre public et protection de la souveraineté | 1 110 716 874 | \+195 983 851 | \+45 338 639 | \+1 352 039 364 | \+1 289 375 090 |
 | Sécurité et paix publiques | 2 823 376 333 | \+543 151 333 | \+80 178 558 | \+3 446 706 224 | \+3 414 589 455 |
@@ -3360,7 +3360,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- /tableau -->
 
 <!-- tableau id=p107-t557 pages=107 -->
-| Catégorie d’emploi | Coûts d’entrée (1) | Coûts de sortie › (1) |
+| Catégorie d’emploi | Coûts d’entrée (1) | Coûts de sortie (1) |
 | --- | --- | --- |
 | Personnels administratifs | 27 740 | 37 087 |
 | Personnels techniques | 38 550 | 67 631 |
@@ -3492,7 +3492,7 @@ Coût total de l’opération sur la durée du contrat : 78,27 M€ courants. La
 <!-- entete-page: 112 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLF 2010 -->
 
 <!-- tableau id=p112-t123 pages=112 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2008 › (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 30 |  |  |  |  | -3 | 27 |
 | + |  | 1 | 1 | 1 | 1 | 23 | 27 |
@@ -3509,7 +3509,7 @@ S’agissant de l’investissement, il est prévu un retrait d’engagement de 3
 <!-- tableau id=p112-t344 pages=112 unite="(en millions d’euros)" -->
 Coût total de l’opération sur la durée du contrat : 90,14 M€ courants. La signature des documents contractuels est en date du 18 février 2008.
 
-| Autorisations d’engagement › Crédits de paiement | 2008 › (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 36 |  |  |  |  | -4 | 32 |
 | + |  | 1 | 1 | 1 | 1 | 28 | 32 |
@@ -3526,7 +3526,7 @@ S’agissant de l’investissement, il est prévu un retrait d’engagement de 4
 <!-- tableau id=p112-t578 pages=112 unite="(en millions d’euros)" -->
 Coût total de l’opération sur la durée du contrat : 172,19 M€ courants. La signature des documents contractuels est en date du 18 juillet 2008.
 
-| Autorisations d’engagement › Crédits de paiement | 2008 › (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 68 |  |  |  |  | -7 | 61 |
 | + |  |  |  | 3 | 1 | 57 | 61 |
@@ -3546,7 +3546,7 @@ Coût total de l’opération sur la durée du contrat : 474,01 M€ courants. L
 <!-- entete-page: PLF 2010 JUSTIFICATION AU PREMIER EURO Programme n° 152 Gendarmerie nationale 113 -->
 
 <!-- tableau id=p113-t123 pages=113 unite="(en millions d’euros)" -->
-| Autorisations d’engagement › Crédits de paiement | 2008 › (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
+| Autorisations d’engagement › Crédits de paiement | 2008 (réalisé) | 2009 | 2010 | 2011 | 2012 | 2013et après | Total achevé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Investissement | 156 |  |  | 2 |  |  | 158 |
 | + |  |  |  | 4 | 2 | 152 | 158 |
@@ -3938,7 +3938,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES DE L’INTÉRIEUR
 <!-- tableau id=p127-t171 pages=127 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Ordre et sécurité publics | 3 007 273 694 | \+1 245 236 101 | \+69 386 149 | \+4 321 895 944 | \+4 251 024 176 |
 | Sécurité routière | 791 155 832 | \+325 331 954 | \+18 127 913 | \+1 134 615 699 | \+1 136 459 228 |

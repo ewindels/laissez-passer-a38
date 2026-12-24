@@ -2639,7 +2639,7 @@ La ressource mobilisable est constituée des dotations consommables (DC) et int�
 <!-- tableau id=p143-t192 pages=143 -->
 Tableau n° 32 : suivi financier des PIA 1&2 (MIRES, en M€)
 
-|  |  |  | Ressource › DC + › iDNC* | Conventionné | Conventionné |  | Total › Décaissements › hors DNC |  | % › Décaissements › / Ressource |
+|  |  |  | Ressource › DC + iDNC* | Conventionné | Conventionné |  | Total › Décaissements hors DNC |  | % › Décaissements › / Ressource |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | S/Total Pôles d'excellence |  |  | 7 484,1 |  | 18 051,7 |  | 5 449,2 |  | 73 % |
 |  | S/Total Projets thématiques |  | 1 887,1 |  | 3 585,5 |  | 1 734,9 |  | 92 % |
@@ -3353,7 +3353,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 181
 <!-- tableau id=p183-t175 pages=183 -->
 MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 183
 
-| Dénomination des actions › Contribution du MESRI à des appels à projets de régions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) › - 2 M€ État | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] › Grand Est : 22 % [15/67] | Attributaire | Description (source : MESRI) › données) dans les essais cliniques a été lancé (100 k€) avec un portage par le CHU de Rennes. |
+| Dénomination des actions › Contribution du MESRI à des appels à projets de régions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) › - 2 M€ État | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] › Grand Est : 22 % [15/67] | Attributaire | Description (source : MESRI) données) dans les essais cliniques a été lancé (100 k€) avec un portage par le CHU de Rennes. |
 | --- | --- | --- | --- | --- | --- | --- |
 | particulièrement touchées par l'épidémie | 2 | - 1 M€ Grand Est - 1 M€ Haut de France | Appel à projets compétitif | Haut de Franc e : 45 % [15/33] | dont ANR | Cofinancement des appels à projets Résilience des régions Grand Est et Haut de France. Sélection des projets par l'ANR. |
 <!-- /tableau -->
@@ -3417,7 +3417,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 187
 <!-- tableau id=p189-t175 pages=189 -->
 MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 189
 
-| Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) › continuité des services publics dans le cadre de l'état d'urgence sanitaire déclaré pour faire face à l'épidémie de covid-19. |
+| Dénomination des actions | Montant décaissé sur l’action 1 du programme 172 (en M€) | Plan de financement (en M€ de CP décaissés pour le programme 172 ; autres montants en M€) | Modalités d’identification et/ou de sélection des projets | Taux de sélection [(Nombre de dossiers lauréats) / (Nombre de dossiers recevables)] | Attributaire | Description (source : MESRI) continuité des services publics dans le cadre de l'état d'urgence sanitaire déclaré pour faire face à l'épidémie de covid-19. |
 | --- | --- | --- | --- | --- | --- | --- |
 | Total | 52,1 |  |  |  |  |  |
 <!-- /tableau -->
@@ -3576,7 +3576,7 @@ La ressource mobilisable est constituée des dotations consommables (DC) et int�
 <!-- tableau id=p198-t192 pages=198 -->
 Tableau n° 40 : suivi financier des PIA 1&2 (MIRES, en M€)
 
-|  |  |  | Ressource › DC + › iDNC* | Conventionné | Conventionné | Total Décaissements hors DNC | Total Décaissements hors DNC | % Décaissements / Ressource | % Décaissements / Ressource |
+|  |  |  | Ressource › DC + iDNC* | Conventionné | Conventionné | Total Décaissements hors DNC | Total Décaissements hors DNC | % Décaissements / Ressource | % Décaissements / Ressource |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | S/Total Pôles d'excellence |  |  | 7 484,1 |  | 18 051,7 |  | 5 449,2 |  | 73 % |
 |  | S/Total Projets thématiques |  | 1 887,1 |  | 3 585,5 |  | 1 734,9 |  | 92 % |

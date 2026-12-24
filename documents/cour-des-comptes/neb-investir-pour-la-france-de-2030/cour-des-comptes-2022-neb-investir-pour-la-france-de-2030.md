@@ -1840,7 +1840,7 @@ Concernant le programme 424, les deux anciens indicateurs sont abandonnés au pr
 <!-- tableau id=p078-t138 pages=78 -->
 Tableau n° 23 : indicateurs de performance du programme 424
 
-| Adapter le capital humain aux filières d'avenir | Objectifs › Adapter le capital humain aux filières d'avenir | Mobiliser la recherche sur les innovations | Indicateur › Mobiliser la recherche sur les innovations |  | Sous-indicateur › Part des publications issues des laboratoires › participant aux PEPR des stratégies validées › dans le total des publications des domaines › concernés les plus citées (top 10 %) au niveau | Aucune | Cible 2023 › Aucune |
+| Adapter le capital humain aux filières d'avenir | Objectifs › Adapter le capital humain aux filières d'avenir | Mobiliser la recherche sur les innovations | Indicateur › Mobiliser la recherche sur les innovations |  | Sous-indicateur › Part des publications issues des laboratoires participant aux PEPR des stratégies validées dans le total des publications des domaines concernés les plus citées (top 10 %) au niveau | Aucune | Cible 2023 › Aucune |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | international |  |  |
 |  |  |  | Préparer les |  | Part des apprenants formés aux métiers d'avenir | 21,3 |  |
@@ -2230,7 +2230,7 @@ Sources : Cour des comptes à partir du « jaune » budgétaire 2022 et SGPI
 <!-- tableau id=p092-t120 pages=92 -->
 Tableau n° 27 : suivi des enveloppes de France 2030 (en M€)
 
-| Actions | Actions | Actions | Actions | Opérateur | Opérateur | PIA 4 › (LFI 2021) | France 2030 › (LFI 2022) | Au 31/12/2022 | Au 31/12/2022 | Au 31/12/2022 | Au 31/12/2022 | Évolution | Évolution |
+| Actions | Actions | Actions | Actions | Opérateur | Opérateur | PIA 4 (LFI 2021) | France 2030 (LFI 2022) | Au 31/12/2022 | Au 31/12/2022 | Au 31/12/2022 | Au 31/12/2022 | Évolution | Évolution |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 424 - Financement des investissements stratégiques |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 1 |  | Programmes et équipements prioritaires de recherche |  | ANR | 3 000 | 0 |  | 3 000 |  | 3 000 |  | 0% |
@@ -2458,7 +2458,7 @@ ANNEXES
 <!-- tableau id=p097-t128 pages=97 -->
 Annexe n° 12. maquette de performance de la mission Investir pour la France de 2030
 
-| Programmes | N° | Objectifs | Évolution › 2022 | Intitulé | Périmètres › PIA3/4 | Sous-indicateurs | Unité | Source des › données › SGPI › Ministère |
+| Programmes | N° | Objectifs | Évolution › 2022 | Intitulé | Périmètres › PIA3/4 | Sous-indicateurs | Unité | Source des données › SGPI › Ministère |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | Augmenter l'effort national |  | Contribution de France 2030 à |  |  |  |  |
 |  | 1.1 |  | Modification |  | France | Contribution à l'effort de R&D national | % | enseignement |
@@ -2584,7 +2584,7 @@ Annexe n° 12. maquette de performance de la mission Investir pour la France de 
 <!-- entete-page: 98 COUR DES COMPTES -->
 
 <!-- tableau id=p098-t096 pages=98 -->
-| Programmes | N° | Objectifs | Évolution › 2022 | Intitulé › Effet de levier des | Périmètres | Sous-indicateurs › Effet de levier des financements de | Unité | Source des › données |
+| Programmes | N° | Objectifs | Évolution › 2022 | Intitulé › Effet de levier des | Périmètres | Sous-indicateurs › Effet de levier des financements de | Unité | Source des données |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | financements de l'enseignement |  |  |  |  |
 |  |  | Transformer le paysage |  |  |  | l'enseignement supérieur et de la |  |  |

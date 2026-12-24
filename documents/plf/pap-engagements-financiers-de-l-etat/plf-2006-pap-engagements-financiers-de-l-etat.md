@@ -121,7 +121,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Charge de la dette et trésorerie de l’État |  | Ministre de l’économie, des finances | 39.173.600.000 |  | 39.173.600.000 |  |
 |  | (crédits évaluatifs) |  | et de l’industrie |  |  |  |  |
@@ -143,7 +143,7 @@ Récapitulation des crédits par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 | Charge de la dette et trésorerie de l’État |  |  |  |  |  |  |
 |  |  | 42.355.800.000 | 39.173.600.000 |  | 42.355.800.000 | 39.173.600.000 |  |
@@ -177,7 +177,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 | Charge de la dette et trésorerie de l’État |  |  |  |  |  |  |
 |  |  | 42.355.800.000 | 39.173.600.000 |  | 42.355.800.000 | 39.173.600.000 |  |
@@ -222,7 +222,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 › Charges de la dette › de l’Etat | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 › Charges de la dette de l’Etat | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 39.122.600.000 |  |
 | 02 | Dette non négociable | 30.000.000 |  |
@@ -235,7 +235,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t379 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 › Charges de la dette › de l’Etat | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 4 › Charges de la dette de l’Etat | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Dette négociable | 39.122.600.000 |  |
 | 02 | Dette non négociable | 30.000.000 |  |
@@ -1836,7 +1836,7 @@ Répartition des dépenses de fonctionnement de l’AFT (M€)
 <!-- tableau id=p045-t305 pages=45 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 39.173.600.000 | 39.173.600.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  | 0 |  | 0 |
@@ -1886,7 +1886,7 @@ CONDUITE ET PILOTAGE DES POLITIQUES ÉCONOMIQUE, FINANCIÈRE ET INDUSTRIELLE
 <!-- tableau id=p047-t130 pages=47 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dette négociable |  |  | 39.122.600.000 | 0 | \+2.773.029 |  | 39.125.373.029 |
 | Dette non négociable |  |  | 30.000.000 | 0 | 0 |  | 30.000.000 |
@@ -1981,7 +1981,7 @@ La part des coûts du programme « Conduite et pilotage des politiques économiq
 <!-- tableau id=p050-t244 pages=50 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 600.000 |  |
 | 02 | Soutien au domaine social, logement, |  |  |
@@ -2004,7 +2004,7 @@ Autorisations d’engagement
 <!-- tableau id=p050-t503 pages=50 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Agriculture et environnement | 600.000 |  |
 | 02 | Soutien au domaine social, logement, |  |  |
@@ -2400,7 +2400,7 @@ Pour concourir à une gestion équilibrée à moyen terme du risque pris par l�
 <!-- tableau id=p060-t472 pages=60 -->
 Indicateur n° 1 : Indice moyen pondéré du portefeuille des risques de l’assurance-crédit.
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | indice | 3,905 | 3,743 | 3,704 | ND | ND | 2 - 4,5 |
 | Indice | 2,75 | 2,754 | 2,75 | ND | ND | 2 - 4,5 |
@@ -2691,7 +2691,7 @@ Une dotation de 2,6 M€ est également prévue pour les appels en garantie émi
 <!-- tableau id=p066-t202 pages=66 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 278.900.000 |  | 278.900.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -2743,7 +2743,7 @@ Autres garanties
 <!-- tableau id=p068-t130 pages=68 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agriculture et environnement |  |  | 600.000 | 0 | 0 |  | 600.000 |
 | Soutien au domaine social, logement, santé |  |  | 300.000 | 0 | 0 |  | 300.000 |
@@ -2828,7 +2828,7 @@ La ventilation de ces coûts est effectuée selon la clé de répartition décri
 <!-- tableau id=p072-t244 pages=72 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1.191.060.000 |  |
 | 02 | Instruments de financement du |  |  |
@@ -2841,7 +2841,7 @@ Autorisations d’engagement
 <!-- tableau id=p072-t374 pages=72 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Épargne logement | 1.191.060.000 |  |
 | 02 | Instruments de financement du |  |  |
@@ -3524,7 +3524,7 @@ Synthèse des prévisions pour 2006
 <!-- tableau id=p088-t385 pages=88 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 1.200.000.000 |  | 1.200.000.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -3568,7 +3568,7 @@ La CDC assure, pour le compte de l'Etat,  jusqu'au 1er janvier 2006 (date de cr�
 <!-- tableau id=p092-t244 pages=92 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations |  |  |
 |  | de rentes viagères | 237.000.000 |  |
@@ -3580,7 +3580,7 @@ Autorisations d’engagement
 <!-- tableau id=p092-t361 pages=92 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Participation de l’État aux majorations |  |  |
 |  | de rentes viagères | 237.000.000 |  |
@@ -3757,7 +3757,7 @@ Compte tenu du caractère fermé du dispositif, les crédits nécessaires chaque
 <!-- tableau id=p098-t125 pages=98 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 237.000.000 |  | 237.000.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -3787,7 +3787,7 @@ Compte tenu du caractère fermé du dispositif, les crédits nécessaires chaque
 <!-- tableau id=p100-t244 pages=100 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Prestations et versements obligatoires |  |  |
 |  | relatifs au personnel en activité | 0 |  |
@@ -3799,7 +3799,7 @@ Autorisations d’engagement
 <!-- tableau id=p100-t361 pages=100 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Prestations et versements obligatoires |  |  |
 |  | relatifs au personnel en activité | 0 |  |
@@ -3933,7 +3933,7 @@ Compte tenu de la spécificité de la dépense que représente le montant de la 
 <!-- tableau id=p105-t401 pages=105 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 0 | 0 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  | 0 |  | 0 |

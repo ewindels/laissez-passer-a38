@@ -576,7 +576,7 @@ Enfin, l’action support 06 « Commandement, ressources humaines et logistique 
 <!-- tableau id=p020-t209 pages=20 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 176 - Police nationale | 9 702 566 | 0 | \+333 553 | 10 036 119 | \+3,4 | 10 051 983 | -0,2 |
 | › 176_01 - Ordre public et protection de la souveraineté | 1 288 490 | \+294 509 | \+69 823 | 1 652 821 | \+28,3 | 1 490 911 | \+10,9 |
@@ -4406,7 +4406,7 @@ Le programme 152 a obtenu le dégel de 73,0 M€ AE et 71,7 M€ CP : 38,0 M€ 
 <!-- tableau id=p112-t520 pages=112 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 |  |  | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR |  | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 | Réalisation | LFI + LFR › 2015 | LFI + LFR |  | Transferts › de | Transferts › gestion 2015 |  | Réalisation › 2015 | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  |  | 2 |  | 3 |  |  |  | 4 |  | 5 | 5 - (3 + 4) |  |
 | Hauts fonctionnaires |  |  |  |  |  | 3 |  |  |  |  |  |  | 3 | \+3 |  |

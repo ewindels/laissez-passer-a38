@@ -509,7 +509,7 @@ En 2024, le montant moyen d’une commande est de 23 222 € (contre 15 686 € 
 <!-- tableau id=p018-t162 pages=18-20 -->
 Part des dépenses dans le total des crédits alloués à la mission
 
-| Missions | AE consommées › 2023 | AE ouvertes › en LFI 2023 | Part › 2023 | AE consommées › 2024 | AE ouvertes › en LFI 2024 | Part › 2024 |
+| Missions | AE consommées › 2023 | AE ouvertes en LFI 2023 | Part › 2023 | AE consommées › 2024 | AE ouvertes en LFI 2024 | Part › 2024 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action extérieure de l’État | 168 443 € | 3 220 167 697 € | 0,005 % | 226 621 € | 3 508 835 292 € | 0,006 % |
 | › Administration générale et territoriale de l’État | 2 930 957 € | 4 859 598 566 € | 0,060 % | 3 757 405 € | 5 595 601 895 € | 0,067 % |

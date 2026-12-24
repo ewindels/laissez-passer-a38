@@ -708,7 +708,7 @@ en charge d’aléas et de révisions de prix. La mission Défense a également 
 <!-- tableau id=p031-t203 pages=31 -->
 Tableau n° 5 : crédits consommés par le ministère des armées dans le cadre des plans de relance et de résilience (M€)
 
-| Programme | Programme | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | Reste à › payer |
+| Programme | Programme | 2021 › AE | 2021 › CP | 2022 › AE | 2022 › CP | 2023 › AE | 2023 › CP | Reste à payer |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 362 – Écologie | 196,6 | 54,3 | -0,2 | 62,6 | -0,1 | 44,2 | 35,2 |
 |  | 363 – Compétitivité | 158,2 | 150,5 | 157,4 | 154,8 | - | 7,1 | 3,2 |

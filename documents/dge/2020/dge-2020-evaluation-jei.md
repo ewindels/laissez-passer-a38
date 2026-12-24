@@ -303,7 +303,7 @@ La plupart des JEI ont recours fr´equemment au Cir et/ou aux aides Bpifrance au
 <!-- tableau id=p010-t602 pages=10 -->
 Tableau 4 – Recours aux aides RDI et exon´erations de cotisations sociales au titre du dispositif JEI
 
-|  | Recours › ( %) | Montant de l’exon´eration (en ke) › Moyenne | Montant de l’exon´eration (en ke) › M´ediane | Montant de l’exon´eration (en ke) › P25 P75 |
+|  | Recours ( %) | Montant de l’exon´eration (en ke) › Moyenne | Montant de l’exon´eration (en ke) › M´ediane | Montant de l’exon´eration (en ke) › P25 P75 |
 | --- | --- | --- | --- | --- |
 | JEI | 9,6 | 12,5 | 6,3 | 2,9 13,7 |
 | JEI+Cir | 25,8 | 30,8 | 18,2 | 9,0 36,8 |
@@ -469,7 +469,7 @@ Finalement, pour la tr`es grande majorit´e des caract´eristiques `a la cr´eat
 <!-- tableau id=p016-t225 pages=16 -->
 Tableau 9 – Client`ele et innovation r´ealis´ee au cours de la premi`ere ann´ee d’activit´e (en %)
 
-| Innovation |  | JEI › d´ej`a r´ealis´ee1 | Non JEI B´en´eficiaires RDI | Secteurs |
+| Innovation |  | JEI d´ej`a r´ealis´ee1 | Non JEI B´en´eficiaires RDI | Secteurs |
 | --- | --- | --- | --- | --- |
 | Produits ou services nouveaux |  | 40 | 34 | 23 |
 | M´ethodes ou proc´ed´es de production |  | 13 | 8 | 4 |
@@ -579,7 +579,7 @@ Source : MESRI, Bpifrance, DADS, calcul des auteurs Champ : Entreprises cr´e´e
 <!-- tableau id=p019-t521 pages=19 -->
 Tableau 12 – Description des entreprises retenues
 
-|  | Non b´en´eficiaires | JEI | Diff´erence de › moyennes standardis´ee |
+|  | Non b´en´eficiaires | JEI | Diff´erence de moyennes standardis´ee |
 | --- | --- | --- | --- |
 | Nombre | 4 834 | 1 118 |  |
 | Emploi salari´e ETP | 0.53 (0.74) | 0.60 (0.73) | 0.096 |
@@ -1201,7 +1201,7 @@ En ce qui concerne les entreprises qui commencent `a recourir aux exon´erations
 Tableau 16 – Analyse de sensibilit´e (avec Γ = 2) de l’eﬀet du dispositif JEI sur l’´evolution du salaire horaire moyen, de la masse salariale totale brute, du nombre d’heures salari´ees et de l’emploi ´equivalent temps plein
 
 <!-- tableau id=p037-t127 pages=37 -->
-| Aˆge › Entr´ee `a 2 | ans (323 paires) | Emploi salari´e ETP › ans (323 paires) | Salaire horaire moyen | Masse salariale | Heures salari´ees |
+| Aˆge › Entr´ee `a 2 | ans (323 paires) | Emploi salari´e ETP ans (323 paires) | Salaire horaire moyen | Masse salariale | Heures salari´ees |
 | --- | --- | --- | --- | --- | --- |
 | 2 |  | [0.38; 1.62] [0.145;1.875] | [0; 0.3] [−0.057;0.382] | [0.44; 2.81] [0.097;3.668] | [0.29; 2.22] [0.006;2.81] |
 | › 3 |  | [0.68; 2.78] [0.31;3.27] | [−0.02; 0.39] [−0.087;0.505] | [1.03; 5.53] [0.482;7.003] | [0.75; 3.98] [0.316;4.942 |

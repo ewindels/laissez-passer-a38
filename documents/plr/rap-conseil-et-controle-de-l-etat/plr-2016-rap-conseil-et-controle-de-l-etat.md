@@ -541,7 +541,7 @@ Par rapport à l’exécution 2015, la baisse des dépenses complètes exécuté
 <!-- tableau id=p019-t459 pages=19-20 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 126 - Conseil économique, social et environnemental | 40 507 |  |  | 40 507 | 0 | 39 789 | \+1,8 |
 | › 126_01 - Représentation des activités économiques et sociales | 0 |  |  | 0 | 0 | 26 181 | -100 |
@@ -1348,7 +1348,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p041-t590 pages=41 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › 2072 |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › 2072 |
 | --- | --- | --- |
 | Effectifs gérants | 62 | 2,99 |
 | administrant et gérant | 27 | 1,30 % |

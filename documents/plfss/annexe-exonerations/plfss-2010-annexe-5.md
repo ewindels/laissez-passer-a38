@@ -809,7 +809,7 @@ Compte tenu de ces éléments de méthodologie, la perte potentielle de recette 
 <!-- tableau id=p023-t224 pages=23 -->
 En milliards d’euros
 
-|  | Pertes de recettes potentielles (réalisé 2008) | Pertes de recettes potentielles (objectif 2009) | Perte d’assiette en 2010 | CSG/CRDS prévues pour 2010 › (1) | Autres taxes prévues pour 2010 › (2) | Cotisation, CGS-CRDS taux de droit commun au-dessus du plafond (22,93 %) › (3) | Pertes de recettes potentielles (objectif 2010) › (4)= (3)-(1)-(2) |
+|  | Pertes de recettes potentielles (réalisé 2008) | Pertes de recettes potentielles (objectif 2009) | Perte d’assiette en 2010 | CSG/CRDS prévues pour 2010 (1) | Autres taxes prévues pour 2010 (2) | Cotisation, CGS-CRDS taux de droit commun au-dessus du plafond (22,93 %) (3) | Pertes de recettes potentielles (objectif 2010) (4)= (3)-(1)-(2) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | I. Participation financière et actionnariat salarié : participation, intéressement, PEE, stock-options… | 3,6 | 3,4 | 17,6 | 1,4 | 0,8 | 5,4 | 3,2 |
 | II. Protection sociale complémentaire en entreprise : prévoyance, retraite supplémentaire, PERCO | 3,0 | 3,0 | 17,4 | 1,3 | 0,9 | 5,3 | 3,1 |

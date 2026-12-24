@@ -1095,7 +1095,7 @@ Il convient de préciser que ces interventions, bien que non prévisibles en mat
 <!-- entete-page: PLF 2022 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir BILAN DE LA MISE EN ŒUVRE DU PIA 33 -->
 
 <!-- tableau id=p033-t132 pages=33 -->
-| Dividendes et produits assimilés (cessions, liquidation) – en M€ › Actions | Opérateur | ROI Réalisé | ROI Réalisé › 2011-2020 | ROI › prévisionnel › 2021 |
+| Dividendes et produits assimilés (cessions, liquidation) – en M€ › Actions | Opérateur | ROI Réalisé | ROI Réalisé › 2011-2020 | ROI prévisionnel › 2021 |
 | --- | --- | --- | --- | --- |
 | Démonstrateurs (y compris Economie circulaire et Systèmes électriques intelligents) | ADEME |  | 1 | 46,5 |
 | Fonds Ecotechnologies | ADEME |  | 8,0 | - |
@@ -1518,7 +1518,7 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 <!-- tableau id=p045-t372 pages=45 -->
  les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
 
-| Montants en M€ | Montants en M€ |  | Nombre › de › projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements | Engagements › Montant › engagé › DC |  | Contractualisations › Montant › contractualisé › DNC | Contractualisations | Contractualisations › Montant › contractualisé › DC | Montant décaissé DC | Montant décaissé DC |
+| Montants en M€ | Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements | Engagements › Montant engagé › DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations | Contractualisations › Montant contractualisé › DC | Montant décaissé DC | Montant décaissé DC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 11,4 |  |
 |  | Initiatives d'excellence en formations innovantes hors | 18 |  | 136,4 |  | 52,7 |  | 136,4 |  | 52,7 |  | 76,4 |  |
@@ -3036,7 +3036,7 @@ Le tableau infra présente l’objectif de l’action, le nombre de projets fina
 d’indicateurs a été retenu afin, d’une part, de cibler des objectifs de réalisation des projets, et d’autre part, d’assurer une fidélité dans leur renseignement, une lecture et une analyse facilitées ainsi qu’une interopérabilité minimale entre actions du PIA. Les données présentées ci-dessous ne présentent pas un caractère exhaustif mais permettent d’illustrer les résultats à la fin 2020.
 
 <!-- tableau id=p086-t471 pages=86 -->
-|  | Brevets › déposés | Nombre de › publications |
+|  | Brevets déposés | Nombre de publications |
 | --- | --- | --- |
 | Cohortes | / | 824 |
 | INBS | 294 | 12 930 |

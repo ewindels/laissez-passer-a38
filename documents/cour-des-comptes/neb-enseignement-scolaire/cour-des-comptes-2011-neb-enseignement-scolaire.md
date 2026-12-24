@@ -1123,7 +1123,7 @@ Les dépenses hors CAS pensions ont pour leur part été supérieures à la pré
 <!-- tableau id=p049-t248 pages=49 unite="(En M€)" -->
 Dépenses fiscales rattachées aux programmes 141 et 230
 
-| N° dispositif | Programme 141 | Programme 141 |  | Dépenses fiscales › contribuant au › programme de manière › principale › Réalisation | Dépenses fiscales › contribuant au › programme de manière › principale | Dépenses fiscales › contribuant au › programme de manière › principale › Prévision |  | Dépenses fiscales › contribuant au › programme de › manière subsidiaire › Réalisation | Dépenses fiscales › contribuant au › programme de › manière subsidiaire | Dépenses fiscales › contribuant au › programme de › manière subsidiaire › Prévision |
+| N° dispositif | Programme 141 | Programme 141 |  | Dépenses fiscales contribuant au programme de manière principale › Réalisation | Dépenses fiscales contribuant au programme de manière principale | Dépenses fiscales contribuant au programme de manière principale › Prévision |  | Dépenses fiscales contribuant au programme de manière subsidiaire › Réalisation | Dépenses fiscales contribuant au programme de manière subsidiaire | Dépenses fiscales contribuant au programme de manière subsidiaire › Prévision |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | 2010 |  | 2011 |  | 2010 |  | 2011 |
 | 120110 |  | Exonération des indemnités de stage en entreprise versées aux élèves et étudiants | 30 |  | 30 |  |  |  |  |  |

@@ -1379,7 +1379,7 @@ Selon ces prévisions, le solde de la branche maladie s’améliorerait en parti
 <!-- tableau id=p058-t513 pages=58 -->
 En Md€
 
-|  | 2015 › (a) | 2016 Prévision LFSS 2016 › (b) | 2016 Prévision CCSS juin 2016 › (c) | 2016 Écart à la LFSS › (c)-(b) | Variation 2016 / 2015 › (c)-(a) |
+|  | 2015 (a) | 2016 Prévision LFSS 2016 (b) | 2016 Prévision CCSS juin 2016 (c) | 2016 Écart à la LFSS (c)-(b) | Variation 2016 / 2015 (c)-(a) |
 | --- | --- | --- | --- | --- | --- |
 | Maladie | -5,8 | -6,2 | -5,2 | \+1,0 | \+0,6 |
 | AT-MP | 0,7 | 0,5 | 0,5 | - | -0,2 |
@@ -1552,7 +1552,7 @@ Les autres mesures nouvelles en recettes affectant le solde atteignent un montan
 <!-- tableau id=p065-t300 pages=65 -->
 En Md€
 
-| Intitulé de la mesure | Intitulé de la mesure | Impact en › recettes |
+| Intitulé de la mesure | Intitulé de la mesure | Impact en recettes |
 | --- | --- | --- |
 |  | Mesures liées au Pacte de responsabilité | -4,3 |
 | › Poursuite de la réduction des cotisations familles |  | -2,9 |
@@ -5475,7 +5475,7 @@ La dynamique des effectifs varie selon les pathologies. Comme le montre le table
 <!-- tableau id=p226-t316 pages=226 -->
 hors sections locales mutualistes, 2011-2014193)
 
-| Code | Libellé de l’ALD | Effectif au › 31.12.2014 | Variation 2011- › 2014 |
+| Code | Libellé de l’ALD | Effectif au 31.12.2014 | Variation 2011-2014 |
 | --- | --- | --- | --- |
 | ALD 19 | Néphropathies | 148 692 | \+31 % |
 | ALD 5 | Insuffisance cardiaque… | 931 594 | \+26 % |
@@ -9906,7 +9906,7 @@ En matière de productivité, qui constitue le paramètre décisif, l’éventai
 <!-- tableau id=p420-t464 pages=420 -->
 En %
 
-| Productivité de long terme › (approximativement 2030) | Chômage de long terme › (approximativement. 2030)448 |
+| Productivité de long terme (approximativement 2030) | Chômage de long terme (approximativement. 2030)448 |
 | --- | --- |
 | 2 | 7 |
 | 1,8 | 7 |
@@ -10070,7 +10070,7 @@ De ce point de vue, les pistes d’évolution suivantes, qui ne sont pas à cons
 <!-- tableau id=p428-t216 pages=428 -->
 En Md€ 2010
 
-| Levier d’ajustement |  | Incidence sur la › CNAVTS › Années › 2020-2030 | Incidence sur la › CNAVTS › 2040 |  | Incidence sur › l’AGIRC - ARRCO › Années › 2020-2030 | Incidence sur › l’AGIRC - ARRCO › 2040 |
+| Levier d’ajustement |  | Incidence sur la CNAVTS › Années › 2020-2030 | Incidence sur la CNAVTS › 2040 |  | Incidence sur l’AGIRC - ARRCO › Années › 2020-2030 | Incidence sur l’AGIRC - ARRCO › 2040 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Report d’un an de l’âge minimum légal de départ en retraite, de 62 à 63 ans457 | 2 Md€ (2020) 4 Md€ (2022) |  | 2 Md€ | 1,8 Md€ (2022) |  | 0,8 Md€ |
 | › Report de deux ans de l’âge légal d’ouverture des droits de 62 à 64 ans458 | 2 Md€ (2020) 8 Md€ (2027) |  | 5 Md€ | 1,2 Md€ (2020) 4 Md€ (2027) |  | 2 Md€ |
@@ -13424,7 +13424,7 @@ Comme le montre le tableau ci-après, 57 %601 des recommandations formulées par
 ###### des trois derniers rapports
 
 <!-- tableau id=p590-t200 pages=590 -->
-| Recommandations des rapports | Présent rapport (2016) › 2013 | Présent rapport (2016) › 2014 | Présent rapport (2016) › 2015 | Présent rapport (2016) › Total | Présent rapport (2016) › % | Précédent rapport › (2015) › 2012/ › 2013/ › 2014 | Précédent rapport › (2015) › % |
+| Recommandations des rapports | Présent rapport (2016) › 2013 | Présent rapport (2016) › 2014 | Présent rapport (2016) › 2015 | Présent rapport (2016) › Total | Présent rapport (2016) › % | Précédent rapport (2015) › 2012/ › 2013/ › 2014 | Précédent rapport (2015) › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Totalement mise en œuvre | 7 | 2 | - | 9 | 4 % | 13 | 6 % |
 | En cours de mise en œuvre | 17 | 28 | 10 | 55 | 26 % | 60 | 27 % |

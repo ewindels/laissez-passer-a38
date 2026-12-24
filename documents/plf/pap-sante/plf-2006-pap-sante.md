@@ -121,7 +121,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Santé publique et prévention |  | Ministre de la santé et des solidarités |  | 271.073.383 |  | 259.621.030 |
 |  | Offre de soins et qualité du système de soins | Ministre de la santé et des solidarités |  | 100.810.000 |  | 102.383.000 |  |
@@ -138,7 +138,7 @@ Récapitulation des crédits par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 204 | Santé publique et prévention | 210.437.637 | 271.073.383 |  | 210.437.637 | 259.621.030 |  |
 | › 01 | Pilotage de la politique de santé publique | 23.289.098 | 29.006.187 |  | 23.289.098 | 28.383.892 |  |
@@ -164,7 +164,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 204 | Santé publique et prévention | 210.437.637 | 271.073.383 |  | 210.437.637 | 259.621.030 |  |
 | › | Titre 3. Dépenses de fonctionnement | 57.583.668 | 71.570.098 |  | 57.583.668 | 71.408.138 |  |
@@ -204,7 +204,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage de la politique de santé |  |  |  |  |
 |  | publique | 8.567.473 | 20.438.714 | 29.006.187 |  |
@@ -219,7 +219,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t400 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Pilotage de la politique de santé |  |  |  |  |
 |  | publique | 8.452.482 | 19.931.410 | 28.383.892 |  |
@@ -795,7 +795,7 @@ L’indicateur proposé vise à suivre le délai moyen de traitement et d’anal
 <!-- tableau id=p023-t514 pages=23 -->
 Indicateur n° 1 : Délai moyen de traitement des certificats de décès
 
-| Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | jours | disponible | disponible | 90 | 90 | 75 | 30 |
 | An ou mois | Non disponible | Non disponible | 3 ans | 3 ans | 2,5 ans | 11 mois |
@@ -848,7 +848,7 @@ Source des données : World Drink Trend, WARC Ltd, 2004.
 <!-- tableau id=p024-t466 pages=24 -->
 Indicateur n° 2 : Pourcentage de la prévalence du tabagisme quotidien dans la population (par sexe ; pour les jeunes)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | Non disponible | 27 | 29,6 | 28 | 27 | 24,3 |
 | % | Non disponible | 23,5 | 26,6 | 24 | 23 | 20 |
@@ -912,7 +912,7 @@ Les cas d’intoxications au monoxyde de carbone ne sont pas suffisamment identi
 <!-- tableau id=p025-t563 pages=25 -->
 Indicateur n° 1 : Rendement du dépistage du saturnisme chez les enfants mineurs.
 
-| Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation › Non | 2005 › Prévision | 2006 › Prévision | 2008 › Cible › en |
+| Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation › Non | 2005 › Prévision | 2006 › Prévision | 2008 › Cible en |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | disponible | disponible | disponible | 7,5 | 9 | construction |
 <!-- /tableau -->
@@ -979,7 +979,7 @@ Les chiffres 2000 résultent du dernier baromètre santé. La valeur de l’indi
 <!-- tableau id=p027-t097 pages=27 -->
 Indicateur n° 2 : Pourcentage des jeunes de 18 à 24 ans ayant utilisé un préservatif lors de leur dernier rapport.
 
-| Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation › Non | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation › Non | 2004 › Prévision › Non | 2004 › Réalisation › Non | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | disponible | disponible | disponible | 59 | 59,5 | 61 |
 |  | Non | Non | Non |  |  |  |
@@ -1604,7 +1604,7 @@ Ces 3,7 M € servent au développement des plans et programmes de santé publiq
 <!-- tableau id=p038-t436 pages=38 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 271.073.383 |  | 259.621.030 |  | 11.452.353 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -1626,7 +1626,7 @@ Ces 3,7 M € servent au développement des plans et programmes de santé publiq
 <!-- tableau id=p039-t241 pages=39 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 52.969.054 | 52.969.054 | 68.164.737 | 68.164.737 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -1720,7 +1720,7 @@ Description des principaux objectifs et indicateurs de l’opérateurs qui conco
 #### Financements de l’État
 
 <!-- tableau id=p041-t410 pages=41 -->
-|  | Action (s) du programme › En milliers d’euros | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action (s) du programme › En milliers d’euros | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 1 : Pilotage de la politique de santé publique |  |  |  |  |  |  |  |  |  |
 | › Subventions pour charges de service public |  |  |  | 4 977,6 4 977,6 |  |  | 6 153 6 153 |  |  |
@@ -1811,7 +1811,7 @@ Les principaux objectifs et indicateurs de l’opérateur qui concourent à la r
 #### Financements de l’État
 
 <!-- tableau id=p043-t289 pages=43 -->
-| Action(s) du programme › (en milliers d’euros) | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+| Action(s) du programme › (en milliers d’euros) | Exécution 2004 › Autorisations d’engagement | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 3 |  |  |  | 35 230 |  |  | 35 230 | 45 230 |  | 45 230 |  |
 | › Subventions pour charges de service public |  |  |  | 35 230 |  |  | 35 230 | 45 230 |  | 45 230 |  |
@@ -1943,7 +1943,7 @@ répartis analytiquement entre les différents programmes de politique publique 
 <!-- tableau id=p048-t244 pages=48 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 4.000.144 | 66.109.916 | 70.110.060 | 0 |
 | 02 | Accessibilité de l’offre de soins |  | 1.218.000 | 1.218.000 | 0 |
@@ -1956,7 +1956,7 @@ Autorisations d’engagement
 <!-- tableau id=p048-t379 pages=48 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Niveau et qualité de l’offre de soins | 4.000.144 | 66.109.916 | 70.110.060 | 0 |
 | 02 | Accessibilité de l’offre de soins |  | 1.218.000 | 1.218.000 | 0 |
@@ -2623,7 +2623,7 @@ Ces financements concourent à la réhabilitation d’établissements de santé 
 <!-- tableau id=p063-t440 pages=63 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 | 100.810.000 |  | 100.810.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) | 4.423.000 |  | 1.573.000 |  | 2.850.000 |
@@ -2645,7 +2645,7 @@ Ces financements concourent à la réhabilitation d’établissements de santé 
 <!-- tableau id=p064-t241 pages=64 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 21.021.822 | 21.021.822 | 21.956.840 | 21.956.840 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -2810,7 +2810,7 @@ Soutien
 <!-- tableau id=p067-t502 pages=67 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Niveau et qualité de l’offre de soins |  |  | 70.110.060 | \+15.477.470 | \+174.568.200 |  | 260.155.730 |
 | Accessibilité de l’offre de soins |  |  | 1.218.000 | \+15.477.470 | \+3.391.079 |  | 20.086.549 |
@@ -2856,7 +2856,7 @@ répartis analytiquement entre les différents programmes de politique publique 
 <!-- tableau id=p070-t244 pages=70 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des |  |  |  |  |
 |  | volets préventif, sanitaire et répressif | 12.130.000 | 18.500.000 | 30.630.000 | 1.200.000 |
@@ -2871,7 +2871,7 @@ Autorisations d’engagement
 <!-- tableau id=p070-t411 pages=70 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des |  |  |  |  |
 |  | volets préventif, sanitaire et répressif | 12.130.000 | 18.500.000 | 30.630.000 | 1.200.000 |
@@ -2892,7 +2892,7 @@ Crédits de paiement
 <!-- tableau id=p071-t174 pages=71 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des |  |  |  |  |
 |  | volets préventif, sanitaire et répressif | 12.800.000 | 18.000.000 | 30.800.000 |  |
@@ -2907,7 +2907,7 @@ Autorisations d’engagement
 <!-- tableau id=p071-t341 pages=71 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2005 | Prévisions › de fonds de › concours 2005 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2005 | Prévisions de fonds de concours 2005 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination interministérielle des |  |  |  |  |
 |  | volets préventif, sanitaire et répressif | 12.800.000 | 18.000.000 | 30.800.000 |  |
@@ -3129,7 +3129,7 @@ Afin de mesurer l’atteinte de cet objectif, a été retenu un indicateur qui p
 <!-- tableau id=p077-t472 pages=77 -->
 Indicateur n° 1 : Prise en compte des objectifs opérationnels du plan gouvernemental dans les stratégies de chaque ministère et de leurs services déconcentrés à travers la mise en oeuvre des instructions nationales
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 4 | 15 | 30 | 60 |
 <!-- /tableau -->
@@ -3161,7 +3161,7 @@ Cet objectif s’accompagne d’un ensemble de deux indicateurs, qui rend compte
 <!-- tableau id=p078-t180 pages=78 -->
 Indicateur n° 1 : Degré d’articulation du plan quinquennal et des plans territoriaux avec les autres dispositifs nationaux et locaux (santé publique, prévention de la délinquance, sécurité routière, contrats de plan, politique de la ville…)
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre |  |  |  |  | 4 | 9 |
 | nombre |  |  |  |  | 252 | 505 |
@@ -3192,7 +3192,7 @@ Sources des données : rapport d’activité des chefs de projet.
 <!-- tableau id=p078-t535 pages=78 -->
 Indicateur n° 2 : Effet levier des financements MILDT : capacité de la MILDT à susciter des financements additionnels
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  | 30 | 50 | 60 |
 | % |  |  |  | 20 | 20 | 30 |
@@ -3258,7 +3258,7 @@ Afin de mesurer l’atteinte de cet objectif a été retenu un indicateur qui pe
 <!-- tableau id=p079-t713 pages=79 -->
 Indicateur n° 1 : Nombre de reprises de dispositifs expérimentaux jugés pertinents par d’autres administrations et partenaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2007 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre |  |  |  | 2 | 3 | 6 |
 <!-- /tableau -->
@@ -3328,7 +3328,7 @@ Afin d’améliorer les résultats attendus des actions d’assistance technique
 <!-- tableau id=p081-t164 pages=81 -->
 Indicateur n° 1 : Pertinence des actions coordonnées d’assistance technique dans les zones géographiques prioritaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  |  | 10 | 20 | 50 |
 <!-- /tableau -->
@@ -3485,7 +3485,7 @@ Les crédits d’intervention de cette action couvrent l’approche transnationa
 <!-- tableau id=p085-t602 pages=85 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 37.330.000 |  | 37.330.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 0 |  | 0 |  | 0 |
@@ -3507,7 +3507,7 @@ Les crédits d’intervention de cette action couvrent l’approche transnationa
 <!-- tableau id=p086-t241 pages=86 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 9.000.000 | 9.000.000 | 9.000.000 | 9.000.000 |
 | Transferts ou dotations |  |  |  |  |  |  |  |
@@ -3567,7 +3567,7 @@ Créé en 1990, ce service téléphonique est placé sous l’autorité de la mi
 #### Financements de l’État
 
 <!-- tableau id=p087-t505 pages=87 -->
-| En milliers d’euros | En milliers d’euros | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement |  | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| En milliers d’euros | En milliers d’euros | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement |  | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 01 : |  |  |  |  | 4 679,5 | 4 679,5 |  | 4 679,5 | 4 679,5 |
 | › Subventions pour charges de service public |  |  |  | 4 679,5 4 679,5 |  |  | 4 679,5 4 679,5 |  |  |
@@ -3631,7 +3631,7 @@ L’Etat est représenté par les ministères chargés : de la santé, des affai
 #### Financements de l’État
 
 <!-- tableau id=p088-t658 pages=88 -->
-| En milliers d’euros | En milliers d’euros | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| En milliers d’euros | En milliers d’euros | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 01 : |  |  |  | 350,0 | 350,0 |  | 516,5 | 516,5 |
 | Subventions pour charges de service public |  |  |  | 350,0 350,0 |  | 516,5 516,5 |  |  |
@@ -3695,7 +3695,7 @@ L’Etat est représenté par les ministères concernés par la lutte contre la 
 #### Financements de l’État
 
 <!-- tableau id=p090-t188 pages=90 -->
-| En milliers d’euros | Exécution 2004 › Autorisations › d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement |  | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+| En milliers d’euros | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement |  | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 01 : |  | 3 018,6 |  | 3 018,6 | 3 353,9 |  |  | 3 353,9 |  | 3 353,9 |  | 3 353,9 |  |
 | › Subventions pour charges de service public |  | 3 018,6 |  | 3 018,6 | 3 353,9 |  |  | 3 353,9 |  | 3 353,9 |  | 3 353,9 |  |
@@ -3749,7 +3749,7 @@ Au titre de l’action n° 01 du programme Drogue et toxicomanie, L’associatio
 <!-- tableau id=p091-t330 pages=91 -->
 Financements de l’État
 
-|  | Exécution 2004 › Autorisations › d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+|  | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 01 : |  | 431,7 |  | 431,7 | 442,0 |  |  | 442,0 | 450,0 |  | 450,0 |  |
 | › Subventions pour charges de service public |  | 431,7 |  | 431,7 | 442,0 |  |  | 442,0 | 450,0 |  | 450,0 |  |
@@ -3825,7 +3825,7 @@ Coopération internationale
 <!-- tableau id=p092-t522 pages=92 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coordination interministérielle des volets préventif, sanitaire et répressif |  |  | 30.630.000 |  | \+8.356.284 |  | 38.986.284 |
 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi |  |  | 5.500.000 |  | \+1.500.475 |  | 7.000.475 |

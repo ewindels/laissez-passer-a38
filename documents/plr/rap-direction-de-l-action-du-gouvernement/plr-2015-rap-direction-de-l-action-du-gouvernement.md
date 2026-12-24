@@ -457,7 +457,7 @@ Enfin, s'ajoute pour le programme 333 la prise en compte, par un déversement so
 <!-- tableau id=p019-t409 pages=19 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 129 - Coordination du travail gouvernemental | 522 260 | 0 | -4 949 | 517 311 | -0,9 | 613 634 | -15,7 |
 | › 129_01 - Coordination du travail gouvernemental | 104 576 | \+64 625 | \+1 281 | 170 481 | \+63 | 218 560 | -22 |

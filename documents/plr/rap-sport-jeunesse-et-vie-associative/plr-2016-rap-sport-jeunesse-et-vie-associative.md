@@ -376,7 +376,7 @@ Il convient de rappeler que seule la moitié des dépenses du programme 124 a é
 <!-- tableau id=p018-t212 pages=18 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 163 - Jeunesse et vie associative | 433 560 |  | \+107 797 | 541 357 | \+24,9 | 509 251 | \+6,3 |
 | › 163_01 - Développement de la vie associative | 24 019 |  | \+13 445 | 37 464 | \+56 | 40 868 | -8,3 |

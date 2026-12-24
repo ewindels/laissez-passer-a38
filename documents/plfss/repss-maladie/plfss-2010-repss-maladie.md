@@ -2356,7 +2356,7 @@ Les établissements n’envoyant pas leur bilan sont classés F comme non-répon
 <!-- pied-page: 107 -->
 
 <!-- tableau id=p107-t122 pages=107 -->
-| Catégorie d'établissements* / classes | ICALIN 2006 › A (%) | ICALIN 2006 › B (%) | ICALIN 2006 › C (%) | ICALIN 2006 › D (%) | ICALIN 2006 › E (%) | ICALIN 2006 › F (%) | Effectif › (n) |
+| Catégorie d'établissements* / classes | ICALIN 2006 › A (%) | ICALIN 2006 › B (%) | ICALIN 2006 › C (%) | ICALIN 2006 › D (%) | ICALIN 2006 › E (%) | ICALIN 2006 › F (%) | Effectif (n) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHR-CHU | 81,7 | 16,9 | 1,4 | 0,0 | 0,0 | 0,0 | 71 |
 | CH de moins de 300 lits ou places | 73,2 | 16,3 | 8,6 | 1,5 | 0,3 | 0,0 | 327 |
@@ -2419,7 +2419,7 @@ Les 14 établissements non répondants (0,5% ; n = 2807) et les 158 (5,6%, n = 1
 <!-- tableau id=p109-t247 pages=109 -->
 La distribution par catégorie d'établissements figure dans le tableau ci-dessous
 
-| Catégorie d'établissements* / classes | Score agrégé 2007 › A (%) | Score agrégé 2007 › B (%) | Score agrégé 2007 › C (%) | Score agrégé 2007 › D (%) | Score agrégé 2007 › E (%) | Score agrégé 2007 › F (%) | Score agrégé 2007 › Exclu | Effectif › (n) |
+| Catégorie d'établissements* / classes | Score agrégé 2007 › A (%) | Score agrégé 2007 › B (%) | Score agrégé 2007 › C (%) | Score agrégé 2007 › D (%) | Score agrégé 2007 › E (%) | Score agrégé 2007 › F (%) | Score agrégé 2007 › Exclu | Effectif (n) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHR-CHU | 47,9 | 28,2 | 23,9 | 0,0 | 0,0 | 0,0 | 0,0 | 71 |
 | CH de moins de 300 lits ou places | 11,7 | 44,3 | 33,8 | 0,3 | 0,0 | 0,0 | 10,5 | 327 |
@@ -2510,7 +2510,7 @@ Le tableau ci-dessous reprend donc les données publiées dans le programme de q
 <!-- pied-page: 113 -->
 
 <!-- tableau id=p113-t110 pages=113 -->
-| Nombre de médecins engagés dans une démarche EPP (y compris accréditation) | 2006 › environ 30 000 | Objectif › 2012 |
+| Nombre de médecins engagés dans une démarche EPP (y compris accréditation) | 2006 environ 30 000 | Objectif › 2012 |
 | --- | --- | --- |
 | Nombre total de médecins | 207 000 |  |
 | Proportion de médecins engagés dans une démarche EPP (y compris accréditation) | 14,5 % |  |
@@ -2614,7 +2614,7 @@ L’effet prix correspond à l’évolution des prix unitaires entre n et n+1 de
 Objectif 4 : Renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses Indicateur n° 4-2 : Indicateur de suivi de la consommation de médicaments. 1er sous-indicateur : Taux de pénétration des génériques. Finalité : la France a longtemps affiché, en matière de génériques, un retard prononcé qu’une politique volontariste, amorcée en 1999, a permis de réduire. Les génériques représentent désormais près d’une boîte vendue sur cinq contre une boîte sur vingt en 2000. Après le droit de substitution accordé aux pharmaciens en 1999, l’accord relatif à la fixation d’objectifs de délivrance de spécialités génériques, signé le 6 janvier 2006 entre l’Union nationale des caisses d’assurance maladie (UNCAM) et les syndicats représentatifs des pharmaciens d’officines, a constitué un puissant catalyseur du développement des génériques. L’avenant n°4 à cet accord a fixé un objectif de substitution pour 2009 de 82,0 % en volume, dans le répertoire en vigueur à fin juin 2009. A un tel niveau de substitution, l’enjeu se situe davantage aujourd’hui dans le développement des prescriptions dans le répertoire afin de modérer l’effet de structure, c’est-à-dire le glissement de la consommation vers des produits nouveaux, non généricables, et donc plus coûteux. Combinée à un recours accru au répertoire, l’utilisation de génériques constitue un gisement d’économies important pour l’assurance maladie. Résultats : les taux de pénétration des génériques en nombre de boîtes sont retracés dans le tableau ci-dessous :
 
 <!-- tableau id=p118-t363 pages=118 -->
-|  | 2005 › au 30 juin | 2006 › au 30 juin | 2006 › au 31 déc. | 2006 › au 31 déc. | 2007 › au 30 juin | 2007 › au 31 déc. | 2008 › au 30 juin | 2008 › au 31 déc. | 2009 › au 30 juin | 2009 › au 31 déc. |
+|  | 2005 au 30 juin | 2006 › au 30 juin | 2006 › au 31 déc. | 2006 › au 31 déc. | 2007 › au 30 juin | 2007 › au 31 déc. | 2008 › au 30 juin | 2008 › au 31 déc. | 2009 › au 30 juin | 2009 › au 31 déc. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Objectif conventionnel | n.d. | 66,0 % |  | 70,0 % | - | 80%*- | - | 82,9 % | - | 82,0% |
 | › Part des génériques dans le répertoire | 61,9 % | 67,2 % |  | 70,0 % | 75,4 % | 81,7 % | 81,4 % | 82,0% | 79,1% |  |
@@ -2805,7 +2805,7 @@ Les 11 établissements non répondants (classés F) sont ceux qui n’ont pas r�
 <!-- tableau id=p129-t229 pages=129 -->
 Distribution nationale par classe : ICATB 2007
 
-| Catégorie d'établissements / classes | ICATB 2007 › A (%) | ICATB 2007 › B (%) | ICATB 2007 › C (%) | ICATB 2007 › D (%) | ICATB 2007 › E (%) | ICATB 2007 › F (%) | Effectif › (n) |
+| Catégorie d'établissements / classes | ICATB 2007 › A (%) | ICATB 2007 › B (%) | ICATB 2007 › C (%) | ICATB 2007 › D (%) | ICATB 2007 › E (%) | ICATB 2007 › F (%) | Effectif (n) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHR-CHU | 47,9 | 9,9 | 31,0 | 9,9 | 1,4 | 0,0 | 71 |
 | CH de moins de 300 lits ou places | 24,8 | 29,4 | 35,5 | 9,8 | 0,6 | 0,0 | 327 |
@@ -2938,7 +2938,7 @@ Source : CNAMTS. Au total, pour l’année 2008, l’ensemble des économies ré
 Objectif n°4 : renforcer l'efficience du système de soins et développer la maîtrise médicalisée des dépenses Indicateur n° 4-7 : Proportion d’établissements engagés dans une démarche contractuelle de maîtrise médicalisée des dépenses d’assurance maladie. Finalité : la mise en œuvre d’une politique de maîtrise médicalisée constitue l’un des enjeux de la loi du 13 août 2004 et trouve une des ses applications dans la possibilité de conclure des accords d’amélioration des pratiques hospitalières. Les accords cadres nationaux sont conclus entre les ministres chargés de la santé et de la sécurité sociale, l’Union nationale des caisses d’assurance maladie et les fédérations représentatives des établissements. Leur déclinaison en accords locaux permet une démarche contractuelle entre l’établissement et l’agence régionale de l’hospitalisation (ARH), voire aussi l’Union régionale des caisses d’assurance maladie si ces accords portent sur les prescriptions hospitalières exécutées en ville. Les accords d’initiative locale sont conclus à l’échelon local fixant des objectifs propres à la région. Ces accords peuvent prévoir que les établissements de santé bénéficient du reversement d’une partie des dépenses évitées dans la limite d’un plafond de 50%. Les thèmes de ces accords répondent à une double exigence : intérêt en termes d’amélioration des pratiques hospitalières et en termes d’économies réalisables par l’assurance maladie. La proportion d’établissements concernés ayant signé des accords locaux ou des accords d’initiative locale traduit l’implication des acteurs de terrain dans ces démarches. Résultats : la proportion d’établissements engagés dans une démarche contractuelle de maîtrise médicalisée et le montant des mesures d’intéressement versées aux établissements de santé sont présentés dans le tableau suivant :
 
 <!-- tableau id=p136-t390 pages=136 -->
-| Thèmes | 31 décembre 2007 › P 1 › antibiotiques | 31 décembre 2007 › P 2 › transport | 31 décembre 2008 › P 1 › antibiotiques | 31 décembre 2008 › P 2 › transport | Objectif › augmentation |
+| Thèmes | 31 décembre 2007 › P 1 antibiotiques | 31 décembre 2007 › P 2 transport | 31 décembre 2008 › P 1 antibiotiques | 31 décembre 2008 › P 2 transport | Objectif augmentation |
 | --- | --- | --- | --- | --- | --- |
 | Nombre d'établissements signataires | 488 | 284 | 536 | 461 |  |
 | Nombre d'établissements concernés | 733 | 725 | 637 | 648 |  |
@@ -2959,7 +2959,7 @@ Objectif n°4 : renforcer l’efficience du système de soins et développer la 
 Pour ce faire, différentes incitations au développement de la chirurgie ambulatoire ont été mises en œuvre depuis 2003 : mise en place par la MEAH d’un chantier spécifique ; objectifs de développement de la chirurgie ambulatoire dans les contrats pluriannuels d’objectifs et de moyens (CPOM) conclus entre les établissements de santé et les ARH ; politique tarifaire rapprochant pour 15 couples de GHM les tarifs d’hospitalisation complète et les tarifs d’hospitalisation de très courte durée afin de rendre ces derniers plus attractifs ; fixation par la circulaire 2008-147 du 29 avril 2008 d’objectifs quantitatifs régionaux de développement de l’hospitalisation de courte durée. Enfin, l’article L. 162-1-17 du code de la sécurité sociale prévoit la mise sous entente préalable de la prise en charge par l’assurance maladie des prestations d’hospitalisation d’un établissement en cas de constat d’une proportion élevée de prestations d’hospitalisation complète qui auraient pu donner lieu à une prise en charge ambulatoire. Le champ d’application de ce dispositif, qui concernait six interventions en 2008, a été élargi par la LFSS 2009 pour atteindre une quinzaine d’interventions au total. Un premier bilan de la mise en œuvre de ce dispositif en 2008 a montré une hausse significative du taux de pratique de la chirurgie ambulatoire dans les établissements concernés (222 établissements). Réalisation de l’indicateur :
 
 <!-- tableau id=p138-t434 pages=138 -->
-| Statut | 2005 › Secteur public | 2005 › Secteur privé à but non lucratif | 2005 › Secteur privé à but lucratif | 2005 › Ensem-ble | 2006 › Secteur public | 2006 › Secteur privé à but non lucratif | 2006 › Secteur privé à but lucratif | 2006 › Ensem-ble | 2007 › Secteur public | 2007 › Secteur privé à but non lucratif | 2007 › Secteur privé à but lucratif | 2007 › Ensem-ble | Objec- › tif › 2010 |
+| Statut | 2005 › Secteur public | 2005 › Secteur privé à but non lucratif | 2005 › Secteur privé à but lucratif | 2005 › Ensem-ble | 2006 › Secteur public | 2006 › Secteur privé à but non lucratif | 2006 › Secteur privé à but lucratif | 2006 › Ensem-ble | 2007 › Secteur public | 2007 › Secteur privé à but non lucratif | 2007 › Secteur privé à but lucratif | 2007 › Ensem-ble | Objec-tif › 2010 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amygdalectomies et/ou végétations | 54,4 % | 69,0 % | 69,5 % | 66,5 % | 53,6 % | 69,2 % | 69,0 % | 65,8 % | 53,7 % | 67,4 % | 68,9 % | 65,5 % |  |
 | › |  |  |  |  |  |  |  |  |  |  |  |  | 85% |

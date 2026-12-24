@@ -3892,7 +3892,7 @@ CORRESPONDANCE DES SERVICES INCLUS OU NON DANS L’ASSIETTE
 <!-- tableau id=p138-t157 pages=138 -->
 DES PROJETS DE TSN EUROPÉENNE ET FRANÇAISE
 
-| Service › Publicités ciblées › Intermédiation › Vente de données à des fins publicitaires | TSN européenne (21 mars 2018) › Inclus dans l’assiette › Oui | TSN européenne (21 mars 2018) › Fondement normatif (dans l’article 3 de la proposition de directive) › a du 1 › b du 1 › c du 1 | TSN française (projet de loi initial) › Inclus dans l’assiette › Oui | TSN française (projet de loi initial) › Fondement normatif (dans l’article 299 du CGI) › 2° du II › 1° du II › 2° du II |
+| Service › Publicités ciblées › Intermédiation › Vente de données à des fins publicitaires | TSN européenne (21 mars 2018) › Inclus dans l’assiette › Oui | TSN européenne (21 mars 2018) › Fondement normatif (dans l’article 3 de la proposition de directive) a du 1 b du 1 c du 1 | TSN française (projet de loi initial) › Inclus dans l’assiette › Oui | TSN française (projet de loi initial) › Fondement normatif (dans l’article 299 du CGI) › 2° du II › 1° du II › 2° du II |
 | --- | --- | --- | --- | --- |
 | Fourniture de contenu numérique par l’entreprise | Non | a du 4 | Non | Seconde phrase du premier alinéa du 1° du II |
 | Services de communication | Non | a du 4 | Non | Seconde phrase du premier alinéa du 1° du II |

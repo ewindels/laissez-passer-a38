@@ -213,7 +213,7 @@ Recettes
 <!-- tableau id=p011-t131 pages=11 -->
 Détail des recettes de fonctionnement
 
-| Comptes › vente d'annonces | DJO | DDF | BA |
+| Comptes vente d'annonces | DJO | DDF | BA |
 | --- | --- | --- | --- |
 | Associations | 3 813 963 |  | 3 813 963 |
 | BMP | 88 678 443 |  | 88 678 443 |
@@ -609,7 +609,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p026-t274 pages=26 -->
 ARRÊTÉ DE REPORT
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2009 |  | 14 511 556 |  |  | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -634,7 +634,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p027-t236 pages=27 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Intégration et édition des données | 54 839 086 | 53 704 520 | 53 704 520 | 52 351 518 | 52 351 518 |
 | 02 | Diffusion des données | 49 801 409 | 43 171 121 | 43 171 121 | 46 814 818 | 46 814 818 |
@@ -928,7 +928,7 @@ JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- tableau id=p034-t264 pages=34 -->
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 | 2 |  | 4 | 5 | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -945,7 +945,7 @@ JUSTIFICATION AU PREMIER EURO
 <!-- tableau id=p034-t454 pages=34 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 4 | 2 | 22 |  | 18 |
 | Catégorie B | 3 | 1 | 1 |  | -2 |
@@ -1403,7 +1403,7 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- tableau id=p050-t252 pages=50 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Nature de dépenses | Autorisations d’engagement › Consommées › en 2008 | Autorisations d’engagement › Ouvertes en LFI › pour 2009 | Autorisations d’engagement › Consommées › pour 2009 | Crédits de paiement › Consommés › en 2008 | Crédits de paiement › Ouverts en LFI › pour 2009 | Crédits de paiement › Consommés › pour 2009 |
+| Nature de dépenses | Autorisations d’engagement › Consommées en 2008 | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Consommées pour 2009 | Crédits de paiement › Consommés en 2008 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Consommés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Achats | 1 284 098 | 2 500 000 | 2 383 997 | 1 423 699 | 2 350 000 | 1 852 890 |
 | Services extérieurs | 8 881 354 | 14 408 500 | 7 137 724 | 8 724 259 | 14 110 000 | 8 348 802 |
@@ -1422,7 +1422,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p050-t522 pages=50 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Nature de dépenses | Autorisations d’engagement › Consommées › en 2008 | Autorisations d’engagement › Ouvertes en LFI › pour 2009 | Autorisations d’engagement › Consommées › pour 2009 | Crédits de paiement › Consommés › en 2008 | Crédits de paiement › Ouverts en LFI › pour 2009 | Crédits de paiement › Consommés › pour 2009 |
+| Nature de dépenses | Autorisations d’engagement › Consommées en 2008 | Autorisations d’engagement › Ouvertes en LFI pour 2009 | Autorisations d’engagement › Consommées pour 2009 | Crédits de paiement › Consommés en 2008 | Crédits de paiement › Ouverts en LFI pour 2009 | Crédits de paiement › Consommés pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations | 1 635 793 | 500 000 | 10 130 | 1 010 265 | 100 000 | 655 260 |
 | Total hors variation du fonds de roulement | 1 635 793 | 500 000 | 10 130 | 1 010 265 | 100 000 | 655 260 |
@@ -1439,7 +1439,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p051-t274 pages=51 -->
 ARRÊTÉ DE REPORT
 
-| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses › de personnel | Ouvertures › Autorisations d’engagement › Autres › dépenses | Ouvertures › Crédits de paiement › Dépenses › de personnel | Ouvertures › Crédits de paiement › Autres › dépenses | Annulations › Autorisations d’engagement › Dépenses › de personnel | Annulations › Autorisations d’engagement › Autres › dépenses | Annulations › Crédits de paiement › Dépenses › de personnel | Annulations › Crédits de paiement › Autres › dépenses |
+| Date de signature | Ouvertures › Autorisations d’engagement › Dépenses de personnel | Ouvertures › Autorisations d’engagement › Autres dépenses | Ouvertures › Crédits de paiement › Dépenses de personnel | Ouvertures › Crédits de paiement › Autres dépenses | Annulations › Autorisations d’engagement › Dépenses de personnel | Annulations › Autorisations d’engagement › Autres dépenses | Annulations › Crédits de paiement › Dépenses de personnel | Annulations › Crédits de paiement › Autres dépenses |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 30/03/2009 |  |  |  | 816 340 | 0 | 0 | 0 | 0 |
 <!-- /tableau -->
@@ -1464,7 +1464,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p052-t236 pages=52 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Edition, diffusion, documentation | 22 333 151 | 21 863 951 | 25 360 158 | 21 863 951 | 25 360 158 |
 | 02 | Renseignement administratif | 6 210 064 | 7 500 804 | 8 666 206 | 7 500 804 | 8 666 206 |
@@ -1628,7 +1628,7 @@ JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- tableau id=p058-t264 pages=58 -->
-| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts › de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts › de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart › à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des › effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
+| Catégorie d’emploi | Emplois exprimés en ETPT › Transferts de gestion › 2008 | Emplois exprimés en ETPT › Réalisation › 2008 | Emplois exprimés en ETPT › LFI › 2009 | Emplois exprimés en ETPT › Transferts de gestion › 2009 | Emplois exprimés en ETPT › Réalisation › 2009 | Emplois exprimés en ETPT › Écart à la LFI › 2009 | Emplois exprimés en ETPT › Évolution des effectifs entre › 2008 et 2009 | Dépenses › Réalisation › 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 1 | 2 |  | 4 | 5 | (après transferts) | (périmètre |  |
 |  |  |  |  |  |  |  | constant 2009) |  |
@@ -1650,7 +1650,7 @@ La réalisation des dépenses de personnel 2009 est nette des cotisations au CAS
 <!-- tableau id=p058-t508 pages=58 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois › du programme |
+| Catégorie d’emploi | Sorties | dont départs en retraite | Entrées | dont mouvements entre programmes du ministère | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ | 1 |  | 1 |  | 0 |
 | Catégorie A | 10 | 4 | 7 |  | -3 |

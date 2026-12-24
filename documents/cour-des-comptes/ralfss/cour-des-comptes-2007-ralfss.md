@@ -5348,7 +5348,7 @@ Application de la CCAM dans le temps
 <!-- tableau id=p229-t436 pages=229 -->
 En M€
 
-| CCAM cible | CCAM cible › Montants constatés en 2004 | CCAM cible › Objectif cible | CCAM cible › Objectif cible % | CCAM mars 2005 › 1ère étape CCAM | CCAM mars 2005 › % | Avenant n°12 mars 2006 › Montants | Avenant n°12 mars 2006 › % | Avenant n°23 › avril 2007 › Montants CCAM V6 | Avenant n°23 › avril 2007 › 2ème étape CCAM | Avenant n°23 › avril 2007 › % |
+| CCAM cible | CCAM cible › Montants constatés en 2004 | CCAM cible › Objectif cible | CCAM cible › Objectif cible % | CCAM mars 2005 › 1ère étape CCAM | CCAM mars 2005 › % | Avenant n°12 mars 2006 › Montants | Avenant n°12 mars 2006 › % | Avenant n°23 avril 2007 › Montants CCAM V6 | Avenant n°23 avril 2007 › 2ème étape CCAM | Avenant n°23 avril 2007 › % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total disciplines gagnantes | 2371,5 | 315,6 | 13,3% | 174 | 7,3% | 18 | 0,8% | 2 980,50 | 138 | 4,6% |
 | dont chirurgie | 633,4 | 89,9 | 14,2% | 39,9 | 6,3% |  |  | 689,88 | 35,5 | 5,1% |
@@ -7797,7 +7797,7 @@ cotisations sociales)
 <!-- tableau id=p351-t531 pages=351 -->
 En €
 
-| Montants 2004 › Plafond de ressources | Plafond de ressources/aide maximale | Plafond de ressources/aide médiane | Plafond de ressources/aide minimale › sans (en cas de |
+| Montants 2004 › Plafond de ressources | Plafond de ressources/aide maximale | Plafond de ressources/aide médiane | Plafond de ressources/aide minimale sans (en cas de |
 | --- | --- | --- | --- |
 | annuel pour l’AGED | 36 006 | sans | cumul avec l’APE à taux partiel) |
 | Montant mensuel de l’aide | 535 | 357 | 178 |

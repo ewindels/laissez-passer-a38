@@ -1036,7 +1036,7 @@ Les PCRP sont la structure principale en matière de contrôles relatifs aux dro
 <!-- tableau id=p046-t513 pages=46 -->
 Tableau n° 10 : activité des structures de contrôle fiscal intervenant en matière de droits de succession
 
-|  | 2021 › Emplois | 2021 › Nombre de › contrôles droits › de succession | 2021 › Droits de › successions › rappelés (M€) | 2022 › Emplois | 2022 › Nombre de › contrôles droits › de succession | 2022 › Droits de › succession › rappelés (M€) |
+|  | 2021 › Emplois | 2021 › Nombre de contrôles droits de succession | 2021 › Droits de successions rappelés (M€) | 2022 › Emplois | 2022 › Nombre de contrôles droits de succession | 2022 › Droits de succession rappelés (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 | DNVSF | 278 | 146 | 16 | 277 | 162 | 72,1 |
 | BPAT (DIRCOFI) | 88 | 12 | 0,7 | 89 | 20 | 13,1 |

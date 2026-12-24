@@ -123,7 +123,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p010-t182 pages=10 -->
-| Programme |  | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme |  | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement scolaire public du premier degré |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 16 132 574 728 |  | 16 132 574 728 |  | 334 024 |  |
 | Enseignement scolaire public du second degré |  |  | Ministre de l’éducation nationale, de l’enseignement supérieur et de la recherche | 27 895 918 734 |  | 27 895 918 734 |  | 472 457 |  |
@@ -140,7 +140,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p011-t170 pages=11-12 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 140 | Enseignement scolaire public du premier degré | 15 734 050 801 | 16 132 574 728 |  | 15 734 050 801 | 16 132 574 728 |  |
 | › 01 | Enseignement pré-élémentaire | 3 871 504 523 | 3 987 394 188 |  | 3 871 504 523 | 3 987 394 188 |  |
@@ -212,7 +212,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
 <!-- tableau id=p013-t170 pages=13 -->
-| Numéro et intitulé du programme › et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 140 / Enseignement scolaire public du premier degré | 15 734 050 801 | 16 132 574 728 |  | 15 734 050 801 | 16 132 574 728 |  |
 | Titre 2. Dépenses de personnel | 15 659 910 051 | 16 057 963 548 |  | 15 659 910 051 | 16 057 963 548 |  |
@@ -1241,7 +1241,7 @@ Précisions méthodologiques :
 <!-- tableau id=p043-t221 pages=43 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Enseignement pré-élémentaire | 3 976 750 188 | 10 644 000 | 3 987 394 188 | 3 976 750 188 | 10 644 000 | 3 987 394 188 |
 | 02 | Enseignement élémentaire | 7 554 733 029 | 36 968 761 | 7 591 701 790 | 7 554 733 029 | 36 968 761 | 7 591 701 790 |
@@ -1258,7 +1258,7 @@ Précisions méthodologiques :
 <!-- tableau id=p043-t458 pages=43 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  | 318 224 | 318 760 | \+536 | 15 325 662 040 |
 | Enseignants du 2nd degré |  | 248 | 257 | \+9 | 15 273 767 |
@@ -1733,7 +1733,7 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p057-t147 pages=57 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 3 987 394 188 |  | \+706 203 228 |  | \+165 810 325 |  | \+4 859 407 741 |  | \+4 715 410 348 |  |
 | Enseignement élémentaire | 7 591 701 790 |  | \+1 343 753 506 |  | \+315 659 464 |  | \+9 251 114 760 |  | \+8 983 514 747 |  |
@@ -4577,7 +4577,7 @@ Crédits pédagogiques des EPLE
 <!-- tableau id=p137-t147 pages=137 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement en collège | 9 955 649 723 |  | \+1 984 950 906 |  | \+427 949 050 |  | \+12 368 549 679 |  | \+12 165 104 255 |  |
 | Enseignement général et technologique en lycée | 6 008 505 267 |  | \+1 512 934 190 |  | \+272 768 938 |  | \+7 794 208 395 |  | \+7 756 956 308 |  |
@@ -5176,7 +5176,7 @@ L’école ne peut bien accomplir sa mission que dans un climat de sérénité, 
 <!-- tableau id=p160-t449 pages=160 -->
 INDICATEUR 1.1 : Taux d’absentéisme des élèves.
 
-| a : à l’école élémentaire | Unité › % | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision › (*) | 2010 Cible › (*) |
+| a : à l’école élémentaire | Unité › % | 2004 Réalisation | 2005 Prévision | 2005 Réalisation | 2006 Prévision | 2007 Prévision (*) | 2010 Cible (*) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | b : au collège | % | 2,2 |  | 2,6 | 2,5 | 2,5 | < 2 |
 | c : au lycée d’enseignement général et technologique | % | 4,9 |  | 4,8 | 4,4 | 4,4 | < 3 |
@@ -5412,7 +5412,7 @@ numérateur = effectifs des élèves des établissements en ZEP dénominateur = 
 <!-- tableau id=p167-t221 pages=167 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Vie scolaire et éducation à la responsabilité | 820 986 246 | 1 145 283 274 | 1 966 269 520 | 820 986 246 | 1 145 283 274 | 1 966 269 520 |
 | 02 | Santé scolaire | 334 825 418 | 10 132 472 | 344 957 890 | 334 825 418 | 10 132 472 | 344 957 890 |
@@ -5427,7 +5427,7 @@ numérateur = effectifs des élèves des établissements en ZEP dénominateur = 
 <!-- tableau id=p167-t424 pages=167 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignants stagiaires |  | 444 | 411 | -33 | 14 590 911 |
 | Personnels d’accompagnement et de suivi des élèves et étudiants |  | 38 616 | 34 318 | -4 298 | 1 147 878 928 |
@@ -5886,7 +5886,7 @@ ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGR É
 <!-- tableau id=p184-t168 pages=184 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vie scolaire et éducation à la responsabilité | 1 966 269 520 |  |  |  | \+87 870 134 |  | \+2 054 139 654 |  | \+2 087 735 178 |  |
 | Santé scolaire | 344 957 890 |  |  |  | \+16 722 507 |  | \+361 680 397 |  | \+348 855 520 |  |
@@ -7166,7 +7166,7 @@ Précisions méthodologiques :
 <!-- tableau id=p222-t555 pages=222 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré |  | 43 843 |  | 43 982 |  | \+139 | 1 717 541 082 |
 | Enseignants du 2nd degré |  | 85 246 |  | 84 783 |  | -463 | 3 858 219 981 |
@@ -7450,7 +7450,7 @@ Compte tenu de ce transfert, le montant des crédits prévus au titre du forfait
 - Financement des droits de reproduction d’œuvres protégées dans le second degré.
 
 <!-- tableau id=p230-t593 pages=230 -->
-| Types d’établissement | Prévision de dépense | Coût moyen par élève | Dépenses couvertes par la subvention › manuels scolaires, carnet de correspondance, |
+| Types d’établissement | Prévision de dépense | Coût moyen par élève | Dépenses couvertes par la subvention manuels scolaires, carnet de correspondance, |
 | --- | --- | --- | --- |
 | Collèges | 9,4 M€ | 14,7 € | Technologie de l’information et de la communication pour l’enseignement (TICE), droits de reproduction |
 | › Lycées | 0,8 M€ | 2,7 € | TICE et droits de reproduction |
@@ -7684,7 +7684,7 @@ Soutien
 <!-- tableau id=p235-t147 pages=235 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 568 573 952 |  | \+42 660 239 |  | \+22 676 850 |  | \+633 911 041 |  | \+630 888 703 |  |
 | Enseignement élémentaire | 1 014 267 114 |  | \+76 249 459 |  | \+40 462 521 |  | \+1 130 979 094 |  | \+1 125 108 879 |  |
@@ -9973,7 +9973,7 @@ RECHERCHE SPATIALE
 <!-- tableau id=p295-t147 pages=295 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pilotage et mise en oeuvre des politiques éducatives et de recherche | 376 988 930 |  |  |  | -376 988 930 |  | 0 |  | 0 |  |
 | Évaluation et contrôle | 54 518 328 |  |  |  | -54 518 328 |  | 0 |  | 0 |  |
@@ -10522,7 +10522,7 @@ Précisions méthodologiques :
 <!-- tableau id=p315-t221 pages=315 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 647 579 185 | 29 254 754 | 676 833 939 | 647 579 185 | 29 254 754 | 676 833 939 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 211 753 775 | 606 819 452 | 818 573 227 | 211 753 775 | 301 319 452 | 513 073 227 |
@@ -10537,7 +10537,7 @@ Précisions méthodologiques :
 <!-- tableau id=p315-t473 pages=315 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | A administratifs |  | 580 | 567 | -13 | 44 485 839 |
 | A techniques |  | 573 | 533 | -40 | 33 388 146 |
@@ -11317,7 +11317,7 @@ Moyens communs à l’enseignement technique agricole, public et privé
 <!-- tableau id=p336-t184 pages=336 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre de l’enseignement dans les établissements publics | 676 833 939 |  | -46 081 922 |  | \+27 409 151 |  | \+658 161 168 |  | \+693 973 014 |  |
 | Mise en oeuvre des enseignements dans les établissements privés | 513 073 227 |  | \+3 416 459 |  | \+14 337 593 |  | \+530 827 279 |  | \+528 491 333 |  |

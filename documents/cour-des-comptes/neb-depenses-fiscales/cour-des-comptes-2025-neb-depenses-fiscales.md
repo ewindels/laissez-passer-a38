@@ -614,7 +614,7 @@ DES DÉPENSES FISCALES DONT LE VOLUME ET LE NOMBRE DEMEURENT TOUJOURS ÉLEVÉS
 29
 
 <!-- tableau id=p029-t114 pages=29 -->
-| N° | Libellé › dernières sociétés, et provenant de la location d’immeubles, de la sous-location des immeubles pris en crédit-bail ou dont la jouissance a été conférée à titre temporaire par l’Etat, une collectivité territoriale ou leurs établissements publics, de certains droits réels immobiliers et de certaines plus-values de cession | 2024 | 2025 | Δ (M€) |
+| N° | Libellé dernières sociétés, et provenant de la location d’immeubles, de la sous-location des immeubles pris en crédit-bail ou dont la jouissance a été conférée à titre temporaire par l’Etat, une collectivité territoriale ou leurs établissements publics, de certains droits réels immobiliers et de certaines plus-values de cession | 2024 | 2025 | Δ (M€) |
 | --- | --- | --- | --- | --- |
 | 800201 | Tarif réduit des gazoles non routiers autres que celui utilisé pour les usages agricoles | 713 | 589 | -124 |
 | 210324 | Crédit d’impôt en faveur de la compétitivité et de l’emploi | 158 | 35 | -123 |
@@ -1495,7 +1495,7 @@ Annexe n° 6 : liste des changements de méthode et de leur coût pour les dépe
 <!-- tableau id=p064-t181 pages=64-65 -->
 Annexe n° 8 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
-| N ° |  | Recommandat › ion formulée › au sein de la › note › d’exécution | Réponse de l’administration | Analyse de la Cour | Appréciati on par la Cour du degré de mise en œuvre |
+| N ° |  | Recommandat ion formulée au sein de la note d’exécution | Réponse de l’administration | Analyse de la Cour | Appréciati on par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- |
 |  |  | budgétaire |  |  |  |
 |  |  | 2024 |  |  |  |
@@ -1528,7 +1528,7 @@ e
 <!-- entete-page: ANNEXES 67 -->
 
 <!-- tableau id=p067-t114 pages=67 -->
-| N ° |  | Recommandat › ion formulée › au sein de la › note › d’exécution | Réponse de l’administration | Analyse de la Cour | Appréciati on par la Cour du degré de mise en œuvre |
+| N ° |  | Recommandat ion formulée au sein de la note d’exécution | Réponse de l’administration | Analyse de la Cour | Appréciati on par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- |
 |  |  | budgétaire |  |  |  |
 |  |  | 2024 |  |  |  |

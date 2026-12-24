@@ -443,7 +443,7 @@ Parmi les valeurs ayant marqué les plus fortes hausses en 2017, il convient de 
 <!-- tableau id=p018-t656 pages=18 -->
 Dividendes perçus par l'État actionnaire (en Md€ par exercice budgétaire) :
 
-|  | 2007 › (*) | 2008 › (*) | 2009 › (*) | 2010 › (*) | 2011 › (*) | 2012 › (*) | 2013 › (*) | 2014 › (*) | 2015 › (*) | 2016 › (*) | 2017 › (*) | 2018 › Prév |
+|  | 2007 (*) | 2008 (*) | 2009 (*) | 2010 (*) | 2011 (*) | 2012 (*) | 2013 (*) | 2014 (*) | 2015 (*) | 2016 (*) | 2017 (*) | 2018 › Prév |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes en numéraire ** | 4,8 | 5,6 | 3,3 | 4,3 | 4,4 | 3,2 | 4,2 | 4,1 | 3 | 1,8 | 1,5 | 1,8 |
 | Dividendes en actions | - | - | 2,2 | 0,1 | - | 1,4 | 0,2 | - | 0,9 | 1,7 | 1,3 | 0,7 |
@@ -693,7 +693,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 <!-- tableau id=p026-t308 pages=26 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 › sur AE antérieures à 2019 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
 | 0 | 0 |  |  |  |
 | AE nouvelles pour 2019 | CP demandés sur AE nouvelles en 2019 | Estimation des CP 2020 sur AE nouvelles en 2019 | Estimation des CP 2021 sur AE nouvelles en 2019 | Estimation des CP au-delà de 2021 |

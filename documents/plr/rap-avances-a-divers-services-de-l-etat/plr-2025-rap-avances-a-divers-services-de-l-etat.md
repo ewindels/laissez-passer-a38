@@ -266,7 +266,7 @@ Les résultats sont conformes aux prévisions du PAP 2025. Le décret pris en Co
 <!-- tableau id=p010-t678 pages=10 -->
 Indicateur 1.2 : Respect des conditions de durée des prêts et avances du Trésor
 
-| Prêts et avances ayant donné lieu, au cours de l'année, à renouvellement | Unité › Nb | 2023 Réalisation › 0 (a) | 2024 Réalisation › 0 (a) | 2025 Cible › 0 (a) | 2025 Réalisation › 0 (a) | Atteinte de la cible › cible atteinte | 2026 Cible › 0 (a) |
+| Prêts et avances ayant donné lieu, au cours de l'année, à renouvellement | Unité › Nb | 2023 Réalisation › 0 (a) | 2024 Réalisation › 0 (a) | 2025 Cible › 0 (a) | 2025 Réalisation › 0 (a) | Atteinte de la cible cible atteinte | 2026 Cible › 0 (a) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prêts et avances ayant donné lieu, au cours de l'année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives | Nb | 0 | 0 | 0 | 0 | cible atteinte | 0 |
 | Prêts et avances ayant donné lieu, au cours de l'année, à rééchelonnement | Nb | 1 (b) | 13 (d) | 0 | 0 | cible atteinte | 0 (c) |
@@ -757,7 +757,7 @@ Conformément aux règles financières applicables en matière de prêts et d’
 <!-- tableau id=p027-t722 pages=27 -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations › financières | Total › hors FdC et AdP › prévus en LFI |  | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI |  | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
 | Prévision LFI 2024 |  |  |  |  |
 | Consommation 2024 |  |  |  |  |
@@ -770,7 +770,7 @@ Conformément aux règles financières applicables en matière de prêts et d’
 <!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p028-t113 pages=28 -->
-| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations › financières | Total › hors FdC et AdP › prévus en LFI | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total › hors FdC et AdP prévus en LFI | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- |
 | Prévision LFI 2024 |  |  |  |
 | Consommation 2024 |  |  |  |
@@ -1021,7 +1021,7 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- tableau id=p037-t722 pages=37 -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations › financières | Total › hors FdC et AdP › prévus en LFI |  | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI |  | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
 | Prévision LFI 2024 |  |  |  |  |
 | Consommation 2024 |  |  |  |  |
@@ -1034,7 +1034,7 @@ L’Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. E
 <!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p038-t113 pages=38 -->
-| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations › financières | Total › hors FdC et AdP › prévus en LFI | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total › hors FdC et AdP prévus en LFI | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- |
 | Prévision LFI 2024 |  |  |  |
 | Consommation 2024 |  |  |  |
@@ -1260,7 +1260,7 @@ Compte tenu de la bonne situation de trésorerie du BACEA en 2025, alors que le 
 <!-- tableau id=p045-t722 pages=45 -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations › financières | Total › hors FdC et AdP › prévus en LFI |  | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI |  | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
 | Prévision LFI 2024 |  |  |  |  |
 | Consommation 2024 |  |  |  |  |
@@ -1273,7 +1273,7 @@ Compte tenu de la bonne situation de trésorerie du BACEA en 2025, alors que le 
 <!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p046-t113 pages=46 -->
-| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations › financières | Total › hors FdC et AdP › prévus en LFI | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total › hors FdC et AdP prévus en LFI | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- |
 | Prévision LFI 2024 |  |  |  |
 | Consommation 2024 |  |  |  |

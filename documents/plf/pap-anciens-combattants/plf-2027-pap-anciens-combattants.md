@@ -233,7 +233,7 @@ Les crédits alloués au programme 158 au titre du PLF 2027 s’élèvent à 74 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
 <!-- tableau id=p014-t169 pages=14 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | LFI 2026 | 1 646 183 426 |  | 12 435 000 | 1 653 563 926 |  | 12 435 000 |
 | + | PLF 2027 | 1 528 492 345 | -7,15 % | 23 775 000 | 1 528 492 345 | -7,56 % | 23 775 000 |
@@ -905,7 +905,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p032-t236 pages=32 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2026 | 133 103 696 | 12 300 000 | 133 103 696 | 12 300 000 |
 | + | PLF 2027 | 133 827 194 | 23 645 000 | 133 827 194 | 23 645 000 |
@@ -2185,7 +2185,7 @@ TABLEAU DES FDC-ADP (EN €)
 <!-- tableau id=p065-t199 pages=65 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | INI - Institution nationale des Invalides (P169) | 14 296 693 | 21 677 193 | 14 437 807 | 14 437 807 |
 | › Subvention pour charges de service public | 14 196 693 | 14 196 693 | 14 437 807 | 14 437 807 |
@@ -2209,7 +2209,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 <!-- tableau id=p065-t548 pages=65 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes › (1) | LFI 2026 › ETPT rémunérés par ce programme › (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes › (1) | PLF 2027 › ETPT rémunérés par ce programme › (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
+| Intitulé de l'opérateur | LFI 2026 › ETPT rémunérés par d’autres programmes (1) | LFI 2026 › ETPT rémunérés par ce programme (1) | LFI 2026 › sous plafond | LFI 2026 › ETPT rémunérés par les opérateurs › hors plafond | LFI 2026 › ETPT rémunérés par les opérateurs › dont contrats aidés | LFI 2026 › ETPT rémunérés par les opérateurs › dont apprentis | PLF 2027 › ETPT rémunérés par d’autres programmes (1) | PLF 2027 › ETPT rémunérés par ce programme (1) | PLF 2027 › sous plafond | PLF 2027 › ETPT rémunérés par les opérateurs › hors plafond | PLF 2027 › ETPT rémunérés par les opérateurs › dont dont contrats apprentis aidés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | INI - Institution nationale des Invalides |  |  | 410 | 9 |  | 5 |  |  | 407 | 6 |  | 5 |
 | ONaCVG - Office nationale des combattants et victimes de guerre |  |  | 779 | 26 | 6 | 20 |  |  | 750 | 21 |  | 21 |
@@ -2282,7 +2282,7 @@ Dans ce contexte, un plan d’action a été défini pour garantir un niveau d�
 <!-- tableau id=p068-t204 pages=68 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 14 297 | 21 677 | 14 438 | 14 438 |
 | Subvention pour charges de service public | 14 197 | 14 197 | 14 438 | 14 438 |
@@ -2352,7 +2352,7 @@ L’évolution de l’organisation territoriale de l’Office constitue égaleme
 <!-- tableau id=p070-t565 pages=70 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations › d’engagement | LFI 2026 › Crédits › de paiement | PLF 2027 › Autorisations › d’engagement | PLF 2027 › Crédits › de paiement |
+| Programme financeur › Nature de la dépense | LFI 2026 › Autorisations d’engagement | LFI 2026 › Crédits de paiement | PLF 2027 › Autorisations d’engagement | PLF 2027 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | P169 Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 212 960 | 212 960 | 175 547 | 175 547 |
 | Subvention pour charges de service public | 59 636 | 59 636 | 58 951 | 58 951 |
@@ -2616,7 +2616,7 @@ CRÉDITS DE PAIEMENTS
 <!-- tableau id=p080-t236 pages=80 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 2 - Dépenses de personnel | LFI 2026 | 1 508 987 |  | 1 508 987 |  |
 | + | PLF 2027 | 1 594 473 |  | 1 594 473 |  |
@@ -2743,7 +2743,7 @@ L’action 02 correspond au dispositif du décret n° 2004-751 du 27 juillet 200
 <!-- tableau id=p083-t738 pages=83-84 unite="(en ETPT)" -->
 EMPLOIS RÉMUNÉRÉS PAR LE PROGRAMME
 
-| Catégorie d'emplois | Plafond › autorisé › pour 2026 › (1) | Effet des › mesures de › périmètre › pour 2027 › (2) | Effet des › mesures de › transfert › pour 2027 › (3) | Effet des › corrections › techniques › pour 2027 › (4) | Impact des › schémas › d’emplois › pour 2027 › (5) = 6-1-2-3-4 | dont extension › en année pleine des › schémas d'emplois › 2026 sur 2027 | dont impact › des schémas › d'emplois › 2027 sur 2027 | Plafond › demandé › pour 2027 › (6) |
+| Catégorie d'emplois | Plafond autorisé pour 2026 (1) | Effet des › mesures de › périmètre pour 2027 (2) | Effet des › mesures de › transfert pour 2027 (3) | Effet des › corrections techniques pour 2027 (4) | Impact des schémas d’emplois pour 2027 (5) = 6-1-2-3-4 | dont extension en année pleine des schémas d'emplois › 2026 sur 2027 | dont impact des schémas d'emplois › 2027 sur 2027 | Plafond demandé pour 2027 (6) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1135 - Catégorie A | 5,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 5,00 |
 | 1136 - Catégorie B | 4,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 4,00 |

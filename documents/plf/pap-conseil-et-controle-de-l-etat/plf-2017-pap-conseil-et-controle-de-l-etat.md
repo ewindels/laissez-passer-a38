@@ -463,7 +463,7 @@ Les crédits complets du programme 340 « Haut conseil des finances publiques »
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p019-t361 pages=19 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P126 – Conseil économique, social et environnemental | 41 455 |  |  | 41 455 | 0 % |
 | › P126_01 – Représentation des activités économiques et sociales | 27 785 |  |  | 27 785 | 0 % |
@@ -1114,7 +1114,7 @@ Action 7 : Cour nationale du droit d’asile 410 ETPT seront affectés directeme
 <!-- tableau id=p036-t164 pages=36 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios effectifs gestionnaires / effectifs gérés › (ETP ou effectifs physiques) | Ratios effectifs gestionnaires / effectifs gérés › (ETP ou effectifs physiques) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) › 2063 |
+| Ratios effectifs gestionnaires / effectifs gérés (ETP ou effectifs physiques) | Ratios effectifs gestionnaires / effectifs gérés (ETP ou effectifs physiques) | Effectifs intégralement gérés (inclus dans le plafond d'emplois) › 2063 |
 | --- | --- | --- |
 | Effectifs gérants | 63 | 3,05 % |
 | administrant et gérant | 32 | 1,55 % |

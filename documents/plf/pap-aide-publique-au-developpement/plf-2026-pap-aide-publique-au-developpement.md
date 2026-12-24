@@ -238,7 +238,7 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
 <!-- tableau id=p011-t169 pages=11 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 110 – Aide économique et financière au développement | LFI 2025 | 2 461 229 419 |  |  | 1 512 674 817 |  |  |
 | + | PLF 2026 | 1 352 435 000 | -45,05 % |  | 1 289 107 524 | -14,78 % |  |
@@ -430,7 +430,7 @@ Indicateur par institution (les chiffres fournis par les administrateurs des ban
 <!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p018-t114 pages=18 -->
-| Institutions | Année | Pays les moins avancés › (PMA) | Afrique subsaharienne › (ASS) |
+| Institutions | Année | Pays les moins avancés (PMA) | Afrique subsaharienne (ASS) |
 | --- | --- | --- | --- |
 | Association internationale de développement (Banque Mondiale) | 2024 | ND | 71 % |
 | + | 2023 | 52,7 % | 75 % |
@@ -724,7 +724,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p025-t209 pages=25 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 8 930 000 |  | 8 930 000 |  |
 | + | PLF 2026 | 8 430 000 |  | 8 430 000 |  |
@@ -1398,7 +1398,7 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale « 
 <!-- tableau id=p055-t267 pages=55 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action › LFI 2025 | Titre 7 › Dépenses d’opérations › financières | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- |
 | PLF 2026 |  |  |
 | 01 – Renforcement des fonds propres de l'Agence française de développement | 145 000 000 | 0 |
@@ -1412,7 +1412,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p055-t398 pages=55 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action › LFI 2025 | Titre 7 › Dépenses d’opérations › financières | FdC et AdP › attendus |
+| Action / Sous-action › LFI 2025 | Titre 7 › Dépenses d’opérations financières | FdC et AdP attendus |
 | --- | --- | --- |
 | PLF 2026 |  |  |
 | 01 – Renforcement des fonds propres de l'Agence française de développement | 145 000 000 | 0 |
@@ -1426,7 +1426,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p055-t586 pages=55 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 7 - Dépenses d’opérations financières | LFI 2025 | 145 000 000 |  | 145 000 000 |  |
 | + | PLF 2026 | 100 000 000 |  | 100 000 000 |  |
@@ -2050,7 +2050,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p072-t152 pages=72 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 3 - Dépenses de fonctionnement | LFI 2025 | 3 550 000 |  | 9 800 000 |  |
 | + | PLF 2026 | 3 496 972 |  | 11 107 659 |  |
@@ -2979,7 +2979,7 @@ Pour la première fois, le programme a été doté en loi de finances initiale (
 <!-- tableau id=p108-t267 pages=108 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP › attendus |
+| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2025 |  |  |
 | PLF 2026 |  |  |
@@ -2994,7 +2994,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p108-t398 pages=108 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP › attendus |
+| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2025 |  |  |
 | PLF 2026 |  |  |
@@ -3009,7 +3009,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p108-t599 pages=108 -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- |
 | LFI 2025 |  |  |  |  |
 | PLF 2026 |  |  |  |  |
@@ -3173,7 +3173,7 @@ Afin d’améliorer le pilotage et la lisibilité de notre action en matière de
 <!-- tableau id=p117-t267 pages=117 -->
 AUTORISATIONS D'ENGAGEMENT
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP › attendus |
+| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2025 |  |  |
 | PLF 2026 |  |  |
@@ -3188,7 +3188,7 @@ AUTORISATIONS D'ENGAGEMENT
 <!-- tableau id=p117-t398 pages=117 -->
 CREDITS DE PAIEMENTS
 
-| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP › attendus |
+| Action / Sous-action | Titre 6 › Dépenses d’intervention | FdC et AdP attendus |
 | --- | --- | --- |
 | LFI 2025 |  |  |
 | PLF 2026 |  |  |
@@ -3203,7 +3203,7 @@ CREDITS DE PAIEMENTS
 <!-- tableau id=p117-t599 pages=117 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
 
-| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP › attendus |
+| Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- |
 | 6 - Dépenses d’intervention | LFI 2025 | 738 000 000 |  | 738 000 000 |  |
 | + | PLF 2026 | 1 843 685 704 |  | 738 000 000 |  |

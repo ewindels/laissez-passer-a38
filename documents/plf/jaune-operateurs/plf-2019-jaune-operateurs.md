@@ -14155,7 +14155,7 @@ Masse salariale en K€ Programme Exécution
 <!-- tableau id=p303-t174 pages=303 -->
 ÉVOLUTION DE LA SURFACE UTILE BRUTE DES OPÉRATEURS DE L’ÉTAT
 
-| Date › m² SUB* (en millions) | Au 31/12/2014 › 33,39 M | Au 31/12/2015 › 32,01 M | Au 31/12/2016 › 30,74 M | Au 31/12/2017 › 34,82 M |
+| Date m² SUB* (en millions) | Au 31/12/2014 › 33,39 M | Au 31/12/2015 › 32,01 M | Au 31/12/2016 › 30,74 M | Au 31/12/2017 › 34,82 M |
 | --- | --- | --- | --- | --- |
 | Variation n-1 / n | - 1,8 % | - 4,2 % | - 3,9 % | \+ 13 % |
 <!-- /tableau -->

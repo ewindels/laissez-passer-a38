@@ -1731,7 +1731,7 @@ Tableau 31 ● Répartition des impositions affectées à la sécurité sociale 
 <!-- pied-page: PLFSS 2027- Annexe 3 • 61 -->
 
 <!-- tableau id=p063-t073 pages=63-64 -->
-| NATURE IMPOSITION | Organisme en charge du recouvremen › t | Montants prévisions › 2027 | Montants prévisions › 2026 | 2027 | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 |
+| NATURE IMPOSITION | Organisme en charge du recouvremen t | Montants prévisions › 2027 | Montants prévisions › 2026 | 2027 | 2026 | 2025 | 2024 | 2023 | 2022 | 2021 | 2020 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | IMPOTS, TAXES ET CONTRIBUTIONS SUR L'INDUSTRIE PHARMACEUTIQUE |  |  |  |  |  |  |  |  |  |  |  |  |
 | › Contribution due par les laboratoires et les |  |  |  |  |  |  |  |  |  |  |  |  |

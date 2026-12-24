@@ -2839,7 +2839,7 @@ L’étude de faisabilité, conduite par Quadrant conseils, a été financée da
 <!-- tableau id=p118-t141 pages=118 -->
 Préparation et emploi des forces (Issu du programme 178)
 
-| Numéro et › intitulé de l’action | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
+| Numéro et intitulé de l’action | Exécution 2019 › AE | Exécution 2019 › CP | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 Préparation des forces terrestres | 118 000 € | 95 000 € | 202 000 € | 142 000 € | 150 000 € | 150 000 € |
 | 03 Préparation des forces navales | 410 000 € | 410 000 € | 3 340 000 | 3 340 000 | 420 000 € | 420 000 € |

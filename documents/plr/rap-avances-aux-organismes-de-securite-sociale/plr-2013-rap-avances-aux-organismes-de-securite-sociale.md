@@ -133,7 +133,7 @@ Afin de satisfaire les objectifs de lisibilité et de simplicité du financement
 ### ÉQUILIBRE DU COMPTE
 
 <!-- tableau id=p009-t242 pages=9 lignes="Prévision LFI|Exécution" -->
-| Programme |  | Recettes | Autorisations › d’engagement | Crédits de paiement | Solde |
+| Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
 | Avance à l’Agence centrale des organismes de sécurité sociale (ACOSS) de la fraction de TVA prévue au 3° de l’article L. 241-2 du code de la sécurité sociale | Prévision LFI |  | 8 803 340 000 | 8 803 340 000 |  |
 | + | Exécution |  | 8 551 757 522 | 8 551 757 522 |  |
@@ -537,7 +537,7 @@ L’échéancier conventionnel de versement de TVA nette a été respecté à 10
 <!-- tableau id=p028-t254 pages=28 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2013 |  |  |  |
 | Consommation 2013 |  |  |  |
@@ -556,7 +556,7 @@ L’échéancier conventionnel de versement de TVA nette a été respecté à 10
 <!-- tableau id=p028-t469 pages=28 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2013 |  |  |  |
 | Consommation 2013 |  |  |  |
@@ -813,7 +813,7 @@ AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA
 <!-- tableau id=p037-t254 pages=37 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2013 |  |  |  |
 | Consommation 2013 |  |  |  |
@@ -831,7 +831,7 @@ AVANCE À L’AGENCE CENTRALE DES ORGANISMES DE SÉCURITÉ SOCIALE (ACOSS) DE LA
 <!-- tableau id=p037-t469 pages=37 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
 | Prévision LFI 2013 |  |  |  |
 | Consommation 2013 |  |  |  |

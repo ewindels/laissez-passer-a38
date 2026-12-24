@@ -7064,7 +7064,7 @@ Quant au raccordement à la fibre optique qui devait permettre à l’ensemble d
 <!-- tableau id=p224-t197 pages=224 -->
 (du point de vue du citoyen)
 
-| Tonnage de déchets éliminés en ISDND (installation de stockage des déchets non dangereux) | Unité › Nb | 2021 › Sans objet | 2022 › Sans objet | 2023 (Cible PAP 2023) › Sans objet | 2024 (Cible) › sans objet | 2025 (Cible) › sans objet | 2026 (Cible) › sans objet |
+| Tonnage de déchets éliminés en ISDND (installation de stockage des déchets non dangereux) | Unité › Nb | 2021 › Sans objet | 2022 › Sans objet | 2023 (Cible PAP 2023) › Sans objet | 2024 (Cible) sans objet | 2025 (Cible) sans objet | 2026 (Cible) sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de locaux raccordés à la fibre optique | Nb | Sans objet | 113 560 | 147 155 | 175 000 | Sans objet | sans objet |
 | Nombre de passagers transportés par le téléporté d'Ajaccio | Nb | Sans objet | Sans objet | Sans objet | sans objet | sans objet | sans objet |

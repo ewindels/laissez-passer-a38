@@ -2371,7 +2371,7 @@ MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 127
 <!-- tableau id=p127-t203 pages=127 -->
 Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
-| N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par › la Cour du degré › de mise en › œuvre* |
+| N° 2018 | Recommandation formulée au sein de la note d’exécution budgétaire 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | (nouvelle, MESRI) Établir pour la prochaine LFI un document offrant une vision consolidée des crédits relatifs aux TGIR à partir de données fiabilisées. | L'Annexe au PLF 2020 « Rapport sur les politiques nationales de recherche et de formations supérieures » présente une version des crédits relatifs aux très grandes infrastructures de recherche (TGIR) financées via l'action 13 du programme 172, ainsi que des crédits relatifs aux organisations scientifiques internationales (OSI) et très grandes infrastructures de recherche internationales (TGIRI) financées en Titre 6 via les actions thématiques 15 (sciences de la vie et de la santé), 17 (énergie) et 18 (environnement) de ce même programme. Dans le cadre du chantier « clarifier la gestion des TGIR » du Plan de Transformation Ministériel souhaité par l'État, ainsi que dans celui du projet de Loi de Programmation Pluriannuelle de la Recherche (LPPR), la DGRI étudie les pistes possibles pour permettre une vision encore plus consolidée des crédits dédiés aux grandes infrastructures comme par exemple la création d'un nouveau programme budgétaire consacré à la « articipation de la France aux grands instruments de recherche internationaux ». | La Cour prend note de ces évolutions et de la prise en compte de sa recommandation. Des réflexions sont en cours pour prendre en compte la recommandation de la Cour. Dans l’attente du résultat de cette démarche, sa recommandation est reconduite. | Mise en œuvre en cours |  |
 <!-- /tableau -->
@@ -3292,7 +3292,7 @@ Dans le cadre de cette expérimentation d’un nouveau dialogue budgétaire, les
 <!-- entete-page: 178 COUR DES COMPTES -->
 
 <!-- tableau id=p178-t226 pages=178 -->
-| PSL | Etabliss › /Site › PSL | Projet › Extension des professeurs attachés Rech, forma 931 296 € 276 588 € › Mutualisation des outils Gouvernance 1 856 750 € 122 500 € | Priorité › ministérielle › Extension des professeurs attachés Rech, forma 931 296 € 276 588 € › Mutualisation des outils Gouvernance 1 856 750 € 122 500 € | Coût total du › projet › Extension des professeurs attachés Rech, forma 931 296 € 276 588 € › Mutualisation des outils Gouvernance 1 856 750 € 122 500 € | Financement › MESRI (DSG) › Extension des professeurs attachés Rech, forma 931 296 € 276 588 € › Mutualisation des outils Gouvernance 1 856 750 € 122 500 € |
+| PSL | Etabliss › /Site › PSL | Projet › Extension des professeurs attachés Rech, forma 931 296 € 276 588 € › Mutualisation des outils Gouvernance 1 856 750 € 122 500 € | Priorité ministérielle › Extension des professeurs attachés Rech, forma 931 296 € 276 588 € › Mutualisation des outils Gouvernance 1 856 750 € 122 500 € | Coût total du projet › Extension des professeurs attachés Rech, forma 931 296 € 276 588 € › Mutualisation des outils Gouvernance 1 856 750 € 122 500 € | Financement › MESRI (DSG) › Extension des professeurs attachés Rech, forma 931 296 € 276 588 € › Mutualisation des outils Gouvernance 1 856 750 € 122 500 € |
 | --- | --- | --- | --- | --- | --- |
 |  |  | TOTAL PSL |  | 2 788 046 € | 399 088 € |
 | › UCA |  | Engagement centers Vie étudiante 1 245 200 € 200 000 € Valorisation patrimoine immobilier Gouvernance 500 000 € 125 000 € IA et management processus adm Gouvernance 600 000 € 150 000 € |  |  |  |
@@ -4256,7 +4256,7 @@ Typologie et chiffrage des actions du programme 423 du PIA.
 <!-- entete-page: 228 COUR DES COMPTES -->
 
 <!-- tableau id=p228-t176 pages=228 -->
-| Action | Éléments pour justifier du caractère innovant de l’action › autres thématiques sont opérées par l’ADEME : Transport et mobilité durable ; Énergies renouvelables, Stockage et systèmes énergétiques ; Industrie et agriculture éco-efficientes ; Eau et biodiversité » | Catégorie | CP 2019 versés (post LFR ; en M€) |
+| Action | Éléments pour justifier du caractère innovant de l’action autres thématiques sont opérées par l’ADEME : Transport et mobilité durable ; Énergies renouvelables, Stockage et systèmes énergétiques ; Industrie et agriculture éco-efficientes ; Eau et biodiversité » | Catégorie | CP 2019 versés (post LFR ; en M€) |
 | --- | --- | --- | --- |
 | Action 06 « Fonds national d'amorçage n° 2 » | D’après Bpifrance192, « Les fonds d’amorçage souscrits par le FNA 2 viseront prioritairement les entreprises non cotées à fort potentiel de croissance dans les secteurs technologiques prioritaires, notamment, de la santé (biotechnologies et dispositifs médicaux), du numérique (intelligence artificielle, big data, cybersécurité, fintech, etc.) et des écotechnologies.. » | Innovation | 0,0 |
 | Action 07 « Fonds à l'internationalisation des PME » |  | Hors-innovation | 0,0 |
@@ -4269,7 +4269,7 @@ Typologie et chiffrage des actions du programme 423 du PIA.
 <!-- entete-page: MISSION RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 229 -->
 
 <!-- tableau id=p229-t176 pages=229 -->
-| Action | Éléments pour justifier du caractère innovant de l’action › qui visent les thématiques de la santé et les biotechnologies, les dispositifs médicaux, les objets connectés, l'intelligence artificielle, la robotique, le « big data », la chimie verte, la transition énergétique, les agro-ressources et l'agroalimentaire (les « Fonds Bénéficiaires »). » | Catégorie | CP 2019 versés (post LFR ; en M€) |
+| Action | Éléments pour justifier du caractère innovant de l’action qui visent les thématiques de la santé et les biotechnologies, les dispositifs médicaux, les objets connectés, l'intelligence artificielle, la robotique, le « big data », la chimie verte, la transition énergétique, les agro-ressources et l'agroalimentaire (les « Fonds Bénéficiaires »). » | Catégorie | CP 2019 versés (post LFR ; en M€) |
 | --- | --- | --- | --- |
 | Fonds à l'internationalisation des PME |  | Hors-innovation | 0,0 |
 | Grands défis | Le PLF 2019 évoque notamment la technologie « blockchain » | Innovation | 0,0 |

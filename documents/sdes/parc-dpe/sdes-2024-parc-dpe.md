@@ -217,7 +217,7 @@ Le tableau 1 présente l’estimation du nombre et du taux de passoires énergé
 <!-- tableau id=p004-t348 pages=4 -->
 Tableau 1 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2024 avant et après la réforme des DPE pour les petites surfaces selon les caractéristiques du logement
 
-|  |  | Avant réforme › Nombre de passoires › en milliers | Avant réforme › Taux de passoires › en % | Après réforme › Nombre de passoires › en milliers | Après réforme › Taux de passoires › en % |
+|  |  | Avant réforme › Nombre de passoires en milliers | Avant réforme › Taux de passoires en % | Après réforme › Nombre de passoires en milliers | Après réforme › Taux de passoires en % |
 | --- | --- | --- | --- | --- | --- |
 |  | Résidences principales | 4 242 | 13,9 | 4 118 | 13,5 |
 | Tranches de surface |  |  |  |  |  |
@@ -466,7 +466,7 @@ L’évolution du nombre de passoires énergétiques est toutefois à interprét
 <!-- tableau id=p008-t126 pages=8 -->
 Tableau 2 : comparaison des taux de passoires énergétiques estimés au 1er janvier 2022 (données révisées), au 1er janvier 2023 et au 1er janvier 2024 selon les caractéristiques du logement
 
-|  | Parc au 1er janvier 2022 › Nombre de passoires › en milliers | Parc au 1er janvier 2022 › Taux de passoires › en % | Parc au 1er janvier 2023 › Nombre de passoires › en milliers | Parc au 1er janvier 2023 › Taux de passoires › en % | Parc au 1er janvier 2024 › Nombre de passoires › en milliers | Parc au 1er janvier 2024 › Taux de passoires › en % |
+|  | Parc au 1er janvier 2022 › Nombre de passoires en milliers | Parc au 1er janvier 2022 › Taux de passoires en % | Parc au 1er janvier 2023 › Nombre de passoires en milliers | Parc au 1er janvier 2023 › Taux de passoires en % | Parc au 1er janvier 2024 › Nombre de passoires en milliers | Parc au 1er janvier 2024 › Taux de passoires en % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Résidences principales | 5 129 | 17,1 | 4751 | 15,7 | 4 242 | 13,9 |
 | dont appartement | 2 005 | 14,9 | 1800 | 13,4 | 1 601 | 11,7 |

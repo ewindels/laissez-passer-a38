@@ -680,7 +680,7 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- p. 31 -->
 
 <!-- tableau id=p031-t071 pages=31 -->
-| Article | Objet de l’article › l’urbanisme et définition de l’artificialisation des sols | Textes d’application | Administration compétente |
+| Article | Objet de l’article l’urbanisme et définition de l’artificialisation des sols | Textes d’application | Administration compétente |
 | --- | --- | --- | --- |
 | 49 | Fixer une trajectoire de réduction de l’artificialisation des sols et interdire l'artificialisation tant qu'il existe des zones urbanisées disponibles | Décret simple | Direction de l’Habitat, de l’Urbanisme et des Paysages |
 | 50 | Suivre le rythme d’artificialisation des sols via un rapport annuel redditionnel local | Décret en Conseil d’Etat | Direction Générale de l’Aménagement, du Logement et de la Nature |
@@ -7651,7 +7651,7 @@ La consommation moyenne des logements de classes F/G est de 446 kWhep/m².an (so
 <!-- tableau id=p347-t542 pages=347 -->
 Or les consommations énergétiques des logements dans les départements et régions d’outre-mer sont les suivantes :
 
-|  | Consommation moyenne des logements en énergie › primaire (kWhep/m².an) |
+|  | Consommation moyenne des logements en énergie primaire (kWhep/m².an) |
 | --- | --- |
 | Guadeloupe | 168 |
 | Martinique | 126 |
@@ -13539,7 +13539,7 @@ Le contentieux de l’environnement représente une faible part de l’activité
 <!-- tableau id=p629-t143 pages=629 -->
 Tableau avec la part du contentieux de l’environnement par cour d’appel
 
-| Cour d’appel | 2012 › Affai › res › orient | 2012 | 2013 › Affaires › orientées | 2013 | 2014 › Affaires | 2014 | 2015 › Affaires | 2015 | 2016 › Affaires | 2016 | 2017 › Affaires | 2017 | 2018 › Affaires | 2018 |
+| Cour d’appel | 2012 › Affai res orient | 2012 | 2013 › Affaires orientées | 2013 | 2014 › Affaires | 2014 | 2015 › Affaires | 2015 | 2016 › Affaires | 2016 | 2017 › Affaires | 2017 | 2018 › Affaires | 2018 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | orientées - |  | orientées - |  | orientées - |  | orientées - |  | orientées - |  |
 |  | ées - | Part | - | Part |  | Part |  | Part |  | Part |  | Part |  | Part |

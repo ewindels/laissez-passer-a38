@@ -239,7 +239,7 @@ Plafonds de la mission * (en millions d’euros)
 <!-- tableau id=p011-t178 pages=11 -->
 (du point de vue du citoyen)
 
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2013 Réalisation › s. o. | 2014 Réalisation › s.o. | 2015 Prévision PAP 2015 › s. o. | 2015 Prévision actualisée › s.o. | 2016 Prévision › s.o. | 2017 Cible › s. o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2013 Réalisation s. o. | 2014 Réalisation s.o. | 2015 Prévision PAP 2015 s. o. | 2015 Prévision actualisée s.o. | 2016 Prévision s.o. | 2017 Cible s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,3 | 7,5 | 7 | 7,2 | 7 | 6,5 |
 | En zone B1 | ratio | 4,4 | 3,9 | 3,5 | 3,7 | 3,7 | 3,7 |
@@ -355,7 +355,7 @@ La comptabilité d’analyse des coûts pour la mission « Egalité des territoi
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p016-t179 pages=16 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2016 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2016 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P177 – Hébergement, parcours vers le logement et insertion des personnes vulnérables | 1 440 379 |  | \+38 380 | 1 478 758 | \+2,7 % |
 | › P177_11 – Prévention de l'exclusion | 60 520 |  | \+3 510 | 64 030 | \+5,8 % |
@@ -2056,7 +2056,7 @@ Les aides accordées par l’État, qu'elles soient ciblées en direction de pop
 <!-- tableau id=p073-t615 pages=73 -->
 (du point de vue du citoyen)
 
-| 1.1.1 - Pression de la demande sur le logement social | Unité | 2013 Réalisation › s. o. | 2014 Réalisation › s.o. | 2015 Prévision PAP 2015 › s. o. | 2015 Prévision actualisée › s.o. | 2016 Prévision › s.o. | 2017 Cible › s. o. |
+| 1.1.1 - Pression de la demande sur le logement social | Unité | 2013 Réalisation s. o. | 2014 Réalisation s.o. | 2015 Prévision PAP 2015 s. o. | 2015 Prévision actualisée s.o. | 2016 Prévision s.o. | 2017 Cible s. o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | En zone A | ratio | 7,3 | 7,5 | 7 | 7,2 | 7 | 6,5 |
 | En zone B1 | ratio | 4,4 | 3,9 | 3,5 | 3,7 | 3,7 | 3,7 |
@@ -4093,7 +4093,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2015
 <!-- tableau id=p142-t345 pages=142 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 › sur AE antérieures à 2016 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2015 | CP 2016 › CP demandés sur AE antérieures à 2016 › CP PLF / CP FDC et ADP | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2016 | CP 2018 › Estimation des CP 2018 sur AE antérieures à 2016 | CP au-delà de 2018 › Estimation des CP au-delà de 2018 sur AE antérieures à 2016 |
 | --- | --- | --- | --- | --- |
 |  | 0 |  |  |  |
 | AE nouvelles pour 2016 | CP demandés sur AE nouvelles en 2016 | Estimation des CP 2017 sur AE nouvelles en 2016 | Estimation des CP 2018 sur AE nouvelles en 2016 | Estimation des CP au-delà de 2018 |

@@ -126,7 +126,7 @@ PROVISION RELATIVE AUX RÉMUNÉRATIONS PUBLIQUES MINISTRE CONCERNÉ : ÉRIC WOER
 <!-- tableau id=p010-t236 pages=10 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Provision relative aux rémunérations publiques |  |  |  |  |  |
 | Totaux |  |  |  |  |  |  |
@@ -233,7 +233,7 @@ DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : ÉRIC WOERTH, MIN
 <!-- tableau id=p017-t255 pages=17 -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Dotation |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Dotation |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |
 | Consommation 2006 |  |  |  |
@@ -247,7 +247,7 @@ DÉPENSES ACCIDENTELLES ET IMPRÉVISIBLES MINISTRE CONCERNÉ : ÉRIC WOERTH, MIN
 <!-- tableau id=p017-t395 pages=17 -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Dotation |  | Titre 3 › Dépenses de › fonctionnement | Total › y.c. FDC et ADP |
+| Dotation |  | Titre 3 › Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2006 |  |  |  |
 | Consommation 2006 |  |  |  |
@@ -313,7 +313,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p020-t236 pages=20 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Dépenses accidentelles et imprévisibles |  |  |  |  |  |
 | Totaux |  |  |  |  |  |  |

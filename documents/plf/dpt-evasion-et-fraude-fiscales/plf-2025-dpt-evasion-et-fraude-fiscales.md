@@ -2058,7 +2058,7 @@ Les résultats en matière de mise en recouvrement des créances issues du contr
 <!-- tableau id=p086-t128 pages=86 -->
 Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2020 à 2023.
 
-| Année de | Sommes |  | Sommesà › recouvrer | Apurement › a) encaissements › b) admissions en non-valeurs | Apurement › a) encaissements › b) admissions en non-valeurs | Apurement › a) encaissements › b) admissions en non-valeurs | Apurement › a) encaissements › b) admissions en non-valeurs | Apurement › a) encaissements › b) admissions en non-valeurs | Taux de › recouvrement › effectif | Solde non › recouvré |
+| Année de | Sommes |  | Sommesà recouvrer | Apurement a) encaissements b) admissions en non-valeurs | Apurement a) encaissements b) admissions en non-valeurs | Apurement a) encaissements b) admissions en non-valeurs | Apurement a) encaissements b) admissions en non-valeurs | Apurement a) encaissements b) admissions en non-valeurs | Taux de recouvrement effectif | Solde non recouvré |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | mise en |  |  |  |  |  |  |  |  |  |  |
 |  | mises en | Dégrèvements | (col. 2 – col. |  |  |  |  |  |  | (col 4- |
@@ -2083,7 +2083,7 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 - Recouvrement des rappels d’IS et de TS faisant suite à des vérifications (droits et pénalités) Le tableau suivant retrace par année le recouvrement des rappels pris en charge de 2020 à 2023.
 
 <!-- tableau id=p086-t487 pages=86 -->
-| Année de | Sommes |  | Sommesà › recouvrer | Apurement › a) encaissements › b) admissions en non-valeurs | Apurement › a) encaissements › b) admissions en non-valeurs | Apurement › a) encaissements › b) admissions en non-valeurs | Apurement › a) encaissements › b) admissions en non-valeurs | Apurement › a) encaissements › b) admissions en non-valeurs | Taux de › recouvrement › effectif | Solde non › recouvré |
+| Année de | Sommes |  | Sommesà recouvrer | Apurement a) encaissements b) admissions en non-valeurs | Apurement a) encaissements b) admissions en non-valeurs | Apurement a) encaissements b) admissions en non-valeurs | Apurement a) encaissements b) admissions en non-valeurs | Apurement a) encaissements b) admissions en non-valeurs | Taux de recouvrement effectif | Solde non recouvré |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | mise en |  | Dégrèvement |  |  |  |  |  |  |  |  |
 |  | mises en |  | (col. 2 – col. |  |  |  |  |  |  | (col 4- |
@@ -2940,7 +2940,7 @@ En 2023, la MSA a réalisé 6 347 contrôles de lutte contre la fraude  : 3 040 
 La mobilisation du réseau des 35 caisses de MSA a permis de détecter un montant de 30 millions d’euros de fraude en matière de cotisations (travail dissimulé et fraude aux cotisations), soit une forte augmentation de 62 % par rapport à 2022. Le montant de la fraude aux cotisations s’établit à 4,7 millions d’euros (-20 % par rapport à 2022) et à 25,2 millions d’euros pour le travail dissimulé (+100 % par rapport à 2022) :
 
 <!-- tableau id=p119-t231 pages=119 -->
-|  | 2021 › Montant › préjudice (en | 2021 › Nb de fraudes › détectées | 2022 › Montant › préjudice (en | 2022 › Nb de fraudes › détectées | 2023 › Montant › préjudice (en | 2023 › Nb de fraudes › détectées |
+|  | 2021 › Montant préjudice (en | 2021 › Nb de fraudes détectées | 2022 › Montant préjudice (en | 2022 › Nb de fraudes détectées | 2023 › Montant préjudice (en | 2023 › Nb de fraudes détectées |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | euros) |  | euros) |  | euros) |  |
 | Cotisations | 6 230 628 | 299 | 5 914 221 | 237 | 4 731 223 | 257 |
@@ -3570,7 +3570,7 @@ Un état relatif aux affaires nouvelles et terminées en 1re instance à partir 
 - Nombre d’affaires terminées = nombre d’affaires jugées au fond devant le TC[2] (y compris les jugements sur opposition) + nombre d’affaires jugées en CRPC[3] + nombre d’affaires jugées en OP[4] (il y en a très peu). Les statistiques ont été produites à partir des données saisies dans Cassiopée au 03/05/2024.
 
 <!-- tableau id=p142-t544 pages=142 -->
-|  | Affaires enregistrées au › parquet | Affaires jugées au fond › Jugements devant › le TC | Affaires jugées au fond › CRPC | Affaires jugées au fond › Ordonnances pénales | Affaires jugées au fond › TOTAL |
+|  | Affaires enregistrées au parquet | Affaires jugées au fond › Jugements devant le TC | Affaires jugées au fond › CRPC | Affaires jugées au fond › Ordonnances pénales | Affaires jugées au fond › TOTAL |
 | --- | --- | --- | --- | --- | --- |
 | 2020 | 1951 | 228 | 47 | 1 | 276 |
 | 2021 | 2418 | 415 | 84 | 1 | 500 |

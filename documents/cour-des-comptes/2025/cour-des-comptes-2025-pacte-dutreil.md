@@ -2790,7 +2790,7 @@ Nombre de réponses reçues et renseignées : 115
 <!-- tableau id=p119-t433 pages=119 -->
 Nombre de réponses reçues et renseignées : 114
 
-|  | En zone › rurale | En zone › semi-rurale / › semi-urbaine | Dans › une › métropole | Total › renseigné |
+|  | En zone › rurale | En zone › semi-rurale / semi-urbaine | Dans une métropole | Total renseigné |
 | --- | --- | --- | --- | --- |
 | Une société d'exploitation (ou holding animatrice) | 66,0 % | 56,2 % | 60,9 % | 60,0 % |
 | › Une société holding (société interposée) | 17,1 % | 28,4 % | 37,0 % | 30,9 % |

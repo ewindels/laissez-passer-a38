@@ -3193,7 +3193,7 @@ Le programme « Initiatives d’excellence en formations innovantes » (IDEFI), 
 - les projets des IDEFI-N ont vocation à amorcer une dynamique nouvelle de transformation de l’offre de formations numériques dans l’enseignement supérieur français.
 
 <!-- tableau id=p112-t437 pages=112 -->
-| Montants en M€ | Montants en M€ |  | Nombre › de › projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements › Montant engagé DC | Engagements › Montant engagé DC |  | Contractualisations › Montant › contractualisé › DNC | Contractualisations › Montant contractualisé DC | Contractualisations › Montant contractualisé DC | Montant décaissé DC | Montant décaissé DC |
+| Montants en M€ | Montants en M€ |  | Nombre de projets | Montant engagé DNC | Engagements › Montant engagé DNC | Engagements › Montant engagé DC | Engagements › Montant engagé DC |  | Contractualisations › Montant contractualisé › DNC | Contractualisations › Montant contractualisé DC | Contractualisations › Montant contractualisé DC | Montant décaissé DC | Montant décaissé DC |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Initiatives d'excellence en formation innovantes numériques | 12 |  | 0 |  | 12 |  | 0 |  | 12 |  | 11,6 |  |
 |  | Initiatives d'excellence en formations innovantes hors | 18 |  | 136,4 |  | 52,7 |  | 136,4 |  | 52,7 |  | 82,4 |  |
@@ -3804,7 +3804,7 @@ L’objectif des 8 IRT, créés dans le PIA 1 et pilotés par l’ANR, est, en s
 <!-- tableau id=p134-t480 pages=134 -->
 Aspects financiers au 30 juin 2024 (hors frais de gestion)
 
-| Actions En M€ |  | PI › A |  | Opérateu › r | Envelopp › e | DNC | Engagement › s › DNC | Engagement › s › DC | DNC | Contractualisation › s › DNC | Contractualisation › s › DC | Décaissement › s |
+| Actions En M€ |  | PI › A |  | Opérateu r | Envelopp e | DNC | Engagement s › DNC | Engagement s › DC | DNC | Contractualisation s › DNC | Contractualisation s › DC | Décaissement s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Institut de recherche technologique (IRT) | 1 |  | ANR |  | 1 975 |  | 1 201 | 457 |  | 1201 | 453 | 946 |
 <!-- /tableau -->
@@ -3998,7 +3998,7 @@ L’évaluation par le HCERES des IHU1 et IHU2 sera poursuivie au cours de l’a
 <!-- tableau id=p139-t516 pages=139 -->
 2.2.1.7. La « French Tech »
 
-| Aspects financiers au 30 juin 2024 (hors frais de gestion) › Actions En M€ | Aspects financiers au 30 juin 2024 (hors frais de gestion) › PIA | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Opérat › eur | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Enveloppe | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Enveloppe | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Engagement › s | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Contractua › lisations | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Décaissemen › ts |
+| Aspects financiers au 30 juin 2024 (hors frais de gestion) › Actions En M€ | Aspects financiers au 30 juin 2024 (hors frais de gestion) › PIA | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Opérat eur | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Enveloppe | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Enveloppe | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Engagement s | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Contractua lisations | Aspects financiers au 30 juin 2024 (hors frais de gestion) | Aspects financiers au 30 juin 2024 (hors frais de gestion) › Décaissemen ts |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | French Tech | 2 | CDC |  |  | 219 |  | 205 |  | 202 |  | 174 |
 | Adaptation et qualification de la main d'œuvre -French Tech Tremplin | 3 | BPI |  | 26 |  | 21 |  | 21 |  | 18 |  |

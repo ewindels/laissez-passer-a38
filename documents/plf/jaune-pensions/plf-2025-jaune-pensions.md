@@ -476,7 +476,7 @@ Au sens de l’article L. 711-1 du code de la sécurité sociale, sont des régi
 <!-- tableau id=p013-t376 pages=13 -->
 Tableau 3 : Onze régimes spéciaux de retraite, et autres régimes de retraite obligatoires
 
-| 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de › base |  |  |  | régime de retraite › complémentaire | régime de retraite › complémentaire | régime de retraite › complémentaire | régime de retraite additionnel |
+| 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de base |  |  |  | régime de retraite complémentaire | régime de retraite complémentaire | régime de retraite complémentaire | régime de retraite additionnel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime de base dit « intégré » ou |  |  |  |  |  |  |  |  |  |  |  |  |
 | « complet » |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -509,7 +509,7 @@ Tableau 3 : Onze régimes spéciaux de retraite, et autres régimes de retraite 
 <!-- tableau id=p014-t103 pages=14 -->
 PARTIE I : LA RETRAITE DES AGENTS PUBLICS
 
-| 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de › base |  |  |  |  |  | régime de retraite › complémentaire | régime de retraite › complémentaire | régime de retraite additionnel | régime de retraite additionnel |
+| 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de base |  |  |  |  |  | régime de retraite complémentaire | régime de retraite complémentaire | régime de retraite additionnel | régime de retraite additionnel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime de base dit « intégré » ou |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | « complet » |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -1802,7 +1802,7 @@ I. Données juridiques
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE III : REGLES JURIDIQUES 63 -->
 
 <!-- tableau id=p063-t108 pages=63 -->
-| Règles prudentielles en matière de › gestion › d’actifs | - 37 % d’obligations au minimum. - 45 % d’actifs à revenu variable (actions) au maximum. - 15 % maximum d’actifs investis en immobilier. › - 3 % maximum dans des fonds de prêts à l’économie. › Règle de dispersion : 5 % max. de valeurs émises par un même |  | * Traitement indiciaire brut | * Traitement indiciaire brut › TIB * | Rémunérations › accessoires |  | Taux de cotisation = 10% › - 5% à la - 5% à la | Taux de cotisation = 10% › charge de l’employeur charge de l’assuré |
+| Règles prudentielles en matière de gestion d’actifs | - 37 % d’obligations au minimum. - 45 % d’actifs à revenu variable (actions) au maximum. - 15 % maximum d’actifs investis en immobilier. › - 3 % maximum dans des fonds de prêts à l’économie. › Règle de dispersion : 5 % max. de valeurs émises par un même |  | * Traitement indiciaire brut | * Traitement indiciaire brut › TIB * | Rémunérations accessoires |  | Taux de cotisation = 10% › - 5% à la - 5% à la | Taux de cotisation = 10% › charge de l’employeur charge de l’assuré |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | organisme. | 20% |  |  |  | Assiette de cotisation RAFP |  |  |
 <!-- /tableau -->
@@ -1907,7 +1907,7 @@ Ce régime se caractérise notamment par la baisse progressive de l’effectif d
 <!-- tableau id=p068-t242 pages=68 -->
 Le FSPOEIE compte, au 31 décembre 2023, 352 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
-| Armées | Armées | Transition › écologique | Anciens › combattants | Intérieur | Intérieur | Industrie | Industrie | Economie et › Finances | Autres | Autres |
+| Armées | Armées | Transition écologique | Anciens combattants | Intérieur | Intérieur | Industrie | Industrie | Economie et Finances | Autres | Autres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 145 | 173 | 3 |  | 14 |  | 2 | 10 |  | 5 |
 <!-- /tableau -->
@@ -2503,7 +2503,7 @@ Tableau 33 : Durée d’assurance requise pour atteindre le taux plein par gén�
 <!-- tableau id=p085-t256 pages=85 -->
 (hors départs anticipés)
 
-| septembre › Année de naissance | Année de naissance | De 1958 à 1960 | De 1958 à 1960 | Du 1er janvier 1961 au 31 août 1961 | Du 1er janvier 1961 au 31 août 1961 | septembre | Du 1er › septembre › 1961 au 31 | 1963 | 1963 | 1964 | 1964 | 1965 et suivantes | 1965 et suivantes |
+| septembre › Année de naissance | Année de naissance | De 1958 à 1960 | De 1958 à 1960 | Du 1er janvier 1961 au 31 août 1961 | Du 1er janvier 1961 au 31 août 1961 | septembre | Du 1er septembre › 1961 au 31 | 1963 | 1963 | 1964 | 1964 | 1965 et suivantes | 1965 et suivantes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | décembre |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | 1962 |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2537,7 +2537,7 @@ Comme expliqué dans la Partie II, la réforme de 2010 a programmé d’ici à 2
 <!-- tableau id=p086-t160 pages=86 -->
 Tableau 34 : Évolution du taux de cotisation salariale de la fonction publique de 2010 à 2020
 
-|  | 2010 | 2011 | du › 01/01/12 › au › 31/10/12 | du › 01/11/12 › au › 31/12/12 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+|  | 2010 | 2011 | du › 01/01/12 au 31/10/12 | du › 01/11/12 au 31/12/12 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de |  |  |  |  |  |  | 9,54% |  |  |  |  |  |
 | › | 7,85% | 8,12% | 8,39% | 8,49% | 8,76% | 9,14% |  | 9,94% | 10,29% | 10,56% | 10,83% | 11,10% |
@@ -3990,7 +3990,7 @@ Tableau 53 : Pourcentage de retraités bénéficiaires d’une majoration de pen
 <!-- tableau id=p132-t379 pages=132 -->
 montant moyen de cette majoration, dans les 3 fonctions publiques
 
-|  |  | Pour 3 › enfants et › plus | Pour handicap | Pour handicap | Pour tierce personne | Pour tierce personne |
+|  |  | Pour 3 enfants et plus | Pour handicap | Pour handicap | Pour tierce personne | Pour tierce personne |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | FPE Civils | 24,4% |  | 0,5% |  | 0,3% |
 | › Proportion dans les | Militaires | 11,4% |  | 0,0% |  | 0,0% |
@@ -4414,7 +4414,7 @@ en catégorie active
 <!-- tableau id=p145-t157 pages=145 -->
 Tableau 58 : Taux de départs anticipés dans la fonction publique (flux 2023)
 
-|  |  | Pour services actifs (a) | Pour carrières longues | Pour invalidité | Pour motifs familiaux et handicap | Pour 3 enfants | Ensembe de › départs › réalisés réellemment avant age légal des › sédentaires › (b) | Total des effectifs |
+|  |  | Pour services actifs (a) | Pour carrières longues | Pour invalidité | Pour motifs familiaux et handicap | Pour 3 enfants | Ensembe de départs réalisés réellemment avant age légal des sédentaires (b) | Total des effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | FPE Civils | 21,6% | 8,1% | 5,3% | 0,8% | 3,5% | 32,1% | 53 891 |
 | › Part parmi les liquidants | Militaires | n.p. | n.p. | 17,7% | 0,02% | 0,03% | n.p. | 13 565 |
@@ -4847,7 +4847,7 @@ Sur la période 2000-2023, la progression de la pension moyenne a été supérie
 <!-- tableau id=p161-t639 pages=161 -->
 Tableau 75 : Évolution de la pension moyenne du stock entre 2000 et 2023
 
-| Année | Année | Fonctionnaires › civils de l'État | Militaires |  | Fonctionnaires › territoriaux |  | Fonctionnaires › hospitaliers | CNRACL |  | Ouvriers › d'État |
+| Année | Année | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2000 (en € 2000) |  |  | 1 092 € | 913 € |  | 977 € |  | 942 € | 1 069 € |  |
 | 1 438 € |  |  |  |  |  |  |  |  |  |  |
@@ -4925,7 +4925,7 @@ En se limitant aux départs pour ancienneté, les montants des pensions sont un 
 <!-- tableau id=p163-t474 pages=163 -->
 Tableau 78 : Pension moyenne des départs pour ancienneté (montant mensuel brut en € courant)
 
-| Année › civils | Fonctionnaires › civils | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |  |
+| Année civils | Fonctionnaires civils | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2023 | 2 426 | 1 893 | 1 359 | 1 695 | 1 475 |  | n.d. |
 <!-- /tableau -->
@@ -4952,7 +4952,7 @@ PARTIE IV : PRINCIPALES DONNEES
 <!-- tableau id=p164-t107 pages=164 -->
 Tableau 79 : Durée validée sur le flux de liquidations 2023
 
-| En années | En années | Fonctionnaires › civils de l’État | Militaires | Militaires | Fonctionnaires territoriaux |  | Fonctionnaires › hospitaliers | CNRACL | CNRACL |  | Ouvriers › d'État |
+| En années | En années | Fonctionnaires civils de l’État | Militaires | Militaires | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services effectifs |  | 34 ans et 11 |  | 24 ans et 6 | 27 ans et 1 mois |  | 29 ans et 8 |  | 28 ans et 0 | n.d. |  |
 | › |  | mois |  | mois |  |  | mois |  | mois |  |  |
@@ -5044,7 +5044,7 @@ Tableau 83 : Comparaison des durées de services et des indices moyens entre les
 <!-- tableau id=p166-t702 pages=166 -->
 les autres liquidants
 
-|  | Durées de services moyennes en 2023 › Pensions portées au › MG | Durées de services moyennes en 2023 › Autres pensions | Durées de services moyennes en 2023 › Autres pensions | Indices moyens en 2023 › Pensions portées au › MG | Indices moyens en 2023 › Autres pensions | Indices moyens en 2023 › Autres pensions |
+|  | Durées de services moyennes en 2023 › Pensions portées au MG | Durées de services moyennes en 2023 › Autres pensions | Durées de services moyennes en 2023 › Autres pensions | Indices moyens en 2023 › Pensions portées au MG | Indices moyens en 2023 › Autres pensions | Indices moyens en 2023 › Autres pensions |
 | --- | --- | --- | --- | --- | --- | --- |
 | FPE - civils | 22 ans et 3 mois |  | 35 ans et 6 mois | 406 |  | 705 |
 <!-- /tableau -->
@@ -5102,7 +5102,7 @@ Le gain financier apporté par le minimum garanti est de l'ordre de 15 à 21 % d
 <!-- tableau id=p168-t534 pages=168 -->
 Tableau 86 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2023
 
-| Pensions portées au minimum garanti | Pensions portées au minimum garanti › Indice majoré moyen | Pensions portées au minimum garanti › Indice majoré moyen | Pensions portées au minimum garanti › Taux de › liquidation normal › moyen (avant › calcul du | Pensions portées au minimum garanti › Montant mensuel › moyen normal de › pension avant › application du | Pensions portées au minimum garanti › Montant mensuel › moyen de pension › après application › du minimum | Pensions portées au minimum garanti › Gain | Pensions portées au minimum garanti › Gain |
+| Pensions portées au minimum garanti | Pensions portées au minimum garanti › Indice majoré moyen | Pensions portées au minimum garanti › Indice majoré moyen | Pensions portées au minimum garanti › Taux de liquidation normal moyen (avant calcul du | Pensions portées au minimum garanti › Montant mensuel › moyen normal de pension avant application du | Pensions portées au minimum garanti › Montant mensuel › moyen de pension après application du minimum | Pensions portées au minimum garanti › Gain | Pensions portées au minimum garanti › Gain |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | minimum garanti) | minimum garanti | garanti |  |  |
 | FPE Civils |  | 406 | 41,7% | 834 € | 960 € |  | 125 € (15,0%) |
@@ -5353,7 +5353,7 @@ La poursuite de l’allongement de la durée d’assurance prévue dans le cadre
 <!-- tableau id=p180-t220 pages=180 -->
 Tableau 93 et 94 : Durée d’assurance requise pour atteindre le taux plein par génération
 
-| des 60 | Année › des 60 › ans | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2021 | 2022 |
+| des 60 | Année des 60 ans | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2021 | 2022 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Année | - | - | - | - | - | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 |  | 2024 |
 | › des 62 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -5369,7 +5369,7 @@ Tableau 93 et 94 : Durée d’assurance requise pour atteindre le taux plein par
 <!-- /tableau -->
 
 <!-- tableau id=p180-t425 pages=180 -->
-| des 60 › des 62 | Année › des 60 › ans › Année › des 62 | 2023 › 2025 | 2024 › 2026 | 2025 › 2027 | 2026 › 2028 | 2027 › 2029 | 2028 › 2030 | 2029 | 2030 › 2032 | 2031 › 2033 | 2032 › 2034 | 2033 › 2035 |
+| des 60 des 62 | Année des 60 ans › Année des 62 | 2023 › 2025 | 2024 › 2026 | 2025 › 2027 | 2026 › 2028 | 2027 › 2029 | 2028 › 2030 | 2029 | 2030 › 2032 | 2031 › 2033 | 2032 › 2034 | 2033 › 2035 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | ans |  |  |  |  |  |  |  |  |  |  |  |
 |  | Année de | 1963 | 1964 | 1965 | 1966 | 1967 | 1968 | 1969 | 1970 | 1971 | 1972 | 1973 |
@@ -5400,7 +5400,7 @@ La progressivité de la mise en place de ces facteurs d’incitation au maintien
 <!-- tableau id=p181-t371 pages=181 -->
 Tableau 95 : Ventilation des nouvelles pensions civiles de droit direct selon la durée de référence
 
-|  | Durée de › référence | 2003 | 2003 | 2004 | 2004 | … | … | 2010 | 2010 | 2011 | 2011 | 2012 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2023 | 2023 |
+|  | Durée de référence | 2003 | 2003 | 2004 | 2004 | … | … | 2010 | 2010 | 2011 | 2011 | 2012 | 2012 | 2013 | 2013 | 2014 | 2014 | 2015 | 2015 | 2016 | 2016 | 2017 | 2017 | 2018 | 2018 | 2019 | 2019 | 2020 | 2020 | 2021 | 2021 | 2022 | 2023 | 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | (trimestres) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | 150 |  | 100% |  | 65% |  | … |  | 4% |  | 3% |  | 3% |  | 3% |  | 1% |  | 6% |  | 5% |  | 4% |  | 3% |  | 3% |  | 2% |  | 1% | 1% |  | 1% |
@@ -5802,7 +5802,7 @@ Tableau 108 : Montant brut de la pension à la liquidation et taux de liquidatio
 <!-- tableau id=p190-t614 pages=190 -->
 droit direct par versant et catégorie statutaire
 
-| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut › mensuel moyen à la › liquidation en € (1) | Taux Moyen de liquidation (2) | Taux Moyen de liquidation (2) | Taux moyen de › liquidation hors › décote et surcote (2) |
+| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Fonction publique de l'État - civils | 53 891 | 2 388 |  | 67,4% | 66,0% |
 | › | Catégorie A | 31 036 | 2 866 |  | 67,0% | 66,0% |

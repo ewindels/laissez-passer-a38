@@ -382,7 +382,7 @@ L’écart est faible entre la LFI pour 2019 et son exécution : 40,48 M€ en A
 <!-- tableau id=p022-t198 pages=22 -->
 Tableau n° 4 : Total des dépenses de la mission Économie
 
-| Nature dépense › (en M€) | LFI › 2018 | Exéc. › 2018 | LFI 2018 format › 2019 | Exéc. 2018 › format 2019 | LFI › 2019 | Exéc. › 2019 | Variation › LFI | Variation › Exéc | Variation › LFI retraitée | Variation › Exéc retraitée |
+| Nature dépense › (en M€) | LFI › 2018 | Exéc. › 2018 | LFI 2018 format › 2019 | Exéc. 2018 format 2019 | LFI › 2019 | Exéc. › 2019 | Variation › LFI | Variation › Exéc | Variation › LFI retraitée | Variation › Exéc retraitée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total AE | 2 127,43 | 2 021,99 | 2 111,41 | 2 005,97 | 1 773,25 | 1 732,77 | -16,6 % | -14,3 % | -16,0 % | -13,6 % |
 | Total CP | 1 865,31 | 1 812,10 | 1 849,29 | 1 796,09 | 1 939,62 | 1 786,14 | 4,0 % | -1,4 % | 4,9 % | -0,6 % |
@@ -651,7 +651,7 @@ Globalement, les dépenses de personnel de la mission Économie ont diminué de 
 <!-- tableau id=p031-t593 pages=31 -->
 Tableau n° 8 : Évolution des dépenses de personnel 2018/2019, à périmètre courant et constant (crédits de T2, en M€ et en %)
 
-| 2018 › LFI 2018 | 2018 › Exécut. | 2018 › Taux d’exéc. | LFI 2018 / › format 2019 | Exécution 2018 › format 2019 | 2019 › LFI | 2019 › Exéc. | 2019 › Taux d’exéc. | Évolution brute 2019/2018 › LFI | Évolution brute 2019/2018 › Exéc. | À périmètre constant › LFI retraité | À périmètre constant › Exéc. retraitée |
+| 2018 › LFI 2018 | 2018 › Exécut. | 2018 › Taux d’exéc. | LFI 2018 / format 2019 | Exécution 2018 format 2019 | 2019 › LFI | 2019 › Exéc. | 2019 › Taux d’exéc. | Évolution brute 2019/2018 › LFI | Évolution brute 2019/2018 › Exéc. | À périmètre constant › LFI retraité | À périmètre constant › Exéc. retraitée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 930,5 | 917,7 | 98,6 % | 928,3 | 915,5 | 914,2 | 901,5 | 98,6 % | -1,7% | - 1,8% | -1,5% | - 1,5% |
 <!-- /tableau -->
@@ -760,7 +760,7 @@ Les dépenses de fonctionnement représentent 29,5 % des crédits de la mission 
 <!-- tableau id=p036-t290 pages=36 -->
 Tableau n° 12 : Évolution des dépenses de fonctionnement 2018/2019
 
-| Nature › dépense (en M€) | LFI › 2018 | Exéc. › 2018 | LFI 2018 › format 2019 | Exéc. 2018 › format 2019 | LFI › 2019 | Exéc. › 2019 | Variation › LFI | Variation › Exéc | Variation › LFI retraitée | Variation › Exéc retraitée |
+| Nature dépense (en M€) | LFI › 2018 | Exéc. › 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI › 2019 | Exéc. › 2019 | Variation › LFI | Variation › Exéc | Variation › LFI retraitée | Variation › Exéc retraitée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T3 AE | 604,9 | 601,2 | 588,8 | 585,1 | 529,1 | 510,6 | -12,5 % | -15,1% | -10,1 % | -12,7 % |
 | T3 CP | 551,6 | 553,6 | 535,4 | 537,5 | 531,1 | 528,2 | -3,7 % | -4,6% | -0,8 % | -1,7 % |
@@ -791,7 +791,7 @@ Les dépenses d’intervention représentent encore 18,3 % des crédits de la mi
 <!-- tableau id=p038-t198 pages=38 -->
 Tableau n° 13 : Évolution des dépenses d’intervention 2018/2019
 
-| Nature › dépense (en M€) | LFI › 2018 | Exéc. › 2018 | LFI 2018 › format 2019 | Exéc. 2018 › format 2019 | LFI › 2019 | Exéc. › 2019 | Variation › LFI | Variation › Exéc | Variation › LFI retraitée | Variation › Exéc retraitée |
+| Nature dépense (en M€) | LFI › 2018 | Exéc. › 2018 | LFI 2018 format 2019 | Exéc. 2018 format 2019 | LFI › 2019 | Exéc. › 2019 | Variation › LFI | Variation › Exéc | Variation › LFI retraitée | Variation › Exéc retraitée |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | T6 AE | 583,2 | 517,1 | 585,7 | 519,6 | 323,8 | 317,2 | -44,5 % | -38,6 % | -44,7 % | -38,9 % |
 | T6 CP | 374,4 | 353,0 | 376,9 | 355,5 | 488,2 | 353,4 | 30,4 % | 0,1 % | 29,5 % | -0,6 % |
@@ -999,7 +999,7 @@ L’exercice 2019 est marqué par la forte sous-exécution des CP ouverts, mais 
 <!-- tableau id=p049-t436 pages=49 -->
 Tableau n° 19 : Dépenses réalisées par le FSN complétés par le programme 343 pour les RIP ou compensés hors RIP (en M€ en AE)
 
-|  |  | Type de dépenses | Dépenses cumulées à fin 2019 |  | Dépenses › annuelles › prévisionnelles › 2020 | Enveloppe cible 2022 | Total |
+|  |  | Type de dépenses | Dépenses cumulées à fin 2019 |  | Dépenses annuelles prévisionnelles › 2020 | Enveloppe cible 2022 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | PFTHD |  | RIP | 2 120,20 | 96,66 |  | 2 216,85 | 2 400,00 |
 | › |  | Cohésion numérique | 99,2 |  |  | 99,2 |  |
@@ -1477,7 +1477,7 @@ Tableau n° 23 : Ressources budgétaires des opérateurs au titre du
 <!-- tableau id=p072-t381 pages=72 -->
 programme 134 – Développement des entreprises et régulations
 
-| (en M €) | 2018 | 2018 › LFI | 2018 › Exéc. | 2019 | 2019 › LFI | 2019 › Exéc. | LFI › 2019/ › 2018 | Exécution 2019/ 2018 | Taux › d’exécution › 2019 |
+| (en M €) | 2018 | 2018 › LFI | 2018 › Exéc. | 2019 | 2019 › LFI | 2019 › Exéc. | LFI › 2019/ › 2018 | Exécution 2019/ 2018 | Taux d’exécution › 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Business France | 95,2 |  | 93,8 |  | 92,8 | 92,3 | - 3,2% | - 1,6% | 99,5 % |
 | Agence nationale des fréquences (ANFR) | 32,0 |  | 31,6 |  | 39,5 | 38,8 | \+ 21,9 % | \+ 22,6 % | 98,2 % |
@@ -1893,7 +1893,7 @@ MISSION ÉCONOMIE 91
 <!-- tableau id=p091-t205 pages=91 -->
 Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2018
 
-| N° 2019 |  | Recommandation › formulée au sein de › la NEB 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par › la Cour du degré › de mise en œuvre* |
+| N° 2019 |  | Recommandation formulée au sein de la NEB 2018 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Mener à son terme la réflexion sur les orientations stratégiques de la mission et en tirer les conséquences sur l’architecture des programmes. |  | La DGE et le RFFIM rappellent que l’architecture du programme 134 a donné lieu à une simplification qui s’est traduite en 2019 par la réduction du nombre d’actions et de BOP. Une réflexion va être conduite en 2020 sur la gouvernance de la mission en poursuivant un objectif de mise en cohérence des politiques publiques liées à l’innovation, l’aide aux entreprises hors innovation, la régulation et les contrôles. En outre, dans le cadre de la trajectoire budgétaire 2018-2022, des champs d’action structurants du programme 134 ont été explorés : - la réflexion globale menée sur la politique d’aides aux entreprises, au travers de l’examen systématique des aides actuellement dispensées ; - l’examen des taxes à faible rendement qui a conduit à acter la suppression de 20 taxes dès le PLF 2019, ce chantier ayant vocation à se poursuivre en 2020. La direction du budget constate que l’année 2019 n’a pas permis de formaliser les réflexions en cours sur les orientations et l’architecture de la mission. La secrétaire d’État auprès du ministre de l'économie et des finances a toutefois souligné, lors des discussions relatives au PLF 2020 | Les travaux et les réflexions sont bien engagés. Il conviendrait d’aller jusqu’au bout en « nettoyant » le programme 134 des sujets non liés à l’innovation et la régulation, en lien avec l’évolution de la maquette du programme 192 - Recherche et enseignement supérieur en matière économique et industrielle. | Mise en œuvre en cours |  |
 <!-- /tableau -->

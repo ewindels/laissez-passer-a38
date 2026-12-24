@@ -4407,7 +4407,7 @@ Nombre d'apprentis pour l'année scolaire 2021-2022 :  150,00
 <!-- tableau id=p118-t699 pages=118-119 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés › (inclus dans le plafond d'emplois) |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (inclus dans le plafond d'emplois) |
 | --- | --- | --- |
 | (ETP) |  | 44 083 |
 | Effectifs gérants | 948 | 2,15% |
@@ -7057,7 +7057,7 @@ Les dépenses rattachées à l’exercice sont donc présentées ci-après selon
 - un prix de revient, correspondant à la charge financière par journée en hébergement « conjoint », par mesure effectivement réalisée pour les réparations pénales et par jeune effectivement suivi pour les services d’investigation.
 
 <!-- tableau id=p189-t332 pages=189 -->
-| LFI 2021 | Volume › places | Charge › AE | Charge › CP | Coût par place et par jour › € |
+| LFI 2021 | Volume places | Charge › AE | Charge › CP | Coût par place et par jour › € |
 | --- | --- | --- | --- | --- |
 | Centres éducatifs fermés | 412 | 71 440 107 | 71 440 107 | 475 |
 | Centres éducatifs renforcés | 328 | 44 274 856 | 44 274 856 | 370 |
@@ -7073,7 +7073,7 @@ Les dépenses rattachées à l’exercice sont donc présentées ci-après selon
 <!-- /tableau -->
 
 <!-- tableau id=p189-t569 pages=189 -->
-| Prévision des charges rattachées à l'exercice 2022 | Prévision des charges rattachées à l'exercice 2022 › Volume › places | Charge › AE | Charge › CP | Coût par place et par jour › € |
+| Prévision des charges rattachées à l'exercice 2022 | Prévision des charges rattachées à l'exercice 2022 › Volume places | Charge › AE | Charge › CP | Coût par place et par jour › € |
 | --- | --- | --- | --- | --- |
 | Centres éducatifs fermés | 460 | 80 685 130 | 80 685 130 | 481 |
 | Centres éducatifs renforcés | 328 | 44 805 517 | 44 805 517 | 374 |

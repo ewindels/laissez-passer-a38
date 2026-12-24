@@ -964,7 +964,7 @@ Ecart avec l'exécution du budget triennal 2011-2013 (en AE)
 <!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t173 pages=48 -->
-| En M€ › concours) | 2011 | 2012 | 2013 |
+| En M€ concours) | 2011 | 2012 | 2013 |
 | --- | --- | --- | --- |
 | Ecart 2011 – dépenses | 206,41 |  |  |
 <!-- /tableau -->

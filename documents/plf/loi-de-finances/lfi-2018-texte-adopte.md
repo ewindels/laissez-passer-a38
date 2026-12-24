@@ -6788,7 +6788,7 @@ COMPTES DE COMMERCE
 <!-- tableau id=p249-t498 pages=249 unite="(En euros)" -->
 COMPTES D’OPÉRATIONS MONÉTAIRES
 
-| Numéro › du compte | Intitulé du compte | Autorisation de découvert |
+| Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
 | 951 | Émission des monnaies métalliques ............................................. | 0 |
 | 952 | Opérations avec le Fonds monétaire international ....................... | 0 |

@@ -1094,7 +1094,7 @@ Le patrimoine des ménages est imposé à plusieurs étapes : lors de sa détent
 <!-- tableau id=p049-t224 pages=49 -->
 Tableau n° 2 :  schéma simplifié de l’architecture des prélèvements obligatoires sur le patrimoine des ménages
 
-| Motif de taxation | Motif de taxation | Motif de taxation | Motif de taxation | Assiette | Assiette | Impôt | Impôt | PS |  | Rendement › (2024, en › Md€) |
+| Motif de taxation | Motif de taxation | Motif de taxation | Motif de taxation | Assiette | Assiette | Impôt | Impôt | PS |  | Rendement (2024, en Md€) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Détention | Patrimoine immobilier |  |  | Valeurs |  | TFPB et | / | 26,1 |  |
 |  |  |  |  |  | cadastrales |  | TFPNB |  |  |  |
@@ -2491,7 +2491,7 @@ Lorsque le défunt a rédigé un testament, celui-ci est appliqué dans la mesur
 <!-- tableau id=p132-t314 pages=132 -->
 Tableau n° 7 :  règles relatives à la réserve héréditaire
 
-| Nombre d’enfants › Existence d’un conjoint Aucun successible › enfant Absence de conjoint successible | Réserve héréditaire › 1/4 pour le conjoint › Aucune | Quotité disponible › ¾ › Totalité |
+| Nombre d’enfants › Existence d’un conjoint Aucun successible enfant Absence de conjoint successible | Réserve héréditaire › 1/4 pour le conjoint › Aucune | Quotité disponible › ¾ › Totalité |
 | --- | --- | --- |
 | 1 | ½ | ½ |
 | › 2 | 2/3 | 1/3 |
@@ -3584,7 +3584,7 @@ Les travaux préparatoires au présent rapport illustrent l’avantage fiscal de
 <!-- tableau id=p197-t351 pages=197 -->
 Tableau n° 14 :  taux moyen implicite d’imposition selon la valeur du bien immobilier et le type de transmission (en %)
 
-|  | Donation en › démembrement à 55 | Donation en › démembrement à 75 | Succession › à 90 ans |
+|  | Donation en › démembrement à 55 | Donation en › démembrement à 75 | Succession à 90 ans |
 | --- | --- | --- | --- |
 | Cas-type 1 : 200 000 € | 0% | 0% | 7% |
 | › Cas-type 2 : 500 000 € | 1% | 10% | 15% |

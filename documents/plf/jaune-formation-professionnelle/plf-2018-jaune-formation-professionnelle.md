@@ -678,7 +678,7 @@ La dépense pour les dispositifs ciblés sur les jeunes représente 30,6% de la 
 <!-- tableau id=p022-t391 pages=22 -->
 En millions d’euros (M€)
 
-|  |  |  | Montant des › dépenses en › 2014 |  | Montant des › dépenses en › 2015 |  | Structure › 2015 › (en %) |  | Évolution › 2015 / 2014 › (en %) |
+|  |  |  | Montant des dépenses en 2014 |  | Montant des dépenses en 2015 |  | Structure › 2015 › (en %) |  | Évolution › 2015 / 2014 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes |  |  | 2 297 |  | 2 352 |  | 30,6 |  | 2,4 |
 | Dont : | apprentissage |  | 1 207 |  | 1 224 |  | 16,0 |  | 1,4 |
@@ -779,7 +779,7 @@ Outre son intervention directe dans la formation continue, l’État a égalemen
 <!-- tableau id=p024-t423 pages=24 -->
 Tableau 4. Dépense de l’État par public bénéficiaire
 
-| En millions d’euros (M€) |  | Montant des › dépenses en › 2014 | Montant des › dépenses en › 2014 | En millions d’euros (M€) › Montant des › dépenses en › 2015 | En millions d’euros (M€) › Montant des › dépenses en › 2015 | En millions d’euros (M€) › Structure › 2015 › (en %) | En millions d’euros (M€) › Structure › 2015 › (en %) | En millions d’euros (M€) › Évolution › 2015 / 2014 › (en %) | En millions d’euros (M€) › Évolution › 2015 / 2014 › (en %) |
+| En millions d’euros (M€) |  | Montant des dépenses en 2014 | Montant des dépenses en 2014 | En millions d’euros (M€) › Montant des dépenses en 2015 | En millions d’euros (M€) › Montant des dépenses en 2015 | En millions d’euros (M€) › Structure › 2015 › (en %) | En millions d’euros (M€) › Structure › 2015 › (en %) | En millions d’euros (M€) › Évolution › 2015 / 2014 › (en %) | En millions d’euros (M€) › Évolution › 2015 / 2014 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pour les dispositifs ciblés sur les jeunes |  |  | 2 162 |  | 2 170 |  | 38,3 |  | 0,3 |
 | Dont : | apprentissage |  | 2 095 |  | 2 103 |  | 37,1 |  | 0,4 |
@@ -916,7 +916,7 @@ En millions d’euros (M€)
 <!-- tableau id=p028-t370 pages=28 -->
 En milliards d’euros (Md€)
 
-|  | Apprentis | Dispositifs ciblés sur › les jeunes | Dispositifs ciblés sur › les jeunes | Dispositifs ciblés sur › les jeunes › Jeunes › en › insertion | Personnes en recherche d’emploi | Actifs occupés du privé | Agents publics | Total | Répartition (en %) › Dispositifs ciblés sur les jeunes | Répartition (en %) › Personnes en recherche d’emploi | Répartition (en %) › Actifs occupés du privé |
+|  | Apprentis | Dispositifs ciblés sur les jeunes | Dispositifs ciblés sur les jeunes | Dispositifs ciblés sur les jeunes › Jeunes en insertion | Personnes en recherche d’emploi | Actifs occupés du privé | Agents publics | Total | Répartition (en %) › Dispositifs ciblés sur les jeunes | Répartition (en %) › Personnes en recherche d’emploi | Répartition (en %) › Actifs occupés du privé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | profes-sionnelle |  |  |  |  |  |  |  |
 | Entreprises (hors dépenses directes) | 1,28 2,11 1,80 0,08 0,12 0,22 |  | 1,13 0,07 0,99 0,01 - - |  | 0,82 0,37 1,47 - 1,94 0,31 | 4,45 0,93 0,38 0,02 0,04 0,87 | - 2,18 0,11 2,40 0,78 - | 7,68 5,67 4,75 2,51 2,88 1,40 | 30,9 27,9 35,8 1,1 1,5 2,8 | 16,7 7,6 29,8 - 39,6 6,3 | 66,3 13,9 5,7 0,4 0,7 13,0 |
@@ -1939,7 +1939,7 @@ Ventilation du « Quota » au titre de la collecte 2016 de la taxe d’apprentis
 <!-- tableau id=p054-t644 pages=54 -->
 En milliers d’euros
 
-| Collecteurs | Concours financiers › obligatoires | Subventions CFA/SA/écoles d’entreprises › Versements affectés | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | TOTAL |
+| Collecteurs | Concours financiers obligatoires | Subventions CFA/SA/écoles d’entreprises › Versements affectés | Subventions CFA/SA/écoles d’entreprises › Versements non affectés | TOTAL |
 | --- | --- | --- | --- | --- |
 | Collecteurs régionaux |  | 78 929 | 47 316 |  |
 | + | 154 675 |  |  | 280 920 |

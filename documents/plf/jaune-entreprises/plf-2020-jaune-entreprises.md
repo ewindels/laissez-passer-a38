@@ -1674,7 +1674,7 @@ Les taxes fiscales affectées collectées par les CTI et CPDE sont toutes plafon
 <!-- tableau id=p059-t140 pages=59 -->
 Montants des taxes collectées et reversés
 
-| T axes (en M €) | C o llecté 2017 › (co nservé après plafo nnement) | R eversé 2017 › (écrètement) | C o llecté 2018 › (co nservé après plafo nnement) | R eversé 2018 › (écrètement) | P lafo nds 2019 |
+| T axes (en M €) | C o llecté 2017 (co nservé après plafo nnement) | R eversé 2017 (écrètement) | C o llecté 2018 (co nservé après plafo nnement) | R eversé 2018 (écrètement) | P lafo nds 2019 |
 | --- | --- | --- | --- | --- | --- |
 | Francéclat (comité professionnel de développement de l’horlogerie et centre technique de l’industrie horlogère) | 13,3 | - | 13,3 | - | 12,47 |
 | CODIFAB (comité de développement des industries françaises de l’ameublement), FCBA et CETIM (centres techniques industriels), | 13,3 | 0,66 | 13,3 | 1,009 | 12,47 |

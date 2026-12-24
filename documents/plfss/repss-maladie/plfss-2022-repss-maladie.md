@@ -1464,7 +1464,7 @@ Source : Cnam - DSES. Champ : régime général L’année 2017 avait été, en 
 En 2020, le nombre de bénéficiaires ayant au moins une ALD liste a augmenté de 5,8 % par rapport à 2019. Parmi les ALD liste les plus fréquentes, des évolutions toujours soutenues sont observées pour l’ALD 9 Affections neurologiques et musculaires, épilepsie grave (+6,0%), l’ALD 1 Accident vasculaire invalidant (+5,4%), mais également pour des ALD très fréquentes comme l’ALD 8 Diabète (+5,2 %), l’ALD 5 Cardiopathie, troubles du rythme et valvulopathie (+5,1 %) et le regroupement des ALD 3 et ALD 13 Artériopathie, maladies coronaires (+4,4 %). Toutefois, l’impact de ces augmentations sur l’évolution globale du nombre d’ALD liste prévalentes est tempéré par la baisse régulière concernant l’ALD 12 HTA (-11,1 %). En dehors de l’ALD 12, le nombre d’ALD liste a augmenté de 3,8 % en 2020. L’ALD ayant le plus contribué à cette augmentation est l’ALD 8 (diabète), suivi des « autres ALD », des artériopathies et maladies coronaires (ALD 3 et ALD 13), de l’ALD 5 (cardiopathie, troubles du rythme et valvulopathie) et l’ALD 30 (tumeurs malignes).
 
 <!-- tableau id=p064-t496 pages=64 -->
-| Nature de l'ALD | 2019 | 2020 | Evolution 2020/2019 | % dans le total des › ALD 2020 | Contribution à la croissance › 2020 | Contribution à la croissance › hors ald 12 |
+| Nature de l'ALD | 2019 | 2020 | Evolution 2020/2019 | % dans le total des ALD 2020 | Contribution à la croissance › 2020 | Contribution à la croissance › hors ald 12 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 30 Tumeur maligne | 2 283 634 | 2 337 213 | 2,3% | 16,8% | 11,6% | 10,6% |
 | 8 Diabète | 2 912 546 | 3 063 895 | 5,2% | 22,0% | 32,7% | 30,1% |
@@ -3116,7 +3116,7 @@ Source : HAS Note de lecture : 46 % des établissement ont été certifiés en 2
 <!-- tableau id=p139-t054 pages=139 -->
 Tableau 1 ● Nombre d’établissements certifiés
 
-| Procédure de › certification | Version 3 (v2010) › 2010 | Version 3 (v2010) › 2011 | Version 3 (v2010) › 2012 | Version 3 (v2010) › 2013 | Version 3 (v2010) › 2014 | Version 3 (v2010) › 2015 | Version 4 (v2014) › 2015 | Version 4 (v2014) › 2016 | Version 4 (v2014) › 2017 | Version 4 (v2014) › 2018 | Version 4 (v2014) › 2019 | Version 4 (v2014) › 2020 | Objectif |
+| Procédure de certification | Version 3 (v2010) › 2010 | Version 3 (v2010) › 2011 | Version 3 (v2010) › 2012 | Version 3 (v2010) › 2013 | Version 3 (v2010) › 2014 | Version 3 (v2010) › 2015 | Version 4 (v2014) › 2015 | Version 4 (v2014) › 2016 | Version 4 (v2014) › 2017 | Version 4 (v2014) › 2018 | Version 4 (v2014) › 2019 | Version 4 (v2014) › 2020 | Objectif |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’établissements ayant obtenu une certification simple | 79 | 105 | 225 | 342 | 421 | 439 | 41 | 314 | 529 | 829 | 995 | 1120 |  |
 | Nombre d’établissements ayant obtenu une certification avec recommandation(s) | 154 | 242 | 473 | 684 | 831 | 874 | 32 | 313 | 535 | 764 | 791 | 1225 |  |
@@ -3251,7 +3251,7 @@ Finalité Depuis 1994, les programmes de prévention et de lutte contre les infe
 Dans la population des patients hospitalisés en établissements de santé, la prévalence des patients infectés en 2017 est estimée à 5,0 % (IC 95 % [4,6-5,3]). Autrement dit, un jour donné, un patient hospitalisé sur 20 présente au moins une infection nosocomiale. Présentées par catégorie d’établissement, les prévalences brutes des patients infectés - c’est-à-dire non ajustées sur les caractéristiques des patients - sont indiquées pour les quatre dernières ENP (2001, 2006, 2012 et 2017). La prévalence des patients infectés est la plus élevée dans les centres de lutte contre le cancer quelle que soit l’année d’enquête. Elle est la moins élevée dans les établissements psychiatriques. Tableau 1 ● Prévalence des patients avec une infection nosocomiale par catégorie d'établissement de santé
 
 <!-- tableau id=p144-t364 pages=144 -->
-| Catégorie d’établissement de santé › CHR/CHU CH/CHG * Établissements psychiatriques Cliniques (MCO) Hôpitaux d'instruction des armées (HIA) Soins de suite et de réadaptation (SSR) Soins de longue durée Centres de lutte contre le cancer (CLCC) | 2001 › n=305 656 › Prévalence › 8,8% 7,0% 2,5% 4,6% 6,9% 8,95% ** 10,7% | 2006 › n=358 353 › Prévalence › 6,7% 5,2% 1,8% 3,6% 5,9% 5,90% ** 9,3% | 2012 › n=300 330 › Prévalence › 7,5% 5,1% 1,3% 4,0% 7,3% 5,3% 5,1% 10,0% | 2017 › n=80 988 › Prévalence › 7,4% 5,0% 1,1% 5,0% 7,5% 4,6% 2,3% 15,2% | 2017 › n=80 988 › IC 95 % › [6,5-8,4] [4,6-5,3] [0,8-1,6] [3,9-6,4] [5,6-9,9] [3,9-5,4] [1,0-5,1] [13,0-17,7] |
+| Catégorie d’établissement de santé › CHR/CHU CH/CHG * Établissements psychiatriques Cliniques (MCO) Hôpitaux d'instruction des armées (HIA) Soins de suite et de réadaptation (SSR) Soins de longue durée Centres de lutte contre le cancer (CLCC) | 2001 n=305 656 › Prévalence › 8,8% 7,0% 2,5% 4,6% 6,9% 8,95% ** 10,7% | 2006 n=358 353 › Prévalence › 6,7% 5,2% 1,8% 3,6% 5,9% 5,90% ** 9,3% | 2012 n=300 330 › Prévalence › 7,5% 5,1% 1,3% 4,0% 7,3% 5,3% 5,1% 10,0% | 2017 n=80 988 › Prévalence › 7,4% 5,0% 1,1% 5,0% 7,5% 4,6% 2,3% 15,2% | 2017 n=80 988 › IC 95 % › [6,5-8,4] [4,6-5,3] [0,8-1,6] [3,9-6,4] [5,6-9,9] [3,9-5,4] [1,0-5,1] [13,0-17,7] |
 | --- | --- | --- | --- | --- | --- |
 | Total | 6,9% | 5,0% | 5,1% | 5,0% | [4,6-5,4] |
 <!-- /tableau -->

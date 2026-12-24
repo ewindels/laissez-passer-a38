@@ -870,7 +870,7 @@ Précisions méthodologiques : Source des données : DIACT – Observatoire des 
 <!-- tableau id=p038-t403 pages=38 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2008 | Demandés › pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés › pour 2009 › (y.c. charges sociales) |
+| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Demandés pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A |  |  | 84 | 96 | \+12 | 8 372 240 |
 | Catégorie B |  |  | 21 | 21 | 0 | 1 224 838 |
@@ -996,7 +996,7 @@ Les engagements CPER : En 2009, les AE FNADT prévues pour les engagements CPER 
 <!-- tableau id=p042-t173 pages=42 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 284 308 070 |  |  | 373 736 371 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -1289,7 +1289,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 Information : Le tableau ci-dessous présente les emplois des opérateurs rattachés au présent programme et à un ou plusieurs autres programmes et dont les emplois sont comptabilisés dans l’un de ces autres programmes (programme chef de file) au titre du plafond d’emplois des opérateurs.
 
 <!-- tableau id=p050-t680 pages=50-51 -->
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › présent › programme | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) |  | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › présent › programme | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) |  | Prévision 2009 › Rémunérés › par le › présent › programme | Prévision 2009 › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2009 › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) |  |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le présent programme | Réalisation 2007 (RAP) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Réalisation 2007 (RAP) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) |  | Prévision 2008 (Budget prévisionnel) › Rémunérés par le présent programme | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) |  | Prévision 2009 › Rémunérés par le présent programme | Prévision 2009 › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2009 › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 112 |  |  |  | 112 |  |  |  | 112 |  |  |  |
 | programme chef de file |  |  |  |  |  | ETP (2) |  |  |  | ETP |  |  |
@@ -1427,7 +1427,7 @@ ENTRETIEN DES BATIMENTS DE L’ETAT Instruments de pilotage et d’étude
 <!-- tableau id=p054-t601 pages=54 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Attractivité économique et compétitivité des territoires | 124 200 000 | \+6 887 097 | \+2 032 350 | \+133 119 447 | \+138 710 000 |
 | Développement solidaire et équilibré des territoires | 188 868 190 | \+13 427 192 | \+3 067 650 | \+205 363 032 | \+214 455 058 |
@@ -1810,7 +1810,7 @@ Précisions méthodologiques Sous-indicateur 1 : Mode de calcul : surfaces décl
 <!-- tableau id=p073-t173 pages=73 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 78 392 708 |  |  | 45 930 028 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |

@@ -2691,7 +2691,7 @@ Entre 1967 et 1980, les Pays-Bas ont connu une période d’augmentation excepti
 <!-- tableau id=p142-t262 pages=142 -->
 Tableau n° 19 : principales caractéristiques des allocataires de l’AAH (2017)
 
-| Caractéristiques | AAH-1 | Allocataires de l'AAH | Allocataires de l'AAH › AAH-2 | Allocataires de l'AAH › AAH-2 | Allocataires de l'AAH › Ensemble | Allocataires de l'AAH › Ensemble | Ensemble › de la › population › âgée › de 20 ans |
+| Caractéristiques | AAH-1 | Allocataires de l'AAH | Allocataires de l'AAH › AAH-2 | Allocataires de l'AAH › AAH-2 | Allocataires de l'AAH › Ensemble | Allocataires de l'AAH › Ensemble | Ensemble de la population âgée de 20 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | ou plus |
 | Effectifs (en nombre) |  | 639 700 |  | 523 100 | 1 163 1001 |  | 49 258 000 |
@@ -2736,7 +2736,7 @@ Pour ce qui concerne la situation familiale, les allocataires de l’AAH-1 sont 
 <!-- tableau id=p143-t295 pages=143 -->
 Tableau n° 20 : situation familiale des allocataires de l’AAH au 31 décembre 2017
 
-| En % | Part des Part des Part des isolés sans couples sans couples avec › enfant | Part des Part des Part des isolés sans couples sans couples avec › enfant enfant(s) | Part des Part des Part des isolés sans couples sans couples avec › enfant enfant(s) | Part des isolés avec › enfant(s) | Total |
+| En % | Part des Part des Part des isolés sans couples sans couples avec › enfant | Part des Part des Part des isolés sans couples sans couples avec › enfant enfant(s) | Part des Part des Part des isolés sans couples sans couples avec › enfant enfant(s) | Part des isolés avec enfant(s) | Total |
 | --- | --- | --- | --- | --- | --- |
 | Allocataires AAH-1 | 76 % | 13 % | 7 % | 4 % | 100 % |
 | › Allocataires AAH-2 | 66 % | 14 % | 12 % | 8 % | 100 % |
@@ -3469,7 +3469,7 @@ Résultats de l’enquête AAH de 2007
 <!-- tableau id=p166-t277 pages=166 -->
 Tableau n° 28 : déficience principale des demandeurs et des attributaires de l’AAH (2007)
 
-| En % | AAH-1 | AAH accordée | AAH accordée › AAH-2 | AAH accordée › Total | Refus AAH | Ensemble › des › demandes |
+| En % | AAH-1 | AAH accordée | AAH accordée › AAH-2 | AAH accordée › Total | Refus AAH | Ensemble des demandes |
 | --- | --- | --- | --- | --- | --- | --- |
 | Déficiences intellectuelles et cognitives |  | 19,6 % | 12,9 % | 17,1 % | 3,8 % | 12,9 % |
 | › Déficiences du psychisme |  | 20,0 % | 41,8 % | 28,0 % | 18,8 % | 25,1 % |

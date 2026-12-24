@@ -492,7 +492,7 @@ Cette variation atypique s’explique par deux facteurs :
 <!-- tableau id=p020-t163 pages=20 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 – Développement des entreprises et du tourisme | 2 574 830 | 0 | \+48 918 | 2 623 749 | \+1,9 % | 1 057 508 | \+148,1 % |
 | › 134_02 – Commerce, artisanat et services | 61 256 | \+21 117 | \+12 040 | 94 414 | \+54,1 % | 73 924 | \+27,7 % |

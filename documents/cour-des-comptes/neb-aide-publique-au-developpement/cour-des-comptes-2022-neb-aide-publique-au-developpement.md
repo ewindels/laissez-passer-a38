@@ -1780,7 +1780,7 @@ ANNEXES
 <!-- tableau id=p079-t158 pages=79 -->
 Annexe n° 8. suivi des recommandations 2021
 
-| Cham bre | NEB | N° de reco. | Libellé de la recommandation | Libellé de la recommandation | Observation de l’administration | Observation de l’administration | Observation de la Cour |  | Appréciatio › n du degré › de mise en › œuvre |
+| Cham bre | NEB | N° de reco. | Libellé de la recommandation | Libellé de la recommandation | Observation de l’administration | Observation de l’administration | Observation de la Cour |  | Appréciatio n du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 4 | Aide publique au dévelop pement | 1 |  | Lors de | MEAE : La recommandation est mise en œuvre à partir du PLF 2023. |  |  | Totalement mise en œuvre |  |
 |  |  |  |  | reconstitutions de fonds multilatéraux portées par le programme 209, procéder à l’ engagement total des AE correspondantes, à l |  |  |  |  |  |

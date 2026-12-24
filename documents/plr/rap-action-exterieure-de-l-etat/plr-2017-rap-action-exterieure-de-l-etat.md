@@ -463,7 +463,7 @@ ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 <!-- /tableau -->
 
 <!-- tableau id=p019-t261 pages=19 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 105 – Action de la France en Europe et dans le monde | 1 788 947 | 0 | -248 515 | 1 540 432 | -13,9 % | 1 538 814 | \+0,1 % |
 | › 105_01 – Coordination de l'action diplomatique | 86 104 | \+82 974 |  | 169 078 | \+96,4 % | 142 378 | \+18,8 % |

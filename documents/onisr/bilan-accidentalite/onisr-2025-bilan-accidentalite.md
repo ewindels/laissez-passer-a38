@@ -740,7 +740,7 @@ En 2025, 3 263 personnes sont décédées sur la route. On estime à 16 800 le n
 <!-- tableau id=p014-t066 pages=14 -->
 Aide-mémoire de l’accidentalité en France
 
-|  | Nombre de › personnes tuées en › 2025 | Part dans la › mortalité en › 2025 | Evolution de la mortalité › 2025/2024 › Nombre | Evolution de la mortalité › 2025/2024 › % | Evolution de la › mortalité › 2025/2019 | Evolution de la › mortalité › 2025/2010 | Evolution de la › mortalité › 2010/2000 |
+|  | Nombre de personnes tuées en 2025 | Part dans la mortalité en 2025 | Evolution de la mortalité › 2025/2024 › Nombre | Evolution de la mortalité › 2025/2024 › % | Evolution de la mortalité › 2025/2019 | Evolution de la mortalité › 2025/2010 | Evolution de la mortalité › 2010/2000 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | France métropolitaine | 3 263 | 92,8% | \+ 70 | \+ 2,2% | \+ 0,6% | - 18,3% | - 51,1% |
 | Outre-mer (OM) * | 252 | 7,2% | \+ 13 | \+ 5,4% | - 0,8% | - 10,3% | ND |
@@ -2247,7 +2247,7 @@ Source : INSEE scenario central 2070
 
 65-74 ans
 
-| Structure de la mortalité › métropolitaine en 2010 et 2025, et projection 2030 › Année | Structure de la mortalité › métropolitaine en 2010 et 2025, et projection 2030 › 2010 | routière › métropolitaine en 2010 et 2025, et projection 2030 › 2025 | en France › métropolitaine en 2010 et 2025, et projection 2030 › 2030 |
+| Structure de la mortalité métropolitaine en 2010 et 2025, et projection 2030 › Année | Structure de la mortalité métropolitaine en 2010 et 2025, et projection 2030 › 2010 | routière métropolitaine en 2010 et 2025, et projection 2030 › 2025 | en France métropolitaine en 2010 et 2025, et projection 2030 › 2030 |
 | --- | --- | --- | --- |
 | Mortalité | 3 992 | 3 263 | projection |
 | Part des |  |  |  |
@@ -3139,7 +3139,7 @@ Sur la période 2021-2025, les personnes tuées en mission professionnelle sont 
 <!-- tableau id=p043-t066 pages=43 -->
 Indicateurs régionaux de sécurité routière
 
-|  | Total 2025 | Évolution › 2024-2025 | Personnes tuées › Évolution › 2019-2025 | Personnes tuées › Taux moyen 2021-2025 pour 1 million d'hab de la catégorie d'âge › tous âges | Personnes tuées › Taux moyen 2021-2025 pour 1 million d'hab de la catégorie d'âge › des 18-24 ans | Taux moyen 2021-2025 pour 1 million d'hab de la catégorie d'âge › des 25-34 ans | Taux moyen 2021-2025 pour 1 million d'hab de la catégorie d'âge › des 65 ans et plus | Part › en 2RM | des personnes tuées sur la période 2021-2025… › ds acc avec conducteur novice de moins de 2 ans | des personnes tuées sur la période 2021-2025… › ds acc avec conducteur alcoolisé / alcool connu | des personnes tuées sur la période 2021-2025… › ds acc avec conducteur drogué ou alcoolisé/ alcool drogue connu | des personnes tuées sur la période 2021-2025… › ds acc avec véhicule seul sans piéton |
+|  | Total 2025 | Évolution › 2024-2025 | Personnes tuées › Évolution › 2019-2025 | Personnes tuées › Taux moyen 2021-2025 pour 1 million d'hab de la catégorie d'âge › tous âges | Personnes tuées › Taux moyen 2021-2025 pour 1 million d'hab de la catégorie d'âge › des 18-24 ans | Taux moyen 2021-2025 pour 1 million d'hab de la catégorie d'âge › des 25-34 ans | Taux moyen 2021-2025 pour 1 million d'hab de la catégorie d'âge › des 65 ans et plus | Part en 2RM | des personnes tuées sur la période 2021-2025… › ds acc avec conducteur novice de moins de 2 ans | des personnes tuées sur la période 2021-2025… › ds acc avec conducteur alcoolisé / alcool connu | des personnes tuées sur la période 2021-2025… › ds acc avec conducteur drogué ou alcoolisé/ alcool drogue connu | des personnes tuées sur la période 2021-2025… › ds acc avec véhicule seul sans piéton |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Auvergne-Rhône-Alpes | 396 | - 4,1 % | - 12,2 % | 48 | 105 | 55 | 61 | 24 % | 19 % | 28 % | 38 % | 43 % |
 | Bourgogne-Franche-Comté | 189 | \+ 8,0 % | - 8,7 % | 70 | 152 | 82 | 90 | 17 % | 19 % | 26 % | 34 % | 44 % |
@@ -19236,7 +19236,7 @@ Blessés Tués Blessés Tués
 <!-- tableau id=p204-t428 pages=204 -->
 Victimes tous modes de déplacement, dont la marche (hors COM-NC)
 
-|  | Tous › France métropolitaine › Tués | modes de › France métropolitaine › Blessés | modes de › France métropolitaine › Blessés | déplacement › DROM › Tués | déplacement › DROM › Blessés | France métropolitaine › Tués | Marche à pied › France métropolitaine › Blessés | Marche à pied › France métropolitaine › Blessés | Marche à pied › DROM › Tués | Dont marche › DROM › Blessés | Dont marche › France métropolitaine › Tués | EDP sans › France métropolitaine › Blessés | EDP sans › France métropolitaine › Blessés | moteur › DROM › Tués | DROM › Blessés |
+|  | Tous › France métropolitaine › Tués | modes de France métropolitaine › Blessés | modes de France métropolitaine › Blessés | déplacement › DROM › Tués | déplacement › DROM › Blessés | France métropolitaine › Tués | Marche à pied › France métropolitaine › Blessés | Marche à pied › France métropolitaine › Blessés | Marche à pied › DROM › Tués | Dont marche › DROM › Blessés | Dont marche › France métropolitaine › Tués | EDP sans France métropolitaine › Blessés | EDP sans France métropolitaine › Blessés | moteur › DROM › Tués | DROM › Blessés |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0-4 ans | 25 |  | 908 | 2 | 75 | 6 |  | 281 | 0 | 13 | 0 |  | 5 | 0 | 0 |
 | 5-9 ans | 19 | 1 | 278 | 2 | 101 | 2 |  | 372 | 2 | 35 | 1 |  | 18 | 0 | 1 |
@@ -19468,7 +19468,7 @@ Part des conducteurs présumés responsables selon l'âge (tous véhicules)
 <!-- tableau id=p207-t071 pages=207 -->
 Nombre de piétons et de véhicules impliqués, par milieu et type d’accident
 
-|  |  | En › EDPsm seul avec ou sans piéton | agglomération › Un véhic. seul sans piéton | agglomération › Un véhic. seul avec piéton | agglomération › Au moins 2 véhic. | Hors agglomération › EDPsm seul avec ou sans piéton | Hors agglomération › Un véhic. seul sans piéton | Hors agglomération › Un véhic. seul avec piéton | Hors agglomération › Au moins 2 véhic. | Autoroutes › Un véhic. seul sans piéton | Autoroutes › Un véhic. seul avec piéton | Autoroutes › Au moins 2 véhic. | EDPsm seul avec ou sans piéton | Ensemble réseaux › Un véhic. seul sans piéton | Ensemble réseaux › Un véhic. seul avec piéton | Ensemble réseaux › Au moins 2 véhic. | Total piétons et véhic. |
+|  |  | En EDPsm seul avec ou sans piéton | agglomération › Un véhic. seul sans piéton | agglomération › Un véhic. seul avec piéton | agglomération › Au moins 2 véhic. | Hors agglomération › EDPsm seul avec ou sans piéton | Hors agglomération › Un véhic. seul sans piéton | Hors agglomération › Un véhic. seul avec piéton | Hors agglomération › Au moins 2 véhic. | Autoroutes › Un véhic. seul sans piéton | Autoroutes › Un véhic. seul avec piéton | Autoroutes › Au moins 2 véhic. | EDPsm seul avec ou sans piéton | Ensemble réseaux › Un véhic. seul sans piéton | Ensemble réseaux › Un véhic. seul avec piéton | Ensemble réseaux › Au moins 2 véhic. | Total piétons et véhic. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | PIÉTONS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | Piéton à pied | 2 | - | 7 947 | 180 | 0 | - | 449 | 51 | - | 71 | 40 | 2 | - | 8 467 | 271 | 8 740 |

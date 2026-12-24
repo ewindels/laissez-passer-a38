@@ -4601,7 +4601,7 @@ Les loyers ont commencé à être versés en 2015 pour les premiers sites des lo
 Le tableau ci-dessous rappelle les échéances prévisionnelles des contrats de partenariat. S’agissant des lots A et B et PLS, l’écart entre l’exécution et la prévision 2018 est liée : au retard de mise en œuvre réelle des engagements juridiques dans Chorus, d’où une sous-consommation d’AE de titre 3 pour les lots A et B ; au décalage de livraison et de montée en charge de Paris-La-Santé, d’où une sous-consommation de CP pour ce lot.
 
 <!-- tableau id=p125-t176 pages=125 -->
-| En million d’euros | En million d’euros | PAP 2017 et années antérieures | 2018 | 2019 et années postérieures | Total › (AE hors dédit = CP) |
+| En million d’euros | En million d’euros | PAP 2017 et années antérieures | 2018 | 2019 et années postérieures | Total (AE hors dédit = CP) |
 | --- | --- | --- | --- | --- | --- |
 | Lot n°1 (13 200) | AE hors dédit | 578 | 27 | 615 | 1 220 |
 | › | CP | 331 | 41 | 848 | 1 220 |

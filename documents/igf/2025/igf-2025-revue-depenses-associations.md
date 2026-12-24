@@ -5242,7 +5242,7 @@ Tableau 1 : Répartition et évolution des montants versés par l’État aux as
 <!-- tableau id=p212-t100 pages=212 -->
 de flux financier, entre 2019 et 2023, à partir du jaune budgétaire
 
-| Type de flux › financier | 2019 › en M€ | 2019 › En % | 2020 › en M€ | 2020 › en % | 2021 › en M€ | 2021 › En % | 2022 › en M€ | 2022 › En % | 2023 › en M€ | 2023 › En % |
+| Type de flux financier | 2019 › en M€ | 2019 › En % | 2020 › en M€ | 2020 › en % | 2021 › en M€ | 2021 › En % | 2022 › en M€ | 2022 › En % | 2023 › en M€ | 2023 › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions | 6 523 | n % 84,3 5,1 | en M€ 7 301 383 | 81,2 | 8 007 | 75,9 | 8 515 | 77,3 | N.D. | N.D. |
 | Prestations de service | 392 | 5,1 | 383 | 4,3 | 436 | 4,1 | 491 | 4,5 | N.D. | N.D. |
@@ -6045,7 +6045,7 @@ Tableau 14 : Évolution entre 2019 et 2023 des dépenses de transfert aux autres
 <!-- tableau id=p238-t271 pages=238 -->
 par action du P209 (en CP, en M€)
 
-| Action | 2019 › (en M€) | 2023 › (en M€) | Évolution › (en M€) | Évolution › (en %) | Part dans › l’évolution |
+| Action | 2019 › (en M€) | 2023 › (en M€) | Évolution › (en M€) | Évolution › (en %) | Part dans l’évolution |
 | --- | --- | --- | --- | --- | --- |
 | 02-Coopération bilatérale | 583,81 | 1 484,81 | 901,01 | \+ 154,33 % | 81,62 % |
 |  Dont Dotations pour opérations aux établissements à autonomie financière | 0,26 | 1,33 | 1,07 | \+ 410,91 % | 0,10 % |
@@ -7024,7 +7024,7 @@ Annexe III.B
 <!-- tableau id=p276-t089 pages=276 -->
 Tableau 8 : Part du budget de France Travail alloué aux associations (en M€)
 
-| Budget annuel | 2017 › 2017 5 681,2 153,0 | 2018 › 2018 5 454,4 190,8 | 2019 › 2019 5 805,1 263,3 | 2020 › 2020 6 149,0 281,9 | 2021 › 2021 6 843,2 691,3 | 2022 › 2022 7 116,8 616,8 | 2023 › 2023 7 567,3 654,8 | 2024 › 2024 7 381,3 700,7 | 2025 (prev.) › (prev.) 6 961,3 N.D. |
+| Budget annuel | 2017 › 2017 5 681,2 153,0 | 2018 › 2018 5 454,4 190,8 | 2019 › 2019 5 805,1 263,3 | 2020 › 2020 6 149,0 281,9 | 2021 › 2021 6 843,2 691,3 | 2022 › 2022 7 116,8 616,8 | 2023 › 2023 7 567,3 654,8 | 2024 › 2024 7 381,3 700,7 | 2025 (prev.) (prev.) 6 961,3 N.D. |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dépenses allouées à des associations | 153,0 | 190,8 | 263,3 | 281,9 | 691,3 | 616,8 | 654,8 | 700,7 | N.D. |
 | ›  Dont intervention | 127,4 | 175,7 | 245,5 | 257,4 | 665,4 | 586,8 | 625,9 | 673,6 | N.D. |
@@ -8983,7 +8983,7 @@ Tableau 1 : Imputations comptables des versements de subventions de fonctionneme
 <!-- tableau id=p341-t248 pages=341 -->
 collectivités à destination des associations
 
-| Nomenclature applicable en › fonction du niveau de collectivité | Numéro du compte | Intitulé du compte |
+| Nomenclature applicable en fonction du niveau de collectivité | Numéro du compte | Intitulé du compte |
 | --- | --- | --- |
 | M57 (toutes collectivités) | 65748 | Autres personnes de droit privé |
 |  | 6574 | Subventions de fonctionnement |
@@ -11618,7 +11618,7 @@ Annexe IV.A
 <!-- tableau id=p448-t086 pages=448 -->
 55
 
-| Structures d'hébergement financées par subventions › du conventionnement entre l’État et les gestionnaires d’hébergement, qui permettrait de couvrir ce besoin. › Non noté, faute d’éléments disponibles › 89 % des associations financées en 2023 par le programme 303 étaient déjà financées en 2022. |
+| Structures d'hébergement financées par subventions du conventionnement entre l’État et les gestionnaires d’hébergement, qui permettrait de couvrir ce besoin. › Non noté, faute d’éléments disponibles › 89 % des associations financées en 2023 par le programme 303 étaient déjà financées en 2022. |
 | --- |
 | 1,5 |
 | La DGEF a mis en place des modèles de convention pluriannuelle d’objectifs triennale (pour les établissements soumis à déclaration – depuis 2020 pour les HUDA et 2021 pour les CAES) et de contrat pluriannuel d’objectifs et de moyens (CPOM). Il est à noter que les CADA et les CPH ne sont pas concernés par l’obligation de CPOM instaurée par la loi n° 2018 1021 du 23 novembre 2018 portant évolution du logement, de l'aménagement et du numérique (ELAN). Au 31 décembre 2022, les CPOM couvraient 10 795 places, soit 10 % des places du DNA. |
@@ -12979,7 +12979,7 @@ La DJEPVA et les directions régionales académiques à la jeunesse, à l’enga
 <!-- tableau id=p483-t086 pages=483 -->
 Annexe IV.A
 
-| Soutien aux associations de jeunesse et éducation populaire › La DJEPVA n'a pas répondu sur ce point. › La DJEPVA indique qu'il n'y a pas de cible prédéfinie de cofinancements du dispositif. Toutefois, dans le cadre de l’appel à projets, un critère d’éligibilité mentionne que les projets des associations devront obligatoirement mobiliser des cofinancements. De même, il est indiqué que la part des subventions publiques ne devra pas représenter, sauf exception, plus de 75 % du budget total du projet de l’association. La DJEPVA n'a pas communiqué les montants de cofinancements sur ce dispositif. | avait pas d'objectif. › de cofinancement. |
+| Soutien aux associations de jeunesse et éducation populaire › La DJEPVA n'a pas répondu sur ce point. › La DJEPVA indique qu'il n'y a pas de cible prédéfinie de cofinancements du dispositif. Toutefois, dans le cadre de l’appel à projets, un critère d’éligibilité mentionne que les projets des associations devront obligatoirement mobiliser des cofinancements. De même, il est indiqué que la part des subventions publiques ne devra pas représenter, sauf exception, plus de 75 % du budget total du projet de l’association. La DJEPVA n'a pas communiqué les montants de cofinancements sur ce dispositif. | avait pas d'objectif. de cofinancement. |
 | --- | --- |
 | 2,5 |  |
 | Plus de 94 % des crédits font l'objet d'une attribution par les services déconcentrés. La 0,5 DJEPVA indique que les services déconcentrés sont autonomes dans les financements alloués. | L'organisation est exclusivement cen |
@@ -15711,7 +15711,7 @@ Ces associations interviennent dans des champs variés de l’action sociale : l
 <!-- tableau id=p565-t703 pages=565 -->
 Tableau 5 : Périmètre retenu par la mission
 
-| Ministère | Association | Périmètre d’action de l’association | Montant de la › subvention › 2023 (en M€) |
+| Ministère | Association | Périmètre d’action de l’association | Montant de la subvention › 2023 (en M€) |
 | --- | --- | --- | --- |
 |  | ASFV | Vacances | 20,00 |
 |  | ASFR | Restauration | 12,06 |
@@ -15725,7 +15725,7 @@ Tableau 5 : Périmètre retenu par la mission
 <!-- tableau id=p566-t071 pages=566 -->
 Annexe IV.B
 
-| Ministère | Association | Périmètre d’action de › l’association | Montant de la subvention 2023 (en M€) |
+| Ministère | Association | Périmètre d’action de l’association | Montant de la subvention 2023 (en M€) |
 | --- | --- | --- | --- |
 | Économie, finances et souveraineté industrielle et numérique | ASFL | Logement | 9,00 |
 |  | ATSCAF | Tourisme, sport et culture | 5,17 |
@@ -16114,7 +16114,7 @@ Enfin, s’agissant de l’association Préau, les conventions prévoient que, �
 <!-- tableau id=p578-t153 pages=578 -->
 Tableau 10 : Modalités et conditions de contractualisation
 
-| Ministères › Économie, finances et › souveraineté | Association › ASFV › ASFR | Existence d’un conventionnement (O/N) › O | Fixation › d’objectifs (O/N) › O |
+| Ministères › Économie, finances et souveraineté | Association › ASFV › ASFR | Existence d’un conventionnement (O/N) › O | Fixation d’objectifs (O/N) › O |
 | --- | --- | --- | --- |
 | industrielle et | ASFL | O | O |
 | › numérique | ATSCAF | O | O |
@@ -17214,7 +17214,7 @@ La mission privilégie le scénario 6 qui consiste à plafonner le montant de la
 <!-- tableau id=p619-t252 pages=619 -->
 Tableau 8 : Synthèse des scénarios d’économies
 
-|  | Paramètres › Taux de | Paramètres › Taux majoré | Paramètres › Plafonnement | Paramètres › Plafonnement | Paramètres › Élasticité | Économie › estimée (M€) |
+|  | Paramètres › Taux de | Paramètres › Taux majoré | Paramètres › Plafonnement | Paramètres › Plafonnement | Paramètres › Élasticité | Économie estimée (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | des dons | des dons | prix du |  |
 |  | base |  |  |  |  |  |
@@ -17496,7 +17496,7 @@ Annexe V.A.
 <!-- tableau id=p629-t089 pages=629 -->
 Tableau 13 : Synthèse des scénarios d’économies au titre du mécénat d’entreprises
 
-|  | Paramètres › Taux › de | Paramètres › Taux minoré | Paramètres › Plafonnement des dons (% du CA) | Paramètres › Plafonnement › de l’avantage | Paramètres › Système de déductibilité | Économie › estimée (M€) |
+|  | Paramètres › Taux de | Paramètres › Taux minoré | Paramètres › Plafonnement des dons (% du CA) | Paramètres › Plafonnement de l’avantage | Paramètres › Système de déductibilité | Économie estimée (M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | base |  |  | fiscal |  |  |
 | Scénario 1 | NA | NA | NA | NA | Oui | 523 |

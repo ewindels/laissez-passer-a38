@@ -302,7 +302,7 @@ CHAPITRE II : LA TRÉSORERIE ET LA DETTE DE L’ÉTAT
 <!-- tableau id=p018-t204 pages=18 -->
 initiale à l’exécution
 
-| En M€ | LFI | LFR1 | LFR2 | Exécution |  | Écart › Exécution- › LFI |  | Écart › Exécution- › LFR2 |
+| En M€ | LFI | LFR1 | LFR2 | Exécution |  | Écart › Exécution-LFI |  | Écart › Exécution-LFR2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales brutes | 386 410 | 376 781 | 368 621 | 370 437 |  | - 15 973 |  | 1 815 |
 | Recettes non fiscales | 13 817 | 14 366 | 14 190 | 13 949 |  | 132 |  | - 241 |
@@ -639,7 +639,7 @@ Pour l’État, la LFI pour 2014 n’a pas été construite conformément aux ob
 <!-- tableau id=p028-t338 pages=28 -->
 Tableau n° 9 : la trajectoire de l’État et l’exécution de 2014
 
-| En points de PIB | En points de PIB | Trajectoire de l’État dans la › LPFP 2012-2017 › 2013 | Trajectoire de l’État dans la › LPFP 2012-2017 › 2014 | Trajectoire de l’État dans la › LPFP 2012-2017 › 2015 | LFI 2014 | LFI 2014 | Exécution 2014 | Exécution 2014 |
+| En points de PIB | En points de PIB | Trajectoire de l’État dans la LPFP 2012-2017 › 2013 | Trajectoire de l’État dans la LPFP 2012-2017 › 2014 | Trajectoire de l’État dans la LPFP 2012-2017 › 2015 | LFI 2014 | LFI 2014 | Exécution 2014 | Exécution 2014 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Dépenses | 20,4 | 19,9 | 19,5 |  | - |  |  |
 |  | Recettes | 17,8 | 17,9 | 18,0 |  | - |  |  |
@@ -5211,7 +5211,7 @@ LE SUIVI DES RECOMMANDATIONS 211
 <!-- tableau id=p213-t174 pages=213 -->
 LE SUIVI DES RECOMMANDATIONS 213
 
-| Suivi 2014 › Libellé Recommandation | Procéder à l’évaluation des dépenses fiscales prévue par l’article 18 de la loi de Partiellement mise en RBDE pour 6 2013 programmation des finances publiques pour 2012-2017 (recommandation nouvelle). œuvre | Non mise en œuvre › Compléter les documents budgétaires (PAP et RAP) en classant les dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent (recommandation nouvelle). | Élargir le périmètre des normes de dépenses aux comptes d’affectation spéciale dont les dépenses ne présentent pas de différence de nature avec celles du budget général (une RBDE pour 8 fraction des dépenses de Gestion du patrimoine immobilier de l’État, la totalité des Refus 2013 Dépenses de gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien), et à la variation du solde du CAS Pensions (recommandation modifiée). | Partiellement mise en › Améliorer et harmoniser les méthodes de prévision du nombre de départs à la retraite | œuvre › (recommandation nouvelle). | Suivre dans Chorus les dépenses exécutées sur les fonds de concours, de manière RBDE pour 10 notamment à s’assurer que l’emploi des fonds est conforme à l’intention de la partie Non mise en œuvre 2013 versante (recommandation reconduite). | Pleinement mise en œuvre › Ajouter, dans le rapport de présentation annuel joint en annexe au projet de loi de | Pleinement mise en œuvre › règlement du budget et d’approbation des comptes de l’année, une synthèse des progrès | Pleinement mise en œuvre › réalisés au cours de l’exercice précédent en matière de comptabilité d’analyse des coûts et | Pleinement mise en œuvre › de comptabilité analytique (recommandation nouvelle). |
+| Suivi 2014 › Libellé Recommandation | Procéder à l’évaluation des dépenses fiscales prévue par l’article 18 de la loi de Partiellement mise en RBDE pour 6 2013 programmation des finances publiques pour 2012-2017 (recommandation nouvelle). œuvre | Non mise en œuvre › Compléter les documents budgétaires (PAP et RAP) en classant les dépenses fiscales en fonction des objectifs du programme auquel elles se rattachent (recommandation nouvelle). | Élargir le périmètre des normes de dépenses aux comptes d’affectation spéciale dont les dépenses ne présentent pas de différence de nature avec celles du budget général (une RBDE pour 8 fraction des dépenses de Gestion du patrimoine immobilier de l’État, la totalité des Refus 2013 Dépenses de gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien), et à la variation du solde du CAS Pensions (recommandation modifiée). | Partiellement mise en Améliorer et harmoniser les méthodes de prévision du nombre de départs à la retraite | œuvre (recommandation nouvelle). | Suivre dans Chorus les dépenses exécutées sur les fonds de concours, de manière RBDE pour 10 notamment à s’assurer que l’emploi des fonds est conforme à l’intention de la partie Non mise en œuvre 2013 versante (recommandation reconduite). | Pleinement mise en œuvre › Ajouter, dans le rapport de présentation annuel joint en annexe au projet de loi de | Pleinement mise en œuvre › règlement du budget et d’approbation des comptes de l’année, une synthèse des progrès | Pleinement mise en œuvre › réalisés au cours de l’exercice précédent en matière de comptabilité d’analyse des coûts et | Pleinement mise en œuvre › de comptabilité analytique (recommandation nouvelle). |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Numéro de la reco. |  | 7 |  | 9 |  |  | 11 |  |  |  |
 | Titre |  | RBDE pour 2013 |  |  |  |  | RBDE pour 2013 |  |  |  |
@@ -5671,7 +5671,7 @@ montant total de 1,5 M€ :
 <!-- tableau id=p234-t196 pages=234 -->
 Annexe n° 7 : les principales dépenses d’intervention
 
-| Programmes | Programmes |  | Principal › dispositif | Mission | Mission |  | Exéc. › 2013 |  | Exéc. › 2014 |  | 2014/2013 › en % |
+| Programmes | Programmes |  | Principal dispositif | Mission | Mission |  | Exéc. › 2013 |  | Exéc. › 2014 |  | 2014/2013 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Handicap et dépendance |  | AAH |  |  | Solidarité, insertion et égalité des chances | 8,16 |  | 8,48 |  | \+3,9 % |  |
 | Aide à l’accès au logement – Prévention de l’exclusion |  | APL |  |  | Égalité des territoires, ville et logement | 6,03 |  | 6,11 |  | \+1,2 % |  |

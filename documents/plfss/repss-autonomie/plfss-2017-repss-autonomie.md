@@ -1666,7 +1666,7 @@ Catégorie 3 : « invalides qui, étant absolument incapables d’exercer une pr
 <!-- tableau id=p046-t455 pages=46 -->
 Résultats : le nombre des bénéficiaires du FSI et leur part, par catégorie de pension, dans l’ensemble des pensionnés d’invalidité sont retracés dans le tableau suivant.
 
-| P i › enson | 2009 › Eff. | 2009 › % | 2010 › Eff. | 2010 › % | 2011 › Eff. | 2011 › % | 2012 › Eff. | 2012 › % | 2013 › Eff. | 2013 › % | 2014 › Eff. | 2014 › % | 2015 › Eff. | 2015 › % | Ob if › ject |
+| P i enson | 2009 › Eff. | 2009 › % | 2010 › Eff. | 2010 › % | 2011 › Eff. | 2011 › % | 2012 › Eff. | 2012 › % | 2013 › Eff. | 2013 › % | 2014 › Eff. | 2014 › % | 2015 › Eff. | 2015 › % | Ob if ject |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1ère catégorie | 12 500 | 9 % | 11 500 | 9 % | 10 600 | 8 % | 10 300 | 7 % | 10 200 | 7 % | 9 900 | 6 % | 9 900 | 6 % |  |
 | 2ème catégorie | 67 400 | 15 % | 64 000 | 15 % | 60 700 | 14 % | 59 100 | 13 % | 58 100 | 12 % | 56 300 | 11 % | 55 800 | 11 % |  |
@@ -2379,7 +2379,7 @@ Finalité : l’allocation personnalisée d’autonomie (APA) et la prestation d
 <!-- tableau id=p068-t190 pages=68 -->
 Résultats : la part des dépenses d’APA et de PCH financées par la CNSA évolue de la manière suivante :
 
-| Type de prestation (M€) › Dépenses d’APA versées par les départements dont concours versés par la CNSA aux départements au titre de l’APA Part des dépenses d’APA financées par la CNSA › Dépenses de PCH versées par les | 2008 › 4 855 1 599 32,9 % | 2009 › 5 029 1 548 30,8 % | 2010 › 5 183 1 536 29,6 % | 2011 › 5 263 1 622 30,8 % | 2012 › 5 370 1 656 30,8 % | 2013 › 5 385 1 729 32,1 % | 2014 › 5 478 1776 32,4 % | 2015 › 5 529 1788 32,3 % | Objectif › Stabilité (pour la PCH, › une fois la |
+| Type de prestation (M€) › Dépenses d’APA versées par les départements dont concours versés par la CNSA aux départements au titre de l’APA Part des dépenses d’APA financées par la CNSA › Dépenses de PCH versées par les | 2008 › 4 855 1 599 32,9 % | 2009 › 5 029 1 548 30,8 % | 2010 › 5 183 1 536 29,6 % | 2011 › 5 263 1 622 30,8 % | 2012 › 5 370 1 656 30,8 % | 2013 › 5 385 1 729 32,1 % | 2014 › 5 478 1776 32,4 % | 2015 › 5 529 1788 32,3 % | Objectif › Stabilité (pour la PCH, une fois la |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | départements | 569 | 843 | 1 078 | 1 241 | 1 397 | 1 511 | 1 599 | 1 699 | montée en charge achevée) |
 | dont concours versés par la CNSA aux départements au titre de la PCH | 551 | 510 | 502 | 527 | 545 | 549 | 547 | 555 |  |

@@ -382,7 +382,7 @@ Sources des données : Préfectures. Explications sur la construction de l’ind
 <!-- tableau id=p016-t517 pages=16 -->
 (du point de vue du contribuable)
 
-| Délai séparant la décision de subvention au titre de la DETR de la fin de la réalisation du projet | Unité › année | 2010 Réalisation › 33 mois | 2011 Réalisation › 22 mois | 2012 Prévision PAP 2012 › < 3 ans | 2012 Prévision mi 2012 › 3 ans | 2012 Réalisation › 18 mois | 2013 Cible PAP 2012 › < 3 ans |
+| Délai séparant la décision de subvention au titre de la DETR de la fin de la réalisation du projet | Unité année | 2010 Réalisation › 33 mois | 2011 Réalisation › 22 mois | 2012 Prévision PAP 2012 › < 3 ans | 2012 Prévision mi 2012 › 3 ans | 2012 Réalisation › 18 mois | 2013 Cible PAP 2012 › < 3 ans |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai séparant la décision de subvention DGE de la fin de réalisation du projet | Années | 1 an et 6 mois | 1 an et 10 mois | < 3 ans | ND | ND | < 3 ans |
 | › Délai séparant la décision de subvention DDR de la fin de réalisation du projet | Années | 1 an et 7 mois | ND | < 3 ans | ND | ND | < 3 ans |
@@ -462,7 +462,7 @@ Sur les décisions de subventions DGE et DDR, les données ne sont pas disponibl
 <!-- tableau id=p019-t255 pages=19 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI 2011 |  |  | 685 091 757 | 685 091 757 | 685 091 757 |
 | + |  | Consommation 2011 | -22 574 | -2 077 | 631 429 852 |  | 631 405 201 |
@@ -477,7 +477,7 @@ Sur les décisions de subventions DGE et DDR, les données ne sont pas disponibl
 <!-- tableau id=p019-t418 pages=19 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Soutien aux projets des communes et groupements de communes | Prévision LFI 2011 |  |  | 645 758 500 | 645 758 500 | 645 758 500 |
 | + |  | Consommation 2011 | 784 881 | -2 077 | 611 743 853 |  | 612 526 657 |
@@ -574,7 +574,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p022-t342 pages=22 unite="(En millions d’euros)" -->
 DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2011 | Chiffrage › initial › pour 2012 | Chiffrage › actualisé › pour 2012 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2011 | Chiffrage › initial pour 2012 | Chiffrage › actualisé pour 2012 |
 | --- | --- | --- | --- | --- |
 | 730220 | Taux de 5,5 % pour les prestations de déneigement des voies publiques rattachées à un service public de voirie communale | 10 | 10 | 10 |
 |  | Taxe sur la valeur ajoutée |  |  |  |
@@ -940,7 +940,7 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 <!-- tableau id=p036-t255 pages=36 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | Prévision LFI 2011 |  | 224 455 969 | 224 455 969 | 224 455 969 |
 | + |  | Consommation 2011 | 182 165 | 205 917 628 |  | 206 099 793 |
@@ -955,7 +955,7 @@ Les concours financiers de l’État en faveur des collectivités territoriales 
 <!-- tableau id=p036-t418 pages=36 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides à l’équipement des départements | Prévision LFI 2011 |  | 224 455 969 | 224 455 969 | 224 455 969 |
 | + |  | Consommation 2011 | 182 165 | 205 308 072 |  | 205 490 237 |
@@ -1343,7 +1343,7 @@ Les transferts financiers de l’État en faveur des collectivités territoriale
 <!-- tableau id=p050-t255 pages=50 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -1358,7 +1358,7 @@ Les transferts financiers de l’État en faveur des collectivités territoriale
 <!-- tableau id=p050-t395 pages=50 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
 | Prévision LFI 2011 |  |  |  |
 | Consommation 2011 |  |  |  |
@@ -1744,7 +1744,7 @@ En 2012, le taux de réponse s’est considérablement amélioré pour le délai
 <!-- tableau id=p065-t255 pages=65 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2011 |  |  | 150 738 545 | 150 738 545 | 150 738 545 |
 | + |  | Consommation 2011 | 32 763 | -33 531 | 154 879 625 |  | 154 878 857 |
@@ -1763,7 +1763,7 @@ En 2012, le taux de réponse s’est considérablement amélioré pour le délai
 <!-- tableau id=p065-t464 pages=65 lignes="Prévision LFI 2011|Consommation 2011" -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aides exceptionnelles aux collectivités territoriales | Prévision LFI 2011 |  |  | 143 738 545 | 143 738 545 | 143 738 545 |
 | + |  | Consommation 2011 | 54 693 | 0 | 155 225 933 |  | 155 280 626 |
@@ -2494,7 +2494,7 @@ Note explicative
 Les dépenses complètes sont présentées en deux étapes. Les déversements internes au programme constituent un premier axe d’observation et reflètent les dépenses par action de politique publique ou dépenses directes résultant de la gestion du responsable de programme. Les déversements externes au programme, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p085-t273 pages=85 unite="(en milliers d’euros)" -->
-| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne › (au sein du programme) | Exécution 2012 › après › ventilation interne | Écart › à la prévision › 2012 | Écart à l’exécution 2011 |
+| Intitulé de l’action | Exécution 2012 › CP › Dépenses directes | Ventilation interne (au sein du programme) | Exécution 2012 après ventilation interne | Écart à la prévision › 2012 | Écart à l’exécution 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Aides exceptionnelles aux collectivités territoriales | 153 533 | 0 | 153 533 | \+29 482 | -1 748 |
 | 02 - Administration des relations avec les collectivités territoriales | 2 387 | 0 | 2 387 | \+454 | -259 |

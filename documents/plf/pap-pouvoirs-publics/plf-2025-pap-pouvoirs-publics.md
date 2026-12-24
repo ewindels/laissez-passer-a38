@@ -108,7 +108,7 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 ### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
 <!-- tableau id=p008-t169 pages=8 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
-| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
+| Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 501 – Présidence de la République | LFI 2024 | 122 563 852 |  |  | 122 563 852 |  |  |
 | + | PLF 2025 | 125 662 386 | \+2,53 % |  | 125 662 386 | \+2,53 % |  |
@@ -494,7 +494,7 @@ Le tableau ci-après indique les principaux postes du budget et leur évolution 
 <!-- tableau id=p022-t518 pages=22 -->
 Budget 2025 de l’Assemblée nationale (synthèse)
 
-|  |  | Réalisé › 2023 | Taux › exécution | Budget › 2024 | Budget › 2025 | Var. budget 2025/2024 › En € | Var. budget 2025/2024 › En % |
+|  |  | Réalisé › 2023 | Taux exécution | Budget › 2024 | Budget › 2025 | Var. budget 2025/2024 › En € | Var. budget 2025/2024 › En % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | A – SECTION DE FONCTIONNEMENT |  | 566 974 787 | 99,3 % | 589 146 998 | 604 245 922 | 15 098 924 | 2,6 % |
 | 60 | Achats de biens et fournitures | 10 193 861 | 112,4 % | 9 396 000 | 10 790 500 | 1 394 500 | 14,8 % |
@@ -523,7 +523,7 @@ Budget 2025 de l’Assemblée nationale (synthèse)
 <!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t114 pages=23 -->
-|  | Réalisé › 2023 | Taux › exécution | Budget › 2024 | Budget › 2025 | Var. budget 2025/2024 › En € | Var. budget 2025/2024 › En % |
+|  | Réalisé › 2023 | Taux exécution | Budget › 2024 | Budget › 2025 | Var. budget 2025/2024 › En € | Var. budget 2025/2024 › En % |
 | --- | --- | --- | --- | --- | --- | --- |
 | C – DÉPENSES BUDGÉTAIRES TOTALES (A+B) | 593 876 754 | 99,0 % | 622 161 998 | 643 185 200 | 21 023 202 | 3,4 % |
 | D – RECETTES BUDGÉTAIRES PROPRES | 3 239 689 | 168,9 % | 1 852 409 | 2 132 800 | 280 391 | 15,1 % |
@@ -702,7 +702,7 @@ La principale ressource budgétaire de l’Assemblée nationale est la dotation 
 <!-- tableau id=p029-t448 pages=29 -->
 Évolution du budget de l’Assemblée nationale et de la dotation de l’État 2020-2025
 
-|  |  | Budge › t initial | Budget › réalisé | Dotation › État | Évolution › de la › dotation de › l’État (M€) | Évolution › de la › dotation de › l’État (%) |
+|  |  | Budge t initial | Budget réalisé | Dotation › État | Évolution de la dotation de › l’État (M€) | Évolution de la dotation de › l’État (%) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2020 |  | 568,4 | 540,6 | 517,9 | 0 | 0,0 % |
 | 2021 |  | 562,6 | 557,8 | 517,9 | 0 | 0,0 % |

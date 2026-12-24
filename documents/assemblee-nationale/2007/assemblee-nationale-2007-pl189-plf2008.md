@@ -3600,7 +3600,7 @@ II. Section d’investissement
 ### 1. Tableau de comparaison, à structure 2008, par mission et programme, des crédits proposés pour 2008 à ceux votés pour 2007 (hors fonds de concours)
 
 <!-- tableau id=p153-t234 pages=153-156 unite="(En €)" -->
-| Mission / Programme |  | Autorisations d’engagement › LFI 2007 › (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 › (à structure 2008) | Crédits de paiement › PLF 2008 |
+| Mission / Programme |  | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |  |
 | › | Pouvoirs publics | 918 701 950 | 939 152 706 | 918 701 950 | 939 152 706 |
@@ -3814,7 +3814,7 @@ II. Section d’investissement
 <!-- tableau id=p157-t223 pages=157 -->
 Titre 1. Dotations des pouvoirs publics (en €)
 
-| Mission / Programme | Autorisations d’engagement › LFI 2007 › (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 › (à structure 2008) | Crédits de paiement › PLF 2008 |
+| Mission / Programme | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | › Pouvoirs publics | 918 701 950 | 939 152 706 | 918 701 950 | 939 152 706 |
@@ -3873,7 +3873,7 @@ Liens entre la nation et son armée 165 260 914 163 463 281 165 260 914 163 463 
 <!-- tableau id=p161-t114 pages=161-164 -->
 Titre 2. Dépenses de personnel (en €)
 
-| Mission / Programme | Autorisations d’engagement › LFI 2007 › (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 › (à structure 2008) | Crédits de paiement › PLF 2008 |
+| Mission / Programme | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
 | monde combattant Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | 2 570 000 | 2 590 000 | 2 570 000 | 2 590 000 |
 | Enseignement scolaire | 55 019 037 727 | 55 074 291 517 | 55 019 037 727 | 55 074 291 517 |
@@ -4013,7 +4013,7 @@ Titre 2. Dépenses de personnel (en €)
 <!-- tableau id=p164-t255 pages=164-167 -->
 Titre 3. Dépenses de fonctionnement (en €)
 
-| Mission / Programme | Autorisations d’engagement › LFI 2007 › (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 › (à structure 2008) | Crédits de paiement › PLF 2008 |
+| Mission / Programme | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | › Provisions | 75 459 149 | 75 000 000 | 75 459 149 | 75 000 000 |
@@ -4368,7 +4368,7 @@ logement
 <!-- tableau id=p174-t460 pages=174-177 -->
 Titre 6. Dépenses d’intervention (en €)
 
-| Mission / Programme | Autorisations d’engagement › LFI 2007 › (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 › (à structure 2008) | Crédits de paiement › PLF 2008 |
+| Mission / Programme | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- |
 | Missions interministérielles |  |  |  |  |
 | Aide publique au développement | 3 620 572 172 | 4 163 138 085 | 2 766 304 927 | 2 771 637 201 |
@@ -4638,7 +4638,7 @@ Titre 6. Dépenses d’intervention (en €)
 ### 4. Tableau d’évolution des plafonds d’emplois (à structure 2008)
 
 <!-- tableau id=p185-t213 pages=185-187 -->
-| Ministère ou budget annexe / Programme | Nombre d’emplois › pour 2007, › exprimé en ETPT | Nombre d’emplois › pour 2008, › exprimé en ETPT |
+| Ministère ou budget annexe / Programme | Nombre d’emplois › pour 2007, exprimé en ETPT | Nombre d’emplois › pour 2008, exprimé en ETPT |
 | --- | --- | --- |
 | Budget général | 2 270 840 | 2 206 737 |
 | Affaires étrangères et européennes | 16 323 | 16 082 |
@@ -4791,7 +4791,7 @@ Titre 6. Dépenses d’intervention (en €)
 ### 5. Tableau de comparaison, à structure 2008, par mission et programme, des évaluations de crédits de fonds de concours pour 2008 à celles de 2007
 
 <!-- tableau id=p189-t234 pages=189-192 unite="(En €)" -->
-| Mission / Programme |  | Autorisations d’engagement › LFI 2007 › (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 › (à structure 2008) | Crédits de paiement › PLF 2008 |
+| Mission / Programme |  | Autorisations d’engagement › LFI 2007 (à structure 2008) | Autorisations d’engagement › PLF 2008 | Crédits de paiement › LFI 2007 (à structure 2008) | Crédits de paiement › PLF 2008 |
 | --- | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |  |
 | Pouvoirs publics Présidence de la République Assemblée nationale Sénat La chaîne parlementaire Indemnités des représentants français au Parlement européen Conseil constitutionnel Haute Cour de justice Cour de justice de la République Provisions Provision relative aux rémunérations publiques Dépenses accidentelles et imprévisibles Missions interministérielles |  |  |  |  |  |
@@ -4926,7 +4926,7 @@ Titre 6. Dépenses d’intervention (en €)
 ### 6. Présentation, regroupée par ministère, des crédits proposés pour 2008 par programme (hors dotations)
 
 <!-- tableau id=p193-t234 pages=193-195 unite="(En €)" -->
-| Ministère / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Affaires étrangères et européennes | 4 645 797 154 | 4 534 574 608 |
 | Action de la France en Europe et dans le monde | 1 498 351 443 | 1 482 128 897 |

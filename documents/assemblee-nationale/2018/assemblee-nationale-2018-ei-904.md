@@ -249,7 +249,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 10 -->
 
 <!-- tableau id=p010-t071 pages=10 -->
-| Article | Objet de l’article | Consultations obligatoires › et de la recherche Conseil national de l'enseignement agricole Conseil national de l'enseignement supérieur et de la recherche agricole, agro-alimentaire et vétérinaire | Consultations facultatives |
+| Article | Objet de l’article | Consultations obligatoires et de la recherche Conseil national de l'enseignement agricole Conseil national de l'enseignement supérieur et de la recherche agricole, agro-alimentaire et vétérinaire | Consultations facultatives |
 | --- | --- | --- | --- |
 | 15 | Rôle des acteurs et organisation institutionnelle en matière d’apprentissage et de formation professionnelle des demandeurs d’emploi | Conseil national de l’emploi, de la formation et de l’orientation professionnelles Conseil supérieur de l'éducation Conseil national de l’enseignement supérieur et de la recherche Conseil national de l'enseignement agricole Conseil national de l'enseignement supérieur et de la recherche agricole, agro-alimentaire et vétérinaire Conseil national d’évaluation des normes |  |
 | 16 | Gouvernance et France compétences | Conseil national de l’emploi, de la formation et de l’orientation professionnelles Conseil supérieur de l'éducation Conseil national de l’enseignement supérieur et de la recherche Conseil national de l'enseignement agricole Conseil national de l'enseignement supérieur et de la recherche agricole, agro-alimentaire et vétérinaire Conseil national d’évaluation des normes Commission nationale de la négociation collective |  |
@@ -293,7 +293,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 13 -->
 
 <!-- tableau id=p013-t071 pages=13 -->
-| Article | Objet de l’article | Consultations obligatoires › et de l’orientation professionnelles | Consultations facultatives |
+| Article | Objet de l’article | Consultations obligatoires et de l’orientation professionnelles | Consultations facultatives |
 | --- | --- | --- | --- |
 | 39 | Entrée en vigueur | Conseil national de l’emploi, de la formation et de l’orientation professionnelles Conseil national d’évaluation des normes Conseil d’administration de Pôle emploi Conseil départemental de Mayotte |  |
 | 40 | Dispositions relatives à l’obligation d’emploi des travailleurs handicapés pour les employeurs | Conseil national de l’emploi, de la formation et de l’orientation professionnelles | Conseil national consultatif des personnes handicapées |
@@ -310,7 +310,7 @@ TABLEAU SYNOPTIQUE DES CONSULTATIONS
 <!-- pied-page: 14 -->
 
 <!-- tableau id=p014-t071 pages=14 -->
-| Article | Objet de l’article › relative à la participation des missions locales aux maisons de l’emploi | Consultations obligatoires › et de l’orientation professionnelles | Consultations facultatives |
+| Article | Objet de l’article relative à la participation des missions locales aux maisons de l’emploi | Consultations obligatoires et de l’orientation professionnelles | Consultations facultatives |
 | --- | --- | --- | --- |
 | 49 | Gouvernance de Pôle emploi | Conseil national de l’emploi, de la formation et de l’orientation professionnelles Conseil d’administration de de Pôle emploi |  |
 | 52 à 55 | Renforcement des outils de contrôle et de l’effectivité des sanctions administratives. | Conseil national d’évaluation des normes |  |
@@ -353,7 +353,7 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- pied-page: 16 -->
 
 <!-- tableau id=p016-t071 pages=16 -->
-| Article | Objet de l’article › l’apprentissage | Textes d’application | Administration compétente |
+| Article | Objet de l’article l’apprentissage | Textes d’application | Administration compétente |
 | --- | --- | --- | --- |
 | 18 | Contributions spécifiques pour certaines catégories d’employeurs | - Décret en Conseil d’État - Décrets | Ministère du travail |
 | 19 | Opérateurs de compétences | Décrets | Ministère du travail |
@@ -378,7 +378,7 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- pied-page: 17 -->
 
 <!-- tableau id=p017-t071 pages=17 -->
-| Article | Objet de l’article › ligne des organismes du secteur public | Textes d’application › les critères de la charge disproportionnée. | Administration compétente › handicapées Secrétariat d’État chargé du numérique |
+| Article | Objet de l’article ligne des organismes du secteur public | Textes d’application les critères de la charge disproportionnée. | Administration compétente handicapées Secrétariat d’État chargé du numérique |
 | --- | --- | --- | --- |
 | 45 | Amélioration de la disponibilité de documents adaptés | Décret en Conseil d’État |  |
 | 47 | Création du comité d’orientation de l’inclusion dans l’emploi | Décret d’application fixant les règles de composition et de fonctionnement | Ministère du travail |
@@ -395,7 +395,7 @@ TABLEAU SYNOPTIQUE DES MESURES D’APPLICATION
 <!-- pied-page: 18 -->
 
 <!-- tableau id=p018-t071 pages=18 -->
-| Article | Objet de l’article › période de disponibilité dans le déroulement de carrière des fonctionnaires de la fonction publique territoriale | Textes d’application › du 13 janvier 1986 relatif aux positions de détachement, hors cadres, de disponibilité, de congé parental des fonctionnaires territoriaux et à l'intégration - Décret en Conseil d’État afin de modifier les décrets portant statuts particuliers des corps qui possèdent un grade à accès fonctionnel | Administration compétente |
+| Article | Objet de l’article période de disponibilité dans le déroulement de carrière des fonctionnaires de la fonction publique territoriale | Textes d’application du 13 janvier 1986 relatif aux positions de détachement, hors cadres, de disponibilité, de congé parental des fonctionnaires territoriaux et à l'intégration - Décret en Conseil d’État afin de modifier les décrets portant statuts particuliers des corps qui possèdent un grade à accès fonctionnel | Administration compétente |
 | --- | --- | --- | --- |
 | 65 | Prise en compte l’exercice d’une activité professionnelle lors d’une période de disponibilité dans le déroulement de carrière des fonctionnaires de la fonction publique hospitalière | - Décret en Conseil d’État afin de modifier le titre IV du décret 88-976 du 13 octobre 1988 relatif au régime particulier de certaines positions des fonctionnaires hospitaliers, à l'intégration et à certaines modalités de mise à disposition - Décret en Conseil d’État afin de modifier les décrets portant statuts particuliers des corps qui possèdent un grade à accès fonctionnel | Ministère de l’action et des comptes publics |
 | 66 | Habilitation : mise en cohérence, correction et adaptation outre-mer | Ordonnance |  |

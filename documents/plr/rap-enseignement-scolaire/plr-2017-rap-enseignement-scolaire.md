@@ -691,7 +691,7 @@ En ce qui concerne le programme 143 « Enseignement technique et agricole », le
 <!-- tableau id=p023-t415 pages=23-24 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 139 – Enseignement privé du premier et du second degrés | 7 477 150 | 0 | \+73 050 | 7 550 201 | \+1 % | 7 378 156 | \+2,3 % |
 | › 139_01 – Enseignement pré-élémentaire | 431 210 | \+28 462 | \+17 721 | 477 393 | \+10,7 % | 519 742 | -8,1 % |
@@ -8378,7 +8378,7 @@ Le projet OPER@ (Outil de pilotage et de remémoration en EPLE) (ex- SI Paie en 
 <!-- tableau id=p224-t650 pages=224 -->
 Projets immobiliers
 
-| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) › a | Coût révisé du projet ( M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) a | Coût révisé du projet ( M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Schéma pluriannuel de stratégie immobilière – SPSI / Administration centrale du MENESR | 2008 | 6 | 9 | 27,8 | 28,1 | 0,3 |
 | Réhabilitation du site de Descartes | 2009 | 5 | 13 | 16,5 | 24,4 | 7,9 |

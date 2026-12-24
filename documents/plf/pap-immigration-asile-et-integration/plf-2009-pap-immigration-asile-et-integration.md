@@ -815,7 +815,7 @@ Précisions méthodologiques : Indicateur construit par le coût complet de la b
 <!-- tableau id=p037-t424 pages=37 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2008 | Demandés › pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés › pour 2009 › (y.c. charges sociales) |
+| Catégorie d’emplois |  | Emplois exprimés en ETPT › Exécution › 2007 | Emplois exprimés en ETPT › Plafond autorisé pour 2008 | Demandés pour 2009 | Variation › 2009 / 2008 | Crédits › Demandés pour 2009 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A+ |  |  | 25 | 48 | \+23 | 6 320 591 |
 | Catégorie A |  |  | 122 | 147 | \+25 | 10 598 439 |
@@ -954,7 +954,7 @@ Le montant de la contribution employeur à la Caisse nationale d’allocations f
 <!-- tableau id=p041-t173 pages=41 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 432 866 690 |  |  | 427 153 971 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -1393,7 +1393,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p057-t648 pages=57 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -1595,7 +1595,7 @@ MIGRATIONS
 <!-- tableau id=p061-t184 pages=61 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Circulation des étrangers et politique des visas (libellé modifié) | 2 600 000 | \+17 185 558 | \+7 381 143 | \+27 166 701 | \+17 276 549 |
 | Garantie de l’exercice du droit d’asile | 287 600 000 | \+9 513 553 | \+10 590 451 | \+307 704 004 | \+321 492 901 |
@@ -1718,7 +1718,7 @@ L’immigration est un sujet important pour la société française depuis plusi
 <!-- tableau id=p068-t254 pages=68 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) | 15 000 000 |  | 15 000 000 | 5 370 000 |
 | 12 | Autres actions d’intégration des étrangers en situation régulière | 3 000 000 | 56 500 000 | 59 500 000 | 5 467 500 |
@@ -1733,7 +1733,7 @@ L’immigration est un sujet important pour la société française depuis plusi
 <!-- tableau id=p068-t450 pages=68 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | FDC et ADP › attendus en 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | FDC et ADP attendus en 2009 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) | 15 000 000 |  | 15 000 000 | 5 370 000 |
 | 12 | Autres actions d’intégration des étrangers en situation régulière | 3 000 000 | 56 500 000 | 59 500 000 | 5 467 500 |
@@ -1753,7 +1753,7 @@ L’immigration est un sujet important pour la société française depuis plusi
 <!-- tableau id=p069-t255 pages=69 -->
 2008 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) | 43 473 800 | 0 | 43 473 800 | 5 555 000 |
 | 12 | Autres actions d’intégration des étrangers en situation régulière | 10 042 000 | 121 335 569 | 131 377 569 | 1 910 000 |
@@ -1768,7 +1768,7 @@ L’immigration est un sujet important pour la société française depuis plusi
 <!-- tableau id=p069-t450 pages=69 -->
 2008 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2008 | Prévisions › FDC et ADP › 2008 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2008 | Prévisions › FDC et ADP › 2008 |
 | --- | --- | --- | --- | --- | --- |
 | 11 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) | 43 473 800 | 0 | 43 473 800 | 5 555 000 |
 | 12 | Autres actions d’intégration des étrangers en situation régulière | 10 042 000 | 121 335 569 | 131 377 569 | 1 910 000 |
@@ -2047,7 +2047,7 @@ Précisions méthodologiques : Le nombre de dossiers traités annuellement (déc
 <!-- tableau id=p082-t173 pages=82 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2008 + reports 2007 vers 2008 › (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 › (2) |  |
+|  | AE LFI 2008 + reports 2007 vers 2008 (1) |  |  | CP LFI 2008 + reports 2007 vers 2008 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 179 588 327 |  |  | 179 651 313 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2007 | AE demandées pour 2009 | CP demandés sur AE antérieures à 2009 * | CP demandés sur AE nouvelles en 2009 | Total des CP demandés pour 2009 | Prévision du solde des engagements non couverts par des CP au 31/12/2009 |
@@ -2328,7 +2328,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p094-t165 pages=94 -->
 EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés › par le › programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2008 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "sous | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › "hors | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP (2) › Total | Prévision 2009 › Rémunérés par le programme › ETPT | Prévision 2009 › Rémunérés par les opérateurs › ETP › "sous | Prévision 2009 › Rémunérés par les opérateurs › ETP › "hors | Prévision 2009 › Rémunérés par les opérateurs › ETP › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) |  |  |  | (1) | plafond" | plafond" |  | (1) | plafond" | plafond" |  |
 |  |  |  |  |  |  |  |  |  |  | (3) | (4) |  |
@@ -2343,7 +2343,7 @@ EMPLOIS PRIS EN COMPTE POUR LE PLAFOND D’EMPLOIS DES OPÉRATEURS
 Information : Le tableau ci-dessous présente les emplois des opérateurs rattachés au présent programme et à un ou plusieurs autres programmes et dont les emplois sont comptabilisés dans l’un de ces autres programmes (programme chef de file) au titre du plafond d’emplois des opérateurs.
 
 <!-- tableau id=p094-t368 pages=94 -->
-| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés › par le › présent › programme | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Réalisation 2007 (RAP) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés › par le › présent › programme | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2009 › Rémunérés › par le › présent › programme | Prévision 2009 › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2009 › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) | Prévision 2009 › Rémunérés par les opérateurs › (selon les informations fournies › dans le PAP du programme chef › de file) |
+| Intitulé de l’opérateur | Réalisation 2007 (RAP) › Rémunérés par le présent programme | Réalisation 2007 (RAP) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Réalisation 2007 (RAP) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Réalisation 2007 (RAP) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par le présent programme | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2008 (Budget prévisionnel) › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2009 › Rémunérés par le présent programme | Prévision 2009 › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2009 › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) | Prévision 2009 › Rémunérés par les opérateurs (selon les informations fournies dans le PAP du programme chef de file) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 104 |  |  |  | 104 |  |  |  | 104 |  |  |  |
 | programme chef de file |  |  |  |  |  | ETP (2) |  |  |  | ETP |  |  |
@@ -2488,7 +2488,7 @@ IMMIGRATION ET ASILE
 <!-- tableau id=p099-t184 pages=99 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2009 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation › (y.c. FDC et ADP) | LFI 2008 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2009 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2009 après ventilation (y.c. FDC et ADP) | LFI 2008 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Accueil, intégration des étrangers primo-arrivants et apprentissage de la langue française (libellé modifié) | 20 370 000 |  | \+786 850 | \+21 156 850 | \+49 477 530 |
 | Autres actions d’intégration des étrangers en situation régulière (libellé modifié) | 64 967 500 |  | \+5 055 922 | \+70 023 422 | \+135 249 031 |

@@ -6376,7 +6376,7 @@ Mode de calcul : la méthode interministérielle de calcul des économies achats
 <!-- tableau id=p190-t630 pages=190 -->
 (du point de vue du contribuable)
 
-| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2016 Réalisation › s.o. | 2017 Réalisation › s.o. | 2018 Prévision PAP 2018 › s.o. | 2018 Prévision actualisée PAP 2019 › s.o. | 2018 Réalisation › s.o. | 2020 Cible PAP 2018 › s.o. |
+| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée PAP 2019 s.o. | 2018 Réalisation s.o. | 2020 Cible PAP 2018 s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart calendaire agrégé (projets informatiques) | % | 43 | s.o. | 0 | s.o. | 0 | 0 |
 | Taux d'écart budgétaire agrégé (projets informatiques) | % | 12.6 | s.o. | 0 | s.o. | 0 | 0 |

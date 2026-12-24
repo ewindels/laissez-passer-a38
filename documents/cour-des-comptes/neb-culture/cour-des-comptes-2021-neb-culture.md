@@ -865,7 +865,7 @@ Chorus-Cour des comptes
 <!-- tableau id=p034-t475 pages=34 -->
 Tableau n° 5 : Exécution des crédits de la mission Culture depuis 2016 (en M€, CP, y compris fonds de concours)
 
-| CP en M€ | 2016 | 2017 | 2018 | 2019 | 2020 | 2020 (+ P, P 186) | 2021 | var° › 2021 /2020 › (+ P 186) | var° › 2021/2016 |
+| CP en M€ | 2016 | 2017 | 2018 | 2019 | 2020 | 2020 (+ P, P 186) | 2021 | var° › 2021 /2020 (+ P 186) | var° › 2021/2016 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titre 2 - dépenses de personnel | 669 | 697 | 709 | 707 | 650 | 650 | 660 | 1,54 % | -1,30 % |
 | Titre 3 - dépenses de fonctionnement | 981 | 971 | 971 | 976 | 1 077 | 1 176 | 1 367 | 16,24 % | 39,40 % |
@@ -1168,7 +1168,7 @@ Les dépenses d’intervention ont progressé de de 47,6% entre 2017 et 2021, to
 <!-- tableau id=p044-t309 pages=44 -->
 Tableau n° 10 :  Évolution des dépenses d’intervention entre 2017 et 2021 (CP, M€)
 
-| En M€ | 2017 | 2018 | 2019 | 2020 | 2021 › (yc P 186) | Variation › 2021/2020 | Variation › 2021/2017 |
+| En M€ | 2017 | 2018 | 2019 | 2020 | 2021 (yc P 186) | Variation › 2021/2020 | Variation › 2021/2017 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 175 | 226,1 | 219,4 | 220,1 | 230,5 | 260,5 | 13,02 % | 15,21 % |
 | Programme 131 | 440,2 | 440,2 | 445,3 | 581,22 | 660,9 | 13,71 % | 50,14 % |
@@ -1266,7 +1266,7 @@ Le tableau ci-dessous recense les opérations d’investissement des programmes 
 <!-- tableau id=p048-t188 pages=48 -->
 Tableau n° 14 : Programmation des grands travaux (>20 M€ HT)
 
-| Opérations › en M€ | Prog. | début | fin | Coût global › en M€ | Coût MC (hors EP) | Exécuté avant 2021 › AE | Exécuté avant 2021 › CP | Exécuté 2021 › AE | Exécuté 2021 › CP | Crédits restant à › mobiliser après 2021 › AE | Crédits restant à › mobiliser après 2021 › CP |
+| Opérations en M€ | Prog. | début | fin | Coût global en M€ | Coût MC (hors EP) | Exécuté avant 2021 › AE | Exécuté avant 2021 › CP | Exécuté 2021 › AE | Exécuté 2021 › CP | Crédits restant à mobiliser après 2021 › AE | Crédits restant à mobiliser après 2021 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Restauration et aménagement | 175 | 2018 | 2022 | 185 | 55,0 |  |  |  |  |  |  |
 | + |  |  |  |  |  | 55,0 | 34,1 | 0,0 | 10,7 | 0,0 | 10,2 |
@@ -1448,7 +1448,7 @@ Compte tenu de l’importance des mesures de soutien que la crise sanitaire a co
 <!-- tableau id=p054-t245 pages=54 -->
 Tableau n° 17 :  Différences entre l’annuité 2021 LPFP et l’exécution
 
-| en M€ | Annuité 2021 de › la LPFP 2018-2022 | Annuité 2021 de › la LPFP 2018-2022 | LFI 2021 | LFI 2021 | Exécution › 2021 (y compris › fonds de concours) | Exécution › 2021 (y compris › fonds de concours) | variation /annuité › LPFP |
+| en M€ | Annuité 2021 de la LPFP 2018-2022 | Annuité 2021 de la LPFP 2018-2022 | LFI 2021 | LFI 2021 | Exécution › 2021 (y compris fonds de concours) | Exécution › 2021 (y compris fonds de concours) | variation /annuité › LPFP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme | AE | CP | AE | CP | AE | CP | CP |
 | P131 "Création" | 765,2 | 782,3 | 884,5 | 860,7 | 1081,8 | 1044,4 | \+33,5 % |
@@ -1635,7 +1635,7 @@ Pour les opérateurs relevant du programme 131 Créations comme pour Universcien
 <!-- tableau id=p063-t200 pages=63 -->
 en M€ (sur la Mission Culture et le P 363 du Plan de relance)
 
-|  | Compensation 2020 › >> 55,4 M€ › (LFR 4 + dégel P 175) | Plan de relance › >> 460 M€ | Plan de relance › >> 460 M€ | Compensation 2021 › >> 242 M€ | Total par › opérateur |
+|  | Compensation 2020 › >> 55,4 M€ (LFR 4 + dégel P 175) | Plan de relance › >> 460 M€ | Plan de relance › >> 460 M€ | Compensation 2021 › >> 242 M€ | Total par opérateur |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | LFR + dégel P 175 |  |
 |  | 2020 | 2021 | 2022 |  |  |
@@ -2116,7 +2116,7 @@ MISSION CULTURE 85
 <!-- tableau id=p087-t214 pages=87 -->
 Annexe n° 3 :  : montant des crédits ouverts et consommés 2021
 
-| En M€ | P 131 › AE | P 131 › CP | P 175 › AE | P 175 › CP | P 224 › AE | P 224 › CP | P 361 › AE | P 361 › CP | Total de › la mission › AE | Total de › la mission › CP |
+| En M€ | P 131 › AE | P 131 › CP | P 175 › AE | P 175 › CP | P 224 › AE | P 224 › CP | P 361 › AE | P 361 › CP | Total de la mission › AE | Total de la mission › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | LFI (a) | 884,49 | 860,69 | 1 007,14 | 1 012,33 | 755,27 | 751,51 | 581,54 | 576,65 | 3 228,43 | 3 201,18 |
 | LFR (b) | 54,90 | 48,90 | 163,58 | 163,58 | -5,08 | -4,93 | 52,45 | 52,21 | 265,85 | 259,76 |

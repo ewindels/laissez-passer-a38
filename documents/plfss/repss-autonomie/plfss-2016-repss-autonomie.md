@@ -816,7 +816,7 @@ La prestation de compensation (PCH) possède la particularité d’être compos�
 <!-- tableau id=p027-t199 pages=27 -->
 Répartition au sein de la prestation, en nombre d’éléments attribués en 2014
 
-| Éléments de la PCH | Répartition des éléments de la PCH › attribués – en % |
+| Éléments de la PCH | Répartition des éléments de la PCH attribués – en % |
 | --- | --- |
 | Aides humaines* | 42,6 % |
 | › Aides techniques* | 22,1 % |
@@ -1010,7 +1010,7 @@ Précisions méthodologiques Le dénombrement des familles et enfants bénéfici
 <!-- tableau id=p031-t106 pages=31 -->
 Indicateur n°5 : Dépenses de protection sociale liées à la compensation de la perte d’autonomie des personnes âgées et handicapées et répartition par financeur
 
-| Dépenses en faveur des personnes âgées dépendantes | Montants 2014 › (millions €) |
+| Dépenses en faveur des personnes âgées dépendantes | Montants 2014 (millions €) |
 | --- | --- |
 | État | 1 114 |
 | Programme Handicap et dépendance | 1 114 |
@@ -1050,7 +1050,7 @@ L’État prend à sa charge respectivement 5% et 33% de l’ensemble des dépen
 <!-- pied-page: 32 • Programme "Invalidité et dispositifs gérés par la CNSA" -->
 
 <!-- tableau id=p032-t054 pages=32 -->
-| Dépenses en faveur des personnes handicapées | Montants 2014 › (millions €) |
+| Dépenses en faveur des personnes handicapées | Montants 2014 (millions €) |
 | --- | --- |
 | État | 12 749 |
 | Programme Handicap et dépendance | 11 527 |
@@ -1416,7 +1416,7 @@ S’agissant la maladie d’Alzheimer, d’après les estimations de l’assuran
 <!-- tableau id=p040-t328 pages=40 -->
 On estime que à 195 000 le nombre de personnes traitées pour la maladie de Parkinson et à 84 900 celles traitées pour la sclérose en plaques.
 
-| Nombre de personnes prises en charge pour la maladie d’Alzheimer, › la maladie de Parkinson, la sclérose en plaques | 2013 |
+| Nombre de personnes prises en charge pour la maladie d’Alzheimer, la maladie de Parkinson, la sclérose en plaques | 2013 |
 | --- | --- |
 | Maladie d’Alzheimer ou une maladie apparentée | 507 100 |
 | dont femmes | 352 600 |
@@ -1505,7 +1505,7 @@ Catégorie 3 : « invalides qui, étant absolument incapables d’exercer une pr
 <!-- tableau id=p046-t455 pages=46 -->
 Résultats : le nombre des bénéficiaires du FSI et leur part, par catégorie de pension, dans l’ensemble des pensionnés d’invalidité sont retracés dans le tableau suivant.
 
-| P i › enson | 2009 › Eff. | 2009 › % | 2010 › Eff. | 2010 › % | 2011 › Eff. | 2011 › % | 2012 › Eff. | 2012 › % | 2013 › Eff. | 2013 › % | 2014 › Eff. | 2014 › % | Ob if › ject |
+| P i enson | 2009 › Eff. | 2009 › % | 2010 › Eff. | 2010 › % | 2011 › Eff. | 2011 › % | 2012 › Eff. | 2012 › % | 2013 › Eff. | 2013 › % | 2014 › Eff. | 2014 › % | Ob if ject |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1ère catégorie | 12 500 | 9% | 11 500 | 9% | 10 600 | 8% | 10 300 | 7% | 10 200 | 7% | 9 900 | 6% |  |
 | 2ème catégorie | 67 400 | 15% | 64 000 | 15% | 60 700 | 14% | 59 100 | 13% | 58 100 | 12% | 56 300 | 11% |  |

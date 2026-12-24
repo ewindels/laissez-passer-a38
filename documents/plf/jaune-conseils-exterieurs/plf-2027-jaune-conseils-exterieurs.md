@@ -888,7 +888,7 @@ Part des dépenses dans le total des crédits alloués au programme
 En 2025, l’État a passé commande de prestations de conseil en stratégie et organisation à 1 620 prestataires distincts. Les vingt prestataires suivants constituent les principaux fournisseurs sur la période considérée et représentent 41 % des engagements de dépenses pris en compte :
 
 <!-- tableau id=p031-t510 pages=31 -->
-| SIREN | Nom du prestataire | Nom du prestataire | Catégorie juridique | Catégorie juridique | Activité princi-pale exercée | Activité princi-pale exercée | Nature d'achat | Nature d'achat |  | Engage- › ments › 2025 |
+| SIREN | Nom du prestataire | Nom du prestataire | Catégorie juridique | Catégorie juridique | Activité princi-pale exercée | Activité princi-pale exercée | Nature d'achat | Nature d'achat |  | Engage-ments › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 479766800 | CAPGEMINI CONSULTING |  | 5710 - SAS, société par ac-tions simplifiée |  |  | 62.02A - Conseil en | 40.01.02 - conseil en straté-gie et organisation |  | 3 552 479 € | 3 552 479 |
 |  |  |  |  |  |  | systèmes et logiciels informatiques |  |  |  |  |
@@ -6073,7 +6073,7 @@ Annexe 6 Liste des prestations de conseil en stratégie et en organisation ayant
 <!-- tableau id=p311-t159 pages=311 -->
 Annexe 7 Liste des prestations de conseil en stratégie et en organisation ayant fait l’objet d’engagements de dépenses ou de libératio ns de crédits au cours des exercices 2024 et 2025 ____________ Ministère de l’intérieur Ministère des outre-mer
 
-|  | Exer- › cice | Ministère | Prog › . | Montant de la › commande | Nature d'achat | Objet résumé de la commande |  | Organisme bénéficiaire de la › prestation | Nom du prestataire |
+|  | Exer-cice | Ministère | Prog › . | Montant de la commande | Nature d'achat | Objet résumé de la commande |  | Organisme bénéficiaire de la prestation | Nom du prestataire |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2024 |  | Intérieur | 751 | 1 923 414,00 € | conseil sur des problématiques métiers | Assistance à maîtrise d’ouvrage pour le développement et l’évolution d’équipements de contrôle automatisé des infrac-tions au Code de la route | Délégation à la sécurité rou-tière (DSR) |  | SOPRA STERIA GROUP |
 | 2024 |  | Intérieur | 216 | 1 264 860,00 € | Conseil et exper-tise juridique | Le ministère fait valoir que le détail de ces informations nécessiterait une diffusion restreinte incompatible avec leur pu-blication dans ce rapport |  |  |  |
@@ -10892,7 +10892,7 @@ Annexe 12 Liste des prestations de conseil en stratégie et en organisation ayan
 <!-- tableau id=p708-t151 pages=708 -->
 Le tableau suivant apporte des précisions sur les prestataires des commandes passées en 2024 et en 2025 auprès de l’Union des groupements d’achats publics (UGAP) :
 
-| Exercice › gagé | Ministère | N° commande | gagé | Montant en- › gagé | Titulaire du marché | Titulaire du marché | Objet du marché | Objet du marché | SIREN |
+| Exercice gagé | Ministère | N° commande | gagé | Montant en-gagé | Titulaire du marché | Titulaire du marché | Objet du marché | Objet du marché | SIREN |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2024 | MC | 1512277692 | 162 110 € |  | SARL ORGANIDEM |  |  | Prestations de transfert d'entreprises | 422500660 |
 | › (déménagement) |  |  |  |  |  |  |  |  |  |

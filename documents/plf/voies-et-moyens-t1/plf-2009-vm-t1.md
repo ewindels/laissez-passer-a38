@@ -280,7 +280,7 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 ### TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT
 
 <!-- tableau id=p012-t200 pages=12 unite="(En milliers d’euros)" -->
-|  | Mesure de › périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité › sociale | Mesure de transfert › Autres | Total |
+|  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- |
 | Recettes fiscales | -264 000 | -838 000 | -580 000 | -80 000 | -1 762 000 |
 | Taxe intérieure sur les produits pétroliers |  | -838 000 |  |  | -838 000 |
@@ -320,7 +320,7 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 <!-- entete-page: PLF 2009 TABLEAU RÉCAPITULATIF DES MESURES DE PÉRIMÈTRE ET DE TRANSFERT Voies et Moyens I Évaluation des recettes du budget général 13 -->
 
 <!-- tableau id=p013-t125 pages=13 unite="(En milliers d’euros)" -->
-|  |  | Mesure de › périmètre | Mesure de transfert › Collectivités › territoriales | Mesure de transfert › Sécurité › sociale | Mesure de transfert › Autres | Total |
+|  |  | Mesure de périmètre | Mesure de transfert › Collectivités territoriales | Mesure de transfert › Sécurité sociale | Mesure de transfert › Autres | Total |
 | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État |  | 135 000 |  |  |  | 135 000 |
 |  | Prélèvement sur les recettes de l’État au titre de la compensation d’exonérations relatives à la fiscalité locale | 135 000 |  |  |  | 135 000 |
@@ -361,7 +361,7 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 ### ÉVOLUTION DES RECETTES DU BUDGET GÉNÉRAL
 
 <!-- tableau id=p015-t198 pages=15 unite="(En millions d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A. Recettes fiscales | 353 263 | 360 117 | 362 220 | 10 017 | -2 880 | -1 830 | -1 762 | 365 765 |
 | › 1 Impôt sur le revenu | 56 304 | 60 455 | 59 430 | 3 972 | -1 830 | -1 917 | 0 | 59 655 |
@@ -404,7 +404,7 @@ Les changements de périmètre affectant les recettes non fiscales sont limités
 ### IMPÔT SUR LE REVENU
 
 <!-- tableau id=p017-t198 pages=17 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur le revenu | 56 304 000 | 60 455 000 | 59 430 000 | 3 972 000 | -1 830 000 | -1 917 000 | 0 | 59 655 000 |
 | 1101 Impôt sur le revenu | 56 304 000 | 60 455 000 | 59 430 000 | 3 972 000 | -1 830 000 | -1 917 000 | 0 | 59 655 000 |
@@ -617,7 +617,7 @@ Mesures du DDOEF de 1996
 ### AUTRES IMPÔTS DIRECTS PERÇUS PAR VOIE D’ÉMISSION DE RÔLES
 
 <!-- tableau id=p024-t198 pages=24 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs perçus par voie d’émission de rôles | 6 227 000 | 6 360 000 | 6 660 000 | -210 000 |  |  |  | 6 450 000 |
 | 1201 Autres impôts directs perçus par voie d’émission de rôles | 6 227 000 | 6 360 000 | 6 660 000 | -210 000 |  |  |  | 6 450 000 |
@@ -669,7 +669,7 @@ Effet de l'évolution spontanée -210 000
 ### IMPÔT SUR LES SOCIÉTÉS
 
 <!-- tableau id=p026-t198 pages=26 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur les sociétés | 63 263 000 | 63 725 000 | 65 020 000 | -1 016 000 | -559 000 | -336 000 | 0 | 63 109 000 |
 | 1301 Impôt sur les sociétés | 63 263 000 | 63 725 000 | 65 020 000 | -1 016 000 | -559 000 | -336 000 | 0 | 63 109 000 |
@@ -864,7 +864,7 @@ Au total, la CSB est à présent intégralement affectée à d’autres entités
 ### AUTRES IMPÔTS DIRECTS ET TAXES ASSIMILÉES
 
 <!-- tableau id=p033-t198 pages=33 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres impôts directs et taxes assimilées | 12 917 000 | 13 409 000 | 13 871 000 | 48 000 | -95 000 | 379 000 | 0 | 14 203 000 |
 | 1401 Retenues à la source sur certains bénéfices non commerciaux et de l’impôt sur le revenu | 563 000 | 570 000 | 547 000 | -17 000 | 30 000 |  |  | 560 000 |
@@ -997,7 +997,7 @@ Recettes diverses (ligne 1499)
 ### TAXE INTÉRIEURE SUR LES PRODUITS PÉTROLIERS
 
 <!-- tableau id=p036-t198 pages=36 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe intérieure sur les produits pétroliers | 17 288 000 | 16 514 000 | 16 400 000 | -6 000 | 38 000 | 0 | -838 000 | 15 594 000 |
 | 1501 Taxe intérieure sur les produits pétroliers | 17 288 000 | 16 514 000 | 16 400 000 | -6 000 | 38 000 | 0 | -838 000 | 15 594 000 |
@@ -1069,7 +1069,7 @@ Le produit de la TIPP (hors transfert de recettes) se décomposerait de la faço
 ### TAXE SUR LA VALEUR AJOUTÉE
 
 <!-- tableau id=p038-t198 pages=38 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taxe sur la valeur ajoutée | 173 923 000 | 179 381 000 | 180 600 000 | 6 911 000 | -120 000 | 0 | -264 000 | 187 127 000 |
 | 1601 Taxe sur la valeur ajoutée | 173 923 000 | 179 381 000 | 180 600 000 | 6 911 000 | -120 000 | 0 | -264 000 | 187 127 000 |
@@ -1146,7 +1146,7 @@ Mesures de la loi portant engagement national pour le logement
 ### ENREGISTREMENT, TIMBRE, AUTRES CONTRIBUTIONS ET TAXES INDIRECTES
 
 <!-- tableau id=p040-t212 pages=40-41 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Enregistrement, timbre, autres contributions et taxes indirectes | 23 341 000 | 20 273 000 | 20 239 000 | 318 000 | -314 000 | 44 000 | -660 000 | 19 627 000 |
 | 1701 Mutations à titre onéreux de créances, rentes, prix d’offices | 632 000 | 546 000 | 500 000 | -50 000 |  |  |  | 450 000 |
@@ -1451,7 +1451,7 @@ Effet de l'évolution spontanée 14 000
 ### RÉCAPITULATION DES REMBOURSEMENTS ET DÉGRÈVEMENTS
 
 <!-- tableau id=p049-t198 pages=49-50 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 Remboursements et dégrèvements d’impôts d’État | 67 509 000 | 67 187 000 | 74 133 000 | -279 000 | -483 000 | -257 000 | -400 000 | 72 714 000 |
 | 01 Prime pour l’emploi | 3 967 000 | 3 100 000 | 4 000 000 | -200 000 |  | 0 | -400 000 | 3 400 000 |
@@ -1757,7 +1757,7 @@ Autres dégrèvements : 01
 <!-- tableau id=p059-t186 pages=59 unite="(En milliers d’euros)" -->
 TABLEAU RÉCAPITULATIF
 
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 Dividendes et recettes assimilées | 8 644 765 | 7 469 000 | 8 834 000 | -173 000 | 0 | 90 000 | 8 751 000 |
 | 2 Produits du domaine de l’État | 994 562 | 1 399 000 | 1 365 000 | 41 000 | 0 | -18 000 | 1 388 000 |
@@ -1829,7 +1829,7 @@ Les produits du domaine connaissent une légère hausse (23 M€) avec une prév
 ### DIVIDENDES ET RECETTES ASSIMILÉES
 
 <!-- tableau id=p061-t198 pages=61 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dividendes et recettes assimilées | 8 644 765 | 7 469 000 | 8 834 000 | -173 000 | 0 | 90 000 | 8 751 000 |
 | 2110 Produits des participations de l’État dans des entreprises financières | 2 366 743 | 2 497 000 | 2 765 000 | -326 000 |  |  | 2 439 000 |
@@ -1932,7 +1932,7 @@ Aucun produit n’est attendu sur cette ligne en 2008 ni en 2009.
 ### PRODUITS DU DOMAINE DE L’ÉTAT
 
 <!-- tableau id=p064-t198 pages=64 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits du domaine de l’État | 994 562 | 1 399 000 | 1 365 000 | 41 000 | 0 | -18 000 | 1 388 000 |
 | 2201 Revenus du domaine public non militaire | 185 452 | 206 000 | 239 000 | 10 000 |  |  | 249 000 |
@@ -2084,7 +2084,7 @@ Les recettes enregistrées sur le premier semestre 2008 permettent de revoir à 
 ### PRODUITS DE LA VENTE DE BIENS ET SERVICES
 
 <!-- tableau id=p068-t198 pages=68 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Produits de la vente de biens et services | 4 717 771 | 4 983 000 | 4 966 000 | 196 000 | 0 | 47 000 | 5 209 000 |
 | 2301 Remboursement par les Communautés européennes des frais d’assiette et de perception des impôts et taxes perçus au profit de son budget | 443 750 | 569 000 | 532 000 | -46 000 |  |  | 486 000 |
@@ -2195,7 +2195,7 @@ Dans le cadre des mesures d'allègement du coût du dédouanement, il a été d�
 ### REMBOURSEMENTS ET INTÉRÊTS DES PRÊTS, AVANCES ET AUTRES IMMOBILISATIONS FINANCIÈRES
 
 <!-- tableau id=p071-t212 pages=71 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Remboursements et intérêts des prêts, avances et autres immobilisations financières | 581 909 | 861 000 | 542 000 | 447 000 |  |  | 989 000 |
 | 2401 Intérêts des prêts à des banques et à des Etats étrangers | 238 120 | 534 000 | 261 000 | 438 000 |  |  | 699 000 |
@@ -2294,7 +2294,7 @@ Au vu de l’exécution 2007 et des résultats des premiers mois de 2008, la pr�
 ### AMENDES, SANCTIONS, PÉNALITÉS ET FRAIS DE POURSUITES
 
 <!-- tableau id=p074-t198 pages=74 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Amendes, sanctions, pénalités et frais de poursuites | 1 734 524 | 1 834 000 | 2 176 000 | -42 000 |  |  | 2 134 000 |
 | 2501 Produits des amendes forfaitaires de la police de la circulation | 573 122 | 680 000 | 680 000 | 20 000 |  |  | 700 000 |
@@ -2377,7 +2377,7 @@ Dès lors, il n’est pas possible d’établir une prévision 2008 et la prévi
 ### DIVERS
 
 <!-- tableau id=p076-t198 pages=76 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Divers | 6 418 607 | 6 228 000 | 5 033 000 | -835 000 |  |  | 4 198 000 |
 | 2601 Reversements de Natixis | 50 000 | 50 000 | 0 | 0 |  |  | 0 |
@@ -2579,7 +2579,7 @@ Effet de l'évolution spontanée 12 000
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COLLECTIVITÉS TERRITORIALES
 
 <!-- tableau id=p083-t212 pages=83 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit des collectivités territoriales | 49 605 000 | 51 209 000 | 51 623 000 | 304 000 | 331 000 | 0 | 135 000 | 52 393 000 |
 | 3101 Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement | 39 322 000 | 40 056 000 | 40 130 000 | 0 | 725 000 |  |  | 40 855 000 |
@@ -2870,7 +2870,7 @@ Ce fonds est doté de 20 millions d’euros par an, prélevés sur la dotation d
 ### PRÉLÈVEMENTS SUR LES RECETTES DE L’ÉTAT AU PROFIT DES COMMUNAUTÉS EUROPÉENNES
 
 <!-- tableau id=p091-t212 pages=91 unite="(En milliers d’euros)" -->
-| Désignation des recettes | Exécution › 2007 | Évaluations › initiales › pour 2008 | Évaluations › révisées › pour 2008 | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Effet de › l'évolution › spontanée | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › antérieures au › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures › nouvelles du › présent PLF | Écarts entre les évaluations pour 2008 › et proposées pour 2009 › Mesures de › périmètre et › de transfert | Évaluations › proposées › pour 2009 |
+| Désignation des recettes | Exécution › 2007 | Évaluations › initiales pour 2008 | Évaluations › révisées pour 2008 | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Effet de l'évolution spontanée | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › antérieures au présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures › nouvelles du présent PLF | Écarts entre les évaluations pour 2008 et proposées pour 2009 › Mesures de périmètre et de transfert | Évaluations proposées pour 2009 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prélèvements sur les recettes de l’État au profit des Communautés européennes | 17 176 000 | 18 400 000 | 18 714 000 | 186 000 |  |  |  | 18 900 000 |
 | 3201 Prélèvement sur les recettes de l’État au profit du budget des Communautés européennes | 17 176 000 | 18 400 000 | 18 714 000 | 186 000 |  |  |  | 18 900 000 |
@@ -3875,7 +3875,7 @@ La part des directions nationales - qui contrôlent les grandes entreprises et l
 <!-- tableau id=p148-t151 pages=148 -->
 Le tableau suivant présente la répartition des rappels d’impôts de 2007  en fonction de l’importance du rappel et de la direction de contrôle (montants en milliers d’euros) :
 
-| Par tranche de rappels (droits nets) | Directions des services fiscaux › nombre Montant |  | DIRCOFI › nombre Montant |  | Directions nationales › nombre montant |  | Total › nombre montant |  |
+| Par tranche de rappels (droits nets) | Directions des services fiscaux nombre Montant |  | DIRCOFI nombre Montant |  | Directions nationales nombre montant |  | Total nombre montant |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Impôt sur le revenu : |  |  |  |  |  |  |  |  |
 | › ♦ Inférieur à zéro (1) |  | -1 493 |  | -298 |  | -14 |  | -1 805 |
@@ -4327,7 +4327,7 @@ Le tableau suivant retrace par année le recouvrement des rappels pris en charge
 Les résultats en matière de mise en recouvrement des créances issues du contrôle fiscal comprennent  les droits simples et les pénalités. Les créances concernées sont globales (brutes), elles comprennent les créances faisant l’objet de procédures collectives (redressement ou liquidation judiciaires) et contestées.
 
 <!-- tableau id=p158-t267 pages=158 unite="(Montants en millions €)" -->
-| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › 2005 | Apurement a) encaissements b) admissions en non-valeurs › 2006 | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › 2005 | Apurement a) encaissements b) admissions en non-valeurs › 2006 | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2004 | 3 337 | 223 | 3 114 | a) 883 b) 414 | a) 337 b) 326 | a) 38 b) 229 | a) 20 b) 269 | a) 1 278 b) 1 238 | 41,0 | 598 |
@@ -4343,7 +4343,7 @@ A la fin 2007, les sommes prises en charge au cours de cette même année sont r
 Le tableau suivant retrace le recouvrement des rappels d’IS et de TS pris en charge à compter de 2005 par l’ex DGI. Il est précisé que le recouvrement de l’IS incombe à l’ex DGI depuis le 1er novembre 2004, celui de la TS depuis le 1er février 2004.
 
 <!-- tableau id=p158-t570 pages=158 -->
-| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › 2005 | Apurement a) encaissements b) admissions en non-valeurs › 2006 | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif › (col. 9a / col. 4) x100 | Solde non recouvré › (col. 4 - col. 9a - col. 9b) |
+| Année de mise en recouvre-ment | Sommes mises en recouvre-ment | Dégrève-ments | Sommes à recouvrer (col. 2 – col. 3) | Apurement a) encaissements b) admissions en non-valeurs › 2004 | Apurement a) encaissements b) admissions en non-valeurs › 2005 | Apurement a) encaissements b) admissions en non-valeurs › 2006 | Apurement a) encaissements b) admissions en non-valeurs › 2007 | Apurement a) encaissements b) admissions en non-valeurs › Total | Taux de recouvrement effectif (col. 9a / col. 4) x100 | Solde non recouvré (col. 4 - col. 9a - col. 9b) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |
 | 2005 | 3 091 | 217 | 2 874 |  | a) 1 600 b) 40 | a) 192 b) 164 | a) 42 b) 96 | a) 1 834 b) 300 | 63,8 | 739 |

@@ -1243,7 +1243,7 @@ Au 31 décembre 2025, cet indicateur s’élève à 94,48 %. Un département est
 <!-- tableau id=p046-t722 pages=46 -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations › financières | Total › hors FdC et AdP › prévus en LFI |  | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI |  | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
 | Prévision LFI 2024 |  |  |  |  |
 | Consommation 2024 |  |  |  |  |
@@ -1256,7 +1256,7 @@ Au 31 décembre 2025, cet indicateur s’élève à 94,48 %. Un département est
 <!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 <!-- tableau id=p047-t113 pages=47 -->
-| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations › financières | Total › hors FdC et AdP › prévus en LFI | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 7 › Dépenses d’opérations financières | Total › hors FdC et AdP prévus en LFI | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- |
 | Prévision LFI 2024 |  |  |  |
 | Consommation 2024 |  |  |  |

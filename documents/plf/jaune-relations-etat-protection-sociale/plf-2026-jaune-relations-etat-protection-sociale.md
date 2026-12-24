@@ -955,7 +955,7 @@ Depuis 2007, un mouvement d’équilibrage des relations entre l’État et la s
 <!-- tableau id=p036-t073 pages=36-40 -->
 Tableau 17 : État des sommes restant dues par l’État aux régimes obligatoires de base de sécurité sociale au 31 décembre 2024
 
-| Mise à jour ESRD | o g r a m m | Situation nette au 31/12/2023 › (a) | Versements pour 2023 et antérieurs › (b) | Coût total de la mesure en 2024 › [c] | Versements de l'Etat pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 › (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) | PAR, droits de décembre et frais de gestion › (f) | PAR, droits de décembre et frais de gestion › (f) | Provisions › (g) | Total pour le bilan de clôture › (h)=(e+f+g) |
+| Mise à jour ESRD | o g r a m m | Situation nette au 31/12/2023 (a) | Versements pour 2023 et antérieurs (b) | Coût total de la mesure en 2024 › [c] | Versements de l'Etat pour 2024 comptabilisés entre le 1er janvier et le 31 décembre 2024 (d) | Situation nette au 31 décembre 2024 › [e]=(a-b)+(c-d) | PAR, droits de décembre et frais de gestion (f) | PAR, droits de décembre et frais de gestion (f) | Provisions (g) | Total pour le bilan de clôture (h)=(e+f+g) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS |  | -251 866 050,74 € | -295 440 304,40 € | 44 040 601 102,89 € | 43 834 719 116,91 € | 249 456 239,64 € | 3 133 371 208,01 € | 0,00 € | 2 327 415 207,02 € | 5 710 242 654,67 € |
 | 2/ EXONERATIONS COMPENSEES PAR CREDITS BUDGETAIRES |  | 410 075 340,03 € | 14 857 173,63 € | 6 809 907 581,13 € | 6 547 894 927,59 € | 657 230 819,94 € | 683 723 793,97 € | 121 185,09 € | 0,00 € | 1 340 954 613,91 € |

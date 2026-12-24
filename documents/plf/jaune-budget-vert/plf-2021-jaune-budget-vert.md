@@ -488,7 +488,7 @@ D’autre part, une partie des mesures de soutien de l’État à l’investisse
 <!-- tableau id=p021-t112 pages=21 -->
 \2. Présentation des résultats agrégés par axe environnemental
 
-| En M€ | En M€ | Atténuation › climat | Adaptation › climat | Eau | Eau | Déchets | Déchets | Pollution | Pollution | Biodiversité | Biodiversité |
+| En M€ | En M€ | Atténuation climat | Adaptation climat | Eau | Eau | Déchets | Déchets | Pollution | Pollution | Biodiversité | Biodiversité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Dépenses favorables | 37 030 | 28 317 |  | 17 936 |  | 15 537 |  | 30 154 |  | 11 030 |
 |  | Dépenses neutres | 527 534 | 543 615 |  | 552 837 |  | 553 478 |  | 536 565 |  | 558 214 |
@@ -788,7 +788,7 @@ Sans impact : 0,39 Md€
 <!-- pied-page: 32 -->
 
 <!-- tableau id=p032-t085 pages=32 -->
-|  | des forêts contre les incendies sur des terrains inclus dans › les bois classés |  |
+|  | des forêts contre les incendies sur des terrains inclus dans les bois classés |  |
 | --- | --- | --- |
 | P149 | Crédit d'impôt sur le revenu pour travaux forestiers et rémunérations versées pour la réalisation de contrats de gestion de bois et forêts jusqu'au 31 décembre 2020 | 6 M€ |
 | › P149 | Exonération des intérêts des sommes inscrites sur un compte épargne d'assurance pour la forêt (CEAF) ouverts jusqu'au 31 décembre 2013 | 0 M€ |
@@ -1421,7 +1421,7 @@ Enfin, certaines dépenses de la mission ont un impact uniquement défavorable �
 <!-- pied-page: 50 -->
 
 <!-- tableau id=p050-t085 pages=50 -->
-|  | exerçant une activité considérée comme exposée à un › risque important de fuite carbone |  |
+|  | exerçant une activité considérée comme exposée à un risque important de fuite carbone |  |
 | --- | --- | --- |
 | P174 | Exonération de taxe intérieure de consommation sur le charbon pour les entreprises de valorisation de la biomasse | 22 M€ |
 | › | dont les achats de combustibles et d'électricité utilisés pour cette valorisation représentent au moins 3 % de leur chiffre d'affaires |  |
@@ -3681,7 +3681,7 @@ Dans ce cadre méthodologique défini par l’OCDE, une tonne de CO2 émise par 
 <!-- tableau id=p138-t118 pages=138 -->
 Tableau n°11 : tarification effective du CO2 pour les entreprises et administrations en 2019
 
-| Couverture Secteurs Taxation SEQE | Part des › émission › s | TIC, hors CC | Tarification effective du CO2 › TIC, hors CC | Tarification effective du CO2 › TIC, CC | Tarification effective du CO2 › Prix du quota SEQE | Tarification effective du CO2 › Total (TIC et quota SEQE) |
+| Couverture Secteurs Taxation SEQE | Part des émission s | TIC, hors CC | Tarification effective du CO2 › TIC, hors CC | Tarification effective du CO2 › TIC, CC | Tarification effective du CO2 › Prix du quota SEQE | Tarification effective du CO2 › Total (TIC et quota SEQE) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  | euros/tCO2 |  |  |  | euros/tCO2 |
 |  | % |  |  |  |  |  |

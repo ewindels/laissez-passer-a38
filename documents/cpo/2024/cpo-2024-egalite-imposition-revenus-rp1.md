@@ -764,7 +764,7 @@ Tableau 7 : Seuils et taux d’assujettissement aux prélèvements sociaux sur
 <!-- tableau id=p026-t392 pages=26 -->
 et d’invalidité en 2023
 
-| Catégorie de › foyer | Seuil d’entrée34 | Taux personnalisé › CSG | Taux personnalisé › CRDS | Taux personnalisé › CASA | Taux personnalisé › Total |
+| Catégorie de foyer | Seuil d’entrée34 | Taux personnalisé › CSG | Taux personnalisé › CRDS | Taux personnalisé › CASA | Taux personnalisé › Total |
 | --- | --- | --- | --- | --- | --- |
 | Taux zéro | 0 € | 0,0 % | 0,0 % | 0,0 % | 0,0 % |
 | › Taux réduit | 12 230 € pour la première demi-part ; 3 101 € par demi-part supplémentaire | 3,8 % | 0,5 % | 0,0 % | 4,3 % |
@@ -4144,7 +4144,7 @@ Source : Rapporteurs.
 <!-- tableau id=p125-t607 pages=125 -->
 Tableau II.2 : Obligations au PFU
 
-| Grandeur | Grandeur | Obligation à 10 ans émise en 2010, taux de 3,5 % › Jusqu’à 5 SM | Obligation à 10 ans émise en 2010, taux de 3,5 % › 20 SM | Obligation à 10 ans émise › en 2014, taux de 2,25 % › Jusqu’à 5 SM | Obligation à 10 ans émise › en 2014, taux de 2,25 % › 20 SM |
+| Grandeur | Grandeur | Obligation à 10 ans émise en 2010, taux de 3,5 % › Jusqu’à 5 SM | Obligation à 10 ans émise en 2010, taux de 3,5 % › 20 SM | Obligation à 10 ans émise en 2014, taux de 2,25 % › Jusqu’à 5 SM | Obligation à 10 ans émise en 2014, taux de 2,25 % › 20 SM |
 | --- | --- | --- | --- | --- | --- |
 | Valeur faciale de l’obligation |  | 100,00 € | 100,00 € | 100,00 € | 100,00 € |
 | › Intérêts annuels |  | 3,50 € | 3,50 € | 2,25 € | 2,25 € |

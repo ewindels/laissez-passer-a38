@@ -2883,7 +2883,7 @@ Un article au PLF pour 2022 permettra de mettre en œuvre cette réforme au 1er�
 <!-- tableau id=p089-t456 pages=89 -->
 Le tableau ci-dessous détaille l’évolution du nombre de bénéficiaires et du montant moyen mensuel de l’allocation (hors complément) :
 
-| Déterminants de dépenses | 2012* › (constaté) | 2013* › (constaté) | 2014* › (constaté) | 2015* › (constaté) | 2016* › (constaté) | 2017* › (constaté) | 2018* › (constaté) | 2019* › (constaté) | 2020 › (provisoire, données à fin décembre 2020) | 2021 › (prévision DREES) |
+| Déterminants de dépenses | 2012* (constaté) | 2013* (constaté) | 2014* (constaté) | 2015* (constaté) | 2016* (constaté) | 2017* (constaté) | 2018* (constaté) | 2019* (constaté) | 2020 (provisoire, données à fin décembre 2020) | 2021 (prévision DREES) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires | 996 957 | 1 023 286 | 1 041 775 | 1 063 323 | 1 091 896 | 1 130 585 | 1 161 279 | 1 222 999 | 1 239 600 | 1 281 400 |
 | Montant moyen mensuel de l'allocation (en €) | 622 | 640 | 653 | 666 | 666 | 666 | 670 | 723 | 758 | 759 |

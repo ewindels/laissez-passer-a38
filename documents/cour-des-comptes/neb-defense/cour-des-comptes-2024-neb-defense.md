@@ -652,7 +652,7 @@ L’analyse de l’évolution des dépenses par opération stratégique (tableau
 <!-- tableau id=p028-t146 pages=28 -->
 Tableau n° 6 :  évolution des crédits exécutés du ministère par opération stratégique (CP, M€)
 
-| Agrégat |  | Opérations stratégiques (tous programmes confondus) | Opérations stratégiques (tous programmes confondus) |  | CP › exécutés › 2023 |  | CP › exécutés › 2024 | Évolution 2024/2023 | Évolution 2024/2023 |
+| Agrégat |  | Opérations stratégiques (tous programmes confondus) | Opérations stratégiques (tous programmes confondus) |  | CP exécutés › 2023 |  | CP exécutés › 2024 | Évolution 2024/2023 | Évolution 2024/2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Équipement |  | DIS - Dissuasion |  | 5 595,0 |  | 6 185,2 |  | 10,5% |  |
 | › |  |  | RENS - Renseignement | 500,3 |  | 620,5 |  | 24,0% |  |

@@ -347,7 +347,7 @@ Il en découle les variations suivantes entre crédits directs et crédits compl
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p017-t677 pages=17-18 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative | 1 520 152 |  | -749 886 | 770 266 | -49,3 % |
 | P124_10 – Fonctionnement des services | 16 076 |  | -13 466 | 2 609 | -83,8 % |
@@ -2322,7 +2322,7 @@ Enfin, deux compléments de l’AAH sont prévus par la loi pour les personnes l
 <!-- tableau id=p080-t472 pages=80 -->
 Le tableau ci-dessous détaille l’évolution du nombre de bénéficiaires et du montant moyen mensuel de l’allocation (hors compléments) :
 
-| Déterminants de dépenses | 2010 › (constaté) | 2011 › (constaté) | 2012 › (constaté) | 2013 › (constaté) | 2014 › (constaté) | 2015 › (constaté) | 2016 › (constaté) | 2017 › (prévision) |
+| Déterminants de dépenses | 2010 (constaté) | 2011 (constaté) | 2012 (constaté) | 2013 (constaté) | 2014 (constaté) | 2015 (constaté) | 2016 (constaté) | 2017 (prévision) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires au 31/12 | 915 000 | 956 589 | 996 957 | 1 023 300 | 1 041 775 | 1 063 306 | 1 091 900 | 1 113 000 |
 | Montant moyen mensuel de l'allocation | 619 | 596 | 622 | 640 | 653 | 666 | 666 | 675 |

@@ -1216,7 +1216,7 @@ Ainsi, 97 projets ont bénéficié d’un financement du FEI en 2025, pour un mo
 <!-- tableau id=p044-t136 pages=44 -->
 Tableau n° 17 : subventions supérieures à 2 M€ accordées en AE en 2025
 
-| Territoire | Projet | Porteur du projet | AE › (M€) |
+| Territoire | Projet | Porteur du projet | AE (M€) |
 | --- | --- | --- | --- |
 | Guadeloupe | Lutte contre les déperditions d’eau potable | Syndicat mixte de gestion de l’eau et de l’assainissement de la Guadeloupe | 3,6 |
 | Nouvelle-Calédonie | Réhabilitation et extension d’entrepôts de stockage et de distribution de viandes | Gouvernement de Nouvelle-Calédonie | 3 |
@@ -1872,7 +1872,7 @@ Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution b
 <!-- tableau id=p072-t161 pages=72 -->
 Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2024
 
-| N° |  | Recommandation › formulée au sein › de la note › d’exécution › budgétaire 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré de › mise en › œuvre |
+| N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2024 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Annuler les engagements juridiques sans mouvement depuis cinq ans (DGOM, CBCM, DB ; recommandation reformulée). |  | La DGOM indique que le travail de nettoyage des opérations les plus anciennes a été renforcé en 2025, atteignant au total 123 M€ de retraits d’engagements sur le programme 123 et 3 M€ sur le programme 138. | La Cour reconnaît l’implication de la DB, de la DGOM et du CBGM dans le processus d’annulation des engagements juridiques sans mouvement. Il est néanmoins proposé de réitérer cette recommandation au regard des enjeux que la progression des restes à payer représente pour la soutenabilité de mission. | Mise en œuvre incomplète |  |
 | 2 | Ajuster dès le PLF 2026 la programmation des AE au regard du rythme de réalisation des cinq dernières années (DGOM, CBCM, DB ; recommandation nouvelle). |  | L’écart entre le montant des AE et des CP a été réduit en PLF 2026 par rapport à la LFI 2025, un rééquilibrage qui devrait selon la DGOM permettre de contenir la hausse des restes à payer que la mission Outre-mer et le programme 123 en particulier connaissent depuis plusieurs années. | La cohérence de la programmation des AE et des CP est la clef de garantie d’une résorption des restes à payer de la mission à moyen-terme. Or les AE ouvertes sur le programme 123 dans le PLF 2026 adopté en application de l’article 49 alinéa 3 de la Constitution sont encore supérieures de plus de 200 M€ aux CP. La Cour propose de réitérer cette recommandation en actualisant l’année de mise en œuvre. | Non mise en œuvre |  |
@@ -2061,7 +2061,7 @@ Les montants de la relance ont été totalement engagés, mais leur consommation
 <!-- tableau id=p081-t365 pages=81 -->
 Tableau n° 31 :  consommation des crédits du plan de relance inscrits sur le programme 123
 
-| En M€ | AE engagées en 2021 | CP consommés › 2021 | CP consommés › 2022 | CP consommés › 2023 | CP consommés › 2024 | CP consommés › 2025 | Restes à › payer fin › 2025 |
+| En M€ | AE engagées en 2021 | CP consommés › 2021 | CP consommés › 2022 | CP consommés › 2023 | CP consommés › 2024 | CP consommés › 2025 | Restes à payer fin › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action 1 - Rénovation des logements sociaux | 20,0 | 3,6 | 4,4 | 3,4 | 0,6 | 2,2 | 5,8 |
 | Action 2 - Accélération des CCT | 20,0 | 7,0 | 3,7 | 2,6 | 1,6 | 0,7 | 3,5 |

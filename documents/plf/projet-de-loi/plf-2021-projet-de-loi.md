@@ -3070,7 +3070,7 @@ pas 0,005 g/litre 11 Hectolitre 67,29
 <!-- tableau id=p090-t605 pages=90 -->
 (52) «
 
-| Energie › Énergie issue des matières premières avancées, autres que | Coefficient multiplicatif | Seuil pour les essences › différence entre le | Seuil pour les gazoles › différence entre le | Seuil pour les carburéacteurs |
+| Energie › Énergie issue des matières premières avancées, autres que | Coefficient multiplicatif | Seuil pour les essences différence entre le | Seuil pour les gazoles différence entre le | Seuil pour les carburéacteurs |
 | --- | --- | --- | --- | --- |
 | le tallol, contenues dans les produits inclus dans l’assiette | 2 | pourcentage cible fixé au IV et 7 % | pourcentage cible fixé au IV et 7 % | aucun |
 | Énergie issue des graisses et huiles usagées contenus dans les produits inclus dans l’assiette | 2 | 0,2 % | seuil prévu au C pour les mêmes matières | aucun |
@@ -6683,7 +6683,7 @@ Présentation des recettes et dépenses budgétaires pour 2021 en une section de
 <!-- tableau id=p208-t232 pages=208 unite="(en euros)" -->
 \1. Tableau de comparaison, par mission et programme du budget général, des crédits proposés pour 2021 à ceux votés pour 2020 (hors fonds de concours)
 
-| Mission / Programme | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Mission / Programme | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Crédits non répartis | 440 000 000 | 622 500 000 | 140 000 000 | 322 500 000 |
@@ -6719,7 +6719,7 @@ Présentation des recettes et dépenses budgétaires pour 2021 en une section de
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 209 -->
 
 <!-- tableau id=p209-t117 pages=209-213 unite="(en euros)" -->
-| Mission / Programme | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Mission / Programme | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Transformation et fonction publiques | 549 142 794 | 335 087 100 | 644 755 369 | 714 197 123 |
 | › Rénovation des cités administratives et autres sites domaniaux multi-occupants | 80 000 000 | 0 | 168 000 000 | 277 487 334 |
@@ -6914,7 +6914,7 @@ Missions constituées de dotations
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 215 -->
 
 <!-- tableau id=p215-t131 pages=215-217 unite="(en euros)" -->
-| Mission / Programme | Titre 2. Dépenses de › Autorisations d’engagement › LFI 2020 | personnel › Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Mission / Programme | Titre 2. Dépenses de Autorisations d’engagement › LFI 2020 | personnel › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Crédits non répartis | 16 000 000 | 198 500 000 | 16 000 000 | 198 500 000 |
@@ -7059,7 +7059,7 @@ Missions constituées de dotations
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 219 -->
 
 <!-- tableau id=p219-t117 pages=219 unite="(en euros)" -->
-| Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › LFI 2020 | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › LFI 2020 | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Enseignement scolaire | 717 003 486 | 833 035 905 | 694 101 714 | 757 084 486 |
 | › Enseignement scolaire public du premier degré | 29 977 993 | 33 977 089 | 29 977 993 | 33 977 089 |
@@ -7110,7 +7110,7 @@ Missions ministérielles
 <!-- entete-page: 220 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p220-t117 pages=220-222 unite="(en euros)" -->
-| Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › LFI 2020 | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Titre 3. Dépenses de fonctionnement › Mission / Programme | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › LFI 2020 | Titre 3. Dépenses de fonctionnement › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Diplomatie culturelle et d'influence | 515 880 905 | 521 480 905 | 515 880 905 | 521 480 905 |
 | Français à l'étranger et affaires consulaires | 12 580 377 | 9 867 000 | 12 580 377 | 10 168 000 |
@@ -7198,7 +7198,7 @@ Missions ministérielles
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 223 -->
 
 <!-- tableau id=p223-t131 pages=223 unite="(en euros)" -->
-| Titre 4. Charges de la dette de l’État › Mission / Programme | Titre 4. Charges de la dette de l’État › Autorisations d’engagement › LFI 2020 | Titre 4. Charges de la dette de l’État › Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Titre 4. Charges de la dette de l’État › Mission / Programme | Titre 4. Charges de la dette de l’État › Autorisations d’engagement › LFI 2020 | Titre 4. Charges de la dette de l’État › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Missions interministérielles |  |  |  |  |
@@ -7270,7 +7270,7 @@ Missions ministérielles
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 225 -->
 
 <!-- tableau id=p225-t117 pages=225 unite="(en euros)" -->
-| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations d’engagement › LFI 2020 | Titre 5. Dépenses d’investissement › Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations d’engagement › LFI 2020 | Titre 5. Dépenses d’investissement › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 48 931 487 | 79 861 486 | 48 931 487 | 79 861 486 |
 | › Action de la France en Europe et dans le monde | 48 931 487 | 79 861 486 | 48 931 487 | 79 861 486 |
@@ -7313,7 +7313,7 @@ Missions ministérielles
 <!-- entete-page: 226 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p226-t117 pages=226 unite="(en euros)" -->
-| Titre 5. Dépenses › Mission / Programme | Titre 5. Dépenses › Autorisations d’engagement › LFI 2020 | d’investissement › Autorisations d’engagement | d’investissement › Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Titre 5. Dépenses › Mission / Programme | Titre 5. Dépenses › Autorisations d’engagement › LFI 2020 | d’investissement › Autorisations d’engagement | d’investissement › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Conduite et pilotage de la politique de la justice | 71 670 | 328 | 84 891 773 | 142 170 591 | 152 279 471 |
 | Médias, livre et industries culturelles |  | 0 | 0 | 11 500 000 | 8 023 500 |
@@ -7563,7 +7563,7 @@ Missions ministérielles
 <!-- entete-page: PLF 2021 INFORMATIONS ANNEXES Projet de loi de finances 233 -->
 
 <!-- tableau id=p233-t117 pages=233 unite="(en euros)" -->
-| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2020 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2020 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- | --- |
 | Agriculture, alimentation, forêt et affaires rurales | 38 123 | 889 | 35 753 260 | 38 123 889 | 35 465 760 |
 | › Compétitivité et durabilité de l'agriculture, de l'agroalimentaire, de la forêt, de la pêche et de l'aquaculture | 38 123 | 889 | 33 603 260 | 38 123 889 | 33 603 260 |
@@ -7604,7 +7604,7 @@ Missions ministérielles
 <!-- tableau id=p234-t194 pages=234 unite="(en euros)" -->
 \3. Tableau de comparaison, par titre et catégorie, des crédits proposés pour 2021 à ceux votés pour 2020 (budget général ; hors fonds de concours)
 
-| Titre / Catégorie | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Titre / Catégorie | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Titre. 1er. Dotations des pouvoirs publics | 994 455 491 | 993 954 491 | 994 455 491 | 993 954 491 |
 | Titre. 2. Dépenses de personnel | 133 672 509 455 | 135 441 206 045 | 133 672 509 455 | 135 441 206 045 |
@@ -7776,7 +7776,7 @@ Missions interministérielles
 <!-- entete-page: 238 Projet de loi de finances INFORMATIONS ANNEXES PLF 2021 -->
 
 <!-- tableau id=p238-t117 pages=238-239 unite="(en euros)" -->
-| Mission / Programme | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de › LFI 2020 | paiement › PLF 2021 |
+| Mission / Programme | Autorisations d’engagement › LFI 2020 | Autorisations d’engagement › PLF 2021 | Crédits de LFI 2020 | paiement › PLF 2021 |
 | --- | --- | --- | --- | --- |
 | Solidarité, insertion et égalité des chances | 475 000 | 805 000 | 475 000 | 805 000 |
 | › Conduite et soutien des politiques sanitaires et sociales | 475 000 | 805 000 | 475 000 | 805 000 |

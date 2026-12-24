@@ -274,7 +274,7 @@ Les résultats de l’indicateur de respect de la règle de neutralité budgéta
 <!-- tableau id=p011-t247 pages=11 -->
 Indicateur 1.2 : Respect des conditions de durée des prêts et avances du Trésor
 
-| Prêts et avances ayant donné lieu, au cours de l'année, à renouvellement | Unité › Nb | 2021 Réalisation › 0 (a) | 2022 Réalisation › 0 (a) | 2023 Cible › 0 (a) | 2023 Réalisation › 0 (a) | Atteinte de la cible › cible atteinte | 2024 Cible › 0 (a) |
+| Prêts et avances ayant donné lieu, au cours de l'année, à renouvellement | Unité › Nb | 2021 Réalisation › 0 (a) | 2022 Réalisation › 0 (a) | 2023 Cible › 0 (a) | 2023 Réalisation › 0 (a) | Atteinte de la cible cible atteinte | 2024 Cible › 0 (a) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prêts et avances ayant donné lieu, au cours de l'année, à décision de recouvrement immédiat ou, à défaut, à poursuites effectives | Nb | 0 | 0 | 0 | 0 | cible atteinte | 0 |
 | Prêts et avances ayant donné lieu, au cours de l'année, à rééchelonnement | Nb | 0 (c) | 0 | 0 | 1 (b) | absence amélioration | 0 (c) |
@@ -2328,7 +2328,7 @@ Le montant ouvert par la loi de finances initiale pour 2023 était de 100 M€ e
 <!-- tableau id=p086-t605 pages=86 -->
 PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
-| Titre et catégorie | Autorisations d'engagement › Consommées* › en 2022 | Autorisations d'engagement › Ouvertes › en 2023 | Autorisations d'engagement › Consommées* › en 2023 | Crédits de paiement › Consommés* › en 2022 | Crédits de paiement › Ouverts › en 2023 | Crédits de paiement › Consommés* › en 2023 |
+| Titre et catégorie | Autorisations d'engagement › Consommées* en 2022 | Autorisations d'engagement › Ouvertes en 2023 | Autorisations d'engagement › Consommées* en 2023 | Crédits de paiement › Consommés* en 2022 | Crédits de paiement › Ouverts en 2023 | Crédits de paiement › Consommés* en 2023 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Titre 7 – Dépenses d’opérations financières | 0 | 0 | 0 | 0 | 100 000 000 | 0 |
 | Prêts et avances | 0 | 0 | 0 | 0 | 100 000 000 | 0 |

@@ -1131,7 +1131,7 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 <!-- tableau id=p035-t254 pages=35 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 41 634 600 000 | 400 000 | 41 635 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 019 900 000 | 100 000 | 10 020 000 000 |  |
@@ -1144,7 +1144,7 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 <!-- tableau id=p035-t429 pages=35 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 41 634 600 000 | 400 000 | 41 635 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 10 019 900 000 | 100 000 | 10 020 000 000 |  |
@@ -1162,7 +1162,7 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 <!-- tableau id=p036-t255 pages=36 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 40 320 600 000 | 400 000 | 40 321 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 889 900 000 | 100 000 | 9 890 000 000 |  |
@@ -1175,7 +1175,7 @@ Sources des données : Direction du budget / DGFIP - Service des retraites de l�
 <!-- tableau id=p036-t429 pages=36 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 40 320 600 000 | 400 000 | 40 321 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 889 900 000 | 100 000 | 9 890 000 000 |  |

@@ -1344,7 +1344,7 @@ Dans la société de la connaissance, l’élévation du niveau de qualification
 <!-- tableau id=p055-t526 pages=55 -->
 INDICATEUR 1.1 – POURCENTAGE D’UNE CLASSE D’ÂGE TITULAIRE D’UN DIPLÔME DE L’ENSEIGNEMENT SUPÉRIEUR PAR SEXE :
 
-|  | unité de mesure | périodicité de mesure | 2009 › réalisé | 2012 › réalisé | 2013 › réalisé | 2014 › réalisé | 2015 › réalisé | 2016* › réalisé |
+|  | unité de mesure | périodicité de mesure | 2009 réalisé | 2012 réalisé | 2013 réalisé | 2014 réalisé | 2015 réalisé | 2016* réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble (hommes+ femmes) | % | annuelle | 43,0 | 46,0 | 47,7 | 48,5 | 49,2 | 50,4 |
 | Etudiants | % | annuelle | 37,2 | 40,0 | 41,3 | 42,3 | 42,4 | 43,8 |
@@ -4277,7 +4277,7 @@ SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT (209)
 <!-- tableau id=p164-t167 pages=164 -->
 ÉVALUATION DES CRÉDITSCONSACRÉS À LA POLITIQUE TRANSVERSALE
 
-| Action 2 - Aide bilatérale › (chiffres en euros) | Exécution 2017 › AE | Action 2 - Aide bilatérale › Exécution 2017 › CP | Action 2 - Aide bilatérale › AE | LFI 2018 | CP | PLF 2019 › AE | CP |
+| Action 2 - Aide bilatérale (chiffres en euros) | Exécution 2017 › AE | Action 2 - Aide bilatérale › Exécution 2017 › CP | Action 2 - Aide bilatérale › AE | LFI 2018 | CP | PLF 2019 › AE | CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Projets ONG (notés 2) | 9 432 223 | 2 266 104 | 4 583 | 503 | 2 297 952 | 1 713 493 | nd |
 | Aide en matière de gouvernance | 1 259 000 | 1 259 000 | 1 259 | 000 | 1 259 000 | 1 259 000 | 1 259 000 |

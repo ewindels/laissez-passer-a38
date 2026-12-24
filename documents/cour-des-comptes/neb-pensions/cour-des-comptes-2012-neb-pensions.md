@@ -942,7 +942,7 @@ Selon les données de la DGFIP, l’ensemble de ces mesures devrait se traduire 
 <!-- tableau id=p040-t544 pages=40 -->
 Tableau n°14 : Les effets de la réforme de 2010*
 
-| Réalisé › en Mds€ courants | 2011 | Projections actualisées › 2012 | 2013 | 2014 | 2015 | Projections actualisées |
+| Réalisé en Mds€ courants | 2011 | Projections actualisées › 2012 | 2013 | 2014 | 2015 | Projections actualisées |
 | --- | --- | --- | --- | --- | --- | --- |
 | Impact total (recettes et dépenses) | 0,05 | 0,42 | 0,81 | 1,28 | 1,77 |  |
 | Impacts en dépense | 0,11 | -0,1 | -0,33 | -0,63 | -0,97 |  |

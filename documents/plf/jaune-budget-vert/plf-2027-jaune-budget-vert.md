@@ -603,7 +603,7 @@ Les nouvelles cotations et les principaux changements de cotation du PLF 2027 so
 <!-- tableau id=p026-t291 pages=26 -->
 Les nouvelles cotations du PLF 2027
 
-|  | N° de › progr › amme |  | N° de › dépen › se | Libellé de la dépense | Libellé de la dépense | Nouvelle cotation | Éléments de justification | Éléments de justification |
+|  | N° de progr amme |  | N° de dépen se | Libellé de la dépense | Libellé de la dépense | Nouvelle cotation | Éléments de justification | Éléments de justification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 113 |  | AFF20 0-TA20 4 |  | Droit d’examen du permis de chasse – affecté à l’Office français de la biodiversité |  | Favorable |  | Le plafonnement de cette TA en LFI 2026 l’a fait entrer dans le périmètre du budget vert. Elle a été cotée de manière similaire à la subvention pour charge de service public (SCSP) de l’Office français de la biodiversité (OFB) |
 |  |  |  |  |  |  |  |  | sur le programme 113. L’OFB fait l’objet d’une cotation favorable sur les axes « Atténuation », « Adaptation », |
@@ -707,7 +707,7 @@ Les nouvelles cotations du PLF 2027
 <!-- tableau id=p031-t099 pages=31 -->
 Les changements de cotation globale pour le PLF 2027
 
-| N° de pgm |  | N° de › dépen › se | Libellé de la dépense | Libellé de la dépense | Ancienne cotation | Nouvelle cotation | Justification | Justification |
+| N° de pgm |  | N° de dépen se | Libellé de la dépense | Libellé de la dépense | Ancienne cotation | Nouvelle cotation | Justification | Justification |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 119 | 119-01 |  | Dotation de soutien aux communes pour la protection de la biodiversité et pour la valorisation des aménités rurales |  | Favorable | Non coté |  | Il s’agit d’une dotation dont les modalités de versement aux communes dépendent de critères en lien avec la biodiversité (nombre d’aires protégées dans la commune, etc.). Le rapport IGF sur le financement de la |
 | › |  |  |  |  |  |  |  | SNB7 relie cette dotation à la problématique des aires protégées. Cependant, cette dotation n’a aucun fléchage vers des projets en particulier. Ainsi bien que cette dotation donne plus de fonds aux communes ayant de la biodiversité à protéger, il n’y a aucune certitude sur l’utilisation de ce financement |
@@ -831,7 +831,7 @@ La loi de programmation des finances publiques (LPFP) pour 2023 à 2027 instaure
 <!-- tableau id=p037-t261 pages=37 -->
 En PLF 2027, l’objectif est atteint : le ratio est de 17,98 %, soit une diminution de 36 % par rapport à la LFI 20229.
 
-| Catégories de › dépenses | Base › LFI 2022 | Situation en PLF 2027 › PLF 2027 | Situation en PLF 2027 › Évolution entre 2022 et 2027 (%) |
+| Catégories de dépenses | Base › LFI 2022 | Situation en PLF 2027 › PLF 2027 | Situation en PLF 2027 › Évolution entre 2022 et 2027 (%) |
 | --- | --- | --- | --- |
 | Dépenses favorables hors relance (A) | 30,98 | 41,76 | \+ 35 % |
 | Dépenses mixtes (B) | 2,65 | 7,01 | \+ 168 % |
@@ -9139,7 +9139,7 @@ Sur les six premiers mois de 2026 les émissions de CO₂eq en France sont tarif
 <!-- tableau id=p298-t109 pages=298 -->
 Tableau 6 : tarification effective du carbone en France en 2026 par secteur et par produit énergétique
 
-| Couverture Acteurs Secteurs Produits énergétiques SE E | Couverture Acteurs Secteurs Produits énergétiques SE E | Couverture Acteurs Secteurs Produits énergétiques SE E | Part des émissions | Tarification effective du carbone (€/tCO2eq) › Taxes d'accise › Composante non carbone | Tarification effective du carbone (€/tCO2eq) › Taxes d'accise › Composante carbone | Tarification effective du carbone (€/tCO2eq) › Prix des › quotas SEQE et HFC | Tarification effective du carbone (€/tCO2eq) › Aides | Tarification effective du carbone (€/tCO2eq) › Total |
+| Couverture Acteurs Secteurs Produits énergétiques SE E | Couverture Acteurs Secteurs Produits énergétiques SE E | Couverture Acteurs Secteurs Produits énergétiques SE E | Part des émissions | Tarification effective du carbone (€/tCO2eq) › Taxes d'accise › Composante non carbone | Tarification effective du carbone (€/tCO2eq) › Taxes d'accise › Composante carbone | Tarification effective du carbone (€/tCO2eq) › Prix des quotas SEQE et HFC | Tarification effective du carbone (€/tCO2eq) › Aides | Tarification effective du carbone (€/tCO2eq) › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ménages |  |  | 27,3% | 143,9 | 41,0 | 0,3 | 0,0 | 185,2 |
 | › | Résidentiel |  | 8,9% | 27,2 | 36,4 | 0,6 | 0,0 | 64,3 |

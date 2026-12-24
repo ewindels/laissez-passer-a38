@@ -533,7 +533,7 @@ Au sens de l’article L. 711-1 du code de la sécurité sociale, sont des régi
 <!-- tableau id=p016-t404 pages=16 -->
 Tableau 3 : Onze régimes spéciaux de retraite, et autres régimes de retraite obligatoires
 
-| 42 situations en termes de retraite | professions ou statuts | professions ou statuts | régime de › base | régime de retraite › complémentaire | régime de retraite additionnel |
+| 42 situations en termes de retraite | professions ou statuts | professions ou statuts | régime de base | régime de retraite complémentaire | régime de retraite additionnel |
 | --- | --- | --- | --- | --- | --- |
 | Régime de base dit « intégré » ou |  |  |  |  |  |
 | › « complet » |  |  |  |  |  |
@@ -556,7 +556,7 @@ Tableau 3 : Onze régimes spéciaux de retraite, et autres régimes de retraite 
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE I : LA RETRAITE DES AGENTS PUBLICS 17 -->
 
 <!-- tableau id=p017-t097 pages=17 -->
-| 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de › base |  | régime de retraite › complémentaire | régime de retraite additionnel |
+| 42 situations en termes de retraite | 42 situations en termes de retraite | professions ou statuts | professions ou statuts |  | régime de base |  | régime de retraite complémentaire | régime de retraite additionnel |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime de base dit « intégré » ou |  |  |  |  |  |  |  |  |
 | « complet » |  |  |  |  |  |  |  |  |
@@ -913,7 +913,7 @@ La protection sociale en matière de vieillesse des agents publics en
 <!-- tableau id=p034-t257 pages=34 -->
 Tableau 10 : Panorama des régimes de retraite des agents publics en 2024
 
-| Statut de l’agent | Titulaire › de la FPE › régime de retraite de › la fonction publique › d’État (civils et | Titulaire › des FPT / FPH › régime de retraite des › fonctionnaires hospitaliers › et territoriaux | ouvrier d’État › régime de › retraite des › ouvriers d'État | agentnontitulaire › (contractuel) › affiliés au régime général › gestion : CNAV |
+| Statut de l’agent | Titulaire › de la FPE régime de retraite de la fonction publique d’État (civils et | Titulaire › des FPT / FPH régime de retraite des fonctionnaires hospitaliers et territoriaux | ouvrier d’État régime de retraite des ouvriers d'État | agentnontitulaire (contractuel) affiliés au régime général gestion : CNAV |
 | --- | --- | --- | --- | --- |
 |  |  |  |  | assiette : salaire dans la |
 | › Régime de base | militaires) | dépenses : 28,1 Md€, | dépenses : |  |
@@ -1450,7 +1450,7 @@ Depuis 2018, le régime est de nouveau déficitaire avec une dégradation désor
 <!-- tableau id=p060-t110 pages=60 -->
 Tableau 18 : Évolution de la démographie de la CNRACL
 
-| Année | Nombre › de › cotisants | Âge moyen › des cotisants | Nombre › de › pensionnés | dont › droits | Ratio › démographique › corrigé |
+| Année | Nombre de cotisants | Âge moyen des cotisants | Nombre de pensionnés | dont droits | Ratio démographique corrigé |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | directs |  |
 | 1990 | 1 459 396 | 39,6 ans | 413 069 | 311 209 | 4,09 |
@@ -1462,7 +1462,7 @@ Source : Rapport annuel de la CNRACL et annexe tableau D-5. Nota : Effectifs au 
 <!-- tableau id=p060-t309 pages=60 -->
 Tableau 19 : Évolution de la situation financière de la CNRACL
 
-| Année | Recettes › totales | dont › cotisations | Dépenses › totales | dont › prestations* | Résultat net | Réserves › au 31/12 |
+| Année | Recettes totales | dont cotisations | Dépenses totales | dont prestations* | Résultat net | Réserves au 31/12 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1990 | 5 857 M€ | 5 437 M€ | 5 462 M€ | 3 643 M€ | 395 M€ | 1 849 M€ |
 | 2024 | 26 481 M€ | 25 740 M€ | 29 503 M€ | 28 145 M€ | -3 023 M€ | - 7 883 M€ |
@@ -1954,7 +1954,7 @@ technique 3,74% 3,74% 3,74% 3,74% 3,74% 3,74% 3,74% 3,74 % 3,81 % 3,89%
 <!-- entete-page: PLF 2025 Rapport sur les pensions de retraite de la fonction publique PARTIE I : LA RETRAITE DES AGENTS PUBLICS 75 -->
 
 <!-- tableau id=p075-t100 pages=75 -->
-| Règles prudentielles › en matière › de gestion d’actifs | - 37 % d’obligations au minimum. - 45 % d’actifs à revenu variable (actions) au maximum. › - 15 % maximum d’actifs investis en immobilier. › - 3 % maximum dans des fonds de prêts à l’économie. Règle de dispersion : 5 % max. de valeurs émises par un même organisme. |  | * Traitement indiciaire brut › TIB * | Taux de cotisation = 10% - 5% à la charge de l’employeur - 5% à la charge de l’assuré Rémunérations accessoires |
+| Règles prudentielles en matière de gestion d’actifs | - 37 % d’obligations au minimum. - 45 % d’actifs à revenu variable (actions) au maximum. › - 15 % maximum d’actifs investis en immobilier. › - 3 % maximum dans des fonds de prêts à l’économie. Règle de dispersion : 5 % max. de valeurs émises par un même organisme. |  | * Traitement indiciaire brut › TIB * | Taux de cotisation = 10% - 5% à la charge de l’employeur - 5% à la charge de l’assuré Rémunérations accessoires |
 | --- | --- | --- | --- | --- |
 |  |  | 20% |  | Assiette de cotisation RAFP |
 <!-- /tableau -->
@@ -2061,7 +2061,7 @@ Ce régime se caractérise notamment par la baisse progressive de l’effectif d
 <!-- tableau id=p080-t423 pages=80 -->
 Le FSPOEIE compte, au 31 décembre 2024, 354 établissements immatriculés et en activité, dont le nombre se répartit par domaine de la façon suivante :
 
-| Armées | Transition › écologique | Anciens › combattants | Intérieur | Industrie | Economie › et › Finances | Autres |
+| Armées | Transition écologique | Anciens combattants | Intérieur | Industrie | Economie et Finances | Autres |
 | --- | --- | --- | --- | --- | --- | --- |
 | 148 | 173 | 3 | 14 | 2 | 8 | 6 |
 <!-- /tableau -->
@@ -2099,7 +2099,7 @@ Fonds spécial des pensions des ouvriers des établissements industriels d’Ét
 <!-- tableau id=p081-t158 pages=81 -->
 I. Données juridiques
 
-| Textes de › référence › Type de régime | - Loi du 21 mars 1928, Loi n° 49-1097 du 2 août 1949, loi n° 2003-775 › - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre › - Régime de retraite de base par annuités, obligatoire, fonctionnant par répartition. › - Porté par le budget de l’État, dans le cadre du programme 742 › - Affiliés : ouvriers d’État. | - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre › du compte d’affectation spéciale « Pensions » | du 21 août 2003. › - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre › - Régime de retraite de base par annuités, obligatoire, fonctionnant par répartition. › du compte d’affectation spéciale « Pensions » | du 21 août 2003. › - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre › - Régime de retraite de base par annuités, obligatoire, fonctionnant par répartition. › du compte d’affectation spéciale « Pensions » | du compte d’affectation spéciale « Pensions » | du compte d’affectation spéciale « Pensions » | 2004. › du compte d’affectation spéciale « Pensions » | 2004. › du compte d’affectation spéciale « Pensions » |
+| Textes de référence › Type de régime | - Loi du 21 mars 1928, Loi n° 49-1097 du 2 août 1949, loi n° 2003-775 › - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre › - Régime de retraite de base par annuités, obligatoire, fonctionnant par répartition. › - Porté par le budget de l’État, dans le cadre du programme 742 › - Affiliés : ouvriers d’État. | - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre du compte d’affectation spéciale « Pensions » | du 21 août 2003. › - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre › - Régime de retraite de base par annuités, obligatoire, fonctionnant par répartition. du compte d’affectation spéciale « Pensions » | du 21 août 2003. › - Décrets n° 67-711 du 18 août 1967, n° 2004-1056 du 5 octobre 2004 et n° 2004-1057 du 5 octobre › - Régime de retraite de base par annuités, obligatoire, fonctionnant par répartition. du compte d’affectation spéciale « Pensions » | du compte d’affectation spéciale « Pensions » | du compte d’affectation spéciale « Pensions » | 2004. du compte d’affectation spéciale « Pensions » | 2004. du compte d’affectation spéciale « Pensions » |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gestion | Gestion administrative, financière et comptable du fonds, confiée à | la Caisse des dépôts et consignations (CDC). |  |  |  |  |  |  |
 | › Gouvernance | Une charte de gestion fixe les règles de gestion et les relations fonctionnelles et opérationnelles |  |  |  |  |  | entre l’État et la |  |
@@ -2398,7 +2398,7 @@ Tableau 29 : Répartition des effectifs en fonction des différentes périodicit
 <!-- tableau id=p091-t466 pages=91 -->
 et pour le flux de nouveaux retraités 2024
 
-| Périodicité | Stock des › retraités › Effectifs | % | à fin 2024 › % | Flux nouveaux › Effectifs | retraités 2024* | retraités 2024* › % |
+| Périodicité | Stock des retraités › Effectifs | % | à fin 2024 › % | Flux nouveaux › Effectifs | retraités 2024* | retraités 2024* › % |
 | --- | --- | --- | --- | --- | --- | --- |
 | Mensuelle | 555 800 |  | 23,5% | 23 600 |  | 9,3% |
 | Trimestrielle | 819 600 |  | 34,7% | 35 900 |  | 14,1% |
@@ -2619,7 +2619,7 @@ Tableau 33 : Durée d’assurance requise pour atteindre le taux plein par gén�
 <!-- tableau id=p100-t250 pages=100 -->
 partir de 1958 (hors départs anticipés)
 
-| septembre › Année de naissance | Année de naissance | De 1958 à | Du 1er janvier › 1961 › au 31 août | Du 1er › septembre › 1961 au 31 | 1963 | 1964 | 1965 et |
+| septembre › Année de naissance | Année de naissance | De 1958 à | Du 1er janvier › 1961 au 31 août | Du 1er septembre › 1961 au 31 | 1963 | 1964 | 1965 et |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1960 |  | décembre |  |  | suivantes |
 |  |  |  | 1961 |  |  |  |  |
@@ -2656,7 +2656,7 @@ Comme expliqué dans la Partie II, la réforme de 2010 a programmé d’ici à 2
 <!-- tableau id=p101-t307 pages=101 -->
 Tableau 34 : Évolution du taux de cotisation salariale de la fonction publique de 2010 à 2020
 
-|  | 2010 | 2011 | du › 01/01/12 › au › 31/10/12 | du › 01/11/12 › au › 31/12/12 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
+|  | 2010 | 2011 | du › 01/01/12 au 31/10/12 | du › 01/11/12 au 31/12/12 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de |  |  |  |  |  |  |  |  |  |  |  |  |
 | › | 7,85% | 8,12% | 8,39% | 8,49% | 8,76% | 9,14% | 9,54% | 9,94% | 10,29% | 10,56% | 10,83% | 11,10% |
@@ -3070,7 +3070,7 @@ Un exemple est présenté dans les deux dernières colonnes du tableau ci-après
 <!-- tableau id=p115-t440 pages=115 -->
 Tableau 37 : Taux de décote selon le régime et la génération
 
-|  | Taux de décote par trimestre manquant et | Taux de décote par trimestre manquant et | Exemple : taux de décote pour une pension › liquidée à l'âge légal avec 5 années manquantes | Exemple : taux de décote pour une pension › liquidée à l'âge légal avec 5 années manquantes |
+|  | Taux de décote par trimestre manquant et | Taux de décote par trimestre manquant et | Exemple : taux de décote pour une pension liquidée à l'âge légal avec 5 années manquantes | Exemple : taux de décote pour une pension liquidée à l'âge légal avec 5 années manquantes |
 | --- | --- | --- | --- | --- |
 | Année |  |  |  |  |
 | › |  |  | par rapport |  |
@@ -3507,7 +3507,7 @@ Le bénéfice cumulé des reculs de limite d’âge, de prolongations d’activi
 <!-- tableau id=p132-t355 pages=132 -->
 Tableau 41 : Les conditions d’âge et de durée d’assurance applicables aux fonctionnaires sédentaires
 
-| Agents sédentaires nés › : | Année au cours de › laquelle sont réunies les › conditions d’âge › d’ouverture des › droits | Age d’ouverture › des droits | Durée de › référence › (en T) | Age d’annulation › de la décote | Limited’âge |
+| Agents sédentaires nés › : | Année au cours de laquelle sont réunies les conditions d’âge d’ouverture des droits | Age d’ouverture des droits | Durée de référence › (en T) | Age d’annulation de la décote | Limited’âge |
 | --- | --- | --- | --- | --- | --- |
 | Entre le 01/01/1951 et le 30/06/1951 | 2011 | 60 ans | 163 | 62 ans 9 mois | 65 ans |
 | Entre le 01/07/1951 et le 31/08/1951 | 2011 | 60 ans 4 mois | 163 | 63 ans 1 mois | 65 ans 4 mois |
@@ -4065,7 +4065,7 @@ Tableau 50 : Pourcentage de retraités bénéficiaires d’une bonification de p
 <!-- tableau id=p147-t219 pages=147 -->
 gain moyen associé, dans les 3 fonctions publiques
 
-|  | Pour Pour › dépaysement enfant | Pour › campagne › a militaire › so | Pour Pour › service enseignem › érien ou ent › us-marin technique | Ducinquième › (L12) | Bonificatio › ns non L12 | Ensemble (1) |
+|  | Pour Pour dépaysement enfant | Pour campagne a militaire so | Pour Pour service enseignem érien ou ent us-marin technique | Ducinquième (L12) | Bonificatio ns non L12 | Ensemble (1) |
 | --- | --- | --- | --- | --- | --- | --- |
 | FPE Civils | 9,0% 45,0% | 0,9% | 0,4% 0,4% | 0,0% | 6,6% | 56,9% |
 | Militaires Pro ortiondansles | 0,0% 3,0% | 79,4% | 58,3% 0,0% | 98,4% | 2,9% | 99,6% |
@@ -4122,7 +4122,7 @@ Tableau 52 : Bénéficiaires de la majoration de pension des
 <!-- tableau id=p148-t599 pages=148 -->
 parents d’au moins 3 enfants parmi les pensions civiles et militaires en paiement au 31/12/2023
 
-| Nombre › d'enfants pris | Majoration › pourenfant |  | Civils › Hommes › Coût moyen de la | Civils | Femmes › Coût moyen de la |  | Militaires › Hommes › Coût moyen de la | Militaires | Femmes › Coût moyen de la |
+| Nombre d'enfants pris | Majoration pourenfant |  | Civils › Hommes › Coût moyen de la | Civils | Femmes › Coût moyen de la |  | Militaires › Hommes › Coût moyen de la | Militaires | Femmes › Coût moyen de la |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | en compte |  | Effectif | majoration pour | Effectif | majoration pour | Effectif | majoration pour | Effectif | majoration pour |
 |  |  |  | enfant |  | enfant |  | enfant |  | enfant |
@@ -4634,7 +4634,7 @@ Pour les infirmiers, seuls ceux qui ont exercé l'option pour le maintien en cat
 <!-- tableau id=p165-t418 pages=165 -->
 Tableau 58 : Taux de départs anticipés dans la fonction publique (flux 2023)
 
-|  |  | Pour | Pour |  | Pour motifs |  | Ensembe de › départs › réalisés › réellemment |  |
+|  |  | Pour | Pour |  | Pour motifs |  | Ensembe de départs réalisés réellemment |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | Pour | familiaux | Pour 3 |  | Total des |
 |  |  | services | carrières |  |  |  | avant age |  |
@@ -5047,7 +5047,7 @@ PARTIE IV : PRINCIPALES DONNEES
 <!-- tableau id=p185-t172 pages=185 -->
 Tableau 75 : Évolution de la pension moyenne du stock entre 2000 et 2024
 
-| Année | Année | Fonctionnaires › civils de l'État | Militaires |  | Fonctionnaires › territoriaux |  | Fonctionnaires › hospitaliers | CNRACL |  | Ouvriers › d'État109 |
+| Année | Année | Fonctionnaires civils de l'État | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL |  | Ouvriers d'État109 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2000 (en € 2000) |  |  | 1 092 € | 913 € |  | 977 € |  | 942 € | 1 069 € |  |
 | 1 438 € |  |  |  |  |  |  |  |  |  |  |
@@ -5098,7 +5098,7 @@ fonctionnaires civils de l’État, en raison notamment des différences de comp
 <!-- tableau id=p186-t145 pages=186 -->
 Tableau 76 : Pension moyenne de droit direct des flux 2000, 2010 et 2024 (montant mensuel brut en € courants)
 
-| Année › civils de l'État | Fonctionnaires › civils de l'État | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |
+| Année civils de l'État | Fonctionnaires civils de l'État | Militaires | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | CNRACL | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2000 |  | 1 464 | 1 049 | 1 105 | 1 076 | 1 425 |
 | 1 765 |  |  |  |  |  |  |
@@ -5135,7 +5135,7 @@ PARTIE IV : PRINCIPALES DONNEES
 <!-- tableau id=p187-t107 pages=187 -->
 Tableau 78 : Pension moyenne des départs pour ancienneté (montant mensuel brut en € courant)
 
-| Année › civils | Année | Fonctionnaires › civils | Militaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Fonctionnaires hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
+| Année › civils | Année | Fonctionnaires civils | Militaires | Militaires | Fonctionnaires territoriaux | Fonctionnaires territoriaux | Fonctionnaires hospitaliers | Fonctionnaires hospitaliers | CNRACL | CNRACL | Ouvriers d'État | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 2024 | 2 469 |  | 1 963 |  | 1 394 |  | 1 675 |  | 1 482 |  | n.d. |
 <!-- /tableau -->
@@ -5153,7 +5153,7 @@ Les différences de montant de pension entre les versants de la fonction publiqu
 <!-- tableau id=p187-t450 pages=187 -->
 Tableau 79 : Durée validée sur le flux de liquidations 2024
 
-| En années | Fonctionnaires › civils de l’État | Militaires | Militaires |  | Fonctionnaires › territoriaux |  | Fonctionnaires › hospitaliers | CNRACL | CNRACL |  | Ouvriers › d'État |
+| En années | Fonctionnaires civils de l’État | Militaires | Militaires |  | Fonctionnaires territoriaux |  | Fonctionnaires hospitaliers | CNRACL | CNRACL |  | Ouvriers d'État |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Services effectifs | 34 ans et 9 |  | 24 ans et 5 |  | 24 ans et 3 |  | 27 ans et 10 |  | 25 ans et 5 | n.d. |  |
 | › | mois |  | mois |  | mois |  | mois |  | mois |  |  |
@@ -5283,7 +5283,7 @@ Tableau 83 : Comparaison des durées de services et des indices moyens entre les
 <!-- tableau id=p191-t119 pages=191 -->
 autres liquidants
 
-|  | Durées de services moyennes en 2024 › Pensions portées au MG | Durées de services moyennes en 2024 › Autres pensions | Durées de services moyennes en 2024 › Autres pensions | Indices moyens en 2024 | Indices moyens en 2024 › Pensions portées au › MG | Indices moyens en 2024 › Autres pensions | Indices moyens en 2024 › Autres pensions |
+|  | Durées de services moyennes en 2024 › Pensions portées au MG | Durées de services moyennes en 2024 › Autres pensions | Durées de services moyennes en 2024 › Autres pensions | Indices moyens en 2024 | Indices moyens en 2024 › Pensions portées au MG | Indices moyens en 2024 › Autres pensions | Indices moyens en 2024 › Autres pensions |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FPE - civils | 22 ans et 6 mois |  | 35 ans et 5 mois |  | 415 |  | 716 |
 | FPE - militaires | 10 ans et 11 mois |  | 27 ans et 6 mois |  | 381 |  | 581 |
@@ -5329,7 +5329,7 @@ Le gain financier apporté par le minimum garanti est de l'ordre de 13 à 19 % d
 <!-- tableau id=p192-t556 pages=192 -->
 Tableau 86 : Gain financier procuré par le minimum garanti pour les bénéficiaires dans le flux 2024
 
-|  | Indice majoré moyen |  | Taux de › liquidation › normal moyen › (avant calcul du › minimum garanti) |  | Montant mensuel › moyen normal de › pension avant › application du › minimum garanti |  | Montant mensuel › moyen de pension › après application › du minimum › garanti | Gain |
+|  | Indice majoré moyen |  | Taux de liquidation normal moyen (avant calcul du minimum garanti) |  | Montant mensuel moyen normal de pension avant application du minimum garanti |  | Montant mensuel moyen de pension après application du minimum garanti | Gain |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | 415 | 42,1% |  | 876 € |  | 1 015 € |  |  |
 | FPE Civils |  |  |  |  |  |  |  |  |
@@ -6046,7 +6046,7 @@ Tableau 108 : Montant brut de la pension à la liquidation et taux de liquidatio
 <!-- tableau id=p215-t578 pages=215 -->
 versant et catégorie statutaire
 
-| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut › mensuel moyen à la › liquidation en € (1) | Taux Moyen de liquidation (2) | Taux Moyen de liquidation (2) | Taux moyen de › liquidation hors › décote et surcote (2) |
+| Versant/ Catégorie statutaire | Versant/ Catégorie statutaire | Effectifs | Montant brut mensuel moyen à la liquidation en € (1) | Taux Moyen de liquidation (2) | Taux Moyen de liquidation (2) | Taux moyen de liquidation hors décote et surcote (2) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Fonction publique de l'État - civils | 46 932 | 2 428 |  | 67,3% | 65,6% |
 | › | Catégorie A | 26 242 | 2 932 |  | 66,8% | 65,5% |
@@ -7027,7 +7027,7 @@ Pensions de droit direct entrées en paiement en 2024 dans les régimes des pens
 <!-- tableau id=p242-t151 pages=242 -->
 l'État : détail par motif de départ
 
-|  | Pensions civiles hors La Poste et Orange › pour ancien-neté (1) | Pensions civiles hors La Poste et Orange › pour motifs familiaux (2) | régime des PCMR de la fonction › Pensions civiles hors La Poste et Orange › pour invalidité | régime des PCMR de la fonction › pour ancien-neté (1) | régime des PCMR de la fonction › Pensions civiles › pour motifs familiaux (2) | publique de l'État › pour invalidité | publique de l'État › Pensions militaires › pour ancien-neté (1) | pour motifs familiaux (2) | (1) › pour invalidité |
+|  | Pensions civiles hors La Poste et Orange › pour ancien-neté (1) | Pensions civiles hors La Poste et Orange › pour motifs familiaux (2) | régime des PCMR de la fonction › Pensions civiles hors La Poste et Orange pour invalidité | régime des PCMR de la fonction › pour ancien-neté (1) | régime des PCMR de la fonction › Pensions civiles pour motifs familiaux (2) | publique de l'État › pour invalidité | publique de l'État › Pensions militaires pour ancien-neté (1) | pour motifs familiaux (2) | (1) pour invalidité |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble des départs | 34 971 | 1 403 | 2 417 | 42 450 | 1 592 | 2 890 | 9 655 | 0 | 2 162 |
 | Hommes (en %) | 43,6% | 10,4% | 32,9% | 45,5% | 11,6% | 35,5% | 85,7% |  | 78,6% |

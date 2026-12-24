@@ -98,7 +98,7 @@ L’ensemble de cette première vague d’engagements doit permettre de dégager
 <!-- tableau id=p007-t129 pages=7 -->
 Le tableau ci-dessous rappelle les objectifs d’ici 2022.
 
-|  |  | Recensement des effectifs 2018 › Total ETPT | Economies sur le réseau 2018-2022 › 2022 (en M€) | Taux d'effort proposé › en % |
+|  |  | Recensement des effectifs 2018 › Total ETPT | Economies sur le réseau 2018-2022 › 2022 (en M€) | Taux d'effort proposé en % |
 | --- | --- | --- | --- | --- |
 |  | Trésorerie (DGFIP) | 110 | -7,9 | -94,5% |
 |  | Attachés fiscaux (DGFIP) | 13 | -0,4 | -23,3% |

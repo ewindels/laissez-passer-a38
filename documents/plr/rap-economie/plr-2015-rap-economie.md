@@ -576,7 +576,7 @@ Cette variation s’explique essentiellement par le programme 134 « Développem
 <!-- tableau id=p021-t241 pages=21 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 134 - Développement des entreprises et du tourisme | 946 770 | 0 | \+48 497 | 995 267 | \+5,1 | 939 228 | \+6 |
 | › 134_02 - Commerce, artisanat et services | 70 264 | -1 017 | \+6 273 | 75 521 | \+7,5 | 69 026 | \+9,4 |
@@ -4828,7 +4828,7 @@ Une réserve complémentaire de crédits a été réalisée à hauteur de 0,7 M�
 <!-- tableau id=p132-t162 pages=132 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 |  | Réalisation › 2014 |  | LFI + LFR › 2015 | LFI + LFR | Transferts › de | Transferts › gestion 2015 | Réalisation › 2015 | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  | Réalisation › 2014 |  | LFI + LFR › 2015 | LFI + LFR | Transferts › de | Transferts › gestion 2015 | Réalisation › 2015 | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | 1 |  | 2 |  | 3 |  |  | 4 | 5 | 5 - (3 + 4) |  |
 | Catégorie A+ |  |  |  |  | 324 |  | 340 |  |  | 314 | -26 | 44 743 873 |

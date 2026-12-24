@@ -269,7 +269,7 @@ En 2010, les véhicules neufs bénéficiant du bonus émettaient 125 g de CO2/km
 <!-- tableau id=p017-t254 pages=17 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres | 402 000 000 |  |
 | Total |  | 402 000 000 |  |
@@ -280,7 +280,7 @@ En 2010, les véhicules neufs bénéficiant du bonus émettaient 125 g de CO2/km
 <!-- tableau id=p017-t388 pages=17 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres | 402 000 000 |  |
 | Total |  | 402 000 000 |  |
@@ -296,7 +296,7 @@ En 2010, les véhicules neufs bénéficiant du bonus émettaient 125 g de CO2/km
 <!-- tableau id=p018-t255 pages=18 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres | 226 000 000 |  |
 | Total |  | 226 000 000 |  |
@@ -307,7 +307,7 @@ En 2010, les véhicules neufs bénéficiant du bonus émettaient 125 g de CO2/km
 <!-- tableau id=p018-t388 pages=18 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres | 226 000 000 |  |
 | Total |  | 226 000 000 |  |
@@ -555,7 +555,7 @@ Source des données : Agence de services et de paiement (ASP) et MEDDE/DGEC/SD6.
 <!-- tableau id=p026-t254 pages=26 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement de l’attribution d’aides au retrait de véhicules polluants | 1 600 000 |  |
 | Total |  | 1 600 000 |  |
@@ -566,7 +566,7 @@ Source des données : Agence de services et de paiement (ASP) et MEDDE/DGEC/SD6.
 <!-- tableau id=p026-t388 pages=26 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement de l’attribution d’aides au retrait de véhicules polluants | 1 600 000 |  |
 | Total |  | 1 600 000 |  |
@@ -582,7 +582,7 @@ Source des données : Agence de services et de paiement (ASP) et MEDDE/DGEC/SD6.
 <!-- tableau id=p027-t255 pages=27 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement de l’attribution d’aides au retrait de véhicules polluants | 8 000 000 |  |
 | Total |  | 8 000 000 |  |
@@ -593,7 +593,7 @@ Source des données : Agence de services et de paiement (ASP) et MEDDE/DGEC/SD6.
 <!-- tableau id=p027-t388 pages=27 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement de l’attribution d’aides au retrait de véhicules polluants | 8 000 000 |  |
 | Total |  | 8 000 000 |  |

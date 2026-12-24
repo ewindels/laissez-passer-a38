@@ -773,7 +773,7 @@ Tableau n° 3 : Dépenses exécutées du sous-objectif des établissements de sa
 <!-- tableau id=p028-t315 pages=28 -->
 (Md€)
 
-| Catégories | 2017 | 2018 | 2019 | Part dans le › total 2019 | 2020 | 2021 | Part dans le › total 2021 |
+| Catégories | 2017 | 2018 | 2019 | Part dans le total 2019 | 2020 | 2021 | Part dans le total 2021 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Part tarifs | 45,732 | 46,419 | 47,38 | 77 % | 48,324 | 51,84 | 71 % |
 | Médicaments, DMI et ATU | 5,104 | 5,316 | 5,584 | 9 % | 5,235 | 5,95 | 8 % |
@@ -2386,7 +2386,7 @@ Tableau n° 3 : Comparaison de la répartition des établissements entre le PMSI
 <!-- tableau id=p091-t400 pages=91 -->
 raison de leurs statuts
 
-|  |  |  | PMSI › Nombre › d’établissements | PMSI › Part | PMSI › Part |  | ENC › Nombre › d’établissements | ENC › Part | ENC › Part |
+|  |  |  | PMSI › Nombre d’établissements | PMSI › Part | PMSI › Part |  | ENC › Nombre d’établissements | ENC › Part | ENC › Part |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CH |  | 575 |  | 28,69 % |  | 22 |  | 30,33 |  |
 |  | CHR/U |  | 32 |  | 19,74 % |  | 7 |  | 1,69 |

@@ -3509,7 +3509,7 @@ Le nombre de bénéficiaires, au 30 juin 2020, est recensé par la CNAF et la CC
 <!-- tableau id=p099-t152 pages=99 -->
 Le tableau ci-dessous détaille l’évolution du nombre d’allocataires en moyenne annuelle, ainsi que le montant moyen d’AAH versée :
 
-| Déterminants de dépenses | 2012 › (constaté*) | 2013 › (constaté*) | 2014 › (constaté*) | 2015 › (constaté*) | 2016 › (constaté*) | 2017 › (constaté*) | 2018 › (constaté*) | 2019 › (constaté*) | 2020 › Prévisions** |
+| Déterminants de dépenses | 2012 (constaté*) | 2013 (constaté*) | 2014 (constaté*) | 2015 (constaté*) | 2016 (constaté*) | 2017 (constaté*) | 2018 (constaté*) | 2019 (constaté*) | 2020 › Prévisions** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires au 31/12 | 973 900 | 1 000 200 | 1 024 200 | 1 044 600 | 1 066 100 | 1 102 800 | 1 135 100 | 1 201 004 | 1 225 000 |
 | Montant moyen mensuel de l'allocation | 637 | 655 | 664 | 678 | 682 | 683 | 685 | 731 | 762 |

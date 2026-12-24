@@ -1011,7 +1011,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p030-t373 pages=30 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/2023 |  | 774 311 |  | 774 311 |  |  |  |  |
 | 08/2023 |  | 241 638 |  | 241 638 |  |  |  |  |
@@ -1112,7 +1112,7 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
 <!-- tableau id=p033-t254 pages=33-34 -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action › Prévision LFI › Consommation | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Administration de la dette viagère |  | 1 264 263 313 | 1 264 263 313 |  | 1 264 263 313 | 1 264 263 313 |
 | + |  | 1 278 847 095 | 1 278 847 095 |  | 1 278 847 095 | 1 278 847 095 |
@@ -1332,7 +1332,7 @@ Le coût moyen unitaire par personne, sur la base de l’effectif moyen de 2023 
 <!-- tableau id=p038-t531 pages=38 -->
 Évolution des effectifs et des crédits consacrés aux pensions militaires d’invalidité et des victimes de guerre
 
-| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés › (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre › (2) | Évolution effectifs (en %) | Ratio › (3) |
+| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de pensionnés au 31 décembre (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2014 | 1 412 744 700 | -5,23 % | 1 364 978 370 | -7,19 % | 254 668 | -4,59 % | 5 234 |
 | 2015 | 1 295 550 000 | -8,30 % | 1 278 408 380 | -6,34 % | 241 360 | -5,23 % | 5 155 |
@@ -1389,7 +1389,7 @@ Le montant du versement 2023 effectué par le programme 169 au programme 743 au 
 <!-- tableau id=p040-t153 pages=40 -->
 Évolution des effectifs et des crédits consacrés à l’allocation de reconnaissance du combattant (ex-retraite du combattant)
 
-| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés › (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de retraite d’ allocation de reconnaissance du combattant au 31 décembre (*) › (2) | Évolution effectifs (en %) | Ratio › (3) |
+| Année | LFI | Évolution crédits LFI par rapport à n-1 (en %) | Crédits consommés (1) | Évolution crédits consommés par rapport à N-1 (en %) | Nombre de retraite d’ allocation de reconnaissance du combattant au 31 décembre (*) (2) | Évolution effectifs (en %) | Ratio (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2014 | 807 940 000 | -1,63 % | 813 229 659 | -4,52 % | 1 159 167 | -3,42 % | 689 |
 | 2015 | 784 700 000 | -2,88 % | 771 498 790 | -5,13 % | 1 108 925 | -4,33 % | 680 |
@@ -1416,7 +1416,7 @@ Le montant du versement 2023 effectué par le programme 169 au programme 743 au 
 <!-- tableau id=p040-t442 pages=40 -->
 SYNTHESE ACTION 01
 
-| Niveau | Description | AE › Prévision LFI | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engage-ment hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consom-mation › (3) | CP › Écart Consom-mation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engage-ment hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consom-mation (3) | CP › Écart Consom-mation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 1 264 263 313 | 0 |  | 1 278 847 095 | 14 583 782 | 1 264 263 313 | 0 | 1 278 847 095 | 14 583 782 |
 | Total |  | 1 264 263 313 | 0 | 0 | 1 278 847 095 | 14 583 782 | 1 264 263 313 | 0 | 1 278 847 095 | 14 583 782 |
@@ -1462,7 +1462,7 @@ ACTION 02 – Gestion des droits liés aux pensions militaires d'invalidité
 <!-- tableau id=p041-t382 pages=41 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 4 094 116 | 4 250 925 | 4 094 116 | 4 250 791 |
 | Dépenses de fonctionnement autres que celles de personnel | 4 094 116 | 4 250 925 | 4 094 116 | 4 250 791 |
@@ -1700,7 +1700,7 @@ La baisse tendancielle du montant de la facture observée depuis 2013 est à nou
 <!-- tableau id=p046-t695 pages=46 -->
 SYNTHESE ACTION 02
 
-| Nivea › u | Description | Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Affectation sur TF › (3) | Engagement hors TF › (4) | Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Consommatio n › (3) | Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Nivea u | Description | Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Affectation sur TF (3) | Engagement hors TF (4) | Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommatio n (3) | Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 109 525 570 | 0 | 0 | 122 736 811 | 13 211 241 | 109 525 570 | 0 | 122 736 678 | 13 211 108 |
 <!-- /tableau -->
@@ -1758,7 +1758,7 @@ ACTION 03 – Solidarité
 <!-- tableau id=p048-t170 pages=48 -->
 ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
-| Titre et catégorie | Autorisations d'engagement › Prévision LFI › y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI › y.c. FdC et AdP | Crédits de paiement › Réalisation |
+| Titre et catégorie | Autorisations d'engagement › Prévision LFI y.c. FdC et AdP | Autorisations d'engagement › Réalisation | Crédits de paiement › Prévision LFI y.c. FdC et AdP | Crédits de paiement › Réalisation |
 | --- | --- | --- | --- | --- |
 | Titre 3 : Dépenses de fonctionnement | 75 653 659 | 74 552 377 | 75 653 659 | 74 552 377 |
 | Subventions pour charges de service public | 75 653 659 | 74 552 377 | 75 653 659 | 74 552 377 |
@@ -2136,7 +2136,7 @@ Enfin, concernant le droit à réparation, la commission chargée de statuer sur
 <!-- tableau id=p055-t623 pages=55 -->
 SYNTHÈSE ACTION 07
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consom-mation › (3) | CP › Écart Consommatio n / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consom-mation (3) | CP › Écart Consommatio n / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Reconnaissance et réparation | 100 917 866 | 0 | 0 | 100 173 741 | -744 125 | 100 917 866 | 0 | 100 173 741 | -744 125 |
 <!-- /tableau -->
@@ -2326,7 +2326,7 @@ Cette OB a vocation à transcrire l’utilisation du FdC FSE. Les écarts entre 
 <!-- tableau id=p061-t163 pages=61 -->
 Autorisations d’engagements et crédits de paiements (en M€)
 
-| Niveau | Description | Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Engagement hors TF › (3) | Écart Utilisation / Prévision LFI › (4) = (3) - (1) - (2) | Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Consommation › (3) | Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Engagement hors TF (3) | Écart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommation (3) | Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | JDC | 21 222 255 | 0 | 21 933 259 | 711 004 | 21 189 398 | 0 | 20 212 780 | -976 618 |
 | OS | SMV | 3 334 844 | 4 685 532 | 15 488 151 | 7 467 775 | 3 334 844 | 4 685 532 | 15 183 699 | 7 163 323 |
@@ -2468,7 +2468,7 @@ Une optimisation de la consommation de crédits a compensé ces décalages, perm
 <!-- tableau id=p064-t231 pages=64 -->
 SYNTHÉSE ACTION 09
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Engagement hors TF › (3) | AE › Écart Utilisation / Prévision LFI › (4) = (3) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Engagement hors TF (3) | AE › Écart Utilisation / Prévision LFI (4) = (3) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Mémoire (MEM) | 7 300 000 | 0 | 7 411 079 | 111 079 | 7 300 000 | 0 | 7 692 573 | 392 573 |
 |  | Sépultures de |  |  |  |  |  | 133 473 | 12 109 795 | -1 645 367 |
@@ -2535,7 +2535,7 @@ Le montant de l’indemnité annuelle due par le Gouvernement belge aux autorit�
 <!-- tableau id=p066-t199 pages=66 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | AEFE - Agence pour l'enseignement français à l'étranger (P185) | 6 066 | 6 066 |  |  | 1 500 | 1 500 |
 | › Transferts | 6 066 | 6 066 |  |  | 1 500 | 1 500 |
@@ -2585,7 +2585,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2023
 <!-- tableau id=p067-t180 pages=67 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2022 › Prévision 2023 Réalisation 2023 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | INI - Institution nationale des Invalides | 0 | 387 | 8 | 0 | 4 | 0 |
 | + | 0 | 410 | 9 | 0 | 5 | 0 |
@@ -2911,7 +2911,7 @@ Sur les dépenses dites globalisées (ou non fléchées), la subvention pour cha
 <!-- tableau id=p074-t551 pages=74-75 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | 202 008 | 202 008 | 197 199 | 197 199 | 194 165 | 194 165 |
 | › Subventions pour charges de service public | 56 660 | 56 660 | 60 209 | 60 209 | 59 108 | 59 108 |
@@ -3752,7 +3752,7 @@ Aucun emploi n’a été créé à la CIVS en 2023, conformément au schéma d�
 <!-- tableau id=p095-t582 pages=95 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas › d'emplois pour 2023 | dont extension dont impact en année pleine du schéma › du schéma d'emplois 2022 sur 2023 | dont extension dont impact en année pleine du schéma › d'emplois 2023 sur 2023 |
+| Service | Prévision LFI | Réalisation | dont mesures de transfert | dont mesures de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2023 | dont extension dont impact en année pleine du schéma › du schéma d'emplois 2022 sur 2023 | dont extension dont impact en année pleine du schéma › d'emplois 2023 sur 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Administration centrale | 16,00 | 14,18 | 0,00 | 0,00 | -0,19 | \+0,48 | \+0,51 | -0,03 |
 | Services à l'étranger | 3,00 | 2,37 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
@@ -4126,7 +4126,7 @@ Le montant des crédits de titre 6 de l’action 02, voté en loi de finances in
 <!-- tableau id=p106-t199 pages=106 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations › d'engagement | Réalisation 2022 › Crédits › de paiement | Prévision LFI 2023 › Autorisations › d'engagement | Prévision LFI 2023 › Crédits › de paiement | Réalisation 2023 › Autorisations › d'engagement | Réalisation 2023 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2022 › Autorisations d'engagement | Réalisation 2022 › Crédits de paiement | Prévision LFI 2023 › Autorisations d'engagement | Prévision LFI 2023 › Crédits de paiement | Réalisation 2023 › Autorisations d'engagement | Réalisation 2023 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ONAC-VG - Office national des anciens combattants et victimes de guerre (P169) | 83 114 393 | 83 114 393 | 89 626 961 | 89 626 961 | 80 617 522 | 80 476 504 |
 | › Transferts | 83 114 393 | 83 114 393 | 89 626 961 | 89 626 961 | 80 617 522 | 80 476 504 |

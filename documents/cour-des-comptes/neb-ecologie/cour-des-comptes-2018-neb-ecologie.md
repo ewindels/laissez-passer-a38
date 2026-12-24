@@ -399,7 +399,7 @@ Tableau n° 3 : Annulations et ouvertures par programme
 <!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t189 pages=20 -->
-| En M€ et en % | Annulation ou ouverture, HT2 | Annulation ou ouverture, HT2 › AE | Annulation ou ouverture, HT2 › CP | Taux d'annulation ou d'ouverture /LFI HT2 | Taux d'annulation ou d'ouverture /LFI HT2 › AE | Taux d'annulation ou d'ouverture /LFI HT2 › CP | Taux d’annulation › ou d’ouverture › /crédits disponibles › HT2 › AE | Taux d’annulation › ou d’ouverture › /crédits disponibles › HT2 › CP |
+| En M€ et en % | Annulation ou ouverture, HT2 | Annulation ou ouverture, HT2 › AE | Annulation ou ouverture, HT2 › CP | Taux d'annulation ou d'ouverture /LFI HT2 | Taux d'annulation ou d'ouverture /LFI HT2 › AE | Taux d'annulation ou d'ouverture /LFI HT2 › CP | Taux d’annulation ou d’ouverture › /crédits disponibles › HT2 › AE | Taux d’annulation ou d’ouverture › /crédits disponibles › HT2 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | total 2018 |  | -51,63 | -114,60 |  | -0,6% | -1,4% | -0,4% | -1,0% |
 | Dont annulations |  |  |  |  |  |  |  |  |
@@ -866,7 +866,7 @@ Le montant total des charges à payer de la mission au titre de 2018 s’élève
 <!-- tableau id=p041-t379 pages=41 -->
 Tableau n° 13 : Montant total des charges à payer automatiques, complémentaires et supplémentaires 2017 -2018
 
-| (En M€) | 2017 › CAP auto. | 2017 › CAP compl. +suppl. | 2017 › Total CAP | 2018 › CAP auto. | 2018 › CAP compl. +suppl. | 2018 › Total CAP | % des › CAP totales 2018 | Évol. › 2017-2018 en % |
+| (En M€) | 2017 › CAP auto. | 2017 › CAP compl. +suppl. | 2017 › Total CAP | 2018 › CAP auto. | 2018 › CAP compl. +suppl. | 2018 › Total CAP | % des CAP totales 2018 | Évol. › 2017-2018 en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P.113 | 5,67 | 0,4 | 6,07 | 2,72 | 0,35 | 3,07 | 0,42% | -49,38% |
 | P 159 | 0,07 | - | 0,07 | 0,46 | 0,11 | 0,57 | 0,08% | 715,71% |

@@ -2415,7 +2415,7 @@ La loi du 21 août 2003 a autorisé les départs avant l’âge légal, et à ta
 <!-- tableau id=p085-t582 pages=85 -->
 Tableau 5 ● Nouveaux retraités partis pour handicap selon le régime d’affiliation
 
-|  | 2012 | 2014 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | % de nouveaux › retraités en 2024 |
+|  | 2012 | 2014 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | % de nouveaux retraités en 2024 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Régime général - salariés (1) | 1 980 | 2 380 | 2 900 | 2 780 | 2 820 | 2 870 |  |  |  |  |  |  |
 | Régime général - artisans | 140 | 80 | 120 | 60 | 20 | 20 | 2 500 | 2 230 | 2 390 | 2 530 | 2 830 | 0,4% |

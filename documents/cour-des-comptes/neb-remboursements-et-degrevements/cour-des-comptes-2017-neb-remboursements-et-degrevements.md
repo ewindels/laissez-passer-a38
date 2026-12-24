@@ -358,7 +358,7 @@ L’exécution du programme 200 s’établit pour l’année 2017 comme suit :
 <!-- tableau id=p017-t206 pages=17 -->
 2017 (en Md€ et en %, CP)
 
-|  | Action › Sous-action | Intitulé |  | LFI 2017 | LFR 2 |  | Exécution › 2017 |  | Ecart à la › LFI | en % | en % |
+|  | Action › Sous-action | Intitulé |  | LFI 2017 | LFR 2 |  | Exécution › 2017 |  | Ecart à la LFI | en % | en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200-11 |  |  | Mécanique de l'impôt | 69 757 | 66 016 | 65 660 |  | - 4 097 |  | -6% |  |
 | › 200-11-01 |  | REIS |  | 17 174 | 15 185 |  | 14 559 |  | - 2 615 |  | -15% |

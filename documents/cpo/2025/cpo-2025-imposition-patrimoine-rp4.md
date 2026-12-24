@@ -3931,7 +3931,7 @@ Ces deux critères conduiraient à aboutir au barème détaillé dans les deux t
 <!-- tableau id=p162-t428 pages=162 -->
 A. Tarifs des droits applicables en ligne directe (enfants)
 
-| Fraction de part nette taxable |  | Tarif applicable en 2025 › (en %) |  | Nouveau tarif proposé › (en %) |  | Coût estimé pour l’Etat du › nouveau tarif (en M€) |
+| Fraction de part nette taxable |  | Tarif applicable en 2025 › (en %) |  | Nouveau tarif proposé › (en %) |  | Coût estimé pour l’Etat du nouveau tarif (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 | N’excédant pas 8 072 € | 5 |  | 5 |  | 100 |  |
 | Comprise entre 8 072 € et 15 932 € | 10 |  |  |  |  |  |
@@ -3973,7 +3973,7 @@ Toujours d’après les estimations de la direction générale du Trésor, une t
 <!-- tableau id=p163-t372 pages=163 -->
 Tableau n° 47 : Estimation des droits dus et du taux moyen de DMTG qui aurait été acquitté en 2024 en cas de mise en œuvre de la réforme proposée du barème
 
-|  | Conjoint | Enfants | Frères/ › sœurs | Neveux/ › nièces | Autres › (famille) | Sans lien de › parenté | Autres › (associations) | Total |  |
+|  | Conjoint | Enfants | Frères/ sœurs | Neveux/ nièces | Autres (famille) | Sans lien de parenté | Autres (associations) | Total |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Abattement (€) | - | 100 000 | 19 118 | 9 560 | 1 594 | 1 594 | - |  |  |
 | Montant transmis (Md€) | 40 | 113 | 7 | 6 | 2 | 2 | 2 |  | 172 |

@@ -3132,7 +3132,7 @@ En effet, cette évolution générale masque une quasi stabilité depuis 2014 du
 <!-- tableau id=p091-t603 pages=91 -->
 Le tableau ci-dessous détaille l’évolution du nombre d’allocataires en moyenne annuelle, ainsi que le montant moyen d’AAH versée :
 
-| Déterminants de dépenses | 2012 › (constaté*) | 2013 › (constaté*) | 2014 › (constaté*) | 2015 › (constaté*) | 2016 › (constaté*) | 2017 › (constaté*) | 2018 › (constaté*) | 2019 › (Prévision Drees du 18/09/2019**) |
+| Déterminants de dépenses | 2012 (constaté*) | 2013 (constaté*) | 2014 (constaté*) | 2015 (constaté*) | 2016 (constaté*) | 2017 (constaté*) | 2018 (constaté*) | 2019 (Prévision Drees du 18/09/2019**) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires au 31/12 | 973 900 | 1 000 200 | 1 024 200 | 1 044 600 | 1 066 100 | 1 102 800 | 1 135 100 | 1 224 400 |
 | Montant moyen mensuel de l'allocation | 637 | 655 | 664 | 678 | 682 | 683 | 685 | 731 |

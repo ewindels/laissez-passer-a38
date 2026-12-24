@@ -420,7 +420,7 @@ S’agissant du programme 147, les déversements extérieurs au bénéfice du pr
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p020-t209 pages=20 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2017 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2017 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P112 – Impulsion et coordination de la politique d'aménagement du territoire | 266 746 | 0 | -17 489 | 249 256 | -6,6 % |
 | › P112_01 – Attractivité économique et compétitivité des territoires | 84 597 | \+4 359 |  | 88 956 | \+5,2 % |
@@ -1443,7 +1443,7 @@ Cette clé d’ouverture résulte de la combinaison des différents dispositifs 
 <!-- entete-page: PLF 2017 Impulsion et coordination de la politique d'aménagement du territoire JUSTIFICATION AU PREMIER EURO Programme n° 112 53 -->
 
 <!-- tableau id=p053-t113 pages=53 -->
-|  | Prévision d'engagements 2017 (y c. FDC et ADP prévus pour › 2017) | CP 2017 sur engagements 2017 | Clé d'ouverture 2017 |
+|  | Prévision d'engagements 2017 (y c. FDC et ADP prévus pour 2017) | CP 2017 sur engagements 2017 | Clé d'ouverture 2017 |
 | --- | --- | --- | --- |
 | Prime d'aménagement du territoire | 20 000 000 | 1 918 539 | 10% |
 | CPER 2015-2020 | 130 000 000 | 16 827 760 | 13% |

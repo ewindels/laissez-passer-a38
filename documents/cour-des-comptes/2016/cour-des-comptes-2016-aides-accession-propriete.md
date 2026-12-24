@@ -1004,7 +1004,7 @@ C’est pourquoi, la Cour a choisi de conduire son analyse sur la base des stati
 <!-- tableau id=p042-t152 pages=42 -->
 2011-2015
 
-|  | en nb | 2011 | 2011 › en % | en nb | 2012 › Toutes › opérations | 2012 › Toutes › opérations › en % | 2012 › en nb | 2012 › Neuf performant › seul | 2012 › Neuf performant › seul › en % | 2013 › en nb | 2013 › en % | en nb | 2014 | 2014 › en % | en nb | 2015 | 2015 › en % |
+|  | en nb | 2011 | 2011 › en % | en nb | 2012 › Toutes opérations | 2012 › Toutes opérations › en % | 2012 › en nb | 2012 › Neuf performant seul | 2012 › Neuf performant seul › en % | 2013 › en nb | 2013 › en % | en nb | 2014 | 2014 › en % | en nb | 2015 | 2015 › en % |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenus « modestes » |  | 54 797 | 15,88% |  | 11 737 | 14,88% |  | 3 911 | 14,56% | 7 811 | 18,13% |  | 6 951 | 15,90% |  | 8 615 | 15,96% |
 | Revenus « moyens » |  | 65 764 | 19,06% |  | 16 262 | 20,62% |  | 5 459 | 20,32% | 10 284 | 23,87% |  | 10 224 | 23,38% |  | 12 277 | 22,75% |
@@ -1750,7 +1750,7 @@ Ces exemples sont développés sous une forme détaillée dans l’annexe n°6 d
 <!-- tableau id=p066-t562 pages=66 -->
 Tableau n° 13 : aides des collectivités locales à l’accession
 
-| 2016 | Nombre de collectivités étudiées | Collectivités › proposant des aides › à l’accession |
+| 2016 | Nombre de collectivités étudiées | Collectivités proposant des aides à l’accession |
 | --- | --- | --- |
 | Métropoles | 14 | 7 |
 | Communauté urbaines | 9 | 3 |

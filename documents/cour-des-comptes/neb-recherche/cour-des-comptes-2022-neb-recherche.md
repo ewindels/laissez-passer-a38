@@ -1422,7 +1422,7 @@ Lancé en 2018 pour une durée d'investissement de cinq années, le plan « Nano
 <!-- tableau id=p058-t244 pages=58 -->
 Tableau n° 18 : financement et exécution du plan « Nano 2022 »
 
-| Source de financement | Source de financement | Type de fonds | Type de fonds | Montant prévisionnel | Exécution fin 2022 (AE) | Exécution fin 2022 (AE) |  | Exécution › fin 2022 › (CP) |
+| Source de financement | Source de financement | Type de fonds | Type de fonds | Montant prévisionnel | Exécution fin 2022 (AE) | Exécution fin 2022 (AE) |  | Exécution fin 2022 (CP) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | FII |  |  | Fonds de concours | 125 M€ | 125 M€ |  | 125 M€ |  |
 | › PIA 3 |  | Fonds de concours |  | 368 M€ |  | 172,9 M€ | 172,9 M€ |  |

@@ -701,7 +701,7 @@ Enfin, le programme 161 présente une légère sous-exécution de 9,9 M€.
 <!-- tableau id=p028-t141 pages=28 -->
 Tableau n° 7 : exécution des dépenses de titre 2 en 2025 (en CP, en M€)
 
-| P 152 › Crédits Crédits › ouverts en consommés LFI | P 161 › Crédits › ouverts en LFI | P 161 › Crédits › consommés | P 176 › Crédits › ouverts en LFI | P 176 › Crédits › consommés | Mission › Crédits › ouverts en LFI | Crédits › consommés |  |
+| P 152 › Crédits Crédits ouverts en consommés LFI | P 161 › Crédits › ouverts en LFI | P 161 › Crédits › consommés | P 176 › Crédits › ouverts en LFI | P 176 › Crédits › consommés | Mission › Crédits ouverts en LFI | Crédits consommés |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2022 8 045,9 8 019,0 | 191,6 | 190,3 | 10 371,9 | 10 285,4 | 18 609,4 |  | 18 494,7 |
 | 2023 8 489,1 8 469,1 | 199,4 | 198,9 | 10 824,1 | 10 765,8 | 19 512,6 |  | 19 433,8 |
@@ -909,7 +909,7 @@ Toutefois, en comparaison du niveau de dépenses constaté en 2024, tant les AE 
 <!-- tableau id=p035-t136 pages=35 -->
 Tableau n° 13 : exécution des crédits d’investissement
 
-| En M€ | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | Exécution 2025 › AE | Exécution 2025 › CP | Taux d'exécution › des AE ouverts en LFI | Taux d’exécution › des CP ouverts en LFI |
+| En M€ | Exécution 2024 › AE | Exécution 2024 › CP | LFI 2025 › AE | LFI 2025 › CP | Exécution 2025 › AE | Exécution 2025 › CP | Taux d'exécution des AE ouverts en LFI | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 152 | 154,53 | 185,56 | 392,36 | 301,24 | 448,84 | 321,52 | 114 % | 107 % |
 | P 176 | 158,85 | 324,54 | 538,03 | 460,03 | 242,55 | 355,73 | 45 % | 77 % |
@@ -1430,7 +1430,7 @@ Cette situation nécessite de disposer d’un appareil de formation efficace pou
 <!-- tableau id=p050-t149 pages=50 -->
 Tableau n° 24 :  trajectoire d’exécution annuelle des schémas d’emploi la police et de la gendarmerie nationale et projections conformément à la LOPMI
 
-|  | 2023 (exécuté) | 2023 (exécuté) | 2024 (exécuté) | 2024 (exécuté) | 2025 (exécuté) | 2025 (exécuté) | Total exécuté | Total exécuté |  | 2026 › (PAP LFI › 2026) | 2027 (projection) | 2027 (projection) | Prévision au titre de la LOPMI | Prévision au titre de la LOPMI |
+|  | 2023 (exécuté) | 2023 (exécuté) | 2024 (exécuté) | 2024 (exécuté) | 2025 (exécuté) | 2025 (exécuté) | Total exécuté | Total exécuté |  | 2026 (PAP LFI › 2026) | 2027 (projection) | 2027 (projection) | Prévision au titre de la LOPMI | Prévision au titre de la LOPMI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme | 1 947 |  | 1 094 |  | 37 |  | 3 078 |  | 1 000 |  | -326 |  | 3 752 |  |
 | 176 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -2250,7 +2250,7 @@ au titre de l’exécution budgétaire 2024 ....................................
 <!-- tableau id=p080-t161 pages=80 -->
 Annexe n° 1 :  suivi des recommandations formulées par la Cour au titre de l’exécution budgétaire 2024
 
-| N° |  | Recommandation › formulée au titre › de la note › d’exécution › budgétaire 2024 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
+| N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2024 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | (DGPN, DB) : Maintenir l’effort de réduction du stock d’heures supplémentaires (recommandation réitérée) |  | La DGPN indique que l'effort s'est poursuivi en 2025 avec d'une part une limitation du nombre d'heures supplémentaires générées et d'autre part une campagne qui a conduit à l'indemnisation de 4 M d'heures pour un montant total de 56,1 M€. |  |  | Après un effort considérable en | Appréciation difficile, en l’absence de données à fin 2025 sur le stock d’heures supplémentaires |
 | › |  |  |  |  |  | 2024, rn raison de l’indemnisation des heures supplémentaires réalisées dans le cadre des JOP la quantité |  |
@@ -2282,7 +2282,7 @@ ANNEXE
 81
 
 <!-- tableau id=p081-t114 pages=81-82 -->
-| N° |  | Recommandation › formulée au titre › de la note › d’exécution › budgétaire 2024 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
+| N° |  | Recommandation formulée au titre de la note d’exécution budgétaire 2024 | Réponse de l’administration | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  | • les dépenses du propriétaire sont cotées à 20% défavorablement (quotepart théorique de l’artificialisation des sols), les 80% restant sont inscrites en neutre ; |  |  |
 |  |  |  |  | • les dépenses liées au numérique sont actuellement non cotées ; |  |  |

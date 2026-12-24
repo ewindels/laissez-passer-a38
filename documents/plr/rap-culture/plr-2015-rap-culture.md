@@ -454,7 +454,7 @@ Ces écarts correspondent essentiellement à l’évolution des ressources budg�
 <!-- tableau id=p019-t307 pages=19 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 175 - Patrimoines | 768 925 |  | \+437 510 | 1 206 435 | \+56,9 | 1 191 999 | \+1,2 |
 | › 175_01 - Patrimoine monumental | 310 702 |  | \+186 819 | 497 521 | \+60,1 | 514 945 | -3,4 |

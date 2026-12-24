@@ -22242,7 +22242,7 @@ Le présent article modifie les articles L. 2335-1, L. 2123-34 et L. 2123-35 du 
 Les articles R. 2335-1 à R. 2335-2 du CGCT, qui précisent les modalités de répartition de la DPEL, seront modifiés. Le barème applicable à la protection fonctionnelle devra notamment être adapté de la manière suivante :
 
 <!-- tableau id=p533-t423 pages=533 -->
-|  | Population › communale | Nombre de membres › du CM | Attributions |
+|  | Population communale | Nombre de membres du CM | Attributions |
 | --- | --- | --- | --- |
 | Barème prévu par le décret du 9 mai 2023 | 1 à 99 | 7 | 72 € |
 | › | 100 à 499 | 11 | 87 € |

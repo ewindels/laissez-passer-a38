@@ -126,7 +126,7 @@ Les recettes fiscales d’imposition du patrimoine augmentent de 5,2 % en 2025 
 <!-- tableau id=p003-t232 pages=3 -->
 Tableau 1 : Recettes fiscales nettes collectées par la DGFiP en 2025
 
-|  | 2024 (Md€) | 2025 (Md€) | Évolution 2024-2025 (%) | Prévision LFI 2025 (Md€) | Part allouée en 2025 au profti de › l'État › (%) | Part allouée en 2025 au profti de › adm. publiques locales › (%) | Part allouée en 2025 au profti de › adm. de sécurité sociale › (%) |
+|  | 2024 (Md€) | 2025 (Md€) | Évolution 2024-2025 (%) | Prévision LFI 2025 (Md€) | Part allouée en 2025 au profti de › l'État (%) | Part allouée en 2025 au profti de › adm. publiques locales (%) | Part allouée en 2025 au profti de › adm. de sécurité sociale (%) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | 570,0 | 610,3 | 7,1 |  | 56 | 25 | 19 |
 | Total à périmètre de recouvrement inchangé ● | 555,4 | 593,2 | 6,8 |  | 57 | 26 | 17 |

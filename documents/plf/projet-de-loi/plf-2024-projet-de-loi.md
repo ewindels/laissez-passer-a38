@@ -610,7 +610,7 @@ Une mesure de périmètre de +1,2 M€ est positionnée sur la mission « Défen
 ## ÉVALUATION DES RECETTES DU BUDGET GENERAL
 
 <!-- tableau id=p029-t190 pages=29 unite="(en millions d'euros)" -->
-| Désignation des recettes | Évaluations › initiales › pour 2023 | Évaluations › révisées › pour 2023 | Évaluations › pour 2024 |
+| Désignation des recettes | Évaluations › initiales pour 2023 | Évaluations › révisées pour 2023 | Évaluations › pour 2024 |
 | --- | --- | --- | --- |
 | A. Recettes fiscales | 455 249 | 470 636 | 485 384 |
 | 1. Impôt sur le revenu | 111 292 | 113 351 | 117 616 |
@@ -8731,7 +8731,7 @@ Prévue à l’article L. 2335-1 du code général des collectivités territoria
 <!-- tableau id=p268-t257 pages=268-269 unite="(en euros)" -->
 BUDGET GÉNÉRAL
 
-| Intitulé de la recette › pour 2024 | Évaluation › pour 2024 |
+| Intitulé de la recette pour 2024 | Évaluation pour 2024 |
 | --- | --- |
 | Recettes fiscales |  |
 | 1. Impôt net sur le revenu | 94 145 463 042 |
@@ -8796,7 +8796,7 @@ BUDGET GÉNÉRAL
 <!-- entete-page: 270 Projet de loi de finances PLF -->
 
 <!-- tableau id=p270-t120 pages=270 unite="(en euros)" -->
-| Intitulé de la recette | Évaluation › pour 2024 |
+| Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- |
 | 1721 Timbre unique | 499 000 000 |
 | 1722 Taxe sur les véhicules de société | 0 |
@@ -8838,7 +8838,7 @@ BUDGET GÉNÉRAL
 <!-- entete-page: PLF Projet de loi de finances 271 -->
 
 <!-- tableau id=p271-t134 pages=271 unite="(en euros)" -->
-| Intitulé de la recette › pour 2024 | Évaluation › pour 2024 |
+| Intitulé de la recette pour 2024 | Évaluation pour 2024 |
 | --- | --- |
 | 8. Autres remboursements et dégrèvements d'impôts d'État | -7 791 909 018 |
 | › Remboursements et dégrèvements d'impôts d'État, autres que ceux s'appliquant à l'impôt sur le revenu, l'impôt sur les sociétés, la taxe intérieure de consommation sur les produits énergétiques et la taxe sur la valeur ajoutée | -7 791 909 018 |
@@ -8883,7 +8883,7 @@ Recettes non fiscales
 <!-- entete-page: 272 Projet de loi de finances PLF -->
 
 <!-- tableau id=p272-t120 pages=272 unite="(en euros)" -->
-| Intitulé de la recette | Évaluation › pour 2024 |
+| Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- |
 | 2413 Reversement au titre des créances garanties par l'État | 12 890 000 |
 | 2499 Autres remboursements d'avances, de prêts et d'autres créances immobilisées | 365 200 000 |
@@ -8923,7 +8923,7 @@ Recettes non fiscales
 <!-- entete-page: PLF Projet de loi de finances 273 -->
 
 <!-- tableau id=p273-t120 pages=273 unite="(en euros)" -->
-|  | Intitulé de la recette | Évaluation › pour 2024 |
+|  | Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- | --- |
 | 2627 | Soulte sur reprise de dette et recettes assimilées | 0 |
 | 2697 | Recettes accidentelles | 347 780 000 |
@@ -8968,7 +8968,7 @@ Prélèvements sur les recettes de l'État
 <!-- entete-page: 274 Projet de loi de finances PLF -->
 
 <!-- tableau id=p274-t120 pages=274 unite="(en euros)" -->
-| Intitulé de la recette | Évaluation › pour 2024 |
+| Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- |
 | 3138 Prélèvement sur les recettes de l'État au titre de la dotation globale d'autonomie de la | 90 552 000 |
 | Polynésie française |  |
@@ -8999,7 +8999,7 @@ Prélèvements sur les recettes de l'État
 <!-- tableau id=p275-t211 pages=275 unite="(en euros)" -->
 Récapitulation des recettes du budget général
 
-| Intitulé de la recette › pour 2024 | Évaluation › pour 2024 |
+| Intitulé de la recette pour 2024 | Évaluation pour 2024 |
 | --- | --- |
 | Recettes fiscales | 349 424 255 895 |
 | › Impôt net sur le revenu | 94 145 463 042 |
@@ -9035,7 +9035,7 @@ Récapitulation des recettes du budget général
 <!-- tableau id=p276-t196 pages=276 unite="(en euros)" -->
 BUDGETS ANNEXES
 
-| Intitulé de la recette | Évaluation › pour 2024 |
+| Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- |
 | Contrôle et exploitation aériens | 2 431 958 213 |
 | Redevances de route | 1 553 982 000 |
@@ -9071,7 +9071,7 @@ BUDGETS ANNEXES
 <!-- tableau id=p277-t196 pages=277-281 unite="(en euros)" -->
 COMPTES D'AFFECTATION SPÉCIALE
 
-| Numéro › de ligne | Intitulé de la recette | Évaluation › pour 2024 |
+| Numéro de ligne | Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- | --- |
 |  | Contrôle de la circulation et du stationnement routiers | 1 660 384 465 |
 |  | Contrôle automatisé | 339 950 000 |
@@ -9196,7 +9196,7 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- tableau id=p282-t196 pages=282-284 unite="(en euros)" -->
 COMPTES DE CONCOURS FINANCIERS
 
-| Numéro › de ligne | Intitulé de la recette | Évaluation › pour 2024 |
+| Numéro de ligne | Intitulé de la recette | Évaluation pour 2024 |
 | --- | --- | --- |
 |  | Accords monétaires internationaux | 0 |
 | 01 ouest-africaine | Remboursements des appels en garantie de convertibilité concernant l'Union monétaire |  |
@@ -9279,7 +9279,7 @@ COMPTES DE CONCOURS FINANCIERS
 <!-- tableau id=p285-t291 pages=285-292 unite="(en euros)" -->
 BUDGET GÉNÉRAL
 
-| Mission / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Action extérieure de l'État | 3 508 835 292 | 3 506 629 505 |
 | › Action de la France en Europe et dans le monde | 2 265 581 395 | 2 263 775 608 |
@@ -9521,7 +9521,7 @@ BUDGET GÉNÉRAL
 <!-- tableau id=p293-t291 pages=293 unite="(en euros)" -->
 BUDGETS ANNEXES
 
-| Mission / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Contrôle et exploitation aériens | 2 451 197 135 | 2 262 984 922 |
 | › Soutien aux prestations de l'aviation civile | 1 566 519 984 | 1 559 777 156 |
@@ -9545,7 +9545,7 @@ BUDGETS ANNEXES
 <!-- tableau id=p294-t291 pages=294-295 unite="(en euros)" -->
 COMPTES D'AFFECTATION SPÉCIALE
 
-| Mission / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Contrôle de la circulation et du stationnement routiers | 1 660 074 465 | 1 660 074 465 |
 | › Structures et dispositifs de sécurité routière | 339 640 000 | 339 640 000 |
@@ -9585,7 +9585,7 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- tableau id=p296-t196 pages=296-297 unite="(en euros)" -->
 COMPTES DE CONCOURS FINANCIERS
 
-| Mission / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Mission / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Accords monétaires internationaux | 0 | 0 |
 | › Relations avec l'Union monétaire ouest-africaine | 0 | 0 |
@@ -9642,7 +9642,7 @@ COMPTES DE CONCOURS FINANCIERS
 <!-- tableau id=p298-t258 pages=298 unite="(en euros)" -->
 COMPTES DE COMMERCE
 
-| Numéro › du › compte | Intitulé du compte | Autorisation › de découvert |
+| Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
 | 901 | Approvisionnement de l'État et des forces armées en produits pétroliers et énergies alternatives, biens et services complémentaires | 125 000 000 |
 | 912 | Cantine et travail des détenus dans le cadre pénitentiaire | 23 000 000 |
@@ -9663,7 +9663,7 @@ COMPTES DE COMMERCE
 <!-- tableau id=p298-t622 pages=298 unite="(en euros)" -->
 COMPTES D'OPÉRATIONS MONÉTAIRES
 
-| Numéro › du › compte | Intitulé du compte | Autorisation › de découvert |
+| Numéro du compte | Intitulé du compte | Autorisation de découvert |
 | --- | --- | --- |
 | 951 | Émission des monnaies métalliques | 0 |
 | 952 | Opérations avec le Fonds monétaire international | 0 |
@@ -13707,7 +13707,7 @@ Ratio d'efficience de la gestion des ressources humaines
 <!-- entete-page: PLF Projet de loi de finances 361 -->
 
 <!-- tableau id=p361-t136 pages=361-363 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Mission / Programme | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Fonction publique | 295 520 062 | 275 775 829 | 300 973 842 | 282 563 995 |
 | Conduite et pilotage de la transformation et de la fonction publiques | 44 396 102 | 48 365 748 | 44 396 102 | 48 365 748 |
@@ -13797,7 +13797,7 @@ Missions ministérielles
 <!-- entete-page: 364 Projet de loi de finances PLF -->
 
 <!-- tableau id=p364-t120 pages=364-367 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Mission / Programme | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Diplomatie culturelle et d'influence | 743 762 450 | 805 972 195 | 743 762 450 | 805 972 195 |
 | Français à l'étranger et affaires consulaires | 391 635 832 | 437 281 702 | 391 405 832 | 436 881 702 |
@@ -13929,7 +13929,7 @@ Missions constituées de dotations
 <!-- entete-page: PLF Projet de loi de finances 369 -->
 
 <!-- tableau id=p369-t150 pages=369 unite="(en euros)" -->
-| Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2023 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2023 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |
 | Crédits non répartis | 80 000 000 | 285 526 298 | 80 000 000 | 285 526 298 |
@@ -13961,7 +13961,7 @@ Missions constituées de dotations
 <!-- entete-page: 370 Projet de loi de finances PLF -->
 
 <!-- tableau id=p370-t136 pages=370 unite="(en euros)" -->
-| Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2023 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2023 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Enseignement scolaire | 76 227 595 275 | 80 666 023 639 | 76 227 595 275 | 80 666 023 639 |
 | › Enseignement scolaire public du premier degré | 25 612 011 936 | 26 774 187 832 | 25 612 011 936 | 26 774 187 832 |
@@ -14001,7 +14001,7 @@ Missions ministérielles
 <!-- entete-page: PLF Projet de loi de finances 371 -->
 
 <!-- tableau id=p371-t136 pages=371-372 unite="(en euros)" -->
-| Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2023 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Titre 2. Dépenses de personnel › Mission / Programme | Titre 2. Dépenses de personnel › Autorisations d’engagement › LFI 2023 | Titre 2. Dépenses de personnel › Autorisations d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Conduite et pilotage des politiques de l'intérieur | 829 787 282 | 861 202 618 | 829 787 282 | 861 202 618 |
 | Agriculture, alimentation, forêt et affaires rurales | 952 574 678 | 996 578 233 | 952 574 678 | 996 578 233 |
@@ -14051,7 +14051,7 @@ Missions ministérielles
 <!-- entete-page: PLF Projet de loi de finances 373 -->
 
 <!-- tableau id=p373-t150 pages=373 unite="(en euros)" -->
-| Mission / Programme | Titre 3. Dépenses de | Titre 3. Dépenses de › Autorisations › LFI 2023 | fonctionnement › d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Mission / Programme | Titre 3. Dépenses de | Titre 3. Dépenses de › Autorisations › LFI 2023 | fonctionnement d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- | --- |
 | Missions constituées de dotations |  |  |  |  |  |
 | Crédits non répartis |  | 1 374 000 000 | 525 000 000 | 1 074 000 000 | 225 000 000 |
@@ -14085,7 +14085,7 @@ Missions ministérielles
 <!-- entete-page: 374 Projet de loi de finances PLF -->
 
 <!-- tableau id=p374-t136 pages=374-375 unite="(en euros)" -->
-| Mission / Programme | Titre 3. Dépenses de › Autorisations › LFI 2023 | fonctionnement › d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Mission / Programme | Titre 3. Dépenses de Autorisations › LFI 2023 | fonctionnement d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Écologie, développement et mobilité durables | 2 496 952 416 | 2 795 113 353 | 2 474 130 688 | 2 786 981 448 |
 | › Infrastructures et services de transports | 556 640 884 | 560 288 428 | 545 840 884 | 570 938 428 |
@@ -14152,7 +14152,7 @@ Missions ministérielles
 <!-- entete-page: 376 Projet de loi de finances PLF -->
 
 <!-- tableau id=p376-t136 pages=376 unite="(en euros)" -->
-| Titre › Mission / Programme | 3. Dépenses de › Autorisations › LFI 2023 | fonctionnement › d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Titre › Mission / Programme | 3. Dépenses de Autorisations › LFI 2023 | fonctionnement d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Diplomatie culturelle et d'influence | 524 247 532 | 536 447 532 | 524 247 532 | 536 447 532 |
 | Français à l'étranger et affaires consulaires | 13 503 000 | 23 106 747 | 13 273 000 | 22 706 747 |
@@ -14184,7 +14184,7 @@ Missions ministérielles
 <!-- entete-page: PLF Projet de loi de finances 377 -->
 
 <!-- tableau id=p377-t136 pages=377 unite="(en euros)" -->
-| Mission / Programme | Titre 3. Dépenses de › Autorisations › LFI 2023 | fonctionnement › d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Mission / Programme | Titre 3. Dépenses de Autorisations › LFI 2023 | fonctionnement d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Équipement des forces | 7 584 374 357 | 1 419 023 396 | 4 092 921 995 | 3 116 972 491 |
 | Direction de l'action du Gouvernement | 340 962 174 | 405 411 766 | 357 352 816 | 435 179 009 |
@@ -14219,7 +14219,7 @@ Missions ministérielles
 <!-- entete-page: 378 Projet de loi de finances PLF -->
 
 <!-- tableau id=p378-t136 pages=378 unite="(en euros)" -->
-| Titre › Mission / Programme | 3. Dépenses de › Autorisations › LFI 2023 | fonctionnement › d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Titre › Mission / Programme | 3. Dépenses de Autorisations › LFI 2023 | fonctionnement d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Livre et industries culturelles | 271 983 984 | 286 596 251 | 271 983 984 | 286 596 251 |
 | Outre-mer | 55 398 659 | 56 398 658 | 54 067 702 | 55 282 487 |
@@ -14313,7 +14313,7 @@ Missions interministérielles
 <!-- entete-page: PLF Projet de loi de finances 381 -->
 
 <!-- tableau id=p381-t136 pages=381 unite="(en euros)" -->
-| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2023 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2023 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Recherche et enseignement supérieur | 274 189 785 | 800 802 921 | 264 160 171 | 526 471 032 |
 | › Formations supérieures et recherche universitaire | 51 414 782 | 370 173 000 | 49 699 882 | 225 117 680 |
@@ -14348,7 +14348,7 @@ Missions interministérielles
 <!-- entete-page: 382 Projet de loi de finances PLF -->
 
 <!-- tableau id=p382-t136 pages=382-383 unite="(en euros)" -->
-| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2023 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Titre 5. Dépenses d’investissement › Mission / Programme | Titre 5. Dépenses d’investissement › Autorisations › LFI 2023 | Titre 5. Dépenses d’investissement › d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Agriculture, alimentation, forêt et affaires rurales | 102 516 769 | 130 338 800 | 87 583 612 | 106 179 030 |
 | › Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 49 162 555 | 57 515 193 | 50 245 555 | 60 499 861 |
@@ -14507,7 +14507,7 @@ Missions ministérielles
 <!-- entete-page: PLF Projet de loi de finances 387 -->
 
 <!-- tableau id=p387-t136 pages=387-390 unite="(en euros)" -->
-| Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations d’engagement › LFI 2023 | Titre 6. Dépenses d’intervention › Autorisations d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Titre 6. Dépenses d’intervention › Mission / Programme | Titre 6. Dépenses d’intervention › Autorisations d’engagement › LFI 2023 | Titre 6. Dépenses d’intervention › Autorisations d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Financement structurel des écosystèmes d'innovation | 262 500 000 | 0 | 733 128 199 | 947 500 000 |
 | Plan de relance | 0 | 0 | 3 912 176 821 | 1 011 180 489 |
@@ -14648,7 +14648,7 @@ Missions ministérielles
 <!-- entete-page: 392 Projet de loi de finances PLF -->
 
 <!-- tableau id=p392-t136 pages=392 unite="(en euros)" -->
-| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2023 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Titre 7. Dépenses d’opérations financières › Mission / Programme | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › LFI 2023 | Titre 7. Dépenses d’opérations financières › Autorisations d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Économie | 20 000 | 24 000 | 20 000 | 24 000 |
 | › Développement des entreprises et régulations | 20 000 | 24 000 | 20 000 | 24 000 |
@@ -14668,7 +14668,7 @@ Missions ministérielles
 #### 3. TABLEAU DE COMPARAISON, PAR TITRE ET CATEGORIE, DES CREDITS PROPOSES POUR 2024 A CEUX VOTES POUR 2023 (BUDGET GENERAL ; HORS FONDS DE CONCOURS)
 
 <!-- tableau id=p393-t248 pages=393-394 unite="(en euros)" -->
-| Titre / Catégorie | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Titre / Catégorie | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Titre. 1er. Dotations des pouvoirs publics | 1 076 534 706 | 1 137 842 143 | 1 076 534 706 | 1 137 842 143 |
 | Titre. 2. Dépenses de personnel | 145 973 942 806 | 153 461 661 829 | 145 973 942 806 | 153 461 661 829 |
@@ -14829,7 +14829,7 @@ Missions ministérielles
 <!-- entete-page: 398 Projet de loi de finances PLF -->
 
 <!-- tableau id=p398-t120 pages=398 unite="(en euros)" -->
-| Mission / Programme | Autorisations d’engagement › LFI 2023 PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Mission / Programme | Autorisations d’engagement › LFI 2023 PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- |
 | Enseignement scolaire public du second degré | 5 077 000 3 560 000 | 5 077 000 | 3 560 000 |
 | Vie de l'élève | 2 105 000 2 020 000 | 2 105 000 | 2 020 000 |
@@ -14871,7 +14871,7 @@ Missions ministérielles
 <!-- entete-page: PLF Projet de loi de finances 399 -->
 
 <!-- tableau id=p399-t136 pages=399 unite="(en euros)" -->
-| Mission / Programme | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Mission / Programme | Autorisations › LFI 2023 | d’engagement › PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- | --- |
 | Culture | 2 730 000 | 0 | 3 730 000 | 1 000 000 |
 | › Transmission des savoirs et démocratisation de la culture | 2 730 000 |  | 2 730 000 |  |
@@ -14907,7 +14907,7 @@ Missions ministérielles
 <!-- entete-page: 400 Projet de loi de finances PLF -->
 
 <!-- tableau id=p400-t120 pages=400 unite="(en euros)" -->
-| Mission / Programme | Autorisations d’engagement › LFI 2023 PLF 2024 | Crédits de › LFI 2023 | paiement › PLF 2024 |
+| Mission / Programme | Autorisations d’engagement › LFI 2023 PLF 2024 | Crédits de LFI 2023 | paiement › PLF 2024 |
 | --- | --- | --- | --- |
 | Conduite et pilotage de la politique de la justice | 1 920 000 1 720 000 | 1 920 000 | 1 720 000 |
 | Outre-mer | 35 431 500 40 331 500 | 35 431 500 | 40 331 500 |
@@ -14934,7 +14934,7 @@ Missions ministérielles
 <!-- tableau id=p401-t202 pages=401-405 unite="(en euros)" -->
 \6. PRESENTATION, REGROUPEE PAR MINISTERE, DES CREDITS PROPOSES POUR 2024 PAR PROGRAMME DU BUDGET GENERAL
 
-| Ministère / Programme | Autorisations › d’engagement | Crédits › de paiement |
+| Ministère / Programme | Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- |
 | Agriculture et souveraineté alimentaire | 7 486 175 793 | 6 891 380 344 |
 | › Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | 3 167 360 200 | 2 726 587 303 |

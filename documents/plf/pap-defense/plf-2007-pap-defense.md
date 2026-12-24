@@ -102,7 +102,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement |  | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Environnement et prospective de la politique de défense | Ministre de la défense |  | 1 699 356 440 |  | 1 664 325 790 |  | 9 116 |  |
 |  | Préparation et emploi des forces |  | Ministre de la défense |  | 20 871 507 773 |  | 21 040 233 606 |  | 294 508 |
@@ -117,7 +117,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 144 | Environnement et prospective de la politique de défense | 1 792 532 537 | 1 699 356 440 | 12 525 000 | 1 640 824 537 | 1 664 325 790 | 12 525 000 |
 | › 01 | Analyse stratégique | 5 784 102 | 3 842 379 |  | 4 570 379 | 3 742 379 |  |
@@ -2361,7 +2361,7 @@ Diplomatie de défense
 <!-- tableau id=p070-t184 pages=70 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Analyse stratégique | 3 742 379 |  | 0 |  | \+7 151 268 |  | \+10 893 647 |  | \+11 211 774 |  |
 | Prospective des systèmes de forces | 40 019 007 |  | 0 |  | \+4 685 929 |  | \+44 704 936 |  | \+43 276 495 |  |
@@ -3433,7 +3433,7 @@ Les objectifs de préparation opérationnelle ont étés définis par le CEMA et
 <!-- tableau id=p107-t442 pages=107 -->
 INDICATEUR 6.1 : Niveau de réalisation des objectifs de préparation et d’activité opérationnelle fixés à chaque armée
 
-| Unité › jours | 2004 Réalisation › 90 (40) | 2005 Prévision › 96 (46) | 2005 Réalisation › 96 (40) | 2006 Prévision › 96 (46) | 2007 Prévision › 96 (46) |
+| Unité jours | 2004 Réalisation › 90 (40) | 2005 Prévision › 96 (46) | 2005 Réalisation › 96 (40) | 2006 Prévision › 96 (46) | 2007 Prévision › 96 (46) |
 | --- | --- | --- | --- | --- | --- |
 | Heures | 147 | 160 | 160 | 160 | 160 |
 | Heures | 168 | 180 | 171 | 180 | 180 |
@@ -3576,7 +3576,7 @@ Cet indicateur de qualité de service concerne la participation de la DIRISI à 
 <!-- tableau id=p111-t221 pages=111-112 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Planification des moyens et conduite des opérations | 688 615 221 | 247 413 291 | 936 028 512 | 688 615 221 | 242 712 731 | 931 327 952 |
 | › 01-10 | Définition du cadre d’emploi | 70 892 785 | 15 231 348 | 86 124 133 | 70 892 785 | 14 627 526 | 85 520 311 |
@@ -3644,7 +3644,7 @@ Cet indicateur de qualité de service concerne la participation de la DIRISI à 
 <!-- tableau id=p113-t143 pages=113 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution › 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  | 2 743 | 3 114 | \+371 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) |  | 6 566 | 6 607 | \+41 |  |
@@ -7289,7 +7289,7 @@ GENDARMERIE NATIONALE
 <!-- tableau id=p197-t184 pages=197 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Planification des moyens et conduite des opérations | 931 327 952 |  | \+31 545 723 |  | \+43 616 308 |  | \+1 006 489 983 |  | \+903 848 448 |  |
 | Préparation des forces terrestres | 9 050 690 818 |  | \+101 339 585 |  | \+1 204 696 941 |  | \+10 356 727 344 |  | \+10 273 821 843 |  |
@@ -9783,7 +9783,7 @@ PRÉPARATION ET EMPLOI DES FORCES
 <!-- tableau id=p263-t184 pages=263 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Direction et pilotage | 51 807 675 |  | 0 |  | 0 |  | \+51 807 675 |  | \+96 422 000 |  |
 | Fonction de contrôle | 25 955 708 |  | 0 |  | 0 |  | \+25 955 708 |  | 0 |  |
@@ -10851,7 +10851,7 @@ Précisions méthodologiques : Sources des données : Cet indicateur est établi
 <!-- tableau id=p301-t221 pages=301-303 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Équipement de la composante interarmées |  | 2 155 249 080 | 2 155 249 080 |  | 1 845 980 000 | 1 845 980 000 |
 | › 01-11 | Dissuasion - ASMP/A |  | 288 767 520 | 288 767 520 |  | 190 420 000 | 190 420 000 |
@@ -10949,7 +10949,7 @@ Précisions méthodologiques : Sources des données : Cet indicateur est établi
 <!-- tableau id=p303-t572 pages=303 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Emplois exprimés en ETPT › Exécution 2005 | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés pour 2007 | Emplois exprimés en ETPT › Variation 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- |
 | Catégorie A (personnels civils titulaires et non titulaires) |  | 3 005 | 3 172 | \+167 |  |
 | Catégorie B (personnels civils titulaires et non titulaires) |  | 2 822 | 2 615 | -207 |  |
@@ -11688,7 +11688,7 @@ Organisation industrielle satellite : Maîtrise d'ouvrage : CNES Maîtrise d'oeu
 <!-- tableau id=p320-t178 pages=320 -->
 Programme mené en coopération européenne (comité directeur France-Belgique-Espagne-Italie) IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier
 
-| Événements › Lancement du programme › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › Lancement du programme › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2003 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2004 | er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2005 | er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2006 | Dates Référence initiale › Avril 94 Avril 94 › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Mars 06 2007 Après 2007 | Dates Référence initiale › Avril 94 Avril 94 › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Mars 06 2007 Après 2007 | Dates Référence initiale › Avril 94 Avril 94 › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Cible totale |
+| Événements › Lancement du programme er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › Lancement du programme er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Disponibilité 2nd satellite au sol Années Avant 2002 2002 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2003 | Événements › er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2004 | er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2005 | er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › 2006 | Dates Référence initiale › Avril 94 Avril 94 er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Mars 06 2007 Après 2007 | Dates Référence initiale › Avril 94 Avril 94 er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Mars 06 2007 Après 2007 | Dates Référence initiale › Avril 94 Avril 94 er satellite (Hélios II A) Première capacité opérationnelle significative du 1 Mai 05 › Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Commandes | 2 |  |  |  |  |  |  |  | 2 |
 | livraisons |  |  |  | 1 |  |  |  | 1 | 2 |
@@ -13890,7 +13890,7 @@ Les industriels sont :
 - EADS pour les stations principales (avec ELG sous-traitant pour les abris techniques mobiles), - Euro-shelter pour les stations de servitude, - 2HEnergy pour la remorque d'allègement. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 – Calendrier
 
 <!-- tableau id=p365-t470 pages=365 -->
-| Événements › Fin des livraisons D2G › e RD-NBC Pleine capacité opérationnelle du 2 4.2 - Échéancier commandes – livraisons Années Avant 2002 2002 2003 2004 | Événements › Fin des livraisons D2G › e RD-NBC Pleine capacité opérationnelle du 2 4.2 - Échéancier commandes – livraisons Années Avant 2002 2002 2003 2004 | Événements › Fin des livraisons D2G › e RD-NBC Pleine capacité opérationnelle du 2 4.2 - Échéancier commandes – livraisons Années Avant 2002 2002 2003 2004 | Événements › e RD-NBC Pleine capacité opérationnelle du 2 4.2 - Échéancier commandes – livraisons Années Avant 2002 2002 2003 2004 | Événements › e RD-NBC Pleine capacité opérationnelle du 2 4.2 - Échéancier commandes – livraisons Années Avant 2002 2002 2003 2004 | 2005 | 2006 | Dates Référence initiale › 2007 › 2009 2007 Après 2007 | Dates Référence initiale › 2007 › 2009 2007 Après 2007 | Dates Référence initiale › 2007 › Cible totale |
+| Événements › Fin des livraisons D2G e RD-NBC Pleine capacité opérationnelle du 2 4.2 - Échéancier commandes – livraisons Années Avant 2002 2002 2003 2004 | Événements › Fin des livraisons D2G e RD-NBC Pleine capacité opérationnelle du 2 4.2 - Échéancier commandes – livraisons Années Avant 2002 2002 2003 2004 | Événements › Fin des livraisons D2G e RD-NBC Pleine capacité opérationnelle du 2 4.2 - Échéancier commandes – livraisons Années Avant 2002 2002 2003 2004 | Événements › e RD-NBC Pleine capacité opérationnelle du 2 4.2 - Échéancier commandes – livraisons Années Avant 2002 2002 2003 2004 | Événements › e RD-NBC Pleine capacité opérationnelle du 2 4.2 - Échéancier commandes – livraisons Années Avant 2002 2002 2003 2004 | 2005 | 2006 | Dates Référence initiale › 2007 › 2009 2007 Après 2007 | Dates Référence initiale › 2007 › 2009 2007 Après 2007 | Dates Référence initiale › 2007 › Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Commandes | 24 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 25 |
 | Livraisons | 2 | 3 | 3 | 8 | 6 | 1 | 2 | 0 | 25 |
@@ -16389,7 +16389,7 @@ Biplace dérivé du Mirage 2000N avec une avionique et un système de contre-mes
 Cellule et coordination industrielle : Dassault Aviation. Moteur : SNECMA. Radar : Thales. Contre-mesures : Thales, MBDA. IV - CALENDRIER - DATES CLES - ECHEANCIER COMMANDES-LIVRAISONS 4.1 - Calendrier V – ASPECTS FINANCIERS 5.1 - Autorisations d'engagement et crédits de paiement année 2007 (M€ courants)
 
 <!-- tableau id=p416-t547 pages=416 -->
-| héancier commandes-Livraisons › Années | Dernière livraison de série › héancier commandes-Livraisons › Avant 2002 | Événements › Dernière livraison de série › héancier commandes-Livraisons › 2002 | Événements › Dernière livraison de série › 2003 | 2004 | Dates › 31-janv-02 | Dates › 31-janv-02 › 2005 | 2006 | Référence initiale | Référence initiale › 2007 | Après 2007 | Cible totale |
+| héancier commandes-Livraisons › Années | Dernière livraison de série héancier commandes-Livraisons › Avant 2002 | Événements › Dernière livraison de série › héancier commandes-Livraisons › 2002 | Événements › Dernière livraison de série › 2003 | 2004 | Dates › 31-janv-02 | Dates › 31-janv-02 › 2005 | 2006 | Référence initiale | Référence initiale › 2007 | Après 2007 | Cible totale |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Commandes | 86 |  |  |  |  |  |  |  |  |  | 86 |
 | Livraisons | 85 | 1 |  |  |  |  |  |  |  |  | 86 |
@@ -16452,7 +16452,7 @@ Maître d'œuvre industriel : SAFRAN pour le développement et la production des
 <!-- entete-page: 418 Équipement des forces Programme n° 146 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p418-t115 pages=418 -->
-| Evénements › Notification du contrat de réalisation › Qualification par justification des performances › Première livraison de la version décamétrique tout temps › Fin de qualification de la version décamétrique tout temps | Evénements › Notification du contrat de réalisation › Qualification par justification des performances › Première livraison de la version décamétrique tout temps › Fin de qualification de la version décamétrique tout temps | Evénements › Notification du contrat de réalisation › Qualification par justification des performances › Première livraison de la version décamétrique tout temps › Fin de qualification de la version décamétrique tout temps | Evénements › Qualification par justification des performances › Première livraison de la version décamétrique tout temps › Fin de qualification de la version décamétrique tout temps | Première livraison de la version décamétrique tout temps › Fin de qualification de la version décamétrique tout temps |  |  | Dates Référence initiale › sept-00 › juillet-06 › 2007 juillet-06 › 2007 | Dates Référence initiale › sept-00 › juillet-06 › 2007 juillet-06 › 2007 | Dates Référence initiale › sept-00 › juillet-06 › 2007 juillet-06 › 2007 |
+| Evénements › Notification du contrat de réalisation › Qualification par justification des performances › Première livraison de la version décamétrique tout temps › Fin de qualification de la version décamétrique tout temps | Evénements › Notification du contrat de réalisation › Qualification par justification des performances › Première livraison de la version décamétrique tout temps › Fin de qualification de la version décamétrique tout temps | Evénements › Notification du contrat de réalisation › Qualification par justification des performances › Première livraison de la version décamétrique tout temps › Fin de qualification de la version décamétrique tout temps | Evénements › Qualification par justification des performances › Première livraison de la version décamétrique tout temps › Fin de qualification de la version décamétrique tout temps | Première livraison de la version décamétrique tout temps › Fin de qualification de la version décamétrique tout temps |  |  | Dates Référence initiale sept-00 juillet-06 › 2007 juillet-06 › 2007 | Dates Référence initiale sept-00 juillet-06 › 2007 juillet-06 › 2007 | Dates Référence initiale sept-00 juillet-06 › 2007 juillet-06 › 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Fin de la qualification de la version métrique jour/nuit |  |  |  |  |  |  | 2008 |  |  |
 | Première livraison de la version métrique jour/nuit Années Avant 2002 2002 2003 2004 |  |  |  |  | 2005 | 2006 | 2009 Mars 08 2007 Après 2007 Cible totale |  |  |
@@ -18010,7 +18010,7 @@ SOUTIEN DE LA POLITIQUE DE LA DÉFENSE
 <!-- tableau id=p451-t184 pages=451 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Équipement de la composante interarmées | 1 846 997 000 |  | \+201 645 504 |  | \+43 572 052 |  | \+2 092 214 556 |  | \+2 144 318 602 |  |
 | Équipement des forces terrestres | 1 885 652 735 |  | \+205 865 735 |  | \+51 099 708 |  | \+2 142 618 178 |  | \+2 020 718 734 |  |

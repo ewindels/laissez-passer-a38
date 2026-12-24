@@ -741,7 +741,7 @@ Si le montant des crédits prévus en LFI (3,5 Md€) est ainsi inférieur au pl
 <!-- tableau id=p028-t631 pages=28 -->
 Tableau n° 4 :  principales majorations de crédits adoptées par amendement au PLF pour 2025 concernant la mission Économie
 
-|  | Amendemen › t |  | Origine de › l'amendement | Montant › AE | Montant › CP | Objet |
+|  | Amendemen t |  | Origine de l'amendement | Montant › AE | Montant › CP | Objet |
 | --- | --- | --- | --- | --- | --- | --- |
 | n° II-1154 |  | Gouvernement |  | 23,0 | 23,0 | Aide au secteur du BTP et aux ETI face à la hausse des prix de l’énergie |
 <!-- /tableau -->
@@ -755,7 +755,7 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 29
 
 <!-- tableau id=p029-t114 pages=29 -->
-|  | Amendemen › t |  | Origine de › l'amendement | Montant › AE | Montant › CP | Objet |
+|  | Amendemen t |  | Origine de l'amendement | Montant › AE | Montant › CP | Objet |
 | --- | --- | --- | --- | --- | --- | --- |
 | n° II-970 n° II-849 |  | Gouvernement |  | 15,0 | 15,0 | Missions d'aménagement du territoire de la Poste |
 |  |  | Gouvernement |  | 10,0 | 10,0 | Économie sociale, solidaire et responsable |
@@ -1356,7 +1356,7 @@ La Cour formule la recommandation suivante :
 <!-- tableau id=p056-t161 pages=56 -->
 Annexe n° 1 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2023
 
-| N° |  | Recommandation › formulée au sein › de la note › d’exécution › budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
+| N° |  | Recommandation formulée au sein de la note d’exécution budgétaire 2023 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | (Recommandation nouvelle) Documenter en PLF 2025 les mesures d’économie qui permettront de garantir la trajectoire définie par la loi de programmation pour toute la période 2025-2027 (direction du budget, responsables de programme) |  | Cette recommandation traitant du projet de loi de finances pour 2025 et des années ultérieures, elle n’est pas traitée dans le cadre de la NEB 2024. Par ailleurs, aucune mesure d’économie issue de la revue de dépenses n’a été mise en œuvre en 2024 ou dans le cadre de la loi de finances pour 2025. L’IGF a établi un rapport sur les aides aux entreprises dans le cadre de la revue de dépenses en 2024, qui propose des pistes d’économies concernant des dispositifs rattachés à la mission Economie | Si la documentation de pistes d’économies a progressé, aucune mesure d’économie n’a été mise en œuvre sur la mission Économie au cours de l’année 2024 ni au PLF 2025. En dehors des travaux de l’IGF, les responsables de programmes et les ordonnateurs n’ont signalé aucune piste d’économie précise formalisée en 2024 ou prévue en 2025. | Mise en œuvre partielle Recommandation reconduite |
 | 2 | (Recommandation réitérée) : Poursuivre en 2024 l’évaluation des dépenses fiscales les plus coûteuses, chiffrer le coût des dépenses fiscales de façon plus complète et entamer une revue préalable à leur réforme le cas échéant (direction du budget, direction de la législation fiscale, responsables de programme). |  | Sur la base des informations transmises par la direction de la législation fiscale à la direction générale des entreprises, l’évaluation des dépenses fiscales est opérée au cas par cas. En application de la loi de programmation des finances publiques 2023-2027, désormais les nouvelles dépenses fiscales sont bornées à trois ans et doivent faire l’objet d’une évaluation justifiant de leur efficience pour être prorogée. Ainsi, dans ce nouveau cadre, par exemple, la faculté temporaire de déduction fiscale de l’amortissement du fonds commercial (dépense n°210332) est bornée au 31/12/2025 et un rapport d’évaluation devra être remis au Parlement en 2025. Par ailleurs, l’Inspection générale des finances (IGF) a rendu un rapport « Revue de dépenses : les aides aux entreprises » daté de mars 2024 sur les aides relevant des ministères chargés de l’économie et des finances, de l’énergie, de la recherche, des transports ainsi que de la transition écologique. De plus, concernant les aides à la transmission des entreprises, la DLF et la DGFIP ont mené des travaux d’actualisation du coût du Pacte Dutreil (dépense fiscale n°520110) dans les Voies et Moyens, tome 2 du PLF 2025, désormais chiffré à 800 M€ au lieu de 500 M€. Enfin, une mission d’évaluation est menée sur ce dispositif par la Cour des Comptes en 2025. | Le chiffrage des dépenses fiscales a progressé mais demeure incomplet, même si les marges d’amélioration se réduisent. Aucune dépense fiscale de la mission Economie n’est concernée par les 7 évaluations prévues au total dans le cadre des PLF 2024 et 2025. A l’exception de la poursuite des travaux de synthèse de l’IGF, aucune évaluation n’a concerné les dépenses rattachées à la mission Economie en 2024 et aucune n’est prévue en 2025 | Mise en œuvre partielle Recommandation reconduite |

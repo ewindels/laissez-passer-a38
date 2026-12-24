@@ -3947,7 +3947,7 @@ Les aérodromes sont répartis en trois classes en fonction du nombre d'unités 
 <!-- entete-page: — 147 — -->
 
 <!-- tableau id=p147-t097 pages=147 -->
-| Classe | Texte en vigueur › ___ › Nombre d’unités de trafic de l’aérodrome ou de › système portuaire | Texte en vigueur › ___ › Nombre d’unités de trafic de l’aérodrome ou de › système portuaire | Texte du projet de loi › ___ | Propositions de la Commission › ___ |
+| Classe | Texte en vigueur › ___ › Nombre d’unités de trafic de l’aérodrome ou de système portuaire | Texte en vigueur › ___ › Nombre d’unités de trafic de l’aérodrome ou de système portuaire | Texte du projet de loi › ___ | Propositions de la Commission › ___ |
 | --- | --- | --- | --- | --- |
 | 1 | À partir | de 10 000 001 | 1° Dans le tableau du deuxième | 1° Sans modification. |
 | 2 3 | de 4 000 001 à 10 000 000 de 5 001 à 4 000 000 |  | alinéa, les nombres : « 4 000 001 » et : « 4 000 000 » sont remplacés respec-tivement par les nombres : |  |

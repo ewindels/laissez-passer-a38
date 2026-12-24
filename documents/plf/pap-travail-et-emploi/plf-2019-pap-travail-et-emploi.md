@@ -1058,7 +1058,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 <!-- tableau id=p039-t308 pages=39 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 › sur AE antérieures à 2019 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
 | 401 545 292 | 356 663 901 | 44 168 711 | 712 680 |  |
 | AE nouvelles pour 2019 | CP demandés sur AE nouvelles en 2019 | Estimation des CP 2020 sur AE nouvelles en 2019 | Estimation des CP 2021 sur AE nouvelles en 2019 | Estimation des CP au-delà de 2021 |
@@ -1307,7 +1307,7 @@ L’AER a été rétablie à titre exceptionnel en 2009, puis en 2010, afin de t
 <!-- tableau id=p047-t141 pages=47 -->
 Le coût exposé se répartit par cohorte de la manière suivante :
 
-|  | Effectifs › (1) | Taux journalier moyen › (2) | Montant des allocations (en M€) › (3) = (1) x (2) x 365 |
+|  | Effectifs (1) | Taux journalier moyen (2) | Montant des allocations (en M€) (3) = (1) x (2) x 365 |
 | --- | --- | --- | --- |
 | AER (stock 2009) | 136 | 34,3 | 1,7 |
 | AER (stock 2010) | 190 | 34,7 | 2,4 |
@@ -1645,7 +1645,7 @@ De plus, le Plan d’investissement dans les compétences permettra d’augmente
 <!-- tableau id=p056-t632 pages=56 -->
 AI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 21 100 | 1 361 | 5% | 30,15 M€ |
 <!-- /tableau -->
@@ -1662,7 +1662,7 @@ Les ACI s’adressent aux publics les plus éloignés de l’emploi. L’aide es
 <!-- tableau id=p057-t195 pages=57 -->
 ACI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 30 350 | 20 118 | 5% | 641,11 M€ |
 <!-- /tableau -->
@@ -1678,7 +1678,7 @@ Les entreprises d’insertion bénéficient d’une aide au poste (article R. 51
 <!-- tableau id=p057-t385 pages=57 -->
 EI
 
-| Effectifs › (1) 14 350 › Effectifs › (1) | Montant aide au poste › (2) (3) 10 478 5% ETTI › Montant aide au poste › (2) | Modulation moyenne › (2) (3) 10 478 5% ETTI › Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] 157,88 M€ › Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) 14 350 › Effectifs (1) | Montant aide au poste (2) (3) 10 478 5% ETTI › Montant aide au poste (2) | Modulation moyenne (2) (3) 10 478 5% ETTI › Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] 157,88 M€ › Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 10 200 | 4 453 | 5% | 47,69 M€ |
 <!-- /tableau -->
@@ -3280,7 +3280,7 @@ Les dépenses d’intervention s’établissent par conséquent à 0,6 M€ en a
 <!-- tableau id=p104-t378 pages=104 -->
 ASFNE
 
-| Effectifs › (1) | Taux journalier moyen › (2) | Coût brut des allocations › (3) = (1) x (2) x 365 | Frais de gestion de Pôle emploi (1 %) › (4) | Coût brut des ASFNE en M€ › (5) = (3) + (4) |
+| Effectifs (1) | Taux journalier moyen (2) | Coût brut des allocations (3) = (1) x (2) x 365 | Frais de gestion de Pôle emploi (1 %) (4) | Coût brut des ASFNE en M€ (5) = (3) + (4) |
 | --- | --- | --- | --- | --- |
 | 36 | 45,3 € | 0,59 | 0,01 | 0,6 |
 <!-- /tableau -->
@@ -3307,7 +3307,7 @@ La justification des crédits 2019 prévus au titre de ce dispositif, soit 1,2 M
 <!-- tableau id=p105-t163 pages=105 -->
 CATS
 
-| Effectifs › (1) | Taux moyen journalier › (2) | Coût brut des allocations › (3) = (1) x (2) x 365 | Prise en charge des cotisations de retraite complémentaire › (4) = 3,05 % x (3) | Crédits prévus en PLF 2019 › (5) = (3) + (4) | Frais de gestion versé par l’Etat à Pôle emploi › (6) = (5) x 1 % |
+| Effectifs (1) | Taux moyen journalier (2) | Coût brut des allocations (3) = (1) x (2) x 365 | Prise en charge des cotisations de retraite complémentaire (4) = 3,05 % x (3) | Crédits prévus en PLF 2019 (5) = (3) + (4) | Frais de gestion versé par l’Etat à Pôle emploi (6) = (5) x 1 % |
 | --- | --- | --- | --- | --- | --- |
 | 86 | 37 € | 1,16 | 0,04 | 1,2 | 0,01 |
 <!-- /tableau -->
@@ -3329,7 +3329,7 @@ Les crédits inscrits sur cette ligne dans le PLF servent donc uniquement au ver
 <!-- tableau id=p105-t664 pages=105 -->
 La dotation prévue en PLF 2019 est ainsi de 27,63 M€ en crédits de paiement et concerne le coût des entrées 2016, et 2017.
 
-|  | Entrées › (1) | Effectif moyen trimestriel › (1') | Coût unitaire trimestriel › (2) | Crédits de paiement 2018 › (3) = (1') x (2) x 4 |
+|  | Entrées (1) | Effectif moyen trimestriel (1') | Coût unitaire trimestriel (2) | Crédits de paiement 2018 (3) = (1') x (2) x 4 |
 | --- | --- | --- | --- | --- |
 | 2016 | 11 548 | 2 154 | 1 000 € | 8,62 M€ |
 | 2017 | 8 165 | 4 753 | 1 000 € | 19,01 M€ |
@@ -4992,7 +4992,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2018
 <!-- tableau id=p154-t308 pages=154 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 › sur AE antérieures à 2019 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2018 | CP 2019 › CP demandés sur AE antérieures à 2019 › CP PLF / CP FDC et ADP | CP 2020 › Estimation des CP 2020 sur AE antérieures à 2019 | CP 2021 › Estimation des CP 2021 sur AE antérieures à 2019 | CP au-delà de 2021 › Estimation des CP au-delà de 2021 sur AE antérieures à 2019 |
 | --- | --- | --- | --- | --- |
 | 75 631 079 | 41 602 984 | 34 028 095 |  |  |
 | AE nouvelles pour 2019 | CP demandés sur AE nouvelles en 2019 | Estimation des CP 2020 sur AE nouvelles en 2019 | Estimation des CP 2021 sur AE nouvelles en 2019 | Estimation des CP au-delà de 2021 |
@@ -5620,7 +5620,7 @@ A ce jour, les objectifs du triennal 2019-2021 ne sont pas encore fixés par la 
 <!-- tableau id=p174-t428 pages=174 -->
 (du point de vue du contribuable)
 
-| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2016 Réalisation › s.o. | 2017 Réalisation › s.o. | 2018 Prévision PAP 2018 › s.o. | 2018 Prévision actualisée › s.o. | 2019 Prévision › s.o. | 2020 Cible › s.o. |
+| Taux d'écart calendaire agrégé (projets immobiliers) › Taux d'écart budgétaire agrégé (projets immobiliers) | Unité › % | 2016 Réalisation s.o. | 2017 Réalisation s.o. | 2018 Prévision PAP 2018 s.o. | 2018 Prévision actualisée s.o. | 2019 Prévision s.o. | 2020 Cible s.o. |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux d'écart calendaire agrégé (projets informatiques) | % | 43 | s.o. | 0 | s.o. | s.o. | 0 |
 | Taux d'écart budgétaire agrégé (projets informatiques) | % | 12.6 | s.o. | 0 | s.o. | s.o. | 0 |

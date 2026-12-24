@@ -889,7 +889,7 @@ Si la démarche de performance fait l’objet d’une discussion spécifique dan
 <!-- tableau id=p052-t214 pages=52 -->
 Annexe n° 2 :  Suivi des recommandations formulées au titre de l’exécution budgétaire 2017
 
-| N° 2017 › 1** › 2** | Recommandation formulée au sein de la note d’exécution budgétaire 2017 › inscrire en loi de finances initiale les décisions de refus d’apurement connues au moment de son élaboration (recommandation réitérée) › procéder à un nouveau rebasage du dispositif TO-DE (recommandation réitérée). | Réponse de l’administration › Cette recommandation est prise en compte depuis 2018, année de mise en place d'une provision pour aléas de 300 M€, destinée à couvrir les aléas économiques, climatiques ou sanitaires ainsi que les apurements communautaires. Cette dotation a été calibrée pour couvrir a minima les refus d'apurement connus qui seront dus au cours de l'exercice budgétaire. Au titre du PLF 2019, le montant de la provision pour aléas s'élève à 200 M€. › Le dispositif TO-DE est supprimé depuis fin 2018. La LFI 2019 prévoit les crédits permettant de régler les derniers mois de l'exercice 2018 ainsi que le plateau d’exonération totale à 1,2 SMIC rétabli pour les années 2019 et 2020 (voté en PLFSS 2019 pour accompagner la suppression du dispositif). | Appréciation par la Cour du degré de mise en œuvre* › Totalement mis en œuvre |
+| N° 2017 › 1** › 2** | Recommandation formulée au sein de la note d’exécution budgétaire 2017 inscrire en loi de finances initiale les décisions de refus d’apurement connues au moment de son élaboration (recommandation réitérée) procéder à un nouveau rebasage du dispositif TO-DE (recommandation réitérée). | Réponse de l’administration › Cette recommandation est prise en compte depuis 2018, année de mise en place d'une provision pour aléas de 300 M€, destinée à couvrir les aléas économiques, climatiques ou sanitaires ainsi que les apurements communautaires. Cette dotation a été calibrée pour couvrir a minima les refus d'apurement connus qui seront dus au cours de l'exercice budgétaire. Au titre du PLF 2019, le montant de la provision pour aléas s'élève à 200 M€. › Le dispositif TO-DE est supprimé depuis fin 2018. La LFI 2019 prévoit les crédits permettant de régler les derniers mois de l'exercice 2018 ainsi que le plateau d’exonération totale à 1,2 SMIC rétabli pour les années 2019 et 2020 (voté en PLFSS 2019 pour accompagner la suppression du dispositif). | Appréciation par la Cour du degré de mise en œuvre* › Totalement mis en œuvre |
 | --- | --- | --- | --- |
 | 3 | modifier la maquette de performance de manière à mieux rendre compte des performances liées aux délais, à | La maquette de performance du ministère comprend un indicateur "Coût de gestion des aides PAC" qui rapporte le coût de mise en œuvre des aides du 1er ou du 2nd pilier au montant des soutiens européens reçus pour le 1er pilier ou des soutiens nationaux et européens reçus pour le 2nd pilier. En 2018, l'indicateur a évolué avec un rattachement des aides surfaciques du 2nd pilier (MAEC, aides à l'agriculture biologique, ICHN) au 1er pilier de la PAC, qui prend en compte leur mise en | Mise en œuvre incomplète |
 <!-- /tableau -->
@@ -901,7 +901,7 @@ MISSION AGRICULTURE, ALIMENTATION, FORET ET AFFAIRES RURALES
 <!-- tableau id=p053-t176 pages=53 -->
 53
 
-| 4** | la simplicité et à la fiabilité des paiements des aides de la PAC. › adopter une programmation budgétaire qui n’anticipe pas la levée de la réserve de précaution (recommandation réitérée). | œuvre commune (même outil informatique, instruction et contrôles liés). Les données prises en compte dans le calcul de l'indicateur intègrent les frais financiers engendrés par le délai entre la date de versement des aides aux agriculteurs et celle de leur remboursement par le budget européen. › Le ministère a établi en février 2019 un document de répartition actualisé des crédits et des emplois qui anticipe l'absence d'une levée de la réserve de précaution. | Mise en œuvre incomplète |
+| 4** | la simplicité et à la fiabilité des paiements des aides de la PAC. adopter une programmation budgétaire qui n’anticipe pas la levée de la réserve de précaution (recommandation réitérée). | œuvre commune (même outil informatique, instruction et contrôles liés). Les données prises en compte dans le calcul de l'indicateur intègrent les frais financiers engendrés par le délai entre la date de versement des aides aux agriculteurs et celle de leur remboursement par le budget européen. › Le ministère a établi en février 2019 un document de répartition actualisé des crédits et des emplois qui anticipe l'absence d'une levée de la réserve de précaution. | Mise en œuvre incomplète |
 | --- | --- | --- | --- |
 | 5 | poursuivre l’évaluation des dépenses fiscales de la mission (recommandation réitérée). | L'évaluation du dispositif de remboursement de la TICPE par l'IGF et le CGAAER, prévue en 2018, n'a pas pu être réalisée en raison du calendrier particulièrement chargé de ces deux corps d'inspection. En revanche, la réforme de la fiscalité agricole conduite en 2018 avec une mise en application dans le cadre du PLF pour 2019 a nécessité la réalisation de plusieurs évaluations. Les deux principales mesures, la déduction pour épargne de précaution (DEP) et la réforme de l'abattement sur les bénéfices réalisés par les jeunes agriculteurs ont fait l'objet d'un examen par le Conseil d'État, ce qui a nécessité la rédaction de fiches d'impact. Celles-ci ont été réalisées par la DLF en lien avec le MAA. | Mise en œuvre incomplète |
 <!-- /tableau -->
@@ -984,7 +984,7 @@ Source : Cour des comptes
 <!-- tableau id=p057-t205 pages=57 -->
 Décisions imputées sur le budget 2017
 
-| Décision ad hoc | Fonds | Mesure | Exercice(s) › d’origine | Type › d'anomalie | Type de › correction | Montant › (en M€) |
+| Décision ad hoc | Fonds | Mesure | Exercice(s) d’origine | Type d'anomalie | Type de correction | Montant › (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ad hoc 47 - notifiée le |  |  |  |  |  |  |
 | › | (3e tranche) |  |  |  |  | 359,4 |
@@ -1052,7 +1052,7 @@ Source : Cour des comptes
 <!-- tableau id=p058-t206 pages=58 -->
 Décisions imputées sur le budget 2018
 
-| Décision ad hoc | Fonds | Mesure › Actions de | Exercice(s) › d’origine | Type › d'anomalie › Déficiences du | Type de › correction | Montant › (en M€) |
+| Décision ad hoc | Fonds | Mesure › Actions de | Exercice(s) d’origine | Type d'anomalie › Déficiences du | Type de correction | Montant › (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ad hoc 56 | FEAGA |  | 2014-2016 |  | Forfaitaire | 0,18 |
 | › |  | promotion |  | contrôle |  |  |
@@ -1088,7 +1088,7 @@ Décisions imputées sur le budget 2018
 <!-- tableau id=p058-t486 pages=58 -->
 Décisions restant à financer sur le budget 2019
 
-| Décision ad hoc | Fonds | Mesure | Exercice(s) › d’origine | Type › d'anomalie › Déficiences du | Type de › correction › Forfaitaire | Montant › (en M€) |
+| Décision ad hoc | Fonds | Mesure | Exercice(s) d’origine | Type d'anomalie › Déficiences du | Type de correction › Forfaitaire | Montant › (en M€) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | FEAGA | Conditionnalité | 2013-2014 |  |  | 16,01 |
 |  |  |  |  | contrôle | (2%) |  |

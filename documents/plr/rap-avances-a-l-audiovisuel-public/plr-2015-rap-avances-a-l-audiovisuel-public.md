@@ -3362,7 +3362,7 @@ Dans ce cadre, les principaux faits marquants de l’année 2015 sont les suivan
 <!-- tableau id=p096-t158 pages=96 -->
 Le compte de résultat analytique 2015 de France Médias Monde se présente comme suit :
 
-| (montants en millions d'euros) › fav/(défav) | 2015 2015 budget budget CA 18.12.14 pro forma (*) | 2014 réel (*) | 2015 réel | Evolution réel 2014 - réel 2015 M€ % › fav/(défav) | Poids des différents postes de prodts & chges |
+| (montants en millions d'euros) › fav/(défav) | 2015 2015 budget budget CA 18.12.14 pro forma (*) | 2014 réel (*) | 2015 réel | Evolution réel 2014 - réel 2015 M€ % fav/(défav) | Poids des différents postes de prodts & chges |
 | --- | --- | --- | --- | --- | --- |
 | PRODUITS | 252,45 252,45 | 249,30 | 252,40 | 3,10 1,2% | 100,0% |
 | Dotations publiques | 242,00 242,00 | 239,70 | 242,03 | 2,33 1,0% | 95,9% |

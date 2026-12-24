@@ -1130,7 +1130,7 @@ Selon la direction du budget, le choix entre délégation de gestion directe et 
 <!-- tableau id=p068-t188 pages=68 -->
 Tableau n° 8 : Schéma de gestion du programme en 2021
 
-| Action | Crédits délégués |  | Programmes › bénéficiaires des › crédits transférés à › partir du programme |
+| Action | Crédits délégués |  | Programmes bénéficiaires des crédits transférés à partir du programme |
 | --- | --- | --- | --- |
 |  |  |  | 364 |
 | 01- Sauvegarde de l'emploi | BOP 0364-MTEI (Activité partielle) | 103 (FNE) |  |
@@ -1438,7 +1438,7 @@ Ces sous-consommations sont compensées par le profil de consommation particuli�
 <!-- tableau id=p081-t198 pages=81 -->
 Tableau n° 12 :  Dépenses relatives aux aides exceptionnelles à l’emploi du programme 364 (BP MTEI)
 
-|  | Crédits LFI (M€) › AE | Crédits LFI (M€) › CP | Crédits exécutés › (M€) › AE | Crédits exécutés › (M€) › CP | (en %) › AE | Taux d’exécution › des crédits ouverts › (en %) | Taux d’exécution › des crédits ouverts › (en %) › CP |
+|  | Crédits LFI (M€) › AE | Crédits LFI (M€) › CP | Crédits exécutés (M€) › AE | Crédits exécutés (M€) › CP | (en %) › AE | Taux d’exécution des crédits ouverts › (en %) | Taux d’exécution des crédits ouverts › (en %) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aide exceptionnelle aux contrats d’apprentissage (AECA) | 57,16 | 801,32 | 5 953,14 | 4 011,61 |  | 103,2 | 127,1 |
 | AECA- Fonction publique | 0 | 0 | 21,77 | 21,77 |  | 36 | 36 |

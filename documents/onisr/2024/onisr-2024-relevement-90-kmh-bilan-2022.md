@@ -513,7 +513,7 @@ Figure 19 : Évolution de la mortalité entre 2019 et 2022 pour les département
 Si la mortalité selon le mode de déplacement avait évolué dans les départements du Groupe 90 selon les mêmes tendances que celles observées pour chaque mode dans les départements du Groupe 80, 83 vies auraient pu être épargnées, dont 57 occupants de VT et 22 cyclistes (Tableau 5).
 
 <!-- tableau id=p026-t132 pages=26 -->
-| Catégorie | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Groupe 90 › évoluant comme › Groupe 80 | Groupe 90 › évoluant comme › Groupe 80 |
+| Catégorie | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Groupe 90 évoluant comme › Groupe 80 | Groupe 90 évoluant comme › Groupe 80 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | d'usager |  |  |  |  |  |  |  |  |
 |  | 2019 | 2022 | Évol. | 2019 | 2022 | Évol. | Simulé | Écart |
@@ -540,7 +540,7 @@ Figure 20 : Évolution de la mortalité entre 2019 et 2022 pour les département
 Si la mortalité selon le mode de déplacement avait évolué dans les départements du Groupe 90 selon les mêmes tendances que celles observées pour chaque mode dans le Groupe 80, le résultat global aurait été équivalent, l’augmentation estimée du nombre de décès chez les cyclistes étant compensée par les gains de vie chez les occupants de VT (Tableau 6). Il semble que le télétravail4 s’est plus souvent développé dans les départements urbains que dans ceux à ruralité dominante, introduisant plus de déplacements5 de proximité et de loisirs (facilitant les modes doux) et moins de déplacements domicile-travail (souvent réalisés en voiture).
 
 <!-- tableau id=p027-t174 pages=27 -->
-| Catégorie | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Groupe 90 › évoluant comme › Groupe 80 | Groupe 90 › évoluant comme › Groupe 80 |
+| Catégorie | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 80 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Mortalité › Groupe 90 | Groupe 90 évoluant comme › Groupe 80 | Groupe 90 évoluant comme › Groupe 80 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | d'usager |  |  |  |  |  |  |  |  |
 |  | 2019 | 2022 | Évol. | 2019 | 2022 | Évol. | Simulé | Écart |
@@ -686,7 +686,7 @@ Figure 22 : Typologie ONISR pour les départements de France métropolitaine
 Le tableau, ci-après, présente une partie des données utilisées pour l’étude. Chaque ligne correspond à un département selon son appartenance au Groupe 80 ou Groupe 90. En conséquence, les départements ayant, pour la première fois ou non, relevé la VMA à 90 km/h en 2022 apparaissent sur deux lignes. Les départements n’ayant pas relevé la VMA au 31 décembre 2022 apparaissent sur fond bleu Les départements ayant relevé la VMA avant le 1er janvier 2022 apparaissent en rose clair. Les départements ayant relevé la VMA après le 1er janvier 2022 apparaissent en rose foncé.
 
 <!-- tableau id=p031-t196 pages=31 -->
-| Département | Typologie1 | Groupe | Date › relèvement | Linéaire de RD (km) | Linéaire de RD (km) › Réseau | Linéaire de RD (km) › Relevé à | Tués | Tués |
+| Département | Typologie1 | Groupe | Date relèvement | Linéaire de RD (km) | Linéaire de RD (km) › Réseau | Linéaire de RD (km) › Relevé à | Tués | Tués |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | VMA |  | Total |  |  | 2019 | 2022 |
 |  |  |  | 90 km/h |  |  |  |  |  |

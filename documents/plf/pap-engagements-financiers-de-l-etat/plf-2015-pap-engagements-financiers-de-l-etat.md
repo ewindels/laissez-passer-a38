@@ -1254,7 +1254,7 @@ Conformément à la LOLF qui dispose que les opérations budgétaires relatives 
 <!-- tableau id=p037-t157 pages=37 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Dette | 43 401 000 |  | \+2 402 | 43 403 402 | \+0 % |
 | 03 - Trésorerie | 936 000 |  | \+2 402 | 938 402 | \+0,3 % |
@@ -2182,7 +2182,7 @@ Le programme 114 « Appels en garantie de l’État » regroupe les crédits év
 <!-- tableau id=p072-t157 pages=72 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Agriculture et environnement | 1 000 |  |  | 1 000 | 0 % |
 | 02 - Soutien au domaine social, logement, santé | 10 000 |  |  | 10 000 | 0 % |
@@ -3014,7 +3014,7 @@ Le programme 145 « Épargne » supporte les crédits d’intervention assurant 
 <!-- tableau id=p103-t157 pages=103 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Épargne logement | 474 343 |  | \+186 | 474 529 | \+0 % |
 | 02 - Instruments de financement du logement | 2 357 |  |  | 2 357 | 0 % |
@@ -3683,7 +3683,7 @@ Numéro et intitulé de l’action / sous-action FDC et ADP attendus en 2015
 <!-- tableau id=p130-t255 pages=130 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Augmentation de capital de la | 0 |  |
 |  | Banque européenne d’investissement |  |  |
@@ -3695,7 +3695,7 @@ Numéro et intitulé de l’action / sous-action FDC et ADP attendus en 2015
 <!-- tableau id=p130-t395 pages=130 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Augmentation de capital de la | 0 |  |
 |  | Banque européenne d’investissement |  |  |
@@ -3966,7 +3966,7 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 <!-- tableau id=p139-t254 pages=139 -->
 2015 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 500 000 | 1 426 500 000 | 1 427 000 000 | 11 500 000 |
 | Total |  | 500 000 | 1 426 500 000 | 1 427 000 000 | 11 500 000 |
@@ -3977,7 +3977,7 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 <!-- tableau id=p139-t388 pages=139 -->
 2015 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2015 | FDC et ADP › attendus en 2015 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2015 | FDC et ADP attendus en 2015 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 500 000 | 49 500 000 | 50 000 000 | 11 500 000 |
 | Total |  | 500 000 | 49 500 000 | 50 000 000 | 11 500 000 |
@@ -3993,7 +3993,7 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 <!-- tableau id=p140-t255 pages=140 -->
 2014 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 50 000 000 |  |
 | Total |  | 50 000 000 |  |
@@ -4004,7 +4004,7 @@ La prévision 2015 et la cible 2017 sont confondues, puisque le cadre juridique 
 <!-- tableau id=p140-t388 pages=140 -->
 2014 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Prévisions › FDC et ADP › 2014 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses d’intervention | Prévisions › FDC et ADP › 2014 |
 | --- | --- | --- | --- |
 | 01 | Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 50 000 000 |  |
 | Total |  | 50 000 000 |  |

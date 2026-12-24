@@ -252,7 +252,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p015-t254 pages=15 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 500 000 000 |  |
 | Total |  | 7 500 000 000 |  |
@@ -263,7 +263,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p015-t395 pages=15 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 500 000 000 |  |
 | Total |  | 7 500 000 000 |  |
@@ -279,7 +279,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p016-t255 pages=16 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 500 000 000 |  |
 | Total |  | 7 500 000 000 |  |
@@ -290,7 +290,7 @@ Dans le cadre des règles financières applicables en matière d’avances, fix�
 <!-- tableau id=p016-t395 pages=16 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances au titre du préfinancement des aides communautaires de la politique agricole commune | 7 500 000 000 |  |
 | Total |  | 7 500 000 000 |  |
@@ -554,7 +554,7 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- tableau id=p029-t254 pages=29 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 100 000 000 |  |
 | Total |  | 100 000 000 |  |
@@ -565,7 +565,7 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- tableau id=p029-t395 pages=29 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 100 000 000 |  |
 | Total |  | 100 000 000 |  |
@@ -581,7 +581,7 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- tableau id=p030-t255 pages=30 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 390 000 000 |  |
 | Total |  | 390 000 000 |  |
@@ -592,7 +592,7 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- tableau id=p030-t395 pages=30 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances à des organismes distincts de l’État et gérant des services publics | 390 000 000 |  |
 | Total |  | 390 000 000 |  |
@@ -870,7 +870,7 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- tableau id=p043-t254 pages=43 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 250 744 588 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -882,7 +882,7 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- tableau id=p043-t387 pages=43 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 250 744 588 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -899,7 +899,7 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- tableau id=p044-t255 pages=44 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 116 816 000 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -911,7 +911,7 @@ Dans le cadre des règles financières applicables en matière d’avances fixé
 <!-- tableau id=p044-t387 pages=44 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Avances au budget annexe « | 116 816 000 |  |
 |  | Contrôle et exploitation aériens » |  |  |
@@ -1079,7 +1079,7 @@ Précisions méthodologiques (a) : Les avances successivement accordées permett
 <!-- tableau id=p052-t173 pages=52 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 116 816 000 |  |  | 116 816 000 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |

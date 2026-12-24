@@ -77,7 +77,7 @@ Présentation des crédits de la mission 5 Présentation des crédits par dotati
 <!-- tableau id=p006-t163 pages=6 -->
 Présentation des crédits par dotation et action
 
-| Numéro et intitulé de la dotation et de l’action | Numéro et intitulé de la dotation et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé de la dotation et de l’action | Numéro et intitulé de la dotation et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 501 | Présidence de la République | 31.899.835 | 32.465.683 |  | 31.899.835 | 32.465.683 |  |
 | › 01 Présidence de la République |  | 31.899.835 | 32.465.683 |  | 31.899.835 | 32.465.683 |  |
@@ -108,7 +108,7 @@ Présentation des crédits par dotation et action
 <!-- tableau id=p007-t154 pages=7 -->
 Présentation des crédits par dotation et titre
 
-| Numéro et intitulé de la dotation et du titre | Numéro et intitulé de la dotation et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé de la dotation et du titre | Numéro et intitulé de la dotation et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 501 | Présidence de la République | 31.899.835 | 32.465.683 |  | 31.899.835 | 32.465.683 |  |
 | › Titre 1. Dotations des pouvoirs publics |  | 31.899.835 | 32.465.683 |  | 31.899.835 | 32.465.683 |  |

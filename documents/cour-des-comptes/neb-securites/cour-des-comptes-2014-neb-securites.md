@@ -641,7 +641,7 @@ COUR DES COMPTES 29
 <!-- tableau id=p029-t115 pages=29 -->
 Tableau 10. Mouvements ayant affecté la réserve, par programme
 
-| Programmes | Programmes | Programmes | Gel initial › T2 | Gel initial › HT2 | Surgels › T2 | Surgels › HT2 | Dégels › T2 | Dégels › HT2 | Annulations › T2 | Annulations › HT2 | LFR › (dégel pour annulation) › T2 | LFR › (dégel pour annulation) › HT2 | Solde du gel au 31/12/2014 T2 HT2 | Solde du gel au 31/12/2014 T2 HT2 |
+| Programmes | Programmes | Programmes | Gel initial › T2 | Gel initial › HT2 | Surgels › T2 | Surgels › HT2 | Dégels › T2 | Dégels › HT2 | Annulations › T2 | Annulations › HT2 | LFR (dégel pour annulation) › T2 | LFR (dégel pour annulation) › HT2 | Solde du gel au 31/12/2014 T2 HT2 | Solde du gel au 31/12/2014 T2 HT2 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 7 6 | Police nationale | A E | 43 543 161 | 60 565 898 |  |  |  | -30 700 000 |  | -15 365 898 | -29 100 000 | -14 500 000 | 14 443 161 | 0 |
 | › |  | C P | 43 543 161 | 64 364 913 |  | 19 455 365 |  | -30 700 000 |  | -18 059 757 | -29 100 000 | -14 500 000 | 14 443 161 | 20 560 521 |

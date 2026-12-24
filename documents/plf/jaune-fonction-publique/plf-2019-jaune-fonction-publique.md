@@ -621,7 +621,7 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- tableau id=p022-t364 pages=22 -->
 Figure 1.6-2 : Effectifs  de la fonction publique hospitalière en équivalent temps plein (ETP) par sexe et statut au 31 décembre
 
-|  | 2015 › Effectifs › physiques | Effectifs › physiques | 2016 › Part des Part des › femmes fonctionnaires › (en %) (en %) | Part des › contractuels › (en %) | catégories › et statuts(2) | Part des › autres › catégories › et statuts(2) |
+|  | 2015 › Effectifs physiques | Effectifs physiques | 2016 › Part des Part des femmes fonctionnaires (en %) (en %) | Part des contractuels › (en %) | catégories et statuts(2) | Part des autres catégories et statuts(2) |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  | (en %) |
 | Médecins(1) | 100 614 | 101 523 | 53,2 0,0 | 0,0 |  | 100,0 |
@@ -2130,7 +2130,7 @@ Source : Loi de finances initiale (LFI) 2018 - Direction du budget. Note : L'app
 p
 
 <!-- tableau id=p059-t125 pages=59 -->
-| Ministères | Plafond des autorisations d'emplois en LFI 2017 (en ETPT) › (a) | Solde des créations et suppressions d'emplois (en ETPT) › (b) | Correction technique du plafond (en ETPT) › (c) | mesures de transferts (entre ministères ou avec des opérateurs) et de périmètre (hors décentralisation) (en ETPT) › (d) | Impact de la décentralisati on (en ETPT) › (e) | Plafond des autorisations d'emplois en LFI 2018 (en ETPT) › (a)+(b)+(c)+(d)+(e) 13 530 9 938 30 362 11 148 274 580 126 536 13 137 1 021 721 8 016 40 805 287 325 84 969 573 5 525 11 536 9 251 1 948 952 |
+| Ministères | Plafond des autorisations d'emplois en LFI 2017 (en ETPT) (a) | Solde des créations et suppressions d'emplois (en ETPT) (b) | Correction technique du plafond (en ETPT) (c) | mesures de transferts (entre ministères ou avec des opérateurs) et de périmètre (hors décentralisation) (en ETPT) (d) | Impact de la décentralisati on (en ETPT) (e) | Plafond des autorisations d'emplois en LFI 2018 (en ETPT) (a)+(b)+(c)+(d)+(e) 13 530 9 938 30 362 11 148 274 580 126 536 13 137 1 021 721 8 016 40 805 287 325 84 969 573 5 525 11 536 9 251 1 948 952 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Europe et Affaires étrangères | 13 834 | -120 | -50 | -134 |  |  |
 | Solidarités et Santé | 10 225 | -161 | -76 | -50 |  |  |
@@ -2956,7 +2956,7 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Agents de la fonction publique présents dans un emploi principal en France l’année considérée et l’année précédente, y compris bénéficiaires de contrats aidés et hors militaires. Lecture : Parmi les agents des trois versants de la fonction publique présents en 2015 et en 2016, 4,4 % ont changé de zone d'emploi en 2016. Note : Sont notamment comptabilisés comme changements d'employeurs les changements de numéro de Siren liés à la redéfinition des régions ou aux fusions d'EPCI qui expliquent une part importante de la hausse en 2016. Figure 4.6-8 : Changement d’employeur intra-versant et inter-versants des agents de la fonction publique en2016
 
 <!-- tableau id=p087-t483 pages=87 -->
-| Versant de départ (en 2015) | Présents en 2015 et en 2016 | Effectif des agents ayant changé d’employeur en 2016 | Taux de changement d’employeur (en %) › dont intra- dont inter-Taux versant versants | Destination des agents ayant connu un changement d’employeur inter-versants (en %) › FPE FPT FPH Total |  |  | Destination des agents ayant connu un changement d’employeur inter-versants (en %) › FPE FPT FPH Total |
+| Versant de départ (en 2015) | Présents en 2015 et en 2016 | Effectif des agents ayant changé d’employeur en 2016 | Taux de changement d’employeur (en %) dont intra- dont inter-Taux versant versants | Destination des agents ayant connu un changement d’employeur inter-versants (en %) › FPE FPT FPH Total |  |  | Destination des agents ayant connu un changement d’employeur inter-versants (en %) › FPE FPT FPH Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FPE | 2 159 160 | 78 326 | 3,6 3,1 0,5 |  | 75,9 | 24,1 | 100,0 |
 | FPT(*) | 1 970 870 | 164 629 | 8,4 7,6 0,8 | 64,9 |  | 35,1 | 100,0 |
@@ -3008,7 +3008,7 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Agents présents dans un emploi principal en 2015 dans la FPT et toujours présents dans la fonction publique en 2016, y compris bénéficiaires de contrats aidés et hors militaires. (*) L'augmentation du taux de changement d'employeur en 2016 dans la FPT et particulièrement dans les établissements intercommunaux et dans les régions s'explique par la fusion des régions depuis le 1er janvier 2016 et par la fusion d'établissements intercommunaux résultant de la mise en œuvre de la loi NOTRe. Hors restructurations les taux de changement d'employeur dans les régions et établissements intercommunaux s'élèvent respectivement à 1,7 % et 3,6 %. Lecture : Parmi les agents des communes en 2015 et toujours présents dans la fonction publique en France en 2016, 4,9 % ont changé d’employeur en 2016. Parmi eux, 48,6 % sont partis vers un autre employeur du secteur communal, 10,3 % vers un employeur de la FPE. Figure 4.6-8 : Changement d’employeur intra-versant et inter-versants des agents de la fonction publique en 2016
 
 <!-- tableau id=p088-t618 pages=88 -->
-| Versant de départ (en 2015) | Présents en 2015 et en 2016 | Effectif des agents ayant changé d’employeur en 2016 | Taux de changement d’employeur (en %) › dont intra- dont inter-Taux versant versants | Destination des agents ayant connu un changement d’employeur inter-versants (en %) › FPE FPT FPH Total |  |  | Destination des agents ayant connu un changement d’employeur inter-versants (en %) › FPE FPT FPH Total |
+| Versant de départ (en 2015) | Présents en 2015 et en 2016 | Effectif des agents ayant changé d’employeur en 2016 | Taux de changement d’employeur (en %) dont intra- dont inter-Taux versant versants | Destination des agents ayant connu un changement d’employeur inter-versants (en %) › FPE FPT FPH Total |  |  | Destination des agents ayant connu un changement d’employeur inter-versants (en %) › FPE FPT FPH Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | FPE | 2 159 160 | 78 326 | 3,6 3,1 0,5 |  | 75,9 | 24,1 | 100,0 |
 | FPT(*) | 1 970 870 | 164 629 | 8,4 7,6 0,8 | 64,9 |  | 35,1 | 100,0 |
@@ -3948,7 +3948,7 @@ Source : Siasp Insee. Traitements Drees,  DGCL - Département des études et des
 <!-- tableau id=p116-t156 pages=116 -->
 Figure V 3-11 : Proportion d'agents en place en 2015 et 2016 dont le salaire net a diminué en 2016 dans les trois versants de la fonction publique selon le statut ou la situation d'emploi
 
-|  | FPE (ministères et établissements publics) › Permanents en 2015 et 2016 (en % des effectifs de 2016) | FPE (ministères et établissements publics) › Proportion › d'agents dont la RMPP nette a évolué négativement en 2016 (en %) | FPE (ministères et établissements publics) › Proportion d'agents dont la RMPP nette a moins évolué que l'inflation en 2016 (en %) | FPT › Permanents en 2015 et 2016 (en % des effectifs de 2016) | FPT › Proportion › d'agents dont la RMPP nette a évolué négativement en 2016 (en %) | FPT › Proportion › d'agents dont la RMPP nette a moins évolué que l'inflation en 2016 (en %) | FPH › Permanents en 2015 et 2016 (en % des effectifs de 2016) | FPH › Proportion › d'agents dont la RMPP nette a évolué négativement en 2016 (en %) | FPH › Proportion d'agents dont la RMPP nette a moins évolué que l'inflation en 2015 (en %) | Ensemble FP › Permanents en 2015 et 2016 (en % des effectifs de 2016) | Ensemble FP › Proportion › d'agents dont la RMPP nette a évolué négativement en 2016 (en %) | Ensemble FP › Proportion d'agents dont la RMPP nette a moins évolué que l'inflation en 2016 (en %) |
+|  | FPE (ministères et établissements publics) › Permanents en 2015 et 2016 (en % des effectifs de 2016) | FPE (ministères et établissements publics) › Proportion d'agents dont la RMPP nette a évolué négativement en 2016 (en %) | FPE (ministères et établissements publics) › Proportion d'agents dont la RMPP nette a moins évolué que l'inflation en 2016 (en %) | FPT › Permanents en 2015 et 2016 (en % des effectifs de 2016) | FPT › Proportion › d'agents dont la RMPP nette a évolué négativement en 2016 (en %) | FPT › Proportion › d'agents dont la RMPP nette a moins évolué que l'inflation en 2016 (en %) | FPH › Permanents en 2015 et 2016 (en % des effectifs de 2016) | FPH › Proportion d'agents dont la RMPP nette a évolué négativement en 2016 (en %) | FPH › Proportion d'agents dont la RMPP nette a moins évolué que l'inflation en 2015 (en %) | Ensemble FP › Permanents en 2015 et 2016 (en % des effectifs de 2016) | Ensemble FP › Proportion d'agents dont la RMPP nette a évolué négativement en 2016 (en %) | Ensemble FP › Proportion d'agents dont la RMPP nette a moins évolué que l'inflation en 2016 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble | 65,4 | 31,7 | 34,7 | 66,1 | 32,5 | 37,8 | 68,0 | 34,3 | 38,7 | 65,2 | 32,6 | 36,8 |
 | Fonctionnaires | 72,7 | 31,7 | 34,5 | 75,0 | 33,1 | 38,1 | 74,0 | 34,9 | 39,0 | 72,6 | 33,0 | 36,9 |
@@ -5985,7 +5985,7 @@ Les dépenses de personnel du budget général de l’État s’élèvent à 131
 <!-- tableau id=p179-t436 pages=179 -->
 Schéma d'emplois Etat (Budget général et budgets annexes) (en ETP)
 
-| Ministères | Schéma d'emplois (ETP) › LFI 2018 (format 2019) | Etat › Schéma d'emplois (ETP) › PLF 2019 | Plafond › d'emplois PLF 2019 (en ETPT) | Schéma d'emplois (ETP) › LFI 2018 (format 2019) | Opérateurs › Schéma d'emplois (ETP) › PLF 2019 | Plafond › d'emplois PLF 2019 (en ETPT) |
+| Ministères | Schéma d'emplois (ETP) › LFI 2018 (format 2019) | Etat › Schéma d'emplois (ETP) › PLF 2019 | Plafond d'emplois PLF 2019 (en ETPT) | Schéma d'emplois (ETP) › LFI 2018 (format 2019) | Opérateurs › Schéma d'emplois (ETP) › PLF 2019 | Plafond d'emplois PLF 2019 (en ETPT) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Action et comptes publics | -1 450 | -1 947 | 124 973 | -29 | -336 | 1 195 |
 | Agriculture et alimentation | -130 | -140 | 30 097 | -95 | -137 | 15 209 |

@@ -335,7 +335,7 @@ Il convient de rappeler que seule la moitié des dépenses du programme 124 a é
 <!-- tableau id=p017-t212 pages=17 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 183 - Protection maladie | 837 750 |  | \+1 121 | 838 870 | \+0,1 | 753 422 | \+11,3 |
 | › 183_02 - Aide médicale de l'Etat | 825 422 |  | \+1 121 | 826 542 | \+0,1 | 740 022 | \+11,7 |

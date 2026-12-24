@@ -830,7 +830,7 @@ Sources des données : France Télévisions.
 <!-- tableau id=p033-t173 pages=33 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 2 039 141 200 |  |  | 2 039 141 200 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -1325,7 +1325,7 @@ Somme du budget permanent et du budget renfort et remplacement rapportée aux d�
 <!-- tableau id=p054-t173 pages=54 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 232 348 970 |  |  | 232 348 970 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -1938,7 +1938,7 @@ Sources des données : Radio France, COM 2006-2009 et rapports d’exécution du
 <!-- tableau id=p075-t173 pages=75 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 559 694 843 |  |  | 559 694 843 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -2128,7 +2128,7 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- tableau id=p083-t254 pages=83 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 117 517 100 |  |
 |  | (libellé modifié) |  |  |
@@ -2140,7 +2140,7 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- tableau id=p083-t395 pages=83 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement d’action audiovisuelle extérieure | 117 517 100 |  |
 |  | (libellé modifié) |  |  |
@@ -2157,7 +2157,7 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- tableau id=p084-t255 pages=84 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement de l’action audiovisuelle extérieure | 65 288 200 |  |
 | Total |  | 65 288 200 |  |
@@ -2168,7 +2168,7 @@ Les objectifs et indicateurs de performance relatifs à Audiovisuel Extérieur d
 <!-- tableau id=p084-t387 pages=84 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- |
 | 01 | Contribution au financement de l’action audiovisuelle extérieure | 65 288 200 |  |
 | Total |  | 65 288 200 |  |
@@ -2302,7 +2302,7 @@ En termes d’audience, la dernière synthèse effectuée par TV5 Monde indique 
 <!-- tableau id=p091-t173 pages=91 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 65 288 200 |  |  | 65 288 200 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -2874,7 +2874,7 @@ Sources des données : INA, COM 2005-2009 et rapport d’exécution du COM 2005-
 <!-- tableau id=p111-t173 pages=111 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 86 172 400 |  |  | 86 172 400 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -2933,7 +2933,7 @@ La dotation publique allouée à l’INA s’élève en PLF 2010 à 87,21 millio
 <!-- tableau id=p113-t154 pages=113 -->
 Le compte de résultat prévisionnel pour 2010 est le suivant :
 
-| Compte de résultat › de l’INA En M€ | Réalisé 2008 | Budget 2009 | PLF 2010 | PLF 2010/ Budget 2009 › Écart Évolution |
+| Compte de résultat de l’INA En M€ | Réalisé 2008 | Budget 2009 | PLF 2010 | PLF 2010/ Budget 2009 › Écart Évolution |
 | --- | --- | --- | --- | --- |
 | Redevance d’exploitation Recettes | 77,9 | 76,6 | 79,6 | 3,0 3,9% |
 | + | 41,9 | 41,1 | 40,8 | -0,3 -0,7% |

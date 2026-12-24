@@ -332,7 +332,7 @@ République Démocratique du Congo (RDC), Cote d’Ivoire, Libéria, Burundi, Si
 <!-- tableau id=p016-t255 pages=16 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale | Prévision LFI 2006 |  | 1 707 276 913 | 0 | 1 707 276 913 | 1 707 276 913 |
 | + |  | Consommation 2006 | 240 216 | 2 070 334 738 | 1 683 200 |  | 2 072 258 154 |
@@ -349,7 +349,7 @@ République Démocratique du Congo (RDC), Cote d’Ivoire, Libéria, Burundi, Si
 <!-- tableau id=p016-t448 pages=16 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Titre 7 › Dépenses d’opérations financières | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale | Prévision LFI 2006 |  | 606 478 377 | 5 532 500 | 612 010 877 | 612 010 877 |
 | + |  | Consommation 2006 | 240 216 | 616 095 832 |  |  | 616 336 048 |
@@ -485,7 +485,7 @@ Avertissement
 Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la disponibilité des données nécessaires à la reconstitution de l’impôt qui serait dû en l’absence des dépenses fiscales considérées. Par ailleurs, les chiffrages des dépenses fiscales ne peuvent intégrer ni les modifications des comportements fiscaux des contribuables qu’elles induisent, ni les interactions entre dépenses fiscales. Le chiffrage initial pour 2007 a été réalisé sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2007. Dès lors, le chiffrage actualisé peut différer de celui-ci, notamment lorsqu’il tient compte d’aménagements intervenus depuis le dépôt du projet de loi de finances pour 2007. DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D’ÉTAT  (1)
 
 <!-- tableau id=p021-t336 pages=21 unite="(En millions d’euros)" -->
-| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif › pour 2006 | Chiffrage › initial › pour 2007 | Chiffrage › actualisé › pour 2007 |
+| Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Dépenses fiscales sur impôts d’État contribuant au programme de manière principale | Chiffrage › définitif pour 2006 | Chiffrage › initial pour 2007 | Chiffrage › actualisé pour 2007 |
 | --- | --- | --- | --- | --- |
 | 100113 | Déduction plafonnée des sommes versées annuellement sur un compte épargne codéveloppement | - | 5 | - |
 |  | Impôt sur le revenu |  |  |  |
@@ -506,7 +506,7 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- tableau id=p022-t236 pages=22 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide économique et financière multilatérale | 1 079 416 080 | 624 956 416 | 626 149 633 | 171 418 943 | 172 617 504 |
 | 02 | Aide économique et financière bilatérale | 482 562 943 | 200 153 453 | 202 598 279 | 660 471 464 | 662 928 558 |
@@ -1421,7 +1421,7 @@ CONSOLIDATION DES EMPLOIS
 <!-- tableau id=p046-t538 pages=46 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | ADETEF - ADETEF |  | 58 |  |  |  | 65 |  |  |  | 71 |  |  |
@@ -1608,7 +1608,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p050-t448 pages=50 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Aide économique et financière multilatérale | 624 956 416 | 0 | 624 956 416 | -15 710 979 | \+8 620 368 |
 | Aide économique et financière bilatérale | 200 153 453 | 0 | 200 153 453 | \+17 548 453 | \+48 357 480 |
@@ -1621,7 +1621,7 @@ Avertissement : la comptabilité d’analyse du coût des actions est présenté
 <!-- tableau id=p050-t712 pages=50 -->
 Le programme ne donne pas lieu à déversement interne. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Aide économique et financière multilatérale | 624 956 416 | \+1 193 217 | 626 149 633 | -15 773 065 | \+8 645 475 |
 | Aide économique et financière bilatérale | 200 153 453 | \+2 444 826 | 202 598 279 | \+17 419 820 | \+48 381 450 |
@@ -1765,7 +1765,7 @@ En 2007, le programme 209 « solidarité à l’égard des pays en développemen
 <!-- tableau id=p060-t254 pages=60 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | Prévision LFI 2007 | 29 324 690 | 6 741 824 |  |  | 36 066 514 | 36 196 514 |
 | + |  | Consommation 2007 | 39 878 955 | 14 425 849 | -3 889 | -1 058 414 | 53 242 501 |  |
@@ -1794,7 +1794,7 @@ En 2007, le programme 209 « solidarité à l’égard des pays en développemen
 <!-- tableau id=p061-t254 pages=61 lignes="Prévision LFI 2007|Consommation 2007" -->
 2007 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total | Total › y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | Prévision LFI 2007 | 29 324 690 | 6 741 824 |  |  | 36 066 514 | 36 196 514 |
 | + |  | Consommation 2007 | 39 878 955 | 13 907 973 | 821 | 1 274 978 | 55 062 727 |  |
@@ -1825,7 +1825,7 @@ En 2007, le programme 209 « solidarité à l’égard des pays en développemen
 <!-- tableau id=p062-t255 pages=62 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | Prévision LFI 2006 | 28 979 632 | 5 478 000 |  | 1 260 000 | 35 717 632 | 35 717 632 |
 | + |  | Consommation 2006 | 40 676 757 | 16 497 355 | 199 613 | 101 609 198 |  | 158 982 923 |
@@ -1848,7 +1848,7 @@ En 2007, le programme 209 « solidarité à l’égard des pays en développemen
 <!-- tableau id=p062-t535 pages=62 lignes="Prévision LFI 2006|Consommation 2006" -->
 2006 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total › hors FDC et ADP prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | Prévision LFI 2006 | 28 979 632 | 5 478 000 |  | 1 260 000 | 35 717 632 | 35 717 632 |
 | + |  | Consommation 2006 | 40 676 757 | 15 146 466 | 199 613 | 98 849 764 |  | 154 872 600 |
@@ -2039,7 +2039,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p067-t236 pages=67 -->
 PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
-| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations › d’engagement | Crédits › de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
+| Numéro et intitulé de l’action | Numéro et intitulé de l’action | Autorisations d’engagement | Crédits de paiement › Dépenses directes | Dépenses complètes | Coûts › directs | Coûts › complets |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation et coordination de l’aide au développement | 53 242 501 | 55 062 727 | 1 120 000 | 52 229 985 | 1 120 000 |
 | 02 | Affirmation de la dimension culturelle du développement | 245 766 649 | 193 008 165 | 233 299 983 | 176 992 065 | 224 318 633 |
@@ -2467,7 +2467,7 @@ Autorisations d’engagement Crédits de paiement
 Le rapport entre la consommation et la répartition initiale du plafond d’emplois ministériel s’établit à 99,55 % en moyenne annuelle (16 388,57 ETP consommés pour 16 463 autorisés). Il s’élevait à 99,67% en 2006, première année de mise en œuvre de la LOLF, qui s’est traduite pour le ministère des affaires étrangères et européennes par la construction d’un plafond d’emploi regroupant des emplois budgétaires et des agents relevant ou de crédits d’intervention ou de crédits de fonctionnement ; soit un passage de 9 100 emplois environ à plus de 16 000 ETP. De légères erreurs de calibrage entre programmes ou entre catégories apparaissaient donc encore en 2007, et ont été corrigées pour l’essentiel dans la LFI 2008. Ces corrections n’affectent pas la consommation globale du plafond d’emploi. La consommation établie en  moyenne annuelle résulte d’une consommation qui connaît une hausse conjoncturelle au cours de l’été (vacations saisonnières, tuilage entre certains agents), et un point d’arrivée en fin d’année sensiblement inférieur au point d’entrée en début d’année. La consommation des effectifs titulaires et contractuels de droit français est établie par la confrontation des données de gestion et des données de paye. La fiabilisation de ces données a permis une répartition plus fine par catégorie et statut en 2007, alors qu’en 2006 un certain nombre d’anomalies avaient dû être retraitées manuellement ; ces erreurs portaient sur l’imputation précise de certains agents, et étaient de nature à surévaluer la consommation d’ETP, non à la sous-estimer. S’agissant des militaires hors budget, les éléments sont communiqués par les deux services utilisateurs (direction de la coopération militaire et de défense, service de la sécurité diplomatique). Enfin, la consommation liée aux agents de droit local, dont la gestion et la paye sont largement déconcentrées, s’appuie sur les données communiquées mensuellement par chacun des postes à l’étranger, et sur le suivi de gestion à l’administration centrale. La répartition des effectifs par corps en janvier 2008 est la suivante (elle inclut les détachés dans les corps du MAEE) :
 
 <!-- tableau id=p083-t570 pages=83 -->
-| EFFECTIF › corps | tranche d'âge › 20-25 | tranche d'âge › 25-30 | tranche d'âge › 30-35 | tranche d'âge › 35-40 | tranche d'âge › 40-45 | tranche d'âge › 45-50 | tranche d'âge › 50-55 | tranche d'âge › 55-60 | tranche d'âge › 60-65 | tranche d'âge › 65-70 | Total |
+| EFFECTIF corps | tranche d'âge › 20-25 | tranche d'âge › 25-30 | tranche d'âge › 30-35 | tranche d'âge › 35-40 | tranche d'âge › 40-45 | tranche d'âge › 45-50 | tranche d'âge › 50-55 | tranche d'âge › 55-60 | tranche d'âge › 60-65 | tranche d'âge › 65-70 | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | MP |  |  |  |  |  | 3 | 45 | 66 | 73 | 8 | 195 |
 | CAE |  | 32 | 78 | 97 | 129 | 150 | 123 | 117 | 59 | 6 | 791 |
@@ -4186,7 +4186,7 @@ RÉCAPITULATION DES CRÉDITS ALLOUÉS AUX OPÉRATEURS DE L’ÉTAT
 Observations : La restitution des consommations d’AE en 2007 dont dispose le MAEE ne se superpose pas parfaitement à celle du système d’information. Il conviendrait donc de prendre en compte les restitutions d’AE et de CP qui sont données dans le tableau ci-dessous.
 
 <!-- tableau id=p124-t393 pages=124 -->
-| Nature de la dépense | Exécution 2006 › Autorisations › d’engagement | Crédits de › paiement | LFI 2007 › Autorisations › d’engagement | Crédits de › paiement | Exécution 2007 › Autorisations › d’engagement | Crédits de › paiement |
+| Nature de la dépense | Exécution 2006 › Autorisations d’engagement | Crédits de paiement | LFI 2007 › Autorisations d’engagement | Crédits de paiement | Exécution 2007 › Autorisations d’engagement | Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public (titre 3-2) | 2 322 495 | 2 322 051 | 8 000 000 | 8 000 000 | 6 888 148 | 5 118 149 |
 | Dotations en fonds propres (titre 7-2) |  |  |  |  |  |  |
@@ -4214,7 +4214,7 @@ Précisions méthodologiques : Pour le GIP FCI, la colonne « rémunérés par l
 <!-- tableau id=p125-t143 pages=125 -->
 EMPLOIS DES OPERATEURS
 
-| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés › par le › programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés › par le › programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés › par le › programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
+| Intitulé de l’opérateur | Réalisation 2006 (RAP) › Rémunérés par le programme › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETPT | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › ETP | Réalisation 2006 (RAP) › Rémunérés par les opérateurs › Effectifs | Prévision 2007 (Budget prévisionnel) › Rémunérés par le programme › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETPT | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › ETP | Prévision 2007 (Budget prévisionnel) › Rémunérés par les opérateurs › Effectifs | Réalisation 2007 (comptes financiers) › Rémunérés par le programme › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETPT | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › ETP | Réalisation 2007 (comptes financiers) › Rémunérés par les opérateurs › Effectifs |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) | (1) | (2) | (3) | (4) |
 | GIP - FCI - GIP - France coopération internationale | 2 | 13 |  |  | 4 | 22 |  |  | 4 | 23 |  |  |
@@ -4528,7 +4528,7 @@ Avertissement
 Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés des déversements entre actions du programme, seuls ceux-ci sont pris en compte dans un premier temps, afin que le responsable de programme présente les dépenses par action de politique publique résultant de sa gestion. Les déversements vers ou depuis les actions d’autres programmes, voire d’autres missions, sont intégrés dans un second temps, afin de rendre compte de la dépense complète exécutée, par action de politique publique. DÉPENSES EXÉCUTÉES APRÈS VENTILATION INTERNE
 
 <!-- tableau id=p131-t518 pages=131 -->
-| Intitulé de l’action | Exécution 2007 › Crédits › de paiement › Dépenses directes | Ventilation interne › au sein › du programme | Exécution 2007 › après › ventilation interne | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 › Crédits de paiement › Dépenses directes | Ventilation interne au sein du programme | Exécution 2007 après ventilation interne | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Animation et coordination de l’aide au développement | 55 062 727 | -53 942 727 | 1 120 000 | 0 | \+1 120 000 |
 | Affirmation de la dimension culturelle du développement | 193 008 165 | \+20 070 560 | 213 078 725 | \+13 105 202 | \+24 487 267 |
@@ -4549,7 +4549,7 @@ Au global pour le programme « Solidarité à l’égard des pays en développem
 - une annulation de 37,9 M€, dont 4,45 M€ au titre de la Loi de Finances Rectificative (LFR), - un transfert de 0,7 M€ vers le programme 115 pour TV5. Au niveau des dépenses par action, notamment leur lien avec l’activité et la performance font l’objet de commentaires détaillés par grand dispositif dans la partie "justification au premier euro" (JPE) du présent document. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- tableau id=p132-t406 pages=132 -->
-| Intitulé de l’action | Exécution 2007 › après › ventilation interne | Ventilation externe › depuis ou vers › d’autres programmes | Exécution 2007 › après › ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart › à l’exécution › 2006 |
+| Intitulé de l’action | Exécution 2007 après ventilation interne | Ventilation externe depuis ou vers d’autres programmes | Exécution 2007 après ventilation externe › Dépenses complètes | Écart à la prévision 2007 | Écart à l’exécution › 2006 |
 | --- | --- | --- | --- | --- | --- |
 | Animation et coordination de l’aide au développement | 1 120 000 | 0 | 1 120 000 | 0 | \+1 120 000 |
 | Affirmation de la dimension culturelle du développement | 213 078 725 | \+20 221 258 | 233 299 983 | \+12 003 916 | -4 847 350 |

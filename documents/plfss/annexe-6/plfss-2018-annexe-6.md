@@ -470,7 +470,7 @@ Les corrections de solde portent donc uniquement sur les coûts des dispositifs.
 <!-- tableau id=p018-t099 pages=18 -->
 Tableau 3 - Situation arrêtée au 30 juin 2017 au titre des exercices 2016 et antérieurs, par caisse ou régime (en M€)
 
-| NOM DU REGIME | Situation nette au 31/12/2015 actualisée au 30/06/2016 › (a) | Versements pour 2015 effectués entre le 1/07 et le 31/12/2016 › (b) | Coût total de la mesure en 2016 › [c] | Versements de l'Etat pour 2016comptabilisés entre le 1er janvier et le 31 décembre 2016 › (d) | Situation nette au 31 décembre 2016 › [e]=(a-b)+(c-d) | Correction de solde › (f) | Situation actualisée au 30 juin 2017 › (h)=(e+f+g) |
+| NOM DU REGIME | Situation nette au 31/12/2015 actualisée au 30/06/2016 (a) | Versements pour 2015 effectués entre le 1/07 et le 31/12/2016 (b) | Coût total de la mesure en 2016 › [c] | Versements de l'Etat pour 2016comptabilisés entre le 1er janvier et le 31 décembre 2016 (d) | Situation nette au 31 décembre 2016 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2017 (h)=(e+f+g) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | CNAMTS AM | -242,7 | \+4,7 | \+2 934,1 | \+2 895,2 | -208,6 | -0,3 | -208,8 |
 | CNAMTS AT | -45,2 | -0,1 | \+103,5 | \+106,3 | -47,9 | -0,0 | -47,9 |
@@ -517,7 +517,7 @@ Note de lecture : Les montants positifs désignent une dette de l’État, les m
 <!-- tableau id=p019-t104 pages=19-21 -->
 Tableau 4 - Situation arrêtée au 30 juin 2017 au titre des exercices 2016 et antérieurs, par dispositif (en M€)
 
-| DISPOSITIFS | P r o g r a m m e s | Situation nette au 31/12/2015 actualisée au 30/06/2016 › (a) | Versements pour 2015 et antérieurs effectués entre le 1/07 et le 31/12/2016 › (b) | Coût total de la mesure en 2016 › [c] | Versements de l'Etat pour 2016 comptabilisés entre le 1er janvier et le 31 décembre 2016 › (d) | Situation nette au 31 décembre 2016 › [e]=(a-b)+(c-d) | Correction de solde › (f) | Situation actualisée au 30 juin 2017 › (h)=(e+f+g) |
+| DISPOSITIFS | P r o g r a m m e s | Situation nette au 31/12/2015 actualisée au 30/06/2016 (a) | Versements pour 2015 et antérieurs effectués entre le 1/07 et le 31/12/2016 (b) | Coût total de la mesure en 2016 › [c] | Versements de l'Etat pour 2016 comptabilisés entre le 1er janvier et le 31 décembre 2016 (d) | Situation nette au 31 décembre 2016 › [e]=(a-b)+(c-d) | Correction de solde (f) | Situation actualisée au 30 juin 2017 (h)=(e+f+g) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS |  | 514,5 | 518,7 | 33 430,8 | 32 781,6 | 645,0 | 0,0 | 645,0 |
 | MISSION SANTE |  | 12,5 | 0,0 | 782,7 | 783,7 | 11,5 | 0,0 | 11,5 |

@@ -214,7 +214,7 @@ La gestion du compte fait intervenir trois paramètres :
 <!-- tableau id=p012-t251 pages=12 -->
 Tableau n° 1 : Programmation et exécution des crédits en 2017
 
-|  | en M€ › (AE = CP) | Prévision LFI | Prévision LFR | Report du › solde › cumulé n-1 | Exécution 2017 | Total › 31/12/2017 |
+|  | en M€ (AE = CP) | Prévision LFI | Prévision LFR | Report du solde cumulé n-1 | Exécution 2017 | Total › 31/12/2017 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ressources (a) |  | 5 000 | 7 700 | 3 675 | 7 912 | 11 587 |
 | Dépenses (b) |  | 6 500 | 9 200 |  | 8 663 | 8 663 |
@@ -375,7 +375,7 @@ Au cours des débats parlementaires sur le PLF pour 2018, le Parlement a sollici
 <!-- tableau id=p021-t469 pages=21 -->
 Tableau n° 3 :  Prévision de recettes et de crédits en 2017 (en M€)
 
-| Programme/ Action | Crédits › reportés en 2017 | Recettes › Prévisions de recettes LFI 2017 | Recettes › Prévisions de recettes LFR 2 2017* | Crédits › Prévisions de dépenses LFI 2017 | Crédits › Prévisions de dépenses LFR 2 2017* |
+| Programme/ Action | Crédits reportés en 2017 | Recettes › Prévisions de recettes LFI 2017 | Recettes › Prévisions de recettes LFR 2 2017* | Crédits › Prévisions de dépenses LFI 2017 | Crédits › Prévisions de dépenses LFR 2 2017* |
 | --- | --- | --- | --- | --- | --- |
 | Programme 731 | 3 675 | 5 000 | 7 700 | 6 500 | 9 100 |
 | Programme 732 | 0 |  |  | 0 | 100 |

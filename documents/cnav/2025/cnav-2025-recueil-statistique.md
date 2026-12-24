@@ -1652,7 +1652,7 @@ Le minimum vieillesse vise à assurer un niveau minimum de ressources aux person
 <!-- tableau id=p048-t383 pages=48 -->
 Nombre de pensions assorties du minimum vieillesse ou de l’ASI et nombre de bénéficiaires par type d’allocation au 31 décembre 2024
 
-|  | Sexe(1) | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › a - à titre personnel | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › b - à titre de conjoint seul | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › c - à titre personnel et conjoint | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › Total (a + b + c) | Ensemble des bénéficiaires › de l'allocation du minimum vieillesse ou de l'ASI (2) |
+|  | Sexe(1) | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › a - à titre personnel | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › b - à titre de conjoint seul | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › c - à titre personnel et conjoint | Pensions servies avec une allocation du minimum vieillesse ou de l'ASI › Total (a + b + c) | Ensemble des bénéficiaires de l'allocation du minimum vieillesse ou de l'ASI (2) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Allocations supplémentaires | Hommes | 30 402 | 55 | 321 | 30 778 | 31 099 |
 |  | Femmes | 50 388 | 4 | 51 | 50 443 | 50 494 |
@@ -4303,7 +4303,7 @@ Une majoration forfaitaire pour enfant à charge peut également être attribué
 <!-- tableau id=p126-t425 pages=126 -->
 Retraités ayant des avantages complémentaires prenant effet en 2024
 
-| Avantages complémentaires | Hommes › Nombre de nouveaux bénéficiaires | Hommes › Part des hommes | Femmes › Nombre de nouveaux bénéficiaires | Femmes › Part des femmes | Ensemble › des nouveaux bénéficiaires |
+| Avantages complémentaires | Hommes › Nombre de nouveaux bénéficiaires | Hommes › Part des hommes | Femmes › Nombre de nouveaux bénéficiaires | Femmes › Part des femmes | Ensemble des nouveaux bénéficiaires |
 | --- | --- | --- | --- | --- | --- |
 | Majoration pour enfant de 10% sur droit direct | 92 763 | 45% | 112 089 | 55% | 204 852 |
 | Majoration pour enfant de 10% sur droit dérivé | 10 688 | 14% | 68 185 | 86% | 78 873 |
@@ -5299,7 +5299,7 @@ La durée d'assurance cotisée correspond :
 <!-- tableau id=p157-t346 pages=157-158 -->
 Tableau récapitulatif des conditions de départ en retraite anticipée pour longue carrière
 
-| Année de naissance | Départ à la retraite › à partir de | Début d'activité avant | Durée cotisée (en › trimestres) |
+| Année de naissance | Départ à la retraite à partir de | Début d'activité avant | Durée cotisée (en trimestres) |
 | --- | --- | --- | --- |
 | du 01/09/1961 | 61 ans | 20 ans | 169 |
 | › au 31/12/1961 |  |  | (168 si clause de sauvegarde) |
@@ -5358,7 +5358,7 @@ La durée d'assurance et la durée cotisée exigées dépendent de l’année de
 <!-- tableau id=p159-t269 pages=159 -->
 Tableau récapitulatif des conditions de départ en retraite anticipée des assurés handicapés
 
-|  | Année de › naissance | Départ à la retraite › à partir de | Durée › d'assurance | Durée cotisée | Durée cotisée |
+|  | Année de naissance | Départ à la retraite à partir de | Durée d'assurance | Durée cotisée | Durée cotisée |
 | --- | --- | --- | --- | --- | --- |
 |  | 1956 - 1957 | 59 ans | 86 |  | 66 |
 |  | 1958 - 1959 - | 58 ans | 97 |  | 77 |
@@ -5442,7 +5442,7 @@ Le nombre de trimestres retenus pour le calcul du taux ne peut pas dépasser 4 p
 <!-- tableau id=p161-t399 pages=161 -->
 Tableau récapitulatif du nombre de trimestres requis pour le calcul du taux plein
 
-| Année de naissance | Année de naissance | Nombre de trimestres nécessaires | Nombre de trimestres nécessaires › pour la retraite à taux plein attribuée à › compter du 24/01/2014 |
+| Année de naissance | Année de naissance | Nombre de trimestres nécessaires | Nombre de trimestres nécessaires › pour la retraite à taux plein attribuée à compter du 24/01/2014 |
 | --- | --- | --- | --- |
 | 1958 - 1959 - 1960 |  |  | 167 |
 |  | 1961 (du 01/01 au 31/08) |  | 168 |
@@ -5514,7 +5514,7 @@ La durée d'assurance maximum retenue pour l'attribution d'une retraite entière
 <!-- tableau id=p163-t323 pages=163 -->
 Tableau récapitulatif du nombre de trimestres requis pour le calcul du taux plein
 
-| Année de naissance | Année de naissance | Nombre de trimestres nécessaires › pour la retraite à taux plein attribuée à › compter du 24/01/2014 |
+| Année de naissance | Année de naissance | Nombre de trimestres nécessaires pour la retraite à taux plein attribuée à compter du 24/01/2014 |
 | --- | --- | --- |
 | 1958 - 1959 - 1960 |  | 167 |
 |  | 1961 (du 01/01 au 31/08) | 168 |

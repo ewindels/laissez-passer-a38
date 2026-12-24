@@ -9134,7 +9134,7 @@ Ainsi, pour les exonérations et les exemptions d’assiette, le coût global pe
 <!-- tableau id=p273-t105 pages=273 -->
 (1) Allègements généraux
 
-| n° de (1) ALLEGEMENTS GENERAUX code | n° de (1) ALLEGEMENTS GENERAUX code | n° de (1) ALLEGEMENTS GENERAUX code | 2012 › Coût (M€) › n° de (1) ALLEGEMENTS GENERAUX code | 2013 › Coût (M€) › n° de (1) ALLEGEMENTS GENERAUX code | 2013 › Evolution (%) › n° de (1) ALLEGEMENTS GENERAUX code | 2014 › Coût (M€) › n° de (1) ALLEGEMENTS GENERAUX code | 2014 › Evolution (%) › n° de (1) ALLEGEMENTS GENERAUX code |
+| n° de (1) ALLEGEMENTS GENERAUX code | n° de (1) ALLEGEMENTS GENERAUX code | n° de (1) ALLEGEMENTS GENERAUX code | 2012 › Coût (M€) n° de (1) ALLEGEMENTS GENERAUX code | 2013 › Coût (M€) n° de (1) ALLEGEMENTS GENERAUX code | 2013 › Evolution (%) n° de (1) ALLEGEMENTS GENERAUX code | 2014 › Coût (M€) n° de (1) ALLEGEMENTS GENERAUX code | 2014 › Evolution (%) n° de (1) ALLEGEMENTS GENERAUX code |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01100 | Réduction générale des cotisations patronales de sécurité sociale (réduction "Fillon" ) |  | 20 582 | 20 671 | 0,4% | 20 440 | -1,1% |
 | 10100 | Exonération des cotisations d'allocations familiales ("exo AF") |  | 28 | 25 | -9,2% | 26 | 1,4% |
@@ -9146,7 +9146,7 @@ Ainsi, pour les exonérations et les exemptions d’assiette, le coût global pe
 <!-- tableau id=p273-t226 pages=273 -->
 (2) Mesures d’exonération compensées
 
-| n° de code | (2) MESURES D'EXONERATION COMPENSEES | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) › (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) › (2) MESURES D'EXONERATION COMPENSEES |
+| n° de code | (2) MESURES D'EXONERATION COMPENSEES | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01105 | Exonérations des heures supplémentaires et complémentaire | s | 2 998 | 549 | -81,7% | 513 | -6,6% |
 |  | SOUS-TOTAL des exonérations des heures supplémentaires et complémentaires |  | 2 998 | 549 | -81,7% | 513 | -6,6% |
@@ -9192,7 +9192,7 @@ Ainsi, pour les exonérations et les exemptions d’assiette, le coût global pe
 <!-- tableau id=p274-t106 pages=274 -->
 (3) Mesures d’exonération non compensées
 
-| n° de code | (3) MESURES NON COMPENSEES | 2012 › Coût (M€) › (3) MESURES NON COMPENSEES | 2013 › Coût (M€) › (3) MESURES NON COMPENSEES | 2013 › Evolution (%) › (3) MESURES NON COMPENSEES | 2014 › Coût (M€) › (3) MESURES NON COMPENSEES | 2014 › Evolution (%) › (3) MESURES NON COMPENSEES |
+| n° de code | (3) MESURES NON COMPENSEES | 2012 › Coût (M€) (3) MESURES NON COMPENSEES | 2013 › Coût (M€) (3) MESURES NON COMPENSEES | 2013 › Evolution (%) (3) MESURES NON COMPENSEES | 2014 › Coût (M€) (3) MESURES NON COMPENSEES | 2014 › Evolution (%) (3) MESURES NON COMPENSEES |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02110 | Stagiaires en entreprises | 95 732 82 | 99 714 | 4,1% | 101 | 2,1% |
 | 02100 | Contrats d'apprentissage |  |  |  | 105 |  |
@@ -9222,7 +9222,7 @@ Ainsi, pour les exonérations et les exemptions d’assiette, le coût global pe
 <!-- tableau id=p274-t428 pages=274 -->
 (4) Exemptions d’assiette
 
-| En milliards d'euros › n° dispositif | En milliards d'euros › s s (4) MESURES D'EXEMPTION D'ASSIETTE | Mesures soumises à contribution › s s (4) MESURES D'EXEMPTION D'ASSIETTE | 2012 › Assiette exemptée › s s (4) MESURES D'EXEMPTION D'ASSIETTE | 2012 › Cotisations équivalente › s s (4) MESURES D'EXEMPTION D'ASSIETTE | 2013 › Assiette exemptée › s s (4) MESURES D'EXEMPTION D'ASSIETTE | 2013 › Cotisations équivalente › s s (4) MESURES D'EXEMPTION D'ASSIETTE | 2014 › Assiette exemptée › s | 2014 › Cotisations équivalente › s |
+| En milliards d'euros › n° dispositif | En milliards d'euros › s s (4) MESURES D'EXEMPTION D'ASSIETTE | Mesures soumises à contribution s s (4) MESURES D'EXEMPTION D'ASSIETTE | 2012 › Assiette exemptée s s (4) MESURES D'EXEMPTION D'ASSIETTE | 2012 › Cotisations équivalente s s (4) MESURES D'EXEMPTION D'ASSIETTE | 2013 › Assiette exemptée s s (4) MESURES D'EXEMPTION D'ASSIETTE | 2013 › Cotisations équivalente s s (4) MESURES D'EXEMPTION D'ASSIETTE | 2014 › Assiette exemptée s | 2014 › Cotisations équivalente s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | I. Participation financière et actionnariat salarié |  | 17,377 | 2,085 | 17,543 | 0,496 | 17,905 | 0,507 |
 | › 12105 | Participation aux résultats de l'entreprise | CSG / CRDS / FS | 7,361 | 0,878 | 7,523 | 0,227 | 7,688 | 0,232 |
@@ -9588,7 +9588,7 @@ code (1) ALLEGEMENTS GENERAUX
 <!-- tableau id=p284-t213 pages=284 -->
 TOTAL ALLEGEMENTS GENERAUX [1] 9 480,1 9 507,4 0,3% 9 401,2 -1,1%
 
-| n° de code | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) › (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) › (2) MESURES D'EXONERATION COMPENSEES |
+| n° de code | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01105 | Exonérations des heures supplémentaires et complémentaires | 502 | 199 | -60,3% | 198 | -0,7% |
 |  | SOUS-TOTAL des exonérations des heures supplémentaires et complémentaires | 502 | 199 | -60,3% | 198 | -0,7% |
@@ -9633,7 +9633,7 @@ TOTAL ALLEGEMENTS GENERAUX [1] 9 480,1 9 507,4 0,3% 9 401,2 -1,1%
 <!-- tableau id=p285-t118 pages=285 -->
 Tableau 1.1
 
-| n° de code | (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2012 › Coût › (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2013 › Coût › (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2013 › Evolution › (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2014 › Coût › (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2014 › Evolution › (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES |
+| n° de code | (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2012 › Coût (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2013 › Coût (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2013 › Evolution (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2014 › Coût (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2014 › Evolution (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02110 | Stagiaires en entreprises | 43 | 45 | 3,6% | 45 | 1,9% |
 | 03305 | Contrat unique d'insertion (Hors emplois d'avenir) | 333 | 325 | -2,6% | 316 | -2,7% |
@@ -9689,7 +9689,7 @@ code ALLEGEMENTS GENERAUX
 <!-- tableau id=p286-t213 pages=286 -->
 TOTAL ALLEGEMENTS GENERAUX
 
-| n° de code | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) › (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) › (2) MESURES D'EXONERATION COMPENSEES |
+| n° de code | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01105 | Exonérations des heures supplémentaires et complémentaires | 116 | 84 | -27,3% | 85 | 1,5% |
 |  | SOUS-TOTAL des exonérations des heures supplémentaires et complémentaires | 116 | 84 | -27,3% | 85 | 1,5% |
@@ -9708,7 +9708,7 @@ TOTAL ALLEGEMENTS GENERAUX
 <!-- tableau id=p286-t494 pages=286 -->
 * Coût associé aux cotisations liquidées dans l'année
 
-| n° de code | (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2012 › Coût › (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2013 › Coût › (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2013 › Evolution › (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2014 › Coût › (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2014 › Evolution › (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES |
+| n° de code | (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2012 › Coût (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2013 › Coût (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2013 › Evolution (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2014 › Coût (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES | 2014 › Evolution (M€) (M€) (%) (M€) (%) MESURES NON COMPENSEES |
 | --- | --- | --- | --- | --- | --- | --- |
 | 03305 | Contrat unique d'insertion (Hors emplois d'avenir) | 0,0 | 0,0 |  | 0,0 |  |
 | 03305 | Emplois d'avenir | 0,0 | 7 | \++ | 32 | 375,0% |
@@ -9752,7 +9752,7 @@ En millions d'euros
 <!-- tableau id=p287-t220 pages=287 -->
 TOTAL ALLEGEMENTS GENERAUX (1) 4 044,8 4 051,2 0,2% 4 006,6 -1,1%
 
-| n° de code | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) › (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) › (2) MESURES D'EXONERATION COMPENSEES |
+| n° de code | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01105 | Exonérations des heures supplémentaires et complémentaires | 112 | 82 | -27,3% | 83 | 1,5% |
 |  | SOUS-TOTAL Exonérations des heures supplémentaires et complémentaires | 112 | 82 | -27,3% | 83 | 1,5% |
@@ -9843,7 +9843,7 @@ code (1) ALLEGEMENTS GENERAUX
 <!-- tableau id=p289-t217 pages=289 -->
 TOTAL ALLEGEMENTS GENERAUX (2) 7 112,8 7 137,7 0,3% 7 058,2 -1,1%
 
-| n° de code | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) › (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) › (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) › (2) MESURES D'EXONERATION COMPENSEES |
+| n° de code | (2) MESURES D'EXONERATION COMPENSEES | 2012 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2013 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Coût (M€) (2) MESURES D'EXONERATION COMPENSEES | 2014 › Evolution (%) (2) MESURES D'EXONERATION COMPENSEES |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01105 | Exonérations des heures supplémentaires et complémentaires | 2 267 | 184 | -91,9% | 147 | -20,1% |
 |  | SOUS-TOTAL des exonérations des heures supplémentaires et complémentaires | 2 267 | 184 | -91,9% | 147 | -20,1% |
@@ -9889,7 +9889,7 @@ TOTAL ALLEGEMENTS GENERAUX (2) 7 112,8 7 137,7 0,3% 7 058,2 -1,1%
 <!-- tableau id=p290-t131 pages=290 -->
 Tableau 1.4 Coût des exonérations - Branche Vieillesse
 
-| n° de code | (3) MESURES NON COMPENSEES | 2012 › Coût (M€) › (3) MESURES NON COMPENSEES | 2013 › Coût (M€) › (3) MESURES NON COMPENSEES | 2013 › Evolution (%) › (3) MESURES NON COMPENSEES | 2014 › Coût (M€) › (3) MESURES NON COMPENSEES | 2014 › Evolution (%) › (3) MESURES NON COMPENSEES |
+| n° de code | (3) MESURES NON COMPENSEES | 2012 › Coût (M€) (3) MESURES NON COMPENSEES | 2013 › Coût (M€) (3) MESURES NON COMPENSEES | 2013 › Evolution (%) (3) MESURES NON COMPENSEES | 2014 › Coût (M€) (3) MESURES NON COMPENSEES | 2014 › Evolution (%) (3) MESURES NON COMPENSEES |
 | --- | --- | --- | --- | --- | --- | --- |
 | 02110 | Stagiaires en entreprises | 38 | 40 | 4,8% | 41 | 2,5% |
 | 02100 | Contrats d'apprentissage |  |  |  | 105 |  |

@@ -50,7 +50,7 @@ Parmi les étudiants ayant eu une mention « Très bien » au baccalauréat, 74,
 <!-- tableau id=p001-t448 pages=1 -->
 Réussite à la licence en trois ou quatre ans des bacheliers 2019 inscrits en L1 à la rentrée 2019, selon leurs caractéristiques (en %)
 
-| Caractéristiques › Homme | Caractéristiques › Homme | 39,1 27,4 38,4 60,9 38,7 50,5 | Part des › inscrits › 39,1 27,4 38,4 60,9 38,7 50,5 | Réussite › en 3 ans › 39,1 27,4 38,4 60,9 38,7 50,5 | Réussite en › 3 ou 4 ans › 39,1 27,4 38,4 60,9 38,7 50,5 |
+| Caractéristiques › Homme | Caractéristiques › Homme | 39,1 27,4 38,4 60,9 38,7 50,5 | Part des inscrits › 39,1 27,4 38,4 60,9 38,7 50,5 | Réussite en 3 ans › 39,1 27,4 38,4 60,9 38,7 50,5 | Réussite en 3 ou 4 ans › 39,1 27,4 38,4 60,9 38,7 50,5 |
 | --- | --- | --- | --- | --- | --- |
 | Femme |  |  |  |  |  |
 | Série baccalauréat |  |  |  |  |  |

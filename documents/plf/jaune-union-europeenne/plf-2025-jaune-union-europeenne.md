@@ -757,7 +757,7 @@ La DRP 2014-2020 diminuait le taux de retenue sur les RPT de 25 % à 20 %, ce qu
 <!-- tableau id=p030-t145 pages=30 -->
 Tableau comparatif des rabais accordés selon la DRP 2014-2020 et la DRP 2021-2027
 
-| Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) | Correction britannique et "rabais › sur le rabais" › Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) |  | DRP 2014-2020 › Version négociée pour 2000-2006 › inchangée › Pays-Bas et Suède gardent leurs rabais : › Pays-Bas : 695 M€ | Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB | DRP 2021-2027 › Départ du Royaume-Uni : disparition du › mécanisme › Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB |
+| Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) | Correction britannique et "rabais sur le rabais" › Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) |  | DRP 2014-2020 › Version négociée pour 2000-2006 inchangée › Pays-Bas et Suède gardent leurs rabais : › Pays-Bas : 695 M€ | Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB | DRP 2021-2027 › Départ du Royaume-Uni : disparition du mécanisme › Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | Suède : 185 M€ |  |  |
 |  |  |  | 2 autres États membres obtiennent un rabais : |  |  |
@@ -5362,7 +5362,7 @@ Les crédits ouverts au 31/12/2023 de la sous-rubrique 2b ont été exécutés �
 Le RAL de la rubrique 2b est constitué pour l’essentiel des crédits restant à liquider sur la facilité pour la relance et la résilience (FRR), pour un montant de près de 215 Md€. L’ampleur du RAL sur la FRR explique une majeure partie de la hausse du RAL (96,7 %) sur l’ensemble du budget de l’UE entre 2020 et 2023. RAL de la rubrique 2b
 
 <!-- tableau id=p153-t535 pages=153 -->
-| E M€ › n | 2021 › Au 31/12/2021 | 2021 › Au 31/12/2022 | 2021 › Au 31/12/2023 | 2021 › Evolution 2023-2022 |
+| E M€ n | 2021 › Au 31/12/2021 | 2021 › Au 31/12/2022 | 2021 › Au 31/12/2023 | 2021 › Evolution 2023-2022 |
 | --- | --- | --- | --- | --- |
 | Support à la communauté Turco-Chypriote | 117 | 107 | 100 | -7 |
 | European Recovery and Resilience Facility (incl. Technical Support Instrumen | t 51 801 | 141 037 | 214 518 | 73 481 |
@@ -5460,7 +5460,7 @@ Exécution de la rubrique 4 « Gestion des migrations et des frontières » en 2
 * Crédits ouverts : budget initial modifié par les budgets rectificatifs + virements Source : Commission européenne, tableau d'exécution au 31/12/2023. Evolution du RAL 2023 Le RAL de la rubrique 4 connait une augmentation soutenue par rapport à 2022 (+28%) en raison de la l’augmentation importante du RAL tant sur le Fonds asile migration intégration (+20%) que sur le Fonds intégré pour la gestion des frontières (+50%). La part du RAL de la rubrique 4 dans le RAL total est de 1% à la fin de l’exercice 2023 (identique à 2022).
 
 <!-- tableau id=p155-t661 pages=155 -->
-| E M€ › n | 2021 › Au 31/12/2021 | 2021 › Au 31/12/2022 | 2021 › Au 31/12/2023 | 2021 › Evolution 2023-2022 |
+| E M€ n | 2021 › Au 31/12/2021 | 2021 › Au 31/12/2022 | 2021 › Au 31/12/2023 | 2021 › Evolution 2023-2022 |
 | --- | --- | --- | --- | --- |
 | Fonds Asile, Migration et Intégration (FAMI) | 2 363 | 2 265 | 2 720 | 455 |
 | Agences décentralisées Projets pilotes et actions préparatoires | 20 | 18 | 13 | -5 |

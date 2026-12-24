@@ -1995,7 +1995,7 @@ par branche du régime général
 <!-- tableau id=p077-t212 pages=77 -->
 en M €
 
-|  | Situation au › 31/12/2004 › Ensemble | Situation au 31 décembre 2005 › Ensemble | Situation au 31 décembre 2005 | Situation au 31 décembre 2005 › CNAM | Situation au 31 décembre 2005 |
+|  | Situation au 31/12/2004 › Ensemble | Situation au 31 décembre 2005 › Ensemble | Situation au 31 décembre 2005 | Situation au 31 décembre 2005 › CNAM | Situation au 31 décembre 2005 |
 | --- | --- | --- | --- | --- | --- |
 |  | des caisses | des caisses | CNAV |  | CNAF |
 |  |  |  |  | branche AM |  |

@@ -6438,7 +6438,7 @@ toscopes numériques, offrent aux particuliers des usages de copie équivalents 
 <!-- /tableau -->
 
 <!-- tableau id=p062-t120 pages=62 -->
-| ACTIF | Brut | Exercice 2020 Amortissement › dépréciation | Net | Exercice 2019 Net |
+| ACTIF | Brut | Exercice 2020 Amortissement dépréciation | Net | Exercice 2019 Net |
 | --- | --- | --- | --- | --- |
 | Actif immobilisé |  |  |  |  |
 | › Immobilisations incorporelles | 3 452 275,20 € | 3 303 629,02 € | 148 646,18 € | 121 356,52 € |

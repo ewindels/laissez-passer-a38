@@ -1240,7 +1240,7 @@ POINTS D’ATTENTION PAR PROGRAMME
 <!-- tableau id=p053-t139 pages=53 -->
 Tableau n° 6 :  évolution entre 2017 et 2022 des réalisations en matière d’aides au poste dans le champ de l’insertion par l’activité économique
 
-|  | 2017 › réalisé | 2018 › réalisé | 2019 › réalisé | 2020 › réalisé | 2021 › réalisé | 2022 › LFI | 2022 › réalisé* |
+|  | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 réalisé | 2022 › LFI | 2022 › réalisé* |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ateliers et chantiers d'insertion (ACI) |  |  |  |  |  |  |  |
 | › Coût budgétaire (CP en M€) - exonérations | 103,2 | 126,5 | 18,4 | 10,8 | 13,5 | 14,9 | 14,3 |
@@ -1336,7 +1336,7 @@ Les mesures jeunes ont la particularité de mêler des financements d’interven
 <!-- tableau id=p056-t129 pages=56 -->
 Tableau n° 8 : évolution des financements de l’État alloués aux missions locales entre 2017 et 2022
 
-| CP (en M€) | 2017 › réalisé | 2018 › réalisé | 2019 › réalisé | 2020 › réalisé | 2021 › réalisé | 2022 › LFI | 2022 › réalisé |
+| CP (en M€) | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 réalisé | 2022 › LFI | 2022 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits alloués aux missions locales | 323,3 | 322,8 | 396,4 | 344,1 | 500,3 | 671,8 | 505,2 |
 | Subvention de fonctionnement | 208,3 | 199,4 | 198,4 | 189,9 | 345,2 | 496,8 | 423,3 |
@@ -2504,7 +2504,7 @@ Le tableau n° 23 ci-après présente le bilan de l’exécution du plan de réd
 <!-- tableau id=p099-t152 pages=99 -->
 Tableau n° 23 : exécution budgétaire pluriannuelle du plan de réduction des tension de recrutement
 
-|  | Arbitrage 2021-2023 | Exécution 2021- › 2022 › AE | Exécution 2021- › 2022 › CP | LFI 2023 | LFI 2023 › AE | LFI 2023 › CP |
+|  | Arbitrage 2021-2023 | Exécution 2021-2022 › AE | Exécution 2021-2022 › CP | LFI 2023 | LFI 2023 › AE | LFI 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Volet salariés | 600 | 576 | 381 |  | 0 | 159 |
 | dont FNE |  | 570 | 380 |  | 0 | 159 |
@@ -2903,7 +2903,7 @@ ANNEXES
 <!-- tableau id=p114-t138 pages=114 -->
 Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré de › mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | (DGEFP et DB) : Étendre la gestion pluriannuelle différenciée en autorisations d’engagement (AE) et en crédits de paiement (CP) à l’ensemble des dispositifs pérennes engendrant des engagements juridiques au-delà de l’année civile. (nouvelle recommandation) | DGEFP : La complexité d’un passage à une gestion en AE/CP est liée aux éléments suivants : - Le dynamisme de l’allocation (revalorisée tous les ans en fonction de l’évolution du RSA) nécessite un travail technique avec l’ASP pour intégrer cet élément dans le calcul des engagements par le SI de l’opérateur ; - L’engagement de l’intégralité du montant potentiel d’allocations pouvant être perçu sur 12 mois lors de la signature du contrat conduirait à une très importante surconsommation d’AE, qui implique la mise en place d’une régularisation et d’un retrait dynamique des AE. En effet, durant le parcours CEJ, de nombreux évènements peuvent impacter le niveau d’allocation perçu, tel que le cumul partiel avec des revenus d’activités et le remplacement de l’allocation CEJ par un revenu de formation, ainsi qu’une éventuelle sortie anticipée. Afin d’éviter l’écueil d’une consommation très forte et injustifiée d’AE, il serait donc nécessaire que les opérateurs du CEJ soient en mesure de proposer une régularisation en temps réel des engagements pour un contrat donné, afin de procéder aux retraits d’AE nécessaires (à M+1 ou T+1 par exemple). Ce sujet de mise en place d’un système harmonisé et pérenne de régularisations progressives des engagements, qui touche l’intégralité des dispositifs de la DGEFP dont la gestion est en AE/CP et est confiée à des opérateurs, nécessiterait un travail transversal avec l’ASP et Pôle Emploi. - Ce travail est engagé dans le cadre plus large de celui des relations de la DGEFP avec les opérateurs (harmonisation des nomenclatures/facturation) et constitue l’un des objectifs de l’exercice 2023. DB : Un travail technique est en cours s'agissant du contrat d’engagement jeune (CEJ). Toutefois, la très forte intermédiation des dispositifs peut rendre difficile la mise en œuvre d'un suivi différencié. | La Cour note l’avancement des travaux concernant l’amélioration de la gestion pluriannuelle différenciée en autorisation d’engagement et crédits de paiement, y compris avec les opérateurs concernés, en particulier l’ASP et Pôle emploi. La Cour insiste néanmoins sur la nécessité de clarifier la gestion des AE afférentes au plan d’investissement dans les compétences, à l’approche de sa clôture, prévue en 2022 et finalement repoussée à 2023. | En cours de mise en œuvre |  |
 | 2 | (DGEFP, CBCM, DB) : Corriger les erreurs d’imputation dans le système | DGEFP : Nous prenons bonne de la recommandation de la Cour sur ce point permettant de fiabiliser les restitutions financières issues du système | Au regard de la complexité de la maquette budgétaire actuelle, liée à la multiplication de dispositifs | En cours de mise en œuvre |  |

@@ -1627,7 +1627,7 @@ COMPTES DE CONCOURS FINANCIERS
 <!-- tableau id=p060-t262 pages=60-64 unite="(en euros)" -->
 BUDGET GÉNÉRAL
 
-| Mission / Programme | Autorisations d’engagement supplémentaires › ouvertes | Crédits de paiement supplémentaires › ouverts | Autorisations d’engagement annulées | Crédits de paiement annulés |
+| Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires ouverts | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l'État | 51 969 940 | 51 969 940 |  |  |
 | › Action de la France en Europe et dans le monde | 40 720 501 | 40 720 501 |  |  |
@@ -1784,7 +1784,7 @@ BUDGET GÉNÉRAL
 <!-- tableau id=p065-t262 pages=65 unite="(en euros)" -->
 BUDGETS ANNEXES
 
-| Mission / Programme | Autorisations d’engagement supplémentaires › ouvertes | Crédits de paiement supplémentaires › ouverts | Autorisations d’engagement annulées | Crédits de paiement annulés |
+| Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires ouverts | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- |
 | Contrôle et exploitation aériens | 20 826 554 | 20 826 554 |  |  |
 | › Soutien aux prestations de l'aviation civile | 17 900 000 | 17 900 000 |  |  |
@@ -1803,7 +1803,7 @@ BUDGETS ANNEXES
 <!-- tableau id=p066-t262 pages=66 unite="(en euros)" -->
 COMPTES D'AFFECTATION SPÉCIALE
 
-| Mission / Programme | Autorisations d’engagement supplémentaires › ouvertes | Crédits de paiement supplémentaires › ouverts | Autorisations d’engagement annulées | Crédits de paiement annulés |
+| Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires ouverts | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- |
 | Participations financières de l'État | 12 732 000 000 | 12 732 000 000 |  |  |
 | › Opérations en capital intéressant les participations financières de l'État | 12 732 000 000 | 12 732 000 000 |  |  |
@@ -1823,7 +1823,7 @@ COMPTES D'AFFECTATION SPÉCIALE
 <!-- tableau id=p067-t192 pages=67 unite="(en euros)" -->
 COMPTES DE CONCOURS FINANCIERS
 
-| Mission / Programme | Autorisations d’engagement supplémentaires › ouvertes | Crédits de paiement supplémentaires › ouverts | Autorisations d’engagement annulées | Crédits de paiement annulés |
+| Mission / Programme | Autorisations d’engagement supplémentaires ouvertes | Crédits de paiement supplémentaires ouverts | Autorisations d’engagement annulées | Crédits de paiement annulés |
 | --- | --- | --- | --- | --- |
 | Avances à l'audiovisuel public |  |  | 1 542 214 887 | 1 542 214 887 |
 | › France Télévisions |  |  | 1 002 834 706 | 1 002 834 706 |
@@ -7639,7 +7639,7 @@ Tel est l’objet du présent document qui récapitule les textes réglementaire
 <!-- tableau id=p205-t140 pages=205-209 -->
 Décrets pris en application de l’article 12 de la loi n° 2001-692 du 1er août 2001 - Transferts de crédits
 
-| Date de › publication du › texte au JO | Mission / Programme | Annulation / › Ouverture | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Hors titre 2 | Crédits de paiement › Titre 2 | Crédits de paiement › Hors titre 2 |
+| Date de publication du texte au JO | Mission / Programme | Annulation / › Ouverture | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Hors titre 2 | Crédits de paiement › Titre 2 | Crédits de paiement › Hors titre 2 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 24/03/2022 | Plan de relance |  |  |  |  |  |
 | › | Écologie | Annulation |  | 291 316 537 |  | 295 567 500 |
@@ -7828,7 +7828,7 @@ Décrets pris en application de l’article 12 de la loi n° 2001-692 du 1er ao�
 <!-- tableau id=p210-t140 pages=210-212 -->
 Décrets pris en application de l’article 12 de la loi n° 2001-692 du 1er août 2001 - Virements de crédits
 
-| Date de › publication du › texte au JO | Mission / Programme | Annulation / › Ouverture | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Hors titre 2 | Crédits de paiement › Titre 2 | Crédits de paiement › Hors titre 2 |
+| Date de publication du texte au JO | Mission / Programme | Annulation / › Ouverture | Autorisations d’engagement › Titre 2 | Autorisations d’engagement › Hors titre 2 | Crédits de paiement › Titre 2 | Crédits de paiement › Hors titre 2 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 28/06/2022 | Administration générale et territoriale de l'État |  |  |  |  |  |
 | › | Administration territoriale de l'État | Annulation |  | 3 961 117 |  | 3 961 117 |

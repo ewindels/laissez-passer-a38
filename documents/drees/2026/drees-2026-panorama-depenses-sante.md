@@ -3415,7 +3415,7 @@ Séjour Médecins libéraux
 
 Tableau 2  Modalités générales de tarification du patient en hospitalisation complète
 
-| Patient › sans motif d'exonération › Patient avec séjour comprenant un | Secteur Assurance maladie › Public › Privé › Public | Secteur Assurance maladie › 80 % du tarif de référence public › 80 % du tarif de référence privé › 100 % du tarif de référence public - Part patient | Patient (et complémentaire) › Max (20 % x TJP x durée ; FJH x durée) + FJH › Max (20 % x tarif de référence privé x durée ; FJH x durée) + FJH › 24 € + FJH x (durée + 1) | Assurance maladie › Aucun › 70 % du tarif de rembour-sement › Aucun | Patient (et complémentaire) › Aucun › 30 % du tarif de remboursement + dépassement d'honoraires › Aucun |
+| Patient sans motif d'exonération › Patient avec séjour comprenant un | Secteur Assurance maladie › Public › Privé › Public | Secteur Assurance maladie › 80 % du tarif de référence public › 80 % du tarif de référence privé › 100 % du tarif de référence public - Part patient | Patient (et complémentaire) › Max (20 % x TJP x durée ; FJH x durée) + FJH › Max (20 % x tarif de référence privé x durée ; FJH x durée) + FJH › 24 € + FJH x (durée + 1) | Assurance maladie › Aucun › 70 % du tarif de rembour-sement › Aucun | Patient (et complémentaire) › Aucun › 30 % du tarif de remboursement + dépassement d'honoraires › Aucun |
 | --- | --- | --- | --- | --- | --- |
 | acte coûteux (hors patient en ALD) | Privé | 100 % du tarif de référence privé - Part patient | 24 € + FJH x (durée + 1) | 70 % du tarif de rembour-sement | 30 % du tarif de remboursement + dépassement d'honoraires |
 | Patient en ALD | Public | 100 % du tarif de référence public - Part patient | FJH x (durée + 1) | Aucun | Aucun |
@@ -3851,7 +3851,7 @@ Les cabinets libéraux représentent la quasi-intégra-lité de la consommation 
 <!-- tableau id=p098-t088 pages=98 -->
 Tableau 2  Décomposition par spécialité des montants des soins courants des médecins spécialistes en ville (hors médecins généralistes) en 2025
 
-| Niveau (en millions d’euros) |  | Niveau (en millions d’euros) › Cabinets › libéraux › secteur 1 | Niveau (en millions d’euros) › Cabinets › libéraux › secteur 2 › signataires | Niveau (en millions d’euros) › Cabinets › libéraux › secteur 2 › hors | Niveau (en millions d’euros) › Centres › desanté | Niveau (en millions d’euros) › Total | Évolution › 2025 › (en %) | Structure › 2025 › (en %) |
+| Niveau (en millions d’euros) |  | Niveau (en millions d’euros) › Cabinets libéraux › secteur 1 | Niveau (en millions d’euros) › Cabinets libéraux › secteur 2 › signataires | Niveau (en millions d’euros) › Cabinets libéraux › secteur 2 › hors | Niveau (en millions d’euros) › Centres desanté | Niveau (en millions d’euros) › Total | Évolution › 2025 › (en %) | Structure › 2025 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | de l’Optam | Optam |  |  |  |  |
 | Spécialités de « médecine » |  | 2 706 | 1 381 | 1 273 | 160 | 5 520 | \+5,7 | 46,8 |
@@ -6096,7 +6096,7 @@ Note > L’indice des prix à la consommation est calculé à qualité constante
 <!-- tableau id=p145-t094 pages=145 -->
 En milliards d’euros
 
-| Lieu de dispensation › nettes | Lieu de dispensation | Lieu de dispensation | Liste | Dépenses brutes | Remises | nettes | Dépenses › nettes |
+| Lieu de dispensation › nettes | Lieu de dispensation | Lieu de dispensation | Liste | Dépenses brutes | Remises | nettes | Dépenses nettes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ambulatoire |  | Pharmacie de ville | Non remboursable | 2,8 | 0,0 | 2,8 |  |
 | › |  |  | Remboursable, hors rétrocession | 35,7 | -5,7 | 30,0 |  |
@@ -8119,7 +8119,7 @@ des montants sensiblement différents. Cf SHA guide-lines
 <!-- pied-page: Les dépenses de santé en 2025 > Édition 2026 > Drees 191 -->
 
 <!-- tableau id=p193-t002 pages=193 -->
-| En % de la DCSi | Slovaquie Roumanie Pologne Lituanie Lettonie Hongrie Estonie Croatie Bulgarie Portugal Italie Grèce Espagne Chypre Suède Pays-Bas Luxembourg Irlande Finlande Danemark Belgique Autriche Allemagne Est Sud |  | omp cture › S c à › e e e rk e | araiso de la › oins ourant l'hôpit | ns inte DCSi s › S c s e al d | rnati elon › oins ouran n cab e ville | onales la fonc › ts inet | de la tion d Médica › Méd | de la tion d Médica | dépens e la dép ments | e courante ense en 2 Dispositifs médicaux | e courante ense en 2 Dispositifs médicaux | de santé en 2024 et 2025 024 (partie CSBM) Autres Total dépenses CSBM CSBM 10 73 |
+| En % de la DCSi | Slovaquie Roumanie Pologne Lituanie Lettonie Hongrie Estonie Croatie Bulgarie Portugal Italie Grèce Espagne Chypre Suède Pays-Bas Luxembourg Irlande Finlande Danemark Belgique Autriche Allemagne Est Sud |  | omp cture › S c à e e e rk e | araiso de la oins ourant l'hôpit | ns inte DCSi s › S c s e al d | rnati elon oins ouran n cab e ville | onales la fonc ts inet | de la tion d Médica › Méd | de la tion d Médica | dépens e la dép ments | e courante ense en 2 Dispositifs médicaux | e courante ense en 2 Dispositifs médicaux | de santé en 2024 et 2025 024 (partie CSBM) Autres Total dépenses CSBM CSBM 10 73 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | rd-Franc | e e g s e e e e ie al |  | 29 |  | 17 |  | 1 | 1 |  | 5 | 10 |
 |  | ovaque Slovénie Tchéquie Canada Islande hors-UE Royaume-Uni Suisse États-Unis Union européenne 28 |  |  |  |  |  |  |  |  |  |  |  |  |

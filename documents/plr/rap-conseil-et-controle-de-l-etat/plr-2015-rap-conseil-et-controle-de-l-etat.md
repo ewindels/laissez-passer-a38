@@ -550,7 +550,7 @@ L’action 27 « Pilotage et soutien des juridictions financières » du program
 <!-- tableau id=p020-t550 pages=20-21 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 165 - Conseil d'État et autres juridictions administratives | 372 867 | 0 | \+268 | 373 135 | \+0,1 | 384 348 | -2,9 |
 | › 165_01 - Fonction juridictionnelle : Conseil d'État | 27 434 | \+6 718 | \+35 | 34 187 | \+24,6 | 36 226 | -5,6 |
@@ -1416,7 +1416,7 @@ RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 <!-- tableau id=p043-t418 pages=43 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés › (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › 2059 |
+| Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Ratios gestionnaires / effectifs gérés (Effectifs physiques ou ETP) | Effectifs gérés (inclus dans le plafond d'emplois) › 2059 |
 | --- | --- | --- |
 | Effectifs gérants | 62 | 3,01 % |
 | administrant et gérant | 32 | 1,55 % |
@@ -4875,7 +4875,7 @@ Le programme 340 n'a pas été impacté par la réserve de précaution. Par aill
 <!-- tableau id=p129-t354 pages=129 -->
 EMPLOIS ET DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts › de gestion 2014 |  |  | Réalisation › 2014 | Réalisation › 2014 |  | LFI › 2015 | \+ LFR › 2015 |  | Transferts › de | Transferts › gestion 2015 | Réalisation › 2015 |  | Écart à › LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
+| Catégorie d’emplois | Catégorie d’emplois | Emplois (ETPT) | Emplois (ETPT) › Transferts de gestion 2014 |  |  | Réalisation › 2014 | Réalisation › 2014 |  | LFI › 2015 | \+ LFR › 2015 |  | Transferts › de | Transferts › gestion 2015 | Réalisation › 2015 |  | Écart à LFI + LFR 2015 (après transferts de gestion) | Dépenses › Réalisation › 2015 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | 1 |  |  |  | 2 |  |  | 3 |  |  | 4 | 5 |  | 5 - (3 + 4) |  |
 | Catégorie A + |  |  |  |  |  |  |  | 2 |  |  | 3 |  |  |  | 2 | -1 | 204 130 |

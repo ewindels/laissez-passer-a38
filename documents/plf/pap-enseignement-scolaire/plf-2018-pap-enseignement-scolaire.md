@@ -551,7 +551,7 @@ Les actions de politique publique qui bénéficient des déversements les plus i
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p023-t360 pages=23-24 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P139 – Enseignement privé du premier et du second degrés | 7 553 186 | 0 | -63 939 | 7 489 247 | -0,8 % |
 | › P139_01 – Enseignement pré-élémentaire | 479 006 | \+32 459 | \+19 726 | 531 192 | \+10,9 % |
@@ -9388,7 +9388,7 @@ Projets informatiques : (*)Pour les SIC, le taux d’écart calendaire de 59 % e
 Le projet SIRH (ex-SIRHEN), système d’information des ressources humaines de l’éducation nationale concerne la gestion des moyens et des ressources humaines des personnels gérés par le MEN, soit plus d’un million d’agents. Le projet OCEAN (système d’information des examens et concours) porte sur l’ensemble des examens, concours et certifications du MEN. La nouvelle application CYCLADES gérera les candidats tout au long de leur cursus, à compter de leur inscription (soit plus de 2,5 millions de candidats par an). Le projet OP@LE(Outil de pilotage, financier et d’analyse des EPLE)(ex-REFONTE GFC) a porté sur le maintien de l’application en condition opérationnelle jusqu’en 2017. Toutefois, l’obsolescence technique du SI refonte GFC-RCBC n’autorisant plus la poursuite de l’intégration de l’instruction M9-6, le MEN s’engage dès 2018 à la rénovation complète du SI de gestion financière et comptable des EPLE, intitulé OP@LE, devant répondre totalement aux évolutions réglementaires, notamment induites par le décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Les travaux préparatoires au projet (sous forme d’études) ont débuté en 2015. Le projet OPER@(Outil de pilotage et de rémunération en EPLE)(ex- SI Paie en EPLE) remplace « GOSPEL » et les autres applications de paie en EPLE pour assurer la paie des contrats aidés, des assistants d’éducation, des contractuels et des intervenants rémunérés à la vacation. Projets immobiliers :
 
 <!-- tableau id=p272-t575 pages=272 -->
-| Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) › a | Coût révisé du projet ( M€) › b | Écart entre coût révisé et coût initial › c=b-a |
+| Désignation des projets immobiliers (*) | Année d’initialisation du projet | Durée initiale du projet › Nombre d’années | Durée révisée du projet › Nombre d’années | Coût initial du projet ( M€) a | Coût révisé du projet ( M€) b | Écart entre coût révisé et coût initial c=b-a |
 | --- | --- | --- | --- | --- | --- | --- |
 | Schéma pluriannuel de stratégie immobilière – SPSI / Administration centrale du MEN | 2008 | 6 | 9 | 27,8 | 28,1 | 0,3 |
 | Réhabilitation du site de Descartes | 2009 | 5 | 13 | 16,5 | 24,4 | 7,9 |

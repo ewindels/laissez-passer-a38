@@ -2341,7 +2341,7 @@ En LFI 2022, l’action n°6 « renforcement de la santé sécurité au travail 
 <!-- pied-page: 119 -->
 
 <!-- tableau id=p119-t065 pages=119 -->
-| Action 06 | Renforcement de la prévention › en santé au travail › Accompagnement de la › modernisation des services de | PLF 2022 | Prévisions › 2023 | Total |
+| Action 06 | Renforcement de la prévention en santé au travail › Accompagnement de la modernisation des services de | PLF 2022 | Prévisions › 2023 | Total |
 | --- | --- | --- | --- | --- |
 | Sous-action 10 |  | 3,00 M€ | 9,00 M€ | 12,00 M€ |
 | › | prévention et de santé au travail |  |  |  |
@@ -2427,7 +2427,7 @@ en grande précarité sociale, personnes souffrant de graves troubles psychiatri
 <!-- tableau id=p121-t547 pages=121 -->
 MIDELCA - Mission Interministérielle de Lutte contre les Drogues et les Conduites Addictives
 
-| Thématique de › santé | RAP 2021 › AE | RAP 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | PLF 2023 › AE | PLF 2023 › CP |
+| Thématique de santé | RAP 2021 › AE | RAP 2021 › CP | LFI 2022 › AE | LFI 2022 › CP | PLF 2023 › AE | PLF 2023 › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | RISQUE, VEILLE ET | 4 419 614 € | 5 523 987 € | 5 100 000 € | 5 100 000 € | 5 100 000 € | 5 100 000 € |
 | SECURITE |  |  |  |  |  |  |

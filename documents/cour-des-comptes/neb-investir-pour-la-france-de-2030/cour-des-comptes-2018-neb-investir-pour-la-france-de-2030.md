@@ -1148,7 +1148,7 @@ Cour des comptes, Le budget de l’État en 2017, rapport annuel prévu par le 4
 <!-- tableau id=p055-t215 pages=55 -->
 Annexe n° 3 : Enveloppes des actions PIA 3 au 1er janvier 2019 et détail de la budgétisation 2018
 
-| Identifiant Action | Opérateur | PIA | P › rogramme LOLF | Répartition au 01/01/2019 › avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 › avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 › avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 › avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 › avances fonds Dotations subventions Total remboursables propres décennales |
+| Identifiant Action | Opérateur | PIA | P rogramme LOLF | Répartition au 01/01/2019 avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 avances fonds Dotations subventions Total remboursables propres décennales | Répartition au 01/01/2019 avances fonds Dotations subventions Total remboursables propres décennales |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nouveaux cursus à l'université | ANR | 3 | 421 |  |  |  | 250 000 000 | 250 000 000 |
 | Programmes prioritaires de recherche | ANR | 3 | 421 |  |  | 50 000 000 | 350 000 000 | 400 000 000 |

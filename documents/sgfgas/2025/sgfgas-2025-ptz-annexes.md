@@ -441,7 +441,7 @@ On exclut les 1 % des revenus les plus faibles et les 1 % des revenus les plus �
 <!-- tableau id=p010-t060 pages=10 -->
 Annexe 6 : Revenu mensuel de l'année N des ménages bénéficiaires d'un PTZ en 2025
 
-| (déclarations arrêtées au 31/03/2026) › (SMIC en 2025 : 1426.30 € nets) | Neuf |  | Ancien avec travaux | HLM |  | Ensemble |  |
+| (déclarations arrêtées au 31/03/2026) (SMIC en 2025 : 1426.30 € nets) | Neuf |  | Ancien avec travaux | HLM |  | Ensemble |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Revenu mensuel <1 SMIC | 2 | 25.0% | 5 62.5% | 1 | 12.5% | 8 | 100.0% |
 | 1 SMIC <= revenu mensuel <1.5 SMIC | 7 008 | 43.8% | 7 470 46.7% | 1 504 | 9.4% | 15 982 | 100.0% |

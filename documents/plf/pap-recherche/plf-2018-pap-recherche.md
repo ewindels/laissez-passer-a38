@@ -765,7 +765,7 @@ Par ailleurs, le P142 apporte son soutien au programme 143 « Enseignement techn
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p028-t663 pages=28-30 unite="(en milliers d’euros)" -->
-| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé du programme et de l’action | PLF 2018 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2018 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | P142 – Enseignement supérieur et recherche agricoles | 346 401 | 0 | \+4 902 | 351 304 | \+1,4 % |
 | › P142_01 – Enseignement supérieur | 310 613 | -86 213 | -6 112 | 218 288 | -29,7 % |
@@ -1815,7 +1815,7 @@ Commentaire : Les équipes de recherche des pays de l'Union et des pays associé
 <!-- tableau id=p061-t634 pages=61 -->
 Historique des valeurs de l'indicateur :
 
-| Participations | 7e PCRD › (2007-2013) › actualisation 2009 | 7e PCRD › (2007-2013) › actualisation 2010 | 7e PCRD › (2007-2013) › actualisation 2011 | 7e PCRD › (2007-2013) › actualisation 2012 | 7e PCRD › (2007-2013) › actualisation 2013 | 7e PCRD › (2007-2013) › actualisation 2014 * | Progression › % |
+| Participations | 7e PCRD (2007-2013) › actualisation 2009 | 7e PCRD (2007-2013) › actualisation 2010 | 7e PCRD (2007-2013) › actualisation 2011 | 7e PCRD (2007-2013) › actualisation 2012 | 7e PCRD (2007-2013) › actualisation 2013 | 7e PCRD (2007-2013) › actualisation 2014 * | Progression › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de participation des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Marie Curie) | 1,59 | 1,54 | 1,49 | 1,46 | 1,54 | 1,45 | -9 |
 | Nombre de participations des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’Union européenne (avec actions Marie Curie) | 114 | 157 | 208 | 193 | 220 | 256 | 125 |
@@ -1826,7 +1826,7 @@ Historique des valeurs de l'indicateur :
 <!-- entete-page: 62 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 <!-- tableau id=p062-t122 pages=62 -->
-| Coordination | 7e PCRD › (2007-2013) › actualisation 2009 | 7e PCRD › (2007-2013) › actualisation 2010 | 7e PCRD › (2007-2013) › actualisation 2011 | 7e PCRD › (2007-2013) › actualisation 2012 | 7e PCRD › (2007-2013) › actualisation 2013 | 7e PCRD › (2007-2013) › actualisation 2014 * | Progression › % |
+| Coordination | 7e PCRD (2007-2013) › actualisation 2009 | 7e PCRD (2007-2013) › actualisation 2010 | 7e PCRD (2007-2013) › actualisation 2011 | 7e PCRD (2007-2013) › actualisation 2012 | 7e PCRD (2007-2013) › actualisation 2013 | 7e PCRD (2007-2013) › actualisation 2014 * | Progression › % |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Taux de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’union européenne (avec actions Curie) | 2,03 | 2,36 | 2,36 | 2,3 | 2,4 | 2,3 | 12 |
 | Nombre de coordination des opérateurs du programme dans les projets financés par les programmes cadres de R&D de l’union européenne (avec actions Curie) | 24 | 40 | 61 | 55 | 63 | 75 | 213 |

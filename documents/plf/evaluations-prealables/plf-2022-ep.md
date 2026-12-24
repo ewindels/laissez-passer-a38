@@ -6260,7 +6260,7 @@ Le tableau ci-après récapitule l’ensemble des prélèvements concernés par 
 <!-- tableau id=p147-t172 pages=147 -->
 Rendement des prélèvements dont la suppression est proposée dans le présent article :
 
-| Taxe › Taxe forfaitaire sur l'intervention occasionnée par l'usage d'une fréquence ou d'une installation radioélectrique sans autorisation › Sous-total État : | Affectataire › État › Sous-total État : | Dernier rendement connu (M€) › ɛ | Millésime › 2020 |
+| Taxe › Taxe forfaitaire sur l'intervention occasionnée par l'usage d'une fréquence ou d'une installation radioélectrique sans autorisation › Sous-total État : | Affectataire › État › Sous-total État : | Dernier rendement connu (M€) ɛ | Millésime › 2020 |
 | --- | --- | --- | --- |
 | Expérimentation des péages urbains | Collectivités | 0 | 2020 |
 | Taxe due par les entreprises de transport public maritime sur les passagers embarqués dans les régions de la Guadeloupe, de la Martinique, de la Guyane, de Mayotte et de la Réunion | Collectivités | ɛ | 2019 |
@@ -10348,7 +10348,7 @@ Sans objet.
 <!-- tableau id=p245-t303 pages=245 -->
 4.2.1 Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
-|  | 2022 | 2023 | 2024 | 2025 |  | Coût pérenne › ou économie pérenne (-) |  |  |  |
+|  | 2022 | 2023 | 2024 | 2025 |  | Coût pérenne ou économie pérenne (-) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | État |  |  |  |  |  |  |  |  |  |
 | Dépenses de personnel (AE=CP) [1] |  |  |  |  |  |  |  |  |  |

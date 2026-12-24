@@ -508,7 +508,7 @@ Source des données : Agence France Trésor
 <!-- tableau id=p021-t148 pages=21 -->
 (du point de vue du contribuable)
 
-| Rémunération des opérations de pensions livrées (prêts de liquidités garantis par une | Unité › % | 2010 Réalisation › SWAP EONIA - | 2011 Réalisation › SWAP EONIA - | 2012 Prévision PAP 2012 › SWAP EONIA - 0,02 | 2012 Prévision actualisée › n. s. | 2013 Prévision › SWAP EONIA - 0,02 | 2015 Cible › SWAP EONIA - 0,02 |
+| Rémunération des opérations de pensions livrées (prêts de liquidités garantis par une | Unité › % | 2010 Réalisation › SWAP EONIA - | 2011 Réalisation › SWAP EONIA - | 2012 Prévision PAP 2012 › SWAP EONIA - 0,02 | 2012 Prévision actualisée n. s. | 2013 Prévision › SWAP EONIA - 0,02 | 2015 Cible › SWAP EONIA - 0,02 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | mise en pension auprès du Trésor de titres d’Etat d’un montant équivalent) réalisées avec les Spécialistes en Valeur du Trésor |  | 0,088 | 0,089 |  |  |  |  |
 <!-- /tableau -->
@@ -1518,7 +1518,7 @@ financière
 <!-- tableau id=p043-t668 pages=43 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Dette (libellé modifié) | 45 939 000 000 | 0 | \+2 409 864 | 45 941 409 864 | 47 918 946 748 |
 | 02 - Dette non négociable (ancien) |  |  |  |  | 1 000 000 |
@@ -2454,7 +2454,7 @@ P309 Entretien des bâtiments de l’Etat
 <!-- tableau id=p070-t635 pages=70 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Agriculture et environnement | 1 500 000 | 0 | 0 | 1 500 000 | 1 100 000 |
 | 02 - Soutien au domaine social, logement, santé | 7 200 000 | 0 | 0 | 7 200 000 | 6 900 000 |
@@ -3434,7 +3434,7 @@ financière
 <!-- tableau id=p100-t674 pages=100 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) |  | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programm | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › e | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) |  | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programm | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › e | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 - Épargne logement | 721 096 893 | 0 |  |  | \+1 492 836 | 722 589 729 | 770 675 041 |
 | 02 - Instruments de financement du logement | 3 494 065 | 0 |  |  | 0 | 3 494 065 | 4 307 500 |
@@ -3786,7 +3786,7 @@ Le capital autorisé du MES est fixé à 700 milliards d’euros. Il se compose 
 <!-- tableau id=p115-t254 pages=115 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Dotation en capital du Mécanisme européen de stabilité | 0 |  |
 | Total |  | 0 |  |
@@ -3797,7 +3797,7 @@ Le capital autorisé du MES est fixé à 700 milliards d’euros. Il se compose 
 <!-- tableau id=p115-t387 pages=115 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Dotation en capital du Mécanisme européen de stabilité | 6 523 488 000 |  |
 | Total |  | 6 523 488 000 |  |
@@ -4014,7 +4014,7 @@ Le programme, mis en œuvre par le ministère de l’économie et des finances, 
 <!-- tableau id=p123-t254 pages=123 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses › d’opérations › financières | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 7 › Dépenses d’opérations financières | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- |
 | 01 | Augmentation de capital de la | 1 617 003 000 |  |
 |  | Banque européenne d’investissement (nouveau) |  |  |

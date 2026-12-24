@@ -2776,7 +2776,7 @@ Précisions méthodologiques
 <!-- tableau id=p105-t573 pages=105 -->
 Années antérieures
 
-|  | Unité de › mesure | Périodicité › de mesure | 2010 › réalisé | 2013 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé | 2019 › réalisé | 2020 › réalisé | 2021 › réalisé | 2022* › réalisé | 2023 › réalisé | 2024 › réalisé |
+|  | Unité de mesure | Périodicité de mesure | 2010 réalisé | 2013 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 réalisé | 2021 réalisé | 2022* réalisé | 2023 réalisé | 2024 réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ensemble (hommes+ femmes) | En % | annuelle | 43,3 | 47,7 | 49,2 | 50,4 | 51,3 | 52,9 | 53,3 | 56,2 | 57,0 | 50,7 | 59,2 | Non connu |
 | Étudiants | En % | annuelle | 37,6 | 41,3 | 42,4 | 43,8 | 45,0 | 46,1 | 46,6 | 49,4 | 49,8 | 43,9 | 55,7 | Non connu |
@@ -3414,7 +3414,7 @@ Tous les départements ministériels disposent d’une note supérieure à la ci
 À l’inverse, sept ministères et structures assimilées voient leur note augmenter : Agriculture, Armées (hors militaires qui n’entrent pas dans le périmètre de l’index), Éducation nationale/Sports, Jeunesse et Vie associative/Enseignement supérieur et Recherche, Europe et Affaires étrangères, services du Premier ministre, Transition écologique et Direction générale de l’aviation civile.
 
 <!-- tableau id=p124-t531 pages=124 -->
-| Ministères › Scores maximaux | Index (note sur 100) › 2023 › note sur 100 | Index (note sur 100) › 2024 › note sur 100 | Index (note sur 100) › 2025 › note sur 100 | Évolution › 2023-2025 › en points |
+| Ministères › Scores maximaux | Index (note sur 100) › 2023 note sur 100 | Index (note sur 100) › 2024 note sur 100 | Index (note sur 100) › 2025 note sur 100 | Évolution › 2023-2025 en points |
 | --- | --- | --- | --- | --- |
 | Services du Premier ministre | 76 | 84 | 88 | \+12 |
 | Justice | 83 | 88 | 86 | \+3 |
@@ -4836,7 +4836,7 @@ Les données sont collectées au moyen d’une enquête mise en place depuis 200
 <!-- tableau id=p176-t570 pages=176 -->
 Taux d’insertion des diplômés de l’ESC selon le sexe
 
-|  | Architecture, › patrimoine bâti, › urbanisme et | Architecture, › patrimoine bâti, › urbanisme et | Arts plastiques et › design (art, | Arts plastiques et › design (art, | Cinéma, › audiovisuel | Cinéma, › audiovisuel |  |  | Spectacle vivant › (musique, danse, › théâtre, cirque, | Spectacle vivant › (musique, danse, › théâtre, cirque, |  |  |
+|  | Architecture, patrimoine bâti, urbanisme et | Architecture, patrimoine bâti, urbanisme et | Arts plastiques et design (art, | Arts plastiques et design (art, | Cinéma, audiovisuel | Cinéma, audiovisuel |  |  | Spectacle vivant (musique, danse, théâtre, cirque, | Spectacle vivant (musique, danse, théâtre, cirque, |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | paysage |  | design, communication) |  | , multimédia |  | Patrimoine |  | marionnettes) |  | Total général |  |
 | › | F | M | F | M | F | M | F | M | F | M | F | M |

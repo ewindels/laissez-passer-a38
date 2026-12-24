@@ -1204,7 +1204,7 @@ Les taux d’exécution s’élèvent, pour la mission, à 75 % pour les autoris
 <!-- tableau id=p054-t194 pages=54 -->
 Tableau n° 27 : Exécution des crédits d’investissement
 
-| En M€ | Exécution 2016 › AE | Exécution 2016 › CP | LFI pour 2017 › AE | LFI pour 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP | Taux d’exécution › des CP ouverts en LFI |
+| En M€ | Exécution 2016 › AE | Exécution 2016 › CP | LFI pour 2017 › AE | LFI pour 2017 › CP | Exécution 2017 › AE | Exécution 2017 › CP | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 152 | 183,46 | 156,8 | 174,9 | 139,3 | 179,7 | 163,6 | 117,4% |
 | P 176 | 147,11 | 234,15 | 314,8 | 327,5 | 190,5 | 197,4 | 60,3% |

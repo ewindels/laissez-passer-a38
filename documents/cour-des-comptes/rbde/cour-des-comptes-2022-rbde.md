@@ -2389,7 +2389,7 @@ La progression des dépenses en 2022 est principalement due à une charge d’in
 <!-- tableau id=p112-t336 pages=112 -->
 Tableau n° 20 :  dépenses du budget général par nature
 
-| En Md€ | Exéc. › 2021 | 2021 › format › 2022 | Exéc. › 2022 | 2021-2022 › en Md€ | 2021-2022 › en % |
+| En Md€ | Exéc. › 2021 | 2021 format › 2022 | Exéc. › 2022 | 2021-2022 › en Md€ | 2021-2022 › en % |
 | --- | --- | --- | --- | --- | --- |
 | Titre 1 : Pouvoirs publics | 1,0 | 1,0 | 1,0 | 0,0 | 0,0 % |
 | Titre 2 : Personnel | 134,7 | 134,6 | 138,8 | 4,2 | 3,1 % |

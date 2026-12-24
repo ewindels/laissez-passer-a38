@@ -974,7 +974,7 @@ Finalement, les crédits exécutés s’établissent à 324 M€ en AE et 300 M�
 <!-- tableau id=p045-t479 pages=45 -->
 Tableau n° 4 : Évolution 2012-2020 des contrats aidés
 
-|  | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé | 2019 › réalisé | 2020 › LFI | 2020 › réalisé |
+|  | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 › LFI | 2020 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | PEC (2018) |  |  |  |  |  |  |  |
 | CUI-CAE (hors SIAE) | 288 008 | 300 102 | 226 515 | 128 056 | 80 239 | 100 000 | 74 526 |
@@ -1113,7 +1113,7 @@ Enfin, on note une sous-consommation de 28 M€ (- 7,5 %) de l’enveloppe de fi
 <!-- tableau id=p051-t360 pages=51 -->
 Tableau n° 6 : Évolution 2014-2020 des financements de l’État alloués aux missions locales
 
-| En CP (M€) | 2014 › réalisé | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 › réalisé | 2019 › réalisé | 2020 › LFI | 2020 › réalisé |
+| En CP (M€) | 2014 réalisé | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 réalisé | 2019 réalisé | 2020 › LFI | 2020 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Crédits alloués aux missions locales | 242,2 | 266,0 | 280,9 | 323,3 | 322,8 | 396,4 | 371,9 | 344,1 |
 | Subvention de fonctionnement | 191,9 | 192,8 | 196,5 | 208,3 | 199,4 | 198,4 | 211,9 | 189,9 |
@@ -2208,7 +2208,7 @@ Le fonds de solidarité : un opérateur de l’État à supprimer, rapport publi
 <!-- tableau id=p098-t194 pages=98 -->
 Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2019
 
-| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciation › par la Cour › du degré de › mise en › œuvre* |
+| N° | Recommandation formulée au sein de la note d’exécution budgétaire 2019 | Réponse de l’administration | Analyse de la Cour |  | Appréciation par la Cour du degré de mise en œuvre* |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Mettre en place une solution alternative au fonds de concours pour cofinancer le Plan d’investissements dans les compétences ; à défaut, ouvrir dès le décret de répartition de la loi de finances initiale tout ou partie des crédits rattachés à la mission par la voie du fonds de concours. | Direction du budget : Conformément à l’article 17-II de la LOLF qui dispose que « les recettes des fonds de concours sont prévues et évaluées par la loi de finances », l’annexe budgétaire au projet de loi de finances précise bien le montant prévisionnel du fonds de concours de France compétences rattaché au programme 103 qui porte les dépenses du PIC. En revanche, ces montants ne peuvent être inscrits dans la loi de finances elle-même (État B), au même titre que les crédits budgétaires, dans la mesure où, s’agissant d’un fonds de concours, les montants à verser sont prévisionnels DGEFP : Le Plan d'investissement dans les compétences entrera dans sa dernière année en 2022. De ce fait, il n'est pas envisagé d'en revoir les modalités de gestion. En 2020, l'intégralité des AE a été ouverte à la signature de la convention entre France Compétences et l'État actant du montant versé par l'opérateur. Ce fonctionnement rejoint celui proposé par la Cour et sera réitéré en 2021. | Les réponses reçues montrent que les administrations n’ont pas l’intention de modifier les modalités de gestion des crédits en provenance de France compétences pour financer le PIC. | Refus |  |
 <!-- /tableau -->
@@ -2260,7 +2260,7 @@ Annexe n° 2 : Suivi des recommandations formulées au titre de l’exécution b
 <!-- tableau id=p104-t194 pages=104 -->
 Annexe n° 3 : Évolution 2015-2020 de l’insertion par l’activité économique
 
-|  | 2015 › réalisé | 2016 › réalisé | 2017 › réalisé | 2018 2019 › réalisé réalisé | 2018 2019 › réalisé réalisé | 2020 › LFI | 2020 › réalisé |
+|  | 2015 réalisé | 2016 réalisé | 2017 réalisé | 2018 2019 réalisé réalisé | 2018 2019 réalisé réalisé | 2020 › LFI | 2020 › réalisé |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ateliers et chantiers d'insertion (ACI) |  |  |  |  |  |  |  |
 | › Coût budgétaire pour l'Etat (CP en M€) au titre des exonérations de charges sociales | s.o | s.o | 103,2 | 126,5 | 18,4 | 11,3 | 10,8 |

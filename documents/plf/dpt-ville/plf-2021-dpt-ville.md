@@ -2156,7 +2156,7 @@ En 2021, les moyens financiers qui sont affectés aux quartiers prioritaires de 
 <!-- tableau id=p066-t466 pages=66 -->
 Action 1 : Actions territorialisées et Dispositifs spécifiques de la politique de la ville
 
-| Numéro et intitulé de l’action | Exécution 2019 › Autorisations d’engagement | Exécution 2019 › Crédits › de paiement | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits › de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits › de paiement |
+| Numéro et intitulé de l’action | Exécution 2019 › Autorisations d’engagement | Exécution 2019 › Crédits de paiement | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 318 842 703 | 318 331 426 | 417 644 599 | 417 644 599 | 444 646 080 | 444 646 080 |
 <!-- /tableau -->
@@ -2185,7 +2185,7 @@ Trois priorités transversales sont déclinées dans chacun des trois piliers du
 <!-- tableau id=p067-t232 pages=67 -->
 Action 2 : Revitalisation économique et emploi
 
-| Numéro et intitulé de l’action | Exécution 2019 › Autorisations d’engagement | Exécution 2019 › Crédits › de paiement | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits › de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits › de paiement |
+| Numéro et intitulé de l’action | Exécution 2019 › Autorisations d’engagement | Exécution 2019 › Crédits de paiement | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 80 653 657 | 80 653 657 | 36 871 481 | 36 871 481 | 36 775 251 | 36 775 251 |
 <!-- /tableau -->
@@ -2197,7 +2197,7 @@ L’action 02 regroupe la subvention de l’Établissement public d’insertion 
 <!-- tableau id=p067-t419 pages=67 -->
 Action 3 : Stratégie, ressources et évaluation
 
-| Numéro et intitulé de l’action | Exécution 2019 › Autorisations d’engagement | Exécution 2019 › Crédits › de paiement | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits › de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits › de paiement |
+| Numéro et intitulé de l’action | Exécution 2019 › Autorisations d’engagement | Exécution 2019 › Crédits de paiement | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Stratégie, ressources et évaluation | 47 879 196 | 47 879 196 | 18 871 649 | 18 871 649 | 18 871 649 | 18 871 649 |
 <!-- /tableau -->
@@ -2213,7 +2213,7 @@ Les crédits relatifs aux dépenses locales  portant sur les études, les forma
 <!-- tableau id=p067-t714 pages=67 -->
 Action 4 : Rénovation urbaine et amélioration du cadre de vie
 
-| Numéro et intitulé de l’action | Exécution 2019 › Autorisations d’engagement | Exécution 2019 › Crédits › de paiement | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits › de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits › de paiement |
+| Numéro et intitulé de l’action | Exécution 2019 › Autorisations d’engagement | Exécution 2019 › Crédits de paiement | LFI 2020 › Autorisations d’engagement | LFI 2020 › Crédits de paiement | PLF 2021 › Autorisations d’engagement | PLF 2021 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Actions territorialisées et Dispositifs spécifiques de la politique de la ville | 24 250 000 | 24 250 000 | - | 25 000 000 | 15 000 000 | 15 000 000 |
 <!-- /tableau -->

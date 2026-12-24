@@ -2870,7 +2870,7 @@ L’article 136 de la loi n° 2022-217 du 21 février 2022 relative à la diff�
 <!-- tableau id=p085-t154 pages=85 -->
 Le tableau ci-dessous détaille l’évolution du nombre de bénéficiaires (en moyenne annuelle) et du montant moyen mensuel de l’allocation (hors complément) [sources : CNAF et CCMSA] :
 
-| Déterminants de dépenses | 2013 › (constaté) | 2014 › (constaté) | 2015 › (constaté) | 2016 › (constaté) | 2017 › (constaté) | 2018 › (constaté) | 2019 › (constaté) | 2020 › (constaté) | 2021 › (constaté) | 2022 › (constaté) |
+| Déterminants de dépenses | 2013 (constaté) | 2014 (constaté) | 2015 (constaté) | 2016 (constaté) | 2017 (constaté) | 2018 (constaté) | 2019 (constaté) | 2020 (constaté) | 2021 (constaté) | 2022 (constaté) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre de bénéficiaires (en moyenne annuelle) | 998 756 | 1 041 780 | 1 063 305 | 1 130 668 | 1 164 417 | 1 195 910 | 1 222 999 | 1 239 397 | 1 255 109 | 1 287 015 |
 | Montant moyen mensuel de l’allocation (en €) | 655 | 654 | 667 | 645 | 648 | 655 | 686 | 726 | 726 | 754 |

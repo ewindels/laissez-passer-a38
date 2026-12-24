@@ -614,7 +614,7 @@ En raison des règles édictées par l'article 20-I de la loi organique relative
 <!-- tableau id=p025-t254 pages=25 -->
 2011 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 38 554 600 000 | 400 000 | 38 555 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 523 900 000 | 100 000 | 9 524 000 000 |  |
@@ -627,7 +627,7 @@ En raison des règles édictées par l'article 20-I de la loi organique relative
 <!-- tableau id=p025-t429 pages=25 -->
 2011 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2011 | FDC et ADP › attendus en 2011 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2011 | FDC et ADP attendus en 2011 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 38 554 600 000 | 400 000 | 38 555 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 523 900 000 | 100 000 | 9 524 000 000 |  |
@@ -645,7 +645,7 @@ En raison des règles édictées par l'article 20-I de la loi organique relative
 <!-- tableau id=p026-t255 pages=26 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 37 307 600 000 | 400 000 | 37 308 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 232 900 000 | 100 000 | 9 233 000 000 |  |
@@ -658,7 +658,7 @@ En raison des règles édictées par l'article 20-I de la loi organique relative
 <!-- tableau id=p026-t429 pages=26 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › pour 2010 | Prévisions › FDC et ADP › 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total pour 2010 | Prévisions › FDC et ADP › 2010 |
 | --- | --- | --- | --- | --- | --- |
 | 01 | Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | 37 307 600 000 | 400 000 | 37 308 000 000 |  |
 | 02 | Militaires relevant du code des pensions civiles et militaires de retraite | 9 232 900 000 | 100 000 | 9 233 000 000 |  |
@@ -1114,7 +1114,7 @@ De façon globale, sur l’ensemble du programme, l’impact des mesures liées 
 <!-- tableau id=p041-t173 pages=41 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 47 530 546 600 |  |  | 47 530 552 149 |  |
 |  | 1 158 368 |  |  | 1 158 638 |  |
@@ -1673,7 +1673,7 @@ Les comptes prévisionnels pour 2011 des deux régimes, le Fonds spécial des pe
 <!-- tableau id=p059-t173 pages=59 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 817 009 527 |  |  | 1 817 009 527 |  |
 |  | 10 332 899 |  |  | 10 332 899 |  |
@@ -2203,7 +2203,7 @@ C’est au programme du budget général que se trouve développée la justifica
 <!-- tableau id=p078-t173 pages=78 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2010 + reports 2009 vers 2010 › (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 › (2) |  |
+|  | AE LFI 2010 + reports 2009 vers 2010 (1) |  |  | CP LFI 2010 + reports 2009 vers 2010 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 2 664 395 572 |  |  | 2 664 395 572 |  |
 |  | 2 649 198 529 |  |  | 2 649 198 529 |  |

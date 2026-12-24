@@ -1712,7 +1712,7 @@ Eléments de construction des ONDAM médico-sociaux - 2009 à 2011
 <!-- tableau id=p068-t286 pages=68 -->
 En Md€
 
-|  | Etablissements et services › médico-sociaux | Etablissements et services › médico-sociaux |  | ONDAM › 2009 |  | ONDAM › 2010 | ONDAM › 2011 |
+|  | Etablissements et services médico-sociaux | Etablissements et services médico-sociaux |  | ONDAM › 2009 |  | ONDAM › 2010 | ONDAM › 2011 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Base (après changements de périmètre) |  |  | 13,06 |  | 14,11 |  |  |
 | + |  |  |  |  |  |  | 15,23 |
@@ -8703,7 +8703,7 @@ LA COUVERTURE VIEILLESSE DES PERSONNES LES PLUS PAUVRES
 <!-- tableau id=p398-t199 pages=398 -->
 Barèmes du MICO et de la PMR au 1er avril 2012
 
-|  | Montants › mensuels | Ratio sur plafond ASPA › Personne seule | Ratio sur plafond ASPA › Couple |
+|  | Montants mensuels | Ratio sur plafond ASPA › Personne seule | Ratio sur plafond ASPA › Couple |
 | --- | --- | --- | --- |
 | MICO plein majoré | 678,50 € | 0,87 | 0,56 |
 | MICO plein majoré + retraite complémentaire pour une carrière complète au SMIC | 923,50 € | 1,19 | 0,77 |
@@ -9433,7 +9433,7 @@ Les niveaux de vie moyens en 2006425
 <!-- tableau id=p430-t353 pages=430 -->
 En €
 
-|  | Niveau de vie + loyers imputés › nets d’intérêts d’emprunt |
+|  | Niveau de vie + loyers imputés nets d’intérêts d’emprunt |
 | --- | --- |
 | Actifs (en emploi et chômeurs) | 23 060 |
 | Retraités | 23 970 |
@@ -9951,7 +9951,7 @@ naissance de la PAJE par décile de niveau de vie
 <!-- tableau id=p452-t256 pages=452 -->
 En %
 
-|  | Décile de niveau › de vie | PN de la PAJE › Bénéficiaires | AB de la PAJE › Bénéficiaires | Ensemble des › familles |
+|  | Décile de niveau de vie | PN de la PAJE › Bénéficiaires | AB de la PAJE › Bénéficiaires | Ensemble des familles |
 | --- | --- | --- | --- | --- |
 |  | 1 | 11 | 14 | 14 |
 |  | 2 | 16 | 14 | 12 |

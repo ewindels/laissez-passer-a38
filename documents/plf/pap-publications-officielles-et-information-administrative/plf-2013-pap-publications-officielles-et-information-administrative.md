@@ -742,7 +742,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p029-t310 pages=29 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | LFI 2012 › Autorisations › d’engagement | LFI 2012 › Crédits de › paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de › paiement |
+| Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Achats | 13 758 300 | 13 761 300 | 13 214 288 | 13 214 288 |
 | Services extérieurs | 10 489 718 | 10 136 218 | 11 783 501 | 11 658 574 |
@@ -761,7 +761,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p029-t580 pages=29 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Intitulé du compte | LFI 2012 › Autorisations › d’engagement | LFI 2012 › Crédits de › paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de › paiement |
+| Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations | 2 780 000 | 5 816 447 | 8 835 000 | 8 819 780 |
 | Total hors variation du fonds de roulement et hors FDC et ADP | 2 780 000 | 5 816 447 | 8 835 000 | 8 819 780 |
@@ -828,7 +828,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p031-t368 pages=31 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé › pour 2012 | Emplois (ETPT) › Demandés › pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des mesures de périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -1300,7 +1300,7 @@ P623 Edition et diffusion
 <!-- tableau id=p040-t619 pages=40 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 › crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Diffusion légale | 39 294 129 |  | \+21 190 084 | 60 484 213 | 50 891 675 |
 | 02 - Edition et information administrative | 68 751 587 |  | \+37 075 563 | 105 827 150 | 87 270 642 |
@@ -1571,7 +1571,7 @@ A la suite des nouvelles implantations à Metz et avenue de Ségur, les ratios o
 <!-- tableau id=p049-t310 pages=49 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | LFI 2012 › Autorisations › d’engagement | LFI 2012 › Crédits de › paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de › paiement |
+| Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Achats | 19 454 000 | 19 444 000 | 17 827 732 | 17 817 732 |
 | Services extérieurs | 5 883 649 | 7 627 723 | 12 062 933 | 12 131 639 |
@@ -1590,7 +1590,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p049-t572 pages=49 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Intitulé du compte | LFI 2012 › Autorisations › d’engagement | LFI 2012 › Crédits de › paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de › paiement |
+| Intitulé du compte | LFI 2012 › Autorisations d’engagement | LFI 2012 › Crédits de paiement | PLF 2013 › Autorisations d’engagement | PLF 2013 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations | 6 245 000 | 8 040 000 | 19 343 000 | 20 500 993 |
 | Total hors variation du fonds de roulement et hors FDC et ADP | 6 245 000 | 8 040 000 | 19 343 000 | 20 500 993 |
@@ -1679,7 +1679,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p052-t384 pages=52 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé › pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -1934,7 +1934,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p056-t303 pages=56 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements non couverts › par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures › à 2013 |
+| AE › Évaluation des engagements non couverts par des paiements au | CP 2013 › CP demandés sur AE antérieures à 2013 | CP 2014 › Estimation des CP 2014 sur AE antérieures à 2013 | CP 2015 › Estimation des CP 2015 sur AE antérieures à 2013 | CP au-delà de 2015 › Estimation des CP au delà de 2015 sur AE antérieures à 2013 |
 | --- | --- | --- | --- | --- |
 | 31/12/2012 |  |  |  |  |
 | › 7 483 207 | 5 283 207 | 2 200 000 | 0 |  |
@@ -2219,7 +2219,7 @@ P624 Pilotage et activités de développement des publications
 <!-- tableau id=p061-t598 pages=61 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage, modernisation et activités numériques | 95 142 722 | -1 878 212 | -52 726 476 | 40 538 034 | 40 861 093 |
 | 02 - Promotion et distribution des publications | 9 387 953 | \+1 878 212 | -5 539 171 | 5 726 994 | 8 090 280 |

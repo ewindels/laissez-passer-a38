@@ -550,7 +550,7 @@ Explication des valeurs cibles : Pour mémoire, le principe du volontariat a ét
 <!-- tableau id=p024-t254 pages=24 -->
 2013 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 169 237 492 |  |  | 169 237 492 |  |
 | 02 | Réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres (libellé modifié) | 619 021 807 | 11 657 732 |  | 630 679 539 | 49 888 000 |
@@ -566,7 +566,7 @@ Explication des valeurs cibles : Pour mémoire, le principe du volontariat a ét
 <!-- tableau id=p024-t470 pages=24 -->
 2013 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2013 | FDC et ADP › attendus en 2013 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2013 | FDC et ADP attendus en 2013 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 169 237 492 |  |  | 169 237 492 |  |
 | 02 | Réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres (libellé modifié) | 619 021 807 | 11 657 732 |  | 630 679 539 | 49 888 000 |
@@ -587,7 +587,7 @@ Explication des valeurs cibles : Pour mémoire, le principe du volontariat a ét
 <!-- tableau id=p025-t255 pages=25 -->
 2012 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 231 137 774 | 23 100 125 | 1 712 293 | 255 950 192 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 583 890 614 | 61 309 832 | 4 677 203 | 649 877 649 | 31 563 000 |
@@ -602,7 +602,7 @@ Explication des valeurs cibles : Pour mémoire, le principe du volontariat a ét
 <!-- tableau id=p025-t487 pages=25 -->
 2012 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › pour 2012 | Prévisions › FDC et ADP › 2012 |
+| Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Total pour 2012 | Prévisions › FDC et ADP › 2012 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination de la sécurité des personnes et des biens | 231 137 774 | 19 783 001 | 1 712 293 | 252 633 068 |  |
 | 02 | Garantie de l’identité et de la nationalité, délivrance de titres | 583 890 614 | 59 248 962 | 4 677 203 | 647 816 779 | 31 563 000 |
@@ -685,7 +685,7 @@ Les crédits du programme « Administration territoriale » ouverts en 2013, ava
 La répartition des emplois et des crédits par action a sensiblement évolué par rapport à 2012. Répartition des emplois et des crédits de titre 2 : Les personnels du programme « Administration territoriale » sont répartis entre les actions à partir de l’outil ANAPREF de comptabilité analytique des préfectures. Les effectifs consacrés aux fonctions supports sont ventilés sur les actions 1 à 4 en fonction du poids relatif de chacune d’elles au sein du programme. La nomenclature de ventilation des effectifs par mission/fonction a été refondue fin 2011 ; elle est entrée en application début 2012. Cette révision avait pour objectif d’identifier les effectifs des fonctions « métiers » comptabilisés, par défaut, en fonctions supports, faute de missions/fonctions auxquelles les rattacher (par exemple : les effectifs rattachés à la documentation et au pôle juridique précédemment considérés comme du support ont rejoint les effectifs de la mission « pôle juridique »). Par ailleurs, certaines missions/fonctions ont été scindées afin d’obtenir une vision plus fine de certaines activités (par exemple : distinction des effectifs rattachés aux élections de ceux rattachés aux associations). La répartition des crédits de titre 2 s’appuyant sur la ventilation des effectifs, celle-ci a également évolué. Répartition des crédits hors titre 2 : S’agissant des crédits imputés sur les actions 1 à 4, la répartition ne porte désormais que sur les dépenses en lien direct avec les missions propres à chaque action. L’ensemble des dépenses transversales, tant en fonctionnement qu’en investissement, ne pouvant être directement rattachées à une action sont regroupées sur l’action n°5 « Animation et soutien du réseau ». Cette modification répond à la nécessité de mettre en cohérence les actions et sous-actions du PAP (format budgétaire de budgétisation) et le référentiel d’activités du programme (format budgétaire de gestion) suite à l’obligation de procéder, dans CHORUS, à une programmation budgétaire par activités à compter de 2013. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p028-t491 pages=28 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé › pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -1443,7 +1443,7 @@ Le programme 307 ne verse pas de subvention pour charges de service public. Les 
 <!-- tableau id=p045-t448 pages=45 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -1458,7 +1458,7 @@ EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF D
 <!-- tableau id=p045-t613 pages=45 -->
 PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
 
-| LFI 2012* › Emplois sous › plafond › en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections › techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous › plafond › en ETP |
+| LFI 2012* › Emplois sous plafond en ETP | Solde des transferts T2/T3 | Solde des transferts internes | Solde des transferts externes | Corrections techniques | Solde net des créations ou suppressions d'emplois | PLF 2013 › Emplois sous plafond en ETP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 116 |  |  |  |  | \+2 | 118 |
 
@@ -1742,7 +1742,7 @@ déconcentrées
 <!-- tableau id=p053-t147 pages=53 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Coordination de la sécurité des personnes et des biens | 169 237 492 | \+25 616 048 | \+91 693 713 | 286 547 253 | 367 431 699 |
 | 02 - Réglementation générale, garantie de l’identité et de la nationalité et délivrance des titres (libellé modifié) | 680 567 539 | \+102 484 094 | \+118 619 733 | 901 671 366 | 834 457 967 |
@@ -2054,7 +2054,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 L’évolution des crédits inscrits sur le programme 232 « Vie politique, cultuelle et associative » dépend essentiellement du calendrier électoral. Ainsi, en l’absence de scrutin national, les crédits demandés en 2013 sur le programme sont en baisse de près de 65 % par rapport à 2012. Les 59 M€ inscrits au titre de l'organisation des élections correspondent pour l'essentiel à des restes à payer concernant les élections présidentielle et législatives de 2012. Dès lors en 2013, le poste de dépense le plus conséquent du programme ne concernera pas l’organisation des élections (43 % des crédits, principalement destinés au remboursement des dépenses de campagne des candidats aux élections législatives), mais le financement public des partis et groupements politiques (53 % des crédits). Les autres postes de dépense du programme (budget de fonctionnement de la CNCCFP et dépenses liées aux cultes et aux associations) restent stables par rapport à 2012. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p063-t567 pages=63 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé › pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -2614,7 +2614,7 @@ P307 Administration territoriale
 <!-- tableau id=p075-t636 pages=75 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Financement des partis | 76 264 408 | 0 | 0 | 76 264 408 | 72 000 000 |
 | 02 - Organisation des élections | 59 806 000 | 0 | \+22 688 916 | 82 494 916 | 341 339 547 |
@@ -2772,7 +2772,7 @@ Commentaire : La variation observée à la baisse entre le réalisé 2011 et l�
 <!-- tableau id=p081-t409 pages=81 -->
 indicateur transversal
 
-| Nombre d’heures d’indisponibilité du réseau général de transport › Nombre d’heures d’indisponibilité des applications | Unité › heure | 2010 Réalisation › 14h17 › 24h04 | 2011 Réalisation › 12h51 › 30h46 | 2012 Prévision PAP 2012 › 13h › 28h | 2012 Prévision actualisée › 13h › 26h | 2013 Prévision › 12h30 › 26h | 2015 Cible › 11h › 24h |
+| Nombre d’heures d’indisponibilité du réseau général de transport › Nombre d’heures d’indisponibilité des applications | Unité heure | 2010 Réalisation › 14h17 › 24h04 | 2011 Réalisation › 12h51 › 30h46 | 2012 Prévision PAP 2012 › 13h › 28h | 2012 Prévision actualisée › 13h › 26h | 2013 Prévision › 12h30 › 26h | 2015 Cible › 11h › 24h |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ratio d’efficience bureautique | €/poste | 525 | 522 | 510 | 422 | 486 | 495 |
 | Nombre de postes bureautiques | Nombre | 189 285 | 181 559 | 186 874 | 180934 | 178494 | 180000 |
@@ -3006,7 +3006,7 @@ Des modifications ont été apportées à la maquette budgétaire du programme 2
 « Conduite et pilotage des politiques de l’intérieur » pour l’ensemble du ministère. Le montant du FSPOEIE correspondant aux 5 ouvriers d’Etat imputés sur le programme CPPI est de 99 951 euros. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p090-t194 pages=90 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé › pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2013 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés › pour 2013 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2012 | Emplois (ETPT) › Demandés pour 2013 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2013 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2013 | Emplois (ETPT) › Effet des › corrections techniques pour 2013 | Emplois (ETPT) › Variation › 2013 / 2012 | Crédits › Demandés pour 2013 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (0) | (1) | (2) | (3) | (4) | (5)=(1)-(2)-(3)- |  |
 |  |  |  |  |  |  | (4)-(0) |  |
@@ -3382,7 +3382,7 @@ Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux nor
 <!-- tableau id=p098-t269 pages=98 unite="(en millions d’euros)" -->
 AOT-LOA / POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
-| Autorisations d’engagement | 2012 › et avant | 2013 | 2014 › et après | Total |  |
+| Autorisations d’engagement | 2012 et avant | 2013 | 2014 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Crédits de paiement |  |  |  |  |  |
 | › Investissement | 189 | 0 | 21 |  | 210 |
@@ -3399,7 +3399,7 @@ En application du schéma pluriannuel de stratégie immobilière du ministère, 
 <!-- tableau id=p098-t503 pages=98 unite="(en millions d’euros)" -->
 AOT-LOA / POLE DGGN ISSY-LES-MOULINEAUX
 
-| Autorisations d’engagement | 2012 › et avant | 2013 | 2014 › et après | Total |  |
+| Autorisations d’engagement | 2012 et avant | 2013 | 2014 et après | Total |  |
 | --- | --- | --- | --- | --- | --- |
 | Crédits de paiement |  |  |  |  |  |
 | › Investissement | 161 | 0 | 0 |  | 161 |
@@ -3969,7 +3969,7 @@ RÉCAPITULATION DES CRÉDITS DU PROGRAMME DESTINÉS AUX OPÉRATEURS DE L’ÉTAT
 <!-- tableau id=p112-t423 pages=112 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés › par les opérateurs › dont | LFI 2012 › ETPT › rémunérés › par ce › programme | LFI 2012 › ETP rémunérés › par les opérateurs › sous | LFI 2012 › ETP rémunérés › par les opérateurs › hors | LFI 2012 › ETP rémunérés › par les opérateurs › dont | PLF 2013 › ETPT › rémunérés › par ce › programme | PLF 2013 › ETP rémunérés › par les opérateurs › sous | PLF 2013 › ETP rémunérés › par les opérateurs › hors | PLF 2013 › ETP rémunérés › par les opérateurs › dont |
+| Intitulé de l’opérateur | Réalisation 2011 (1) › ETPT rémunérés par ce programme | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › hors | Réalisation 2011 (1) › ETP rémunérés par les opérateurs › dont | LFI 2012 › ETPT rémunérés par ce programme | LFI 2012 › ETP rémunérés par les opérateurs › sous | LFI 2012 › ETP rémunérés par les opérateurs › hors | LFI 2012 › ETP rémunérés par les opérateurs › dont | PLF 2013 › ETPT rémunérés par ce programme | PLF 2013 › ETP rémunérés par les opérateurs › sous | PLF 2013 › ETP rémunérés par les opérateurs › hors | PLF 2013 › ETP rémunérés par les opérateurs › dont |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond | contrats |  | plafond | plafond | contrats |  | plafond | plafond | contrats |
 |  | (2) |  |  | aidés | (2) |  |  | aidés | (2) |  |  | aidés |
@@ -4239,7 +4239,7 @@ P138 Emploi outre-mer
 <!-- tableau id=p117-t158 pages=117 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2013 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation › (y.c. FDC et ADP) | LFI 2012 après ventilation › (y.c. FDC et ADP) |
+| Numéro et intitulé de l’action | PLF 2013 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2013 après ventilation (y.c. FDC et ADP) | LFI 2012 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - État-major et services centraux (libellé modifié) | 384 183 419 | \+4 558 850 | -294 660 961 | 94 081 308 | 78 922 839 |
 | 03 - Système d’information et de communication | 44 953 225 |  | -44 953 225 | 0 | 0 |

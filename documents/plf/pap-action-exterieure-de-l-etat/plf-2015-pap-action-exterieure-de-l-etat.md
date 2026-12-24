@@ -1206,7 +1206,7 @@ La maquette du PLF 2015 n’est modifiée que de façon marginale par rapport à
 Le budget s’inscrit dans l’effort de redressement des finances publiques. Les dépenses obligatoires (contributions internationales et européennes et opérations de maintien de la paix) s’élèvent à 756,3 M€, ce qui représente une baisse de 5,4 % par rapport à la LFI 2014. Elle s’explique par l’effet conjugué de la baisse de la quote-part française au budget de l’ONU et des organisations spécialisées, et de la diminution de la contribution française à certaines institutions. Par ailleurs, des économies sont mises en œuvre, notamment sur les crédits informatiques,  les crédits relatifs à la coopération de sécurité et de défense et les indemnités de changement de résidence. Elles permettent de couvrir la  hausse des dépenses de fonctionnement des ambassades et des loyers budgétaires (2 %) , ainsi que le maintien des moyens consacrés à la sécurité à l’étranger. Le ministère conduira une gestion dynamique de son immobilier et sera exonéré de contribution au désendettement de l’Etat sur les produits de cessions des biens domaniaux situés à l’étranger, au-delà d’un montant forfaitaire minimal de 25 M€ par an. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p045-t389 pages=45 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Titulaires et CDI en administration centrale | 2 243 |  |  | 0 | -14 | 2 229 | 158 379 996 |
@@ -1238,7 +1238,7 @@ PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
 <!-- tableau id=p046-t137 pages=46 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titulaires et CDI en administration centrale | 529 | 165 | 7,6 | 518 | 124 |  | 7,8 | -11 |
 | Titulaires et CDI dans le réseau | 306 |  | 7,9 | 294 |  |  | 7,9 | -12 |
@@ -1626,7 +1626,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p054-t313 pages=54 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 156 148 649 | 7 115 000 | 6 920 000 | 5 475 000 | 136 638 649 |
 |  | 0 |  |  |  |
@@ -1642,7 +1642,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p054-t535 pages=54 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 99,8 % | 0 % | 0 % | 0,1 % |
 <!-- /tableau -->
@@ -2385,7 +2385,7 @@ Les actions « support » du programme 105 (actions 6 et 7) se ventilent sur tou
 <!-- tableau id=p080-t157 pages=80 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Coordination de l’action diplomatique | 83 320 | \+77 878 | \+507 | 161 706 | \+94,1 % |
 | 02 - Action européenne | 49 429 | \+10 835 | \+56 | 60 320 | \+22 % |
@@ -3133,7 +3133,7 @@ Atout France, désormais sous tutelle du MAEDI, est depuis le 22 mai 2009 l'agen
 L’élargissement, depuis avril 2014, des compétences du MAEDI au commerce extérieur et la promotion du tourisme et de l’attractivité du territoire a engendré un changement de périmètre du programme 185 qui intègre désormais la subvention à l’agence de développement touristique de la France « Atout France », transférée du programme 134 vers le programme 185. Le programme 185 regroupe les crédits afférents à  la politique d’attractivité, au développement du tourisme, de la culture, de l’éducation, de la coopération universitaire et scientifique et la francophonie. L’ensemble de ces domaines d’activités s’inscrivent dans le cadre de l’orientation fixée par le Président de la République pour l’action extérieure de l’Etat et dénommée « diplomatie globale ». La diplomatie d’influence conduite par le MAEDI est pilotée par la direction générale de la mondialisation, du développement et des partenariats. Elle est mise en œuvre par le réseau culturel et de coopération, dont la cartographie sera adaptée afin de renforcer la présence de la France dans les pays émergents. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p104-t557 pages=104 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés › pour 2015 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Titulaires et CDI en administration centrale | 89 | 0 | 38 |  | 0 | 127 | 10 375 611 |
@@ -3392,7 +3392,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p110-t313 pages=110 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 814 197 | 814 197 |  | 0 | 0 |
 | + | 0 |  |  |  |
@@ -3408,7 +3408,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p110-t535 pages=110 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 99,9 % | 0,1 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -4138,7 +4138,7 @@ Crédits de paiement
 <!-- tableau id=p129-t410 pages=129 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés › par les opérateurs › dont contrats | LFI 2014 › ETPT › rémunérés › par ce › programme | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés › par les opérateurs › dont contrats | PLF 2015 › ETPT › rémunérés › par ce › programme | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés › par les opérateurs › dont contrats |
+| Intitulé de l’opérateur | Réalisation 2013 (1) › ETPT rémunérés par ce programme | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors l f d | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats | LFI 2014 › ETPT rémunérés par ce programme | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › sous l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › hors l f d | LFI 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats | PLF 2015 › ETPT rémunérés par ce programme | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › sous l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › hors l f d | PLF 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ETP ETPT | (2) | paon | paon | aidés | (2) | paon | paon | aidés | (2) | paon | paon | aidés |
 | AEFE - Agence pour l’enseignement français à l’étranger |  | 6 237 6 154 | 4 222 4 198 |  |  | 6 353 6 353 | 4 661 4 661 |  |  |  |  |  |
@@ -4643,7 +4643,7 @@ Le programme 185 reçoit des déversements des actions « support » du programm
 <!-- tableau id=p146-t157 pages=146 unite="(en milliers d’euros)" -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Animation du réseau | 43 981 | -15 829 | \+18 543 | 46 695 | \+6,2 % |
 | 02 - Coopération culturelle et promotion du français | 67 315 | \+44 922 | \+15 708 | 127 945 | \+90,1 % |
@@ -4951,7 +4951,7 @@ PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
 <!-- tableau id=p160-t400 pages=160 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés › pour 2015 › (y.c. charges › sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Titulaires et CDI en administration centrale | 513 |  |  | -5 | 0 | 508 | 29 403 530 |
@@ -5361,7 +5361,7 @@ Les dépenses envisagées en 2015 se répartissent en deux catégories : 1. La m
 - d’administration des ressortissants français à l’étranger : REGISTRE, ELECTIS, SCOLA, TES, ITINERA, Rendez-vous, Phileas (350 000 €), - de production des statistiques et des indicateurs du contrôle de gestion (10 000 €) - de préparation de la programmation budgétaire des services consulaires et le suivi de son exécution (30 000 €) - de suivi des demandes d’adoptions d’enfants étrangers Adopt 3 (25 000 €) - de gestion de l’état civil (185 000 €). 2. Les actions de modernisation de l’administration inscrites dans le Contrat de progrès ministériel MAEDI/DISIC de mai 2013 et suivies par le Secrétariat général pour la modernisation de l’action publique (SGMAP). Ces actions visent à offrir de nouveaux télé-services aux usagers et à en simplifier l’accès tout en réduisant les coûts de fonctionnement (dématérialisation des courriers, télé-déclarations, usage de l’internet mobile, amélioration de la gestion de la comparution personnelle, échanges dématérialisés de données entre administrations). Le budget prévisionnel affecté à ces travaux s’établit à 500 000 €. SOUS-ACTION 2 : SERVICES PUBLICS ADMINISTRATIFS OFFERTS AUX FRANÇAIS
 
 <!-- tableau id=p169-t627 pages=169 -->
-| Activité | Unité | Volume | Dotation 2015 › en AE=CP Titre 6 |
+| Activité | Unité | Volume | Dotation 2015 en AE=CP Titre 6 |
 | --- | --- | --- | --- |
 | Adoption internationale | Organisme agréé pour l’adoption | 18 | 330 000 |
 | Rapatriements et hospitalisations d’urgence | Bénéficiaire | 260 | 1 050 000 |
@@ -5498,7 +5498,7 @@ P309 Entretien des bâtiments de l’Etat
 Le programme 151 reçoit des déversements des actions « support » du programme 105 (actions 6 et 7). Il reçoit également des déversements du programme 309 pour l’entretien des bâtiments de l’Etat en France. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p173-t674 pages=173 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects * › au sein du programme | Ventilation des crédits indirects * › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Offre d’un service public de qualité aux Français à l’étranger | 200 216 |  | \+91 557 | 291 773 | \+45,7 % |
 | 02 - Accès des élèves français au réseau AEFE | 125 500 |  | \+44 | 125 544 | \+0 % |

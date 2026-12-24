@@ -369,7 +369,7 @@ Cette variation est essentiellement liée au programme 117 « Charge de la dette
 <!-- tableau id=p015-t163 pages=15 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 117 - Charge de la dette et trésorerie de l'État (crédits évaluatifs) | 42 136 370 |  | \+4 857 | 42 141 227 | \+0 | 44 341 776 | -5 |
 | › 117_01 - Dette | 42 136 370 |  | \+2 429 | 42 138 798 | \+0 | 43 403 388 | -2,9 |

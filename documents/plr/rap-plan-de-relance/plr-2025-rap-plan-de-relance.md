@@ -742,7 +742,7 @@ ARRETES DE REPORT D'AENE
 <!-- tableau id=p025-t544 pages=25 -->
 ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 13/02/2025 |  | 5 537 448 |  | 2 530 160 289 |  |  |  |  |
 | 07/03/2025 |  |  |  | 384 037 915 |  |  |  |  |
@@ -754,7 +754,7 @@ ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 <!-- tableau id=p025-t686 pages=25 -->
 DECRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/07/2025 |  |  |  |  |  |  |  | 85 513 865 |
 | 03/12/2025 |  |  |  |  |  |  |  | 44 610 192 |
@@ -786,7 +786,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p027-t254 pages=27 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Rénovation énergétique | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | -21 461 991 | -21 461 991 |  | 240 060 257 | 240 060 257 |
@@ -1855,7 +1855,7 @@ Par ailleurs, un montant total de 10,9 M€ est constaté pour les retraits d’
 <!-- tableau id=p056-t199 pages=56-57 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Dotations en fonds propres |  | 3 614 000 |  |  |  |  |
 | ENSM - Ecole nationale supérieure maritime (P205) |  |  |  |  |  | 185 000 |
@@ -2105,7 +2105,7 @@ Au 31 décembre 2025, le portefeuille cumulé atteint 1,06 Md€ d’investissem
 <!-- tableau id=p065-t265 pages=65 -->
 (du point de vue du citoyen)
 
-| Nombre d’emplois créés ou confortés grâce aux dispositifs de relocalisations sectorielles | Unité › Nb | 2023 Réalisation › Non connu | 2024 Réalisation › Non déterminé | 2025 Cible › Sans objet | 2025 Réalisation › Sans objet | Atteinte de la cible › donnée non retenue | 2026 Cible › Sans objet |
+| Nombre d’emplois créés ou confortés grâce aux dispositifs de relocalisations sectorielles | Unité › Nb | 2023 Réalisation › Non connu | 2024 Réalisation › Non déterminé | 2025 Cible › Sans objet | 2025 Réalisation › Sans objet | Atteinte de la cible donnée non retenue | 2026 Cible › Sans objet |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Nombre d’emplois créés ou confortés grâce aux dispositifs de relocalisations territoriales | Nb | 6000 | Non déterminé | Sans objet | Sans objet | donnée non retenue | Sans objet |
 <!-- /tableau -->
@@ -2371,7 +2371,7 @@ ARRETES DE REPORT D'AENE
 <!-- tableau id=p070-t711 pages=70 -->
 ARRETES DE REPORT GENERAL HORS FDC HORS AENE
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 13/02/2025 |  | 2 500 000 |  | 1 169 296 389 |  |  |  |  |
 | 07/03/2025 |  | 120 800 000 |  |  |  |  |  |  |
@@ -2403,7 +2403,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p072-t254 pages=72 lignes="Prévision LFI|Consommation" -->
 ÉLEMENTS DE SYNTHESE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Financement des entreprises | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 68 827 346 | 68 827 346 |  | 106 661 423 | 106 661 423 |
@@ -2838,7 +2838,7 @@ En 2025, dans la perspective de clôture du programme 363, les responsables d’
 Les retraits d’engagement constatés à la fin de l’exercice 2025 sur le BOP 0363-DNUM atteignent -242 762 €. Les retraits d’engagement précités (–242 762 €) s’expliquent par des régularisations d’engagements antérieurs devenus sans objet ou ajustés en fin de gestion. L’exécution se concentre principalement sur la brique « SNAP » (sac à dos numérique de l’agent), qui porte l’essentiel des paiements de l’exercice, tandis que la brique « FITN » (innovation et transformation numériques) enregistre principalement des ajustements d’engagements.
 
 <!-- tableau id=p083-t540 pages=83 -->
-| Brique | Brique libellé | Consommations (€) › AE | Consommations (€) › CP | Retrait › d’engagement (€) › AE | Reste à payer › (€) › CP |
+| Brique | Brique libellé | Consommations (€) › AE | Consommations (€) › CP | Retrait d’engagement (€) › AE | Reste à payer (€) › CP |
 | --- | --- | --- | --- | --- | --- |
 | FITN | Mise à niveau numérique de l’État - Nouveau poste de travail de l’agent public |  | 2 980 | -96 364 | 96 469 |
 | SNAP | Mise à niveau numérique de l’État - Soutien à l’innovation et à la transformation numériques de l’État et des territoires (DINUM) | 145 | 963 280 | -146 398 | 835 588 |
@@ -3077,7 +3077,7 @@ Ainsi, au titre de l’exercice 2025, la consommation des crédits réalisée pa
 <!-- tableau id=p090-t199 pages=90 -->
 RECAPITULATION DES CREDITS ALLOUES PAR LE PROGRAMME AUX OPERATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ANCT - Agence nationale de la cohésion des territoires (P112) |  | 50 000 |  |  |  |  |
 | › Transferts |  | 50 000 |  |  |  |  |

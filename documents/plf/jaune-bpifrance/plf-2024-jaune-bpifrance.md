@@ -502,7 +502,7 @@ Des financements spécifiques en partenariat avec les Régions, la Banque des Te
 <!-- tableau id=p027-t128 pages=27 -->
 Répartition par nature de concours
 
-| (en M€) › Financement | 2021 | 2021 | 2022 | 2022 | Évolution › en (%) |
+| (en M€) › Financement | 2021 | 2021 | 2022 | 2022 | Évolution en (%) |
 | --- | --- | --- | --- | --- | --- |
 | Production nouvelle (1) (2) |  | 9 682 |  | 9 829 | 1,5% |
 | Encours au 31 décembre (1) (2) |  | 43 157 |  | 45 331 | 5,0% |
@@ -1401,7 +1401,7 @@ Définitions des indicateurs présentés : TVPI (Total Value To Paid-In) Net : (
 <!-- tableau id=p061-t146 pages=61-62 -->
 ENTREPRISES AU SEIN DU PORTEFEUILLE DU GROUPE AU 31 DÉCEMBRE 2022
 
-| Ligne | Fonds | Secteur GICS | Par ordre de taille au › bilan › Participations au › 31/12/2022 | Par ordre de taille au › de Bpifrance › Participations au › 31/12/2022 › Taux de | Par ordre de taille au › bilan de Bpifrance › Participations au › 31/12/2021 | Par ordre de taille au › bilan de Bpifrance › Participations au › 31/12/2021 › Taux de |
+| Ligne | Fonds | Secteur GICS | Par ordre de taille au › bilan › Participations au 31/12/2022 | Par ordre de taille au › de Bpifrance › Participations au 31/12/2022 › Taux de | Par ordre de taille au › bilan de Bpifrance › Participations au 31/12/2021 | Par ordre de taille au › bilan de Bpifrance › Participations au 31/12/2021 › Taux de |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  | # | détention par | # | détention par |
 |  |  |  |  | Bpifrance |  | Bpifrance |

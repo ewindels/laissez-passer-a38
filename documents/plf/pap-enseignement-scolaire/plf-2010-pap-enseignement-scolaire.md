@@ -1349,7 +1349,7 @@ Source : MEN-DEPP Champ : Enseignement public, France métro + DOM. Mode de calc
 <!-- tableau id=p050-t450 pages=50 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés › pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 318 912 | 317 881 | -1 031 | 16 924 865 933 |
 | Enseignants du 2nd degré | 275 | 238 | -37 | 14 692 216 |
@@ -1552,7 +1552,7 @@ La décomposition des crédits de rémunération en 2010 s’établit de la faç
 <!-- tableau id=p055-t226 pages=55 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2009 |  | 13 280 000 |  |
 |  | Mesures nouvelles |  | 56 180 000 | 95 500 000 |
@@ -1637,7 +1637,7 @@ Répartition par action de la prévision de dépense
 <!-- tableau id=p057-t173 pages=57 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 17 232 626 973 |  |  | 17 232 626 864 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -2025,7 +2025,7 @@ Personnels en situations diverses
 <!-- tableau id=p066-t168 pages=66 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 4 463 398 681 | \+777 521 898 | \+180 706 261 | \+5 421 626 840 | \+5 259 898 423 |
 | Enseignement élémentaire | 8 537 577 724 | \+1 492 132 160 | \+345 852 265 | \+10 375 562 149 | \+10 068 568 318 |
@@ -4082,7 +4082,7 @@ La décomposition des crédits de rémunération en 2010 s’établit de la faç
 <!-- tableau id=p131-t635 pages=131 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2009 |  |  | 5 760 000 |  |
 |  | Mesures nouvelles |  |  | 73 780 000 | 134 940 000 |
@@ -4214,7 +4214,7 @@ Droits d’auteur : 0,58 M€ - Dépenses de fonctionnement Des conventions sur 
 <!-- tableau id=p135-t173 pages=135 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 28 623 396 098 |  |  | 28 623 396 098 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -4801,7 +4801,7 @@ RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p148-t171 pages=148 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement en collège | 10 385 347 374 | \+2 092 205 267 | \+431 565 506 | \+12 909 118 147 | \+12 668 919 089 |
 | Enseignement général et technologique en lycée | 6 524 851 253 | \+1 584 700 075 | \+283 161 878 | \+8 392 713 206 | \+8 199 006 531 |
@@ -5522,7 +5522,7 @@ Sources des données : MEN - DEPP. Champ : premier et second degré publics -  F
 <!-- tableau id=p177-t417 pages=177 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés › pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Emplois (ETPT) › Demandés pour 2010 | Emplois (ETPT) › Variation 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 0 |  | 0 |  |
 | Enseignants du 2nd degré | 0 |  | 0 |  |
@@ -5692,7 +5692,7 @@ Le montant des dépenses de personnel de ce programme s’élève à 1 709,7 M�
 <!-- tableau id=p181-t458 pages=181 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2009 |  |  | 240 000 |  |
 |  | Mesures nouvelles |  |  | 8 390 000 | 11 770 000 |
@@ -5763,7 +5763,7 @@ Les créations d’emplois de personnels médico-sociaux liées, notamment, à l
 <!-- tableau id=p184-t173 pages=184 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 3 767 360 091 |  |  | 3 767 358 777 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -6176,7 +6176,7 @@ Accueil et service aux élèves
 <!-- tableau id=p196-t168 pages=196 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence au sein du programme entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- |
 | Vie scolaire et éducation à la responsabilité | 2 386 285 075 | \+110 720 463 | \+2 497 005 538 | \+2 478 792 844 |
 | Santé scolaire | 361 058 913 | \+16 123 224 | \+377 182 137 | \+392 004 618 |
@@ -7728,7 +7728,7 @@ Source : MEN-DEPP Champ : privé sous contrat, France métro + DOM. Cet indicate
 <!-- tableau id=p247-t548 pages=247 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2009 | Demandés › pour 2010 | Variation › 2010/ 2009 | Crédits › Demandés › pour 2010 › (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2009 | Demandés pour 2010 | Variation › 2010/ 2009 | Crédits › Demandés pour 2010 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- |
 | Enseignants du 1er degré | 44 235 | 44 430 | \+195 | 1 826 250 720 |
 | Enseignants du 2nd degré | 82 663 | 82 263 | -400 | 4 014 722 494 |
@@ -7897,7 +7897,7 @@ La décomposition des crédits de rémunération en 2010 s’établit de la faç
 <!-- tableau id=p251-t481 pages=251 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2009 |  |  | 5 000 000 |  |
 |  | Mesures nouvelles |  |  | 24 960 000 | 45 380 000 |
@@ -7952,7 +7952,7 @@ COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
 <!-- tableau id=p253-t173 pages=253 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 6 942 566 049 |  |  | 6 943 135 522 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -8201,7 +8201,7 @@ La dotation couvre :
 - la participation de l’État à l’achat des manuels scolaires en collège, des documents pédagogiques à usages collectifs, des carnets de correspondance, des logiciels et des documents liés à l’apprentissage des nouvelles technologies (TICE) dans les établissements d’enseignement privés du second degré, - la participation aux frais de stages en entreprise dans les lycées professionnels, - le financement des droits de reproduction d’œuvres protégées dans le second degré.
 
 <!-- tableau id=p258-t689 pages=258 -->
-| Types d’établissement | Prévision de dépense | Effectifs d’élèves (*) | Coût moyen par élève | Dépenses couvertes par la subvention › manuels scolaires, carnet de correspondance, Technologie |
+| Types d’établissement | Prévision de dépense | Effectifs d’élèves (*) | Coût moyen par élève | Dépenses couvertes par la subvention manuels scolaires, carnet de correspondance, Technologie |
 | --- | --- | --- | --- | --- |
 | Collèges | 5,0 M€ | 657 600 | 7,6 € | de l’information et de la communication pour l’enseignement (TICE), droits de reproduction |
 | Lycées | 0,5 M€ | 300 230 | 1,8 € | TICE et droits de reproduction |
@@ -8403,7 +8403,7 @@ FORMATIONS SUPÉRIEURES ET RECHERCHE UNIVERSITAIRE
 <!-- tableau id=p263-t178 pages=263 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Enseignement pré-élémentaire | 437 836 751 | \+42 314 704 | \+18 499 712 | \+498 651 167 | \+486 467 219 |
 | Enseignement élémentaire | 1 153 415 072 | \+106 639 042 | \+48 468 994 | \+1 308 523 108 | \+1 276 623 300 |
@@ -9603,7 +9603,7 @@ La décomposition des crédits de rémunération en 2010 s’établit de la faç
 <!-- tableau id=p295-t533 pages=295 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2009 |  |  | 460 000 |  |
 |  | Mesures nouvelles |  |  | 7 960 000 | 11 680 000 |
@@ -9683,7 +9683,7 @@ SHON : Surface hors œuvre nette SUB : Surface utile brute Les surfaces du parc 
 <!-- tableau id=p298-t173 pages=298 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 2 135 901 737 |  |  | 2 064 331 301 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -10476,7 +10476,7 @@ Les crédits (hors rémunérations des personnels affectés dans les services d�
 - Les dépenses de fonctionnement courant pour les examens (titre 3) représentent 34 600 000 € en AE et en CP dont 7 200 000 €, pour le Service interacadémique des examens et concours (SIEC), qui est chargé de l’organisation des examens et concours des 3 académies d’Île-de-France, et 27 400 000 € pour les académies hors Île-de-France. Les dépenses au titre des frais d’organisation regroupent principalement les fournitures, les locations de salles et la matière d’œuvre. Le poids de ces dépenses est plus élevé pour les examens de l’enseignement professionnel en raison de l’importance du coût de la matière d’œuvre. Le montant des crédits est équivalent au montant inscrit en 2009. Il intègre la poursuite des efforts de rationalisation de l’organisation des examens et prend en compte leur évolution inhérente à la rénovation des contenus dans le domaine des examens. Synthèse du coût des examens et coût par candidat inscrit – SICEC 2007 (hors dépenses de rémunération des personnels chargés de l’organisation des examens en rectorat)
 
 <!-- tableau id=p315-t295 pages=315 -->
-| Examens | Frais de jury (titre 2) › (1) | Frais d’organisation (hors titre 2) › (2) | Coût global d’un examen › (3) = (1)+(2) | Nombre de candidats inscrits › (4) | Coût par candidat inscrit › (5)=(3)/(4) |
+| Examens | Frais de jury (titre 2) (1) | Frais d’organisation (hors titre 2) (2) | Coût global d’un examen (3) = (1)+(2) | Nombre de candidats inscrits (4) | Coût par candidat inscrit (5)=(3)/(4) |
 | --- | --- | --- | --- | --- | --- |
 | Baccalauréat général | 8 669 579 € | 5 628 981 € | 14 298 560 € | 327 964 | 46,6 € |
 | Baccalauréat technologique | 6 757 779 € | 5 715 382 € | 12 473 161 € | 172 070 | 72,49 € |
@@ -10564,7 +10564,7 @@ A compter du 1er janvier 2009, le plafond des autorisations d’emplois des opé
 <!-- tableau id=p317-t637 pages=317-318 -->
 EMPLOIS DES OPÉRATEURS Y COMPRIS OPÉRATEURS MULTI-IMPUTÉS SI PROGRAMME CHEF DE FILE
 
-| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT › rémunérés › par ce › programme | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT › rémunérés › par ce › programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés › par les opérateurs › contrats | Prévision 2010 › ETPT › rémunérés › par ce › programme | Prévision 2010 › ETP rémunérés › par les opérateurs › sous | Prévision 2010 › ETP rémunérés › par les opérateurs › hors | Prévision 2010 › ETP rémunérés › par les opérateurs › contrats |
+| Intitulé de l’opérateur | Réalisation 2008 (1) › ETPT rémunérés par ce programme | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › sous | Réalisation 2008 (1) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETPT rémunérés par ce programme | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › sous | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › hors | Prévision 2009 (Budget prévisionnel) › ETP rémunérés par les opérateurs › contrats | Prévision 2010 › ETPT rémunérés par ce programme | Prévision 2010 › ETP rémunérés par les opérateurs › sous | Prévision 2010 › ETP rémunérés par les opérateurs › hors | Prévision 2010 › ETP rémunérés par les opérateurs › contrats |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | plafond | plafond |  | plafond | plafond | aidés |  | plafond | plafond | aidés |
 |  | (2) |  |  | (2) |  |  |  | (2) |  |  |  |
@@ -11276,7 +11276,7 @@ VIE ÉTUDIANTE
 <!-- tableau id=p333-t171 pages=333 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Pilotage et mise en oeuvre des politiques éducatives | 413 913 471 |  | -386 883 940 | \+27 029 531 | \+27 029 531 |
 | Évaluation et contrôle | 71 901 150 |  | -71 901 150 | 0 | 0 |
@@ -11426,7 +11426,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p340-t254 pages=340 -->
 2010 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 598 028 071 | 930 000 | 43 673 000 | 642 631 071 | 500 000 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 214 823 834 |  | 335 190 212 | 550 014 046 |  |
@@ -11442,7 +11442,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p340-t470 pages=340 -->
 2010 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2010 | FDC et ADP › attendus en 2010 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2010 | FDC et ADP attendus en 2010 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 598 028 071 | 930 000 | 42 843 000 | 641 801 071 | 500 000 |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 214 823 834 |  | 321 520 212 | 536 344 046 |  |
@@ -11463,7 +11463,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p341-t255 pages=341 -->
 2009 / AUTORISATIONS D’ENGAGEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 594 292 056 | 1 730 000 | 38 988 000 | 635 010 056 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 215 236 559 |  | 358 132 139 | 573 368 698 |  |
@@ -11479,7 +11479,7 @@ OBJECTIF 2 Développer et optimiser la mise en oeuvre des missions spécifiques 
 <!-- tableau id=p341-t470 pages=341 -->
 2009 / CRÉDITS DE PAIEMENT
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour 2009 | Prévisions › FDC et ADP › 2009 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2009 | Prévisions › FDC et ADP › 2009 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre de l’enseignement dans les établissements publics | 594 292 056 | 1 730 000 | 37 988 000 | 634 010 056 |  |
 | 02 | Mise en oeuvre des enseignements dans les établissements privés | 215 236 559 |  | 345 732 139 | 560 968 698 |  |
@@ -12016,7 +12016,7 @@ Le PLF 2010 a été construit avec une hypothèse de valeur moyenne du point fon
 <!-- tableau id=p357-t528 pages=357 -->
 MESURES CATÉGORIELLES
 
-| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en › année pleine |
+| Catégorie ou intitulé de la mesure | Catégorie ou intitulé de la mesure | Mois | Coût 2010 | Coût en année pleine |
 | --- | --- | --- | --- | --- |
 |  | Effets extension année pleine mesures 2009 |  | 1 022 642 | 1 022 642 |
 |  | Mesures statutaires |  | 848 226 | 2 122 415 |
@@ -12120,7 +12120,7 @@ Dans le cadre de l’évolution du CEZ de Rambouillet, l'État s'est engagé pou
 <!-- tableau id=p360-t173 pages=360 -->
 SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
-|  | AE LFI 2009 + reports 2008 vers 2009 › (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 › (2) |  |
+|  | AE LFI 2009 + reports 2008 vers 2009 (1) |  |  | CP LFI 2009+ reports 2008 vers 2009 (2) |  |
 | --- | --- | --- | --- | --- | --- |
 |  | 1 299 782 328 |  |  | 1 286 314 935 |  |
 | Engagements sur années antérieures non couverts par des paiements au 31/12/2008 | AE demandées pour 2010 | CP demandés sur AE antérieures à 2010* | CP demandés sur AE nouvelles en 2010 | Total des CP demandés pour 2010 | Prévision du solde des engagements non couverts par des CP au 31/12/2010 |
@@ -12751,7 +12751,7 @@ RECHERCHE AGRICOLES
 <!-- tableau id=p376-t171 pages=376 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action | PLF 2010 crédits directs › (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation › (y.c. FDC et ADP) | LFI 2009 après ventilation › (y.c. FDC et ADP) |
+| Intitulé de l’action | PLF 2010 crédits directs (y.c. FDC et ADP) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2010 après ventilation (y.c. FDC et ADP) | LFI 2009 après ventilation (y.c. FDC et ADP) |
 | --- | --- | --- | --- | --- | --- |
 | Mise en oeuvre de l’enseignement dans les établissements publics | 642 301 071 | -57 815 896 | \+30 898 905 | \+615 384 080 | \+606 729 689 |
 | Mise en oeuvre des enseignements dans les établissements privés | 536 344 046 | \+3 775 151 | \+11 987 494 | \+552 106 691 | \+576 360 715 |

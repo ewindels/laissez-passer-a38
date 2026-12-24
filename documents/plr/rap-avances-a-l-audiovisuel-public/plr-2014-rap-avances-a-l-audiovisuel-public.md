@@ -142,7 +142,7 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 <!-- tableau id=p008-t598 pages=8 -->
 OBJECTIF : S'adresser au public le plus large dans un environnement numérique
 
-| Indicateur 841-2.1 › (voir le détail dans la présentation de l’objectif n° 2 du programme n°841 | Audience des chaînes › Sous-indicateur › (voir le détail dans la présentation de l’objectif n° 2 du programme n°841 | ) | Unité | Réalisation › 2014 |
+| Indicateur 841-2.1 (voir le détail dans la présentation de l’objectif n° 2 du programme n°841 | Audience des chaînes › Sous-indicateur (voir le détail dans la présentation de l’objectif n° 2 du programme n°841 | ) | Unité | Réalisation › 2014 |
 | --- | --- | --- | --- | --- |
 | Audience des chaînes |  |  | % | 76 |
 <!-- /tableau -->

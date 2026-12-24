@@ -1501,7 +1501,7 @@ qui les emploient se poursuivra par la délégation de gestion des agents du Mob
 <!-- tableau id=p062-t430 pages=62 -->
 4.5. Le programme 180 – Presse et médias
 
-| (en millions d'euros) | 2021 › (crédits exécutés) › AE | 2021 › (crédits exécutés) › CP | 2022 › (crédits ouverts en LFI) › AE | 2022 › (crédits ouverts en LFI) › CP | 2023 › (prévision PLF) › AE | 2023 › (prévision PLF) › CP |
+| (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | 180 – Presse et médias | 275,75 | 276,10 | 350,76 | 350,76 | 372,05 | 371,01 |
 | Patrimoines |  |  |  |  |  |  |
@@ -1629,7 +1629,7 @@ Enfin, le ministère se consacre au soutien à l’entrepreneuriat culturel, gr�
 <!-- tableau id=p070-t120 pages=70 -->
 Chapitre 5. Le ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique
 
-| (en millions d'euros) | 2021 › (crédits exécutés) › AE | 2021 › (crédits exécutés) › CP | 2022 › (crédits ouverts en LFI) › AE | 2022 › (crédits ouverts en LFI) › CP | 2023 › (prévision PLF) › AE | 2023 › (prévision PLF) › CP |
+| (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) › CP | 2023 (prévision PLF) › AE | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ministère de l’Économie, des Finances et de la Relance | 150,14 | 150,37 | 42,85 | 43,11 | 53,06 | 53,10 |
 | › Patrimoines | 0,20 | 0,20 | 0,19 | 0,19 | 0,19 | 0,19 |
@@ -3307,7 +3307,7 @@ En complément des travaux délégués à l’APIJ, les services du ministère d
 <!-- tableau id=p125-t114 pages=125 -->
 Chapitre 12. Le ministère des Outre-mer
 
-| (en millions d'euros) | 2021 › (crédits exécutés) › AE | 2021 › (crédits exécutés) › CP | (crédits › AE | 2022 › ouverts en LFI) | ouverts en LFI) › CP | 2023 › (prévision › AE | PLF) › CP |
+| (en millions d'euros) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | (crédits › AE | 2022 ouverts en LFI) | ouverts en LFI) › CP | 2023 (prévision › AE | PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ministère des Outre-mer | 17,48 | 6,58 | 21,12 |  | 8,00 | 19,17 | 7,96 |
 | › Patrimoines | 14,82 | 4,38 | 17,97 |  | 5,16 | 16,13 | 5,16 |
@@ -3690,7 +3690,7 @@ En matière de communication et de meilleure visibilité des femmes dans les mé
 <!-- tableau id=p133-t160 pages=133 -->
 Deuxième partie : Les crédits du compte de concours financiers « Avances à l’audiovisuel public »
 
-| (en millions d'euros TTC) | 2021 › (crédits exécutés) › AE | 2021 › (crédits exécutés) › CP | 2022 › (crédits ouverts en LFI) › AE | 2022 › (crédits ouverts en LFI) | (crédits ouverts en LFI) › CP | (prévision PLF) › AE | 2023 › (prévision PLF) | 2023 › (prévision PLF) › CP |
+| (en millions d'euros TTC) | 2021 (crédits exécutés) › AE | 2021 (crédits exécutés) › CP | 2022 (crédits ouverts en LFI) › AE | 2022 (crédits ouverts en LFI) | (crédits ouverts en LFI) › CP | (prévision PLF) › AE | 2023 (prévision PLF) | 2023 (prévision PLF) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Compte de concours financiers « Avances à l’audiovisuel public » | 3 719,0 | 3 7190 | 3 701,3 | 3 | 701,3 | 3815,7 |  | 3815,7 |
 | Patrimoines |  |  |  |  |  |  |  |  |
@@ -3704,7 +3704,7 @@ Deuxième partie : Les crédits du compte de concours financiers « Avances à l
 <!-- /tableau -->
 
 <!-- tableau id=p133-t340 pages=133 -->
-| (en millions d’euros TTC) | 2021 › (crédits exécutés) AE CP | 2021 › (crédits exécutés) AE CP | 2022 › (crédits ouverts en LFI) AE CP | 2022 › (crédits ouverts en LFI) AE CP | 2023 › (prévision PLF) AE CP | 2023 › (prévision PLF) AE CP |
+| (en millions d’euros TTC) | 2021 (crédits exécutés) AE CP | 2021 (crédits exécutés) AE CP | 2022 (crédits ouverts en LFI) AE CP | 2022 (crédits ouverts en LFI) AE CP | 2023 (prévision PLF) AE CP | 2023 (prévision PLF) AE CP |
 | --- | --- | --- | --- | --- | --- | --- |
 | Compte de concours financiers « Avances à l’audiovisuel public » dont titre 2 | 3719,0 | 3719,0 | 3701,3 | 3701,3 | 3815,7 | 3815,7 |
 | dont autres titres | 3719,0 | 3719,0 | 3701,3 | 3701,3 | 3815,7 | 3815,7 |
@@ -4367,7 +4367,7 @@ de finances pour 2022 et mentionné à l’article 220 septdecies du code géné
 <!-- tableau id=p150-t114 pages=150 -->
 Chapitre 2. Les dépenses fiscales
 
-| N° |  | Dispositif › (dispositifs inactifs en gris) |  | 2021 (données PAP › 2023) |  | 2022 (données PAP › 2023) |  | 2023 (données PAP › 2023) |
+| N° |  | Dispositif (dispositifs inactifs en gris) |  | 2021 (données PAP › 2023) |  | 2022 (données PAP › 2023) |  | 2023 (données PAP › 2023) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | DIRECTION GENERALE DU PATRIMOINE |  |  | 180 000 000 |  | 173 000 000 |  | 206 000 000 |  |
 |  | 175 - Patrimoines |  | 180 000 000 |  | 173 000 000 |  | 206 000 000 |  |
@@ -4392,7 +4392,7 @@ Chapitre 2. Les dépenses fiscales
 <!-- pied-page: 151 -->
 
 <!-- tableau id=p151-t086 pages=151-152 -->
-| N° | N° |  | Dispositif › (dispositifs inactifs en gris) |  | 2021 (données PAP › 2023) |  | 2022 (données PAP › 2023) |  | 2023 (données PAP › 2023) |
+| N° | N° |  | Dispositif (dispositifs inactifs en gris) |  | 2021 (données PAP › 2023) |  | 2022 (données PAP › 2023) |  | 2023 (données PAP › 2023) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 720207 (ex-700102) |  |  | Exonération de TVA sur les objets d’art, de collection et d’antiquité, importés par les établissements agréés par le ministre chargé des affaires culturelles | 8 000 000 |  | 5 000 000 |  | 5 000 000 |  |
 | 730228 |  |  | Taux de 5,5 % applicable aux importations d’œuvres d’art, d’objets de collection, y compris en provenance d’autre État-membre de l’Union européenne et pour les livraisons d’œuvres d’art effectuées par leur auteur ou ses ayants droits – taux de | nc |  | nc |  | nc |  |

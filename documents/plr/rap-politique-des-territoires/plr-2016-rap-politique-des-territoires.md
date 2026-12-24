@@ -510,7 +510,7 @@ En ce qui concerne le programme 147 « Politique de la ville » :
 <!-- tableau id=p021-t163 pages=21 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 112 - Impulsion et coordination de la politique d'aménagement du territoire | 222 985 | 0 | -15 994 | 206 991 | -7,2 | 238 316 | -13,1 |
 | › 112_01 - Attractivité économique et compétitivité des territoires | 67 048 | \+3 975 |  | 71 023 | \+5,9 | 95 121 | -25,3 |
@@ -5172,7 +5172,7 @@ Concernant les ETP, ils s’établissent à 107 fin décembre 2016, dont 92 ETP 
 <!-- tableau id=p149-t570 pages=149 -->
 CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
-| En tant qu'opérateur intermédiaire PIA 1 › Crédits reçus en 2010 au titre › des dépenses d’avenir (1) | En tant qu'opérateur intermédiaire PIA 1 › Consommation réalisée cumulée au 31/12/2015 (2) › Crédits Crédits engagés consommés | Prévision de consommation en 2016 (2) › Crédits Crédits engagés consommés | (en milliers d’euros) › Consommation réalisée en 2016 (3) › Crédits Crédits engagés consommés |
+| En tant qu'opérateur intermédiaire PIA 1 › Crédits reçus en 2010 au titre des dépenses d’avenir (1) | En tant qu'opérateur intermédiaire PIA 1 › Consommation réalisée cumulée au 31/12/2015 (2) › Crédits Crédits engagés consommés | Prévision de consommation en 2016 (2) › Crédits Crédits engagés consommés | (en milliers d’euros) › Consommation réalisée en 2016 (3) › Crédits Crédits engagés consommés |
 | --- | --- | --- | --- |
 | 452 000 | 348 170 213 640 | 34 850 35 000 | 58 237 35 683 |
 | › 1) Sur la base des conventions d’attribution signées du CGI. |  |  |  |

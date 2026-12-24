@@ -467,7 +467,7 @@ Des forfaits sont également introduits au profit des rénovations globales perm
 <!-- tableau id=p018-t191 pages=18 -->
 Tableau 1 – Montants minimum et maximum de la subvention selon le profil du demandeur* (code couleur MaPrimeRénov’) en 2023
 
-|  |  | MPR bleu › Ménage › aux revenus › très modestes | MPR jaune › Ménage › aux revenus › modestes | MPR violet › Ménage › aux revenus › intermédiaires | MPR rose › Ménage › aux revenus › supérieurs |
+|  |  | MPR bleu › Ménage aux revenus très modestes | MPR jaune › Ménage aux revenus modestes | MPR violet › Ménage aux revenus intermédiaires | MPR rose › Ménage aux revenus supérieurs |
 | --- | --- | --- | --- | --- | --- |
 | 2021 | Montant minimum | 500 € | 400 € | 300 € | 500 € |
 |  |  | (audit énergétique) | (audit énergétique) | (audit énergétique) | (bonus BBC ou sortie de passoire) |
@@ -689,7 +689,7 @@ Un forfait assistance à maîtrise d’ouvrage (AMO) pour les ménages et les co
 <!-- tableau id=p025-t313 pages=25 -->
 Tableau 4 – Aides à la rénovation globale de MaPrimeRénov’
 
-| Type › de ménage | 2022 › Subvention | 2022 › Plafond de travaux | 2023 › Subvention | 2023 › Plafond de travaux |
+| Type de ménage | 2022 › Subvention | 2022 › Plafond de travaux | 2023 › Subvention | 2023 › Plafond de travaux |
 | --- | --- | --- | --- | --- |
 | Très modeste | 50 % du montant des travaux HT | 30 000 € | 50 % du montant des travaux HT (65 % à partir du 1er oct.) | 35 000 € |
 | › Modeste | 35 % du montant des travaux HT | 30 000 € | 35 % du montant des travaux HT (50 % à partir du 1er oct.) | 35 000 € |
@@ -1580,7 +1580,7 @@ Tableau 11 – Reste à charge par type de ménage et combinaison de gestes
 <!-- tableau id=p056-t538 pages=56-57 -->
 au premier semestre 2023
 
-| Combinaison de gestes | Montant moyen des travaux (€) | Gain moyen par geste (MWh) | Très modestes › MPR | Très modestes › Toutes › les aides | Modestes › MPR | Modestes › Toutes › les aides | Intermédiaires › MPR | Intermédiaires › Toutes › les aides |
+| Combinaison de gestes | Montant moyen des travaux (€) | Gain moyen par geste (MWh) | Très modestes › MPR | Très modestes › Toutes les aides | Modestes › MPR | Modestes › Toutes les aides | Intermédiaires › MPR | Intermédiaires › Toutes les aides |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pompe à chaleur air-eau | 15 478 | 13,7 | 67 % | 42 % | 74 % | 50 % | 81 % | 64 % |
 | Poêle à bûches | 5 758 | 2,5 | 49 % | 48 % | 61 % | 60 % | 81 % | 80 % |
@@ -1871,7 +1871,7 @@ En 2022, 66 604 rénovations globales ont été subventionnées par l’ensemble
 <!-- tableau id=p066-t363 pages=66 -->
 Tableau 12 – Rénovations globales engagées 2022-2023*
 
-|  | Nombre de dossiers › 2022 | Nombre de dossiers › 2023 | Montant de › subventions › (en millions) › 2022 | Montant de › subventions › (en millions) › 2023 | Montant de › travaux (en › millions) › 2022 | Montant de › travaux (en › millions) › 2023 | Reste à charge › 2022 | Reste à charge › 2023 |
+|  | Nombre de dossiers › 2022 | Nombre de dossiers › 2023 | Montant de › subventions › (en millions) › 2022 | Montant de › subventions › (en millions) › 2023 | Montant de › travaux (en millions) › 2022 | Montant de › travaux (en millions) › 2023 | Reste à charge › 2022 | Reste à charge › 2023 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  | 71 % pour les ménages | 70 % pour les ménages |
 | MPR | 2 443 | 4 484 | 18 | 36 | 84 | 188 | intermédiaires 88 % pour les ménages supérieurs | intermédiaires 86 % pour les ménages supérieurs |
@@ -2629,7 +2629,7 @@ Tableau A3 – Répartition des travaux demandés* par les ménages modestes
 <!-- tableau id=p093-t191 pages=93-94 -->
 et très modestes entre 2020 et le premier semestre 2023
 
-| Type de ménage | Gestes › et combinaisons › de gestes | Période | Part en nombre | Part en montant |
+| Type de ménage | Gestes et combinaisons de gestes | Période | Part en nombre | Part en montant |
 | --- | --- | --- | --- | --- |
 | Très modeste | Poêle à granulés | 2020 | 18 % | 11 % |
 | + |  | 2021 | 15 % | 10 % |

@@ -1763,7 +1763,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p050-t407 pages=50 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2025 |  | 44 326 |  | 44 326 |  |  |  |  |
 | 02/2025 |  | 1 365 |  | 1 365 |  |  |  |  |
@@ -1786,7 +1786,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p050-t700 pages=50-51 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2025 |  | 8 000 |  | 8 000 |  |  |  |  |
 | 03/2025 |  | 20 000 |  | 20 000 |  |  |  |  |
@@ -3264,7 +3264,7 @@ La maîtrise financière en gestion de l’opérateur a permis une baisse en ges
 <!-- tableau id=p087-t569 pages=87 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ENM - École nationale de la magistrature | 1 024 | 257 | 8 | 0 | 0 | 0 |
 | + | 1 298 | 283 | 0 | 0 | 0 | 0 |
@@ -3329,7 +3329,7 @@ La promotion 2025 d’auditeurs de justice, accueillie en février 2025, est com
 <!-- tableau id=p089-t648 pages=89-90 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P105 – Action de la France en Europe et dans le monde | 29 | 19 |  |  | 70 | 54 |
 | › Transferts | 29 | 19 |  |  | 70 | 54 |
@@ -4556,7 +4556,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p124-t669 pages=124-125 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2025 |  | 44 885 |  | 44 885 |  |  |  |  |
 | 02/2025 |  | 1 854 |  | 1 854 |  |  |  |  |
@@ -4580,7 +4580,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p125-t297 pages=125 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/2025 |  | 450 000 |  | 450 000 |  |  |  |  |
 | 07/2025 |  | 820 822 |  | 820 822 |  |  |  |  |
@@ -4629,7 +4629,7 @@ ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
 <!-- tableau id=p126-t136 pages=126 -->
 DÉCRETS DE TRANSFERT
 
-| Date › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Date de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 09/07/2025 | 229 355 |  | 229 355 |  |  | 320 000 |  | 320 000 |
 | 03/12/2025 | 221 500 |  | 221 500 |  |  | 101 480 |  | 401 480 |
@@ -4931,7 +4931,7 @@ Le coût moyen mensuel hCAS d’un apprenti s’établit à 1 168 €.
 <!-- tableau id=p133-t623 pages=133 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) › (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés | Ratios gestionnaires / effectifs gérés | Effectifs gérés (ETP 31/12) (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 | (ETP) |  | 44 124 |
 | Effectifs gérants | 934 | 2,12 % |
@@ -6105,7 +6105,7 @@ Les dépenses d’investissement concernent l’achat de véhicules faisant l’
 <!-- tableau id=p165-t199 pages=165 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 41 667 | 41 667 |  |  | 50 000 | 50 000 |
 | › Transferts | 41 667 | 41 667 |  |  | 50 000 | 50 000 |
@@ -6156,7 +6156,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- tableau id=p166-t206 pages=166 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | ENAP - École nationale de l'administration pénitentiaire | 0 | 265 | 6 | 0 | 6 | 0 |
 | + | 0 | 275 | 0 | 0 | 0 | 0 |
@@ -6249,7 +6249,7 @@ Au cours de l’année 2025, l’ÉNAP a accueilli 5 953 apprenants, dont 3 416 
 <!-- tableau id=p168-t371 pages=168 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P129 – Coordination du travail gouvernemental |  |  |  |  | 22 | 22 |
 | › Transferts |  |  |  |  | 22 | 22 |
@@ -6895,7 +6895,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p186-t649 pages=186-187 -->
 ARRÊTÉS DE RATTACHEMENT DE ADP
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2025 |  | 83 763 |  | 83 763 |  |  |  |  |
 | 03/2025 |  | 20 500 |  | 20 500 |  |  |  |  |
@@ -6918,7 +6918,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p187-t256 pages=187 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02/2025 |  | 2 290 |  | 2 290 |  |  |  |  |
 | 07/2025 |  | 50 000 |  | 50 000 |  |  |  |  |
@@ -7326,7 +7326,7 @@ Les 82 apprentis sont principalement issus des filières socio-éducative (79 %)
 <!-- tableau id=p198-t235 pages=198 -->
 INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
-| Ratios gestionnaires / effectifs gérés |  | Effectifs gérés en physiques › (inclus dans le plafond d’emplois) |
+| Ratios gestionnaires / effectifs gérés |  | Effectifs gérés en physiques (inclus dans le plafond d’emplois) |
 | --- | --- | --- |
 |  | ETP | 9 643 |
 | Effectifs gérants administrant et gérant | 318,40 | 3,30 % |
@@ -8089,7 +8089,7 @@ Cette exécution concerne les dépenses d’achat de véhicules automobiles à d
 <!-- tableau id=p220-t199 pages=220 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | ASP - Agence de services et de paiement (P149) | 2 164 092 | 2 164 092 |  |  | 2 634 547 | 2 634 547 |
 | › Transferts | 2 164 092 | 2 164 092 |  |  | 2 634 547 | 2 634 547 |
@@ -8584,7 +8584,7 @@ FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 <!-- tableau id=p233-t688 pages=233 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 06/2025 |  | 10 575 |  | 10 575 |  |  |  |  |
 | 08/2025 |  | 3 563 |  | 3 563 |  |  |  |  |
@@ -8707,7 +8707,7 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 <!-- tableau id=p237-t254 pages=237 lignes="Prévision LFI|Consommation" -->
 ÉLÉMENTS DE SYNTHÈSE DU PROGRAMME
 
-| Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Aide juridictionnelle | Prévision LFI |  | 660 951 691 | 660 951 691 |  | 660 951 691 | 660 951 691 |
 | + | Consommation |  | 703 737 822 | 703 737 822 |  | 704 030 797 | 704 030 797 |
@@ -9592,7 +9592,7 @@ Les remboursements effectués à la profession en 2025 se sont établis à 39 M�
 <!-- tableau id=p261-t199 pages=261 -->
 RÉCAPITULATION DES CRÉDITS ALLOUÉS PAR LE PROGRAMME AUX OPÉRATEURS
 
-| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Opérateur financé (Programme chef de file) › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | Universités et assimilés (P150) |  | 7 908 |  |  |  | 4 128 |
 | › Transferts |  | 7 908 |  |  |  | 4 128 |
@@ -10209,7 +10209,7 @@ ARRÊTÉS DE RATTACHEMENT DE ADP
 <!-- tableau id=p278-t535 pages=278 -->
 ARRÊTÉS DE RATTACHEMENT DE FDC
 
-| Mois › de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
+| Mois de signature | Ouvertures › Autorisations d'engagement › Titre 2 | Ouvertures › Autorisations d'engagement › Autres titres | Ouvertures › Crédits de paiement › Titre 2 | Ouvertures › Crédits de paiement › Autres titres | Annulations › Autorisations d'engagement › Titre 2 | Annulations › Autorisations d'engagement › Autres titres | Annulations › Crédits de paiement › Titre 2 | Annulations › Crédits de paiement › Autres titres |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01/2025 |  | 304 843 |  | 304 843 |  |  |  |  |
 | 02/2025 |  | 454 339 |  | 454 339 |  |  |  |  |
@@ -10995,7 +10995,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- tableau id=p296-t137 pages=296 -->
 POUR LE P310
 
-| P310 | 2022 › et années › précédentes › AE | 2022 › et années › précédentes › CP | 2023 › Exécution › AE | 2023 › Exécution › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Cible › AE | 2025 › Cible › CP | 2025 › Exécution › AE | 2025 › Exécution › CP | 2026 › Cible › AE | 2026 › Cible › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+| P310 | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 › Exécution › AE | 2023 › Exécution › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Cible › AE | 2025 › Cible › CP | 2025 › Exécution › AE | 2025 › Exécution › CP | 2026 › Cible › AE | 2026 › Cible › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 8,18 | 6,66 | 4,02 | 3,65 | 3,74 | 1,56 | 1,75 | 3,79 | 2,26 | 2,07 | 1,75 | 3,79 | 0,00 | 2,22 | 19,95 | 19,95 |
 | Titre 2 | 0,76 | 0,76 | 0,48 | 0,48 | 0,20 | 0,20 | 0,14 | 0,14 | 0,20 | 0,20 | 0,14 | 0,14 | 0,00 | 0,00 | 1,78 | 1,78 |
@@ -11414,7 +11414,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- tableau id=p305-t602 pages=305 -->
 POUR LE P310
 
-| P310 | 2022 › et années › précédentes › AE | 2022 › et années › précédentes › CP | 2023 › Exécution › AE | 2023 › Exécution › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Cible › AE | 2025 › Cible › CP | 2025 › Exécution › AE | 2025 › Exécution › CP | 2026 › Cible › AE | 2026 › Cible › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+| P310 | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 › Exécution › AE | 2023 › Exécution › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Cible › AE | 2025 › Cible › CP | 2025 › Exécution › AE | 2025 › Exécution › CP | 2026 › Cible › AE | 2026 › Cible › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 0,00 | 0,00 | 0,49 | 0,06 | 3,67 | 1,82 | 5,27 | 4,55 | 4,34 | 2,46 | 2,25 | 5,41 | 1,26 | 2,26 | 12,01 | 12,01 |
 | Titre 2 | 0,00 | 0,00 | 0,10 | 0,10 | 1,00 | 1,00 | 1,80 | 1,80 | 1,80 | 1,80 | 0,54 | 0,54 | 0,29 | 0,29 | 3,73 | 3,73 |
@@ -11490,7 +11490,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- tableau id=p307-t447 pages=307 -->
 POUR LE P310
 
-| P310 | 2022 › et années › précédentes › AE | 2022 › et années › précédentes › CP | 2023 › Exécution › AE | 2023 › Exécution › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Cible › AE | 2025 › Cible › CP | 2025 › Exécution › AE | 2025 › Exécution › CP | 2026 › Cible › AE | 2026 › Cible › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+| P310 | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 › Exécution › AE | 2023 › Exécution › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Cible › AE | 2025 › Cible › CP | 2025 › Exécution › AE | 2025 › Exécution › CP | 2026 › Cible › AE | 2026 › Cible › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 0,00 | 0,00 | 2,79 | 1,29 | 4,77 | 4,24 | 5,32 | 3,67 | 5,55 | 3,15 | 1,98 | 5,41 | 0,00 | 1,00 | 15,09 | 15,09 |
 | Titre 2 | 0,00 | 0,00 | 0,10 | 0,10 | 1,40 | 1,40 | 1,90 | 1,90 | 1,90 | 1,90 | 0,76 | 0,76 | 0,00 | 0,00 | 4,16 | 4,16 |
@@ -11576,7 +11576,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- tableau id=p309-t525 pages=309 -->
 POUR LE P310
 
-| P310 | 2022 › et années › précédentes › AE | 2022 › et années › précédentes › CP | 2023 › Exécution › AE | 2023 › Exécution › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Cible › AE | 2025 › Cible › CP | 2025 › Exécution › AE | 2025 › Exécution › CP | 2026 › Cible › AE | 2026 › Cible › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+| P310 | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 › Exécution › AE | 2023 › Exécution › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Cible › AE | 2025 › Cible › CP | 2025 › Exécution › AE | 2025 › Exécution › CP | 2026 › Cible › AE | 2026 › Cible › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 29,40 | 24,91 | 12,13 | 14,88 | 9,21 | 9,20 | 6,82 | 8,14 | 7,88 | 8,46 | 3,21 | 2,41 | 0,00 | 1,97 | 61,83 | 61,83 |
 | Titre 2 | 6,00 | 6,00 | 3,23 | 3,23 | 2,05 | 2,05 | 2,05 | 2,05 | 2,05 | 2,05 | 0,82 | 0,82 | 0,00 | 0,00 | 14,15 | 14,15 |
@@ -11671,7 +11671,7 @@ Coût détaillé par nature (en millions d'euros)
 <!-- tableau id=p312-t137 pages=312 -->
 POUR LE P310
 
-| P310 | 2022 › et années › précédentes › AE | 2022 › et années › précédentes › CP | 2023 › Exécution › AE | 2023 › Exécution › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Cible › AE | 2025 › Cible › CP | 2025 › Exécution › AE | 2025 › Exécution › CP | 2026 › Cible › AE | 2026 › Cible › CP | 2027 › et années › suivantes › AE | 2027 › et années › suivantes › CP | Total › AE | Total › CP |
+| P310 | 2022 et années précédentes › AE | 2022 et années précédentes › CP | 2023 › Exécution › AE | 2023 › Exécution › CP | 2024 › Exécution › AE | 2024 › Exécution › CP | 2025 › Cible › AE | 2025 › Cible › CP | 2025 › Exécution › AE | 2025 › Exécution › CP | 2026 › Cible › AE | 2026 › Cible › CP | 2027 et années suivantes › AE | 2027 et années suivantes › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hors titre 2 | 2,47 | 1,90 | 1,69 | 0,91 | 2,44 | 2,08 | 2,80 | 4,51 | 2,38 | 0,98 | 0,00 | 3,11 | 0,00 | 0,00 | 8,98 | 8,98 |
 | Titre 2 | 0,98 | 0,98 | 0,20 | 0,20 | 0,20 | 0,20 | 0,20 | 0,20 | 0,20 | 0,20 | 0,00 | 0,00 | 0,00 | 0,00 | 1,58 | 1,58 |
@@ -12562,7 +12562,7 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- tableau id=p336-t715 pages=336-337 -->
 EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
-| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par › ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
+| Opérateur Réalisation 2024 › Prévision 2025 Réalisation 2025 | ETPT rémunérés par ce programme ou d'autres programmes | sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- |
 | AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués | 0 | 67 | 0 | 0 | 0 | 0 |
 | + | 0 | 69 | 0 | 0 | 0 | 0 |
@@ -12967,7 +12967,7 @@ Opérations suspendues : 2 opérations (CP Loos, Orléans).
 <!-- tableau id=p345-t413 pages=345 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P310 – Conduite et pilotage de la politique de la justice | 18 366 | 18 476 | 17 970 | 17 970 | 17 780 | 17 780 |
 | › Subventions pour charges de service public | 17 922 | 18 032 | 17 500 | 17 500 | 17 336 | 17 336 |
@@ -13189,7 +13189,7 @@ En 2025, les travaux engagés pour fiabiliser le processus d’inventaire des co
 <!-- tableau id=p350-t243 pages=350 unite="(en milliers d'euros)" -->
 FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
 
-| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations › d'engagement | Réalisation 2024 › Crédits › de paiement | Prévision LFI 2025 › Autorisations › d'engagement | Prévision LFI 2025 › Crédits › de paiement | Réalisation 2025 › Autorisations › d'engagement | Réalisation 2025 › Crédits › de paiement |
+| Programme intéressé › Nature de la dépense | Réalisation 2024 › Autorisations d'engagement | Réalisation 2024 › Crédits de paiement | Prévision LFI 2025 › Autorisations d'engagement | Prévision LFI 2025 › Crédits de paiement | Réalisation 2025 › Autorisations d'engagement | Réalisation 2025 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- |
 | P185 – Diplomatie culturelle et d'influence |  | 11 |  |  |  |  |
 | › Transferts |  | 11 |  |  |  |  |
@@ -13480,7 +13480,7 @@ Le secrétariat général du Conseil sollicite par ailleurs, en amont de l’exa
 <!-- tableau id=p361-t722 pages=361-362 -->
 2024 / AUTORISATIONS D'ENGAGEMENT
 
-| Numéro et intitulé de l'action ou de la sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Total › hors FdC et AdP › prévus en LFI | Total › y.c. FdC et AdP |
+| Numéro et intitulé de l'action ou de la sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Total › hors FdC et AdP prévus en LFI | Total › y.c. FdC et AdP |
 | --- | --- | --- | --- | --- |
 | PrévisionLFI2024 |  |  |  |  |
 | Consommation 2024 |  |  |  |  |
@@ -13689,7 +13689,7 @@ L’exécution du schéma d’emplois pour 2025 s’établit à 4 ETP. Cette ex�
 <!-- tableau id=p367-t192 pages=367 unite="(en ETPT)" -->
 RÉPARTITION DU PLAFOND D'EMPLOIS PAR SERVICE
 
-| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections › techniques | Impact › des schémas › d'emplois › pour 2025 | dont extension › en année pleine › du schéma › d'emplois › 2024 sur 2025 | dont impact › du schéma › d'emplois › 2025 sur 2025 |
+| Service | Prévision › LFI | Réalisation | dont mesures › de transfert | dont mesures › de périmètre | dont corrections techniques | Impact des schémas d'emplois pour 2025 | dont extension en année pleine du schéma d'emplois › 2024 sur 2025 | dont impact du schéma d'emplois › 2025 sur 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Autres | 27,00 | 25,09 | 0,00 | 0,00 | \+0,41 | \+2,17 | \+1,09 | \+1,08 |
 | Total | 27,00 | 25,09 | 0,00 | 0,00 | \+0,41 | \+2,17 | \+1,09 | \+1,08 |

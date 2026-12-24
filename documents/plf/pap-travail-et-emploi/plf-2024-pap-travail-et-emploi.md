@@ -2091,7 +2091,7 @@ Les ACI sont des dispositifs sans personnalité morale créés et portés par un
 <!-- tableau id=p058-t128 pages=58 -->
 ACI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 42 257 | 23 736 € | 5 % | 1 053,16 M€ |
 <!-- /tableau -->
@@ -2107,7 +2107,7 @@ Les AI sont des associations loi 1901 conventionnées par l’État. Elles accue
 <!-- tableau id=p058-t362 pages=58 -->
 AI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x [(2) x (1+ (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x [(2) x (1+ (3)] |
 | --- | --- | --- | --- |
 | 18 027 | 1 604 € | 5 % | 30,36 M€ |
 <!-- /tableau -->
@@ -2123,7 +2123,7 @@ Les entreprises d’insertion sont des associations ou entreprises du secteur ma
 <!-- tableau id=p058-t569 pages=58 -->
 EI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 + (3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 + (3)] |
 | --- | --- | --- | --- |
 | 21 404 | 12 353 € | 5 % | 277,63 M€ |
 <!-- /tableau -->
@@ -2142,7 +2142,7 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir 
 <!-- tableau id=p059-t128 pages=59 -->
 EITI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 1 988 | 6 517 € | 0 % | 12,96 M€ |
 <!-- /tableau -->
@@ -2158,7 +2158,7 @@ Les entreprises de travail temporaire d’insertion sont soumises à la régleme
 <!-- tableau id=p059-t350 pages=59 -->
 ETTI
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 16 551 | 4 740 € | 5 % | 82,38 M€ |
 <!-- /tableau -->
@@ -2176,7 +2176,7 @@ Le Pacte d’ambition pour l’IAE prévoit également des innovations permettan
 Ce dispositif permet à une personne en insertion d’intégrer une entreprise (autre qu’une structure d’insertion par l’activité économique, SIAE) sous contrat passerelle, limité à six mois et renouvelable une fois. Durant ce laps de temps, la personne reste salariée de la SIAE, laquelle se fait rembourser le salaire et les charges afférentes par l’entreprise partenaire.
 
 <!-- tableau id=p059-t664 pages=59 -->
-| Effectifs › (1) | Montant de l’aide › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant de l’aide (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 8 | 2 357 € | 0,00 % | 18 855 € |
 <!-- /tableau -->
@@ -2193,7 +2193,7 @@ En nomenclature, cette dépense constitue un transfert aux autres collectivités
 <!-- tableau id=p060-t142 pages=60 -->
 Le contrat passerelle en EI
 
-| Effectifs › (1) | Montant de l’aide › (2) | Modulation moyenne › (3) | Montant des allocations › (4) = (1) x (2) x [1 +(3)] |
+| Effectifs (1) | Montant de l’aide (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
 | --- | --- | --- | --- |
 | 2 | 2 357 € | 0,00 % | 4 714 € |
 <!-- /tableau -->
@@ -2332,7 +2332,7 @@ La trajectoire budgétaire permet de financer des aides au poste pour un objecti
 <!-- tableau id=p063-t736 pages=63 -->
 Aide au poste classique
 
-| Effectifs › (1) | Montant pondéré de l’aide au poste après écrêtement › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant pondéré de l’aide au poste après écrêtement (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 26 526 | 18 160 € | 481,72 M€ |
 <!-- /tableau -->
@@ -2347,7 +2347,7 @@ Le coût total des aides au poste finançant l’embauche en CDI des salariés d
 <!-- tableau id=p064-t300 pages=64 -->
 CDD Tremplins
 
-| Effectifs › (1) | Montant aide au poste › (2) | Modulation › (3) | Montant des allocations › (4) = (1) x (2) x (1+(3)) |
+| Effectifs (1) | Montant aide au poste (2) | Modulation (3) | Montant des allocations (4) = (1) x (2) x (1+(3)) |
 | --- | --- | --- | --- |
 | 2 237 | 12 349 € | 5 % | 29,01 M€ |
 <!-- /tableau -->
@@ -2359,7 +2359,7 @@ CDD Tremplins
 <!-- tableau id=p064-t481 pages=64 -->
 Mises à disposition (MAD)
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 360 | 4 813 € | 1,73 M€ |
 <!-- /tableau -->
@@ -2371,7 +2371,7 @@ Mises à disposition (MAD)
 <!-- tableau id=p064-t699 pages=64 -->
 EA pénitentiaires
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (3) = (1) x (2) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (3) = (1) x (2) |
 | --- | --- | --- |
 | 80 | 18 160 € | 1,45 M€ |
 <!-- /tableau -->
@@ -2386,7 +2386,7 @@ EA pénitentiaires
 <!-- tableau id=p065-t182 pages=65 -->
 EATT
 
-| Effectifs › (1) | Montant aide au poste › (2) | Montant des allocations › (4) = (1) x (2) x (1+(3)) |
+| Effectifs (1) | Montant aide au poste (2) | Montant des allocations (4) = (1) x (2) x (1+(3)) |
 | --- | --- | --- |
 | 556 | 5 249 € | 2,92 M€ |
 <!-- /tableau -->
@@ -4152,7 +4152,7 @@ ESTIMATION DES RESTES À PAYER AU 31/12/2023
 <!-- tableau id=p113-t327 pages=113 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des engagements › non couverts par des paiements au 31/12/2023 | CP 2024 › CP demandés sur AE antérieures à 2024 › CP PLF CP FdC et AdP | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2024 | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2024 | CP au-delà de 2026 › Estimation des CP au-delà de 2026 › sur AE antérieures à 2024 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2023 | CP 2024 › CP demandés sur AE antérieures à 2024 › CP PLF CP FdC et AdP | CP 2025 › Estimation des CP 2025 sur AE antérieures à 2024 | CP 2026 › Estimation des CP 2026 sur AE antérieures à 2024 | CP au-delà de 2026 › Estimation des CP au-delà de 2026 sur AE antérieures à 2024 |
 | --- | --- | --- | --- | --- |
 | 4 888 862 766 | 4 116 815 461 | 512 247 304 | 259 800 000 | 0 |
 |  | 80 000 000 |  |  |  |

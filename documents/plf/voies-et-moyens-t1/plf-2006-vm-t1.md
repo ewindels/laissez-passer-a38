@@ -169,7 +169,7 @@ Un certain nombre de mesure de périmètre modifie de façon importante la struc
 <!-- tableau id=p009-t114 pages=9 unite="(en millions d'euros)" -->
 Evolution des recettes du budget général
 
-| Désignation des recettes | Evaluations › initiales pour 2005 | Evaluations › révisées pour 2005 | Ecarts entre les évaluations › proposées pour 2006 › Effet de l'évolution spontanée | Ecarts entre les évaluations › proposées pour 2006 › Autres facteurs de variation | pour 2005 et › proposées pour 2006 › Aménagement des droits | Evaluations › proposées pour 2006 |
+| Désignation des recettes | Evaluations › initiales pour 2005 | Evaluations › révisées pour 2005 | Ecarts entre les évaluations proposées pour 2006 › Effet de l'évolution spontanée | Ecarts entre les évaluations proposées pour 2006 › Autres facteurs de variation | pour 2005 et proposées pour 2006 › Aménagement des droits | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | A. Recettes fiscales | 340.289 | 337.839 | 13.062 | -3.815 | -20.967 | 326.119 |
 | 1. Impôt sur le revenu | 55.029 | 55.960 | 3.476 | -456 | -1.498 | 57.482 |
@@ -700,7 +700,7 @@ En 2006, il est fait l’hypothèse d’une diminution des recouvrements d’imp
 <!-- tableau id=p028-t122 pages=28 unite="(en milliers d'euros)" -->
 \3. Impôt sur les sociétés et CSB
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Impôt sur les sociétés et CSB | 51.249.000 | 48.470.000 | 1.910.000 | -1.820.000 879.000 | 49.439.000 |
 | 1301 | Impôt sur les sociétés | 50.249.000 | 47.580.000 | 1.870.000 | -1.820.000 879.000 | 48.509.000 |
@@ -916,7 +916,7 @@ Mesures de la loi de finances pour 2005
 <!-- tableau id=p036-t122 pages=36 unite="(en milliers d'euros)" -->
 \4. Autres impôts directs et taxes assimilées
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Autres impôts directs et taxes assimilées | 16.829.460 | 18.955.000 | 647.000 | -1.184.000 | -9.427.465 | 8.990.535 |
 | 1401 | Retenues à la source sur certains bénéfices non commerciaux et de l’impôt sur le revenu | 520.000 | 440.000 | 17.000 | 0 | 0 | 457.000 |
@@ -1207,7 +1207,7 @@ Loi pour le soutien à la consommation et à l’investissement
 <!-- tableau id=p048-t104 pages=48-49 unite="(en milliers d'euros)" -->
 \7. Enregistrement, timbre, autres contributions et taxes indirectes
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Enregistrement, timbre, autres contributions et taxes indirectes | 24.849.940 | 25.454.000 | 507.000 | -272.972 | -4.815.105 | 20.872.923 |
 | 1701 | Mutations à titre onéreux de créances, rentes, prix d’offices | 297.000 | 394.000 | 14.000 | 39.911 | 0 | 447.911 |
@@ -1721,7 +1721,7 @@ En milliers d'euros
 <!-- tableau id=p058-t100 pages=58-59 unite="(en milliers d'euros)" -->
 Remboursements et dégrèvements
 
-| Groupe › Ligne Ss-ligne | Intitulé | Evaluations › initiales pour 2005 | Evaluations › révisées pour 2005 | Ecarts entre les › et proposées pour 2006 › Effet de l'évolution spontanée | évaluations révisées pour 2005 › et proposées pour 2006 › Autres facteurs de variation | évaluations révisées pour 2005 › et proposées pour 2006 › Aménagements des droits | Evaluations › proposées pour 2006 |
+| Groupe › Ligne Ss-ligne | Intitulé | Evaluations › initiales pour 2005 | Evaluations › révisées pour 2005 | Ecarts entre les et proposées pour 2006 › Effet de l'évolution spontanée | évaluations révisées pour 2005 et proposées pour 2006 › Autres facteurs de variation | évaluations révisées pour 2005 et proposées pour 2006 › Aménagements des droits | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 200 | Remboursements et dégrèvements d’impôts d’Etat | 57.282.320 | 56.473.000 | -849.670 | -1.211.330 | 626.000 | 55.038.000 |
 | 01 | Prime pour l’emploi | 1.989.000 | 2.073.000 | 34.000 | 0 | 300.000 | 2.407.000 |
@@ -2212,7 +2212,7 @@ Mesures de la loi de finances pour 2001
 <!-- tableau id=p068-t115 pages=68 unite="(en milliers d'euros)" -->
 Récapitulation des recettes non fiscales
 
-|  | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
+|  | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Exploitations industrielles et commerciales et établissements publics à caractère financier | 3.511.600 | 3.813.700 | 1.735.200 | 80.000 | 5.628.900 |
 | 2 | Produits et revenus du domaine de l’Etat | 1.268.900 | 748.500 | -100.060 | -316.240 | 332.200 |
@@ -2303,7 +2303,7 @@ Avec la prise en compte des mesures nouvelles proposées dans le cadre du PLF et
 <!-- tableau id=p072-t121 pages=72 unite="(en milliers d'euros)" -->
 \1. Exploitations industrielles et commerciales et établissements publics à caractère financier
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Exploitations industrielles et commerciales et établissements publics à caractère financier | 3.511.600 | 3.813.700 | 1.735.200 | 80.000 | 5.628.900 |
 | 2107 | Produits de l’exploitation du service des constructions aéronautiques au titre de ses activités à l’exportation | 0 | 0 | 0 | 0 |  |
@@ -2377,7 +2377,7 @@ Les montants correspondent, principalement, aux reversements des excédents des 
 <!-- tableau id=p076-t107 pages=76 unite="(en milliers d'euros)" -->
 \2. Produits et revenus du domaine de l’Etat
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Produits et revenus du domaine de l’Etat | 1.268.900 | 748.500 | -100.060 | -316.240 | 332.200 |
 | 2201 | Versement de l’Office national des forêts au budget général | 0 | 0 | 0 | 0 | 0 |
@@ -2437,7 +2437,7 @@ Effet des mesures du présent projet de loi de finances pour 2006 -340.000
 <!-- tableau id=p078-t122 pages=78-79 unite="(en milliers d'euros)" -->
 \3. Taxes, redevances et recettes assimilées
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Taxes, redevances et recettes assimilées | 8.795.000 | 9.233.700 | -114.780 | -130.320 | 8.988.600 |
 | 2301 | Redevances, taxes ou recettes assimilées de protection sanitaire et d’organisation des marchés de viandes | 58.700 | 58.700 | 0 | 0 | 58.700 |
@@ -2650,7 +2650,7 @@ Il est proposé dans le présent PLF de budgétiser le Compte d’Affectation Sp
 <!-- tableau id=p084-t107 pages=84 unite="(en milliers d'euros)" -->
 \4. Intérêts des avances, des prêts et dotations en capital
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Intérêts des avances, des prêts et dotations en capital | 726.900 | 964.300 | -637.200 | 0 | 327.100 |
 | 2401 | Récupération et mobilisation des créances de l’Etat | 37.300 | 37.300 | 0 | 0 | 37.300 |
@@ -2703,7 +2703,7 @@ Effet des mesures du présent projet de loi de finances pour 2006 0
 <!-- tableau id=p086-t122 pages=86 unite="(en milliers d'euros)" -->
 \5. Retenues et cotisations sociales au profit de l’Etat
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Retenues et cotisations sociales au profit de l’Etat | 9.884.400 | 9.895.900 | 469.800 | -9.861.000 | 504.700 |
 | 2501 | Retenues pour pensions civiles et militaires (part agent) | 4.472.000 | 4.472.000 | 150.000 | -4.622.000 | 0 |
@@ -2815,7 +2815,7 @@ Effet des mesures du présent projet de loi de finances pour 2006 -837.000
 <!-- tableau id=p090-t122 pages=90 unite="(en milliers d'euros)" -->
 \6. Recettes provenant de l’extérieur
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Recettes provenant de l’extérieur | 518.000 | 534.700 | 36.800 | 0 | 571.500 |
 | 2601 | Produits des chancelleries diplomatiques et consulaires | 95.000 | 95.000 | 0 | 0 | 95.000 |
@@ -2852,7 +2852,7 @@ Chaque État membre bénéficie du remboursement des frais de perception des res
 <!-- tableau id=p092-t122 pages=92 unite="(en milliers d'euros)" -->
 \7. Opérations entre administrations et services publics
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Opérations entre administrations et services publics | 80.700 | 80.700 | 0 | -1.000 | 79.700 |
 | 2702 | Redevances et remboursements divers dus par les compagnies de chemins de fer d’intérêt local et entreprises similaires | 0 | 0 | 0 | 0 | 0 |
@@ -2884,7 +2884,7 @@ Effet des mesures du présent projet de loi de finances pour 2006 -1.000
 <!-- tableau id=p094-t129 pages=94 unite="(en milliers d'euros)" -->
 \8. Divers
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations › révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Ecarts entre les évaluations révisées pour 2005 et proposées pour 2006 Effet de Aménagements l'évolution des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 |  | Divers | 10.964.100 | 11.871.500 | -321.190 | -3.143.610 | 8.406.700 |
 | 2801 | Recettes en contrepartie des dépenses de reconstruction | 1.400 | 17.500 | -2.500 | 0 | 15.000 |
@@ -3060,7 +3060,7 @@ Effet des mesures du présent projet de loi de finances pour 2006 4.890
 <!-- tableau id=p100-t107 pages=100 unite="(en milliers d'euros)" -->
 \1. Prélèvements sur les recettes de l’Etat au profit des collectivités locales
 
-| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 › et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
+| Numéro de ligne | Désignation des recettes | Evaluations initiales pour 2005 | Evaluations révisées pour 2005 | Ecarts entre les et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | évaluations révisées pour 2005 et proposées pour 2006 Effet de Autres facteurs Aménagements l'évolution de variation des droits spontanée | Evaluations proposées pour 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Prélèvements sur les recettes de l’Etat au profit des collectivités locales | 45.727.737 | 45.789.550 | 1.226.159 | -51.916 | 293.127 | 47.256.920 |
 | 3101 | Prélèvement sur les recettes de l’Etat au titre de la dotation globale de fonctionnement | 37.068.876 | 37.113.951 | 992.799 | -41.626 | 153.127 | 38.218.251 |
@@ -3292,7 +3292,7 @@ Effet de l'évolution spontanée 655.000
 <!-- tableau id=p108-t121 pages=108-112 unite="(en euros)" -->
 Fonds de concours et recettes assimilées
 
-| Mission / Programme | Autorisations d’engagement › LFI 2005 | Autorisations d’engagement › PLF 2006 | Crédits de › LFI 2005 | paiement › PLF 2006 |
+| Mission / Programme | Autorisations d’engagement › LFI 2005 | Autorisations d’engagement › PLF 2006 | Crédits de LFI 2005 | paiement › PLF 2006 |
 | --- | --- | --- | --- | --- |
 | Action extérieure de l’État |  | 14.780.400 |  | 14.780.400 |
 | › Action de la France en Europe et dans le monde |  | 12.465.000 |  | 12.465.000 |
@@ -3821,7 +3821,7 @@ Taxe pour le développement de la formation professionnelle dans les métiers de
 <!-- pied-page: 124 -->
 
 <!-- tableau id=p124-t091 pages=124-126 -->
-| Secteur de l’équipement, du logement et des › Description | transports › Recettes nettes (M €) › 2004 | transports › Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
+| Secteur de l’équipement, du logement et des Description | transports › Recettes nettes (M €) › 2004 | transports › Recettes nettes (M €) › Prévision › 2005 | Recettes nettes (M €) › Prévision › 2006 |
 | --- | --- | --- | --- |
 | Nom de l’imposition : | 47 | 48 | 50 |
 | Taxe spéciale d’équipement |  |  |  |

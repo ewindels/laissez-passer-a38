@@ -582,7 +582,7 @@ Enfin, d’autres dépenses (remboursements de trop-perçus, intérêts moratoir
 <!-- tableau id=p027-t340 pages=27 -->
 Tableau n° 10 : Les dépenses du programme 742 en 2016 (M€)
 
-|  |  | Prévision › LFI 2016 | Exécution | Exécution | Écart à la › LFI |
+|  |  | Prévision › LFI 2016 | Exécution | Exécution | Écart à la LFI |
 | --- | --- | --- | --- | --- | --- |
 | Action 1 : Prestations vieillesse et invalidité |  | 1 850,9 |  | 1 831,2 | -19,7 |
 | Action 3 : Autres dépenses spécifiques |  | 1,3 |  | 0,6 | -0,6 |

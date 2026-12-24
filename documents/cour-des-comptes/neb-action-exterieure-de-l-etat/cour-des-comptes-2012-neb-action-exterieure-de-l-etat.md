@@ -1101,7 +1101,7 @@ A - Le suivi des recommandations formulées par la Cour au titre de 2011
 <!-- tableau id=p043-t301 pages=43 -->
 Tableau n° 15 : Exécution par action 2011/2012 HT2
 
-|  | LFI 2011 › AE | LFI 2011 › CP | Exécuté 2011 › (HT2) › AE | Exécuté 2011 › (HT2) › CP | LFI 2012 › AE | LFI 2012 › CP | Exécuté 2012(HT2) › AE | Exécuté 2012(HT2) › CP |
+|  | LFI 2011 › AE | LFI 2011 › CP | Exécuté 2011 (HT2) › AE | Exécuté 2011 (HT2) › CP | LFI 2012 › AE | LFI 2012 › CP | Exécuté 2012(HT2) › AE | Exécuté 2012(HT2) › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Programme 105 (M€) | 1 253 | 1 266 | 1 225 | 1 252 | 1 226,24 | 1 228,27 | 1 009,88 | 1 045,80 |
 | 01 Coordination de l’action diplomatique | 22 | 22 | 19 | 21 | 21,63 | 21,63 | 19,04 | 19,38 |

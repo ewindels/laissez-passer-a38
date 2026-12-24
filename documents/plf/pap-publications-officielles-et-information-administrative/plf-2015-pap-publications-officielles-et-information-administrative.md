@@ -697,7 +697,7 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 <!-- tableau id=p029-t310 pages=29 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | LFI 2014 retraitée › Autorisations › d’engagement | LFI 2014 retraitée › Crédits de › paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de › paiement |
+| Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Achats | 19 559 000 | 19 559 000 | 2 619 000 | 2 619 000 |
 | Services extérieurs | 741 236 | 719 064 |  |  |
@@ -712,7 +712,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p029-t506 pages=29 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Intitulé du compte | LFI 2014 retraitée › Autorisations › d’engagement | LFI 2014 retraitée › Crédits de › paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de › paiement |
+| Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations | 1 311 538 | 1 311 538 |  |  |
 | Total hors variation du fonds de roulement et hors FDC et ADP | 1 311 538 | 1 311 538 |  |  |
@@ -765,7 +765,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p031-t252 pages=31 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI › pour 2014 › retraitée | Autorisations d’engagement › Demandées › pour 2015 | Crédits de paiement › Ouverts en LFI › pour 2014 › retraitée | Crédits de paiement › Demandés › pour 2015 |
+| Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2014 retraitée | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 retraitée | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
 | Achats | 35 411 642 | 7 472 800 | 35 404 600 | 6 812 300 |
 | Services extérieurs | 27 227 732 | 39 472 704 | 15 821 431 | 26 806 398 |
@@ -781,7 +781,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p031-t459 pages=31 -->
 SECTION DES OPÉRATIONS EN CAPITAL
 
-| Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI › pour 2014 › retraitée | Autorisations d’engagement › Demandées › pour 2015 | Crédits de paiement › Ouverts en LFI › pour 2014 › retraitée | Crédits de paiement › Demandés › pour 2015 |
+| Nature de dépenses | Autorisations d’engagement › Ouvertes en LFI pour 2014 retraitée | Autorisations d’engagement › Demandées pour 2015 | Crédits de paiement › Ouverts en LFI pour 2014 retraitée | Crédits de paiement › Demandés pour 2015 |
 | --- | --- | --- | --- | --- |
 | Acquisition d’immobilisations | 5 000 000 | 14 250 000 | 6 200 000 | 15 675 000 |
 | Total hors variation du fonds de roulement et hors FDC et ADP | 5 000 000 | 14 250 000 | 6 200 000 | 15 675 000 |
@@ -1000,7 +1000,7 @@ Sont reconstitués en comptabilité d’analyse des coûts (CAC) les crédits pr
 Le programme 624 constitue un programme de soutien au seul programme de politique publique 623. Les coûts hors production affectés à l’action 2 du programme 623 servent les 2 actions du programme justifiant le déversement interne. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
 <!-- tableau id=p039-t591 pages=39 unite="(en milliers d’euros)" -->
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Diffusion légale | 8 795 | \+4 769 | \+25 992 | 39 556 | \+349,8 % |
 | 02 - Information administrative, édition publique et promotion (libellé modifié) | 55 274 | -4 769 | \+72 048 | 122 554 | \+121,7 % |
@@ -1307,7 +1307,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 <!-- tableau id=p049-t310 pages=49 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | LFI 2014 retraitée › Autorisations › d’engagement | LFI 2014 retraitée › Crédits de › paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de › paiement |
+| Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Achats | 838 000 | 831 086 |  |  |
 | Services extérieurs | 14 618 | 21 532 |  |  |
@@ -1345,7 +1345,7 @@ SECTION DES OPÉRATIONS COURANTES
 <!-- tableau id=p051-t322 pages=51 -->
 SECTION DES OPÉRATIONS COURANTES
 
-| Intitulé du compte | LFI 2014 retraitée › Autorisations › d’engagement | LFI 2014 retraitée › Crédits de › paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de › paiement |
+| Intitulé du compte | LFI 2014 retraitée › Autorisations d’engagement | LFI 2014 retraitée › Crédits de paiement | PLF 2015 › Autorisations d’engagement | PLF 2015 › Crédits de paiement |
 | --- | --- | --- | --- | --- |
 | Achats |  |  | 42 734 000 | 42 734 000 |
 | Total hors résultat d’exploitation et hors FDC et ADP |  |  | 42 734 000 | 42 734 000 |
@@ -1410,7 +1410,7 @@ SECTION DES OPÉRATIONS EN CAPITAL
 Dans le cadre de la refonte des programmes du BAPOIA, les dépenses de personnel de la DILA et les dépenses de fonctionnement relatives aux prestations réalisées par la Société anonyme de composition et d’impression des journaux officiels (SACI-JO) sont intégralement regroupées sur le programme 624 « Pilotage et ressources humaines ». Les dépenses de titre 2 sont imputées sur l’action 3 « Dépenses de personnel » et la sous-traitance SACI-JO sur l’action 4 « Convention Etat - Société anonyme de composition et d’impression des journaux officiels ». Ces deux actions sont nouvellement créées. DÉPENSES DE PERSONNEL
 
 <!-- tableau id=p053-t499 pages=53 -->
-| Catégorie d’emploi | Emplois (ETPT) › Plafond › autorisé › pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre › pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert › pour 2015 | Emplois (ETPT) › Effet des › corrections › techniques › pour 2015 | Emplois (ETPT) › Impact des › schémas › d’emploi › pour 2015 | Emplois (ETPT) › Plafond › demandé › pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
+| Catégorie d’emploi | Emplois (ETPT) › Plafond autorisé pour 2014 | Emplois (ETPT) › Effet des › mesures de › périmètre pour 2015 | Emplois (ETPT) › Effet des › mesures de › transfert pour 2015 | Emplois (ETPT) › Effet des › corrections techniques pour 2015 | Emplois (ETPT) › Impact des schémas d’emploi pour 2015 | Emplois (ETPT) › Plafond demandé pour 2015 | Crédits › Demandés pour 2015 (y.c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | (1) | (2) | (3) | (4) | (5) = 6-1-2-3-4 | (6) |  |
 | Catégorie A+ | 5 | 0 | 0 | 0 | 0 | 5 | 703 854 |
@@ -1433,7 +1433,7 @@ Le plafond d’emplois pour 2015 de la direction de l’information légale et a
 <!-- tableau id=p054-t137 pages=54 unite="(en ETP)" -->
 ÉVOLUTION DES EMPLOIS
 
-| Catégorie d’emplois | Sorties › prévues | dont › départs › en retraite | Mois moyen › des sorties | Entrées › prévues | dont primo › recrutements | dont mouvements › des agents entre › programmes du › ministère | Mois moyen › des entrées | Schéma › d’emplois du › programme |
+| Catégorie d’emplois | Sorties prévues | dont départs en retraite | Mois moyen des sorties | Entrées prévues | dont primo recrutements | dont mouvements des agents entre programmes du ministère | Mois moyen des entrées | Schéma d’emplois du programme |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A | 1 | 1 | 1 | 5 | 5 |  | 1 | 4 |
 | Catégorie B | 1 | 1 | 1 |  |  |  |  | -1 |
@@ -1623,7 +1623,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p058-t313 pages=58 -->
 ÉCHÉANCIER DES CP À OUVRIR
 
-| AE › Évaluation des › engagements non couverts › par des paiements › au 31/12/2014 | CP 2015 › CP demandés › sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 › sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 › sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP › au-delà de 2017 › sur AE antérieures à 2015 |
+| AE › Évaluation des engagements non couverts par des paiements au 31/12/2014 | CP 2015 › CP demandés sur AE antérieures à 2015 › CP PLF / CP FDC et ADP | CP 2016 › Estimation des CP 2016 sur AE antérieures à 2015 | CP 2017 › Estimation des CP 2017 sur AE antérieures à 2015 | CP au-delà de 2017 › Estimation des CP au-delà de 2017 sur AE antérieures à 2015 |
 | --- | --- | --- | --- | --- |
 | 6 119 581 | 1 463 574 | 2 727 354 | 1 928 653 | 0 |
 |  | 0 |  |  |  |
@@ -1639,7 +1639,7 @@ SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D�
 <!-- tableau id=p058-t535 pages=58 -->
 CLÉS D'OUVERTURE DES CRÉDITS DE PAIEMENTS SUR AE 2015
 
-| CP 2015 demandés sur AE › nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles › en 2015 / AE 2015 | CP 2017 sur AE nouvelles › en 2015 / AE 2015 | CP au-delà de 2017 sur AE › nouvelles en 2015 / AE 2015 |
+| CP 2015 demandés sur AE nouvelles en 2015 / AE 2015 | CP 2016 sur AE nouvelles en 2015 / AE 2015 | CP 2017 sur AE nouvelles en 2015 / AE 2015 | CP au-delà de 2017 sur AE nouvelles en 2015 / AE 2015 |
 | --- | --- | --- | --- |
 | 99,6 % | 0,4 % | 0 % | 0 % |
 <!-- /tableau -->
@@ -1744,7 +1744,7 @@ Sont reconstitués en comptabilité d’analyse des coûts (CAC) les crédits pr
 <!-- tableau id=p062-t570 pages=62 unite="(en milliers d’euros)" -->
 Le programme 624 constitue un programme de soutien au seul programme de politique publique 623. PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) › (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2015 crédits complets (2) › (y.c. FDC et ADP) | Variation › entre (2) et (1) |
+| Numéro et intitulé de l’action | PLF 2015 crédits directs (1) (y.c. FDC et ADP) | Ventilation des crédits indirects › au sein du programme | Ventilation des crédits indirects › entre programmes | PLF 2015 crédits complets (2) (y.c. FDC et ADP) | Variation entre (2) et (1) |
 | --- | --- | --- | --- | --- | --- |
 | 01 - Pilotage, modernisation et activités numériques | 7 906 |  | -7 906 | 0 | -100 % |
 | 02 - Promotion et distribution des publications |  |  |  |  | non dotée en crédits directs |

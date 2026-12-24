@@ -125,7 +125,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- tableau id=p006-t163 pages=6 -->
 Récapitulation des crédits et des emplois par programme
 
-| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations › d’engagement › pour 2006 |  | Crédits de › paiement › pour 2006 |  | Plafond d’emplois › autorisé pour 2006 › exprimé en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé |  | Autorisations d’engagement pour 2006 |  | Crédits de paiement pour 2006 |  | Plafond d’emplois autorisé pour 2006 exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rénovation urbaine |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 305.000.000 |  | 233.000.000 |  |  |  |
 | Équité sociale et territoriale et soutien |  |  | Ministre de l’emploi, de la cohésion sociale et du logement | 585.560.980 |  | 610.760.980 |  |  |  |
@@ -144,7 +144,7 @@ Récapitulation des crédits et des emplois par programme
 <!-- tableau id=p007-t153 pages=7 -->
 Récapitulation des crédits par programme et action
 
-| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 202 | Rénovation urbaine | 415.000.000 | 305.000.000 |  | 226.600.000 | 233.000.000 |  |
 | › 01 | Logements participant à la rénovation urbaine | 223.000.000 | 213.500.000 |  | 98.500.000 | 133.000.000 |  |
@@ -175,7 +175,7 @@ Récapitulation des crédits par programme et action
 <!-- tableau id=p008-t154 pages=8 -->
 Présentation des crédits par programme et titre
 
-| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI › pour 2005 | Autorisations d’engagement › Demandées › pour 2006 | Autorisations d’engagement › Fonds de › concours › attendus › en 2006 | Crédits de paiement › Ouverts en LFI › pour 2005 | Crédits de paiement › Demandés › pour 2006 | Crédits de paiement › Fonds de › concours › attendus › en 2006 |
+| Numéro et intitulé du programme et du titre | Numéro et intitulé du programme et du titre | Autorisations d’engagement › Ouvertes en LFI pour 2005 | Autorisations d’engagement › Demandées pour 2006 | Autorisations d’engagement › Fonds de concours attendus en 2006 | Crédits de paiement › Ouverts en LFI pour 2005 | Crédits de paiement › Demandés pour 2006 | Crédits de paiement › Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 202 | Rénovation urbaine | 415.000.000 | 305.000.000 |  | 226.600.000 | 233.000.000 |  |
 | › Titre 6. Dépenses d’intervention |  | 415.000.000 | 305.000.000 |  | 226.600.000 | 233.000.000 |  |
@@ -222,7 +222,7 @@ Présentation des crédits par programme et titre
 <!-- tableau id=p010-t244 pages=10 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Logements participant à la rénovation |  |  |
 |  | urbaine | 213.500.000 |  |
@@ -236,7 +236,7 @@ Autorisations d’engagement
 <!-- tableau id=p010-t382 pages=10 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Logements participant à la rénovation |  |  |
 |  | urbaine | 133.000.000 |  |
@@ -480,7 +480,7 @@ Jusqu’à la livraison des premières opérations, seront considérés comme é
 <!-- tableau id=p017-t465 pages=17 -->
 Indicateur n° 2 : différentiel entre le taux de vacance des logements sociaux en ZUS et celui observé dans les unités urbaines correspondantes
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  | 9 |  |  |  |  |
 | % |  | 5 |  |  |  |  |
@@ -548,7 +548,7 @@ La finalité est de rendre, aux yeux des habitants, l’environnement aussi agr�
 <!-- tableau id=p018-t607 pages=18 -->
 Indicateur n° 1 : différentiel entre l’indice de satisfaction des habitants des ZUS quant à la qualité de l’environnement de leur logement et celui constaté dans les unités urbaines correspondantes
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | points |  | n.d. | n.d. |  |  |  |
 | › points points |  | n.d. | n.d. |  |  |  |
@@ -587,7 +587,7 @@ Parmi les 751 zones urbaines sensibles et les quartiers ayant obtenu une déroga
 <!-- tableau id=p019-t458 pages=19 -->
 Indicateur n° 1 : part des crédits mobilisés pour la rénovation urbaine des 188 zones prioritaires
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  | 74,46 |  |  |  | 70 |
 | % |  | 21,53 |  |  |  | 20 |
@@ -631,7 +631,7 @@ L’objectif sera de mener à bien l’ensemble des projets validés sans dépas
 <!-- tableau id=p020-t280 pages=20 -->
 Indicateur n° 1 : coût moyen des opérations d’investissement financées dans le cadre du programme national de rénovation urbaine
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2011 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | €/m² |  | 1.195 |  | 1.215 | 1.236 | 1.345 |
 | €/m² |  | 251 |  | 255 | 260 | 282 |
@@ -834,7 +834,7 @@ Opérations antérieures au programme de rénovation urbaine.
 <!-- tableau id=p025-t263 pages=25 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 305.000.000 |  |  |  | 305.000.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 850.700.000 |  | 233.000.000 |  | 617.700.000 |
@@ -864,7 +864,7 @@ L’échéancier des AE – CP relatif aux opérations antérieures (présenté 
 <!-- tableau id=p026-t241 pages=26 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  |  |  |  |  |
 | › Transferts ou dotations |  |  |  | 415.000.000 | 173.000.000 | 305.000.000 | 190.000.000 |
@@ -928,7 +928,7 @@ L’agence est sous la tutelle du ministre chargé de la politique de la ville. 
 <!-- tableau id=p027-t455 pages=27 -->
 Financements de l’État
 
-| Action intéressé / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de › paiement | Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 | PLF 2006 › Crédits de › paiement | PLF 2006 › Crédits de › paiement |
+| Action intéressé / nature de la dépense | Exécution 2004 › Autorisations d’engagement |  | Exécution 2004 | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement |  | LFI 2005 › Autorisations | LFI 2005 | LFI 2005 › Crédits de paiement | Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 | PLF 2006 › Crédits de paiement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 01 : Logements participant à la rénovation urbaine |  | 250.000.000 |  |  |  | 223.000.000 |  |  | 98.500.000 |  | 213.500.000 |  | 133.000.000 |  |
 | › Transferts ou dotations |  | 250.000.000 |  |  |  | 223.000.000 |  |  | 98.500.000 |  | 213.500.000 |  | 133.000.000 |  |
@@ -1006,7 +1006,7 @@ Aménagement des quartiers participants à la rénovation urbaine
 <!-- tableau id=p030-t106 pages=30 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Logements participant à la rénovation urbaine |  |  | 133.000.000 |  | \+5.233.760 |  | 138.233.760 |
 | Aménagement des quartiers participant à la rénovation urbaine |  |  | 100.000.000 |  | \+2.241.476 |  | 102.241.476 |
@@ -1103,7 +1103,7 @@ Le ministère des transports, de l’équipement, du tourisme et de la mer assur
 <!-- tableau id=p034-t244 pages=34 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 199.350.980 | 199.350.980 |  |
 | 02 | Revitalisation économique et emploi |  |  | 352.050.000 | 352.050.000 |  |
@@ -1116,7 +1116,7 @@ Autorisations d’engagement
 <!-- tableau id=p034-t379 pages=34 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 3 › Dépenses de fonctionnement | Titre 5 › Dépenses d’investissement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Prévention et développement social |  |  | 219.240.980 | 219.240.980 |  |
 | 02 | Revitalisation économique et emploi |  |  | 357.360.000 | 357.360.000 |  |
@@ -1452,7 +1452,7 @@ Par l’ouverture de 41 nouvelles zones franches urbaines, la loi du 1er août 2
 <!-- tableau id=p044-t464 pages=44 -->
 Indicateur n° 1 : écart entre la densité d’établissements exerçant une activité d’industrie, de commerce ou de services dans les ZFU (nombre d’établissements pour 1 000 habitants) et celle constatée dans les unités urbaines correspondantes
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | nombre étab./1000h | 36,44 |  |  |  |  |  |
 | nombre étab./1000h | 7,73 |  |  |  |  |  |
@@ -1497,7 +1497,7 @@ dont commerces de détail et services aux particuliers (b’)
 <!-- tableau id=p045-t218 pages=45 -->
 Indicateur n° 2 : écart entre le taux cumulé d’évolution du nombre d’emplois salariés existants dans les ZFU et celui constaté dans les unités urbaines
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 0,7 |  |  |  |  |  |
 | % | 0,2 |  |  |  |  |  |
@@ -1527,7 +1527,7 @@ dans les ZFU (a) dans les unités urbaines ayant une ZFU (b) écart (b-a)
 <!-- tableau id=p045-t636 pages=45 -->
 Indicateur n° 3 : écart entre le taux d’évolution annuelle du nombre de demandeurs d’emploi résidant dans les ZUS dans les unités urbaines dotées d’au moins une ZFU et celui constaté dans ces unités urbaines
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 2,7 |  |  |  |  |  |
 | % | 8,2 |  |  |  |  |  |
@@ -1579,7 +1579,7 @@ Une intervention éducative, culturelle, sociale et sanitaire est souvent néces
 <!-- tableau id=p047-t097 pages=47 -->
 Indicateur n° 1 : évolution des chances de "réussite scolaire" des élèves des ZUS
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 6,23 |  |  |  |
 | % |  |  | 3,26 |  |  |  |
@@ -1703,7 +1703,7 @@ part des demandeurs d’emploi pris en charge par les EEI ayant accédé au droi
 <!-- tableau id=p049-t588 pages=49 -->
 Indicateur n° 4 : taux d’évolution du nombre de documents téléchargés à partir des sites internet de la DIV et du nombre d’abonnés à la lettre électronique de la DIV
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | \+359,35 |  | \+26,78 | \+14 | \+12 | \+80 |
 | % | \+61,53 |  | \+32,60 | \+20 | \+15 | \+140 |
@@ -2212,7 +2212,7 @@ La ventilation des crédits de l’action « stratégie, ressources et évaluati
 <!-- tableau id=p060-t633 pages=60 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 585.560.980 |  | 573.560.980 |  | 12.000.000 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 175.640.000 |  | 37.200.000 |  | 138.440.000 |
@@ -2276,7 +2276,7 @@ D’ÉQUIPEMENT
 <!-- tableau id=p063-t106 pages=63 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Prévention et développement social |  |  | 219.240.980 | \+15.685.656 | \+3.699.804 |  | 238.626.440 |
 | Revitalisation économique et emploi |  |  | 357.360.000 | \+5.679.984 | \+752.750 |  | 363.792.734 |
@@ -2418,7 +2418,7 @@ La répartition des crédits de fonctionnement (PLF 2006 : 1.463.714€) inscrit
 <!-- tableau id=p066-t244 pages=66 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5.107.000.000 |  |
 | 02 | Accompagnement des publics en |  |  |
@@ -2431,7 +2431,7 @@ Autorisations d’engagement
 <!-- tableau id=p066-t374 pages=66 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses › d’intervention | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 6 › Dépenses d’intervention | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- |
 | 01 | Aides personnelles | 5.107.000.000 |  |
 | 02 | Accompagnement des publics en |  |  |
@@ -2721,7 +2721,7 @@ Les aides personnelles au logement sont conçues de façon à être distribuées
 <!-- tableau id=p074-t328 pages=74 -->
 Indicateur n° 1 : taux d’effort brut moyen et taux d’effort net moyen des ménages en locatif (avec charges) sur trois catégories de ménages : bénéficiaires de minima sociaux, salariés et étudiants
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 81,1 |  | 82,1 | 83,9 | 83,9 |  |
 | % | 15,7 |  | 17,7 | 20,2 | 20,2 | 20,2 |
@@ -3020,7 +3020,7 @@ En 2006, une dotation d'1,740 M€ en AE=CP est prévue à ce titre.
 <!-- tableau id=p080-t395 pages=80 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 5.114.650.000 |  | 5.114.650.000 |  | 0 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  |  |  | 0 |  | 0 |
@@ -3072,7 +3072,7 @@ D’ÉQUIPEMENT
 <!-- tableau id=p082-t106 pages=82 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Aides personnelles |  |  | 5.107.000.000 |  | \+3.735.458 |  | 5.110.735.458 |
 | Accompagnement des publics en difficulté |  |  | 7.650.000 |  | \+33.455.376 |  | 41.105.376 |
@@ -3142,7 +3142,7 @@ Quant au programme « Conduite et pilotage des politiques d ‘équipement », i
 <!-- tableau id=p084-t244 pages=84 -->
 Autorisations d’engagement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration |  |  |  |  |  |
 |  | du parc |  | 5.700.000 | 990.500.000 | 996.200.000 |  |
@@ -3159,7 +3159,7 @@ Autorisations d’engagement
 <!-- tableau id=p084-t421 pages=84 -->
 Crédits de paiement
 
-| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 6 › Dépenses › d’intervention | Total › pour › 2006 | Fonds › de concours › attendus en 2006 |
+| Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action | Titre 2 › Dépenses de personnel | Titre 3 › Dépenses de fonctionnement | Titre 6 › Dépenses d’intervention | Total pour 2006 | Fonds de concours attendus en 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Construction locative et amélioration |  |  |  |  |  |
 |  | du parc |  | 5.700.000 | 938.500.000 | 944.200.000 |  |
@@ -3650,7 +3650,7 @@ Il n’en demeure pas moins que, dans les zones tendues, il convient d’agir su
 <!-- tableau id=p096-t328 pages=96 -->
 Indicateur n° 1 : pourcentage des demandeurs de logement social dont l’ancienneté de la demande est supérieure à 1,5 fois l’ancienneté moyenne en zone tendue, moyennement tendue et détendue
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 22,5 | 22,5 | 22,5 | 21 |
 | % |  |  | 20 | 20 | 20 | 20 |
@@ -3670,7 +3670,7 @@ Sources des données : ministère de l’emploi, de la cohésion sociale et du l
 <!-- tableau id=p096-t535 pages=96 -->
 Indicateur n° 2 : pourcentage de logements locatifs sociaux financés (en PLUS et PLAI) et agréés (PLS) en zone tendue, moyennement tendue et détendue
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 27 |  | 24 | 26 | 28 | 30 |
 | % | 45 |  | 46 | 45 | 45 | 45 |
@@ -3694,7 +3694,7 @@ Source des données : ministère de l’emploi, de la cohésion sociale et du lo
 <!-- tableau id=p097-t117 pages=97 -->
 Indicateur n° 3 : pourcentage de logements privés à loyers maîtrisés aidés par l’agence nationale pour l’amélioration de l’habitat (ANAH) par rapport au nombre total de logements locatifs aidés par l’agence en zone tendue, moyennement tendue et détendue
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2009 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % | 30 |  | 32 | 40 | 42 | 57 |
 | % | 11 |  | 28 | 36 | 40 | 54 |
@@ -3720,7 +3720,7 @@ Cet objectif doit, en toute logique, conduire l’État - et, depuis la loi du 1
 <!-- tableau id=p097-t455 pages=97 -->
 Indicateur n° 1 : pourcentage de logements locatifs sociaux financés dans les communes soumises à l’article 55 de la loi SRU par rapport à leur objectif annuel moyen sur la période triennale par tranches
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | % |  |  | 38 | 40 | 45 | 100 |
 | % |  |  | 59 | 63 | 70 | 100 |
@@ -3831,7 +3831,7 @@ Les mesures prises par les pouvoirs publics pour enrayer l’évolution tendanci
 <!-- tableau id=p099-t579 pages=99 -->
 Indicateur n° 1 : consommation énergétique globale des logements, corrigée des variations climatiques, dont consommation d’énergie pour le chauffage et consommation d’énergie pour l’eau chaude sanitaire
 
-| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 › cible |
+| Unités | 2003 › Réalisation | 2004 › Prévision | 2004 › Réalisation | 2005 › Prévision | 2006 › Prévision | 2010 cible |
 | --- | --- | --- | --- | --- | --- | --- |
 | Twh | 452 | 472 |  | 467 | 473 | 482 |
 | Twh | 316 | 319 |  | 320 | 320 | 321 |
@@ -4476,7 +4476,7 @@ La dotation en CP est de 1,2 M€ dans la mesure où une partie des engagements 
 <!-- tableau id=p113-t257 pages=113 -->
 Échéancier des crédits de paiement associés aux autorisations d’engagement
 
-|  |  | Autorisations › d'engagement › demandées pour 2006 › et engagements › antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
+|  |  | Autorisations d'engagement demandées pour 2006 et engagements antérieurs | Demandés pour 2006 | Crédits de paiement | Crédits de paiement › À ouvrir après 2006 | Crédits de paiement › À ouvrir après 2006 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Incidence des autorisations d’engagement demandées pour 2006 |  | 1.216.704.200 |  | 374.827.192 |  | 841.877.008 |
 | Incidence des autorisations de programme engagées avant 2006 (Estimation*) |  | 1.972.765.508 |  | 856.762.008 |  | 1.116.003.500 |
@@ -4504,7 +4504,7 @@ Des indications plus précises sont fournies dans le volet justification des cr�
 <!-- tableau id=p114-t241 pages=114 -->
 Récapitulation des crédits destinés aux opérateurs de l’État
 
-| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations › d’engagement | LFI 2005 › Crédits de › paiement | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+| Nature de la dépense | Nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Subventions pour charges de service public |  |  |  | 5.700.000 | 5.700.000 | 5.700.000 | 5.700.000 |
 | Transferts ou dotations |  |  |  | 462.000.000 | 395.000.000 | 480.000.000 | 385.000.000 |
@@ -4546,7 +4546,7 @@ L’ANAH, dont l’activité s’inscrit majoritairement dans l’action « cons
 <!-- tableau id=p115-t292 pages=115 -->
 Financements de l’État
 
-|  | Action intéressée / nature de la › dépense | Exécution 2004 › Autorisations › d’engagement | Exécution 2004 › Crédits de › paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de › paiement |  | PLF 2006 › Autorisations › d’engagement | PLF 2006 › Crédits de › paiement |
+|  | Action intéressée / nature de la dépense | Exécution 2004 › Autorisations d’engagement | Exécution 2004 › Crédits de paiement | LFI 2005 › Autorisations d’engagement | LFI 2005 › Crédits de paiement |  | PLF 2006 › Autorisations d’engagement | PLF 2006 › Crédits de paiement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Action n° 01 : construction locative et amélioration du parc |  |  |  |  |  |  |  |  |
 | Subventions pour charges de service public |  |  |  | 5 700 000 5 700 000 |  | 5 700 000 5 700 000 |  |  |
@@ -4720,7 +4720,7 @@ Soutien
 <!-- tableau id=p119-t106 pages=119 -->
 Présentation des crédits de paiement concourant à la mise en œuvre de la politique
 
-| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien › et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien › et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
+| Intitulé de l’action | Intitulé de l’action | Crédits prévus | Crédits prévus | Ventilation des crédits de soutien et/ou polyvalents › au sein du programme | Ventilation des crédits de soutien et/ou polyvalents › entre programmes | Crédits après ventilation | Crédits après ventilation |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Construction locative et amélioration du parc |  |  | 944.200.000 | \+84.701.587 | \+26.202.307 |  | 1.055.103.894 |
 | Soutien à l’accession à la propriété |  |  | 107.000.000 | \+1.513.436 | \+458.350 |  | 108.971.786 |

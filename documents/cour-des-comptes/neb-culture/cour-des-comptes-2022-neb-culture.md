@@ -447,7 +447,7 @@ Conformément à la circulaire du 26 novembre 2021 (NOR : CCPB2130558C), le taux
 <!-- tableau id=p021-t138 pages=21 -->
 Tableau n° 2 :  évolution de la réserve de précaution au cours de l’année 2022
 
-|  | Mouve › ments › sur › crédits › gelés | P224 › AE | P224 › CP | P131 › AE | P131 › CP | P175 › AE | P175 › CP | P361 › AE | P361 › CP | AE | TOTAL Mission › Culture › AE | TOTAL Mission › Culture › CP |
+|  | Mouve ments sur crédits gelés | P224 › AE | P224 › CP | P131 › AE | P131 › CP | P175 › AE | P175 › CP | P361 › AE | P361 › CP | AE | TOTAL Mission › Culture › AE | TOTAL Mission › Culture › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mise en réserve initiale |  | 6,86 | 6,79 | 30,85 | 30,58 | 32,52 | 32,03 | 25,18 | 24,84 |  | 95,42 | 94,23 |
 | DA Ukraine, annulati on de crédits sur RP |  | -1,98 | -1,98 | -17,99 | -17,99 | -18,84 | -18,84 | -14,61 | -14,61 |  | -53,43 | -53,43 |
@@ -1218,7 +1218,7 @@ Le tableau ci-dessous recense les opérations d’investissement des programmes 
 <!-- tableau id=p044-t138 pages=44 -->
 Tableau n° 17 : programmation des grands travaux (>20 M€ HT)
 
-| Opérations › en M€ | Prog. | début | fin | Coût global › en M€ | Coût MC (hors EP) | Exécuté avant › 31/12/2021 › AE | Exécuté avant › 31/12/2021 › CP | Exécuté 2022 › AE | Exécuté 2022 › CP | Crédits restant à › mobiliser après 2022 › AE | Crédits restant à › mobiliser après 2022 › CP |
+| Opérations en M€ | Prog. | début | fin | Coût global en M€ | Coût MC (hors EP) | Exécuté avant › 31/12/2021 › AE | Exécuté avant › 31/12/2021 › CP | Exécuté 2022 › AE | Exécuté 2022 › CP | Crédits restant à mobiliser après 2022 › AE | Crédits restant à mobiliser après 2022 › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Schéma directeur du CNAC-GP | 175 | 2021 | 2028 | 262,20 | 209,20 | 24,20 | 23,00 | 4,00 | 5,00 | 181,00 | 181,20 |
 | Schéma directeur immobilier Versailles (phase 2) | 175 | 2011 | 2031 | 282,10 | 267,10 | 84,50 | 84,50 | 15,00 | 18,00 | 167,60 | 164,60 |
@@ -1735,7 +1735,7 @@ Le tableau ci-dessous met en évidence la progression élevée des crédits budg
 <!-- tableau id=p062-t274 pages=62 -->
 Tableau n° 27 : évolution des moyens alloués aux opérateurs de la mission Culture, à périmètre courant en 2022 (CP en M€)
 
-| Tous opérateurs de la › mission | Exécution › 2018 | Exécution › 2019 | Exécution › 2020 | Exécution › 2021 | Exécution › 2022 | Variation › 2022/2018 |
+| Tous opérateurs de la mission | Exécution › 2018 | Exécution › 2019 | Exécution › 2020 | Exécution › 2021 | Exécution › 2022 | Variation › 2022/2018 |
 | --- | --- | --- | --- | --- | --- | --- |
 | SCSP (cat.32) | 803,14 | 824,62 | 952 | 1 208 | 1 042 | 129,74% |
 | Dotation en fonds propres (cat. 72) | 194,69 | 161,02 | 171,01 | 345,58 | 227,2 | 116,70% |
@@ -2436,7 +2436,7 @@ ANNEXES
 <!-- entete-page: 90 COUR DES COMPTES -->
 
 <!-- tableau id=p090-t114 pages=90 -->
-| Numéro | Libellé législatif › depuis l’article 37 de la loi de finances pour 2020 : taux de 10 % sur les droits d’entrée pour la visite des parcs botaniques, musées, monuments, grottes, sites et expositions culturelles. | Chiffrage 2021 PLF 2022 (M€) | Chiffrage 2022 PLF 2023 (M€) |
+| Numéro | Libellé législatif depuis l’article 37 de la loi de finances pour 2020 : taux de 10 % sur les droits d’entrée pour la visite des parcs botaniques, musées, monuments, grottes, sites et expositions culturelles. | Chiffrage 2021 PLF 2022 (M€) | Chiffrage 2022 PLF 2023 (M€) |
 | --- | --- | --- | --- |
 | 730231 | Taux de 5,5 % applicable aux théâtres, cirques, concerts, spectacles de variété, sur les droits d’entrée dans les salles de cinéma et des parcs zoologiques | 500 | 315 |
 | 730301 | Taux de 2,10 % applicable aux droits d'entrée des 140 premières représentations de certains spectacles | 52 | 53 |

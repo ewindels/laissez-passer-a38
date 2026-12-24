@@ -316,7 +316,7 @@ Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaqu
 <!-- tableau id=p014-t515 pages=14-15 -->
 Évolution entre 2020 et 2025 des surfaces de bureaux occupées par l’État et les établissements publics nationaux/opérateurs :
 
-| Superficies bureaux occupées par ministère › (SUB en m²) | Occupation 2020 par… › l’État | Occupation 2020 par… › les opérateurs | Occupation 2020 par… › Total | Occupation 2021 par… › l’État | Occupation 2021 par… › les opérateurs | Occupation 2021 par… › Total | Occupation 2022 par… › l’État | Occupation 2022 par… › les opérateurs | Occupation 2022 par… › Total |
+| Superficies bureaux occupées par ministère (SUB en m²) | Occupation 2020 par… › l’État | Occupation 2020 par… › les opérateurs | Occupation 2020 par… › Total | Occupation 2021 par… › l’État | Occupation 2021 par… › les opérateurs | Occupation 2021 par… › Total | Occupation 2022 par… › l’État | Occupation 2022 par… › les opérateurs | Occupation 2022 par… › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Affaires étrangères | 492 034 | 23 119 | 515 153 | 582 537 | 15 514 | 598 051 | 582 475 | 15 245 | 597 720 |
 | Affaires sociales | 275 084 | 1 346 768 | 1 621 852 | 283 425 | 2 226 977 | 2 510 402 | 291 249 | 1 600 522 | 1 891 772 |
@@ -338,7 +338,7 @@ Source : inventaire immobilier de l’État Chorus REFX au 31 décembre de chaqu
 <!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 <!-- tableau id=p015-t234 pages=15 -->
-| Superficies bureaux occupées par ministère › (SUB en m²) | Occupation 2023 par… › l’État | Occupation 2023 par… › les opérateurs | Occupation 2023 par… › Total | Occupation 2024 par… › l’État | Occupation 2024 par… › les opérateurs | Occupation 2024 par… › Total | Occupation 2025 par… › l’État | Occupation 2025 par… › les opérateurs | Occupation 2025 par… › Total |
+| Superficies bureaux occupées par ministère (SUB en m²) | Occupation 2023 par… › l’État | Occupation 2023 par… › les opérateurs | Occupation 2023 par… › Total | Occupation 2024 par… › l’État | Occupation 2024 par… › les opérateurs | Occupation 2024 par… › Total | Occupation 2025 par… › l’État | Occupation 2025 par… › les opérateurs | Occupation 2025 par… › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Affaires étrangères | 596 460 | 14 703 | 611 163 | 599 215 | 14 693 | 613 908 | 585 723 | 11 916 | 597 639 |
 | Affaires sociales | 256 609 | 1 588 799 | 1 845 408 | 247 527 | 1 579 366 | 1 826 893 | 226 450 | 1 562 779 | 1 789 229 |
@@ -456,7 +456,7 @@ Les montants de valeur nette comptable (VNC) du parc immobilier contrôlé par l
 <!-- tableau id=p017-t571 pages=17 -->
 Au 31 décembre 2025, ce parc est composé de 57 212 bâtiments et terrains représentant près de 33,8 millions de m² de surface utile brute (SUB) et plus de 3,9 millions d’hectares non bâtis.
 
-| Nature de propriété des › biens occupés par les › EP/opérateurs | 2019 | 2020 | SUB en m² (bâtiments et autres › 2021 | SUB en m² (bâtiments et autres › 2022 | infrastructures) › 2023 | 2024 | 2025 |
+| Nature de propriété des biens occupés par les EP/opérateurs | 2019 | 2020 | SUB en m² (bâtiments et autres › 2021 | SUB en m² (bâtiments et autres › 2022 | infrastructures) › 2023 | 2024 | 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Biens domaniaux (propriété de l’État) | 18 961 649 | 19 165 381 | 19 412 541 | 19 317 101 | 19 223 076 | 19 349 435 | 19 372 433 |
 | Biens propres (et assimilés) | 5 659 745 | 8 020 679 | 7 504 359 | 7 819 774 | 8 298 825 | 8 487 365 | 8 597 312 |
@@ -475,7 +475,7 @@ Au 31 décembre 2025, ce parc est composé de 57 212 bâtiments et terrains repr
 <!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p018-t114 pages=18 -->
-| Nature de propriété des › biens occupés par les EP/opérateurs | m² contenance cadastrale (terrains) › 2019 | m² contenance cadastrale (terrains) › 2020 | m² contenance cadastrale (terrains) › 2021 | m² contenance cadastrale (terrains) › 2022 | m² contenance cadastrale (terrains) › 2023 | m² contenance cadastrale (terrains) › 2024 | m² contenance cadastrale (terrains) › 2025 |
+| Nature de propriété des biens occupés par les EP/opérateurs | m² contenance cadastrale (terrains) › 2019 | m² contenance cadastrale (terrains) › 2020 | m² contenance cadastrale (terrains) › 2021 | m² contenance cadastrale (terrains) › 2022 | m² contenance cadastrale (terrains) › 2023 | m² contenance cadastrale (terrains) › 2024 | m² contenance cadastrale (terrains) › 2025 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Total | 38 274 687 070 | 38 286 082 891 | 38 304 601 385 | 38 344 179 032 | 38 873 803 507 | 39 714 960 571 | 39 746 163 380 |
 <!-- /tableau -->
@@ -726,7 +726,7 @@ Baux signés en 2025 dont le loyer est supérieur à 1 M€ dans la région Île
 <!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p024-t113 pages=24 -->
-| Ministère › Services du | Date de prise d’effet du bail | Surface totale louée | Type d’occupant › Autorité | Service occupant › l’Aménagement et du Logement (DREAL) › Haute Autorité pour la | Loyer annuel actuel HT- € | Département | Prix au m² - € |
+| Ministère › Services du | Date de prise d’effet du bail | Surface totale louée | Type d’occupant › Autorité | Service occupant l’Aménagement et du Logement (DREAL) › Haute Autorité pour la | Loyer annuel actuel HT- € | Département | Prix au m² - € |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Premier ministre | 15/04/2025 | 2341 | administrative indépendante | Transparence de la Vie Publique | 1 360 848 | PARIS | 581 |
 |  |  |  |  | Direction régionale de |  |  |  |
@@ -1664,7 +1664,7 @@ La DIE a élaboré, en relation avec des représentants des préfectures de rég
 Au sein de la mission « transformation et fonction publiques », le programme 348 a initialement financé la rénovation des cités administratives de l’État. Doté à ce titre d’un milliard d’euros en pluriannuel, cette mesure contribue à accélérer la transition environnementale, réduire les consommations d’énergie, répondre à des objectifs liés aux conditions de travail, à l’accueil du public, à l’optimisation et la mutualisation des locaux, au développement d’une politique préventive d’entretien plus économique sur la durée. Au 1er juillet 2026, la situation de la mesure est la suivante :
 
 <!-- tableau id=p055-t423 pages=55-56 -->
-| Cité | Date de › sélection | Nature des › travaux | Montant du › projet | Modalités › contractuelles | PROJET EN › MGP OU › MCR › Date de sign. du MGP ou | PROJET EN LOI MOP › Date de sign. des marchés | PROJET EN LOI MOP › Date de notification des marchés | Date de réception effective(E)ou › prévisionnelle (P) |
+| Cité | Date de sélection | Nature des travaux | Montant du projet | Modalités contractuelles | PROJET EN MGP OU MCR › Date de sign. du MGP ou | PROJET EN LOI MOP › Date de sign. des marchés | PROJET EN LOI MOP › Date de notification des marchés | Date de réception effective(E)ou prévisionnelle (P) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  | MCR | de MOE |  |  |
 |  |  |  |  |  |  |  | de travaux |  |

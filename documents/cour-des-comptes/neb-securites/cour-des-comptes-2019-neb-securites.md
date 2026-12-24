@@ -888,7 +888,7 @@ Les taux d’exécution s’élèvent, pour la mission, à 87,3 % pour les autor
 <!-- tableau id=p046-t370 pages=46 -->
 Exécution des crédits d’investissement
 
-| En M€ | Exécution 2018 › AE | Exécution 2018 › CP | LFI pour 2019 › AE | LFI pour 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Taux d’exécution › des CP ouverts en LFI |
+| En M€ | Exécution 2018 › AE | Exécution 2018 › CP | LFI pour 2019 › AE | LFI pour 2019 › CP | Exécution 2019 › AE | Exécution 2019 › CP | Taux d’exécution des CP ouverts en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 152 | 176,50 | 169,70 | 170,00 | 173,96 | 136,52 | 148,03 | 85,1% |
 | P 176 | 230,60 | 205,90 | 285,32 | 273,62 | 267,24 | 219,81 | 80,3% |
@@ -1530,7 +1530,7 @@ L’exonération d’impôt sur les revenus de l’indemnité journalière d’a
 <!-- tableau id=p072-t224 pages=72 -->
 Évolution des dépenses fiscales de la mission Sécurités
 
-|  | Nature |  | N° de › dépense | Fondement | 2016 | 2017 | 2018 | 2019 |
+|  | Nature |  | N° de dépense | Fondement | 2016 | 2017 | 2018 | 2019 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | P 176 et 152 | Exonération de droits de mutation des successions des personnels décédés dans l’accomplissement de leur mission | 520122 |  | CGI art.796-I-9° | ns82 | ns | ns | ns |
 | P161 |  | 520116 |  | CGI art.796-I-8° | ns | ns | ns | ns |

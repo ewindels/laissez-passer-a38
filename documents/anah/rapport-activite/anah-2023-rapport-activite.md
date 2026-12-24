@@ -1552,7 +1552,7 @@ Nombre de logements aidés par MaPrimeRénov’ par région
 TABLEAU 5 Le développement d’un parc à loyer maîtrisé à vocation sociale
 
 <!-- tableau id=p065-t498 pages=65 -->
-| Nombre de conventionnements › 2023 TOTAL 2022 › TOTAL › dont maintien à domicile | Loyer très Loyer Loyer social TOTAL social intermédiaire › 452 3 821 466 6 004 › Nombre de Montant des logements aides en M € aidés › 2023 26 227 95,1 2022 27 636 95,5 › 2023 22 478 81,9 2022 24 072 82,3 | Loyer très Loyer Loyer social TOTAL social intermédiaire › 3 208 7 899 3 215 9 685 › Aide moyenne par logement en € › 3 626 3 455 › 3 645 3 421 |
+| Nombre de conventionnements › 2023 TOTAL 2022 › TOTAL dont maintien à domicile | Loyer très Loyer Loyer social TOTAL social intermédiaire › 452 3 821 466 6 004 › Nombre de Montant des logements aides en M € aidés › 2023 26 227 95,1 2022 27 636 95,5 › 2023 22 478 81,9 2022 24 072 82,3 | Loyer très Loyer Loyer social TOTAL social intermédiaire › 3 208 7 899 3 215 9 685 › Aide moyenne par logement en € › 3 626 3 455 › 3 645 3 421 |
 | --- | --- | --- |
 | dont handicap | 2023 2 897 13,1 2022 3 065 13,1 | 4 544 4 278 |
 | dont accessibilité aux immeubles | 2023 852 0,06 2022 499 0,1 | 72 189 |

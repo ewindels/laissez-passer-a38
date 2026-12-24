@@ -1625,7 +1625,7 @@ Ces créances de contributions sont constituées :
 ●De contributions des organismes financeurs autres que France Compétences restant à encaisser à la clôture pour un montant de 26 233 050 euros. Cette créance est constituée d’une part des contributions sous forme de dotation en attente d’encaissement à la clôture pour 1 910 122 euros et d’autre part et d’autre part des contributions sous forme d’enveloppe de financement débitrice en attente de régularisation à la clôture pour un montant de 24 322 928 euros. ●De contributions volontaires des titulaires d’un compte personnel de formation restant à encaisser à la clôture pour un montant de 189 958 euros. Les formations financées par ces contributions sont en attente du versement par le titulaire pour être validé par le CPF.
 
 <!-- tableau id=p060-t615 pages=60 -->
-| Note 2.3 Antériorité des Créances adhérents et comptes rattachés › (en euros) -1 an de 1 à 5 ans + de 5 ans | Solde |
+| Note 2.3 Antériorité des Créances adhérents et comptes rattachés (en euros) -1 an de 1 à 5 ans + de 5 ans | Solde |
 | --- | --- |
 | Créances des organismes financeurs 26 157 182 75 868 - | 26 233 050 |
 | Créances des titulaires d'un compte personnel de formation 182 082 7 876 - | 189 958 |
@@ -1647,7 +1647,7 @@ Note 2.4 : Autres créances
 La valeur brute des autres créances s’élève à 389 020 112 euros au 31 décembre 2023 contre 270 857 887 euros au 31 décembre 2022. Ces créances sont relatives à des sommes dues au CPF par des organismes de formation.
 
 <!-- tableau id=p061-t129 pages=61 -->
-| Note 2.4 Autres créances › (en euros) 2023 2022 | Variation 2023/2022 |
+| Note 2.4 Autres créances (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
 | Acomptes versés à des organismes de formation 179 382 255 183 596 650 | -2,3% |
 | › Avoir à recevoir des organismes de formation 209 583 694 87 241 675 | 140,2% |
@@ -1684,7 +1684,7 @@ Note 2.6 : Disponibilités
 <!-- tableau id=p061-t664 pages=61 -->
 Les disponibilités s’élèvent à 483 409 970 euros au 31 décembre 2023 et sont relatives au solde du compte bancaire du fonds.
 
-| Note 2.6 Disponibilités › (en euros) 2023 2022 | Variation 2023/2022 |
+| Note 2.6 Disponibilités (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
 | Etablissements bancaires 483 409 970 501 619 381 | -3,6% |
 | › Disponibilités 483 409 970 501 619 381 | -3,6% |
@@ -1719,7 +1719,7 @@ Note 5.3 : Charges à payer pour engagements de financement de formation
 <!-- tableau id=p062-t321 pages=62 -->
 Les charges à payer pour engagements de financement de formation s’élèvent à 811 605 031 euros au 31 décembre 2023 contre 859 245 366 euros au 31 décembre 2022.
 
-| Note 5.3 Charges à payer pour engagements de financement de formation › (en euros) 2023 2022 | Variation 2023/2022 |
+| Note 5.3 Charges à payer pour engagements de financement de formation (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
 | Charges à payer sur engagements de financement de formation 811 605 031 859 245 366 | -5,5% |
 | › Charges à payer pour engagements de financement de formation 811 605 031 859 245 366 | -5,5% |
@@ -1783,7 +1783,7 @@ Note 5.4 : Dettes fournisseurs et comptes rattachés
 <!-- tableau id=p063-t129 pages=63 -->
 Les dettes fournisseurs et comptes rattachés s’élèvent à 353 648 126 au 31 décembre 2023 contre 317 209 656 euros au 31 décembre 2022.
 
-| Note 5.4 Dettes fournisseurs et comptes rattachés › (en euros) 2023 2022 | Variation 2023/2022 |
+| Note 5.4 Dettes fournisseurs et comptes rattachés (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
 | Dettes de prestations de formations sur organismes de formation 335 946 933 300 560 656 | 11,8% |
 | › Dettes de prestations administratives sur CDC 17 701 193 16 649 000 | 6,3% |
@@ -1799,7 +1799,7 @@ Note 5.6 : Autres dettes
 <!-- tableau id=p063-t342 pages=63 -->
 Les autres dettes s’élèvent à 52 237 285 euros au 31 décembre 2023 contre 50 812 458 euros au 31 décembre 2022.
 
-| Note 5.6 Autres dettes › (en euros) 2023 2022 Dettes sur France Compétences - - | Variation 2023/2022 N/A |
+| Note 5.6 Autres dettes (en euros) 2023 2022 Dettes sur France Compétences - - | Variation 2023/2022 N/A |
 | --- | --- |
 | Dettes sur contributeurs au financement de formation 33 286 434 25 096 810 | 32,6% |
 | › Dettes diverses 18 950 851 25 715 649 | -26,3% |
@@ -1844,7 +1844,7 @@ Note 6.2 : Contributions supplémentaires
 <!-- tableau id=p064-t280 pages=64 -->
 Les contributions supplémentaires pour le financement des formations s’élèvent au 31 décembre 2023 à 148 659 286 euros contre 292 650 921 euros en 2022.
 
-| Note 6.2 Contributions supplémentaires › (en euros) 2023 2022 | Variation 2023/2022 |
+| Note 6.2 Contributions supplémentaires (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
 | Contributions volontaires des employeurs 29 060 557 155 806 549 | -81,3% |
 | › Contributions des autres organismes financeurs 57 169 341 72 107 925 | -20,7% |
@@ -1863,7 +1863,7 @@ Ce poste s’élève à 99 763 029 euros en 2023. Il correspond à la reprise de
 ●De reprises pour 87 241 675 euros, relatives aux dépréciations de factures de formations réglées à tort à des organismes de formation avec lesquels un contentieux est en cours. ●De reprises pour 12 521 354 euros, relatives aux dépréciations d’acomptes versés à tort à des organisme de formation.
 
 <!-- tableau id=p064-t565 pages=64 -->
-| Note 6.5 Reprises de provisions et transferts de charges › (en euros) 2023 2022 | Variation 2023/2022 |
+| Note 6.5 Reprises de provisions et transferts de charges (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
 | Reprises de provisions pour dépréciations des acomptes versés aux organismes de formation 12 521 354 48 057 886 | -73,9% |
 | › Reprises de provisions pour dépréciations des avoirs à recevoir des organismes de formation 87 241 675 71 893 899 | 21,3% |
@@ -1883,7 +1883,7 @@ Note 7.1 : Charges de formation
 <!-- tableau id=p065-t129 pages=65 -->
 Les formations réalisées par les bénéficiaires au titre de l’exercice 2023 s’élèvent à 1 780 560 382 euros contre 2 235 154 624 euros en 2022.
 
-| Note 7.1 Charges de formation › (en euros) 2023 2022 | Variation 2023/2022 |
+| Note 7.1 Charges de formation (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
 | Prestations de formation 1 828 200 718 2 679 182 903 | -31,8% |
 | › Ajustement du stock d'engagement de financement de formation -47 640 336 -444 028 279 | -89,3% |
@@ -1899,7 +1899,7 @@ Note 7.4 : Dotations aux amortissement et provisions
 Les dotations aux provisions pour dépréciation de créances s’élèvent à 246 009 832 euros en 2023 contre 99 763 029 euros en 2022. Ce poste correspond aux dotations pour dépréciations des acomptes versés aux organismes de formation d’une part et des avoirs à recevoir des organismes de formation d’autre part.
 
 <!-- tableau id=p065-t373 pages=65 -->
-| Note 7.4 Dotations aux amortissements et provisions › (en euros) 2023 2022 | Variation 2023/2022 |
+| Note 7.4 Dotations aux amortissements et provisions (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
 | Dotations aux provisions pour dépréciations des acomptes versés aux organismes de formation 36 426 138 12 521 354 | 190,9% |
 | › Dotations aux provisions pour dépréciations des avoirs à recevoir des organismes de formation 209 583 694 87 241 675 | 140,2% |
@@ -1911,7 +1911,7 @@ Note 9.1 : Autres achats et charges externes
 <!-- tableau id=p065-t524 pages=65 -->
 Les autres achats et charges externes s’élèvent à 66 259 986 euros en 2023 contre 60 438 147 euros en 2022.
 
-| Note 9.1 Autres achats et charges externes › (en euros) 2023 2022 | Variation 2023/2022 |
+| Note 9.1 Autres achats et charges externes (en euros) 2023 2022 | Variation 2023/2022 |
 | --- | --- |
 | Frais de gestion 66 048 966 60 201 220 | 9,7% |
 | › Autres frais 211 020 236 926 | -10,9% |

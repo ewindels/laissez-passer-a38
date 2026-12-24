@@ -10826,7 +10826,7 @@ L’écart à la LFI (-3,92 M€) s'explique par la mise en réserve appliquée
 <!-- entete-page: PLR 2020 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 273 -->
 
 <!-- tableau id=p273-t120 pages=273 -->
-|  | Descriptif de la TGIR › l'ESRF) | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CNRS | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CNRS | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CNRS | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CEA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CEA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CEA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IPEV | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IPEV | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IPEV | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IFREMER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IFREMER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IFREMER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › INRIA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › INRIA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › INRIA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › RENATER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › RENATER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › RENATER | EN CP › TOTAL OPE | EN CP › TOTAL OPE | EN CP › TOTAL OPE |
+|  | Descriptif de la TGIR l'ESRF) | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CNRS | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CNRS | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CNRS | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CEA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CEA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › CEA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IPEV | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IPEV | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IPEV | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IFREMER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IFREMER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › IFREMER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › INRIA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › INRIA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › INRIA | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › RENATER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › RENATER | LFI 2020/dépenses exécutées en 2020 par opérateur pour les TGIR (CP) › RENATER | EN CP › TOTAL OPE | EN CP › TOTAL OPE | EN CP › TOTAL OPE |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | SOLEIL | Source de rayonnement synchrotron de 3e gén,société civile de droit français | 43,6 | nd | 40,8 | 17,2 | nd | 15,9 |  |  |  |  |  |  |  |  |  |  |  |  | 60,8 | nd | 56,6 |
 | ORPHEE | Laboratoire Léon Brillouin, source de neutrons |  |  |  | 5,4 | nd | 5,4 |  |  |  |  |  |  |  |  |  |  |  |  | 5,4 | nd | 5,4 |
@@ -21642,7 +21642,7 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 <!-- tableau id=p537-t562 pages=537 -->
 AUTORISATIONS D'ENGAGEMENTS ET CRÉDITS DE PAIEMENT ANNÉE 2020 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommati on / Prévision LFI › (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Ecart Utilisation / Prévision LFI (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommati on / Prévision LFI (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | OS | Recherche duale (RD) | 154 019 167 | 0 | 0 | 118 511 930 | - 35 507 237 | 154 019 167 | 0 | 118 511 930 | - 35 507 237 |
 | Total |  | 154 019 167 | 0 | 0 | 118 511 930 | - 35 507 237 | 154 019 167 | 0 | 118 511 930 | - 35 507 237 |
@@ -21801,7 +21801,7 @@ Pour le volet NRBC-E, l’effort de recherche a continué à porter sur les dév
 <!-- tableau id=p541-t238 pages=541 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2020 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale en sciences du vivant | 6 350 566 | 0 | 0 | 6 248 494 | - 102 072 | 6 350 566 | 0 | 6 248 494 | - 102 072 |
 | Total |  | 6 350 566 | 0 | 0 | 6 248 494 | - 102 072 | 6 350 566 | 0 | 6 248 494 | - 102 072 |
@@ -21898,7 +21898,7 @@ Concernant la thématique « cybersécurité », deux faits marquants scientif
 <!-- tableau id=p543-t290 pages=543 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2020 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Ecart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Ecart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Ecart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Ecart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale en sciences et techniques de l'information et de la communication | 4 891 343 | 0 | 0 | 4 659 187 | - 232 156 | 4 891 343 | 0 | 4 659 187 | - 232 156 |
 | Total |  | 4 891 343 | 0 | 0 | 4 659 187 | - 232 156 | 4 891 343 | 0 | 4 659 187 | - 232 156 |
@@ -21991,7 +21991,7 @@ Par ailleurs, le programme 191 finance un grand nombre d’études de R&T dans l
 <!-- tableau id=p545-t504 pages=545 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2020 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagement hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | CP › Prévision FdC/ADP du PLF › (2) | CP › Consommation › (3) | CP › Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagement hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | CP › Prévision FdC/ADP du PLF (2) | CP › Consommation (3) | CP › Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Recherche duale dans le domaine aérospatial | 130 201 136 | 0 | 0 | 95 254 814 | - 34 946 322 | 130 201 136 | 0 | 95 254 814 | - 34 946 322 |
 | Total |  | 130 201 136 | 0 | 0 | 95 254 814 | - 34 946 322 | 130 201 136 | 0 | 95 254 814 | - 34 946 322 |
@@ -22071,7 +22071,7 @@ Pour le volet NRBC-E, les recherches ont été poursuivies sur la détection bio
 <!-- tableau id=p547-t326 pages=547 -->
 AUTORISATIONS D’ENGAGEMENT ET CRÉDITS DE PAIEMENT ANNÉE 2020 (EN €)
 
-| Niveau | Description | AE › Prévision LFI › (1) | AE › Prévision FdC/ADP du PLF › (2) | AE › Affectation sur TF › (3) | AE › Engagemen t hors TF › (4) | AE › Écart Utilisation / Prévision LFI › (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI › (1) | Prévision FdC/ADP du PLF › (2) | Consommation › (3) | Écart Consommation / Prévision LFI › (4) = (3) - (1) - (2) |
+| Niveau | Description | AE › Prévision LFI (1) | AE › Prévision FdC/ADP du PLF (2) | AE › Affectation sur TF (3) | AE › Engagemen t hors TF (4) | AE › Écart Utilisation / Prévision LFI (5) = (3) + (4) - (1) - (2) | CP › Prévision LFI (1) | Prévision FdC/ADP du PLF (2) | Consommation (3) | Écart Consommation / Prévision LFI (4) = (3) - (1) - (2) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | ACT | Autres recherches et développements technologiques duaux | 12 576 122 | 0 | 0 | 12 349 435 | - 226 687 | 12 576 122 | 0 | 12 349 435 | - 226 687 |
 | Total |  | 12 576 122 | 0 | 0 | 12 349 435 | - 226 687 | 12 576 122 | 0 | 12 349 435 | - 226 687 |

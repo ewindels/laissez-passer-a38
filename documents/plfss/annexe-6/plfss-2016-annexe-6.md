@@ -560,7 +560,7 @@ La situation apparaît différenciée entre les régimes. L’Etat est ainsi cr�
 <!-- tableau id=p017-t089 pages=17 -->
 Tableau 3 - Situation arrêtée au 30 juin 2015 au titre des exercices 2014 et antérieurs, par caisse ou régime (en M€)
 
-| NOM DU REGIME | Situation nette au 31 décembre 2014 › (a) | Versements effectués entre le 1er janvier et le 30 juin 2015 et se rattachant aux exercices 2014 et antérieurs › (b) | Situation au 30 juin 2015 › (c)=(a-b) |
+| NOM DU REGIME | Situation nette au 31 décembre 2014 (a) | Versements effectués entre le 1er janvier et le 30 juin 2015 et se rattachant aux exercices 2014 et antérieurs (b) | Situation au 30 juin 2015 (c)=(a-b) |
 | --- | --- | --- | --- |
 | CNAMTS AM | -13,1 | -3,7 | -9,5 |
 | CNAMTS AT | -44,0 | -0,1 | -43,9 |
@@ -635,7 +635,7 @@ A l’inverse, on peut observer des créances de l’Etat sur les dispositifs su
 <!-- tableau id=p019-t089 pages=19-23 -->
 Tableau 4 - Situation arrêtée au 30 juin 2015 au titre des exercices 2014 et antérieurs, par dispositif (en M€)
 
-| DISPOSITIFS | P r o g r a m m e | Situation nette au 31 décembre 2014 › (a) | Versements effectués entre le 1er janvier et le 30 juin 2015 et se rattachant aux exercices 2014 et antérieurs › (b) | Situation au 30 juin 2015 › (c)=(a-b) |
+| DISPOSITIFS | P r o g r a m m e | Situation nette au 31 décembre 2014 (a) | Versements effectués entre le 1er janvier et le 30 juin 2015 et se rattachant aux exercices 2014 et antérieurs (b) | Situation au 30 juin 2015 (c)=(a-b) |
 | --- | --- | --- | --- | --- |
 | 1/ PRESTATIONS | s | 407,1 | 264,6 | 142,5 |
 | 2/ EXONERATIONS COMPENSEES PAR CREDITS BUDGETAIRES |  | 322,7 | -0,1 | 322,8 |

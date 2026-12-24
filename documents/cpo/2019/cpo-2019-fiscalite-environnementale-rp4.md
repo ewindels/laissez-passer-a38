@@ -1396,7 +1396,7 @@ Source : rapporteurs.
 <!-- tableau id=p075-t108 pages=75 -->
 Tableau 12 : synthèse des résultats des variantes (impact sur le PIB)
 
-| Scénario › scénarios communs aux rapports macroéconomiques et microéconomiques | Description synthétique › TICs figées au niveau de 2019 | Modélisation macroéconomique | Effet sur le PIB (première ligne, % d'écart au scénario de référence) et l'emploi (seconde ligne, écart au scénario de référence en milliers) › 2030 › référence | Effet sur le PIB (première ligne, % d'écart au scénario de référence) et l'emploi (seconde ligne, écart au scénario de référence en milliers) › 2050 › référence |
+| Scénario scénarios communs aux rapports macroéconomiques et microéconomiques | Description synthétique › TICs figées au niveau de 2019 | Modélisation macroéconomique | Effet sur le PIB (première ligne, % d'écart au scénario de référence) et l'emploi (seconde ligne, écart au scénario de référence en milliers) › 2030 référence | Effet sur le PIB (première ligne, % d'écart au scénario de référence) et l'emploi (seconde ligne, écart au scénario de référence en milliers) › 2050 référence |
 | --- | --- | --- | --- | --- |
 |  | Scénario central | Composante carbone à 100 €/tCO2 en 2030, 50% des recettes prélevées sur les ménages reversées aux ménages et le reste utilisé en baisse d'impôt sur les sociétés | 0,2 | 0,1 |
 | + |  |  | 35 | 21 |

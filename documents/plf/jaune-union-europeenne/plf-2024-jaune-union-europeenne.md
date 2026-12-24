@@ -918,7 +918,7 @@ La DRP 2014-2020 diminuait le taux de retenue sur les RPT de 25 % à 20 %, ce qu
 <!-- tableau id=p038-t485 pages=38 -->
 Tableau comparatif des rabais accordés selon la DRP 2014-2020 et la DRP 2021-2027
 
-| Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) | Correction britannique et "rabais › sur le rabais" › Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) |  | DRP 2014-2020 › Version négociée pour 2000-2006 › inchangée › Pays-Bas et Suède gardent leurs rabais : › Pays-Bas : 695 M€ | Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB | DRP 2021-2027 › Départ du Royaume-Uni : disparition du › mécanisme › Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB |
+| Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) | Correction britannique et "rabais sur le rabais" › Rabais forfaitaires annuels sur le RNB (en M€ 2011 pour la DRP 2014, en M€ 2020 pour la DRP 2021) |  | DRP 2014-2020 › Version négociée pour 2000-2006 inchangée › Pays-Bas et Suède gardent leurs rabais : › Pays-Bas : 695 M€ | Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB | DRP 2021-2027 › Départ du Royaume-Uni : disparition du mécanisme › Simplification/fusion des mécanismes : Pays-Bas : 1 921 M€ Suède : 1 069 M€ Allemagne : 3 671 M€ Autriche : 565 M€ Danemark : 377 M€ Montants indexés sur le déflateur du PIB |
 | --- | --- | --- | --- | --- | --- |
 |  |  |  | Suède : 185 M€ |  |  |
 |  |  |  | 2 autres États membres obtiennent un rabais : |  |  |
@@ -3478,7 +3478,7 @@ Le RAL sur la politique de cohésion représente la majorité du RAL sur le budg
 Le RAL de la rubrique 2b est constitué pour l’essentiel des crédits restant à liquider sur la facilité pour la relance et la résilience (FRR), pour un montant de près de 141 Md€. L’ampleur du RAL sur la FRR explique une majeure partie de la hausse du RAL (96,3 %) sur l’ensemble du budget de l’UE entre 2020 et 2022. RAL de la rubrique 2b
 
 <!-- tableau id=p090-t407 pages=90 -->
-| E M€ › n | 2021 › Au 31/12/2021 | 2021 › Au 31/12/2022 | 2021 › Evolution 2022-2021 |
+| E M€ n | 2021 › Au 31/12/2021 | 2021 › Au 31/12/2022 | 2021 › Evolution 2022-2021 |
 | --- | --- | --- | --- |
 | Support à la communauté Turco-Chypriote | 117 | 107 | -9 |
 | European Recovery and Resilience Facility (incl. Technical Support Instrument) | 51 801 | 141 037 | 89 235 |
@@ -3672,7 +3672,7 @@ Exécution de la rubrique 4 « Gestion des migrations et des frontières » en 2
 <!-- tableau id=p093-t628 pages=93 -->
 Le RAL de la rubrique 4 connait une augmentation modérée par rapport à 2021 (+0,7 %) en raison de la forte baisse du RAL du FAMI (-4,1 %).
 
-| E M€ › n | 2021 › Au 31/12/2021 | 2021 › Au 31/12/2022 | 2021 › Evolution 2022-2021 |
+| E M€ n | 2021 › Au 31/12/2021 | 2021 › Au 31/12/2022 | 2021 › Evolution 2022-2021 |
 | --- | --- | --- | --- |
 | Fonds Asile, Migration et Intégration (FAMI) | 2 363 | 2 265 | -97 |
 | Agences décentralisées Projets pilotes et actions préparatoires | 20 | 18 | -2 |
@@ -5154,7 +5154,7 @@ Au titre du Fonds social pour le climat, la France devrait bénéficier d’une 
 <!-- tableau id=p152-t122 pages=152 -->
 La répartition est la suivante :
 
-| E Md€ Cléd' ff i › n a ectaton › BE | E Md€ Cléd' ff i › n a ectaton › 2,6% 3,9% 2,4% 0,5% 8,2% 0,3% 1,0% 5,5% 10,5% | Mise en place du FSC 2026-2032 Avec 25% de Enveloppe du fonds cofinancement national 1,7 2,2 2,5 3,3 1,6 2,1 0,3 0,4 5,3 7,1 0,2 0,3 0,7 0,9 3,6 4,8 6,8 9,1 › Enveloppe du fonds › 1,7 2,5 1,6 0,3 5,3 0,2 0,7 3,6 6,8 | Mise en place du FSC 2026-2032 Avec 25% de Enveloppe du fonds cofinancement national 1,7 2,2 2,5 3,3 1,6 2,1 0,3 0,4 5,3 7,1 0,2 0,3 0,7 0,9 3,6 4,8 6,8 9,1 | Mise en place du FSC 2026-2033, en cas de report de l'ETS BRT › Enveloppe du fonds › 1,4 2,1 1,3 0,3 4,5 0,2 0,6 3,0 5,7 | Mise en place du FSC 2026-2033, en cas de report de l'ETS BRT › Avec 25% de cofinancement national › 1,9 2,8 1,7 0,4 6,0 0,2 0,7 4,0 7,7 8,1 |
+| E Md€ Cléd' ff i n a ectaton › BE | E Md€ Cléd' ff i n a ectaton › 2,6% 3,9% 2,4% 0,5% 8,2% 0,3% 1,0% 5,5% 10,5% | Mise en place du FSC 2026-2032 Avec 25% de Enveloppe du fonds cofinancement national 1,7 2,2 2,5 3,3 1,6 2,1 0,3 0,4 5,3 7,1 0,2 0,3 0,7 0,9 3,6 4,8 6,8 9,1 › Enveloppe du fonds › 1,7 2,5 1,6 0,3 5,3 0,2 0,7 3,6 6,8 | Mise en place du FSC 2026-2032 Avec 25% de Enveloppe du fonds cofinancement national 1,7 2,2 2,5 3,3 1,6 2,1 0,3 0,4 5,3 7,1 0,2 0,3 0,7 0,9 3,6 4,8 6,8 9,1 | Mise en place du FSC 2026-2033, en cas de report de l'ETS BRT › Enveloppe du fonds › 1,4 2,1 1,3 0,3 4,5 0,2 0,6 3,0 5,7 | Mise en place du FSC 2026-2033, en cas de report de l'ETS BRT › Avec 25% de cofinancement national › 1,9 2,8 1,7 0,4 6,0 0,2 0,7 4,0 7,7 8,1 |
 | --- | --- | --- | --- | --- | --- |
 | BG |  |  |  |  |  |
 | CZ |  |  |  |  |  |
@@ -5614,7 +5614,7 @@ Définition comptable
 <!-- tableau id=p165-t123 pages=165 -->
 Définition correction britannique
 
-| Solde net par État membre 2007-2013 (définition correction britannique) › en M€ | 2007 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2008 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2009 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2010 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2011 › Solde net en % du RNB | 2012 › Solde net en % du RNB | 2013 › Solde net | en % du RNB | en % du RNB |
+| Solde net par État membre 2007-2013 (définition correction britannique) en M€ | 2007 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2008 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2009 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2010 › Solde net en % du RNB | Solde net par État membre 2007-2013 (définition correction britannique) › 2011 › Solde net en % du RNB | 2012 › Solde net en % du RNB | 2013 › Solde net | en % du RNB | en % du RNB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allemagne | - 7 489 -0,30% | - 8 943 -0,35% | - 9 004 -0,37% | - 10 426 -0,41% | - 10 200 -0,39% | - 13 237 -0,48% | - 15 243 |  | -0,54% |
 | Autriche | - 652 -0,24% | - 439 -0,16% | - 535 -0,20% | - 822 -0,29% | - 962 -0,32% | - 1 232 -0,40% | - 1 418 |  | -0,46% |
@@ -5695,7 +5695,7 @@ Source : Commission européenne, rapports financiers 2007 à 2013.
 <!-- tableau id=p166-t137 pages=166 -->
 Définition comptable
 
-| Solde net par État membre 2014-2020 (définition comptable) › en M€ | 2014 › Solde net en % du RNB | 2015 › Solde net en % du RNB Solde net en % du RNB | Solde net par État membre 2014-2020 (définition comptable) › 2016 › Solde net en % du RNB Solde net en % du RNB | Solde net par État membre 2014-2020 (définition comptable) › 2017 › Solde net en % du RNB | Solde net par État membre 2014-2020 (définition comptable) › 2018 › Solde net en % du RNB | 2019 › Solde net | 2019 › en % du RNB | 2020 › Solde net | 2020 › en % du RNB |
+| Solde net par État membre 2014-2020 (définition comptable) en M€ | 2014 › Solde net en % du RNB | 2015 › Solde net en % du RNB Solde net en % du RNB | Solde net par État membre 2014-2020 (définition comptable) › 2016 › Solde net en % du RNB Solde net en % du RNB | Solde net par État membre 2014-2020 (définition comptable) › 2017 › Solde net en % du RNB | Solde net par État membre 2014-2020 (définition comptable) › 2018 › Solde net en % du RNB | 2019 › Solde net | 2019 › en % du RNB | 2020 › Solde net | 2020 › en % du RNB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allemagne | - 16 707 -0,56% | - 16 067 -0,52% | - 17 341 -0,54% | - 12 756 -0,38% | - 17 213 -0,50% | - 17 698 | -0,50% | - 19 369 | -0,57% |
 | Autriche | - 1 384 -0,42% | - 1 032 -0,31% | - 1 037 -0,30% | - 907 -0,25% | - 1 534 -0,40% | - 1 346 | -0,34% | - 1 644 | -0,44% |
@@ -5767,7 +5767,7 @@ Définition correction britannique
 <!-- tableau id=p167-t125 pages=167 -->
 Définition opérationnelle, dite de la Commission
 
-| Solde net par État membre 2014-2020 (définition opérationnelle, dite de la Commission) › en M€ | 2014 › Solde net en % du RNB | Solde net par État membre 2014-2020 (définition opérationnelle, dite de la Commission) › 2015 › Solde net en % du RNB | Solde net par État membre 2014-2020 (définition opérationnelle, dite de la Commission) › 2016 › Solde net en % du RNB | Solde net par État membre 2014-2020 (définition opérationnelle, dite de la Commission) › 2017 › Solde net en % du RNB | Solde net par État membre 2014-2020 (définition opérationnelle, dite de la Commission) › 2018 › Solde net en % du RNB | 2019 › Solde net | 2019 › en % du RNB | 2020 › Solde net | 2020 › en % du RNB |
+| Solde net par État membre 2014-2020 (définition opérationnelle, dite de la Commission) en M€ | 2014 › Solde net en % du RNB | Solde net par État membre 2014-2020 (définition opérationnelle, dite de la Commission) › 2015 › Solde net en % du RNB | Solde net par État membre 2014-2020 (définition opérationnelle, dite de la Commission) › 2016 › Solde net en % du RNB | Solde net par État membre 2014-2020 (définition opérationnelle, dite de la Commission) › 2017 › Solde net en % du RNB | Solde net par État membre 2014-2020 (définition opérationnelle, dite de la Commission) › 2018 › Solde net en % du RNB | 2019 › Solde net | 2019 › en % du RNB | 2020 › Solde net | 2020 › en % du RNB |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Allemagne | - 14 523 -0,49% | - 13 211 -0,43% | - 12 945 -0,40% | - 10 675 -0,32% | - 13 406 -0,39% | - 14 323 | -0,41% | - 15 464 | -0,45% |
 | Autriche | - 1 343 -0,41% | - 962 -0,29% | - 791 -0,23% | - 933 -0,25% | - 1 347 -0,35% | - 1 213 | -0,31% | - 1 428 | -0,38% |
@@ -5805,7 +5805,7 @@ Source : Commission européenne, rapports financiers 2014 à 2020.
 <!-- tableau id=p167-t453 pages=167 -->
 Définition comptable
 
-| Solde net par État membre 2021-2022 (définition comptable) › M€ › en | Solde net par État membre 2021-2022 (définition comptable) › 2021 › Solde net | Solde net par État membre 2021-2022 (définition comptable) › 2021 › en % du RNB | Solde net par État membre 2021-2022 (définition comptable) › 2022 › Solde net | Solde net par État membre 2021-2022 (définition comptable) › 2022 › en % du RNB |
+| Solde net par État membre 2021-2022 (définition comptable) › M€ en | Solde net par État membre 2021-2022 (définition comptable) › 2021 › Solde net | Solde net par État membre 2021-2022 (définition comptable) › 2021 › en % du RNB | Solde net par État membre 2021-2022 (définition comptable) › 2022 › Solde net | Solde net par État membre 2021-2022 (définition comptable) › 2022 › en % du RNB |
 | --- | --- | --- | --- | --- |
 | Allemagne | - 25 572 | -0,70% | - 21 545 | -0,56% |
 | Autriche | - 1 540 | -0,38% | - 1 314 | -0,29% |
@@ -5844,7 +5844,7 @@ Définition comptable
 <!-- tableau id=p168-t152 pages=168 -->
 Définition opérationnelle, dite de la Commission
 
-| Solde net par État membre 2021-2027 (définition opérationnelle, dite de la Commission) › M€ › en | Solde net par État membre 2021-2027 (définition opérationnelle, dite de la Commission) › 2021 › Solde net | Solde net par État membre 2021-2027 (définition opérationnelle, dite de la Commission) › 2021 › en % du RNB | Solde net par État membre 2021-2027 (définition opérationnelle, dite de la Commission) › 2022 › Solde net | Solde net par État membre 2021-2027 (définition opérationnelle, dite de la Commission) › 2022 › en % du RNB |
+| Solde net par État membre 2021-2027 (définition opérationnelle, dite de la Commission) › M€ en | Solde net par État membre 2021-2027 (définition opérationnelle, dite de la Commission) › 2021 › Solde net | Solde net par État membre 2021-2027 (définition opérationnelle, dite de la Commission) › 2021 › en % du RNB | Solde net par État membre 2021-2027 (définition opérationnelle, dite de la Commission) › 2022 › Solde net | Solde net par État membre 2021-2027 (définition opérationnelle, dite de la Commission) › 2022 › en % du RNB |
 | --- | --- | --- | --- | --- |
 | Allemagne | - 23 778 | -0,65% | - 18 734 | -0,48% |
 | Autriche | - 1 719 | -0,43% | - 1 429 | -0,32% |

@@ -1619,7 +1619,7 @@ Précisions méthodologiques : s’agissant des visites en entreprises et les in
 Finalité : cet indicateur vise à évaluer l’action du Plan national d’actions coordonnées (PNAC), mis en œuvre pour la première fois en 2009. Ce plan définit un socle d’actions communes, au niveau régional. Sa mise en œuvre s’appuiera sur des partenariats renforcés avec les autres acteurs de la prévention, notamment avec les services de santé au travail.
 
 <!-- tableau id=p046-t148 pages=46 -->
-| P › rogramme | I di t › n ca eur | Valeur de l’indicateur › 2009 | Valeur de l’indicateur › 2010 | Valeur de l’indicateur › 2011 | Valeur de l’indicateur › 2012 | Valeur de l’indicateur › 2013 | Objectif › jec |
+| P rogramme | I di t n ca eur | Valeur de l’indicateur › 2009 | Valeur de l’indicateur › 2010 | Valeur de l’indicateur › 2011 | Valeur de l’indicateur › 2012 | Valeur de l’indicateur › 2013 | Objectif jec |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Réduire les troubles musculo-squelettiques (TMS) | Indice de fréquence des TMS dans les secteurs d’activité ciblés | 4,2 | 4,4 | 4,7 | 4,5 | Indicateur non repris dans l’avenant à la COG 2013 | Stabilisation des |
 |  |  |  |  |  |  |  | indices de fréquence d’ici fin 2012 dans les secteurs ciblés |

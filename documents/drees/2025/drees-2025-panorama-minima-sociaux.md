@@ -5523,7 +5523,7 @@ Le type d’accompagnement des bénéficiaires inscrits à France Travail s’ad
 <!-- tableau id=p169-t363 pages=169 -->
 Graphique 1  Répartition des bénéficiaires du RSA soumis aux droits et devoirs inscrits à France Travail en catégorie A, B ou C suivant le type d’accompagnement, fin 2023
 
-|  | Accompagnement suivi › Accompagnement individualisé des jeunes (AIJ) | Accompagnement suivi › Accompagnement individualisé des jeunes (AIJ) | Accompagnement individualisé des jeunes (AIJ) | Accompagnement guidé › Accompagnement individualisé des jeunes (AIJ) | Accompagnement guidé › Accompagnement individualisé des jeunes (AIJ) | Accompagnement guidé › Contrat d’engagement | Accompagnement renforcé › Contrat d’engagement | Accompagnement renforcé › jeune (CEJ) |  | Autre | Accompagnement global › type d’accompagnement | Accompagnement global › type d’accompagnement | Accompagnement global › type d’accompagnement |
+|  | Accompagnement suivi › Accompagnement individualisé des jeunes (AIJ) | Accompagnement suivi › Accompagnement individualisé des jeunes (AIJ) | Accompagnement individualisé des jeunes (AIJ) | Accompagnement guidé › Accompagnement individualisé des jeunes (AIJ) | Accompagnement guidé › Accompagnement individualisé des jeunes (AIJ) | Accompagnement guidé › Contrat d’engagement | Accompagnement renforcé › Contrat d’engagement | Accompagnement renforcé › jeune (CEJ) |  | Autre | Accompagnement global type d’accompagnement | Accompagnement global type d’accompagnement | Accompagnement global type d’accompagnement |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Bénéficiaires |  |  |  |  |  |  |  |  |  |  |  | 0,1 |
 |  |  |  |  |  |  |  |  |  |  |  |  |  | 0,3 |

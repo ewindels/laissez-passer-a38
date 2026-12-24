@@ -465,7 +465,7 @@ En outre, les dépenses liées à la Société anonyme de composition et d’imp
 <!-- tableau id=p020-t440 pages=20 unite="(en milliers d’euros)" -->
 DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
 
-| Numéro et intitulé du programme et de l’action | Dépenses directes › (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes › (2) * | Variation en % › entre (2) et (1) | LFI crédits complets › (3) * | Variation en % › entre (2) et (3) |
+| Numéro et intitulé du programme et de l’action | Dépenses directes (1) * | Ventilation des dépenses indirectes › au sein du programme | Ventilation des dépenses indirectes › entre programmes | Dépenses complètes (2) * | Variation en % entre (2) et (1) | LFI crédits complets (3) * | Variation en % entre (2) et (3) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 623 - Édition et diffusion | 55 030 | 0 | \+93 616 | 148 645 | \+170,1 | 162 109 | -8,3 |
 | › 623_01 - Diffusion légale | 8 985 | \+5 978 | \+24 629 | 39 592 | \+340,7 | 39 556 | \+0,1 |

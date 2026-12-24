@@ -87,7 +87,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
 <!-- tableau id=p008-t182 pages=8 -->
-| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement | Plafond d’emplois › autorisé exprimé › en ETPT |
+| Programme | Programme | Ministre intéressé | Ministre intéressé | Autorisations d’engagement | Autorisations d’engagement | Crédits de paiement | Crédits de paiement | Plafond d’emplois autorisé exprimé en ETPT |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Coordination du travail gouvernemental |  | Premier ministre |  | 383 696 252 |  | 358 274 341 | 2 531 |
 |  | Fonction publique |  | Premier ministre |  | 175 100 034 |  | 173 732 317 | 0 |
@@ -100,7 +100,7 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
 <!-- tableau id=p009-t170 pages=9 -->
-| Numéro et intitulé du programme › et de l’action | Numéro et intitulé du programme › et de l’action | Autorisations d’engagement › Ouvertes en LFI › pour 2006 | Autorisations d’engagement › Demandées › pour 2007 | Autorisations d’engagement › Fonds de › concours › attendus en 2007 | Crédits de paiement › Ouverts en LFI › pour 2006 | Crédits de paiement › Demandés › pour 2007 | Crédits de paiement › Fonds de › concours › attendus en 2007 |
+| Numéro et intitulé du programme et de l’action | Numéro et intitulé du programme et de l’action | Autorisations d’engagement › Ouvertes en LFI pour 2006 | Autorisations d’engagement › Demandées pour 2007 | Autorisations d’engagement › Fonds de concours attendus en 2007 | Crédits de paiement › Ouverts en LFI pour 2006 | Crédits de paiement › Demandés pour 2007 | Crédits de paiement › Fonds de concours attendus en 2007 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 129 | Coordination du travail gouvernemental | 398 109 944 | 383 696 252 | 243 220 | 397 389 944 | 358 274 341 | 243 220 |
 | › 01 | Coordination du travail gouvernemental | 71 548 692 | 51 230 000 |  | 75 424 692 | 51 230 000 |  |
@@ -903,7 +903,7 @@ INDICATEUR 6.1 : Déploiement de la télévision numérique terrestre (TNT) sur 
 <!-- tableau id=p035-t221 pages=35 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Coordination du travail gouvernemental | 32 390 000 | 18 840 000 | 51 230 000 | 32 390 000 | 18 840 000 | 51 230 000 |
 | 02 | Coordination de la sécurité et de la défense | 25 870 000 | 119 127 374 | 144 997 374 | 25 870 000 | 94 127 374 | 119 997 374 |
@@ -923,7 +923,7 @@ INDICATEUR 6.1 : Déploiement de la télévision numérique terrestre (TNT) sur 
 <!-- tableau id=p035-t514 pages=35 -->
 DÉPENSES DE PERSONNEL
 
-| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › Plafond › autorisé › pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés › pour 2007 › (y c. charges sociales) |
+| Catégorie d’emplois | Exécution › 2005 | Emplois exprimés en ETPT | Emplois exprimés en ETPT › Plafond autorisé pour 2006 | Emplois exprimés en ETPT › Demandés › pour | Emplois exprimés en ETPT › Demandés › 2007 |  | Variation › 2007 / 2006 | Crédits › Demandés pour 2007 (y c. charges sociales) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Catégorie A + |  |  | 238 |  | 238 |  | 0 | 30 875 000 |
 | Catégorie A |  |  | 491 |  | 411 |  | -80 | 40 625 000 |
@@ -1968,7 +1968,7 @@ Stratégie et prospective
 <!-- tableau id=p065-t184 pages=65 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | au sein du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 › après ventilation › (y c. fonds › de concours) |  | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes |  | PLF 2007 après ventilation (y c. fonds de concours) |  | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coordination du travail gouvernemental | 51 230 000 |  | \+37 714 598 |  |  |  | \+88 944 598 |  | \+99 312 842 |  |
 | Coordination de la sécurité et de la défense | 119 997 374 |  | \+148 137 |  |  |  | \+120 145 511 |  | \+119 668 998 |  |
@@ -2434,7 +2434,7 @@ Précisions méthodologiques : Le coût de gestion correspond à la rémunérati
 <!-- tableau id=p085-t221 pages=85 -->
 ÉLÉMENTS TRANSVERSAUX AU PROGRAMME
 
-| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses › de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses › de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
+| Numéro et intitulé de l’action › / sous-action | Numéro et intitulé de l’action › / sous-action | Autorisations d’engagement › Titre 2 › Dépenses de personnel | Autorisations d’engagement › Autres titres | Autorisations d’engagement › Total | Crédits de paiement › Titre 2 › Dépenses de personnel | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Formation des fonctionnaires | 1 200 000 | 70 438 240 | 71 638 240 | 1 200 000 | 70 438 240 | 71 638 240 |
 | 02 | Action sociale interministérielle |  | 103 461 794 | 103 461 794 |  | 102 094 077 | 102 094 077 |
@@ -2807,7 +2807,7 @@ Les cinq instituts régionaux d’administration (Bastia, Lille, Lyon, Metz et N
 - Améliorer la formation délivrée dans les IRA. La DGAFP souhaite disposer d’outils qui lui permettent d’apprécier la qualité de la formation assurée par les IRA. Elle fait donc réaliser une enquête auprès des anciens élèves et des employeurs. Cet indicateur de qualité de la formation est testé avec les IRA avant d’être étendu, le cas échéant, à l’ENA. Indicateur n° 1 : Enquête annuelle externe auprès des administrations et des anciens élèves des IRA.
 
 <!-- tableau id=p097-t705 pages=97 -->
-|  | Unités |  | 2004 › Réalisation | 2005 › Prévision | 2005 › Réalisation | 2006 › Prévision | 2007 › Prévision | 2008 › cible |
+|  | Unités |  | 2004 › Réalisation | 2005 › Prévision | 2005 › Réalisation | 2006 › Prévision | 2007 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pourcentage des employeurs considérant que les compétences et capacités constatées chez les anciens élèves correspondent (totalement ou partiellement) à leurs attentes |  | % | 94 | 90 | 90 | 93 | 95 | 95 |
 <!-- /tableau -->
@@ -2830,7 +2830,7 @@ Les premières données disponibles délivrées en 2006 traduisent le taux de sa
 - Réduire les délais de recrutement des agents formés dans les IRA. Entre le moment où l’administration lance un concours de recrutement et le moment où les nouveaux recrutés sont affectés dans leur service s’écoule une période dont la durée peut paraître relativement élevée. La mise en place de nouvelles modalités d’organisation des concours, éventuellement à un niveau interrégional, permet d’envisager de réduire ce délai. La durée de la formation dans les IRA reste par ailleurs inchangée. Indicateur n° 1 : Délai entre l’inscription au concours et le début de la formation.
 
 <!-- tableau id=p098-t390 pages=98 -->
-|  | Unités | 2004 › Réalisation | 2005 › Prévision | 2005 › Réalisation | 2006 › Prévision | 2007 › Prévision | 2008 › cible |
+|  | Unités | 2004 › Réalisation | 2005 › Prévision | 2005 › Réalisation | 2006 › Prévision | 2007 › Prévision | 2008 cible |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Délai entre l’inscription au concours et le |  |  |  |  |  |  |  |
 | début de la formation | Mois | 13 | 12 | 12 | 10 | 10 | 9 |
@@ -2940,7 +2940,7 @@ Action sociale interministérielle
 <!-- tableau id=p102-t212 pages=102 -->
 PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
-| Intitulé de l’action |  | PLF 2007 › (y c. fonds › de concours) | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › au sein › du programme | Ventilation des crédits de pilotage, › de soutien et/ou de polyvalence › entre › programmes | PLF 2007 › après ventilation › (y c. fonds › de concours) | LFI 2006 › après ventilation › (y c. fonds › de concours) |
+| Intitulé de l’action |  | PLF 2007 (y c. fonds de concours) | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › au sein du programme | Ventilation des crédits de pilotage, de soutien et/ou de polyvalence › entre programmes | PLF 2007 après ventilation (y c. fonds de concours) | LFI 2006 après ventilation (y c. fonds de concours) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Formation des fonctionnaires |  | 71 638 240 |  | \+3 031 227 | \+74 669 467 | \+72 357 051 |
 | Action sociale interministérielle |  | 102 094 077 |  | \+1 387 172 | \+103 481 249 | \+69 055 310 |

@@ -779,7 +779,7 @@ Pour traduire de manière synthétique la diversité des catégories vulnérable
 <!-- tableau id=p046-t206 pages=46 -->
 Tableau n° 4 : évolution comparée des taux de patients sans médecin traitant (PSMT), de 2015 à 2022
 
-|  | Patients [1] › (millions) › 30 sept. › 2022 | Patients [1] › (millions) › 30 sept. › 2022 | PSMT [2] › (taux) › 31 déc. › 2019 | PSMT [2] › (taux) › 31 déc. › 2015 |
+|  | Patients [1] (millions) › 30 sept. › 2022 | Patients [1] (millions) › 30 sept. › 2022 | PSMT [2] (taux) › 31 déc. › 2019 | PSMT [2] (taux) › 31 déc. › 2015 |
 | --- | --- | --- | --- | --- |
 | Patients relevant du régime général | 48,8 | 12,2 % | 9,6 % | 9,3 % |
 | dont patients non bénéficiaires de la C2S (a) | 43,2 | 11,6 % | 9,2 % | 8,9 % |

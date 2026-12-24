@@ -373,7 +373,7 @@ Les tendances suivantes se dégagent :
 - le prélèvement sur les disponibilités serait encore significatif en 2015 et s’élèverait à 14 824 980 €, soit un montant un peu inférieur au prélèvement prévu au budget 2014. Le tableau suivant retrace l’évolution détaillée des prévisions de charges et de ressources d’une année sur l’autre :
 
 <!-- tableau id=p019-t458 pages=19 -->
-|  |  | Budget › 2013 | Exécuté › 2013 | Taux › d’exécution | Budget › 2014 | Budget › 2015 | Variations 2015 / 2014 | Variations 2015 / 2014 › en valeur › absolue | Variations 2015 / 2014 › en % |  |
+|  |  | Budget › 2013 | Exécuté › 2013 | Taux d’exécution | Budget › 2014 | Budget › 2015 | Variations 2015 / 2014 | Variations 2015 / 2014 › en valeur absolue | Variations 2015 / 2014 › en % |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | CHARGES |  |  |  |  |  |  |  |  |  |  |
 | I – Section de fonctionnement |  | 521 631 666 | 518 309 790 | 99,36 % | 517 892 573 | 518 426 787 |  | 534 214 |  | 0,10 % |

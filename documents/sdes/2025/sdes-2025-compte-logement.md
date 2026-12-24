@@ -1505,7 +1505,7 @@ Champ : France entière, ensemble des logements ordinaires. Source : CSL 2025 Le
 <!-- tableau id=p039-t090 pages=39 -->
 FIGURE 3.12 : charges annexes des occupants de logements ordinaires
 
-|  | Évolution en valeur n/n-1 (en %) › 2023 | Évolution en valeur n/n-1 (en %) › 2023 | Évolution en valeur n/n-1 (en %) › 2024 | Évolution en valeur n/n-1 (en %) › 2025 | Évolution en valeur n/n-1 (en %) › 2025 | Structure › en valeur › 2025 › (en %) |
+|  | Évolution en valeur n/n-1 (en %) › 2023 | Évolution en valeur n/n-1 (en %) › 2023 | Évolution en valeur n/n-1 (en %) › 2024 | Évolution en valeur n/n-1 (en %) › 2025 | Évolution en valeur n/n-1 (en %) › 2025 | Structure en valeur › 2025 › (en %) |
 | --- | --- | --- | --- | --- | --- | --- |
 | Entretien des parties communes |  | 8,0 | 3,6 |  | 1,8 | 12,0 |
 | Petits travaux dans le logement |  | 4,2 | 1,4 |  | 0,3 | 56,3 |
@@ -3215,7 +3215,7 @@ Les prélèvements sur les producteurs de service de logement augmentent égalem
 <!-- tableau id=p078-t283 pages=78 -->
 FIGURE 6.1 : montants des prélèvements fiscaux relatifs au logement
 
-|  |  | 2023/ 2022 | Évolutions (en %) › 2023/ 2022 | Évolutions (en %) › 2024/ 2023 | Évolutions (en %) › 2024/ 2023 | Évolutions (en %) › 2025/ 2024 | Évolutions (en %) › 2025/ 2024 | Montant › 2025 › (millions › d'euros) | Structure 2025 (en %) | Structure 2025 (en %) |
+|  |  | 2023/ 2022 | Évolutions (en %) › 2023/ 2022 | Évolutions (en %) › 2024/ 2023 | Évolutions (en %) › 2024/ 2023 | Évolutions (en %) › 2025/ 2024 | Évolutions (en %) › 2025/ 2024 | Montant › 2025 (millions d'euros) | Structure 2025 (en %) | Structure 2025 (en %) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Prélèvements sur la consommation associée au service de logement |  | - 4,2 |  | 24,4 |  | 7,8 | 28 035 |  | 27,1 |
 |  | TVA (énergie, charges) |  | 5,7 |  | 8,8 |  | 1,5 | 15 338 |  | 14,8 |
