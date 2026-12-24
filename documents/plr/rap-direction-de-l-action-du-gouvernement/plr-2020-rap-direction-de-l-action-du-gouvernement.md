@@ -1415,9 +1415,8 @@ Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les eng
 | + | Consommation 2020 | 13 514 016 | 4 210 771 |  | 3 200 381 |  | 20 925 167 |  |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2020 |  | 25 150 000 |  |  | 2 837 595 | 27 987 595 | 27 987 595 |
 | + | Consommation 2020 |  | 24 854 791 |  |  | 2 392 171 | 27 246 962 |  |
-| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2020 | 2 107 628 | 3 254 135 |  | 11 661 714 |  | 17 023 477 | 35 023 477 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2020 | 2 107 628 | 3 254 135 |  | 11 661 714 |  | 17 023 477 | 35 023 477 |
 | + | Consommation 2020 | 1 877 313 | 16 697 148 | 5 847 891 | 14 049 584 |  | 38 471 936 |  |
-| + conduites addictives |  |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2020 | 14 714 047 | 29 594 596 |  |  |  | 44 308 643 | 44 708 643 |
 | + | Consommation 2020 | 13 752 978 | 70 173 294 | 1 177 597 | 229 600 |  | 85 333 469 |  |
 | Total des AE prévues en LFI |  | 225 370 136 | 318 565 850 | 117 408 689 | 46 207 246 | 2 837 595 | 710 389 516 | 729 704 516 |
@@ -1446,10 +1445,10 @@ Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les eng
 | + | Consommation 2020 | 13 514 016 | 3 837 265 |  | 3 096 220 |  | 20 447 500 |  |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2020 |  | 25 150 000 |  |  | 2 837 595 | 27 987 595 | 27 987 595 |
 | + | Consommation 2020 |  | 24 854 791 |  |  | 2 392 171 | 27 246 962 |  |
-| 15 – Mission interministérielle de | Prévision LFI 2020 | 2 107 628 | 3 254 135 |  | 11 661 714 |  | 17 023 477 | 35 023 477 |
-| + lutte contre les drogues et les conduites addictives | Consommation 2020 | 1 877 313 | 12 466 190 | 4 761 380 | 13 751 917 |  | 32 856 800 |  |
-| 16 – Coordination de la politique | Prévision LFI 2020 | 14 714 047 | 26 644 596 |  |  |  | 41 358 643 | 41 758 643 |
-| + numérique | Consommation 2020 | 13 752 978 | 30 116 632 | 428 566 | 209 600 |  | 44 507 776 |  |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2020 | 2 107 628 | 3 254 135 |  | 11 661 714 |  | 17 023 477 | 35 023 477 |
+| + | Consommation 2020 | 1 877 313 | 12 466 190 | 4 761 380 | 13 751 917 |  | 32 856 800 |  |
+| 16 – Coordination de la politique numérique | Prévision LFI 2020 | 14 714 047 | 26 644 596 |  |  |  | 41 358 643 | 41 758 643 |
+| + | Consommation 2020 | 13 752 978 | 30 116 632 | 428 566 | 209 600 |  | 44 507 776 |  |
 | Total des CP prévus en LFI 225 370 136 298 843 656 117 172 322 45 807 513 2 837 595 |  |  |  |  |  |  | 690 031 222 | 709 346 222 |
 | Ouvertures / annulations +883 635 +24 960 497 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+25 844 132 |  |
 | Ouvertures / annulations -2 599 789 -29 622 940 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -32 222 729 |  |
@@ -1481,9 +1480,8 @@ Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les eng
 | + | Consommation 2019 | 13 446 989 | 3 710 941 |  | 3 417 678 |  |  | 20 575 608 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2019 |  | 24 727 822 |  |  | 2 804 603 | 27 532 425 | 27 532 425 |
 | + | Consommation 2019 |  | 24 489 142 |  |  | 2 397 647 |  | 26 886 789 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2019 | 2 195 671 | 3 662 327 |  | 11 561 343 |  | 17 419 341 | 30 419 341 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2019 | 2 195 671 | 3 662 327 |  | 11 561 343 |  | 17 419 341 | 30 419 341 |
 | + | Consommation 2019 | 2 022 029 | 10 525 134 | 3 598 650 | 13 322 837 |  |  | 29 468 650 |
-| + conduites addictives |  |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2019 | 14 337 076 | 21 469 794 |  | 300 000 |  | 36 106 870 | 38 645 156 |
 | + | Consommation 2019 | 12 548 074 | 24 767 171 | 1 257 355 | 299 200 |  |  | 38 871 800 |
 | Total des AE prévues en LFI 245 462 193 278 025 272 109 541 187 46 676 820 2 804 603 |  |  |  |  |  |  | 682 510 075 | 698 578 361 |
@@ -1512,9 +1510,8 @@ Si ce taux reste inférieur au taux légal de 6 %, il est cohérent avec les eng
 | + | Consommation 2019 | 13 446 989 | 3 676 621 |  | 2 962 660 |  |  | 20 086 270 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2019 |  | 24 727 822 |  |  | 2 804 603 | 27 532 425 | 27 532 425 |
 | + | Consommation 2019 |  | 24 489 142 |  |  | 2 397 647 |  | 26 886 789 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2019 | 2 195 671 | 3 662 327 |  | 11 561 343 |  | 17 419 341 | 30 419 341 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2019 | 2 195 671 | 3 662 327 |  | 11 561 343 |  | 17 419 341 | 30 419 341 |
 | + | Consommation 2019 | 2 022 029 | 11 111 385 | 2 585 867 | 13 109 806 |  |  | 28 829 086 |
-| + conduites addictives |  |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2019 | 14 337 076 | 21 519 794 |  | 300 000 |  | 36 156 870 | 38 695 156 |
 | + | Consommation 2019 | 12 548 074 | 27 319 294 | 819 173 | 319 200 |  |  | 41 005 741 |
 | Total des CP prévus en LFI 245 462 193 287 565 666 107 702 394 46 745 430 2 804 603 |  |  |  |  |  |  | 690 280 286 | 706 348 572 |
@@ -4150,9 +4147,8 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Conseil scientifique des processus de | Budget initial | 40 | 50 | 50 | 0 | 0 | 50 | 50 | 140 | 140 |
+| Conseil scientifique des processus de radicalisation | Budget initial | 40 | 50 | 50 | 0 | 0 | 50 | 50 | 140 | 140 |
 | + | Compte financier * | 0 | 31 | 48 | 0 | 0 | 0 | 0 | 31 | 48 |
-| + radicalisation |  |  |  |  |  |  |  |  |  |  |
 | Département ONDRP | Budget initial | 292 | 1 234 | 1 234 | 0 | 0 | 0 | 0 | 1 526 | 1 526 |
 | + | Compte financier * | 0 | 61 | 1 224 | 0 | 0 | 0 | 0 | 61 | 1 224 |
 | Etudes et recherches | Budget initial | 523 | 59 | 59 | 0 | 0 | 0 | 0 | 582 | 582 |
@@ -5507,8 +5503,8 @@ L’augmentation sensible du ratio (3,66 en 2020 contre 2,9 en 2019) malgré le 
 | + | Consommation 2020 | 4 832 021 | 2 165 537 | 45 240 |  | 7 042 798 |  |
 | 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2020 | 2 403 537 | 366 423 |  |  | 2 769 960 | 2 769 960 |
 | + | Consommation 2020 | 2 122 574 | 317 869 |  |  | 2 440 442 |  |
-| 13 – Commission du secret de la Défense | Prévision LFI 2020 | 576 751 | 72 055 |  |  | 648 806 | 648 806 |
-| + nationale | Consommation 2020 | 359 282 | 47 563 |  |  | 406 845 |  |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2020 | 576 751 | 72 055 |  |  | 648 806 | 648 806 |
+| + | Consommation 2020 | 359 282 | 47 563 |  |  | 406 845 |  |
 | Total des CP prévus en LFI 48 405 597 14 798 172 150 000 37 565 893 |  |  |  |  |  | 100 919 662 | 100 919 662 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP -1 350 000 +333 330 (hors titre 2) |  |  |  |  |  | -1 016 670 |  |

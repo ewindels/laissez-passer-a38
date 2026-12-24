@@ -1538,8 +1538,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | + | Consommation 2019 | 1 905 769 |  | 1 905 769 |  |
 | 05 – Autres garanties |  |  | 500 000 | 500 000 | 500 000 |
 | Total des AE prévues en LFI |  |  | 125 300 000 | 125 300 000 | 125 300 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
 | Total des AE ouvertes |  | 125 300 000 |  | 125 300 000 |  |
 | Total des AE consommées |  | 28 373 755 | 48 365 300 | 76 739 055 |  |
 <!-- /tableau -->
@@ -1571,8 +1570,7 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 | + | Consommation 2019 | 1 905 769 |  | 1 905 769 |  |
 | 05 – Autres garanties |  |  | 500 000 | 500 000 | 500 000 |
 | Total des CP prévus en LFI |  |  | 125 300 000 | 125 300 000 | 125 300 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |
 | Total des CP ouverts |  | 125 300 000 |  | 125 300 000 |  |
 | Total des CP consommés |  | 28 373 755 | 48 365 300 | 76 739 055 |  |
 <!-- /tableau -->

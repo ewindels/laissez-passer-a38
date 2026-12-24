@@ -3883,8 +3883,8 @@ La part de partenariats dans l’activité 2017 d’Atout France est par conséq
 | + | Consommation 2017 |  | 42 647 380 | 2 787 804 | 374 | 45 435 558 |  |
 | 02 – Coopération culturelle et promotion du français | Prévision LFI 2017 |  | 28 691 961 | 36 962 892 |  | 65 654 853 | 65 654 853 |
 | + | Consommation 2017 |  | 29 551 450 | 41 201 876 |  | 70 753 326 |  |
-| 03 – Objectifs de développement durable | Prévision LFI 2017 |  |  | 5 754 772 |  | 5 754 772 | 5 754 772 |
-| + (libellé modifié) | Consommation 2017 |  | 9 859 | 2 766 477 |  | 2 776 336 |  |
+| 03 – Objectifs de développement durable (libellé modifié) | Prévision LFI 2017 |  |  | 5 754 772 |  | 5 754 772 | 5 754 772 |
+| + | Consommation 2017 |  | 9 859 | 2 766 477 |  | 2 776 336 |  |
 | 04 – Enseignement supérieur et recherche (libellé modifié) | Prévision LFI 2017 |  | 8 624 901 | 86 577 547 |  | 95 202 448 | 95 202 448 |
 | + | Consommation 2017 |  | 8 723 406 | 82 105 442 |  | 90 828 848 |  |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2017 |  | 396 674 393 |  |  | 396 674 393 | 396 674 393 |
@@ -3914,8 +3914,8 @@ La part de partenariats dans l’activité 2017 d’Atout France est par conséq
 | + | Consommation 2017 |  | 42 722 575 | 2 836 903 | 374 | 45 559 852 |  |
 | 02 – Coopération culturelle et promotion du français | Prévision LFI 2017 |  | 28 691 961 | 36 962 892 |  | 65 654 853 | 65 654 853 |
 | + | Consommation 2017 |  | 29 573 073 | 41 218 120 |  | 70 791 193 |  |
-| 03 – Objectifs de développement durable | Prévision LFI 2017 |  |  | 5 754 772 |  | 5 754 772 | 5 754 772 |
-| + (libellé modifié) | Consommation 2017 |  | 9 859 | 2 766 477 |  | 2 776 336 |  |
+| 03 – Objectifs de développement durable (libellé modifié) | Prévision LFI 2017 |  |  | 5 754 772 |  | 5 754 772 | 5 754 772 |
+| + | Consommation 2017 |  | 9 859 | 2 766 477 |  | 2 776 336 |  |
 | 04 – Enseignement supérieur et recherche (libellé modifié) | Prévision LFI 2017 |  | 8 624 901 | 86 577 547 |  | 95 202 448 | 95 202 448 |
 | + | Consommation 2017 |  | 8 741 036 | 82 108 365 |  | 90 849 401 |  |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2017 |  | 396 674 393 |  |  | 396 674 393 | 396 674 393 |
@@ -3953,12 +3953,10 @@ La part de partenariats dans l’activité 2017 d’Atout France est par conséq
 | + | Consommation 2016 | 256 | 9 404 445 | 82 909 018 | 445 |  | 92 314 164 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2016 |  | 394 410 000 | 765 700 |  | 395 175 700 | 395 175 700 |
 | + | Consommation 2016 |  | 387 334 467 | 607 900 |  |  | 387 942 367 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2016 | 73 984 259 |  |  |  | 73 984 259 | 73 984 259 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2016 | 73 984 259 |  |  |  | 73 984 259 | 73 984 259 |
 | + | Consommation 2016 | 75 296 814 |  |  |  |  | 75 296 814 |
-| + d'influence" |  |  |  |  |  |  |  |
-| 07 – Diplomatie économique et développement du tourisme(libellé | Prévision LFI 2016 |  | 33 349 000 |  |  | 33 349 000 | 33 349 000 |
+| 07 – Diplomatie économique et développement du tourisme(libellé modifié) | Prévision LFI 2016 |  | 33 349 000 |  |  | 33 349 000 | 33 349 000 |
 | + | Consommation 2016 |  | 31 528 996 | 13 519 347 |  |  | 45 048 343 |
-| + modifié) |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 73 984 259 | 511 378 634 | 136 032 386 |  | 721 395 279 | 721 395 279 |
 | Total des AE consommées |  | 75 297 070 | 502 139 873 | 142 657 958 | 445 |  | 720 095 346 |
 <!-- /tableau -->
@@ -3980,12 +3978,10 @@ La part de partenariats dans l’activité 2017 d’Atout France est par conséq
 | + | Consommation 2016 | 256 | 9 376 032 | 83 136 391 | 445 |  | 92 513 124 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2016 |  | 394 410 000 | 765 700 |  | 395 175 700 | 395 175 700 |
 | + | Consommation 2016 |  | 387 334 467 | 607 900 |  |  | 387 942 367 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2016 | 73 984 259 |  |  |  | 73 984 259 | 73 984 259 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2016 | 73 984 259 |  |  |  | 73 984 259 | 73 984 259 |
 | + | Consommation 2016 | 75 296 814 |  |  |  |  | 75 296 814 |
-| + d'influence" |  |  |  |  |  |  |  |
-| 07 – Diplomatie économique et développement du tourisme(libellé | Prévision LFI 2016 |  | 33 349 000 |  |  | 33 349 000 | 33 349 000 |
+| 07 – Diplomatie économique et développement du tourisme(libellé modifié) | Prévision LFI 2016 |  | 33 349 000 |  |  | 33 349 000 | 33 349 000 |
 | + | Consommation 2016 |  | 31 528 996 | 8 519 347 |  |  | 40 048 343 |
-| + modifié) |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 73 984 259 | 511 378 634 | 136 032 386 |  | 721 395 279 | 721 395 279 |
 | Total des CP consommés |  | 75 297 070 | 502 020 778 | 137 965 358 | 445 |  | 715 283 651 |
 <!-- /tableau -->
@@ -4164,12 +4160,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 90 828 848 | 90 828 848 |  | 90 849 401 | 90 849 401 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI |  | 396 674 393 | 396 674 393 |  | 396 674 393 | 396 674 393 |
 | + | Consommation |  | 355 801 748 | 355 801 748 |  | 355 801 748 | 355 801 748 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle | Prévision LFI | 75 575 658 | 0 | 75 575 658 | 75 575 658 | 0 | 75 575 658 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI | 75 575 658 | 0 | 75 575 658 | 75 575 658 | 0 | 75 575 658 |
 | + | Consommation | 74 271 381 | 0 | 74 271 381 | 74 271 381 | 0 | 74 271 381 |
-| + et d'influence" |  |  |  |  |  |  |  |
-| 07 – Diplomatie économique et développement du tourisme(libellé | Prévision LFI |  | 33 091 020 | 33 091 020 |  | 33 091 020 | 33 091 020 |
+| 07 – Diplomatie économique et développement du tourisme(libellé modifié) | Prévision LFI |  | 33 091 020 | 33 091 020 |  | 33 091 020 | 33 091 020 |
 | + | Consommation |  | 31 363 861 | 31 363 861 |  | 36 363 860 | 36 363 860 |
-| + modifié) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  | 75 575 658 | 639 856 400 | 715 432 058 | 75 575 658 | 639 856 400 | 715 432 058 |
 | Ouvertures / annulations y.c. FDC et ADP |  | \+1 301 756 | -42 326 550 | -41 024 794 | \+1 301 756 | -37 276 570 | -35 974 814 |
 | Total des crédits ouverts |  | 76 877 414 | 597 529 850 | 674 407 264 | 76 877 414 | 602 579 830 | 679 457 244 |

@@ -1195,9 +1195,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 179 352 731 | -118 | 179 352 613 | 179 352 731 |  | 179 352 731 |
 | 04 – Fonction consultative | Prévision LFI | 16 801 070 |  | 16 801 070 | 16 801 070 |  | 16 801 070 |
 | + | Consommation | 14 741 934 |  | 14 741 934 | 14 741 934 |  | 14 741 934 |
-| 05 – Fonction études, expertise et services rendus aux administrations de l'État et | Prévision LFI | 8 865 245 |  | 8 865 245 | 8 865 245 |  | 8 865 245 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI | 8 865 245 |  | 8 865 245 | 8 865 245 |  | 8 865 245 |
 | + | Consommation | 11 801 637 |  | 11 801 637 | 11 801 637 |  | 11 801 637 |
-| + des collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI | 42 623 881 | 63 947 041 | 106 748 055 | 42 623 881 | 103 280 699 | 146 081 713 |
 | + | Consommation | 45 052 969 | 172 684 729 | 217 737 698 | 45 052 969 | 95 749 500 | 140 802 469 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI | 46 149 515 |  | 46 149 515 | 46 149 515 |  | 46 149 515 |
@@ -3432,9 +3431,8 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 | + | Consommation 2022 | 36 521 467 | 55 |  |  | 36 521 522 |  |
 | 25 – Information des citoyens | Prévision LFI 2022 | 7 543 330 |  |  |  | 7 543 330 | 7 543 330 |
 | + | Consommation 2022 | 7 659 711 |  |  |  | 7 659 711 |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2022 | 5 058 351 |  |  |  | 5 058 351 | 5 058 351 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2022 | 5 058 351 |  |  |  | 5 058 351 | 5 058 351 |
 | + | Consommation 2022 | 5 138 282 |  |  |  | 5 138 282 |  |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2022 | 27 658 547 | 22 372 069 | 2 075 000 | 49 700 | 52 155 316 | 52 205 316 |
 | + | Consommation 2022 | 26 993 963 | 23 970 697 | 3 216 781 | 31 712 | 54 213 152 |  |
 | Total des AE prévues en LFI |  | 200 651 703 | 22 902 069 | 2 075 000 | 49 700 | 225 678 472 | 227 728 472 |
@@ -3461,9 +3459,8 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 | + | Consommation 2022 | 36 521 467 | 55 |  |  | 36 521 522 |  |
 | 25 – Information des citoyens | Prévision LFI 2022 | 7 543 330 |  |  |  | 7 543 330 | 7 543 330 |
 | + | Consommation 2022 | 7 659 711 |  |  |  | 7 659 711 |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2022 | 5 058 351 |  |  |  | 5 058 351 | 5 058 351 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2022 | 5 058 351 |  |  |  | 5 058 351 | 5 058 351 |
 | + | Consommation 2022 | 5 138 282 |  |  |  | 5 138 282 |  |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2022 | 27 658 547 | 23 593 000 | 1 753 066 | 49 700 | 53 054 313 | 53 104 313 |
 | + | Consommation 2022 | 26 993 963 | 24 850 492 | 2 182 848 | 27 712 | 54 055 016 |  |
 | Total des CP prévus en LFI 200 651 703 24 133 295 1 753 066 49 700 |  |  |  |  |  | 226 587 764 | 228 637 764 |
@@ -3495,9 +3492,8 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 | + | Consommation 2021 | 35 183 840 |  |  |  |  | 35 183 840 |
 | 25 – Information des citoyens | Prévision LFI 2021 | 7 486 409 |  |  |  | 7 486 409 | 7 486 409 |
 | + | Consommation 2021 | 7 382 219 |  |  |  |  | 7 382 219 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2021 | 4 964 281 |  |  |  | 4 964 281 | 4 964 281 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2021 | 4 964 281 |  |  |  | 4 964 281 | 4 964 281 |
 | + | Consommation 2021 | 4 693 504 |  |  |  |  | 4 693 504 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2021 | 27 648 358 | 21 104 900 | 7 215 000 | 46 400 | 56 014 658 | 56 064 658 |
 | + | Consommation 2021 | 28 995 399 | 21 027 585 | 877 023 | 14 491 |  | 50 914 498 |
 | Total des AE prévues en LFI 196 228 836 21 604 900 7 215 000 46 400 |  |  |  |  |  | 225 095 136 | 226 145 136 |
@@ -3521,9 +3517,8 @@ La CDBF ayant elle aussi été supprimée par l’ordonnance du 23 mars 2022 à 
 | + | Consommation 2021 | 35 183 840 |  |  |  |  | 35 183 840 |
 | 25 – Information des citoyens | Prévision LFI 2021 | 7 486 409 |  |  |  | 7 486 409 | 7 486 409 |
 | + | Consommation 2021 | 7 382 219 |  |  |  |  | 7 382 219 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des | Prévision LFI 2021 | 4 964 281 |  |  |  | 4 964 281 | 4 964 281 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2021 | 4 964 281 |  |  |  | 4 964 281 | 4 964 281 |
 | + | Consommation 2021 | 4 693 504 |  |  |  |  | 4 693 504 |
-| + gestionnaires publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2021 | 27 648 358 | 23 523 591 | 911 070 | 46 400 | 52 129 419 | 52 179 419 |
 | + | Consommation 2021 | 28 995 399 | 24 203 581 | 600 747 | 14 491 |  | 53 814 218 |
 | Total des CP prévus en LFI 196 228 836 23 898 591 911 070 46 400 |  |  |  |  |  | 221 084 897 | 222 134 897 |
@@ -3705,9 +3700,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 36 521 467 | 55 | 36 521 522 | 36 521 467 | 55 | 36 521 522 |
 | 25 – Information des citoyens | Prévision LFI | 7 543 330 |  | 7 543 330 | 7 543 330 |  | 7 543 330 |
 | + | Consommation | 7 659 711 |  | 7 659 711 | 7 659 711 |  | 7 659 711 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires | Prévision LFI | 5 058 351 |  | 5 058 351 | 5 058 351 |  | 5 058 351 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI | 5 058 351 |  | 5 058 351 | 5 058 351 |  | 5 058 351 |
 | + | Consommation | 5 138 282 |  | 5 138 282 | 5 138 282 |  | 5 138 282 |
-| + publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI | 27 658 547 | 24 496 769 | 52 205 316 | 27 658 547 | 25 395 766 | 53 104 313 |
 | + | Consommation | 26 993 963 | 27 219 189 | 54 213 152 | 26 993 963 | 27 061 053 | 54 055 016 |
 | Total des crédits prévus en LFI * |  | 200 651 703 | 25 026 769 | 225 678 472 | 200 651 703 | 25 936 061 | 226 587 764 |

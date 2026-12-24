@@ -497,9 +497,8 @@ Compte tenu de ce qui précède, la prévision globale des recettes retenue pour
 | + | PLF 2023 | 10 679 556 | \+25,47 % |  | 9 589 556 | \+10,83 % |  |
 | 03 – Dépenses de personnel | LFI 2022 | 62 896 140 |  |  | 62 896 140 |  |  |
 | + | PLF 2023 | 65 315 475 | \+3,85 % |  | 65 315 475 | \+3,85 % |  |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux | LFI 2022 | 32 860 000 |  |  | 32 860 000 |  |  |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | LFI 2022 | 32 860 000 |  |  | 32 860 000 |  |  |
 | + | PLF 2023 | 30 800 000 | -6,27 % |  | 30 800 000 | -6,27 % |  |
-| + officiels |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 155 379 722 |  |  | 149 350 771 |  |  |
 | + | PLF 2023 | 152 668 748 | -1,74 % |  | 152 596 351 | \+2,17 % |  |
 <!-- /tableau -->

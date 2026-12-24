@@ -185,8 +185,8 @@ entreprise à statut (SNCF, RATP, etc.) ou dans une profession (marins, disposit
 | + | Consommation | 3 934 797 | 3 567 055 | 3 934 797 | 3 567 055 |
 | 07 Versements liés à la liquidation de l’ORTF | Prévision LFI y.c. FDC et ADP | 600 000 | 600 000 | 600 000 | 600 000 |
 | + | Consommation | 532 000 | 482 000 | 521 000 | 482 000 |
-| 09 Contributions exceptionnelles au compte d’affectation spéciale | Prévision LFI y.c. FDC et ADP |  | 250 000 000 |  | 250 000 000 |
-| + "Pensions" | Consommation | 225 744 000 | 376 353 133 | 225 744 000 | 376 353 133 |
+| 09 Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI y.c. FDC et ADP |  | 250 000 000 |  | 250 000 000 |
+| + | Consommation | 225 744 000 | 376 353 133 | 225 744 000 | 376 353 133 |
 | 10 Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  | 13 675 054 | 14 570 000 | 13 675 054 | 14 570 000 |
 <!-- /tableau -->
 
@@ -980,8 +980,7 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » des indus affich
 | 03 | Action sanitaire et sociale des marins | Prévision LFI 2012 | 1 108 000 | 6 070 000 | 7 178 000 | 7 178 000 |
 | + |  | Consommation 2012 | 1 108 000 | 6 070 000 | 7 178 000 |  |
 | Total des AE prévues en LFI |  |  | 13 314 000 | 843 142 092 | 856 456 092 | 856 456 092 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des AE ouvertes |  |  | 856 456 092 |  | 856 456 092 |  |
 | Total des AE consommées |  |  | 13 314 000 | 843 142 092 | 856 456 092 |  |
 <!-- /tableau -->
@@ -998,8 +997,7 @@ L’indicateur 1.3 relatif au taux de recouvrement « global » des indus affich
 | 03 | Action sanitaire et sociale des marins | Prévision LFI 2012 | 1 108 000 | 6 070 000 | 7 178 000 | 7 178 000 |
 | + |  | Consommation 2012 | 1 108 000 | 6 070 000 | 7 178 000 |  |
 | Total des CP prévus en LFI |  |  | 13 314 000 | 843 142 092 | 856 456 092 | 856 456 092 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |
 | Total des CP ouverts |  |  | 856 456 092 |  | 856 456 092 |  |
 | Total des CP consommés |  |  | 13 314 000 | 843 142 092 | 856 456 092 |  |
 <!-- /tableau -->
@@ -1963,9 +1961,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Versements au fonds spécial de retraite de la caisse autonome | Prévision LFI |  | 1 371 580 000 | 1 371 580 000 |  | 1 371 580 000 | 1 371 580 000 |
+| 01 | Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | Prévision LFI |  | 1 371 580 000 | 1 371 580 000 |  | 1 371 580 000 | 1 371 580 000 |
 | + |  | Consommation |  | 1 371 580 000 | 1 371 580 000 |  | 1 371 580 000 | 1 371 580 000 |
-| + | nationale de sécurité sociale dans les mines |  |  |  |  |  |  |  |
 | 02 | Régime de retraite de la SEITA | Prévision LFI |  | 55 500 000 | 55 500 000 |  | 55 500 000 | 55 500 000 |
 | + |  | Consommation |  | 57 360 000 | 57 360 000 |  | 57 360 000 | 57 360 000 |
 | 03 | Caisse des retraites de l’Imprimerie nationale |  |  | 70 000 | 70 000 |  | 70 000 | 70 000 |
@@ -1973,9 +1970,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + |  | Consommation |  | 3 567 055 | 3 567 055 |  | 3 567 055 | 3 567 055 |
 | 07 | Versements liés à la liquidation de l’ORTF | Prévision LFI |  | 600 000 | 600 000 |  | 600 000 | 600 000 |
 | + |  | Consommation |  | 482 000 | 482 000 |  | 482 000 | 482 000 |
-| 09 | Contributions exceptionnelles au compte d’affectation spéciale | Prévision LFI | 250 000 000 | 0 | 250 000 000 | 250 000 000 | 0 | 250 000 000 |
+| 09 | Contributions exceptionnelles au compte d’affectation spéciale "Pensions" | Prévision LFI | 250 000 000 | 0 | 250 000 000 | 250 000 000 | 0 | 250 000 000 |
 | + |  | Consommation | 376 353 133 | 0 | 376 353 133 | 376 353 133 | 0 | 376 353 133 |
-| + | "Pensions" |  |  |  |  |  |  |  |
 | 10 | Caisse de retraite des fonctionnaires de Mayotte (CRFM) |  |  | 14 570 000 | 14 570 000 |  | 14 570 000 | 14 570 000 |
 | Total des crédits prévus en LFI |  |  | 250 000 000 | 1 432 050 000 | 1 682 050 000 | 250 000 000 | 1 432 050 000 | 1 682 050 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+126 353 133 | \+15 659 055 | \+142 012 188 | \+126 353 133 | \+15 659 055 | \+142 012 188 |

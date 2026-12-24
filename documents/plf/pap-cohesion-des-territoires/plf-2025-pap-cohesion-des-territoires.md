@@ -746,8 +746,8 @@ Du fait du contexte économique actuel et en se basant sur la dynamique actuelle
 | + | PLF 2025 | 10 395 001 | -10,45 % | 2 145 000 | 10 400 248 | -9,87 % | 70 081 384 |
 | 11 – Reconquête de la qualité des cours d'eau en | PLF 2025 | 57 002 |  |  | 658 732 |  |  |
 | Pays de la Loire | LFI 2024 |  | -100,00 % |  |  | -100,00 % |  |
-| 12 – Service d'incendie et de secours à Wallis-et- | LFI 2024 | 2 067 544 |  |  | 2 049 874 |  |  |
-| + Futuna | PLF 2025 | 2 054 183 | -0,65 % |  | 2 049 674 | -0,01 % |  |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2024 | 2 067 544 |  |  | 2 049 874 |  |  |
+| + | PLF 2025 | 2 054 183 | -0,65 % |  | 2 049 674 | -0,01 % |  |
 | 13 – Plan Sargasses II | LFI 2024 | 4 857 770 |  |  | 4 816 500 |  |  |
 | + | PLF 2025 | 4 200 000 | -13,54 % |  | 4 200 000 | -12,80 % |  |
 | Totaux | LFI 2024 | 19 593 284 365 |  | 609 140 780 | 19 186 932 077 |  | 351 548 457 |
@@ -817,14 +817,10 @@ Du fait du contexte économique actuel et en se basant sur la dynamique actuelle
 | + | PLF 2025 | 3 000 000 | -21,05 % |  | 3 000 000 | -21,05 % |  |
 | + | Prévision indicative 2026 | 3 800 000 | \+26,67 % |  | 3 800 000 | \+26,67 % |  |
 | + | Prévision indicative 2027 | 3 800 000 |  |  | 3 800 000 |  |  |
-| Titre 6 – Dépenses d’intervention | LFI 2024 | 291 870 025 |  | 46 970 400 | 242 459 087 |  | 46 970 400 |
+| Titre 6 – Dépenses d’intervention LFI 2024 PLF 2025 Prévision indicative 2026 Prévision indicative 2027 | LFI 2024 | 291 870 025 |  | 46 970 400 | 242 459 087 |  | 46 970 400 |
 | + | PLF 2025 | 168 764 231 | -42,18 % | 47 977 685 | 132 176 631 | -45,48 % | 47 977 685 |
 | + | Prévision indicative 2026 | 174 156 332 | \+3,20 % | 54 692 400 | 131 204 981 | -0,74 % | 54 692 400 |
 | + | Prévision indicative 2027 | 154 156 332 | -11,48 % | 54 692 400 | 111 007 689 | -15,39 % | 54 692 400 |
-| + LFI 2024 |  |  |  |  |  |  |  |
-| + PLF 2025 |  |  |  |  |  |  |  |
-| + Prévision indicative 2026 |  |  |  |  |  |  |  |
-| + Prévision indicative 2027 |  |  |  |  |  |  |  |
 | 147 – Politique de la ville | LFI 2024 | 639 529 153 |  | 500 000 | 639 529 153 |  | 500 000 |
 | + | PLF 2025 | 549 579 643 | -14,06 % | 500 000 | 549 579 643 | -14,06 % | 500 000 |
 | + | Prévision indicative 2026 | 500 178 511 | -8,99 % | 500 000 | 500 178 511 | -8,99 % | 500 000 |
@@ -4450,9 +4446,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 8 107 239 | 0 | 0 | 103 739 299 | 111 846 538 | 47 977 685 |
 | 13 – Soutien aux Opérateurs | LFI 2024 | 0 | 89 261 442 | 3 800 000 | 0 | 93 061 442 | 0 |
 | + | PLF 2025 | 0 | 68 461 442 | 3 000 000 | 0 | 71 461 442 | 0 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + métropoles |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 8 000 000 | 94 261 442 | 3 800 000 | 291 870 025 | 397 931 467 | 46 970 400 |
 | + | PLF 2025 | 8 107 239 | 68 461 442 | 3 000 000 | 168 764 231 | 248 332 912 | 47 977 685 |
 <!-- /tableau -->
@@ -4470,9 +4465,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 8 107 239 | 0 | 0 | 106 224 293 | 114 331 532 | 47 977 685 |
 | 13 – Soutien aux Opérateurs | LFI 2024 | 0 | 89 261 442 | 3 800 000 | 0 | 93 061 442 | 0 |
 | + | PLF 2025 | 0 | 68 461 442 | 3 000 000 | 0 | 71 461 442 | 0 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | LFI 2024 | 0 | 0 | 0 | 7 297 312 | 7 297 312 | 0 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | LFI 2024 | 0 | 0 | 0 | 7 297 312 | 7 297 312 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 4 888 151 | 4 888 151 | 0 |
-| + métropoles |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 8 000 000 | 94 261 442 | 3 800 000 | 242 459 087 | 348 520 529 | 46 970 400 |
 | + | PLF 2025 | 8 107 239 | 68 461 442 | 3 000 000 | 132 176 631 | 211 745 312 | 47 977 685 |
 <!-- /tableau -->
@@ -6427,8 +6421,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 1 179 650 | 0 | 2 909 054 | 4 088 704 | 0 |
 | 09 – Plan littoral 21 | LFI 2024 | 500 000 | 0 | 7 500 000 | 8 000 000 | 0 |
 | + | PLF 2025 | 500 000 | 0 | 7 733 063 | 8 233 063 | 0 |
-| 10 – Fonds interministériel pour la transformation de la | LFI 2024 | 0 | 2 178 491 | 9 429 693 | 11 608 184 | 0 |
-| + Guyane | PLF 2025 | 71 229 | 0 | 10 323 772 | 10 395 001 | 2 145 000 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2024 | 0 | 2 178 491 | 9 429 693 | 11 608 184 | 0 |
+| + | PLF 2025 | 71 229 | 0 | 10 323 772 | 10 395 001 | 2 145 000 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | LFI 2024 | 0 | 0 | 57 002 | 57 002 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2024 | 0 | 0 | 2 067 544 | 2 067 544 | 0 |
@@ -6454,8 +6448,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 1 525 193 | 0 | 2 558 909 | 4 084 102 | 0 |
 | 09 – Plan littoral 21 | LFI 2024 | 205 454 | 0 | 4 000 000 | 4 205 454 | 0 |
 | + | PLF 2025 | 205 000 | 0 | 5 311 942 | 5 516 942 | 0 |
-| 10 – Fonds interministériel pour la transformation de la | LFI 2024 | 0 | 2 139 239 | 9 400 429 | 11 539 668 | 0 |
-| + Guyane | PLF 2025 | 80 000 | 0 | 10 320 248 | 10 400 248 | 70 081 384 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2024 | 0 | 2 139 239 | 9 400 429 | 11 539 668 | 0 |
+| + | PLF 2025 | 80 000 | 0 | 10 320 248 | 10 400 248 | 70 081 384 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | LFI 2024 | 0 | 0 | 658 732 | 658 732 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2024 | 0 | 0 | 2 049 874 | 2 049 874 | 0 |

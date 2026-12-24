@@ -2298,10 +2298,10 @@ Malgré un changement de calendrier en cours d'année pour des raisons technique
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | France Télévisions (libellé | Prévision LFI |  | 457 875 000 | 457 875 000 |  | 457 875 000 | 457 875 000 |
-| + | modifié) | Consommation |  | 423 275 000 | 423 275 000 |  | 423 275 000 | 423 275 000 |
-| 02 | Passage à la télévision tout | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
-| + | numérique (nouveau) | Consommation |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
+| 01 | France Télévisions (libellé modifié) | Prévision LFI |  | 457 875 000 | 457 875 000 |  | 457 875 000 | 457 875 000 |
+| + |  | Consommation |  | 423 275 000 | 423 275 000 |  | 423 275 000 | 423 275 000 |
+| 02 | Passage à la télévision tout numérique (nouveau) | Prévision LFI |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
+| + |  | Consommation |  | 40 000 000 | 40 000 000 |  | 40 000 000 | 40 000 000 |
 | Total des crédits prévus en LFI |  |  |  | 497 875 000 | 497 875 000 |  | 497 875 000 | 497 875 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | -34 600 000 | -34 600 000 |  | -34 600 000 | -34 600 000 |
 | Total des crédits ouverts |  |  |  | 463 275 000 | 463 275 000 |  | 463 275 000 | 463 275 000 |

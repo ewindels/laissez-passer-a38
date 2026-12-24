@@ -3871,18 +3871,16 @@ En 2012, deux nouveaux agréments ont été délivrés et 17 ont été abrogés,
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2012 | 35 327 007 | 1 984 580 |  |  | 37 311 587 | 37 311 587 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2012 | 35 327 007 | 1 984 580 |  |  | 37 311 587 | 37 311 587 |
 | + |  | Consommation 2012 | 32 903 334 | 1 572 066 | 233 038 |  | 34 708 438 |  |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2012 | 11 283 096 | 33 570 668 | 5 980 766 | 150 000 | 50 984 530 | 50 984 530 |
 | + |  | Consommation 2012 | 11 013 604 | 30 429 389 | 1 963 056 | 25 000 | 43 431 049 |  |
 | 05 | Information financière de l’Etat | Prévision LFI 2012 | 16 218 214 | 532 639 | 63 086 392 |  | 79 837 245 | 79 837 245 |
 | + |  | Consommation 2012 | 14 492 674 | 50 213 376 | 34 057 272 |  | 98 763 322 |  |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2012 | 14 609 511 | 843 720 | 36 317 492 |  | 51 770 723 | 51 770 723 |
 | + |  | Consommation 2012 | 13 103 363 | 29 672 869 | 18 194 266 |  | 60 970 498 |  |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2012 | 12 748 808 | 162 229 |  |  | 12 911 037 | 12 911 037 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines | Prévision LFI 2012 | 12 748 808 | 162 229 |  |  | 12 911 037 | 12 911 037 |
 | + |  | Consommation 2012 | 12 238 950 | 118 396 |  |  | 12 357 346 |  |
-| + | ressources humaines |  |  |  |  |  |  |  |
 | 08 | Régulation des jeux en ligne | Prévision LFI 2012 | 6 715 293 | 4 142 020 |  |  | 10 857 313 | 10 857 313 |
 | + |  | Consommation 2012 | 5 613 771 | 1 751 005 | 181 773 | -10 525 | 7 536 024 |  |
 | Total des AE prévues en LFI |  |  | 96 901 929 | 41 235 856 | 105 384 650 | 150 000 | 243 672 435 | 243 672 435 |
@@ -3902,18 +3900,16 @@ En 2012, deux nouveaux agréments ont été délivrés et 17 ont été abrogés,
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2012 | 35 327 007 | 2 234 580 |  |  | 37 561 587 | 37 561 587 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2012 | 35 327 007 | 2 234 580 |  |  | 37 561 587 | 37 561 587 |
 | + |  | Consommation 2012 | 32 903 334 | 1 872 450 | 113 438 |  | 34 889 222 |  |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2012 | 11 283 096 | 34 070 668 | 5 980 766 | 150 000 | 51 484 530 | 51 484 530 |
 | + |  | Consommation 2012 | 11 013 604 | 28 208 339 | 3 566 673 | 95 000 | 42 883 616 |  |
 | 05 | Information financière de l’Etat | Prévision LFI 2012 | 16 218 214 | 807 639 | 85 571 058 |  | 102 596 911 | 102 596 911 |
 | + |  | Consommation 2012 | 14 492 674 | 61 727 326 | 24 602 187 |  | 100 822 187 |  |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2012 | 14 609 511 | 843 720 | 47 301 583 |  | 62 754 814 | 62 754 814 |
 | + |  | Consommation 2012 | 13 103 363 | 28 464 488 | 44 575 728 |  | 86 143 579 |  |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2012 | 12 748 808 | 162 229 |  |  | 12 911 037 | 12 911 037 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines | Prévision LFI 2012 | 12 748 808 | 162 229 |  |  | 12 911 037 | 12 911 037 |
 | + |  | Consommation 2012 | 12 238 950 | 137 291 |  |  | 12 376 241 |  |
-| + | ressources humaines |  |  |  |  |  |  |  |
 | 08 | Régulation des jeux en ligne | Prévision LFI 2012 | 6 715 293 | 4 700 640 |  |  | 11 415 933 | 11 415 933 |
 | + |  | Consommation 2012 | 5 613 771 | 2 664 874 | 181 773 | 0 | 8 460 418 |  |
 | Total des CP prévus en LFI |  |  | 96 901 929 | 42 819 476 | 138 853 407 | 150 000 | 278 724 812 | 278 724 812 |
@@ -3935,18 +3931,16 @@ En 2012, deux nouveaux agréments ont été délivrés et 17 ont été abrogés,
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2011 | 35 072 274 | 2 211 211 |  |  | 37 283 485 | 37 283 485 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2011 | 35 072 274 | 2 211 211 |  |  | 37 283 485 | 37 283 485 |
 | + |  | Consommation 2011 | 36 092 061 | 1 799 030 |  |  |  | 37 891 091 |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2011 | 12 310 846 | 35 066 701 | 6 000 000 | 100 000 | 53 477 547 | 53 477 547 |
 | + |  | Consommation 2011 | 11 681 955 | 33 339 985 | 5 231 448 | 230 000 |  | 50 483 388 |
 | 05 | Information financière de l’Etat | Prévision LFI 2011 | 16 086 461 | 872 759 | 104 261 615 |  | 121 220 835 | 121 220 835 |
 | + |  | Consommation 2011 | 14 378 715 | 121 044 156 | 18 711 064 |  |  | 154 133 935 |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2011 | 12 330 871 | 803 122 | 43 603 778 |  | 56 737 771 | 56 737 771 |
 | + |  | Consommation 2011 | 9 851 701 | 18 165 393 | 36 894 803 |  |  | 64 911 897 |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2011 | 12 587 564 | 162 229 |  |  | 12 749 793 | 12 749 793 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines | Prévision LFI 2011 | 12 587 564 | 162 229 |  |  | 12 749 793 | 12 749 793 |
 | + |  | Consommation 2011 | 12 389 821 | 153 190 |  |  |  | 12 543 011 |
-| + | ressources humaines |  |  |  |  |  |  |  |
 | 08 | Régulation des jeux en ligne | Prévision LFI 2011 | 5 726 100 | 3 511 755 | 500 000 |  | 9 737 855 | 9 737 855 |
 | + |  | Consommation 2011 | 4 355 418 | 4 943 534 | 105 123 |  |  | 9 404 075 |
 | Total des AE prévues en LFI |  |  | 94 114 116 | 42 627 777 | 154 365 393 | 100 000 | 291 207 286 | 291 207 286 |
@@ -3960,18 +3954,16 @@ En 2012, deux nouveaux agréments ont été délivrés et 17 ont été abrogés,
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance des | Prévision LFI 2011 | 35 072 274 | 2 435 848 |  |  | 37 508 122 | 37 508 122 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI 2011 | 35 072 274 | 2 435 848 |  |  | 37 508 122 | 37 508 122 |
 | + |  | Consommation 2011 | 36 092 061 | 1 426 497 |  |  |  | 37 518 558 |
-| + | politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI 2011 | 12 310 846 | 38 060 991 | 6 000 000 | 100 000 | 56 471 837 | 56 471 837 |
 | + |  | Consommation 2011 | 11 681 955 | 43 291 182 | 3 666 854 | 90 000 |  | 58 729 991 |
 | 05 | Information financière de l’Etat | Prévision LFI 2011 | 16 086 461 | 847 720 | 129 433 966 |  | 146 368 147 | 146 368 147 |
 | + |  | Consommation 2011 | 14 378 715 | 113 296 218 | 25 134 247 |  |  | 152 809 180 |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI 2011 | 12 330 871 | 778 288 | 68 000 677 |  | 81 109 836 | 81 109 836 |
 | + |  | Consommation 2011 | 9 851 701 | 14 489 484 | 34 194 609 |  |  | 58 535 794 |
-| 07 | Politique de la fonction publique et modernisation de la gestion des | Prévision LFI 2011 | 12 587 564 | 162 229 |  |  | 12 749 793 | 12 749 793 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines | Prévision LFI 2011 | 12 587 564 | 162 229 |  |  | 12 749 793 | 12 749 793 |
 | + |  | Consommation 2011 | 12 389 821 | 113 097 |  |  |  | 12 502 918 |
-| + | ressources humaines |  |  |  |  |  |  |  |
 | 08 | Régulation des jeux en ligne | Prévision LFI 2011 | 5 726 100 | 4 240 953 | 500 000 |  | 10 467 053 | 10 467 053 |
 | + |  | Consommation 2011 | 4 355 418 | 2 887 098 | 103 905 |  |  | 7 346 421 |
 | Total des CP prévus en LFI |  |  | 94 114 116 | 46 526 029 | 203 934 643 | 100 000 | 344 674 788 | 344 674 788 |
@@ -4116,18 +4108,16 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Politique des finances publiques et analyse de la performance | Prévision LFI | 35 327 007 | 1 984 580 | 37 311 587 | 35 327 007 | 2 234 580 | 37 561 587 |
+| 02 | Politique des finances publiques et analyse de la performance des politiques publiques | Prévision LFI | 35 327 007 | 1 984 580 | 37 311 587 | 35 327 007 | 2 234 580 | 37 561 587 |
 | + |  | Consommation | 32 903 334 | 1 805 104 | 34 708 438 | 32 903 334 | 1 985 888 | 34 889 222 |
-| + | des politiques publiques |  |  |  |  |  |  |  |
 | 04 | Modernisation de l’Etat | Prévision LFI | 11 283 096 | 39 701 434 | 50 984 530 | 11 283 096 | 40 201 434 | 51 484 530 |
 | + |  | Consommation | 11 013 604 | 32 417 445 | 43 431 049 | 11 013 604 | 31 870 012 | 42 883 616 |
 | 05 | Information financière de l’Etat | Prévision LFI | 16 218 214 | 63 619 031 | 79 837 245 | 16 218 214 | 86 378 697 | 102 596 911 |
 | + |  | Consommation | 14 492 674 | 84 270 648 | 98 763 322 | 14 492 674 | 86 329 513 | 100 822 187 |
 | 06 | Systèmes d’information et production de la paye | Prévision LFI | 14 609 511 | 37 161 212 | 51 770 723 | 14 609 511 | 48 145 303 | 62 754 814 |
 | + |  | Consommation | 13 103 363 | 47 867 135 | 60 970 498 | 13 103 363 | 73 040 216 | 86 143 579 |
-| 07 | Politique de la fonction publique et modernisation de la gestion | Prévision LFI | 12 748 808 | 162 229 | 12 911 037 | 12 748 808 | 162 229 | 12 911 037 |
+| 07 | Politique de la fonction publique et modernisation de la gestion des ressources humaines | Prévision LFI | 12 748 808 | 162 229 | 12 911 037 | 12 748 808 | 162 229 | 12 911 037 |
 | + |  | Consommation | 12 238 950 | 118 396 | 12 357 346 | 12 238 950 | 137 291 | 12 376 241 |
-| + | des ressources humaines |  |  |  |  |  |  |  |
 | 08 | Régulation des jeux en ligne | Prévision LFI | 6 715 293 | 4 142 020 | 10 857 313 | 6 715 293 | 4 700 640 | 11 415 933 |
 | + |  | Consommation | 5 613 771 | 1 922 253 | 7 536 024 | 5 613 771 | 2 846 647 | 8 460 418 |
 | Total des crédits prévus en LFI |  |  | 96 901 929 | 146 770 506 | 243 672 435 | 96 901 929 | 181 822 883 | 278 724 812 |
@@ -8021,15 +8011,12 @@ Le taux d’intervention sur les recettes douanières correspond au coût de col
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux de personnes et de marchandises et | Prévision LFI 2012 | 402 287 367 | 33 231 318 | 10 800 000 |  | 446 318 685 | 446 664 685 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2012 | 402 287 367 | 33 231 318 | 10 800 000 |  | 446 318 685 | 446 664 685 |
 | + |  | Consommation 2012 | 440 149 333 | 11 793 557 | 2 905 092 |  | 454 847 982 |  |
-| + | lutte contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI 2012 | 127 329 314 | 20 917 613 | 17 700 000 |  | 165 946 927 | 166 016 927 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2012 | 127 329 314 | 20 917 613 | 17 700 000 |  | 165 946 927 | 166 016 927 |
 | + |  | Consommation 2012 | 96 584 320 | 20 282 662 | 11 932 757 |  | 128 799 739 |  |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI 2012 | 219 803 789 | 20 913 905 | 3 350 000 |  | 244 067 694 | 247 145 694 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2012 | 219 803 789 | 20 913 905 | 3 350 000 |  | 244 067 694 | 247 145 694 |
 | + |  | Consommation 2012 | 211 329 725 | 1 219 589 | 217 799 |  | 212 767 113 |  |
-| + | dédouanement |  |  |  |  |  |  |  |
 | 05 | Fiscalité douanière, énergétique et environnementale | Prévision LFI 2012 | 88 999 396 | 8 149 146 | 700 000 | 294 721 338 | 392 569 880 | 392 569 880 |
 | + |  | Consommation 2012 | 85 467 852 | 398 864 |  | 269 830 256 | 355 696 972 |  |
 | 06 | Soutien des services opérationnels | Prévision LFI 2012 | 215 202 999 | 47 586 432 | 14 950 000 | 700 000 | 278 439 431 | 279 039 431 |
@@ -8053,15 +8040,12 @@ Le taux d’intervention sur les recettes douanières correspond au coût de col
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux de personnes et de marchandises et | Prévision LFI 2012 | 402 287 367 | 33 231 318 | 12 305 000 |  | 447 823 685 | 448 169 685 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2012 | 402 287 367 | 33 231 318 | 12 305 000 |  | 447 823 685 | 448 169 685 |
 | + |  | Consommation 2012 | 440 149 333 | 10 702 064 | 2 820 216 |  | 453 671 613 |  |
-| + | lutte contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI 2012 | 127 329 314 | 20 917 613 | 25 111 006 |  | 173 357 933 | 173 427 933 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2012 | 127 329 314 | 20 917 613 | 25 111 006 |  | 173 357 933 | 173 427 933 |
 | + |  | Consommation 2012 | 96 584 320 | 19 570 914 | 15 949 826 |  | 132 105 060 |  |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI 2012 | 219 803 789 | 20 913 905 | 3 350 000 |  | 244 067 694 | 247 145 694 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2012 | 219 803 789 | 20 913 905 | 3 350 000 |  | 244 067 694 | 247 145 694 |
 | + |  | Consommation 2012 | 211 329 725 | 1 329 009 | 272 131 |  | 212 930 865 |  |
-| + | dédouanement |  |  |  |  |  |  |  |
 | 05 | Fiscalité douanière, énergétique et environnementale | Prévision LFI 2012 | 88 999 396 | 8 149 146 | 700 000 | 294 721 338 | 392 569 880 | 392 569 880 |
 | + |  | Consommation 2012 | 85 467 852 | 400 667 |  | 268 984 571 | 354 853 090 |  |
 | 06 | Soutien des services opérationnels | Prévision LFI 2012 | 215 202 999 | 49 586 432 | 16 720 000 | 700 000 | 282 209 431 | 282 809 431 |
@@ -8087,15 +8071,12 @@ Le taux d’intervention sur les recettes douanières correspond au coût de col
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux de personnes et de marchandises et | Prévision LFI 2011 | 398 665 360 | 33 862 389 | 6 194 993 |  | 438 722 742 | 439 068 742 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2011 | 398 665 360 | 33 862 389 | 6 194 993 |  | 438 722 742 | 439 068 742 |
 | + |  | Consommation 2011 | 411 647 868 | 11 037 209 | 1 730 241 | 5 665 |  | 424 420 983 |
-| + | lutte contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI 2011 | 124 947 844 | 20 900 721 | 24 353 532 |  | 170 202 097 | 170 272 097 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2011 | 124 947 844 | 20 900 721 | 24 353 532 |  | 170 202 097 | 170 272 097 |
 | + |  | Consommation 2011 | 123 203 685 | 27 680 631 | 22 737 364 |  |  | 173 621 680 |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI 2011 | 217 469 538 | 21 128 813 | 2 917 642 |  | 241 515 993 | 244 593 993 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2011 | 217 469 538 | 21 128 813 | 2 917 642 |  | 241 515 993 | 244 593 993 |
 | + |  | Consommation 2011 | 217 036 498 | 1 220 474 | -2 808 396 | 68 834 |  | 215 517 410 |
-| + | dédouanement |  |  |  |  |  |  |  |
 | 05 | Fiscalité douanière, énergétique et environnementale | Prévision LFI 2011 | 92 736 088 | 8 672 506 | 849 314 | 311 748 039 | 414 005 947 | 414 005 947 |
 | + |  | Consommation 2011 | 81 300 859 | 387 960 | 55 096 | 294 707 437 |  | 376 451 352 |
 | 06 | Soutien des services opérationnels | Prévision LFI 2011 | 210 750 865 | 55 313 220 | 17 575 238 | 699 435 | 284 338 758 | 284 938 758 |
@@ -8113,15 +8094,12 @@ Le taux d’intervention sur les recettes douanières correspond au coût de col
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux de personnes et de marchandises et | Prévision LFI 2011 | 398 665 360 | 33 859 867 | 7 031 793 |  | 439 557 020 | 439 903 020 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2011 | 398 665 360 | 33 859 867 | 7 031 793 |  | 439 557 020 | 439 903 020 |
 | + |  | Consommation 2011 | 411 647 868 | 9 676 944 | 4 463 351 | 5 665 |  | 425 793 828 |
-| + | lutte contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI 2011 | 124 947 844 | 20 899 164 | 27 986 449 |  | 173 833 457 | 173 903 457 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI 2011 | 124 947 844 | 20 899 164 | 27 986 449 |  | 173 833 457 | 173 903 457 |
 | + |  | Consommation 2011 | 123 203 685 | 27 893 231 | 8 499 342 |  |  | 159 596 258 |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI 2011 | 217 469 538 | 21 127 240 | 3 916 543 |  | 242 513 321 | 245 591 321 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2011 | 217 469 538 | 21 127 240 | 3 916 543 |  | 242 513 321 | 245 591 321 |
 | + |  | Consommation 2011 | 217 036 498 | 841 373 | 537 362 | 68 834 |  | 218 484 067 |
-| + | dédouanement |  |  |  |  |  |  |  |
 | 05 | Fiscalité douanière, énergétique et environnementale | Prévision LFI 2011 | 92 736 088 | 8 671 860 | 849 250 | 311 724 822 | 413 982 020 | 413 982 020 |
 | + |  | Consommation 2011 | 81 300 859 | 418 242 | 55 096 | 295 747 002 |  | 377 521 199 |
 | 06 | Soutien des services opérationnels | Prévision LFI 2011 | 210 750 865 | 51 612 364 | 17 573 929 | 699 383 | 280 636 541 | 281 236 541 |
@@ -8315,15 +8293,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Surveillance douanière des flux de personnes et de | Prévision LFI | 402 287 367 | 44 031 318 | 446 664 685 | 402 287 367 | 45 536 318 | 448 169 685 |
+| 01 | Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI | 402 287 367 | 44 031 318 | 446 664 685 | 402 287 367 | 45 536 318 | 448 169 685 |
 | + |  | Consommation | 440 149 333 | 14 698 649 | 454 847 982 | 440 149 333 | 13 522 280 | 453 671 613 |
-| + | marchandises et lutte contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 | Préservation de la sécurité et de la sûreté de l’espace national et | Prévision LFI | 127 329 314 | 38 617 613 | 166 016 927 | 127 329 314 | 46 028 619 | 173 427 933 |
+| 03 | Préservation de la sécurité et de la sûreté de l’espace national et européen | Prévision LFI | 127 329 314 | 38 617 613 | 166 016 927 | 127 329 314 | 46 028 619 | 173 427 933 |
 | + |  | Consommation | 96 584 320 | 32 215 419 | 128 799 739 | 96 584 320 | 35 520 740 | 132 105 060 |
-| + | européen |  |  |  |  |  |  |  |
-| 04 | Promotion des échanges internationaux et qualité du | Prévision LFI | 219 803 789 | 24 263 905 | 247 145 694 | 219 803 789 | 24 263 905 | 247 145 694 |
+| 04 | Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI | 219 803 789 | 24 263 905 | 247 145 694 | 219 803 789 | 24 263 905 | 247 145 694 |
 | + |  | Consommation | 211 329 725 | 1 437 388 | 212 767 113 | 211 329 725 | 1 601 140 | 212 930 865 |
-| + | dédouanement |  |  |  |  |  |  |  |
 | 05 | Fiscalité douanière, énergétique et environnementale | Prévision LFI | 88 999 396 | 303 570 484 | 392 569 880 | 88 999 396 | 303 570 484 | 392 569 880 |
 | + |  | Consommation | 85 467 852 | 270 229 120 | 355 696 972 | 85 467 852 | 269 385 238 | 354 853 090 |
 | 06 | Soutien des services opérationnels | Prévision LFI | 215 202 999 | 63 236 432 | 279 039 431 | 215 202 999 | 67 006 432 | 282 809 431 |
@@ -10080,15 +10055,14 @@ Pour opérer une centralisation « automatique » des résultats d’audits, le 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Contrôles réglementaires (nouveau) | Prévision LFI 2012 | 9 591 003 |  |  | 9 591 003 | 9 591 003 |
 | + |  | Consommation 2012 | 5 130 569 | 136 823 |  | 5 267 392 |  |
-| 03 | Audits, expertises, diagnostics | Prévision LFI 2012 | 14 386 504 |  |  | 14 386 504 | 14 386 504 |
-| + | (nouveau) | Consommation 2012 | 2 980 145 | 1 755 898 | 18 060 | 4 754 103 |  |
+| 03 | Audits, expertises, diagnostics (nouveau) | Prévision LFI 2012 | 14 386 504 |  |  | 14 386 504 | 14 386 504 |
+| + |  | Consommation 2012 | 2 980 145 | 1 755 898 | 18 060 | 4 754 103 |  |
 | 04 | Maintenance préventive (nouveau) | Prévision LFI 2012 | 27 813 907 |  |  | 27 813 907 | 27 813 907 |
 | + |  | Consommation 2012 | 24 614 128 | 1 311 107 |  | 25 925 235 |  |
 | 05 | Maintenance corrective (nouveau) | Prévision LFI 2012 | 14 386 504 |  |  | 14 386 504 | 14 386 504 |
 | + |  | Consommation 2012 | 17 298 747 | 9 533 705 |  | 26 832 452 |  |
-| 06 | Travaux lourds - Mise en conformité et remise en état | Prévision LFI 2012 |  | 140 066 948 |  | 140 066 948 | 140 066 948 |
+| 06 | Travaux lourds - Mise en conformité et remise en état (nouveau) | Prévision LFI 2012 |  | 140 066 948 |  | 140 066 948 | 140 066 948 |
 | + |  | Consommation 2012 | 27 341 678 | 84 116 494 | 3 909 883 | 115 368 055 |  |
-| + | (nouveau) |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 66 177 918 | 140 066 948 |  | 206 244 866 | 206 244 866 |
 | Ouvertures par voie de FDC et ADP |  |  | \+282 542 |  |  | \+282 542 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+48 215 942 |  |  | \+48 215 942 |  |
@@ -10105,15 +10079,14 @@ Pour opérer une centralisation « automatique » des résultats d’audits, le 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Contrôles réglementaires (nouveau) | Prévision LFI 2012 | 9 591 597 |  |  | 9 591 597 | 9 591 597 |
 | + |  | Consommation 2012 | 4 574 094 | 233 920 |  | 4 808 014 |  |
-| 03 | Audits, expertises, diagnostics | Prévision LFI 2012 | 14 387 395 |  |  | 14 387 395 | 14 387 395 |
-| + | (nouveau) | Consommation 2012 | 3 386 013 | 2 434 595 | 7 068 | 5 827 676 |  |
+| 03 | Audits, expertises, diagnostics (nouveau) | Prévision LFI 2012 | 14 387 395 |  |  | 14 387 395 | 14 387 395 |
+| + |  | Consommation 2012 | 3 386 013 | 2 434 595 | 7 068 | 5 827 676 |  |
 | 04 | Maintenance préventive (nouveau) | Prévision LFI 2012 | 27 815 631 |  |  | 27 815 631 | 27 815 631 |
 | + |  | Consommation 2012 | 23 871 108 | 1 102 951 |  | 24 974 059 |  |
 | 05 | Maintenance corrective (nouveau) | Prévision LFI 2012 | 14 387 395 |  |  | 14 387 395 | 14 387 395 |
 | + |  | Consommation 2012 | 16 935 768 | 10 400 329 |  | 27 336 097 |  |
-| 06 | Travaux lourds - Mise en conformité et remise en état | Prévision LFI 2012 |  | 140 375 768 |  | 140 375 768 | 140 375 768 |
+| 06 | Travaux lourds - Mise en conformité et remise en état (nouveau) | Prévision LFI 2012 |  | 140 375 768 |  | 140 375 768 | 140 375 768 |
 | + |  | Consommation 2012 | 29 910 551 | 91 830 887 | 4 329 316 | 126 070 754 |  |
-| + | (nouveau) |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 66 182 018 | 140 375 768 |  | 206 557 786 | 206 557 786 |
 | Ouvertures par voie de FDC et ADP |  |  | \+282 542 |  |  | \+282 542 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+1 750 557 |  |  | \+1 750 557 |  |
@@ -10300,17 +10273,16 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Contrôles réglementaires | Prévision LFI |  | 9 591 003 | 9 591 003 |  | 9 591 597 | 9 591 597 |
-| + | (nouveau) | Consommation |  | 5 267 392 | 5 267 392 |  | 4 808 014 | 4 808 014 |
-| 03 | Audits, expertises, diagnostics | Prévision LFI |  | 14 386 504 | 14 386 504 |  | 14 387 395 | 14 387 395 |
-| + | (nouveau) | Consommation |  | 4 754 103 | 4 754 103 |  | 5 827 676 | 5 827 676 |
-| 04 | Maintenance préventive | Prévision LFI |  | 27 813 907 | 27 813 907 |  | 27 815 631 | 27 815 631 |
-| + | (nouveau) | Consommation |  | 25 925 235 | 25 925 235 |  | 24 974 059 | 24 974 059 |
-| 05 | Maintenance corrective | Prévision LFI |  | 14 386 504 | 14 386 504 |  | 14 387 395 | 14 387 395 |
-| + | (nouveau) | Consommation |  | 26 832 452 | 26 832 452 |  | 27 336 097 | 27 336 097 |
-| 06 | Travaux lourds - Mise en | Prévision LFI |  | 140 066 948 | 140 066 948 |  | 140 375 768 | 140 375 768 |
-| + | conformité et remise en état | Consommation |  | 115 368 055 | 115 368 055 |  | 126 070 754 | 126 070 754 |
-| + | (nouveau) |  |  |  |  |  |  |  |
+| 02 | Contrôles réglementaires (nouveau) | Prévision LFI |  | 9 591 003 | 9 591 003 |  | 9 591 597 | 9 591 597 |
+| + |  | Consommation |  | 5 267 392 | 5 267 392 |  | 4 808 014 | 4 808 014 |
+| 03 | Audits, expertises, diagnostics (nouveau) | Prévision LFI |  | 14 386 504 | 14 386 504 |  | 14 387 395 | 14 387 395 |
+| + |  | Consommation |  | 4 754 103 | 4 754 103 |  | 5 827 676 | 5 827 676 |
+| 04 | Maintenance préventive (nouveau) | Prévision LFI |  | 27 813 907 | 27 813 907 |  | 27 815 631 | 27 815 631 |
+| + |  | Consommation |  | 25 925 235 | 25 925 235 |  | 24 974 059 | 24 974 059 |
+| 05 | Maintenance corrective (nouveau) | Prévision LFI |  | 14 386 504 | 14 386 504 |  | 14 387 395 | 14 387 395 |
+| + |  | Consommation |  | 26 832 452 | 26 832 452 |  | 27 336 097 | 27 336 097 |
+| 06 | Travaux lourds - Mise en conformité et remise en état (nouveau) | Prévision LFI |  | 140 066 948 | 140 066 948 |  | 140 375 768 | 140 375 768 |
+| + |  | Consommation |  | 115 368 055 | 115 368 055 |  | 126 070 754 | 126 070 754 |
 | Total des crédits prévus en LFI |  |  |  | 206 244 866 | 206 244 866 |  | 206 557 786 | 206 557 786 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+48 498 484 | \+48 498 484 | 0 | \+2 033 099 | \+2 033 099 |
 | Total des crédits ouverts |  |  | 0 | 254 743 350 | 254 743 350 | 0 | 208 590 885 | 208 590 885 |

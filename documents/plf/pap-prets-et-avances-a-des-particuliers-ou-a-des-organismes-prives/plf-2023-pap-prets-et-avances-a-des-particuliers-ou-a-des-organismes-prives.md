@@ -314,12 +314,10 @@ La quatrième section comporte une unique action : « Avances remboursables et
 | + | PLF 2023 |  |  |  | 31 000 000 | -3,12 % |  |
 | 01 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 |  |  |  | 32 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 31 000 000 | -3,12 % |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2022 |  |  |  | 383 000 000 |  |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2022 |  |  |  | 383 000 000 |  |  |
 | + | PLF 2023 | 200 000 000 |  |  | 388 400 000 | \+1,41 % |  |
-| + Charles de Gaulle |  |  |  |  |  |  |  |
-| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2022 |  |  |  | 383 000 000 |  |  |
+| 01 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2022 |  |  |  | 383 000 000 |  |  |
 | + | PLF 2023 | 200 000 000 |  |  | 388 400 000 | \+1,41 % |  |
-| + Charles de Gaulle |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 295 050 000 |  |  | 710 050 000 |  |  |
 | + | PLF 2023 | 275 050 000 | -6,78 % |  | 494 450 000 | -30,36 % |  |
 <!-- /tableau -->
@@ -348,8 +346,8 @@ La quatrième section comporte une unique action : « Avances remboursables et
 | + | PLF 2023 | 75 000 000 |  |  | 75 000 000 |  |  |
 | + | Prévision indicative 2024 | 75 000 000 |  |  | 75 000 000 |  |  |
 | + | Prévision indicative 2025 | 75 000 000 |  |  | 75 000 000 |  |  |
-| 878 – Soutien à la filière nickel en Nouvelle | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
-| + Calédonie | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
+| 878 – Soutien à la filière nickel en Nouvelle Calédonie | LFI 2022 | 220 000 000 |  |  | 220 000 000 |  |  |
+| + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 220 000 000 | -100,00 % |  | 220 000 000 | -100,00 % |  |
 | 876 – Prêts octroyés dans le cadre des programmes des investissements d'avenir | LFI 2022 |  |  |  | 32 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 31 000 000 | -3,12 % |  |
@@ -359,9 +357,9 @@ La quatrième section comporte une unique action : « Avances remboursables et
 | + | PLF 2023 |  |  |  | 31 000 000 | -3,12 % |  |
 | + | Prévision indicative 2024 |  |  |  | 11 000 000 | -64,52 % |  |
 | + | Prévision indicative 2025 |  |  |  |  | -100,00 % |  |
-| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris- | LFI 2022 |  |  |  | 383 000 000 |  |  |
+| 869 – Prêts à la société concessionnaire de la liaison express entre Paris et l'aéroport Paris-Charles de Gaulle | LFI 2022 |  |  |  | 383 000 000 |  |  |
 | + | PLF 2023 | 200 000 000 |  |  | 388 400 000 | \+1,41 % |  |
-| + Charles de Gaulle | Prévision indicative 2024 |  | -100,00 % |  | 146 800 000 | -62,20 % |  |
+| + | Prévision indicative 2024 |  | -100,00 % |  | 146 800 000 | -62,20 % |  |
 | + | Prévision indicative 2025 |  |  |  | 236 450 000 | \+61,07 % |  |
 | Titre 7 – Dépenses d’opérations financières | LFI 2022 |  |  |  | 383 000 000 |  |  |
 | + | PLF 2023 | 200 000 000 |  |  | 388 400 000 | \+1,41 % |  |

@@ -1649,9 +1649,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | LFI 2023 | 189 332 460 | 0 | 0 | 0 | 189 332 460 | 0 |
 | + | PLF 2024 | 187 828 776 | 0 | 0 | 0 | 187 828 776 | 0 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | LFI 2023 | 474 990 620 | 9 795 509 | 0 | 0 | 484 786 129 | 28 000 000 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | LFI 2023 | 474 990 620 | 9 795 509 | 0 | 0 | 484 786 129 | 28 000 000 |
 | + | PLF 2024 | 457 582 313 | 3 795 509 | 0 | 0 | 461 377 822 | 26 500 000 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | LFI 2023 | 141 819 289 | 0 | 0 | 0 | 141 819 289 | 0 |
 | + | PLF 2024 | 143 356 257 | 0 | 0 | 0 | 143 356 257 | 0 |
 | 04 – Pilotage territorial des politiques gouvernementales | LFI 2023 | 780 356 220 | 0 | 0 | 0 | 780 356 220 | 0 |
@@ -1673,9 +1672,8 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | LFI 2023 | 189 332 460 | 0 | 0 | 0 | 189 332 460 | 0 |
 | + | PLF 2024 | 187 828 776 | 0 | 0 | 0 | 187 828 776 | 0 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | LFI 2023 | 474 990 620 | 9 795 509 | 0 | 0 | 484 786 129 | 28 000 000 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | LFI 2023 | 474 990 620 | 9 795 509 | 0 | 0 | 484 786 129 | 28 000 000 |
 | + | PLF 2024 | 457 582 313 | 3 795 509 | 0 | 0 | 461 377 822 | 26 500 000 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | LFI 2023 | 141 819 289 | 0 | 0 | 0 | 141 819 289 | 0 |
 | + | PLF 2024 | 143 356 257 | 0 | 0 | 0 | 143 356 257 | 0 |
 | 04 – Pilotage territorial des politiques gouvernementales | LFI 2023 | 780 356 220 | 0 | 0 | 0 | 780 356 220 | 0 |
@@ -3329,9 +3327,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 0 | 0 | 0 | 68 670 672 | 68 670 672 | 0 |
 | 02 – Organisation des élections | LFI 2023 | 943 700 | 36 243 000 | 0 | 520 000 | 37 706 700 | 0 |
 | + | PLF 2024 | 18 524 604 | 154 883 372 | 0 | 8 385 000 | 181 792 976 | 0 |
-| 03 – Commission nationale des comptes de campagne et des financements | LFI 2023 | 5 320 000 | 1 269 985 | 390 746 | 0 | 6 980 731 | 0 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | LFI 2023 | 5 320 000 | 1 269 985 | 390 746 | 0 | 6 980 731 | 0 |
 | + | PLF 2024 | 5 320 000 | 1 750 336 | 191 268 | 0 | 7 261 604 | 0 |
-| + politiques |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 6 263 700 | 37 512 985 | 390 746 | 69 190 672 | 113 358 103 | 0 |
 | + | PLF 2024 | 23 844 604 | 156 633 708 | 191 268 | 77 055 672 | 257 725 252 | 0 |
 <!-- /tableau -->
@@ -3347,9 +3344,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 0 | 0 | 0 | 68 670 672 | 68 670 672 | 0 |
 | 02 – Organisation des élections | LFI 2023 | 943 700 | 41 143 000 | 0 | 520 000 | 42 606 700 | 0 |
 | + | PLF 2024 | 18 524 604 | 153 315 518 | 0 | 8 385 000 | 180 225 122 | 0 |
-| 03 – Commission nationale des comptes de campagne et des financements | LFI 2023 | 5 320 000 | 2 540 285 | 472 711 | 0 | 8 332 996 | 0 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | LFI 2023 | 5 320 000 | 2 540 285 | 472 711 | 0 | 8 332 996 | 0 |
 | + | PLF 2024 | 5 320 000 | 3 094 778 | 311 177 | 0 | 8 725 955 | 0 |
-| + politiques |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 6 263 700 | 43 683 285 | 472 711 | 69 190 672 | 119 610 368 | 0 |
 | + | PLF 2024 | 23 844 604 | 156 410 296 | 311 177 | 77 055 672 | 257 621 749 | 0 |
 <!-- /tableau -->
@@ -4447,9 +4443,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 131 052 268 | 0 | 0 | 0 | 131 052 268 | 0 |
 | 10 – Fonds interministériel de prévention de la délinquance | LFI 2023 | 0 | 270 000 | 0 | 84 087 562 | 84 357 562 | 0 |
 | + | PLF 2024 | 0 | 270 000 | 0 | 62 162 810 | 62 432 810 | 0 |
-| 11 – Equipements de vidéo-protection et de surveillance électronique du | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 24 966 969 | 24 966 969 | 0 |
-| + ministère de l'intérieur, des collectivités et des acteurs privés |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 829 787 282 | 692 404 309 | 347 792 062 | 86 197 410 | 1 956 181 063 | 26 991 493 |
 | + | PLF 2024 | 861 202 618 | 503 502 656 | 1 250 688 608 | 89 239 627 | 2 704 633 509 | 12 849 543 |
 <!-- /tableau -->
@@ -4482,9 +4477,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 131 052 268 | 0 | 0 | 0 | 131 052 268 | 0 |
 | 10 – Fonds interministériel de prévention de la délinquance | LFI 2023 | 0 | 270 000 | 0 | 84 087 562 | 84 357 562 | 0 |
 | + | PLF 2024 | 0 | 270 000 | 0 | 62 162 810 | 62 432 810 | 0 |
-| 11 – Equipements de vidéo-protection et de surveillance électronique du | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 11 – Equipements de vidéo-protection et de surveillance électronique du ministère de l'intérieur, des collectivités et des acteurs privés | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 24 966 969 | 24 966 969 | 0 |
-| + ministère de l'intérieur, des collectivités et des acteurs privés |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 829 787 282 | 631 893 102 | 322 366 989 | 86 197 410 | 1 870 244 783 | 26 991 493 |
 | + | PLF 2024 | 861 202 618 | 538 720 509 | 327 165 469 | 89 239 627 | 1 816 328 223 | 12 849 543 |
 <!-- /tableau -->

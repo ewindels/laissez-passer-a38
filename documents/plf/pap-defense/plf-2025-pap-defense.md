@@ -448,45 +448,41 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | 54-02 – Organismes interarmées à vocation opérationnelle | LFI 2024 | 271 234 537 |  |  | 271 234 537 |  |  |
 | + | PLF 2025 | 263 360 303 | -2,90 % |  | 263 360 303 | -2,90 % |  |
 | 54-03 – Commandement de la cyberdéfense | PLF 2025 | 94 853 609 |  |  | 94 853 609 |  |  |
-| 54-04 – EMA/Organismes interarmées /SC | LFI 2024 | 141 891 742 |  |  | 141 891 742 |  |  |
-| + Performance | PLF 2025 | 139 691 144 | -1,55 % |  | 139 691 144 | -1,55 % |  |
-| 54-05 – EMA / Relations internationales militaires | LFI 2024 | 164 242 974 |  |  | 164 242 974 |  |  |
-| + / PPE | PLF 2025 | 161 813 768 | -1,48 % |  | 161 813 768 | -1,48 % |  |
+| 54-04 – EMA/Organismes interarmées /SC Performance | LFI 2024 | 141 891 742 |  |  | 141 891 742 |  |  |
+| + | PLF 2025 | 139 691 144 | -1,55 % |  | 139 691 144 | -1,55 % |  |
+| 54-05 – EMA / Relations internationales militaires / PPE | LFI 2024 | 164 242 974 |  |  | 164 242 974 |  |  |
+| + | PLF 2025 | 161 813 768 | -1,48 % |  | 161 813 768 | -1,48 % |  |
 | 54-06 – Renseignement d'intérêt militaire | LFI 2024 | 194 237 613 |  |  | 194 237 613 |  |  |
 | + | PLF 2025 | 183 010 677 | -5,78 % |  | 183 010 677 | -5,78 % |  |
 | 54-07 – Systèmes d'information et de communication | LFI 2024 | 549 979 690 |  |  | 549 979 690 |  |  |
 | + | PLF 2025 | 525 916 965 | -4,38 % |  | 525 916 965 | -4,38 % |  |
-| 55 – Préparation des forces terrestres - | LFI 2024 | 8 077 490 503 |  | 920 000 | 8 077 490 503 |  | 920 000 |
-| + Personnel travaillant pour le programme | PLF 2025 | 8 143 190 661 | \+0,81 % | 920 000 | 8 143 190 661 | \+0,81 % | 920 000 |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme | LFI 2024 | 8 077 490 503 |  | 920 000 | 8 077 490 503 |  | 920 000 |
+| + | PLF 2025 | 8 143 190 661 | \+0,81 % | 920 000 | 8 143 190 661 | \+0,81 % | 920 000 |
 | "Préparation et emploi des forces" |  |  |  |  |  |  |  |
 | › 55-01 – Ressources humaines des forces terrestres | LFI 2024 | 8 077 490 503 |  | 920 000 | 8 077 490 503 |  | 920 000 |
 | + | PLF 2025 | 8 143 190 661 | \+0,81 % | 920 000 | 8 143 190 661 | \+0,81 % | 920 000 |
-| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et | LFI 2024 | 2 877 625 045 |  |  | 2 877 625 045 |  |  |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 2 877 625 045 |  |  | 2 877 625 045 |  |  |
 | + | PLF 2025 | 2 904 632 437 | \+0,94 % |  | 2 904 632 437 | \+0,94 % |  |
-| + emploi des forces" |  |  |  |  |  |  |  |
 | 56-01 – Ressources humaines des forces navales | LFI 2024 | 2 877 625 045 |  |  | 2 877 625 045 |  |  |
 | + | PLF 2025 | 2 904 632 437 | \+0,94 % |  | 2 904 632 437 | \+0,94 % |  |
-| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et | LFI 2024 | 2 896 156 878 |  |  | 2 896 156 878 |  |  |
+| 57 – Préparation des forces aériennes- Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 2 896 156 878 |  |  | 2 896 156 878 |  |  |
 | + | PLF 2025 | 2 865 874 414 | -1,05 % |  | 2 865 874 414 | -1,05 % |  |
-| + emploi des forces" |  |  |  |  |  |  |  |
 | 57-01 – Ressources humaines des forces aériennes | LFI 2024 | 2 896 156 878 |  |  | 2 896 156 878 |  |  |
 | + | PLF 2025 | 2 865 874 414 | -1,05 % |  | 2 865 874 414 | -1,05 % |  |
-| 58 – Logistique et soutien interarmées - | LFI 2024 | 2 859 760 825 |  | 263 437 610 | 2 859 760 825 |  | 263 437 610 |
-| + Personnel travaillant pour le programme | PLF 2025 | 2 850 744 976 | -0,32 % | 258 563 933 | 2 850 744 976 | -0,32 % | 258 563 933 |
-| + "Préparation et emploi des forces" |  |  |  |  |  |  |  |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 2 859 760 825 |  | 263 437 610 | 2 859 760 825 |  | 263 437 610 |
+| + | PLF 2025 | 2 850 744 976 | -0,32 % | 258 563 933 | 2 850 744 976 | -0,32 % | 258 563 933 |
 | 58-01 – Fonction pétrolière et énergies alternatives | LFI 2024 | 146 294 721 |  |  | 146 294 721 |  |  |
 | + | PLF 2025 | 149 543 793 | \+2,22 % |  | 149 543 793 | \+2,22 % |  |
-| 58-02 – Logistique et soutien interarmées / | LFI 2024 | 98 948 706 |  |  | 98 948 706 |  |  |
-| + CICoS | PLF 2025 | 93 620 630 | -5,38 % |  | 93 620 630 | -5,38 % |  |
+| 58-02 – Logistique et soutien interarmées / CICoS | LFI 2024 | 98 948 706 |  |  | 98 948 706 |  |  |
+| + | PLF 2025 | 93 620 630 | -5,38 % |  | 93 620 630 | -5,38 % |  |
 | 58-04 – Service interarmées des munitions | LFI 2024 | 101 093 969 |  |  | 101 093 969 |  |  |
 | + | PLF 2025 | 100 746 123 | -0,34 % |  | 100 746 123 | -0,34 % |  |
 | 58-05 – Service du commissariat des armées | LFI 2024 | 1 534 206 858 |  |  | 1 534 206 858 |  |  |
 | + | PLF 2025 | 1 476 444 882 | -3,76 % |  | 1 476 444 882 | -3,76 % |  |
 | 58-06 – Fonction santé | LFI 2024 | 979 216 571 |  | 263 437 610 | 979 216 571 |  | 263 437 610 |
 | + | PLF 2025 | 1 030 389 548 | \+5,23 % | 258 563 933 | 1 030 389 548 | \+5,23 % | 258 563 933 |
-| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et | LFI 2024 | 200 000 000 |  |  | 200 000 000 |  |  |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 200 000 000 |  |  | 200 000 000 |  |  |
 | + | PLF 2025 | 150 000 000 | -25,00 % |  | 150 000 000 | -25,00 % |  |
-| + emploi des forces" |  |  |  |  |  |  |  |
 | 59-01 – Surcoûts liés aux opérations extérieures | LFI 2024 | 100 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2025 | 100 000 000 |  |  | 100 000 000 |  |  |
 | 59-02 – Surcoûts liés aux opérations intérieures | LFI 2024 | 100 000 000 |  |  | 100 000 000 |  |  |
@@ -497,14 +493,12 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | + | PLF 2025 | 300 032 382 | \+6,10 % |  | 300 032 382 | \+6,10 % |  |
 | 61-01 – Actions sociales et autres politiques des ressources humaines | LFI 2024 | 151 656 366 |  |  | 151 656 366 |  |  |
 | + | PLF 2025 | 155 259 394 | \+2,38 % |  | 155 259 394 | \+2,38 % |  |
-| 61-02 – Reconversion des personnels militaires - | LFI 2024 | 120 250 985 |  |  | 120 250 985 |  |  |
-| + Chômage | PLF 2025 | 132 631 094 | \+10,30 % |  | 132 631 094 | \+10,30 % |  |
-| 61-03 – Reconversion des personnels civils - | LFI 2024 | 10 861 981 |  |  | 10 861 981 |  |  |
-| + Chômage | PLF 2025 | 12 141 894 | \+11,78 % |  | 12 141 894 | \+11,78 % |  |
-| 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la | LFI 2024 | 43 583 449 |  |  | 43 583 449 |  |  |
+| 61-02 – Reconversion des personnels militaires - Chômage | LFI 2024 | 120 250 985 |  |  | 120 250 985 |  |  |
+| + | PLF 2025 | 132 631 094 | \+10,30 % |  | 132 631 094 | \+10,30 % |  |
+| 61-03 – Reconversion des personnels civils - Chômage | LFI 2024 | 10 861 981 |  |  | 10 861 981 |  |  |
+| + | PLF 2025 | 12 141 894 | \+11,78 % |  | 12 141 894 | \+11,78 % |  |
+| 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | LFI 2024 | 43 583 449 |  |  | 43 583 449 |  |  |
 | + | PLF 2025 | 43 093 544 | -1,12 % |  | 43 093 544 | -1,12 % |  |
-| + défense - Personnel travaillant pour l'action |  |  |  |  |  |  |  |
-| + "Politique culturelle et éducative" |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | LFI 2024 | 52 523 568 |  |  | 52 523 568 |  |  |
 | + | PLF 2025 | 37 486 364 | -28,63 % |  | 37 486 364 | -28,63 % |  |
 | 63-01 – Restructurations Personnels civils | LFI 2024 | 24 393 568 |  |  | 24 393 568 |  |  |
@@ -519,37 +513,32 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | + | PLF 2025 | 68 199 258 | \+1,85 % |  | 68 199 258 | \+1,85 % |  |
 | 64-08 – Personnel de l'agence de reconversion de la Défense | LFI 2024 | 48 697 180 |  |  | 48 697 180 |  |  |
 | + | PLF 2025 | 49 611 130 | \+1,88 % |  | 49 611 130 | \+1,88 % |  |
-| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme | LFI 2024 | 128 875 258 |  |  | 128 875 258 |  |  |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | LFI 2024 | 128 875 258 |  |  | 128 875 258 |  |  |
 | + | PLF 2025 | 123 069 949 | -4,50 % |  | 123 069 949 | -4,50 % |  |
-| + "Reconnaissance et réparation en faveur du monde combattant" |  |  |  |  |  |  |  |
 | 66 – Rayonnement et contribution extérieure | LFI 2024 | 42 701 347 |  |  | 42 701 347 |  |  |
 | + | PLF 2025 | 45 153 378 | \+5,74 % |  | 45 153 378 | \+5,74 % |  |
-| 66-02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA | LFI 2024 | 13 739 221 |  |  | 13 739 221 |  |  |
+| 66-02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | LFI 2024 | 13 739 221 |  |  | 13 739 221 |  |  |
 | + | PLF 2025 | 15 860 280 | \+15,44 % |  | 15 860 280 | \+15,44 % |  |
-| + Mindef |  |  |  |  |  |  |  |
-| 66-05 – Pilotage, soutien et communication - | LFI 2024 | 1 437 860 |  |  | 1 437 860 |  |  |
-| + Elèves des classes préparatoires des lycées de la défense | PLF 2025 | 1 543 930 | \+7,38 % |  | 1 543 930 | \+7,38 % |  |
-| 66-06 – Pilotage, soutien et communication - | LFI 2024 | 27 524 266 |  |  | 27 524 266 |  |  |
-| + Secrétariat général de la défense et de la sécurité nationale | PLF 2025 | 27 749 168 | \+0,82 % |  | 27 749 168 | \+0,82 % |  |
-| 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des | LFI 2024 | 85 832 223 |  |  | 85 832 223 |  |  |
+| 66-05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | LFI 2024 | 1 437 860 |  |  | 1 437 860 |  |  |
+| + | PLF 2025 | 1 543 930 | \+7,38 % |  | 1 543 930 | \+7,38 % |  |
+| 66-06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | LFI 2024 | 27 524 266 |  |  | 27 524 266 |  |  |
+| + | PLF 2025 | 27 749 168 | \+0,82 % |  | 27 749 168 | \+0,82 % |  |
+| 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | LFI 2024 | 85 832 223 |  |  | 85 832 223 |  |  |
 | + | PLF 2025 | 104 696 390 | \+21,98 % |  | 104 696 390 | \+21,98 % |  |
-| + organismes rattachés / RH |  |  |  |  |  |  |  |
-| 67-01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des | LFI 2024 | 32 961 637 |  |  | 32 961 637 |  |  |
+| 67-01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | LFI 2024 | 32 961 637 |  |  | 32 961 637 |  |  |
 | + | PLF 2025 | 33 306 835 | \+1,05 % |  | 33 306 835 | \+1,05 % |  |
-| + armées - sous-direction des cabinets |  |  |  |  |  |  |  |
 | 67-02 – Contrôle général des armées | LFI 2024 | 21 223 253 |  |  | 21 223 253 |  |  |
 | + | PLF 2025 | 22 154 699 | \+4,39 % |  | 22 154 699 | \+4,39 % |  |
 | 67-03 – Direction Générale du Numérique | LFI 2024 | 6 405 748 |  |  | 6 405 748 |  |  |
 | + | PLF 2025 | 7 762 401 | \+21,18 % |  | 7 762 401 | \+21,18 % |  |
-| 67-04 – Délégation à l'Information et la | LFI 2024 | 11 948 056 |  |  | 11 948 056 |  |  |
-| + Communication de la Défense | PLF 2025 | 11 682 550 | -2,22 % |  | 11 682 550 | -2,22 % |  |
-| 67-05 – Gendarmerie de la Sureté de l'Armement | LFI 2024 | 5 686 115 |  |  | 5 686 115 |  |  |
-| + Nucléaire | PLF 2025 | 5 849 021 | \+2,86 % |  | 5 849 021 | \+2,86 % |  |
-| 67-06 – Contrôle Budgétaire et Comptable | LFI 2024 | 3 840 308 |  |  | 3 840 308 |  |  |
-| + Ministériel défense - Agence Comptable des | PLF 2025 | 3 990 270 | \+3,90 % |  | 3 990 270 | \+3,90 % |  |
-| + Services Industriels de l'Armement |  |  |  |  |  |  |  |
-| 67-07 – Direction de la Protection des | LFI 2024 | 3 767 106 |  |  | 3 767 106 |  |  |
-| + Installations, moyens et activités de la Défense | PLF 2025 | 3 991 034 | \+5,94 % |  | 3 991 034 | \+5,94 % |  |
+| 67-04 – Délégation à l'Information et la Communication de la Défense | LFI 2024 | 11 948 056 |  |  | 11 948 056 |  |  |
+| + | PLF 2025 | 11 682 550 | -2,22 % |  | 11 682 550 | -2,22 % |  |
+| 67-05 – Gendarmerie de la Sureté de l'Armement Nucléaire | LFI 2024 | 5 686 115 |  |  | 5 686 115 |  |  |
+| + | PLF 2025 | 5 849 021 | \+2,86 % |  | 5 849 021 | \+2,86 % |  |
+| 67-06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | LFI 2024 | 3 840 308 |  |  | 3 840 308 |  |  |
+| + | PLF 2025 | 3 990 270 | \+3,90 % |  | 3 990 270 | \+3,90 % |  |
+| 67-07 – Direction de la Protection des Installations, moyens et activités de la Défense | LFI 2024 | 3 767 106 |  |  | 3 767 106 |  |  |
+| + | PLF 2025 | 3 991 034 | \+5,94 % |  | 3 991 034 | \+5,94 % |  |
 | 67-08 – Agence ministérielle de l'intelligence artificielle de Défense | PLF 2025 | 15 959 580 |  |  | 15 959 580 |  |  |
 | 146 – Équipement des forces | LFI 2024 | 24 392 909 032 |  | 54 502 420 | 16 591 352 498 |  | 554 502 420 |
 | + | PLF 2025 | 51 373 634 457 | \+110,61 % | 54 505 016 | 18 689 519 719 | \+12,65 % | 204 505 016 |
@@ -557,29 +546,26 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | + | PLF 2025 | 26 075 809 878 | \+608,77 % |  | 5 734 237 067 | \+8,62 % |  |
 | › 06-14 – Assurer la crédibilité technique de la dissuasion M51 | LFI 2024 | 254 055 606 |  |  | 857 694 967 |  |  |
 | + | PLF 2025 | 7 491 896 922 | \+2 848,92 % |  | 876 065 922 | \+2,14 % |  |
-| › 06-17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré | LFI 2024 | 60 280 000 |  |  | 140 250 572 |  |  |
+| › 06-17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | LFI 2024 | 60 280 000 |  |  | 140 250 572 |  |  |
 | + | PLF 2025 | 91 241 705 | \+51,36 % |  | 142 396 734 | \+1,53 % |  |
-| + (ASMPA) |  |  |  |  |  |  |  |
 | › 06-18 – Assurer la crédibilité technique de la dissuasion Simulation | LFI 2024 | 660 921 742 |  |  | 619 306 371 |  |  |
 | + | PLF 2025 | 715 168 333 | \+8,21 % |  | 706 165 881 | \+14,03 % |  |
 | › 06-19 – Assurer la crédibilité technique de la dissuasion - Autres opérations | LFI 2024 | 1 705 413 900 |  |  | 1 684 027 612 |  |  |
 | + | PLF 2025 | 4 917 176 875 | \+188,33 % |  | 1 756 510 476 | \+4,30 % |  |
-| › 06-22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des | LFI 2024 | 514 503 061 |  |  | 919 939 695 |  |  |
+| › 06-22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des forces - toutes opérations | LFI 2024 | 514 503 061 |  |  | 919 939 695 |  |  |
 | + | PLF 2025 | 1 099 333 046 | \+113,67 % |  | 963 651 972 | \+4,75 % |  |
-| + forces - toutes opérations |  |  |  |  |  |  |  |
 | › 06-23 – Assurer la crédibilité technique de la posture - toutes opérations | LFI 2024 | 483 872 973 |  |  | 423 976 920 |  |  |
 | + | PLF 2025 | 260 992 997 | -46,06 % |  | 544 048 752 | \+28,32 % |  |
 | › 06-24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | LFI 2024 |  |  |  | 634 080 932 |  |  |
 | + | PLF 2025 | 11 500 000 000 |  |  | 745 397 330 | \+17,56 % |  |
 | 07 – Commandement et maîtrise de l'information | LFI 2024 | 4 604 751 816 |  |  | 2 765 459 692 |  | 58 000 000 |
 | + | PLF 2025 | 2 970 081 276 | -35,50 % |  | 3 181 168 283 | \+15,03 % | 17 400 000 |
-| 07-22 – Commander et conduire - Hébergerment- | LFI 2024 | 10 000 000 |  |  | 698 228 |  |  |
-| + Cloud | PLF 2025 |  | -100,00 % |  | 1 876 766 | \+168,79 % |  |
+| 07-22 – Commander et conduire - Hébergerment-Cloud | LFI 2024 | 10 000 000 |  |  | 698 228 |  |  |
+| + | PLF 2025 |  | -100,00 % |  | 1 876 766 | \+168,79 % |  |
 | 07-23 – Commander et conduire - ARTEMIS IA | LFI 2024 | 10 000 000 |  |  | 35 662 655 |  |  |
 | + | PLF 2025 | 56 000 000 | \+460,00 % |  | 43 228 489 | \+21,22 % |  |
-| 07-24 – Commander et conduire - Système de commandement et de conduite des opérations | LFI 2024 | 15 000 000 |  |  | 278 775 783 |  |  |
+| 07-24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | LFI 2024 | 15 000 000 |  |  | 278 775 783 |  |  |
 | + | PLF 2025 | 509 720 000 | \+3 298,13 % |  | 314 417 636 | \+12,79 % |  |
-| + aériennes (SCCOA) |  |  |  |  |  |  |  |
 | 07-25 – Commander et conduire - Système d'information TERRE | LFI 2024 | 33 270 680 |  |  | 50 179 044 |  |  |
 | + | PLF 2025 | 103 040 000 | \+209,70 % |  | 55 577 730 | \+10,76 % |  |
 | 07-27 – Commander et conduire - Géographie numérique | LFI 2024 | 4 089 998 |  |  | 73 326 037 |  |  |
@@ -603,8 +589,8 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | 07-44 – Espace - Renseigner, surveiller, acquérir et reconnaître - ROIM | PLF 2025 | 10 000 110 500 000 | \+1 104 900,00 % |  | 78 199 781 111 316 152 | \+42,35 % |  |
 | 07-45 – Espace - Maîtrise de l'Espace | LFI 2024 | 1 210 000 000 |  |  | 48 580 914 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 137 961 592 | \+183,98 % |  |
-| 07-46 – Espace - Commander et conduire - | LFI 2024 | 150 000 000 |  |  | 71 005 932 |  |  |
-| + OMEGA | PLF 2025 |  | -100,00 % |  | 86 410 692 | \+21,70 % |  |
+| 07-46 – Espace - Commander et conduire - OMEGA | LFI 2024 | 150 000 000 |  |  | 71 005 932 |  |  |
+| + | PLF 2025 |  | -100,00 % |  | 86 410 692 | \+21,70 % |  |
 | 07-50 – Communiquer - Transmission | LFI 2024 | 487 000 000 |  |  | 61 088 659 |  |  |
 | + | PLF 2025 | 452 000 000 | -7,19 % |  | 23 327 693 | -61,81 % |  |
 | 07-60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | LFI 2024 |  |  |  | 8 732 994 |  |  |
@@ -641,8 +627,8 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | + | PLF 2025 |  |  |  | 55 403 900 | -10,95 % |  |
 | 08-51 – Assurer la mobilité - FTLT | LFI 2024 | 125 000 000 |  |  | 8 800 040 |  |  |
 | + | PLF 2025 | 400 000 000 | \+220,00 % |  | 20 484 163 | \+132,77 % |  |
-| 08-53 – Maintenir le potentiel ami et autre - | LFI 2024 | 358 155 718 |  |  | 59 551 520 |  |  |
-| + Autres opérations | PLF 2025 | 44 510 000 | -87,57 % |  | 61 480 374 | \+3,24 % |  |
+| 08-53 – Maintenir le potentiel ami et autre - Autres opérations | LFI 2024 | 358 155 718 |  |  | 59 551 520 |  |  |
+| + | PLF 2025 | 44 510 000 | -87,57 % |  | 61 480 374 | \+3,24 % |  |
 | 08-55 – Maintenir le potentiel ami et autre - MRTT | LFI 2024 |  |  |  | 171 007 700 |  | 25 000 000 |
 | + | PLF 2025 | 110 000 000 |  |  | 259 017 742 | \+51,47 % | 7 500 000 |
 | 08-56 – Maintenir le potentiel ami et autre - Flotte logistique | LFI 2024 | 650 000 000 |  |  | 126 639 780 |  |  |
@@ -661,19 +647,18 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | + | PLF 2025 | 10 250 988 200 | \+1 921,10 % |  | 271 761 140 | \+19,37 % |  |
 | 09-66 – Opérer en milieu hostile - Véhicule blindé de combat d'infanterie (VBCI) | LFI 2024 |  |  |  | 2 378 431 |  |  |
 | + | PLF 2025 |  |  |  | 929 092 | -60,94 % |  |
-| 09-68 – Opérer en milieu hostile - Hélicoptère | LFI 2024 | 32 060 001 |  |  | 208 793 366 |  | 28 000 000 |
-| + TIGRE | PLF 2025 | 496 500 | -98,45 % |  | 228 334 824 | \+9,36 % | 8 400 000 |
+| 09-68 – Opérer en milieu hostile - Hélicoptère TIGRE | LFI 2024 | 32 060 001 |  |  | 208 793 366 |  | 28 000 000 |
+| + | PLF 2025 | 496 500 | -98,45 % |  | 228 334 824 | \+9,36 % | 8 400 000 |
 | 09-69 – Opérer en milieu hostile - Future torpille lourde (FTL) | LFI 2024 |  |  |  | 33 339 912 |  |  |
 | + | PLF 2025 |  |  |  | 17 809 902 | -46,58 % |  |
-| 09-71 – Opérer en milieu hostile - Evolution | LFI 2024 | 1 181 000 000 |  |  | 74 576 131 |  |  |
-| + Exocet | PLF 2025 | 1 070 000 000 | -9,40 % |  | 129 360 698 | \+73,46 % |  |
+| 09-71 – Opérer en milieu hostile - Evolution Exocet | LFI 2024 | 1 181 000 000 |  |  | 74 576 131 |  |  |
+| + | PLF 2025 | 1 070 000 000 | -9,40 % |  | 129 360 698 | \+73,46 % |  |
 | 09-73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | LFI 2024 | 22 000 000 |  |  | 16 473 521 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 4 406 841 | -73,25 % |  |
 | 09-74 – Opérer en milieu hostile - SNA Barracuda | LFI 2024 |  |  |  | 640 576 844 |  | 47 000 000 |
 | + | PLF 2025 | 1 002 600 000 |  |  | 506 369 064 | -20,95 % | 14 100 000 |
-| 09-75 – Opérer en milieu hostile - Autres opérations et conduire des opérations | LFI 2024 | 413 826 984 |  |  | 380 672 852 |  |  |
+| 09-75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | LFI 2024 | 413 826 984 |  |  | 380 672 852 |  |  |
 | + | PLF 2025 | 497 540 000 | \+20,23 % |  | 460 285 467 | \+20,91 % |  |
-| + spéciales |  |  |  |  |  |  |  |
 | 09-77 – Opérer en milieu hostile - SCORPION | LFI 2024 | 3 388 000 000 |  |  | 1 106 564 193 |  |  |
 | + | PLF 2025 | 336 000 000 | -90,08 % |  | 1 252 562 922 | \+13,19 % |  |
 | 09-78 – Frapper à distance - Mirage 2000 | LFI 2024 | 62 000 000 |  |  | 79 252 523 |  |  |
@@ -693,32 +678,24 @@ complémentaire avec le taux de réalisation, d’où la cohérence de maintenir
 | + | PLF 2025 | 1 900 000 000 | \+691,67 % |  | 351 442 553 | -3,42 % | 15 300 000 |
 | 10 – Protection et sauvegarde | LFI 2024 | 2 607 122 715 |  |  | 1 018 499 882 |  | 19 000 000 |
 | + | PLF 2025 | 1 681 759 314 | -35,49 % |  | 1 397 930 884 | \+37,25 % | 5 700 000 |
-| 10-74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2024 | 54 100 000 |  |  | 49 996 274 |  |  |
+| 10-74 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - SECOIA | LFI 2024 | 54 100 000 |  |  | 49 996 274 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 46 268 759 | -7,46 % |  |
-| + SECOIA |  |  |  |  |  |  |  |
-| 10-75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2024 |  |  |  | 140 738 374 |  |  |
+| 10-75 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Patrouilleur futur | LFI 2024 |  |  |  | 140 738 374 |  |  |
 | + | PLF 2025 |  |  |  | 149 986 950 | \+6,57 % |  |
-| + Patrouilleur futur |  |  |  |  |  |  |  |
-| 10-76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2024 | 496 000 000 |  |  | 164 434 606 |  | 19 000 000 |
+| 10-76 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Missiles | LFI 2024 | 496 000 000 |  |  | 164 434 606 |  | 19 000 000 |
 | + | PLF 2025 | 595 800 000 | \+20,12 % |  | 221 761 378 | \+34,86 % | 5 700 000 |
-| + Missiles |  |  |  |  |  |  |  |
-| 10-77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2024 | 1 900 000 |  |  | 162 890 665 |  |  |
+| 10-77 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - AVSIMAR | LFI 2024 | 1 900 000 |  |  | 162 890 665 |  |  |
 | + | PLF 2025 | 540 000 | -71,58 % |  | 156 094 251 | -4,17 % |  |
-| + AVSIMAR |  |  |  |  |  |  |  |
-| 10-79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2024 | 64 906 194 |  |  | 80 312 125 |  |  |
+| 10-79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | LFI 2024 | 64 906 194 |  |  | 80 312 125 |  |  |
 | + | PLF 2025 | 556 750 000 | \+757,78 % |  | 78 381 427 | -2,40 % |  |
-| + Autres opérations |  |  |  |  |  |  |  |
-| 10-82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs | LFI 2024 | 674 300 000 |  |  | 133 471 943 |  |  |
+| 10-82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | LFI 2024 | 674 300 000 |  |  | 133 471 943 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 238 051 845 | \+78,35 % |  |
-| + (FSAF) |  |  |  |  |  |  |  |
-| 10-86 – Assurer la protection des forces et des sites - Autres opérations et assurer la | LFI 2024 | 1 091 816 521 |  |  | 255 511 473 |  |  |
+| 10-86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2024 | 1 091 816 521 |  |  | 255 511 473 |  |  |
 | + | PLF 2025 | 521 469 314 | -52,24 % |  | 404 163 565 | \+58,18 % |  |
-| + protection de l'homme |  |  |  |  |  |  |  |
 | 10-87 – Assurer la protection de l'homme - e-SAN | LFI 2024 | 17 000 000 |  |  | 6 878 021 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 6 596 549 | -4,09 % |  |
-| 10-88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - | LFI 2024 | 2 000 000 |  |  | 1 640 298 |  |  |
+| 10-88 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - BALLASTIERES | LFI 2024 | 2 000 000 |  |  | 1 640 298 |  |  |
 | + | PLF 2025 | 7 200 000 | \+260,00 % |  | 6 689 459 | \+307,82 % |  |
-| + BALLASTIERES |  |  |  |  |  |  |  |
 | 10-89 – Assurer la protection des forces et des sites - LAD | LFI 2024 | 205 100 000 |  |  | 22 626 103 |  |  |
 | + | PLF 2025 |  | -100,00 % |  | 89 936 701 | \+297,49 % |  |
 | 11 – Préparation et conduite des opérations d'armement | LFI 2024 | 247 405 000 |  | 54 502 420 | 225 753 120 |  | 54 502 420 |
@@ -8016,9 +7993,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 6 570 937 | 0 | 0 | 0 | 6 570 937 | 0 |
 | › 52.02 – DGRIS / Diplomatie de défense | LFI 2024 | 67 903 079 | 0 | 0 | 0 | 67 903 079 | 0 |
 | + | PLF 2025 | 72 596 586 | 0 | 0 | 0 | 72 596 586 | 0 |
-| 53 – Préparation et conduite des opérations d'armement - Personnel | LFI 2024 | 2 413 571 628 | 0 | 0 | 0 | 2 413 571 628 | 0 |
+| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme | LFI 2024 | 2 413 571 628 | 0 | 0 | 0 | 2 413 571 628 | 0 |
 | + | PLF 2025 | 2 422 549 057 | 0 | 0 | 0 | 2 422 549 057 | 0 |
-| + travaillant pour le programme |  |  |  |  |  |  |  |
 | "Équipement des forces " |  |  |  |  |  |  |  |
 | › 53.01 – Soutien aux opérations d'armement | LFI 2024 | 2 413 571 628 | 0 | 0 | 0 | 2 413 571 628 | 0 |
 | + | PLF 2025 | 2 422 549 057 | 0 | 0 | 0 | 2 422 549 057 | 0 |
@@ -8031,40 +8007,40 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 263 360 303 | 0 | 0 | 0 | 263 360 303 | 0 |
 | › 54.03 – Commandement de la cyberdéfense | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 94 853 609 | 0 | 0 | 0 | 94 853 609 | 0 |
-| › 54.04 – EMA/Organismes interarmées | LFI 2024 | 141 891 742 | 0 | 0 | 0 | 141 891 742 | 0 |
-| + /SC Performance | PLF 2025 | 139 691 144 | 0 | 0 | 0 | 139 691 144 | 0 |
+| › 54.04 – EMA/Organismes interarmées /SC Performance | LFI 2024 | 141 891 742 | 0 | 0 | 0 | 141 891 742 | 0 |
+| + | PLF 2025 | 139 691 144 | 0 | 0 | 0 | 139 691 144 | 0 |
 | › 54.05 – EMA / Relations internationales militaires / PPE | LFI 2024 | 164 242 974 | 0 | 0 | 0 | 164 242 974 | 0 |
 | + | PLF 2025 | 161 813 768 | 0 | 0 | 0 | 161 813 768 | 0 |
 | › 54.06 – Renseignement d'intérêt militaire | LFI 2024 | 194 237 613 | 0 | 0 | 0 | 194 237 613 | 0 |
 | + | PLF 2025 | 183 010 677 | 0 | 0 | 0 | 183 010 677 | 0 |
 | › 54.07 – Systèmes d'information et de communication | LFI 2024 | 549 979 690 | 0 | 0 | 0 | 549 979 690 | 0 |
 | + | PLF 2025 | 525 916 965 | 0 | 0 | 0 | 525 916 965 | 0 |
-| 55 – Préparation des forces terrestres - | LFI 2024 | 8 077 490 503 | 0 | 0 | 0 | 8 077 490 503 | 920 000 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2025 | 8 143 190 661 | 0 | 0 | 0 | 8 143 190 661 | 920 000 |
+| 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 8 077 490 503 | 0 | 0 | 0 | 8 077 490 503 | 920 000 |
+| + | PLF 2025 | 8 143 190 661 | 0 | 0 | 0 | 8 143 190 661 | 920 000 |
 | › 55.01 – Ressources humaines des forces terrestres | LFI 2024 | 8 077 490 503 | 0 | 0 | 0 | 8 077 490 503 | 920 000 |
 | + | PLF 2025 | 8 143 190 661 | 0 | 0 | 0 | 8 143 190 661 | 920 000 |
-| 56 – Préparation des forces navales - | LFI 2024 | 2 877 625 045 | 0 | 0 | 0 | 2 877 625 045 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2025 | 2 904 632 437 | 0 | 0 | 0 | 2 904 632 437 | 0 |
+| 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 2 877 625 045 | 0 | 0 | 0 | 2 877 625 045 | 0 |
+| + | PLF 2025 | 2 904 632 437 | 0 | 0 | 0 | 2 904 632 437 | 0 |
 | › 56.01 – Ressources humaines des forces navales | LFI 2024 | 2 877 625 045 | 0 | 0 | 0 | 2 877 625 045 | 0 |
 | + | PLF 2025 | 2 904 632 437 | 0 | 0 | 0 | 2 904 632 437 | 0 |
-| 57 – Préparation des forces aériennes- | LFI 2024 | 2 896 156 878 | 0 | 0 | 0 | 2 896 156 878 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2025 | 2 865 874 414 | 0 | 0 | 0 | 2 865 874 414 | 0 |
+| 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 2 896 156 878 | 0 | 0 | 0 | 2 896 156 878 | 0 |
+| + | PLF 2025 | 2 865 874 414 | 0 | 0 | 0 | 2 865 874 414 | 0 |
 | › 57.01 – Ressources humaines des forces aériennes | LFI 2024 | 2 896 156 878 | 0 | 0 | 0 | 2 896 156 878 | 0 |
 | + | PLF 2025 | 2 865 874 414 | 0 | 0 | 0 | 2 865 874 414 | 0 |
-| 58 – Logistique et soutien interarmées - | LFI 2024 | 2 859 760 825 | 0 | 0 | 0 | 2 859 760 825 | 263 437 610 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2025 | 2 850 744 976 | 0 | 0 | 0 | 2 850 744 976 | 258 563 933 |
+| 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 2 859 760 825 | 0 | 0 | 0 | 2 859 760 825 | 263 437 610 |
+| + | PLF 2025 | 2 850 744 976 | 0 | 0 | 0 | 2 850 744 976 | 258 563 933 |
 | › 58.01 – Fonction pétrolière et énergies alternatives | LFI 2024 | 146 294 721 | 0 | 0 | 0 | 146 294 721 | 0 |
 | + | PLF 2025 | 149 543 793 | 0 | 0 | 0 | 149 543 793 | 0 |
-| › 58.02 – Logistique et soutien interarmées | LFI 2024 | 98 948 706 | 0 | 0 | 0 | 98 948 706 | 0 |
-| + / CICoS | PLF 2025 | 93 620 630 | 0 | 0 | 0 | 93 620 630 | 0 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | LFI 2024 | 98 948 706 | 0 | 0 | 0 | 98 948 706 | 0 |
+| + | PLF 2025 | 93 620 630 | 0 | 0 | 0 | 93 620 630 | 0 |
 | › 58.04 – Service interarmées des munitions | LFI 2024 | 101 093 969 | 0 | 0 | 0 | 101 093 969 | 0 |
 | + | PLF 2025 | 100 746 123 | 0 | 0 | 0 | 100 746 123 | 0 |
 | › 58.05 – Service du commissariat des armées | LFI 2024 | 1 534 206 858 | 0 | 0 | 0 | 1 534 206 858 | 0 |
 | + | PLF 2025 | 1 476 444 882 | 0 | 0 | 0 | 1 476 444 882 | 0 |
 | › 58.06 – Fonction santé | LFI 2024 | 979 216 571 | 0 | 0 | 0 | 979 216 571 | 263 437 610 |
 | + | PLF 2025 | 1 030 389 548 | 0 | 0 | 0 | 1 030 389 548 | 258 563 933 |
-| 59 – Surcoûts liés aux opérations - | LFI 2024 | 200 000 000 | 0 | 0 | 0 | 200 000 000 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2025 | 150 000 000 | 0 | 0 | 0 | 150 000 000 | 0 |
+| 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 200 000 000 | 0 | 0 | 0 | 200 000 000 | 0 |
+| + | PLF 2025 | 150 000 000 | 0 | 0 | 0 | 150 000 000 | 0 |
 | › 59.01 – Surcoûts liés aux opérations extérieures | LFI 2024 | 100 000 000 | 0 | 0 | 0 | 100 000 000 | 0 |
 | + | PLF 2025 | 100 000 000 | 0 | 0 | 0 | 100 000 000 | 0 |
 | › 59.02 – Surcoûts liés aux opérations intérieures | LFI 2024 | 100 000 000 | 0 | 0 | 0 | 100 000 000 | 0 |
@@ -8080,58 +8056,48 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 132 631 094 | 0 | 0 | 0 | 132 631 094 | 0 |
 | › 61.03 – Reconversion des personnels civils - Chômage | LFI 2024 | 10 861 981 | 0 | 0 | 0 | 10 861 981 | 0 |
 | + | PLF 2025 | 12 141 894 | 0 | 0 | 0 | 12 141 894 | 0 |
-| › 62 – Politique culturelle et éducative - gestion et communication des archives | LFI 2024 | 43 583 449 | 0 | 0 | 0 | 43 583 449 | 0 |
+| › 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | LFI 2024 | 43 583 449 | 0 | 0 | 0 | 43 583 449 | 0 |
 | + | PLF 2025 | 43 093 544 | 0 | 0 | 0 | 43 093 544 | 0 |
-| + historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |
 | › 63 – Restructurations - RH | LFI 2024 | 52 523 568 | 0 | 0 | 0 | 52 523 568 | 0 |
 | + | PLF 2025 | 37 486 364 | 0 | 0 | 0 | 37 486 364 | 0 |
 | › 63.01 – Restructurations Personnels civils | LFI 2024 | 24 393 568 | 0 | 0 | 0 | 24 393 568 | 0 |
 | + | PLF 2025 | 16 760 194 | 0 | 0 | 0 | 16 760 194 | 0 |
 | › 63.02 – Restructurations Personnels militaires | LFI 2024 | 28 130 000 | 0 | 0 | 0 | 28 130 000 | 0 |
 | + | PLF 2025 | 20 726 170 | 0 | 0 | 0 | 20 726 170 | 0 |
-| › 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, | LFI 2024 | 396 900 004 | 0 | 0 | 0 | 396 900 004 | 0 |
+| › 64 – Pilotage, soutien - Personnel travaillant pour l'action " Pilotage, soutien " | LFI 2024 | 396 900 004 | 0 | 0 | 0 | 396 900 004 | 0 |
 | + | PLF 2025 | 407 044 810 | 0 | 0 | 0 | 407 044 810 | 0 |
-| + soutien " |  |  |  |  |  |  |  |
 | › 64.01 – Personnel du SGA employeur | LFI 2024 | 281 239 664 | 0 | 0 | 0 | 281 239 664 | 0 |
 | + | PLF 2025 | 289 234 422 | 0 | 0 | 0 | 289 234 422 | 0 |
 | › 64.07 – Personnel de l'action sociale | LFI 2024 | 66 963 160 | 0 | 0 | 0 | 66 963 160 | 0 |
 | + | PLF 2025 | 68 199 258 | 0 | 0 | 0 | 68 199 258 | 0 |
 | › 64.08 – Personnel de l'agence de reconversion de la Défense | LFI 2024 | 48 697 180 | 0 | 0 | 0 | 48 697 180 | 0 |
 | + | PLF 2025 | 49 611 130 | 0 | 0 | 0 | 49 611 130 | 0 |
-| › 65 – Journée défense et citoyenneté - | LFI 2024 | 128 875 258 | 0 | 0 | 0 | 128 875 258 | 0 |
-| + Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | PLF 2025 | 123 069 949 | 0 | 0 | 0 | 123 069 949 | 0 |
+| › 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | LFI 2024 | 128 875 258 | 0 | 0 | 0 | 128 875 258 | 0 |
+| + | PLF 2025 | 123 069 949 | 0 | 0 | 0 | 123 069 949 | 0 |
 | › 66 – Rayonnement et contribution extérieure | LFI 2024 | 42 701 347 | 0 | 0 | 0 | 42 701 347 | 0 |
 | + | PLF 2025 | 45 153 378 | 0 | 0 | 0 | 45 153 378 | 0 |
-| › 66.02 – Pilotage, soutien et communication - effectifs sortants non | LFI 2024 | 13 739 221 | 0 | 0 | 0 | 13 739 221 | 0 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | LFI 2024 | 13 739 221 | 0 | 0 | 0 | 13 739 221 | 0 |
 | + | PLF 2025 | 15 860 280 | 0 | 0 | 0 | 15 860 280 | 0 |
-| + remboursés sous PMEA Mindef |  |  |  |  |  |  |  |
-| › 66.05 – Pilotage, soutien et communication - Elèves des classes | LFI 2024 | 1 437 860 | 0 | 0 | 0 | 1 437 860 | 0 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | LFI 2024 | 1 437 860 | 0 | 0 | 0 | 1 437 860 | 0 |
 | + | PLF 2025 | 1 543 930 | 0 | 0 | 0 | 1 543 930 | 0 |
-| + préparatoires des lycées de la défense |  |  |  |  |  |  |  |
-| › 66.06 – Pilotage, soutien et communication - Secrétariat général | LFI 2024 | 27 524 266 | 0 | 0 | 0 | 27 524 266 | 0 |
+| › 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | LFI 2024 | 27 524 266 | 0 | 0 | 0 | 27 524 266 | 0 |
 | + | PLF 2025 | 27 749 168 | 0 | 0 | 0 | 27 749 168 | 0 |
-| + de la défense et de la sécurité nationale |  |  |  |  |  |  |  |
-| › 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets | LFI 2024 | 85 832 223 | 0 | 0 | 0 | 85 832 223 | 0 |
+| › 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets et des organismes rattachés / RH | LFI 2024 | 85 832 223 | 0 | 0 | 0 | 85 832 223 | 0 |
 | + | PLF 2025 | 104 696 390 | 0 | 0 | 0 | 104 696 390 | 0 |
-| + et des organismes rattachés / RH |  |  |  |  |  |  |  |
-| › 67.01 – Cabinet du Ministre des armées - | LFI 2024 | 32 961 637 | 0 | 0 | 0 | 32 961 637 | 0 |
-| + Cabinet du ministre délégué auprès du | PLF 2025 | 33 306 835 | 0 | 0 | 0 | 33 306 835 | 0 |
-| + Ministre des armées - sous-direction des cabinets |  |  |  |  |  |  |  |
+| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | LFI 2024 | 32 961 637 | 0 | 0 | 0 | 32 961 637 | 0 |
+| + | PLF 2025 | 33 306 835 | 0 | 0 | 0 | 33 306 835 | 0 |
 | › 67.02 – Contrôle général des armées | LFI 2024 | 21 223 253 | 0 | 0 | 0 | 21 223 253 | 0 |
 | + | PLF 2025 | 22 154 699 | 0 | 0 | 0 | 22 154 699 | 0 |
-| › 67.03 – Direction Générale du | LFI 2024 | 6 405 748 | 0 | 0 | 0 | 6 405 748 | 0 |
-| + Numérique | PLF 2025 | 7 762 401 | 0 | 0 | 0 | 7 762 401 | 0 |
-| › 67.04 – Délégation à l'Information et la | LFI 2024 | 11 948 056 | 0 | 0 | 0 | 11 948 056 | 0 |
-| + Communication de la Défense | PLF 2025 | 11 682 550 | 0 | 0 | 0 | 11 682 550 | 0 |
+| › 67.03 – Direction Générale du Numérique | LFI 2024 | 6 405 748 | 0 | 0 | 0 | 6 405 748 | 0 |
+| + | PLF 2025 | 7 762 401 | 0 | 0 | 0 | 7 762 401 | 0 |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | LFI 2024 | 11 948 056 | 0 | 0 | 0 | 11 948 056 | 0 |
+| + | PLF 2025 | 11 682 550 | 0 | 0 | 0 | 11 682 550 | 0 |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | LFI 2024 | 5 686 115 | 0 | 0 | 0 | 5 686 115 | 0 |
 | + | PLF 2025 | 5 849 021 | 0 | 0 | 0 | 5 849 021 | 0 |
-| › 67.06 – Contrôle Budgétaire et | LFI 2024 | 3 840 308 | 0 | 0 | 0 | 3 840 308 | 0 |
-| + Comptable Ministériel défense - | PLF 2025 | 3 990 270 | 0 | 0 | 0 | 3 990 270 | 0 |
-| + Agence Comptable des Services |  |  |  |  |  |  |  |
-| + Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des | LFI 2024 | 3 767 106 | 0 | 0 | 0 | 3 767 106 | 0 |
-| + Installations, moyens et activités de la | PLF 2025 | 3 991 034 | 0 | 0 | 0 | 3 991 034 | 0 |
-| + Défense |  |  |  |  |  |  |  |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | LFI 2024 | 3 840 308 | 0 | 0 | 0 | 3 840 308 | 0 |
+| + | PLF 2025 | 3 990 270 | 0 | 0 | 0 | 3 990 270 | 0 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | LFI 2024 | 3 767 106 | 0 | 0 | 0 | 3 767 106 | 0 |
+| + | PLF 2025 | 3 991 034 | 0 | 0 | 0 | 3 991 034 | 0 |
 | › 67.08 – Agence ministérielle de l'intelligence artificielle de Défense | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 15 959 580 | 0 | 0 | 0 | 15 959 580 | 0 |
 | Totaux | LFI 2024 | 23 205 361 658 | 819 831 693 | 648 631 773 | 6 487 163 | 24 680 312 287 | 264 357 610 |
@@ -8188,62 +8154,59 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 6 570 937 | 0 | 0 | 0 | 6 570 937 | 0 |
 | › 52.02 – DGRIS / Diplomatie de défense | LFI 2024 | 67 903 079 | 0 | 0 | 0 | 67 903 079 | 0 |
 | + | PLF 2025 | 72 596 586 | 0 | 0 | 0 | 72 596 586 | 0 |
-| 53 – Préparation et conduite des opérations d'armement - Personnel | LFI 2024 | 2 413 571 628 | 0 | 0 | 0 | 2 413 571 628 | 0 |
+| 53 – Préparation et conduite des opérations d'armement - Personnel travaillant pour le programme | LFI 2024 | 2 413 571 628 | 0 | 0 | 0 | 2 413 571 628 | 0 |
 | + | PLF 2025 | 2 422 549 057 | 0 | 0 | 0 | 2 422 549 057 | 0 |
-| + travaillant pour le programme |  |  |  |  |  |  |  |
 | "Équipement des forces " |  |  |  |  |  |  |  |
 | › 53.01 – Soutien aux opérations d'armement | LFI 2024 | 2 413 571 628 | 0 | 0 | 0 | 2 413 571 628 | 0 |
 | + | PLF 2025 | 2 422 549 057 | 0 | 0 | 0 | 2 422 549 057 | 0 |
-| › 54 – Planification des moyens et conduite des opérations - Personnel travaillant | LFI 2024 | 1 529 260 516 | 0 | 0 | 0 | 1 529 260 516 | 0 |
+| › 54 – Planification des moyens et conduite des opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 1 529 260 516 | 0 | 0 | 0 | 1 529 260 516 | 0 |
 | + | PLF 2025 | 1 478 342 779 | 0 | 0 | 0 | 1 478 342 779 | 0 |
-| + pour le programme "Préparation et emploi des forces" |  |  |  |  |  |  |  |
 | › 54.01 – Commandement des armées | LFI 2024 | 207 673 960 | 0 | 0 | 0 | 207 673 960 | 0 |
 | + | PLF 2025 | 109 696 313 | 0 | 0 | 0 | 109 696 313 | 0 |
 | › 54.02 – Organismes interarmées à vocation opérationnelle | LFI 2024 | 271 234 537 | 0 | 0 | 0 | 271 234 537 | 0 |
 | + | PLF 2025 | 263 360 303 | 0 | 0 | 0 | 263 360 303 | 0 |
 | › 54.03 – Commandement de la cyberdéfense | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 94 853 609 | 0 | 0 | 0 | 94 853 609 | 0 |
-| › 54.04 – EMA/Organismes interarmées | LFI 2024 | 141 891 742 | 0 | 0 | 0 | 141 891 742 | 0 |
-| + /SC Performance | PLF 2025 | 139 691 144 | 0 | 0 | 0 | 139 691 144 | 0 |
+| › 54.04 – EMA/Organismes interarmées /SC Performance | LFI 2024 | 141 891 742 | 0 | 0 | 0 | 141 891 742 | 0 |
+| + | PLF 2025 | 139 691 144 | 0 | 0 | 0 | 139 691 144 | 0 |
 | › 54.05 – EMA / Relations internationales militaires / PPE | LFI 2024 | 164 242 974 | 0 | 0 | 0 | 164 242 974 | 0 |
 | + | PLF 2025 | 161 813 768 | 0 | 0 | 0 | 161 813 768 | 0 |
 | › 54.06 – Renseignement d'intérêt militaire | LFI 2024 | 194 237 613 | 0 | 0 | 0 | 194 237 613 | 0 |
 | + | PLF 2025 | 183 010 677 | 0 | 0 | 0 | 183 010 677 | 0 |
 | › 54.07 – Systèmes d'information et de communication | LFI 2024 | 549 979 690 | 0 | 0 | 0 | 549 979 690 | 0 |
 | + | PLF 2025 | 525 916 965 | 0 | 0 | 0 | 525 916 965 | 0 |
-| › 55 – Préparation des forces terrestres - | LFI 2024 | 8 077 490 503 | 0 | 0 | 0 | 8 077 490 503 | 920 000 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2025 | 8 143 190 661 | 0 | 0 | 0 | 8 143 190 661 | 920 000 |
+| › 55 – Préparation des forces terrestres - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 8 077 490 503 | 0 | 0 | 0 | 8 077 490 503 | 920 000 |
+| + | PLF 2025 | 8 143 190 661 | 0 | 0 | 0 | 8 143 190 661 | 920 000 |
 | › 55.01 – Ressources humaines des forces terrestres | LFI 2024 | 8 077 490 503 | 0 | 0 | 0 | 8 077 490 503 | 920 000 |
 | + | PLF 2025 | 8 143 190 661 | 0 | 0 | 0 | 8 143 190 661 | 920 000 |
-| › 56 – Préparation des forces navales - | LFI 2024 | 2 877 625 045 | 0 | 0 | 0 | 2 877 625 045 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2025 | 2 904 632 437 | 0 | 0 | 0 | 2 904 632 437 | 0 |
+| › 56 – Préparation des forces navales - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 2 877 625 045 | 0 | 0 | 0 | 2 877 625 045 | 0 |
+| + | PLF 2025 | 2 904 632 437 | 0 | 0 | 0 | 2 904 632 437 | 0 |
 | › 56.01 – Ressources humaines des forces navales | LFI 2024 | 2 877 625 045 | 0 | 0 | 0 | 2 877 625 045 | 0 |
 | + | PLF 2025 | 2 904 632 437 | 0 | 0 | 0 | 2 904 632 437 | 0 |
-| › 57 – Préparation des forces aériennes- | LFI 2024 | 2 896 156 878 | 0 | 0 | 0 | 2 896 156 878 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2025 | 2 865 874 414 | 0 | 0 | 0 | 2 865 874 414 | 0 |
+| › 57 – Préparation des forces aériennes-Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 2 896 156 878 | 0 | 0 | 0 | 2 896 156 878 | 0 |
+| + | PLF 2025 | 2 865 874 414 | 0 | 0 | 0 | 2 865 874 414 | 0 |
 | › 57.01 – Ressources humaines des forces aériennes | LFI 2024 | 2 896 156 878 | 0 | 0 | 0 | 2 896 156 878 | 0 |
 | + | PLF 2025 | 2 865 874 414 | 0 | 0 | 0 | 2 865 874 414 | 0 |
-| › 58 – Logistique et soutien interarmées - | LFI 2024 | 2 859 760 825 | 0 | 0 | 0 | 2 859 760 825 | 263 437 610 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2025 | 2 850 744 976 | 0 | 0 | 0 | 2 850 744 976 | 258 563 933 |
+| › 58 – Logistique et soutien interarmées - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 2 859 760 825 | 0 | 0 | 0 | 2 859 760 825 | 263 437 610 |
+| + | PLF 2025 | 2 850 744 976 | 0 | 0 | 0 | 2 850 744 976 | 258 563 933 |
 | › 58.01 – Fonction pétrolière et énergies alternatives | LFI 2024 | 146 294 721 | 0 | 0 | 0 | 146 294 721 | 0 |
 | + | PLF 2025 | 149 543 793 | 0 | 0 | 0 | 149 543 793 | 0 |
-| › 58.02 – Logistique et soutien interarmées | LFI 2024 | 98 948 706 | 0 | 0 | 0 | 98 948 706 | 0 |
-| + / CICoS | PLF 2025 | 93 620 630 | 0 | 0 | 0 | 93 620 630 | 0 |
+| › 58.02 – Logistique et soutien interarmées / CICoS | LFI 2024 | 98 948 706 | 0 | 0 | 0 | 98 948 706 | 0 |
+| + | PLF 2025 | 93 620 630 | 0 | 0 | 0 | 93 620 630 | 0 |
 | › 58.04 – Service interarmées des munitions | LFI 2024 | 101 093 969 | 0 | 0 | 0 | 101 093 969 | 0 |
 | + | PLF 2025 | 100 746 123 | 0 | 0 | 0 | 100 746 123 | 0 |
 | › 58.05 – Service du commissariat des armées | LFI 2024 | 1 534 206 858 | 0 | 0 | 0 | 1 534 206 858 | 0 |
 | + | PLF 2025 | 1 476 444 882 | 0 | 0 | 0 | 1 476 444 882 | 0 |
 | › 58.06 – Fonction santé | LFI 2024 | 979 216 571 | 0 | 0 | 0 | 979 216 571 | 263 437 610 |
 | + | PLF 2025 | 1 030 389 548 | 0 | 0 | 0 | 1 030 389 548 | 258 563 933 |
-| › 59 – Surcoûts liés aux opérations - | LFI 2024 | 200 000 000 | 0 | 0 | 0 | 200 000 000 | 0 |
-| + Personnel travaillant pour le programme "Préparation et emploi des forces" | PLF 2025 | 150 000 000 | 0 | 0 | 0 | 150 000 000 | 0 |
+| › 59 – Surcoûts liés aux opérations - Personnel travaillant pour le programme "Préparation et emploi des forces" | LFI 2024 | 200 000 000 | 0 | 0 | 0 | 200 000 000 | 0 |
+| + | PLF 2025 | 150 000 000 | 0 | 0 | 0 | 150 000 000 | 0 |
 | › 59.01 – Surcoûts liés aux opérations extérieures | LFI 2024 | 100 000 000 | 0 | 0 | 0 | 100 000 000 | 0 |
 | + | PLF 2025 | 100 000 000 | 0 | 0 | 0 | 100 000 000 | 0 |
 | › 59.02 – Surcoûts liés aux opérations intérieures | LFI 2024 | 100 000 000 | 0 | 0 | 0 | 100 000 000 | 0 |
 | + | PLF 2025 | 50 000 000 | 0 | 0 | 0 | 50 000 000 | 0 |
-| › 60 – Politique immobilière - Personnel travaillant pour l'action "Politique | LFI 2024 | 509 055 342 | 0 | 0 | 0 | 509 055 342 | 0 |
+| › 60 – Politique immobilière - Personnel travaillant pour l'action "Politique immobilière" | LFI 2024 | 509 055 342 | 0 | 0 | 0 | 509 055 342 | 0 |
 | + | PLF 2025 | 507 157 098 | 0 | 0 | 0 | 507 157 098 | 0 |
-| + immobilière" |  |  |  |  |  |  |  |
 | 61 – Action sociale, chômage et pensions | LFI 2024 | 282 769 332 | 0 | 0 | 0 | 282 769 332 | 0 |
 | + | PLF 2025 | 300 032 382 | 0 | 0 | 0 | 300 032 382 | 0 |
 | › 61.01 – Actions sociales et autres politiques des ressources humaines | LFI 2024 | 151 656 366 | 0 | 0 | 0 | 151 656 366 | 0 |
@@ -8252,9 +8215,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 132 631 094 | 0 | 0 | 0 | 132 631 094 | 0 |
 | › 61.03 – Reconversion des personnels civils - Chômage | LFI 2024 | 10 861 981 | 0 | 0 | 0 | 10 861 981 | 0 |
 | + | PLF 2025 | 12 141 894 | 0 | 0 | 0 | 12 141 894 | 0 |
-| 62 – Politique culturelle et éducative - gestion et communication des archives | LFI 2024 | 43 583 449 | 0 | 0 | 0 | 43 583 449 | 0 |
+| 62 – Politique culturelle et éducative - gestion et communication des archives historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" | LFI 2024 | 43 583 449 | 0 | 0 | 0 | 43 583 449 | 0 |
 | + | PLF 2025 | 43 093 544 | 0 | 0 | 0 | 43 093 544 | 0 |
-| + historiques de la défense - Personnel travaillant pour l'action "Politique culturelle et éducative" |  |  |  |  |  |  |  |
 | 63 – Restructurations - RH | LFI 2024 | 52 523 568 | 0 | 0 | 0 | 52 523 568 | 0 |
 | + | PLF 2025 | 37 486 364 | 0 | 0 | 0 | 37 486 364 | 0 |
 | › 63.01 – Restructurations Personnels civils | LFI 2024 | 24 393 568 | 0 | 0 | 0 | 24 393 568 | 0 |
@@ -8270,40 +8232,33 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 68 199 258 | 0 | 0 | 0 | 68 199 258 | 0 |
 | › 64.08 – Personnel de l'agence de reconversion de la Défense | LFI 2024 | 48 697 180 | 0 | 0 | 0 | 48 697 180 | 0 |
 | + | PLF 2025 | 49 611 130 | 0 | 0 | 0 | 49 611 130 | 0 |
-| 65 – Journée défense et citoyenneté - | LFI 2024 | 128 875 258 | 0 | 0 | 0 | 128 875 258 | 0 |
-| + Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | PLF 2025 | 123 069 949 | 0 | 0 | 0 | 123 069 949 | 0 |
+| 65 – Journée défense et citoyenneté - Personnel travaillant pour le programme "Reconnaissance et réparation en faveur du monde combattant" | LFI 2024 | 128 875 258 | 0 | 0 | 0 | 128 875 258 | 0 |
+| + | PLF 2025 | 123 069 949 | 0 | 0 | 0 | 123 069 949 | 0 |
 | 66 – Rayonnement et contribution extérieure | LFI 2024 | 42 701 347 | 0 | 0 | 0 | 42 701 347 | 0 |
 | + | PLF 2025 | 45 153 378 | 0 | 0 | 0 | 45 153 378 | 0 |
-| › 66.02 – Pilotage, soutien et communication - effectifs sortants non | LFI 2024 | 13 739 221 | 0 | 0 | 0 | 13 739 221 | 0 |
+| › 66.02 – Pilotage, soutien et communication - effectifs sortants non remboursés sous PMEA Mindef | LFI 2024 | 13 739 221 | 0 | 0 | 0 | 13 739 221 | 0 |
 | + | PLF 2025 | 15 860 280 | 0 | 0 | 0 | 15 860 280 | 0 |
-| + remboursés sous PMEA Mindef |  |  |  |  |  |  |  |
-| › 66.05 – Pilotage, soutien et communication - Elèves des classes | LFI 2024 | 1 437 860 | 0 | 0 | 0 | 1 437 860 | 0 |
+| › 66.05 – Pilotage, soutien et communication - Elèves des classes préparatoires des lycées de la défense | LFI 2024 | 1 437 860 | 0 | 0 | 0 | 1 437 860 | 0 |
 | + | PLF 2025 | 1 543 930 | 0 | 0 | 0 | 1 543 930 | 0 |
-| + préparatoires des lycées de la défense |  |  |  |  |  |  |  |
-| › 66.06 – Pilotage, soutien et communication - Secrétariat général | LFI 2024 | 27 524 266 | 0 | 0 | 0 | 27 524 266 | 0 |
+| › 66.06 – Pilotage, soutien et communication - Secrétariat général de la défense et de la sécurité nationale | LFI 2024 | 27 524 266 | 0 | 0 | 0 | 27 524 266 | 0 |
 | + | PLF 2025 | 27 749 168 | 0 | 0 | 0 | 27 749 168 | 0 |
-| + de la défense et de la sécurité nationale |  |  |  |  |  |  |  |
 | 67 – Pilotage, soutien et communication - dépenses de personnel des cabinets | LFI 2024 | 85 832 223 | 0 | 0 | 0 | 85 832 223 | 0 |
 | + | PLF 2025 | 104 696 390 | 0 | 0 | 0 | 104 696 390 | 0 |
 | et des organismes rattachés / RH |  |  |  |  |  |  |  |
-| › 67.01 – Cabinet du Ministre des armées - | LFI 2024 | 32 961 637 | 0 | 0 | 0 | 32 961 637 | 0 |
-| + Cabinet du ministre délégué auprès du | PLF 2025 | 33 306 835 | 0 | 0 | 0 | 33 306 835 | 0 |
-| + Ministre des armées - sous-direction des cabinets |  |  |  |  |  |  |  |
+| › 67.01 – Cabinet du Ministre des armées - Cabinet du ministre délégué auprès du Ministre des armées - sous-direction des cabinets | LFI 2024 | 32 961 637 | 0 | 0 | 0 | 32 961 637 | 0 |
+| + | PLF 2025 | 33 306 835 | 0 | 0 | 0 | 33 306 835 | 0 |
 | › 67.02 – Contrôle général des armées | LFI 2024 | 21 223 253 | 0 | 0 | 0 | 21 223 253 | 0 |
 | + | PLF 2025 | 22 154 699 | 0 | 0 | 0 | 22 154 699 | 0 |
-| › 67.03 – Direction Générale du | LFI 2024 | 6 405 748 | 0 | 0 | 0 | 6 405 748 | 0 |
-| + Numérique | PLF 2025 | 7 762 401 | 0 | 0 | 0 | 7 762 401 | 0 |
-| › 67.04 – Délégation à l'Information et la | LFI 2024 | 11 948 056 | 0 | 0 | 0 | 11 948 056 | 0 |
-| + Communication de la Défense | PLF 2025 | 11 682 550 | 0 | 0 | 0 | 11 682 550 | 0 |
+| › 67.03 – Direction Générale du Numérique | LFI 2024 | 6 405 748 | 0 | 0 | 0 | 6 405 748 | 0 |
+| + | PLF 2025 | 7 762 401 | 0 | 0 | 0 | 7 762 401 | 0 |
+| › 67.04 – Délégation à l'Information et la Communication de la Défense | LFI 2024 | 11 948 056 | 0 | 0 | 0 | 11 948 056 | 0 |
+| + | PLF 2025 | 11 682 550 | 0 | 0 | 0 | 11 682 550 | 0 |
 | › 67.05 – Gendarmerie de la Sureté de l'Armement Nucléaire | LFI 2024 | 5 686 115 | 0 | 0 | 0 | 5 686 115 | 0 |
 | + | PLF 2025 | 5 849 021 | 0 | 0 | 0 | 5 849 021 | 0 |
-| › 67.06 – Contrôle Budgétaire et | LFI 2024 | 3 840 308 | 0 | 0 | 0 | 3 840 308 | 0 |
-| + Comptable Ministériel défense - | PLF 2025 | 3 990 270 | 0 | 0 | 0 | 3 990 270 | 0 |
-| + Agence Comptable des Services |  |  |  |  |  |  |  |
-| + Industriels de l'Armement |  |  |  |  |  |  |  |
-| › 67.07 – Direction de la Protection des | LFI 2024 | 3 767 106 | 0 | 0 | 0 | 3 767 106 | 0 |
-| + Installations, moyens et activités de la | PLF 2025 | 3 991 034 | 0 | 0 | 0 | 3 991 034 | 0 |
-| + Défense |  |  |  |  |  |  |  |
+| › 67.06 – Contrôle Budgétaire et Comptable Ministériel défense - Agence Comptable des Services Industriels de l'Armement | LFI 2024 | 3 840 308 | 0 | 0 | 0 | 3 840 308 | 0 |
+| + | PLF 2025 | 3 990 270 | 0 | 0 | 0 | 3 990 270 | 0 |
+| › 67.07 – Direction de la Protection des Installations, moyens et activités de la Défense | LFI 2024 | 3 767 106 | 0 | 0 | 0 | 3 767 106 | 0 |
+| + | PLF 2025 | 3 991 034 | 0 | 0 | 0 | 3 991 034 | 0 |
 | › 67.08 – Agence ministérielle de l'intelligence artificielle de Défense | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 15 959 580 | 0 | 0 | 0 | 15 959 580 | 0 |
 | Totaux | LFI 2024 | 23 205 361 658 | 760 314 201 | 662 327 250 | 6 247 007 | 24 634 250 116 | 264 357 610 |
@@ -11737,31 +11692,30 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- |
 | 06 – Dissuasion | LFI 2024 | 425 798 491 | 3 253 248 791 | 0 | 3 679 047 282 | 0 |
 | + | PLF 2025 | 1 021 126 118 | 24 533 127 565 | 521 556 195 | 26 075 809 878 | 0 |
-| › 06.14 – Assurer la crédibilité technique de la dissuasion | LFI 2024 | 0 | 254 055 606 | 0 | 254 055 606 | 0 |
-| + M51 | PLF 2025 | 150 000 000 | 7 192 058 984 | 149 837 938 | 7 491 896 922 | 0 |
+| › 06.14 – Assurer la crédibilité technique de la dissuasion M51 | LFI 2024 | 0 | 254 055 606 | 0 | 254 055 606 | 0 |
+| + | PLF 2025 | 150 000 000 | 7 192 058 984 | 149 837 938 | 7 491 896 922 | 0 |
 | › 06.17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | LFI 2024 | 0 | 60 280 000 | 0 | 60 280 000 | 0 |
 | + | PLF 2025 | 0 | 89 416 871 | 1 824 834 | 91 241 705 | 0 |
-| › 06.18 – Assurer la crédibilité technique de la dissuasion | LFI 2024 | 0 | 660 921 742 | 0 | 660 921 742 | 0 |
-| + Simulation | PLF 2025 | 0 | 700 864 967 | 14 303 366 | 715 168 333 | 0 |
-| › 06.19 – Assurer la crédibilité technique de la dissuasion - | LFI 2024 | 152 693 637 | 1 552 720 263 | 0 | 1 705 413 900 | 0 |
-| + Autres opérations | PLF 2025 | 282 344 889 | 4 536 448 449 | 98 383 537 | 4 917 176 875 | 0 |
-| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion | LFI 2024 | 207 276 178 | 307 226 883 | 0 | 514 503 061 | 0 |
-| + - soutien et mise en oeuvre des forces - toutes opérations | PLF 2025 | 527 549 267 | 549 797 119 | 21 986 660 | 1 099 333 046 | 0 |
+| › 06.18 – Assurer la crédibilité technique de la dissuasion Simulation | LFI 2024 | 0 | 660 921 742 | 0 | 660 921 742 | 0 |
+| + | PLF 2025 | 0 | 700 864 967 | 14 303 366 | 715 168 333 | 0 |
+| › 06.19 – Assurer la crédibilité technique de la dissuasion - Autres opérations | LFI 2024 | 152 693 637 | 1 552 720 263 | 0 | 1 705 413 900 | 0 |
+| + | PLF 2025 | 282 344 889 | 4 536 448 449 | 98 383 537 | 4 917 176 875 | 0 |
+| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des forces - toutes opérations | LFI 2024 | 207 276 178 | 307 226 883 | 0 | 514 503 061 | 0 |
+| + | PLF 2025 | 527 549 267 | 549 797 119 | 21 986 660 | 1 099 333 046 | 0 |
 | › 06.23 – Assurer la crédibilité technique de la posture - toutes opérations | LFI 2024 | 65 828 676 | 418 044 297 | 0 | 483 872 973 | 0 |
 | + | PLF 2025 | 61 231 962 | 194 541 175 | 5 219 860 | 260 992 997 | 0 |
-| › 06.24 – Assurer la crédibilité technique de la dissuasion – | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
-| + SNLE 3G | PLF 2025 | 0 | 11 270 000 000 | 230 000 000 | 11 500 000 000 | 0 |
+| › 06.24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2025 | 0 | 11 270 000 000 | 230 000 000 | 11 500 000 000 | 0 |
 | 07 – Commandement et maîtrise de l'information | LFI 2024 | 300 877 351 | 4 303 839 348 | 35 117 | 4 604 751 816 | 0 |
 | + | PLF 2025 | 635 836 402 | 2 277 343 714 | 56 901 160 | 2 970 081 276 | 0 |
 | › 07.22 – Commander et conduire - Hébergerment-Cloud | LFI 2024 | 0 | 10 000 000 | 0 | 10 000 000 | 0 |
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | › 07.23 – Commander et conduire - ARTEMIS IA | LFI 2024 | 0 | 10 000 000 | 0 | 10 000 000 | 0 |
 | + | PLF 2025 | 11 200 000 | 43 680 000 | 1 120 000 | 56 000 000 | 0 |
-| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes | LFI 2024 | 6 692 344 | 8 307 656 | 0 | 15 000 000 | 0 |
+| › 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | LFI 2024 | 6 692 344 | 8 307 656 | 0 | 15 000 000 | 0 |
 | + | PLF 2025 | 54 374 000 | 445 151 600 | 10 194 400 | 509 720 000 | 0 |
-| + (SCCOA) |  |  |  |  |  |  |
-| › 07.25 – Commander et conduire - Système d'information | LFI 2024 | 7 000 001 | 26 270 679 | 0 | 33 270 680 | 0 |
-| + TERRE | PLF 2025 | 7 297 200 | 93 682 000 | 2 060 800 | 103 040 000 | 0 |
+| › 07.25 – Commander et conduire - Système d'information TERRE | LFI 2024 | 7 000 001 | 26 270 679 | 0 | 33 270 680 | 0 |
+| + | PLF 2025 | 7 297 200 | 93 682 000 | 2 060 800 | 103 040 000 | 0 |
 | › 07.27 – Commander et conduire - Géographie numérique | LFI 2024 | 4 089 998 | 0 | 0 | 4 089 998 | 0 |
 | + | PLF 2025 | 69 773 299 | 0 | 0 | 69 773 299 | 0 |
 | › 07.28 – Commander et conduire - Autres opérations | LFI 2024 | 5 566 170 | 142 250 608 | 0 | 147 816 778 | 0 |
@@ -11788,26 +11742,26 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | › 07.50 – Communiquer - Transmission | LFI 2024 | 0 | 487 000 000 | 0 | 487 000 000 | 0 |
 | + | PLF 2025 | 45 200 000 | 397 760 000 | 9 040 000 | 452 000 000 | 0 |
-| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
-| + ALSR | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
-| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 0 | 96 400 000 | 0 | 96 400 000 | 0 |
-| + CUGE | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
-| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 12 457 960 | 551 788 417 | 35 097 | 564 281 474 | 0 |
-| + Drones aériens | PLF 2025 | 10 608 400 | 65 949 200 | 1 562 400 | 78 120 000 | 0 |
-| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 990 000 | 8 910 000 | 0 | 9 900 000 | 0 |
-| + Hawkeye | PLF 2025 | 194 000 | 1 926 000 | 20 000 | 2 140 000 | 0 |
-| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 16 420 442 | 26 379 238 | 0 | 42 799 680 | 0 |
-| + ROEM | PLF 2025 | 37 368 503 | 12 119 514 | 1 009 960 | 50 497 977 | 0 |
-| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 1 330 000 | 11 970 000 | 0 | 13 300 000 | 0 |
-| + SDCA | PLF 2025 | 22 450 000 | 53 304 000 | 1 546 000 | 77 300 000 | 0 |
+| › 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
+| › 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | LFI 2024 | 0 | 96 400 000 | 0 | 96 400 000 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
+| › 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | LFI 2024 | 12 457 960 | 551 788 417 | 35 097 | 564 281 474 | 0 |
+| + | PLF 2025 | 10 608 400 | 65 949 200 | 1 562 400 | 78 120 000 | 0 |
+| › 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | LFI 2024 | 990 000 | 8 910 000 | 0 | 9 900 000 | 0 |
+| + | PLF 2025 | 194 000 | 1 926 000 | 20 000 | 2 140 000 | 0 |
+| › 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | LFI 2024 | 16 420 442 | 26 379 238 | 0 | 42 799 680 | 0 |
+| + | PLF 2025 | 37 368 503 | 12 119 514 | 1 009 960 | 50 497 977 | 0 |
+| › 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | LFI 2024 | 1 330 000 | 11 970 000 | 0 | 13 300 000 | 0 |
+| + | PLF 2025 | 22 450 000 | 53 304 000 | 1 546 000 | 77 300 000 | 0 |
 | › 07.68 – Renseigner, surveiller, acquérir - Autres opérations | LFI 2024 | 51 559 178 | 14 777 963 | 0 | 66 337 141 | 0 |
 | + | PLF 2025 | 68 906 400 | 44 174 400 | 1 409 200 | 114 490 000 | 0 |
 | › 07.69 – Communiquer - réseaux de théâtre | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 83 300 000 | 1 700 000 | 85 000 000 | 0 |
 | 08 – Projection - mobilité - soutien | LFI 2024 | 103 349 968 | 3 970 397 243 | 6 170 | 4 073 753 381 | 0 |
 | + | PLF 2025 | 273 048 700 | 970 262 318 | 19 822 470 | 1 263 133 488 | 0 |
-| › 08.42 – Projeter les forces - Avion de transport futur | LFI 2024 | 1 396 562 | 76 286 459 | 6 170 | 77 689 191 | 0 |
-| + (A400M) | PLF 2025 | 0 | 12 331 818 | 251 670 | 12 583 488 | 0 |
+| › 08.42 – Projeter les forces - Avion de transport futur (A400M) | LFI 2024 | 1 396 562 | 76 286 459 | 6 170 | 77 689 191 | 0 |
+| + | PLF 2025 | 0 | 12 331 818 | 251 670 | 12 583 488 | 0 |
 | › 08.43 – Projeter les forces - Autres opérations | LFI 2024 | 6 543 920 | 4 657 478 | 0 | 11 201 398 | 0 |
 | + | PLF 2025 | 19 400 000 | 29 600 000 | 1 000 000 | 50 000 000 | 0 |
 | › 08.44 – Assurer la mobilité - VLTP | LFI 2024 | 1 384 224 | 2 103 465 776 | 0 | 2 104 850 000 | 0 |
@@ -11832,8 +11786,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 2 667 000 | 258 699 000 | 5 334 000 | 266 700 000 | 0 |
 | 09 – Engagement et combat | LFI 2024 | 361 626 785 | 8 818 919 472 | 282 581 | 9 180 828 838 | 0 |
 | + | PLF 2025 | 8 799 012 738 | 9 913 627 857 | 350 559 906 | 19 063 200 501 | 0 |
-| 09.56 – Frapper à distance - Missile de croisière naval | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
-| + (MDCN) | PLF 2025 | 9 635 000 | 13 395 000 | 470 000 | 23 500 000 | 0 |
+| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2025 | 9 635 000 | 13 395 000 | 470 000 | 23 500 000 | 0 |
 | 09.59 – Frapper à distance - RAFALE | LFI 2024 | 34 322 335 | 878 114 845 | 0 | 912 437 180 | 0 |
 | + | PLF 2025 | 149 950 800 | 915 137 200 | 20 288 000 | 1 085 376 000 | 0 |
 | 09.61 – Frapper à distance - Autres opérations | LFI 2024 | 66 434 774 | 949 638 097 | 281 089 | 1 016 353 960 | 0 |
@@ -11846,12 +11800,12 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | LFI 2024 | 107 084 | 31 951 425 | 1 492 | 32 060 001 | 0 |
 | + | PLF 2025 | 24 825 | 461 745 | 9 930 | 496 500 | 0 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
-| + (FTL) | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
+| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | 09.71 – Opérer en milieu hostile - Evolution Exocet | LFI 2024 | 0 | 1 181 000 000 | 0 | 1 181 000 000 | 0 |
 | + | PLF 2025 | 150 700 000 | 897 900 000 | 21 400 000 | 1 070 000 000 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions | LFI 2024 | 0 | 22 000 000 | 0 | 22 000 000 | 0 |
-| + (FREMM) | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
+| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | LFI 2024 | 0 | 22 000 000 | 0 | 22 000 000 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | 09.74 – Opérer en milieu hostile - SNA Barracuda | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 3 026 000 | 985 574 000 | 14 000 000 | 1 002 600 000 | 0 |
 | 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | LFI 2024 | 183 568 354 | 230 258 630 | 0 | 413 826 984 | 0 |
@@ -11870,8 +11824,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 40 536 300 | 1 252 773 700 | 26 200 000 | 1 319 510 000 | 0 |
 | 09.86 – Opérer en milieu hostile - ATL2 | LFI 2024 | 23 933 111 | 9 593 189 | 0 | 33 526 300 | 0 |
 | + | PLF 2025 | 19 575 000 | 46 575 000 | 1 350 000 | 67 500 000 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
-| + MMP | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
+| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | LFI 2024 | 0 | 240 000 000 | 0 | 240 000 000 | 0 |
 | + | PLF 2025 | 38 000 000 | 1 824 000 000 | 38 000 000 | 1 900 000 000 | 0 |
 | 10 – Protection et sauvegarde | LFI 2024 | 49 254 401 | 2 557 868 314 | 0 | 2 607 122 715 | 0 |
@@ -11886,8 +11840,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 108 000 | 432 000 | 0 | 540 000 | 0 |
 | 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | LFI 2024 | 4 802 973 | 60 103 221 | 0 | 64 906 194 | 0 |
 | + | PLF 2025 | 3 441 800 | 542 173 200 | 11 135 000 | 556 750 000 | 0 |
-| 10.82 – Assurer la protection des forces et des sites - | LFI 2024 | 0 | 674 300 000 | 0 | 674 300 000 | 0 |
-| + Famille de systèmes sol-air futurs (FSAF) | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
+| 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | LFI 2024 | 0 | 674 300 000 | 0 | 674 300 000 | 0 |
+| + | PLF 2025 | 0 | 0 | 0 | 0 | 0 |
 | 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2024 | 37 553 760 | 1 054 262 761 | 0 | 1 091 816 521 | 0 |
 | + | PLF 2025 | 141 608 531 | 369 431 396 | 10 429 387 | 521 469 314 | 0 |
 | 10.87 – Assurer la protection de l'homme - e-SAN | LFI 2024 | 0 | 17 000 000 | 0 | 17 000 000 | 0 |
@@ -11918,31 +11872,30 @@ CREDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- |
 | 06 – Dissuasion | LFI 2024 | 713 408 258 | 4 565 868 811 | 0 | 5 279 277 069 | 0 |
 | + | PLF 2025 | 727 485 254 | 4 892 373 281 | 114 378 532 | 5 734 237 067 | 0 |
-| › 06.14 – Assurer la crédibilité technique de la dissuasion | LFI 2024 | 55 435 437 | 802 259 530 | 0 | 857 694 967 | 0 |
-| + M51 | PLF 2025 | 36 321 582 | 822 223 021 | 17 521 319 | 876 065 922 | 0 |
+| › 06.14 – Assurer la crédibilité technique de la dissuasion M51 | LFI 2024 | 55 435 437 | 802 259 530 | 0 | 857 694 967 | 0 |
+| + | PLF 2025 | 36 321 582 | 822 223 021 | 17 521 319 | 876 065 922 | 0 |
 | › 06.17 – Assurer la crédibilité technique de la dissuasion - Air sol moyenne portée amélioré (ASMPA) | LFI 2024 | 3 502 475 | 136 748 097 | 0 | 140 250 572 | 0 |
 | + | PLF 2025 | 2 449 326 | 137 099 474 | 2 847 934 | 142 396 734 | 0 |
-| › 06.18 – Assurer la crédibilité technique de la dissuasion | LFI 2024 | 0 | 619 306 371 | 0 | 619 306 371 | 0 |
-| + Simulation | PLF 2025 | 0 | 692 042 563 | 14 123 318 | 706 165 881 | 0 |
-| › 06.19 – Assurer la crédibilité technique de la dissuasion - | LFI 2024 | 165 012 945 | 1 519 014 667 | 0 | 1 684 027 612 | 0 |
-| + Autres opérations | PLF 2025 | 145 888 271 | 1 575 798 206 | 34 823 999 | 1 756 510 476 | 0 |
-| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion | LFI 2024 | 403 419 829 | 516 519 866 | 0 | 919 939 695 | 0 |
-| + - soutien et mise en oeuvre des forces - toutes opérations | PLF 2025 | 445 247 106 | 499 131 825 | 19 273 041 | 963 651 972 | 0 |
+| › 06.18 – Assurer la crédibilité technique de la dissuasion Simulation | LFI 2024 | 0 | 619 306 371 | 0 | 619 306 371 | 0 |
+| + | PLF 2025 | 0 | 692 042 563 | 14 123 318 | 706 165 881 | 0 |
+| › 06.19 – Assurer la crédibilité technique de la dissuasion - Autres opérations | LFI 2024 | 165 012 945 | 1 519 014 667 | 0 | 1 684 027 612 | 0 |
+| + | PLF 2025 | 145 888 271 | 1 575 798 206 | 34 823 999 | 1 756 510 476 | 0 |
+| › 06.22 – Assurer la crédibilité opérationnelle de la dissuasion - soutien et mise en oeuvre des forces - toutes opérations | LFI 2024 | 403 419 829 | 516 519 866 | 0 | 919 939 695 | 0 |
+| + | PLF 2025 | 445 247 106 | 499 131 825 | 19 273 041 | 963 651 972 | 0 |
 | › 06.23 – Assurer la crédibilité technique de la posture - toutes opérations | LFI 2024 | 82 447 429 | 341 529 491 | 0 | 423 976 920 | 0 |
 | + | PLF 2025 | 96 364 367 | 436 803 410 | 10 880 975 | 544 048 752 | 0 |
-| › 06.24 – Assurer la crédibilité technique de la dissuasion – | LFI 2024 | 3 590 143 | 630 490 789 | 0 | 634 080 932 | 0 |
-| + SNLE 3G | PLF 2025 | 1 214 602 | 729 274 782 | 14 907 946 | 745 397 330 | 0 |
+| › 06.24 – Assurer la crédibilité technique de la dissuasion – SNLE 3G | LFI 2024 | 3 590 143 | 630 490 789 | 0 | 634 080 932 | 0 |
+| + | PLF 2025 | 1 214 602 | 729 274 782 | 14 907 946 | 745 397 330 | 0 |
 | 07 – Commandement et maîtrise de l'information | LFI 2024 | 726 545 060 | 2 036 324 001 | 2 590 631 | 2 765 459 692 | 58 000 000 |
 | + | PLF 2025 | 763 479 421 | 2 356 434 123 | 61 254 739 | 3 181 168 283 | 17 400 000 |
 | 07.22 – Commander et conduire - Hébergerment-Cloud | LFI 2024 | 0 | 698 228 | 0 | 698 228 | 0 |
 | + | PLF 2025 | 0 | 1 839 230 | 37 536 | 1 876 766 | 0 |
 | 07.23 – Commander et conduire - ARTEMIS IA | LFI 2024 | 5 521 723 | 30 140 932 | 0 | 35 662 655 | 0 |
 | + | PLF 2025 | 8 645 697 | 33 718 221 | 864 571 | 43 228 489 | 0 |
-| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes | LFI 2024 | 64 492 195 | 214 283 588 | 0 | 278 775 783 | 0 |
+| 07.24 – Commander et conduire - Système de commandement et de conduite des opérations aériennes (SCCOA) | LFI 2024 | 64 492 195 | 214 283 588 | 0 | 278 775 783 | 0 |
 | + | PLF 2025 | 62 509 805 | 245 832 065 | 6 075 766 | 314 417 636 | 0 |
-| + (SCCOA) |  |  |  |  |  |  |
-| 07.25 – Commander et conduire - Système d'information | LFI 2024 | 7 010 861 | 43 168 183 | 0 | 50 179 044 | 0 |
-| + TERRE | PLF 2025 | 7 314 815 | 47 151 362 | 1 111 553 | 55 577 730 | 0 |
+| 07.25 – Commander et conduire - Système d'information TERRE | LFI 2024 | 7 010 861 | 43 168 183 | 0 | 50 179 044 | 0 |
+| + | PLF 2025 | 7 314 815 | 47 151 362 | 1 111 553 | 55 577 730 | 0 |
 | 07.27 – Commander et conduire - Géographie numérique | LFI 2024 | 52 773 247 | 20 552 790 | 0 | 73 326 037 | 0 |
 | + | PLF 2025 | 47 678 916 | 28 272 628 | 642 559 | 76 594 103 | 0 |
 | 07.28 – Commander et conduire - Autres opérations | LFI 2024 | 8 042 695 | 39 215 920 | 0 | 47 258 615 | 0 |
@@ -11969,26 +11922,26 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 864 107 | 83 818 371 | 1 728 214 | 86 410 692 | 0 |
 | 07.50 – Communiquer - Transmission | LFI 2024 | 52 485 700 | 8 602 959 | 0 | 61 088 659 | 0 |
 | + | PLF 2025 | 2 328 682 | 20 532 458 | 466 553 | 23 327 693 | 0 |
-| 07.60 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 1 460 007 | 7 272 987 | 0 | 8 732 994 | 0 |
-| + ALSR | PLF 2025 | 3 364 241 | 16 029 617 | 395 793 | 19 789 651 | 0 |
-| 07.61 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 240 932 | 119 279 024 | 0 | 119 519 956 | 0 |
-| + CUGE | PLF 2025 | 0 | 114 633 177 | 2 339 454 | 116 972 631 | 0 |
-| 07.62 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 52 771 725 | 271 622 450 | 1 846 008 | 326 240 183 | 22 000 000 |
-| + Drones aériens | PLF 2025 | 35 951 338 | 197 262 252 | 4 759 461 | 237 973 051 | 6 600 000 |
-| 07.63 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 20 354 084 | 122 404 695 | 0 | 142 758 779 | 0 |
-| + Hawkeye | PLF 2025 | 28 049 979 | 157 689 299 | 3 751 944 | 189 491 222 | 0 |
-| 07.64 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 34 383 528 | 69 248 962 | 0 | 103 632 490 | 0 |
-| + ROEM | PLF 2025 | 63 258 217 | 107 065 875 | 3 476 001 | 173 800 093 | 0 |
-| 07.67 – Renseigner, surveiller, acquérir et reconnaître - | LFI 2024 | 5 295 255 | 28 675 852 | 0 | 33 971 107 | 0 |
-| + SDCA | PLF 2025 | 4 431 767 | 23 247 731 | 564 887 | 28 244 385 | 0 |
+| 07.60 – Renseigner, surveiller, acquérir et reconnaître - ALSR | LFI 2024 | 1 460 007 | 7 272 987 | 0 | 8 732 994 | 0 |
+| + | PLF 2025 | 3 364 241 | 16 029 617 | 395 793 | 19 789 651 | 0 |
+| 07.61 – Renseigner, surveiller, acquérir et reconnaître - CUGE | LFI 2024 | 240 932 | 119 279 024 | 0 | 119 519 956 | 0 |
+| + | PLF 2025 | 0 | 114 633 177 | 2 339 454 | 116 972 631 | 0 |
+| 07.62 – Renseigner, surveiller, acquérir et reconnaître - Drones aériens | LFI 2024 | 52 771 725 | 271 622 450 | 1 846 008 | 326 240 183 | 22 000 000 |
+| + | PLF 2025 | 35 951 338 | 197 262 252 | 4 759 461 | 237 973 051 | 6 600 000 |
+| 07.63 – Renseigner, surveiller, acquérir et reconnaître - Hawkeye | LFI 2024 | 20 354 084 | 122 404 695 | 0 | 142 758 779 | 0 |
+| + | PLF 2025 | 28 049 979 | 157 689 299 | 3 751 944 | 189 491 222 | 0 |
+| 07.64 – Renseigner, surveiller, acquérir et reconnaître - ROEM | LFI 2024 | 34 383 528 | 69 248 962 | 0 | 103 632 490 | 0 |
+| + | PLF 2025 | 63 258 217 | 107 065 875 | 3 476 001 | 173 800 093 | 0 |
+| 07.67 – Renseigner, surveiller, acquérir et reconnaître - SDCA | LFI 2024 | 5 295 255 | 28 675 852 | 0 | 33 971 107 | 0 |
+| + | PLF 2025 | 4 431 767 | 23 247 731 | 564 887 | 28 244 385 | 0 |
 | 07.68 – Renseigner, surveiller, acquérir - Autres opérations | LFI 2024 | 54 177 866 | 17 598 625 | 0 | 71 776 491 | 0 |
 | + | PLF 2025 | 29 302 055 | 23 448 846 | 939 953 | 53 690 854 | 0 |
 | 07.69 – Communiquer - réseaux de théâtre | LFI 2024 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 5 863 132 | 115 088 670 | 2 370 472 | 123 322 274 | 0 |
 | 08 – Projection - mobilité - soutien | LFI 2024 | 192 186 588 | 1 132 515 361 | 395 166 | 1 325 097 115 | 94 000 000 |
 | + | PLF 2025 | 202 969 313 | 1 432 729 263 | 31 276 933 | 1 666 975 509 | 28 200 000 |
-| 08.42 – Projeter les forces - Avion de transport futur | LFI 2024 | 11 487 380 | 283 686 749 | 132 755 | 295 306 884 | 36 000 000 |
-| + (A400M) | PLF 2025 | 7 894 053 | 429 568 346 | 8 372 276 | 445 834 675 | 10 800 000 |
+| 08.42 – Projeter les forces - Avion de transport futur (A400M) | LFI 2024 | 11 487 380 | 283 686 749 | 132 755 | 295 306 884 | 36 000 000 |
+| + | PLF 2025 | 7 894 053 | 429 568 346 | 8 372 276 | 445 834 675 | 10 800 000 |
 | 08.43 – Projeter les forces - Autres opérations | LFI 2024 | 52 819 935 | 42 702 029 | 0 | 95 521 964 | 0 |
 | + | PLF 2025 | 34 573 420 | 79 602 340 | 2 330 118 | 116 505 878 | 0 |
 | 08.44 – Assurer la mobilité - VLTP | LFI 2024 | 10 161 287 | 25 441 502 | 0 | 35 602 789 | 0 |
@@ -12013,8 +11966,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 901 565 | 87 451 810 | 1 803 130 | 90 156 505 | 0 |
 | 09 – Engagement et combat | LFI 2024 | 1 123 437 882 | 4 847 771 209 | 6 056 529 | 5 977 265 620 | 329 000 000 |
 | + | PLF 2025 | 1 688 829 986 | 4 612 668 051 | 114 736 583 | 6 416 234 620 | 98 700 000 |
-| 09.56 – Frapper à distance - Missile de croisière naval | LFI 2024 | 7 332 541 | 212 828 | 0 | 7 545 369 | 0 |
-| + (MDCN) | PLF 2025 | 4 389 208 | 6 102 070 | 214 108 | 10 705 386 | 0 |
+| 09.56 – Frapper à distance - Missile de croisière naval (MDCN) | LFI 2024 | 7 332 541 | 212 828 | 0 | 7 545 369 | 0 |
+| + | PLF 2025 | 4 389 208 | 6 102 070 | 214 108 | 10 705 386 | 0 |
 | 09.59 – Frapper à distance - RAFALE | LFI 2024 | 235 323 987 | 1 442 904 507 | 0 | 1 678 228 494 | 203 000 000 |
 | + | PLF 2025 | 430 255 006 | 1 430 651 038 | 37 627 458 | 1 898 533 502 | 60 900 000 |
 | 09.61 – Frapper à distance - Autres opérations | LFI 2024 | 111 134 610 | 287 065 276 | 372 014 | 398 571 900 | 0 |
@@ -12027,12 +11980,12 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 799 019 | 111 491 | 18 582 | 929 092 | 0 |
 | 09.68 – Opérer en milieu hostile - Hélicoptère TIGRE | LFI 2024 | 131 426 044 | 74 810 334 | 2 556 988 | 208 793 366 | 28 000 000 |
 | + | PLF 2025 | 9 432 116 | 214 336 011 | 4 566 697 | 228 334 824 | 8 400 000 |
-| 09.69 – Opérer en milieu hostile - Future torpille lourde | LFI 2024 | 8 998 012 | 24 341 900 | 0 | 33 339 912 | 0 |
-| + (FTL) | PLF 2025 | 4 808 673 | 12 645 030 | 356 199 | 17 809 902 | 0 |
+| 09.69 – Opérer en milieu hostile - Future torpille lourde (FTL) | LFI 2024 | 8 998 012 | 24 341 900 | 0 | 33 339 912 | 0 |
+| + | PLF 2025 | 4 808 673 | 12 645 030 | 356 199 | 17 809 902 | 0 |
 | 09.71 – Opérer en milieu hostile - Evolution Exocet | LFI 2024 | 0 | 74 576 131 | 0 | 74 576 131 | 0 |
 | + | PLF 2025 | 28 426 607 | 98 346 878 | 2 587 213 | 129 360 698 | 0 |
-| 09.73 – Opérer en milieu hostile - Frégates multi-missions | LFI 2024 | 616 180 | 15 647 969 | 209 372 | 16 473 521 | 0 |
-| + (FREMM) | PLF 2025 | 484 753 | 3 922 088 | 0 | 4 406 841 | 0 |
+| 09.73 – Opérer en milieu hostile - Frégates multi-missions (FREMM) | LFI 2024 | 616 180 | 15 647 969 | 209 372 | 16 473 521 | 0 |
+| + | PLF 2025 | 484 753 | 3 922 088 | 0 | 4 406 841 | 0 |
 | 09.74 – Opérer en milieu hostile - SNA Barracuda | LFI 2024 | 3 003 843 | 637 573 001 | 0 | 640 576 844 | 47 000 000 |
 | + | PLF 2025 | 2 713 252 | 498 954 934 | 4 700 878 | 506 369 064 | 14 100 000 |
 | 09.75 – Opérer en milieu hostile - Autres opérations et conduire des opérations spéciales | LFI 2024 | 180 490 965 | 200 181 887 | 0 | 380 672 852 | 0 |
@@ -12051,8 +12004,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 3 919 502 | 102 798 664 | 2 043 914 | 108 762 080 | 0 |
 | 09.86 – Opérer en milieu hostile - ATL2 | LFI 2024 | 25 606 707 | 22 050 350 | 0 | 47 657 057 | 0 |
 | + | PLF 2025 | 11 110 622 | 46 151 442 | 1 168 614 | 58 430 678 | 0 |
-| 09.88 – Opérer en milieu hostile - missile moyenne portée | LFI 2024 | 14 441 646 | 57 766 581 | 0 | 72 208 227 | 0 |
-| + MMP | PLF 2025 | 19 811 272 | 77 263 959 | 1 981 127 | 99 056 358 | 0 |
+| 09.88 – Opérer en milieu hostile - missile moyenne portée MMP | LFI 2024 | 14 441 646 | 57 766 581 | 0 | 72 208 227 | 0 |
+| + | PLF 2025 | 19 811 272 | 77 263 959 | 1 981 127 | 99 056 358 | 0 |
 | 09.89 – Opérer en milieu hostile - Frégates de taille intermédiaire | LFI 2024 | 7 675 196 | 356 212 586 | 0 | 363 887 782 | 51 000 000 |
 | + | PLF 2025 | 7 028 851 | 337 384 851 | 7 028 851 | 351 442 553 | 15 300 000 |
 | 10 – Protection et sauvegarde | LFI 2024 | 201 225 716 | 817 274 166 | 0 | 1 018 499 882 | 19 000 000 |
@@ -12067,8 +12020,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 22 321 220 | 131 189 785 | 2 583 246 | 156 094 251 | 0 |
 | › 10.79 – Assurer la sûreté des approches, la sécurité de l'Etat, de la nation et des citoyens - Autres opérations | LFI 2024 | 6 581 343 | 73 730 782 | 0 | 80 312 125 | 0 |
 | + | PLF 2025 | 1 932 890 | 74 880 909 | 1 567 628 | 78 381 427 | 0 |
-| › 10.82 – Assurer la protection des forces et des sites - | LFI 2024 | 0 | 133 471 943 | 0 | 133 471 943 | 0 |
-| + Famille de systèmes sol-air futurs (FSAF) | PLF 2025 | 98 283 581 | 135 007 226 | 4 761 038 | 238 051 845 | 0 |
+| › 10.82 – Assurer la protection des forces et des sites - Famille de systèmes sol-air futurs (FSAF) | LFI 2024 | 0 | 133 471 943 | 0 | 133 471 943 | 0 |
+| + | PLF 2025 | 98 283 581 | 135 007 226 | 4 761 038 | 238 051 845 | 0 |
 | › 10.86 – Assurer la protection des forces et des sites - Autres opérations et assurer la protection de l'homme | LFI 2024 | 45 827 939 | 209 683 534 | 0 | 255 511 473 | 0 |
 | + | PLF 2025 | 76 388 363 | 319 691 929 | 8 083 273 | 404 163 565 | 0 |
 | › 10.87 – Assurer la protection de l'homme - e-SAN | LFI 2024 | 0 | 6 878 021 | 0 | 6 878 021 | 0 |

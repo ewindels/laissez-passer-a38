@@ -4145,9 +4145,8 @@ Ancré dans la logique de la LOLF, le contrôle de gestion vise à mettre en pla
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI | 36 338 104 | 29 534 216 | 65 872 320 | 36 338 104 | 29 534 216 | 65 872 320 |
 | + |  | Consommation | 33 246 500 | 33 509 720 | 66 756 220 | 33 246 500 | 33 142 336 | 66 388 836 |
-| 02 | Langue et culture française, diversité linguistique et | Prévision LFI | 37 454 760 | 23 747 758 | 61 352 518 | 37 454 760 | 23 747 758 | 61 352 518 |
+| 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI | 37 454 760 | 23 747 758 | 61 352 518 | 37 454 760 | 23 747 758 | 61 352 518 |
 | + |  | Consommation | 37 063 245 | 25 804 510 | 62 867 755 | 37 063 245 | 25 456 340 | 62 519 585 |
-| + | culturelle |  |  |  |  |  |  |  |
 | 04 | Echanges scientifiques, techniques et universitaires | Prévision LFI | 13 913 717 | 39 162 376 | 53 676 093 | 13 913 717 | 39 162 376 | 53 676 093 |
 | + |  | Consommation | 13 783 156 | 37 082 179 | 50 865 335 | 13 783 156 | 36 226 045 | 50 009 201 |
 | 05 | Service public d’enseignement à l’étranger | Prévision LFI |  | 412 671 065 | 412 671 065 |  | 412 671 065 | 412 671 065 |
@@ -6154,12 +6153,12 @@ Le nombre de recours engagés contre les décisions de refus de visas continue d
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Offre d’un service public de | Prévision LFI | 149 581 452 | 35 908 449 | 185 659 901 | 149 581 452 | 35 908 449 | 185 659 901 |
-| + | qualité aux Français à l’étranger | Consommation | 152 466 696 | 34 486 981 | 186 953 677 | 152 466 696 | 68 915 434 | 221 382 130 |
-| 02 | Accès des élèves français au | Prévision LFI |  | 85 600 000 | 85 600 000 |  | 85 600 000 | 85 600 000 |
-| + | réseau AEFE | Consommation |  | 86 100 000 | 86 100 000 |  | 51 100 000 | 51 100 000 |
-| 03 | Instruction des demandes de | Prévision LFI | 38 846 042 | 0 | 38 846 042 | 38 846 042 | 0 | 38 846 042 |
-| + | visa | Consommation | 40 086 540 | -1 792 | 40 084 748 | 40 086 540 | 0 | 40 086 540 |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI | 149 581 452 | 35 908 449 | 185 659 901 | 149 581 452 | 35 908 449 | 185 659 901 |
+| + |  | Consommation | 152 466 696 | 34 486 981 | 186 953 677 | 152 466 696 | 68 915 434 | 221 382 130 |
+| 02 | Accès des élèves français au réseau AEFE | Prévision LFI |  | 85 600 000 | 85 600 000 |  | 85 600 000 | 85 600 000 |
+| + |  | Consommation |  | 86 100 000 | 86 100 000 |  | 51 100 000 | 51 100 000 |
+| 03 | Instruction des demandes de visa | Prévision LFI | 38 846 042 | 0 | 38 846 042 | 38 846 042 | 0 | 38 846 042 |
+| + |  | Consommation | 40 086 540 | -1 792 | 40 084 748 | 40 086 540 | 0 | 40 086 540 |
 | Total des crédits prévus en LFI |  |  | 188 427 494 | 121 508 449 | 310 105 943 | 188 427 494 | 121 508 449 | 310 105 943 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+4 268 549 | \+3 090 663 | \+7 359 212 | \+4 268 549 | \+3 659 294 | \+7 927 843 |
 | Total des crédits ouverts |  |  | 192 696 043 | 124 599 112 | 317 295 155 | 192 696 043 | 125 167 743 | 317 863 786 |

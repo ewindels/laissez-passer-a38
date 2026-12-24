@@ -1100,9 +1100,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 165 515 408 | 6 131 | 165 521 539 | 165 515 408 | 5 587 | 165 520 995 |
 | 04 – Fonction consultative | Prévision LFI | 16 142 618 |  | 16 142 618 | 16 142 618 |  | 16 142 618 |
 | + | Consommation | 15 590 896 |  | 15 590 896 | 15 590 896 |  | 15 590 896 |
-| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des | Prévision LFI | 8 253 111 |  | 8 253 111 | 8 253 111 |  | 8 253 111 |
+| 05 – Fonction études, expertise et services rendus aux administrations de l'État et des collectivités | Prévision LFI | 8 253 111 |  | 8 253 111 | 8 253 111 |  | 8 253 111 |
 | + | Consommation | 9 519 131 |  | 9 519 131 | 9 519 131 |  | 9 519 131 |
-| + collectivités |  |  |  |  |  |  |  |
 | 06 – Soutien | Prévision LFI | 41 154 097 | 133 211 282 | 174 542 512 | 41 154 097 | 69 817 874 | 111 149 104 |
 | + | Consommation | 43 287 397 | 58 616 537 | 101 903 934 | 43 287 397 | 69 015 783 | 112 303 180 |
 | 07 – Cour nationale du droit d'asile | Prévision LFI | 36 768 818 |  | 36 768 818 | 36 768 818 |  | 36 768 818 |
@@ -3282,9 +3281,8 @@ Pour la Cour de discipline budgétaire et financière le délai moyen de traitem
 | + | Consommation 2019 | 35 552 516 |  |  |  | 35 552 516 |  |
 | 25 – Information des citoyens | Prévision LFI 2019 | 7 525 917 |  |  |  | 7 525 917 | 7 525 917 |
 | + | Consommation 2019 | 7 344 982 |  |  |  | 7 344 982 |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires | Prévision LFI 2019 | 4 920 178 |  |  |  | 4 920 178 | 4 920 178 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2019 | 4 920 178 |  |  |  | 4 920 178 | 4 920 178 |
 | + | Consommation 2019 | 4 813 897 |  |  |  | 4 813 897 |  |
-| + publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2019 | 27 217 310 | 34 455 640 | 1 235 000 | 50 000 | 62 957 950 | 62 957 950 |
 | + | Consommation 2019 | 27 453 805 | 35 310 282 | 2 099 538 | 67 623 | 64 931 248 |  |
 | Total des AE prévues en LFI |  | 195 078 041 | 35 855 640 | 1 235 000 | 50 000 | 232 218 681 | 232 972 553 |
@@ -3311,9 +3309,8 @@ Pour la Cour de discipline budgétaire et financière le délai moyen de traitem
 | + | Consommation 2019 | 35 552 516 |  |  |  | 35 552 516 |  |
 | 25 – Information des citoyens | Prévision LFI 2019 | 7 525 917 |  |  |  | 7 525 917 | 7 525 917 |
 | + | Consommation 2019 | 7 344 982 |  |  |  | 7 344 982 |  |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires | Prévision LFI 2019 | 4 920 178 |  |  |  | 4 920 178 | 4 920 178 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2019 | 4 920 178 |  |  |  | 4 920 178 | 4 920 178 |
 | + | Consommation 2019 | 4 813 897 |  |  |  | 4 813 897 |  |
-| + publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2019 | 27 217 310 | 22 113 640 | 1 280 000 | 50 000 | 50 660 950 | 50 660 950 |
 | + | Consommation 2019 | 27 453 805 | 26 201 234 | 1 186 395 | 67 623 | 54 909 056 |  |
 | Total des CP prévus en LFI |  | 195 078 041 | 23 513 640 | 1 280 000 | 50 000 | 219 921 681 | 220 675 553 |
@@ -3345,9 +3342,8 @@ Pour la Cour de discipline budgétaire et financière le délai moyen de traitem
 | + | Consommation 2018 | 35 344 160 |  |  |  |  | 35 344 160 |
 | 25 – Information des citoyens | Prévision LFI 2018 | 7 384 760 |  |  |  | 7 384 760 | 7 384 760 |
 | + | Consommation 2018 | 7 248 539 |  |  |  |  | 7 248 539 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires | Prévision LFI 2018 | 4 829 062 |  |  |  | 4 829 062 | 4 829 062 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2018 | 4 829 062 |  |  |  | 4 829 062 | 4 829 062 |
 | + | Consommation 2018 | 4 768 244 |  |  |  |  | 4 768 244 |
-| + publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2018 | 27 587 612 | 24 338 000 | 970 000 | 50 000 | 52 945 612 | 52 945 612 |
 | + | Consommation 2018 | 26 918 017 | 23 080 265 | 231 015 | 44 373 |  | 50 273 670 |
 | Total des AE prévues en LFI |  | 192 373 207 | 25 738 000 | 970 000 | 50 000 | 219 131 207 | 220 562 323 |
@@ -3371,9 +3367,8 @@ Pour la Cour de discipline budgétaire et financière le délai moyen de traitem
 | + | Consommation 2018 | 35 344 160 |  |  |  |  | 35 344 160 |
 | 25 – Information des citoyens | Prévision LFI 2018 | 7 384 760 |  |  |  | 7 384 760 | 7 384 760 |
 | + | Consommation 2018 | 7 248 539 |  |  |  |  | 7 248 539 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires | Prévision LFI 2018 | 4 829 062 |  |  |  | 4 829 062 | 4 829 062 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI 2018 | 4 829 062 |  |  |  | 4 829 062 | 4 829 062 |
 | + | Consommation 2018 | 4 768 244 |  |  |  |  | 4 768 244 |
-| + publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI 2018 | 27 587 612 | 22 880 000 | 970 000 | 50 000 | 51 487 612 | 51 487 612 |
 | + | Consommation 2018 | 26 918 017 | 25 577 932 | 351 813 | 44 373 |  | 52 892 135 |
 | Total des CP prévus en LFI |  | 192 373 207 | 24 280 000 | 970 000 | 50 000 | 217 673 207 | 219 104 323 |
@@ -3538,9 +3533,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 35 552 516 |  | 35 552 516 | 35 552 516 |  | 35 552 516 |
 | 25 – Information des citoyens | Prévision LFI | 7 525 917 |  | 7 525 917 | 7 525 917 |  | 7 525 917 |
 | + | Consommation | 7 344 982 |  | 7 344 982 | 7 344 982 |  | 7 344 982 |
-| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires | Prévision LFI | 4 920 178 |  | 4 920 178 | 4 920 178 |  | 4 920 178 |
+| 26 – Mise en jeu de la responsabilité des comptables publics et des gestionnaires publics | Prévision LFI | 4 920 178 |  | 4 920 178 | 4 920 178 |  | 4 920 178 |
 | + | Consommation | 4 813 897 |  | 4 813 897 | 4 813 897 |  | 4 813 897 |
-| + publics |  |  |  |  |  |  |  |
 | 27 – Pilotage et soutien des juridictions financières | Prévision LFI | 27 217 310 | 35 740 640 | 62 957 950 | 27 217 310 | 23 443 640 | 50 660 950 |
 | + | Consommation | 27 453 805 | 37 477 443 | 64 931 248 | 27 453 805 | 27 455 252 | 54 909 056 |
 | Total des crédits prévus en LFI * |  | 195 078 041 | 37 140 640 | 232 218 681 | 195 078 041 | 24 843 640 | 219 921 681 |

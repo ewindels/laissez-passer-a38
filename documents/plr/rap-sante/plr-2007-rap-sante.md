@@ -1726,8 +1726,8 @@ Enfin, le centre national de gestion (CNG), établissement public administratif 
 | + |  | Consommation 2007 | 3 846 188 | 42 849 | 67 251 431 | 71 140 468 |  |
 | 02 | Accessibilité de l’offre de soins | Prévision LFI 2007 |  |  | 1 640 616 | 1 640 616 | 1 640 616 |
 | + |  | Consommation 2007 |  |  | 222 985 | 222 985 |  |
-| 03 | Modernisation du système de soins | Prévision LFI 2007 | 30 944 048 |  | 1 116 671 | 32 060 719 | 32 060 719 |
-| + | (libellé modifié) | Consommation 2007 | 28 059 093 | 115 000 | 2 615 000 | 30 789 093 |  |
+| 03 | Modernisation du système de soins (libellé modifié) | Prévision LFI 2007 | 30 944 048 |  | 1 116 671 | 32 060 719 | 32 060 719 |
+| + |  | Consommation 2007 | 28 059 093 | 115 000 | 2 615 000 | 30 789 093 |  |
 | Totaux des AE prévues en LFI |  |  | 34 314 192 |  | 65 968 113 | 100 282 305 | 100 282 305 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+2 107 431 |  |  | \+2 107 431 |  |
@@ -1746,8 +1746,8 @@ Enfin, le centre national de gestion (CNG), établissement public administratif 
 | + |  | Consommation 2007 | 3 058 984 |  | 67 245 559 | 70 304 543 |  |
 | 02 | Accessibilité de l’offre de soins | Prévision LFI 2007 |  |  | 1 640 616 | 1 640 616 | 1 640 616 |
 | + |  | Consommation 2007 |  |  | 222 985 | 222 985 |  |
-| 03 | Modernisation du système de soins | Prévision LFI 2007 | 30 944 048 |  | 4 716 671 | 35 660 719 | 35 660 719 |
-| + | (libellé modifié) | Consommation 2007 | 28 059 093 |  | 4 563 473 | 32 622 566 |  |
+| 03 | Modernisation du système de soins (libellé modifié) | Prévision LFI 2007 | 30 944 048 |  | 4 716 671 | 35 660 719 | 35 660 719 |
+| + |  | Consommation 2007 | 28 059 093 |  | 4 563 473 | 32 622 566 |  |
 | Totaux des CP prévus en LFI |  |  | 34 314 192 |  | 69 568 113 | 103 882 305 | 103 882 305 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+3 001 019 |  |  | \+3 001 019 |  |
@@ -1771,8 +1771,8 @@ Enfin, le centre national de gestion (CNG), établissement public administratif 
 | + |  | Consommation 2006 | 3 641 171 |  | 62 276 600 |  | 65 917 771 |
 | 02 | Accessibilité de l’offre de soins | Prévision LFI 2006 |  |  | 1 491 004 | 1 491 004 | 1 491 004 |
 | + |  | Consommation 2006 | 75 000 |  | 1 602 932 |  | 1 677 932 |
-| 03 | Modernisation du système de soins | Prévision LFI 2006 | 22 831 840 |  | 6 542 100 | 29 373 940 | 29 373 940 |
-| + | (libellé modifié) | Consommation 2006 | 26 061 720 | 270 000 | 5 331 326 |  | 31 663 046 |
+| 03 | Modernisation du système de soins (libellé modifié) | Prévision LFI 2006 | 22 831 840 |  | 6 542 100 | 29 373 940 | 29 373 940 |
+| + |  | Consommation 2006 | 26 061 720 | 270 000 | 5 331 326 |  | 31 663 046 |
 | Totaux des AE prévues en LFI |  |  | 26 581 984 |  | 74 343 020 | 100 925 004 | 100 925 004 |
 | Totaux des AE consommées |  |  | 29 777 891 | 270 000 | 69 210 858 |  | 99 258 749 |
 <!-- /tableau -->
@@ -1788,8 +1788,8 @@ Enfin, le centre national de gestion (CNG), établissement public administratif 
 | + |  | Consommation 2006 | 3 191 094 |  | 62 185 800 |  | 65 376 894 |
 | 02 | Accessibilité de l’offre de soins | Prévision LFI 2006 |  |  | 1 491 004 | 1 491 004 | 1 491 004 |
 | + |  | Consommation 2006 |  |  | 1 677 932 |  | 1 677 932 |
-| 03 | Modernisation du système de soins | Prévision LFI 2006 | 22 831 840 |  | 8 115 100 | 30 946 940 | 30 946 940 |
-| + | (libellé modifié) | Consommation 2006 | 26 061 720 |  | 6 936 359 |  | 32 998 079 |
+| 03 | Modernisation du système de soins (libellé modifié) | Prévision LFI 2006 | 22 831 840 |  | 8 115 100 | 30 946 940 | 30 946 940 |
+| + |  | Consommation 2006 | 26 061 720 |  | 6 936 359 |  | 32 998 079 |
 | Totaux des CP prévus en LFI |  |  | 26 581 984 |  | 75 916 020 | 102 498 004 | 102 498 004 |
 | Totaux des CP consommés |  |  | 29 252 814 |  | 70 800 091 |  | 100 052 905 |
 <!-- /tableau -->
@@ -2700,12 +2700,10 @@ Une étude conjointe INHESS/OFDT sur les mécanismes de fonctionnement des march
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des volets préventif, sanitaire et | Prévision LFI 2007 | 12 851 432 |  | 18 866 247 | 31 717 679 | 33 217 679 |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI 2007 | 12 851 432 |  | 18 866 247 | 31 717 679 | 33 217 679 |
 | + |  | Consommation 2007 | 11 406 580 | 1 199 265 | 16 925 408 | 29 531 253 |  |
-| + | répressif |  |  |  |  |  |  |
-| 02 | Expérimentation de nouveaux dispositifs partenariaux de | Prévision LFI 2007 |  |  | 3 048 568 | 3 048 568 | 3 048 568 |
+| 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | Prévision LFI 2007 |  |  | 3 048 568 | 3 048 568 | 3 048 568 |
 | + |  | Consommation 2007 |  |  | 2 804 901 | 2 804 901 |  |
-| + | prévention, de prise en charge et d’application de la loi |  |  |  |  |  |  |
 | 03 | Coopération internationale | Prévision LFI 2007 |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
 | + |  | Consommation 2007 | 115 547 | 42 000 | 1 016 515 | 1 174 062 |  |
 | Totaux des AE prévues en LFI |  |  | 12 851 432 |  | 23 414 815 | 36 266 247 | 37 766 247 |
@@ -2722,12 +2720,10 @@ Une étude conjointe INHESS/OFDT sur les mécanismes de fonctionnement des march
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des volets préventif, sanitaire et | Prévision LFI 2007 | 12 851 432 |  | 18 866 247 | 31 717 679 | 33 217 679 |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI 2007 | 12 851 432 |  | 18 866 247 | 31 717 679 | 33 217 679 |
 | + |  | Consommation 2007 | 10 992 413 | 1 179 893 | 16 715 625 | 28 887 931 |  |
-| + | répressif |  |  |  |  |  |  |
-| 02 | Expérimentation de nouveaux dispositifs partenariaux de | Prévision LFI 2007 |  |  | 3 048 568 | 3 048 568 | 3 048 568 |
+| 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | Prévision LFI 2007 |  |  | 3 048 568 | 3 048 568 | 3 048 568 |
 | + |  | Consommation 2007 |  |  | 3 183 982 | 3 183 982 |  |
-| + | prévention, de prise en charge et d’application de la loi |  |  |  |  |  |  |
 | 03 | Coopération internationale | Prévision LFI 2007 |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
 | + |  | Consommation 2007 | 58 699 | 41 886 | 855 015 | 955 600 |  |
 | Totaux des CP prévus en LFI |  |  | 12 851 432 |  | 23 414 815 | 36 266 247 | 37 766 247 |
@@ -2749,12 +2745,10 @@ Une étude conjointe INHESS/OFDT sur les mécanismes de fonctionnement des march
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des volets préventif, sanitaire et | Prévision LFI 2006 | 12 130 000 |  | 36 606 628 | 48 736 628 | 49 936 628 |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI 2006 | 12 130 000 |  | 36 606 628 | 48 736 628 | 49 936 628 |
 | + |  | Consommation 2006 | 16 337 630 | 742 392 | 29 167 891 |  | 46 247 913 |
-| + | répressif |  |  |  |  |  |  |
-| 02 | Expérimentation de nouveaux dispositifs partenariaux de | Prévision LFI 2006 |  |  | 5 301 653 | 5 301 653 | 5 301 653 |
+| 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | Prévision LFI 2006 |  |  | 5 301 653 | 5 301 653 | 5 301 653 |
 | + |  | Consommation 2006 | 99 016 |  | 4 746 883 |  | 4 845 899 |
-| + | prévention, de prise en charge et d’application de la loi |  |  |  |  |  |  |
 | 03 | Coopération internationale | Prévision LFI 2006 |  |  | 1 200 000 | 1 200 000 | 1 200 000 |
 | + |  | Consommation 2006 | 50 988 |  | 860 723 |  | 911 711 |
 | Totaux des AE prévues en LFI |  |  | 12 130 000 |  | 43 108 281 | 55 238 281 | 56 438 281 |
@@ -2768,12 +2762,10 @@ Une étude conjointe INHESS/OFDT sur les mécanismes de fonctionnement des march
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des volets préventif, sanitaire et | Prévision LFI 2006 | 12 130 000 |  | 36 606 628 | 48 736 628 | 49 936 628 |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI 2006 | 12 130 000 |  | 36 606 628 | 48 736 628 | 49 936 628 |
 | + |  | Consommation 2006 | 15 065 993 | 661 722 | 30 244 236 |  | 45 971 951 |
-| + | répressif |  |  |  |  |  |  |
-| 02 | Expérimentation de nouveaux dispositifs partenariaux de | Prévision LFI 2006 |  |  | 5 301 653 | 5 301 653 | 5 301 653 |
+| 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | Prévision LFI 2006 |  |  | 5 301 653 | 5 301 653 | 5 301 653 |
 | + |  | Consommation 2006 |  |  | 4 185 059 |  | 4 185 059 |
-| + | prévention, de prise en charge et d’application de la loi |  |  |  |  |  |  |
 | 03 | Coopération internationale | Prévision LFI 2006 |  |  | 1 200 000 | 1 200 000 | 1 200 000 |
 | + |  | Consommation 2006 | 36 312 |  | 808 708 |  | 845 020 |
 | Totaux des CP prévus en LFI |  |  | 12 130 000 |  | 43 108 281 | 55 238 281 | 56 438 281 |
@@ -3095,12 +3087,10 @@ En 2007 deux projets devaient faire l’objet d’une reprise dans le cadre de c
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Coordination interministérielle des volets préventif, sanitaire et | Prévision LFI |  | 31 717 679 | 33 217 679 |  | 31 717 679 | 33 217 679 |
+| 01 | Coordination interministérielle des volets préventif, sanitaire et répressif | Prévision LFI |  | 31 717 679 | 33 217 679 |  | 31 717 679 | 33 217 679 |
 | + |  | Consommation |  | 29 531 253 | 29 531 253 |  | 28 887 931 | 28 887 931 |
-| + | répressif |  |  |  |  |  |  |  |
-| 02 | Expérimentation de nouveaux dispositifs partenariaux de | Prévision LFI |  | 3 048 568 | 3 048 568 |  | 3 048 568 | 3 048 568 |
+| 02 | Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi | Prévision LFI |  | 3 048 568 | 3 048 568 |  | 3 048 568 | 3 048 568 |
 | + |  | Consommation |  | 2 804 901 | 2 804 901 |  | 3 183 982 | 3 183 982 |
-| + | prévention, de prise en charge et d’application de la loi |  |  |  |  |  |  |  |
 | 03 | Coopération internationale | Prévision LFI |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
 | + |  | Consommation |  | 1 174 062 | 1 174 062 |  | 955 600 | 955 600 |
 | Totaux des crédits prévus en LFI |  |  |  | 36 266 247 | 37 766 247 |  | 36 266 247 | 37 766 247 |

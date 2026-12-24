@@ -3940,9 +3940,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | LFI 2023 | 2 323 228 013 | 355 757 203 | 771 962 363 | 0 | 3 450 947 579 | 2 725 000 |
 | + | PLF 2024 | 2 571 983 220 | 374 175 091 | 712 946 000 | 0 | 3 659 104 311 | 2 019 033 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | LFI 2023 | 427 934 199 | 1 054 668 739 | 0 | 15 786 803 | 1 498 389 741 | 75 000 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | LFI 2023 | 427 934 199 | 1 054 668 739 | 0 | 15 786 803 | 1 498 389 741 | 75 000 |
 | + | PLF 2024 | 369 105 731 | 2 336 252 907 | 0 | 15 022 630 | 2 720 381 268 | 0 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | LFI 2023 | 314 950 989 | 145 658 149 | 0 | 0 | 460 609 138 | 400 000 |
 | + | PLF 2024 | 284 291 322 | 150 204 731 | 0 | 0 | 434 496 053 | 400 000 |
 | Totaux | LFI 2023 | 3 066 113 201 | 1 556 084 091 | 771 962 363 | 15 786 803 | 5 409 946 458 | 3 200 000 |
@@ -3958,9 +3957,8 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | LFI 2023 | 2 323 228 013 | 339 080 942 | 650 948 103 | 0 | 3 313 257 058 | 2 725 000 |
 | + | PLF 2024 | 2 571 983 220 | 348 720 242 | 518 696 599 | 0 | 3 439 400 061 | 2 019 033 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | LFI 2023 | 427 934 199 | 709 824 661 | 0 | 15 786 803 | 1 153 545 663 | 75 000 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | LFI 2023 | 427 934 199 | 709 824 661 | 0 | 15 786 803 | 1 153 545 663 | 75 000 |
 | + | PLF 2024 | 369 105 731 | 744 926 339 | 0 | 15 022 630 | 1 129 054 700 | 0 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | LFI 2023 | 314 950 989 | 145 658 149 | 0 | 0 | 460 609 138 | 400 000 |
 | + | PLF 2024 | 284 291 322 | 150 204 731 | 0 | 0 | 434 496 053 | 400 000 |
 | Totaux | LFI 2023 | 3 066 113 201 | 1 194 563 752 | 650 948 103 | 15 786 803 | 4 927 411 859 | 3 200 000 |

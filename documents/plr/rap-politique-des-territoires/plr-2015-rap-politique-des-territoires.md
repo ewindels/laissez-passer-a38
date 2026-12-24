@@ -2499,11 +2499,10 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI 2014 | 1 410 000 |  | 5 931 830 | 7 341 830 | 7 341 830 |
 | + | Consommation 2014 | 1 130 712 | 19 621 | 6 494 943 |  | 7 645 276 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2014 |  |  | 22 052 920 | 22 052 920 | 52 052 920 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2014 |  |  | 22 052 920 | 22 052 920 | 52 052 920 |
 | + | Consommation 2014 | -3 947 | -50 563 | 17 742 195 |  | 17 687 685 |
-| + Corse |  |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais | Prévision LFI 2014 |  |  | 4 741 363 | 4 741 363 | 4 741 363 |
-| + Poitevin - Poitou Charentes | Consommation 2014 | 59 497 | 50 716 | 4 091 053 |  | 4 201 266 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2014 |  |  | 4 741 363 | 4 741 363 | 4 741 363 |
+| + | Consommation 2014 | 59 497 | 50 716 | 4 091 053 |  | 4 201 266 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2014 | 1 914 112 |  | 778 070 | 2 692 182 | 2 692 182 |
 | + | Consommation 2014 | 962 542 |  | 1 199 234 |  | 2 161 776 |
 | Total des AE prévues en LFI |  | 3 324 112 |  | 33 504 183 | 36 828 295 | 66 828 295 |
@@ -2519,11 +2518,10 @@ Enfin, concernant les productions halieutiques, les résultats des analyses de n
 | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI 2014 | 1 410 000 |  | 5 782 220 | 7 192 220 | 7 192 220 |
 | + | Consommation 2014 | 1 112 352 | 19 621 | 8 373 164 |  | 9 505 137 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2014 |  |  | 23 053 056 | 23 053 056 | 48 053 056 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2014 |  |  | 23 053 056 | 23 053 056 | 48 053 056 |
 | + | Consommation 2014 | 0 | 0 | 39 009 940 |  | 39 009 940 |
-| + Corse |  |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais | Prévision LFI 2014 |  |  | 5 091 130 | 5 091 130 | 5 091 130 |
-| + Poitevin - Poitou Charentes | Consommation 2014 | 348 534 | 50 716 | 3 614 228 |  | 4 013 478 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2014 |  |  | 5 091 130 | 5 091 130 | 5 091 130 |
+| + | Consommation 2014 | 348 534 | 50 716 | 3 614 228 |  | 4 013 478 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2014 | 1 914 112 |  | 778 757 | 2 692 869 | 2 692 869 |
 | + | Consommation 2014 | 1 255 751 |  | 985 816 |  | 2 241 567 |
 | Total des CP prévus en LFI |  | 3 324 112 |  | 34 705 163 | 38 029 275 | 63 029 275 |
@@ -2667,9 +2665,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI |  | 7 038 004 | 7 038 004 |  | 8 103 416 | 8 103 416 |
 | + | Consommation |  | -9 157 339 | -9 157 339 |  | -540 615 | -540 615 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI |  | 16 039 563 | 36 039 563 |  | 18 785 666 | 28 785 666 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 16 039 563 | 36 039 563 |  | 18 785 666 | 28 785 666 |
 | + | Consommation |  | 17 585 973 | 17 585 973 |  | 33 270 045 | 33 270 045 |
-| + Corse |  |  |  |  |  |  |  |
 | 06 – Plan gouvernemental sur le Marais |  |  | 3 935 174 | 3 935 174 |  | 3 622 133 | 3 622 133 |
 | Poitevin - Poitou Charentes |  |  | 25 689 | 25 689 |  | 3 202 901 | 3 202 901 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 2 577 549 | 2 577 549 |  | 2 582 651 | 2 582 651 |

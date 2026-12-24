@@ -652,9 +652,8 @@ En 2024, le réalisé (78,8 %) est inférieur de 4,2 points par rapport à la ci
 | + | PLF 2027 | 217 633 469 | -3,15 % |  | 217 633 469 | -3,15 % |  |
 | 12 – Soutien | LFI 2026 | 243 962 947 |  |  | 243 962 947 |  |  |
 | + | PLF 2027 | 69 265 937 | -71,61 % |  | 69 265 937 | -71,61 % |  |
-| 214 – Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, | LFI 2026 | 3 012 678 543 |  | 13 640 000 | 3 045 962 854 |  | 13 640 000 |
+| 214 – Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports | LFI 2026 | 3 012 678 543 |  | 13 640 000 | 3 045 962 854 |  | 13 640 000 |
 | + | PLF 2027 | 2 984 463 261 | -0,94 % | 14 975 000 | 3 087 222 108 | \+1,35 % | 14 975 000 |
-| + de la vie associative et des sports |  |  |  |  |  |  |  |
 | 01 – Pilotage et mise en œuvre des politiques éducatives | LFI 2026 | 534 071 793 |  | 410 000 | 534 071 793 |  | 410 000 |
 | + | PLF 2027 | 546 494 901 | \+2,33 % | 400 000 | 546 494 901 | \+2,33 % | 400 000 |
 | 02 – Évaluation et contrôle | LFI 2026 | 101 442 116 |  | 85 000 | 101 442 109 |  | 85 000 |
@@ -675,9 +674,8 @@ En 2024, le réalisé (78,8 %) est inférieur de 4,2 points par rapport à la ci
 | + | PLF 2027 | 245 034 289 | \+2,07 % |  | 245 450 371 | \+2,06 % |  |
 | 10 – Transports scolaires | LFI 2026 | 3 322 845 |  |  | 3 322 845 |  |  |
 | + | PLF 2027 | 3 322 845 |  |  | 3 322 845 |  |  |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et | LFI 2026 | 238 288 801 |  |  | 238 288 801 |  |  |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2026 | 238 288 801 |  |  | 238 288 801 |  |  |
 | + | PLF 2027 | 243 831 667 | \+2,33 % |  | 243 831 667 | \+2,33 % |  |
-| + de la vie associative |  |  |  |  |  |  |  |
 | 143 – Enseignement technique agricole | LFI 2026 | 1 748 676 205 |  |  | 1 729 932 604 |  |  |
 | + | PLF 2027 | 1 772 643 788 | \+1,37 % |  | 1 771 859 532 | \+2,42 % |  |
 | 01 – Enseignement public | LFI 2026 | 933 900 551 |  |  | 920 709 718 |  |  |
@@ -769,9 +767,9 @@ En 2024, le réalisé (78,8 %) est inférieur de 4,2 points par rapport à la ci
 | + | PLF 2027 | 875 540 769 | -1,99 % |  | 875 505 733 | -1,99 % |  |
 | + | Prévision indicative 2028 | 812 507 194 | -7,20 % |  | 812 472 158 | -7,20 % |  |
 | + | Prévision indicative 2029 | 804 082 010 | -1,04 % |  | 804 046 974 | -1,04 % |  |
-| 214 – Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, | LFI 2026 | 3 012 678 543 |  | 13 640 000 | 3 045 962 854 |  | 13 640 000 |
+| 214 – Conduite et soutien des politiques de l’enseignement, de la recherche, de la jeunesse, de la vie associative et des sports | LFI 2026 | 3 012 678 543 |  | 13 640 000 | 3 045 962 854 |  | 13 640 000 |
 | + | PLF 2027 | 2 984 463 261 | -0,94 % | 14 975 000 | 3 087 222 108 | \+1,35 % | 14 975 000 |
-| + de la vie associative et des sports | Prévision indicative 2028 | 2 950 524 337 | -1,14 % | 13 175 000 | 3 030 690 148 | -1,83 % | 13 175 000 |
+| + | Prévision indicative 2028 | 2 950 524 337 | -1,14 % | 13 175 000 | 3 030 690 148 | -1,83 % | 13 175 000 |
 | + | Prévision indicative 2029 | 2 995 416 440 | \+1,52 % | 13 175 000 | 3 040 938 085 | \+0,34 % | 13 175 000 |
 | › Titre 2 – Dépenses de personnel | LFI 2026 | 2 199 743 616 |  | 447 500 | 2 199 743 616 |  | 447 500 |
 | + | PLF 2027 | 2 252 762 118 | \+2,41 % | 462 500 | 2 252 762 118 | \+2,41 % | 462 500 |
@@ -8160,9 +8158,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 218 393 382 | 26 640 907 | 0 | 0 | 245 034 289 | 0 |
 | 10 – Transports scolaires | LFI 2026 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | LFI 2026 | 238 288 801 | 0 | 0 | 0 | 238 288 801 | 0 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2026 | 238 288 801 | 0 | 0 | 0 | 238 288 801 | 0 |
 | + | PLF 2027 | 243 831 667 | 0 | 0 | 0 | 243 831 667 | 0 |
-| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 2 199 743 616 | 645 045 499 | 159 465 693 | 8 423 735 | 3 012 678 543 | 13 640 000 |
 | + | PLF 2027 | 2 252 762 118 | 676 833 375 | 46 444 033 | 8 423 735 | 2 984 463 261 | 14 975 000 |
 <!-- /tableau -->
@@ -8197,9 +8194,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 218 393 382 | 27 056 989 | 0 | 0 | 245 450 371 | 0 |
 | 10 – Transports scolaires | LFI 2026 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 3 322 845 | 3 322 845 | 0 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | LFI 2026 | 238 288 801 | 0 | 0 | 0 | 238 288 801 | 0 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2026 | 238 288 801 | 0 | 0 | 0 | 238 288 801 | 0 |
 | + | PLF 2027 | 243 831 667 | 0 | 0 | 0 | 243 831 667 | 0 |
-| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
 | Totaux | LFI 2026 | 2 199 743 616 | 663 770 627 | 171 998 067 | 10 450 544 | 3 045 962 854 | 13 640 000 |
 | + | PLF 2027 | 2 252 762 118 | 646 293 002 | 179 743 253 | 8 423 735 | 3 087 222 108 | 14 975 000 |
 <!-- /tableau -->

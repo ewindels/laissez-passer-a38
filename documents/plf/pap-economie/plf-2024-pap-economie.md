@@ -382,16 +382,14 @@ L’objectif est d’atteindre un écart de 6,9 points à partir de 2023, pour l
 | + | PLF 2024 | 429 217 322 | \+132,16 % |  | 185 117 758 | \+0,13 % |  |
 | 08 – Expertise, conseil et inspection | LFI 2023 | 16 275 320 |  |  | 16 275 320 |  |  |
 | + | PLF 2024 | 15 917 825 | -2,20 % |  | 15 917 825 | -2,20 % |  |
-| 13 – Régulation des communications électroniques, des postes et de la distribution de | LFI 2023 | 22 198 685 |  |  | 24 236 238 |  |  |
+| 13 – Régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) | LFI 2023 | 22 198 685 |  |  | 24 236 238 |  |  |
 | + | PLF 2024 | 22 751 331 | \+2,49 % |  | 24 788 884 | \+2,28 % |  |
-| + la presse (ARCEP) |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence | LFI 2023 | 22 985 014 |  | 5 000 | 24 385 014 |  | 5 000 |
-| + (Autorité de la concurrence) | PLF 2024 | 41 473 716 | \+80,44 % | 5 000 | 25 183 646 | \+3,28 % | 5 000 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | LFI 2023 | 22 985 014 |  | 5 000 | 24 385 014 |  | 5 000 |
+| + | PLF 2024 | 41 473 716 | \+80,44 % | 5 000 | 25 183 646 | \+3,28 % | 5 000 |
 | 23 – Industrie et services | LFI 2023 | 5 041 689 121 |  |  | 5 043 729 121 |  |  |
 | + | PLF 2024 | 1 414 754 237 | -71,94 % |  | 1 384 769 237 | -72,54 % |  |
-| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du | LFI 2023 | 246 836 402 |  | 72 548 | 246 882 791 |  | 72 548 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | LFI 2023 | 246 836 402 |  | 72 548 | 246 882 791 |  | 72 548 |
 | + | PLF 2024 | 257 321 294 | \+4,25 % | 86 848 | 257 658 471 | \+4,36 % | 86 848 |
-| + consommateur |  |  |  |  |  |  |  |
 | 343 – Plan France Très haut débit | LFI 2023 | 74 113 790 |  |  | 437 733 772 |  |  |
 | + | PLF 2024 | 46 435 000 | -37,35 % |  | 464 470 090 | \+6,11 % |  |
 | 01 – Réseaux d'initiative publique | LFI 2023 | 65 822 818 |  |  | 434 500 000 |  |  |
@@ -411,9 +409,8 @@ L’objectif est d’atteindre un écart de 6,9 points à partir de 2023, pour l
 | + | PLF 2024 | 163 059 129 | \+13,92 % | 4 800 000 | 149 270 742 | \+4,79 % | 4 800 000 |
 | 305 – Stratégies économiques | LFI 2023 | 714 516 859 |  | 1 500 000 | 715 866 859 |  | 1 500 000 |
 | + | PLF 2024 | 703 733 373 | -1,51 % | 1 500 000 | 698 576 373 | -2,42 % | 1 500 000 |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le | LFI 2023 | 624 490 545 |  | 1 500 000 | 625 070 545 |  | 1 500 000 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | LFI 2023 | 624 490 545 |  | 1 500 000 | 625 070 545 |  | 1 500 000 |
 | + | PLF 2024 | 610 629 414 | -2,22 % | 1 500 000 | 602 312 414 | -3,64 % | 1 500 000 |
-| + cadre national, international et européen |  |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | LFI 2023 | 70 806 314 |  |  | 70 106 314 |  |  |
 | + | PLF 2024 | 73 883 959 | \+4,35 % |  | 73 883 959 | \+5,39 % |  |
 | 04 – Économie sociale, solidaire et responsable | LFI 2023 | 19 220 000 |  |  | 20 690 000 |  |  |
@@ -1025,25 +1022,20 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | LFI 2023 | 0 | 45 073 000 | 3 700 000 | 720 845 594 | 0 | 769 618 594 | 0 |
+| 04 – Développement des postes, des télécommunications et du numérique | LFI 2023 | 0 | 45 073 000 | 3 700 000 | 720 845 594 | 0 | 769 618 594 | 0 |
 | + | PLF 2024 | 0 | 54 100 000 | 3 200 000 | 708 211 840 | 0 | 765 511 840 | 0 |
-| + numérique |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | LFI 2023 | 0 | 179 504 959 | 0 | 5 374 000 | 0 | 184 878 959 | 0 |
+| 07 – Développement international des entreprises et attractivité du territoire | LFI 2023 | 0 | 179 504 959 | 0 | 5 374 000 | 0 | 184 878 959 | 0 |
 | + | PLF 2024 | 0 | 425 417 322 | 0 | 3 800 000 | 0 | 429 217 322 | 0 |
-| + territoire |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | LFI 2023 | 16 185 911 | 89 409 | 0 | 0 | 0 | 16 275 320 | 0 |
 | + | PLF 2024 | 15 828 416 | 89 409 | 0 | 0 | 0 | 15 917 825 | 0 |
-| 13 – Régulation des communications électroniques, | LFI 2023 | 16 618 171 | 5 360 514 | 200 000 | 0 | 20 000 | 22 198 685 | 0 |
+| 13 – Régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) | LFI 2023 | 16 618 171 | 5 360 514 | 200 000 | 0 | 20 000 | 22 198 685 | 0 |
 | + | PLF 2024 | 17 025 817 | 5 501 514 | 200 000 | 0 | 24 000 | 22 751 331 | 0 |
-| + des postes et de la distribution de la presse (ARCEP) |  |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | LFI 2023 | 18 885 014 | 3 475 000 | 625 000 | 0 | 0 | 22 985 014 | 5 000 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | LFI 2023 | 18 885 014 | 3 475 000 | 625 000 | 0 | 0 | 22 985 014 | 5 000 |
 | + | PLF 2024 | 19 573 716 | 21 350 000 | 550 000 | 0 | 0 | 41 473 716 | 5 000 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 23 – Industrie et services | LFI 2023 | 114 763 361 | 36 541 176 | 0 | 4 890 384 584 | 0 | 5 041 689 121 | 0 |
 | + | PLF 2024 | 119 321 500 | 36 941 176 | 0 | 1 258 491 561 | 0 | 1 414 754 237 | 0 |
-| 24 – Régulation concurrentielle des marchés, protection économique | LFI 2023 | 231 236 387 | 9 714 646 | 0 | 5 885 369 | 0 | 246 836 402 | 72 548 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | LFI 2023 | 231 236 387 | 9 714 646 | 0 | 5 885 369 | 0 | 246 836 402 | 72 548 |
 | + | PLF 2024 | 241 979 163 | 9 456 762 | 0 | 5 885 369 | 0 | 257 321 294 | 86 848 |
-| + et sécurité du consommateur |  |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 397 688 844 | 279 758 704 | 4 525 000 | 5 622 489 547 | 20 000 | 6 304 482 095 | 77 548 |
 | + | PLF 2024 | 413 728 612 | 552 856 183 | 3 950 000 | 1 976 388 770 | 24 000 | 2 946 947 565 | 91 848 |
 <!-- /tableau -->
@@ -1058,25 +1050,20 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Développement des postes, des télécommunications et du | LFI 2023 | 0 | 45 073 000 | 3 700 000 | 720 845 594 | 0 | 769 618 594 | 0 |
+| 04 – Développement des postes, des télécommunications et du numérique | LFI 2023 | 0 | 45 073 000 | 3 700 000 | 720 845 594 | 0 | 769 618 594 | 0 |
 | + | PLF 2024 | 0 | 54 082 000 | 3 200 000 | 706 011 840 | 0 | 763 293 840 | 0 |
-| + numérique |  |  |  |  |  |  |  |  |
-| 07 – Développement international des entreprises et attractivité du | LFI 2023 | 0 | 179 504 959 | 0 | 5 374 000 | 0 | 184 878 959 | 0 |
+| 07 – Développement international des entreprises et attractivité du territoire | LFI 2023 | 0 | 179 504 959 | 0 | 5 374 000 | 0 | 184 878 959 | 0 |
 | + | PLF 2024 | 0 | 181 317 758 | 0 | 3 800 000 | 0 | 185 117 758 | 0 |
-| + territoire |  |  |  |  |  |  |  |  |
 | 08 – Expertise, conseil et inspection | LFI 2023 | 16 185 911 | 89 409 | 0 | 0 | 0 | 16 275 320 | 0 |
 | + | PLF 2024 | 15 828 416 | 89 409 | 0 | 0 | 0 | 15 917 825 | 0 |
-| 13 – Régulation des communications électroniques, | LFI 2023 | 16 618 171 | 7 398 067 | 200 000 | 0 | 20 000 | 24 236 238 | 0 |
+| 13 – Régulation des communications électroniques, des postes et de la distribution de la presse (ARCEP) | LFI 2023 | 16 618 171 | 7 398 067 | 200 000 | 0 | 20 000 | 24 236 238 | 0 |
 | + | PLF 2024 | 17 025 817 | 7 539 067 | 200 000 | 0 | 24 000 | 24 788 884 | 0 |
-| + des postes et de la distribution de la presse (ARCEP) |  |  |  |  |  |  |  |  |
-| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la | LFI 2023 | 18 885 014 | 4 845 000 | 655 000 | 0 | 0 | 24 385 014 | 5 000 |
+| 15 – Mise en oeuvre du droit de la concurrence (Autorité de la concurrence) | LFI 2023 | 18 885 014 | 4 845 000 | 655 000 | 0 | 0 | 24 385 014 | 5 000 |
 | + | PLF 2024 | 19 573 716 | 5 059 930 | 550 000 | 0 | 0 | 25 183 646 | 5 000 |
-| + concurrence) |  |  |  |  |  |  |  |  |
 | 23 – Industrie et services | LFI 2023 | 114 763 361 | 36 541 176 | 0 | 4 892 424 584 | 0 | 5 043 729 121 | 0 |
 | + | PLF 2024 | 119 321 500 | 36 941 176 | 0 | 1 228 506 561 | 0 | 1 384 769 237 | 0 |
-| 24 – Régulation concurrentielle des marchés, protection économique | LFI 2023 | 231 236 387 | 9 761 035 | 0 | 5 885 369 | 0 | 246 882 791 | 72 548 |
+| 24 – Régulation concurrentielle des marchés, protection économique et sécurité du consommateur | LFI 2023 | 231 236 387 | 9 761 035 | 0 | 5 885 369 | 0 | 246 882 791 | 72 548 |
 | + | PLF 2024 | 241 979 163 | 9 793 939 | 0 | 5 885 369 | 0 | 257 658 471 | 86 848 |
-| + et sécurité du consommateur |  |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 397 688 844 | 283 212 646 | 4 555 000 | 5 624 529 547 | 20 000 | 6 310 006 037 | 77 548 |
 | + | PLF 2024 | 413 728 612 | 294 823 279 | 3 950 000 | 1 944 203 770 | 24 000 | 2 656 729 661 | 91 848 |
 <!-- /tableau -->
@@ -5089,9 +5076,8 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, | LFI 2023 | 78 670 545 | 544 600 000 | 1 220 000 | 624 490 545 | 1 500 000 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | LFI 2023 | 78 670 545 | 544 600 000 | 1 220 000 | 624 490 545 | 1 500 000 |
 | + | PLF 2024 | 81 609 414 | 512 800 000 | 16 220 000 | 610 629 414 | 1 500 000 |
-| + international et européen |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | LFI 2023 | 64 786 314 | 6 020 000 | 0 | 70 806 314 | 0 |
 | + | PLF 2024 | 68 663 959 | 5 220 000 | 0 | 73 883 959 | 0 |
 | 04 – Économie sociale, solidaire et responsable | LFI 2023 | 0 | 90 000 | 19 130 000 | 19 220 000 | 0 |
@@ -5107,9 +5093,8 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, | LFI 2023 | 78 670 545 | 544 600 000 | 1 800 000 | 625 070 545 | 1 500 000 |
+| 01 – Définition et mise en oeuvre de la politique économique et financière de la France dans le cadre national, international et européen | LFI 2023 | 78 670 545 | 544 600 000 | 1 800 000 | 625 070 545 | 1 500 000 |
 | + | PLF 2024 | 81 609 414 | 513 903 000 | 6 800 000 | 602 312 414 | 1 500 000 |
-| + international et européen |  |  |  |  |  |  |
 | 02 – Développement international de l'économie française | LFI 2023 | 64 786 314 | 5 320 000 | 0 | 70 106 314 | 0 |
 | + | PLF 2024 | 68 663 959 | 5 220 000 | 0 | 73 883 959 | 0 |
 | 04 – Économie sociale, solidaire et responsable | LFI 2023 | 0 | 90 000 | 20 600 000 | 20 690 000 | 0 |

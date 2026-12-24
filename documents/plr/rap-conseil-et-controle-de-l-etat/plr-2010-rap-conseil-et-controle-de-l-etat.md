@@ -414,13 +414,12 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 | + |  | Consommation 2010 | 22 951 509 |  |  |  | 22 951 509 |  |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | Prévision LFI 2010 | 43 623 952 | 8 100 785 | 300 000 |  | 52 024 737 | 52 024 737 |
 | + |  | Consommation 2010 | 42 591 776 | 8 045 871 | 387 187 |  | 51 024 834 |  |
-| 03 | Fonction juridictionnelle : | Prévision LFI 2010 | 123 962 083 | 29 049 547 | 7 850 000 |  | 160 861 630 | 160 899 130 |
-| + | Tribunaux administratifs | Consommation 2010 | 120 970 260 | 30 353 276 | 3 968 725 |  | 155 292 261 |  |
+| 03 | Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI 2010 | 123 962 083 | 29 049 547 | 7 850 000 |  | 160 861 630 | 160 899 130 |
+| + |  | Consommation 2010 | 120 970 260 | 30 353 276 | 3 968 725 |  | 155 292 261 |  |
 | 04 | Fonction consultative | Prévision LFI 2010 | 9 227 829 |  |  |  | 9 227 829 | 9 227 829 |
 | + |  | Consommation 2010 | 9 712 096 |  |  |  | 9 712 096 |  |
-| 05 | Fonction études, expertise et services rendus aux | Prévision LFI 2010 | 14 657 147 |  |  |  | 14 657 147 | 14 657 147 |
+| 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | Prévision LFI 2010 | 14 657 147 |  |  |  | 14 657 147 | 14 657 147 |
 | + |  | Consommation 2010 | 14 343 972 |  |  |  | 14 343 972 |  |
-| + | administrations de l’État et des collectivités |  |  |  |  |  |  |  |
 | 06 | Soutien | Prévision LFI 2010 | 33 066 833 | 23 772 034 | 4 884 218 | 350 000 | 62 073 085 | 62 348 085 |
 | + |  | Consommation 2010 | 33 185 587 | 25 734 028 | 5 161 875 |  | 64 081 490 |  |
 | 07 | Cour nationale du droit d’asile | Prévision LFI 2010 | 12 325 457 | 12 575 165 |  |  | 24 900 622 | 24 900 622 |
@@ -446,13 +445,12 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 | + |  | Consommation 2010 | 22 951 509 |  |  |  | 22 951 509 |  |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | Prévision LFI 2010 | 43 623 952 | 5 428 155 | 300 000 |  | 49 352 107 | 49 352 107 |
 | + |  | Consommation 2010 | 42 591 776 | 6 135 054 | 18 326 |  | 48 745 156 |  |
-| 03 | Fonction juridictionnelle : | Prévision LFI 2010 | 123 962 083 | 15 436 623 | 6 750 000 |  | 146 148 706 | 146 186 206 |
-| + | Tribunaux administratifs | Consommation 2010 | 120 970 260 | 18 830 311 | 4 955 800 |  | 144 756 371 |  |
+| 03 | Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI 2010 | 123 962 083 | 15 436 623 | 6 750 000 |  | 146 148 706 | 146 186 206 |
+| + |  | Consommation 2010 | 120 970 260 | 18 830 311 | 4 955 800 |  | 144 756 371 |  |
 | 04 | Fonction consultative | Prévision LFI 2010 | 9 227 829 |  |  |  | 9 227 829 | 9 227 829 |
 | + |  | Consommation 2010 | 9 712 096 |  |  |  | 9 712 096 |  |
-| 05 | Fonction études, expertise et services rendus aux | Prévision LFI 2010 | 14 657 147 |  |  |  | 14 657 147 | 14 657 147 |
+| 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | Prévision LFI 2010 | 14 657 147 |  |  |  | 14 657 147 | 14 657 147 |
 | + |  | Consommation 2010 | 14 343 972 |  |  |  | 14 343 972 |  |
-| + | administrations de l’État et des collectivités |  |  |  |  |  |  |  |
 | 06 | Soutien | Prévision LFI 2010 | 33 066 833 | 22 946 921 | 5 956 037 | 350 000 | 62 319 791 | 62 594 791 |
 | + |  | Consommation 2010 | 33 185 587 | 23 885 402 | 3 906 681 |  | 60 977 670 |  |
 | 07 | Cour nationale du droit d’asile | Prévision LFI 2010 | 12 325 457 | 4 657 538 |  |  | 16 982 995 | 16 982 995 |
@@ -480,13 +478,12 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 | + |  | Consommation 2009 | 21 657 993 |  |  |  |  | 21 657 993 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | Prévision LFI 2009 | 41 588 967 | 5 456 925 | 0 |  | 47 045 892 | 47 045 892 |
 | + |  | Consommation 2009 | 40 223 025 | 5 584 643 | -16 720 |  |  | 45 790 948 |
-| 03 | Fonction juridictionnelle : | Prévision LFI 2009 | 114 388 044 | 12 799 802 | 9 425 000 |  | 136 612 846 | 137 445 719 |
-| + | Tribunaux administratifs | Consommation 2009 | 113 250 449 | 14 138 154 | 6 974 374 |  |  | 134 362 977 |
+| 03 | Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI 2009 | 114 388 044 | 12 799 802 | 9 425 000 |  | 136 612 846 | 137 445 719 |
+| + |  | Consommation 2009 | 113 250 449 | 14 138 154 | 6 974 374 |  |  | 134 362 977 |
 | 04 | Fonction consultative | Prévision LFI 2009 | 8 837 499 |  |  |  | 8 837 499 | 8 837 499 |
 | + |  | Consommation 2009 | 8 699 513 |  |  |  |  | 8 699 513 |
-| 05 | Fonction études, expertise et services rendus aux | Prévision LFI 2009 | 14 773 648 |  |  |  | 14 773 648 | 14 773 648 |
+| 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | Prévision LFI 2009 | 14 773 648 |  |  |  | 14 773 648 | 14 773 648 |
 | + |  | Consommation 2009 | 13 431 750 |  |  |  |  | 13 431 750 |
-| + | administrations de l’État et des collectivités |  |  |  |  |  |  |  |
 | 06 | Soutien | Prévision LFI 2009 | 30 083 649 | 25 023 869 | 4 700 000 | 0 | 59 807 518 | 60 037 518 |
 | + |  | Consommation 2009 | 30 745 779 | 23 840 516 | 4 949 504 |  |  | 59 535 799 |
 | 07 | Cour nationale du droit d’asile | Prévision LFI 2009 | 12 542 804 | 7 400 746 | 874 378 |  | 20 817 928 | 20 817 928 |
@@ -506,13 +503,12 @@ INDICATEUR 1.3 Proportion d’affaires en stock enregistrées depuis plus de 2 a
 | + |  | Consommation 2009 | 21 657 993 |  |  |  |  | 21 657 993 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | Prévision LFI 2009 | 41 588 967 | 4 983 110 | 135 000 |  | 46 707 077 | 46 707 077 |
 | + |  | Consommation 2009 | 40 223 025 | 5 439 142 | 10 076 |  |  | 45 672 243 |
-| 03 | Fonction juridictionnelle : | Prévision LFI 2009 | 114 388 044 | 11 402 117 | 8 645 000 |  | 134 435 161 | 135 268 034 |
-| + | Tribunaux administratifs | Consommation 2009 | 113 250 449 | 13 882 449 | 5 947 430 |  |  | 133 080 328 |
+| 03 | Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI 2009 | 114 388 044 | 11 402 117 | 8 645 000 |  | 134 435 161 | 135 268 034 |
+| + |  | Consommation 2009 | 113 250 449 | 13 882 449 | 5 947 430 |  |  | 133 080 328 |
 | 04 | Fonction consultative | Prévision LFI 2009 | 8 837 499 |  |  |  | 8 837 499 | 8 837 499 |
 | + |  | Consommation 2009 | 8 699 513 |  |  |  |  | 8 699 513 |
-| 05 | Fonction études, expertise et services rendus aux | Prévision LFI 2009 | 14 773 648 |  |  |  | 14 773 648 | 14 773 648 |
+| 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | Prévision LFI 2009 | 14 773 648 |  |  |  | 14 773 648 | 14 773 648 |
 | + |  | Consommation 2009 | 13 431 750 |  |  |  |  | 13 431 750 |
-| + | administrations de l’État et des collectivités |  |  |  |  |  |  |  |
 | 06 | Soutien | Prévision LFI 2009 | 30 083 649 | 23 365 896 | 5 780 000 | 0 | 59 229 545 | 59 459 545 |
 | + |  | Consommation 2009 | 30 745 779 | 23 572 969 | 3 198 442 |  |  | 57 517 190 |
 | 07 | Cour nationale du droit d’asile | Prévision LFI 2009 | 12 542 804 | 4 976 842 | 588 000 |  | 18 107 646 | 18 107 646 |
@@ -1013,17 +1009,16 @@ La maîtrise des délais d’examen des textes soumis aux sections administrativ
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonction juridictionnelle : | Prévision LFI | 23 357 039 | 0 | 23 379 906 | 23 357 039 | 0 | 23 379 906 |
-| + | Conseil d’État | Consommation | 22 951 509 | 0 | 22 951 509 | 22 951 509 | 0 | 22 951 509 |
+| 01 | Fonction juridictionnelle : Conseil d’État | Prévision LFI | 23 357 039 | 0 | 23 379 906 | 23 357 039 | 0 | 23 379 906 |
+| + |  | Consommation | 22 951 509 | 0 | 22 951 509 | 22 951 509 | 0 | 22 951 509 |
 | 02 | Fonction juridictionnelle : Cours administratives d’appel | Prévision LFI | 43 623 952 | 8 400 785 | 52 024 737 | 43 623 952 | 5 728 155 | 49 352 107 |
 | + |  | Consommation | 42 591 776 | 8 433 058 | 51 024 834 | 42 591 776 | 6 153 380 | 48 745 156 |
-| 03 | Fonction juridictionnelle : | Prévision LFI | 123 962 083 | 36 899 547 | 160 899 130 | 123 962 083 | 22 186 623 | 146 186 206 |
-| + | Tribunaux administratifs | Consommation | 120 970 260 | 34 322 001 | 155 292 261 | 120 970 260 | 23 786 111 | 144 756 371 |
+| 03 | Fonction juridictionnelle : Tribunaux administratifs | Prévision LFI | 123 962 083 | 36 899 547 | 160 899 130 | 123 962 083 | 22 186 623 | 146 186 206 |
+| + |  | Consommation | 120 970 260 | 34 322 001 | 155 292 261 | 120 970 260 | 23 786 111 | 144 756 371 |
 | 04 | Fonction consultative | Prévision LFI | 9 227 829 | 0 | 9 227 829 | 9 227 829 | 0 | 9 227 829 |
 | + |  | Consommation | 9 712 096 | 0 | 9 712 096 | 9 712 096 | 0 | 9 712 096 |
-| 05 | Fonction études, expertise et services rendus aux | Prévision LFI | 14 657 147 | 0 | 14 657 147 | 14 657 147 | 0 | 14 657 147 |
+| 05 | Fonction études, expertise et services rendus aux administrations de l’État et des collectivités | Prévision LFI | 14 657 147 | 0 | 14 657 147 | 14 657 147 | 0 | 14 657 147 |
 | + |  | Consommation | 14 343 972 | 0 | 14 343 972 | 14 343 972 | 0 | 14 343 972 |
-| + | administrations de l’État et des collectivités |  |  |  |  |  |  |  |
 | 06 | Soutien | Prévision LFI | 33 066 833 | 29 006 252 | 62 348 085 | 33 066 833 | 29 252 958 | 62 594 791 |
 | + |  | Consommation | 33 185 587 | 30 895 903 | 64 081 490 | 33 185 587 | 27 792 083 | 60 977 670 |
 | 07 | Cour nationale du droit d’asile | Prévision LFI | 12 325 457 | 12 575 165 | 24 900 622 | 12 325 457 | 4 657 538 | 16 982 995 |
@@ -2086,8 +2081,7 @@ La loi organique de juin 2010 et les décrets de juin et de décembre 2010 modif
 | + |  | Consommation 2010 |  |  | 1 000 000 |  | 1 000 000 |  |
 | 03 | Communication et international |  | 1 570 721 | 504 000 |  |  | 2 074 721 | 2 074 721 |
 | Total des AE prévues en LFI |  |  | 30 656 882 | 5 889 143 | 1 000 000 | 50 000 | 37 596 025 | 37 596 025 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |  |
 | Total des AE ouvertes |  |  | 30 656 882 | 6 939 143 |  |  | 37 596 025 |  |
 | Total des AE consommées |  |  | 30 656 882 | 5 939 143 | 1 000 000 |  | 37 596 025 |  |
 <!-- /tableau -->
@@ -2105,8 +2099,7 @@ La loi organique de juin 2010 et les décrets de juin et de décembre 2010 modif
 | + |  | Consommation 2010 |  |  | 1 000 000 |  | 1 000 000 |  |
 | 03 | Communication et international |  | 1 570 721 | 504 000 |  |  | 2 074 721 | 2 074 721 |
 | Total des CP prévus en LFI |  |  | 30 656 882 | 5 900 000 | 1 000 000 | 50 000 | 37 606 882 | 37 606 882 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |  |  |  |  |
 | Total des CP ouverts |  |  | 30 656 882 | 6 950 000 |  |  | 37 606 882 |  |
 | Total des CP consommés |  |  | 30 656 882 | 5 939 143 | 1 000 000 |  | 37 596 025 |  |
 <!-- /tableau -->
@@ -2888,9 +2881,8 @@ Cette mission demeure en croissance pour l’ensemble des juridictions financiè
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2010 | 44 138 358 | 1 700 000 |  |  | 45 838 358 | 45 838 358 |
 | + |  | Consommation 2010 | 37 847 376 | 767 504 |  |  | 38 614 880 |  |
-| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la | Prévision LFI 2010 | 97 987 154 |  |  |  | 97 987 154 | 97 987 154 |
+| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | Prévision LFI 2010 | 97 987 154 |  |  |  | 97 987 154 | 97 987 154 |
 | + |  | Consommation 2010 | 94 864 139 |  |  |  | 94 864 139 |  |
-| + | gestion publique |  |  |  |  |  |  |  |
 | 03 | Conseil et expertise | Prévision LFI 2010 | 11 475 973 |  |  |  | 11 475 973 | 12 895 973 |
 | + |  | Consommation 2010 | 8 688 979 | 1 031 683 |  |  | 9 720 662 |  |
 | 04 | Soutien aux activités des juridictions financières | Prévision LFI 2010 | 22 951 947 | 24 252 549 | 2 676 500 | 411 024 | 50 292 020 | 50 352 020 |
@@ -2911,9 +2903,8 @@ Cette mission demeure en croissance pour l’ensemble des juridictions financiè
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2010 | 44 138 358 | 1 700 000 |  |  | 45 838 358 | 45 838 358 |
 | + |  | Consommation 2010 | 37 847 376 | 1 084 390 |  |  | 38 931 766 |  |
-| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la | Prévision LFI 2010 | 97 987 154 |  |  |  | 97 987 154 | 97 987 154 |
+| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | Prévision LFI 2010 | 97 987 154 |  |  |  | 97 987 154 | 97 987 154 |
 | + |  | Consommation 2010 | 94 864 139 |  |  |  | 94 864 139 |  |
-| + | gestion publique |  |  |  |  |  |  |  |
 | 03 | Conseil et expertise | Prévision LFI 2010 | 11 475 973 |  |  |  | 11 475 973 | 12 895 973 |
 | + |  | Consommation 2010 | 8 688 979 | 1 033 197 |  |  | 9 722 176 |  |
 | 04 | Soutien aux activités des juridictions financières | Prévision LFI 2010 | 22 951 947 | 25 720 682 | 6 708 367 | 425 000 | 55 805 996 | 55 865 996 |
@@ -2939,9 +2930,8 @@ Cette mission demeure en croissance pour l’ensemble des juridictions financiè
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2009 | 46 032 438 | 1 700 000 |  |  | 47 732 438 | 47 732 438 |
 | + |  | Consommation 2009 | 39 564 363 | 1 436 369 |  |  |  | 41 000 732 |
-| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la | Prévision LFI 2009 | 90 359 970 | 300 000 |  | 0 | 90 659 970 | 90 659 970 |
+| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | Prévision LFI 2009 | 90 359 970 | 300 000 |  | 0 | 90 659 970 | 90 659 970 |
 | + |  | Consommation 2009 | 90 123 362 |  |  |  |  | 90 123 362 |
-| + | gestion publique |  |  |  |  |  |  |  |
 | 03 | Conseil et expertise | Prévision LFI 2009 | 12 786 788 |  |  |  | 12 786 788 | 15 356 788 |
 | + |  | Consommation 2009 | 9 687 793 | 941 936 |  |  |  | 10 629 729 |
 | 04 | Soutien aux activités des juridictions financières | Prévision LFI 2009 | 21 255 314 | 24 217 732 | 9 000 000 | 25 000 | 54 498 046 | 54 558 046 |
@@ -2959,9 +2949,8 @@ Cette mission demeure en croissance pour l’ensemble des juridictions financiè
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI 2009 | 46 032 438 | 1 700 000 |  |  | 47 732 438 | 47 732 438 |
 | + |  | Consommation 2009 | 39 564 363 | 1 341 590 |  |  |  | 40 905 953 |
-| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la | Prévision LFI 2009 | 90 359 970 | 300 000 |  | 0 | 90 659 970 | 90 659 970 |
+| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | Prévision LFI 2009 | 90 359 970 | 300 000 |  | 0 | 90 659 970 | 90 659 970 |
 | + |  | Consommation 2009 | 90 123 362 |  |  |  |  | 90 123 362 |
-| + | gestion publique |  |  |  |  |  |  |  |
 | 03 | Conseil et expertise | Prévision LFI 2009 | 12 786 788 |  |  |  | 12 786 788 | 15 356 788 |
 | + |  | Consommation 2009 | 9 687 793 | 951 862 |  |  |  | 10 639 655 |
 | 04 | Soutien aux activités des juridictions financières | Prévision LFI 2009 | 21 255 314 | 23 017 732 | 12 000 000 | 25 000 | 56 298 046 | 56 358 046 |
@@ -3357,9 +3346,8 @@ Ces résultats retraités confirment bien que la cible assignée n’ait pas pu 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Contrôle externe et indépendant des comptes publics | Prévision LFI | 44 138 358 | 1 700 000 | 45 838 358 | 44 138 358 | 1 700 000 | 45 838 358 |
 | + |  | Consommation | 37 847 376 | 767 504 | 38 614 880 | 37 847 376 | 1 084 390 | 38 931 766 |
-| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité | Prévision LFI | 97 987 154 | 0 | 97 987 154 | 97 987 154 | 0 | 97 987 154 |
+| 02 | Contrôle externe et indépendant de la régularité et de l’efficacité de la gestion publique | Prévision LFI | 97 987 154 | 0 | 97 987 154 | 97 987 154 | 0 | 97 987 154 |
 | + |  | Consommation | 94 864 139 | 0 | 94 864 139 | 94 864 139 | 0 | 94 864 139 |
-| + | de la gestion publique |  |  |  |  |  |  |  |
 | 03 | Conseil et expertise | Prévision LFI | 11 475 973 | 0 | 12 895 973 | 11 475 973 | 0 | 12 895 973 |
 | + |  | Consommation | 8 688 979 | 1 031 683 | 9 720 662 | 8 688 979 | 1 033 197 | 9 722 176 |
 | 04 | Soutien aux activités des juridictions financières | Prévision LFI | 22 951 947 | 27 340 073 | 50 352 020 | 22 951 947 | 32 854 049 | 55 865 996 |

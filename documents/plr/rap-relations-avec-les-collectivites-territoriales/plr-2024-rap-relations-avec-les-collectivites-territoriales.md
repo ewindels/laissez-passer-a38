@@ -727,22 +727,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes et | Prévision LFI |  | 1 970 250 000 | 1 970 250 000 |  | 1 829 927 797 | 1 829 927 797 |
-| + groupements de communes | Consommation |  | 1 759 462 537 | 1 759 462 537 |  | 1 785 739 392 | 1 785 739 392 |
-| 02 – Dotation générale de décentralisation | Prévision LFI |  | 141 091 268 | 141 091 268 |  | 141 091 268 | 141 091 268 |
-| + des communes | Consommation |  | 141 120 719 | 141 120 719 |  | 141 282 889 | 141 282 889 |
-| 03 – Soutien aux projets des | Prévision LFI |  | 211 855 969 | 211 855 969 |  | 154 871 382 | 154 871 382 |
-| + départements et des régions | Consommation |  | 194 528 092 | 194 528 092 |  | 124 581 096 | 124 581 096 |
-| 04 – Dotation générale de décentralisation | Prévision LFI |  | 265 413 480 | 265 413 480 |  | 265 413 480 | 265 413 480 |
-| + des départements | Consommation |  | 265 399 092 | 265 399 092 |  | 265 399 092 | 265 399 092 |
-| 05 – Dotation générale de décentralisation | Prévision LFI |  | 937 541 150 | 937 541 150 |  | 937 541 150 | 937 541 150 |
-| + des régions | Consommation |  | 937 494 498 | 937 494 498 |  | 943 369 369 | 943 369 369 |
-| 06 – Dotation générale de décentralisation | Prévision LFI |  | 272 049 877 | 272 049 877 |  | 272 049 877 | 272 049 877 |
-| + concours particuliers | Consommation |  | 273 188 733 | 273 188 733 |  | 272 797 402 | 272 797 402 |
-| 08 – Concours exceptionnels pour l'achat | Prévision LFI |  |  | 0 |  |  | 0 |
-| + de masques | Consommation |  |  | 0 |  |  | 0 |
-| 09 – Dotation de soutien à l'investissement | Prévision LFI |  |  | 0 |  | 110 893 552 | 110 893 552 |
-| + local exceptionnelle | Consommation |  | -7 866 505 | -7 866 505 |  | 104 854 484 | 104 854 484 |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI |  | 1 970 250 000 | 1 970 250 000 |  | 1 829 927 797 | 1 829 927 797 |
+| + | Consommation |  | 1 759 462 537 | 1 759 462 537 |  | 1 785 739 392 | 1 785 739 392 |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI |  | 141 091 268 | 141 091 268 |  | 141 091 268 | 141 091 268 |
+| + | Consommation |  | 141 120 719 | 141 120 719 |  | 141 282 889 | 141 282 889 |
+| 03 – Soutien aux projets des départements et des régions | Prévision LFI |  | 211 855 969 | 211 855 969 |  | 154 871 382 | 154 871 382 |
+| + | Consommation |  | 194 528 092 | 194 528 092 |  | 124 581 096 | 124 581 096 |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI |  | 265 413 480 | 265 413 480 |  | 265 413 480 | 265 413 480 |
+| + | Consommation |  | 265 399 092 | 265 399 092 |  | 265 399 092 | 265 399 092 |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI |  | 937 541 150 | 937 541 150 |  | 937 541 150 | 937 541 150 |
+| + | Consommation |  | 937 494 498 | 937 494 498 |  | 943 369 369 | 943 369 369 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI |  | 272 049 877 | 272 049 877 |  | 272 049 877 | 272 049 877 |
+| + | Consommation |  | 273 188 733 | 273 188 733 |  | 272 797 402 | 272 797 402 |
+| 08 – Concours exceptionnels pour l'achat de masques | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 09 – Dotation de soutien à l'investissement local exceptionnelle | Prévision LFI |  |  | 0 |  | 110 893 552 | 110 893 552 |
+| + | Consommation |  | -7 866 505 | -7 866 505 |  | 104 854 484 | 104 854 484 |
 | Total des crédits prévus en LFI * |  | 0 | 3 798 201 744 | 3 798 201 744 | 0 | 3 711 788 506 | 3 711 788 506 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | -32 838 245 | -32 838 245 |  | \+9 259 931 | \+9 259 931 |
 | Total des crédits ouverts |  | 0 | 3 765 363 499 | 3 765 363 499 | 0 | 3 721 048 437 | 3 721 048 437 |

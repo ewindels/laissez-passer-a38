@@ -273,9 +273,8 @@ Cette cible est conforme à l’objectif légal résultant de la loi du 19 juill
 | + | PLF 2026 | 133 126 769 | \+0,86 % |  | 133 126 769 | \+0,86 % |  |
 | 10 – Fonds interministériel de prévention de la délinquance | LFI 2025 | 62 412 890 |  |  | 62 412 890 |  |  |
 | + | PLF 2026 | 43 454 233 | -30,38 % |  | 43 454 233 | -30,38 % |  |
-| 11 – Equipements de vidéo-protection de surveillance électronique et de sécurisation du | LFI 2025 | 31 956 059 |  |  | 31 956 059 |  |  |
+| 11 – Equipements de vidéo-protection de surveillance électronique et de sécurisation du Ministère de l'Intérieur, des collectivités, des forces locales et des établissements publics | LFI 2025 | 31 956 059 |  |  | 31 956 059 |  |  |
 | + | PLF 2026 | 26 125 022 | -18,25 % |  | 26 125 022 | -18,25 % |  |
-| + Ministère de l'Intérieur, des collectivités, des forces locales et des établissements publics |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 4 696 238 234 |  | 61 909 416 | 4 947 926 264 |  | 61 909 416 |
 | + | PLF 2026 | 5 031 176 839 | \+7,13 % | 58 534 170 | 5 116 543 463 | \+3,41 % | 58 534 170 |
 <!-- /tableau -->
@@ -1176,9 +1175,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | LFI 2025 | 197 679 479 | 0 | 0 | 0 | 197 679 479 | 0 |
 | + | PLF 2026 | 203 918 503 | 0 | 0 | 0 | 203 918 503 | 0 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | LFI 2025 | 468 150 637 | 3 795 509 | 0 | 0 | 471 946 146 | 30 500 000 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | LFI 2025 | 468 150 637 | 3 795 509 | 0 | 0 | 471 946 146 | 30 500 000 |
 | + | PLF 2026 | 499 474 368 | 3 795 509 | 0 | 0 | 503 269 877 | 29 500 000 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | LFI 2025 | 146 187 527 | 0 | 0 | 0 | 146 187 527 | 0 |
 | + | PLF 2026 | 150 154 832 | 0 | 0 | 0 | 150 154 832 | 0 |
 | 04 – Pilotage territorial des politiques gouvernementales | LFI 2025 | 802 921 292 | 0 | 0 | 0 | 802 921 292 | 0 |
@@ -1200,9 +1198,8 @@ CREDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | LFI 2025 | 197 679 479 | 0 | 0 | 0 | 197 679 479 | 0 |
 | + | PLF 2026 | 203 918 503 | 0 | 0 | 0 | 203 918 503 | 0 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | LFI 2025 | 468 150 637 | 3 795 509 | 0 | 0 | 471 946 146 | 30 500 000 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | LFI 2025 | 468 150 637 | 3 795 509 | 0 | 0 | 471 946 146 | 30 500 000 |
 | + | PLF 2026 | 499 474 368 | 3 795 509 | 0 | 0 | 503 269 877 | 29 500 000 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | LFI 2025 | 146 187 527 | 0 | 0 | 0 | 146 187 527 | 0 |
 | + | PLF 2026 | 150 154 832 | 0 | 0 | 0 | 150 154 832 | 0 |
 | 04 – Pilotage territorial des politiques gouvernementales | LFI 2025 | 802 921 292 | 0 | 0 | 0 | 802 921 292 | 0 |
@@ -3545,9 +3542,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 133 126 769 | 0 | 0 | 0 | 133 126 769 | 0 |
 | 10 – Fonds interministériel de prévention de la délinquance | LFI 2025 | 0 | 350 080 | 0 | 62 062 810 | 62 412 890 | 0 |
 | + | PLF 2026 | 0 | 350 080 | 0 | 43 104 153 | 43 454 233 | 0 |
-| 11 – Equipements de vidéo-protection de surveillance électronique et de | LFI 2025 | 0 | 0 | 0 | 31 956 059 | 31 956 059 | 0 |
+| 11 – Equipements de vidéo-protection de surveillance électronique et de sécurisation du Ministère de l'Intérieur, des collectivités, des forces locales et des établissements publics | LFI 2025 | 0 | 0 | 0 | 31 956 059 | 31 956 059 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 26 125 022 | 26 125 022 | 0 |
-| + sécurisation du Ministère de l'Intérieur, des collectivités, des forces locales et des établissements publics |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 877 309 025 | 572 602 987 | 312 842 964 | 96 128 717 | 1 858 883 693 | 18 869 416 |
 | + | PLF 2026 | 897 304 925 | 578 410 343 | 374 397 503 | 75 928 717 | 1 926 041 488 | 29 034 170 |
 <!-- /tableau -->
@@ -3577,9 +3573,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 133 126 769 | 0 | 0 | 0 | 133 126 769 | 0 |
 | 10 – Fonds interministériel de prévention de la délinquance | LFI 2025 | 0 | 350 080 | 0 | 62 062 810 | 62 412 890 | 0 |
 | + | PLF 2026 | 0 | 350 080 | 0 | 43 104 153 | 43 454 233 | 0 |
-| 11 – Equipements de vidéo-protection de surveillance électronique et de | LFI 2025 | 0 | 0 | 0 | 31 956 059 | 31 956 059 | 0 |
+| 11 – Equipements de vidéo-protection de surveillance électronique et de sécurisation du Ministère de l'Intérieur, des collectivités, des forces locales et des établissements publics | LFI 2025 | 0 | 0 | 0 | 31 956 059 | 31 956 059 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 26 125 022 | 26 125 022 | 0 |
-| + sécurisation du Ministère de l'Intérieur, des collectivités, des forces locales et des établissements publics |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 877 309 025 | 523 028 974 | 692 758 823 | 96 128 717 | 2 189 225 539 | 18 869 416 |
 | + | PLF 2026 | 897 304 925 | 606 134 128 | 481 250 782 | 75 928 717 | 2 060 618 552 | 29 034 170 |
 <!-- /tableau -->

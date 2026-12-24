@@ -378,10 +378,10 @@ Les prévisions (de 2021 à 2025) ont été réalisées en appliquant, aux derni
 | + | PLF 2023 | 1 220 300 000 | \+12,27 % |  | 1 220 300 000 | \+12,27 % |  |
 | + | Prévision indicative 2024 | 1 272 300 000 | \+4,26 % |  | 1 272 300 000 | \+4,26 % |  |
 | + | Prévision indicative 2025 | 1 328 300 000 | \+4,40 % |  | 1 328 300 000 | \+4,40 % |  |
-| 379 – Compensation à la Sécurité sociale du coût |  |  |  |  |  |  |  |
-| + des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la | PLF 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
+| 379 – Compensation à la Sécurité sociale du coût des dons de vaccins à des pays tiers et reversement des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) |  |  |  |  |  |  |  |
+| + | PLF 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
 | + | Prévision indicative 2024 | 1 048 800 000 | -45,67 % |  | 1 048 800 000 | -45,67 % |  |
-| + Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision indicative 2025 | 501 600 000 | -52,17 % |  | 501 600 000 | -52,17 % |  |
+| + | Prévision indicative 2025 | 501 600 000 | -52,17 % |  | 501 600 000 | -52,17 % |  |
 | › Titre 3 – Dépenses de fonctionnement | PLF 2023 | 1 930 400 000 |  |  | 1 930 400 000 |  |  |
 | + | Prévision indicative 2024 | 1 048 800 000 | -45,67 % |  | 1 048 800 000 | -45,67 % |  |
 | + | Prévision indicative 2025 | 501 600 000 | -52,17 % |  | 501 600 000 | -52,17 % |  |

@@ -284,8 +284,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 10 984 549 | 17 919 365 | 10 501 549 | 10 878 991 |
 | 04 Médiation familiale et espaces de rencontre | Prévision LFI y.c. FDC et ADP | 2 261 081 | 2 625 000 | 2 261 081 | 2 540 000 |
 | + | Consommation | 1 733 740 | 2 537 225 | 2 242 820 | 2 682 209 |
-| 310 Conduite et pilotage de la politique de la justice : expérimentations | Prévision LFI y.c. FDC et ADP | 260 114 979 | 236 720 774 | 248 130 792 | 236 920 774 |
-| + Chorus | Consommation | 240 826 394 | 213 302 298 | 238 129 962 | 241 165 988 |
+| 310 Conduite et pilotage de la politique de la justice : expérimentations Chorus | Prévision LFI y.c. FDC et ADP | 260 114 979 | 236 720 774 | 248 130 792 | 236 920 774 |
+| + | Consommation | 240 826 394 | 213 302 298 | 238 129 962 | 241 165 988 |
 | › 01 État major | Prévision LFI y.c. FDC et ADP | 10 129 971 | 8 585 239 | 10 129 971 | 8 585 239 |
 | + | Consommation | 18 748 591 | 10 187 352 | 16 074 592 | 10 288 292 |
 | › 02 Activité normative | Prévision LFI y.c. FDC et ADP | 21 540 278 | 22 050 718 | 21 540 278 | 22 050 718 |
@@ -3598,9 +3598,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2009 | 1 133 405 949 | 36 865 273 | 265 985 570 | 1 830 000 | 1 438 086 792 | 1 438 086 792 |
 | + |  | Consommation 2009 | 1 160 500 428 | 95 268 806 | 229 159 933 | 2 092 419 | 1 487 021 586 |  |
-| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2009 | 301 435 095 | 1 801 314 381 |  | 74 739 500 | 2 177 488 976 | 2 177 838 976 |
+| 02 | Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2009 | 301 435 095 | 1 801 314 381 |  | 74 739 500 | 2 177 488 976 | 2 177 838 976 |
 | + |  | Consommation 2009 | 282 815 054 | 2 135 068 248 | 475 781 | 90 075 199 | 2 508 434 282 |  |
-| + | justice |  |  |  |  |  |  |  |
 | 04 | Soutien et formation | Prévision LFI 2009 | 167 973 231 | 223 687 688 | 9 200 000 | 8 500 | 400 869 419 | 401 069 419 |
 | + |  | Consommation 2009 | 162 121 311 | 218 896 100 | 5 813 390 | 87 768 | 386 918 569 |  |
 | Total des AE prévues en LFI |  |  | 1 602 814 275 | 2 061 867 342 | 275 185 570 | 76 578 000 | 4 016 445 187 | 4 016 995 187 |
@@ -3619,9 +3618,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2009 | 1 133 405 949 | 49 630 250 | 222 860 614 | 4 990 000 | 1 410 886 813 | 1 410 886 813 |
 | + |  | Consommation 2009 | 1 160 500 428 | 65 268 233 | 205 120 290 | 4 820 886 | 1 435 709 837 |  |
-| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2009 | 301 435 095 | 306 064 381 |  | 74 739 500 | 682 238 976 | 682 588 976 |
+| 02 | Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2009 | 301 435 095 | 306 064 381 |  | 74 739 500 | 682 238 976 | 682 588 976 |
 | + |  | Consommation 2009 | 282 815 054 | 324 259 494 | 419 096 | 88 588 212 | 696 081 856 |  |
-| + | justice |  |  |  |  |  |  |  |
 | 04 | Soutien et formation | Prévision LFI 2009 | 167 973 231 | 189 117 688 | 9 200 000 | 8 500 | 366 299 419 | 366 499 419 |
 | + |  | Consommation 2009 | 162 121 311 | 201 031 590 | 6 601 576 | 145 620 | 369 900 097 |  |
 | Total des CP prévus en LFI |  |  | 1 602 814 275 | 544 812 319 | 232 060 614 | 79 738 000 | 2 459 425 208 | 2 459 975 208 |
@@ -3645,9 +3643,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2008 | 1 068 429 892 | 24 986 455 | 842 109 831 | 2 500 000 | 1 938 026 178 | 1 938 026 178 |
 | + |  | Consommation 2008 | 1 077 434 157 | 67 461 323 | 701 207 308 | 3 470 248 |  | 1 849 573 036 |
-| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2008 | 290 254 107 | 409 954 034 |  | 75 105 051 | 775 313 192 | 775 727 192 |
+| 02 | Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2008 | 290 254 107 | 409 954 034 |  | 75 105 051 | 775 313 192 | 775 727 192 |
 | + |  | Consommation 2008 | 276 780 454 | 348 200 980 | -1 | 73 407 046 |  | 698 388 479 |
-| + | justice |  |  |  |  |  |  |  |
 | 04 | Soutien et formation | Prévision LFI 2008 | 145 615 004 | 222 547 688 | 7 774 100 |  | 375 936 792 | 375 936 792 |
 | + |  | Consommation 2008 | 152 922 651 | 213 158 541 | 7 070 427 | 1 240 790 |  | 374 392 409 |
 | Total des AE prévues en LFI |  |  | 1 504 299 003 | 657 488 177 | 849 883 931 | 77 605 051 | 3 089 276 162 | 3 089 690 162 |
@@ -3663,9 +3660,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2008 | 1 068 429 892 | 24 986 455 | 287 559 831 | 2 500 000 | 1 383 476 178 | 1 383 476 178 |
 | + |  | Consommation 2008 | 1 077 434 157 | 69 245 480 | 271 282 784 | 5 077 449 |  | 1 423 039 870 |
-| 02 | Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2008 | 290 254 107 | 280 254 034 |  | 75 105 051 | 645 613 192 | 646 027 192 |
+| 02 | Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2008 | 290 254 107 | 280 254 034 |  | 75 105 051 | 645 613 192 | 646 027 192 |
 | + |  | Consommation 2008 | 276 780 454 | 233 815 053 | 0 | 72 551 861 |  | 583 147 368 |
-| + | justice |  |  |  |  |  |  |  |
 | 04 | Soutien et formation | Prévision LFI 2008 | 145 615 004 | 189 117 688 | 7 774 100 |  | 342 506 792 | 342 506 792 |
 | + |  | Consommation 2008 | 152 922 651 | 203 314 323 | 5 870 716 | 769 273 |  | 362 876 963 |
 | Total des CP prévus en LFI |  |  | 1 504 299 003 | 494 358 177 | 295 333 931 | 77 605 051 | 2 371 596 162 | 2 372 010 162 |
@@ -4257,12 +4253,10 @@ Sources de données : ENAP. Fréquence : annuelle.
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Garde et contrôle des personnes placées sous main | Prévision LFI | 1 133 405 949 | 304 680 843 | 1 438 086 792 | 1 133 405 949 | 277 480 864 | 1 410 886 813 |
+| 01 | Garde et contrôle des personnes placées sous main de justice | Prévision LFI | 1 133 405 949 | 304 680 843 | 1 438 086 792 | 1 133 405 949 | 277 480 864 | 1 410 886 813 |
 | + |  | Consommation | 1 160 500 428 | 326 521 158 | 1 487 021 586 | 1 160 500 428 | 275 209 409 | 1 435 709 837 |
-| + | de justice |  |  |  |  |  |  |  |
-| 02 | Accueil et accompagnement des personnes placées sous main | Prévision LFI | 301 435 095 | 1 876 053 881 | 2 177 838 976 | 301 435 095 | 380 803 881 | 682 588 976 |
+| 02 | Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI | 301 435 095 | 1 876 053 881 | 2 177 838 976 | 301 435 095 | 380 803 881 | 682 588 976 |
 | + |  | Consommation | 282 815 054 | 2 225 619 228 | 2 508 434 282 | 282 815 054 | 413 266 802 | 696 081 856 |
-| + | de justice |  |  |  |  |  |  |  |
 | 04 | Soutien et formation | Prévision LFI | 167 973 231 | 232 896 188 | 401 069 419 | 167 973 231 | 198 326 188 | 366 499 419 |
 | + |  | Consommation | 162 121 311 | 224 797 258 | 386 918 569 | 162 121 311 | 207 778 786 | 369 900 097 |
 | Total des crédits prévus en LFI |  |  | 1 602 814 275 | 2 413 630 912 | 4 016 995 187 | 1 602 814 275 | 856 610 933 | 2 459 975 208 |
@@ -5477,13 +5471,12 @@ pour les seuls placements en raison notamment de l’ouverture de 2 centres édu
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | Prévision LFI 2009 | 260 537 532 | 222 261 128 | 3 319 560 | 1 644 928 | 487 763 148 | 487 763 148 |
 | + |  | Consommation 2009 | 258 397 156 | 162 746 799 | 3 067 136 | 22 241 | 424 233 332 |  |
-| 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et | Prévision LFI 2009 | 49 387 859 | 95 436 827 | 836 329 | 414 423 | 146 075 438 | 146 075 438 |
+| 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | Prévision LFI 2009 | 49 387 859 | 95 436 827 | 836 329 | 414 423 | 146 075 438 | 146 075 438 |
 | + |  | Consommation 2009 | 44 251 222 | 90 092 402 |  |  | 134 343 624 |  |
-| + | jeunes majeurs |  |  |  |  |  |  |  |
 | 03 | Soutien | Prévision LFI 2009 | 76 206 379 | 17 730 508 | 13 233 063 | 2 410 000 | 109 579 950 | 109 579 950 |
 | + |  | Consommation 2009 | 85 541 992 | 65 102 882 | 11 742 421 | 2 286 232 | 164 673 527 |  |
-| 04 | Formation (Ecole nationale de | Prévision LFI 2009 | 30 867 411 | 7 214 062 | 664 448 |  | 38 745 921 | 38 745 921 |
-| + | Protection judiciaire de la jeunesse) | Consommation 2009 | 24 923 261 | 10 203 969 | 0 |  | 35 127 230 |  |
+| 04 | Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI 2009 | 30 867 411 | 7 214 062 | 664 448 |  | 38 745 921 | 38 745 921 |
+| + |  | Consommation 2009 | 24 923 261 | 10 203 969 | 0 |  | 35 127 230 |  |
 | Total des AE prévues en LFI |  |  | 416 999 181 | 342 642 525 | 18 053 400 | 4 469 351 | 782 164 457 | 782 164 457 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+708 020 |  |  | \+708 020 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+735 616 | \+12 179 006 |  |  | \+12 914 622 |  |
@@ -5500,13 +5493,12 @@ pour les seuls placements en raison notamment de l’ouverture de 2 centres édu
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | Prévision LFI 2009 | 260 537 532 | 222 349 625 | 3 319 560 | 1 644 928 | 487 851 645 | 487 851 645 |
 | + |  | Consommation 2009 | 258 397 156 | 166 385 081 | 1 280 065 | 28 969 | 426 091 271 |  |
-| 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et | Prévision LFI 2009 | 49 387 859 | 95 627 630 | 836 329 | 414 423 | 146 266 241 | 146 266 241 |
+| 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | Prévision LFI 2009 | 49 387 859 | 95 627 630 | 836 329 | 414 423 | 146 266 241 | 146 266 241 |
 | + |  | Consommation 2009 | 44 251 222 | 93 848 599 |  |  | 138 099 821 |  |
-| + | jeunes majeurs |  |  |  |  |  |  |  |
 | 03 | Soutien | Prévision LFI 2009 | 76 206 379 | 17 444 602 | 14 733 063 | 2 410 000 | 110 794 044 | 110 794 044 |
 | + |  | Consommation 2009 | 85 541 992 | 65 117 721 | 12 376 026 | 3 379 637 | 166 415 376 |  |
-| 04 | Formation (Ecole nationale de | Prévision LFI 2009 | 30 867 411 | 7 214 062 | 1 164 448 |  | 39 245 921 | 39 245 921 |
-| + | Protection judiciaire de la jeunesse) | Consommation 2009 | 24 923 261 | 9 937 174 | 150 000 |  | 35 010 435 |  |
+| 04 | Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI 2009 | 30 867 411 | 7 214 062 | 1 164 448 |  | 39 245 921 | 39 245 921 |
+| + |  | Consommation 2009 | 24 923 261 | 9 937 174 | 150 000 |  | 35 010 435 |  |
 | Total des CP prévus en LFI |  |  | 416 999 181 | 342 635 919 | 20 053 400 | 4 469 351 | 784 157 851 | 784 157 851 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+708 020 |  |  | \+708 020 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+735 616 | -11 058 576 |  |  | -10 322 960 |  |
@@ -5528,13 +5520,12 @@ pour les seuls placements en raison notamment de l’ouverture de 2 centres édu
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | Prévision LFI 2008 | 216 506 497 | 210 837 006 | 2 631 122 | 2 807 868 | 432 782 493 | 432 782 493 |
 | + |  | Consommation 2008 | 232 305 652 | 160 195 852 | 997 267 | 18 557 |  | 393 517 328 |
-| 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et | Prévision LFI 2008 | 93 004 871 | 160 646 927 | 1 518 383 | 1 620 381 | 256 790 562 | 256 790 562 |
+| 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | Prévision LFI 2008 | 93 004 871 | 160 646 927 | 1 518 383 | 1 620 381 | 256 790 562 | 256 790 562 |
 | + |  | Consommation 2008 | 63 318 420 | 115 904 012 |  |  |  | 179 222 432 |
-| + | jeunes majeurs |  |  |  |  |  |  |  |
 | 03 | Soutien | Prévision LFI 2008 | 73 601 566 | 16 360 540 | 50 314 168 | 3 051 802 | 143 328 076 | 143 650 496 |
 | + |  | Consommation 2008 | 85 641 662 | 61 196 088 | 13 982 051 | 4 310 697 |  | 165 130 498 |
-| 04 | Formation (Ecole nationale de | Prévision LFI 2008 | 26 239 490 | 6 241 601 | 574 880 |  | 33 055 971 | 33 055 971 |
-| + | Protection judiciaire de la jeunesse) | Consommation 2008 | 24 106 392 | 8 756 480 | 900 000 |  |  | 33 762 872 |
+| 04 | Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI 2008 | 26 239 490 | 6 241 601 | 574 880 |  | 33 055 971 | 33 055 971 |
+| + |  | Consommation 2008 | 24 106 392 | 8 756 480 | 900 000 |  |  | 33 762 872 |
 | Total des AE prévues en LFI |  |  | 409 352 424 | 394 086 074 | 55 038 553 | 7 480 051 | 865 957 102 | 866 279 522 |
 | Total des AE consommées |  |  | 405 372 126 | 346 052 432 | 15 879 318 | 4 329 254 |  | 771 633 130 |
 <!-- /tableau -->
@@ -5548,13 +5539,12 @@ pour les seuls placements en raison notamment de l’ouverture de 2 centres édu
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | Prévision LFI 2008 | 216 506 497 | 194 972 324 | 2 631 122 | 2 807 868 | 416 917 811 | 416 917 811 |
 | + |  | Consommation 2008 | 232 305 652 | 162 090 968 | 2 197 325 | 26 160 |  | 396 620 105 |
-| 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et | Prévision LFI 2008 | 93 004 871 | 148 253 178 | 1 518 383 | 1 620 381 | 244 396 813 | 244 396 813 |
+| 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | Prévision LFI 2008 | 93 004 871 | 148 253 178 | 1 518 383 | 1 620 381 | 244 396 813 | 244 396 813 |
 | + |  | Consommation 2008 | 63 318 420 | 117 116 214 |  |  |  | 180 434 634 |
-| + | jeunes majeurs |  |  |  |  |  |  |  |
 | 03 | Soutien | Prévision LFI 2008 | 73 601 566 | 16 023 210 | 10 314 168 | 3 051 802 | 102 990 746 | 103 313 166 |
 | + |  | Consommation 2008 | 85 641 662 | 60 582 790 | 10 772 942 | 6 337 381 |  | 163 334 775 |
-| 04 | Formation (Ecole nationale de | Prévision LFI 2008 | 26 239 490 | 6 241 601 | 7 574 880 |  | 40 055 971 | 40 055 971 |
-| + | Protection judiciaire de la jeunesse) | Consommation 2008 | 24 106 392 | 8 688 739 | 3 030 059 |  |  | 35 825 190 |
+| 04 | Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI 2008 | 26 239 490 | 6 241 601 | 7 574 880 |  | 40 055 971 | 40 055 971 |
+| + |  | Consommation 2008 | 24 106 392 | 8 688 739 | 3 030 059 |  |  | 35 825 190 |
 | Total des CP prévus en LFI |  |  | 409 352 424 | 365 490 313 | 22 038 553 | 7 480 051 | 804 361 341 | 804 683 761 |
 | Total des CP consommés |  |  | 405 372 126 | 348 478 711 | 16 000 326 | 6 363 541 |  | 776 214 704 |
 <!-- /tableau -->
@@ -6098,16 +6088,14 @@ Cette progression devrait se stabiliser. L’objectif de la PJJ est de maintenir
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Mise en oeuvre des mesures judiciaires : mineurs | Prévision LFI | 260 537 532 | 227 225 616 | 487 763 148 | 260 537 532 | 227 314 113 | 487 851 645 |
+| 01 | Mise en oeuvre des mesures judiciaires : mineurs délinquants | Prévision LFI | 260 537 532 | 227 225 616 | 487 763 148 | 260 537 532 | 227 314 113 | 487 851 645 |
 | + |  | Consommation | 258 397 156 | 165 836 176 | 424 233 332 | 258 397 156 | 167 694 115 | 426 091 271 |
-| + | délinquants |  |  |  |  |  |  |  |
-| 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger | Prévision LFI | 49 387 859 | 96 687 579 | 146 075 438 | 49 387 859 | 96 878 382 | 146 266 241 |
+| 02 | Mise en oeuvre des mesures judiciaires : mineurs en danger et jeunes majeurs | Prévision LFI | 49 387 859 | 96 687 579 | 146 075 438 | 49 387 859 | 96 878 382 | 146 266 241 |
 | + |  | Consommation | 44 251 222 | 90 092 402 | 134 343 624 | 44 251 222 | 93 848 599 | 138 099 821 |
-| + | et jeunes majeurs |  |  |  |  |  |  |  |
 | 03 | Soutien | Prévision LFI | 76 206 379 | 33 373 571 | 109 579 950 | 76 206 379 | 34 587 665 | 110 794 044 |
 | + |  | Consommation | 85 541 992 | 79 131 535 | 164 673 527 | 85 541 992 | 80 873 384 | 166 415 376 |
-| 04 | Formation (Ecole nationale de | Prévision LFI | 30 867 411 | 7 878 510 | 38 745 921 | 30 867 411 | 8 378 510 | 39 245 921 |
-| + | Protection judiciaire de la jeunesse) | Consommation | 24 923 261 | 10 203 969 | 35 127 230 | 24 923 261 | 10 087 174 | 35 010 435 |
+| 04 | Formation (Ecole nationale de Protection judiciaire de la jeunesse) | Prévision LFI | 30 867 411 | 7 878 510 | 38 745 921 | 30 867 411 | 8 378 510 | 39 245 921 |
+| + |  | Consommation | 24 923 261 | 10 203 969 | 35 127 230 | 24 923 261 | 10 087 174 | 35 010 435 |
 | Total des crédits prévus en LFI |  |  | 416 999 181 | 365 165 276 | 782 164 457 | 416 999 181 | 367 158 670 | 784 157 851 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+735 616 | \+12 887 026 | \+13 622 642 | \+735 616 | -10 350 556 | -9 614 940 |
 | Total des crédits ouverts |  |  | 417 734 797 | 378 052 302 | 795 787 099 | 417 734 797 | 356 808 114 | 774 542 911 |
@@ -7835,9 +7823,8 @@ Pour mieux assurer le lien entre le «08VICTIMES », qui traite près de 40% d�
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Aide juridictionnelle | Prévision LFI |  | 357 359 520 | 357 359 520 |  | 297 859 520 | 297 859 520 |
 | + |  | Consommation |  | 372 424 251 | 372 424 251 |  | 299 930 929 | 299 930 929 |
-| 02 | Développement de l’accès au droit et du réseau judiciaire de | Prévision LFI |  | 6 490 000 | 6 490 000 |  | 6 460 000 | 6 460 000 |
+| 02 | Développement de l’accès au droit et du réseau judiciaire de proximité | Prévision LFI |  | 6 490 000 | 6 490 000 |  | 6 460 000 | 6 460 000 |
 | + |  | Consommation |  | 5 248 695 | 5 248 695 |  | 5 415 880 | 5 415 880 |
-| + | proximité |  |  |  |  |  |  |  |
 | 03 | Aide aux victimes | Prévision LFI |  | 18 855 000 | 18 855 000 |  | 11 010 000 | 11 010 000 |
 | + |  | Consommation |  | 17 919 365 | 17 919 365 |  | 10 878 991 | 10 878 991 |
 | 04 | Médiation familiale et espaces de rencontre | Prévision LFI |  | 2 625 000 | 2 625 000 |  | 2 540 000 | 2 540 000 |
@@ -8367,12 +8354,12 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2009 | 21 958 127 |  |  |  | 21 958 127 |  |
 | 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2009 | 9 190 633 | 2 300 000 |  |  | 11 490 633 | 11 490 633 |
 | + |  | Consommation 2009 | 9 272 942 | 1 351 572 |  |  | 10 624 514 |  |
-| 04 | Gestion de l’administration centrale | Prévision LFI 2009 | 34 541 601 | 49 266 084 | 2 000 000 |  | 85 807 685 | 85 807 685 |
-| + | (libellé modifié) | Consommation 2009 | 32 687 559 | 55 666 977 | 313 936 | 2 153 242 | 90 821 714 |  |
-| 09 | Action informatique ministérielle | Prévision LFI 2009 | 14 457 706 | 54 607 818 | 11 960 000 | 2 500 000 | 83 525 524 | 83 525 524 |
-| + | (nouveau) (libellé modifié) | Consommation 2009 | 13 593 285 | 33 772 039 | 2 801 453 | 2 238 000 | 52 404 777 |  |
-| 10 | Action sociale ministérielle | Prévision LFI 2009 | 9 531 607 | 15 729 368 |  |  | 25 260 975 | 25 260 975 |
-| + | (nouveau) | Consommation 2009 | 9 787 347 | 17 478 332 | 40 135 |  | 27 305 814 |  |
+| 04 | Gestion de l’administration centrale (libellé modifié) | Prévision LFI 2009 | 34 541 601 | 49 266 084 | 2 000 000 |  | 85 807 685 | 85 807 685 |
+| + |  | Consommation 2009 | 32 687 559 | 55 666 977 | 313 936 | 2 153 242 | 90 821 714 |  |
+| 09 | Action informatique ministérielle (nouveau) (libellé modifié) | Prévision LFI 2009 | 14 457 706 | 54 607 818 | 11 960 000 | 2 500 000 | 83 525 524 | 83 525 524 |
+| + |  | Consommation 2009 | 13 593 285 | 33 772 039 | 2 801 453 | 2 238 000 | 52 404 777 |  |
+| 10 | Action sociale ministérielle (nouveau) | Prévision LFI 2009 | 9 531 607 | 15 729 368 |  |  | 25 260 975 | 25 260 975 |
+| + |  | Consommation 2009 | 9 787 347 | 17 478 332 | 40 135 |  | 27 305 814 |  |
 | Total des AE prévues en LFI |  |  | 97 402 080 | 121 957 102 | 13 960 000 | 3 401 592 | 236 720 774 | 236 720 774 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+13 319 |  |  | \+13 319 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -302 750 | \+3 408 158 |  |  | \+3 105 408 |  |
@@ -8393,12 +8380,12 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2009 | 21 958 127 |  |  |  | 21 958 127 |  |
 | 03 | Évaluation, contrôle, études et recherche | Prévision LFI 2009 | 9 190 633 | 2 300 000 |  |  | 11 490 633 | 11 490 633 |
 | + |  | Consommation 2009 | 9 272 942 | 1 284 848 |  |  | 10 557 790 |  |
-| 04 | Gestion de l’administration centrale | Prévision LFI 2009 | 34 541 601 | 47 466 084 | 4 000 000 |  | 86 007 685 | 86 007 685 |
-| + | (libellé modifié) | Consommation 2009 | 32 687 559 | 52 391 741 | 700 615 | 744 | 85 780 659 |  |
-| 09 | Action informatique ministérielle | Prévision LFI 2009 | 14 457 706 | 54 607 818 | 11 960 000 | 2 500 000 | 83 525 524 | 83 525 524 |
-| + | (nouveau) (libellé modifié) | Consommation 2009 | 13 593 285 | 45 864 287 | 20 781 280 | 5 038 000 | 85 276 852 |  |
-| 10 | Action sociale ministérielle | Prévision LFI 2009 | 9 531 607 | 15 729 368 |  |  | 25 260 975 | 25 260 975 |
-| + | (nouveau) | Consommation 2009 | 9 787 347 | 17 375 432 | 141 489 |  | 27 304 268 |  |
+| 04 | Gestion de l’administration centrale (libellé modifié) | Prévision LFI 2009 | 34 541 601 | 47 466 084 | 4 000 000 |  | 86 007 685 | 86 007 685 |
+| + |  | Consommation 2009 | 32 687 559 | 52 391 741 | 700 615 | 744 | 85 780 659 |  |
+| 09 | Action informatique ministérielle (nouveau) (libellé modifié) | Prévision LFI 2009 | 14 457 706 | 54 607 818 | 11 960 000 | 2 500 000 | 83 525 524 | 83 525 524 |
+| + |  | Consommation 2009 | 13 593 285 | 45 864 287 | 20 781 280 | 5 038 000 | 85 276 852 |  |
+| 10 | Action sociale ministérielle (nouveau) | Prévision LFI 2009 | 9 531 607 | 15 729 368 |  |  | 25 260 975 | 25 260 975 |
+| + |  | Consommation 2009 | 9 787 347 | 17 375 432 | 141 489 |  | 27 304 268 |  |
 | Total des CP prévus en LFI |  |  | 97 402 080 | 120 157 102 | 15 960 000 | 3 401 592 | 236 920 774 | 236 920 774 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+13 319 |  |  | \+13 319 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -302 750 | \+5 023 961 |  |  | \+4 721 211 |  |
@@ -8885,10 +8872,10 @@ L'augmentation continue jusqu'en 2008 est liée d'une part au développement du 
 | + |  | Consommation | 9 272 942 | 1 351 572 | 10 624 514 | 9 272 942 | 1 284 848 | 10 557 790 |
 | 04 | Gestion de l’administration centrale (libellé modifié) | Prévision LFI | 34 541 601 | 51 266 084 | 85 807 685 | 34 541 601 | 51 466 084 | 86 007 685 |
 | + |  | Consommation | 32 687 559 | 58 134 155 | 90 821 714 | 32 687 559 | 53 093 100 | 85 780 659 |
-| 09 | Action informatique ministérielle | Prévision LFI | 14 457 706 | 69 067 818 | 83 525 524 | 14 457 706 | 69 067 818 | 83 525 524 |
-| + | (libellé modifié) (nouveau) | Consommation | 13 593 285 | 38 811 492 | 52 404 777 | 13 593 285 | 71 683 567 | 85 276 852 |
-| 10 | Action sociale ministérielle | Prévision LFI | 9 531 607 | 15 729 368 | 25 260 975 | 9 531 607 | 15 729 368 | 25 260 975 |
-| + | (nouveau) | Consommation | 9 787 347 | 17 518 467 | 27 305 814 | 9 787 347 | 17 516 921 | 27 304 268 |
+| 09 | Action informatique ministérielle (libellé modifié) (nouveau) | Prévision LFI | 14 457 706 | 69 067 818 | 83 525 524 | 14 457 706 | 69 067 818 | 83 525 524 |
+| + |  | Consommation | 13 593 285 | 38 811 492 | 52 404 777 | 13 593 285 | 71 683 567 | 85 276 852 |
+| 10 | Action sociale ministérielle (nouveau) | Prévision LFI | 9 531 607 | 15 729 368 | 25 260 975 | 9 531 607 | 15 729 368 | 25 260 975 |
+| + |  | Consommation | 9 787 347 | 17 518 467 | 27 305 814 | 9 787 347 | 17 516 921 | 27 304 268 |
 | Total des crédits prévus en LFI |  |  | 97 402 080 | 139 318 694 | 236 720 774 | 97 402 080 | 139 518 694 | 236 920 774 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -302 750 | \+3 421 477 | \+3 118 727 | -302 750 | \+5 037 280 | \+4 734 530 |
 | Total des crédits ouverts |  |  | 97 099 330 | 142 740 171 | 239 839 501 | 97 099 330 | 144 555 974 | 241 655 304 |
@@ -10392,10 +10379,10 @@ ACTION n° 04 : Gestion de l’administration centrale
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 | Activité normative |  | 190 000 | 0 | 190 000 | 190 000 | 0 | 190 000 |
-| 03 | Évaluation, contrôle, études et | Prévision LFI | 1 604 692 | 0 | 1 604 692 | 1 604 692 | 0 | 1 604 692 |
-| + | recherche | Consommation | 1 627 415 | 0 | 1 627 415 | 1 627 415 | 0 | 1 627 415 |
-| 04 | Gestion de l’administration | Prévision LFI | 1 153 061 | 8 393 545 | 9 546 606 | 1 153 061 | 8 393 545 | 9 546 606 |
-| + | centrale | Consommation | 1 322 785 | 6 348 577 | 7 671 362 | 1 322 785 | 6 031 791 | 7 354 576 |
+| 03 | Évaluation, contrôle, études et recherche | Prévision LFI | 1 604 692 | 0 | 1 604 692 | 1 604 692 | 0 | 1 604 692 |
+| + |  | Consommation | 1 627 415 | 0 | 1 627 415 | 1 627 415 | 0 | 1 627 415 |
+| 04 | Gestion de l’administration centrale | Prévision LFI | 1 153 061 | 8 393 545 | 9 546 606 | 1 153 061 | 8 393 545 | 9 546 606 |
+| + |  | Consommation | 1 322 785 | 6 348 577 | 7 671 362 | 1 322 785 | 6 031 791 | 7 354 576 |
 | Total des crédits prévus en LFI |  |  | 2 947 753 | 8 393 545 | 11 341 298 | 2 947 753 | 8 393 545 | 11 341 298 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+37 483 | \+2 538 105 | \+2 575 588 | \+37 483 | -239 119 | -201 636 |
 | Total des crédits ouverts |  |  | 2 985 236 | 10 931 650 | 13 916 886 | 2 985 236 | 8 154 426 | 11 139 662 |

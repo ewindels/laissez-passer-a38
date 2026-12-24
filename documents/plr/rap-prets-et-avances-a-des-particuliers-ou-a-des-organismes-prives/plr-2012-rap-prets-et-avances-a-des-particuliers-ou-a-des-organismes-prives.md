@@ -340,13 +340,12 @@ Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2012 | 50 000 | 50 000 |
-| + | l’amélioration de l’habitat | Consommation 2012 | 20 122 |  |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2012 | 450 000 | 450 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2012 | 471 400 |  |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2012 | 50 000 | 50 000 |
+| + |  | Consommation 2012 | 20 122 |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2012 | 450 000 | 450 000 |
+| + |  | Consommation 2012 | 471 400 |  |
 | Total des AE prévues en LFI |  |  | 500 000 | 500 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Total des AE ouvertes |  |  | 500 000 |  |
 | Total des AE consommées |  |  | 491 522 |  |
 <!-- /tableau -->
@@ -358,13 +357,12 @@ Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 7 Dépenses d’opérations financières | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2012 | 50 000 | 50 000 |
-| + | l’amélioration de l’habitat | Consommation 2012 | 19 622 |  |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2012 | 450 000 | 450 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2012 | 471 400 |  |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2012 | 50 000 | 50 000 |
+| + |  | Consommation 2012 | 19 622 |  |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2012 | 450 000 | 450 000 |
+| + |  | Consommation 2012 | 471 400 |  |
 | Total des CP prévus en LFI |  |  | 500 000 | 500 000 |
-| Ouvertures par voie de FDC et ADP |  |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |  |
 | Total des CP ouverts |  |  | 500 000 |  |
 | Total des CP consommés |  |  | 491 022 |  |
 <!-- /tableau -->
@@ -381,12 +379,12 @@ Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de | Prévision LFI 2011 | 0 | 0 |
-| + | l’État pour l’acquisition de moyens de transport | Consommation 2011 | -534 | -534 |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2011 | 70 000 | 70 000 |
-| + | l’amélioration de l’habitat | Consommation 2011 | 18 602 | 18 602 |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2011 | 700 000 | 700 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2011 | 402 000 | 402 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2011 | 0 | 0 |
+| + |  | Consommation 2011 | -534 | -534 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2011 | 70 000 | 70 000 |
+| + |  | Consommation 2011 | 18 602 | 18 602 |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2011 | 700 000 | 700 000 |
+| + |  | Consommation 2011 | 402 000 | 402 000 |
 | Total des AE prévues en LFI |  |  | 770 000 | 770 000 |
 | Total des AE consommées |  |  | 420 068 | 420 068 |
 <!-- /tableau -->
@@ -398,12 +396,12 @@ Pour l’année 2012, le délai de traitement s’élève à 1,20 jour contre 7,
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 7 › Dépenses › d’opérations › financières | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- |
-| 01 | Avances aux fonctionnaires de | Prévision LFI 2011 | 0 | 0 |
-| + | l’État pour l’acquisition de moyens de transport | Consommation 2011 | 0 | 0 |
-| 02 | Avances aux agents de l’État pour | Prévision LFI 2011 | 70 000 | 70 000 |
-| + | l’amélioration de l’habitat | Consommation 2011 | 22 622 | 22 622 |
-| 04 | Avances aux agents de l’État à | Prévision LFI 2011 | 700 000 | 700 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation 2011 | 402 000 | 402 000 |
+| 01 | Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport | Prévision LFI 2011 | 0 | 0 |
+| + |  | Consommation 2011 | 0 | 0 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI 2011 | 70 000 | 70 000 |
+| + |  | Consommation 2011 | 22 622 | 22 622 |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI 2011 | 700 000 | 700 000 |
+| + |  | Consommation 2011 | 402 000 | 402 000 |
 | Total des CP prévus en LFI |  |  | 770 000 | 770 000 |
 | Total des CP consommés |  |  | 424 622 | 424 622 |
 <!-- /tableau -->
@@ -440,10 +438,10 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Avances aux agents de l’État | Prévision LFI |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + | pour l’amélioration de l’habitat | Consommation |  | 20 122 | 20 122 |  | 19 622 | 19 622 |
-| 04 | Avances aux agents de l’État à | Prévision LFI |  | 450 000 | 450 000 |  | 450 000 | 450 000 |
-| + | l’étranger pour la prise en location d’un logement | Consommation |  | 471 400 | 471 400 |  | 471 400 | 471 400 |
+| 02 | Avances aux agents de l’État pour l’amélioration de l’habitat | Prévision LFI |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + |  | Consommation |  | 20 122 | 20 122 |  | 19 622 | 19 622 |
+| 04 | Avances aux agents de l’État à l’étranger pour la prise en location d’un logement | Prévision LFI |  | 450 000 | 450 000 |  | 450 000 | 450 000 |
+| + |  | Consommation |  | 471 400 | 471 400 |  | 471 400 | 471 400 |
 | Total des crédits prévus en LFI |  |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  |  |  |  |  |  |
 | Total des crédits ouverts |  |  |  | 500 000 | 500 000 |  | 500 000 | 500 000 |

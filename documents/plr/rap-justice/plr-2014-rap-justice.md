@@ -4640,9 +4640,8 @@ Pour l’année 2014, la proportion de personnes placées sous main de justice (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2014 | 1 446 808 886 | 147 400 000 | 165 900 000 | 390 000 |  | 1 760 498 886 | 1 760 698 886 |
 | + | Consommation 2014 | 1 506 775 401 | 126 073 716 | 265 469 845 | -2 676 120 |  | 1 895 642 842 |  |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2014 | 391 612 484 | 329 100 000 |  | 98 992 100 |  | 819 704 584 | 819 904 584 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2014 | 391 612 484 | 329 100 000 |  | 98 992 100 |  | 819 704 584 | 819 904 584 |
 | + | Consommation 2014 | 315 573 050 | 321 967 707 | 2 750 241 | 99 663 199 |  | 739 954 197 |  |
-| + justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2014 | 177 310 091 | 84 896 254 |  | 1 432 |  | 262 207 777 | 262 207 777 |
 | + | Consommation 2014 | 211 669 156 | 94 301 769 | 489 972 | 1 011 500 | 300 | 307 472 697 |  |
 | Total des AE prévues en LFI |  | 2 015 731 461 | 561 396 254 | 165 900 000 | 99 383 532 |  | 2 842 411 247 | 2 842 811 247 |
@@ -4661,9 +4660,8 @@ Pour l’année 2014, la proportion de personnes placées sous main de justice (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2014 | 1 446 808 886 | 150 400 000 | 353 510 000 | 490 000 |  | 1 951 208 886 | 1 951 408 886 |
 | + | Consommation 2014 | 1 506 775 401 | 151 172 086 | 276 318 468 | -2 265 121 |  | 1 932 000 834 |  |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2014 | 391 612 484 | 532 500 000 |  | 98 992 100 |  | 1 023 104 584 | 1 023 304 584 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2014 | 391 612 484 | 532 500 000 |  | 98 992 100 |  | 1 023 104 584 | 1 023 304 584 |
 | + | Consommation 2014 | 315 573 050 | 524 540 234 | 2 545 062 | 99 742 420 |  | 942 400 766 |  |
-| + justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2014 | 177 310 091 | 77 916 966 |  | 1 432 |  | 255 228 489 | 255 228 489 |
 | + | Consommation 2014 | 211 669 156 | 83 907 930 | 281 763 | 1 025 630 | 0 | 296 884 479 |  |
 | Total des CP prévus en LFI |  | 2 015 731 461 | 760 816 966 | 353 510 000 | 99 483 532 |  | 3 229 541 959 | 3 229 941 959 |
@@ -4687,9 +4685,8 @@ Pour l’année 2014, la proportion de personnes placées sous main de justice (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2013 | 1 413 554 380 | 148 900 000 | 306 396 052 | 9 403 948 |  | 1 878 254 380 | 1 878 654 380 |
 | + | Consommation 2013 | 1 446 794 373 | 173 304 649 | 189 523 680 | 4 658 984 |  |  | 1 814 281 686 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2013 | 381 894 513 | 272 197 961 |  | 96 608 100 |  | 750 700 574 | 751 000 574 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2013 | 381 894 513 | 272 197 961 |  | 96 608 100 |  | 750 700 574 | 751 000 574 |
 | + | Consommation 2013 | 307 021 225 | 310 807 340 | 439 999 | 91 727 540 | 0 |  | 709 996 104 |
-| + justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2013 | 171 827 350 | 83 574 679 |  | 2 000 |  | 255 404 029 | 255 504 029 |
 | + | Consommation 2013 | 197 794 880 | 89 418 647 | 674 270 | 1 095 366 | -300 |  | 288 982 863 |
 | Total des AE prévues en LFI |  | 1 967 276 243 | 504 672 640 | 306 396 052 | 106 014 048 |  | 2 884 358 983 | 2 885 158 983 |
@@ -4705,9 +4702,8 @@ Pour l’année 2014, la proportion de personnes placées sous main de justice (
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2013 | 1 413 554 380 | 151 900 000 | 368 860 000 | 12 040 000 |  | 1 946 354 380 | 1 946 754 380 |
 | + | Consommation 2013 | 1 446 794 373 | 169 352 099 | 301 599 383 | 5 729 677 |  |  | 1 923 475 532 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2013 | 381 894 513 | 514 297 961 |  | 96 608 100 |  | 992 800 574 | 993 100 574 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2013 | 381 894 513 | 514 297 961 |  | 96 608 100 |  | 992 800 574 | 993 100 574 |
 | + | Consommation 2013 | 307 021 225 | 522 140 984 | 1 300 331 | 91 583 526 | 1 903 |  | 922 047 969 |
-| + justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2013 | 171 827 350 | 81 546 655 |  | 2 000 |  | 253 376 005 | 253 476 005 |
 | + | Consommation 2013 | 197 794 880 | 84 975 083 | 788 839 | 1 093 567 | 0 |  | 284 652 369 |
 | Total des CP prévus en LFI |  | 1 967 276 243 | 747 744 616 | 368 860 000 | 108 650 100 |  | 3 192 530 959 | 3 193 330 959 |
@@ -4894,9 +4890,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI | 1 446 808 886 | 313 690 000 | 1 760 698 886 | 1 446 808 886 | 504 400 000 | 1 951 408 886 |
 | + | Consommation | 1 506 775 401 | 388 867 441 | 1 895 642 842 | 1 506 775 401 | 425 225 433 | 1 932 000 834 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI | 391 612 484 | 428 092 100 | 819 904 584 | 391 612 484 | 631 492 100 | 1 023 304 584 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI | 391 612 484 | 428 092 100 | 819 904 584 | 391 612 484 | 631 492 100 | 1 023 304 584 |
 | + | Consommation | 315 573 050 | 424 381 147 | 739 954 197 | 315 573 050 | 626 827 716 | 942 400 766 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI | 177 310 091 | 84 897 686 | 262 207 777 | 177 310 091 | 77 918 398 | 255 228 489 |
 | + | Consommation | 211 669 156 | 95 803 541 | 307 472 697 | 211 669 156 | 85 215 323 | 296 884 479 |
 | Total des crédits prévus en LFI |  | 2 015 731 461 | 826 679 786 | 2 842 811 247 | 2 015 731 461 | 1 213 810 498 | 3 229 941 959 |
@@ -6719,8 +6714,8 @@ Consommations sur le titre 4 : 478
 | + | Consommation 2013 | 82 628 364 | 19 448 517 | 4 645 433 | 1 150 152 |  | 107 872 466 |
 | 04 – Formation(libellé modifié) | Prévision LFI 2013 | 22 711 962 | 8 497 991 | 6 825 |  | 31 216 778 | 31 216 778 |
 | + | Consommation 2013 | 15 573 853 | 7 965 547 |  | 15 000 |  | 23 554 400 |
-| 05 – Aide à la décision des magistrats : | Prévision LFI 2013 |  | 73 513 999 |  |  | 73 513 999 | 73 513 999 |
-| + mineurs délinquants et mineurs en danger | Consommation 2013 |  | 72 953 096 |  |  |  | 72 953 096 |
+| 05 – Aide à la décision des magistrats : mineurs délinquants et mineurs en danger | Prévision LFI 2013 |  | 73 513 999 |  |  | 73 513 999 | 73 513 999 |
+| + | Consommation 2013 |  | 72 953 096 |  |  |  | 72 953 096 |
 | Total des AE prévues en LFI |  | 442 230 612 | 341 343 273 | 13 211 325 | 3 115 000 | 799 900 210 | 799 900 210 |
 | Total des AE consommées |  | 439 094 280 | 325 735 429 | 17 293 642 | 1 867 255 |  | 783 990 606 |
 <!-- /tableau -->
@@ -6738,8 +6733,8 @@ Consommations sur le titre 4 : 478
 | + | Consommation 2013 | 82 628 364 | 18 047 786 | 4 109 361 | 1 208 768 |  | 105 994 279 |
 | 04 – Formation(libellé modifié) | Prévision LFI 2013 | 22 711 962 | 8 497 991 | 6 825 |  | 31 216 778 | 31 216 778 |
 | + | Consommation 2013 | 15 573 853 | 8 407 296 |  | 15 000 |  | 23 996 149 |
-| 05 – Aide à la décision des magistrats : | Prévision LFI 2013 |  | 69 453 999 |  |  | 69 453 999 | 69 453 999 |
-| + mineurs délinquants et mineurs en danger | Consommation 2013 |  | 69 558 908 |  |  |  | 69 558 908 |
+| 05 – Aide à la décision des magistrats : mineurs délinquants et mineurs en danger | Prévision LFI 2013 |  | 69 453 999 |  |  | 69 453 999 | 69 453 999 |
+| + | Consommation 2013 |  | 69 558 908 |  |  |  | 69 558 908 |
 | Total des CP prévus en LFI |  | 442 230 612 | 321 343 273 | 23 211 325 | 3 115 000 | 789 900 210 | 789 900 210 |
 | Total des CP consommés |  | 439 094 280 | 310 127 548 | 14 745 423 | 1 916 854 |  | 765 884 105 |
 <!-- /tableau -->

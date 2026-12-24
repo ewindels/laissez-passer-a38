@@ -1477,8 +1477,8 @@ Concernant les travaux de restauration des monuments historiques n’appartenant
 | + |  | Consommation | 21 847 643 | 358 301 714 | 380 149 357 | 21 847 643 | 417 829 665 | 439 677 308 |
 | 02 | Architecture | Prévision LFI | 2 642 489 | 21 851 988 | 24 994 477 | 2 642 489 | 22 301 988 | 25 444 477 |
 | + |  | Consommation | 2 815 748 | 25 987 516 | 28 803 264 | 2 815 748 | 26 786 437 | 29 602 185 |
-| 03 | Patrimoine des musées de | Prévision LFI | 96 813 153 | 336 135 606 | 479 149 759 | 96 813 153 | 340 556 404 | 450 180 557 |
-| + | France | Consommation | 92 759 606 | 388 458 149 | 481 217 755 | 92 759 606 | 359 077 838 | 451 837 444 |
+| 03 | Patrimoine des musées de France | Prévision LFI | 96 813 153 | 336 135 606 | 479 149 759 | 96 813 153 | 340 556 404 | 450 180 557 |
+| + |  | Consommation | 92 759 606 | 388 458 149 | 481 217 755 | 92 759 606 | 359 077 838 | 451 837 444 |
 | 04 | Patrimoine archivistique et célébrations nationales | Prévision LFI | 30 468 241 | 22 909 464 | 53 929 505 | 30 468 241 | 49 265 130 | 80 285 171 |
 | + |  | Consommation | 29 508 899 | 37 475 069 | 66 983 968 | 29 508 899 | 58 584 349 | 88 093 248 |
 | 05 | Patrimoine écrit et documentaire | Prévision LFI | 0 | 207 393 345 | 207 393 345 | 0 | 208 772 000 | 208 772 000 |
@@ -4081,14 +4081,14 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la | Prévision LFI 2009 | 8 748 266 | 279 140 000 | 146 912 993 | 352 584 290 | 787 385 549 | 787 385 549 |
-| + | production et à la diffusion du spectacle vivant | Consommation 2009 | 8 435 661 | 291 435 397 | -514 022 | 360 556 630 | 659 913 666 |  |
-| 02 | Soutien à la création, à la | Prévision LFI 2009 | 30 719 705 | 15 272 355 | 3 530 994 | 40 279 500 | 89 802 554 | 92 327 554 |
-| + | production et à la diffusion des arts plastiques | Consommation 2009 | 30 175 400 | 19 552 333 | 4 454 103 | 42 450 434 | 96 632 270 |  |
-| 03 | Soutien à la création, à la | Prévision LFI 2009 | 17 485 850 | 6 810 000 |  | 5 933 500 | 30 229 350 | 30 229 350 |
-| + | production, à la diffusion et à la valorisation du livre et de la lecture | Consommation 2009 | 17 622 899 | 6 505 874 |  | 5 418 845 | 29 547 618 |  |
-| 04 | Économie des professions et des | Prévision LFI 2009 | 1 509 577 | 618 948 |  | 39 595 245 | 41 723 770 | 41 723 770 |
-| + | industries culturelles | Consommation 2009 | 1 150 089 | 3 948 776 |  | 29 512 560 | 34 611 425 |  |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2009 | 8 748 266 | 279 140 000 | 146 912 993 | 352 584 290 | 787 385 549 | 787 385 549 |
+| + |  | Consommation 2009 | 8 435 661 | 291 435 397 | -514 022 | 360 556 630 | 659 913 666 |  |
+| 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2009 | 30 719 705 | 15 272 355 | 3 530 994 | 40 279 500 | 89 802 554 | 92 327 554 |
+| + |  | Consommation 2009 | 30 175 400 | 19 552 333 | 4 454 103 | 42 450 434 | 96 632 270 |  |
+| 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture | Prévision LFI 2009 | 17 485 850 | 6 810 000 |  | 5 933 500 | 30 229 350 | 30 229 350 |
+| + |  | Consommation 2009 | 17 622 899 | 6 505 874 |  | 5 418 845 | 29 547 618 |  |
+| 04 | Économie des professions et des industries culturelles | Prévision LFI 2009 | 1 509 577 | 618 948 |  | 39 595 245 | 41 723 770 | 41 723 770 |
+| + |  | Consommation 2009 | 1 150 089 | 3 948 776 |  | 29 512 560 | 34 611 425 |  |
 | Total des AE prévues en LFI |  |  | 58 463 398 | 301 841 303 | 150 443 987 | 438 392 535 | 949 141 223 | 951 666 223 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+2 188 278 |  | \+2 188 278 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 |  | -10 770 325 |  | -10 770 325 |  |
@@ -4103,14 +4103,14 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la | Prévision LFI 2009 | 8 748 266 | 276 390 000 | 5 895 000 | 358 448 790 | 649 482 056 | 649 482 056 |
-| + | production et à la diffusion du spectacle vivant | Consommation 2009 | 8 435 661 | 292 371 949 | 4 438 511 | 363 271 804 | 668 517 925 |  |
-| 02 | Soutien à la création, à la | Prévision LFI 2009 | 30 719 705 | 15 272 355 | 4 100 000 | 34 489 500 | 84 581 560 | 87 106 560 |
-| + | production et à la diffusion des arts plastiques | Consommation 2009 | 30 175 400 | 19 804 974 | 2 446 500 | 35 938 401 | 88 365 275 |  |
-| 03 | Soutien à la création, à la | Prévision LFI 2009 | 17 485 850 | 6 810 000 |  | 6 737 000 | 31 032 850 | 31 032 850 |
-| + | production, à la diffusion et à la valorisation du livre et de la lecture | Consommation 2009 | 17 622 899 | 6 498 748 |  | 5 980 141 | 30 101 788 |  |
-| 04 | Économie des professions et des | Prévision LFI 2009 | 1 509 577 | 618 948 |  | 39 595 245 | 41 723 770 | 41 723 770 |
-| + | industries culturelles | Consommation 2009 | 1 150 089 | 3 948 776 |  | 29 678 410 | 34 777 275 |  |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2009 | 8 748 266 | 276 390 000 | 5 895 000 | 358 448 790 | 649 482 056 | 649 482 056 |
+| + |  | Consommation 2009 | 8 435 661 | 292 371 949 | 4 438 511 | 363 271 804 | 668 517 925 |  |
+| 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2009 | 30 719 705 | 15 272 355 | 4 100 000 | 34 489 500 | 84 581 560 | 87 106 560 |
+| + |  | Consommation 2009 | 30 175 400 | 19 804 974 | 2 446 500 | 35 938 401 | 88 365 275 |  |
+| 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture | Prévision LFI 2009 | 17 485 850 | 6 810 000 |  | 6 737 000 | 31 032 850 | 31 032 850 |
+| + |  | Consommation 2009 | 17 622 899 | 6 498 748 |  | 5 980 141 | 30 101 788 |  |
+| 04 | Économie des professions et des industries culturelles | Prévision LFI 2009 | 1 509 577 | 618 948 |  | 39 595 245 | 41 723 770 | 41 723 770 |
+| + |  | Consommation 2009 | 1 150 089 | 3 948 776 |  | 29 678 410 | 34 777 275 |  |
 | Total des CP prévus en LFI |  |  | 58 463 398 | 299 091 303 | 9 995 000 | 439 270 535 | 806 820 236 | 809 345 236 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 |  | \+2 188 278 |  | \+2 188 278 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 |  | \+15 263 497 |  | \+15 263 497 |  |
@@ -4130,14 +4130,14 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la | Prévision LFI 2008 | 8 568 990 | 287 301 211 | 12 440 000 | 338 332 575 | 646 642 776 | 646 642 776 |
-| + | production et à la diffusion du spectacle vivant | Consommation 2008 | 8 346 734 | 288 270 470 | 4 491 148 | 350 229 205 |  | 651 337 557 |
-| 02 | Soutien à la création, à la | Prévision LFI 2008 | 30 509 204 | 14 075 007 | 4 217 478 | 36 248 000 | 85 049 689 | 86 984 583 |
-| + | production et à la diffusion des arts plastiques | Consommation 2008 | 29 514 757 | 18 179 641 | 1 263 027 | 38 614 509 |  | 87 571 934 |
-| 03 | Soutien à la création, à la | Prévision LFI 2008 | 18 905 570 | 6 810 000 |  | 6 273 500 | 31 989 070 | 31 989 070 |
-| + | production, à la diffusion et à la valorisation du livre et de la lecture | Consommation 2008 | 16 707 939 | 6 725 438 |  | 5 508 226 |  | 28 941 603 |
-| 04 | Économie des professions et des | Prévision LFI 2008 | 952 336 | 792 820 |  | 31 470 409 | 33 215 565 | 33 215 565 |
-| + | industries culturelles | Consommation 2008 | 1 115 656 | 846 251 |  | 34 612 461 |  | 36 574 368 |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2008 | 8 568 990 | 287 301 211 | 12 440 000 | 338 332 575 | 646 642 776 | 646 642 776 |
+| + |  | Consommation 2008 | 8 346 734 | 288 270 470 | 4 491 148 | 350 229 205 |  | 651 337 557 |
+| 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2008 | 30 509 204 | 14 075 007 | 4 217 478 | 36 248 000 | 85 049 689 | 86 984 583 |
+| + |  | Consommation 2008 | 29 514 757 | 18 179 641 | 1 263 027 | 38 614 509 |  | 87 571 934 |
+| 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture | Prévision LFI 2008 | 18 905 570 | 6 810 000 |  | 6 273 500 | 31 989 070 | 31 989 070 |
+| + |  | Consommation 2008 | 16 707 939 | 6 725 438 |  | 5 508 226 |  | 28 941 603 |
+| 04 | Économie des professions et des industries culturelles | Prévision LFI 2008 | 952 336 | 792 820 |  | 31 470 409 | 33 215 565 | 33 215 565 |
+| + |  | Consommation 2008 | 1 115 656 | 846 251 |  | 34 612 461 |  | 36 574 368 |
 | Total des AE prévues en LFI |  |  | 58 936 100 | 308 979 038 | 16 657 478 | 412 324 484 | 796 897 100 | 798 831 994 |
 | Total des AE consommées |  |  | 55 685 086 | 314 021 800 | 5 754 175 | 428 964 401 |  | 804 425 462 |
 <!-- /tableau -->
@@ -4149,14 +4149,14 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la | Prévision LFI 2008 | 8 568 990 | 285 701 211 | 7 525 000 | 347 632 575 | 649 427 776 | 649 427 776 |
-| + | production et à la diffusion du spectacle vivant | Consommation 2008 | 8 346 734 | 286 945 263 | 3 692 181 | 356 106 814 |  | 655 090 992 |
-| 02 | Soutien à la création, à la | Prévision LFI 2008 | 30 509 204 | 14 075 007 | 5 340 478 | 34 248 000 | 84 172 689 | 86 107 583 |
-| + | production et à la diffusion des arts plastiques | Consommation 2008 | 29 514 757 | 18 414 473 | 2 953 344 | 38 528 252 |  | 89 410 826 |
-| 03 | Soutien à la création, à la | Prévision LFI 2008 | 18 905 570 | 6 810 000 |  | 7 073 500 | 32 789 070 | 32 789 070 |
-| + | production, à la diffusion et à la valorisation du livre et de la lecture | Consommation 2008 | 16 707 939 | 6 725 438 |  | 6 183 414 |  | 29 616 791 |
-| 04 | Économie des professions et des | Prévision LFI 2008 | 952 336 | 792 820 |  | 31 470 409 | 33 215 565 | 33 215 565 |
-| + | industries culturelles | Consommation 2008 | 1 115 656 | 1 079 751 |  | 34 816 286 |  | 37 011 693 |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2008 | 8 568 990 | 285 701 211 | 7 525 000 | 347 632 575 | 649 427 776 | 649 427 776 |
+| + |  | Consommation 2008 | 8 346 734 | 286 945 263 | 3 692 181 | 356 106 814 |  | 655 090 992 |
+| 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2008 | 30 509 204 | 14 075 007 | 5 340 478 | 34 248 000 | 84 172 689 | 86 107 583 |
+| + |  | Consommation 2008 | 29 514 757 | 18 414 473 | 2 953 344 | 38 528 252 |  | 89 410 826 |
+| 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture | Prévision LFI 2008 | 18 905 570 | 6 810 000 |  | 7 073 500 | 32 789 070 | 32 789 070 |
+| + |  | Consommation 2008 | 16 707 939 | 6 725 438 |  | 6 183 414 |  | 29 616 791 |
+| 04 | Économie des professions et des industries culturelles | Prévision LFI 2008 | 952 336 | 792 820 |  | 31 470 409 | 33 215 565 | 33 215 565 |
+| + |  | Consommation 2008 | 1 115 656 | 1 079 751 |  | 34 816 286 |  | 37 011 693 |
 | Total des CP prévus en LFI |  |  | 58 936 100 | 307 379 038 | 12 865 478 | 420 424 484 | 799 605 100 | 801 539 994 |
 | Total des CP consommés |  |  | 55 685 086 | 313 164 925 | 6 645 525 | 435 634 766 |  | 811 130 302 |
 <!-- /tableau -->
@@ -4967,14 +4967,14 @@ La diffusion d'une production éditoriale diversifiée est liée à l'existence 
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la | Prévision LFI | 8 748 266 | 778 637 283 | 787 385 549 | 8 748 266 | 640 733 790 | 649 482 056 |
-| + | production et à la diffusion du spectacle vivant | Consommation | 8 435 661 | 651 478 005 | 659 913 666 | 8 435 661 | 660 082 264 | 668 517 925 |
-| 02 | Soutien à la création, à la | Prévision LFI | 30 719 705 | 59 082 849 | 92 327 554 | 30 719 705 | 53 861 855 | 87 106 560 |
-| + | production et à la diffusion des arts plastiques | Consommation | 30 175 400 | 66 456 870 | 96 632 270 | 30 175 400 | 58 189 875 | 88 365 275 |
-| 03 | Soutien à la création, à la | Prévision LFI | 17 485 850 | 12 743 500 | 30 229 350 | 17 485 850 | 13 547 000 | 31 032 850 |
-| + | production, à la diffusion et à la valorisation du livre et de la lecture | Consommation | 17 622 899 | 11 924 719 | 29 547 618 | 17 622 899 | 12 478 889 | 30 101 788 |
-| 04 | Économie des professions et | Prévision LFI | 1 509 577 | 40 214 193 | 41 723 770 | 1 509 577 | 40 214 193 | 41 723 770 |
-| + | des industries culturelles | Consommation | 1 150 089 | 33 461 336 | 34 611 425 | 1 150 089 | 33 627 186 | 34 777 275 |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI | 8 748 266 | 778 637 283 | 787 385 549 | 8 748 266 | 640 733 790 | 649 482 056 |
+| + |  | Consommation | 8 435 661 | 651 478 005 | 659 913 666 | 8 435 661 | 660 082 264 | 668 517 925 |
+| 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI | 30 719 705 | 59 082 849 | 92 327 554 | 30 719 705 | 53 861 855 | 87 106 560 |
+| + |  | Consommation | 30 175 400 | 66 456 870 | 96 632 270 | 30 175 400 | 58 189 875 | 88 365 275 |
+| 03 | Soutien à la création, à la production, à la diffusion et à la valorisation du livre et de la lecture | Prévision LFI | 17 485 850 | 12 743 500 | 30 229 350 | 17 485 850 | 13 547 000 | 31 032 850 |
+| + |  | Consommation | 17 622 899 | 11 924 719 | 29 547 618 | 17 622 899 | 12 478 889 | 30 101 788 |
+| 04 | Économie des professions et des industries culturelles | Prévision LFI | 1 509 577 | 40 214 193 | 41 723 770 | 1 509 577 | 40 214 193 | 41 723 770 |
+| + |  | Consommation | 1 150 089 | 33 461 336 | 34 611 425 | 1 150 089 | 33 627 186 | 34 777 275 |
 | Total des crédits prévus en LFI |  |  | 58 463 398 | 890 677 825 | 951 666 223 | 58 463 398 | 748 356 838 | 809 345 236 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | -8 582 047 | -8 582 047 | 0 | \+17 451 775 | \+17 451 775 |
 | Total des crédits ouverts |  |  | 58 463 398 | 882 095 778 | 940 559 176 | 58 463 398 | 765 808 613 | 824 272 011 |
@@ -7104,9 +7104,8 @@ Le plan gouvernemental d'action en faveur de l'éducation artistique et culturel
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2009 | 110 624 403 | 135 839 911 | 8 002 000 | 72 062 019 | 326 528 333 | 330 152 333 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2009 | 110 624 403 | 135 839 911 | 8 002 000 | 72 062 019 | 326 528 333 | 330 152 333 |
 | + |  | Consommation 2009 | 107 358 541 | 141 738 519 | -26 375 015 | 76 795 300 | 299 517 345 |  |
-| + | insertion professionnelle |  |  |  |  |  |  |  |
 | 02 | Soutien à l’éducation artistique et culturelle | Prévision LFI 2009 | 555 858 | 500 000 |  | 31 799 353 | 32 855 211 | 32 855 211 |
 | + |  | Consommation 2009 | 548 677 | 991 357 |  | 32 375 201 | 33 915 235 |  |
 | 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2009 |  |  | 0 | 29 458 000 | 29 458 000 | 29 458 000 |
@@ -7131,9 +7130,8 @@ Le plan gouvernemental d'action en faveur de l'éducation artistique et culturel
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2009 | 110 624 403 | 135 839 911 | 13 262 310 | 66 758 911 | 326 485 535 | 330 109 535 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2009 | 110 624 403 | 135 839 911 | 13 262 310 | 66 758 911 | 326 485 535 | 330 109 535 |
 | + |  | Consommation 2009 | 107 358 541 | 142 398 219 | 6 179 140 | 68 137 862 | 324 073 762 |  |
-| + | insertion professionnelle |  |  |  |  |  |  |  |
 | 02 | Soutien à l’éducation artistique et culturelle | Prévision LFI 2009 | 555 858 | 500 000 |  | 31 799 353 | 32 855 211 | 32 855 211 |
 | + |  | Consommation 2009 | 548 677 | 1 012 121 |  | 32 364 269 | 33 925 067 |  |
 | 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2009 |  |  | 0 | 29 458 000 | 29 458 000 | 29 458 000 |
@@ -7163,9 +7161,8 @@ Le plan gouvernemental d'action en faveur de l'éducation artistique et culturel
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2008 | 110 569 809 | 133 837 712 | 8 027 807 | 71 718 441 | 324 153 769 | 325 153 769 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2008 | 110 569 809 | 133 837 712 | 8 027 807 | 71 718 441 | 324 153 769 | 325 153 769 |
 | + |  | Consommation 2008 | 105 206 342 | 136 711 912 | 2 862 632 | 65 615 128 |  | 310 396 014 |
-| + | insertion professionnelle |  |  |  |  |  |  |  |
 | 02 | Soutien à l’éducation artistique et culturelle | Prévision LFI 2008 | 597 868 | 526 316 |  | 30 966 000 | 32 090 184 | 32 090 184 |
 | + |  | Consommation 2008 | 546 386 | 645 431 | 1 189 | 32 673 168 |  | 33 866 174 |
 | 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2008 |  |  |  | 30 660 000 | 30 660 000 | 30 660 000 |
@@ -7187,9 +7184,8 @@ Le plan gouvernemental d'action en faveur de l'éducation artistique et culturel
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2008 | 110 569 809 | 134 027 712 | 15 276 807 | 69 033 441 | 328 907 769 | 329 907 769 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2008 | 110 569 809 | 134 027 712 | 15 276 807 | 69 033 441 | 328 907 769 | 329 907 769 |
 | + |  | Consommation 2008 | 105 206 342 | 137 166 849 | 13 527 436 | 66 079 218 |  | 321 979 845 |
-| + | insertion professionnelle |  |  |  |  |  |  |  |
 | 02 | Soutien à l’éducation artistique et culturelle | Prévision LFI 2008 | 597 868 | 526 316 |  | 30 966 000 | 32 090 184 | 32 090 184 |
 | + |  | Consommation 2008 | 546 386 | 727 275 | 0 | 31 646 814 |  | 32 920 475 |
 | 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2008 |  |  |  | 32 201 353 | 32 201 353 | 32 201 353 |
@@ -7701,9 +7697,8 @@ Cette tendance s’inscrit dans le mouvement de mutualisation des fonctions de s
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI | 110 624 403 | 215 903 930 | 330 152 333 | 110 624 403 | 215 861 132 | 330 109 535 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI | 110 624 403 | 215 903 930 | 330 152 333 | 110 624 403 | 215 861 132 | 330 109 535 |
 | + |  | Consommation | 107 358 541 | 192 158 804 | 299 517 345 | 107 358 541 | 216 715 221 | 324 073 762 |
-| + | insertion professionnelle |  |  |  |  |  |  |  |
 | 02 | Soutien à l’éducation artistique et culturelle | Prévision LFI | 555 858 | 32 299 353 | 32 855 211 | 555 858 | 32 299 353 | 32 855 211 |
 | + |  | Consommation | 548 677 | 33 366 558 | 33 915 235 | 548 677 | 33 376 390 | 33 925 067 |
 | 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI |  | 29 458 000 | 29 458 000 |  | 29 458 000 | 29 458 000 |

@@ -577,9 +577,8 @@ En application de l’article 15 de la LFSS pour 2024, les allocations surcompl�
 | + | PLF 2027 | 53 300 000 | -9,23 % |  | 53 300 000 | -9,23 % |  |
 | 05 – Pensions des anciens agents du chemin de fer franco-éthiopien | LFI 2026 | 15 641 |  |  | 15 641 |  |  |
 | + | PLF 2027 | 15 682 | \+0,26 % |  | 15 682 | \+0,26 % |  |
-| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes | LFI 2026 | 11 813 897 |  |  | 11 813 897 |  |  |
+| 06 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d'accident | LFI 2026 | 11 813 897 |  |  | 11 813 897 |  |  |
 | + | PLF 2027 | 11 807 255 | -0,06 % |  | 11 807 255 | -0,06 % |  |
-| + d'accident |  |  |  |  |  |  |  |
 | 07 – Pensions de l'ORTF | LFI 2026 | 58 000 |  |  | 58 000 |  |  |
 | + | PLF 2027 | 35 500 | -38,79 % |  | 35 500 | -38,79 % |  |
 | Totaux | LFI 2026 | 69 929 601 174 |  |  | 69 929 601 174 |  |  |

@@ -3943,11 +3943,10 @@ En 2017, Atout France se fixe comme objectif d’augmenter son chiffre d’affai
 | + | Consommation 2015 |  | 9 405 198 | 79 157 598 | 28 |  | 88 562 824 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2015 |  | 408 164 838 | 879 347 |  | 409 044 185 | 409 044 185 |
 | + | Consommation 2015 |  | 402 080 997 | 593 206 |  |  | 402 674 203 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2015 | 80 579 050 |  |  |  | 80 579 050 | 80 579 050 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2015 | 80 579 050 |  |  |  | 80 579 050 | 80 579 050 |
 | + | Consommation 2015 | 76 513 658 |  |  |  |  | 76 513 658 |
-| + d'influence" |  |  |  |  |  |  |  |
-| 07 – Développement international – | Prévision LFI 2015 |  | 30 380 000 |  |  | 30 380 000 | 30 380 000 |
-| + Tourisme | Consommation 2015 |  | 33 231 570 |  |  |  | 33 231 570 |
+| 07 – Développement international – Tourisme | Prévision LFI 2015 |  | 30 380 000 |  |  | 30 380 000 | 30 380 000 |
+| + | Consommation 2015 |  | 33 231 570 |  |  |  | 33 231 570 |
 | Total des AE prévues en LFI |  | 80 579 050 | 524 151 315 | 143 188 959 |  | 747 919 324 | 747 919 324 |
 | Total des AE consommées |  | 76 513 658 | 522 316 227 | 131 929 960 | 28 |  | 730 759 873 |
 <!-- /tableau -->
@@ -3969,11 +3968,10 @@ En 2017, Atout France se fixe comme objectif d’augmenter son chiffre d’affai
 | + | Consommation 2015 |  | 9 407 729 | 78 912 616 | 28 |  | 88 320 373 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2015 |  | 408 164 838 | 879 347 |  | 409 044 185 | 409 044 185 |
 | + | Consommation 2015 |  | 402 080 997 | 598 892 |  |  | 402 679 889 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2015 | 80 579 050 |  |  |  | 80 579 050 | 80 579 050 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2015 | 80 579 050 |  |  |  | 80 579 050 | 80 579 050 |
 | + | Consommation 2015 | 76 513 658 |  |  |  |  | 76 513 658 |
-| + d'influence" |  |  |  |  |  |  |  |
-| 07 – Développement international – | Prévision LFI 2015 |  | 30 380 000 |  |  | 30 380 000 | 30 380 000 |
-| + Tourisme | Consommation 2015 |  | 33 231 570 |  |  |  | 33 231 570 |
+| 07 – Développement international – Tourisme | Prévision LFI 2015 |  | 30 380 000 |  |  | 30 380 000 | 30 380 000 |
+| + | Consommation 2015 |  | 33 231 570 |  |  |  | 33 231 570 |
 | Total des CP prévus en LFI |  | 80 579 050 | 524 151 315 | 143 188 959 |  | 747 919 324 | 747 919 324 |
 | Total des CP consommés |  | 76 513 658 | 522 105 512 | 131 744 432 | 28 |  | 730 363 630 |
 <!-- /tableau -->
@@ -4159,9 +4157,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 256 | 92 313 908 | 92 314 164 | 256 | 92 512 868 | 92 513 124 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI |  | 395 175 700 | 395 175 700 |  | 395 175 700 | 395 175 700 |
 | + | Consommation |  | 387 942 367 | 387 942 367 |  | 387 942 367 | 387 942 367 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle | Prévision LFI | 73 984 259 | 0 | 73 984 259 | 73 984 259 | 0 | 73 984 259 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI | 73 984 259 | 0 | 73 984 259 | 73 984 259 | 0 | 73 984 259 |
 | + | Consommation | 75 296 814 | 0 | 75 296 814 | 75 296 814 | 0 | 75 296 814 |
-| + et d'influence" |  |  |  |  |  |  |  |
 | 07 – Développement international – |  |  | 33 349 000 | 33 349 000 |  | 33 349 000 | 33 349 000 |
 | Tourisme |  |  | 45 048 343 | 45 048 343 |  | 40 048 343 | 40 048 343 |
 | Total des crédits prévus en LFI |  | 73 984 259 | 647 411 020 | 721 395 279 | 73 984 259 | 647 411 020 | 721 395 279 |

@@ -732,18 +732,18 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes et | Prévision LFI |  | 1 815 279 990 | 1 815 279 990 |  | 1 470 798 687 | 1 470 798 687 |
-| + groupements de communes | Consommation |  | 1 718 944 786 | 1 718 944 786 |  | 1 423 588 786 | 1 423 588 786 |
-| 02 – Dotation générale de décentralisation | Prévision LFI |  | 130 308 258 | 130 308 258 |  | 130 308 258 | 130 308 258 |
-| + des communes | Consommation |  | 130 005 732 | 130 005 732 |  | 129 972 214 | 129 972 214 |
-| 03 – Soutien aux projets des départements et | Prévision LFI |  | 295 855 969 | 295 855 969 |  | 149 177 834 | 149 177 834 |
-| + des régions | Consommation |  | 384 101 996 | 384 101 996 |  | 236 120 854 | 236 120 854 |
-| 04 – Dotation générale de décentralisation | Prévision LFI |  | 265 660 774 | 265 660 774 |  | 265 660 774 | 265 660 774 |
-| + des départements | Consommation |  | 261 907 085 | 261 907 085 |  | 261 819 961 | 261 819 961 |
-| 05 – Dotation générale de décentralisation | Prévision LFI |  | 913 730 621 | 913 730 621 |  | 913 730 621 | 913 730 621 |
-| + des régions | Consommation |  | 917 779 932 | 917 779 932 |  | 917 779 932 | 917 779 932 |
-| 06 – Dotation générale de décentralisation | Prévision LFI |  | 236 367 024 | 236 367 024 |  | 236 367 024 | 236 367 024 |
-| + concours particuliers | Consommation |  | 236 536 986 | 236 536 986 |  | 236 536 986 | 236 536 986 |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI |  | 1 815 279 990 | 1 815 279 990 |  | 1 470 798 687 | 1 470 798 687 |
+| + | Consommation |  | 1 718 944 786 | 1 718 944 786 |  | 1 423 588 786 | 1 423 588 786 |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI |  | 130 308 258 | 130 308 258 |  | 130 308 258 | 130 308 258 |
+| + | Consommation |  | 130 005 732 | 130 005 732 |  | 129 972 214 | 129 972 214 |
+| 03 – Soutien aux projets des départements et des régions | Prévision LFI |  | 295 855 969 | 295 855 969 |  | 149 177 834 | 149 177 834 |
+| + | Consommation |  | 384 101 996 | 384 101 996 |  | 236 120 854 | 236 120 854 |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI |  | 265 660 774 | 265 660 774 |  | 265 660 774 | 265 660 774 |
+| + | Consommation |  | 261 907 085 | 261 907 085 |  | 261 819 961 | 261 819 961 |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI |  | 913 730 621 | 913 730 621 |  | 913 730 621 | 913 730 621 |
+| + | Consommation |  | 917 779 932 | 917 779 932 |  | 917 779 932 | 917 779 932 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI |  | 236 367 024 | 236 367 024 |  | 236 367 024 | 236 367 024 |
+| + | Consommation |  | 236 536 986 | 236 536 986 |  | 236 536 986 | 236 536 986 |
 | 07 – Soutien à l'investissement - Part métropoles |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  |  | 3 657 202 636 | 3 657 202 636 |  | 3 166 043 198 | 3 166 043 198 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+123 130 505 | \+123 130 505 |  | \+124 133 776 | \+124 133 776 |

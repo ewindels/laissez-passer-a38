@@ -3288,9 +3288,8 @@ Dans les classes de collège et lycées, le « Pourcentage d’heures d’enseig
 | + | Consommation 2022 | 44 640 233 | 162 890 |  | 3 331 333 |  |  | 48 134 456 |
 | 08 – Information et orientation | Prévision LFI 2022 | 337 622 040 | 1 959 182 |  |  |  | 339 581 222 | 339 581 222 |
 | + | Consommation 2022 | 281 883 678 | 2 285 139 |  | 9 513 |  |  | 284 178 331 |
-| 09 – Formation continue des adultes et validation des acquis | Prévision LFI 2022 | 128 446 008 |  |  | 2 500 000 |  | 130 946 008 | 130 946 008 |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | Prévision LFI 2022 | 128 446 008 |  |  | 2 500 000 |  | 130 946 008 | 130 946 008 |
 | + | Consommation 2022 | 84 278 247 | 134 695 |  | 2 621 905 | -112 500 |  | 86 922 346 |
-| + de l'expérience |  |  |  |  |  |  |  |  |
 | 10 – Formation des personnels enseignants et d'orientation | Prévision LFI 2022 | 669 057 139 | 27 648 039 |  |  |  | 696 705 178 | 696 705 178 |
 | + | Consommation 2022 | 394 098 015 | 22 907 424 |  | 1 556 459 |  |  | 418 561 898 |
 | 11 – Remplacement | Prévision LFI 2022 | 1 523 520 793 |  |  |  |  | 1 523 520 793 | 1 523 520 793 |
@@ -3326,9 +3325,8 @@ Dans les classes de collège et lycées, le « Pourcentage d’heures d’enseig
 | + | Consommation 2022 | 44 640 233 | 156 781 |  | 3 331 333 |  |  | 48 128 347 |
 | 08 – Information et orientation | Prévision LFI 2022 | 337 622 040 | 1 959 182 |  |  |  | 339 581 222 | 339 581 222 |
 | + | Consommation 2022 | 281 883 678 | 2 284 179 |  | 9 513 |  |  | 284 177 370 |
-| 09 – Formation continue des adultes et validation des acquis | Prévision LFI 2022 | 128 446 008 |  |  | 2 500 000 |  | 130 946 008 | 130 946 008 |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | Prévision LFI 2022 | 128 446 008 |  |  | 2 500 000 |  | 130 946 008 | 130 946 008 |
 | + | Consommation 2022 | 84 278 247 | 133 048 |  | 2 579 905 | -112 500 |  | 86 878 700 |
-| + de l'expérience |  |  |  |  |  |  |  |  |
 | 10 – Formation des personnels enseignants et d'orientation | Prévision LFI 2022 | 669 057 139 | 27 648 039 |  |  |  | 696 705 178 | 696 705 178 |
 | + | Consommation 2022 | 394 098 015 | 21 628 963 |  | 1 544 159 |  |  | 417 271 137 |
 | 11 – Remplacement | Prévision LFI 2022 | 1 523 520 793 |  |  |  |  | 1 523 520 793 | 1 523 520 793 |
@@ -9476,9 +9474,8 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 | + | Consommation 2023 | 145 731 841 | 23 702 521 |  | 4 605 979 | 174 040 340 |  |
 | 10 – Transports scolaires | Prévision LFI 2023 |  |  |  | 3 322 845 | 3 322 845 | 3 322 845 |
 | + | Consommation 2023 |  | 146 600 |  | 3 017 371 | 3 163 971 |  |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | Prévision LFI 2023 | 206 816 264 |  |  |  | 206 816 264 | 206 816 264 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | Prévision LFI 2023 | 206 816 264 |  |  |  | 206 816 264 | 206 816 264 |
 | + | Consommation 2023 | 168 023 286 | 586 |  |  | 168 023 873 |  |
-| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 1 909 207 463 728 700 339 264 638 818 8 315 535 |  |  |  |  |  | 2 910 862 155 | 2 922 722 155 |
 | Ouvertures / annulations par FdC et AdP +358 400 -41 503 992 (hors titre 2) |  |  |  |  |  | -41 145 592 |  |
 | Ouvertures / annulations +52 074 924 +158 702 635 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+210 777 559 |  |
@@ -9513,9 +9510,8 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 | + | Consommation 2023 | 145 731 841 | 25 823 378 |  | 4 571 771 | 176 126 989 |  |
 | 10 – Transports scolaires | Prévision LFI 2023 |  |  |  | 3 322 845 | 3 322 845 | 3 322 845 |
 | + | Consommation 2023 |  | 125 994 |  | 3 017 371 | 3 143 365 |  |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | Prévision LFI 2023 | 206 816 264 |  |  |  | 206 816 264 | 206 816 264 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | Prévision LFI 2023 | 206 816 264 |  |  |  | 206 816 264 | 206 816 264 |
 | + | Consommation 2023 | 168 023 286 | 449 |  |  | 168 023 735 |  |
-| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 1 909 207 463 673 943 235 159 801 336 14 215 535 |  |  |  |  |  | 2 757 167 569 | 2 769 027 569 |
 | Ouvertures / annulations par FdC et AdP +358 400 -41 013 508 (hors titre 2) |  |  |  |  |  | -40 655 108 |  |
 | Ouvertures / annulations +52 074 924 +47 624 294 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+99 699 218 |  |
@@ -9555,9 +9551,8 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 | + | Consommation 2022 | 136 860 720 | 27 080 444 |  | 4 138 436 |  |  | 168 079 599 |
 | 10 – Transports scolaires | Prévision LFI 2022 |  |  |  | 3 322 845 |  | 3 322 845 | 3 322 845 |
 | + | Consommation 2022 |  | 141 082 |  | 2 949 682 |  |  | 3 090 764 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la | Prévision LFI 2022 | 197 054 446 |  |  |  |  | 197 054 446 | 197 054 446 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | Prévision LFI 2022 | 197 054 446 |  |  |  |  | 197 054 446 | 197 054 446 |
 | + | Consommation 2022 | 162 712 320 | 254 |  |  |  |  | 162 712 574 |
-| + jeunesse, de l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 1 819 092 034 591 684 174 140 743 775 8 315 535 0 |  |  |  |  |  |  | 2 559 835 518 | 2 567 715 518 |
 | Total des AE consommées 1 875 267 856 605 856 325 268 982 600 52 744 442 780 000 |  |  |  |  |  |  |  | 2 803 631 223 |
 <!-- /tableau -->
@@ -9592,9 +9587,8 @@ Pour le MENJ, le MESR et le MSJOP, le montant des économies achats constaté en
 | + | Consommation 2022 | 136 860 720 | 25 662 288 |  | 4 138 165 |  |  | 166 661 173 |
 | 10 – Transports scolaires | Prévision LFI 2022 |  |  |  | 3 322 845 |  | 3 322 845 | 3 322 845 |
 | + | Consommation 2022 |  | 133 800 |  | 2 949 682 |  |  | 3 083 482 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la | Prévision LFI 2022 | 197 054 446 |  |  |  |  | 197 054 446 | 197 054 446 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | Prévision LFI 2022 | 197 054 446 |  |  |  |  | 197 054 446 | 197 054 446 |
 | + | Consommation 2022 | 162 712 320 | 254 |  |  |  |  | 162 712 574 |
-| + jeunesse, de l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 1 819 092 034 605 712 080 156 588 753 12 815 535 0 |  |  |  |  |  |  | 2 594 208 402 | 2 602 088 402 |
 | Total des CP consommés 1 875 267 856 639 729 475 155 995 088 53 049 637 780 000 |  |  |  |  |  |  |  | 2 724 822 056 |
 <!-- /tableau -->
@@ -9838,9 +9832,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 145 731 841 | 28 308 500 | 174 040 340 | 145 731 841 | 30 395 148 | 176 126 989 |
 | 10 – Transports scolaires | Prévision LFI |  | 3 322 845 | 3 322 845 |  | 3 322 845 | 3 322 845 |
 | + | Consommation |  | 3 163 971 | 3 163 971 |  | 3 143 365 | 3 143 365 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation | Prévision LFI | 206 816 264 |  | 206 816 264 | 206 816 264 |  | 206 816 264 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | Prévision LFI | 206 816 264 |  | 206 816 264 | 206 816 264 |  | 206 816 264 |
 | + | Consommation | 168 023 286 | 586 | 168 023 873 | 168 023 286 | 449 | 168 023 735 |
-| + populaire et de la vie associative |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 1 909 207 463 | 1 001 654 692 | 2 910 862 155 | 1 909 207 463 | 847 960 106 | 2 757 167 569 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+52 433 324 | \+117 198 643 | \+169 631 967 | \+52 433 324 | \+6 610 786 | \+59 044 110 |
 | Total des crédits ouverts |  | 1 961 640 787 | 1 118 853 335 | 3 080 494 122 | 1 961 640 787 | 854 570 892 | 2 816 211 679 |
@@ -14207,16 +14200,16 @@ Afin de maîtriser ce biais de calcul, le sous-indicateur « Part de la dépense
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de | Prévision LFI 2023 | 811 906 275 |  |  | 40 750 196 | 2 021 500 | 854 677 971 | 854 677 971 |
-| + l'enseignement dans les établissements publics | Consommation 2023 | 793 104 220 | 25 718 |  | 43 090 389 | 1 894 940 | 838 115 267 |  |
-| 02 – Mise en oeuvre des | Prévision LFI 2023 | 257 448 626 |  |  | 371 090 000 |  | 628 538 626 | 628 538 626 |
-| + enseignements dans les établissements privés | Consommation 2023 | 235 520 411 | 106 277 |  | 374 538 939 |  | 610 165 627 |  |
-| 03 – Aide sociale aux élèves et | Prévision LFI 2023 |  |  |  | 82 041 805 |  | 82 041 805 | 82 041 805 |
-| + santé scolaire (enseignement public et privé) | Consommation 2023 |  | 131 263 |  | 79 359 691 |  | 79 490 954 |  |
-| 04 – Mise en œuvre de | Prévision LFI 2023 |  |  |  | 8 034 032 |  | 8 034 032 | 8 034 032 |
-| + l'enseignement agricole dans les territoires | Consommation 2023 |  | 193 867 |  | 3 529 220 |  | 3 723 087 |  |
-| 05 – Moyens communs à | Prévision LFI 2023 |  | 17 417 205 |  | 4 708 000 |  | 22 125 205 | 22 125 205 |
-| + l'enseignement technique agricole (public et privé) | Consommation 2023 |  | 10 249 403 | 23 181 | 10 800 830 |  | 21 073 414 |  |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2023 | 811 906 275 |  |  | 40 750 196 | 2 021 500 | 854 677 971 | 854 677 971 |
+| + | Consommation 2023 | 793 104 220 | 25 718 |  | 43 090 389 | 1 894 940 | 838 115 267 |  |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2023 | 257 448 626 |  |  | 371 090 000 |  | 628 538 626 | 628 538 626 |
+| + | Consommation 2023 | 235 520 411 | 106 277 |  | 374 538 939 |  | 610 165 627 |  |
+| 03 – Aide sociale aux élèves et santé scolaire (enseignement public et privé) | Prévision LFI 2023 |  |  |  | 82 041 805 |  | 82 041 805 | 82 041 805 |
+| + | Consommation 2023 |  | 131 263 |  | 79 359 691 |  | 79 490 954 |  |
+| 04 – Mise en œuvre de l'enseignement agricole dans les territoires | Prévision LFI 2023 |  |  |  | 8 034 032 |  | 8 034 032 | 8 034 032 |
+| + | Consommation 2023 |  | 193 867 |  | 3 529 220 |  | 3 723 087 |  |
+| 05 – Moyens communs à l'enseignement technique agricole (public et privé) | Prévision LFI 2023 |  | 17 417 205 |  | 4 708 000 |  | 22 125 205 | 22 125 205 |
+| + | Consommation 2023 |  | 10 249 403 | 23 181 | 10 800 830 |  | 21 073 414 |  |
 | Total des AE prévues en LFI 1 069 354 901 17 417 205 0 506 624 033 2 021 500 |  |  |  |  |  |  | 1 595 417 639 | 1 595 417 639 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
 | Ouvertures / annulations +16 276 005 -18 741 906 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -2 465 901 |  |
@@ -14231,16 +14224,16 @@ Afin de maîtriser ce biais de calcul, le sous-indicateur « Part de la dépense
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de | Prévision LFI 2023 | 811 906 275 |  |  | 40 750 196 | 2 021 500 | 854 677 971 | 854 677 971 |
-| + l'enseignement dans les établissements publics | Consommation 2023 | 793 104 220 | 4 380 |  | 43 075 389 | 1 894 940 | 838 078 929 |  |
-| 02 – Mise en oeuvre des | Prévision LFI 2023 | 257 448 626 |  |  | 371 090 000 |  | 628 538 626 | 628 538 626 |
-| + enseignements dans les établissements privés | Consommation 2023 | 235 520 411 | 106 277 |  | 374 538 939 |  | 610 165 627 |  |
-| 03 – Aide sociale aux élèves et | Prévision LFI 2023 |  |  |  | 82 125 337 |  | 82 125 337 | 82 125 337 |
-| + santé scolaire (enseignement public et privé) | Consommation 2023 |  | 134 896 |  | 79 426 307 |  | 79 561 203 |  |
-| 04 – Mise en œuvre de | Prévision LFI 2023 |  |  |  | 8 034 032 |  | 8 034 032 | 8 034 032 |
-| + l'enseignement agricole dans les territoires | Consommation 2023 |  | 195 753 |  | 3 709 219 |  | 3 904 971 |  |
-| 05 – Moyens communs à | Prévision LFI 2023 |  | 17 417 205 |  | 4 708 000 |  | 22 125 205 | 22 125 205 |
-| + l'enseignement technique agricole (public et privé) | Consommation 2023 |  | 9 195 746 | 23 181 | 10 809 630 |  | 20 028 556 |  |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2023 | 811 906 275 |  |  | 40 750 196 | 2 021 500 | 854 677 971 | 854 677 971 |
+| + | Consommation 2023 | 793 104 220 | 4 380 |  | 43 075 389 | 1 894 940 | 838 078 929 |  |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2023 | 257 448 626 |  |  | 371 090 000 |  | 628 538 626 | 628 538 626 |
+| + | Consommation 2023 | 235 520 411 | 106 277 |  | 374 538 939 |  | 610 165 627 |  |
+| 03 – Aide sociale aux élèves et santé scolaire (enseignement public et privé) | Prévision LFI 2023 |  |  |  | 82 125 337 |  | 82 125 337 | 82 125 337 |
+| + | Consommation 2023 |  | 134 896 |  | 79 426 307 |  | 79 561 203 |  |
+| 04 – Mise en œuvre de l'enseignement agricole dans les territoires | Prévision LFI 2023 |  |  |  | 8 034 032 |  | 8 034 032 | 8 034 032 |
+| + | Consommation 2023 |  | 195 753 |  | 3 709 219 |  | 3 904 971 |  |
+| 05 – Moyens communs à l'enseignement technique agricole (public et privé) | Prévision LFI 2023 |  | 17 417 205 |  | 4 708 000 |  | 22 125 205 | 22 125 205 |
+| + | Consommation 2023 |  | 9 195 746 | 23 181 | 10 809 630 |  | 20 028 556 |  |
 | Total des CP prévus en LFI 1 069 354 901 17 417 205 0 506 707 565 2 021 500 |  |  |  |  |  |  | 1 595 501 171 | 1 595 501 171 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |  |
 | Ouvertures / annulations +16 276 005 -16 059 882 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | \+216 123 |  |
@@ -14260,16 +14253,16 @@ Afin de maîtriser ce biais de calcul, le sous-indicateur « Part de la dépense
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de | Prévision LFI 2022 | 753 948 891 | 9 684 221 |  | 42 258 537 | 3 143 600 | 809 035 249 | 809 035 249 |
-| + l'enseignement dans les établissements publics | Consommation 2022 | 764 010 156 | 4 049 747 | 23 233 | 47 634 579 | 2 876 326 |  | 818 594 041 |
-| 02 – Mise en oeuvre des | Prévision LFI 2022 | 242 245 530 |  |  | 356 540 000 |  | 598 785 530 | 598 785 530 |
-| + enseignements dans les établissements privés | Consommation 2022 | 217 729 782 | 80 257 |  | 376 306 114 |  |  | 594 116 152 |
-| 03 – Aide sociale aux élèves et | Prévision LFI 2022 |  |  |  | 108 398 193 |  | 108 398 193 | 108 398 193 |
-| + santé scolaire (enseignement public et privé) | Consommation 2022 |  | 719 648 |  | 93 419 466 |  |  | 94 139 114 |
-| 04 – Mise en œuvre de | Prévision LFI 2022 |  |  |  | 4 634 217 |  | 4 634 217 | 4 634 217 |
-| + l'enseignement agricole dans les territoires | Consommation 2022 |  | 116 461 | 1 | 5 364 901 |  |  | 5 481 363 |
-| 05 – Moyens communs à | Prévision LFI 2022 |  | 6 207 598 |  |  |  | 6 207 598 | 6 207 598 |
-| + l'enseignement technique agricole (public et privé) | Consommation 2022 |  | 5 590 092 |  | 4 994 490 |  |  | 10 584 581 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2022 | 753 948 891 | 9 684 221 |  | 42 258 537 | 3 143 600 | 809 035 249 | 809 035 249 |
+| + | Consommation 2022 | 764 010 156 | 4 049 747 | 23 233 | 47 634 579 | 2 876 326 |  | 818 594 041 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2022 | 242 245 530 |  |  | 356 540 000 |  | 598 785 530 | 598 785 530 |
+| + | Consommation 2022 | 217 729 782 | 80 257 |  | 376 306 114 |  |  | 594 116 152 |
+| 03 – Aide sociale aux élèves et santé scolaire (enseignement public et privé) | Prévision LFI 2022 |  |  |  | 108 398 193 |  | 108 398 193 | 108 398 193 |
+| + | Consommation 2022 |  | 719 648 |  | 93 419 466 |  |  | 94 139 114 |
+| 04 – Mise en œuvre de l'enseignement agricole dans les territoires | Prévision LFI 2022 |  |  |  | 4 634 217 |  | 4 634 217 | 4 634 217 |
+| + | Consommation 2022 |  | 116 461 | 1 | 5 364 901 |  |  | 5 481 363 |
+| 05 – Moyens communs à l'enseignement technique agricole (public et privé) | Prévision LFI 2022 |  | 6 207 598 |  |  |  | 6 207 598 | 6 207 598 |
+| + | Consommation 2022 |  | 5 590 092 |  | 4 994 490 |  |  | 10 584 581 |
 | Total des AE prévues en LFI 996 194 421 15 891 819 0 511 830 947 3 143 600 |  |  |  |  |  |  | 1 527 060 787 | 1 527 060 787 |
 | Total des AE consommées 981 739 938 10 556 204 23 234 527 719 550 2 876 326 |  |  |  |  |  |  |  | 1 522 915 252 |
 <!-- /tableau -->
@@ -14281,16 +14274,16 @@ Afin de maîtriser ce biais de calcul, le sous-indicateur « Part de la dépense
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de | Prévision LFI 2022 | 753 948 891 | 9 684 221 |  | 42 258 537 | 3 143 600 | 809 035 249 | 809 035 249 |
-| + l'enseignement dans les établissements publics | Consommation 2022 | 764 010 156 | 4 849 227 | 23 233 | 51 726 441 | 2 876 326 |  | 823 485 384 |
-| 02 – Mise en oeuvre des | Prévision LFI 2022 | 242 245 530 |  |  | 356 540 000 |  | 598 785 530 | 598 785 530 |
-| + enseignements dans les établissements privés | Consommation 2022 | 217 729 782 | 120 858 |  | 378 019 937 |  |  | 595 870 576 |
-| 03 – Aide sociale aux élèves et | Prévision LFI 2022 |  |  |  | 108 481 725 |  | 108 481 725 | 108 481 725 |
-| + santé scolaire (enseignement public et privé) | Consommation 2022 |  | 723 913 |  | 93 410 627 |  |  | 94 134 540 |
-| 04 – Mise en œuvre de | Prévision LFI 2022 |  |  |  | 4 634 217 |  | 4 634 217 | 4 634 217 |
-| + l'enseignement agricole dans les territoires | Consommation 2022 |  | 104 869 | 1 | 4 907 759 |  |  | 5 012 630 |
-| 05 – Moyens communs à | Prévision LFI 2022 |  | 6 207 598 |  |  |  | 6 207 598 | 6 207 598 |
-| + l'enseignement technique agricole (public et privé) | Consommation 2022 |  | 5 526 344 |  | 5 006 452 |  |  | 10 532 796 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2022 | 753 948 891 | 9 684 221 |  | 42 258 537 | 3 143 600 | 809 035 249 | 809 035 249 |
+| + | Consommation 2022 | 764 010 156 | 4 849 227 | 23 233 | 51 726 441 | 2 876 326 |  | 823 485 384 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2022 | 242 245 530 |  |  | 356 540 000 |  | 598 785 530 | 598 785 530 |
+| + | Consommation 2022 | 217 729 782 | 120 858 |  | 378 019 937 |  |  | 595 870 576 |
+| 03 – Aide sociale aux élèves et santé scolaire (enseignement public et privé) | Prévision LFI 2022 |  |  |  | 108 481 725 |  | 108 481 725 | 108 481 725 |
+| + | Consommation 2022 |  | 723 913 |  | 93 410 627 |  |  | 94 134 540 |
+| 04 – Mise en œuvre de l'enseignement agricole dans les territoires | Prévision LFI 2022 |  |  |  | 4 634 217 |  | 4 634 217 | 4 634 217 |
+| + | Consommation 2022 |  | 104 869 | 1 | 4 907 759 |  |  | 5 012 630 |
+| 05 – Moyens communs à l'enseignement technique agricole (public et privé) | Prévision LFI 2022 |  | 6 207 598 |  |  |  | 6 207 598 | 6 207 598 |
+| + | Consommation 2022 |  | 5 526 344 |  | 5 006 452 |  |  | 10 532 796 |
 | Total des CP prévus en LFI 996 194 421 15 891 819 0 511 914 479 3 143 600 |  |  |  |  |  |  | 1 527 144 319 | 1 527 144 319 |
 | Total des CP consommés 981 739 938 11 325 211 23 234 533 071 216 2 876 326 |  |  |  |  |  |  |  | 1 529 035 925 |
 <!-- /tableau -->
@@ -14431,16 +14424,16 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI | 811 906 275 | 42 771 696 | 854 677 971 | 811 906 275 | 42 771 696 | 854 677 971 |
-| + dans les établissements publics | Consommation | 793 104 220 | 45 011 047 | 838 115 267 | 793 104 220 | 44 974 709 | 838 078 929 |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI | 257 448 626 | 371 090 000 | 628 538 626 | 257 448 626 | 371 090 000 | 628 538 626 |
-| + dans les établissements privés | Consommation | 235 520 411 | 374 645 216 | 610 165 627 | 235 520 411 | 374 645 216 | 610 165 627 |
-| 03 – Aide sociale aux élèves et santé | Prévision LFI |  | 82 041 805 | 82 041 805 |  | 82 125 337 | 82 125 337 |
-| + scolaire (enseignement public et privé) | Consommation |  | 79 490 954 | 79 490 954 |  | 79 561 203 | 79 561 203 |
-| 04 – Mise en œuvre de l'enseignement | Prévision LFI |  | 8 034 032 | 8 034 032 |  | 8 034 032 | 8 034 032 |
-| + agricole dans les territoires | Consommation |  | 3 723 087 | 3 723 087 |  | 3 904 971 | 3 904 971 |
-| 05 – Moyens communs à l'enseignement | Prévision LFI |  | 22 125 205 | 22 125 205 |  | 22 125 205 | 22 125 205 |
-| + technique agricole (public et privé) | Consommation |  | 21 073 414 | 21 073 414 |  | 20 028 556 | 20 028 556 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI | 811 906 275 | 42 771 696 | 854 677 971 | 811 906 275 | 42 771 696 | 854 677 971 |
+| + | Consommation | 793 104 220 | 45 011 047 | 838 115 267 | 793 104 220 | 44 974 709 | 838 078 929 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI | 257 448 626 | 371 090 000 | 628 538 626 | 257 448 626 | 371 090 000 | 628 538 626 |
+| + | Consommation | 235 520 411 | 374 645 216 | 610 165 627 | 235 520 411 | 374 645 216 | 610 165 627 |
+| 03 – Aide sociale aux élèves et santé scolaire (enseignement public et privé) | Prévision LFI |  | 82 041 805 | 82 041 805 |  | 82 125 337 | 82 125 337 |
+| + | Consommation |  | 79 490 954 | 79 490 954 |  | 79 561 203 | 79 561 203 |
+| 04 – Mise en œuvre de l'enseignement agricole dans les territoires | Prévision LFI |  | 8 034 032 | 8 034 032 |  | 8 034 032 | 8 034 032 |
+| + | Consommation |  | 3 723 087 | 3 723 087 |  | 3 904 971 | 3 904 971 |
+| 05 – Moyens communs à l'enseignement technique agricole (public et privé) | Prévision LFI |  | 22 125 205 | 22 125 205 |  | 22 125 205 | 22 125 205 |
+| + | Consommation |  | 21 073 414 | 21 073 414 |  | 20 028 556 | 20 028 556 |
 | Total des crédits prévus en LFI * |  | 1 069 354 901 | 526 062 738 | 1 595 417 639 | 1 069 354 901 | 526 146 270 | 1 595 501 171 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+16 276 005 | -18 741 906 | -2 465 901 | \+16 276 005 | -16 059 882 | \+216 123 |
 | Total des crédits ouverts |  | 1 085 630 906 | 507 320 832 | 1 592 951 738 | 1 085 630 906 | 510 086 388 | 1 595 717 294 |

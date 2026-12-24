@@ -830,11 +830,11 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Désendettement vis-à-vis des | Prévision LFI 2017 | 1 228 000 000 | 1 228 000 000 |
-| + opérateurs supportant des charges de service public de l'électricité | Consommation 2017 | 1 228 513 919 |  |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2017 | 1 228 000 000 | 1 228 000 000 |
+| + | Consommation 2017 | 1 228 513 919 |  |
 | 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
-| 03 – Remboursement d'anciens | Prévision LFI 2017 | 75 000 000 | 75 000 000 |
-| + plafonnements de CSPE | Consommation 2017 | 114 980 963 |  |
+| 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2017 | 75 000 000 | 75 000 000 |
+| + | Consommation 2017 | 114 980 963 |  |
 | Total des AE prévues en LFI |  | 1 303 000 000 | 1 303 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+41 367 893 |  |
@@ -849,11 +849,11 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Désendettement vis-à-vis des | Prévision LFI 2017 | 1 228 000 000 | 1 228 000 000 |
-| + opérateurs supportant des charges de service public de l'électricité | Consommation 2017 | 1 228 513 919 |  |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2017 | 1 228 000 000 | 1 228 000 000 |
+| + | Consommation 2017 | 1 228 513 919 |  |
 | 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
-| 03 – Remboursement d'anciens | Prévision LFI 2017 | 75 000 000 | 75 000 000 |
-| + plafonnements de CSPE | Consommation 2017 | 114 980 963 |  |
+| 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2017 | 75 000 000 | 75 000 000 |
+| + | Consommation 2017 | 114 980 963 |  |
 | Total des CP prévus en LFI |  | 1 303 000 000 | 1 303 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+41 367 893 |  |
@@ -873,11 +873,11 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Désendettement vis-à-vis des | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
-| + opérateurs supportant des charges de service public de l'électricité | Consommation 2016 | 199 653 492 | 199 653 492 |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
+| + | Consommation 2016 | 199 653 492 | 199 653 492 |
 | 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
-| 03 – Remboursement d'anciens | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
-| + plafonnements de CSPE | Consommation 2016 | 157 573 139 | 157 573 139 |
+| 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
+| + | Consommation 2016 | 157 573 139 | 157 573 139 |
 | Total des AE prévues en LFI |  | 724 000 000 | 724 000 000 |
 | Total des AE consommées |  | 357 226 631 | 357 226 631 |
 <!-- /tableau -->
@@ -889,11 +889,11 @@ L’annuité 2017 a été versée conformément à cet échéancier révisé.
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Désendettement vis-à-vis des | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
-| + opérateurs supportant des charges de service public de l'électricité | Consommation 2016 | 199 653 492 | 199 653 492 |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI 2016 | 194 000 000 | 194 000 000 |
+| + | Consommation 2016 | 199 653 492 | 199 653 492 |
 | 02 – Remboursement et dégrèvements de CSPE |  | 0 | 0 |
-| 03 – Remboursement d'anciens | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
-| + plafonnements de CSPE | Consommation 2016 | 157 573 139 | 157 573 139 |
+| 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI 2016 | 530 000 000 | 530 000 000 |
+| + | Consommation 2016 | 157 573 139 | 157 573 139 |
 | Total des CP prévus en LFI |  | 724 000 000 | 724 000 000 |
 | Total des CP consommés |  | 357 226 631 | 357 226 631 |
 <!-- /tableau -->
@@ -961,11 +961,11 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Désendettement vis-à-vis des | Prévision LFI |  | 1 228 000 000 | 1 228 000 000 |  | 1 228 000 000 | 1 228 000 000 |
-| + opérateurs supportant des charges de service public de l'électricité | Consommation |  | 1 228 513 919 | 1 228 513 919 |  | 1 228 513 919 | 1 228 513 919 |
+| 01 – Désendettement vis-à-vis des opérateurs supportant des charges de service public de l'électricité | Prévision LFI |  | 1 228 000 000 | 1 228 000 000 |  | 1 228 000 000 | 1 228 000 000 |
+| + | Consommation |  | 1 228 513 919 | 1 228 513 919 |  | 1 228 513 919 | 1 228 513 919 |
 | 02 – Remboursement et dégrèvements de CSPE |  |  | 0 | 0 |  | 0 | 0 |
-| 03 – Remboursement d'anciens | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
-| + plafonnements de CSPE | Consommation |  | 114 980 963 | 114 980 963 |  | 114 980 963 | 114 980 963 |
+| 03 – Remboursement d'anciens plafonnements de CSPE | Prévision LFI |  | 75 000 000 | 75 000 000 |  | 75 000 000 | 75 000 000 |
+| + | Consommation |  | 114 980 963 | 114 980 963 |  | 114 980 963 | 114 980 963 |
 | Total des crédits prévus en LFI |  |  | 1 303 000 000 | 1 303 000 000 |  | 1 303 000 000 | 1 303 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+41 367 893 | \+41 367 893 | 0 | \+41 367 893 | \+41 367 893 |
 | Total des crédits ouverts |  | 0 | 1 344 367 893 | 1 344 367 893 | 0 | 1 344 367 893 | 1 344 367 893 |

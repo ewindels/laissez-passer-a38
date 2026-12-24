@@ -321,12 +321,10 @@ Indicateur 2.2 : Nombre d'heures de patrouille de voie publique rapporté à l'a
 | + | PLF 2025 | 13 745 268 791 | \+2,87 % | 52 128 331 | 13 370 101 484 | \+3,38 % | 69 118 985 |
 | 01 – Ordre public et protection de la souveraineté | LFI 2024 | 1 587 797 645 |  |  | 1 587 797 645 |  |  |
 | + | PLF 2025 | 1 814 588 762 | \+14,28 % |  | 1 814 588 762 | \+14,28 % |  |
-| › 01-01 – Ordre public et protection de la souveraineté - Administration centrale et | LFI 2024 | 82 089 138 |  |  | 82 089 138 |  |  |
+| › 01-01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | LFI 2024 | 82 089 138 |  |  | 82 089 138 |  |  |
 | + | PLF 2025 | 83 108 166 | \+1,24 % |  | 83 108 166 | \+1,24 % |  |
-| + cabinets |  |  |  |  |  |  |  |
-| › 01-02 – Ordre public et protection de la souveraineté - Hors administration centrale et | LFI 2024 | 1 505 708 507 |  |  | 1 505 708 507 |  |  |
+| › 01-02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | LFI 2024 | 1 505 708 507 |  |  | 1 505 708 507 |  |  |
 | + | PLF 2025 | 1 731 480 596 | \+14,99 % |  | 1 731 480 596 | \+14,99 % |  |
-| + cabinets |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | LFI 2024 | 3 723 536 751 |  |  | 3 723 536 751 |  |  |
 | + | PLF 2025 | 4 030 016 345 | \+8,23 % |  | 4 030 016 345 | \+8,23 % |  |
 | › 02-01 – Sécurité et paix publiques - Administration centrale et cabinets | LFI 2024 | 192 134 496 |  |  | 192 134 496 |  |  |
@@ -341,12 +339,10 @@ Indicateur 2.2 : Nombre d'heures de patrouille de voie publique rapporté à l'a
 | + | PLF 2025 | 413 432 612 | -5,11 % |  | 413 432 612 | -5,11 % |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | LFI 2024 | 1 146 306 980 |  |  | 1 146 306 980 |  |  |
 | + | PLF 2025 | 1 214 649 372 | \+5,96 % |  | 1 214 649 372 | \+5,96 % |  |
-| › 04-03 – Autres actions relatives à la police des étrangers et à la sureté des transports | LFI 2024 | 59 149 441 |  |  | 59 149 441 |  |  |
+| › 04-03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | LFI 2024 | 59 149 441 |  |  | 59 149 441 |  |  |
 | + | PLF 2025 | 55 630 941 | -5,95 % |  | 55 630 941 | -5,95 % |  |
-| + internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04-04 – Autres actions relatives à la police des étrangers et à la sureté des transports | LFI 2024 | 1 087 157 539 |  |  | 1 087 157 539 |  |  |
+| › 04-04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | LFI 2024 | 1 087 157 539 |  |  | 1 087 157 539 |  |  |
 | + | PLF 2025 | 1 159 018 431 | \+6,61 % |  | 1 159 018 431 | \+6,61 % |  |
-| + internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
 | 05 – Police judiciaire | LFI 2024 | 3 446 764 685 |  |  | 3 446 764 685 |  |  |
 | + | PLF 2025 | 3 167 568 585 | -8,10 % |  | 3 167 568 585 | -8,10 % |  |
 | › 05-01 – Police judiciaire - Administration centrale et cabinets | LFI 2024 | 178 197 735 |  |  | 178 197 735 |  |  |
@@ -364,8 +360,8 @@ Indicateur 2.2 : Nombre d'heures de patrouille de voie publique rapporté à l'a
 | + | PLF 2025 | 439 996 184 | \+48,84 % |  | 377 722 210 | \+28,42 % |  |
 | 06-07 – Soutien (autres dépenses) | LFI 2024 | 1 918 715 259 |  | 47 085 793 | 1 808 646 472 |  | 71 027 639 |
 | + | PLF 2025 | 752 109 501 | -60,80 % |  | 752 109 501 | -58,42 % |  |
-| 06-08 – Soutien (autres dépenses) - | LFI 2024 | 176 719 525 |  |  | 176 719 525 |  |  |
-| + Administration centrale et cabinets | PLF 2025 | 196 087 046 | \+10,96 % |  | 196 087 046 | \+10,96 % |  |
+| 06-08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2024 | 176 719 525 |  |  | 176 719 525 |  |  |
+| + | PLF 2025 | 196 087 046 | \+10,96 % |  | 196 087 046 | \+10,96 % |  |
 | 06-09 – Moyens mobiles | PLF 2025 | 205 597 327 |  | 2 500 000 | 211 332 498 |  | 2 500 000 |
 | 06-10 – Équipements | PLF 2025 | 159 579 586 |  | 21 198 331 | 176 745 177 |  | 21 198 331 |
 | 06-11 – Subventions et contributions aux opérateurs | PLF 2025 | 69 899 665 |  |  | 69 899 665 |  |  |
@@ -384,9 +380,8 @@ Indicateur 2.2 : Nombre d'heures de patrouille de voie publique rapporté à l'a
 | 02-02 – Sécurité routière - administration centrale et cabinet | PLF 2025 | 82 798 1 333 362 | \+1 510,38 % |  | 82 798 1 333 362 | \+1 510,38 % |  |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2024 | 2 588 654 725 |  |  | 2 588 654 725 |  |  |
 | + | PLF 2025 | 2 602 930 530 | \+0,55 % |  | 2 602 930 530 | \+0,55 % |  |
-| › 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et | LFI 2024 | 2 578 662 965 |  |  | 2 578 662 965 |  |  |
+| › 03-01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2024 | 2 578 662 965 |  |  | 2 578 662 965 |  |  |
 | + | PLF 2025 | 2 592 520 572 | \+0,54 % |  | 2 592 520 572 | \+0,54 % |  |
-| + cabinet |  |  |  |  |  |  |  |
 | › 03-02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2024 | 9 991 760 |  |  | 9 991 760 |  |  |
 | + | PLF 2025 | 10 409 958 | \+4,19 % |  | 10 409 958 | \+4,19 % |  |
 | 04 – Commandement, ressources humaines et logistique | LFI 2024 | 3 284 499 836 |  | 241 683 918 | 2 645 933 150 |  | 241 683 918 |
@@ -1365,16 +1360,14 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | LFI 2024 | 1 587 797 645 | 0 | 0 | 0 | 1 587 797 645 | 0 |
 | + | PLF 2025 | 1 814 588 762 | 0 | 0 | 0 | 1 814 588 762 | 0 |
-| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale | LFI 2024 | 82 089 138 | 0 | 0 | 0 | 82 089 138 | 0 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | LFI 2024 | 82 089 138 | 0 | 0 | 0 | 82 089 138 | 0 |
 | + | PLF 2025 | 83 108 166 | 0 | 0 | 0 | 83 108 166 | 0 |
-| + et cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors administration | LFI 2024 | 1 505 708 507 | 0 | 0 | 0 | 1 505 708 507 | 0 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | LFI 2024 | 1 505 708 507 | 0 | 0 | 0 | 1 505 708 507 | 0 |
 | + | PLF 2025 | 1 731 480 596 | 0 | 0 | 0 | 1 731 480 596 | 0 |
-| + centrale et cabinets |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | LFI 2024 | 3 723 536 751 | 0 | 0 | 0 | 3 723 536 751 | 0 |
 | + | PLF 2025 | 4 030 016 345 | 0 | 0 | 0 | 4 030 016 345 | 0 |
-| › 02.01 – Sécurité et paix publiques - | LFI 2024 | 192 134 496 | 0 | 0 | 0 | 192 134 496 | 0 |
-| + Administration centrale et cabinets | PLF 2025 | 184 574 748 | 0 | 0 | 0 | 184 574 748 | 0 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | LFI 2024 | 192 134 496 | 0 | 0 | 0 | 192 134 496 | 0 |
+| + | PLF 2025 | 184 574 748 | 0 | 0 | 0 | 184 574 748 | 0 |
 | › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | LFI 2024 | 3 531 402 255 | 0 | 0 | 0 | 3 531 402 255 | 0 |
 | + | PLF 2025 | 3 845 441 597 | 0 | 0 | 0 | 3 845 441 597 | 0 |
 | 03 – Sécurité routière | LFI 2024 | 459 419 220 | 0 | 0 | 0 | 459 419 220 | 0 |
@@ -1385,13 +1378,10 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 413 432 612 | 0 | 0 | 0 | 413 432 612 | 0 |
 | 04 – Police des étrangers et sûreté des transports internationaux | LFI 2024 | 1 146 306 980 | 0 | 0 | 0 | 1 146 306 980 | 0 |
 | + | PLF 2025 | 1 214 649 372 | 0 | 0 | 0 | 1 214 649 372 | 0 |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des | LFI 2024 | 59 149 441 | 0 | 0 | 0 | 59 149 441 | 0 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | LFI 2024 | 59 149 441 | 0 | 0 | 0 | 59 149 441 | 0 |
 | + | PLF 2025 | 55 630 941 | 0 | 0 | 0 | 55 630 941 | 0 |
-| + transports internationaux - |  |  |  |  |  |  |  |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des | LFI 2024 | 1 087 157 539 | 0 | 0 | 0 | 1 087 157 539 | 0 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | LFI 2024 | 1 087 157 539 | 0 | 0 | 0 | 1 087 157 539 | 0 |
 | + | PLF 2025 | 1 159 018 431 | 0 | 0 | 0 | 1 159 018 431 | 0 |
-| + transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
 | 05 – Police judiciaire | LFI 2024 | 3 446 764 685 | 0 | 0 | 0 | 3 446 764 685 | 0 |
 | + | PLF 2025 | 3 167 568 585 | 0 | 0 | 0 | 3 167 568 585 | 0 |
 | › 05.01 – Police judiciaire - Administration centrale et cabinets | LFI 2024 | 178 197 735 | 0 | 0 | 0 | 178 197 735 | 0 |
@@ -1410,8 +1400,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 0 | 315 483 316 | 124 512 868 | 0 | 439 996 184 | 0 |
 | › 06.07 – Soutien (autres dépenses) | LFI 2024 | 664 802 021 | 1 074 598 941 | 145 544 129 | 33 770 168 | 1 918 715 259 | 47 085 793 |
 | + | PLF 2025 | 752 109 501 | 0 | 0 | 0 | 752 109 501 | 0 |
-| › 06.08 – Soutien (autres dépenses) - | LFI 2024 | 176 719 525 | 0 | 0 | 0 | 176 719 525 | 0 |
-| + Administration centrale et cabinets | PLF 2025 | 196 087 046 | 0 | 0 | 0 | 196 087 046 | 0 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2024 | 176 719 525 | 0 | 0 | 0 | 176 719 525 | 0 |
+| + | PLF 2025 | 196 087 046 | 0 | 0 | 0 | 196 087 046 | 0 |
 | › 06.09 – Moyens mobiles | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 140 597 327 | 65 000 000 | 0 | 205 597 327 | 2 500 000 |
 | › 06.10 – Équipements | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -1434,16 +1424,14 @@ CREDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | LFI 2024 | 1 587 797 645 | 0 | 0 | 0 | 1 587 797 645 | 0 |
 | + | PLF 2025 | 1 814 588 762 | 0 | 0 | 0 | 1 814 588 762 | 0 |
-| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale | LFI 2024 | 82 089 138 | 0 | 0 | 0 | 82 089 138 | 0 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | LFI 2024 | 82 089 138 | 0 | 0 | 0 | 82 089 138 | 0 |
 | + | PLF 2025 | 83 108 166 | 0 | 0 | 0 | 83 108 166 | 0 |
-| + et cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors administration | LFI 2024 | 1 505 708 507 | 0 | 0 | 0 | 1 505 708 507 | 0 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | LFI 2024 | 1 505 708 507 | 0 | 0 | 0 | 1 505 708 507 | 0 |
 | + | PLF 2025 | 1 731 480 596 | 0 | 0 | 0 | 1 731 480 596 | 0 |
-| + centrale et cabinets |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | LFI 2024 | 3 723 536 751 | 0 | 0 | 0 | 3 723 536 751 | 0 |
 | + | PLF 2025 | 4 030 016 345 | 0 | 0 | 0 | 4 030 016 345 | 0 |
-| › 02.01 – Sécurité et paix publiques - | LFI 2024 | 192 134 496 | 0 | 0 | 0 | 192 134 496 | 0 |
-| + Administration centrale et cabinets | PLF 2025 | 184 574 748 | 0 | 0 | 0 | 184 574 748 | 0 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | LFI 2024 | 192 134 496 | 0 | 0 | 0 | 192 134 496 | 0 |
+| + | PLF 2025 | 184 574 748 | 0 | 0 | 0 | 184 574 748 | 0 |
 | › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | LFI 2024 | 3 531 402 255 | 0 | 0 | 0 | 3 531 402 255 | 0 |
 | + | PLF 2025 | 3 845 441 597 | 0 | 0 | 0 | 3 845 441 597 | 0 |
 | 03 – Sécurité routière | LFI 2024 | 459 419 220 | 0 | 0 | 0 | 459 419 220 | 0 |
@@ -1454,13 +1442,10 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 413 432 612 | 0 | 0 | 0 | 413 432 612 | 0 |
 | 04 – Police des étrangers et sûreté des transports internationaux | LFI 2024 | 1 146 306 980 | 0 | 0 | 0 | 1 146 306 980 | 0 |
 | + | PLF 2025 | 1 214 649 372 | 0 | 0 | 0 | 1 214 649 372 | 0 |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des | LFI 2024 | 59 149 441 | 0 | 0 | 0 | 59 149 441 | 0 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | LFI 2024 | 59 149 441 | 0 | 0 | 0 | 59 149 441 | 0 |
 | + | PLF 2025 | 55 630 941 | 0 | 0 | 0 | 55 630 941 | 0 |
-| + transports internationaux - |  |  |  |  |  |  |  |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des | LFI 2024 | 1 087 157 539 | 0 | 0 | 0 | 1 087 157 539 | 0 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | LFI 2024 | 1 087 157 539 | 0 | 0 | 0 | 1 087 157 539 | 0 |
 | + | PLF 2025 | 1 159 018 431 | 0 | 0 | 0 | 1 159 018 431 | 0 |
-| + transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
 | 05 – Police judiciaire | LFI 2024 | 3 446 764 685 | 0 | 0 | 0 | 3 446 764 685 | 0 |
 | + | PLF 2025 | 3 167 568 585 | 0 | 0 | 0 | 3 167 568 585 | 0 |
 | › 05.01 – Police judiciaire - Administration centrale et cabinets | LFI 2024 | 178 197 735 | 0 | 0 | 0 | 178 197 735 | 0 |
@@ -1479,8 +1464,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 0 | 273 337 899 | 104 384 311 | 0 | 377 722 210 | 0 |
 | › 06.07 – Soutien (autres dépenses) | LFI 2024 | 664 802 021 | 964 961 772 | 145 112 511 | 33 770 168 | 1 808 646 472 | 71 027 639 |
 | + | PLF 2025 | 752 109 501 | 0 | 0 | 0 | 752 109 501 | 0 |
-| › 06.08 – Soutien (autres dépenses) - | LFI 2024 | 176 719 525 | 0 | 0 | 0 | 176 719 525 | 0 |
-| + Administration centrale et cabinets | PLF 2025 | 196 087 046 | 0 | 0 | 0 | 196 087 046 | 0 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | LFI 2024 | 176 719 525 | 0 | 0 | 0 | 176 719 525 | 0 |
+| + | PLF 2025 | 196 087 046 | 0 | 0 | 0 | 196 087 046 | 0 |
 | › 06.09 – Moyens mobiles | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2025 | 0 | 136 332 498 | 75 000 000 | 0 | 211 332 498 | 2 500 000 |
 | › 06.10 – Équipements | LFI 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -4029,19 +4014,16 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 1 333 362 | 0 | 0 | 0 | 1 333 362 | 0 |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2024 | 2 588 654 725 | 0 | 0 | 0 | 2 588 654 725 | 0 |
 | + | PLF 2025 | 2 602 930 530 | 0 | 0 | 0 | 2 602 930 530 | 0 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors | LFI 2024 | 2 578 662 965 | 0 | 0 | 0 | 2 578 662 965 | 0 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2024 | 2 578 662 965 | 0 | 0 | 0 | 2 578 662 965 | 0 |
 | + | PLF 2025 | 2 592 520 572 | 0 | 0 | 0 | 2 592 520 572 | 0 |
-| + administration centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | LFI 2024 | 9 991 760 | 0 | 0 | 0 | 9 991 760 | 0 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2024 | 9 991 760 | 0 | 0 | 0 | 9 991 760 | 0 |
 | + | PLF 2025 | 10 409 958 | 0 | 0 | 0 | 10 409 958 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | LFI 2024 | 1 159 738 845 | 1 928 432 491 | 192 728 500 | 3 600 000 | 3 284 499 836 | 241 683 918 |
 | + | PLF 2025 | 1 206 222 302 | 1 936 747 446 | 410 271 900 | 12 600 000 | 3 565 841 648 | 298 185 210 |
 | › 04.01 – Commandement, ressources humaines et logistique | LFI 2024 | 1 014 225 326 | 1 928 432 491 | 192 728 500 | 3 600 000 | 3 138 986 317 | 241 683 918 |
 | + | PLF 2025 | 1 074 770 817 | 1 936 747 446 | 410 271 900 | 12 600 000 | 3 434 390 163 | 298 185 210 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | LFI 2024 | 145 513 519 | 0 | 0 | 0 | 145 513 519 | 0 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | LFI 2024 | 145 513 519 | 0 | 0 | 0 | 145 513 519 | 0 |
 | + | PLF 2025 | 131 451 485 | 0 | 0 | 0 | 131 451 485 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | LFI 2024 | 173 646 218 | 0 | 0 | 0 | 173 646 218 | 0 |
 | + | PLF 2025 | 173 764 273 | 0 | 0 | 0 | 173 764 273 | 0 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2024 | 173 557 077 | 0 | 0 | 0 | 173 557 077 | 0 |
@@ -4073,19 +4055,16 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 1 333 362 | 0 | 0 | 0 | 1 333 362 | 0 |
 | 03 – Missions de police judiciaire et concours à la justice | LFI 2024 | 2 588 654 725 | 0 | 0 | 0 | 2 588 654 725 | 0 |
 | + | PLF 2025 | 2 602 930 530 | 0 | 0 | 0 | 2 602 930 530 | 0 |
-| 03.01 – Missions de police judiciaire et concours à la justice - hors | LFI 2024 | 2 578 662 965 | 0 | 0 | 0 | 2 578 662 965 | 0 |
+| 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | LFI 2024 | 2 578 662 965 | 0 | 0 | 0 | 2 578 662 965 | 0 |
 | + | PLF 2025 | 2 592 520 572 | 0 | 0 | 0 | 2 592 520 572 | 0 |
-| + administration centrale et cabinet |  |  |  |  |  |  |  |
-| 03.02 – Missions de police judiciaire et concours à la justice - administration | LFI 2024 | 9 991 760 | 0 | 0 | 0 | 9 991 760 | 0 |
+| 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | LFI 2024 | 9 991 760 | 0 | 0 | 0 | 9 991 760 | 0 |
 | + | PLF 2025 | 10 409 958 | 0 | 0 | 0 | 10 409 958 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | LFI 2024 | 1 159 738 845 | 1 297 342 171 | 180 570 784 | 8 281 350 | 2 645 933 150 | 241 683 918 |
 | + | PLF 2025 | 1 206 222 302 | 1 592 983 843 | 319 153 277 | 12 000 000 | 3 130 359 422 | 298 185 210 |
 | 04.01 – Commandement, ressources humaines et logistique | LFI 2024 | 1 014 225 326 | 1 297 342 171 | 180 570 784 | 8 281 350 | 2 500 419 631 | 241 683 918 |
 | + | PLF 2025 | 1 074 770 817 | 1 592 983 843 | 319 153 277 | 12 000 000 | 2 998 907 937 | 298 185 210 |
-| 04.02 – Commandement, ressources humaines et logistique - administration | LFI 2024 | 145 513 519 | 0 | 0 | 0 | 145 513 519 | 0 |
+| 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | LFI 2024 | 145 513 519 | 0 | 0 | 0 | 145 513 519 | 0 |
 | + | PLF 2025 | 131 451 485 | 0 | 0 | 0 | 131 451 485 | 0 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | LFI 2024 | 173 646 218 | 0 | 0 | 0 | 173 646 218 | 0 |
 | + | PLF 2025 | 173 764 273 | 0 | 0 | 0 | 173 764 273 | 0 |
 | 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | LFI 2024 | 173 557 077 | 0 | 0 | 0 | 173 557 077 | 0 |
@@ -6291,9 +6270,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prévention et gestion de crises | LFI 2024 | 13 227 554 | 26 526 435 | 2 233 487 | 15 340 000 | 0 | 57 327 476 | 0 |
 | + | PLF 2025 | 13 825 379 | 27 662 437 | 16 100 000 | 14 640 000 | 0 | 72 227 816 | 0 |
-| 12 – Préparation et interventions spécialisées des moyens | LFI 2024 | 207 993 900 | 199 089 659 | 213 629 594 | 0 | 0 | 620 713 153 | 400 000 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | LFI 2024 | 207 993 900 | 199 089 659 | 213 629 594 | 0 | 0 | 620 713 153 | 400 000 |
 | + | PLF 2025 | 217 403 869 | 337 726 840 | 27 428 538 | 0 | 0 | 582 559 247 | 2 500 000 |
-| + nationaux |  |  |  |  |  |  |  |  |
 | 13 – Soutien aux acteurs de la sécurité civile | LFI 2024 | 2 968 183 | 30 668 004 | 0 | 154 388 227 | 2 325 763 | 190 350 177 | 0 |
 | + | PLF 2025 | 3 102 314 | 23 568 158 | 0 | 143 651 184 | 2 668 545 | 172 990 201 | 0 |
 | 14 – Fonctionnement, soutien et logistique | LFI 2024 | 6 871 073 | 18 892 249 | 7 319 000 | 200 000 | 0 | 33 282 322 | 14 328 890 |
@@ -6311,9 +6289,8 @@ CREDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prévention et gestion de crises | LFI 2024 | 13 227 554 | 27 726 435 | 27 359 702 | 15 340 000 | 0 | 83 653 691 | 0 |
 | + | PLF 2025 | 13 825 379 | 27 662 437 | 5 900 000 | 14 640 000 | 0 | 62 027 816 | 0 |
-| 12 – Préparation et interventions spécialisées des moyens | LFI 2024 | 207 993 900 | 167 882 756 | 165 372 625 | 0 | 0 | 541 249 281 | 400 000 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | LFI 2024 | 207 993 900 | 167 882 756 | 165 372 625 | 0 | 0 | 541 249 281 | 400 000 |
 | + | PLF 2025 | 217 403 869 | 168 604 595 | 126 145 232 | 0 | 0 | 512 153 696 | 2 500 000 |
-| + nationaux |  |  |  |  |  |  |  |  |
 | 13 – Soutien aux acteurs de la sécurité civile | LFI 2024 | 2 968 183 | 30 668 004 | 0 | 187 172 120 | 2 325 763 | 223 134 070 | 0 |
 | + | PLF 2025 | 3 102 314 | 23 568 159 | 0 | 192 680 271 | 2 668 545 | 222 019 289 | 0 |
 | 14 – Fonctionnement, soutien et logistique | LFI 2024 | 6 871 073 | 19 751 347 | 5 636 000 | 200 000 | 0 | 32 458 420 | 14 328 890 |

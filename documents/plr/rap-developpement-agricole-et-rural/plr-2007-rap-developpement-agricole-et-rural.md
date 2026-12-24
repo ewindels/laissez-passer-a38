@@ -934,8 +934,8 @@ A partir du PLF 2008, les deux sous-indicateurs sont remplacés par un seul, qui
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Innovation et partenariat | Prévision LFI |  | 9 750 000 | 9 750 000 |  | 9 750 000 | 9 750 000 |
-| + | (nouveau) | Consommation |  | 11 223 160 | 11 223 160 |  | 6 485 859 | 6 485 859 |
+| 01 | Innovation et partenariat (nouveau) | Prévision LFI |  | 9 750 000 | 9 750 000 |  | 9 750 000 | 9 750 000 |
+| + |  | Consommation |  | 11 223 160 | 11 223 160 |  | 6 485 859 | 6 485 859 |
 | 02 | Fonction support (nouveau) | Prévision LFI |  | 300 000 | 300 000 |  | 300 000 | 300 000 |
 | + |  | Consommation |  | 124 203 | 124 203 |  | 124 203 | 124 203 |
 | Totaux des crédits prévus en LFI |  |  |  | 10 050 000 | 10 050 000 |  | 10 050 000 | 10 050 000 |

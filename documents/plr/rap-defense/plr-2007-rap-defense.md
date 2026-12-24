@@ -171,8 +171,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 7 358 886 | 3 497 599 | 2 897 681 | 3 242 332 |
 | › 02 Prospective des systèmes de forces | Prévision LFI y.c. FDC et ADP | 46 232 816 | 36 508 593 | 38 771 237 | 39 899 593 |
 | + | Consommation | 57 371 695 | 44 447 007 | 49 821 599 | 40 842 595 |
-| › 03 Recherche et exploitation du renseignement intéressant la sécurité de la | Prévision LFI y.c. FDC et ADP | 542 461 886 | 521 222 946 | 538 976 215 | 538 005 006 |
-| + France | Consommation | 518 929 957 | 523 788 416 | 516 320 327 | 535 481 628 |
+| › 03 Recherche et exploitation du renseignement intéressant la sécurité de la France | Prévision LFI y.c. FDC et ADP | 542 461 886 | 521 222 946 | 538 976 215 | 538 005 006 |
+| + | Consommation | 518 929 957 | 523 788 416 | 516 320 327 | 535 481 628 |
 | › 04 Maintien des capacités technologiques et industrielles | Prévision LFI y.c. FDC et ADP | 1 066 157 365 | 1 032 635 159 | 929 033 365 | 977 531 449 |
 | + | Consommation | 1 042 923 135 | 1 049 451 123 | 890 248 373 | 960 914 104 |
 | › 05 Soutien aux exportations | Prévision LFI y.c. FDC et ADP | 14 193 842 | 17 832 798 | 13 934 859 | 17 832 798 |

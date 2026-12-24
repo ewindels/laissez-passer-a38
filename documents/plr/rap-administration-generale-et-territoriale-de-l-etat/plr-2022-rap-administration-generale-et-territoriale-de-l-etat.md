@@ -1180,18 +1180,18 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la | Prévision LFI 2022 | 164 409 849 |  |  |  |  |  | 164 409 849 | 164 409 849 |
-| + sécurité des personnes et des biens | Consommation 2022 | 174 344 626 | 35 294 |  |  |  |  | 174 379 921 |  |
-| 02 – Réglementation | Prévision LFI 2022 | 557 531 072 | 9 795 509 |  |  |  |  | 567 326 581 | 599 326 581 |
-| + générale, garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2022 | 430 929 902 | 854 684 |  |  | 25 564 516 |  | 457 349 103 |  |
-| 03 – Contrôle de légalité et | Prévision LFI 2022 | 122 546 625 |  |  |  |  |  | 122 546 625 | 122 546 625 |
-| + conseil aux collectivités territoriales | Consommation 2022 | 133 961 787 | 628 |  |  |  |  | 133 962 415 |  |
-| 04 – Pilotage territorial des | Prévision LFI 2022 | 604 026 189 |  |  |  |  |  | 604 026 189 | 604 276 189 |
-| + politiques gouvernementales | Consommation 2022 | 749 410 022 | 194 004 |  | 25 294 |  |  | 749 629 320 |  |
-| 05 – Fonctionnement | Prévision LFI 2022 | 430 107 913 | 204 615 171 |  | 23 247 921 |  |  | 657 971 005 | 666 381 005 |
-| + courant de l'administration territoriale | Consommation 2022 | 429 343 988 | 223 467 056 | 4 | 14 225 238 | 137 621 | 3 249 | 667 177 155 |  |
-| 06 – Dépenses immobilières | Prévision LFI 2022 |  | 303 506 767 |  | 43 910 038 |  |  | 347 416 805 | 347 816 805 |
-| + de l'administration territoriale | Consommation 2022 |  | 258 299 055 |  | 45 386 028 | 150 999 | -70 000 | 303 766 082 |  |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2022 | 164 409 849 |  |  |  |  |  | 164 409 849 | 164 409 849 |
+| + | Consommation 2022 | 174 344 626 | 35 294 |  |  |  |  | 174 379 921 |  |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2022 | 557 531 072 | 9 795 509 |  |  |  |  | 567 326 581 | 599 326 581 |
+| + | Consommation 2022 | 430 929 902 | 854 684 |  |  | 25 564 516 |  | 457 349 103 |  |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2022 | 122 546 625 |  |  |  |  |  | 122 546 625 | 122 546 625 |
+| + | Consommation 2022 | 133 961 787 | 628 |  |  |  |  | 133 962 415 |  |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2022 | 604 026 189 |  |  |  |  |  | 604 026 189 | 604 276 189 |
+| + | Consommation 2022 | 749 410 022 | 194 004 |  | 25 294 |  |  | 749 629 320 |  |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI 2022 | 430 107 913 | 204 615 171 |  | 23 247 921 |  |  | 657 971 005 | 666 381 005 |
+| + | Consommation 2022 | 429 343 988 | 223 467 056 | 4 | 14 225 238 | 137 621 | 3 249 | 667 177 155 |  |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI 2022 |  | 303 506 767 |  | 43 910 038 |  |  | 347 416 805 | 347 816 805 |
+| + | Consommation 2022 |  | 258 299 055 |  | 45 386 028 | 150 999 | -70 000 | 303 766 082 |  |
 | Total des AE prévues en LFI |  | 1 878 621 648 | 517 917 447 | 0 | 67 157 959 | 0 | 0 | 2 463 697 054 | 2 504 757 054 |
 | Ouvertures / annulations +40 951 854 (hors titre 2) par FdC et AdP |  |  |  |  |  |  |  | \+40 951 854 |  |
 | Ouvertures / annulations +69 383 944 +36 696 982 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  |  | \+106 080 926 |  |
@@ -1206,18 +1206,18 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la | Prévision LFI 2022 | 164 409 849 |  |  |  |  |  | 164 409 849 | 164 409 849 |
-| + sécurité des personnes et des biens | Consommation 2022 | 174 344 626 | 1 026 |  |  |  |  | 174 345 652 |  |
-| 02 – Réglementation | Prévision LFI 2022 | 557 531 072 | 9 795 509 |  |  |  |  | 567 326 581 | 599 326 581 |
-| + générale, garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2022 | 430 929 902 | 2 661 915 |  |  | 25 564 516 |  | 459 156 334 |  |
-| 03 – Contrôle de légalité et | Prévision LFI 2022 | 122 546 625 |  |  |  |  |  | 122 546 625 | 122 546 625 |
-| + conseil aux collectivités territoriales | Consommation 2022 | 133 961 787 | 628 |  |  |  |  | 133 962 415 |  |
-| 04 – Pilotage territorial des | Prévision LFI 2022 | 604 026 189 |  |  |  |  |  | 604 026 189 | 604 276 189 |
-| + politiques gouvernementales | Consommation 2022 | 749 410 022 | 164 531 |  | 25 294 |  |  | 749 599 847 |  |
-| 05 – Fonctionnement | Prévision LFI 2022 | 430 107 913 | 197 662 624 |  | 23 127 002 |  |  | 650 897 539 | 659 307 539 |
-| + courant de l'administration territoriale | Consommation 2022 | 429 343 988 | 222 615 811 | 1 830 | 14 210 223 | 138 299 | 49 | 666 310 200 |  |
-| 06 – Dépenses immobilières | Prévision LFI 2022 |  | 257 518 522 |  | 45 283 457 |  |  | 302 801 979 | 303 701 979 |
-| + de l'administration territoriale | Consommation 2022 |  | 275 562 775 |  | 38 524 119 | 150 999 | -70 000 | 314 167 893 |  |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2022 | 164 409 849 |  |  |  |  |  | 164 409 849 | 164 409 849 |
+| + | Consommation 2022 | 174 344 626 | 1 026 |  |  |  |  | 174 345 652 |  |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2022 | 557 531 072 | 9 795 509 |  |  |  |  | 567 326 581 | 599 326 581 |
+| + | Consommation 2022 | 430 929 902 | 2 661 915 |  |  | 25 564 516 |  | 459 156 334 |  |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2022 | 122 546 625 |  |  |  |  |  | 122 546 625 | 122 546 625 |
+| + | Consommation 2022 | 133 961 787 | 628 |  |  |  |  | 133 962 415 |  |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2022 | 604 026 189 |  |  |  |  |  | 604 026 189 | 604 276 189 |
+| + | Consommation 2022 | 749 410 022 | 164 531 |  | 25 294 |  |  | 749 599 847 |  |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI 2022 | 430 107 913 | 197 662 624 |  | 23 127 002 |  |  | 650 897 539 | 659 307 539 |
+| + | Consommation 2022 | 429 343 988 | 222 615 811 | 1 830 | 14 210 223 | 138 299 | 49 | 666 310 200 |  |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI 2022 |  | 257 518 522 |  | 45 283 457 |  |  | 302 801 979 | 303 701 979 |
+| + | Consommation 2022 |  | 275 562 775 |  | 38 524 119 | 150 999 | -70 000 | 314 167 893 |  |
 | Total des CP prévus en 1 878 621 648 464 976 655 0 68 410 459 0 0 LFI |  |  |  |  |  |  |  | 2 412 008 762 | 2 453 568 762 |
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+41 451 854 (hors titre 2) |  |  |  | \+41 451 854 |  |
 | Ouvertures / annulations +69 383 944 +25 398 528 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  |  | \+94 782 472 |  |
@@ -1237,18 +1237,18 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la | Prévision LFI 2021 | 161 687 184 |  |  |  |  |  | 161 687 184 | 161 687 184 |
-| + sécurité des personnes et des biens | Consommation 2021 | 154 310 721 | 21 311 |  |  |  |  |  | 154 332 033 |
-| 02 – Réglementation | Prévision LFI 2021 | 548 320 729 | 9 720 178 |  |  |  |  | 558 040 907 | 596 040 907 |
-| + générale, garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2021 | 418 889 670 | 40 374 384 |  | 13 068 |  |  |  | 459 277 123 |
-| 03 – Contrôle de légalité et | Prévision LFI 2021 | 121 173 733 |  |  |  |  |  | 121 173 733 | 121 173 733 |
-| + conseil aux collectivités territoriales | Consommation 2021 | 123 431 236 | 681 |  |  |  |  |  | 123 431 916 |
-| 04 – Pilotage territorial des | Prévision LFI 2021 | 583 735 876 |  |  |  |  |  | 583 735 876 | 584 235 876 |
-| + politiques gouvernementales | Consommation 2021 | 724 230 890 | 574 998 |  |  |  |  |  | 724 805 889 |
-| 05 – Fonctionnement | Prévision LFI 2021 | 410 152 888 | 205 478 416 |  | 23 010 420 |  |  | 638 641 724 | 649 936 724 |
-| + courant de l'administration territoriale | Consommation 2021 | 370 197 396 | 219 535 526 |  | 15 425 577 | 299 420 |  |  | 605 457 920 |
-| 06 – Dépenses immobilières | Prévision LFI 2021 |  | 257 444 817 |  | 42 834 039 |  |  | 300 278 856 | 301 370 716 |
-| + de l'administration territoriale | Consommation 2021 |  | 232 447 193 |  | 34 213 718 | 86 072 | 72 024 |  | 266 819 008 |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2021 | 161 687 184 |  |  |  |  |  | 161 687 184 | 161 687 184 |
+| + | Consommation 2021 | 154 310 721 | 21 311 |  |  |  |  |  | 154 332 033 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2021 | 548 320 729 | 9 720 178 |  |  |  |  | 558 040 907 | 596 040 907 |
+| + | Consommation 2021 | 418 889 670 | 40 374 384 |  | 13 068 |  |  |  | 459 277 123 |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2021 | 121 173 733 |  |  |  |  |  | 121 173 733 | 121 173 733 |
+| + | Consommation 2021 | 123 431 236 | 681 |  |  |  |  |  | 123 431 916 |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2021 | 583 735 876 |  |  |  |  |  | 583 735 876 | 584 235 876 |
+| + | Consommation 2021 | 724 230 890 | 574 998 |  |  |  |  |  | 724 805 889 |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI 2021 | 410 152 888 | 205 478 416 |  | 23 010 420 |  |  | 638 641 724 | 649 936 724 |
+| + | Consommation 2021 | 370 197 396 | 219 535 526 |  | 15 425 577 | 299 420 |  |  | 605 457 920 |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI 2021 |  | 257 444 817 |  | 42 834 039 |  |  | 300 278 856 | 301 370 716 |
+| + | Consommation 2021 |  | 232 447 193 |  | 34 213 718 | 86 072 | 72 024 |  | 266 819 008 |
 | Total des AE prévues 1 825 070 410 472 643 411 0 65 844 459 0 0 en LFI |  |  |  |  |  |  |  | 2 363 558 280 | 2 414 445 140 |
 | Total des AE consommées 1 791 059 914 492 954 094 0 49 652 364 385 492 72 024 |  |  |  |  |  |  |  |  | 2 334 123 888 |
 <!-- /tableau -->
@@ -1263,18 +1263,18 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 4 Charges de la dette de l’État | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la | Prévision LFI 2021 | 161 687 184 |  |  |  |  |  | 161 687 184 | 161 687 184 |
-| + sécurité des personnes et des biens | Consommation 2021 | 154 310 721 | 20 721 |  | 15 179 |  |  |  | 154 346 622 |
-| 02 – Réglementation | Prévision LFI 2021 | 548 320 729 | 9 720 178 |  |  |  |  | 558 040 907 | 596 040 907 |
-| + générale, garantie de l'identité et de la nationalité et délivrance des titres | Consommation 2021 | 418 889 670 | 40 994 554 |  | 13 068 |  |  |  | 459 897 293 |
-| 03 – Contrôle de légalité et | Prévision LFI 2021 | 121 173 733 |  |  |  |  |  | 121 173 733 | 121 173 733 |
-| + conseil aux collectivités territoriales | Consommation 2021 | 123 431 236 | 681 |  |  |  |  |  | 123 431 916 |
-| 04 – Pilotage territorial des | Prévision LFI 2021 | 583 735 876 |  |  |  |  |  | 583 735 876 | 584 235 876 |
-| + politiques gouvernementales | Consommation 2021 | 724 230 890 | 703 563 |  |  |  |  |  | 724 934 454 |
-| 05 – Fonctionnement | Prévision LFI 2021 | 410 152 888 | 203 829 959 |  | 22 906 972 |  |  | 636 889 819 | 648 184 819 |
-| + courant de l'administration territoriale | Consommation 2021 | 370 197 396 | 219 159 456 | -1 827 | 15 424 163 | 299 409 |  |  | 605 078 597 |
-| 06 – Dépenses immobilières | Prévision LFI 2021 |  | 256 104 819 |  | 44 496 773 |  |  | 300 601 592 | 301 693 452 |
-| + de l'administration territoriale | Consommation 2021 |  | 261 119 667 |  | 33 482 026 | 87 700 | 72 024 |  | 294 761 417 |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2021 | 161 687 184 |  |  |  |  |  | 161 687 184 | 161 687 184 |
+| + | Consommation 2021 | 154 310 721 | 20 721 |  | 15 179 |  |  |  | 154 346 622 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2021 | 548 320 729 | 9 720 178 |  |  |  |  | 558 040 907 | 596 040 907 |
+| + | Consommation 2021 | 418 889 670 | 40 994 554 |  | 13 068 |  |  |  | 459 897 293 |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2021 | 121 173 733 |  |  |  |  |  | 121 173 733 | 121 173 733 |
+| + | Consommation 2021 | 123 431 236 | 681 |  |  |  |  |  | 123 431 916 |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2021 | 583 735 876 |  |  |  |  |  | 583 735 876 | 584 235 876 |
+| + | Consommation 2021 | 724 230 890 | 703 563 |  |  |  |  |  | 724 934 454 |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI 2021 | 410 152 888 | 203 829 959 |  | 22 906 972 |  |  | 636 889 819 | 648 184 819 |
+| + | Consommation 2021 | 370 197 396 | 219 159 456 | -1 827 | 15 424 163 | 299 409 |  |  | 605 078 597 |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI 2021 |  | 256 104 819 |  | 44 496 773 |  |  | 300 601 592 | 301 693 452 |
+| + | Consommation 2021 |  | 261 119 667 |  | 33 482 026 | 87 700 | 72 024 |  | 294 761 417 |
 | Total des CP prévus 1 825 070 410 469 654 956 0 67 403 745 0 0 en LFI |  |  |  |  |  |  |  | 2 362 129 111 | 2 413 015 971 |
 | Total des CP consommés 1 791 059 914 521 998 642 -1 827 48 934 436 387 109 72 024 |  |  |  |  |  |  |  |  | 2 362 450 299 |
 <!-- /tableau -->
@@ -1497,18 +1497,18 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Coordination de la sécurité des | Prévision LFI | 164 409 849 |  | 164 409 849 | 164 409 849 |  | 164 409 849 |
-| + personnes et des biens | Consommation | 174 344 626 | 35 294 | 174 379 921 | 174 344 626 | 1 026 | 174 345 652 |
-| 02 – Réglementation générale, garantie de | Prévision LFI | 557 531 072 | 9 795 509 | 599 326 581 | 557 531 072 | 9 795 509 | 599 326 581 |
-| + l'identité et de la nationalité et délivrance des titres | Consommation | 430 929 902 | 26 419 201 | 457 349 103 | 430 929 902 | 28 226 432 | 459 156 334 |
-| 03 – Contrôle de légalité et conseil aux | Prévision LFI | 122 546 625 |  | 122 546 625 | 122 546 625 |  | 122 546 625 |
-| + collectivités territoriales | Consommation | 133 961 787 | 628 | 133 962 415 | 133 961 787 | 628 | 133 962 415 |
-| 04 – Pilotage territorial des politiques | Prévision LFI | 604 026 189 |  | 604 276 189 | 604 026 189 |  | 604 276 189 |
-| + gouvernementales | Consommation | 749 410 022 | 219 298 | 749 629 320 | 749 410 022 | 189 825 | 749 599 847 |
-| 05 – Fonctionnement courant de | Prévision LFI | 430 107 913 | 227 863 092 | 666 381 005 | 430 107 913 | 220 789 626 | 659 307 539 |
-| + l'administration territoriale | Consommation | 429 343 988 | 237 833 167 | 667 177 155 | 429 343 988 | 236 966 212 | 666 310 200 |
-| 06 – Dépenses immobilières de | Prévision LFI |  | 347 416 805 | 347 816 805 |  | 302 801 979 | 303 701 979 |
-| + l'administration territoriale | Consommation |  | 303 766 082 | 303 766 082 |  | 314 167 893 | 314 167 893 |
+| 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI | 164 409 849 |  | 164 409 849 | 164 409 849 |  | 164 409 849 |
+| + | Consommation | 174 344 626 | 35 294 | 174 379 921 | 174 344 626 | 1 026 | 174 345 652 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI | 557 531 072 | 9 795 509 | 599 326 581 | 557 531 072 | 9 795 509 | 599 326 581 |
+| + | Consommation | 430 929 902 | 26 419 201 | 457 349 103 | 430 929 902 | 28 226 432 | 459 156 334 |
+| 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI | 122 546 625 |  | 122 546 625 | 122 546 625 |  | 122 546 625 |
+| + | Consommation | 133 961 787 | 628 | 133 962 415 | 133 961 787 | 628 | 133 962 415 |
+| 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI | 604 026 189 |  | 604 276 189 | 604 026 189 |  | 604 276 189 |
+| + | Consommation | 749 410 022 | 219 298 | 749 629 320 | 749 410 022 | 189 825 | 749 599 847 |
+| 05 – Fonctionnement courant de l'administration territoriale | Prévision LFI | 430 107 913 | 227 863 092 | 666 381 005 | 430 107 913 | 220 789 626 | 659 307 539 |
+| + | Consommation | 429 343 988 | 237 833 167 | 667 177 155 | 429 343 988 | 236 966 212 | 666 310 200 |
+| 06 – Dépenses immobilières de l'administration territoriale | Prévision LFI |  | 347 416 805 | 347 816 805 |  | 302 801 979 | 303 701 979 |
+| + | Consommation |  | 303 766 082 | 303 766 082 |  | 314 167 893 | 314 167 893 |
 | Total des crédits prévus en LFI * |  | 1 878 621 648 | 585 075 406 | 2 463 697 054 | 1 878 621 648 | 533 387 114 | 2 412 008 762 |
 | Ouvertures / annulations y.c. FdC et AdP |  | \+69 383 944 | \+77 648 836 | \+147 032 780 | \+69 383 944 | \+66 850 382 | \+136 234 326 |
 | Total des crédits ouverts |  | 1 948 005 592 | 662 724 242 | 2 610 729 834 | 1 948 005 592 | 600 237 496 | 2 548 243 088 |
@@ -3415,9 +3415,8 @@ Le coût définitif de ces scrutins ne sera donc connu qu’en 2023.
 | + | Consommation 2022 |  | 626 |  | 66 155 388 | 66 156 013 |  |
 | 02 – Organisation des élections | Prévision LFI 2022 | 72 067 500 | 308 991 853 |  | 33 730 000 | 414 789 353 | 414 789 353 |
 | + | Consommation 2022 | 33 283 955 | 348 880 110 |  | 32 235 928 | 414 399 992 |  |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2022 | 5 900 000 | 1 881 200 | 50 000 |  | 7 831 200 | 7 831 200 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2022 | 5 900 000 | 1 881 200 | 50 000 |  | 7 831 200 | 7 831 200 |
 | + | Consommation 2022 | 5 518 545 | 1 637 718 | 102 487 |  | 7 258 750 |  |
-| + politiques |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 77 967 500 | 310 873 053 | 50 000 | 102 400 672 | 491 291 225 | 491 291 225 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations -404 834 +63 104 161 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+62 699 327 |  |
@@ -3436,9 +3435,8 @@ Le coût définitif de ces scrutins ne sera donc connu qu’en 2023.
 | + | Consommation 2022 |  | 626 |  | 66 155 388 | 66 156 013 |  |
 | 02 – Organisation des élections | Prévision LFI 2022 | 72 067 500 | 305 256 853 |  | 33 730 000 | 411 054 353 | 411 054 353 |
 | + | Consommation 2022 | 33 283 955 | 348 677 312 |  | 32 269 750 | 414 231 017 |  |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2022 | 5 900 000 | 2 309 200 | 673 000 |  | 8 882 200 | 8 882 200 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2022 | 5 900 000 | 2 309 200 | 673 000 |  | 8 882 200 | 8 882 200 |
 | + | Consommation 2022 | 5 518 545 | 2 580 282 | 463 947 |  | 8 562 773 |  |
-| + politiques |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 77 967 500 | 307 566 053 | 673 000 | 102 400 672 | 488 607 225 | 488 607 225 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations -404 834 +66 922 410 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+66 517 576 |  |
@@ -3462,9 +3460,8 @@ Le coût définitif de ces scrutins ne sera donc connu qu’en 2023.
 | + | Consommation 2021 |  |  |  | 66 055 178 |  | 66 055 178 |
 | 02 – Organisation des élections | Prévision LFI 2021 | 35 370 750 | 291 150 535 |  | 29 630 000 | 356 151 285 | 356 151 285 |
 | + | Consommation 2021 | 7 496 398 | 250 725 653 |  | 36 262 284 |  | 294 484 335 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2021 | 5 900 000 | 3 282 361 |  |  | 9 182 361 | 9 182 361 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2021 | 5 900 000 | 3 282 361 |  |  | 9 182 361 | 9 182 361 |
 | + | Consommation 2021 | 5 063 108 | 2 767 345 | 362 220 |  |  | 8 192 672 |
-| + politiques |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 41 270 750 294 432 896 0 98 300 672 |  |  |  |  |  | 434 004 318 | 434 004 318 |
 | Total des AE consommées 12 559 506 253 492 998 362 220 102 317 462 |  |  |  |  |  |  | 368 732 186 |
 <!-- /tableau -->
@@ -3480,9 +3477,8 @@ Le coût définitif de ces scrutins ne sera donc connu qu’en 2023.
 | + | Consommation 2021 |  |  |  | 66 055 178 |  | 66 055 178 |
 | 02 – Organisation des élections | Prévision LFI 2021 | 35 370 750 | 289 085 535 |  | 29 630 000 | 354 086 285 | 354 086 285 |
 | + | Consommation 2021 | 7 496 398 | 246 170 667 |  | 36 294 000 |  | 289 961 065 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2021 | 5 900 000 | 4 173 361 |  |  | 10 073 361 | 10 073 361 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2021 | 5 900 000 | 4 173 361 |  |  | 10 073 361 | 10 073 361 |
 | + | Consommation 2021 | 5 063 108 | 1 946 686 | 295 327 |  |  | 7 305 121 |
-| + politiques |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 41 270 750 293 258 896 0 98 300 672 |  |  |  |  |  | 432 830 318 | 432 830 318 |
 | Total des CP consommés 12 559 506 248 117 353 295 327 102 349 178 |  |  |  |  |  |  | 363 321 365 |
 <!-- /tableau -->
@@ -3622,9 +3618,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 66 156 013 | 66 156 013 |  | 66 156 013 | 66 156 013 |
 | 02 – Organisation des élections | Prévision LFI | 72 067 500 | 342 721 853 | 414 789 353 | 72 067 500 | 338 986 853 | 411 054 353 |
 | + | Consommation | 33 283 955 | 381 116 038 | 414 399 992 | 33 283 955 | 380 947 062 | 414 231 017 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI | 5 900 000 | 1 931 200 | 7 831 200 | 5 900 000 | 2 982 200 | 8 882 200 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI | 5 900 000 | 1 931 200 | 7 831 200 | 5 900 000 | 2 982 200 | 8 882 200 |
 | + | Consommation | 5 518 545 | 1 740 205 | 7 258 750 | 5 518 545 | 3 044 229 | 8 562 773 |
-| + politiques |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 77 967 500 | 413 323 725 | 491 291 225 | 77 967 500 | 410 639 725 | 488 607 225 |
 | Ouvertures / annulations y.c. FdC et AdP |  | -404 834 | \+63 104 161 | \+62 699 327 | -404 834 | \+66 922 410 | \+66 517 576 |
 | Total des crédits ouverts |  | 77 562 666 | 476 427 886 | 553 990 552 | 77 562 666 | 477 562 135 | 555 124 801 |

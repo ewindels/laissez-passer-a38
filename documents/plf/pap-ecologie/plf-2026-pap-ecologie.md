@@ -541,9 +541,8 @@ L’empreinte carbone correspond à l’ensemble des émissions associées à la
 | + | PLF 2026 | 359 034 297 | -7,60 % | 2 918 400 | 374 769 684 | -4,09 % | 2 918 400 |
 | 159 – Expertise, information géographique et météorologie | LFI 2025 | 518 888 251 |  |  | 518 888 251 |  |  |
 | + | PLF 2026 | 670 754 833 | \+29,27 % | 30 000 | 670 754 833 | \+29,27 % | 30 000 |
-| 10 – Gouvernance, évaluation, études et prospective en matière de développement | LFI 2025 | 18 648 098 |  |  | 18 648 098 |  |  |
+| 10 – Gouvernance, évaluation, études et prospective en matière de développement durable | LFI 2025 | 18 648 098 |  |  | 18 648 098 |  |  |
 | + | PLF 2026 | 18 432 343 | -1,16 % | 30 000 | 18 432 343 | -1,16 % | 30 000 |
-| + durable |  |  |  |  |  |  |  |
 | 11 – Etudes et expertise en matière de développement durable | LFI 2025 | 191 611 240 |  |  | 191 611 240 |  |  |
 | + | PLF 2026 | 186 348 997 | -2,75 % |  | 186 348 997 | -2,75 % |  |
 | 12 – Information géographique et cartographique | LFI 2025 | 100 749 353 |  |  | 100 749 353 |  |  |
@@ -557,9 +556,8 @@ L’empreinte carbone correspond à l’ensemble des émissions associées à la
 | + | PLF 2026 | 60 831 227 | \+2,54 % | 4 000 000 | 62 769 438 | \+2,46 % | 4 000 000 |
 | 10 – Prévention des risques naturels et hydrauliques | LFI 2025 | 65 161 090 |  | 599 200 | 37 799 037 |  | 1 575 800 |
 | + | PLF 2026 | 65 161 090 |  | 320 000 | 37 799 037 |  | 650 000 |
-| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur | LFI 2025 | 42 389 976 |  |  | 42 389 976 |  |  |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | LFI 2025 | 42 389 976 |  |  | 42 389 976 |  |  |
 | + | PLF 2026 | 57 389 976 | \+35,39 % |  | 42 389 976 |  |  |
-| + les sites |  |  |  |  |  |  |  |
 | 12 – Agence de l'environnement et de la maîtrise de l'énergie (ADEME) | LFI 2025 | 888 360 313 |  |  | 888 360 313 |  |  |
 | + | PLF 2026 | 2 094 078 285 | \+135,72 % |  | 1 059 362 215 | \+19,25 % |  |
 | 13 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2025 | 32 566 117 |  |  | 32 566 117 |  |  |
@@ -613,9 +611,8 @@ L’empreinte carbone correspond à l’ensemble des émissions associées à la
 | + | PLF 2026 | 146 632 978 | -21,59 % |  | 146 632 978 | -21,59 % |  |
 | 13-01 – Soutien aux effacements | LFI 2025 | 187 000 000 |  |  | 187 000 000 |  |  |
 | + | PLF 2026 | 146 632 978 | -21,59 % |  | 146 632 978 | -21,59 % |  |
-| 14 – Dispositions sociales pour les consommateurs en situation de précarité | LFI 2025 | 39 762 265 |  |  | 39 762 265 |  |  |
+| 14 – Dispositions sociales pour les consommateurs en situation de précarité énergétique | LFI 2025 | 39 762 265 |  |  | 39 762 265 |  |  |
 | + | PLF 2026 | 36 318 282 | -8,66 % |  | 36 318 282 | -8,66 % |  |
-| + énergétique |  |  |  |  |  |  |  |
 | 14-01 – Compensation des versements au fond de solidarité logement | LFI 2025 | 26 453 706 |  |  | 26 453 706 |  |  |
 | + | PLF 2026 | 30 817 400 | \+16,50 % |  | 30 817 400 | \+16,50 % |  |
 | 14-02 – Dispositif d'affichage déporté de la consommation d'énergie | LFI 2025 | 6 075 530 |  |  | 6 075 530 |  |  |
@@ -632,9 +629,8 @@ L’empreinte carbone correspond à l’ensemble des émissions associées à la
 | + | PLF 2026 | 500 000 000 | \+45,99 % |  | 13 300 000 |  |  |
 | 18-01 – Soutien hydrogène | LFI 2025 | 342 500 000 |  |  |  |  |  |
 | + | PLF 2026 | 500 000 000 | \+45,99 % |  | 13 300 000 |  |  |
-| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité | LFI 2025 | 3 182 843 782 |  | 15 052 700 | 3 186 787 970 |  | 15 052 700 |
+| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | LFI 2025 | 3 182 843 782 |  | 15 052 700 | 3 186 787 970 |  | 15 052 700 |
 | + | PLF 2026 | 3 151 330 132 | -0,99 % | 16 500 000 | 3 226 661 304 | \+1,25 % | 16 500 000 |
-| + durables |  |  |  |  |  |  |  |
 | 07 – Pilotage, support, audit et évaluations | LFI 2025 | 910 923 674 |  | 852 700 | 912 307 192 |  | 852 700 |
 | + | PLF 2026 | 863 972 940 | -5,15 % | 1 500 000 | 939 304 112 | \+2,96 % | 1 500 000 |
 | 08 – Personnels œuvrant pour les politiques de transport | LFI 2025 | 599 299 812 |  |  | 599 299 812 |  |  |
@@ -643,9 +639,8 @@ L’empreinte carbone correspond à l’ensemble des émissions associées à la
 | + | PLF 2026 | 231 471 500 | -0,24 % |  | 231 471 500 | -0,24 % |  |
 | 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité | LFI 2025 | 273 202 900 |  |  | 273 202 900 |  |  |
 | + | PLF 2026 | 272 609 051 | -0,22 % |  | 272 609 051 | -0,22 % |  |
-| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et | LFI 2025 | 693 393 435 |  |  | 693 393 435 |  |  |
+| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l'habitat | LFI 2025 | 693 393 435 |  |  | 693 393 435 |  |  |
 | + | PLF 2026 | 689 822 415 | -0,52 % |  | 689 822 415 | -0,52 % |  |
-| + aménagement de l'habitat |  |  |  |  |  |  |  |
 | 16 – Personnels œuvrant pour la politique de la prévention des risques | LFI 2025 | 288 339 361 |  |  | 288 339 361 |  |  |
 | + | PLF 2026 | 292 547 431 | \+1,46 % |  | 292 547 431 | \+1,46 % |  |
 | 22 – Personnels transférés aux collectivités territoriales | LFI 2025 | 29 890 614 |  | 8 000 000 | 29 890 614 |  | 8 000 000 |
@@ -658,9 +653,8 @@ L’empreinte carbone correspond à l’ensemble des émissions associées à la
 | + | PLF 2026 | 2 064 810 | \+1,43 % |  | 2 064 810 | \+1,43 % |  |
 | 27 – Commission de régulation de l'énergie (CRE) | LFI 2025 | 21 902 688 |  |  | 24 463 358 |  |  |
 | + | PLF 2026 | 25 247 551 | \+15,27 % |  | 25 247 551 | \+3,21 % |  |
-| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques | LFI 2025 | 54 748 926 |  |  | 54 748 926 |  |  |
+| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | LFI 2025 | 54 748 926 |  |  | 54 748 926 |  |  |
 | + | PLF 2026 | 52 816 119 | -3,53 % |  | 52 816 119 | -3,53 % |  |
-| + de transition écologique |  |  |  |  |  |  |  |
 | 380 – Fonds d'accélération de la transition écologique dans les territoires | LFI 2025 | 1 150 000 000 |  |  | 1 124 000 000 |  |  |
 | + | PLF 2026 | 650 000 000 | -43,48 % |  | 1 085 834 766 | -3,40 % |  |
 | 01 – Performance environnementale | LFI 2025 | 257 500 000 |  |  | 562 176 808 |  |  |
@@ -792,9 +786,9 @@ L’empreinte carbone correspond à l’ensemble des émissions associées à la
 | + | PLF 2026 | 8 929 936 908 | \+0,18 % |  | 8 443 236 908 | -1,49 % |  |
 | + | Prévision indicative 2027 | 9 580 669 988 | \+7,29 % |  | 8 813 969 988 | \+4,39 % |  |
 | + | Prévision indicative 2028 | 9 651 751 663 | \+0,74 % |  | 8 917 751 663 | \+1,18 % |  |
-| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité | LFI 2025 | 3 182 843 782 |  | 15 052 700 | 3 186 787 970 |  | 15 052 700 |
+| 217 – Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables | LFI 2025 | 3 182 843 782 |  | 15 052 700 | 3 186 787 970 |  | 15 052 700 |
 | + | PLF 2026 | 3 151 330 132 | -0,99 % | 16 500 000 | 3 226 661 304 | \+1,25 % | 16 500 000 |
-| + durables | Prévision indicative 2027 | 3 184 550 411 | \+1,05 % | 16 500 000 | 3 252 984 717 | \+0,82 % | 16 500 000 |
+| + | Prévision indicative 2027 | 3 184 550 411 | \+1,05 % | 16 500 000 | 3 252 984 717 | \+0,82 % | 16 500 000 |
 | + | Prévision indicative 2028 | 3 145 867 753 | -1,21 % | 16 500 000 | 3 218 274 020 | -1,07 % | 16 500 000 |
 | Titre 2 – Dépenses de personnel | LFI 2025 | 2 915 554 660 |  | 8 000 000 | 2 915 554 660 |  | 8 000 000 |
 | + | PLF 2026 | 2 920 143 064 | \+0,16 % | 8 000 000 | 2 920 143 064 | \+0,16 % | 8 000 000 |
@@ -12917,14 +12911,12 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 642 529 179 | 186 012 844 | 23 290 000 | 12 140 917 | 863 972 940 | 1 500 000 |
 | 08 – Personnels œuvrant pour les politiques de transport | LFI 2025 | 599 299 812 | 0 | 0 | 0 | 599 299 812 | 0 |
 | + | PLF 2026 | 612 864 744 | 0 | 0 | 0 | 612 864 744 | 0 |
-| 11 – Personnels oeuvrant pour les politiques du programme "Affaires | LFI 2025 | 232 039 652 | 0 | 0 | 0 | 232 039 652 | 0 |
+| 11 – Personnels oeuvrant pour les politiques du programme "Affaires maritimes" | LFI 2025 | 232 039 652 | 0 | 0 | 0 | 232 039 652 | 0 |
 | + | PLF 2026 | 231 471 500 | 0 | 0 | 0 | 231 471 500 | 0 |
-| + maritimes" |  |  |  |  |  |  |  |
 | 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité | LFI 2025 | 273 202 900 | 0 | 0 | 0 | 273 202 900 | 0 |
 | + | PLF 2026 | 272 609 051 | 0 | 0 | 0 | 272 609 051 | 0 |
-| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, | LFI 2025 | 693 393 435 | 0 | 0 | 0 | 693 393 435 | 0 |
+| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l'habitat | LFI 2025 | 693 393 435 | 0 | 0 | 0 | 693 393 435 | 0 |
 | + | PLF 2026 | 689 822 415 | 0 | 0 | 0 | 689 822 415 | 0 |
-| + territoires et aménagement de l'habitat |  |  |  |  |  |  |  |
 | 16 – Personnels œuvrant pour la politique de la prévention des risques | LFI 2025 | 288 339 361 | 0 | 0 | 0 | 288 339 361 | 0 |
 | + | PLF 2026 | 292 547 431 | 0 | 0 | 0 | 292 547 431 | 0 |
 | 22 – Personnels transférés aux collectivités territoriales | LFI 2025 | 29 890 614 | 0 | 0 | 0 | 29 890 614 | 8 000 000 |
@@ -12937,9 +12929,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 1 555 652 | 509 158 | 0 | 0 | 2 064 810 | 0 |
 | 27 – Commission de régulation de l'énergie (CRE) | LFI 2025 | 16 934 143 | 4 968 545 | 0 | 0 | 21 902 688 | 0 |
 | + | PLF 2026 | 16 977 551 | 8 140 000 | 0 | 130 000 | 25 247 551 | 0 |
-| 28 – Personnels œuvrant dans le domaine de la stratégie et de la | LFI 2025 | 54 748 926 | 0 | 0 | 0 | 54 748 926 | 0 |
+| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | LFI 2025 | 54 748 926 | 0 | 0 | 0 | 54 748 926 | 0 |
 | + | PLF 2026 | 52 816 119 | 0 | 0 | 0 | 52 816 119 | 0 |
-| + connaissance des politiques de transition écologique |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 2 915 554 660 | 209 653 146 | 50 665 340 | 6 970 636 | 3 182 843 782 | 15 052 700 |
 | + | PLF 2026 | 2 920 143 064 | 195 626 151 | 23 290 000 | 12 270 917 | 3 151 330 132 | 16 500 000 |
 <!-- /tableau -->
@@ -12951,17 +12942,16 @@ CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 07 – Pilotage, support, audit et | LFI 2025 | 650 076 404 | 224 269 506 | 30 990 646 | 6 970 636 | 912 307 192 | 852 700 |
-| + évaluations | PLF 2026 | 642 529 179 | 221 365 584 | 63 268 432 | 12 140 917 | 939 304 112 | 1 500 000 |
-| 08 – Personnels œuvrant pour les | LFI 2025 | 599 299 812 | 0 | 0 | 0 | 599 299 812 | 0 |
-| + politiques de transport | PLF 2026 | 612 864 744 | 0 | 0 | 0 | 612 864 744 | 0 |
-| 11 – Personnels oeuvrant pour les | LFI 2025 | 232 039 652 | 0 | 0 | 0 | 232 039 652 | 0 |
-| + politiques du programme "Affaires maritimes" | PLF 2026 | 231 471 500 | 0 | 0 | 0 | 231 471 500 | 0 |
-| 13 – Personnels œuvrant pour la | LFI 2025 | 273 202 900 | 0 | 0 | 0 | 273 202 900 | 0 |
-| + politique de l'eau et de la biodiversité | PLF 2026 | 272 609 051 | 0 | 0 | 0 | 272 609 051 | 0 |
-| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, | LFI 2025 | 693 393 435 | 0 | 0 | 0 | 693 393 435 | 0 |
+| 07 – Pilotage, support, audit et évaluations | LFI 2025 | 650 076 404 | 224 269 506 | 30 990 646 | 6 970 636 | 912 307 192 | 852 700 |
+| + | PLF 2026 | 642 529 179 | 221 365 584 | 63 268 432 | 12 140 917 | 939 304 112 | 1 500 000 |
+| 08 – Personnels œuvrant pour les politiques de transport | LFI 2025 | 599 299 812 | 0 | 0 | 0 | 599 299 812 | 0 |
+| + | PLF 2026 | 612 864 744 | 0 | 0 | 0 | 612 864 744 | 0 |
+| 11 – Personnels oeuvrant pour les politiques du programme "Affaires maritimes" | LFI 2025 | 232 039 652 | 0 | 0 | 0 | 232 039 652 | 0 |
+| + | PLF 2026 | 231 471 500 | 0 | 0 | 0 | 231 471 500 | 0 |
+| 13 – Personnels œuvrant pour la politique de l'eau et de la biodiversité | LFI 2025 | 273 202 900 | 0 | 0 | 0 | 273 202 900 | 0 |
+| + | PLF 2026 | 272 609 051 | 0 | 0 | 0 | 272 609 051 | 0 |
+| 15 – Personnels œuvrant pour les politiques du programme Urbanisme, territoires et aménagement de l'habitat | LFI 2025 | 693 393 435 | 0 | 0 | 0 | 693 393 435 | 0 |
 | + | PLF 2026 | 689 822 415 | 0 | 0 | 0 | 689 822 415 | 0 |
-| + territoires et aménagement de l'habitat |  |  |  |  |  |  |  |
 | 16 – Personnels œuvrant pour la politique de la prévention des risques | LFI 2025 | 288 339 361 | 0 | 0 | 0 | 288 339 361 | 0 |
 | + | PLF 2026 | 292 547 431 | 0 | 0 | 0 | 292 547 431 | 0 |
 | 22 – Personnels transférés aux collectivités territoriales | LFI 2025 | 29 890 614 | 0 | 0 | 0 | 29 890 614 | 8 000 000 |
@@ -12974,9 +12964,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 1 555 652 | 509 158 | 0 | 0 | 2 064 810 | 0 |
 | 27 – Commission de régulation de l'énergie (CRE) | LFI 2025 | 16 934 143 | 7 529 215 | 0 | 0 | 24 463 358 | 0 |
 | + | PLF 2026 | 16 977 551 | 8 140 000 | 0 | 130 000 | 25 247 551 | 0 |
-| 28 – Personnels œuvrant dans le domaine de la stratégie et de la | LFI 2025 | 54 748 926 | 0 | 0 | 0 | 54 748 926 | 0 |
+| 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique | LFI 2025 | 54 748 926 | 0 | 0 | 0 | 54 748 926 | 0 |
 | + | PLF 2026 | 52 816 119 | 0 | 0 | 0 | 52 816 119 | 0 |
-| + connaissance des politiques de transition écologique |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 2 915 554 660 | 233 272 028 | 30 990 646 | 6 970 636 | 3 186 787 970 | 15 052 700 |
 | + | PLF 2026 | 2 920 143 064 | 230 978 891 | 63 268 432 | 12 270 917 | 3 226 661 304 | 16 500 000 |
 <!-- /tableau -->
@@ -15449,9 +15438,8 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Personnels œuvrant pour la politique en matière de sûreté | LFI 2025 | 223 738 019 | 0 | 0 | 0 | 223 738 019 | 0 |
+| 01 – Personnels œuvrant pour la politique en matière de sûreté nucléaire et radio-protection | LFI 2025 | 223 738 019 | 0 | 0 | 0 | 223 738 019 | 0 |
 | + | PLF 2026 | 228 831 827 | 0 | 0 | 0 | 228 831 827 | 0 |
-| + nucléaire et radio-protection |  |  |  |  |  |  |  |
 | 02 – Sûreté nucléaire et radio-protection | LFI 2025 | 0 | 112 480 185 | 16 500 000 | 1 595 000 | 130 575 185 | 25 250 000 |
 | + | PLF 2026 | 0 | 96 475 185 | 18 750 000 | 1 550 000 | 116 775 185 | 21 881 560 |
 | Totaux | LFI 2025 | 223 738 019 | 112 480 185 | 16 500 000 | 1 595 000 | 354 313 204 | 25 250 000 |
@@ -15465,9 +15453,8 @@ CREDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Personnels œuvrant pour la politique en matière de sûreté | LFI 2025 | 223 738 019 | 0 | 0 | 0 | 223 738 019 | 0 |
+| 01 – Personnels œuvrant pour la politique en matière de sûreté nucléaire et radio-protection | LFI 2025 | 223 738 019 | 0 | 0 | 0 | 223 738 019 | 0 |
 | + | PLF 2026 | 228 831 827 | 0 | 0 | 0 | 228 831 827 | 0 |
-| + nucléaire et radio-protection |  |  |  |  |  |  |  |
 | 02 – Sûreté nucléaire et radio-protection | LFI 2025 | 0 | 117 180 185 | 16 500 000 | 1 595 000 | 135 275 185 | 25 250 000 |
 | + | PLF 2026 | 0 | 102 175 186 | 17 750 000 | 1 550 000 | 121 475 186 | 21 881 560 |
 | Totaux | LFI 2025 | 223 738 019 | 117 180 185 | 16 500 000 | 1 595 000 | 359 013 204 | 25 250 000 |

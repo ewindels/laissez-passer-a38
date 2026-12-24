@@ -4226,9 +4226,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | LFI 2022 | 2 139 219 663 | 344 364 161 | 1 054 690 368 | 0 | 3 538 274 192 | 1 067 500 |
 | + | PLF 2023 | 2 323 228 013 | 355 757 203 | 771 962 363 | 0 | 3 450 947 579 | 2 725 000 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | LFI 2022 | 394 044 746 | 2 150 967 257 | 0 | 17 522 630 | 2 562 534 633 | 300 000 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | LFI 2022 | 394 044 746 | 2 150 967 257 | 0 | 17 522 630 | 2 562 534 633 | 300 000 |
 | + | PLF 2023 | 427 934 199 | 1 054 668 739 | 0 | 15 786 803 | 1 498 389 741 | 75 000 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | LFI 2022 | 290 009 031 | 153 918 564 | 0 | 0 | 443 927 595 | 100 000 |
 | + | PLF 2023 | 314 950 989 | 145 658 149 | 0 | 0 | 460 609 138 | 400 000 |
 | Totaux | LFI 2022 | 2 823 273 440 | 2 649 249 982 | 1 054 690 368 | 17 522 630 | 6 544 736 420 | 1 467 500 |
@@ -4244,9 +4243,8 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | LFI 2022 | 2 139 219 663 | 334 212 161 | 636 275 496 | 0 | 3 109 707 320 | 1 067 500 |
 | + | PLF 2023 | 2 323 228 013 | 339 080 942 | 650 948 103 | 0 | 3 313 257 058 | 2 725 000 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | LFI 2022 | 394 044 746 | 626 432 746 | 0 | 17 522 630 | 1 038 000 122 | 300 000 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | LFI 2022 | 394 044 746 | 626 432 746 | 0 | 17 522 630 | 1 038 000 122 | 300 000 |
 | + | PLF 2023 | 427 934 199 | 709 824 661 | 0 | 15 786 803 | 1 153 545 663 | 75 000 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | LFI 2022 | 290 009 031 | 146 317 772 | 0 | 0 | 436 326 803 | 100 000 |
 | + | PLF 2023 | 314 950 989 | 145 658 149 | 0 | 0 | 460 609 138 | 400 000 |
 | Totaux | LFI 2022 | 2 823 273 440 | 1 106 962 679 | 636 275 496 | 17 522 630 | 4 584 034 245 | 1 467 500 |

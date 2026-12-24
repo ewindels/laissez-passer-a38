@@ -163,9 +163,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 34 674 388 | 35 743 059 | 34 674 388 | 35 743 059 |
 | › 03 Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Prévision LFI y.c. FDC et ADP | 148 499 012 | 152 695 020 | 148 499 012 | 152 695 020 |
 | + | Consommation | 156 340 032 | 160 258 503 | 156 340 032 | 160 258 503 |
-| › 04 Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels (libellé | Prévision LFI y.c. FDC et ADP | 4 866 078 | 5 177 528 | 4 866 078 | 5 177 528 |
+| › 04 Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) | Prévision LFI y.c. FDC et ADP | 4 866 078 | 5 177 528 | 4 866 078 | 5 177 528 |
 | + | Consommation | 3 413 694 | 3 079 212 | 3 325 955 | 3 125 880 |
-| + modifié) |  |  |  |  |  |
 | › 05 Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements | Prévision LFI y.c. FDC et ADP | 40 492 744 | 53 350 387 | 44 303 744 | 53 268 837 |
 | + | Consommation | 39 360 753 | 50 368 652 | 40 021 728 | 49 960 616 |
 | › 06 Contribution aux exonérations de charges sociales sur la rémunération du droit à l’image des sportifs professionnels (ancien) | Prévision LFI y.c. FDC et ADP | 15 000 000 |  | 15 000 000 |  |
@@ -4000,16 +3999,14 @@ Les Centres d’éducation populaire et de sport (CREPS) sont depuis plusieurs a
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | Prévision LFI 2008 | 193 810 055 |  |  | 193 810 055 | 193 810 055 |
 | + |  | Consommation 2008 | 186 369 006 |  |  | 186 369 006 |  |
-| 02 | Personnels du programme | Prévision LFI 2008 | 37 210 883 |  |  | 37 210 883 | 37 210 883 |
-| + | "Jeunesse et vie associative" | Consommation 2008 | 35 743 059 |  |  | 35 743 059 |  |
-| 03 | Personnels du programme | Prévision LFI 2008 | 152 695 020 |  |  | 152 695 020 | 152 695 020 |
-| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Consommation 2008 | 160 258 503 |  |  | 160 258 503 |  |
-| 04 | Recrutement dans les corps propres de l’administration de la | Prévision LFI 2008 | 885 677 | 4 291 851 |  | 5 177 528 | 5 177 528 |
+| 02 | Personnels du programme "Jeunesse et vie associative" | Prévision LFI 2008 | 37 210 883 |  |  | 37 210 883 | 37 210 883 |
+| + |  | Consommation 2008 | 35 743 059 |  |  | 35 743 059 |  |
+| 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Prévision LFI 2008 | 152 695 020 |  |  | 152 695 020 | 152 695 020 |
+| + |  | Consommation 2008 | 160 258 503 |  |  | 160 258 503 |  |
+| 04 | Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) | Prévision LFI 2008 | 885 677 | 4 291 851 |  | 5 177 528 | 5 177 528 |
 | + |  | Consommation 2008 | 111 610 | 2 967 602 |  | 3 079 212 |  |
-| + | jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) |  |  |  |  |  |  |
-| 05 | Logistique, investissements et moyens généraux de | Prévision LFI 2008 |  | 50 571 137 | 2 579 250 | 53 150 387 | 53 350 387 |
+| 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements | Prévision LFI 2008 |  | 50 571 137 | 2 579 250 | 53 150 387 | 53 350 387 |
 | + |  | Consommation 2008 |  | 47 756 167 | 2 612 485 | 50 368 652 |  |
-| + | l’administration centrale, des services déconcentrés et des établissements |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 384 601 635 | 54 862 988 | 2 579 250 | 442 043 873 | 442 243 873 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+145 589 |  | \+145 589 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+650 000 | -2 772 303 |  | -2 122 303 |  |
@@ -4029,16 +4026,14 @@ Les Centres d’éducation populaire et de sport (CREPS) sont depuis plusieurs a
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | Prévision LFI 2008 | 193 810 055 |  |  | 193 810 055 | 193 810 055 |
 | + |  | Consommation 2008 | 186 369 006 |  |  | 186 369 006 |  |
-| 02 | Personnels du programme | Prévision LFI 2008 | 37 210 883 |  |  | 37 210 883 | 37 210 883 |
-| + | "Jeunesse et vie associative" | Consommation 2008 | 35 743 059 |  |  | 35 743 059 |  |
-| 03 | Personnels du programme | Prévision LFI 2008 | 152 695 020 |  |  | 152 695 020 | 152 695 020 |
-| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Consommation 2008 | 160 258 503 |  |  | 160 258 503 |  |
-| 04 | Recrutement dans les corps propres de l’administration de la | Prévision LFI 2008 | 885 677 | 4 291 851 |  | 5 177 528 | 5 177 528 |
+| 02 | Personnels du programme "Jeunesse et vie associative" | Prévision LFI 2008 | 37 210 883 |  |  | 37 210 883 | 37 210 883 |
+| + |  | Consommation 2008 | 35 743 059 |  |  | 35 743 059 |  |
+| 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Prévision LFI 2008 | 152 695 020 |  |  | 152 695 020 | 152 695 020 |
+| + |  | Consommation 2008 | 160 258 503 |  |  | 160 258 503 |  |
+| 04 | Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) | Prévision LFI 2008 | 885 677 | 4 291 851 |  | 5 177 528 | 5 177 528 |
 | + |  | Consommation 2008 | 111 610 | 3 014 270 |  | 3 125 880 |  |
-| + | jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) |  |  |  |  |  |  |
-| 05 | Logistique, investissements et moyens généraux de | Prévision LFI 2008 |  | 50 414 637 | 2 654 200 | 53 068 837 | 53 268 837 |
+| 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements | Prévision LFI 2008 |  | 50 414 637 | 2 654 200 | 53 068 837 | 53 268 837 |
 | + |  | Consommation 2008 |  | 47 348 087 | 2 612 529 | 49 960 616 |  |
-| + | l’administration centrale, des services déconcentrés et des établissements |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 384 601 635 | 54 706 488 | 2 654 200 | 441 962 323 | 442 162 323 |
 | Ouvertures par voie de FDC et ADP |  |  | 0 | \+145 589 |  | \+145 589 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+650 000 | -3 505 921 |  | -2 855 921 |  |
@@ -4060,19 +4055,16 @@ Les Centres d’éducation populaire et de sport (CREPS) sont depuis plusieurs a
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | Prévision LFI 2007 | 188 966 642 |  |  |  | 188 966 642 | 188 966 642 |
 | + |  | Consommation 2007 | 182 726 187 |  |  |  |  | 182 726 187 |
-| 02 | Personnels du programme | Prévision LFI 2007 | 37 657 932 |  |  |  | 37 657 932 | 37 657 932 |
-| + | "Jeunesse et vie associative" | Consommation 2007 | 34 674 388 |  |  |  |  | 34 674 388 |
-| 03 | Personnels du programme | Prévision LFI 2007 | 148 499 012 |  |  |  | 148 499 012 | 148 499 012 |
-| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Consommation 2007 | 156 340 032 |  |  |  |  | 156 340 032 |
-| 04 | Recrutement dans les corps propres de l’administration de la | Prévision LFI 2007 | 731 222 | 4 134 856 |  |  | 4 866 078 | 4 866 078 |
+| 02 | Personnels du programme "Jeunesse et vie associative" | Prévision LFI 2007 | 37 657 932 |  |  |  | 37 657 932 | 37 657 932 |
+| + |  | Consommation 2007 | 34 674 388 |  |  |  |  | 34 674 388 |
+| 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Prévision LFI 2007 | 148 499 012 |  |  |  | 148 499 012 | 148 499 012 |
+| + |  | Consommation 2007 | 156 340 032 |  |  |  |  | 156 340 032 |
+| 04 | Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) | Prévision LFI 2007 | 731 222 | 4 134 856 |  |  | 4 866 078 | 4 866 078 |
 | + |  | Consommation 2007 | 50 282 | 3 363 412 |  |  |  | 3 413 694 |
-| + | jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) |  |  |  |  |  |  |  |
-| 05 | Logistique, investissements et moyens généraux de | Prévision LFI 2007 |  | 36 382 744 | 4 000 000 |  | 40 382 744 | 40 492 744 |
+| 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements | Prévision LFI 2007 |  | 36 382 744 | 4 000 000 |  | 40 382 744 | 40 492 744 |
 | + |  | Consommation 2007 |  | 35 076 227 | 4 284 526 |  |  | 39 360 753 |
-| + | l’administration centrale, des services déconcentrés et des établissements |  |  |  |  |  |  |  |
-| 06 | Contribution aux exonérations de charges sociales sur la | Prévision LFI 2007 |  |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
+| 06 | Contribution aux exonérations de charges sociales sur la rémunération du droit à l’image des sportifs professionnels | Prévision LFI 2007 |  |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
 | + |  | Consommation 2007 |  |  |  | 17 290 000 |  | 17 290 000 |
-| + | rémunération du droit à l’image des sportifs professionnels |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  |  | 375 854 808 | 40 517 600 | 4 000 000 | 15 000 000 | 435 372 408 | 435 482 408 |
 | Total des AE consommées |  |  | 373 790 889 | 38 439 639 | 4 284 526 | 17 290 000 |  | 433 805 054 |
 <!-- /tableau -->
@@ -4089,19 +4081,16 @@ Les Centres d’éducation populaire et de sport (CREPS) sont depuis plusieurs a
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Personnels du programme "Sport" | Prévision LFI 2007 | 188 966 642 |  |  |  | 188 966 642 | 188 966 642 |
 | + |  | Consommation 2007 | 182 726 187 |  |  |  |  | 182 726 187 |
-| 02 | Personnels du programme | Prévision LFI 2007 | 37 657 932 |  |  |  | 37 657 932 | 37 657 932 |
-| + | "Jeunesse et vie associative" | Consommation 2007 | 34 674 388 |  |  |  |  | 34 674 388 |
-| 03 | Personnels du programme | Prévision LFI 2007 | 148 499 012 |  |  |  | 148 499 012 | 148 499 012 |
-| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Consommation 2007 | 156 340 032 |  |  |  |  | 156 340 032 |
-| 04 | Recrutement dans les corps propres de l’administration de la | Prévision LFI 2007 | 731 222 | 4 134 856 |  |  | 4 866 078 | 4 866 078 |
+| 02 | Personnels du programme "Jeunesse et vie associative" | Prévision LFI 2007 | 37 657 932 |  |  |  | 37 657 932 | 37 657 932 |
+| + |  | Consommation 2007 | 34 674 388 |  |  |  |  | 34 674 388 |
+| 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Prévision LFI 2007 | 148 499 012 |  |  |  | 148 499 012 | 148 499 012 |
+| + |  | Consommation 2007 | 156 340 032 |  |  |  |  | 156 340 032 |
+| 04 | Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) | Prévision LFI 2007 | 731 222 | 4 134 856 |  |  | 4 866 078 | 4 866 078 |
 | + |  | Consommation 2007 | 50 282 | 3 275 673 |  |  |  | 3 325 955 |
-| + | jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) |  |  |  |  |  |  |  |
-| 05 | Logistique, investissements et moyens généraux de | Prévision LFI 2007 |  | 36 382 744 | 7 811 000 |  | 44 193 744 | 44 303 744 |
+| 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements | Prévision LFI 2007 |  | 36 382 744 | 7 811 000 |  | 44 193 744 | 44 303 744 |
 | + |  | Consommation 2007 |  | 34 305 921 | 5 715 807 |  |  | 40 021 728 |
-| + | l’administration centrale, des services déconcentrés et des établissements |  |  |  |  |  |  |  |
-| 06 | Contribution aux exonérations de charges sociales sur la | Prévision LFI 2007 |  |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
+| 06 | Contribution aux exonérations de charges sociales sur la rémunération du droit à l’image des sportifs professionnels | Prévision LFI 2007 |  |  |  | 15 000 000 | 15 000 000 | 15 000 000 |
 | + |  | Consommation 2007 |  |  |  | 17 290 000 |  | 17 290 000 |
-| + | rémunération du droit à l’image des sportifs professionnels |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  |  | 375 854 808 | 40 517 600 | 7 811 000 | 15 000 000 | 439 183 408 | 439 293 408 |
 | Total des CP consommés |  |  | 373 790 889 | 37 581 594 | 5 715 807 | 17 290 000 |  | 434 378 290 |
 <!-- /tableau -->
@@ -4544,16 +4533,16 @@ En ce qui concerne le coût complet d’exploitation des locaux, les ratios de c
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Personnels du programme | Prévision LFI | 193 810 055 | 0 | 193 810 055 | 193 810 055 | 0 | 193 810 055 |
-| + | "Sport" | Consommation | 186 369 006 | 0 | 186 369 006 | 186 369 006 | 0 | 186 369 006 |
-| 02 | Personnels du programme | Prévision LFI | 37 210 883 | 0 | 37 210 883 | 37 210 883 | 0 | 37 210 883 |
-| + | "Jeunesse et vie associative" | Consommation | 35 743 059 | 0 | 35 743 059 | 35 743 059 | 0 | 35 743 059 |
-| 03 | Personnels du programme | Prévision LFI | 152 695 020 | 0 | 152 695 020 | 152 695 020 | 0 | 152 695 020 |
-| + | "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Consommation | 160 258 503 | 0 | 160 258 503 | 160 258 503 | 0 | 160 258 503 |
-| 04 | Recrutement dans les corps | Prévision LFI | 885 677 | 4 291 851 | 5 177 528 | 885 677 | 4 291 851 | 5 177 528 |
-| + | propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) | Consommation | 111 610 | 2 967 602 | 3 079 212 | 111 610 | 3 014 270 | 3 125 880 |
-| 05 | Logistique, investissements et | Prévision LFI |  | 53 150 387 | 53 350 387 |  | 53 068 837 | 53 268 837 |
-| + | moyens généraux de l’administration centrale, des services déconcentrés et des établissements | Consommation |  | 50 368 652 | 50 368 652 |  | 49 960 616 | 49 960 616 |
+| 01 | Personnels du programme "Sport" | Prévision LFI | 193 810 055 | 0 | 193 810 055 | 193 810 055 | 0 | 193 810 055 |
+| + |  | Consommation | 186 369 006 | 0 | 186 369 006 | 186 369 006 | 0 | 186 369 006 |
+| 02 | Personnels du programme "Jeunesse et vie associative" | Prévision LFI | 37 210 883 | 0 | 37 210 883 | 37 210 883 | 0 | 37 210 883 |
+| + |  | Consommation | 35 743 059 | 0 | 35 743 059 | 35 743 059 | 0 | 35 743 059 |
+| 03 | Personnels du programme "Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative" | Prévision LFI | 152 695 020 | 0 | 152 695 020 | 152 695 020 | 0 | 152 695 020 |
+| + |  | Consommation | 160 258 503 | 0 | 160 258 503 | 160 258 503 | 0 | 160 258 503 |
+| 04 | Recrutement dans les corps propres de l’administration de la jeunesse et des sports, formation et action sociale pour les personnels (libellé modifié) | Prévision LFI | 885 677 | 4 291 851 | 5 177 528 | 885 677 | 4 291 851 | 5 177 528 |
+| + |  | Consommation | 111 610 | 2 967 602 | 3 079 212 | 111 610 | 3 014 270 | 3 125 880 |
+| 05 | Logistique, investissements et moyens généraux de l’administration centrale, des services déconcentrés et des établissements | Prévision LFI |  | 53 150 387 | 53 350 387 |  | 53 068 837 | 53 268 837 |
+| + |  | Consommation |  | 50 368 652 | 50 368 652 |  | 49 960 616 | 49 960 616 |
 | Total des crédits prévus en LFI |  |  | 384 601 635 | 57 442 238 | 442 243 873 | 384 601 635 | 57 360 688 | 442 162 323 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+650 000 | -2 626 714 | -1 976 714 | \+650 000 | -3 360 332 | -2 710 332 |
 | Total des crédits ouverts |  |  | 385 251 635 | 54 815 524 | 440 067 159 | 385 251 635 | 54 000 356 | 439 251 991 |

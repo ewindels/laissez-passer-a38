@@ -489,18 +489,18 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes | Prévision LFI 2016 |  | 1 736 269 276 | 1 736 269 276 | 1 736 269 276 |
-| + et groupements de communes | Consommation 2016 | -970 | 1 660 297 626 | 1 660 296 656 |  |
-| 02 – Dotation générale de | Prévision LFI 2016 |  | 130 308 258 | 130 308 258 | 130 308 258 |
-| + décentralisation des communes | Consommation 2016 | 300 | 146 437 857 | 146 438 157 |  |
-| 03 – Soutien aux projets des | Prévision LFI 2016 |  | 215 855 969 | 215 855 969 | 215 855 969 |
-| + départements | Consommation 2016 |  | 150 608 047 | 150 608 047 |  |
-| 04 – Dotation générale de | Prévision LFI 2016 |  | 265 318 252 | 265 318 252 | 265 318 252 |
-| + décentralisation des départements | Consommation 2016 |  | 266 219 465 | 266 219 465 |  |
-| 05 – Dotation générale de | Prévision LFI 2016 |  | 992 516 495 | 992 516 495 | 992 516 495 |
-| + décentralisation des régions | Consommation 2016 |  | 994 830 544 | 994 830 544 |  |
-| 06 – Dotation générale de | Prévision LFI 2016 |  | 225 368 902 | 225 368 902 | 225 368 902 |
-| + décentralisation concours particuliers | Consommation 2016 |  | 217 021 293 | 217 021 293 |  |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI 2016 |  | 1 736 269 276 | 1 736 269 276 | 1 736 269 276 |
+| + | Consommation 2016 | -970 | 1 660 297 626 | 1 660 296 656 |  |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI 2016 |  | 130 308 258 | 130 308 258 | 130 308 258 |
+| + | Consommation 2016 | 300 | 146 437 857 | 146 438 157 |  |
+| 03 – Soutien aux projets des départements | Prévision LFI 2016 |  | 215 855 969 | 215 855 969 | 215 855 969 |
+| + | Consommation 2016 |  | 150 608 047 | 150 608 047 |  |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI 2016 |  | 265 318 252 | 265 318 252 | 265 318 252 |
+| + | Consommation 2016 |  | 266 219 465 | 266 219 465 |  |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI 2016 |  | 992 516 495 | 992 516 495 | 992 516 495 |
+| + | Consommation 2016 |  | 994 830 544 | 994 830 544 |  |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2016 |  | 225 368 902 | 225 368 902 | 225 368 902 |
+| + | Consommation 2016 |  | 217 021 293 | 217 021 293 |  |
 | Total des AE prévues en LFI |  |  | 3 565 637 152 | 3 565 637 152 | 3 565 637 152 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -50 588 871 |  | -50 588 871 |  |
@@ -515,18 +515,18 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes | Prévision LFI 2016 |  | 881 480 193 | 881 480 193 | 881 480 193 |
-| + et groupements de communes | Consommation 2016 | 10 033 | 714 112 287 | 714 122 320 |  |
-| 02 – Dotation générale de | Prévision LFI 2016 |  | 130 308 258 | 130 308 258 | 130 308 258 |
-| + décentralisation des communes | Consommation 2016 | 300 | 146 521 857 | 146 522 157 |  |
-| 03 – Soutien aux projets des | Prévision LFI 2016 |  | 215 855 969 | 215 855 969 | 215 855 969 |
-| + départements | Consommation 2016 |  | 151 297 358 | 151 297 358 |  |
-| 04 – Dotation générale de | Prévision LFI 2016 |  | 265 318 252 | 265 318 252 | 265 318 252 |
-| + décentralisation des départements | Consommation 2016 |  | 266 219 465 | 266 219 465 |  |
-| 05 – Dotation générale de | Prévision LFI 2016 |  | 992 516 495 | 992 516 495 | 992 516 495 |
-| + décentralisation des régions | Consommation 2016 |  | 994 830 544 | 994 830 544 |  |
-| 06 – Dotation générale de | Prévision LFI 2016 |  | 225 368 902 | 225 368 902 | 225 368 902 |
-| + décentralisation concours particuliers | Consommation 2016 |  | 218 921 652 | 218 921 652 |  |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI 2016 |  | 881 480 193 | 881 480 193 | 881 480 193 |
+| + | Consommation 2016 | 10 033 | 714 112 287 | 714 122 320 |  |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI 2016 |  | 130 308 258 | 130 308 258 | 130 308 258 |
+| + | Consommation 2016 | 300 | 146 521 857 | 146 522 157 |  |
+| 03 – Soutien aux projets des départements | Prévision LFI 2016 |  | 215 855 969 | 215 855 969 | 215 855 969 |
+| + | Consommation 2016 |  | 151 297 358 | 151 297 358 |  |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI 2016 |  | 265 318 252 | 265 318 252 | 265 318 252 |
+| + | Consommation 2016 |  | 266 219 465 | 266 219 465 |  |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI 2016 |  | 992 516 495 | 992 516 495 | 992 516 495 |
+| + | Consommation 2016 |  | 994 830 544 | 994 830 544 |  |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2016 |  | 225 368 902 | 225 368 902 | 225 368 902 |
+| + | Consommation 2016 |  | 218 921 652 | 218 921 652 |  |
 | Total des CP prévus en LFI |  |  | 2 710 848 069 | 2 710 848 069 | 2 710 848 069 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -164 265 791 |  | -164 265 791 |  |
@@ -546,18 +546,18 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes | Prévision LFI 2015 |  | 934 469 247 | 934 469 247 | 934 469 247 |
-| + et groupements de communes | Consommation 2015 | -1 422 567 | 882 443 690 |  | 881 021 123 |
-| 02 – Dotation générale de | Prévision LFI 2015 |  | 130 308 258 | 130 308 258 | 130 308 258 |
-| + décentralisation des communes | Consommation 2015 |  | 113 436 304 |  | 113 436 304 |
-| 03 – Soutien aux projets des | Prévision LFI 2015 |  | 219 355 969 | 219 355 969 | 219 355 969 |
-| + départements | Consommation 2015 |  | 207 346 893 |  | 207 346 893 |
-| 04 – Dotation générale de | Prévision LFI 2015 |  | 265 318 252 | 265 318 252 | 265 318 252 |
-| + décentralisation des départements | Consommation 2015 |  | 263 771 606 |  | 263 771 606 |
-| 05 – Dotation générale de | Prévision LFI 2015 |  | 992 506 917 | 992 506 917 | 992 506 917 |
-| + décentralisation des régions | Consommation 2015 |  | 993 792 863 |  | 993 792 863 |
-| 06 – Dotation générale de | Prévision LFI 2015 |  | 225 368 902 | 225 368 902 | 225 368 902 |
-| + décentralisation concours particuliers | Consommation 2015 |  | 225 928 564 |  | 225 928 564 |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI 2015 |  | 934 469 247 | 934 469 247 | 934 469 247 |
+| + | Consommation 2015 | -1 422 567 | 882 443 690 |  | 881 021 123 |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI 2015 |  | 130 308 258 | 130 308 258 | 130 308 258 |
+| + | Consommation 2015 |  | 113 436 304 |  | 113 436 304 |
+| 03 – Soutien aux projets des départements | Prévision LFI 2015 |  | 219 355 969 | 219 355 969 | 219 355 969 |
+| + | Consommation 2015 |  | 207 346 893 |  | 207 346 893 |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI 2015 |  | 265 318 252 | 265 318 252 | 265 318 252 |
+| + | Consommation 2015 |  | 263 771 606 |  | 263 771 606 |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI 2015 |  | 992 506 917 | 992 506 917 | 992 506 917 |
+| + | Consommation 2015 |  | 993 792 863 |  | 993 792 863 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2015 |  | 225 368 902 | 225 368 902 | 225 368 902 |
+| + | Consommation 2015 |  | 225 928 564 |  | 225 928 564 |
 | Total des AE prévues en LFI |  |  | 2 767 327 545 | 2 767 327 545 | 2 767 327 545 |
 | Total des AE consommées |  | -1 422 567 | 2 686 719 920 |  | 2 685 297 353 |
 <!-- /tableau -->
@@ -569,18 +569,18 @@ Le délai séparant la décision de subvention de la fin de réalisation des pro
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes | Prévision LFI 2015 |  | 699 179 990 | 699 179 990 | 699 179 990 |
-| + et groupements de communes | Consommation 2015 | -1 422 567 | 648 239 476 |  | 646 816 909 |
-| 02 – Dotation générale de | Prévision LFI 2015 |  | 130 308 258 | 130 308 258 | 130 308 258 |
-| + décentralisation des communes | Consommation 2015 |  | 114 296 313 |  | 114 296 313 |
-| 03 – Soutien aux projets des | Prévision LFI 2015 |  | 219 355 969 | 219 355 969 | 219 355 969 |
-| + départements | Consommation 2015 |  | 208 866 163 |  | 208 866 163 |
-| 04 – Dotation générale de | Prévision LFI 2015 |  | 265 318 252 | 265 318 252 | 265 318 252 |
-| + décentralisation des départements | Consommation 2015 |  | 263 771 606 |  | 263 771 606 |
-| 05 – Dotation générale de | Prévision LFI 2015 |  | 992 506 917 | 992 506 917 | 992 506 917 |
-| + décentralisation des régions | Consommation 2015 |  | 993 792 863 |  | 993 792 863 |
-| 06 – Dotation générale de | Prévision LFI 2015 |  | 225 368 902 | 225 368 902 | 225 368 902 |
-| + décentralisation concours particuliers | Consommation 2015 |  | 224 028 206 |  | 224 028 206 |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI 2015 |  | 699 179 990 | 699 179 990 | 699 179 990 |
+| + | Consommation 2015 | -1 422 567 | 648 239 476 |  | 646 816 909 |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI 2015 |  | 130 308 258 | 130 308 258 | 130 308 258 |
+| + | Consommation 2015 |  | 114 296 313 |  | 114 296 313 |
+| 03 – Soutien aux projets des départements | Prévision LFI 2015 |  | 219 355 969 | 219 355 969 | 219 355 969 |
+| + | Consommation 2015 |  | 208 866 163 |  | 208 866 163 |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI 2015 |  | 265 318 252 | 265 318 252 | 265 318 252 |
+| + | Consommation 2015 |  | 263 771 606 |  | 263 771 606 |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI 2015 |  | 992 506 917 | 992 506 917 | 992 506 917 |
+| + | Consommation 2015 |  | 993 792 863 |  | 993 792 863 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI 2015 |  | 225 368 902 | 225 368 902 | 225 368 902 |
+| + | Consommation 2015 |  | 224 028 206 |  | 224 028 206 |
 | Total des CP prévus en LFI |  |  | 2 532 038 288 | 2 532 038 288 | 2 532 038 288 |
 | Total des CP consommés |  | -1 422 567 | 2 452 994 627 |  | 2 451 572 060 |
 <!-- /tableau -->
@@ -707,18 +707,18 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux projets des communes | Prévision LFI |  | 1 736 269 276 | 1 736 269 276 |  | 881 480 193 | 881 480 193 |
-| + et groupements de communes | Consommation |  | 1 660 296 656 | 1 660 296 656 |  | 714 122 320 | 714 122 320 |
-| 02 – Dotation générale de | Prévision LFI |  | 130 308 258 | 130 308 258 |  | 130 308 258 | 130 308 258 |
-| + décentralisation des communes | Consommation |  | 146 438 157 | 146 438 157 |  | 146 522 157 | 146 522 157 |
-| 03 – Soutien aux projets des | Prévision LFI |  | 215 855 969 | 215 855 969 |  | 215 855 969 | 215 855 969 |
-| + départements | Consommation |  | 150 608 047 | 150 608 047 |  | 151 297 358 | 151 297 358 |
-| 04 – Dotation générale de | Prévision LFI |  | 265 318 252 | 265 318 252 |  | 265 318 252 | 265 318 252 |
-| + décentralisation des départements | Consommation |  | 266 219 465 | 266 219 465 |  | 266 219 465 | 266 219 465 |
-| 05 – Dotation générale de | Prévision LFI |  | 992 516 495 | 992 516 495 |  | 992 516 495 | 992 516 495 |
-| + décentralisation des régions | Consommation |  | 994 830 544 | 994 830 544 |  | 994 830 544 | 994 830 544 |
-| 06 – Dotation générale de | Prévision LFI |  | 225 368 902 | 225 368 902 |  | 225 368 902 | 225 368 902 |
-| + décentralisation concours particuliers | Consommation |  | 217 021 293 | 217 021 293 |  | 218 921 652 | 218 921 652 |
+| 01 – Soutien aux projets des communes et groupements de communes | Prévision LFI |  | 1 736 269 276 | 1 736 269 276 |  | 881 480 193 | 881 480 193 |
+| + | Consommation |  | 1 660 296 656 | 1 660 296 656 |  | 714 122 320 | 714 122 320 |
+| 02 – Dotation générale de décentralisation des communes | Prévision LFI |  | 130 308 258 | 130 308 258 |  | 130 308 258 | 130 308 258 |
+| + | Consommation |  | 146 438 157 | 146 438 157 |  | 146 522 157 | 146 522 157 |
+| 03 – Soutien aux projets des départements | Prévision LFI |  | 215 855 969 | 215 855 969 |  | 215 855 969 | 215 855 969 |
+| + | Consommation |  | 150 608 047 | 150 608 047 |  | 151 297 358 | 151 297 358 |
+| 04 – Dotation générale de décentralisation des départements | Prévision LFI |  | 265 318 252 | 265 318 252 |  | 265 318 252 | 265 318 252 |
+| + | Consommation |  | 266 219 465 | 266 219 465 |  | 266 219 465 | 266 219 465 |
+| 05 – Dotation générale de décentralisation des régions | Prévision LFI |  | 992 516 495 | 992 516 495 |  | 992 516 495 | 992 516 495 |
+| + | Consommation |  | 994 830 544 | 994 830 544 |  | 994 830 544 | 994 830 544 |
+| 06 – Dotation générale de décentralisation concours particuliers | Prévision LFI |  | 225 368 902 | 225 368 902 |  | 225 368 902 | 225 368 902 |
+| + | Consommation |  | 217 021 293 | 217 021 293 |  | 218 921 652 | 218 921 652 |
 | Total des crédits prévus en LFI |  |  | 3 565 637 152 | 3 565 637 152 |  | 2 710 848 069 | 2 710 848 069 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -50 588 871 | -50 588 871 | 0 | -164 265 791 | -164 265 791 |
 | Total des crédits ouverts |  | 0 | 3 515 048 281 | 3 515 048 281 | 0 | 2 546 582 278 | 2 546 582 278 |
@@ -1615,9 +1615,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 2 122 116 | 2 122 116 |  | 1 639 900 | 1 639 900 |
 | 04 – Dotations Outre-Mer | Prévision LFI |  | 138 493 978 | 138 493 978 |  | 138 493 978 | 138 493 978 |
 | + | Consommation |  | 138 557 261 | 138 557 261 |  | 138 557 261 | 138 557 261 |
-| 05 – Fonds interministériel de prévention de la | Prévision LFI |  | 69 395 501 | 69 395 501 |  | 54 415 138 | 54 415 138 |
+| 05 – Fonds interministériel de prévention de la délinquance(nouveau) | Prévision LFI |  | 69 395 501 | 69 395 501 |  | 54 415 138 | 54 415 138 |
 | + | Consommation |  | 50 874 541 | 50 874 541 |  | 62 939 679 | 62 939 679 |
-| + délinquance(nouveau) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 334 051 560 | 334 141 560 |  | 323 104 885 | 323 194 885 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | \+227 100 790 | \+227 100 790 | 0 | \+212 173 527 | \+212 173 527 |
 | Total des crédits ouverts |  | 0 | 561 152 350 | 561 152 350 | 0 | 535 278 412 | 535 278 412 |

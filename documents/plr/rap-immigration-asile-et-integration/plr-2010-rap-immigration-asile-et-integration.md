@@ -245,8 +245,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 | + | Consommation | 76 545 933 | 87 378 778 | 75 778 314 | 87 171 428 |
 | › 11 Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI y.c. FDC et ADP | 15 673 592 | 20 360 000 | 15 673 592 | 20 360 000 |
 | + | Consommation | 8 489 979 | 23 847 337 | 8 318 787 | 23 847 337 |
-| › 12 Actions d’intégration des étrangers en situation régulière et des réfugiés | Prévision LFI y.c. FDC et ADP | 64 972 000 | 70 408 914 | 64 972 000 | 70 534 547 |
-| + (libellé modifié) | Consommation | 66 142 754 | 61 624 868 | 65 564 979 | 61 418 128 |
+| › 12 Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | Prévision LFI y.c. FDC et ADP | 64 972 000 | 70 408 914 | 64 972 000 | 70 534 547 |
+| + | Consommation | 66 142 754 | 61 624 868 | 65 564 979 | 61 418 128 |
 | › 13 Aide au retour et à la réinsertion | Prévision LFI y.c. FDC et ADP | 1 500 000 | 1 500 000 | 1 500 000 | 1 500 000 |
 | + | Consommation | 13 200 |  | 13 200 |  |
 | › 14 Naturalisation et accès à la nationalité | Prévision LFI y.c. FDC et ADP | 1 800 000 | 2 000 000 | 1 800 000 | 2 000 000 |
@@ -2236,13 +2236,13 @@ Après la conférence sur l’intégration de la présidence française de l'Uni
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Actions nationales d’accueil des | Prévision LFI 2010 | 15 000 000 |  |  | 15 000 000 | 20 360 000 |
-| + | étrangers primo arrivants et de formation linguistique (libellé modifié) | Consommation 2010 | 18 609 451 |  | 5 237 886 | 23 847 337 |  |
-| 12 | Actions d’intégration des étrangers | Prévision LFI 2010 | 3 000 000 |  | 57 775 742 | 60 775 742 | 70 408 914 |
-| + | en situation régulière et des réfugiés (libellé modifié) | Consommation 2010 | 3 180 457 |  | 58 444 411 | 61 624 868 |  |
+| 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI 2010 | 15 000 000 |  |  | 15 000 000 | 20 360 000 |
+| + |  | Consommation 2010 | 18 609 451 |  | 5 237 886 | 23 847 337 |  |
+| 12 | Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | Prévision LFI 2010 | 3 000 000 |  | 57 775 742 | 60 775 742 | 70 408 914 |
+| + |  | Consommation 2010 | 3 180 457 |  | 58 444 411 | 61 624 868 |  |
 | 13 | Aide au retour et à la réinsertion |  |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
-| 14 | Naturalisation et accès à la | Prévision LFI 2010 | 2 000 000 |  |  | 2 000 000 | 2 000 000 |
-| + | nationalité | Consommation 2010 | 1 851 033 | 55 540 |  | 1 906 573 |  |
+| 14 | Naturalisation et accès à la nationalité | Prévision LFI 2010 | 2 000 000 |  |  | 2 000 000 | 2 000 000 |
+| + |  | Consommation 2010 | 1 851 033 | 55 540 |  | 1 906 573 |  |
 | Total des AE prévues en LFI |  |  | 20 000 000 |  | 59 275 742 | 79 275 742 | 94 268 914 |
 | Ouvertures par voie de FDC et ADP |  |  | \+6 377 646 |  |  | \+6 377 646 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+3 047 588 |  |  | \+3 047 588 |  |
@@ -2257,13 +2257,13 @@ Après la conférence sur l’intégration de la présidence française de l'Uni
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Actions nationales d’accueil des | Prévision LFI 2010 | 15 000 000 |  |  | 15 000 000 | 20 360 000 |
-| + | étrangers primo arrivants et de formation linguistique (libellé modifié) | Consommation 2010 | 18 609 451 |  | 5 237 886 | 23 847 337 |  |
-| 12 | Actions d’intégration des étrangers | Prévision LFI 2010 | 3 000 000 |  | 57 901 375 | 60 901 375 | 70 534 547 |
-| + | en situation régulière et des réfugiés (libellé modifié) | Consommation 2010 | 3 148 091 |  | 58 270 037 | 61 418 128 |  |
+| 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI 2010 | 15 000 000 |  |  | 15 000 000 | 20 360 000 |
+| + |  | Consommation 2010 | 18 609 451 |  | 5 237 886 | 23 847 337 |  |
+| 12 | Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | Prévision LFI 2010 | 3 000 000 |  | 57 901 375 | 60 901 375 | 70 534 547 |
+| + |  | Consommation 2010 | 3 148 091 |  | 58 270 037 | 61 418 128 |  |
 | 13 | Aide au retour et à la réinsertion |  |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
-| 14 | Naturalisation et accès à la | Prévision LFI 2010 | 2 000 000 |  |  | 2 000 000 | 2 000 000 |
-| + | nationalité | Consommation 2010 | 1 855 185 | 50 778 |  | 1 905 963 |  |
+| 14 | Naturalisation et accès à la nationalité | Prévision LFI 2010 | 2 000 000 |  |  | 2 000 000 | 2 000 000 |
+| + |  | Consommation 2010 | 1 855 185 | 50 778 |  | 1 905 963 |  |
 | Total des CP prévus en LFI |  |  | 20 000 000 |  | 59 401 375 | 79 401 375 | 94 394 547 |
 | Ouvertures par voie de FDC et ADP |  |  | \+6 377 646 |  |  | \+6 377 646 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+3 344 393 |  |  | \+3 344 393 |  |
@@ -2283,12 +2283,10 @@ Après la conférence sur l’intégration de la présidence française de l'Uni
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Actions nationales d’accueil des étrangers primo arrivants et de | Prévision LFI 2009 | 10 303 592 |  |  | 10 303 592 | 15 673 592 |
+| 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI 2009 | 10 303 592 |  |  | 10 303 592 | 15 673 592 |
 | + |  | Consommation 2009 | 4 700 000 |  | 3 789 979 |  | 8 489 979 |
-| + | formation linguistique (libellé modifié) |  |  |  |  |  |  |
-| 12 | Actions d’intégration des étrangers en situation régulière et des | Prévision LFI 2009 | 3 000 000 |  | 56 504 500 | 59 504 500 | 64 972 000 |
+| 12 | Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | Prévision LFI 2009 | 3 000 000 |  | 56 504 500 | 59 504 500 | 64 972 000 |
 | + |  | Consommation 2009 | 2 997 250 |  | 63 145 504 |  | 66 142 754 |
-| + | réfugiés (libellé modifié) |  |  |  |  |  |  |
 | 13 | Aide au retour et à la réinsertion | Prévision LFI 2009 |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
 | + |  | Consommation 2009 |  |  | 13 200 |  | 13 200 |
 | 14 | Naturalisation et accès à la nationalité | Prévision LFI 2009 | 1 800 000 |  |  | 1 800 000 | 1 800 000 |
@@ -2304,12 +2302,10 @@ Après la conférence sur l’intégration de la présidence française de l'Uni
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Actions nationales d’accueil des étrangers primo arrivants et de | Prévision LFI 2009 | 10 303 592 |  |  | 10 303 592 | 15 673 592 |
+| 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI 2009 | 10 303 592 |  |  | 10 303 592 | 15 673 592 |
 | + |  | Consommation 2009 | 4 700 000 |  | 3 618 787 |  | 8 318 787 |
-| + | formation linguistique (libellé modifié) |  |  |  |  |  |  |
-| 12 | Actions d’intégration des étrangers en situation régulière et des | Prévision LFI 2009 | 3 000 000 |  | 56 504 500 | 59 504 500 | 64 972 000 |
+| 12 | Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | Prévision LFI 2009 | 3 000 000 |  | 56 504 500 | 59 504 500 | 64 972 000 |
 | + |  | Consommation 2009 | 2 997 250 |  | 62 567 729 |  | 65 564 979 |
-| + | réfugiés (libellé modifié) |  |  |  |  |  |  |
 | 13 | Aide au retour et à la réinsertion | Prévision LFI 2009 |  |  | 1 500 000 | 1 500 000 | 1 500 000 |
 | + |  | Consommation 2009 |  |  | 13 200 |  | 13 200 |
 | 14 | Naturalisation et accès à la nationalité | Prévision LFI 2009 | 1 800 000 |  |  | 1 800 000 | 1 800 000 |
@@ -2634,13 +2630,13 @@ Durée moyenne d’instruction d’un dossier de naturalisation : le délai moye
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | Actions nationales d’accueil des | Prévision LFI |  | 15 000 000 | 20 360 000 |  | 15 000 000 | 20 360 000 |
-| + | étrangers primo arrivants et de formation linguistique (libellé modifié) | Consommation |  | 23 847 337 | 23 847 337 |  | 23 847 337 | 23 847 337 |
-| 12 | Actions d’intégration des | Prévision LFI |  | 60 775 742 | 70 408 914 |  | 60 901 375 | 70 534 547 |
-| + | étrangers en situation régulière et des réfugiés (libellé modifié) | Consommation |  | 61 624 868 | 61 624 868 |  | 61 418 128 | 61 418 128 |
+| 11 | Actions nationales d’accueil des étrangers primo arrivants et de formation linguistique (libellé modifié) | Prévision LFI |  | 15 000 000 | 20 360 000 |  | 15 000 000 | 20 360 000 |
+| + |  | Consommation |  | 23 847 337 | 23 847 337 |  | 23 847 337 | 23 847 337 |
+| 12 | Actions d’intégration des étrangers en situation régulière et des réfugiés (libellé modifié) | Prévision LFI |  | 60 775 742 | 70 408 914 |  | 60 901 375 | 70 534 547 |
+| + |  | Consommation |  | 61 624 868 | 61 624 868 |  | 61 418 128 | 61 418 128 |
 | 13 | Aide au retour et à la réinsertion |  |  | 1 500 000 | 1 500 000 |  | 1 500 000 | 1 500 000 |
-| 14 | Naturalisation et accès à la | Prévision LFI |  | 2 000 000 | 2 000 000 |  | 2 000 000 | 2 000 000 |
-| + | nationalité | Consommation |  | 1 906 573 | 1 906 573 |  | 1 905 963 | 1 905 963 |
+| 14 | Naturalisation et accès à la nationalité | Prévision LFI |  | 2 000 000 | 2 000 000 |  | 2 000 000 | 2 000 000 |
+| + |  | Consommation |  | 1 906 573 | 1 906 573 |  | 1 905 963 | 1 905 963 |
 | Total des crédits prévus en LFI |  |  |  | 79 275 742 | 94 268 914 |  | 79 401 375 | 94 394 547 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+9 425 234 | \+9 425 234 | 0 | \+9 722 039 | \+9 722 039 |
 | Total des crédits ouverts |  |  | 0 | 88 700 976 | 88 700 976 | 0 | 89 123 414 | 89 123 414 |

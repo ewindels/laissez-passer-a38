@@ -535,8 +535,8 @@ Les orientations stratégiques pour l'année 2012 s'inscrivent dans la continuit
 | + |  | Consommation 2011 | 605 345 |  | 2 461 876 |  | 3 067 221 |  |
 | 08 | Acquisition et enrichissement des collections publiques | Prévision LFI 2011 | 4 337 489 | 5 792 896 | 6 500 854 |  | 16 631 239 | 16 631 239 |
 | + |  | Consommation 2011 | 7 254 102 | 6 407 708 | 3 287 601 |  | 16 949 411 |  |
-| 09 | Patrimoine archéologique | Prévision LFI 2011 |  | 1 500 000 | 6 908 766 |  | 8 408 766 | 8 408 766 |
-| + | (nouveau) | Consommation 2011 | 66 672 870 | 297 112 | 12 466 874 | 21 000 000 | 100 436 856 |  |
+| 09 | Patrimoine archéologique (nouveau) | Prévision LFI 2011 |  | 1 500 000 | 6 908 766 |  | 8 408 766 | 8 408 766 |
+| + |  | Consommation 2011 | 66 672 870 | 297 112 | 12 466 874 | 21 000 000 | 100 436 856 |  |
 | Total des AE prévues en LFI |  |  | 418 309 233 | 223 304 514 | 207 318 340 |  | 848 932 087 | 856 586 087 |
 | Ouvertures par voie de FDC et ADP |  |  | \+4 772 288 |  |  |  | \+4 772 288 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+254 364 871 |  |  |  | \+254 364 871 |  |
@@ -566,8 +566,8 @@ Les orientations stratégiques pour l'année 2012 s'inscrivent dans la continuit
 | + |  | Consommation 2011 | 629 839 |  | 2 481 876 |  | 3 111 715 |  |
 | 08 | Acquisition et enrichissement des collections publiques | Prévision LFI 2011 | 4 337 489 | 5 792 896 | 6 500 854 |  | 16 631 239 | 16 631 239 |
 | + |  | Consommation 2011 | 7 254 102 | 6 407 708 | 3 287 601 |  | 16 949 411 |  |
-| 09 | Patrimoine archéologique | Prévision LFI 2011 |  | 1 100 000 | 5 838 766 |  | 6 938 766 | 6 938 766 |
-| + | (nouveau) | Consommation 2011 | 66 413 972 | 6 290 018 | 10 693 640 | 21 000 000 | 104 397 630 |  |
+| 09 | Patrimoine archéologique (nouveau) | Prévision LFI 2011 |  | 1 100 000 | 5 838 766 |  | 6 938 766 | 6 938 766 |
+| + |  | Consommation 2011 | 66 413 972 | 6 290 018 | 10 693 640 | 21 000 000 | 104 397 630 |  |
 | Total des CP prévus en LFI |  |  | 410 207 311 | 219 780 003 | 238 805 441 |  | 868 792 755 | 902 749 627 |
 | Ouvertures par voie de FDC et ADP |  |  | \+22 442 973 |  |  |  | \+22 442 973 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+39 778 626 |  |  |  | \+39 778 626 |  |
@@ -1404,16 +1404,16 @@ Enfin, il faut noter qu'aux résultats des indicateurs étudiés s'ajoute l'ense
 | + |  | Consommation |  | 377 838 157 | 377 838 157 |  | 314 027 932 | 314 027 932 |
 | 02 | Architecture | Prévision LFI |  | 26 080 463 | 26 080 463 |  | 25 580 463 | 25 580 463 |
 | + |  | Consommation |  | 30 088 693 | 30 088 693 |  | 28 117 762 | 28 117 762 |
-| 03 | Patrimoine des musées de | Prévision LFI |  | 391 848 129 | 397 872 129 |  | 371 875 293 | 397 039 293 |
-| + | France | Consommation |  | 397 716 414 | 397 716 414 |  | 386 884 819 | 386 884 819 |
+| 03 | Patrimoine des musées de France | Prévision LFI |  | 391 848 129 | 397 872 129 |  | 371 875 293 | 397 039 293 |
+| + |  | Consommation |  | 397 716 414 | 397 716 414 |  | 386 884 819 | 386 884 819 |
 | 04 | Patrimoine archivistique et célébrations nationales | Prévision LFI |  | 27 575 694 | 28 105 694 |  | 65 361 395 | 65 891 395 |
 | + |  | Consommation |  | 23 143 485 | 23 143 485 |  | 48 676 789 | 48 676 789 |
 | 07 | Patrimoine linguistique | Prévision LFI |  | 2 566 333 | 2 566 333 |  | 2 566 333 | 2 566 333 |
 | + |  | Consommation |  | 3 067 221 | 3 067 221 |  | 3 111 715 | 3 111 715 |
 | 08 | Acquisition et enrichissement des collections publiques | Prévision LFI |  | 16 631 239 | 16 631 239 |  | 16 631 239 | 16 631 239 |
 | + |  | Consommation |  | 16 949 411 | 16 949 411 |  | 16 949 411 | 16 949 411 |
-| 09 | Patrimoine archéologique | Prévision LFI |  | 8 408 766 | 8 408 766 |  | 6 938 766 | 6 938 766 |
-| + | (nouveau) | Consommation |  | 100 436 856 | 100 436 856 |  | 104 397 630 | 104 397 630 |
+| 09 | Patrimoine archéologique (nouveau) | Prévision LFI |  | 8 408 766 | 8 408 766 |  | 6 938 766 | 6 938 766 |
+| + |  | Consommation |  | 100 436 856 | 100 436 856 |  | 104 397 630 | 104 397 630 |
 | Total des crédits prévus en LFI |  |  |  | 848 932 087 | 856 586 087 |  | 868 792 755 | 902 749 627 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+259 137 159 | \+259 137 159 | 0 | \+62 221 599 | \+62 221 599 |
 | Total des crédits ouverts |  |  | 0 | 1 108 069 246 | 1 108 069 246 | 0 | 931 014 354 | 931 014 354 |
@@ -4710,10 +4710,10 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la | Prévision LFI 2011 | 295 128 327 | 21 900 000 | 365 001 674 | 682 030 001 | 682 030 001 |
-| + | production et à la diffusion du spectacle vivant | Consommation 2011 | 302 588 849 | 19 520 811 | 478 074 014 | 800 183 674 |  |
-| 02 | Soutien à la création, à la | Prévision LFI 2011 | 17 816 806 | 16 441 791 | 36 831 000 | 71 089 597 | 71 439 597 |
-| + | production et à la diffusion des arts plastiques | Consommation 2011 | 19 172 569 | 19 478 070 | 38 293 692 | 76 944 331 |  |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2011 | 295 128 327 | 21 900 000 | 365 001 674 | 682 030 001 | 682 030 001 |
+| + |  | Consommation 2011 | 302 588 849 | 19 520 811 | 478 074 014 | 800 183 674 |  |
+| 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2011 | 17 816 806 | 16 441 791 | 36 831 000 | 71 089 597 | 71 439 597 |
+| + |  | Consommation 2011 | 19 172 569 | 19 478 070 | 38 293 692 | 76 944 331 |  |
 | Total des AE prévues en LFI |  |  | 312 945 133 | 38 341 791 | 401 832 674 | 753 119 598 | 753 469 598 |
 | Ouvertures par voie de FDC et ADP |  |  | \+138 516 |  |  | \+138 516 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+146 754 082 |  |  | \+146 754 082 |  |
@@ -4728,10 +4728,10 @@ Les perspectives stratégiques du programme Création s’inscrivent dans la con
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la | Prévision LFI 2011 | 293 128 327 | 7 800 000 | 363 001 674 | 663 930 001 | 663 930 001 |
-| + | production et à la diffusion du spectacle vivant | Consommation 2011 | 301 039 390 | 7 424 194 | 394 203 923 | 702 667 507 |  |
-| 02 | Soutien à la création, à la | Prévision LFI 2011 | 17 816 806 | 17 480 099 | 37 581 000 | 72 877 905 | 73 227 905 |
-| + | production et à la diffusion des arts plastiques | Consommation 2011 | 19 396 333 | 12 164 719 | 42 492 324 | 74 053 376 |  |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2011 | 293 128 327 | 7 800 000 | 363 001 674 | 663 930 001 | 663 930 001 |
+| + |  | Consommation 2011 | 301 039 390 | 7 424 194 | 394 203 923 | 702 667 507 |  |
+| 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI 2011 | 17 816 806 | 17 480 099 | 37 581 000 | 72 877 905 | 73 227 905 |
+| + |  | Consommation 2011 | 19 396 333 | 12 164 719 | 42 492 324 | 74 053 376 |  |
 | Total des CP prévus en LFI |  |  | 310 945 133 | 25 280 099 | 400 582 674 | 736 807 906 | 737 157 906 |
 | Ouvertures par voie de FDC et ADP |  |  | \+138 516 |  |  | \+138 516 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+40 002 972 |  |  | \+40 002 972 |  |
@@ -5247,10 +5247,10 @@ L’objectif consiste à améliorer la diffusion et la circulation des œuvres e
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien à la création, à la | Prévision LFI |  | 682 030 001 | 682 030 001 |  | 663 930 001 | 663 930 001 |
-| + | production et à la diffusion du spectacle vivant | Consommation |  | 800 183 674 | 800 183 674 |  | 702 667 507 | 702 667 507 |
-| 02 | Soutien à la création, à la | Prévision LFI |  | 71 089 597 | 71 439 597 |  | 72 877 905 | 73 227 905 |
-| + | production et à la diffusion des arts plastiques | Consommation |  | 76 944 331 | 76 944 331 |  | 74 053 376 | 74 053 376 |
+| 01 | Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI |  | 682 030 001 | 682 030 001 |  | 663 930 001 | 663 930 001 |
+| + |  | Consommation |  | 800 183 674 | 800 183 674 |  | 702 667 507 | 702 667 507 |
+| 02 | Soutien à la création, à la production et à la diffusion des arts plastiques | Prévision LFI |  | 71 089 597 | 71 439 597 |  | 72 877 905 | 73 227 905 |
+| + |  | Consommation |  | 76 944 331 | 76 944 331 |  | 74 053 376 | 74 053 376 |
 | Total des crédits prévus en LFI |  |  |  | 753 119 598 | 753 469 598 |  | 736 807 906 | 737 157 906 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+146 892 598 | \+146 892 598 | 0 | \+40 141 488 | \+40 141 488 |
 | Total des crédits ouverts |  |  | 0 | 900 012 196 | 900 012 196 | 0 | 776 949 394 | 776 949 394 |
@@ -7510,9 +7510,8 @@ La démarche engagée pour l'élaboration d'une stratégie ministérielle de pol
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2011 |  | 142 975 303 | 33 698 846 | 70 682 373 |  | 247 356 522 | 259 196 522 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2011 |  | 142 975 303 | 33 698 846 | 70 682 373 |  | 247 356 522 | 259 196 522 |
 | + |  | Consommation 2011 | 591 | 145 525 819 | 38 185 868 | 80 152 585 |  | 263 864 863 |  |
-| + | insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 | Soutien à l’éducation artistique et culturelle | Prévision LFI 2011 |  |  |  | 30 883 975 |  | 30 883 975 | 30 883 975 |
 | + |  | Consommation 2011 |  | 496 411 |  | 30 314 029 |  | 30 810 440 |  |
 | 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2011 |  |  |  | 29 458 000 |  | 29 458 000 | 29 458 000 |
@@ -7537,9 +7536,8 @@ La démarche engagée pour l'élaboration d'une stratégie ministérielle de pol
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2011 |  | 142 975 303 | 12 345 607 | 69 551 119 |  | 224 872 029 | 230 572 029 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2011 |  | 142 975 303 | 12 345 607 | 69 551 119 |  | 224 872 029 | 230 572 029 |
 | + |  | Consommation 2011 | 591 | 145 202 700 | 4 224 896 | 71 696 723 |  | 221 124 910 |  |
-| + | insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 | Soutien à l’éducation artistique et culturelle | Prévision LFI 2011 |  |  |  | 31 533 143 |  | 31 533 143 | 31 533 143 |
 | + |  | Consommation 2011 |  | 496 411 |  | 29 837 554 |  | 30 333 965 |  |
 | 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2011 |  |  |  | 29 458 000 |  | 29 458 000 | 29 458 000 |
@@ -7569,9 +7567,8 @@ La démarche engagée pour l'élaboration d'une stratégie ministérielle de pol
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2010 | 0 | 139 339 009 | 19 940 000 | 77 721 981 |  | 237 000 990 | 240 465 990 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2010 | 0 | 139 339 009 | 19 940 000 | 77 721 981 |  | 237 000 990 | 240 465 990 |
 | + |  | Consommation 2010 | 111 492 485 | 139 898 036 | 28 484 256 | 71 268 262 |  |  | 351 143 039 |
-| + | insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 | Soutien à l’éducation artistique et culturelle | Prévision LFI 2010 | 0 | 500 000 |  | 31 454 632 |  | 31 954 632 | 31 954 632 |
 | + |  | Consommation 2010 | 539 828 | 0 |  | 29 810 196 |  |  | 30 350 024 |
 | 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2010 |  |  |  | 29 458 000 |  | 29 458 000 | 29 458 000 |
@@ -7593,9 +7590,8 @@ La démarche engagée pour l'élaboration d'une stratégie ministérielle de pol
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 2 › Dépenses de › personnel | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI 2010 | 0 | 139 339 009 | 7 710 000 | 71 892 338 |  | 218 941 347 | 222 406 347 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI 2010 | 0 | 139 339 009 | 7 710 000 | 71 892 338 |  | 218 941 347 | 222 406 347 |
 | + |  | Consommation 2010 | 111 492 485 | 140 586 381 | 22 625 612 | 69 182 175 |  |  | 343 886 653 |
-| + | insertion professionnelle |  |  |  |  |  |  |  |  |
 | 02 | Soutien à l’éducation artistique et culturelle | Prévision LFI 2010 | 0 | 500 000 |  | 32 994 612 |  | 33 494 612 | 33 494 612 |
 | + |  | Consommation 2010 | 539 828 | 54 700 |  | 31 775 203 |  |  | 32 369 731 |
 | 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI 2010 |  |  |  | 29 458 000 |  | 29 458 000 | 29 458 000 |
@@ -8200,9 +8196,8 @@ Les travaux structurants correspondant à l'optimisation du hall de l’immeuble
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Soutien aux établissements d’enseignement supérieur et | Prévision LFI |  | 247 356 522 | 259 196 522 |  | 224 872 029 | 230 572 029 |
+| 01 | Soutien aux établissements d’enseignement supérieur et insertion professionnelle | Prévision LFI |  | 247 356 522 | 259 196 522 |  | 224 872 029 | 230 572 029 |
 | + |  | Consommation | 591 | 263 864 272 | 263 864 863 | 591 | 221 124 319 | 221 124 910 |
-| + | insertion professionnelle |  |  |  |  |  |  |  |
 | 02 | Soutien à l’éducation artistique et culturelle | Prévision LFI |  | 30 883 975 | 30 883 975 |  | 31 533 143 | 31 533 143 |
 | + |  | Consommation |  | 30 810 440 | 30 810 440 |  | 30 333 965 | 30 333 965 |
 | 03 | Soutien aux établissements d’enseignement spécialisé | Prévision LFI |  | 29 458 000 | 29 458 000 |  | 29 458 000 | 29 458 000 |

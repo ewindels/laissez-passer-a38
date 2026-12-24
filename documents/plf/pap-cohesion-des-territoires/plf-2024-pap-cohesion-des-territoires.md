@@ -705,10 +705,10 @@ Entre mi-2021 et mi-2022, le nombre total d’entreprises créées est en baisse
 | + | PLF 2024 | 8 000 000 | -20,00 % |  | 4 205 454 | -5,00 % |  |
 | 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2023 | 12 115 330 |  | 52 183 000 | 12 147 018 |  | 42 929 750 |
 | + | PLF 2024 | 11 608 184 | -4,19 % |  | 11 539 668 | -5,00 % |  |
-| 11 – Reconquête de la qualité des cours d'eau en | LFI 2023 | 59 491 |  |  | 693 403 |  |  |
-| + Pays de la Loire | PLF 2024 | 57 002 | -4,18 % |  | 658 732 | -5,00 % |  |
-| 12 – Service d'incendie et de secours à Wallis-et- | LFI 2023 | 2 158 091 |  |  | 2 158 025 |  |  |
-| + Futuna | PLF 2024 | 2 067 544 | -4,20 % |  | 2 049 874 | -5,01 % |  |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | LFI 2023 | 59 491 |  |  | 693 403 |  |  |
+| + | PLF 2024 | 57 002 | -4,18 % |  | 658 732 | -5,00 % |  |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2023 | 2 158 091 |  |  | 2 158 025 |  |  |
+| + | PLF 2024 | 2 067 544 | -4,20 % |  | 2 049 874 | -5,01 % |  |
 | 13 – Plan Sargasses II | LFI 2023 | 5 070 000 |  |  | 5 070 000 |  |  |
 | + | PLF 2024 | 4 857 770 | -4,19 % |  | 4 816 500 | -5,00 % |  |
 | Totaux | LFI 2023 | 18 012 985 406 |  | 887 883 000 | 17 924 207 001 |  | 459 629 750 |
@@ -4788,9 +4788,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 6 000 000 | 0 | 0 | 101 344 299 | 107 344 299 | 46 970 400 |
 | 13 – Soutien aux Opérateurs | LFI 2023 | 0 | 67 961 442 | 0 | 0 | 67 961 442 | 0 |
 | + | PLF 2024 | 0 | 86 261 442 | 3 800 000 | 0 | 90 061 442 | 0 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | LFI 2023 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + métropoles |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 0 | 67 961 442 | 0 | 261 460 025 | 329 421 467 | 51 350 000 |
 | + | PLF 2024 | 6 000 000 | 86 261 442 | 3 800 000 | 291 870 025 | 387 931 467 | 46 970 400 |
 <!-- /tableau -->
@@ -4808,9 +4807,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 6 000 000 | 0 | 0 | 104 349 540 | 110 349 540 | 46 970 400 |
 | 13 – Soutien aux Opérateurs | LFI 2023 | 0 | 67 961 442 | 0 | 0 | 67 961 442 | 0 |
 | + | PLF 2024 | 0 | 86 261 442 | 3 800 000 | 0 | 90 061 442 | 0 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | LFI 2023 | 0 | 0 | 0 | 12 297 672 | 12 297 672 | 0 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | LFI 2023 | 0 | 0 | 0 | 12 297 672 | 12 297 672 | 0 |
 | + | PLF 2024 | 0 | 0 | 0 | 7 297 312 | 7 297 312 | 0 |
-| + métropoles |  |  |  |  |  |  |  |
 | Totaux | LFI 2023 | 0 | 67 961 442 | 0 | 194 486 702 | 262 448 144 | 51 350 000 |
 | + | PLF 2024 | 6 000 000 | 86 261 442 | 3 800 000 | 242 459 087 | 338 520 529 | 46 970 400 |
 <!-- /tableau -->
@@ -7203,8 +7201,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 2 284 000 | 0 | 1 979 723 | 4 263 723 | 0 |
 | 09 – Plan littoral 21 | LFI 2023 | 700 000 | 0 | 9 300 000 | 10 000 000 | 0 |
 | + | PLF 2024 | 500 000 | 0 | 7 500 000 | 8 000 000 | 0 |
-| 10 – Fonds interministériel pour la transformation de la | LFI 2023 | 222 988 | 2 815 227 | 9 077 115 | 12 115 330 | 52 183 000 |
-| + Guyane | PLF 2024 | 0 | 2 178 491 | 9 429 693 | 11 608 184 | 0 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2023 | 222 988 | 2 815 227 | 9 077 115 | 12 115 330 | 52 183 000 |
+| + | PLF 2024 | 0 | 2 178 491 | 9 429 693 | 11 608 184 | 0 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | LFI 2023 | 0 | 0 | 59 491 | 59 491 | 0 |
 | + | PLF 2024 | 0 | 0 | 57 002 | 57 002 | 0 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2023 | 0 | 0 | 2 158 091 | 2 158 091 | 0 |
@@ -7230,8 +7228,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 2 412 200 | 0 | 1 815 300 | 4 227 500 | 0 |
 | 09 – Plan littoral 21 | LFI 2023 | 200 000 | 0 | 4 226 794 | 4 426 794 | 0 |
 | + | PLF 2024 | 205 454 | 0 | 4 000 000 | 4 205 454 | 0 |
-| 10 – Fonds interministériel pour la transformation de la | LFI 2023 | 449 586 | 3 774 477 | 7 922 955 | 12 147 018 | 42 929 750 |
-| + Guyane | PLF 2024 | 0 | 2 139 239 | 9 400 429 | 11 539 668 | 0 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2023 | 449 586 | 3 774 477 | 7 922 955 | 12 147 018 | 42 929 750 |
+| + | PLF 2024 | 0 | 2 139 239 | 9 400 429 | 11 539 668 | 0 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | LFI 2023 | 0 | 0 | 693 403 | 693 403 | 0 |
 | + | PLF 2024 | 0 | 0 | 658 732 | 658 732 | 0 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2023 | 0 | 0 | 2 158 025 | 2 158 025 | 0 |

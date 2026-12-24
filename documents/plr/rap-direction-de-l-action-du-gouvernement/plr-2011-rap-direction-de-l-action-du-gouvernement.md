@@ -256,8 +256,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation |  | 721 524 294 |  | 440 150 468 |
 | › 01 Fonctionnement courant des directions départementales interministérielles (nouveau) | Prévision LFI y.c. FDC et ADP |  | 86 570 411 |  | 86 822 415 |
 | + | Consommation |  | 99 404 544 |  | 98 198 866 |
-| › 02 Loyers et charges immobilières des administrations déconcentrées | Prévision LFI y.c. FDC et ADP |  | 704 256 654 |  | 351 756 654 |
-| + (nouveau) | Consommation |  | 622 119 750 |  | 341 951 602 |
+| › 02 Loyers et charges immobilières des administrations déconcentrées (nouveau) | Prévision LFI y.c. FDC et ADP |  | 704 256 654 |  | 351 756 654 |
+| + | Consommation |  | 622 119 750 |  | 341 951 602 |
 <!-- /tableau -->
 
 <!-- p. 13 -->
@@ -1441,9 +1441,8 @@ Au 30 octobre 2011, le taux français de déficit de transposition des directive
 | + |  | Consommation |  | 22 645 265 | 22 645 265 |  | 22 645 265 | 22 645 265 |
 | 14 | Ordre de la Libération | Prévision LFI |  | 1 088 429 | 1 088 429 |  | 1 088 429 | 1 088 429 |
 | + |  | Consommation |  | 1 067 397 | 1 067 397 |  | 1 067 397 | 1 067 397 |
-| 15 | Mission interministérielle de lutte contre la drogue et la | Prévision LFI | 1 877 933 | 21 973 742 | 33 851 675 | 1 877 933 | 21 971 770 | 33 849 703 |
+| 15 | Mission interministérielle de lutte contre la drogue et la toxicomanie | Prévision LFI | 1 877 933 | 21 973 742 | 33 851 675 | 1 877 933 | 21 971 770 | 33 849 703 |
 | + |  | Consommation | 1 804 557 | 39 775 696 | 41 580 253 | 1 804 557 | 35 091 757 | 36 896 314 |
-| + | toxicomanie |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 244 511 848 | 342 378 458 | 598 835 306 | 244 511 848 | 334 886 386 | 591 343 234 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -15 636 392 | \+17 566 358 | \+1 929 966 | -15 636 392 | \+9 430 290 | -6 206 102 |
 | Total des crédits ouverts |  |  | 228 875 456 | 359 944 816 | 588 820 272 | 228 875 456 | 344 316 676 | 573 192 132 |
@@ -4883,8 +4882,8 @@ Ratio d’efficience bureautique : L'évolution de cet indicateur strictement bu
 | + |  | Consommation | 1 527 626 | 643 399 | 2 171 025 | 1 527 626 | 527 378 | 2 055 004 |
 | 07 | Sécurité et protection des libertés | Prévision LFI | 1 209 315 | 499 511 | 1 708 826 | 1 209 315 | 499 472 | 1 708 787 |
 | + |  | Consommation | 840 118 | 226 280 | 1 066 398 | 840 118 | 263 698 | 1 103 816 |
-| 08 | Défenseur des enfants | Prévision LFI | 2 418 035 | 754 668 | 3 172 703 | 2 418 035 | 754 608 | 3 172 643 |
-| + | (nouveau) | Consommation | 1 633 413 | 394 719 | 2 028 132 | 1 633 413 | 394 719 | 2 028 132 |
+| 08 | Défenseur des enfants (nouveau) | Prévision LFI | 2 418 035 | 754 668 | 3 172 703 | 2 418 035 | 754 608 | 3 172 643 |
+| + |  | Consommation | 1 633 413 | 394 719 | 2 028 132 | 1 633 413 | 394 719 | 2 028 132 |
 | Total des crédits prévus en LFI |  |  | 52 856 597 | 94 463 588 | 147 500 185 | 52 856 597 | 38 350 773 | 91 387 370 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | -1 892 797 | -4 406 313 | -6 299 110 | -1 892 797 | -1 885 806 | -3 778 603 |
 | Total des crédits ouverts |  |  | 50 963 800 | 90 057 275 | 141 021 075 | 50 963 800 | 36 464 967 | 87 428 767 |
@@ -6223,11 +6222,10 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 3
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnement courant des | Prévision LFI 2011 | 86 570 411 |  |  |  | 86 570 411 | 86 570 411 |
-| + | directions départementales interministérielles (nouveau) | Consommation 2011 | 90 103 716 | 9 114 842 | 188 062 | -2 076 | 99 404 544 |  |
-| 02 | Loyers et charges immobilières des | Prévision LFI 2011 | 704 256 654 |  |  |  | 704 256 654 | 704 256 654 |
-| + | administrations déconcentrées | Consommation 2011 | 620 846 690 | 1 106 206 | 166 708 | 146 | 622 119 750 |  |
-| + | (nouveau) |  |  |  |  |  |  |  |
+| 01 | Fonctionnement courant des directions départementales interministérielles (nouveau) | Prévision LFI 2011 | 86 570 411 |  |  |  | 86 570 411 | 86 570 411 |
+| + |  | Consommation 2011 | 90 103 716 | 9 114 842 | 188 062 | -2 076 | 99 404 544 |  |
+| 02 | Loyers et charges immobilières des administrations déconcentrées (nouveau) | Prévision LFI 2011 | 704 256 654 |  |  |  | 704 256 654 | 704 256 654 |
+| + |  | Consommation 2011 | 620 846 690 | 1 106 206 | 166 708 | 146 | 622 119 750 |  |
 | Total des AE prévues en LFI |  |  | 790 827 065 |  |  |  | 790 827 065 | 790 827 065 |
 | Ouvertures par voie de FDC et ADP |  |  | \+1 576 571 |  |  |  | \+1 576 571 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+26 894 954 |  |  |  | \+26 894 954 |  |
@@ -6242,11 +6240,10 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 3
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnement courant des | Prévision LFI 2011 | 86 822 415 |  |  |  | 86 822 415 | 86 822 415 |
-| + | directions départementales interministérielles (nouveau) | Consommation 2011 | 88 889 424 | 9 104 907 | 204 535 | 0 | 98 198 866 |  |
-| 02 | Loyers et charges immobilières des | Prévision LFI 2011 | 351 756 654 |  |  |  | 351 756 654 | 351 756 654 |
-| + | administrations déconcentrées | Consommation 2011 | 337 639 443 | 4 145 305 | 166 708 | 146 | 341 951 602 |  |
-| + | (nouveau) |  |  |  |  |  |  |  |
+| 01 | Fonctionnement courant des directions départementales interministérielles (nouveau) | Prévision LFI 2011 | 86 822 415 |  |  |  | 86 822 415 | 86 822 415 |
+| + |  | Consommation 2011 | 88 889 424 | 9 104 907 | 204 535 | 0 | 98 198 866 |  |
+| 02 | Loyers et charges immobilières des administrations déconcentrées (nouveau) | Prévision LFI 2011 | 351 756 654 |  |  |  | 351 756 654 | 351 756 654 |
+| + |  | Consommation 2011 | 337 639 443 | 4 145 305 | 166 708 | 146 | 341 951 602 |  |
 | Total des CP prévus en LFI |  |  | 438 579 069 |  |  |  | 438 579 069 | 438 579 069 |
 | Ouvertures par voie de FDC et ADP |  |  | \+1 576 571 |  |  |  | \+1 576 571 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+17 932 199 |  |  |  | \+17 932 199 |  |
@@ -6539,10 +6536,10 @@ Optimisation de l’occupation de l’immobilier de bureau Les données produite
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Fonctionnement courant des | Prévision LFI |  | 86 570 411 | 86 570 411 |  | 86 822 415 | 86 822 415 |
-| + | directions départementales interministérielles (nouveau) | Consommation |  | 99 404 544 | 99 404 544 |  | 98 198 866 | 98 198 866 |
-| 02 | Loyers et charges immobilières | Prévision LFI |  | 704 256 654 | 704 256 654 |  | 351 756 654 | 351 756 654 |
-| + | des administrations déconcentrées (nouveau) | Consommation |  | 622 119 750 | 622 119 750 |  | 341 951 602 | 341 951 602 |
+| 01 | Fonctionnement courant des directions départementales interministérielles (nouveau) | Prévision LFI |  | 86 570 411 | 86 570 411 |  | 86 822 415 | 86 822 415 |
+| + |  | Consommation |  | 99 404 544 | 99 404 544 |  | 98 198 866 | 98 198 866 |
+| 02 | Loyers et charges immobilières des administrations déconcentrées (nouveau) | Prévision LFI |  | 704 256 654 | 704 256 654 |  | 351 756 654 | 351 756 654 |
+| + |  | Consommation |  | 622 119 750 | 622 119 750 |  | 341 951 602 | 341 951 602 |
 | Total des crédits prévus en LFI |  |  |  | 790 827 065 | 790 827 065 |  | 438 579 069 | 438 579 069 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+28 471 525 | \+28 471 525 | 0 | \+19 508 770 | \+19 508 770 |
 | Total des crédits ouverts |  |  | 0 | 819 298 590 | 819 298 590 | 0 | 458 087 839 | 458 087 839 |

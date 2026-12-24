@@ -1478,9 +1478,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | LFI 2022 | 164 409 849 | 0 | 0 | 0 | 164 409 849 | 0 |
 | + | PLF 2023 | 189 332 460 | 0 | 0 | 0 | 189 332 460 | 0 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | LFI 2022 | 557 531 072 | 9 795 509 | 0 | 0 | 567 326 581 | 32 000 000 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | LFI 2022 | 557 531 072 | 9 795 509 | 0 | 0 | 567 326 581 | 32 000 000 |
 | + | PLF 2023 | 474 990 620 | 9 795 509 | 0 | 0 | 484 786 129 | 28 000 000 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | LFI 2022 | 122 546 625 | 0 | 0 | 0 | 122 546 625 | 0 |
 | + | PLF 2023 | 141 819 289 | 0 | 0 | 0 | 141 819 289 | 0 |
 | 04 – Pilotage territorial des politiques gouvernementales | LFI 2022 | 604 026 189 | 0 | 0 | 0 | 604 026 189 | 250 000 |
@@ -1502,9 +1501,8 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | LFI 2022 | 164 409 849 | 0 | 0 | 0 | 164 409 849 | 0 |
 | + | PLF 2023 | 189 332 460 | 0 | 0 | 0 | 189 332 460 | 0 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | LFI 2022 | 557 531 072 | 9 795 509 | 0 | 0 | 567 326 581 | 32 000 000 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | LFI 2022 | 557 531 072 | 9 795 509 | 0 | 0 | 567 326 581 | 32 000 000 |
 | + | PLF 2023 | 474 990 620 | 9 795 509 | 0 | 0 | 484 786 129 | 28 000 000 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | LFI 2022 | 122 546 625 | 0 | 0 | 0 | 122 546 625 | 0 |
 | + | PLF 2023 | 141 819 289 | 0 | 0 | 0 | 141 819 289 | 0 |
 | 04 – Pilotage territorial des politiques gouvernementales | LFI 2022 | 604 026 189 | 0 | 0 | 0 | 604 026 189 | 250 000 |
@@ -3083,9 +3081,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 0 | 0 | 68 670 672 | 68 670 672 | 0 |
 | 02 – Organisation des élections | LFI 2022 | 72 067 500 | 308 991 853 | 0 | 33 730 000 | 414 789 353 | 0 |
 | + | PLF 2023 | 943 700 | 36 243 000 | 0 | 520 000 | 37 706 700 | 0 |
-| 03 – Commission nationale des comptes de campagne et des financements | LFI 2022 | 5 900 000 | 1 881 200 | 50 000 | 0 | 7 831 200 | 0 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | LFI 2022 | 5 900 000 | 1 881 200 | 50 000 | 0 | 7 831 200 | 0 |
 | + | PLF 2023 | 5 320 000 | 1 269 985 | 390 746 | 0 | 6 980 731 | 0 |
-| + politiques |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 77 967 500 | 310 873 053 | 50 000 | 102 400 672 | 491 291 225 | 0 |
 | + | PLF 2023 | 6 263 700 | 37 512 985 | 390 746 | 69 190 672 | 113 358 103 | 0 |
 <!-- /tableau -->
@@ -3101,9 +3098,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 0 | 0 | 68 670 672 | 68 670 672 | 0 |
 | 02 – Organisation des élections | LFI 2022 | 72 067 500 | 305 256 853 | 0 | 33 730 000 | 411 054 353 | 0 |
 | + | PLF 2023 | 943 700 | 41 143 000 | 0 | 520 000 | 42 606 700 | 0 |
-| 03 – Commission nationale des comptes de campagne et des financements | LFI 2022 | 5 900 000 | 2 309 200 | 673 000 | 0 | 8 882 200 | 0 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | LFI 2022 | 5 900 000 | 2 309 200 | 673 000 | 0 | 8 882 200 | 0 |
 | + | PLF 2023 | 5 320 000 | 2 540 285 | 472 711 | 0 | 8 332 996 | 0 |
-| + politiques |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 77 967 500 | 307 566 053 | 673 000 | 102 400 672 | 488 607 225 | 0 |
 | + | PLF 2023 | 6 263 700 | 43 683 285 | 472 711 | 69 190 672 | 119 610 368 | 0 |
 <!-- /tableau -->

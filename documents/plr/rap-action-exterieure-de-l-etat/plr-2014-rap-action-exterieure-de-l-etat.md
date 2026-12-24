@@ -4305,9 +4305,8 @@ Pour ce qui concerne les sous-indicateurs 2.3.1 « Coût moyen par élève pour 
 | + | Consommation 2013 |  | 12 433 166 |  | 62 931 859 |  | 75 365 025 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2013 |  | 425 000 000 |  | 320 497 | 425 320 497 | 425 320 497 |
 | + | Consommation 2013 |  | 420 444 486 |  | 874 547 |  | 421 319 033 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2013 | 82 172 206 |  |  |  | 82 172 206 | 82 172 206 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2013 | 82 172 206 |  |  |  | 82 172 206 | 82 172 206 |
 | + | Consommation 2013 | 80 873 139 |  |  |  |  | 80 873 139 |
-| + d'influence" |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 82 172 206 | 525 296 800 |  | 142 000 219 | 749 469 225 | 749 469 225 |
 | Total des AE consommées |  | 80 873 139 | 530 071 034 | 102 485 | 105 556 367 |  | 716 603 025 |
 <!-- /tableau -->
@@ -4329,9 +4328,8 @@ Pour ce qui concerne les sous-indicateurs 2.3.1 « Coût moyen par élève pour 
 | + | Consommation 2013 |  | 12 448 231 |  | 62 981 298 |  | 75 429 529 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI 2013 |  | 425 000 000 |  | 320 497 | 425 320 497 | 425 320 497 |
 | + | Consommation 2013 |  | 420 444 486 |  | 874 547 |  | 421 319 033 |
-| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | Prévision LFI 2013 | 82 172 206 |  |  |  | 82 172 206 | 82 172 206 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI 2013 | 82 172 206 |  |  |  | 82 172 206 | 82 172 206 |
 | + | Consommation 2013 | 80 873 139 |  |  |  |  | 80 873 139 |
-| + d'influence" |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 82 172 206 | 525 296 800 |  | 142 000 219 | 749 469 225 | 749 469 225 |
 | Total des CP consommés |  | 80 873 139 | 529 543 327 | 102 485 | 105 744 263 |  | 716 263 214 |
 <!-- /tableau -->
@@ -4503,9 +4501,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 78 364 171 | 78 364 171 |  | 78 307 878 | 78 307 878 |
 | 05 – Agence pour l'enseignement français à l'étranger | Prévision LFI |  | 417 337 600 | 417 337 600 |  | 417 337 600 | 417 337 600 |
 | + | Consommation |  | 410 174 167 | 410 174 167 |  | 410 168 481 | 410 168 481 |
-| 06 – Dépenses de personnel concourant au programme | Prévision LFI | 79 631 819 | 0 | 79 631 819 | 79 631 819 | 0 | 79 631 819 |
+| 06 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | Prévision LFI | 79 631 819 | 0 | 79 631 819 | 79 631 819 | 0 | 79 631 819 |
 | + | Consommation | 77 359 271 | 170 | 77 359 441 | 77 359 271 | 170 | 77 359 441 |
-| + "Diplomatie culturelle et d'influence" |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  | 79 631 819 | 645 898 304 | 725 530 123 | 79 631 819 | 645 898 304 | 725 530 123 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -2 272 547 | -23 049 397 | -25 321 944 | -2 272 547 | -22 905 213 | -25 177 760 |
 | Total des crédits ouverts |  | 77 359 272 | 622 848 907 | 700 208 179 | 77 359 272 | 622 993 091 | 700 352 363 |

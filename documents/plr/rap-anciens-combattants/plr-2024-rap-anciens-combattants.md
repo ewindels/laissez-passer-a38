@@ -270,9 +270,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 21 000 522 | 33 754 332 | 21 529 687 | 33 693 979 |
 | 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | Prévision LFI y.c. FdC et AdP | 134 210 482 | 88 140 835 | 134 210 482 | 88 140 835 |
 | + | Consommation | 82 221 807 | 76 812 932 | 82 134 567 | 76 947 373 |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant | Prévision LFI y.c. FdC et AdP | 85 318 762 | 40 092 802 | 85 318 762 | 40 092 802 |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Prévision LFI y.c. FdC et AdP | 85 318 762 | 40 092 802 | 85 318 762 | 40 092 802 |
 | + | Consommation | 35 110 323 | 32 385 468 | 35 111 278 | 32 431 712 |
-| + l'Occupation |  |  |  |  |  |
 | 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | Prévision LFI y.c. FdC et AdP | 48 891 720 | 48 048 033 | 48 891 720 | 48 048 033 |
 | + | Consommation | 47 111 484 | 44 427 465 | 47 023 288 | 44 515 661 |
 <!-- /tableau -->
@@ -857,16 +856,14 @@ Les travaux de réhabilitation du bâtiment Robert de Cotte concomitants avec ce
 | + | Consommation 2024 | 14 181 709 |  |  | 18 297 005 | 32 478 714 |  |
 | 03 – Reconnaissance envers le monde combattant | Prévision LFI 2024 | 62 560 485 |  | 760 804 556 |  | 823 365 041 | 823 365 041 |
 | + | Consommation 2024 | 62 560 485 |  | 774 228 366 |  | 836 788 851 |  |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants | Prévision LFI 2024 |  |  | 194 955 926 |  | 194 955 926 | 194 955 926 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2024 |  |  | 194 955 926 |  | 194 955 926 | 194 955 926 |
 | + | Consommation 2024 |  |  | 207 460 777 |  | 207 460 777 |  |
-| + et victimes de guerre |  |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2024 |  |  | 360 000 |  | 360 000 | 360 000 |
 | + | Consommation 2024 |  |  | 543 870 |  | 543 870 |  |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2024 |  |  | 50 000 |  | 50 000 | 50 000 |
 | + | Consommation 2024 |  |  | 50 000 |  | 50 000 |  |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national | Prévision LFI 2024 |  |  | 29 000 000 |  | 29 000 000 | 29 000 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2024 |  |  | 29 000 000 |  | 29 000 000 | 29 000 000 |
 | + | Consommation 2024 |  |  | 25 800 000 |  | 25 800 000 |  |
-| + des anciens combattants (ONAC) |  |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2024 | 62 560 485 |  |  |  | 62 560 485 | 62 560 485 |
 | + | Consommation 2024 | 62 560 485 |  |  |  | 62 560 485 |  |
 | › 03.38 – Allocation de reconnaissance du combattant | Prévision LFI 2024 |  |  | 536 438 630 |  | 536 438 630 | 536 438 630 |
@@ -879,9 +876,8 @@ Les travaux de réhabilitation du bâtiment Robert de Cotte concomitants avec ce
 | + | Consommation 2024 | 10 472 054 | 6 274 | 23 276 004 |  | 33 754 332 |  |
 | › 09.01 – Mémoire & patrimoine mémoriel | Prévision LFI 2024 | 22 620 000 |  | 18 070 000 |  | 40 690 000 | 40 765 000 |
 | + | Consommation 2024 | 8 732 688 | 6 274 | 23 276 004 |  | 32 014 966 |  |
-| › 09.02 – Conseil national des communes compagnons de la libération - | Prévision LFI 2024 | 1 739 366 |  |  |  | 1 739 366 | 1 739 366 |
+| › 09.02 – Conseil national des communes compagnons de la libération - Subventions | Prévision LFI 2024 | 1 739 366 |  |  |  | 1 739 366 | 1 739 366 |
 | + | Consommation 2024 | 1 739 366 |  |  |  | 1 739 366 |  |
-| + Subventions |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 131 245 794 220 000 1 698 690 830 0 |  |  |  |  |  | 1 830 156 624 | 1 852 030 624 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+25 796 320 (hors titre 2) |  |  | \+25 796 320 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | \+59 562 135 (hors titre 2) |  |  | \+59 562 135 |  |
@@ -913,16 +909,14 @@ Les travaux de réhabilitation du bâtiment Robert de Cotte concomitants avec ce
 | + | Consommation 2024 | 14 181 709 |  |  | 6 786 200 | 20 967 909 |  |
 | 03 – Reconnaissance envers le monde combattant | Prévision LFI 2024 | 62 560 485 |  | 760 804 556 |  | 823 365 041 | 823 365 041 |
 | + | Consommation 2024 | 62 560 485 |  | 774 228 366 |  | 836 788 851 |  |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants | Prévision LFI 2024 |  |  | 194 955 926 |  | 194 955 926 | 194 955 926 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2024 |  |  | 194 955 926 |  | 194 955 926 | 194 955 926 |
 | + | Consommation 2024 |  |  | 207 460 777 |  | 207 460 777 |  |
-| + et victimes de guerre |  |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2024 |  |  | 360 000 |  | 360 000 | 360 000 |
 | + | Consommation 2024 |  |  | 543 870 |  | 543 870 |  |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2024 |  |  | 50 000 |  | 50 000 | 50 000 |
 | + | Consommation 2024 |  |  | 50 000 |  | 50 000 |  |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national | Prévision LFI 2024 |  |  | 29 000 000 |  | 29 000 000 | 29 000 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2024 |  |  | 29 000 000 |  | 29 000 000 | 29 000 000 |
 | + | Consommation 2024 |  |  | 25 800 000 |  | 25 800 000 |  |
-| + des anciens combattants (ONAC) |  |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2024 | 62 560 485 |  |  |  | 62 560 485 | 62 560 485 |
 | + | Consommation 2024 | 62 560 485 |  |  |  | 62 560 485 |  |
 | › 03.38 – Allocation de reconnaissance du combattant | Prévision LFI 2024 |  |  | 536 438 630 |  | 536 438 630 | 536 438 630 |
@@ -935,9 +929,8 @@ Les travaux de réhabilitation du bâtiment Robert de Cotte concomitants avec ce
 | + | Consommation 2024 | 10 394 951 | 6 274 | 23 276 004 |  | 33 677 229 |  |
 | › 09.01 – Mémoire & patrimoine mémoriel | Prévision LFI 2024 | 22 620 000 |  | 18 070 000 |  | 40 690 000 | 40 765 000 |
 | + | Consommation 2024 | 8 655 585 | 6 274 | 23 276 004 |  | 31 937 863 |  |
-| › 09.02 – Conseil national des communes compagnons de la libération - | Prévision LFI 2024 | 1 739 366 |  |  |  | 1 739 366 | 1 739 366 |
+| › 09.02 – Conseil national des communes compagnons de la libération - Subventions | Prévision LFI 2024 | 1 739 366 |  |  |  | 1 739 366 | 1 739 366 |
 | + | Consommation 2024 | 1 739 366 |  |  |  | 1 739 366 |  |
-| + Subventions |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 131 245 794 9 380 000 1 698 690 830 0 |  |  |  |  |  | 1 839 316 624 | 1 861 190 624 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+25 796 320 (hors titre 2) |  |  | \+25 796 320 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | \+40 429 808 (hors titre 2) |  |  | \+40 429 808 |  |
@@ -971,16 +964,14 @@ Les travaux de réhabilitation du bâtiment Robert de Cotte concomitants avec ce
 | + | Consommation 2023 | 13 705 000 |  |  |  |  | 13 705 000 |
 | 03 – Reconnaissance envers le monde combattant | Prévision LFI 2023 | 60 209 293 |  | 746 191 415 |  | 806 400 708 | 806 400 708 |
 | + | Consommation 2023 | 59 108 011 |  | 751 454 824 |  |  | 810 562 835 |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants | Prévision LFI 2023 |  |  | 211 414 058 |  | 211 414 058 | 211 414 058 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2023 |  |  | 211 414 058 |  | 211 414 058 | 211 414 058 |
 | + | Consommation 2023 |  |  | 203 018 111 |  |  | 203 018 111 |
-| + et victimes de guerre |  |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2023 |  |  | 310 000 |  | 310 000 | 310 000 |
 | + | Consommation 2023 |  |  | 294 175 |  |  | 294 175 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2023 |  |  | 50 000 |  | 50 000 | 50 000 |
 | + | Consommation 2023 |  |  | 50 000 |  |  | 50 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national | Prévision LFI 2023 |  |  | 25 000 000 |  | 25 000 000 | 25 000 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2023 |  |  | 25 000 000 |  | 25 000 000 | 25 000 000 |
 | + | Consommation 2023 |  |  | 24 500 000 |  |  | 24 500 000 |
-| + des anciens combattants (ONAC) |  |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2023 | 60 209 293 |  |  |  | 60 209 293 | 60 209 293 |
 | + | Consommation 2023 | 59 108 011 |  |  |  |  | 59 108 011 |
 | › 03.38 – Allocation de reconnaissance du combattant | Prévision LFI 2023 |  |  | 509 417 357 |  | 509 417 357 | 509 417 357 |
@@ -993,9 +984,8 @@ Les travaux de réhabilitation du bâtiment Robert de Cotte concomitants avec ce
 | + | Consommation 2023 | 1 739 366 |  |  |  |  | 1 739 366 |
 | › 09.01 – Mémoire & patrimoine mémoriel | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  |  |  | 0 |
-| › 09.02 – Conseil national des communes compagnons de la libération - | Prévision LFI 2023 | 1 739 366 |  |  |  | 1 739 366 | 1 739 366 |
+| › 09.02 – Conseil national des communes compagnons de la libération - Subventions | Prévision LFI 2023 | 1 739 366 |  |  |  | 1 739 366 | 1 739 366 |
 | + | Consommation 2023 | 1 739 366 |  |  |  |  | 1 739 366 |
-| + Subventions |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 104 274 874 0 1 707 416 691 0 |  |  |  |  |  | 1 811 691 565 | 1 842 079 101 |
 | Total des AE consommées 113 987 733 456 068 1 722 942 072 0 |  |  |  |  |  |  | 1 837 385 872 |
 <!-- /tableau -->
@@ -1024,16 +1014,14 @@ Les travaux de réhabilitation du bâtiment Robert de Cotte concomitants avec ce
 | + | Consommation 2023 | 13 705 000 |  |  | 9 310 000 |  | 23 015 000 |
 | 03 – Reconnaissance envers le monde combattant | Prévision LFI 2023 | 60 209 293 |  | 746 191 415 |  | 806 400 708 | 806 400 708 |
 | + | Consommation 2023 | 59 108 011 |  | 751 454 824 |  |  | 810 562 835 |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants | Prévision LFI 2023 |  |  | 211 414 058 |  | 211 414 058 | 211 414 058 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI 2023 |  |  | 211 414 058 |  | 211 414 058 | 211 414 058 |
 | + | Consommation 2023 |  |  | 203 018 111 |  |  | 203 018 111 |
-| + et victimes de guerre |  |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI 2023 |  |  | 310 000 |  | 310 000 | 310 000 |
 | + | Consommation 2023 |  |  | 294 175 |  |  | 294 175 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI 2023 |  |  | 50 000 |  | 50 000 | 50 000 |
 | + | Consommation 2023 |  |  | 50 000 |  |  | 50 000 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national | Prévision LFI 2023 |  |  | 25 000 000 |  | 25 000 000 | 25 000 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI 2023 |  |  | 25 000 000 |  | 25 000 000 | 25 000 000 |
 | + | Consommation 2023 |  |  | 24 500 000 |  |  | 24 500 000 |
-| + des anciens combattants (ONAC) |  |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI 2023 | 60 209 293 |  |  |  | 60 209 293 | 60 209 293 |
 | + | Consommation 2023 | 59 108 011 |  |  |  |  | 59 108 011 |
 | › 03.38 – Allocation de reconnaissance du combattant | Prévision LFI 2023 |  |  | 509 417 357 |  | 509 417 357 | 509 417 357 |
@@ -1046,9 +1034,8 @@ Les travaux de réhabilitation du bâtiment Robert de Cotte concomitants avec ce
 | + | Consommation 2023 | 1 739 366 |  |  |  |  | 1 739 366 |
 | › 09.01 – Mémoire & patrimoine mémoriel | Prévision LFI 2023 |  |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  |  |  | 0 |
-| › 09.02 – Conseil national des communes compagnons de la libération - | Prévision LFI 2023 | 1 739 366 |  |  |  | 1 739 366 | 1 739 366 |
+| › 09.02 – Conseil national des communes compagnons de la libération - Subventions | Prévision LFI 2023 | 1 739 366 |  |  |  | 1 739 366 | 1 739 366 |
 | + | Consommation 2023 | 1 739 366 |  |  |  |  | 1 739 366 |
-| + Subventions |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 104 242 017 6 740 000 1 707 416 691 0 |  |  |  |  |  | 1 818 398 708 | 1 848 786 244 |
 | Total des CP consommés 113 547 224 367 064 1 722 940 981 9 310 000 |  |  |  |  |  |  | 1 846 165 269 |
 <!-- /tableau -->
@@ -1959,20 +1946,20 @@ ACTION 03 – Reconnaissance envers le monde combattant
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 – Reconnaissance envers le | Prévision LFI y.c. FdC et AdP |  | 823 365 041 | 823 365 041 |  | 823 365 041 | 823 365 041 |
-| + monde combattant | Réalisation |  | 836 788 851 | 836 788 851 |  | 836 788 851 | 836 788 851 |
-| › 03.31 – Majoration des rentes | Prévision LFI y.c. FdC et AdP |  | 194 955 926 | 194 955 926 |  | 194 955 926 | 194 955 926 |
-| + mutualistes des anciens combattants et victimes de guerre | Réalisation |  | 207 460 777 | 207 460 777 |  | 207 460 777 | 207 460 777 |
-| › 03.32 – Subventions aux associations et | Prévision LFI y.c. FdC et AdP |  | 360 000 | 360 000 |  | 360 000 | 360 000 |
-| + oeuvres diverses | Réalisation |  | 543 870 | 543 870 |  | 543 870 | 543 870 |
-| › 03.33 – Indemnités, pécules et frais de | Prévision LFI y.c. FdC et AdP |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| + voyages sur les tombes | Réalisation |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
-| › 03.34 – Action sociale en faveur du | Prévision LFI y.c. FdC et AdP |  | 29 000 000 | 29 000 000 |  | 29 000 000 | 29 000 000 |
-| + monde combattant : Office national des anciens combattants (ONAC) | Réalisation |  | 25 800 000 | 25 800 000 |  | 25 800 000 | 25 800 000 |
-| › 03.35 – Office national des anciens | Prévision LFI y.c. FdC et AdP |  | 62 560 485 | 62 560 485 |  | 62 560 485 | 62 560 485 |
-| + combattants (ONAC) : subventions | Réalisation |  | 62 560 485 | 62 560 485 |  | 62 560 485 | 62 560 485 |
-| › 03.38 – Allocation de reconnaissance du | Prévision LFI y.c. FdC et AdP |  | 536 438 630 | 536 438 630 |  | 536 438 630 | 536 438 630 |
-| + combattant | Réalisation |  | 540 373 719 | 540 373 719 |  | 540 373 719 | 540 373 719 |
+| 03 – Reconnaissance envers le monde combattant | Prévision LFI y.c. FdC et AdP |  | 823 365 041 | 823 365 041 |  | 823 365 041 | 823 365 041 |
+| + | Réalisation |  | 836 788 851 | 836 788 851 |  | 836 788 851 | 836 788 851 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | Prévision LFI y.c. FdC et AdP |  | 194 955 926 | 194 955 926 |  | 194 955 926 | 194 955 926 |
+| + | Réalisation |  | 207 460 777 | 207 460 777 |  | 207 460 777 | 207 460 777 |
+| › 03.32 – Subventions aux associations et oeuvres diverses | Prévision LFI y.c. FdC et AdP |  | 360 000 | 360 000 |  | 360 000 | 360 000 |
+| + | Réalisation |  | 543 870 | 543 870 |  | 543 870 | 543 870 |
+| › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | Prévision LFI y.c. FdC et AdP |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| + | Réalisation |  | 50 000 | 50 000 |  | 50 000 | 50 000 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | Prévision LFI y.c. FdC et AdP |  | 29 000 000 | 29 000 000 |  | 29 000 000 | 29 000 000 |
+| + | Réalisation |  | 25 800 000 | 25 800 000 |  | 25 800 000 | 25 800 000 |
+| › 03.35 – Office national des anciens combattants (ONAC) : subventions | Prévision LFI y.c. FdC et AdP |  | 62 560 485 | 62 560 485 |  | 62 560 485 | 62 560 485 |
+| + | Réalisation |  | 62 560 485 | 62 560 485 |  | 62 560 485 | 62 560 485 |
+| › 03.38 – Allocation de reconnaissance du combattant | Prévision LFI y.c. FdC et AdP |  | 536 438 630 | 536 438 630 |  | 536 438 630 | 536 438 630 |
+| + | Réalisation |  | 540 373 719 | 540 373 719 |  | 540 373 719 | 540 373 719 |
 <!-- /tableau -->
 
 <!-- p. 53 -->
@@ -4090,14 +4077,14 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la | Prévision LFI | 1 467 031 | 38 625 771 | 40 092 802 | 1 467 031 | 38 625 771 | 40 092 802 |
-| + déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Consommation | 1 436 734 | 30 948 734 | 32 385 468 | 1 436 734 | 30 994 979 | 32 431 712 |
-| › 01.01 – Indemnisation des victimes de | Prévision LFI | 1 467 031 | 9 333 815 | 10 800 846 | 1 467 031 | 9 333 815 | 10 800 846 |
-| + spoliations | Consommation | 1 436 734 | 4 306 381 | 5 743 115 | 1 436 734 | 4 299 804 | 5 736 538 |
-| › 01.02 – Indemnisation des victimes | Prévision LFI |  | 29 291 956 | 29 291 956 |  | 29 291 956 | 29 291 956 |
-| + d'actes antisémites | Consommation |  | 26 642 353 | 26 642 353 |  | 26 695 175 | 26 695 175 |
-| 02 – Indemnisation des victimes d'actes | Prévision LFI |  | 48 048 033 | 48 048 033 |  | 48 048 033 | 48 048 033 |
-| + de barbarie durant la seconde guerre mondiale | Consommation |  | 44 427 465 | 44 427 465 |  | 44 515 661 | 44 515 661 |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Prévision LFI | 1 467 031 | 38 625 771 | 40 092 802 | 1 467 031 | 38 625 771 | 40 092 802 |
+| + | Consommation | 1 436 734 | 30 948 734 | 32 385 468 | 1 436 734 | 30 994 979 | 32 431 712 |
+| › 01.01 – Indemnisation des victimes de spoliations | Prévision LFI | 1 467 031 | 9 333 815 | 10 800 846 | 1 467 031 | 9 333 815 | 10 800 846 |
+| + | Consommation | 1 436 734 | 4 306 381 | 5 743 115 | 1 436 734 | 4 299 804 | 5 736 538 |
+| › 01.02 – Indemnisation des victimes d'actes antisémites | Prévision LFI |  | 29 291 956 | 29 291 956 |  | 29 291 956 | 29 291 956 |
+| + | Consommation |  | 26 642 353 | 26 642 353 |  | 26 695 175 | 26 695 175 |
+| 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | Prévision LFI |  | 48 048 033 | 48 048 033 |  | 48 048 033 | 48 048 033 |
+| + | Consommation |  | 44 427 465 | 44 427 465 |  | 44 515 661 | 44 515 661 |
 | Total des crédits prévus en LFI * |  | 1 467 031 | 86 673 804 | 88 140 835 | 1 467 031 | 86 673 804 | 88 140 835 |
 | Ouvertures / annulations y.c. FdC et AdP |  | -9 135 | -7 580 720 | -7 589 855 | -9 135 | -7 439 702 | -7 448 837 |
 | Total des crédits ouverts |  | 1 457 896 | 79 093 084 | 80 550 980 | 1 457 896 | 79 234 102 | 80 691 998 |
@@ -4437,12 +4424,12 @@ ACTION 01 – Indemnisation des orphelins de la déportation et des victimes de 
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de | Prévision LFI y.c. FdC et AdP | 1 467 031 | 38 625 771 | 40 092 802 | 1 467 031 | 38 625 771 | 40 092 802 |
-| + la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Réalisation | 1 436 734 | 30 948 734 | 32 385 468 | 1 436 734 | 30 994 979 | 32 431 712 |
-| › 01.01 – Indemnisation des victimes de | Prévision LFI y.c. FdC et AdP | 1 467 031 | 9 333 815 | 10 800 846 | 1 467 031 | 9 333 815 | 10 800 846 |
-| + spoliations | Réalisation | 1 436 734 | 4 306 381 | 5 743 115 | 1 436 734 | 4 299 804 | 5 736 538 |
-| › 01.02 – Indemnisation des victimes | Prévision LFI y.c. FdC et AdP |  | 29 291 956 | 29 291 956 |  | 29 291 956 | 29 291 956 |
-| + d'actes antisémites | Réalisation |  | 26 642 353 | 26 642 353 |  | 26 695 175 | 26 695 175 |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | Prévision LFI y.c. FdC et AdP | 1 467 031 | 38 625 771 | 40 092 802 | 1 467 031 | 38 625 771 | 40 092 802 |
+| + | Réalisation | 1 436 734 | 30 948 734 | 32 385 468 | 1 436 734 | 30 994 979 | 32 431 712 |
+| › 01.01 – Indemnisation des victimes de spoliations | Prévision LFI y.c. FdC et AdP | 1 467 031 | 9 333 815 | 10 800 846 | 1 467 031 | 9 333 815 | 10 800 846 |
+| + | Réalisation | 1 436 734 | 4 306 381 | 5 743 115 | 1 436 734 | 4 299 804 | 5 736 538 |
+| › 01.02 – Indemnisation des victimes d'actes antisémites | Prévision LFI y.c. FdC et AdP |  | 29 291 956 | 29 291 956 |  | 29 291 956 | 29 291 956 |
+| + | Réalisation |  | 26 642 353 | 26 642 353 |  | 26 695 175 | 26 695 175 |
 <!-- /tableau -->
 
 ##### CONTRIBUTION AU PLAN DE RELANCE

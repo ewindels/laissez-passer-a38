@@ -346,8 +346,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 0 | -30 695 087 | 158 405 324 | 130 823 522 |
 | 03 – Plan de soutien à l'export | Prévision LFI y.c. FdC et AdP | 0 | 0 | 8 000 000 | 8 000 000 |
 | + | Consommation | 6 415 957 | -9 611 | 9 561 818 | 6 429 761 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises | Prévision LFI y.c. FdC et AdP | 0 | 0 | 30 000 000 | 20 585 600 |
-| + – modernisation des administrations régaliennes | Consommation | 15 500 717 | -178 933 680 | 354 109 686 | 147 026 281 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI y.c. FdC et AdP | 0 | 0 | 30 000 000 | 20 585 600 |
+| + | Consommation | 15 500 717 | -178 933 680 | 354 109 686 | 147 026 281 |
 | 05 – Culture | Prévision LFI y.c. FdC et AdP | 0 | 0 | 42 000 000 | 0 |
 | + | Consommation | 377 114 | 190 485 | 50 379 996 | 29 964 420 |
 | 06 – Commandes militaires | Prévision LFI y.c. FdC et AdP | 0 | 0 | 36 500 000 | 10 000 000 |
@@ -2428,9 +2428,8 @@ Les PME françaises utilisent moins les technologies numériques que la moyenne 
 | + | Consommation 2024 | 4 913 |  | -30 700 000 | -30 695 087 |  |
 | 03 – Plan de soutien à l'export | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 | -9 611 |  |  | -9 611 |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | Prévision LFI 2024 |  |  |  | 0 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 | 14 254 680 | 13 312 125 | -206 500 485 | -178 933 680 |  |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 | 69 198 | 338 644 | -217 356 | 190 485 |  |
 | 06 – Commandes militaires | Prévision LFI 2024 |  |  |  | 0 | 0 |
@@ -2455,9 +2454,8 @@ Les PME françaises utilisent moins les technologies numériques que la moyenne 
 | + | Consommation 2024 | 4 913 | 511 684 | 130 306 925 | 130 823 522 |  |
 | 03 – Plan de soutien à l'export | Prévision LFI 2024 |  |  | 8 000 000 | 8 000 000 | 8 000 000 |
 | + | Consommation 2024 | 1 087 643 | 9 303 | 5 332 816 | 6 429 761 |  |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | Prévision LFI 2024 | 231 982 | 18 691 485 | 1 662 133 | 20 585 600 | 20 585 600 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2024 | 231 982 | 18 691 485 | 1 662 133 | 20 585 600 | 20 585 600 |
 | + | Consommation 2024 | 29 889 416 | 16 485 004 | 100 651 862 | 147 026 281 |  |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2024 |  |  |  | 0 | 0 |
 | + | Consommation 2024 | 571 602 | 10 939 711 | 18 453 107 | 29 964 420 |  |
 | 06 – Commandes militaires | Prévision LFI 2024 |  | 10 000 000 |  | 10 000 000 | 10 000 000 |
@@ -2487,9 +2485,8 @@ Les PME françaises utilisent moins les technologies numériques que la moyenne 
 | + | Consommation 2023 |  |  |  |  | 0 |
 | 03 – Plan de soutien à l'export | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 | 6 373 957 | 2 000 | 40 000 |  | 6 415 957 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | Prévision LFI 2023 |  |  |  | 0 | 0 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 | 8 939 213 | 13 389 822 | -6 828 318 |  | 15 500 717 |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2023 |  |  |  | 0 | 0 |
 | + | Consommation 2023 | 26 817 | 418 074 | -67 776 |  | 377 114 |
 | 06 – Commandes militaires | Prévision LFI 2023 |  |  |  | 0 | 0 |
@@ -2511,9 +2508,8 @@ Les PME françaises utilisent moins les technologies numériques que la moyenne 
 | + | Consommation 2023 | 330 711 | 3 488 316 | 154 586 296 |  | 158 405 324 |
 | 03 – Plan de soutien à l'export | Prévision LFI 2023 |  |  | 8 000 000 | 8 000 000 | 8 000 000 |
 | + | Consommation 2023 | 5 276 703 | 2 000 | 4 283 115 |  | 9 561 818 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations | Prévision LFI 2023 | 30 000 000 |  |  | 30 000 000 | 30 000 000 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI 2023 | 30 000 000 |  |  | 30 000 000 | 30 000 000 |
 | + | Consommation 2023 | 108 557 560 | 29 048 032 | 216 504 093 |  | 354 109 686 |
-| + régaliennes |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI 2023 | 17 000 000 | 10 000 000 | 15 000 000 | 42 000 000 | 42 000 000 |
 | + | Consommation 2023 | 4 390 548 | 20 823 292 | 25 166 156 |  | 50 379 996 |
 | 06 – Commandes militaires | Prévision LFI 2023 |  | 36 500 000 |  | 36 500 000 | 36 500 000 |
@@ -2607,9 +2603,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | -30 695 087 | -30 695 087 |  | 130 823 522 | 130 823 522 |
 | 03 – Plan de soutien à l'export | Prévision LFI |  |  | 0 |  | 8 000 000 | 8 000 000 |
 | + | Consommation |  | -9 611 | -9 611 |  | 6 429 761 | 6 429 761 |
-| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – | Prévision LFI |  |  | 0 |  | 20 585 600 | 20 585 600 |
+| 04 – Mise à niveau numérique de l'État, des territoires et des entreprises – modernisation des administrations régaliennes | Prévision LFI |  |  | 0 |  | 20 585 600 | 20 585 600 |
 | + | Consommation |  | -178 933 680 | -178 933 680 |  | 147 026 281 | 147 026 281 |
-| + modernisation des administrations régaliennes |  |  |  |  |  |  |  |
 | 05 – Culture | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation |  | 190 485 | 190 485 |  | 29 964 420 | 29 964 420 |
 | 06 – Commandes militaires | Prévision LFI |  |  | 0 |  | 10 000 000 | 10 000 000 |

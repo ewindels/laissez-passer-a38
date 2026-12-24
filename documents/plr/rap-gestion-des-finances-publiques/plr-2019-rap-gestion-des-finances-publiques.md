@@ -6351,14 +6351,12 @@ La trajectoire de performance de cet indicateur doit s’apprécier au regard du
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2019 | 482 606 204 | 17 262 531 | 10 730 000 |  | 510 598 735 | 510 598 735 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2019 | 482 606 204 | 17 262 531 | 10 730 000 |  | 510 598 735 | 510 598 735 |
 | + | Consommation 2019 | 514 483 661 | 13 774 093 | 3 863 090 |  | 532 120 844 |  |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI 2019 | 138 933 016 | 30 726 284 | 20 098 663 |  | 189 757 963 | 195 157 963 |
 | + | Consommation 2019 | 110 037 177 | 25 156 519 | 13 269 052 |  | 148 462 748 |  |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2019 | 234 995 357 | 12 725 990 | 4 593 600 |  | 252 314 947 | 252 314 947 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2019 | 234 995 357 | 12 725 990 | 4 593 600 |  | 252 314 947 | 252 314 947 |
 | + | Consommation 2019 | 218 180 344 | 9 909 538 | 1 758 919 |  | 229 848 801 |  |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2019 | 148 376 264 | 8 702 053 | 1 897 500 | 8 300 000 | 167 275 817 | 167 275 817 |
 | + | Consommation 2019 | 127 594 966 | 2 407 492 | 1 690 689 | 6 931 827 | 138 624 975 |  |
 | 06 – Soutien des services opérationnels | Prévision LFI 2019 | 240 212 452 | 119 590 814 | 17 951 274 | 1 100 000 | 378 854 540 | 381 354 540 |
@@ -6382,14 +6380,12 @@ La trajectoire de performance de cet indicateur doit s’apprécier au regard du
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2019 | 482 606 204 | 16 426 571 | 10 730 000 |  | 509 762 775 | 509 762 775 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2019 | 482 606 204 | 16 426 571 | 10 730 000 |  | 509 762 775 | 509 762 775 |
 | + | Consommation 2019 | 514 483 661 | 13 961 508 | 1 188 731 |  | 529 633 901 |  |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI 2019 | 138 933 016 | 30 508 918 | 20 810 899 |  | 190 252 833 | 195 652 833 |
 | + | Consommation 2019 | 110 037 177 | 24 233 160 | 8 301 847 |  | 142 572 184 |  |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2019 | 234 995 357 | 12 970 706 | 4 570 000 |  | 252 536 063 | 252 536 063 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2019 | 234 995 357 | 12 970 706 | 4 570 000 |  | 252 536 063 | 252 536 063 |
 | + | Consommation 2019 | 218 180 344 | 9 613 705 | 2 362 765 |  | 230 156 814 |  |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2019 | 148 376 264 | 8 518 947 | 1 967 500 | 8 300 000 | 167 162 711 | 167 162 711 |
 | + | Consommation 2019 | 127 594 966 | 1 779 482 | 1 359 193 | 6 931 827 | 137 665 468 |  |
 | 06 – Soutien des services opérationnels | Prévision LFI 2019 | 240 212 452 | 101 870 635 | 12 047 538 | 1 100 000 | 355 230 625 | 357 730 625 |
@@ -6415,14 +6411,12 @@ La trajectoire de performance de cet indicateur doit s’apprécier au regard du
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2018 | 461 985 625 | 56 665 302 | 12 418 000 |  | 531 068 927 | 531 068 927 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2018 | 461 985 625 | 56 665 302 | 12 418 000 |  | 531 068 927 | 531 068 927 |
 | + | Consommation 2018 | 509 205 616 | 14 553 431 | 1 008 635 |  |  | 524 767 682 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI 2018 | 138 665 976 | 30 395 447 | 25 843 764 |  | 194 905 187 | 201 345 748 |
 | + | Consommation 2018 | 108 581 443 | 23 182 171 | 17 448 665 |  |  | 149 212 279 |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2018 | 233 439 841 | 21 283 504 | 10 006 600 |  | 264 729 945 | 265 679 945 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2018 | 233 439 841 | 21 283 504 | 10 006 600 |  | 264 729 945 | 265 679 945 |
 | + | Consommation 2018 | 209 257 480 | 3 889 562 | 5 352 393 |  |  | 218 499 435 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2018 | 148 448 024 | 13 295 766 | 4 030 000 | 96 108 000 | 261 881 790 | 261 881 790 |
 | + | Consommation 2018 | 132 053 796 | 1 974 612 | 667 879 | 80 734 486 |  | 215 430 773 |
 | 06 – Soutien des services opérationnels | Prévision LFI 2018 | 241 141 482 | 53 875 102 | 10 804 000 | 1 100 000 | 306 920 584 | 307 120 584 |
@@ -6439,14 +6433,12 @@ La trajectoire de performance de cet indicateur doit s’apprécier au regard du
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI 2018 | 461 985 625 | 56 478 924 | 11 480 000 |  | 529 944 549 | 529 944 549 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI 2018 | 461 985 625 | 56 478 924 | 11 480 000 |  | 529 944 549 | 529 944 549 |
 | + | Consommation 2018 | 509 205 616 | 13 791 135 | 3 279 077 |  |  | 526 275 828 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI 2018 | 138 665 976 | 30 511 685 | 31 002 940 |  | 200 180 601 | 206 621 162 |
 | + | Consommation 2018 | 108 581 443 | 20 292 812 | 12 854 224 |  |  | 141 728 479 |
-| 04 – Promotion des échanges internationaux et qualité du | Prévision LFI 2018 | 233 439 841 | 21 203 438 | 11 245 400 |  | 265 888 679 | 266 838 679 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI 2018 | 233 439 841 | 21 203 438 | 11 245 400 |  | 265 888 679 | 266 838 679 |
 | + | Consommation 2018 | 209 257 480 | 3 405 147 | 6 200 757 |  |  | 218 863 384 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | Prévision LFI 2018 | 148 448 024 | 13 248 736 | 3 985 714 | 96 108 000 | 261 790 474 | 261 790 474 |
 | + | Consommation 2018 | 132 053 796 | 3 122 297 | 947 471 | 81 203 069 |  | 217 326 633 |
 | 06 – Soutien des services opérationnels | Prévision LFI 2018 | 241 141 482 | 51 862 104 | 12 517 625 | 1 100 000 | 306 621 211 | 306 821 211 |
@@ -6683,9 +6675,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | Prévision LFI | 482 606 204 | 27 992 531 | 510 598 735 | 482 606 204 | 27 156 571 | 509 762 775 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | Prévision LFI | 482 606 204 | 27 992 531 | 510 598 735 | 482 606 204 | 27 156 571 | 509 762 775 |
 | + | Consommation | 514 483 661 | 17 637 183 | 532 120 844 | 514 483 661 | 15 150 239 | 529 633 901 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | Prévision LFI | 138 933 016 | 50 824 947 | 195 157 963 | 138 933 016 | 51 319 817 | 195 652 833 |
 | + | Consommation | 110 037 177 | 38 425 571 | 148 462 748 | 110 037 177 | 32 535 007 | 142 572 184 |
 | 04 – Promotion des échanges internationaux et qualité du dédouanement | Prévision LFI | 234 995 357 | 17 319 590 | 252 314 947 | 234 995 357 | 17 540 706 | 252 536 063 |
@@ -9306,14 +9297,12 @@ DÉPENSES PAR DESTINATION
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Actions internationales et européennes | Budget initial | 2 094 | 1 243 | 1 171 | 0 | 0 | 0 | 0 | 3 337 | 3 265 |
 | + | Compte financier * | 2 045 | 1 300 | 1 364 | 0 | 0 | 0 | 0 | 3 345 | 3 409 |
-| Formation des élèves de l'ENA en formation | Budget initial | 11 180 | 1 588 | 1 495 | 0 | 0 | 3 | 3 | 12 771 | 12 678 |
+| Formation des élèves de l'ENA en formation initiale | Budget initial | 11 180 | 1 588 | 1 495 | 0 | 0 | 3 | 3 | 12 771 | 12 678 |
 | + | Compte financier * | 10 894 | 1 257 | 1 262 | 0 | 0 | 11 | 11 | 12 162 | 12 167 |
-| + initiale |  |  |  |  |  |  |  |  |  |  |
 | Formations continues | Budget initial | 2 893 | 1 579 | 1 487 | 0 | 0 | 0 | 0 | 4 472 | 4 380 |
 | + | Compte financier * | 2 746 | 1 574 | 1 564 | 0 | 0 | 0 | 0 | 4 320 | 4 310 |
-| Préparation aux concours de | Budget initial | 5 971 | 580 | 546 | 0 | 0 | 0 | 0 | 6 551 | 6 517 |
+| Préparation aux concours de l'encadrement supérieur | Budget initial | 5 971 | 580 | 546 | 0 | 0 | 0 | 0 | 6 551 | 6 517 |
 | + | Compte financier * | 5 164 | 772 | 769 | 0 | 0 | 10 | 10 | 5 945 | 5 942 |
-| + l'encadrement supérieur |  |  |  |  |  |  |  |  |  |  |
 | Recherche et publications | Budget initial | 481 | 116 | 110 | 0 | 0 | 0 | 0 | 597 | 591 |
 | + | Compte financier * | 484 | 95 | 106 | 0 | 0 | 0 | 0 | 580 | 591 |
 | Recrutement des élèves de l'ENA (3 concours) | Budget initial | 709 | 260 | 245 | 0 | 0 | 0 | 0 | 969 | 954 |

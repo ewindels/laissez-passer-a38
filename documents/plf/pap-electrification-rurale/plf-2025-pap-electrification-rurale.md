@@ -184,9 +184,9 @@ La valeur cible de la part des départements disposant d’un stock de subventio
 | 793 - Électrification rurale | 2025 |  | 357 000 000 | 357 000 000 |  |
 | + | 2026 |  | 357 000 000 | 357 000 000 |  |
 | + | 2027 |  | 357 000 000 | 357 000 000 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou | 2025 |  | 3 000 000 | 3 000 000 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 2025 |  | 3 000 000 | 3 000 000 |  |
 | + | 2026 |  | 3 000 000 | 3 000 000 |  |
-| + de production de proximité dans les zones non interconnectées | 2027 |  | 3 000 000 | 3 000 000 |  |
+| + | 2027 |  | 3 000 000 | 3 000 000 |  |
 | Total | 2025 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
 | + | 2026 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
 | + | 2027 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
@@ -239,9 +239,8 @@ Pour rappel, ce projet de loi de finances comporte un article prévoyant la réf
 | + | PLF 2025 | 3 000 000 | -40,00 % |  | 3 000 000 | -40,00 % |  |
 | 11 – Sécurisation de fils nus | LFI 2024 | 95 000 000 |  |  | 95 000 000 |  |  |
 | + | PLF 2025 | 90 000 000 | -5,26 % |  | 90 000 000 | -5,26 % |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2024 | 3 000 000 |  |  | 3 000 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | LFI 2024 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | PLF 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |  |
 | 02 – Sites isolés | LFI 2024 | 500 000 |  |  | 500 000 |  |  |
 | + | PLF 2025 | 300 000 | -40,00 % |  | 300 000 | -40,00 % |  |
 | 03 – Installations de proximité en zone non interconnectée | LFI 2024 | 500 000 |  |  | 500 000 |  |  |
@@ -276,9 +275,9 @@ Pour rappel, ce projet de loi de finances comporte un article prévoyant la réf
 | + | PLF 2025 | 356 300 000 | \+0,03 % |  | 356 300 000 | \+0,03 % |  |
 | + | Prévision indicative 2026 | 356 600 000 | \+0,08 % |  | 356 600 000 | \+0,08 % |  |
 | + | Prévision indicative 2027 | 356 800 000 | \+0,06 % |  | 356 800 000 | \+0,06 % |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2024 | 3 000 000 |  |  | 3 000 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | LFI 2024 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | PLF 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision indicative 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | Prévision indicative 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | Prévision indicative 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2024 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | PLF 2025 | 3 000 000 |  |  | 3 000 000 |  |  |

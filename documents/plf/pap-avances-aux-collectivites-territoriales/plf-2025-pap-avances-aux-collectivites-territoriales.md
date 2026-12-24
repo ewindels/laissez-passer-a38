@@ -189,21 +189,21 @@ La mission « Avances aux collectivités territoriales » retrace :
 | Section : Avances aux collectivités et établissements publics, et aux collectivités régies par l’article 74 de la Constitution | 2025 |  | 6 000 000 | 6 000 000 | -6 000 000 |
 | + | 2026 |  | 6 000 000 | 6 000 000 | -6 000 000 |
 | + | 2027 |  | 6 000 000 | 6 000 000 | -6 000 000 |
-| › 832 - Avances aux collectivités et établissements publics, à la | 2025 |  | 6 000 000 | 6 000 000 |  |
-| + Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution | 2026 |  | 6 000 000 | 6 000 000 |  |
+| › 832 - Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution | 2025 |  | 6 000 000 | 6 000 000 |  |
+| + | 2026 |  | 6 000 000 | 6 000 000 |  |
 | + | 2027 |  | 6 000 000 | 6 000 000 |  |
-| Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 2025 | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
+| Section : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 2025 | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
 | + | 2026 | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
-| + divers organismes | 2027 | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
-| › 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et | 2025 |  | 134 087 586 081 | 134 087 586 081 |  |
+| + | 2027 | 133 724 525 070 | 134 087 586 081 | 134 087 586 081 | -363 061 011 |
+| › 833 - Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | 2025 |  | 134 087 586 081 | 134 087 586 081 |  |
 | + | 2026 |  | 134 087 586 081 | 134 087 586 081 |  |
-| + divers organismes | 2027 |  | 134 087 586 081 | 134 087 586 081 |  |
-| Section : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres | 2025 |  | 0 | 0 |  |
+| + | 2027 |  | 134 087 586 081 | 134 087 586 081 |  |
+| Section : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de covid-19 | 2025 |  | 0 | 0 |  |
 | + | 2026 |  | 0 | 0 |  |
-| + collectivités affectés par les conséquences économiques de l’épidémie de covid-19 | 2027 |  | 0 | 0 |  |
-| › 834 - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres | 2025 |  | 0 | 0 |  |
+| + | 2027 |  | 0 | 0 |  |
+| › 834 - Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 | 2025 |  | 0 | 0 |  |
 | + | 2026 |  | 0 | 0 |  |
-| + collectivités affectés par les conséquences économiques de l'épidémie de covid-19 | 2027 |  | 0 | 0 |  |
+| + | 2027 |  | 0 | 0 |  |
 | Total | 2025 | 133 724 525 070 | 134 093 586 081 | 134 093 586 081 | -369 061 011 |
 | + | 2026 | 133 724 525 070 | 134 093 586 081 | 134 093 586 081 | -369 061 011 |
 | + | 2027 | 133 724 525 070 | 134 093 586 081 | 134 093 586 081 | -369 061 011 |
@@ -245,27 +245,20 @@ La mission « Avances aux collectivités territoriales » retrace :
 <!-- tableau id=p013-t239 pages=13 lignes="LFI 2024|PLF 2025" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | LFI 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution | LFI 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | PLF 2025 | 6 000 000 |  |  | 6 000 000 |  |  |
-| + collectivités régies par l’article 74 de la |  |  |  |  |  |  |  |
-| + Constitution |  |  |  |  |  |  |  |
 | 01 – Avances de l'article L. 2337-1 du code général des collectivités territoriales | LFI 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | PLF 2025 | 6 000 000 |  |  | 6 000 000 |  |  |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2024 | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | LFI 2024 | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
 | + | PLF 2025 | 134 087 586 081 | \+0,90 % |  | 134 087 586 081 | \+0,90 % |  |
-| + communes, établissements et divers organismes |  |  |  |  |  |  |  |
-| 01 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2024 | 125 627 068 784 |  |  | 125 627 068 784 |  |  |
+| 01 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | LFI 2024 | 125 627 068 784 |  |  | 125 627 068 784 |  |  |
 | + | PLF 2025 | 126 692 420 243 | \+0,85 % |  | 126 692 420 243 | \+0,85 % |  |
-| + communes, établissements et divers organismes |  |  |  |  |  |  |  |
-| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les | LFI 2024 | 5 083 438 104 |  |  | 5 083 438 104 |  |  |
+| 02 – Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits énergétiques | LFI 2024 | 5 083 438 104 |  |  | 5 083 438 104 |  |  |
 | + | PLF 2025 | 5 083 000 000 | -0,01 % |  | 5 083 000 000 | -0,01 % |  |
-| + produits énergétiques |  |  |  |  |  |  |  |
-| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés | LFI 2024 | 1 080 513 451 |  |  | 1 080 513 451 |  |  |
+| 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | LFI 2024 | 1 080 513 451 |  |  | 1 080 513 451 |  |  |
 | + | PLF 2025 | 1 198 499 690 | \+10,92 % |  | 1 198 499 690 | \+10,92 % |  |
-| + bâties |  |  |  |  |  |  |  |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises | LFI 2024 | 1 103 332 227 |  |  | 1 103 332 227 |  |  |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) | LFI 2024 | 1 103 332 227 |  |  | 1 103 332 227 |  |  |
 | + | PLF 2025 | 1 113 666 148 | \+0,94 % |  | 1 113 666 148 | \+0,94 % |  |
-| + (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) |  |  |  |  |  |  |  |
 | Totaux | LFI 2024 | 132 900 352 566 |  |  | 132 900 352 566 |  |  |
 | + | PLF 2025 | 134 093 586 081 | \+0,90 % |  | 134 093 586 081 | \+0,90 % |  |
 <!-- /tableau -->
@@ -278,17 +271,17 @@ La mission « Avances aux collectivités territoriales » retrace :
 <!-- tableau id=p014-t169 pages=14 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux | LFI 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
+| 832 – Avances aux collectivités et établissements publics, à la Nouvelle-Calédonie et aux collectivités régies par l’article 74 de la Constitution | LFI 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | PLF 2025 | 6 000 000 |  |  | 6 000 000 |  |  |
-| + collectivités régies par l’article 74 de la | Prévision indicative 2026 | 6 000 000 |  |  | 6 000 000 |  |  |
-| + Constitution | Prévision indicative 2027 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + | Prévision indicative 2026 | 6 000 000 |  |  | 6 000 000 |  |  |
+| + | Prévision indicative 2027 | 6 000 000 |  |  | 6 000 000 |  |  |
 | Titre 7 – Dépenses d’opérations financières | LFI 2024 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | PLF 2025 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | Prévision indicative 2026 | 6 000 000 |  |  | 6 000 000 |  |  |
 | + | Prévision indicative 2027 | 6 000 000 |  |  | 6 000 000 |  |  |
-| 833 – Avances sur le montant des impositions revenant aux régions, départements, | LFI 2024 | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
+| 833 – Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | LFI 2024 | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
 | + | PLF 2025 | 134 087 586 081 | \+0,90 % |  | 134 087 586 081 | \+0,90 % |  |
-| + communes, établissements et divers organismes | Prévision indicative 2026 | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
+| + | Prévision indicative 2026 | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
 | + | Prévision indicative 2027 | 134 087 586 081 |  |  | 134 087 586 081 |  |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2024 | 132 894 352 566 |  |  | 132 894 352 566 |  |  |
 | + | PLF 2025 | 134 087 586 081 | \+0,90 % |  | 134 087 586 081 | \+0,90 % |  |
@@ -670,9 +663,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2025 | 5 083 000 000 | 0 |
 | 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | LFI 2024 | 1 080 513 451 | 0 |
 | + | PLF 2025 | 1 198 499 690 | 0 |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | LFI 2024 | 1 103 332 227 | 0 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) | LFI 2024 | 1 103 332 227 | 0 |
 | + | PLF 2025 | 1 113 666 148 | 0 |
-| + consommation sur les produits énergétiques (TICPE) |  |  |  |
 | Totaux | LFI 2024 | 132 894 352 566 | 0 |
 | + | PLF 2025 | 134 087 586 081 | 0 |
 <!-- /tableau -->
@@ -690,9 +682,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2025 | 5 083 000 000 | 0 |
 | 03 – Avances aux départements sur les frais de gestion de la taxe foncière sur les propriétés bâties | LFI 2024 | 1 080 513 451 | 0 |
 | + | PLF 2025 | 1 198 499 690 | 0 |
-| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de | LFI 2024 | 1 103 332 227 | 0 |
+| 04 – Avances aux régions sur les frais de gestion de la contribution foncière des entreprises (CFE) et de la contribution sur la valeur ajoutée des entreprises (CVAE) et sur le produit de la taxe intérieure de consommation sur les produits énergétiques (TICPE) | LFI 2024 | 1 103 332 227 | 0 |
 | + | PLF 2025 | 1 113 666 148 | 0 |
-| + consommation sur les produits énergétiques (TICPE) |  |  |  |
 | Totaux | LFI 2024 | 132 894 352 566 | 0 |
 | + | PLF 2025 | 134 087 586 081 | 0 |
 <!-- /tableau -->

@@ -305,9 +305,8 @@ Indicateur 2.1 : Coût moyen des mesures de protection exercées par les servic
 | + | PLF 2024 | 311 767 915 | -5,89 % |  | 311 767 915 | -5,89 % |  |
 | 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | LFI 2023 | 948 834 |  |  | 948 834 |  |  |
 | + | PLF 2024 | 674 555 | -28,91 % |  | 674 555 | -28,91 % |  |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des | LFI 2023 | 256 944 060 |  |  | 256 944 060 |  |  |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | LFI 2023 | 256 944 060 |  |  | 256 944 060 |  |  |
 | + | PLF 2024 |  | -100,00 % |  |  | -100,00 % |  |
-| + Jeunes |  |  |  |  |  |  |  |
 | 21 – Allocations et dépenses d'aide sociale | LFI 2023 | 36 000 000 |  |  | 36 000 000 |  |  |
 | + | PLF 2024 | 36 000 000 |  |  | 36 000 000 |  |  |
 | 23 – Pacte des Solidarités |  |  |  |  |  |  |  |
@@ -4307,9 +4306,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2024 | 286 668 854 | 0 | 0 | 0 | 286 668 854 | 0 |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | LFI 2023 | 14 051 355 | 0 | 0 | 0 | 14 051 355 | 0 |
 | + | PLF 2024 | 14 760 870 | 0 | 0 | 0 | 14 760 870 | 0 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | LFI 2023 | 56 123 479 | 0 | 0 | 0 | 56 123 479 | 0 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | LFI 2023 | 56 123 479 | 0 | 0 | 0 | 56 123 479 | 0 |
 | + | PLF 2024 | 52 578 231 | 0 | 0 | 0 | 52 578 231 | 0 |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | LFI 2023 | 82 866 339 | 0 | 0 | 0 | 82 866 339 | 0 |
 | + | PLF 2024 | 94 028 242 | 0 | 0 | 0 | 94 028 242 | 0 |
 | 23 – Politique des ressources humaines | LFI 2023 | 0 | 26 847 180 | 0 | 0 | 26 847 180 | 203 000 |
@@ -4345,9 +4343,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2024 | 286 668 854 | 0 | 0 | 0 | 286 668 854 | 0 |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | LFI 2023 | 14 051 355 | 0 | 0 | 0 | 14 051 355 | 0 |
 | + | PLF 2024 | 14 760 870 | 0 | 0 | 0 | 14 760 870 | 0 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | LFI 2023 | 56 123 479 | 0 | 0 | 0 | 56 123 479 | 0 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | LFI 2023 | 56 123 479 | 0 | 0 | 0 | 56 123 479 | 0 |
 | + | PLF 2024 | 52 578 231 | 0 | 0 | 0 | 52 578 231 | 0 |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | LFI 2023 | 82 866 339 | 0 | 0 | 0 | 82 866 339 | 0 |
 | + | PLF 2024 | 94 028 242 | 0 | 0 | 0 | 94 028 242 | 0 |
 | 23 – Politique des ressources humaines | LFI 2023 | 0 | 26 888 722 | 0 | 0 | 26 888 722 | 203 000 |

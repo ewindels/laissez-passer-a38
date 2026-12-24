@@ -968,12 +968,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI |  | 2 012 330 000 | 2 012 330 000 |  | 1 672 695 553 | 1 672 695 553 |
-| + multilatérale | Consommation |  | 1 124 691 106 | 1 124 691 106 |  | 1 484 442 967 | 1 484 442 967 |
-| 02 – Aide économique et financière | Prévision LFI |  | 1 723 265 000 | 1 723 265 000 |  | 549 162 033 | 549 162 033 |
-| + bilatérale | Consommation |  | 1 754 973 709 | 1 754 973 709 |  | 646 101 846 | 646 101 846 |
-| 03 – Traitement de la dette des pays | Prévision LFI |  | 101 300 132 | 101 300 132 |  | 116 052 649 | 116 052 649 |
-| + pauvres | Consommation |  | 91 265 624 | 91 265 624 |  | 121 996 572 | 121 996 572 |
+| 01 – Aide économique et financière multilatérale | Prévision LFI |  | 2 012 330 000 | 2 012 330 000 |  | 1 672 695 553 | 1 672 695 553 |
+| + | Consommation |  | 1 124 691 106 | 1 124 691 106 |  | 1 484 442 967 | 1 484 442 967 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI |  | 1 723 265 000 | 1 723 265 000 |  | 549 162 033 | 549 162 033 |
+| + | Consommation |  | 1 754 973 709 | 1 754 973 709 |  | 646 101 846 | 646 101 846 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI |  | 101 300 132 | 101 300 132 |  | 116 052 649 | 116 052 649 |
+| + | Consommation |  | 91 265 624 | 91 265 624 |  | 121 996 572 | 121 996 572 |
 | Total des crédits prévus en LFI * |  | 0 | 3 836 895 132 | 3 836 895 132 | 0 | 2 337 910 235 | 2 337 910 235 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | -206 750 784 | -206 750 784 |  | \+110 823 537 | \+110 823 537 |
 | Total des crédits ouverts |  | 0 | 3 630 144 348 | 3 630 144 348 | 0 | 2 448 733 772 | 2 448 733 772 |
@@ -2371,9 +2371,8 @@ En 2023, la part des versements du FED pour couvrir les frais de gestion s’él
 | + | Consommation 2023 |  | 1 373 824 |  | 1 380 279 139 | 1 381 652 963 |  |
 | 07 – Coopération communautaire | Prévision LFI 2023 |  |  |  | 374 066 490 | 374 066 490 | 374 066 490 |
 | + | Consommation 2023 |  |  |  | 363 738 990 | 363 738 990 |  |
-| 08 – Dépenses de personnels concourant au programme "Solidarité | Prévision LFI 2023 | 161 428 965 |  |  |  | 161 428 965 | 161 428 965 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2023 | 161 428 965 |  |  |  | 161 428 965 | 161 428 965 |
 | + | Consommation 2023 | 157 397 226 |  |  |  | 157 397 226 |  |
-| + à l'égard des pays en développement" |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 161 428 965 717 133 0 3 892 665 470 |  |  |  |  |  | 4 054 811 568 | 4 054 811 568 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+24 563 144 (hors titre 2) |  |  | \+24 563 144 |  |
 | Ouvertures / annulations +104 443 -267 382 351 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -267 277 908 |  |
@@ -2394,9 +2393,8 @@ En 2023, la part des versements du FED pour couvrir les frais de gestion s’él
 | + | Consommation 2023 |  | 7 070 979 |  | 964 553 105 | 971 624 084 |  |
 | 07 – Coopération communautaire | Prévision LFI 2023 |  |  |  | 374 066 490 | 374 066 490 | 374 066 490 |
 | + | Consommation 2023 |  |  |  | 363 738 990 | 363 738 990 |  |
-| 08 – Dépenses de personnels concourant au programme "Solidarité | Prévision LFI 2023 | 161 428 965 |  |  |  | 161 428 965 | 161 428 965 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2023 | 161 428 965 |  |  |  | 161 428 965 | 161 428 965 |
 | + | Consommation 2023 | 157 397 226 |  |  |  | 157 397 226 |  |
-| + à l'égard des pays en développement" |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 161 428 965 6 416 176 0 3 268 170 236 |  |  |  |  |  | 3 436 015 377 | 3 436 015 377 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+24 563 144 (hors titre 2) |  |  | \+24 563 144 |  |
 | Ouvertures / annulations +104 443 -271 564 851 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -271 460 408 |  |
@@ -2422,8 +2420,8 @@ En 2023, la part des versements du FED pour couvrir les frais de gestion s’él
 | + | Consommation 2022 |  | 376 902 | 992 975 008 |  | 993 351 910 |
 | 07 – Coopération communautaire | Prévision LFI 2022 |  |  | 487 316 032 | 487 316 032 | 487 316 032 |
 | + | Consommation 2022 |  |  | 488 306 320 |  | 488 306 320 |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2022 | 157 678 170 |  |  | 157 678 170 | 157 678 170 |
-| + "Solidarité à l'égard des pays en développement" | Consommation 2022 | 150 255 317 |  |  |  | 150 255 317 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2022 | 157 678 170 |  |  | 157 678 170 | 157 678 170 |
+| + | Consommation 2022 | 150 255 317 |  |  |  | 150 255 317 |
 | Total des AE prévues en LFI 157 678 170 617 133 3 059 515 718 |  |  |  |  | 3 217 811 021 | 3 217 811 021 |
 | Total des AE consommées 150 255 317 16 040 470 2 903 671 288 |  |  |  |  |  | 3 069 967 075 |
 <!-- /tableau -->
@@ -2441,8 +2439,8 @@ En 2023, la part des versements du FED pour couvrir les frais de gestion s’él
 | + | Consommation 2022 |  | 5 783 081 | 965 244 727 |  | 971 027 808 |
 | 07 – Coopération communautaire | Prévision LFI 2022 |  |  | 487 316 032 | 487 316 032 | 487 316 032 |
 | + | Consommation 2022 |  |  | 488 306 320 |  | 488 306 320 |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2022 | 157 678 170 |  |  | 157 678 170 | 157 678 170 |
-| + "Solidarité à l'égard des pays en développement" | Consommation 2022 | 150 255 317 |  |  |  | 150 255 317 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2022 | 157 678 170 |  |  | 157 678 170 | 157 678 170 |
+| + | Consommation 2022 | 150 255 317 |  |  |  | 150 255 317 |
 | Total des CP prévus en LFI 157 678 170 6 294 626 2 888 944 474 |  |  |  |  | 3 052 917 270 | 3 052 917 270 |
 | Total des CP consommés 150 255 317 22 134 425 2 916 094 119 |  |  |  |  |  | 3 088 483 861 |
 <!-- /tableau -->
@@ -4801,8 +4799,7 @@ Les investissements solidaires et durables financés par les sommes restituées 
 | 02 – BMA_Coopération multilatérale | Prévision LFI 2023 | 0 | 0 |
 | + | Consommation 2023 | 0 |  |
 | Total des AE prévues en LFI |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
 | Total des AE ouvertes |  | 0 |  |
 | Total des AE consommées |  | 0 |  |
 <!-- /tableau -->
@@ -4819,8 +4816,7 @@ Les investissements solidaires et durables financés par les sommes restituées 
 | 02 – BMA_Coopération multilatérale | Prévision LFI 2023 | 0 | 0 |
 | + | Consommation 2023 | 0 |  |
 | Total des CP prévus en LFI |  | 0 | 0 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |
 | Total des CP ouverts |  | 0 |  |
 | Total des CP consommés |  | 0 |  |
 <!-- /tableau -->

@@ -468,10 +468,10 @@ TAXES AFFECTÉES PLAFONNÉES
 | + | PLF 2023 | 10 000 000 | \+68,98 % |  | 4 426 794 |  |  |
 | 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2022 | 11 915 330 |  | 42 800 000 | 11 947 018 |  | 63 923 544 |
 | + | PLF 2023 | 12 115 330 | \+1,68 % | 52 183 000 | 12 147 018 | \+1,67 % | 42 929 750 |
-| 11 – Reconquête de la qualité des cours d'eau en | LFI 2022 | 59 491 |  |  | 693 403 |  |  |
-| + Pays de la Loire | PLF 2023 | 59 491 |  |  | 693 403 |  |  |
-| 12 – Service d'incendie et de secours à Wallis-et- | LFI 2022 | 1 270 091 |  |  | 1 270 025 |  |  |
-| + Futuna | PLF 2023 | 2 158 091 | \+69,92 % |  | 2 158 025 | \+69,92 % |  |
+| 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | LFI 2022 | 59 491 |  |  | 693 403 |  |  |
+| + | PLF 2023 | 59 491 |  |  | 693 403 |  |  |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2022 | 1 270 091 |  |  | 1 270 025 |  |  |
+| + | PLF 2023 | 2 158 091 | \+69,92 % |  | 2 158 025 | \+69,92 % |  |
 | 13 – Plan Sargasses II | PLF 2023 | 5 070 000 |  |  | 5 070 000 |  |  |
 | Totaux | LFI 2022 | 17 295 366 092 |  | 621 990 940 | 17 183 684 711 |  | 657 415 307 |
 | + | PLF 2023 | 17 942 817 099 | \+3,74 % | 887 883 000 | 17 854 038 694 | \+3,90 % | 459 629 750 |
@@ -6904,8 +6904,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 2 132 940 | 2 317 060 | 0 | 4 450 000 | 0 |
 | 09 – Plan littoral 21 | LFI 2022 | 350 000 | 5 567 993 | 0 | 5 917 993 | 0 |
 | + | PLF 2023 | 700 000 | 9 300 000 | 0 | 10 000 000 | 0 |
-| 10 – Fonds interministériel pour la transformation de la | LFI 2022 | 448 393 | 7 702 471 | 3 764 466 | 11 915 330 | 42 800 000 |
-| + Guyane | PLF 2023 | 222 988 | 9 077 115 | 2 815 227 | 12 115 330 | 52 183 000 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2022 | 448 393 | 7 702 471 | 3 764 466 | 11 915 330 | 42 800 000 |
+| + | PLF 2023 | 222 988 | 9 077 115 | 2 815 227 | 12 115 330 | 52 183 000 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | LFI 2022 | 0 | 59 491 | 0 | 59 491 | 0 |
 | + | PLF 2023 | 0 | 59 491 | 0 | 59 491 | 0 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2022 | 0 | 1 270 091 | 0 | 1 270 091 | 0 |
@@ -6931,8 +6931,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 2 399 540 | 2 050 460 | 0 | 4 450 000 | 0 |
 | 09 – Plan littoral 21 | LFI 2022 | 200 000 | 4 226 794 | 0 | 4 426 794 | 0 |
 | + | PLF 2023 | 200 000 | 4 226 794 | 0 | 4 426 794 | 0 |
-| 10 – Fonds interministériel pour la transformation de la | LFI 2022 | 127 297 | 10 940 349 | 879 372 | 11 947 018 | 63 923 544 |
-| + Guyane | PLF 2023 | 449 586 | 7 922 955 | 3 774 477 | 12 147 018 | 42 929 750 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2022 | 127 297 | 10 940 349 | 879 372 | 11 947 018 | 63 923 544 |
+| + | PLF 2023 | 449 586 | 7 922 955 | 3 774 477 | 12 147 018 | 42 929 750 |
 | 11 – Reconquête de la qualité des cours d'eau en Pays de la Loire | LFI 2022 | 0 | 693 403 | 0 | 693 403 | 0 |
 | + | PLF 2023 | 0 | 693 403 | 0 | 693 403 | 0 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2022 | 0 | 1 270 025 | 0 | 1 270 025 | 0 |

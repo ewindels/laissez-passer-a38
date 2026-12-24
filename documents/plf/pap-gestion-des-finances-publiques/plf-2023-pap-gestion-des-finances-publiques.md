@@ -557,9 +557,8 @@ RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2022 ET 2023
 | + | PLF 2023 | 187 374 079 | \+3,25 % | 500 000 | 187 374 079 | \+3,25 % | 500 000 |
 | 302 – Facilitation et sécurisation des échanges | LFI 2022 | 1 578 174 106 |  | 9 579 096 | 1 564 926 622 |  | 9 579 096 |
 | + | PLF 2023 | 1 610 782 301 | \+2,07 % | 9 471 614 | 1 602 525 405 | \+2,40 % | 9 471 614 |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande | LFI 2022 | 542 994 524 |  |  | 536 142 494 |  |  |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | LFI 2022 | 542 994 524 |  |  | 536 142 494 |  |  |
 | + | PLF 2023 | 593 447 796 | \+9,29 % | 180 000 | 596 127 918 | \+11,19 % | 180 000 |
-| + fraude douanière. |  |  |  |  |  |  |  |
 | 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | LFI 2022 | 156 230 791 |  | 8 013 838 | 147 373 706 |  | 8 013 838 |
 | + | PLF 2023 | 143 082 866 | -8,42 % | 6 475 834 | 148 381 457 | \+0,68 % | 6 475 834 |
 | 04 – Promotion des échanges internationaux et qualité du dédouanement | LFI 2022 | 236 263 340 |  |  | 238 391 299 |  |  |
@@ -4036,9 +4035,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 167 441 591 | 23 013 962 | 5 710 729 | 0 | 0 | 196 166 282 | 1 695 000 |
 | 05 – Prestations d'appui et support | LFI 2022 | 209 928 964 | 112 086 077 | 5 900 000 | 296 000 | 0 | 328 211 041 | 3 220 000 |
 | + | PLF 2023 | 216 201 260 | 194 321 241 | 119 770 000 | 296 000 | 0 | 530 588 501 | 2 620 000 |
-| 07 – Pilotage des finances publiques et projets | LFI 2022 | 56 648 971 | 52 291 914 | 36 464 000 | 0 | 0 | 145 404 885 | 0 |
+| 07 – Pilotage des finances publiques et projets interministériels | LFI 2022 | 56 648 971 | 52 291 914 | 36 464 000 | 0 | 0 | 145 404 885 | 0 |
 | + | PLF 2023 | 61 301 690 | 81 630 998 | 14 945 015 | 0 | 0 | 157 877 703 | 0 |
-| + interministériels |  |  |  |  |  |  |  |  |
 | 08 – Accompagnement du changement de l'action publique | LFI 2022 | 4 759 904 | 250 000 | 19 664 155 | 0 | 0 | 24 674 059 | 0 |
 | + | PLF 2023 | 3 113 790 | 810 000 | 10 000 000 | 0 | 0 | 13 923 790 | 0 |
 | 09 – Action sociale ministérielle | LFI 2022 | 61 212 047 | 118 932 405 | 1 000 000 | 0 | 330 000 | 181 474 452 | 500 000 |
@@ -4058,9 +4056,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 167 441 591 | 23 126 201 | 5 310 729 | 0 | 0 | 195 878 521 | 1 695 000 |
 | 05 – Prestations d'appui et support | LFI 2022 | 209 928 964 | 151 757 492 | 5 900 000 | 296 000 | 0 | 367 882 456 | 3 220 000 |
 | + | PLF 2023 | 216 201 260 | 183 226 319 | 19 050 000 | 296 000 | 0 | 418 773 579 | 2 620 000 |
-| 07 – Pilotage des finances publiques et projets | LFI 2022 | 56 648 971 | 52 151 564 | 26 822 000 | 0 | 0 | 135 622 535 | 0 |
+| 07 – Pilotage des finances publiques et projets interministériels | LFI 2022 | 56 648 971 | 52 151 564 | 26 822 000 | 0 | 0 | 135 622 535 | 0 |
 | + | PLF 2023 | 61 301 690 | 74 080 989 | 14 224 921 | 0 | 0 | 149 607 600 | 0 |
-| + interministériels |  |  |  |  |  |  |  |  |
 | 08 – Accompagnement du changement de l'action publique | LFI 2022 | 4 759 904 | 250 000 | 16 086 779 | 0 | 0 | 21 096 683 | 0 |
 | + | PLF 2023 | 3 113 790 | 810 000 | 10 000 000 | 0 | 0 | 13 923 790 | 0 |
 | 09 – Action sociale ministérielle | LFI 2022 | 61 212 047 | 118 932 405 | 1 000 000 | 0 | 330 000 | 181 474 452 | 500 000 |
@@ -6262,15 +6259,12 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | LFI 2022 | 515 330 772 | 15 619 312 | 12 044 440 | 0 | 542 994 524 | 0 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | LFI 2022 | 515 330 772 | 15 619 312 | 12 044 440 | 0 | 542 994 524 | 0 |
 | + | PLF 2023 | 566 394 361 | 20 239 613 | 6 813 822 | 0 | 593 447 796 | 180 000 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | LFI 2022 | 113 473 611 | 34 451 303 | 8 305 877 | 0 | 156 230 791 | 8 013 838 |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | LFI 2022 | 113 473 611 | 34 451 303 | 8 305 877 | 0 | 156 230 791 | 8 013 838 |
 | + | PLF 2023 | 107 732 996 | 25 282 191 | 10 067 679 | 0 | 143 082 866 | 6 475 834 |
-| + européen |  |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | LFI 2022 | 222 554 098 | 2 686 027 | 11 023 215 | 0 | 236 263 340 | 0 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | LFI 2022 | 222 554 098 | 2 686 027 | 11 023 215 | 0 | 236 263 340 | 0 |
 | + | PLF 2023 | 230 850 994 | 7 999 576 | 2 144 717 | 0 | 240 995 287 | 0 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | LFI 2022 | 115 922 479 | 467 825 | 863 987 | 6 197 917 | 123 452 208 | 0 |
 | + | PLF 2023 | 112 622 785 | 1 689 521 | 434 370 | 6 028 883 | 120 775 559 | 0 |
 | 06 – Soutien des services opérationnels | LFI 2022 | 265 439 891 | 134 289 709 | 38 521 260 | 1 145 833 | 439 396 693 | 1 565 258 |
@@ -6288,15 +6282,12 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte | LFI 2022 | 515 330 772 | 17 537 647 | 3 274 075 | 0 | 536 142 494 | 0 |
+| 01 – Surveillance douanière des flux de personnes et de marchandises et lutte contre la grande fraude douanière. | LFI 2022 | 515 330 772 | 17 537 647 | 3 274 075 | 0 | 536 142 494 | 0 |
 | + | PLF 2023 | 566 394 361 | 20 146 947 | 9 586 610 | 0 | 596 127 918 | 180 000 |
-| + contre la grande fraude douanière. |  |  |  |  |  |  |  |
-| 03 – Préservation de la sécurité et de la sûreté de l'espace national et | LFI 2022 | 113 473 611 | 27 592 491 | 6 307 604 | 0 | 147 373 706 | 8 013 838 |
+| 03 – Préservation de la sécurité et de la sûreté de l'espace national et européen | LFI 2022 | 113 473 611 | 27 592 491 | 6 307 604 | 0 | 147 373 706 | 8 013 838 |
 | + | PLF 2023 | 107 732 996 | 25 468 614 | 15 179 847 | 0 | 148 381 457 | 6 475 834 |
-| + européen |  |  |  |  |  |  |  |
-| 04 – Promotion des échanges internationaux et qualité du | LFI 2022 | 222 554 098 | 2 788 677 | 13 048 524 | 0 | 238 391 299 | 0 |
+| 04 – Promotion des échanges internationaux et qualité du dédouanement | LFI 2022 | 222 554 098 | 2 788 677 | 13 048 524 | 0 | 238 391 299 | 0 |
 | + | PLF 2023 | 230 850 994 | 9 711 385 | 2 382 668 | 0 | 242 945 047 | 0 |
-| + dédouanement |  |  |  |  |  |  |  |
 | 05 – Fiscalité douanière, énergétique et environnementale | LFI 2022 | 115 922 479 | 668 334 | 1 234 336 | 6 197 917 | 124 023 066 | 0 |
 | + | PLF 2023 | 112 622 785 | 2 051 291 | 536 528 | 6 035 807 | 121 246 411 | 0 |
 | 06 – Soutien des services opérationnels | LFI 2022 | 265 439 891 | 134 174 412 | 38 399 371 | 1 145 833 | 439 159 507 | 1 565 258 |

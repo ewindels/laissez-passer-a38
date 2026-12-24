@@ -780,10 +780,10 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances sur le montant des | Prévision LFI 2013 |  | 87 534 377 603 | 87 534 377 603 | 87 534 377 603 |
-| + | impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2013 | 19 711 | 85 165 348 457 | 85 165 368 168 |  |
-| 02 | Avances aux départements sur le | Prévision LFI 2013 |  | 5 866 178 751 | 5 866 178 751 | 5 866 178 751 |
-| + | produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2013 |  | 5 865 245 844 | 5 865 245 844 |  |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI 2013 |  | 87 534 377 603 | 87 534 377 603 | 87 534 377 603 |
+| + |  | Consommation 2013 | 19 711 | 85 165 348 457 | 85 165 368 168 |  |
+| 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI 2013 |  | 5 866 178 751 | 5 866 178 751 | 5 866 178 751 |
+| + |  | Consommation 2013 |  | 5 865 245 844 | 5 865 245 844 |  |
 | Total des AE prévues en LFI |  |  |  | 93 400 556 354 | 93 400 556 354 | 93 400 556 354 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -87 000 000 |  | -87 000 000 |  |
@@ -798,10 +798,10 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total | Total › y.c. FDC et ADP › prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances sur le montant des | Prévision LFI 2013 |  | 87 534 377 603 | 87 534 377 603 | 87 534 377 603 |
-| + | impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2013 | 19 711 | 85 164 862 413 | 85 164 882 124 |  |
-| 02 | Avances aux départements sur le | Prévision LFI 2013 |  | 5 866 178 751 | 5 866 178 751 | 5 866 178 751 |
-| + | produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2013 |  | 5 865 245 844 | 5 865 245 844 |  |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI 2013 |  | 87 534 377 603 | 87 534 377 603 | 87 534 377 603 |
+| + |  | Consommation 2013 | 19 711 | 85 164 862 413 | 85 164 882 124 |  |
+| 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI 2013 |  | 5 866 178 751 | 5 866 178 751 | 5 866 178 751 |
+| + |  | Consommation 2013 |  | 5 865 245 844 | 5 865 245 844 |  |
 | Total des CP prévus en LFI |  |  |  | 93 400 556 354 | 93 400 556 354 | 93 400 556 354 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | -87 000 000 |  | -87 000 000 |  |
@@ -821,10 +821,10 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances sur le montant des | Prévision LFI 2012 |  | 84 307 603 557 | 84 307 603 557 | 84 307 603 557 |
-| + | impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2012 | 4 219 528 | 81 540 320 533 |  | 81 544 540 061 |
-| 02 | Avances aux départements sur le | Prévision LFI 2012 |  | 5 929 396 443 | 5 929 396 443 | 5 929 396 443 |
-| + | produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2012 |  | 5 923 581 477 |  | 5 923 581 477 |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI 2012 |  | 84 307 603 557 | 84 307 603 557 | 84 307 603 557 |
+| + |  | Consommation 2012 | 4 219 528 | 81 540 320 533 |  | 81 544 540 061 |
+| 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI 2012 |  | 5 929 396 443 | 5 929 396 443 | 5 929 396 443 |
+| + |  | Consommation 2012 |  | 5 923 581 477 |  | 5 923 581 477 |
 | Total des AE prévues en LFI |  |  |  | 90 237 000 000 | 90 237 000 000 | 90 237 000 000 |
 | Total des AE consommées |  |  | 4 219 528 | 87 463 902 010 |  | 87 468 121 538 |
 <!-- /tableau -->
@@ -836,10 +836,10 @@ Dans le cadre d’une démarche de qualité vis-à-vis des départements, au reg
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 6 › Dépenses › d’intervention | Titre 7 › Dépenses › d’opérations › financières | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances sur le montant des | Prévision LFI 2012 |  | 84 307 603 557 | 84 307 603 557 | 84 307 603 557 |
-| + | impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation 2012 | 4 219 528 | 81 543 571 305 |  | 81 547 790 833 |
-| 02 | Avances aux départements sur le | Prévision LFI 2012 |  | 5 929 396 443 | 5 929 396 443 | 5 929 396 443 |
-| + | produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation 2012 |  | 5 923 581 477 |  | 5 923 581 477 |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI 2012 |  | 84 307 603 557 | 84 307 603 557 | 84 307 603 557 |
+| + |  | Consommation 2012 | 4 219 528 | 81 543 571 305 |  | 81 547 790 833 |
+| 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI 2012 |  | 5 929 396 443 | 5 929 396 443 | 5 929 396 443 |
+| + |  | Consommation 2012 |  | 5 923 581 477 |  | 5 923 581 477 |
 | Total des CP prévus en LFI |  |  |  | 90 237 000 000 | 90 237 000 000 | 90 237 000 000 |
 | Total des CP consommés |  |  | 4 219 528 | 87 467 152 782 |  | 87 471 372 310 |
 <!-- /tableau -->
@@ -903,10 +903,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Avances sur le montant des | Prévision LFI |  | 87 534 377 603 | 87 534 377 603 |  | 87 534 377 603 | 87 534 377 603 |
-| + | impositions revenant aux régions, départements, communes, établissements et divers organismes | Consommation |  | 85 165 368 168 | 85 165 368 168 |  | 85 164 882 124 | 85 164 882 124 |
-| 02 | Avances aux départements sur | Prévision LFI |  | 5 866 178 751 | 5 866 178 751 |  | 5 866 178 751 | 5 866 178 751 |
-| + | le produit de la taxe intérieure de consommation sur les produits pétroliers | Consommation |  | 5 865 245 844 | 5 865 245 844 |  | 5 865 245 844 | 5 865 245 844 |
+| 01 | Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes | Prévision LFI |  | 87 534 377 603 | 87 534 377 603 |  | 87 534 377 603 | 87 534 377 603 |
+| + |  | Consommation |  | 85 165 368 168 | 85 165 368 168 |  | 85 164 882 124 | 85 164 882 124 |
+| 02 | Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers | Prévision LFI |  | 5 866 178 751 | 5 866 178 751 |  | 5 866 178 751 | 5 866 178 751 |
+| + |  | Consommation |  | 5 865 245 844 | 5 865 245 844 |  | 5 865 245 844 | 5 865 245 844 |
 | Total des crédits prévus en LFI |  |  |  | 93 400 556 354 | 93 400 556 354 |  | 93 400 556 354 | 93 400 556 354 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  |  | -87 000 000 | -87 000 000 |  | -87 000 000 | -87 000 000 |
 | Total des crédits ouverts |  |  |  | 93 313 556 354 | 93 313 556 354 |  | 93 313 556 354 | 93 313 556 354 |

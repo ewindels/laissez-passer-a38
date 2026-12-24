@@ -1634,27 +1634,25 @@ Comme indiqué précédemment, l’évolution des modalités de gestion ne perme
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 02 | Développement des PME, du | Prévision LFI | 15 441 408 | 141 924 938 | 157 366 346 | 15 441 408 | 124 227 552 | 139 668 960 |
-| + | commerce, de l’artisanat et des professions libérales | Consommation | 14 906 374 | 221 596 547 | 236 502 921 | 14 906 374 | 222 523 519 | 237 429 893 |
-| 03 | Environnement et compétitivité | Prévision LFI | 30 976 533 | 122 316 211 | 153 292 744 | 30 976 533 | 111 764 489 | 142 741 022 |
-| + | des entreprises industrielles | Consommation | 30 160 257 | 109 711 617 | 139 871 874 | 30 160 257 | 98 072 286 | 128 232 543 |
-| 04 | Développement des | Prévision LFI |  | 200 012 487 | 200 012 487 |  | 200 012 487 | 200 012 487 |
-| + | télécommunications, des postes et de la société de l’information | Consommation |  | 194 210 400 | 194 210 400 |  | 194 210 400 | 194 210 400 |
-| 05 | Offre de formation aux | Prévision LFI | 71 189 838 | 98 190 024 | 169 379 862 | 71 189 838 | 96 190 024 | 167 379 862 |
-| + | entreprises | Consommation | 71 972 434 | 98 158 443 | 170 130 877 | 71 972 434 | 93 275 883 | 165 248 317 |
-| 06 | Accompagnement des | Prévision LFI |  | 9 996 086 | 10 542 086 |  | 7 492 500 | 8 038 500 |
-| + | mutations industrielles | Consommation |  | 4 305 548 | 4 305 548 |  | 1 970 242 | 1 970 242 |
-| 07 | Développement international et | Prévision LFI |  | 47 704 932 | 47 704 932 |  | 48 953 521 | 48 953 521 |
-| + | compétitivité des territoires | Consommation |  | 57 235 307 | 57 235 307 |  | 57 614 082 | 57 614 082 |
-| + | (libellé modifié) |  |  |  |  |  |  |  |
-| 08 | Expertise, conseil et inspection | Prévision LFI | 15 249 039 | 0 | 15 249 039 | 15 249 039 | 0 | 15 249 039 |
-| + | (nouveau) | Consommation | 15 047 584 | 0 | 15 047 584 | 15 047 584 | 0 | 15 047 584 |
-| 09 | Développement industriel et | Prévision LFI | 32 687 142 | 68 673 981 | 101 561 123 | 32 687 142 | 67 639 398 | 100 526 540 |
-| + | métrologie (nouveau) | Consommation | 30 687 801 | 62 898 228 | 93 586 029 | 30 687 801 | 58 671 069 | 89 358 870 |
+| 02 | Développement des PME, du commerce, de l’artisanat et des professions libérales | Prévision LFI | 15 441 408 | 141 924 938 | 157 366 346 | 15 441 408 | 124 227 552 | 139 668 960 |
+| + |  | Consommation | 14 906 374 | 221 596 547 | 236 502 921 | 14 906 374 | 222 523 519 | 237 429 893 |
+| 03 | Environnement et compétitivité des entreprises industrielles | Prévision LFI | 30 976 533 | 122 316 211 | 153 292 744 | 30 976 533 | 111 764 489 | 142 741 022 |
+| + |  | Consommation | 30 160 257 | 109 711 617 | 139 871 874 | 30 160 257 | 98 072 286 | 128 232 543 |
+| 04 | Développement des télécommunications, des postes et de la société de l’information | Prévision LFI |  | 200 012 487 | 200 012 487 |  | 200 012 487 | 200 012 487 |
+| + |  | Consommation |  | 194 210 400 | 194 210 400 |  | 194 210 400 | 194 210 400 |
+| 05 | Offre de formation aux entreprises | Prévision LFI | 71 189 838 | 98 190 024 | 169 379 862 | 71 189 838 | 96 190 024 | 167 379 862 |
+| + |  | Consommation | 71 972 434 | 98 158 443 | 170 130 877 | 71 972 434 | 93 275 883 | 165 248 317 |
+| 06 | Accompagnement des mutations industrielles | Prévision LFI |  | 9 996 086 | 10 542 086 |  | 7 492 500 | 8 038 500 |
+| + |  | Consommation |  | 4 305 548 | 4 305 548 |  | 1 970 242 | 1 970 242 |
+| 07 | Développement international et compétitivité des territoires (libellé modifié) | Prévision LFI |  | 47 704 932 | 47 704 932 |  | 48 953 521 | 48 953 521 |
+| + |  | Consommation |  | 57 235 307 | 57 235 307 |  | 57 614 082 | 57 614 082 |
+| 08 | Expertise, conseil et inspection (nouveau) | Prévision LFI | 15 249 039 | 0 | 15 249 039 | 15 249 039 | 0 | 15 249 039 |
+| + |  | Consommation | 15 047 584 | 0 | 15 047 584 | 15 047 584 | 0 | 15 047 584 |
+| 09 | Développement industriel et métrologie (nouveau) | Prévision LFI | 32 687 142 | 68 673 981 | 101 561 123 | 32 687 142 | 67 639 398 | 100 526 540 |
+| + |  | Consommation | 30 687 801 | 62 898 228 | 93 586 029 | 30 687 801 | 58 671 069 | 89 358 870 |
 | 10 | Installations classées, énergie et contrôles techniques de sécurité (nouveau) |  | 128 516 719 | 0 | 128 516 719 | 128 516 719 | 0 | 128 516 719 |
-| 11 | Soutien au réseau des | Prévision LFI | 24 315 100 | 6 624 648 | 31 189 748 | 24 315 100 | 6 585 902 | 31 151 002 |
-| + | directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE) | Consommation | 48 848 555 | 37 068 347 | 85 916 902 | 48 848 555 | 36 467 025 | 85 315 580 |
-| + | (nouveau) |  |  |  |  |  |  |  |
+| 11 | Soutien au réseau des directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE) (nouveau) | Prévision LFI | 24 315 100 | 6 624 648 | 31 189 748 | 24 315 100 | 6 585 902 | 31 151 002 |
+| + |  | Consommation | 48 848 555 | 37 068 347 | 85 916 902 | 48 848 555 | 36 467 025 | 85 315 580 |
 | Total des crédits prévus en LFI |  |  | 189 859 060 | 695 443 307 | 886 298 367 | 189 859 060 | 662 865 873 | 853 720 933 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+157 030 664 | \+151 863 922 | \+308 894 586 | \+157 030 664 | \+124 945 792 | \+281 976 456 |
 | Total des crédits ouverts |  |  | 346 889 724 | 847 307 229 | 1 194 196 953 | 346 889 724 | 787 811 665 | 1 134 701 389 |
@@ -4043,9 +4041,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | Prévision LFI 2008 | 7 769 181 | 39 834 004 |  | 730 471 | 48 333 656 | 48 333 656 |
 | + |  | Consommation 2008 | 6 767 633 | 33 035 113 |  | 11 352 000 | 51 154 746 |  |
-| 02 | Économie du tourisme et développement de l’activité | Prévision LFI 2008 | 10 143 574 | 6 440 028 |  | 9 090 352 | 25 673 954 | 25 807 954 |
+| 02 | Économie du tourisme et développement de l’activité touristique | Prévision LFI 2008 | 10 143 574 | 6 440 028 |  | 9 090 352 | 25 673 954 | 25 807 954 |
 | + |  | Consommation 2008 | 10 964 520 | 6 917 483 |  | 6 891 068 | 24 773 071 |  |
-| + | touristique |  |  |  |  |  |  |  |
 | 03 | Politiques favorisant l’accès aux vacances | Prévision LFI 2008 | 1 089 395 |  |  | 2 865 910 | 3 955 305 | 3 955 305 |
 | + |  | Consommation 2008 | 353 679 |  |  | 1 837 849 | 2 191 528 |  |
 | 04 | Soutien du programme tourisme | Prévision LFI 2008 | 3 522 950 | 7 374 740 |  | 0 | 10 897 690 | 10 897 690 |
@@ -4066,9 +4063,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | Prévision LFI 2008 | 7 769 181 | 39 834 004 |  | 730 471 | 48 333 656 | 48 333 656 |
 | + |  | Consommation 2008 | 6 767 633 | 34 913 675 |  | 11 392 000 | 53 073 308 |  |
-| 02 | Économie du tourisme et développement de l’activité | Prévision LFI 2008 | 10 143 574 | 5 040 028 |  | 14 139 352 | 29 322 954 | 29 456 954 |
+| 02 | Économie du tourisme et développement de l’activité touristique | Prévision LFI 2008 | 10 143 574 | 5 040 028 |  | 14 139 352 | 29 322 954 | 29 456 954 |
 | + |  | Consommation 2008 | 10 964 520 | 5 721 073 |  | 16 373 483 | 33 059 076 |  |
-| + | touristique |  |  |  |  |  |  |  |
 | 03 | Politiques favorisant l’accès aux vacances | Prévision LFI 2008 | 1 089 395 |  |  | 3 906 910 | 4 996 305 | 4 996 305 |
 | + |  | Consommation 2008 | 353 679 |  |  | 5 541 577 | 5 895 256 |  |
 | 04 | Soutien du programme tourisme | Prévision LFI 2008 | 3 522 950 | 6 324 740 |  | 0 | 9 847 690 | 9 847 690 |
@@ -4094,9 +4090,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | Prévision LFI 2007 | 6 240 473 | 36 404 393 |  | 544 053 | 43 188 919 | 43 188 919 |
 | + |  | Consommation 2007 | 6 890 542 | 35 454 607 |  | 546 500 |  | 42 891 649 |
-| 02 | Économie du tourisme et développement de l’activité | Prévision LFI 2007 | 11 310 320 | 7 749 756 |  | 9 471 031 | 28 531 107 | 30 237 107 |
+| 02 | Économie du tourisme et développement de l’activité touristique | Prévision LFI 2007 | 11 310 320 | 7 749 756 |  | 9 471 031 | 28 531 107 | 30 237 107 |
 | + |  | Consommation 2007 | 9 967 105 | 7 895 359 |  | 3 775 207 |  | 21 637 671 |
-| + | touristique |  |  |  |  |  |  |  |
 | 03 | Politiques favorisant l’accès aux vacances | Prévision LFI 2007 | 2 056 522 | 397 076 |  | 3 205 034 | 5 658 632 | 7 658 632 |
 | + |  | Consommation 2007 | 981 430 | 20 256 |  | 2 642 027 |  | 3 643 713 |
 | 04 | Soutien du programme tourisme | Prévision LFI 2007 | 3 086 278 | 7 887 659 |  |  | 10 973 937 | 10 973 937 |
@@ -4114,9 +4109,8 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Promotion de l’image touristique de la France et de ses savoir-faire | Prévision LFI 2007 | 6 240 473 | 36 317 193 |  | 544 053 | 43 101 719 | 43 101 719 |
 | + |  | Consommation 2007 | 6 890 542 | 33 536 094 |  | 496 500 |  | 40 923 136 |
-| 02 | Économie du tourisme et développement de l’activité | Prévision LFI 2007 | 11 310 320 | 5 062 724 |  | 12 323 531 | 28 696 575 | 30 402 575 |
+| 02 | Économie du tourisme et développement de l’activité touristique | Prévision LFI 2007 | 11 310 320 | 5 062 724 |  | 12 323 531 | 28 696 575 | 30 402 575 |
 | + |  | Consommation 2007 | 9 967 105 | 5 429 312 |  | 14 491 699 |  | 29 888 116 |
-| + | touristique |  |  |  |  |  |  |  |
 | 03 | Politiques favorisant l’accès aux vacances | Prévision LFI 2007 | 2 056 522 | 397 076 |  | 4 832 534 | 7 286 132 | 9 286 132 |
 | + |  | Consommation 2007 | 981 430 | 10 246 |  | 10 682 069 |  | 11 673 745 |
 | 04 | Soutien du programme tourisme | Prévision LFI 2007 | 3 086 278 | 6 400 000 |  |  | 9 486 278 | 9 486 278 |
@@ -4530,12 +4524,10 @@ L'évolution conforme aux prévisions de l'effet multiplicateur illustre une aug
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Promotion de l’image touristique de la France et de | Prévision LFI | 7 769 181 | 40 564 475 | 48 333 656 | 7 769 181 | 40 564 475 | 48 333 656 |
+| 01 | Promotion de l’image touristique de la France et de ses savoir-faire | Prévision LFI | 7 769 181 | 40 564 475 | 48 333 656 | 7 769 181 | 40 564 475 | 48 333 656 |
 | + |  | Consommation | 6 767 633 | 44 387 113 | 51 154 746 | 6 767 633 | 46 305 675 | 53 073 308 |
-| + | ses savoir-faire |  |  |  |  |  |  |  |
-| 02 | Économie du tourisme et développement de l’activité | Prévision LFI | 10 143 574 | 15 530 380 | 25 807 954 | 10 143 574 | 19 179 380 | 29 456 954 |
+| 02 | Économie du tourisme et développement de l’activité touristique | Prévision LFI | 10 143 574 | 15 530 380 | 25 807 954 | 10 143 574 | 19 179 380 | 29 456 954 |
 | + |  | Consommation | 10 964 520 | 13 808 551 | 24 773 071 | 10 964 520 | 22 094 556 | 33 059 076 |
-| + | touristique |  |  |  |  |  |  |  |
 | 03 | Politiques favorisant l’accès aux vacances | Prévision LFI | 1 089 395 | 2 865 910 | 3 955 305 | 1 089 395 | 3 906 910 | 4 996 305 |
 | + |  | Consommation | 353 679 | 1 837 849 | 2 191 528 | 353 679 | 5 541 577 | 5 895 256 |
 | 04 | Soutien du programme tourisme | Prévision LFI | 3 522 950 | 7 374 740 | 10 897 690 | 3 522 950 | 6 324 740 | 9 847 690 |
@@ -5471,14 +5463,12 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2008 | 89 749 001 | -5 408 718 |  | 9 016 873 | 93 357 156 |  |
 | 05 | Sécurité du consommateur | Prévision LFI 2008 | 28 513 698 | 247 071 |  |  | 28 760 769 | 28 760 769 |
 | + |  | Consommation 2008 | 36 406 709 | 255 184 |  |  | 36 661 893 |  |
-| 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de | Prévision LFI 2008 | 9 710 439 | 3 063 675 |  |  | 12 774 114 | 12 774 114 |
+| 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence) | Prévision LFI 2008 | 9 710 439 | 3 063 675 |  |  | 12 774 114 | 12 774 114 |
 | + |  | Consommation 2008 | 9 566 930 | 2 724 811 | 190 335 |  | 12 482 076 |  |
-| + | la concurrence) |  |  |  |  |  |  |  |
 | 07 | Régulation et contrôle des marchés de l’énergie (CRE) | Prévision LFI 2008 | 11 403 455 | 8 073 775 |  |  | 19 477 230 | 19 487 230 |
 | + |  | Consommation 2008 | 11 239 549 | 8 197 754 |  |  | 19 437 303 |  |
-| 08 | Régulation des communications électroniques et des postes | Prévision LFI 2008 | 14 003 546 | 8 427 876 |  |  | 22 431 422 | 22 446 422 |
+| 08 | Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2008 | 14 003 546 | 8 427 876 |  |  | 22 431 422 | 22 446 422 |
 | + |  | Consommation 2008 | 13 946 446 | 7 513 282 | 265 |  | 21 459 993 |  |
-| + | (ARCEP) |  |  |  |  |  |  |  |
 | 09 | Soutien | Prévision LFI 2008 | 42 887 821 | 23 090 248 | 700 000 |  | 66 678 069 | 66 678 069 |
 | + |  | Consommation 2008 | 33 771 645 | 21 931 784 | 867 310 | 429 514 | 57 000 253 |  |
 | Total des AE prévues en LFI |  |  | 258 268 992 | 46 669 211 | 700 000 | 8 388 775 | 314 026 978 | 314 051 978 |
@@ -5504,14 +5494,12 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | + |  | Consommation 2008 | 89 749 001 | 1 905 613 |  | 10 095 416 | 101 750 030 |  |
 | 05 | Sécurité du consommateur | Prévision LFI 2008 | 28 513 698 | 247 060 |  |  | 28 760 758 | 28 760 758 |
 | + |  | Consommation 2008 | 36 406 709 | 255 604 |  |  | 36 662 313 |  |
-| 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de | Prévision LFI 2008 | 9 710 439 | 3 063 546 |  |  | 12 773 985 | 12 773 985 |
+| 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence) | Prévision LFI 2008 | 9 710 439 | 3 063 546 |  |  | 12 773 985 | 12 773 985 |
 | + |  | Consommation 2008 | 9 566 930 | 2 723 602 | 190 335 |  | 12 480 867 |  |
-| + | la concurrence) |  |  |  |  |  |  |  |
 | 07 | Régulation et contrôle des marchés de l’énergie (CRE) | Prévision LFI 2008 | 11 403 455 | 8 073 434 |  |  | 19 476 889 | 19 486 889 |
 | + |  | Consommation 2008 | 11 239 549 | 7 644 599 |  |  | 18 884 148 |  |
-| 08 | Régulation des communications électroniques et des postes | Prévision LFI 2008 | 14 003 546 | 8 229 872 |  |  | 22 233 418 | 22 248 418 |
+| 08 | Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2008 | 14 003 546 | 8 229 872 |  |  | 22 233 418 | 22 248 418 |
 | + |  | Consommation 2008 | 13 946 446 | 7 828 762 | 0 |  | 21 775 208 |  |
-| + | (ARCEP) |  |  |  |  |  |  |  |
 | 09 | Soutien | Prévision LFI 2008 | 42 887 821 | 23 088 892 | 700 000 |  | 66 676 713 | 66 676 713 |
 | + |  | Consommation 2008 | 33 771 645 | 20 861 927 | 1 780 703 | 0 | 56 414 275 |  |
 | Total des CP prévus en LFI |  |  | 258 268 992 | 46 469 211 | 700 000 | 8 388 775 | 313 826 978 | 313 851 978 |
@@ -5541,14 +5529,12 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | 04 | Protection de l’espace national et européen |  |  |  |  |  |  |  |
 | 05 | Sécurité du consommateur | Prévision LFI 2007 | 34 301 905 | 248 365 |  |  | 34 550 270 | 34 550 270 |
 | + |  | Consommation 2007 | 37 756 502 | 322 541 |  |  |  | 38 079 043 |
-| 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de | Prévision LFI 2007 | 9 245 502 | 3 079 722 |  |  | 12 325 224 | 12 325 224 |
+| 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence) | Prévision LFI 2007 | 9 245 502 | 3 079 722 |  |  | 12 325 224 | 12 325 224 |
 | + |  | Consommation 2007 | 8 165 979 | 2 811 803 | 213 287 |  |  | 11 191 069 |
-| + | la concurrence) |  |  |  |  |  |  |  |
 | 07 | Régulation et contrôle des marchés de l’énergie (CRE) | Prévision LFI 2007 | 10 672 992 | 7 669 502 |  |  | 18 342 494 | 18 352 494 |
 | + |  | Consommation 2007 | 9 907 140 | 8 607 069 |  |  |  | 18 514 209 |
-| 08 | Régulation des communications électroniques et des postes | Prévision LFI 2007 | 13 771 906 | 8 127 802 |  |  | 21 899 708 | 21 914 708 |
+| 08 | Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2007 | 13 771 906 | 8 127 802 |  |  | 21 899 708 | 21 914 708 |
 | + |  | Consommation 2007 | 13 228 533 | 7 546 714 | 43 558 |  |  | 20 818 805 |
-| + | (ARCEP) |  |  |  |  |  |  |  |
 | 09 | Soutien | Prévision LFI 2007 | 42 007 996 | 26 581 613 | 601 966 |  | 69 191 575 | 69 236 575 |
 | + |  | Consommation 2007 | 35 828 398 | 26 010 164 | 2 836 347 | 459 799 |  | 65 134 708 |
 | Total des AE prévues en LFI |  |  | 264 011 641 | 49 493 299 | 601 966 | 8 333 903 | 322 440 809 | 322 510 809 |
@@ -5573,14 +5559,12 @@ RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 | 04 | Protection de l’espace national et européen |  |  |  |  |  |  |  |
 | 05 | Sécurité du consommateur | Prévision LFI 2007 | 34 301 905 | 248 365 |  |  | 34 550 270 | 34 550 270 |
 | + |  | Consommation 2007 | 37 756 502 | 333 898 |  |  |  | 38 090 400 |
-| 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de | Prévision LFI 2007 | 9 245 502 | 3 079 722 |  |  | 12 325 224 | 12 325 224 |
+| 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence) | Prévision LFI 2007 | 9 245 502 | 3 079 722 |  |  | 12 325 224 | 12 325 224 |
 | + |  | Consommation 2007 | 8 165 979 | 2 835 688 | 213 287 |  |  | 11 214 954 |
-| + | la concurrence) |  |  |  |  |  |  |  |
 | 07 | Régulation et contrôle des marchés de l’énergie (CRE) | Prévision LFI 2007 | 10 672 992 | 7 669 502 |  |  | 18 342 494 | 18 352 494 |
 | + |  | Consommation 2007 | 9 907 140 | 7 895 974 |  |  |  | 17 803 114 |
-| 08 | Régulation des communications électroniques et des postes | Prévision LFI 2007 | 13 771 906 | 7 927 802 |  |  | 21 699 708 | 21 714 708 |
+| 08 | Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI 2007 | 13 771 906 | 7 927 802 |  |  | 21 699 708 | 21 714 708 |
 | + |  | Consommation 2007 | 13 228 533 | 7 494 806 | 43 558 |  |  | 20 766 897 |
-| + | (ARCEP) |  |  |  |  |  |  |  |
 | 09 | Soutien | Prévision LFI 2007 | 42 007 996 | 26 581 613 | 601 966 |  | 69 191 575 | 69 236 575 |
 | + |  | Consommation 2007 | 35 828 398 | 23 644 881 | 3 977 570 |  |  | 63 450 849 |
 | Total des CP prévus en LFI |  |  | 264 011 641 | 49 293 299 | 601 966 | 8 333 903 | 322 240 809 | 322 310 809 |
@@ -5961,14 +5945,12 @@ La réforme sur la régionalisation des services de la DGCCRF a continué à pro
 | + |  | Consommation | 89 749 001 | 3 608 155 | 93 357 156 | 89 749 001 | 12 001 029 | 101 750 030 |
 | 05 | Sécurité du consommateur | Prévision LFI | 28 513 698 | 247 071 | 28 760 769 | 28 513 698 | 247 060 | 28 760 758 |
 | + |  | Consommation | 36 406 709 | 255 184 | 36 661 893 | 36 406 709 | 255 604 | 36 662 313 |
-| 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil | Prévision LFI | 9 710 439 | 3 063 675 | 12 774 114 | 9 710 439 | 3 063 546 | 12 773 985 |
+| 06 | Mise en oeuvre indépendante du droit de la concurrence (Conseil de la concurrence) | Prévision LFI | 9 710 439 | 3 063 675 | 12 774 114 | 9 710 439 | 3 063 546 | 12 773 985 |
 | + |  | Consommation | 9 566 930 | 2 915 146 | 12 482 076 | 9 566 930 | 2 913 937 | 12 480 867 |
-| + | de la concurrence) |  |  |  |  |  |  |  |
 | 07 | Régulation et contrôle des marchés de l’énergie (CRE) | Prévision LFI | 11 403 455 | 8 073 775 | 19 487 230 | 11 403 455 | 8 073 434 | 19 486 889 |
 | + |  | Consommation | 11 239 549 | 8 197 754 | 19 437 303 | 11 239 549 | 7 644 599 | 18 884 148 |
-| 08 | Régulation des communications électroniques et des postes | Prévision LFI | 14 003 546 | 8 427 876 | 22 446 422 | 14 003 546 | 8 229 872 | 22 248 418 |
+| 08 | Régulation des communications électroniques et des postes (ARCEP) | Prévision LFI | 14 003 546 | 8 427 876 | 22 446 422 | 14 003 546 | 8 229 872 | 22 248 418 |
 | + |  | Consommation | 13 946 446 | 7 513 547 | 21 459 993 | 13 946 446 | 7 828 762 | 21 775 208 |
-| + | (ARCEP) |  |  |  |  |  |  |  |
 | 09 | Soutien | Prévision LFI | 42 887 821 | 23 790 248 | 66 678 069 | 42 887 821 | 23 788 892 | 66 676 713 |
 | + |  | Consommation | 33 771 645 | 23 228 608 | 57 000 253 | 33 771 645 | 22 642 630 | 56 414 275 |
 | Total des crédits prévus en LFI |  |  | 258 268 992 | 55 757 986 | 314 051 978 | 258 268 992 | 55 557 986 | 313 851 978 |

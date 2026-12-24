@@ -401,10 +401,10 @@ Le délégué général pour l’armement est responsable du programme. La direc
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’usage du spectre | Prévision LFI 2013 | 322 968 002 | 469 221 393 | 792 189 395 | 792 189 395 |
-| + | hertzien | Consommation 2013 | 255 137 540 | 196 815 128 | 451 952 668 |  |
-| 02 | Interception et traitement des | Prévision LFI 2013 | 46 207 169 | 228 603 436 | 274 810 605 | 274 810 605 |
-| + | émissions électromagnétiques | Consommation 2013 | 53 775 679 | 199 592 907 | 253 368 586 |  |
+| 01 | Amélioration de l’usage du spectre hertzien | Prévision LFI 2013 | 322 968 002 | 469 221 393 | 792 189 395 | 792 189 395 |
+| + |  | Consommation 2013 | 255 137 540 | 196 815 128 | 451 952 668 |  |
+| 02 | Interception et traitement des émissions électromagnétiques | Prévision LFI 2013 | 46 207 169 | 228 603 436 | 274 810 605 | 274 810 605 |
+| + |  | Consommation 2013 | 53 775 679 | 199 592 907 | 253 368 586 |  |
 | Total des AE prévues en LFI |  |  | 369 175 171 | 697 824 829 | 1 067 000 000 | 1 067 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | \+8 192 800 |  | \+8 192 800 |  |
@@ -419,10 +419,10 @@ Le délégué général pour l’armement est responsable du programme. La direc
 
 | Numéro et intitulé de l’action / sous-action |  |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’usage du spectre | Prévision LFI 2013 | 322 968 002 | 469 221 393 | 792 189 395 | 792 189 395 |
-| + | hertzien | Consommation 2013 | 405 189 451 | 397 412 605 | 802 602 056 |  |
-| 02 | Interception et traitement des | Prévision LFI 2013 | 46 207 169 | 228 603 436 | 274 810 605 | 274 810 605 |
-| + | émissions électromagnétiques | Consommation 2013 | 63 181 244 | 200 460 129 | 263 641 373 |  |
+| 01 | Amélioration de l’usage du spectre hertzien | Prévision LFI 2013 | 322 968 002 | 469 221 393 | 792 189 395 | 792 189 395 |
+| + |  | Consommation 2013 | 405 189 451 | 397 412 605 | 802 602 056 |  |
+| 02 | Interception et traitement des émissions électromagnétiques | Prévision LFI 2013 | 46 207 169 | 228 603 436 | 274 810 605 | 274 810 605 |
+| + |  | Consommation 2013 | 63 181 244 | 200 460 129 | 263 641 373 |  |
 | Total des CP prévus en LFI |  |  | 369 175 171 | 697 824 829 | 1 067 000 000 | 1 067 000 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  |  | 0 |  | 0 |  |
@@ -442,10 +442,10 @@ Le délégué général pour l’armement est responsable du programme. La direc
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’usage du spectre | Prévision LFI 2012 | 299 092 482 | 327 305 614 | 626 398 096 | 626 398 096 |
-| + | hertzien | Consommation 2012 | 690 528 756 | 556 637 201 |  | 1 247 165 957 |
-| 02 | Interception et traitement des | Prévision LFI 2012 | 46 910 533 | 226 691 371 | 273 601 904 | 273 601 904 |
-| + | émissions électromagnétiques | Consommation 2012 | 56 718 657 | 152 090 388 |  | 208 809 045 |
+| 01 | Amélioration de l’usage du spectre hertzien | Prévision LFI 2012 | 299 092 482 | 327 305 614 | 626 398 096 | 626 398 096 |
+| + |  | Consommation 2012 | 690 528 756 | 556 637 201 |  | 1 247 165 957 |
+| 02 | Interception et traitement des émissions électromagnétiques | Prévision LFI 2012 | 46 910 533 | 226 691 371 | 273 601 904 | 273 601 904 |
+| + |  | Consommation 2012 | 56 718 657 | 152 090 388 |  | 208 809 045 |
 | Total des AE prévues en LFI |  |  | 346 003 015 | 553 996 985 | 900 000 000 | 900 000 000 |
 | Total des AE consommées |  |  | 747 247 413 | 708 727 589 |  | 1 455 975 002 |
 <!-- /tableau -->
@@ -457,10 +457,10 @@ Le délégué général pour l’armement est responsable du programme. La direc
 
 | Numéro et intitulé de l’action / sous-action | Numéro et intitulé de l’action / sous-action |  | Titre 3 › Dépenses de › fonctionnement | Titre 5 › Dépenses › d’investissement | Total › hors FDC et ADP › prévus en LFI | Total › y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’usage du spectre | Prévision LFI 2012 | 299 092 482 | 327 305 614 | 626 398 096 | 626 398 096 |
-| + | hertzien | Consommation 2012 | 541 055 396 | 360 028 978 |  | 901 084 374 |
-| 02 | Interception et traitement des | Prévision LFI 2012 | 46 910 533 | 226 691 371 | 273 601 904 | 273 601 904 |
-| + | émissions électromagnétiques | Consommation 2012 | 47 691 717 | 151 223 167 |  | 198 914 884 |
+| 01 | Amélioration de l’usage du spectre hertzien | Prévision LFI 2012 | 299 092 482 | 327 305 614 | 626 398 096 | 626 398 096 |
+| + |  | Consommation 2012 | 541 055 396 | 360 028 978 |  | 901 084 374 |
+| 02 | Interception et traitement des émissions électromagnétiques | Prévision LFI 2012 | 46 910 533 | 226 691 371 | 273 601 904 | 273 601 904 |
+| + |  | Consommation 2012 | 47 691 717 | 151 223 167 |  | 198 914 884 |
 | Total des CP prévus en LFI |  |  | 346 003 015 | 553 996 985 | 900 000 000 | 900 000 000 |
 | Total des CP consommés |  |  | 588 747 113 | 511 252 145 |  | 1 099 999 258 |
 <!-- /tableau -->
@@ -531,10 +531,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Amélioration de l’usage du | Prévision LFI |  | 792 189 395 | 792 189 395 |  | 792 189 395 | 792 189 395 |
-| + | spectre hertzien | Consommation |  | 451 952 668 | 451 952 668 |  | 802 602 056 | 802 602 056 |
-| 02 | Interception et traitement des | Prévision LFI |  | 274 810 605 | 274 810 605 |  | 274 810 605 | 274 810 605 |
-| + | émissions électromagnétiques | Consommation |  | 253 368 586 | 253 368 586 |  | 263 641 373 | 263 641 373 |
+| 01 | Amélioration de l’usage du spectre hertzien | Prévision LFI |  | 792 189 395 | 792 189 395 |  | 792 189 395 | 792 189 395 |
+| + |  | Consommation |  | 451 952 668 | 451 952 668 |  | 802 602 056 | 802 602 056 |
+| 02 | Interception et traitement des émissions électromagnétiques | Prévision LFI |  | 274 810 605 | 274 810 605 |  | 274 810 605 | 274 810 605 |
+| + |  | Consommation |  | 253 368 586 | 253 368 586 |  | 263 641 373 | 263 641 373 |
 | Total des crédits prévus en LFI |  |  |  | 1 067 000 000 | 1 067 000 000 |  | 1 067 000 000 | 1 067 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | 0 | \+8 192 800 | \+8 192 800 | 0 | 0 | 0 |
 | Total des crédits ouverts |  |  | 0 | 1 075 192 800 | 1 075 192 800 | 0 | 1 067 000 000 | 1 067 000 000 |

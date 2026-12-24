@@ -858,16 +858,14 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (7)
 | + | Consommation |  | 186 388 171 | 186 388 171 |  | 186 462 447 | 186 462 447 |
 | 12 – Santé des populations | Prévision LFI |  | 945 000 | 945 000 |  | 945 000 | 945 000 |
 | + | Consommation |  | 954 466 | 954 466 |  | 967 638 | 967 638 |
-| 14 – Prévention des maladies chroniques et qualité de vie des | Prévision LFI |  | 52 723 547 | 52 723 547 |  | 52 723 547 | 52 723 547 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI |  | 52 723 547 | 52 723 547 |  | 52 723 547 | 52 723 547 |
 | + | Consommation |  | 52 410 355 | 52 410 355 |  | 52 654 493 | 52 654 493 |
-| + malades |  |  |  |  |  |  |  |
 | 15 – Prévention des risques liés à l'environnement et à l'alimentation | Prévision LFI |  | 18 308 000 | 18 308 000 |  | 18 308 000 | 18 308 000 |
 | + | Consommation |  | 17 830 437 | 17 830 437 |  | 17 911 319 | 17 911 319 |
 | 16 – Veille et sécurité sanitaire | Prévision LFI |  | 1 142 401 | 1 142 401 |  | 1 142 401 | 1 142 401 |
 | + | Consommation |  | 1 368 406 | 1 368 406 |  | 1 525 595 | 1 525 595 |
-| 17 – Politique des produits de santé et de la qualité des pratiques et des | Prévision LFI |  | 121 743 155 | 121 743 155 |  | 121 743 155 | 121 743 155 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI |  | 121 743 155 | 121 743 155 |  | 121 743 155 | 121 743 155 |
 | + | Consommation |  | 120 521 092 | 120 521 092 |  | 120 557 445 | 120 557 445 |
-| + soins |  |  |  |  |  |  |  |
 | 18 – Projets régionaux de santé |  |  |  |  |  |  |  |
 | 19 – Modernisation de l'offre de soins | Prévision LFI |  | 38 193 804 | 38 193 804 |  | 39 493 804 | 39 493 804 |
 | + | Consommation |  | 45 268 581 | 45 268 581 |  | 46 642 136 | 46 642 136 |
@@ -1893,14 +1891,14 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Consolider les liens de l'ANSM avec les | Budget initial 2018 | 4 588 | 452 | 452 | 1 655 | 2 542 |  |  | 6 695 | 7 582 |
-| + parties prenantes et améliorer leurs implications | Compte de résultat 2018 (1) | 10 415 | 2 388 | 2 135 | 1 569 | 1 730 | 279 | 296 | 14 651 | 14 576 |
-| Favoriser un accès rapide, encadré et | Budget initial 2018 | 30 477 | 296 | 296 |  |  |  |  | 30 773 | 30 773 |
-| + large à l'ensemble des produits de santé | Compte de résultat 2018 (1) | 24 525 | 858 | 824 |  |  | 612 | 719 | 25 995 | 26 068 |
-| Garantir un haut niveau de sécurité | Budget initial 2018 | 33 477 | 3 775 | 3 775 | 8 253 | 8 253 | 400 | 400 | 45 905 | 45 905 |
-| + sanitaire des produits de santé tout au long de leur cycle de vie | Compte de résultat 2018 (1) | 31 780 | 4 177 | 4 786 | 7 720 | 7 551 | 625 | 598 | 44 302 | 44 715 |
-| Renforcer l'efficience de l'ANSM et | Budget initial 2018 | 13 451 | 22 499 | 21 957 |  |  | 6 663 | 6 643 | 42 613 | 42 051 |
-| + poursuivre sa modernisation | Compte de résultat 2018 (1) | 13 162 | 15 220 | 15 269 |  |  | 4 344 | 5 276 | 32 726 | 33 707 |
+| Consolider les liens de l'ANSM avec les parties prenantes et améliorer leurs implications | Budget initial 2018 | 4 588 | 452 | 452 | 1 655 | 2 542 |  |  | 6 695 | 7 582 |
+| + | Compte de résultat 2018 (1) | 10 415 | 2 388 | 2 135 | 1 569 | 1 730 | 279 | 296 | 14 651 | 14 576 |
+| Favoriser un accès rapide, encadré et large à l'ensemble des produits de santé | Budget initial 2018 | 30 477 | 296 | 296 |  |  |  |  | 30 773 | 30 773 |
+| + | Compte de résultat 2018 (1) | 24 525 | 858 | 824 |  |  | 612 | 719 | 25 995 | 26 068 |
+| Garantir un haut niveau de sécurité sanitaire des produits de santé tout au long de leur cycle de vie | Budget initial 2018 | 33 477 | 3 775 | 3 775 | 8 253 | 8 253 | 400 | 400 | 45 905 | 45 905 |
+| + | Compte de résultat 2018 (1) | 31 780 | 4 177 | 4 786 | 7 720 | 7 551 | 625 | 598 | 44 302 | 44 715 |
+| Renforcer l'efficience de l'ANSM et poursuivre sa modernisation | Budget initial 2018 | 13 451 | 22 499 | 21 957 |  |  | 6 663 | 6 643 | 42 613 | 42 051 |
+| + | Compte de résultat 2018 (1) | 13 162 | 15 220 | 15 269 |  |  | 4 344 | 5 276 | 32 726 | 33 707 |
 | Budget initial 2018 |  | 81 993 | 27 022 | 26 480 | 9 908 | 10 795 | 7 063 | 7 043 | 125 986 | 126 311 |
 | Compte financier 2018 (1) |  | 79 882 | 22 643 | 23 014 | 9 289 | 9 281 | 5 860 | 6 889 | 117 674 | 119 066 |
 <!-- /tableau -->

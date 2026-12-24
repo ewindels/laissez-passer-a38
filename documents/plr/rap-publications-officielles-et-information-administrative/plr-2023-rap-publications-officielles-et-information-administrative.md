@@ -1387,9 +1387,8 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 | + | Consommation 2023 |  |  |  |  | 0 |  |
 | 03 – Dépenses de personnel | Prévision LFI 2023 | 65 315 475 |  |  |  | 65 315 475 | 65 315 475 |
 | + | Consommation 2023 | 63 507 851 |  |  |  | 63 507 851 |  |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des | Prévision LFI 2023 |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2023 |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
 | + | Consommation 2023 |  | 27 041 523 |  |  | 27 041 523 |  |
-| + journaux officiels |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 65 315 475 38 192 556 3 287 000 0 |  |  |  |  |  | 106 795 031 | 106 795 031 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | -1 536 547 (hors titre 2) |  |  | -1 536 547 |  |
@@ -1410,9 +1409,8 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 | + | Consommation 2023 |  |  |  |  | 0 |  |
 | 03 – Dépenses de personnel | Prévision LFI 2023 | 65 315 475 |  |  |  | 65 315 475 | 65 315 475 |
 | + | Consommation 2023 | 63 507 851 |  |  |  | 63 507 851 |  |
-| 04 – Convention Etat - Société anonyme de composition et d'impression des | Prévision LFI 2023 |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2023 |  | 30 800 000 |  |  | 30 800 000 | 30 800 000 |
 | + | Consommation 2023 |  | 27 026 523 |  |  | 27 026 523 |  |
-| + journaux officiels |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 65 315 475 38 192 556 2 197 000 0 |  |  |  |  |  | 105 705 031 | 105 705 031 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | -900 000 (hors titre 2) |  |  | -900 000 |  |
@@ -1438,9 +1436,8 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 | + | Consommation 2022 |  |  |  |  |  |  | 0 |
 | 03 – Dépenses de personnel | Prévision LFI 2022 | 62 896 140 |  |  |  |  | 62 896 140 | 62 896 140 |
 | + | Consommation 2022 | 61 858 192 |  |  |  |  |  | 61 858 192 |
-| 04 – Convention Etat - Société anonyme de composition et | Prévision LFI 2022 |  | 32 860 000 |  |  |  | 32 860 000 | 32 860 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2022 |  | 32 860 000 |  |  |  | 32 860 000 | 32 860 000 |
 | + | Consommation 2022 |  | 28 231 764 |  |  |  |  | 28 231 764 |
-| + d'impression des journaux officiels |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 62 896 140 40 071 342 1 300 000 0 0 |  |  |  |  |  |  | 104 267 482 | 104 267 482 |
 | Total des AE consommées 61 858 192 35 695 314 1 777 933 3 -1 260 |  |  |  |  |  |  |  | 99 330 182 |
 <!-- /tableau -->
@@ -1458,9 +1455,8 @@ Dans le cadre du schéma directeur immobilier et de la poursuite de l’amélior
 | + | Consommation 2022 |  |  |  |  |  |  | 0 |
 | 03 – Dépenses de personnel | Prévision LFI 2022 | 62 896 140 |  |  |  |  | 62 896 140 | 62 896 140 |
 | + | Consommation 2022 | 61 858 192 |  |  |  |  |  | 61 858 192 |
-| 04 – Convention Etat - Société anonyme de composition et | Prévision LFI 2022 |  | 32 860 000 |  |  |  | 32 860 000 | 32 860 000 |
+| 04 – Convention Etat - Société anonyme de composition et d'impression des journaux officiels | Prévision LFI 2022 |  | 32 860 000 |  |  |  | 32 860 000 | 32 860 000 |
 | + | Consommation 2022 |  | 28 231 764 |  |  |  |  | 28 231 764 |
-| + d'impression des journaux officiels |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 62 896 140 39 677 527 1 835 000 0 0 |  |  |  |  |  |  | 104 408 667 | 104 408 667 |
 | Total des CP consommés 61 858 192 34 301 345 1 600 495 3 -1 260 |  |  |  |  |  |  |  | 97 758 775 |
 <!-- /tableau -->

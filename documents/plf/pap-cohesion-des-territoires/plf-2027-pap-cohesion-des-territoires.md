@@ -4276,15 +4276,14 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 12 107 239 | 0 | 0 | 104 396 250 | 116 503 489 | 51 450 000 |
 | 13 – Soutien aux Opérateurs | LFI 2026 | 0 | 64 646 442 | 3 000 000 | 0 | 67 646 442 | 0 |
 | + | PLF 2027 | 0 | 53 646 442 | 3 000 000 | 1 835 000 | 58 481 442 | 0 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État- | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + métropoles |  |  |  |  |  |  |  |
 | 15 – Interventions territoriales de l'État | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 520 996 | 0 | 55 776 406 | 56 297 402 | 14 200 000 |
 | › 15.01 – Eau – Agriculture en Bretagne | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 490 996 | 0 | 1 230 219 | 1 721 215 | 0 |
-| › 15.02 – Plans d’investissement pour la | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + Corse | PLF 2027 | 0 | 0 | 0 | 46 633 124 | 46 633 124 | 14 200 000 |
+| › 15.02 – Plans d’investissement pour la Corse | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 46 633 124 | 46 633 124 | 14 200 000 |
 | › 15.03 – Plan littoral 21 | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 30 000 | 0 | 7 913 063 | 7 943 063 | 0 |
 | Totaux | LFI 2026 | 8 107 239 | 64 646 442 | 3 000 000 | 203 863 499 | 279 617 180 | 53 053 311 |
@@ -4304,15 +4303,14 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 12 107 239 | 0 | 0 | 105 164 195 | 117 271 434 | 51 450 000 |
 | 13 – Soutien aux Opérateurs | LFI 2026 | 0 | 64 646 442 | 3 000 000 | 0 | 67 646 442 | 0 |
 | + | PLF 2027 | 0 | 53 646 442 | 3 000 000 | 1 835 000 | 58 481 442 | 0 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État- | LFI 2026 | 0 | 0 | 0 | 3 889 889 | 3 889 889 | 0 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte État-métropoles | LFI 2026 | 0 | 0 | 0 | 3 889 889 | 3 889 889 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 1 006 758 | 1 006 758 | 0 |
-| + métropoles |  |  |  |  |  |  |  |
 | 15 – Interventions territoriales de l'État | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 579 291 | 0 | 57 284 357 | 57 863 648 | 15 000 000 |
 | › 15.01 – Eau – Agriculture en Bretagne | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 549 291 | 0 | 1 165 045 | 1 714 336 | 0 |
-| › 15.02 – Plans d’investissement pour la | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + Corse | PLF 2027 | 0 | 0 | 0 | 49 632 370 | 49 632 370 | 15 000 000 |
+| › 15.02 – Plans d’investissement pour la Corse | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
+| + | PLF 2027 | 0 | 0 | 0 | 49 632 370 | 49 632 370 | 15 000 000 |
 | › 15.03 – Plan littoral 21 | LFI 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2027 | 0 | 30 000 | 0 | 6 486 942 | 6 516 942 | 0 |
 | Totaux | LFI 2026 | 8 107 239 | 64 646 442 | 3 000 000 | 189 275 899 | 265 029 580 | 53 053 311 |

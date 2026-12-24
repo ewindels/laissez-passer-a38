@@ -72,8 +72,8 @@ class TestFormatMarkdown(unittest.TestCase):
 
     def test_termes_des_lignes(self):
         t = {"id": "t1", "termes": ["LFI 2025", "PLF 2026"], "chemins": [["Programme"], [], ["AE"]],
-             "lignes": [["851 – Prêts", "LFI 2025", "1 000"], ["concourant", "PLF 2026", "600"],
-                        ["au commerce", "", ""], ["852 – Dettes", "PLF 2026", "211"]]}
+             "lignes": [["851 – Prêts", "LFI 2025", "1 000"], ["", "PLF 2026", "600"],
+                        ["", "", ""], ["852 – Dettes", "PLF 2026", "211"]]}
         md = fmt.ecrire_tableau(t, niveaux=[(1, False), (1, True), (1, True), (1, False)])
         self.assertIn('lignes="LFI 2025|PLF 2026"', md)
         lu = fmt.lire(document(md))[1][2]["tableau"]

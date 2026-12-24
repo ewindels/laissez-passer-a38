@@ -4588,9 +4588,8 @@ La Direction Générale de la Mondialisation, du Développement et des Partenari
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | Animation du réseau | Prévision LFI | 28 068 124 | 32 589 909 | 60 658 033 | 28 068 124 | 32 589 909 | 60 658 033 |
 | + |  | Consommation | 28 088 489 | 31 316 453 | 59 404 942 | 28 088 489 | 32 015 948 | 60 104 437 |
-| 02 | Langue et culture française, diversité linguistique et | Prévision LFI | 41 056 047 | 17 467 826 | 58 941 873 | 41 056 047 | 18 268 332 | 59 742 379 |
+| 02 | Langue et culture française, diversité linguistique et culturelle | Prévision LFI | 41 056 047 | 17 467 826 | 58 941 873 | 41 056 047 | 18 268 332 | 59 742 379 |
 | + |  | Consommation | 40 276 582 | 20 689 077 | 60 965 659 | 40 276 582 | 21 163 553 | 61 440 135 |
-| + | culturelle |  |  |  |  |  |  |  |
 | 04 | Echanges scientifiques, techniques et universitaires | Prévision LFI | 20 036 773 | 35 203 230 | 55 240 003 | 20 036 773 | 35 203 230 | 55 240 003 |
 | + |  | Consommation | 19 274 773 | 29 630 359 | 48 905 132 | 19 274 773 | 27 845 073 | 47 119 846 |
 | 05 | Service public d’enseignement à l’étranger | Prévision LFI | 0 | 421 338 000 | 421 338 000 | 0 | 421 338 000 | 421 338 000 |
@@ -6718,12 +6717,12 @@ En administration centrale, le nombre de documents délivrés par ETPT en exploi
 
 | Numéro et intitulé de l’action / sous-action |  |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | Offre d’un service public de | Prévision LFI | 150 495 245 | 31 228 200 | 181 843 445 | 150 495 245 | 31 228 200 | 181 843 445 |
-| + | qualité aux Français à l’étranger | Consommation | 156 814 307 | 31 613 727 | 188 428 034 | 156 814 307 | 31 912 213 | 188 726 520 |
-| 02 | Accès des élèves français au | Prévision LFI | 0 | 105 291 223 | 105 291 223 | 0 | 105 489 006 | 105 489 006 |
-| + | réseau AEFE | Consommation |  | 107 921 615 | 107 921 615 |  | 107 921 615 | 107 921 615 |
-| 03 | Instruction des demandes de | Prévision LFI | 38 493 746 | 0 | 38 493 746 | 38 493 746 | 0 | 38 493 746 |
-| + | visa | Consommation | 41 720 043 | 2 310 437 | 44 030 480 | 41 720 043 | 2 306 150 | 44 026 193 |
+| 01 | Offre d’un service public de qualité aux Français à l’étranger | Prévision LFI | 150 495 245 | 31 228 200 | 181 843 445 | 150 495 245 | 31 228 200 | 181 843 445 |
+| + |  | Consommation | 156 814 307 | 31 613 727 | 188 428 034 | 156 814 307 | 31 912 213 | 188 726 520 |
+| 02 | Accès des élèves français au réseau AEFE | Prévision LFI | 0 | 105 291 223 | 105 291 223 | 0 | 105 489 006 | 105 489 006 |
+| + |  | Consommation |  | 107 921 615 | 107 921 615 |  | 107 921 615 | 107 921 615 |
+| 03 | Instruction des demandes de visa | Prévision LFI | 38 493 746 | 0 | 38 493 746 | 38 493 746 | 0 | 38 493 746 |
+| + |  | Consommation | 41 720 043 | 2 310 437 | 44 030 480 | 41 720 043 | 2 306 150 | 44 026 193 |
 | Total des crédits prévus en LFI |  |  | 188 988 991 | 136 519 423 | 325 628 414 | 188 988 991 | 136 717 206 | 325 826 197 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+9 774 254 | \+9 792 093 | \+19 566 347 | \+9 774 254 | \+9 846 794 | \+19 621 048 |
 | Total des crédits ouverts |  |  | 198 763 245 | 146 311 516 | 345 074 761 | 198 763 245 | 146 564 000 | 345 327 245 |

@@ -2535,11 +2535,10 @@ En Guadeloupe, le taux de non conformité constaté en 2017 dans le cadre du pla
 | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI 2016 | 681 820 | 4 465 159 | 5 146 979 | 5 146 979 |
 | + | Consommation 2016 | 1 247 022 | 8 564 323 |  | 9 811 345 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2016 |  | 13 416 050 | 13 416 050 | 38 416 050 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2016 |  | 13 416 050 | 13 416 050 | 38 416 050 |
 | + | Consommation 2016 |  | 23 591 062 |  | 23 591 062 |
-| + Corse |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais | Prévision LFI 2016 |  | 1 441 551 | 1 441 551 | 1 441 551 |
-| + Poitevin - Poitou Charentes | Consommation 2016 |  | 3 416 227 |  | 3 416 227 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2016 |  | 1 441 551 | 1 441 551 | 1 441 551 |
+| + | Consommation 2016 |  | 3 416 227 |  | 3 416 227 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2016 | 1 592 371 | 483 873 | 2 076 244 | 2 076 244 |
 | + | Consommation 2016 | 1 051 036 | 766 247 |  | 1 817 283 |
 | Total des AE prévues en LFI |  | 2 274 191 | 19 806 633 | 22 080 824 | 47 080 824 |
@@ -2555,11 +2554,10 @@ En Guadeloupe, le taux de non conformité constaté en 2017 dans le cadre du pla
 | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI 2016 | 681 820 | 4 278 972 | 4 960 792 | 4 960 792 |
 | + | Consommation 2016 | 1 268 519 | 7 714 543 |  | 8 983 062 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI 2016 |  | 17 045 968 | 17 045 968 | 37 045 968 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI 2016 |  | 17 045 968 | 17 045 968 | 37 045 968 |
 | + | Consommation 2016 |  | 23 499 463 |  | 23 499 463 |
-| + Corse |  |  |  |  |  |
-| 06 – Plan gouvernemental sur le Marais | Prévision LFI 2016 |  | 1 823 939 | 1 823 939 | 1 823 939 |
-| + Poitevin - Poitou Charentes | Consommation 2016 |  | 1 678 024 |  | 1 678 024 |
+| 06 – Plan gouvernemental sur le Marais Poitevin - Poitou Charentes | Prévision LFI 2016 |  | 1 823 939 | 1 823 939 | 1 823 939 |
+| + | Consommation 2016 |  | 1 678 024 |  | 1 678 024 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI 2016 | 1 591 639 | 484 350 | 2 075 989 | 2 075 989 |
 | + | Consommation 2016 | 1 118 653 | 1 065 711 |  | 2 184 364 |
 | Total des CP prévus en LFI |  | 2 273 459 | 23 633 229 | 25 906 688 | 45 906 688 |
@@ -2691,9 +2689,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Eau - Agriculture en Bretagne | Prévision LFI |  | 7 742 100 | 7 742 100 |  | 6 770 000 | 6 770 000 |
 | + | Consommation |  | 4 508 381 | 4 508 381 |  | 4 121 269 | 4 121 269 |
-| 04 – Programme exceptionnel d'investissements en faveur de la | Prévision LFI |  | 18 772 200 | 41 572 200 |  | 18 759 700 | 38 759 700 |
+| 04 – Programme exceptionnel d'investissements en faveur de la Corse | Prévision LFI |  | 18 772 200 | 41 572 200 |  | 18 759 700 | 38 759 700 |
 | + | Consommation |  | 34 053 665 | 34 053 665 |  | 37 593 744 | 37 593 744 |
-| + Corse |  |  |  |  |  |  |  |
 | 06 – Plan gouvernemental sur le Marais |  |  | 1 354 700 | 1 354 700 |  | 1 740 600 | 1 740 600 |
 | Poitevin - Poitou Charentes |  |  | 1 240 232 | 1 240 232 |  | 1 601 352 | 1 601 352 |
 | 08 – Plan chlordécone en Martinique et en Guadeloupe | Prévision LFI |  | 2 032 000 | 2 032 000 |  | 2 030 700 | 2 030 700 |
@@ -5103,13 +5100,12 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2017 (1) |  |  |  | 0 | 0 |  |  | 0 | 0 |
 | Nouveau programme national de renouvellement urbain (NPNRU) | Budget initial 2017 |  | 1 155 | 1 239 | 209 000 | 54 000 |  |  | 210 155 | 55 239 |
 | + | Compte de résultat 2017 (1) |  | 465 | 154 | 35 801 | 3 306 |  |  | 36 266 | 3 460 |
-| Programme d'investissements d'avenir | Budget initial 2017 |  | 2 385 | 2 555 |  |  |  |  | 2 385 | 2 555 |
-| + (PIA) | Compte de résultat 2017 (1) |  | 636 | 403 |  |  |  |  | 636 | 403 |
+| Programme d'investissements d'avenir (PIA) | Budget initial 2017 |  | 2 385 | 2 555 |  |  |  |  | 2 385 | 2 555 |
+| + | Compte de résultat 2017 (1) |  | 636 | 403 |  |  |  |  | 636 | 403 |
 | Programme national de rénovation urbaine (PNRU) | Budget initial 2017 |  | 195 | 447 | 0 | 837 000 |  |  | 195 | 837 447 |
 | + | Compte de résultat 2017 (1) |  | 127 | 221 | 0 | 475 000 |  |  | 127 | 475 221 |
-| Programme national de requalification des quartiers anciens dégradé | Budget initial 2017 |  | 192 | 235 | 25 000 | 20 000 |  |  | 25 192 | 20 235 |
+| Programme national de requalification des quartiers anciens dégradé (PNRQAD) | Budget initial 2017 |  | 192 | 235 | 25 000 | 20 000 |  |  | 25 192 | 20 235 |
 | + | Compte de résultat 2017 (1) |  | 113 | 38 | 11 873 | 6 176 |  |  | 11 986 | 6 214 |
-| + (PNRQAD) |  |  |  |  |  |  |  |  |  |  |
 | Programme URBACT | Budget initial 2017 |  | 20 | 20 |  |  |  |  | 20 | 20 |
 | + | Compte de résultat 2017 (1) |  | 0 | 0 |  |  |  |  | 0 | 0 |
 | Soutien | Budget initial 2017 | 10 730 | 11 209 | 12 701 |  |  | 2 243 | 2 904 | 24 182 | 26 335 |

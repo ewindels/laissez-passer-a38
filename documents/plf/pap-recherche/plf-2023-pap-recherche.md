@@ -880,9 +880,8 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 | + | PLF 2023 | 242 756 952 | \+12,95 % |  | 242 756 952 | \+12,95 % |  |
 | 02 – Développement de la technologie spatiale au service de l'observation de la terre | LFI 2022 | 301 444 968 |  |  | 301 444 968 |  |  |
 | + | PLF 2023 | 360 459 376 | \+19,58 % |  | 360 459 376 | \+19,58 % |  |
-| 03 – Développement de la technologie spatiale au service de la recherche en sciences de | LFI 2022 | 136 817 888 |  |  | 136 817 888 |  |  |
+| 03 – Développement de la technologie spatiale au service de la recherche en sciences de l'information et de la communication | LFI 2022 | 136 817 888 |  |  | 136 817 888 |  |  |
 | + | PLF 2023 | 150 623 787 | \+10,09 % |  | 150 623 787 | \+10,09 % |  |
-| + l'information et de la communication |  |  |  |  |  |  |  |
 | 04 – Maîtrise de l'accès à l'espace | LFI 2022 | 603 924 576 |  |  | 603 924 576 |  |  |
 | + | PLF 2023 | 665 097 271 | \+10,13 % |  | 665 097 271 | \+10,13 % |  |
 | 05 – Maîtrise des technologies orbitales et de l'innovation technologique | LFI 2022 | 241 840 938 |  |  | 241 840 938 |  |  |
@@ -907,9 +906,8 @@ Les prévisions indiquées dans le tableau ci-dessus ont été établies en tena
 | + | PLF 2023 | 16 223 403 |  |  | 16 223 403 |  |  |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2022 | 1 551 198 |  |  | 1 551 198 |  |  |
 | + | PLF 2023 | 1 551 198 |  |  | 1 551 198 |  |  |
-| › 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et | LFI 2022 | 1 551 198 |  |  | 1 551 198 |  |  |
+| › 13-01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2022 | 1 551 198 |  |  | 1 551 198 |  |  |
 | + | PLF 2023 | 1 551 198 |  |  | 1 551 198 |  |  |
-| + du travail (ANSES) |  |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2022 |  |  |  | 114 998 401 |  |  |
 | + | PLF 2023 |  |  |  | 125 000 000 | \+8,70 % |  |
 | › 14-01 – Recherches en amont | LFI 2022 |  |  |  | 101 025 600 |  |  |
@@ -12687,8 +12685,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 185 790 704 | 0 | 0 | 185 790 704 | 0 |
 | › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2022 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
 | + | PLF 2023 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire | LFI 2022 | 170 752 594 | 0 | 0 | 170 752 594 | 0 |
-| + (IRSN) | PLF 2023 | 179 417 594 | 0 | 0 | 179 417 594 | 0 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | LFI 2022 | 170 752 594 | 0 | 0 | 170 752 594 | 0 |
+| + | PLF 2023 | 179 417 594 | 0 | 0 | 179 417 594 | 0 |
 | 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2022 | 85 701 182 | 0 | 16 223 403 | 101 924 585 | 0 |
 | + | PLF 2023 | 85 143 686 | 0 | 16 223 403 | 101 367 089 | 0 |
 | › 12.01 – Université Gustave Eiffel | LFI 2022 | 85 701 182 | 0 | 0 | 85 701 182 | 0 |
@@ -12697,27 +12695,26 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2022 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
 | + | PLF 2023 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | LFI 2022 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2022 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
 | + | PLF 2023 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| + (ANSES) |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 | › 14.01 – Recherches en amont | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
 | › 14.03 – Equipementier | LFI 2022 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2023 | 0 | 0 | 0 | 0 | 0 |
-| 15 – Charges nucléaires de long terme des installations du | LFI 2022 | 740 000 000 | 0 | 0 | 740 000 000 | 0 |
-| + CEA | PLF 2023 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| 15 – Charges nucléaires de long terme des installations du CEA | LFI 2022 | 740 000 000 | 0 | 0 | 740 000 000 | 0 |
+| + | PLF 2023 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2022 | 419 185 791 | 0 | 0 | 419 185 791 | 0 |
 | + | PLF 2023 | 419 785 791 | 0 | 0 | 419 785 791 | 0 |
 | › 16.01 – Soutien aux activités nucléaires du CEA | LFI 2022 | 419 185 791 | 0 | 0 | 419 185 791 | 0 |
 | + | PLF 2023 | 419 785 791 | 0 | 0 | 419 785 791 | 0 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2022 | 174 335 096 | 0 | 0 | 174 335 096 | 0 |
 | + | PLF 2023 | 187 335 096 | 0 | 0 | 187 335 096 | 0 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | LFI 2022 | 51 000 000 | 0 | 0 | 51 000 000 | 0 |
-| + (CEA) | PLF 2023 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | LFI 2022 | 123 335 096 | 0 | 0 | 123 335 096 | 0 |
-| + (IFPEN) | PLF 2023 | 126 335 096 | 0 | 0 | 126 335 096 | 0 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2022 | 51 000 000 | 0 | 0 | 51 000 000 | 0 |
+| + | PLF 2023 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2022 | 123 335 096 | 0 | 0 | 123 335 096 | 0 |
+| + | PLF 2023 | 126 335 096 | 0 | 0 | 126 335 096 | 0 |
 | Totaux | LFI 2022 | 1 597 898 971 | 0 | 16 223 403 | 1 614 122 374 | 0 |
 | + | PLF 2023 | 1 659 606 475 | 0 | 16 223 403 | 1 675 829 878 | 0 |
 <!-- /tableau -->
@@ -12736,8 +12733,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 185 790 704 | 0 | 0 | 185 790 704 | 0 |
 | › 11.01 – Institut national de l'environnement industriel et des risques (INERIS) | LFI 2022 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
 | + | PLF 2023 | 6 373 110 | 0 | 0 | 6 373 110 | 0 |
-| › 11.02 – Institut de radioprotection et de sûreté nucléaire | LFI 2022 | 170 752 594 | 0 | 0 | 170 752 594 | 0 |
-| + (IRSN) | PLF 2023 | 179 417 594 | 0 | 0 | 179 417 594 | 0 |
+| › 11.02 – Institut de radioprotection et de sûreté nucléaire (IRSN) | LFI 2022 | 170 752 594 | 0 | 0 | 170 752 594 | 0 |
+| + | PLF 2023 | 179 417 594 | 0 | 0 | 179 417 594 | 0 |
 | 12 – Recherche dans le domaine des transports, de la construction et de l'aménagement | LFI 2022 | 85 701 182 | 0 | 16 223 403 | 101 924 585 | 0 |
 | + | PLF 2023 | 85 143 686 | 0 | 16 223 403 | 101 367 089 | 0 |
 | › 12.01 – Université Gustave Eiffel | LFI 2022 | 85 701 182 | 0 | 0 | 85 701 182 | 0 |
@@ -12746,27 +12743,26 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 0 | 16 223 403 | 16 223 403 | 0 |
 | 13 – Recherche partenariale dans le développement et l'aménagement durable | LFI 2022 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
 | + | PLF 2023 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail | LFI 2022 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
+| › 13.01 – Agence nationale chargée de la sécurité sanitaire de l'alimentation, de l'environnement et du travail (ANSES) | LFI 2022 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
 | + | PLF 2023 | 1 551 198 | 0 | 0 | 1 551 198 | 0 |
-| + (ANSES) |  |  |  |  |  |  |
 | 14 – Recherche et développement dans le domaine de l'aéronautique civile | LFI 2022 | 0 | 101 025 600 | 13 972 801 | 114 998 401 | 0 |
 | + | PLF 2023 | 0 | 109 000 000 | 16 000 000 | 125 000 000 | 0 |
 | › 14.01 – Recherches en amont | LFI 2022 | 0 | 101 025 600 | 0 | 101 025 600 | 0 |
 | + | PLF 2023 | 0 | 109 000 000 | 0 | 109 000 000 | 0 |
 | › 14.03 – Equipementier | LFI 2022 | 0 | 0 | 13 972 801 | 13 972 801 | 0 |
 | + | PLF 2023 | 0 | 0 | 16 000 000 | 16 000 000 | 0 |
-| 15 – Charges nucléaires de long terme des installations du | LFI 2022 | 740 000 000 | 0 | 0 | 740 000 000 | 0 |
-| + CEA | PLF 2023 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
+| 15 – Charges nucléaires de long terme des installations du CEA | LFI 2022 | 740 000 000 | 0 | 0 | 740 000 000 | 0 |
+| + | PLF 2023 | 780 000 000 | 0 | 0 | 780 000 000 | 0 |
 | 16 – Recherche dans le domaine de l'énergie nucléaire | LFI 2022 | 419 185 791 | 0 | 0 | 419 185 791 | 0 |
 | + | PLF 2023 | 419 785 791 | 0 | 0 | 419 785 791 | 0 |
 | › 16.01 – Soutien aux activités nucléaires du CEA | LFI 2022 | 419 185 791 | 0 | 0 | 419 185 791 | 0 |
 | + | PLF 2023 | 419 785 791 | 0 | 0 | 419 785 791 | 0 |
 | 17 – Recherche dans le domaine des nouvelles technologies de l'énergie | LFI 2022 | 174 335 096 | 0 | 0 | 174 335 096 | 0 |
 | + | PLF 2023 | 187 335 096 | 0 | 0 | 187 335 096 | 0 |
-| › 17.01 – Soutien aux nouvelles technologies de l'énergie | LFI 2022 | 51 000 000 | 0 | 0 | 51 000 000 | 0 |
-| + (CEA) | PLF 2023 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
-| › 17.02 – Soutien aux nouvelles technologies de l'énergie | LFI 2022 | 123 335 096 | 0 | 0 | 123 335 096 | 0 |
-| + (IFPEN) | PLF 2023 | 126 335 096 | 0 | 0 | 126 335 096 | 0 |
+| › 17.01 – Soutien aux nouvelles technologies de l'énergie (CEA) | LFI 2022 | 51 000 000 | 0 | 0 | 51 000 000 | 0 |
+| + | PLF 2023 | 61 000 000 | 0 | 0 | 61 000 000 | 0 |
+| › 17.02 – Soutien aux nouvelles technologies de l'énergie (IFPEN) | LFI 2022 | 123 335 096 | 0 | 0 | 123 335 096 | 0 |
+| + | PLF 2023 | 126 335 096 | 0 | 0 | 126 335 096 | 0 |
 | Totaux | LFI 2022 | 1 597 898 971 | 101 025 600 | 30 196 204 | 1 729 120 775 | 0 |
 | + | PLF 2023 | 1 659 606 475 | 109 000 000 | 32 223 403 | 1 800 829 878 | 0 |
 <!-- /tableau -->

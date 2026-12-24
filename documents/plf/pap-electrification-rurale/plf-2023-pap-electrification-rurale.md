@@ -177,9 +177,9 @@ La part des départements disposant d’un stock de subventions non décaissées
 | 793 - Électrification rurale | 2023 |  | 351 500 000 | 351 500 000 |  |
 | + | 2024 |  | 350 500 000 | 350 500 000 |  |
 | + | 2025 |  | 349 500 000 | 349 500 000 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non | 2023 |  | 8 500 000 | 8 500 000 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 2023 |  | 8 500 000 | 8 500 000 |  |
 | + | 2024 |  | 9 500 000 | 9 500 000 |  |
-| + interconnectées | 2025 |  | 10 500 000 | 10 500 000 |  |
+| + | 2025 |  | 10 500 000 | 10 500 000 |  |
 | Total | 2023 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
 | + | 2024 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
 | + | 2025 | 377 000 000 | 360 000 000 | 360 000 000 | \+17 000 000 |
@@ -232,9 +232,8 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 20
 | + | PLF 2023 | 9 700 000 | -23,62 % |  | 9 700 000 | -23,62 % |  |
 | 11 – Sécurisation de fils nus (Fusion des actions 6 et 7 à partir de 2021) | LFI 2022 | 97 000 000 |  |  | 97 000 000 |  |  |
 | + | PLF 2023 | 100 000 000 | \+3,09 % |  | 100 000 000 | \+3,09 % |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2022 | 6 500 000 |  |  | 6 500 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | LFI 2022 | 6 500 000 |  |  | 6 500 000 |  |  |
 | + | PLF 2023 | 8 500 000 | \+30,77 % |  | 8 500 000 | \+30,77 % |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |  |
 | 02 – Sites isolés | LFI 2022 | 1 000 000 |  |  | 1 000 000 |  |  |
 | + | PLF 2023 | 1 000 000 |  |  | 1 000 000 |  |  |
 | 03 – Installations de proximité en zone non interconnectée | LFI 2022 | 3 000 000 |  |  | 3 000 000 |  |  |
@@ -269,9 +268,9 @@ Le montant des dépenses du CAS étant estimé à 360 M€ pour l’exercice 20
 | + | PLF 2023 | 351 200 000 | -0,57 % |  | 351 200 000 | -0,57 % |  |
 | + | Prévision indicative 2024 | 350 300 000 | -0,26 % |  | 350 300 000 | -0,26 % |  |
 | + | Prévision indicative 2025 | 349 300 000 | -0,29 % |  | 349 300 000 | -0,29 % |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2022 | 6 500 000 |  |  | 6 500 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | LFI 2022 | 6 500 000 |  |  | 6 500 000 |  |  |
 | + | PLF 2023 | 8 500 000 | \+30,77 % |  | 8 500 000 | \+30,77 % |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision indicative 2024 | 9 500 000 | \+11,76 % |  | 9 500 000 | \+11,76 % |  |
+| + | Prévision indicative 2024 | 9 500 000 | \+11,76 % |  | 9 500 000 | \+11,76 % |  |
 | + | Prévision indicative 2025 | 10 500 000 | \+10,53 % |  | 10 500 000 | \+10,53 % |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2022 | 6 500 000 |  |  | 6 500 000 |  |  |
 | + | PLF 2023 | 8 500 000 | \+30,77 % |  | 8 500 000 | \+30,77 % |  |

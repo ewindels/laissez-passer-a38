@@ -357,10 +357,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 1 159 180 000 | 1 208 740 000 | 1 159 180 000 | 1 208 740 000 |
 | 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI y.c. FdC et AdP | 8 000 000 | 8 000 000 | 8 000 000 | 8 000 000 |
 | + | Consommation | 7 560 000 | 7 560 000 | 7 560 000 | 7 560 000 |
-| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « | Prévision LFI y.c. FdC et AdP | 906 900 000 | 54 000 000 | 906 900 000 | 54 000 000 |
+| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision LFI y.c. FdC et AdP | 906 900 000 | 54 000 000 | 906 900 000 | 54 000 000 |
 | + | Consommation | 906 900 000 | 54 000 000 | 906 900 000 | 54 000 000 |
-| + Ségur investissement » du plan national de relance et de résilience |  |  |  |  |  |
-| + (PNRR) |  |  |  |  |  |
 | 02 – Ségur investissement du PNRR | Prévision LFI y.c. FdC et AdP | 906 900 000 | 54 000 000 | 906 900 000 | 54 000 000 |
 | + | Consommation | 906 900 000 | 54 000 000 | 906 900 000 | 54 000 000 |
 <!-- /tableau -->
@@ -387,10 +385,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 1 166 740 000 | 1 216 300 000 | 1 166 740 000 | 1 216 300 000 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 1 216 300 000 | 1 216 300 000 | 1 216 300 000 | 1 216 300 000 |
 | + | Consommation | 1 166 740 000 | 1 216 300 000 | 1 166 740 000 | 1 216 300 000 |
-| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « | Prévision LFI y.c. FdC et AdP | 906 900 000 | 54 000 000 | 906 900 000 | 54 000 000 |
+| 379 – Reversement à la sécurité sociale des recettes de la Facilité pour la Relance et la Résilience (FRR) européenne au titre du volet « Ségur investissement » du plan national de relance et de résilience (PNRR) | Prévision LFI y.c. FdC et AdP | 906 900 000 | 54 000 000 | 906 900 000 | 54 000 000 |
 | + | Consommation | 906 900 000 | 54 000 000 | 906 900 000 | 54 000 000 |
-| + Ségur investissement » du plan national de relance et de résilience |  |  |  |  |  |
-| + (PNRR) |  |  |  |  |  |
 | › Titre 3. Dépenses de fonctionnement | Prévision LFI y.c. FdC et AdP | 906 900 000 | 54 000 000 | 906 900 000 | 54 000 000 |
 | + | Consommation | 0 | 0 | 0 | 0 |
 | › Titre 6. Dépenses d’intervention | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
@@ -2270,8 +2266,7 @@ La mise en œuvre depuis 2020 d’un processus entièrement numérique de prise 
 | 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2025 | 8 000 000 | 8 000 000 | 8 000 000 |
 | + | Consommation 2025 | 7 560 000 | 7 560 000 |  |
 | Total des AE prévues en LFI 1 216 300 000 |  |  | 1 216 300 000 | 1 216 300 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
 | Total des AE ouvertes 1 216 300 000 |  |  | 1 216 300 000 |  |
 | Total des AE consommées 1 216 300 000 |  |  | 1 216 300 000 |  |
 <!-- /tableau -->
@@ -2288,8 +2283,7 @@ La mise en œuvre depuis 2020 d’un processus entièrement numérique de prise 
 | 03 – Fonds d'indemnisation des victimes de l'amiante | Prévision LFI 2025 | 8 000 000 | 8 000 000 | 8 000 000 |
 | + | Consommation 2025 | 7 560 000 | 7 560 000 |  |
 | Total des CP prévus en LFI 1 216 300 000 |  |  | 1 216 300 000 | 1 216 300 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |
 | Total des CP ouverts 1 216 300 000 |  |  | 1 216 300 000 |  |
 | Total des CP consommés 1 216 300 000 |  |  | 1 216 300 000 |  |
 <!-- /tableau -->

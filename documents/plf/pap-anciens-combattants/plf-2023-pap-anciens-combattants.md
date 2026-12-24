@@ -200,9 +200,8 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 <!-- tableau id=p010-t250 pages=10-11 lignes="LFI 2022|PLF 2023" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2022 | 1 992 317 868 |  | 1 049 551 | 1 991 962 858 |  | 1 049 551 |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | LFI 2022 | 1 992 317 868 |  | 1 049 551 | 1 991 962 858 |  | 1 049 551 |
 | + | PLF 2023 | 1 832 613 254 | -8,02 % | 30 451 345 | 1 839 320 397 | -7,66 % | 30 451 345 |
-| + Nation |  |  |  |  |  |  |  |
 | 01 – Administration de la dette viagère | LFI 2022 | 1 412 644 589 |  |  | 1 412 644 589 |  |  |
 | + | PLF 2023 | 1 264 263 313 | -10,50 % |  | 1 264 263 313 | -10,50 % |  |
 | › 01-10 – Pensions militaires d'invalidité de victimes de guerre et allocations rattachées | LFI 2022 | 808 549 719 |  |  | 808 549 719 |  |  |
@@ -225,13 +224,12 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 | + | PLF 2023 | 310 000 |  |  | 310 000 |  |  |
 | › 03-33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2022 | 50 000 |  |  | 50 000 |  |  |
 | + | PLF 2023 | 50 000 |  |  | 50 000 |  |  |
-| › 03-34 – Action sociale en faveur du monde combattant : Office national des anciens | LFI 2022 | 25 000 000 |  |  | 25 000 000 |  |  |
+| › 03-34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | LFI 2022 | 25 000 000 |  |  | 25 000 000 |  |  |
 | + | PLF 2023 | 25 000 000 |  |  | 25 000 000 |  |  |
-| + combattants (ONAC) |  |  |  |  |  |  |  |
-| › 03-35 – Office national des anciens combattants | LFI 2022 | 56 360 059 |  |  | 56 360 059 |  |  |
-| + (ONAC) : subventions | PLF 2023 | 60 209 293 | \+6,83 % |  | 60 209 293 | \+6,83 % |  |
-| › 03-36 – Institution nationale des invalides : | LFI 2022 | 20 785 000 |  |  | 20 445 000 |  |  |
-| + subventions | PLF 2023 | 13 705 000 | -34,06 % |  | 20 445 000 |  |  |
+| › 03-35 – Office national des anciens combattants (ONAC) : subventions | LFI 2022 | 56 360 059 |  |  | 56 360 059 |  |  |
+| + | PLF 2023 | 60 209 293 | \+6,83 % |  | 60 209 293 | \+6,83 % |  |
+| › 03-36 – Institution nationale des invalides : subventions | LFI 2022 | 20 785 000 |  |  | 20 445 000 |  |  |
+| + | PLF 2023 | 13 705 000 | -34,06 % |  | 20 445 000 |  |  |
 | › 03-37 – Conseil national des communes compagnons de la libération - Subventions | LFI 2022 | 1 710 000 |  |  | 1 710 000 |  |  |
 | + | PLF 2023 | 1 739 366 | \+1,72 % |  | 1 739 366 | \+1,72 % |  |
 | 07 – Actions en faveur des rapatriés | LFI 2022 | 95 135 064 |  |  | 95 135 064 |  |  |
@@ -240,12 +238,10 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 | + | PLF 2023 | 24 557 099 | \+4,04 % | 30 237 536 | 24 524 242 | \+3,97 % | 30 237 536 |
 | 09 – Politique de mémoire | LFI 2022 | 17 850 000 |  | 59 000 | 17 850 000 |  | 59 000 |
 | + | PLF 2023 | 20 921 689 | \+17,21 % | 63 809 | 20 921 689 | \+17,21 % | 63 809 |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | LFI 2022 | 92 764 636 |  |  | 92 764 636 |  |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | LFI 2022 | 92 764 636 |  |  | 92 764 636 |  |  |
 | + | PLF 2023 | 91 551 101 | -1,31 % |  | 91 551 101 | -1,31 % |  |
-| + seconde guerre mondiale |  |  |  |  |  |  |  |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des | LFI 2022 | 41 803 999 |  |  | 41 803 999 |  |  |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2022 | 41 803 999 |  |  | 41 803 999 |  |  |
 | + | PLF 2023 | 42 659 381 | \+2,05 % |  | 42 659 381 | \+2,05 % |  |
-| + législations antisémites en vigueur pendant l'Occupation |  |  |  |  |  |  |  |
 | 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2022 | 50 960 637 |  |  | 50 960 637 |  |  |
 | + | PLF 2023 | 48 891 720 | -4,06 % |  | 48 891 720 | -4,06 % |  |
 | Totaux | LFI 2022 | 2 085 082 504 |  | 1 049 551 | 2 084 727 494 |  | 1 049 551 |
@@ -263,9 +259,9 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 <!-- tableau id=p012-t250 pages=12 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la | LFI 2022 | 1 992 317 868 |  | 1 049 551 | 1 991 962 858 |  | 1 049 551 |
+| 169 – Reconnaissance et réparation en faveur du monde combattant, mémoire et liens avec la Nation | LFI 2022 | 1 992 317 868 |  | 1 049 551 | 1 991 962 858 |  | 1 049 551 |
 | + | PLF 2023 | 1 832 613 254 | -8,02 % | 30 451 345 | 1 839 320 397 | -7,66 % | 30 451 345 |
-| + Nation | Prévision indicative 2024 | 1 797 700 000 | -1,91 % | 220 828 | 1 806 860 000 | -1,76 % | 220 828 |
+| + | Prévision indicative 2024 | 1 797 700 000 | -1,91 % | 220 828 | 1 806 860 000 | -1,76 % | 220 828 |
 | + | Prévision indicative 2025 | 1 683 790 000 | -6,34 % | 228 619 | 1 687 880 000 | -6,58 % | 228 619 |
 | Titre 3 – Dépenses de fonctionnement | LFI 2022 | 105 727 932 |  | 840 551 | 105 712 922 |  | 840 551 |
 | + | PLF 2023 | 111 324 874 | \+5,29 % | 30 237 536 | 111 292 017 | \+5,28 % | 30 237 536 |
@@ -279,9 +275,9 @@ La politique de mémoire sera financée à hauteur de 20,9 M€ pour l’année
 | + | Prévision indicative 2024 | 1 702 245 307 | -1,11 % | 220 828 | 1 702 245 307 | -1,11 % | 220 828 |
 | + | Prévision indicative 2025 | 1 597 755 591 | -6,14 % | 228 619 | 1 597 755 591 | -6,14 % | 228 619 |
 | Titre 7 – Dépenses d’opérations financières | LFI 2022 | 7 800 000 | -100,00 % |  | 7 460 000 | -100,00 % |  |
-| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la | LFI 2022 | 92 764 636 |  |  | 92 764 636 |  |  |
+| 158 – Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale | LFI 2022 | 92 764 636 |  |  | 92 764 636 |  |  |
 | + | PLF 2023 | 91 551 101 | -1,31 % |  | 91 551 101 | -1,31 % |  |
-| + seconde guerre mondiale | Prévision indicative 2024 | 89 866 642 | -1,84 % |  | 89 866 642 | -1,84 % |  |
+| + | Prévision indicative 2024 | 89 866 642 | -1,84 % |  | 89 866 642 | -1,84 % |  |
 | + | Prévision indicative 2025 | 88 136 789 | -1,92 % |  | 88 136 789 | -1,92 % |  |
 | › Titre 2 – Dépenses de personnel | LFI 2022 | 1 435 840 |  |  | 1 435 840 |  |  |
 | + | PLF 2023 | 1 441 930 | \+0,42 % |  | 1 441 930 | \+0,42 % |  |
@@ -855,9 +851,8 @@ AUTORISATIONS D'ENGAGEMENT
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Administration de la dette viagère | LFI 2022 | 0 | 0 | 1 412 644 589 | 0 | 1 412 644 589 | 0 |
 | + | PLF 2023 | 0 | 0 | 1 264 263 313 | 0 | 1 264 263 313 | 0 |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | LFI 2022 | 0 | 0 | 808 549 719 | 0 | 808 549 719 | 0 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations rattachées | LFI 2022 | 0 | 0 | 808 549 719 | 0 | 808 549 719 | 0 |
 | + | PLF 2023 | 0 | 0 | 754 845 956 | 0 | 754 845 956 | 0 |
-| + rattachées |  |  |  |  |  |  |  |
 | › 01.11 – Retraite du combattant | LFI 2022 | 0 | 0 | 604 094 870 | 0 | 604 094 870 | 0 |
 | + | PLF 2023 | 0 | 0 | 509 417 357 | 0 | 509 417 357 | 0 |
 | 02 – Gestion des droits liés aux pensions militaires d'invalidité | LFI 2022 | 4 850 000 | 0 | 111 484 489 | 0 | 116 334 489 | 150 000 |
@@ -870,23 +865,20 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 0 | 0 | 71 830 010 | 0 | 71 830 010 | 0 |
 | 03 – Solidarité | LFI 2022 | 71 055 059 | 0 | 247 895 794 | 7 800 000 | 326 750 853 | 0 |
 | + | PLF 2023 | 75 653 659 | 0 | 236 774 058 | 0 | 312 427 717 | 0 |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants | LFI 2022 | 0 | 0 | 222 535 794 | 0 | 222 535 794 | 0 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | LFI 2022 | 0 | 0 | 222 535 794 | 0 | 222 535 794 | 0 |
 | + | PLF 2023 | 0 | 0 | 211 414 058 | 0 | 211 414 058 | 0 |
-| + et victimes de guerre |  |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | LFI 2022 | 0 | 0 | 310 000 | 0 | 310 000 | 0 |
 | + | PLF 2023 | 0 | 0 | 310 000 | 0 | 310 000 | 0 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2022 | 0 | 0 | 50 000 | 0 | 50 000 | 0 |
 | + | PLF 2023 | 0 | 0 | 50 000 | 0 | 50 000 | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national | LFI 2022 | 0 | 0 | 25 000 000 | 0 | 25 000 000 | 0 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | LFI 2022 | 0 | 0 | 25 000 000 | 0 | 25 000 000 | 0 |
 | + | PLF 2023 | 0 | 0 | 25 000 000 | 0 | 25 000 000 | 0 |
-| + des anciens combattants (ONAC) |  |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | LFI 2022 | 56 360 059 | 0 | 0 | 0 | 56 360 059 | 0 |
 | + | PLF 2023 | 60 209 293 | 0 | 0 | 0 | 60 209 293 | 0 |
-| › 03.36 – Institution nationale des invalides | LFI 2022 | 12 985 000 | 0 | 0 | 7 800 000 | 20 785 000 | 0 |
-| + : subventions | PLF 2023 | 13 705 000 | 0 | 0 | 0 | 13 705 000 | 0 |
-| › 03.37 – Conseil national des communes compagnons de la libération - | LFI 2022 | 1 710 000 | 0 | 0 | 0 | 1 710 000 | 0 |
+| › 03.36 – Institution nationale des invalides : subventions | LFI 2022 | 12 985 000 | 0 | 0 | 7 800 000 | 20 785 000 | 0 |
+| + | PLF 2023 | 13 705 000 | 0 | 0 | 0 | 13 705 000 | 0 |
+| › 03.37 – Conseil national des communes compagnons de la libération - Subventions | LFI 2022 | 1 710 000 | 0 | 0 | 0 | 1 710 000 | 0 |
 | + | PLF 2023 | 1 739 366 | 0 | 0 | 0 | 1 739 366 | 0 |
-| + Subventions |  |  |  |  |  |  |  |
 | 07 – Actions en faveur des rapatriés | LFI 2022 | 0 | 0 | 95 135 064 | 0 | 95 135 064 | 0 |
 | + | PLF 2023 | 0 | 0 | 100 917 866 | 0 | 100 917 866 | 0 |
 | 08 – Liens armées-jeunesse | LFI 2022 | 23 572 873 | 0 | 30 000 | 0 | 23 602 873 | 840 551 |
@@ -909,9 +901,8 @@ CRÉDITS DE PAIEMENTS
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Administration de la dette viagère | LFI 2022 | 0 | 0 | 1 412 644 589 | 0 | 1 412 644 589 | 0 |
 | + | PLF 2023 | 0 | 0 | 1 264 263 313 | 0 | 1 264 263 313 | 0 |
-| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations | LFI 2022 | 0 | 0 | 808 549 719 | 0 | 808 549 719 | 0 |
+| › 01.10 – Pensions militaires d'invalidité de victimes de guerre et allocations rattachées | LFI 2022 | 0 | 0 | 808 549 719 | 0 | 808 549 719 | 0 |
 | + | PLF 2023 | 0 | 0 | 754 845 956 | 0 | 754 845 956 | 0 |
-| + rattachées |  |  |  |  |  |  |  |
 | › 01.11 – Retraite du combattant | LFI 2022 | 0 | 0 | 604 094 870 | 0 | 604 094 870 | 0 |
 | + | PLF 2023 | 0 | 0 | 509 417 357 | 0 | 509 417 357 | 0 |
 | 02 – Gestion des droits liés aux pensions militaires d'invalidité | LFI 2022 | 4 850 000 | 0 | 111 484 489 | 0 | 116 334 489 | 150 000 |
@@ -924,23 +915,20 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 0 | 0 | 71 830 010 | 0 | 71 830 010 | 0 |
 | 03 – Solidarité | LFI 2022 | 71 055 059 | 0 | 247 895 794 | 7 460 000 | 326 410 853 | 0 |
 | + | PLF 2023 | 75 653 659 | 6 740 000 | 236 774 058 | 0 | 319 167 717 | 0 |
-| › 03.31 – Majoration des rentes mutualistes des anciens combattants | LFI 2022 | 0 | 0 | 222 535 794 | 0 | 222 535 794 | 0 |
+| › 03.31 – Majoration des rentes mutualistes des anciens combattants et victimes de guerre | LFI 2022 | 0 | 0 | 222 535 794 | 0 | 222 535 794 | 0 |
 | + | PLF 2023 | 0 | 0 | 211 414 058 | 0 | 211 414 058 | 0 |
-| + et victimes de guerre |  |  |  |  |  |  |  |
 | › 03.32 – Subventions aux associations et oeuvres diverses | LFI 2022 | 0 | 0 | 310 000 | 0 | 310 000 | 0 |
 | + | PLF 2023 | 0 | 0 | 310 000 | 0 | 310 000 | 0 |
 | › 03.33 – Indemnités, pécules et frais de voyages sur les tombes | LFI 2022 | 0 | 0 | 50 000 | 0 | 50 000 | 0 |
 | + | PLF 2023 | 0 | 0 | 50 000 | 0 | 50 000 | 0 |
-| › 03.34 – Action sociale en faveur du monde combattant : Office national | LFI 2022 | 0 | 0 | 25 000 000 | 0 | 25 000 000 | 0 |
+| › 03.34 – Action sociale en faveur du monde combattant : Office national des anciens combattants (ONAC) | LFI 2022 | 0 | 0 | 25 000 000 | 0 | 25 000 000 | 0 |
 | + | PLF 2023 | 0 | 0 | 25 000 000 | 0 | 25 000 000 | 0 |
-| + des anciens combattants (ONAC) |  |  |  |  |  |  |  |
 | › 03.35 – Office national des anciens combattants (ONAC) : subventions | LFI 2022 | 56 360 059 | 0 | 0 | 0 | 56 360 059 | 0 |
 | + | PLF 2023 | 60 209 293 | 0 | 0 | 0 | 60 209 293 | 0 |
-| › 03.36 – Institution nationale des invalides | LFI 2022 | 12 985 000 | 0 | 0 | 7 460 000 | 20 445 000 | 0 |
-| + : subventions | PLF 2023 | 13 705 000 | 6 740 000 | 0 | 0 | 20 445 000 | 0 |
-| › 03.37 – Conseil national des communes compagnons de la libération - | LFI 2022 | 1 710 000 | 0 | 0 | 0 | 1 710 000 | 0 |
+| › 03.36 – Institution nationale des invalides : subventions | LFI 2022 | 12 985 000 | 0 | 0 | 7 460 000 | 20 445 000 | 0 |
+| + | PLF 2023 | 13 705 000 | 6 740 000 | 0 | 0 | 20 445 000 | 0 |
+| › 03.37 – Conseil national des communes compagnons de la libération - Subventions | LFI 2022 | 1 710 000 | 0 | 0 | 0 | 1 710 000 | 0 |
 | + | PLF 2023 | 1 739 366 | 0 | 0 | 0 | 1 739 366 | 0 |
-| + Subventions |  |  |  |  |  |  |  |
 | 07 – Actions en faveur des rapatriés | LFI 2022 | 0 | 0 | 95 135 064 | 0 | 95 135 064 | 0 |
 | + | PLF 2023 | 0 | 0 | 100 917 866 | 0 | 100 917 866 | 0 |
 | 08 – Liens armées-jeunesse | LFI 2022 | 23 557 863 | 0 | 30 000 | 0 | 23 587 863 | 840 551 |
@@ -2732,9 +2720,8 @@ AUTORISATIONS D'ENGAGEMENT
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites | LFI 2022 | 1 435 840 | 436 030 | 39 932 129 | 41 803 999 | 0 |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2022 | 1 435 840 | 436 030 | 39 932 129 | 41 803 999 | 0 |
 | + | PLF 2023 | 1 441 930 | 390 857 | 40 826 594 | 42 659 381 | 0 |
-| + en vigueur pendant l'Occupation |  |  |  |  |  |  |
 | 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2022 | 0 | 98 463 | 50 862 174 | 50 960 637 | 0 |
 | + | PLF 2023 | 0 | 91 353 | 48 800 367 | 48 891 720 | 0 |
 | Totaux | LFI 2022 | 1 435 840 | 534 493 | 90 794 303 | 92 764 636 | 0 |
@@ -2748,9 +2735,8 @@ CRÉDITS DE PAIEMENTS
 
 | Action / Sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites | LFI 2022 | 1 435 840 | 436 030 | 39 932 129 | 41 803 999 | 0 |
+| 01 – Indemnisation des orphelins de la déportation et des victimes de spoliations du fait des législations antisémites en vigueur pendant l'Occupation | LFI 2022 | 1 435 840 | 436 030 | 39 932 129 | 41 803 999 | 0 |
 | + | PLF 2023 | 1 441 930 | 390 857 | 40 826 594 | 42 659 381 | 0 |
-| + en vigueur pendant l'Occupation |  |  |  |  |  |  |
 | 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale | LFI 2022 | 0 | 98 463 | 50 862 174 | 50 960 637 | 0 |
 | + | PLF 2023 | 0 | 91 353 | 48 800 367 | 48 891 720 | 0 |
 | Totaux | LFI 2022 | 1 435 840 | 534 493 | 90 794 303 | 92 764 636 | 0 |

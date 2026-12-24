@@ -829,9 +829,8 @@ Un nouveau référentiel qualité sera déployé en 2019. L’indicateur « taux
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2017 | 165 478 918 |  |  |  | 165 478 918 | 165 478 918 |
 | + | Consommation 2017 | 174 022 192 | 350 838 |  |  |  | 174 373 030 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance | Prévision LFI 2017 | 676 811 189 | 10 020 178 |  |  | 686 831 367 | 729 011 367 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2017 | 676 811 189 | 10 020 178 |  |  | 686 831 367 | 729 011 367 |
 | + | Consommation 2017 | 685 008 271 | 23 531 932 | 89 868 | 33 220 580 |  | 741 850 651 |
-| + des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2017 | 150 016 970 |  |  |  | 150 016 970 | 150 016 970 |
 | + | Consommation 2017 | 161 548 680 | 2 791 |  |  |  | 161 551 471 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2017 | 511 271 389 | 9 007 540 | 3 075 115 |  | 523 354 044 | 525 119 044 |
@@ -851,9 +850,8 @@ Un nouveau référentiel qualité sera déployé en 2019. L’indicateur « taux
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI 2017 | 165 478 918 |  |  |  | 165 478 918 | 165 478 918 |
 | + | Consommation 2017 | 174 022 192 | 350 838 |  |  |  | 174 373 030 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance | Prévision LFI 2017 | 676 811 189 | 10 020 178 |  |  | 686 831 367 | 729 011 367 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI 2017 | 676 811 189 | 10 020 178 |  |  | 686 831 367 | 729 011 367 |
 | + | Consommation 2017 | 685 008 271 | 24 084 382 | 88 667 | 33 220 580 |  | 742 401 900 |
-| + des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI 2017 | 150 016 970 |  |  |  | 150 016 970 | 150 016 970 |
 | + | Consommation 2017 | 161 548 680 | 2 791 |  |  |  | 161 551 471 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI 2017 | 511 271 389 | 8 755 403 | 3 075 115 |  | 523 101 907 | 524 866 907 |
@@ -1054,9 +1052,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Coordination de la sécurité des personnes et des biens | Prévision LFI | 172 839 680 | 0 | 172 839 680 | 172 839 680 | 0 | 172 839 680 |
 | + | Consommation | 231 466 311 | 2 | 231 466 313 | 231 466 311 | 2 | 231 466 313 |
-| 02 – Réglementation générale, garantie de l'identité et de la nationalité et | Prévision LFI | 678 562 809 | 9 940 177 | 733 502 986 | 678 562 809 | 9 940 177 | 733 502 986 |
+| 02 – Réglementation générale, garantie de l'identité et de la nationalité et délivrance des titres | Prévision LFI | 678 562 809 | 9 940 177 | 733 502 986 | 678 562 809 | 9 940 177 | 733 502 986 |
 | + | Consommation | 561 549 103 | 52 535 014 | 614 084 117 | 561 549 103 | 51 951 147 | 613 500 250 |
-| + délivrance des titres |  |  |  |  |  |  |  |
 | 03 – Contrôle de légalité et conseil aux collectivités territoriales | Prévision LFI | 153 662 865 | 0 | 153 662 865 | 153 662 865 | 0 | 153 662 865 |
 | + | Consommation | 171 680 112 | 5 619 | 171 685 731 | 171 680 112 | 5 619 | 171 685 731 |
 | 04 – Pilotage territorial des politiques gouvernementales | Prévision LFI | 503 274 897 | 11 839 792 | 516 629 689 | 503 274 897 | 11 830 518 | 516 620 415 |
@@ -2721,9 +2718,8 @@ Le coût moyen définitif par électeur inscrit pour les élections sénatoriale
 | + | Consommation 2017 |  |  |  | 63 172 806 |  | 63 172 806 |
 | 02 – Organisation des élections | Prévision LFI 2017 | 40 935 100 | 319 547 040 | 1 000 000 | 31 076 000 | 392 558 140 | 392 558 140 |
 | + | Consommation 2017 | 19 418 481 | 253 773 818 | 28 848 | 32 737 431 |  | 305 958 578 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2017 | 4 250 000 | 5 400 000 |  |  | 9 650 000 | 9 650 000 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2017 | 4 250 000 | 5 400 000 |  |  | 9 650 000 | 9 650 000 |
 | + | Consommation 2017 | 3 488 117 | 4 380 088 |  |  |  | 7 868 205 |
-| + politiques |  |  |  |  |  |  |  |
 | 04 – Cultes | Prévision LFI 2017 |  |  | 660 000 | 2 391 537 | 3 051 537 | 3 051 537 |
 | + | Consommation 2017 |  | 1 360 918 | 727 622 | 1 835 766 |  | 3 924 306 |
 | 05 – Vie associative | Prévision LFI 2017 |  | 49 000 | 40 000 | 43 000 | 132 000 | 132 000 |
@@ -2743,9 +2739,8 @@ Le coût moyen définitif par électeur inscrit pour les élections sénatoriale
 | + | Consommation 2017 |  |  |  | 63 172 806 |  | 63 172 806 |
 | 02 – Organisation des élections | Prévision LFI 2017 | 40 935 100 | 318 157 040 | 1 000 000 | 31 076 000 | 391 168 140 | 391 168 140 |
 | + | Consommation 2017 | 19 418 481 | 245 792 699 | 28 848 | 32 550 759 |  | 297 790 787 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI 2017 | 4 250 000 | 2 800 000 |  |  | 7 050 000 | 7 050 000 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI 2017 | 4 250 000 | 2 800 000 |  |  | 7 050 000 | 7 050 000 |
 | + | Consommation 2017 | 3 488 117 | 2 469 379 |  |  |  | 5 957 496 |
-| + politiques |  |  |  |  |  |  |  |
 | 04 – Cultes | Prévision LFI 2017 |  |  | 660 000 | 2 391 537 | 3 051 537 | 3 051 537 |
 | + | Consommation 2017 |  | 1 267 469 | 452 740 | 2 090 866 |  | 3 811 075 |
 | 05 – Vie associative | Prévision LFI 2017 |  | 49 000 | 40 000 | 43 000 | 132 000 | 132 000 |
@@ -2863,9 +2858,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 66 130 812 | 66 130 812 |  | 66 130 812 | 66 130 812 |
 | 02 – Organisation des élections | Prévision LFI | 925 000 | 43 410 014 | 44 335 014 | 925 000 | 45 610 014 | 46 535 014 |
 | + | Consommation | 649 015 | 97 022 180 | 97 671 195 | 649 015 | 100 012 661 | 100 661 676 |
-| 03 – Commission nationale des comptes de campagne et des financements | Prévision LFI | 4 927 721 | 1 660 453 | 6 588 174 | 4 927 721 | 2 760 453 | 7 688 174 |
+| 03 – Commission nationale des comptes de campagne et des financements politiques | Prévision LFI | 4 927 721 | 1 660 453 | 6 588 174 | 4 927 721 | 2 760 453 | 7 688 174 |
 | + | Consommation | 4 062 201 | 854 001 | 4 916 202 | 4 062 201 | 1 688 173 | 5 750 374 |
-| + politiques |  |  |  |  |  |  |  |
 | 04 – Cultes | Prévision LFI |  | 2 757 037 | 2 757 037 |  | 2 777 037 | 2 777 037 |
 | + | Consommation |  | 2 571 596 | 2 571 596 |  | 2 870 997 | 2 870 997 |
 | 05 – Vie associative | Prévision LFI |  | 89 890 | 89 890 |  | 89 890 | 89 890 |

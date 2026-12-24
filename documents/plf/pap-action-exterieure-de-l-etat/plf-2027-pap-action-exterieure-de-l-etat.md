@@ -240,12 +240,10 @@ L’activité du réseau consulaire se maintient à un niveau soutenu. La déliv
 | + | PLF 2027 | 341 704 403 | \+13,76 % | 760 000 | 350 042 794 | \+13,39 % | 760 000 |
 | 07 – Réseau diplomatique | LFI 2026 | 787 683 994 |  | 14 400 000 | 783 914 615 |  | 14 400 000 |
 | + | PLF 2027 | 722 113 229 | -8,32 % | 15 511 600 | 723 535 219 | -7,70 % | 15 511 600 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en | LFI 2026 | 178 790 737 |  |  | 178 790 737 |  |  |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | LFI 2026 | 178 790 737 |  |  | 178 790 737 |  |  |
 | + | PLF 2027 | 167 162 952 | -6,50 % |  | 167 162 952 | -6,50 % |  |
-| + développement" |  |  |  |  |  |  |  |
-| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à | LFI 2026 | 214 133 092 |  |  | 214 133 092 |  |  |
+| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à l'étranger" | LFI 2026 | 214 133 092 |  |  | 214 133 092 |  |  |
 | + | PLF 2027 | 222 883 936 | \+4,09 % |  | 222 883 936 | \+4,09 % |  |
-| + l'étranger" |  |  |  |  |  |  |  |
 | 10 – Personnel concourant à l'action "Instruction des demandes de visa" | LFI 2026 | 66 526 786 |  |  | 66 526 786 |  |  |
 | + | PLF 2027 | 69 651 231 | \+4,70 % |  | 69 651 231 | \+4,70 % |  |
 | 12 – Présidence française du G7 | LFI 2026 | 20 000 000 | -100,00 % |  | 20 000 000 | -100,00 % |  |
@@ -261,8 +259,8 @@ L’activité du réseau consulaire se maintient à un niveau soutenu. La déliv
 | + | PLF 2027 | 23 584 899 | -1,99 % |  | 23 584 899 | -1,99 % |  |
 | 151 – Français à l'étranger et affaires consulaires | LFI 2026 | 152 526 977 |  |  | 152 930 677 |  |  |
 | + | PLF 2027 | 166 473 620 | \+9,14 % |  | 166 684 620 | \+8,99 % |  |
-| 01 – Offre d'un service public de qualité aux | LFI 2026 | 44 182 357 |  |  | 44 586 057 |  |  |
-| + Français à l'étranger | PLF 2027 | 58 129 000 | \+31,57 % |  | 58 340 000 | \+30,85 % |  |
+| 01 – Offre d'un service public de qualité aux Français à l'étranger | LFI 2026 | 44 182 357 |  |  | 44 586 057 |  |  |
+| + | PLF 2027 | 58 129 000 | \+31,57 % |  | 58 340 000 | \+30,85 % |  |
 | 02 – Accès des élèves français au réseau AEFE | LFI 2026 | 106 144 620 |  |  | 106 144 620 |  |  |
 | + | PLF 2027 | 106 144 620 |  |  | 106 144 620 |  |  |
 | 03 – Instruction des demandes de visa | LFI 2026 | 2 200 000 |  |  | 2 200 000 |  |  |
@@ -973,9 +971,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 139 302 460 | 42 411 408 | 0 | 5 213 568 | 186 927 436 | 85 000 |
 | 02 – Action européenne | LFI 2026 | 12 473 772 | 15 000 | 0 | 158 402 220 | 170 890 992 | 0 |
 | + | PLF 2027 | 13 930 246 | 15 000 | 0 | 164 259 419 | 178 204 665 | 0 |
-| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | LFI 2026 | 93 553 293 | 0 | 0 | 0 | 93 553 293 | 0 |
+| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | LFI 2026 | 93 553 293 | 0 | 0 | 0 | 93 553 293 | 0 |
 | + | PLF 2027 | 97 511 722 | 0 | 0 | 0 | 97 511 722 | 0 |
-| + d'influence" |  |  |  |  |  |  |  |
 | 04 – Contributions internationales | LFI 2026 | 0 | 0 | 0 | 602 869 335 | 602 869 335 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 590 279 223 | 590 279 223 | 0 |
 | 05 – Coopération de sécurité et de défense | LFI 2026 | 82 465 495 | 5 552 072 | 0 | 30 077 123 | 118 094 690 | 0 |
@@ -984,13 +981,12 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 195 023 444 | 133 422 803 | 13 258 156 | 0 | 341 704 403 | 760 000 |
 | 07 – Réseau diplomatique | LFI 2026 | 494 792 971 | 214 014 984 | 78 876 039 | 0 | 787 683 994 | 14 400 000 |
 | + | PLF 2027 | 417 817 524 | 217 314 984 | 86 980 721 | 0 | 722 113 229 | 15 511 600 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité | LFI 2026 | 178 790 737 | 0 | 0 | 0 | 178 790 737 | 0 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | LFI 2026 | 178 790 737 | 0 | 0 | 0 | 178 790 737 | 0 |
 | + | PLF 2027 | 167 162 952 | 0 | 0 | 0 | 167 162 952 | 0 |
-| + à l'égard des pays en développement" |  |  |  |  |  |  |  |
-| 09 – Personnel concourant à l'action | LFI 2026 | 214 133 092 | 0 | 0 | 0 | 214 133 092 | 0 |
-| + "Offre d'un service public de qualité aux français à l'étranger" | PLF 2027 | 222 883 936 | 0 | 0 | 0 | 222 883 936 | 0 |
-| 10 – Personnel concourant à l'action | LFI 2026 | 66 526 786 | 0 | 0 | 0 | 66 526 786 | 0 |
-| + "Instruction des demandes de visa" | PLF 2027 | 69 651 231 | 0 | 0 | 0 | 69 651 231 | 0 |
+| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à l'étranger" | LFI 2026 | 214 133 092 | 0 | 0 | 0 | 214 133 092 | 0 |
+| + | PLF 2027 | 222 883 936 | 0 | 0 | 0 | 222 883 936 | 0 |
+| 10 – Personnel concourant à l'action "Instruction des demandes de visa" | LFI 2026 | 66 526 786 | 0 | 0 | 0 | 66 526 786 | 0 |
+| + | PLF 2027 | 69 651 231 | 0 | 0 | 0 | 69 651 231 | 0 |
 | 12 – Présidence française du G7 | LFI 2026 | 0 | 20 000 000 | 0 | 0 | 20 000 000 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Totaux | LFI 2026 | 1 385 974 708 | 410 721 952 | 92 487 767 | 796 414 989 | 2 685 599 416 | 14 916 330 |
@@ -1008,9 +1004,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2027 | 139 302 460 | 42 411 408 | 0 | 5 213 568 | 186 927 436 | 85 000 |
 | 02 – Action européenne | LFI 2026 | 12 473 772 | 15 000 | 0 | 158 402 220 | 170 890 992 | 0 |
 | + | PLF 2027 | 13 930 246 | 15 000 | 0 | 164 259 419 | 178 204 665 | 0 |
-| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et | LFI 2026 | 93 553 293 | 0 | 0 | 0 | 93 553 293 | 0 |
+| 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence" | LFI 2026 | 93 553 293 | 0 | 0 | 0 | 93 553 293 | 0 |
 | + | PLF 2027 | 97 511 722 | 0 | 0 | 0 | 97 511 722 | 0 |
-| + d'influence" |  |  |  |  |  |  |  |
 | 04 – Contributions internationales | LFI 2026 | 0 | 0 | 0 | 602 869 335 | 602 869 335 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 590 279 223 | 590 279 223 | 0 |
 | 05 – Coopération de sécurité et de défense | LFI 2026 | 82 465 495 | 5 552 072 | 0 | 30 077 123 | 118 094 690 | 0 |
@@ -1019,13 +1014,12 @@ CREDITS DE PAIEMENTS
 | + | PLF 2027 | 195 023 444 | 139 516 687 | 15 502 663 | 0 | 350 042 794 | 760 000 |
 | 07 – Réseau diplomatique | LFI 2026 | 494 792 971 | 214 006 363 | 75 115 281 | 0 | 783 914 615 | 14 400 000 |
 | + | PLF 2027 | 417 817 524 | 217 306 363 | 88 411 332 | 0 | 723 535 219 | 15 511 600 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité | LFI 2026 | 178 790 737 | 0 | 0 | 0 | 178 790 737 | 0 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | LFI 2026 | 178 790 737 | 0 | 0 | 0 | 178 790 737 | 0 |
 | + | PLF 2027 | 167 162 952 | 0 | 0 | 0 | 167 162 952 | 0 |
-| + à l'égard des pays en développement" |  |  |  |  |  |  |  |
-| 09 – Personnel concourant à l'action | LFI 2026 | 214 133 092 | 0 | 0 | 0 | 214 133 092 | 0 |
-| + "Offre d'un service public de qualité aux français à l'étranger" | PLF 2027 | 222 883 936 | 0 | 0 | 0 | 222 883 936 | 0 |
-| 10 – Personnel concourant à l'action | LFI 2026 | 66 526 786 | 0 | 0 | 0 | 66 526 786 | 0 |
-| + "Instruction des demandes de visa" | PLF 2027 | 69 651 231 | 0 | 0 | 0 | 69 651 231 | 0 |
+| 09 – Personnel concourant à l'action "Offre d'un service public de qualité aux français à l'étranger" | LFI 2026 | 214 133 092 | 0 | 0 | 0 | 214 133 092 | 0 |
+| + | PLF 2027 | 222 883 936 | 0 | 0 | 0 | 222 883 936 | 0 |
+| 10 – Personnel concourant à l'action "Instruction des demandes de visa" | LFI 2026 | 66 526 786 | 0 | 0 | 0 | 66 526 786 | 0 |
+| + | PLF 2027 | 69 651 231 | 0 | 0 | 0 | 69 651 231 | 0 |
 | 12 – Présidence française du G7 | LFI 2026 | 0 | 20 000 000 | 0 | 0 | 20 000 000 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 | 0 |
 | Totaux | LFI 2026 | 1 385 974 708 | 416 807 215 | 90 971 516 | 796 414 989 | 2 690 168 428 | 14 916 330 |

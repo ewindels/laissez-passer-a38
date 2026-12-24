@@ -3770,9 +3770,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
 | + | Consommation | 38 829 153 | 4 206 373 | 43 035 526 | 38 829 153 | 4 207 989 | 43 037 142 |
 | 08 – Information et orientation | Prévision LFI | 302 007 336 | 1 132 315 | 303 139 651 | 302 007 336 | 1 132 315 | 303 139 651 |
 | + | Consommation | 272 415 831 | 1 301 944 | 273 717 775 | 272 415 831 | 1 302 388 | 273 718 219 |
-| 09 – Formation continue des adultes et validation des acquis de | Prévision LFI | 114 762 788 | 2 703 082 | 117 465 870 | 114 762 788 | 2 703 082 | 117 465 870 |
+| 09 – Formation continue des adultes et validation des acquis de l'expérience | Prévision LFI | 114 762 788 | 2 703 082 | 117 465 870 | 114 762 788 | 2 703 082 | 117 465 870 |
 | + | Consommation | 78 440 048 | 2 069 402 | 80 509 450 | 78 440 048 | 2 070 722 | 80 510 770 |
-| + l'expérience |  |  |  |  |  |  |  |
 | 10 – Formation des personnels enseignants et d'orientation | Prévision LFI | 296 187 256 | 25 987 788 | 322 175 044 | 296 187 256 | 25 987 788 | 322 175 044 |
 | + | Consommation | 634 078 223 | 16 385 916 | 650 464 139 | 634 078 223 | 16 304 360 | 650 382 583 |
 | 11 – Remplacement | Prévision LFI | 1 389 233 745 | 0 | 1 389 233 745 | 1 389 233 745 | 0 | 1 389 233 745 |
@@ -5611,9 +5610,8 @@ Paradoxalement, le nombre d’élèves bénéficiant d’un matériel pédagogiq
 | + | Consommation 2013 | 274 590 592 | 13 300 189 | 29 159 | 324 938 804 |  | 612 858 744 |
 | 04 – Action sociale | Prévision LFI 2013 | 158 203 545 | 1 550 000 |  | 562 448 328 | 722 201 873 | 725 201 873 |
 | + | Consommation 2013 | 167 143 382 | 1 425 029 |  | 558 547 017 |  | 727 115 428 |
-| 05 – Politique de l'internat et établissements à la charge de | Prévision LFI 2013 | 40 818 601 |  |  | 11 968 499 | 52 787 100 | 52 787 100 |
+| 05 – Politique de l'internat et établissements à la charge de l'Etat(libellé modifié) | Prévision LFI 2013 | 40 818 601 |  |  | 11 968 499 | 52 787 100 | 52 787 100 |
 | + | Consommation 2013 | 38 744 874 | 499 437 |  | 13 911 429 |  | 53 155 740 |
-| + l'Etat(libellé modifié) |  |  |  |  |  |  |  |
 | 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI 2013 |  |  |  | 61 233 651 | 61 233 651 | 61 233 651 |
 | + | Consommation 2013 | -174 | 517 700 |  | 100 114 980 |  | 100 632 506 |
 | Total des AE prévues en LFI |  | 1 876 880 097 | 46 885 500 |  | 2 241 799 552 | 4 165 565 149 | 4 168 565 149 |
@@ -5635,9 +5633,8 @@ Paradoxalement, le nombre d’élèves bénéficiant d’un matériel pédagogiq
 | + | Consommation 2013 | 274 590 592 | 13 234 179 | 29 159 | 324 969 826 |  | 612 823 756 |
 | 04 – Action sociale | Prévision LFI 2013 | 158 203 545 | 1 550 000 |  | 562 448 328 | 722 201 873 | 725 201 873 |
 | + | Consommation 2013 | 167 143 382 | 1 425 506 |  | 558 643 146 |  | 727 212 034 |
-| 05 – Politique de l'internat et établissements à la charge de | Prévision LFI 2013 | 40 818 601 |  |  | 11 968 499 | 52 787 100 | 52 787 100 |
+| 05 – Politique de l'internat et établissements à la charge de l'Etat(libellé modifié) | Prévision LFI 2013 | 40 818 601 |  |  | 11 968 499 | 52 787 100 | 52 787 100 |
 | + | Consommation 2013 | 38 744 874 | 499 437 |  | 13 860 429 |  | 53 104 740 |
-| + l'Etat(libellé modifié) |  |  |  |  |  |  |  |
 | 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI 2013 |  |  |  | 78 543 651 | 78 543 651 | 78 543 651 |
 | + | Consommation 2013 | -174 | 538 902 |  | 117 883 014 |  | 118 421 742 |
 | Total des CP prévus en LFI |  | 1 876 880 097 | 46 885 500 |  | 2 259 109 552 | 4 182 875 149 | 4 185 875 149 |
@@ -5839,12 +5836,10 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | + | Consommation | 285 508 354 | 429 116 085 | 714 624 439 | 285 508 354 | 429 121 846 | 714 630 200 |
 | 04 – Action sociale | Prévision LFI | 160 414 353 | 559 602 467 | 725 016 820 | 160 414 353 | 559 602 467 | 725 016 820 |
 | + | Consommation | 171 291 298 | 563 520 510 | 734 811 808 | 171 291 298 | 563 533 240 | 734 824 538 |
-| 05 – Politique de l'internat et établissements à la charge de | Prévision LFI | 41 292 900 | 12 186 443 | 53 479 343 | 41 292 900 | 12 186 443 | 53 479 343 |
+| 05 – Politique de l'internat et établissements à la charge de l'Etat(libellé modifié) | Prévision LFI | 41 292 900 | 12 186 443 | 53 479 343 | 41 292 900 | 12 186 443 | 53 479 343 |
 | + | Consommation | 39 951 379 | 14 997 161 | 54 948 540 | 39 951 379 | 15 000 111 | 54 951 490 |
-| + l'Etat(libellé modifié) |  |  |  |  |  |  |  |
-| 06 – Actions éducatives complémentaires aux | Prévision LFI |  | 245 284 652 | 245 284 652 |  | 178 244 652 | 178 244 652 |
+| 06 – Actions éducatives complémentaires aux enseignements | Prévision LFI |  | 245 284 652 | 245 284 652 |  | 178 244 652 | 178 244 652 |
 | + | Consommation |  | 268 468 316 | 268 468 316 |  | 206 617 775 | 206 617 775 |
-| + enseignements |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  | 1 928 985 154 | 2 566 768 164 | 4 500 753 318 | 1 928 985 154 | 2 499 728 164 | 4 433 713 318 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -20 371 539 | \+47 107 729 | \+26 736 190 | -20 371 539 | \+46 630 441 | \+26 258 902 |
 | Total des crédits ouverts |  | 1 908 613 615 | 2 613 875 893 | 4 522 489 508 | 1 908 613 615 | 2 546 358 605 | 4 454 972 220 |
@@ -12582,22 +12577,16 @@ Les dépenses 2014 présentées par destination n’incluent pas les charges non
 
 | Destination |  | Personnel | Fonctionnement | Intervention | Investissement | Total |
 | --- | --- | --- | --- | --- | --- | --- |
-| Accompagnement diffusion - ventes - communication | Prévision | 4 205 | 3 746 |  |  | 7 951 |
+| Accompagnement diffusion - ventes - communication Distribution | Prévision | 4 205 | 3 746 |  |  | 7 951 |
 | + | Consommation | 4 446 | 3 165 |  | 7 | 7 618 |
-| + Distribution |  |  |  |  |  |  |
-| Internet | Prévision | 3 832 | 1 137 |  | 244 | 5 213 |
+| Internet Pilotage | Prévision | 3 832 | 1 137 |  | 244 | 5 213 |
 | + | Consommation | 2 501 | 745 |  | 38 | 3 284 |
-| + Pilotage |  |  |  |  |  |  |
-| Pilotage et soutien | Prévision | 8 924 | 4 229 |  | 1 157 | 14 310 |
+| Pilotage et soutien Pré-production Production | Prévision | 8 924 | 4 229 |  | 1 157 | 14 310 |
 | + | Consommation | 9 447 | 3 537 |  | 2 339 | 15 323 |
-| + Pré-production |  |  |  |  |  |  |
-| + Production |  |  |  |  |  |  |
-| Productions | Prévision | 7 936 | 2 248 |  |  | 10 184 |
+| Productions R&D | Prévision | 7 936 | 2 248 |  |  | 10 184 |
 | + | Consommation | 8 891 | 1 768 |  | 17 | 10 676 |
-| + R&D |  |  |  |  |  |  |
-| Ressources documentaires | Prévision | 2 757 | 131 |  |  | 2 888 |
+| Ressources documentaires Support | Prévision | 2 757 | 131 |  |  | 2 888 |
 | + | Consommation | 2 501 | 93 |  | 2 | 2 596 |
-| + Support |  |  |  |  |  |  |
 | Total des crédits prévus |  | 27 654 | 11 491 |  | 1 401 | 40 546 |
 | Total des crédits consommés |  | 27 786 | 9 308 |  | 2 403 | 39 497 |
 <!-- /tableau -->
@@ -13675,16 +13664,16 @@ Concernant le pourcentage d’heures d’enseignement devant 10 élèves et moin
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI 2014 | 643 041 884 |  | 39 634 935 |  | 682 676 819 | 682 676 819 |
-| + dans les établissements publics | Consommation 2014 | 652 772 828 | 355 938 | 39 009 804 | 684 962 | 692 823 532 |  |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI 2014 | 219 382 733 |  | 346 551 422 |  | 565 934 155 | 565 934 155 |
-| + dans les établissements privés | Consommation 2014 | 197 853 894 | 762 019 | 369 279 772 |  | 567 895 685 |  |
-| 03 – Aide sociale aux élèves | Prévision LFI 2014 |  |  | 84 931 215 |  | 84 931 215 | 84 931 215 |
-| + (enseignement public et privé) | Consommation 2014 |  | 441 545 | 81 635 309 |  | 82 076 854 |  |
-| 04 – Évolution des compétences et | Prévision LFI 2014 |  | 0 | 3 649 885 |  | 3 649 885 | 3 649 885 |
-| + dynamique territoriale | Consommation 2014 |  | 14 994 | 4 354 814 |  | 4 369 808 |  |
-| 05 – Moyens communs à l'enseignement | Prévision LFI 2014 |  | 5 542 851 |  |  | 5 542 851 | 5 542 851 |
-| + technique agricole, public et privé | Consommation 2014 |  | 5 230 393 | 292 253 | 216 | 5 522 862 |  |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2014 | 643 041 884 |  | 39 634 935 |  | 682 676 819 | 682 676 819 |
+| + | Consommation 2014 | 652 772 828 | 355 938 | 39 009 804 | 684 962 | 692 823 532 |  |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2014 | 219 382 733 |  | 346 551 422 |  | 565 934 155 | 565 934 155 |
+| + | Consommation 2014 | 197 853 894 | 762 019 | 369 279 772 |  | 567 895 685 |  |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2014 |  |  | 84 931 215 |  | 84 931 215 | 84 931 215 |
+| + | Consommation 2014 |  | 441 545 | 81 635 309 |  | 82 076 854 |  |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2014 |  | 0 | 3 649 885 |  | 3 649 885 | 3 649 885 |
+| + | Consommation 2014 |  | 14 994 | 4 354 814 |  | 4 369 808 |  |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2014 |  | 5 542 851 |  |  | 5 542 851 | 5 542 851 |
+| + | Consommation 2014 |  | 5 230 393 | 292 253 | 216 | 5 522 862 |  |
 | Total des AE prévues en LFI |  | 862 424 617 | 5 542 851 | 474 767 457 |  | 1 342 734 925 | 1 342 734 925 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+11 152 105 | -502 250 |  |  | \+10 649 855 |  |
@@ -13699,16 +13688,16 @@ Concernant le pourcentage d’heures d’enseignement devant 10 élèves et moin
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI 2014 | 643 041 884 |  | 39 634 935 |  | 682 676 819 | 682 676 819 |
-| + dans les établissements publics | Consommation 2014 | 652 772 828 | 356 937 | 39 009 804 | 684 962 | 692 824 531 |  |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI 2014 | 219 382 733 |  | 346 551 422 |  | 565 934 155 | 565 934 155 |
-| + dans les établissements privés | Consommation 2014 | 197 853 894 | 761 259 | 369 916 434 |  | 568 531 587 |  |
-| 03 – Aide sociale aux élèves | Prévision LFI 2014 |  |  | 84 931 215 |  | 84 931 215 | 84 931 215 |
-| + (enseignement public et privé) | Consommation 2014 |  | 442 976 | 81 639 565 |  | 82 082 541 |  |
-| 04 – Évolution des compétences et | Prévision LFI 2014 |  | 0 | 3 649 885 |  | 3 649 885 | 3 649 885 |
-| + dynamique territoriale | Consommation 2014 |  | 13 609 | 4 565 705 |  | 4 579 314 |  |
-| 05 – Moyens communs à l'enseignement | Prévision LFI 2014 |  | 5 542 851 |  |  | 5 542 851 | 5 542 851 |
-| + technique agricole, public et privé | Consommation 2014 |  | 5 235 809 | 292 253 | 216 | 5 528 278 |  |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2014 | 643 041 884 |  | 39 634 935 |  | 682 676 819 | 682 676 819 |
+| + | Consommation 2014 | 652 772 828 | 356 937 | 39 009 804 | 684 962 | 692 824 531 |  |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2014 | 219 382 733 |  | 346 551 422 |  | 565 934 155 | 565 934 155 |
+| + | Consommation 2014 | 197 853 894 | 761 259 | 369 916 434 |  | 568 531 587 |  |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2014 |  |  | 84 931 215 |  | 84 931 215 | 84 931 215 |
+| + | Consommation 2014 |  | 442 976 | 81 639 565 |  | 82 082 541 |  |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2014 |  | 0 | 3 649 885 |  | 3 649 885 | 3 649 885 |
+| + | Consommation 2014 |  | 13 609 | 4 565 705 |  | 4 579 314 |  |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2014 |  | 5 542 851 |  |  | 5 542 851 | 5 542 851 |
+| + | Consommation 2014 |  | 5 235 809 | 292 253 | 216 | 5 528 278 |  |
 | Total des CP prévus en LFI |  | 862 424 617 | 5 542 851 | 474 767 457 |  | 1 342 734 925 | 1 342 734 925 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+11 152 105 | -335 886 |  |  | \+10 816 219 |  |
@@ -13728,16 +13717,16 @@ Concernant le pourcentage d’heures d’enseignement devant 10 élèves et moin
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI 2013 | 633 658 236 |  | 40 859 750 | 674 517 986 | 674 517 986 |
-| + dans les établissements publics | Consommation 2013 | 628 574 446 | 538 894 | 40 194 142 |  | 669 307 482 |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI 2013 | 211 110 507 |  | 346 950 000 | 558 060 507 | 558 060 507 |
-| + dans les établissements privés | Consommation 2013 | 196 358 257 | 3 638 818 | 356 826 878 |  | 556 823 953 |
-| 03 – Aide sociale aux élèves | Prévision LFI 2013 |  |  | 82 793 602 | 82 793 602 | 82 793 602 |
-| + (enseignement public et privé) | Consommation 2013 |  | 821 516 | 80 652 846 |  | 81 474 362 |
-| 04 – Évolution des compétences et | Prévision LFI 2013 |  |  | 3 655 825 | 3 655 825 | 3 655 825 |
-| + dynamique territoriale | Consommation 2013 |  | 27 016 | 4 257 420 |  | 4 284 436 |
-| 05 – Moyens communs à l'enseignement | Prévision LFI 2013 |  | 5 561 425 |  | 5 561 425 | 5 561 425 |
-| + technique agricole, public et privé | Consommation 2013 | -981 719 | 4 667 178 | 364 927 |  | 4 050 386 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2013 | 633 658 236 |  | 40 859 750 | 674 517 986 | 674 517 986 |
+| + | Consommation 2013 | 628 574 446 | 538 894 | 40 194 142 |  | 669 307 482 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2013 | 211 110 507 |  | 346 950 000 | 558 060 507 | 558 060 507 |
+| + | Consommation 2013 | 196 358 257 | 3 638 818 | 356 826 878 |  | 556 823 953 |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2013 |  |  | 82 793 602 | 82 793 602 | 82 793 602 |
+| + | Consommation 2013 |  | 821 516 | 80 652 846 |  | 81 474 362 |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2013 |  |  | 3 655 825 | 3 655 825 | 3 655 825 |
+| + | Consommation 2013 |  | 27 016 | 4 257 420 |  | 4 284 436 |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2013 |  | 5 561 425 |  | 5 561 425 | 5 561 425 |
+| + | Consommation 2013 | -981 719 | 4 667 178 | 364 927 |  | 4 050 386 |
 | Total des AE prévues en LFI |  | 844 768 743 | 5 561 425 | 474 259 177 | 1 324 589 345 | 1 324 589 345 |
 | Total des AE consommées |  | 823 950 984 | 9 693 422 | 482 296 213 |  | 1 315 940 619 |
 <!-- /tableau -->
@@ -13749,16 +13738,16 @@ Concernant le pourcentage d’heures d’enseignement devant 10 élèves et moin
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI 2013 | 633 658 236 |  | 40 859 750 | 674 517 986 | 674 517 986 |
-| + dans les établissements publics | Consommation 2013 | 628 574 446 | 539 059 | 40 308 404 |  | 669 421 909 |
-| 02 – Mise en oeuvre des enseignements | Prévision LFI 2013 | 211 110 507 |  | 346 950 000 | 558 060 507 | 558 060 507 |
-| + dans les établissements privés | Consommation 2013 | 196 358 257 | 3 867 591 | 368 855 592 |  | 569 081 440 |
-| 03 – Aide sociale aux élèves | Prévision LFI 2013 |  |  | 82 793 602 | 82 793 602 | 82 793 602 |
-| + (enseignement public et privé) | Consommation 2013 |  | 1 102 784 | 80 771 782 |  | 81 874 566 |
-| 04 – Évolution des compétences et | Prévision LFI 2013 |  |  | 3 655 825 | 3 655 825 | 3 655 825 |
-| + dynamique territoriale | Consommation 2013 |  | 27 016 | 4 064 904 |  | 4 091 920 |
-| 05 – Moyens communs à l'enseignement | Prévision LFI 2013 |  | 5 561 425 |  | 5 561 425 | 5 561 425 |
-| + technique agricole, public et privé | Consommation 2013 | -981 719 | 4 680 972 | 365 161 |  | 4 064 414 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI 2013 | 633 658 236 |  | 40 859 750 | 674 517 986 | 674 517 986 |
+| + | Consommation 2013 | 628 574 446 | 539 059 | 40 308 404 |  | 669 421 909 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI 2013 | 211 110 507 |  | 346 950 000 | 558 060 507 | 558 060 507 |
+| + | Consommation 2013 | 196 358 257 | 3 867 591 | 368 855 592 |  | 569 081 440 |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI 2013 |  |  | 82 793 602 | 82 793 602 | 82 793 602 |
+| + | Consommation 2013 |  | 1 102 784 | 80 771 782 |  | 81 874 566 |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI 2013 |  |  | 3 655 825 | 3 655 825 | 3 655 825 |
+| + | Consommation 2013 |  | 27 016 | 4 064 904 |  | 4 091 920 |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI 2013 |  | 5 561 425 |  | 5 561 425 | 5 561 425 |
+| + | Consommation 2013 | -981 719 | 4 680 972 | 365 161 |  | 4 064 414 |
 | Total des CP prévus en LFI |  | 844 768 743 | 5 561 425 | 474 259 177 | 1 324 589 345 | 1 324 589 345 |
 | Total des CP consommés |  | 823 950 984 | 10 217 422 | 494 365 843 |  | 1 328 534 249 |
 <!-- /tableau -->
@@ -13914,16 +13903,16 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Mise en oeuvre de l'enseignement | Prévision LFI | 643 041 884 | 39 634 935 | 682 676 819 | 643 041 884 | 39 634 935 | 682 676 819 |
-| + dans les établissements publics | Consommation | 652 772 828 | 40 050 704 | 692 823 532 | 652 772 828 | 40 051 703 | 692 824 531 |
-| 02 – Mise en oeuvre des | Prévision LFI | 219 382 733 | 346 551 422 | 565 934 155 | 219 382 733 | 346 551 422 | 565 934 155 |
-| + enseignements dans les établissements privés | Consommation | 197 853 894 | 370 041 791 | 567 895 685 | 197 853 894 | 370 677 693 | 568 531 587 |
-| 03 – Aide sociale aux élèves | Prévision LFI |  | 84 931 215 | 84 931 215 |  | 84 931 215 | 84 931 215 |
-| + (enseignement public et privé) | Consommation |  | 82 076 854 | 82 076 854 |  | 82 082 541 | 82 082 541 |
-| 04 – Évolution des compétences et | Prévision LFI |  | 3 649 885 | 3 649 885 |  | 3 649 885 | 3 649 885 |
-| + dynamique territoriale | Consommation |  | 4 369 808 | 4 369 808 |  | 4 579 314 | 4 579 314 |
-| 05 – Moyens communs à | Prévision LFI |  | 5 542 851 | 5 542 851 |  | 5 542 851 | 5 542 851 |
-| + l'enseignement technique agricole, public et privé | Consommation |  | 5 522 862 | 5 522 862 |  | 5 528 278 | 5 528 278 |
+| 01 – Mise en oeuvre de l'enseignement dans les établissements publics | Prévision LFI | 643 041 884 | 39 634 935 | 682 676 819 | 643 041 884 | 39 634 935 | 682 676 819 |
+| + | Consommation | 652 772 828 | 40 050 704 | 692 823 532 | 652 772 828 | 40 051 703 | 692 824 531 |
+| 02 – Mise en oeuvre des enseignements dans les établissements privés | Prévision LFI | 219 382 733 | 346 551 422 | 565 934 155 | 219 382 733 | 346 551 422 | 565 934 155 |
+| + | Consommation | 197 853 894 | 370 041 791 | 567 895 685 | 197 853 894 | 370 677 693 | 568 531 587 |
+| 03 – Aide sociale aux élèves (enseignement public et privé) | Prévision LFI |  | 84 931 215 | 84 931 215 |  | 84 931 215 | 84 931 215 |
+| + | Consommation |  | 82 076 854 | 82 076 854 |  | 82 082 541 | 82 082 541 |
+| 04 – Évolution des compétences et dynamique territoriale | Prévision LFI |  | 3 649 885 | 3 649 885 |  | 3 649 885 | 3 649 885 |
+| + | Consommation |  | 4 369 808 | 4 369 808 |  | 4 579 314 | 4 579 314 |
+| 05 – Moyens communs à l'enseignement technique agricole, public et privé | Prévision LFI |  | 5 542 851 | 5 542 851 |  | 5 542 851 | 5 542 851 |
+| + | Consommation |  | 5 522 862 | 5 522 862 |  | 5 528 278 | 5 528 278 |
 | Total des crédits prévus en LFI |  | 862 424 617 | 480 310 308 | 1 342 734 925 | 862 424 617 | 480 310 308 | 1 342 734 925 |
 | Ouvertures / annulations y.c. FDC et ADP |  | \+11 152 105 | -502 250 | \+10 649 855 | \+11 152 105 | -335 886 | \+10 816 219 |
 | Total des crédits ouverts |  | 873 576 722 | 479 808 058 | 1 353 384 780 | 873 576 722 | 479 974 422 | 1 353 551 144 |

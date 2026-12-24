@@ -270,10 +270,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 323 013 781 | 316 643 752 | 345 687 225 | 338 525 886 |
 | › 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI y.c. FDC et ADP | 107 718 348 | 106 827 046 | 107 718 348 | 106 827 046 |
 | + | Consommation | 98 830 042 | 101 234 956 | 98 666 095 | 101 326 114 |
-| 401 – Transition numérique de l'État et modernisation de l'action | Prévision LFI y.c. FDC et ADP |  | 150 000 000 |  | 150 000 000 |
-| + publique (nouveau) | Consommation |  | 126 000 000 |  | 126 000 000 |
-| › 01 – Transition numérique de l'Etat et modernisation de l'action | Prévision LFI y.c. FDC et ADP |  | 150 000 000 |  | 150 000 000 |
-| + publique(nouveau) | Consommation |  | 126 000 000 |  | 126 000 000 |
+| 401 – Transition numérique de l'État et modernisation de l'action publique (nouveau) | Prévision LFI y.c. FDC et ADP |  | 150 000 000 |  | 150 000 000 |
+| + | Consommation |  | 126 000 000 |  | 126 000 000 |
+| › 01 – Transition numérique de l'Etat et modernisation de l'action publique(nouveau) | Prévision LFI y.c. FDC et ADP |  | 150 000 000 |  | 150 000 000 |
+| + | Consommation |  | 126 000 000 |  | 126 000 000 |
 <!-- /tableau -->
 
 <!-- p. 12 -->
@@ -325,8 +325,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | Titre 5. Dépenses d’investissement | Prévision LFI y.c. FDC et ADP | 10 000 000 | 12 000 000 | 10 000 000 | 12 000 000 |
 | + | Consommation | 14 560 715 | 10 965 887 | 14 908 304 | 10 749 019 |
 | Titre 6. Dépenses d’intervention |  | 90 522 | 146 706 | 90 522 | 146 706 |
-| 401 / Transition numérique de l'État et modernisation de l'action publique | Prévision LFI y.c. FDC et ADP |  | 150 000 000 |  | 150 000 000 |
-| + (nouveau) | Consommation |  | 126 000 000 |  | 126 000 000 |
+| 401 / Transition numérique de l'État et modernisation de l'action publique (nouveau) | Prévision LFI y.c. FDC et ADP |  | 150 000 000 |  | 150 000 000 |
+| + | Consommation |  | 126 000 000 |  | 126 000 000 |
 | Titre 7. Dépenses d’opérations financières |  |  | 126 000 000 |  | 126 000 000 |
 | Total des crédits prévus |  | 1 266 065 722 | 1 403 411 555 | 1 222 590 779 | 1 361 976 484 |
 | Total des crédits consommés dont : |  | 1 449 862 389 | 1 161 095 597 | 1 128 246 494 | 1 226 988 659 |
@@ -4746,9 +4746,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 562 834 | 161 272 | 724 106 | 562 834 | 169 773 | 732 607 |
 | 09 – Défenseur des droits | Prévision LFI | 16 080 985 | 23 118 292 | 39 199 277 | 16 080 985 | 13 391 682 | 29 472 667 |
 | + | Consommation | 14 779 876 | 14 442 470 | 29 222 346 | 14 779 876 | 11 831 162 | 26 611 038 |
-| 10 – Haute autorité pour la transparence de la vie | Prévision LFI | 2 347 946 | 1 400 000 | 3 747 946 | 2 347 946 | 500 000 | 2 847 946 |
+| 10 – Haute autorité pour la transparence de la vie publique(nouveau) | Prévision LFI | 2 347 946 | 1 400 000 | 3 747 946 | 2 347 946 | 500 000 | 2 847 946 |
 | + | Consommation | 1 261 762 | 411 342 | 1 673 104 | 1 261 762 | 363 539 | 1 625 301 |
-| + publique(nouveau) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  | 57 881 597 | 41 037 636 | 98 974 233 | 57 881 597 | 36 594 628 | 94 531 225 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -3 871 426 | -814 953 | -4 686 379 | -3 871 426 | -1 095 197 | -4 966 623 |
 | Total des crédits ouverts |  | 54 010 171 | 40 222 683 | 94 232 854 | 54 010 171 | 35 499 431 | 89 509 602 |
@@ -6005,12 +6004,12 @@ S'agissant des emplois de direction de l'administration territoriale de l'État 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des | Prévision LFI 2014 |  | 79 500 000 | 12 000 000 |  | 91 500 000 | 93 900 000 |
-| + directions départementales interministérielles | Consommation 2014 | 106 636 | 83 162 361 | 9 147 321 | 45 106 | 92 461 427 |  |
-| 02 – Loyers et charges immobilières des | Prévision LFI 2014 |  | 395 810 726 |  |  | 395 810 726 | 396 060 726 |
-| + administrations déconcentrées | Consommation 2014 |  | 314 723 586 | 1 818 566 | 101 600 | 316 643 752 |  |
-| 03 – Emplois déconcentrés des services | Prévision LFI 2014 | 106 827 046 |  |  |  | 106 827 046 | 106 827 046 |
-| + du Premier ministre | Consommation 2014 | 101 232 859 | 2 097 |  |  | 101 234 956 |  |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI 2014 |  | 79 500 000 | 12 000 000 |  | 91 500 000 | 93 900 000 |
+| + | Consommation 2014 | 106 636 | 83 162 361 | 9 147 321 | 45 106 | 92 461 427 |  |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI 2014 |  | 395 810 726 |  |  | 395 810 726 | 396 060 726 |
+| + | Consommation 2014 |  | 314 723 586 | 1 818 566 | 101 600 | 316 643 752 |  |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI 2014 | 106 827 046 |  |  |  | 106 827 046 | 106 827 046 |
+| + | Consommation 2014 | 101 232 859 | 2 097 |  |  | 101 234 956 |  |
 | Total des AE prévues en LFI |  | 106 827 046 | 475 310 726 | 12 000 000 |  | 594 137 772 | 596 787 772 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+2 953 158 |  |  | \+2 953 158 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -5 487 551 | -14 050 317 |  |  | -19 537 868 |  |
@@ -6027,12 +6026,12 @@ Consommations sur le titre 4 : 3
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des | Prévision LFI 2014 |  | 79 500 000 | 12 000 000 |  | 91 500 000 | 93 900 000 |
-| + directions départementales interministérielles | Consommation 2014 | 106 636 | 84 682 398 | 8 949 592 | 45 106 | 93 783 735 |  |
-| 02 – Loyers et charges immobilières des | Prévision LFI 2014 |  | 350 510 191 |  |  | 350 510 191 | 350 760 191 |
-| + administrations déconcentrées | Consommation 2014 |  | 336 624 859 | 1 799 427 | 101 600 | 338 525 886 |  |
-| 03 – Emplois déconcentrés des services | Prévision LFI 2014 | 106 827 046 |  |  |  | 106 827 046 | 106 827 046 |
-| + du Premier ministre | Consommation 2014 | 101 232 859 | 93 255 |  |  | 101 326 114 |  |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI 2014 |  | 79 500 000 | 12 000 000 |  | 91 500 000 | 93 900 000 |
+| + | Consommation 2014 | 106 636 | 84 682 398 | 8 949 592 | 45 106 | 93 783 735 |  |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI 2014 |  | 350 510 191 |  |  | 350 510 191 | 350 760 191 |
+| + | Consommation 2014 |  | 336 624 859 | 1 799 427 | 101 600 | 338 525 886 |  |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI 2014 | 106 827 046 |  |  |  | 106 827 046 | 106 827 046 |
+| + | Consommation 2014 | 101 232 859 | 93 255 |  |  | 101 326 114 |  |
 | Total des CP prévus en LFI |  | 106 827 046 | 430 010 191 | 12 000 000 |  | 548 837 237 | 551 487 237 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+2 953 158 |  |  | \+2 953 158 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -5 487 551 | -10 591 338 |  |  | -16 078 889 |  |
@@ -6054,12 +6053,12 @@ Consommations sur le titre 4 : 3
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des | Prévision LFI 2013 |  | 85 586 130 | 10 000 000 |  | 95 586 130 | 97 586 130 |
-| + directions départementales interministérielles | Consommation 2013 | 8 952 | 89 991 037 | 12 741 065 | 11 522 |  | 102 752 576 |
-| 02 – Loyers et charges immobilières des | Prévision LFI 2013 |  | 415 079 678 |  |  | 415 079 678 | 415 329 678 |
-| + administrations déconcentrées | Consommation 2013 |  | 321 115 131 | 1 819 650 | 79 000 |  | 323 013 781 |
-| 03 – Emplois déconcentrés des services | Prévision LFI 2013 | 107 718 348 |  |  |  | 107 718 348 | 107 718 348 |
-| + du Premier ministre | Consommation 2013 | 98 664 061 | 165 981 |  |  |  | 98 830 042 |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI 2013 |  | 85 586 130 | 10 000 000 |  | 95 586 130 | 97 586 130 |
+| + | Consommation 2013 | 8 952 | 89 991 037 | 12 741 065 | 11 522 |  | 102 752 576 |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI 2013 |  | 415 079 678 |  |  | 415 079 678 | 415 329 678 |
+| + | Consommation 2013 |  | 321 115 131 | 1 819 650 | 79 000 |  | 323 013 781 |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI 2013 | 107 718 348 |  |  |  | 107 718 348 | 107 718 348 |
+| + | Consommation 2013 | 98 664 061 | 165 981 |  |  |  | 98 830 042 |
 | Total des AE prévues en LFI |  | 107 718 348 | 500 665 808 | 10 000 000 |  | 618 384 156 | 620 634 156 |
 | Total des AE consommées |  | 98 673 013 | 411 272 149 | 14 560 715 | 90 522 |  | 524 596 399 |
 <!-- /tableau -->
@@ -6071,12 +6070,12 @@ Consommations sur le titre 4 : 3
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des | Prévision LFI 2013 |  | 85 586 130 | 10 000 000 |  | 95 586 130 | 97 586 130 |
-| + directions départementales interministérielles | Consommation 2013 | 8 952 | 89 103 130 | 12 954 312 | 11 522 |  | 102 077 916 |
-| 02 – Loyers et charges immobilières des | Prévision LFI 2013 |  | 355 010 191 |  |  | 355 010 191 | 355 260 191 |
-| + administrations déconcentrées | Consommation 2013 |  | 343 654 233 | 1 953 992 | 79 000 |  | 345 687 225 |
-| 03 – Emplois déconcentrés des services | Prévision LFI 2013 | 107 718 348 |  |  |  | 107 718 348 | 107 718 348 |
-| + du Premier ministre | Consommation 2013 | 98 664 061 | 2 034 |  |  |  | 98 666 095 |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI 2013 |  | 85 586 130 | 10 000 000 |  | 95 586 130 | 97 586 130 |
+| + | Consommation 2013 | 8 952 | 89 103 130 | 12 954 312 | 11 522 |  | 102 077 916 |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI 2013 |  | 355 010 191 |  |  | 355 010 191 | 355 260 191 |
+| + | Consommation 2013 |  | 343 654 233 | 1 953 992 | 79 000 |  | 345 687 225 |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI 2013 | 107 718 348 |  |  |  | 107 718 348 | 107 718 348 |
+| + | Consommation 2013 | 98 664 061 | 2 034 |  |  |  | 98 666 095 |
 | Total des CP prévus en LFI |  | 107 718 348 | 440 596 321 | 10 000 000 |  | 558 314 669 | 560 564 669 |
 | Total des CP consommés |  | 98 673 013 | 432 759 397 | 14 908 304 | 90 522 |  | 546 431 236 |
 <!-- /tableau -->
@@ -6246,12 +6245,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnement courant des | Prévision LFI |  | 91 500 000 | 93 900 000 |  | 91 500 000 | 93 900 000 |
-| + directions départementales interministérielles | Consommation | 106 636 | 92 354 791 | 92 461 427 | 106 636 | 93 677 099 | 93 783 735 |
-| 02 – Loyers et charges immobilières | Prévision LFI |  | 395 810 726 | 396 060 726 |  | 350 510 191 | 350 760 191 |
-| + des administrations déconcentrées | Consommation |  | 316 643 752 | 316 643 752 |  | 338 525 886 | 338 525 886 |
-| 03 – Emplois déconcentrés des | Prévision LFI | 106 827 046 | 0 | 106 827 046 | 106 827 046 | 0 | 106 827 046 |
-| + services du Premier ministre | Consommation | 101 232 859 | 2 097 | 101 234 956 | 101 232 859 | 93 255 | 101 326 114 |
+| 01 – Fonctionnement courant des directions départementales interministérielles | Prévision LFI |  | 91 500 000 | 93 900 000 |  | 91 500 000 | 93 900 000 |
+| + | Consommation | 106 636 | 92 354 791 | 92 461 427 | 106 636 | 93 677 099 | 93 783 735 |
+| 02 – Loyers et charges immobilières des administrations déconcentrées | Prévision LFI |  | 395 810 726 | 396 060 726 |  | 350 510 191 | 350 760 191 |
+| + | Consommation |  | 316 643 752 | 316 643 752 |  | 338 525 886 | 338 525 886 |
+| 03 – Emplois déconcentrés des services du Premier ministre | Prévision LFI | 106 827 046 | 0 | 106 827 046 | 106 827 046 | 0 | 106 827 046 |
+| + | Consommation | 101 232 859 | 2 097 | 101 234 956 | 101 232 859 | 93 255 | 101 326 114 |
 | Total des crédits prévus en LFI |  | 106 827 046 | 487 310 726 | 596 787 772 | 106 827 046 | 442 010 191 | 551 487 237 |
 | Ouvertures / annulations y.c. FDC et ADP |  | -5 487 551 | -11 097 159 | -16 584 710 | -5 487 551 | -7 638 180 | -13 125 731 |
 | Total des crédits ouverts |  | 101 339 495 | 476 213 567 | 577 553 062 | 101 339 495 | 434 372 011 | 535 711 506 |

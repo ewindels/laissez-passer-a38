@@ -947,12 +947,12 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (1)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI |  | 1 290 360 000 | 1 290 360 000 |  | 858 435 309 | 858 435 309 |
-| + multilatérale | Consommation |  | 1 209 567 297 | 1 209 567 297 |  | 847 495 558 | 847 495 558 |
-| 02 – Aide économique et financière | Prévision LFI |  | 1 170 869 419 | 1 170 869 419 |  | 601 559 076 | 601 559 076 |
-| + bilatérale | Consommation |  | 156 768 959 | 156 768 959 |  | 553 538 399 | 553 538 399 |
-| 03 – Traitement de la dette des pays | Prévision LFI |  |  | 0 |  | 52 680 432 | 52 680 432 |
-| + pauvres | Consommation |  |  | 0 |  | 52 680 432 | 52 680 432 |
+| 01 – Aide économique et financière multilatérale | Prévision LFI |  | 1 290 360 000 | 1 290 360 000 |  | 858 435 309 | 858 435 309 |
+| + | Consommation |  | 1 209 567 297 | 1 209 567 297 |  | 847 495 558 | 847 495 558 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI |  | 1 170 869 419 | 1 170 869 419 |  | 601 559 076 | 601 559 076 |
+| + | Consommation |  | 156 768 959 | 156 768 959 |  | 553 538 399 | 553 538 399 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI |  |  | 0 |  | 52 680 432 | 52 680 432 |
+| + | Consommation |  |  | 0 |  | 52 680 432 | 52 680 432 |
 | Total des crédits prévus en LFI * |  | 0 | 2 461 229 419 | 2 461 229 419 | 0 | 1 512 674 817 | 1 512 674 817 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | -241 261 671 | -241 261 671 |  | -44 268 557 | -44 268 557 |
 | Total des crédits ouverts |  | 0 | 2 219 967 748 | 2 219 967 748 | 0 | 1 468 406 260 | 1 468 406 260 |

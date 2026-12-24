@@ -864,14 +864,14 @@ Pour l’année 2023, la collecte des données est encore en cours au moment de 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le | Prévision LFI 2023 | 39 695 310 | 7 520 819 |  | 177 698 289 |  | 224 914 418 | 224 914 418 |
-| + plus grand nombre | Consommation 2023 | 119 795 990 | 21 733 175 | -1 846 | 240 061 437 |  | 381 588 756 |  |
-| 02 – Développement du sport de | Prévision LFI 2023 | 58 902 721 | 40 960 151 |  | 195 545 964 | 3 700 000 | 299 108 836 | 299 108 836 |
-| + haut niveau | Consommation 2023 |  | 39 553 169 | 7 639 661 | 191 047 656 | 460 800 | 238 701 286 |  |
-| 03 – Prévention par le sport et | Prévision LFI 2023 | 6 402 470 | 805 169 |  | 21 109 884 |  | 28 317 523 | 28 317 523 |
-| + protection des sportifs | Consommation 2023 |  | 770 819 |  | 19 660 072 |  | 20 430 891 |  |
-| 04 – Promotion des métiers du | Prévision LFI 2023 | 23 048 891 | 22 093 398 |  | 3 141 953 |  | 48 284 242 | 48 284 242 |
-| + sport | Consommation 2023 |  | 19 434 136 |  | 5 491 799 |  | 24 925 935 |  |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2023 | 39 695 310 | 7 520 819 |  | 177 698 289 |  | 224 914 418 | 224 914 418 |
+| + | Consommation 2023 | 119 795 990 | 21 733 175 | -1 846 | 240 061 437 |  | 381 588 756 |  |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2023 | 58 902 721 | 40 960 151 |  | 195 545 964 | 3 700 000 | 299 108 836 | 299 108 836 |
+| + | Consommation 2023 |  | 39 553 169 | 7 639 661 | 191 047 656 | 460 800 | 238 701 286 |  |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2023 | 6 402 470 | 805 169 |  | 21 109 884 |  | 28 317 523 | 28 317 523 |
+| + | Consommation 2023 |  | 770 819 |  | 19 660 072 |  | 20 430 891 |  |
+| 04 – Promotion des métiers du sport | Prévision LFI 2023 | 23 048 891 | 22 093 398 |  | 3 141 953 |  | 48 284 242 | 48 284 242 |
+| + | Consommation 2023 |  | 19 434 136 |  | 5 491 799 |  | 24 925 935 |  |
 | Total des AE prévues en LFI 128 049 392 71 379 537 0 397 496 090 3 700 000 |  |  |  |  |  |  | 600 625 019 | 600 625 019 |
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+15 000 (hors titre 2) |  |  | \+15 000 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  |  | \+105 240 616 (hors titre 2) |  |  | \+105 240 616 |  |
@@ -886,14 +886,14 @@ Pour l’année 2023, la collecte des données est encore en cours au moment de 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le | Prévision LFI 2023 | 39 695 310 | 7 520 819 |  | 277 698 289 |  | 324 914 418 | 324 914 418 |
-| + plus grand nombre | Consommation 2023 | 119 795 990 | 18 675 172 |  | 146 437 025 |  | 284 908 187 |  |
-| 02 – Développement du sport de | Prévision LFI 2023 | 58 902 721 | 40 960 151 | 2 107 493 | 191 403 597 | 5 372 000 | 298 745 962 | 298 745 962 |
-| + haut niveau | Consommation 2023 |  | 42 088 362 | 7 180 832 | 196 342 527 | 2 112 000 | 247 723 721 |  |
-| 03 – Prévention par le sport et | Prévision LFI 2023 | 6 402 470 | 805 169 |  | 21 109 884 |  | 28 317 523 | 28 317 523 |
-| + protection des sportifs | Consommation 2023 |  | 658 066 |  | 19 576 072 |  | 20 234 138 |  |
-| 04 – Promotion des métiers du | Prévision LFI 2023 | 23 048 891 | 22 093 398 |  | 3 141 953 |  | 48 284 242 | 48 284 242 |
-| + sport | Consommation 2023 |  | 19 386 966 |  | 5 332 493 |  | 24 719 459 |  |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2023 | 39 695 310 | 7 520 819 |  | 277 698 289 |  | 324 914 418 | 324 914 418 |
+| + | Consommation 2023 | 119 795 990 | 18 675 172 |  | 146 437 025 |  | 284 908 187 |  |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2023 | 58 902 721 | 40 960 151 | 2 107 493 | 191 403 597 | 5 372 000 | 298 745 962 | 298 745 962 |
+| + | Consommation 2023 |  | 42 088 362 | 7 180 832 | 196 342 527 | 2 112 000 | 247 723 721 |  |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2023 | 6 402 470 | 805 169 |  | 21 109 884 |  | 28 317 523 | 28 317 523 |
+| + | Consommation 2023 |  | 658 066 |  | 19 576 072 |  | 20 234 138 |  |
+| 04 – Promotion des métiers du sport | Prévision LFI 2023 | 23 048 891 | 22 093 398 |  | 3 141 953 |  | 48 284 242 | 48 284 242 |
+| + | Consommation 2023 |  | 19 386 966 |  | 5 332 493 |  | 24 719 459 |  |
 | Total des CP prévus en LFI 128 049 392 71 379 537 2 107 493 493 353 723 5 372 000 |  |  |  |  |  |  | 700 262 145 | 700 262 145 |
 | Ouvertures / annulations par FdC et AdP |  |  |  | \+15 000 (hors titre 2) |  |  | \+15 000 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  |  | \+4 777 129 (hors titre 2) |  |  | \+4 777 129 |  |
@@ -913,14 +913,14 @@ Pour l’année 2023, la collecte des données est encore en cours au moment de 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le | Prévision LFI 2022 | 37 111 246 | 7 045 247 |  | 346 303 687 |  | 390 460 180 | 390 460 180 |
-| + plus grand nombre | Consommation 2022 | 34 755 386 | 10 097 703 | -19 534 | 204 791 892 |  |  | 249 625 448 |
-| 02 – Développement du sport de | Prévision LFI 2022 | 55 068 302 | 42 734 969 |  | 193 712 564 | 5 100 000 | 296 615 835 | 296 615 835 |
-| + haut niveau | Consommation 2022 | 56 195 706 | 42 944 020 | 0 | 214 910 248 | 4 896 000 |  | 318 945 974 |
-| 03 – Prévention par le sport et | Prévision LFI 2022 | 5 985 686 | 805 169 |  | 19 445 968 |  | 26 236 823 | 26 236 823 |
-| + protection des sportifs | Consommation 2022 | 6 986 303 | 1 014 700 |  | 17 494 276 |  |  | 25 495 278 |
-| 04 – Promotion des métiers du | Prévision LFI 2022 | 21 548 466 | 21 099 397 |  | 3 141 953 |  | 45 789 816 | 45 789 816 |
-| + sport | Consommation 2022 | 19 479 456 | 18 288 002 |  | 2 464 627 |  |  | 40 232 085 |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2022 | 37 111 246 | 7 045 247 |  | 346 303 687 |  | 390 460 180 | 390 460 180 |
+| + | Consommation 2022 | 34 755 386 | 10 097 703 | -19 534 | 204 791 892 |  |  | 249 625 448 |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2022 | 55 068 302 | 42 734 969 |  | 193 712 564 | 5 100 000 | 296 615 835 | 296 615 835 |
+| + | Consommation 2022 | 56 195 706 | 42 944 020 | 0 | 214 910 248 | 4 896 000 |  | 318 945 974 |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2022 | 5 985 686 | 805 169 |  | 19 445 968 |  | 26 236 823 | 26 236 823 |
+| + | Consommation 2022 | 6 986 303 | 1 014 700 |  | 17 494 276 |  |  | 25 495 278 |
+| 04 – Promotion des métiers du sport | Prévision LFI 2022 | 21 548 466 | 21 099 397 |  | 3 141 953 |  | 45 789 816 | 45 789 816 |
+| + | Consommation 2022 | 19 479 456 | 18 288 002 |  | 2 464 627 |  |  | 40 232 085 |
 | Total des AE prévues en LFI 119 713 700 71 684 782 0 562 604 172 5 100 000 |  |  |  |  |  |  | 759 102 654 | 759 102 654 |
 | Total des AE consommées 117 416 851 72 344 424 -19 534 439 661 043 4 896 000 |  |  |  |  |  |  |  | 634 298 784 |
 <!-- /tableau -->
@@ -932,14 +932,14 @@ Pour l’année 2023, la collecte des données est encore en cours au moment de 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Promotion du sport pour le | Prévision LFI 2022 | 37 111 246 | 7 045 247 |  | 246 303 687 |  | 290 460 180 | 290 460 180 |
-| + plus grand nombre | Consommation 2022 | 34 755 386 | 9 817 449 |  | 222 454 285 |  |  | 267 027 120 |
-| 02 – Développement du sport de | Prévision LFI 2022 | 55 068 302 | 42 034 969 | 2 017 493 | 190 087 933 | 2 700 000 | 291 908 697 | 291 908 697 |
-| + haut niveau | Consommation 2022 | 56 195 706 | 40 347 688 | 2 017 493 | 256 202 202 | 2 592 000 |  | 357 355 089 |
-| 03 – Prévention par le sport et | Prévision LFI 2022 | 5 985 686 | 805 169 |  | 19 445 968 |  | 26 236 823 | 26 236 823 |
-| + protection des sportifs | Consommation 2022 | 6 986 303 | 1 168 339 |  | 17 918 967 |  |  | 26 073 609 |
-| 04 – Promotion des métiers du | Prévision LFI 2022 | 21 548 466 | 21 099 397 |  | 3 141 953 |  | 45 789 816 | 45 789 816 |
-| + sport | Consommation 2022 | 19 479 456 | 18 256 980 |  | 2 573 316 |  |  | 40 309 752 |
+| 01 – Promotion du sport pour le plus grand nombre | Prévision LFI 2022 | 37 111 246 | 7 045 247 |  | 246 303 687 |  | 290 460 180 | 290 460 180 |
+| + | Consommation 2022 | 34 755 386 | 9 817 449 |  | 222 454 285 |  |  | 267 027 120 |
+| 02 – Développement du sport de haut niveau | Prévision LFI 2022 | 55 068 302 | 42 034 969 | 2 017 493 | 190 087 933 | 2 700 000 | 291 908 697 | 291 908 697 |
+| + | Consommation 2022 | 56 195 706 | 40 347 688 | 2 017 493 | 256 202 202 | 2 592 000 |  | 357 355 089 |
+| 03 – Prévention par le sport et protection des sportifs | Prévision LFI 2022 | 5 985 686 | 805 169 |  | 19 445 968 |  | 26 236 823 | 26 236 823 |
+| + | Consommation 2022 | 6 986 303 | 1 168 339 |  | 17 918 967 |  |  | 26 073 609 |
+| 04 – Promotion des métiers du sport | Prévision LFI 2022 | 21 548 466 | 21 099 397 |  | 3 141 953 |  | 45 789 816 | 45 789 816 |
+| + | Consommation 2022 | 19 479 456 | 18 256 980 |  | 2 573 316 |  |  | 40 309 752 |
 | Total des CP prévus en LFI 119 713 700 70 984 782 2 017 493 458 979 541 2 700 000 |  |  |  |  |  |  | 654 395 516 | 654 395 516 |
 | Total des CP consommés 117 416 851 69 590 455 2 017 493 499 148 769 2 592 000 |  |  |  |  |  |  |  | 690 765 569 |
 <!-- /tableau -->
@@ -4923,14 +4923,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Société de livraison des ouvrages | Prévision LFI |  | 81 300 000 | 81 300 000 |  | 269 800 000 | 269 800 000 |
-| + olympiques et paralympiques | Consommation |  | 87 300 000 | 87 300 000 |  | 275 800 000 | 275 800 000 |
-| 02 – Comité d'organisation des jeux | Prévision LFI |  |  | 0 |  | 25 000 000 | 25 000 000 |
-| + olympiques et paralympiques | Consommation |  | 44 500 000 | 44 500 000 |  | 69 500 000 | 69 500 000 |
-| 04 – Héritage des jeux olympiques et | Prévision LFI |  |  | 0 |  |  | 0 |
-| + paralympiques | Consommation |  |  | 0 |  |  | 0 |
-| 05 – Autres dépenses liées aux Jeux | Prévision LFI |  | 60 000 | 60 000 |  | 60 000 | 60 000 |
-| + olympiques et paralympiques | Consommation |  | 247 840 | 247 840 |  | 247 840 | 247 840 |
+| 01 – Société de livraison des ouvrages olympiques et paralympiques | Prévision LFI |  | 81 300 000 | 81 300 000 |  | 269 800 000 | 269 800 000 |
+| + | Consommation |  | 87 300 000 | 87 300 000 |  | 275 800 000 | 275 800 000 |
+| 02 – Comité d'organisation des jeux olympiques et paralympiques | Prévision LFI |  |  | 0 |  | 25 000 000 | 25 000 000 |
+| + | Consommation |  | 44 500 000 | 44 500 000 |  | 69 500 000 | 69 500 000 |
+| 04 – Héritage des jeux olympiques et paralympiques | Prévision LFI |  |  | 0 |  |  | 0 |
+| + | Consommation |  |  | 0 |  |  | 0 |
+| 05 – Autres dépenses liées aux Jeux olympiques et paralympiques | Prévision LFI |  | 60 000 | 60 000 |  | 60 000 | 60 000 |
+| + | Consommation |  | 247 840 | 247 840 |  | 247 840 | 247 840 |
 | Total des crédits prévus en LFI * |  | 0 | 81 360 000 | 81 360 000 | 0 | 294 860 000 | 294 860 000 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+53 259 160 | \+53 259 160 |  | \+53 259 160 | \+53 259 160 |
 | Total des crédits ouverts |  | 0 | 134 619 160 | 134 619 160 | 0 | 348 119 160 | 348 119 160 |

@@ -1592,14 +1592,12 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2024 | 14 332 884 | 4 719 349 |  | 2 920 343 | 21 972 575 |  |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2024 |  | 27 800 995 | 3 236 859 |  | 31 037 854 | 31 037 854 |
 | + | Consommation 2024 |  | 27 506 943 | 3 477 911 |  | 30 984 854 |  |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | Prévision LFI 2024 | 2 362 492 | 3 406 993 |  | 10 875 475 | 16 644 960 | 51 644 960 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2024 | 2 362 492 | 3 406 993 |  | 10 875 475 | 16 644 960 | 51 644 960 |
 | + | Consommation 2024 | 2 330 467 | 34 293 510 | 15 385 501 | 18 709 707 | 70 719 186 |  |
-| + addictives |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2024 | 21 388 864 | 33 409 241 | 6 400 000 | 100 000 | 61 298 105 | 61 298 105 |
 | + | Consommation 2024 | 20 205 024 | 51 580 037 |  | 190 000 | 71 975 061 |  |
-| 17 – Coordination de la politique des ressources humaines en matière | Prévision LFI 2024 | 3 281 880 | 47 079 472 |  |  | 50 361 352 | 50 361 352 |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | Prévision LFI 2024 | 3 281 880 | 47 079 472 |  |  | 50 361 352 | 50 361 352 |
 | + | Consommation 2024 | 3 226 858 | 43 170 015 |  |  | 46 396 873 |  |
-| + d’encadrement supérieur et dirigeant de l’Etat |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 293 331 006 383 311 559 147 938 501 57 112 743 |  |  |  |  |  | 881 693 809 | 919 266 206 |
 | Ouvertures / annulations par FdC et AdP +1 564 906 +55 814 300 (hors titre 2) |  |  |  |  |  | \+57 379 206 |  |
 | Ouvertures / annulations -4 664 323 -10 103 124 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -14 767 447 |  |
@@ -1626,14 +1624,12 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2024 | 14 332 884 | 4 611 053 |  | 3 032 725 | 21 976 662 |  |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2024 |  | 27 800 995 | 3 236 859 |  | 31 037 854 | 31 037 854 |
 | + | Consommation 2024 |  | 27 506 943 | 3 477 911 |  | 30 984 854 |  |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | Prévision LFI 2024 | 2 362 492 | 3 406 993 |  | 10 875 475 | 16 644 960 | 51 644 960 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2024 | 2 362 492 | 3 406 993 |  | 10 875 475 | 16 644 960 | 51 644 960 |
 | + | Consommation 2024 | 2 330 467 | 28 703 338 | 12 000 262 | 17 101 878 | 60 135 945 |  |
-| + addictives |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2024 | 21 388 864 | 35 621 241 | 9 650 000 | 100 000 | 66 760 105 | 66 760 105 |
 | + | Consommation 2024 | 20 205 024 | 57 983 564 |  | 397 000 | 78 585 588 |  |
-| 17 – Coordination de la politique des ressources humaines en matière | Prévision LFI 2024 | 3 281 880 | 47 079 472 |  |  | 50 361 352 | 50 361 352 |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | Prévision LFI 2024 | 3 281 880 | 47 079 472 |  |  | 50 361 352 | 50 361 352 |
 | + | Consommation 2024 | 3 226 858 | 43 079 685 |  |  | 46 306 543 |  |
-| + d’encadrement supérieur et dirigeant de l’Etat |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 293 331 006 417 127 637 149 862 462 57 112 743 |  |  |  |  |  | 917 433 848 | 955 006 245 |
 | Ouvertures / annulations par FdC et AdP +1 564 906 +55 814 300 (hors titre 2) |  |  |  |  |  | \+57 379 206 |  |
 | Ouvertures / annulations -4 664 323 +22 484 618 (hors titre 2) hors FdC et AdP |  |  |  |  |  | \+17 820 295 |  |
@@ -1665,14 +1661,12 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2023 | 13 793 577 | 4 354 669 |  | 2 860 586 |  |  | 21 008 832 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2023 |  | 26 691 062 | 2 949 000 |  |  | 29 640 062 | 29 640 062 |
 | + | Consommation 2023 |  | 26 682 075 | 2 529 392 |  |  |  | 29 211 467 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2023 | 2 164 754 | 3 348 013 |  | 11 375 475 |  | 16 888 242 | 51 888 242 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2023 | 2 164 754 | 3 348 013 |  | 11 375 475 |  | 16 888 242 | 51 888 242 |
 | + | Consommation 2023 | 2 261 255 | 27 021 389 | 12 809 398 | 17 269 283 |  |  | 59 361 325 |
-| + conduites addictives |  |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2023 | 19 322 541 | 32 009 241 | 7 000 000 |  |  | 58 331 782 | 58 331 782 |
 | + | Consommation 2023 | 16 106 970 | 48 000 052 | 0 | 1 095 000 |  |  | 65 202 022 |
-| 17 – Coordination de la politique des ressources humaines en | Prévision LFI 2023 |  |  |  |  |  | 0 | 0 |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | Prévision LFI 2023 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  |  |  |  | 0 |
-| + matière d’encadrement supérieur et dirigeant de l’Etat |  |  |  |  |  |  |  |  |
 | Total des AE prévues en LFI 281 088 848 322 988 169 159 897 661 50 098 783 0 |  |  |  |  |  |  | 814 073 461 | 850 452 479 |
 | Total des AE consommées 258 867 008 391 753 720 32 525 116 57 112 639 0 |  |  |  |  |  |  |  | 740 258 482 |
 <!-- /tableau -->
@@ -1699,14 +1693,12 @@ Les délais de traitement des dossiers du CIVEN sont conformes à ceux prescrits
 | + | Consommation 2023 | 13 793 577 | 3 518 499 |  | 3 066 288 |  |  | 20 378 364 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI 2023 |  | 26 691 062 | 2 949 000 |  |  | 29 640 062 | 29 640 062 |
 | + | Consommation 2023 |  | 26 682 075 | 2 529 392 |  |  |  | 29 211 467 |
-| 15 – Mission interministérielle de lutte contre les drogues et les | Prévision LFI 2023 | 2 164 754 | 3 348 013 |  | 11 375 475 |  | 16 888 242 | 51 888 242 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI 2023 | 2 164 754 | 3 348 013 |  | 11 375 475 |  | 16 888 242 | 51 888 242 |
 | + | Consommation 2023 | 2 261 255 | 31 175 255 | 15 199 454 | 16 769 494 |  |  | 65 405 458 |
-| + conduites addictives |  |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI 2023 | 19 322 541 | 30 221 241 | 3 250 000 |  |  | 52 793 782 | 52 793 782 |
 | + | Consommation 2023 | 16 106 970 | 45 897 533 | 271 239 | 630 000 |  |  | 62 905 742 |
-| 17 – Coordination de la politique des ressources humaines en | Prévision LFI 2023 |  |  |  |  |  | 0 | 0 |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | Prévision LFI 2023 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2023 |  |  |  |  |  |  | 0 |
-| + matière d’encadrement supérieur et dirigeant de l’Etat |  |  |  |  |  |  |  |  |
 | Total des CP prévus en LFI 281 088 848 338 956 671 131 271 597 50 120 163 0 |  |  |  |  |  |  | 801 437 279 | 837 816 297 |
 | Total des CP consommés 258 867 008 413 670 643 43 281 894 55 750 219 0 |  |  |  |  |  |  |  | 771 569 764 |
 <!-- /tableau -->
@@ -1981,14 +1973,12 @@ DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (2)
 | + | Consommation | 14 332 884 | 7 639 691 | 21 972 575 | 14 332 884 | 7 643 778 | 21 976 662 |
 | 13 – Ordre de la Légion d'honneur | Prévision LFI |  | 31 037 854 | 31 037 854 |  | 31 037 854 | 31 037 854 |
 | + | Consommation |  | 30 984 854 | 30 984 854 |  | 30 984 854 | 30 984 854 |
-| 15 – Mission interministérielle de lutte contre les drogues et les conduites | Prévision LFI | 2 362 492 | 14 282 468 | 51 644 960 | 2 362 492 | 14 282 468 | 51 644 960 |
+| 15 – Mission interministérielle de lutte contre les drogues et les conduites addictives | Prévision LFI | 2 362 492 | 14 282 468 | 51 644 960 | 2 362 492 | 14 282 468 | 51 644 960 |
 | + | Consommation | 2 330 467 | 68 388 718 | 70 719 186 | 2 330 467 | 57 805 478 | 60 135 945 |
-| + addictives |  |  |  |  |  |  |  |
 | 16 – Coordination de la politique numérique | Prévision LFI | 21 388 864 | 39 909 241 | 61 298 105 | 21 388 864 | 45 371 241 | 66 760 105 |
 | + | Consommation | 20 205 024 | 51 770 037 | 71 975 061 | 20 205 024 | 58 380 564 | 78 585 588 |
-| 17 – Coordination de la politique des ressources humaines en matière | Prévision LFI | 3 281 880 | 47 079 472 | 50 361 352 | 3 281 880 | 47 079 472 | 50 361 352 |
+| 17 – Coordination de la politique des ressources humaines en matière d’encadrement supérieur et dirigeant de l’Etat | Prévision LFI | 3 281 880 | 47 079 472 | 50 361 352 | 3 281 880 | 47 079 472 | 50 361 352 |
 | + | Consommation | 3 226 858 | 43 170 015 | 46 396 873 | 3 226 858 | 43 079 685 | 46 306 543 |
-| + d’encadrement supérieur et dirigeant de l’Etat |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI * |  | 293 331 006 | 588 362 803 | 881 693 809 | 293 331 006 | 624 102 842 | 917 433 848 |
 | Ouvertures / annulations y.c. FdC et AdP |  | -3 099 417 | \+45 711 176 | \+42 611 759 | -3 099 417 | \+78 298 918 | \+75 199 501 |
 | Total des crédits ouverts |  | 290 231 589 | 634 073 979 | 924 305 568 | 290 231 589 | 702 401 760 | 992 633 349 |
@@ -5739,9 +5729,8 @@ La réalisation 2024 (85) est supérieure à la prévision de cette même année
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Commission nationale de l'informatique et des libertés | Prévision LFI 2024 | 24 243 904 | 4 347 239 | 40 000 | 15 000 | 28 646 143 | 28 646 143 |
 | + | Consommation 2024 | 23 809 424 | 4 182 215 | 40 608 | 10 250 | 28 042 496 |  |
-| 03 – Autorité de régulation de la communication audiovisuelle et | Prévision LFI 2024 |  |  |  | 50 939 100 | 50 939 100 | 50 939 100 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | Prévision LFI 2024 |  |  |  | 50 939 100 | 50 939 100 | 50 939 100 |
 | + | Consommation 2024 |  |  |  | 51 342 646 | 51 342 646 |  |
-| + numérique |  |  |  |  |  |  |  |
 | 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI 2024 | 4 930 591 | 5 377 918 |  |  | 10 308 509 | 10 308 509 |
 | + | Consommation 2024 | 4 196 850 | 2 616 212 |  |  | 6 813 062 |  |
 | 06 – Autres autorités indépendantes | Prévision LFI 2024 | 3 517 878 | 1 446 887 |  | 70 000 | 5 034 765 | 5 034 765 |
@@ -5758,8 +5747,8 @@ La réalisation 2024 (85) est supérieure à la prévision de cette même année
 | + | Consommation 2024 | 6 358 233 | 3 279 496 |  | 4 267 | 9 641 995 |  |
 | 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2024 | 3 035 601 | 484 587 |  |  | 3 520 188 | 3 520 188 |
 | + | Consommation 2024 | 2 848 545 | 445 430 |  |  | 3 293 974 |  |
-| 13 – Commission du secret de la | Prévision LFI 2024 | 582 265 | 71 694 |  |  | 653 959 | 653 959 |
-| + Défense nationale | Consommation 2024 | 596 126 | 47 533 |  |  | 643 659 |  |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2024 | 582 265 | 71 694 |  |  | 653 959 | 653 959 |
+| + | Consommation 2024 | 596 126 | 47 533 |  |  | 643 659 |  |
 | Total des AE prévues en LFI 63 729 867 24 357 734 340 000 51 024 100 |  |  |  |  |  | 139 451 701 | 139 451 701 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations -1 269 530 -3 226 920 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -4 496 450 |  |
@@ -5779,9 +5768,8 @@ La réalisation 2024 (85) est supérieure à la prévision de cette même année
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Commission nationale de l'informatique et des libertés | Prévision LFI 2024 | 24 243 904 | 4 347 239 | 40 000 | 15 000 | 28 646 143 | 28 646 143 |
 | + | Consommation 2024 | 23 809 424 | 3 870 602 |  | 10 250 | 27 690 276 |  |
-| 03 – Autorité de régulation de la communication audiovisuelle et | Prévision LFI 2024 |  |  |  | 50 939 100 | 50 939 100 | 50 939 100 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | Prévision LFI 2024 |  |  |  | 50 939 100 | 50 939 100 | 50 939 100 |
 | + | Consommation 2024 |  |  |  | 51 342 646 | 51 342 646 |  |
-| + numérique |  |  |  |  |  |  |  |
 | 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI 2024 | 4 930 591 | 1 329 083 |  |  | 6 259 674 | 6 259 674 |
 | + | Consommation 2024 | 4 196 850 | 1 298 887 |  |  | 5 495 736 |  |
 | 06 – Autres autorités indépendantes | Prévision LFI 2024 | 3 517 878 | 1 446 887 |  | 70 000 | 5 034 765 | 5 034 765 |
@@ -5798,8 +5786,8 @@ La réalisation 2024 (85) est supérieure à la prévision de cette même année
 | + | Consommation 2024 | 6 358 233 | 3 319 840 |  | 4 267 | 9 682 339 |  |
 | 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2024 | 3 035 601 | 484 587 |  |  | 3 520 188 | 3 520 188 |
 | + | Consommation 2024 | 2 848 545 | 407 582 |  |  | 3 256 126 |  |
-| 13 – Commission du secret de la | Prévision LFI 2024 | 582 265 | 71 694 |  |  | 653 959 | 653 959 |
-| + Défense nationale | Consommation 2024 | 596 126 | 51 278 |  |  | 647 404 |  |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2024 | 582 265 | 71 694 |  |  | 653 959 | 653 959 |
+| + | Consommation 2024 | 596 126 | 51 278 |  |  | 647 404 |  |
 | Total des CP prévus en LFI 63 729 867 20 308 899 340 000 51 024 100 |  |  |  |  |  | 135 402 866 | 135 402 866 |
 | Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |  |
 | Ouvertures / annulations -1 269 530 -359 172 (hors titre 2) hors FdC et AdP |  |  |  |  |  | -1 628 702 |  |
@@ -5821,9 +5809,8 @@ La réalisation 2024 (85) est supérieure à la prévision de cette même année
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Commission nationale de l'informatique et des libertés | Prévision LFI 2023 | 22 141 234 | 4 102 239 | 190 000 | 10 000 | 26 443 473 | 26 443 473 |
 | + | Consommation 2023 | 22 094 644 | 4 036 888 | 26 439 | 6 950 |  | 26 164 920 |
-| 03 – Autorité de régulation de la communication audiovisuelle et | Prévision LFI 2023 |  |  |  | 48 832 709 | 48 832 709 | 48 832 709 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | Prévision LFI 2023 |  |  |  | 48 832 709 | 48 832 709 | 48 832 709 |
 | + | Consommation 2023 |  |  |  | 47 858 371 |  | 47 858 371 |
-| + numérique |  |  |  |  |  |  |  |
 | 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI 2023 | 4 587 881 | 960 765 |  |  | 5 548 646 | 5 548 646 |
 | + | Consommation 2023 | 4 067 643 | 905 772 |  |  |  | 4 973 415 |
 | 06 – Autres autorités indépendantes | Prévision LFI 2023 | 3 883 560 | 1 486 887 |  | 70 000 | 5 440 447 | 5 440 447 |
@@ -5840,8 +5827,8 @@ La réalisation 2024 (85) est supérieure à la prévision de cette même année
 | + | Consommation 2023 | 5 888 205 | 3 471 170 |  | 266 |  | 9 359 641 |
 | 12 – Commission nationale de contrôle des techniques de renseignement | Prévision LFI 2023 | 2 830 331 | 404 587 |  |  | 3 234 918 | 3 234 918 |
 | + | Consommation 2023 | 2 659 840 | 225 667 |  |  |  | 2 885 507 |
-| 13 – Commission du secret de la | Prévision LFI 2023 | 696 876 | 71 694 |  |  | 768 570 | 768 570 |
-| + Défense nationale | Consommation 2023 | 395 559 | 52 241 |  |  |  | 447 800 |
+| 13 – Commission du secret de la Défense nationale | Prévision LFI 2023 | 696 876 | 71 694 |  |  | 768 570 | 768 570 |
+| + | Consommation 2023 | 395 559 | 52 241 |  |  |  | 447 800 |
 | Total des AE prévues en LFI 59 361 237 17 974 005 1 040 000 48 912 709 |  |  |  |  |  | 127 287 951 | 127 287 951 |
 | Total des AE consommées 57 233 713 17 420 893 56 916 47 921 587 |  |  |  |  |  |  | 122 633 109 |
 <!-- /tableau -->
@@ -6005,9 +5992,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 02 – Commission nationale de l'informatique et des libertés | Prévision LFI | 24 243 904 | 4 402 239 | 28 646 143 | 24 243 904 | 4 402 239 | 28 646 143 |
 | + | Consommation | 23 809 424 | 4 233 072 | 28 042 496 | 23 809 424 | 3 880 852 | 27 690 276 |
-| 03 – Autorité de régulation de la communication audiovisuelle et | Prévision LFI |  | 50 939 100 | 50 939 100 |  | 50 939 100 | 50 939 100 |
+| 03 – Autorité de régulation de la communication audiovisuelle et numérique | Prévision LFI |  | 50 939 100 | 50 939 100 |  | 50 939 100 | 50 939 100 |
 | + | Consommation |  | 51 342 646 | 51 342 646 |  | 51 342 646 | 51 342 646 |
-| + numérique |  |  |  |  |  |  |  |
 | 05 – Contrôleur général des lieux de privation de liberté | Prévision LFI | 4 930 591 | 5 377 918 | 10 308 509 | 4 930 591 | 1 329 083 | 6 259 674 |
 | + | Consommation | 4 196 850 | 2 616 212 | 6 813 062 | 4 196 850 | 1 298 887 | 5 495 736 |
 | 06 – Autres autorités indépendantes | Prévision LFI | 3 517 878 | 1 516 887 | 5 034 765 | 3 517 878 | 1 516 887 | 5 034 765 |

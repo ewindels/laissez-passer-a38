@@ -415,8 +415,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 325 340 419 | 378 103 323 | 325 439 516 | 375 771 992 |
 | 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI y.c. FdC et AdP | 674 555 | 1 158 764 | 674 555 | 1 158 764 |
 | + | Consommation | 671 182 | 1 152 970 | 671 182 | 1 152 970 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
-| + Pauvreté des Enfants et des Jeunes | Consommation | -259 496 | 521 852 | 12 397 335 | 6 114 924 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI y.c. FdC et AdP | 0 | 0 | 0 | 0 |
+| + | Consommation | -259 496 | 521 852 | 12 397 335 | 6 114 924 |
 | 21 – Allocations et dépenses d'aide sociale | Prévision LFI y.c. FdC et AdP | 36 000 000 | 36 576 000 | 36 000 000 | 36 576 000 |
 | + | Consommation | 39 806 223 | 39 459 501 | 39 838 554 | 39 467 881 |
 | 23 – Pacte des Solidarités | Prévision LFI y.c. FdC et AdP | 205 710 000 | 253 857 138 | 205 710 000 | 253 857 138 |
@@ -3164,10 +3164,10 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des | Prévision LFI |  | 15 991 845 308 | 15 991 845 308 |  | 15 991 845 308 | 15 991 845 308 |
-| + personnes handicapées | Consommation |  | 16 114 733 100 | 16 114 733 100 |  | 16 114 612 920 | 16 114 612 920 |
-| 13 – Pilotage du programme et animation | Prévision LFI |  | 70 526 104 | 70 526 104 |  | 65 726 104 | 65 726 104 |
-| + des politiques inclusives | Consommation |  | 70 467 653 | 70 467 653 |  | 69 185 275 | 69 185 275 |
+| 12 – Allocations et aides en faveur des personnes handicapées | Prévision LFI |  | 15 991 845 308 | 15 991 845 308 |  | 15 991 845 308 | 15 991 845 308 |
+| + | Consommation |  | 16 114 733 100 | 16 114 733 100 |  | 16 114 612 920 | 16 114 612 920 |
+| 13 – Pilotage du programme et animation des politiques inclusives | Prévision LFI |  | 70 526 104 | 70 526 104 |  | 65 726 104 | 65 726 104 |
+| + | Consommation |  | 70 467 653 | 70 467 653 |  | 69 185 275 | 69 185 275 |
 | Total des crédits prévus en LFI * |  | 0 | 16 062 371 412 | 16 062 371 412 | 0 | 16 057 571 412 | 16 057 571 412 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+127 108 398 | \+127 108 398 |  | \+128 059 577 | \+128 059 577 |
 | Total des crédits ouverts |  | 0 | 16 189 479 810 | 16 189 479 810 | 0 | 16 185 630 989 | 16 185 630 989 |
@@ -4072,14 +4072,14 @@ DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 23 – Soutien du programme égalité entre | Prévision LFI |  | 1 484 357 | 1 484 357 |  | 1 484 357 | 1 484 357 |
-| + les femmes et les hommes | Consommation |  | 609 071 | 609 071 |  | 586 701 | 586 701 |
-| 24 – Accès aux droits et égalité | Prévision LFI |  | 26 219 421 | 26 219 421 |  | 26 219 421 | 26 219 421 |
-| + professionnelle | Consommation |  | 26 744 766 | 26 744 766 |  | 26 738 711 | 26 738 711 |
-| 25 – Prévention et lutte contre les | Prévision LFI |  | 45 872 357 | 45 872 357 |  | 45 872 357 | 45 872 357 |
-| + violences et la prostitution | Consommation |  | 44 042 092 | 44 042 092 |  | 44 073 686 | 44 073 686 |
-| 26 – Aide universelle d'urgence pour les | Prévision LFI |  | 20 440 632 | 20 440 632 |  | 20 440 632 | 20 440 632 |
-| + personnes victimes de violences conjugales | Consommation |  | 28 961 081 | 28 961 081 |  | 28 961 081 | 28 961 081 |
+| 23 – Soutien du programme égalité entre les femmes et les hommes | Prévision LFI |  | 1 484 357 | 1 484 357 |  | 1 484 357 | 1 484 357 |
+| + | Consommation |  | 609 071 | 609 071 |  | 586 701 | 586 701 |
+| 24 – Accès aux droits et égalité professionnelle | Prévision LFI |  | 26 219 421 | 26 219 421 |  | 26 219 421 | 26 219 421 |
+| + | Consommation |  | 26 744 766 | 26 744 766 |  | 26 738 711 | 26 738 711 |
+| 25 – Prévention et lutte contre les violences et la prostitution | Prévision LFI |  | 45 872 357 | 45 872 357 |  | 45 872 357 | 45 872 357 |
+| + | Consommation |  | 44 042 092 | 44 042 092 |  | 44 073 686 | 44 073 686 |
+| 26 – Aide universelle d'urgence pour les personnes victimes de violences conjugales | Prévision LFI |  | 20 440 632 | 20 440 632 |  | 20 440 632 | 20 440 632 |
+| + | Consommation |  | 28 961 081 | 28 961 081 |  | 28 961 081 | 28 961 081 |
 | Total des crédits prévus en LFI * |  | 0 | 94 016 767 | 94 016 767 | 0 | 94 016 767 | 94 016 767 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+7 699 301 | \+7 699 301 |  | \+8 028 608 | \+8 028 608 |
 | Total des crédits ouverts |  | 0 | 101 716 068 | 101 716 068 | 0 | 102 045 375 | 102 045 375 |

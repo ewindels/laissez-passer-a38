@@ -1135,12 +1135,10 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | Prévision LFI 2020 | 1 403 050 777 |  |  |  |  | 1 403 050 777 | 1 403 050 777 |
 | + | Consommation 2020 | 1 451 289 180 | 7 465 |  |  |  | 1 451 296 645 |  |
-| › 01.01 – Ordre public et protection de la souveraineté - | Prévision LFI 2020 | 65 943 388 |  |  |  |  | 65 943 388 | 65 943 388 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | Prévision LFI 2020 | 65 943 388 |  |  |  |  | 65 943 388 | 65 943 388 |
 | + | Consommation 2020 | 1 896 466 | 7 465 |  |  |  | 1 903 932 |  |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | Prévision LFI 2020 | 1 337 107 389 |  |  |  |  | 1 337 107 389 | 1 337 107 389 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | Prévision LFI 2020 | 1 337 107 389 |  |  |  |  | 1 337 107 389 | 1 337 107 389 |
 | + | Consommation 2020 | 1 449 392 714 |  |  |  |  | 1 449 392 714 |  |
-| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | Prévision LFI 2020 | 3 222 234 811 |  |  |  |  | 3 222 234 811 | 3 222 234 811 |
 | + | Consommation 2020 | 3 138 913 649 |  |  |  |  | 3 138 913 649 |  |
 | 02.01 – Sécurité et paix publiques - |  | 151 445 036 |  |  |  |  | 151 445 036 | 151 445 036 |
@@ -1151,25 +1149,20 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | + | Consommation 2020 | 440 999 052 |  |  |  |  | 440 999 052 |  |
 | › 03.01 – Sécurité routière - |  | 21 136 314 |  |  |  |  | 21 136 314 | 21 136 314 |
 | › Administration centrale et cabinet |  |  |  |  |  |  | 0 |  |
-| › 03.02 – Sécurité routière - Hors administration centrale et | Prévision LFI 2020 | 428 572 491 |  |  |  |  | 428 572 491 | 428 572 491 |
+| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI 2020 | 428 572 491 |  |  |  |  | 428 572 491 | 428 572 491 |
 | + | Consommation 2020 | 440 999 052 |  |  |  |  | 440 999 052 |  |
-| + cabinets |  |  |  |  |  |  |  |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2020 | 1 014 778 423 |  |  |  |  | 1 014 778 423 | 1 014 778 423 |
 | + | Consommation 2020 | 942 086 001 |  |  |  |  | 942 086 001 |  |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2020 | 47 694 586 |  |  |  |  | 47 694 586 | 47 694 586 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2020 | 47 694 586 |  |  |  |  | 47 694 586 | 47 694 586 |
 | + | Consommation 2020 | 933 581 822 |  |  |  |  | 933 581 822 |  |
-| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2020 | 967 083 837 |  |  |  |  | 967 083 837 | 967 083 837 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI 2020 | 967 083 837 |  |  |  |  | 967 083 837 | 967 083 837 |
 | + | Consommation 2020 | 8 504 179 |  |  |  |  | 8 504 179 |  |
-| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2020 | 3 054 621 089 |  |  |  |  | 3 054 621 089 | 3 054 621 089 |
 | + | Consommation 2020 | 3 101 616 901 |  |  |  |  | 3 101 616 901 |  |
-| 05.01 – Missions de police judiciaire et concours à la justice - | Prévision LFI 2020 | 143 567 191 |  |  |  |  | 143 567 191 | 143 567 191 |
+| 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2020 | 143 567 191 |  |  |  |  | 143 567 191 | 143 567 191 |
 | + | Consommation 2020 | 2 624 622 283 |  |  |  |  | 2 624 622 283 |  |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| 05.02 – Missions de police judiciaire et concours à la justice - Hors | Prévision LFI 2020 | 2 911 053 898 |  |  |  |  | 2 911 053 898 | 2 911 053 898 |
+| 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI 2020 | 2 911 053 898 |  |  |  |  | 2 911 053 898 | 2 911 053 898 |
 | + | Consommation 2020 | 476 994 618 |  |  |  |  | 476 994 618 |  |
-| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI 2020 | 809 996 732 | 855 952 721 | 217 302 058 | 33 618 273 | 4 814 433 | 1 921 684 217 | 1 948 462 938 |
 | + | Consommation 2020 | 714 362 664 | 873 757 748 | 187 609 754 | 35 945 158 | 8 591 848 | 1 820 267 172 |  |
 | 06.01 – Formation | Prévision LFI 2020 |  | 17 938 658 |  |  |  | 17 938 658 | 17 938 658 |
@@ -1205,12 +1198,10 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | Prévision LFI 2020 | 1 403 050 777 |  |  |  |  | 1 403 050 777 | 1 403 050 777 |
 | + | Consommation 2020 | 1 451 289 180 | 246 |  |  |  | 1 451 289 426 |  |
-| › 01.01 – Ordre public et protection de la souveraineté - | Prévision LFI 2020 | 65 943 388 |  |  |  |  | 65 943 388 | 65 943 388 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | Prévision LFI 2020 | 65 943 388 |  |  |  |  | 65 943 388 | 65 943 388 |
 | + | Consommation 2020 | 1 896 466 | 246 |  |  |  | 1 896 712 |  |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | Prévision LFI 2020 | 1 337 107 389 |  |  |  |  | 1 337 107 389 | 1 337 107 389 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | Prévision LFI 2020 | 1 337 107 389 |  |  |  |  | 1 337 107 389 | 1 337 107 389 |
 | + | Consommation 2020 | 1 449 392 714 |  |  |  |  | 1 449 392 714 |  |
-| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | Prévision LFI 2020 | 3 222 234 811 |  |  |  |  | 3 222 234 811 | 3 222 234 811 |
 | + | Consommation 2020 | 3 138 913 649 |  |  |  |  | 3 138 913 649 |  |
 | 02.01 – Sécurité et paix publiques - |  | 151 445 036 |  |  |  |  | 151 445 036 | 151 445 036 |
@@ -1221,25 +1212,20 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | + | Consommation 2020 | 440 999 052 |  |  |  |  | 440 999 052 |  |
 | › 03.01 – Sécurité routière - |  | 21 136 314 |  |  |  |  | 21 136 314 | 21 136 314 |
 | › Administration centrale et cabinet |  |  |  |  |  |  | 0 |  |
-| › 03.02 – Sécurité routière - Hors administration centrale et | Prévision LFI 2020 | 428 572 491 |  |  |  |  | 428 572 491 | 428 572 491 |
+| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI 2020 | 428 572 491 |  |  |  |  | 428 572 491 | 428 572 491 |
 | + | Consommation 2020 | 440 999 052 |  |  |  |  | 440 999 052 |  |
-| + cabinets |  |  |  |  |  |  |  |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2020 | 1 014 778 423 |  |  |  |  | 1 014 778 423 | 1 014 778 423 |
 | + | Consommation 2020 | 942 086 001 |  |  |  |  | 942 086 001 |  |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2020 | 47 694 586 |  |  |  |  | 47 694 586 | 47 694 586 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2020 | 47 694 586 |  |  |  |  | 47 694 586 | 47 694 586 |
 | + | Consommation 2020 | 933 581 822 |  |  |  |  | 933 581 822 |  |
-| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2020 | 967 083 837 |  |  |  |  | 967 083 837 | 967 083 837 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI 2020 | 967 083 837 |  |  |  |  | 967 083 837 | 967 083 837 |
 | + | Consommation 2020 | 8 504 179 |  |  |  |  | 8 504 179 |  |
-| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2020 | 3 054 621 089 |  |  |  |  | 3 054 621 089 | 3 054 621 089 |
 | + | Consommation 2020 | 3 101 616 901 |  |  |  |  | 3 101 616 901 |  |
-| › 05.01 – Missions de police judiciaire et concours à la justice - | Prévision LFI 2020 | 143 567 191 |  |  |  |  | 143 567 191 | 143 567 191 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2020 | 143 567 191 |  |  |  |  | 143 567 191 | 143 567 191 |
 | + | Consommation 2020 | 2 624 622 283 |  |  |  |  | 2 624 622 283 |  |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 05.02 – Missions de police judiciaire et concours à la justice - Hors | Prévision LFI 2020 | 2 911 053 898 |  |  |  |  | 2 911 053 898 | 2 911 053 898 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI 2020 | 2 911 053 898 |  |  |  |  | 2 911 053 898 | 2 911 053 898 |
 | + | Consommation 2020 | 476 994 618 |  |  |  |  | 476 994 618 |  |
-| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI 2020 | 809 996 732 | 770 439 879 | 200 865 881 | 33 618 273 | 4 814 433 | 1 819 735 198 | 1 846 513 919 |
 | + | Consommation 2020 | 714 362 664 | 862 926 456 | 218 043 887 | 36 439 833 | 9 212 084 | 1 840 984 924 |  |
 | › 06.01 – Formation | Prévision LFI 2020 |  | 17 938 658 |  |  |  | 17 938 658 | 17 938 658 |
@@ -1280,41 +1266,34 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | Prévision LFI 2019 | 1 235 399 868 |  |  |  |  | 1 235 399 868 | 1 235 399 868 |
 | + | Consommation 2019 | 1 393 783 757 |  |  |  |  |  | 1 393 783 757 |
-| › 01.01 – Ordre public et protection de la souveraineté - | Prévision LFI 2019 | 57 569 766 |  |  |  |  | 57 569 766 | 57 569 766 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | Prévision LFI 2019 | 57 569 766 |  |  |  |  | 57 569 766 | 57 569 766 |
 | + | Consommation 2019 | 47 899 569 |  |  |  |  |  | 47 899 569 |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | Prévision LFI 2019 | 1 177 830 102 |  |  |  |  | 1 177 830 102 | 1 177 830 102 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | Prévision LFI 2019 | 1 177 830 102 |  |  |  |  | 1 177 830 102 | 1 177 830 102 |
 | + | Consommation 2019 | 1 345 884 188 |  |  |  |  |  | 1 345 884 188 |
-| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | Prévision LFI 2019 | 3 135 752 564 |  |  |  |  | 3 135 752 564 | 3 135 752 564 |
 | + | Consommation 2019 | 3 077 187 482 |  |  |  |  |  | 3 077 187 482 |
-| › 02.01 – Sécurité et paix publiques - | Prévision LFI 2019 | 146 285 479 |  |  |  |  | 146 285 479 | 146 285 479 |
-| + Administration centrale et cabinets | Consommation 2019 |  |  |  |  |  |  | 0 |
-| › 02.02 – Sécurité et paix publiques - | Prévision LFI 2019 | 2 989 467 085 |  |  |  |  | 2 989 467 085 | 2 989 467 085 |
-| + Hors administration centrale et cabinet | Consommation 2019 | 3 077 187 482 |  |  |  |  |  | 3 077 187 482 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI 2019 | 146 285 479 |  |  |  |  | 146 285 479 | 146 285 479 |
+| + | Consommation 2019 |  |  |  |  |  |  | 0 |
+| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI 2019 | 2 989 467 085 |  |  |  |  | 2 989 467 085 | 2 989 467 085 |
+| + | Consommation 2019 | 3 077 187 482 |  |  |  |  |  | 3 077 187 482 |
 | 03 – Sécurité routière | Prévision LFI 2019 | 474 358 104 |  |  |  |  | 474 358 104 | 474 358 104 |
 | + | Consommation 2019 | 432 121 380 |  |  |  |  |  | 432 121 380 |
-| › 03.01 – Sécurité routière - | Prévision LFI 2019 | 22 105 051 |  |  |  |  | 22 105 051 | 22 105 051 |
-| + Administration centrale et cabinet | Consommation 2019 |  |  |  |  |  |  | 0 |
-| › 03.02 – Sécurité routière - Hors administration centrale et | Prévision LFI 2019 | 452 253 053 |  |  |  |  | 452 253 053 | 452 253 053 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI 2019 | 22 105 051 |  |  |  |  | 22 105 051 | 22 105 051 |
+| + | Consommation 2019 |  |  |  |  |  |  | 0 |
+| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI 2019 | 452 253 053 |  |  |  |  | 452 253 053 | 452 253 053 |
 | + | Consommation 2019 | 432 121 380 |  |  |  |  |  | 432 121 380 |
-| + cabinets |  |  |  |  |  |  |  |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2019 | 914 995 698 |  |  |  |  | 914 995 698 | 914 995 698 |
 | + | Consommation 2019 | 891 624 074 |  |  |  |  |  | 891 624 074 |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2019 | 42 638 135 |  |  |  |  | 42 638 135 | 42 638 135 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2019 | 42 638 135 |  |  |  |  | 42 638 135 | 42 638 135 |
 | + | Consommation 2019 | 183 394 125 |  |  |  |  |  | 183 394 125 |
-| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2019 | 872 357 563 |  |  |  |  | 872 357 563 | 872 357 563 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI 2019 | 872 357 563 |  |  |  |  | 872 357 563 | 872 357 563 |
 | + | Consommation 2019 | 708 229 949 |  |  |  |  |  | 708 229 949 |
-| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2019 | 2 882 195 078 |  |  |  |  | 2 882 195 078 | 2 882 195 078 |
 | + | Consommation 2019 | 3 002 902 517 |  |  |  |  |  | 3 002 902 517 |
-| › 05.01 – Missions de police judiciaire et concours à la justice - | Prévision LFI 2019 | 134 470 169 |  |  |  |  | 134 470 169 | 134 470 169 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2019 | 134 470 169 |  |  |  |  | 134 470 169 | 134 470 169 |
 | + | Consommation 2019 | 121 198 123 |  |  |  |  |  | 121 198 123 |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 05.02 – Missions de police judiciaire et concours à la justice - Hors | Prévision LFI 2019 | 2 747 724 909 |  |  |  |  | 2 747 724 909 | 2 747 724 909 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI 2019 | 2 747 724 909 |  |  |  |  | 2 747 724 909 | 2 747 724 909 |
 | + | Consommation 2019 | 2 881 704 393 |  |  |  |  |  | 2 881 704 393 |
-| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI 2019 | 965 229 797 | 1 025 523 437 | 285 323 250 | 33 223 082 | 6 855 670 | 2 316 155 236 | 2 316 155 236 |
 | + | Consommation 2019 | 946 325 640 | 1 013 385 233 | 267 238 098 | 41 075 319 | 8 140 236 |  | 2 276 164 526 |
 | › 06.01 – Formation | Prévision LFI 2019 |  | 17 123 706 |  |  |  | 17 123 706 | 17 123 706 |
@@ -1329,8 +1308,8 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | + | Consommation 2019 |  | 79 324 401 | 37 338 173 |  |  |  | 116 662 574 |
 | › 06.07 – Soutien (autres dépenses) | Prévision LFI 2019 | 920 249 783 | 908 213 049 | 71 858 060 | 33 223 082 | 5 855 670 | 1 939 399 644 | 1 939 399 644 |
 | + | Consommation 2019 | 144 055 441 | 813 367 384 | 122 427 302 | 41 073 959 | 7 140 236 |  | 1 128 064 322 |
-| › 06.08 – Soutien (autres dépenses) - | Prévision LFI 2019 | 44 980 014 |  |  |  |  | 44 980 014 | 44 980 014 |
-| + Administration centrale et cabinets | Consommation 2019 | 802 269 105 |  |  |  |  |  | 802 269 105 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2019 | 44 980 014 |  |  |  |  | 44 980 014 | 44 980 014 |
+| + | Consommation 2019 | 802 269 105 |  |  |  |  |  | 802 269 105 |
 | Total des AE prévues en LFI 9 607 931 109 1 025 523 437 285 323 250 33 223 082 6 855 670 |  |  |  |  |  |  | 10 958 856 548 | 10 958 856 548 |
 | Total des AE consommées 9 743 944 850 1 013 385 233 267 238 098 41 075 319 8 140 236 |  |  |  |  |  |  |  | 11 073 783 735 |
 <!-- /tableau -->
@@ -1347,41 +1326,34 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | Prévision LFI 2019 | 1 235 399 868 |  |  |  |  | 1 235 399 868 | 1 235 399 868 |
 | + | Consommation 2019 | 1 393 783 757 |  |  |  |  |  | 1 393 783 757 |
-| › 01.01 – Ordre public et protection de la souveraineté - | Prévision LFI 2019 | 57 569 766 |  |  |  |  | 57 569 766 | 57 569 766 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | Prévision LFI 2019 | 57 569 766 |  |  |  |  | 57 569 766 | 57 569 766 |
 | + | Consommation 2019 | 47 899 569 |  |  |  |  |  | 47 899 569 |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors | Prévision LFI 2019 | 1 177 830 102 |  |  |  |  | 1 177 830 102 | 1 177 830 102 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | Prévision LFI 2019 | 1 177 830 102 |  |  |  |  | 1 177 830 102 | 1 177 830 102 |
 | + | Consommation 2019 | 1 345 884 188 |  |  |  |  |  | 1 345 884 188 |
-| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | Prévision LFI 2019 | 3 135 752 564 |  |  |  |  | 3 135 752 564 | 3 135 752 564 |
 | + | Consommation 2019 | 3 077 187 482 |  |  |  |  |  | 3 077 187 482 |
-| › 02.01 – Sécurité et paix publiques - | Prévision LFI 2019 | 146 285 479 |  |  |  |  | 146 285 479 | 146 285 479 |
-| + Administration centrale et cabinets | Consommation 2019 |  |  |  |  |  |  | 0 |
-| › 02.02 – Sécurité et paix publiques - | Prévision LFI 2019 | 2 989 467 085 |  |  |  |  | 2 989 467 085 | 2 989 467 085 |
-| + Hors administration centrale et cabinet | Consommation 2019 | 3 077 187 482 |  |  |  |  |  | 3 077 187 482 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI 2019 | 146 285 479 |  |  |  |  | 146 285 479 | 146 285 479 |
+| + | Consommation 2019 |  |  |  |  |  |  | 0 |
+| › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI 2019 | 2 989 467 085 |  |  |  |  | 2 989 467 085 | 2 989 467 085 |
+| + | Consommation 2019 | 3 077 187 482 |  |  |  |  |  | 3 077 187 482 |
 | 03 – Sécurité routière | Prévision LFI 2019 | 474 358 104 |  |  |  |  | 474 358 104 | 474 358 104 |
 | + | Consommation 2019 | 432 121 380 |  |  |  |  |  | 432 121 380 |
-| › 03.01 – Sécurité routière - | Prévision LFI 2019 | 22 105 051 |  |  |  |  | 22 105 051 | 22 105 051 |
-| + Administration centrale et cabinet | Consommation 2019 |  |  |  |  |  |  | 0 |
-| › 03.02 – Sécurité routière - Hors administration centrale et | Prévision LFI 2019 | 452 253 053 |  |  |  |  | 452 253 053 | 452 253 053 |
+| › 03.01 – Sécurité routière - Administration centrale et cabinet | Prévision LFI 2019 | 22 105 051 |  |  |  |  | 22 105 051 | 22 105 051 |
+| + | Consommation 2019 |  |  |  |  |  |  | 0 |
+| › 03.02 – Sécurité routière - Hors administration centrale et cabinets | Prévision LFI 2019 | 452 253 053 |  |  |  |  | 452 253 053 | 452 253 053 |
 | + | Consommation 2019 | 432 121 380 |  |  |  |  |  | 432 121 380 |
-| + cabinets |  |  |  |  |  |  |  |  |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI 2019 | 914 995 698 |  |  |  |  | 914 995 698 | 914 995 698 |
 | + | Consommation 2019 | 891 624 074 |  |  |  |  |  | 891 624 074 |
-| 04.03 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2019 | 42 638 135 |  |  |  |  | 42 638 135 | 42 638 135 |
+| 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI 2019 | 42 638 135 |  |  |  |  | 42 638 135 | 42 638 135 |
 | + | Consommation 2019 | 183 394 125 |  |  |  |  |  | 183 394 125 |
-| + sureté des transports internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| 04.04 – Autres actions relatives à la police des étrangers et à la | Prévision LFI 2019 | 872 357 563 |  |  |  |  | 872 357 563 | 872 357 563 |
+| 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI 2019 | 872 357 563 |  |  |  |  | 872 357 563 | 872 357 563 |
 | + | Consommation 2019 | 708 229 949 |  |  |  |  |  | 708 229 949 |
-| + sureté des transports internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 05 – Missions de police judiciaire et concours à la justice | Prévision LFI 2019 | 2 882 195 078 |  |  |  |  | 2 882 195 078 | 2 882 195 078 |
 | + | Consommation 2019 | 3 002 902 517 |  |  |  |  |  | 3 002 902 517 |
-| 05.01 – Missions de police judiciaire et concours à la justice - | Prévision LFI 2019 | 134 470 169 |  |  |  |  | 134 470 169 | 134 470 169 |
+| 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI 2019 | 134 470 169 |  |  |  |  | 134 470 169 | 134 470 169 |
 | + | Consommation 2019 | 121 198 123 |  |  |  |  |  | 121 198 123 |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |  |
-| 05.02 – Missions de police judiciaire et concours à la justice - Hors | Prévision LFI 2019 | 2 747 724 909 |  |  |  |  | 2 747 724 909 | 2 747 724 909 |
+| 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI 2019 | 2 747 724 909 |  |  |  |  | 2 747 724 909 | 2 747 724 909 |
 | + | Consommation 2019 | 2 881 704 393 |  |  |  |  |  | 2 881 704 393 |
-| + administration centrale et cabinets |  |  |  |  |  |  |  |  |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI 2019 | 965 229 797 | 822 286 085 | 273 620 825 | 33 218 273 | 6 855 670 | 2 101 210 650 | 2 101 210 650 |
 | + | Consommation 2019 | 946 325 640 | 894 625 192 | 219 811 648 | 37 060 897 | 7 520 000 |  | 2 105 343 376 |
 | 06.01 – Formation | Prévision LFI 2019 |  | 17 123 706 |  |  |  | 17 123 706 | 17 123 706 |
@@ -1396,8 +1368,8 @@ L’enjeu pour les forces de l’ordre est donc de faciliter le passage en commi
 | + | Consommation 2019 |  | 74 335 669 | 35 066 382 |  |  |  | 109 402 052 |
 | 06.07 – Soutien (autres dépenses) | Prévision LFI 2019 | 920 249 783 | 710 152 308 | 71 858 060 | 33 218 273 | 5 855 670 | 1 741 334 094 | 1 741 334 094 |
 | + | Consommation 2019 | 144 055 441 | 716 184 381 | 77 465 216 | 36 989 901 | 6 520 000 |  | 981 214 940 |
-| 06.08 – Soutien (autres dépenses) - | Prévision LFI 2019 | 44 980 014 |  |  |  |  | 44 980 014 | 44 980 014 |
-| + Administration centrale et cabinets | Consommation 2019 | 802 269 105 |  |  |  |  |  | 802 269 105 |
+| 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI 2019 | 44 980 014 |  |  |  |  | 44 980 014 | 44 980 014 |
+| + | Consommation 2019 | 802 269 105 |  |  |  |  |  | 802 269 105 |
 | Total des CP prévus en LFI 9 607 931 109 822 286 085 273 620 825 33 218 273 6 855 670 |  |  |  |  |  |  | 10 743 911 962 | 10 743 911 962 |
 | Total des CP consommés 9 743 944 850 894 625 192 219 811 648 37 060 897 7 520 000 |  |  |  |  |  |  |  | 10 902 962 586 |
 <!-- /tableau -->
@@ -1644,16 +1616,14 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Ordre public et protection de la souveraineté | Prévision LFI | 1 403 050 777 |  | 1 403 050 777 | 1 403 050 777 |  | 1 403 050 777 |
 | + | Consommation | 1 451 289 180 | 7 465 | 1 451 296 645 | 1 451 289 180 | 246 | 1 451 289 426 |
-| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et | Prévision LFI | 65 943 388 |  | 65 943 388 | 65 943 388 |  | 65 943 388 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | Prévision LFI | 65 943 388 |  | 65 943 388 | 65 943 388 |  | 65 943 388 |
 | + | Consommation | 1 896 466 | 7 465 | 1 903 932 | 1 896 466 | 246 | 1 896 712 |
-| + cabinets |  |  |  |  |  |  |  |
-| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale | Prévision LFI | 1 337 107 389 |  | 1 337 107 389 | 1 337 107 389 |  | 1 337 107 389 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | Prévision LFI | 1 337 107 389 |  | 1 337 107 389 | 1 337 107 389 |  | 1 337 107 389 |
 | + | Consommation | 1 449 392 714 |  | 1 449 392 714 | 1 449 392 714 |  | 1 449 392 714 |
-| + et cabinets |  |  |  |  |  |  |  |
 | 02 – Sécurité et paix publiques | Prévision LFI | 3 222 234 811 |  | 3 222 234 811 | 3 222 234 811 |  | 3 222 234 811 |
 | + | Consommation | 3 138 913 649 |  | 3 138 913 649 | 3 138 913 649 |  | 3 138 913 649 |
-| › 02.01 – Sécurité et paix publiques - | Prévision LFI | 151 445 036 |  | 151 445 036 | 151 445 036 |  | 151 445 036 |
-| + Administration centrale et cabinets | Consommation |  |  | 0 |  |  | 0 |
+| › 02.01 – Sécurité et paix publiques - Administration centrale et cabinets | Prévision LFI | 151 445 036 |  | 151 445 036 | 151 445 036 |  | 151 445 036 |
+| + | Consommation |  |  | 0 |  |  | 0 |
 | › 02.02 – Sécurité et paix publiques - Hors administration centrale et cabinet | Prévision LFI | 3 070 789 775 |  | 3 070 789 775 | 3 070 789 775 |  | 3 070 789 775 |
 | + | Consommation | 3 138 913 649 |  | 3 138 913 649 | 3 138 913 649 |  | 3 138 913 649 |
 | 03 – Sécurité routière | Prévision LFI | 449 708 805 |  | 449 708 805 | 449 708 805 |  | 449 708 805 |
@@ -1664,20 +1634,16 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 | + | Consommation | 440 999 052 |  | 440 999 052 | 440 999 052 |  | 440 999 052 |
 | 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI | 1 014 778 423 |  | 1 014 778 423 | 1 014 778 423 |  | 1 014 778 423 |
 | + | Consommation | 942 086 001 |  | 942 086 001 | 942 086 001 |  | 942 086 001 |
-| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports | Prévision LFI | 47 694 586 |  | 47 694 586 | 47 694 586 |  | 47 694 586 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI | 47 694 586 |  | 47 694 586 | 47 694 586 |  | 47 694 586 |
 | + | Consommation | 933 581 822 |  | 933 581 822 | 933 581 822 |  | 933 581 822 |
-| + internationaux - Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports | Prévision LFI | 967 083 837 |  | 967 083 837 | 967 083 837 |  | 967 083 837 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI | 967 083 837 |  | 967 083 837 | 967 083 837 |  | 967 083 837 |
 | + | Consommation | 8 504 179 |  | 8 504 179 | 8 504 179 |  | 8 504 179 |
-| + internationaux - Hors administration centrale et cabinets |  |  |  |  |  |  |  |
 | 05 – Missions de police judiciaire et concours à la justice | Prévision LFI | 3 054 621 089 |  | 3 054 621 089 | 3 054 621 089 |  | 3 054 621 089 |
 | + | Consommation | 3 101 616 901 |  | 3 101 616 901 | 3 101 616 901 |  | 3 101 616 901 |
-| › 05.01 – Missions de police judiciaire et concours à la justice - Administration | Prévision LFI | 143 567 191 |  | 143 567 191 | 143 567 191 |  | 143 567 191 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI | 143 567 191 |  | 143 567 191 | 143 567 191 |  | 143 567 191 |
 | + | Consommation | 2 624 622 283 |  | 2 624 622 283 | 2 624 622 283 |  | 2 624 622 283 |
-| + centrale et cabinets |  |  |  |  |  |  |  |
-| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration | Prévision LFI | 2 911 053 898 |  | 2 911 053 898 | 2 911 053 898 |  | 2 911 053 898 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI | 2 911 053 898 |  | 2 911 053 898 | 2 911 053 898 |  | 2 911 053 898 |
 | + | Consommation | 476 994 618 |  | 476 994 618 | 476 994 618 |  | 476 994 618 |
-| + centrale et cabinets |  |  |  |  |  |  |  |
 | 06 – Commandement, ressources humaines et logistique | Prévision LFI | 809 996 732 | 1 111 687 485 | 1 948 462 938 | 809 996 732 | 1 009 738 466 | 1 846 513 919 |
 | + | Consommation | 714 362 664 | 1 105 904 508 | 1 820 267 172 | 714 362 664 | 1 126 622 260 | 1 840 984 924 |
 | › 06.01 – Formation | Prévision LFI |  | 17 938 658 | 17 938 658 |  | 17 938 658 | 17 938 658 |
@@ -1692,8 +1658,8 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (2)
 | + | Consommation |  | 65 644 880 | 65 644 880 |  | 55 742 109 | 55 742 109 |
 | › 06.07 – Soutien (autres dépenses) | Prévision LFI | 771 926 886 | 808 854 057 | 1 603 585 682 | 771 926 886 | 784 108 955 | 1 578 840 580 |
 | + | Consommation | 147 858 669 | 879 564 822 | 1 027 423 492 | 147 858 669 | 876 318 478 | 1 024 177 147 |
-| › 06.08 – Soutien (autres dépenses) - | Prévision LFI | 38 069 846 |  | 38 069 846 | 38 069 846 |  | 38 069 846 |
-| + Administration centrale et cabinets | Consommation | 566 503 995 |  | 566 503 995 | 566 503 995 |  | 566 503 995 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI | 38 069 846 |  | 38 069 846 | 38 069 846 |  | 38 069 846 |
+| + | Consommation | 566 503 995 |  | 566 503 995 | 566 503 995 |  | 566 503 995 |
 | Total des crédits prévus en LFI * |  | 9 954 390 637 | 1 111 687 485 | 11 066 078 122 | 9 954 390 637 | 1 009 738 466 | 10 964 129 103 |
 | Ouvertures / annulations y.c. FdC et AdP |  | -48 964 575 | \+122 034 958 | \+73 070 383 | -48 964 575 | \+63 903 968 | \+14 939 393 |
 | Total des crédits ouverts |  | 9 905 426 062 | 1 233 722 443 | 11 139 148 505 | 9 905 426 062 | 1 073 642 434 | 10 979 068 496 |
@@ -2688,12 +2654,12 @@ Le solde est essentiellement constitué de restes à payer « frictionnels » 
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Ordre public et protection de la | Prévision LFI y.c. FdC et AdP | 1 403 050 777 |  | 1 403 050 777 | 1 403 050 777 |  | 1 403 050 777 |
-| + souveraineté | Réalisation | 1 451 289 180 | 7 465 | 1 451 296 645 | 1 451 289 180 | 246 | 1 451 289 426 |
-| › 01.01 – Ordre public et protection de la | Prévision LFI y.c. FdC et AdP | 65 943 388 |  | 65 943 388 | 65 943 388 |  | 65 943 388 |
-| + souveraineté - Administration centrale et cabinets | Réalisation | 1 896 466 | 7 465 | 1 903 932 | 1 896 466 | 246 | 1 896 712 |
-| › 01.02 – Ordre public et protection de la | Prévision LFI y.c. FdC et AdP | 1 337 107 389 |  | 1 337 107 389 | 1 337 107 389 |  | 1 337 107 389 |
-| + souveraineté - Hors administration centrale et cabinets | Réalisation | 1 449 392 714 |  | 1 449 392 714 | 1 449 392 714 |  | 1 449 392 714 |
+| 01 – Ordre public et protection de la souveraineté | Prévision LFI y.c. FdC et AdP | 1 403 050 777 |  | 1 403 050 777 | 1 403 050 777 |  | 1 403 050 777 |
+| + | Réalisation | 1 451 289 180 | 7 465 | 1 451 296 645 | 1 451 289 180 | 246 | 1 451 289 426 |
+| › 01.01 – Ordre public et protection de la souveraineté - Administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 65 943 388 |  | 65 943 388 | 65 943 388 |  | 65 943 388 |
+| + | Réalisation | 1 896 466 | 7 465 | 1 903 932 | 1 896 466 | 246 | 1 896 712 |
+| › 01.02 – Ordre public et protection de la souveraineté - Hors administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 1 337 107 389 |  | 1 337 107 389 | 1 337 107 389 |  | 1 337 107 389 |
+| + | Réalisation | 1 449 392 714 |  | 1 449 392 714 | 1 449 392 714 |  | 1 449 392 714 |
 <!-- /tableau -->
 
 L’action 01 « Ordre public et protection de la souveraineté » rassemble les activités qui concourent à la maîtrise des troubles à l’ordre public et à la réduction des menaces.
@@ -2870,13 +2836,12 @@ Cette répartition indicative des effectifs est issue des données restituées p
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Police des étrangers et sûreté | Prévision LFI y.c. FdC et AdP | 1 014 778 423 |  | 1 014 778 423 | 1 014 778 423 |  | 1 014 778 423 |
-| + des transports internationaux | Réalisation | 942 086 001 |  | 942 086 001 | 942 086 001 |  | 942 086 001 |
-| › 04.03 – Autres actions relatives à la | Prévision LFI y.c. FdC et AdP | 47 694 586 |  | 47 694 586 | 47 694 586 |  | 47 694 586 |
-| + police des étrangers et à la sureté des transports internationaux - | Réalisation | 933 581 822 |  | 933 581 822 | 933 581 822 |  | 933 581 822 |
-| + Administration centrale et cabinets |  |  |  |  |  |  |  |
-| › 04.04 – Autres actions relatives à la | Prévision LFI y.c. FdC et AdP | 967 083 837 |  | 967 083 837 | 967 083 837 |  | 967 083 837 |
-| + police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Réalisation | 8 504 179 |  | 8 504 179 | 8 504 179 |  | 8 504 179 |
+| 04 – Police des étrangers et sûreté des transports internationaux | Prévision LFI y.c. FdC et AdP | 1 014 778 423 |  | 1 014 778 423 | 1 014 778 423 |  | 1 014 778 423 |
+| + | Réalisation | 942 086 001 |  | 942 086 001 | 942 086 001 |  | 942 086 001 |
+| › 04.03 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 47 694 586 |  | 47 694 586 | 47 694 586 |  | 47 694 586 |
+| + | Réalisation | 933 581 822 |  | 933 581 822 | 933 581 822 |  | 933 581 822 |
+| › 04.04 – Autres actions relatives à la police des étrangers et à la sureté des transports internationaux - Hors administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 967 083 837 |  | 967 083 837 | 967 083 837 |  | 967 083 837 |
+| + | Réalisation | 8 504 179 |  | 8 504 179 | 8 504 179 |  | 8 504 179 |
 <!-- /tableau -->
 
 L’action 04 « Police des étrangers et sûreté des transports internationaux » rassemble plusieurs aspects de la police des étrangers :
@@ -2923,12 +2888,12 @@ Par convention, la totalité des effectifs de la police aux frontières (PAF) es
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 05 – Missions de police judiciaire et | Prévision LFI y.c. FdC et AdP | 3 054 621 089 |  | 3 054 621 089 | 3 054 621 089 |  | 3 054 621 089 |
-| + concours à la justice | Réalisation | 3 101 616 901 |  | 3 101 616 901 | 3 101 616 901 |  | 3 101 616 901 |
-| › 05.01 – Missions de police judiciaire et | Prévision LFI y.c. FdC et AdP | 143 567 191 |  | 143 567 191 | 143 567 191 |  | 143 567 191 |
-| + concours à la justice - Administration centrale et cabinets | Réalisation | 2 624 622 283 |  | 2 624 622 283 | 2 624 622 283 |  | 2 624 622 283 |
-| › 05.02 – Missions de police judiciaire et | Prévision LFI y.c. FdC et AdP | 2 911 053 898 |  | 2 911 053 898 | 2 911 053 898 |  | 2 911 053 898 |
-| + concours à la justice - Hors administration centrale et cabinets | Réalisation | 476 994 618 |  | 476 994 618 | 476 994 618 |  | 476 994 618 |
+| 05 – Missions de police judiciaire et concours à la justice | Prévision LFI y.c. FdC et AdP | 3 054 621 089 |  | 3 054 621 089 | 3 054 621 089 |  | 3 054 621 089 |
+| + | Réalisation | 3 101 616 901 |  | 3 101 616 901 | 3 101 616 901 |  | 3 101 616 901 |
+| › 05.01 – Missions de police judiciaire et concours à la justice - Administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 143 567 191 |  | 143 567 191 | 143 567 191 |  | 143 567 191 |
+| + | Réalisation | 2 624 622 283 |  | 2 624 622 283 | 2 624 622 283 |  | 2 624 622 283 |
+| › 05.02 – Missions de police judiciaire et concours à la justice - Hors administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 2 911 053 898 |  | 2 911 053 898 | 2 911 053 898 |  | 2 911 053 898 |
+| + | Réalisation | 476 994 618 |  | 476 994 618 | 476 994 618 |  | 476 994 618 |
 <!-- /tableau -->
 
 L’action 05 « Missions de police judiciaire et concours à la justice » rassemble l’ensemble des activités de police judiciaire et des missions réalisées au profit de la justice ou de l’administration pénitentiaire, c’est-à-dire :
@@ -2991,8 +2956,8 @@ Par convention, la totalité des effectifs de la direction centrale de la police
 | + | Réalisation |  | 65 644 880 | 65 644 880 |  | 55 742 109 | 55 742 109 |
 | › 06.07 – Soutien (autres dépenses) | Prévision LFI y.c. FdC et AdP | 771 926 886 | 831 658 796 | 1 603 585 682 | 771 926 886 | 806 913 694 | 1 578 840 580 |
 | + | Réalisation | 147 858 669 | 879 564 822 | 1 027 423 492 | 147 858 669 | 876 318 478 | 1 024 177 147 |
-| › 06.08 – Soutien (autres dépenses) - | Prévision LFI y.c. FdC et AdP | 38 069 846 |  | 38 069 846 | 38 069 846 |  | 38 069 846 |
-| + Administration centrale et cabinets | Réalisation | 566 503 995 |  | 566 503 995 | 566 503 995 |  | 566 503 995 |
+| › 06.08 – Soutien (autres dépenses) - Administration centrale et cabinets | Prévision LFI y.c. FdC et AdP | 38 069 846 |  | 38 069 846 | 38 069 846 |  | 38 069 846 |
+| + | Réalisation | 566 503 995 |  | 566 503 995 | 566 503 995 |  | 566 503 995 |
 <!-- /tableau -->
 
 L’action 6 « Commandement, ressources humaines et logistique » (14 269 ETP) comprend l’ensemble des fonctions de soutien qui ont pour finalité de contribuer à la réalisation des autres actions du programme et s'organise autour de trois pôles (Commandement, études et coopération internationale ; Gestion des ressources humaines, formation et soutien des personnels et Gestion des moyens).
@@ -4148,8 +4113,8 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 0 | 1 219 | 1 137 | 0 | 0 | 3 439 | 5 147 | 4 658 | 6 284 |
 | Activité Biologie | Budget initial | 0 | 7 800 | 7 800 | 0 | 0 | 750 | 861 | 8 550 | 8 661 |
 | + | Compte financier * | 0 | 8 609 | 8 514 | 0 | 0 | 67 | 234 | 8 676 | 8 748 |
-| Fonctionnement courant | Budget initial | 0 | 5 814 | 5 465 | 0 | 0 | 2 791 | 3 133 | 8 605 | 8 598 |
-| + (support) | Compte financier * | 0 | 5 610 | 5 217 | 0 | 0 | 1 615 | 1 210 | 7 225 | 6 427 |
+| Fonctionnement courant (support) | Budget initial | 0 | 5 814 | 5 465 | 0 | 0 | 2 791 | 3 133 | 8 605 | 8 598 |
+| + | Compte financier * | 0 | 5 610 | 5 217 | 0 | 0 | 1 615 | 1 210 | 7 225 | 6 427 |
 | Projets européens | Budget initial | 0 | 106 | 106 | 0 | 0 | 0 | 0 | 106 | 106 |
 | + | Compte financier * | 0 | 229 | 40 | 0 | 0 | 12 | 6 | 241 | 46 |
 | Total | Budget initial | 0 | 15 120 | 14 771 | 0 | 0 | 5 051 | 7 450 | 20 171 | 22 221 |
@@ -5037,19 +5002,16 @@ Concernant le délai de prise en charge des demandes par la brigade numérique, 
 | + | Consommation 2020 | 372 308 |  |  |  | 372 308 |  |
 | 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2020 | 2 240 393 701 |  |  |  | 2 240 393 701 | 2 240 393 701 |
 | + | Consommation 2020 | 2 177 081 460 | 55 341 |  |  | 2 177 136 800 |  |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration | Prévision LFI 2020 | 2 230 760 272 |  |  |  | 2 230 760 272 | 2 230 760 272 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | Prévision LFI 2020 | 2 230 760 272 |  |  |  | 2 230 760 272 | 2 230 760 272 |
 | + | Consommation 2020 | 2 167 040 284 | 54 907 |  |  | 2 167 095 191 |  |
-| + centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | Prévision LFI 2020 | 9 633 429 |  |  |  | 9 633 429 | 9 633 429 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | Prévision LFI 2020 | 9 633 429 |  |  |  | 9 633 429 | 9 633 429 |
 | + | Consommation 2020 | 10 041 176 | 433 |  |  | 10 041 610 |  |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | Prévision LFI 2020 | 1 067 292 276 | 1 942 183 702 | 139 334 787 | 5 000 000 | 3 153 810 765 | 3 296 984 874 |
 | + | Consommation 2020 | 1 027 362 644 | 1 637 368 623 | 167 978 938 | 10 239 404 | 2 842 949 608 |  |
 | › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI 2020 | 917 889 723 | 1 942 183 702 | 139 334 787 | 5 000 000 | 3 004 408 212 | 3 147 582 321 |
 | + | Consommation 2020 | 891 004 102 | 1 637 271 203 | 167 978 938 | 10 239 404 | 2 706 493 646 |  |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | Prévision LFI 2020 | 149 402 553 |  |  |  | 149 402 553 | 149 402 553 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | Prévision LFI 2020 | 149 402 553 |  |  |  | 149 402 553 | 149 402 553 |
 | + | Consommation 2020 | 136 358 542 | 97 420 |  |  | 136 455 962 |  |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | Prévision LFI 2020 | 158 108 540 |  |  |  | 158 108 540 | 158 108 540 |
 | + | Consommation 2020 | 143 182 557 | 556 |  |  | 143 183 113 |  |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2020 | 157 000 117 |  |  |  | 157 000 117 | 157 000 117 |
@@ -5087,19 +5049,16 @@ Concernant le délai de prise en charge des demandes par la brigade numérique, 
 | + | Consommation 2020 | 372 308 |  |  |  | 372 308 |  |
 | 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2020 | 2 240 393 701 |  |  |  | 2 240 393 701 | 2 240 393 701 |
 | + | Consommation 2020 | 2 177 081 460 | 55 341 |  |  | 2 177 136 800 |  |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration | Prévision LFI 2020 | 2 230 760 272 |  |  |  | 2 230 760 272 | 2 230 760 272 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | Prévision LFI 2020 | 2 230 760 272 |  |  |  | 2 230 760 272 | 2 230 760 272 |
 | + | Consommation 2020 | 2 167 040 284 | 54 907 |  |  | 2 167 095 191 |  |
-| + centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | Prévision LFI 2020 | 9 633 429 |  |  |  | 9 633 429 | 9 633 429 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | Prévision LFI 2020 | 9 633 429 |  |  |  | 9 633 429 | 9 633 429 |
 | + | Consommation 2020 | 10 041 176 | 433 |  |  | 10 041 610 |  |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | Prévision LFI 2020 | 1 067 292 276 | 1 103 972 905 | 163 749 430 | 14 422 539 | 2 349 437 150 | 2 492 611 259 |
 | + | Consommation 2020 | 1 027 362 644 | 1 215 229 882 | 170 723 403 | 12 621 817 | 2 425 937 747 |  |
 | › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI 2020 | 917 889 723 | 1 103 972 905 | 163 749 430 | 14 422 539 | 2 200 034 597 | 2 343 208 706 |
 | + | Consommation 2020 | 891 004 102 | 1 215 178 609 | 170 723 403 | 12 621 817 | 2 289 527 931 |  |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | Prévision LFI 2020 | 149 402 553 |  |  |  | 149 402 553 | 149 402 553 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | Prévision LFI 2020 | 149 402 553 |  |  |  | 149 402 553 | 149 402 553 |
 | + | Consommation 2020 | 136 358 542 | 51 274 |  |  | 136 409 816 |  |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | Prévision LFI 2020 | 158 108 540 |  |  |  | 158 108 540 | 158 108 540 |
 | + | Consommation 2020 | 143 182 557 | 556 |  |  | 143 183 113 |  |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2020 | 157 000 117 |  |  |  | 157 000 117 | 157 000 117 |
@@ -5139,19 +5098,16 @@ Concernant le délai de prise en charge des demandes par la brigade numérique, 
 | + | Consommation 2019 | 367 360 |  |  |  |  | 367 360 |
 | 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2019 | 2 085 546 511 |  |  |  | 2 085 546 511 | 2 085 546 511 |
 | + | Consommation 2019 | 2 157 481 401 |  |  |  |  | 2 157 481 401 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration | Prévision LFI 2019 | 2 075 451 146 |  |  |  | 2 075 451 146 | 2 075 451 146 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | Prévision LFI 2019 | 2 075 451 146 |  |  |  | 2 075 451 146 | 2 075 451 146 |
 | + | Consommation 2019 | 2 147 594 814 |  |  |  |  | 2 147 594 814 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | Prévision LFI 2019 | 10 095 365 |  |  |  | 10 095 365 | 10 095 365 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | Prévision LFI 2019 | 10 095 365 |  |  |  | 10 095 365 | 10 095 365 |
 | + | Consommation 2019 | 9 886 587 |  |  |  |  | 9 886 587 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | Prévision LFI 2019 | 1 063 305 893 | 1 836 718 239 | 170 000 000 | 5 485 923 | 3 075 510 055 | 3 110 288 732 |
 | + | Consommation 2019 | 1 014 526 851 | 1 832 126 878 | 136 522 023 | 16 145 696 |  | 2 999 321 448 |
 | › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI 2019 | 901 516 570 | 1 836 718 239 | 170 000 000 | 5 485 923 | 2 913 720 732 | 2 948 499 409 |
 | + | Consommation 2019 | 853 374 323 | 1 832 111 682 | 136 522 023 | 16 145 696 |  | 2 838 153 724 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | Prévision LFI 2019 | 161 789 323 |  |  |  | 161 789 323 | 161 789 323 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | Prévision LFI 2019 | 161 789 323 |  |  |  | 161 789 323 | 161 789 323 |
 | + | Consommation 2019 | 161 152 527 | 15 197 |  |  |  | 161 167 724 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | Prévision LFI 2019 | 136 317 371 |  |  |  | 136 317 371 | 136 317 371 |
 | + | Consommation 2019 | 152 496 574 |  |  |  |  | 152 496 574 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2019 | 135 161 254 |  |  |  | 135 161 254 | 135 161 254 |
@@ -5186,19 +5142,16 @@ Concernant le délai de prise en charge des demandes par la brigade numérique, 
 | + | Consommation 2019 | 367 360 |  |  |  |  | 367 360 |
 | 03 – Missions de police judiciaire et concours à la justice | Prévision LFI 2019 | 2 085 546 511 |  |  |  | 2 085 546 511 | 2 085 546 511 |
 | + | Consommation 2019 | 2 157 481 401 |  |  |  |  | 2 157 481 401 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration | Prévision LFI 2019 | 2 075 451 146 |  |  |  | 2 075 451 146 | 2 075 451 146 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | Prévision LFI 2019 | 2 075 451 146 |  |  |  | 2 075 451 146 | 2 075 451 146 |
 | + | Consommation 2019 | 2 147 594 814 |  |  |  |  | 2 147 594 814 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | Prévision LFI 2019 | 10 095 365 |  |  |  | 10 095 365 | 10 095 365 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | Prévision LFI 2019 | 10 095 365 |  |  |  | 10 095 365 | 10 095 365 |
 | + | Consommation 2019 | 9 886 587 |  |  |  |  | 9 886 587 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | Prévision LFI 2019 | 1 063 305 893 | 1 141 041 189 | 173 958 612 | 6 985 923 | 2 385 291 617 | 2 420 070 294 |
 | + | Consommation 2019 | 1 014 526 851 | 1 183 125 219 | 148 027 860 | 12 761 645 |  | 2 358 441 574 |
 | › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI 2019 | 901 516 570 | 1 141 041 189 | 173 958 612 | 6 985 923 | 2 223 502 294 | 2 258 280 971 |
 | + | Consommation 2019 | 853 374 323 | 1 183 110 022 | 148 027 860 | 12 761 645 |  | 2 197 273 850 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | Prévision LFI 2019 | 161 789 323 |  |  |  | 161 789 323 | 161 789 323 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | Prévision LFI 2019 | 161 789 323 |  |  |  | 161 789 323 | 161 789 323 |
 | + | Consommation 2019 | 161 152 527 | 15 197 |  |  |  | 161 167 724 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | Prévision LFI 2019 | 136 317 371 |  |  |  | 136 317 371 | 136 317 371 |
 | + | Consommation 2019 | 152 496 574 |  |  |  |  | 152 496 574 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI 2019 | 135 161 254 |  |  |  | 135 161 254 | 135 161 254 |
@@ -5445,19 +5398,16 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 | + | Consommation | 372 308 |  | 372 308 | 372 308 |  | 372 308 |
 | 03 – Missions de police judiciaire et concours à la justice | Prévision LFI | 2 240 393 701 |  | 2 240 393 701 | 2 240 393 701 |  | 2 240 393 701 |
 | + | Consommation | 2 177 081 460 | 55 341 | 2 177 136 800 | 2 177 081 460 | 55 341 | 2 177 136 800 |
-| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration | Prévision LFI | 2 230 760 272 |  | 2 230 760 272 | 2 230 760 272 |  | 2 230 760 272 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | Prévision LFI | 2 230 760 272 |  | 2 230 760 272 | 2 230 760 272 |  | 2 230 760 272 |
 | + | Consommation | 2 167 040 284 | 54 907 | 2 167 095 191 | 2 167 040 284 | 54 907 | 2 167 095 191 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
-| › 03.02 – Missions de police judiciaire et concours à la justice - administration | Prévision LFI | 9 633 429 |  | 9 633 429 | 9 633 429 |  | 9 633 429 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | Prévision LFI | 9 633 429 |  | 9 633 429 | 9 633 429 |  | 9 633 429 |
 | + | Consommation | 10 041 176 | 433 | 10 041 610 | 10 041 176 | 433 | 10 041 610 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 04 – Commandement, ressources humaines et logistique | Prévision LFI | 1 067 292 276 | 2 086 518 489 | 3 296 984 874 | 1 067 292 276 | 1 282 144 874 | 2 492 611 259 |
 | + | Consommation | 1 027 362 644 | 1 815 586 964 | 2 842 949 608 | 1 027 362 644 | 1 398 575 102 | 2 425 937 747 |
 | › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI | 917 889 723 | 2 086 518 489 | 3 147 582 321 | 917 889 723 | 1 282 144 874 | 2 343 208 706 |
 | + | Consommation | 891 004 102 | 1 815 489 544 | 2 706 493 646 | 891 004 102 | 1 398 523 829 | 2 289 527 931 |
-| › 04.02 – Commandement, ressources humaines et logistique - administration | Prévision LFI | 149 402 553 |  | 149 402 553 | 149 402 553 |  | 149 402 553 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | Prévision LFI | 149 402 553 |  | 149 402 553 | 149 402 553 |  | 149 402 553 |
 | + | Consommation | 136 358 542 | 97 420 | 136 455 962 | 136 358 542 | 51 274 | 136 409 816 |
-| + centrale et cabinet |  |  |  |  |  |  |  |
 | 05 – Exercice des missions militaires | Prévision LFI | 158 108 540 |  | 158 108 540 | 158 108 540 |  | 158 108 540 |
 | + | Consommation | 143 182 557 | 556 | 143 183 113 | 143 182 557 | 556 | 143 183 113 |
 | › 05.01 – Exercice des missions militaires - hors administration centrale et cabinet | Prévision LFI | 157 000 117 |  | 157 000 117 | 157 000 117 |  | 157 000 117 |
@@ -6501,12 +6451,12 @@ Aucune dépense de HT2 n'a été exécutée sur cette action. La consommation af
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 03 – Missions de police judiciaire et | Prévision LFI y.c. FdC et AdP | 2 240 393 701 |  | 2 240 393 701 | 2 240 393 701 |  | 2 240 393 701 |
-| + concours à la justice | Réalisation | 2 177 081 460 | 55 341 | 2 177 136 800 | 2 177 081 460 | 55 341 | 2 177 136 800 |
-| › 03.01 – Missions de police judiciaire et | Prévision LFI y.c. FdC et AdP | 2 230 760 272 |  | 2 230 760 272 | 2 230 760 272 |  | 2 230 760 272 |
-| + concours à la justice - hors administration centrale et cabinet | Réalisation | 2 167 040 284 | 54 907 | 2 167 095 191 | 2 167 040 284 | 54 907 | 2 167 095 191 |
-| › 03.02 – Missions de police judiciaire et | Prévision LFI y.c. FdC et AdP | 9 633 429 |  | 9 633 429 | 9 633 429 |  | 9 633 429 |
-| + concours à la justice - administration centrale et cabinet | Réalisation | 10 041 176 | 433 | 10 041 610 | 10 041 176 | 433 | 10 041 610 |
+| 03 – Missions de police judiciaire et concours à la justice | Prévision LFI y.c. FdC et AdP | 2 240 393 701 |  | 2 240 393 701 | 2 240 393 701 |  | 2 240 393 701 |
+| + | Réalisation | 2 177 081 460 | 55 341 | 2 177 136 800 | 2 177 081 460 | 55 341 | 2 177 136 800 |
+| › 03.01 – Missions de police judiciaire et concours à la justice - hors administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 2 230 760 272 |  | 2 230 760 272 | 2 230 760 272 |  | 2 230 760 272 |
+| + | Réalisation | 2 167 040 284 | 54 907 | 2 167 095 191 | 2 167 040 284 | 54 907 | 2 167 095 191 |
+| › 03.02 – Missions de police judiciaire et concours à la justice - administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 9 633 429 |  | 9 633 429 | 9 633 429 |  | 9 633 429 |
+| + | Réalisation | 10 041 176 | 433 | 10 041 610 | 10 041 176 | 433 | 10 041 610 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6545,12 +6495,12 @@ Aucune dépense de HT2 n'a été exécutée sur cette action. La consommation af
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Commandement, ressources | Prévision LFI y.c. FdC et AdP | 1 167 593 551 | 2 129 391 323 | 3 296 984 874 | 1 167 593 551 | 1 325 017 708 | 2 492 611 259 |
-| + humaines et logistique | Réalisation | 1 027 362 644 | 1 815 586 964 | 2 842 949 608 | 1 027 362 644 | 1 398 575 102 | 2 425 937 747 |
-| › 04.01 – Commandement, ressources | Prévision LFI y.c. FdC et AdP | 1 018 190 998 | 2 129 391 323 | 3 147 582 321 | 1 018 190 998 | 1 325 017 708 | 2 343 208 706 |
-| + humaines et logistique | Réalisation | 891 004 102 | 1 815 489 544 | 2 706 493 646 | 891 004 102 | 1 398 523 829 | 2 289 527 931 |
-| › 04.02 – Commandement, ressources | Prévision LFI y.c. FdC et AdP | 149 402 553 |  | 149 402 553 | 149 402 553 |  | 149 402 553 |
-| + humaines et logistique - administration centrale et cabinet | Réalisation | 136 358 542 | 97 420 | 136 455 962 | 136 358 542 | 51 274 | 136 409 816 |
+| 04 – Commandement, ressources humaines et logistique | Prévision LFI y.c. FdC et AdP | 1 167 593 551 | 2 129 391 323 | 3 296 984 874 | 1 167 593 551 | 1 325 017 708 | 2 492 611 259 |
+| + | Réalisation | 1 027 362 644 | 1 815 586 964 | 2 842 949 608 | 1 027 362 644 | 1 398 575 102 | 2 425 937 747 |
+| › 04.01 – Commandement, ressources humaines et logistique | Prévision LFI y.c. FdC et AdP | 1 018 190 998 | 2 129 391 323 | 3 147 582 321 | 1 018 190 998 | 1 325 017 708 | 2 343 208 706 |
+| + | Réalisation | 891 004 102 | 1 815 489 544 | 2 706 493 646 | 891 004 102 | 1 398 523 829 | 2 289 527 931 |
+| › 04.02 – Commandement, ressources humaines et logistique - administration centrale et cabinet | Prévision LFI y.c. FdC et AdP | 149 402 553 |  | 149 402 553 | 149 402 553 |  | 149 402 553 |
+| + | Réalisation | 136 358 542 | 97 420 | 136 455 962 | 136 358 542 | 51 274 | 136 409 816 |
 <!-- /tableau -->
 
 L'action n° 04 regroupe les dépenses de personnels concourant aux missions de commandement, aux ressources humaines et à la logistique. Les dépenses de personnels sont ventilées sur l'ensemble des actions du programme.
@@ -8554,9 +8504,8 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2020, 99 SIS 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prévention et gestion de crises | Prévision LFI 2020 | 11 347 486 | 13 564 056 | 560 000 | 3 740 000 |  | 29 211 542 | 29 251 542 |
 | + | Consommation 2020 | 11 126 913 | 10 965 205 | 1 994 619 | 10 288 970 |  | 34 375 707 |  |
-| 12 – Préparation et interventions spécialisées des moyens | Prévision LFI 2020 | 167 644 740 | 118 848 998 | 34 488 581 |  |  | 320 982 319 | 322 994 637 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI 2020 | 167 644 740 | 118 848 998 | 34 488 581 |  |  | 320 982 319 | 322 994 637 |
 | + | Consommation 2020 | 164 401 418 | 66 645 578 | 40 337 733 |  |  | 271 384 729 |  |
-| + nationaux |  |  |  |  |  |  |  |  |
 | 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI 2020 | 2 551 300 | 14 401 709 |  | 108 520 876 | 6 053 520 | 131 527 405 | 131 527 405 |
 | + | Consommation 2020 | 2 628 062 | 15 494 597 |  | 133 970 525 | 5 899 520 | 157 992 704 |  |
 | 14 – Fonctionnement, soutien et logistique | Prévision LFI 2020 | 4 640 103 | 4 985 801 | 32 000 | 18 000 |  | 9 675 904 | 9 675 904 |
@@ -8577,9 +8526,8 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2020, 99 SIS 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prévention et gestion de crises | Prévision LFI 2020 | 11 347 486 | 13 199 023 | 1 585 548 | 3 740 000 |  | 29 872 057 | 29 912 057 |
 | + | Consommation 2020 | 11 126 913 | 9 788 594 | 2 285 369 | 7 711 374 |  | 30 912 250 |  |
-| 12 – Préparation et interventions spécialisées des moyens | Prévision LFI 2020 | 167 644 740 | 90 143 173 | 89 188 676 |  |  | 346 976 589 | 348 988 907 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI 2020 | 167 644 740 | 90 143 173 | 89 188 676 |  |  | 346 976 589 | 348 988 907 |
 | + | Consommation 2020 | 164 401 418 | 98 291 581 | 93 142 986 |  |  | 355 835 985 |  |
-| + nationaux |  |  |  |  |  |  |  |  |
 | 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI 2020 | 2 551 300 | 14 401 709 |  | 108 520 876 | 6 053 520 | 131 527 405 | 131 527 405 |
 | + | Consommation 2020 | 2 628 062 | 15 495 429 |  | 134 334 765 | 5 899 520 | 158 357 776 |  |
 | 14 – Fonctionnement, soutien et logistique | Prévision LFI 2020 | 4 640 103 | 4 985 801 | 32 000 | 18 000 |  | 9 675 904 | 9 675 904 |
@@ -8605,9 +8553,8 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2020, 99 SIS 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prévention et gestion de crises | Prévision LFI 2019 | 11 414 601 | 14 994 473 | 23 500 000 | 3 740 000 |  | 53 649 074 | 53 699 366 |
 | + | Consommation 2019 | 11 389 016 | 20 225 641 | 3 225 413 | 6 186 908 |  |  | 41 026 977 |
-| 12 – Préparation et interventions spécialisées des moyens | Prévision LFI 2019 | 162 449 806 | 61 957 966 | 16 100 370 |  |  | 240 508 142 | 240 858 142 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI 2019 | 162 449 806 | 61 957 966 | 16 100 370 |  |  | 240 508 142 | 240 858 142 |
 | + | Consommation 2019 | 161 993 967 | 59 952 062 | 18 941 183 | 3 841 |  |  | 240 891 052 |
-| + nationaux |  |  |  |  |  |  |  |  |
 | 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI 2019 | 2 858 876 | 26 767 098 | 2 400 000 | 113 074 918 | 6 109 548 | 151 210 440 | 165 230 690 |
 | + | Consommation 2019 | 2 464 191 | 38 581 059 | 2 601 761 | 108 750 875 | 5 995 548 |  | 158 393 435 |
 | 14 – Fonctionnement, soutien et logistique | Prévision LFI 2019 | 6 593 780 | 5 524 173 | 272 000 | 18 000 |  | 12 407 953 | 12 407 953 |
@@ -8625,9 +8572,8 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2020, 99 SIS 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Prévention et gestion de crises | Prévision LFI 2019 | 11 414 601 | 15 394 473 | 4 900 000 | 3 740 000 |  | 35 449 074 | 35 499 366 |
 | + | Consommation 2019 | 11 389 016 | 19 609 770 | 4 488 072 | 6 323 588 |  |  | 41 810 445 |
-| 12 – Préparation et interventions spécialisées des moyens | Prévision LFI 2019 | 162 449 806 | 82 933 864 | 93 543 010 |  |  | 338 926 680 | 339 276 680 |
+| 12 – Préparation et interventions spécialisées des moyens nationaux | Prévision LFI 2019 | 162 449 806 | 82 933 864 | 93 543 010 |  |  | 338 926 680 | 339 276 680 |
 | + | Consommation 2019 | 161 993 967 | 84 913 516 | 89 905 903 | 18 011 |  |  | 336 831 397 |
-| + nationaux |  |  |  |  |  |  |  |  |
 | 13 – Soutien aux acteurs de la sécurité civile | Prévision LFI 2019 | 2 858 876 | 22 995 667 | 4 900 000 | 113 074 918 | 6 109 548 | 149 939 009 | 163 959 259 |
 | + | Consommation 2019 | 2 464 191 | 36 425 718 | 3 091 552 | 110 580 105 | 5 995 548 |  | 158 557 114 |
 | 14 – Fonctionnement, soutien et logistique | Prévision LFI 2019 | 6 593 780 | 5 924 173 | 272 000 | 18 000 |  | 12 807 953 | 12 807 953 |

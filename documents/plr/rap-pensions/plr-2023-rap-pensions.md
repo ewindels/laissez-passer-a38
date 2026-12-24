@@ -920,9 +920,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de | Prévision LFI | 50 293 561 400 | 2 900 000 | 50 296 461 400 | 50 293 561 400 | 2 900 000 | 50 296 461 400 |
+| 01 – Fonctionnaires civils relevant du code des pensions civiles et militaires de retraite | Prévision LFI | 50 293 561 400 | 2 900 000 | 50 296 461 400 | 50 293 561 400 | 2 900 000 | 50 296 461 400 |
 | + | Consommation | 50 257 563 973 | 2 550 391 | 50 260 114 364 | 50 257 563 331 | 2 550 391 | 50 260 113 722 |
-| + retraite |  |  |  |  |  |  |  |
 | 02 – Militaires relevant du code des pensions civiles et militaires de retraite | Prévision LFI | 10 564 900 655 | 100 000 | 10 565 000 655 | 10 564 900 655 | 100 000 | 10 565 000 655 |
 | + | Consommation | 10 539 433 627 | 21 632 | 10 539 455 259 | 10 539 433 627 | 21 632 | 10 539 455 259 |
 | 03 – Allocations temporaires d'invalidité | Prévision LFI | 138 255 778 | 50 000 | 138 305 778 | 138 255 778 | 50 000 | 138 305 778 |

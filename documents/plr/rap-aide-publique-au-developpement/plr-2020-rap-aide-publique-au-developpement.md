@@ -2855,8 +2855,8 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 | + | Consommation 2020 |  | 60 081 390 | 295 943 033 | 356 024 423 |  |
 | 07 – Coopération communautaire | Prévision LFI 2020 |  |  | 842 408 360 | 842 408 360 | 842 408 360 |
 | + | Consommation 2020 |  |  | 842 408 360 | 842 408 360 |  |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2020 | 161 448 923 |  |  | 161 448 923 | 161 448 923 |
-| + "Solidarité à l'égard des pays en développement" | Consommation 2020 | 152 219 620 |  | 388 143 | 152 607 762 |  |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2020 | 161 448 923 |  |  | 161 448 923 | 161 448 923 |
+| + | Consommation 2020 | 152 219 620 |  | 388 143 | 152 607 762 |  |
 | 09 – Actions de co-développement | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 220 864 | 465 | 1 421 227 | 1 642 555 |  |
 | Total des AE prévues en LFI |  | 161 448 923 | 84 997 743 | 2 588 424 842 | 2 834 871 508 | 2 834 871 508 |
@@ -2879,8 +2879,8 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 | + | Consommation 2020 |  | 5 831 992 | 296 943 033 | 302 775 025 |  |
 | 07 – Coopération communautaire | Prévision LFI 2020 |  |  | 842 408 360 | 842 408 360 | 842 408 360 |
 | + | Consommation 2020 |  |  | 842 408 360 | 842 408 360 |  |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2020 | 161 448 923 |  |  | 161 448 923 | 161 448 923 |
-| + "Solidarité à l'égard des pays en développement" | Consommation 2020 | 152 219 620 |  | 373 623 | 152 593 242 |  |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2020 | 161 448 923 |  |  | 161 448 923 | 161 448 923 |
+| + | Consommation 2020 | 152 219 620 |  | 373 623 | 152 593 242 |  |
 | 09 – Actions de co-développement | Prévision LFI 2020 |  |  |  | 0 | 0 |
 | + | Consommation 2020 | 220 864 | 465 | 1 421 227 | 1 642 555 |  |
 | Total des CP prévus en LFI |  | 161 448 923 | 7 389 585 | 1 962 674 842 | 2 131 513 350 | 2 131 513 350 |
@@ -2908,8 +2908,8 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 | + | Consommation 2019 |  | 3 433 995 | 216 960 724 |  | 220 394 719 |
 | 07 – Coopération communautaire | Prévision LFI 2019 |  |  | 863 033 740 | 863 033 740 | 863 033 740 |
 | + | Consommation 2019 |  |  | 842 408 360 |  | 842 408 360 |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
-| + "Solidarité à l'égard des pays en développement" | Consommation 2019 | 155 853 113 | 1 834 | 190 513 |  | 156 045 460 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
+| + | Consommation 2019 | 155 853 113 | 1 834 | 190 513 |  | 156 045 460 |
 | 09 – Actions de co-développement | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 31 108 |  | 1 436 610 |  | 1 467 719 |
 | Total des AE prévues en LFI 153 150 588 853 872 3 040 349 060 |  |  |  |  | 3 194 353 520 | 3 194 353 520 |
@@ -2929,8 +2929,8 @@ L’absence de nouveaux engagements du FED à compter du 1er janvier 2021 et la 
 | + | Consommation 2019 |  | 6 334 491 | 215 960 724 |  | 222 295 214 |
 | 07 – Coopération communautaire | Prévision LFI 2019 |  |  | 863 033 740 | 863 033 740 | 863 033 740 |
 | + | Consommation 2019 |  |  | 842 408 360 |  | 842 408 360 |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
-| + "Solidarité à l'égard des pays en développement" | Consommation 2019 | 155 853 113 | 1 834 | 190 513 |  | 156 045 460 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2019 | 153 150 588 |  |  | 153 150 588 | 153 150 588 |
+| + | Consommation 2019 | 155 853 113 | 1 834 | 190 513 |  | 156 045 460 |
 | 09 – Actions de co-développement | Prévision LFI 2019 |  |  |  | 0 | 0 |
 | + | Consommation 2019 | 31 108 |  | 1 415 680 |  | 1 446 788 |
 | Total des CP prévus en LFI 153 150 588 6 567 133 1 844 026 048 |  |  |  |  | 2 003 743 769 | 2 003 743 769 |
@@ -3088,9 +3088,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 356 024 423 | 356 024 423 |  | 302 775 025 | 302 775 025 |
 | 07 – Coopération communautaire | Prévision LFI |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
 | + | Consommation |  | 842 408 360 | 842 408 360 |  | 842 408 360 | 842 408 360 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays | Prévision LFI | 161 448 923 |  | 161 448 923 | 161 448 923 |  | 161 448 923 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI | 161 448 923 |  | 161 448 923 | 161 448 923 |  | 161 448 923 |
 | + | Consommation | 152 219 620 | 388 143 | 152 607 762 | 152 219 620 | 373 623 | 152 593 242 |
-| + en développement" |  |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI |  |  | 0 |  |  | 0 |
 | + | Consommation | 220 864 | 1 421 691 | 1 642 555 | 220 864 | 1 421 691 | 1 642 555 |
 | Total des crédits prévus en LFI * |  | 161 448 923 | 2 673 422 585 | 2 834 871 508 | 161 448 923 | 1 970 064 427 | 2 131 513 350 |

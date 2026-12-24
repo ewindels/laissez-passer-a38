@@ -538,16 +538,16 @@ Source des données : contrats d’études préalables aux placements et contrat
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2014 |  | 4 762 000 000 | 4 762 000 000 | 4 762 000 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2014 |  | 2 135 133 562 | 2 135 133 562 |  |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2014 |  | 378 000 000 | 378 000 000 | 378 000 000 |
-| + parts ou droits de société | Consommation 2014 |  | 384 423 340 | 384 423 340 |  |
-| 04 – Autres investissements financiers de | Prévision LFI 2014 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2014 |  | 2 500 000 | 2 500 000 |  |
-| 05 – Prestations de services : | Prévision LFI 2014 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2014 | 1 876 333 |  | 1 876 333 |  |
-| 06 – Versements au profit du Mécanisme | Prévision LFI 2014 |  | 3 261 744 000 | 3 261 744 000 | 3 261 744 000 |
-| + européen de stabilité | Consommation 2014 |  | 3 261 744 000 | 3 261 744 000 |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2014 |  | 4 762 000 000 | 4 762 000 000 | 4 762 000 000 |
+| + | Consommation 2014 |  | 2 135 133 562 | 2 135 133 562 |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2014 |  | 378 000 000 | 378 000 000 | 378 000 000 |
+| + | Consommation 2014 |  | 384 423 340 | 384 423 340 |  |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2014 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2014 |  | 2 500 000 | 2 500 000 |  |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2014 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2014 | 1 876 333 |  | 1 876 333 |  |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2014 |  | 3 261 744 000 | 3 261 744 000 | 3 261 744 000 |
+| + | Consommation 2014 |  | 3 261 744 000 | 3 261 744 000 |  |
 | Total des AE prévues en LFI |  | 100 000 000 | 8 411 744 000 | 8 511 744 000 | 8 511 744 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+2 786 918 083 |  | \+2 786 918 083 |  |
@@ -562,16 +562,16 @@ Source des données : contrats d’études préalables aux placements et contrat
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2014 |  | 4 762 000 000 | 4 762 000 000 | 4 762 000 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2014 |  | 2 135 133 562 | 2 135 133 562 |  |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2014 |  | 378 000 000 | 378 000 000 | 378 000 000 |
-| + parts ou droits de société | Consommation 2014 |  | 384 423 340 | 384 423 340 |  |
-| 04 – Autres investissements financiers de | Prévision LFI 2014 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2014 |  | 2 500 000 | 2 500 000 |  |
-| 05 – Prestations de services : | Prévision LFI 2014 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2014 | 1 876 333 |  | 1 876 333 |  |
-| 06 – Versements au profit du Mécanisme | Prévision LFI 2014 |  | 3 261 744 000 | 3 261 744 000 | 3 261 744 000 |
-| + européen de stabilité | Consommation 2014 |  | 3 261 744 000 | 3 261 744 000 |  |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2014 |  | 4 762 000 000 | 4 762 000 000 | 4 762 000 000 |
+| + | Consommation 2014 |  | 2 135 133 562 | 2 135 133 562 |  |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2014 |  | 378 000 000 | 378 000 000 | 378 000 000 |
+| + | Consommation 2014 |  | 384 423 340 | 384 423 340 |  |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2014 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2014 |  | 2 500 000 | 2 500 000 |  |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2014 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2014 | 1 876 333 |  | 1 876 333 |  |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2014 |  | 3 261 744 000 | 3 261 744 000 | 3 261 744 000 |
+| + | Consommation 2014 |  | 3 261 744 000 | 3 261 744 000 |  |
 | Total des CP prévus en LFI |  | 100 000 000 | 8 411 744 000 | 8 511 744 000 | 8 511 744 000 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+2 786 918 083 |  | \+2 786 918 083 |  |
@@ -591,16 +591,16 @@ Source des données : contrats d’études préalables aux placements et contrat
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2013 |  | 2 089 003 000 | 2 089 003 000 | 2 089 003 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2013 |  | 2 410 505 915 |  | 2 410 505 915 |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2013 |  | 418 000 000 | 418 000 000 | 418 000 000 |
-| + parts ou droits de société | Consommation 2013 |  | 634 721 582 |  | 634 721 582 |
-| 04 – Autres investissements financiers de | Prévision LFI 2013 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2013 |  | 299 990 860 |  | 299 990 860 |
-| 05 – Prestations de services : | Prévision LFI 2013 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2013 | 3 116 402 |  |  | 3 116 402 |
-| 06 – Versements au profit du Mécanisme | Prévision LFI 2013 |  | 6 523 488 000 | 6 523 488 000 | 6 523 488 000 |
-| + européen de stabilité | Consommation 2013 |  | 6 523 488 000 |  | 6 523 488 000 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2013 |  | 2 089 003 000 | 2 089 003 000 | 2 089 003 000 |
+| + | Consommation 2013 |  | 2 410 505 915 |  | 2 410 505 915 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2013 |  | 418 000 000 | 418 000 000 | 418 000 000 |
+| + | Consommation 2013 |  | 634 721 582 |  | 634 721 582 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2013 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2013 |  | 299 990 860 |  | 299 990 860 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2013 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2013 | 3 116 402 |  |  | 3 116 402 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2013 |  | 6 523 488 000 | 6 523 488 000 | 6 523 488 000 |
+| + | Consommation 2013 |  | 6 523 488 000 |  | 6 523 488 000 |
 | Total des AE prévues en LFI |  | 100 000 000 | 9 040 491 000 | 9 140 491 000 | 9 140 491 000 |
 | Total des AE consommées |  | 3 116 402 | 9 868 706 357 |  | 9 871 822 759 |
 <!-- /tableau -->
@@ -612,16 +612,16 @@ Source des données : contrats d’études préalables aux placements et contrat
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, dotations | Prévision LFI 2013 |  | 2 089 003 000 | 2 089 003 000 | 2 089 003 000 |
-| + en fonds propres, avances d'actionnaire et prêts assimilés | Consommation 2013 |  | 2 410 505 915 |  | 2 410 505 915 |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI 2013 |  | 418 000 000 | 418 000 000 | 418 000 000 |
-| + parts ou droits de société | Consommation 2013 |  | 634 721 582 |  | 634 721 582 |
-| 04 – Autres investissements financiers de | Prévision LFI 2013 |  | 10 000 000 | 10 000 000 | 10 000 000 |
-| + nature patrimoniale | Consommation 2013 |  | 299 990 860 |  | 299 990 860 |
-| 05 – Prestations de services : | Prévision LFI 2013 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation 2013 | 3 116 402 |  |  | 3 116 402 |
-| 06 – Versements au profit du Mécanisme | Prévision LFI 2013 |  | 6 523 488 000 | 6 523 488 000 | 6 523 488 000 |
-| + européen de stabilité | Consommation 2013 |  | 6 523 488 000 |  | 6 523 488 000 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI 2013 |  | 2 089 003 000 | 2 089 003 000 | 2 089 003 000 |
+| + | Consommation 2013 |  | 2 410 505 915 |  | 2 410 505 915 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI 2013 |  | 418 000 000 | 418 000 000 | 418 000 000 |
+| + | Consommation 2013 |  | 634 721 582 |  | 634 721 582 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI 2013 |  | 10 000 000 | 10 000 000 | 10 000 000 |
+| + | Consommation 2013 |  | 299 990 860 |  | 299 990 860 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI 2013 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation 2013 | 3 116 402 |  |  | 3 116 402 |
+| 06 – Versements au profit du Mécanisme européen de stabilité | Prévision LFI 2013 |  | 6 523 488 000 | 6 523 488 000 | 6 523 488 000 |
+| + | Consommation 2013 |  | 6 523 488 000 |  | 6 523 488 000 |
 | Total des CP prévus en LFI |  | 100 000 000 | 9 040 491 000 | 9 140 491 000 | 9 140 491 000 |
 | Total des CP consommés |  | 3 116 402 | 9 868 706 357 |  | 9 871 822 759 |
 <!-- /tableau -->
@@ -688,14 +688,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Augmentations de capital, | Prévision LFI |  | 4 762 000 000 | 4 762 000 000 |  | 4 762 000 000 | 4 762 000 000 |
-| + dotations en fonds propres, avances d'actionnaire et prêts assimilés | Consommation |  | 2 135 133 562 | 2 135 133 562 |  | 2 135 133 562 | 2 135 133 562 |
-| 03 – Achats ou souscriptions de titres, | Prévision LFI |  | 378 000 000 | 378 000 000 |  | 378 000 000 | 378 000 000 |
-| + parts ou droits de société | Consommation |  | 384 423 340 | 384 423 340 |  | 384 423 340 | 384 423 340 |
-| 04 – Autres investissements financiers | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
-| + de nature patrimoniale | Consommation |  | 2 500 000 | 2 500 000 |  | 2 500 000 | 2 500 000 |
-| 05 – Prestations de services : | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
-| + commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Consommation |  | 1 876 333 | 1 876 333 |  | 1 876 333 | 1 876 333 |
+| 01 – Augmentations de capital, dotations en fonds propres, avances d'actionnaire et prêts assimilés | Prévision LFI |  | 4 762 000 000 | 4 762 000 000 |  | 4 762 000 000 | 4 762 000 000 |
+| + | Consommation |  | 2 135 133 562 | 2 135 133 562 |  | 2 135 133 562 | 2 135 133 562 |
+| 03 – Achats ou souscriptions de titres, parts ou droits de société | Prévision LFI |  | 378 000 000 | 378 000 000 |  | 378 000 000 | 378 000 000 |
+| + | Consommation |  | 384 423 340 | 384 423 340 |  | 384 423 340 | 384 423 340 |
+| 04 – Autres investissements financiers de nature patrimoniale | Prévision LFI |  | 10 000 000 | 10 000 000 |  | 10 000 000 | 10 000 000 |
+| + | Consommation |  | 2 500 000 | 2 500 000 |  | 2 500 000 | 2 500 000 |
+| 05 – Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l'État | Prévision LFI |  | 100 000 000 | 100 000 000 |  | 100 000 000 | 100 000 000 |
+| + | Consommation |  | 1 876 333 | 1 876 333 |  | 1 876 333 | 1 876 333 |
 | 06 – Versements au profit du |  |  | 3 261 744 000 | 3 261 744 000 |  | 3 261 744 000 | 3 261 744 000 |
 | › Mécanisme européen de stabilité |  |  | 3 261 744 000 | 3 261 744 000 |  | 3 261 744 000 | 3 261 744 000 |
 | Total des crédits prévus en LFI |  |  | 8 511 744 000 | 8 511 744 000 |  | 8 511 744 000 | 8 511 744 000 |

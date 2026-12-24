@@ -219,8 +219,8 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- tableau id=p014-t169 pages=14 lignes="LFI 2026|PLF 2027" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État | LFI 2026 | 58 615 000 000 |  |  | 58 615 000 000 |  |  |
-| + (crédits évaluatifs) | PLF 2027 | 72 373 000 000 | \+23,47 % |  | 72 373 000 000 | \+23,47 % |  |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | LFI 2026 | 58 615 000 000 |  |  | 58 615 000 000 |  |  |
+| + | PLF 2027 | 72 373 000 000 | \+23,47 % |  | 72 373 000 000 | \+23,47 % |  |
 | 01 – Dette | LFI 2026 | 58 016 000 000 |  |  | 58 016 000 000 |  |  |
 | + | PLF 2027 | 71 884 000 000 | \+23,90 % |  | 71 884 000 000 | \+23,90 % |  |
 | 03 – Trésorerie | LFI 2026 | 599 000 000 |  |  | 599 000 000 |  |  |
@@ -272,8 +272,8 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 <!-- tableau id=p015-t169 pages=15-16 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation › annuelle | Autorisations d'engagement › FdC et AdP › attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation › annuelle | Crédits de paiement › FdC et AdP › attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 117 – Charge de la dette et trésorerie de l'État | LFI 2026 | 58 615 000 000 |  |  | 58 615 000 000 |  |  |
-| + (crédits évaluatifs) | PLF 2027 | 72 373 000 000 | \+23,47 % |  | 72 373 000 000 | \+23,47 % |  |
+| 117 – Charge de la dette et trésorerie de l'État (crédits évaluatifs) | LFI 2026 | 58 615 000 000 |  |  | 58 615 000 000 |  |  |
+| + | PLF 2027 | 72 373 000 000 | \+23,47 % |  | 72 373 000 000 | \+23,47 % |  |
 | + | Prévision indicative 2028 | 82 081 000 000 | \+13,41 % |  | 82 081 000 000 | \+13,41 % |  |
 | + | Prévision indicative 2029 | 92 952 000 000 | \+13,24 % |  | 92 952 000 000 | \+13,24 % |  |
 | › Titre 4 – Charges de la dette de l’État | LFI 2026 | 58 615 000 000 |  |  | 58 615 000 000 |  |  |
@@ -320,8 +320,8 @@ Dans le cadre de cette mission, l’État s’engage à assurer son financement 
 | + | PLF 2027 |  |  | 11 500 000 | 175 400 116 | -1,79 % | 11 500 000 |
 | + | Prévision indicative 2028 |  |  | 11 500 000 | 174 473 067 | -0,53 % | 11 500 000 |
 | + | Prévision indicative 2029 |  |  |  |  | -100,00 % |  |
-| 387 – Soutien financier au nouveau nucléaire |  |  |  |  |  |  |  |
-| + français | PLF 2027 | 137 820 000 |  |  | 137 820 000 |  |  |
+| 387 – Soutien financier au nouveau nucléaire français |  |  |  |  |  |  |  |
+| + | PLF 2027 | 137 820 000 |  |  | 137 820 000 |  |  |
 | + | Prévision indicative 2028 | 185 780 000 | \+34,80 % |  | 185 780 000 | \+34,80 % |  |
 | + | Prévision indicative 2029 | 263 750 000 | \+41,97 % |  | 263 750 000 | \+41,97 % |  |
 | › Titre 6 – Dépenses d’intervention | PLF 2027 | 137 820 000 |  |  | 137 820 000 |  |  |

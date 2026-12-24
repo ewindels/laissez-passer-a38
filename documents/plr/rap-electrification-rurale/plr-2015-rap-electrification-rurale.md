@@ -123,9 +123,8 @@ b) les frais liés à la gestion de ces aides.
 | --- | --- | --- | --- | --- | --- |
 | Électrification rurale | Prévision LFI |  | 369 600 000 | 369 600 000 |  |
 | + | Exécution |  | 446 210 624 | 395 369 940 |  |
-| Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non | Prévision LFI |  | 7 400 000 | 7 400 000 |  |
+| Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries | Prévision LFI |  | 7 400 000 | 7 400 000 |  |
 | + | Exécution |  | 3 020 071 | 8 707 234 |  |
-| + interconnectées, déclarations d’utilité publique et intempéries |  |  |  |  |  |
 | Total | Prévision LFI | 377 000 000 | 377 000 000 | 377 000 000 | 0 |
 | + | Exécution | 375 167 094 | 449 230 695 | 404 077 174 | -28 910 080 |
 <!-- /tableau -->

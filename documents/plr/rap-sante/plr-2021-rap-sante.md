@@ -781,17 +781,14 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 | + | Consommation 2021 |  | 67 273 481 |  | 48 421 077 |  | 115 694 559 |  |
 | 12 – Santé des populations | Prévision LFI 2021 |  |  |  | 1 230 000 |  | 1 230 000 | 1 230 000 |
 | + | Consommation 2021 |  | 125 000 |  | 936 758 |  | 1 061 758 |  |
-| 14 – Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2021 |  | 41 257 959 |  | 9 501 000 |  | 50 758 959 | 50 758 959 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2021 |  | 41 257 959 |  | 9 501 000 |  | 50 758 959 | 50 758 959 |
 | + | Consommation 2021 |  | 39 477 351 |  | 11 163 612 |  | 50 640 963 |  |
-| + malades |  |  |  |  |  |  |  |  |
-| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI 2021 |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | Prévision LFI 2021 |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
 | + | Consommation 2021 |  | 24 031 594 |  | 3 175 465 |  | 27 207 059 |  |
-| + l'alimentation |  |  |  |  |  |  |  |  |
 | 16 – Veille et sécurité sanitaire | Prévision LFI 2021 |  | 1 210 000 |  | 400 000 |  | 1 610 000 | 1 610 000 |
 | + | Consommation 2021 |  | 211 201 602 | -61 667 | 1 201 543 |  | 212 341 478 |  |
-| 17 – Politique des produits de santé et de la qualité des | Prévision LFI 2021 |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI 2021 |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
 | + | Consommation 2021 |  | 5 000 000 |  | 4 383 452 |  | 9 383 452 |  |
-| + pratiques et des soins |  |  |  |  |  |  |  |  |
 | 18 – Projets régionaux de santé | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 14 650 000 |  | 14 650 000 |  |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2021 | 1 442 239 | 5 551 565 |  | 92 000 000 |  | 98 993 804 | 98 993 804 |
@@ -814,17 +811,14 @@ La gestion de l’épidémie de covid-19 n’a pas eu d’impact sur la gestion 
 | + | Consommation 2021 |  | 54 582 132 |  | 50 293 917 |  | 104 876 050 |  |
 | 12 – Santé des populations | Prévision LFI 2021 |  |  |  | 1 230 000 |  | 1 230 000 | 1 230 000 |
 | + | Consommation 2021 |  | 125 000 |  | 936 758 |  | 1 061 758 |  |
-| 14 – Prévention des maladies chroniques et qualité de vie des | Prévision LFI 2021 |  | 41 257 959 |  | 11 501 000 |  | 52 758 959 | 52 758 959 |
+| 14 – Prévention des maladies chroniques et qualité de vie des malades | Prévision LFI 2021 |  | 41 257 959 |  | 11 501 000 |  | 52 758 959 | 52 758 959 |
 | + | Consommation 2021 |  | 39 548 061 |  | 13 047 581 |  | 52 595 642 |  |
-| + malades |  |  |  |  |  |  |  |  |
-| 15 – Prévention des risques liés à l'environnement et à | Prévision LFI 2021 |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
+| 15 – Prévention des risques liés à l'environnement et à l'alimentation | Prévision LFI 2021 |  | 24 518 046 |  | 1 645 000 |  | 26 163 046 | 26 163 046 |
 | + | Consommation 2021 |  | 23 957 988 |  | 2 479 587 |  | 26 437 575 |  |
-| + l'alimentation |  |  |  |  |  |  |  |  |
 | 16 – Veille et sécurité sanitaire | Prévision LFI 2021 |  | 1 210 000 |  | 400 000 |  | 1 610 000 | 1 610 000 |
 | + | Consommation 2021 |  | 226 524 230 | 1 949 533 | 1 201 543 |  | 229 675 306 |  |
-| 17 – Politique des produits de santé et de la qualité des | Prévision LFI 2021 |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
+| 17 – Politique des produits de santé et de la qualité des pratiques et des soins | Prévision LFI 2021 |  |  |  | 4 179 000 |  | 4 179 000 | 4 179 000 |
 | + | Consommation 2021 |  |  |  | 4 393 452 |  | 4 393 452 |  |
-| + pratiques et des soins |  |  |  |  |  |  |  |  |
 | 18 – Projets régionaux de santé | Prévision LFI 2021 |  |  |  |  |  | 0 | 0 |
 | + | Consommation 2021 |  |  |  | 10 000 000 |  | 10 000 000 |  |
 | 19 – Modernisation de l'offre de soins | Prévision LFI 2021 | 1 442 239 | 5 551 565 |  | 93 300 000 |  | 100 293 804 | 100 293 804 |
@@ -2288,16 +2282,14 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 1 310 | 417 | 311 | 163 | 5 756 | 0 | 0 | 1 890 | 7 378 |
 | 02- Prévention/Dépistage | Budget initial | 1 914 | 1 817 | 2 027 | 3 970 | 3 209 | 0 | 100 | 7 701 | 7 250 |
 | + | Compte financier * | 1 751 | 923 | 583 | 3 582 | 3 431 | 0 | 101 | 6 255 | 5 865 |
-| 03- Organisation et qualité des soins 04-Innovations | Budget initial | 1 778 | 3 311 | 3 226 | 1 415 | 1 035 | 0 | 0 | 6 503 | 6 038 |
+| 03- Organisation et qualité des soins 04-Innovations thérapeutiques | Budget initial | 1 778 | 3 311 | 3 226 | 1 415 | 1 035 | 0 | 0 | 6 503 | 6 038 |
 | + | Compte financier * | 1 502 | 1 731 | 828 | 915 | 759 | 0 | 0 | 4 149 | 3 089 |
-| + thérapeutiques |  |  |  |  |  |  |  |  |  |  |
 | 04-Innovations thérapeutiques | Budget initial | 1 066 | 314 | 89 | 3 000 | 4 625 | 0 | 0 | 4 379 | 5 779 |
 | + | Compte financier * | 1 024 | 250 | 254 | 2 983 | 4 252 | 0 | 0 | 4 257 | 5 529 |
 | 05- Recherche translationnelle et clinique | Budget initial | 1 031 | 179 | 179 | 15 080 | 10 377 | 45 | 45 | 16 334 | 11 631 |
 | + | Compte financier * | 911 | 284 | 281 | 17 120 | 11 138 | 53 | 53 | 18 368 | 12 382 |
-| 06- Recherche en sciences humaines et sociale, | Budget initial | 516 | 589 | 475 | 16 055 | 8 833 | 0 | 0 | 17 160 | 9 823 |
+| 06- Recherche en sciences humaines et sociale, épidemiologie et santé publique | Budget initial | 516 | 589 | 475 | 16 055 | 8 833 | 0 | 0 | 17 160 | 9 823 |
 | + | Compte financier * | 515 | 239 | 203 | 13 653 | 8 371 | 0 | 0 | 14 407 | 9 089 |
-| + épidemiologie et santé publique |  |  |  |  |  |  |  |  |  |  |
 | 07- Recherche fondamentale et intégrée | Budget initial | 462 | 621 | 648 | 62 820 | 38 401 | 0 | 0 | 63 902 | 39 511 |
 | + | Compte financier * | 319 | 724 | 593 | 63 368 | 38 822 | 0 | 0 | 64 411 | 39 734 |
 | 08- Information des publics | Budget initial | 1 540 | 11 542 | 11 808 | 40 | 40 | 150 | 294 | 13 272 | 13 682 |

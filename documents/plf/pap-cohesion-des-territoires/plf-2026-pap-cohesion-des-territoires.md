@@ -706,8 +706,8 @@ Les dynamiques du taux de création et son écart entre territoires aidés et mo
 | + | PLF 2026 | 7 943 063 | -3,52 % |  | 6 516 943 | \+18,13 % |  |
 | 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2025 | 10 395 001 |  | 2 145 000 | 10 400 248 |  | 70 081 384 |
 | + | PLF 2026 | 10 495 001 | \+0,96 % | 16 850 000 | 9 400 247 | -9,62 % | 83 725 500 |
-| 12 – Service d'incendie et de secours à Wallis-et- | LFI 2025 | 2 054 183 |  |  | 2 049 674 |  |  |
-| + Futuna | PLF 2026 | 2 049 674 | -0,22 % |  | 2 049 674 |  |  |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2025 | 2 054 183 |  |  | 2 049 674 |  |  |
+| + | PLF 2026 | 2 049 674 | -0,22 % |  | 2 049 674 |  |  |
 | 13 – Plan Sargasses II | LFI 2025 | 4 200 000 |  |  | 4 200 000 |  |  |
 | + | PLF 2026 | 4 304 509 | \+2,49 % |  | 4 200 000 |  |  |
 | Totaux | LFI 2025 | 23 305 036 733 |  | 564 730 956 | 23 122 229 009 |  | 546 619 960 |
@@ -774,14 +774,10 @@ Les dynamiques du taux de création et son écart entre territoires aidés et mo
 | + | PLF 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | Prévision indicative 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | Prévision indicative 2028 | 3 000 000 |  |  | 3 000 000 |  |  |
-| › Titre 6 – Dépenses d’intervention | LFI 2025 | 216 764 806 |  | 47 977 685 | 167 177 206 |  | 47 977 685 |
+| › Titre 6 – Dépenses d’intervention LFI 2025 PLF 2026 Prévision indicative 2027 Prévision indicative 2028 | LFI 2025 | 216 764 806 |  | 47 977 685 | 167 177 206 |  | 47 977 685 |
 | + | PLF 2026 | 209 611 521 | -3,30 % | 53 053 311 | 195 023 921 | \+16,66 % | 53 053 311 |
 | + | Prévision indicative 2027 | 138 883 779 | -33,74 % | 52 337 311 | 142 959 818 | -26,70 % | 52 337 311 |
 | + | Prévision indicative 2028 | 135 973 030 | -2,10 % | 52 337 311 | 139 917 075 | -2,13 % | 52 337 311 |
-| + LFI 2025 |  |  |  |  |  |  |  |
-| + PLF 2026 |  |  |  |  |  |  |  |
-| + Prévision indicative 2027 |  |  |  |  |  |  |  |
-| + Prévision indicative 2028 |  |  |  |  |  |  |  |
 | 147 – Politique de la ville | LFI 2025 | 609 579 643 |  | 500 000 | 609 579 643 |  | 500 000 |
 | + | PLF 2026 | 651 746 960 | \+6,92 % | 500 000 | 651 746 960 | \+6,92 % | 500 000 |
 | + | Prévision indicative 2027 | 675 023 985 | \+3,57 % | 500 000 | 675 023 985 | \+3,57 % | 500 000 |
@@ -4479,9 +4475,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 8 107 239 | 0 | 0 | 107 450 000 | 115 557 239 | 53 053 311 |
 | 13 – Soutien aux Opérateurs | LFI 2025 | 0 | 68 461 442 | 3 000 000 | 0 | 71 461 442 | 0 |
 | + | PLF 2026 | 0 | 64 646 442 | 3 000 000 | 0 | 67 646 442 | 0 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | LFI 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | LFI 2025 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 0 | 0 | 0 |
-| + métropoles |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 8 107 239 | 68 461 442 | 3 000 000 | 216 764 806 | 296 333 487 | 47 977 685 |
 | + | PLF 2026 | 8 107 239 | 64 646 442 | 3 000 000 | 209 611 521 | 285 365 202 | 53 053 311 |
 <!-- /tableau -->
@@ -4499,9 +4494,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 8 107 239 | 0 | 0 | 107 450 000 | 115 557 239 | 53 053 311 |
 | 13 – Soutien aux Opérateurs | LFI 2025 | 0 | 68 461 442 | 3 000 000 | 0 | 71 461 442 | 0 |
 | + | PLF 2026 | 0 | 64 646 442 | 3 000 000 | 0 | 67 646 442 | 0 |
-| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat- | LFI 2025 | 0 | 0 | 0 | 4 888 151 | 4 888 151 | 0 |
+| 14 – Prime d'aménagement du territoire, contrats de ruralité et pacte Etat-métropoles | LFI 2025 | 0 | 0 | 0 | 4 888 151 | 4 888 151 | 0 |
 | + | PLF 2026 | 0 | 0 | 0 | 4 116 285 | 4 116 285 | 0 |
-| + métropoles |  |  |  |  |  |  |  |
 | Totaux | LFI 2025 | 8 107 239 | 68 461 442 | 3 000 000 | 167 177 206 | 246 745 887 | 47 977 685 |
 | + | PLF 2026 | 8 107 239 | 64 646 442 | 3 000 000 | 195 023 921 | 270 777 602 | 53 053 311 |
 <!-- /tableau -->
@@ -6476,8 +6470,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2026 | 1 179 650 | 90 000 | 2 909 054 | 4 178 704 | 0 |
 | 09 – Plan littoral 21 | LFI 2025 | 500 000 | 0 | 7 733 063 | 8 233 063 | 0 |
 | + | PLF 2026 | 500 000 | 0 | 7 443 063 | 7 943 063 | 0 |
-| 10 – Fonds interministériel pour la transformation de la | LFI 2025 | 71 229 | 0 | 10 323 772 | 10 395 001 | 2 145 000 |
-| + Guyane | PLF 2026 | 71 914 | 0 | 10 423 087 | 10 495 001 | 16 850 000 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2025 | 71 229 | 0 | 10 323 772 | 10 395 001 | 2 145 000 |
+| + | PLF 2026 | 71 914 | 0 | 10 423 087 | 10 495 001 | 16 850 000 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2025 | 0 | 0 | 2 054 183 | 2 054 183 | 0 |
 | + | PLF 2026 | 0 | 0 | 2 049 674 | 2 049 674 | 0 |
 | 13 – Plan Sargasses II | LFI 2025 | 0 | 0 | 4 200 000 | 4 200 000 | 0 |
@@ -6501,8 +6495,8 @@ CREDITS DE PAIEMENTS
 | + | PLF 2026 | 1 525 193 | 0 | 2 558 909 | 4 084 102 | 0 |
 | 09 – Plan littoral 21 | LFI 2025 | 205 000 | 0 | 5 311 942 | 5 516 942 | 0 |
 | + | PLF 2026 | 410 229 | 0 | 6 106 714 | 6 516 943 | 0 |
-| 10 – Fonds interministériel pour la transformation de la | LFI 2025 | 80 000 | 0 | 10 320 248 | 10 400 248 | 70 081 384 |
-| + Guyane | PLF 2026 | 72 308 | 0 | 9 327 939 | 9 400 247 | 83 725 500 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2025 | 80 000 | 0 | 10 320 248 | 10 400 248 | 70 081 384 |
+| + | PLF 2026 | 72 308 | 0 | 9 327 939 | 9 400 247 | 83 725 500 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2025 | 0 | 0 | 2 049 674 | 2 049 674 | 0 |
 | + | PLF 2026 | 0 | 0 | 2 049 674 | 2 049 674 | 0 |
 | 13 – Plan Sargasses II | LFI 2025 | 0 | 0 | 4 200 000 | 4 200 000 | 0 |

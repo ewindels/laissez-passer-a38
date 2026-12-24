@@ -284,8 +284,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 28 180 487 | 32 797 706 | 29 321 857 | 29 845 996 |
 | 368 – Conduite et pilotage de la transformation et de la fonction publiques | Prévision LFI y.c. FdC et AdP | 48 365 748 | 53 763 690 | 48 365 748 | 53 763 690 |
 | + | Consommation | 46 924 715 | 50 972 938 | 46 924 715 | 50 972 938 |
-| 01 – Accompagnement des transformations des ressources humaines | Prévision LFI y.c. FdC et AdP | 33 074 400 | 36 696 828 | 33 074 400 | 36 696 828 |
-| + (DGAFP/CISIRH) | Consommation | 31 883 738 | 33 452 979 | 31 883 738 | 33 452 979 |
+| 01 – Accompagnement des transformations des ressources humaines (DGAFP/CISIRH) | Prévision LFI y.c. FdC et AdP | 33 074 400 | 36 696 828 | 33 074 400 | 36 696 828 |
+| + | Consommation | 31 883 738 | 33 452 979 | 31 883 738 | 33 452 979 |
 | 02 – Pilotage des actions de modernisation (DITP) | Prévision LFI y.c. FdC et AdP | 15 291 348 | 17 066 862 | 15 291 348 | 17 066 862 |
 | + | Consommation | 15 040 977 | 17 519 960 | 15 040 977 | 17 519 960 |
 <!-- /tableau -->
@@ -4286,9 +4286,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Accompagnement des transformations des ressources | Prévision LFI | 36 696 828 |  | 36 696 828 | 36 696 828 |  | 36 696 828 |
+| 01 – Accompagnement des transformations des ressources humaines (DGAFP/CISIRH) | Prévision LFI | 36 696 828 |  | 36 696 828 | 36 696 828 |  | 36 696 828 |
 | + | Consommation | 33 452 979 |  | 33 452 979 | 33 452 979 |  | 33 452 979 |
-| + humaines (DGAFP/CISIRH) |  |  |  |  |  |  |  |
 | 02 – Pilotage des actions de modernisation (DITP) | Prévision LFI | 17 066 862 |  | 17 066 862 | 17 066 862 |  | 17 066 862 |
 | + | Consommation | 17 519 960 |  | 17 519 960 | 17 519 960 |  | 17 519 960 |
 | 03 – Renouveau démocratique | Prévision LFI |  |  | 0 |  |  | 0 |

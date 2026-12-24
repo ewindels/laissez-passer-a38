@@ -217,9 +217,8 @@ Par ailleurs, en raison des spécificités liées aux déterminants démographiq
 | + | PLF 2023 | 802 009 370 |  |  | 802 009 370 |  |  |
 | 195 – Régimes de retraite des mines, de la SEITA et divers | LFI 2022 | 1 095 812 475 |  |  | 1 095 812 475 |  |  |
 | + | PLF 2023 | 1 056 304 524 | -3,61 % |  | 1 056 304 524 | -3,61 % |  |
-| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale | LFI 2022 | 964 682 750 |  |  | 964 682 750 |  |  |
+| 01 – Versements au fonds spécial de retraite de la caisse autonome nationale de sécurité sociale dans les mines | LFI 2022 | 964 682 750 |  |  | 964 682 750 |  |  |
 | + | PLF 2023 | 925 032 362 | -4,11 % |  | 925 032 362 | -4,11 % |  |
-| + dans les mines |  |  |  |  |  |  |  |
 | 02 – Régime de retraite de la SEITA | LFI 2022 | 130 110 219 |  |  | 130 110 219 |  |  |
 | + | PLF 2023 | 130 421 498 | \+0,24 % |  | 130 421 498 | \+0,24 % |  |
 | 04 – Caisse des retraites des régies ferroviaires d'outre-mer | LFI 2022 | 929 506 |  |  | 929 506 |  |  |

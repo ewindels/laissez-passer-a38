@@ -575,12 +575,12 @@ En 2014, 90 % des projets notés ont été jugés satisfaisants ou très satisfa
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI 2014 |  | 25 757 576 | 1 555 416 696 | 1 581 174 272 | 1 581 174 272 |
-| + multilatérale | Consommation 2014 |  | 26 030 205 | 1 395 477 526 | 1 421 507 731 |  |
-| 02 – Aide économique et financière | Prévision LFI 2014 | 6 906 400 | 388 700 000 |  | 395 606 400 | 395 606 400 |
-| + bilatérale | Consommation 2014 | 3 684 836 | 285 032 155 |  | 288 716 991 |  |
-| 03 – Traitement de la dette des pays | Prévision LFI 2014 |  | 49 410 761 | 333 929 322 | 383 340 083 | 383 340 083 |
-| + pauvres | Consommation 2014 |  | 0 | 291 766 589 | 291 766 589 |  |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2014 |  | 25 757 576 | 1 555 416 696 | 1 581 174 272 | 1 581 174 272 |
+| + | Consommation 2014 |  | 26 030 205 | 1 395 477 526 | 1 421 507 731 |  |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2014 | 6 906 400 | 388 700 000 |  | 395 606 400 | 395 606 400 |
+| + | Consommation 2014 | 3 684 836 | 285 032 155 |  | 288 716 991 |  |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2014 |  | 49 410 761 | 333 929 322 | 383 340 083 | 383 340 083 |
+| + | Consommation 2014 |  | 0 | 291 766 589 | 291 766 589 |  |
 | Total des AE prévues en LFI |  | 6 906 400 | 463 868 337 | 1 889 346 018 | 2 360 120 755 | 2 360 120 755 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -162 549 358 |  |  | -162 549 358 |  |
@@ -595,12 +595,12 @@ En 2014, 90 % des projets notés ont été jugés satisfaisants ou très satisfa
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI 2014 |  | 97 848 294 | 538 017 755 | 635 866 049 | 635 866 049 |
-| + multilatérale | Consommation 2014 |  | 100 018 234 | 538 017 755 | 638 035 989 |  |
-| 02 – Aide économique et financière | Prévision LFI 2014 | 7 306 400 | 305 442 889 |  | 312 749 289 | 312 749 289 |
-| + bilatérale | Consommation 2014 | 3 937 008 | 289 406 807 |  | 293 343 815 |  |
-| 03 – Traitement de la dette des pays | Prévision LFI 2014 |  | 102 001 140 | 59 273 712 | 161 274 852 | 161 274 852 |
-| + pauvres | Consommation 2014 |  | 52 590 379 | 49 560 612 | 102 150 991 |  |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2014 |  | 97 848 294 | 538 017 755 | 635 866 049 | 635 866 049 |
+| + | Consommation 2014 |  | 100 018 234 | 538 017 755 | 638 035 989 |  |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2014 | 7 306 400 | 305 442 889 |  | 312 749 289 | 312 749 289 |
+| + | Consommation 2014 | 3 937 008 | 289 406 807 |  | 293 343 815 |  |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2014 |  | 102 001 140 | 59 273 712 | 161 274 852 | 161 274 852 |
+| + | Consommation 2014 |  | 52 590 379 | 49 560 612 | 102 150 991 |  |
 | Total des CP prévus en LFI |  | 7 306 400 | 505 292 323 | 597 291 467 | 1 109 890 190 | 1 109 890 190 |
 | Ouvertures par voie de FDC et ADP |  |  |  |  |  |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -20 164 401 |  |  | -20 164 401 |  |
@@ -620,12 +620,12 @@ En 2014, 90 % des projets notés ont été jugés satisfaisants ou très satisfa
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI 2013 |  | 28 050 000 | 35 000 000 | 63 050 000 | 63 050 000 |
-| + multilatérale | Consommation 2013 |  | 23 781 421 | 35 000 000 |  | 58 781 421 |
-| 02 – Aide économique et financière | Prévision LFI 2013 | 8 306 400 | 423 233 838 |  | 431 540 238 | 431 540 238 |
-| + bilatérale | Consommation 2013 | 6 830 390 | 316 517 720 |  |  | 323 348 110 |
-| 03 – Traitement de la dette des pays | Prévision LFI 2013 |  | 417 075 | 0 | 417 075 | 417 075 |
-| + pauvres | Consommation 2013 |  | 1 417 710 | 0 |  | 1 417 710 |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2013 |  | 28 050 000 | 35 000 000 | 63 050 000 | 63 050 000 |
+| + | Consommation 2013 |  | 23 781 421 | 35 000 000 |  | 58 781 421 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2013 | 8 306 400 | 423 233 838 |  | 431 540 238 | 431 540 238 |
+| + | Consommation 2013 | 6 830 390 | 316 517 720 |  |  | 323 348 110 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2013 |  | 417 075 | 0 | 417 075 | 417 075 |
+| + | Consommation 2013 |  | 1 417 710 | 0 |  | 1 417 710 |
 | Total des AE prévues en LFI |  | 8 306 400 | 451 700 913 | 35 000 000 | 495 007 313 | 495 007 313 |
 | Total des AE consommées |  | 6 830 390 | 341 716 851 | 35 000 000 |  | 383 547 241 |
 <!-- /tableau -->
@@ -637,12 +637,12 @@ En 2014, 90 % des projets notés ont été jugés satisfaisants ou très satisfa
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI 2013 |  | 109 373 779 | 563 523 797 | 672 897 576 | 672 897 576 |
-| + multilatérale | Consommation 2013 |  | 106 732 700 | 563 523 796 |  | 670 256 496 |
-| 02 – Aide économique et financière | Prévision LFI 2013 | 7 406 400 | 367 526 316 |  | 374 932 716 | 374 932 716 |
-| + bilatérale | Consommation 2013 | 5 867 003 | 303 869 310 |  |  | 309 736 313 |
-| 03 – Traitement de la dette des pays | Prévision LFI 2013 |  | 56 694 044 | 56 424 098 | 113 118 142 | 113 118 142 |
-| + pauvres | Consommation 2013 |  | 57 694 679 | 56 424 099 |  | 114 118 778 |
+| 01 – Aide économique et financière multilatérale | Prévision LFI 2013 |  | 109 373 779 | 563 523 797 | 672 897 576 | 672 897 576 |
+| + | Consommation 2013 |  | 106 732 700 | 563 523 796 |  | 670 256 496 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI 2013 | 7 406 400 | 367 526 316 |  | 374 932 716 | 374 932 716 |
+| + | Consommation 2013 | 5 867 003 | 303 869 310 |  |  | 309 736 313 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI 2013 |  | 56 694 044 | 56 424 098 | 113 118 142 | 113 118 142 |
+| + | Consommation 2013 |  | 57 694 679 | 56 424 099 |  | 114 118 778 |
 | Total des CP prévus en LFI |  | 7 406 400 | 533 594 139 | 619 947 895 | 1 160 948 434 | 1 160 948 434 |
 | Total des CP consommés |  | 5 867 003 | 468 296 689 | 619 947 895 |  | 1 094 111 587 |
 <!-- /tableau -->
@@ -752,12 +752,12 @@ DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Aide économique et financière | Prévision LFI |  | 1 581 174 272 | 1 581 174 272 |  | 635 866 049 | 635 866 049 |
-| + multilatérale | Consommation |  | 1 421 507 731 | 1 421 507 731 |  | 638 035 989 | 638 035 989 |
-| 02 – Aide économique et financière | Prévision LFI |  | 395 606 400 | 395 606 400 |  | 312 749 289 | 312 749 289 |
-| + bilatérale | Consommation |  | 288 716 991 | 288 716 991 |  | 293 343 815 | 293 343 815 |
-| 03 – Traitement de la dette des pays | Prévision LFI |  | 383 340 083 | 383 340 083 |  | 161 274 852 | 161 274 852 |
-| + pauvres | Consommation |  | 291 766 589 | 291 766 589 |  | 102 150 991 | 102 150 991 |
+| 01 – Aide économique et financière multilatérale | Prévision LFI |  | 1 581 174 272 | 1 581 174 272 |  | 635 866 049 | 635 866 049 |
+| + | Consommation |  | 1 421 507 731 | 1 421 507 731 |  | 638 035 989 | 638 035 989 |
+| 02 – Aide économique et financière bilatérale | Prévision LFI |  | 395 606 400 | 395 606 400 |  | 312 749 289 | 312 749 289 |
+| + | Consommation |  | 288 716 991 | 288 716 991 |  | 293 343 815 | 293 343 815 |
+| 03 – Traitement de la dette des pays pauvres | Prévision LFI |  | 383 340 083 | 383 340 083 |  | 161 274 852 | 161 274 852 |
+| + | Consommation |  | 291 766 589 | 291 766 589 |  | 102 150 991 | 102 150 991 |
 | Total des crédits prévus en LFI |  |  | 2 360 120 755 | 2 360 120 755 |  | 1 109 890 190 | 1 109 890 190 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -162 549 358 | -162 549 358 | 0 | -20 164 401 | -20 164 401 |
 | Total des crédits ouverts |  | 0 | 2 197 571 397 | 2 197 571 397 | 0 | 1 089 725 789 | 1 089 725 789 |
@@ -2354,9 +2354,8 @@ Enfin, FEI a progressé dans la démarche qualité de l’établissement en assu
 | + | Consommation 2014 |  |  | 317 580 196 | 317 580 196 |  |
 | 07 – Coopération communautaire | Prévision LFI 2014 |  |  | 680 860 000 | 680 860 000 | 680 860 000 |
 | + | Consommation 2014 |  | -3 328 | 640 395 333 | 640 392 005 |  |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des | Prévision LFI 2014 | 206 163 873 |  |  | 206 163 873 | 206 163 873 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2014 | 206 163 873 |  |  | 206 163 873 | 206 163 873 |
 | + | Consommation 2014 | 197 630 615 |  |  | 197 630 615 |  |
-| + pays en développement" |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI 2014 |  |  | 16 000 | 16 000 | 16 000 |
 | + | Consommation 2014 | 111 950 |  | 1 386 285 | 1 498 235 |  |
 | Total des AE prévues en LFI |  | 206 163 873 | 30 963 169 | 1 566 216 257 | 1 803 343 299 | 1 803 343 299 |
@@ -2379,9 +2378,8 @@ Enfin, FEI a progressé dans la démarche qualité de l’établissement en assu
 | + | Consommation 2014 |  |  | 317 506 158 | 317 506 158 |  |
 | 07 – Coopération communautaire | Prévision LFI 2014 |  |  | 680 860 000 | 680 860 000 | 680 860 000 |
 | + | Consommation 2014 |  | 97 234 | 640 395 333 | 640 492 567 |  |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des | Prévision LFI 2014 | 206 163 873 |  |  | 206 163 873 | 206 163 873 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2014 | 206 163 873 |  |  | 206 163 873 | 206 163 873 |
 | + | Consommation 2014 | 197 630 615 |  |  | 197 630 615 |  |
-| + pays en développement" |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI 2014 |  |  | 8 516 000 | 8 516 000 | 8 516 000 |
 | + | Consommation 2014 | 111 950 |  | 7 364 355 | 7 476 305 |  |
 | Total des CP prévus en LFI |  | 206 163 873 | 36 465 056 | 1 546 402 913 | 1 789 031 842 | 1 789 031 842 |
@@ -2409,9 +2407,8 @@ Enfin, FEI a progressé dans la démarche qualité de l’établissement en assu
 | + | Consommation 2013 |  | 129 298 |  | 385 050 034 |  | 385 179 332 |
 | 07 – Coopération communautaire | Prévision LFI 2013 |  |  |  | 688 695 000 | 688 695 000 | 688 695 000 |
 | + | Consommation 2013 |  | 138 308 |  | 637 565 000 |  | 637 703 308 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des | Prévision LFI 2013 | 210 085 603 |  |  | 0 | 210 085 603 | 210 085 603 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2013 | 210 085 603 |  |  | 0 | 210 085 603 | 210 085 603 |
 | + | Consommation 2013 | 208 722 718 |  |  |  |  | 208 722 718 |
-| + pays en développement" |  |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI 2013 |  |  |  | 11 024 000 | 11 024 000 | 11 024 000 |
 | + | Consommation 2013 | 100 670 | 63 914 |  | 22 710 155 |  | 22 874 739 |
 | Total des AE prévues en LFI |  | 210 085 603 | 32 177 450 |  | 1 692 240 573 | 1 934 503 626 | 1 934 503 626 |
@@ -2431,9 +2428,8 @@ Enfin, FEI a progressé dans la démarche qualité de l’établissement en assu
 | + | Consommation 2013 |  | 129 298 |  | 387 420 251 |  | 387 549 549 |
 | 07 – Coopération communautaire | Prévision LFI 2013 |  |  |  | 688 695 000 | 688 695 000 | 688 695 000 |
 | + | Consommation 2013 |  | 37 746 |  | 637 565 000 |  | 637 602 746 |
-| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des | Prévision LFI 2013 | 210 085 603 |  |  | 0 | 210 085 603 | 210 085 603 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI 2013 | 210 085 603 |  |  | 0 | 210 085 603 | 210 085 603 |
 | + | Consommation 2013 | 208 722 718 |  |  |  |  | 208 722 718 |
-| + pays en développement" |  |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI 2013 |  |  |  | 18 524 000 | 18 524 000 | 18 524 000 |
 | + | Consommation 2013 | 100 670 | 63 914 |  | 15 693 507 |  | 15 858 091 |
 | Total des CP prévus en LFI |  | 210 085 603 | 37 577 450 |  | 1 711 608 078 | 1 959 271 131 | 1 959 271 131 |
@@ -2600,9 +2596,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 317 580 196 | 317 580 196 |  | 317 506 158 | 317 506 158 |
 | 07 – Coopération communautaire | Prévision LFI |  | 680 860 000 | 680 860 000 |  | 680 860 000 | 680 860 000 |
 | + | Consommation |  | 640 392 005 | 640 392 005 |  | 640 492 567 | 640 492 567 |
-| 08 – Dépenses de personnels concourant au programme | Prévision LFI | 206 163 873 | 0 | 206 163 873 | 206 163 873 | 0 | 206 163 873 |
+| 08 – Dépenses de personnels concourant au programme "Solidarité à l'égard des pays en développement" | Prévision LFI | 206 163 873 | 0 | 206 163 873 | 206 163 873 | 0 | 206 163 873 |
 | + | Consommation | 197 630 615 | 0 | 197 630 615 | 197 630 615 | 0 | 197 630 615 |
-| + "Solidarité à l'égard des pays en développement" |  |  |  |  |  |  |  |
 | 09 – Actions de co-développement | Prévision LFI |  | 16 000 | 16 000 |  | 8 516 000 | 8 516 000 |
 | + | Consommation | 111 950 | 1 386 285 | 1 498 235 | 111 950 | 7 364 355 | 7 476 305 |
 | Total des crédits prévus en LFI |  | 206 163 873 | 1 597 179 426 | 1 803 343 299 | 206 163 873 | 1 582 867 969 | 1 789 031 842 |

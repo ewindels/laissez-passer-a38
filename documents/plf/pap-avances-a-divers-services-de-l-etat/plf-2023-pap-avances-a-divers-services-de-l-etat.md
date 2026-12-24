@@ -446,40 +446,30 @@ Un remboursement de 20 M€ par FranceAgrimer est attendu en 2025 au titre d’
 <!-- tableau id=p016-t250 pages=16 lignes="LFI 2022|PLF 2023" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | LFI 2022 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2022 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
 | + | PLF 2023 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + communautaires de la politique agricole commune |  |  |  |  |  |  |  |
-| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole | LFI 2022 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| 01 – Avances au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2022 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
 | + | PLF 2023 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + commune |  |  |  |  |  |  |  |
 | 823 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2022 | 332 400 000 |  |  | 349 400 000 |  |  |
 | + | PLF 2023 | 208 800 000 | -37,18 % |  | 208 800 000 | -40,24 % |  |
 | 01 – Avances à des organismes distincts de l'État et gérant des services publics | LFI 2022 | 332 400 000 |  |  | 349 400 000 |  |  |
 | + | PLF 2023 | 208 800 000 | -37,18 % |  | 208 800 000 | -40,24 % |  |
 | 824 – Prêts et avances à des services de l'État | LFI 2022 | 707 000 000 |  |  | 707 000 000 |  |  |
 | + | PLF 2023 | 198 376 994 | -71,94 % |  | 198 376 994 | -71,94 % |  |
-| 01 – Prêts et avances au budget annexe « | LFI 2022 | 707 000 000 |  |  | 707 000 000 |  |  |
-| + Contrôle et exploitation aériens » | PLF 2023 | 198 376 994 | -71,94 % |  | 198 376 994 | -71,94 % |  |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | LFI 2022 | 15 000 000 |  |  | 15 000 000 |  |  |
+| 01 – Prêts et avances au budget annexe « Contrôle et exploitation aériens » | LFI 2022 | 707 000 000 |  |  | 707 000 000 |  |  |
+| + | PLF 2023 | 198 376 994 | -71,94 % |  | 198 376 994 | -71,94 % |  |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | LFI 2022 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | PLF 2023 | 15 000 000 |  |  | 15 000 000 |  |  |
-| + iatrogènes et des infections nosocomiales |  |  |  |  |  |  |  |
-| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex |  |  |  |  |  |  |  |
 | 01 – Avances à l'ONIAM au titre de l'indemnisation des victimes du Benfluorex | LFI 2022 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | PLF 2023 | 15 000 000 |  |  | 15 000 000 |  |  |
-| 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses | LFI 2022 | 150 000 000 |  |  | 150 000 000 |  |  |
+| 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | LFI 2022 | 150 000 000 |  |  | 150 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| + de sûreté-sécurité |  |  |  |  |  |  |  |
-| 01 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de | LFI 2022 | 150 000 000 |  |  | 150 000 000 |  |  |
+| 01 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | LFI 2022 | 150 000 000 |  |  | 150 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| + sûreté-sécurité |  |  |  |  |  |  |  |
-| 829 – Prêts destinés au financement des infrastructures de transports collectifs du | LFI 2022 | 744 000 000 |  |  | 100 000 000 |  |  |
+| 829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence | LFI 2022 | 744 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 100 000 000 |  |  |
-| + quotidien de la métropole d'Aix-Marseille- |  |  |  |  |  |  |  |
-| + Provence |  |  |  |  |  |  |  |
-| 01 – Prêts destinés au financement des infrastructures de transports collectifs du | LFI 2022 | 744 000 000 |  |  | 100 000 000 |  |  |
+| 01 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d’Aix-Marseille-Provence | LFI 2022 | 744 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 100 000 000 |  |  |
-| + quotidien de la métropole d’Aix-Marseille- |  |  |  |  |  |  |  |
-| + Provence |  |  |  |  |  |  |  |
 | 830 – Prêts à FranceAgriMer au titre des préfinancements de fonds européens | PLF 2023 | 100 000 000 |  |  | 100 000 000 |  |  |
 | 01 – Prêts au titre du financement des aides européennes versées à FranceAgriMer | PLF 2023 | 100 000 000 |  |  | 100 000 000 |  |  |
 | Totaux | LFI 2022 | 11 948 400 000 |  |  | 11 321 400 000 |  |  |
@@ -494,9 +484,9 @@ Un remboursement de 20 M€ par FranceAgrimer est attendu en 2025 au titre d’
 <!-- tableau id=p017-t250 pages=17-18 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides | LFI 2022 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| 821 – Avances à l'Agence de services et de paiement, au titre du préfinancement des aides communautaires de la politique agricole commune | LFI 2022 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
 | + | PLF 2023 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
-| + communautaires de la politique agricole commune | Prévision indicative 2024 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
+| + | Prévision indicative 2024 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
 | + | Prévision indicative 2025 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
 | + | PLF 2023 | 10 000 000 000 |  |  | 10 000 000 000 |  |  |
@@ -518,22 +508,21 @@ Un remboursement de 20 M€ par FranceAgrimer est attendu en 2025 au titre d’
 | + | PLF 2023 | 198 376 994 | -71,94 % |  | 198 376 994 | -71,94 % |  |
 | + | Prévision indicative 2024 | 35 865 027 | -81,92 % |  | 35 865 027 | -81,92 % |  |
 | + | Prévision indicative 2025 |  | -100,00 % |  |  | -100,00 % |  |
-| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections | LFI 2022 | 15 000 000 |  |  | 15 000 000 |  |  |
+| 825 – Avances à l'Office national d'indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | LFI 2022 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | PLF 2023 | 15 000 000 |  |  | 15 000 000 |  |  |
-| + iatrogènes et des infections nosocomiales | Prévision indicative 2024 | 15 000 000 |  |  | 15 000 000 |  |  |
-| + (ONIAM) au titre de l'indemnisation des victimes du Benfluorex | Prévision indicative 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | Prévision indicative 2024 | 15 000 000 |  |  | 15 000 000 |  |  |
+| + | Prévision indicative 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | PLF 2023 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | Prévision indicative 2024 | 15 000 000 |  |  | 15 000 000 |  |  |
 | + | Prévision indicative 2025 | 15 000 000 |  |  | 15 000 000 |  |  |
-| 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses | LFI 2022 | 150 000 000 |  |  | 150 000 000 |  |  |
+| 826 – Prêts aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité | LFI 2022 | 150 000 000 |  |  | 150 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  |  | -100,00 % |  |
-| + de sûreté-sécurité |  |  |  |  |  |  |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 150 000 000 | -100,00 % |  | 150 000 000 | -100,00 % |  |
-| 829 – Prêts destinés au financement des infrastructures de transports collectifs du | LFI 2022 | 744 000 000 |  |  | 100 000 000 |  |  |
+| 829 – Prêts destinés au financement des infrastructures de transports collectifs du quotidien de la métropole d'Aix-Marseille-Provence | LFI 2022 | 744 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 100 000 000 |  |  |
-| + quotidien de la métropole d'Aix-Marseille- | Prévision indicative 2024 |  |  |  | 100 000 000 |  |  |
-| + Provence | Prévision indicative 2025 |  |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2024 |  |  |  | 100 000 000 |  |  |
+| + | Prévision indicative 2025 |  |  |  | 100 000 000 |  |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 744 000 000 |  |  | 100 000 000 |  |  |
 | + | PLF 2023 |  | -100,00 % |  | 100 000 000 |  |  |
 | + | Prévision indicative 2024 |  |  |  | 100 000 000 |  |  |

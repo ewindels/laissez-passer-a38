@@ -214,8 +214,8 @@ Il convient par ailleurs de rappeler que les moyens dédiés à la mission outre
 | 09 – Plan littoral 21 | LFI 2026 | 7 943 063 | -100,00 % |  | 6 516 943 | -100,00 % |  |
 | 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2026 | 10 495 001 |  | 16 850 000 | 9 400 247 |  | 83 725 500 |
 | + | PLF 2027 | 10 495 001 |  | 74 502 331 | 9 400 247 |  | 72 345 000 |
-| 12 – Service d'incendie et de secours à Wallis-et- | LFI 2026 | 2 049 674 |  |  | 2 049 674 |  |  |
-| + Futuna | PLF 2027 | 2 049 674 |  |  | 2 049 674 |  |  |
+| 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2026 | 2 049 674 |  |  | 2 049 674 |  |  |
+| + | PLF 2027 | 2 049 674 |  |  | 2 049 674 |  |  |
 | 13 – Plan Sargasses II | LFI 2026 | 6 804 509 |  |  | 6 700 000 |  |  |
 | + | PLF 2027 | 6 804 509 |  |  | 6 700 000 |  |  |
 | 14 – Refondation de Mayotte | PLF 2027 | 307 143 915 |  |  | 261 064 758 |  |  |
@@ -3306,8 +3306,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2027 | 1 179 650 | 90 000 | 2 909 054 | 4 178 704 | 0 |
 | 09 – Plan littoral 21 | LFI 2026 | 500 000 | 0 | 7 443 063 | 7 943 063 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
-| 10 – Fonds interministériel pour la transformation de la | LFI 2026 | 71 914 | 0 | 10 423 087 | 10 495 001 | 16 850 000 |
-| + Guyane | PLF 2027 | 71 914 | 0 | 10 423 087 | 10 495 001 | 74 502 331 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2026 | 71 914 | 0 | 10 423 087 | 10 495 001 | 16 850 000 |
+| + | PLF 2027 | 71 914 | 0 | 10 423 087 | 10 495 001 | 74 502 331 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2026 | 0 | 0 | 2 049 674 | 2 049 674 | 0 |
 | + | PLF 2027 | 0 | 0 | 2 049 674 | 2 049 674 | 0 |
 | 13 – Plan Sargasses II | LFI 2026 | 290 500 | 0 | 6 514 009 | 6 804 509 | 0 |
@@ -3333,8 +3333,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2027 | 1 525 193 | 0 | 2 558 909 | 4 084 102 | 0 |
 | 09 – Plan littoral 21 | LFI 2026 | 410 229 | 0 | 6 106 714 | 6 516 943 | 0 |
 | + | PLF 2027 | 0 | 0 | 0 | 0 | 0 |
-| 10 – Fonds interministériel pour la transformation de la | LFI 2026 | 72 308 | 0 | 9 327 939 | 9 400 247 | 83 725 500 |
-| + Guyane | PLF 2027 | 72 308 | 0 | 9 327 939 | 9 400 247 | 72 345 000 |
+| 10 – Fonds interministériel pour la transformation de la Guyane | LFI 2026 | 72 308 | 0 | 9 327 939 | 9 400 247 | 83 725 500 |
+| + | PLF 2027 | 72 308 | 0 | 9 327 939 | 9 400 247 | 72 345 000 |
 | 12 – Service d'incendie et de secours à Wallis-et-Futuna | LFI 2026 | 0 | 0 | 2 049 674 | 2 049 674 | 0 |
 | + | PLF 2027 | 0 | 0 | 2 049 674 | 2 049 674 | 0 |
 | 13 – Plan Sargasses II | LFI 2026 | 245 561 | 903 000 | 5 551 439 | 6 700 000 | 0 |

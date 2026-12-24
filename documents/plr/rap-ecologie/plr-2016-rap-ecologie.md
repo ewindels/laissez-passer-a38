@@ -378,9 +378,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 5 056 811 | 4 369 089 | 5 578 596 | 5 005 392 |
 | › 02 – logistique, formation et contentieux | Prévision LFI y.c. FDC et ADP | 5 948 672 | 5 554 568 | 5 948 672 | 5 554 568 |
 | + | Consommation | 6 091 077 | 6 440 409 | 6 897 631 | 5 963 622 |
-| › 07 – Gestion des milieux et biodiversité | Prévision LFI y.c. FDC et ADP | 263 569 547 | 273 048 470 | 277 369 547 | 283 748 470 |
+| › 07 – Gestion des milieux et biodiversité Prévision LFI y.c. FDC et ADP Consommation | Prévision LFI y.c. FDC et ADP | 263 569 547 | 273 048 470 | 277 369 547 | 283 748 470 |
 | + | Consommation | 230 101 471 | 248 219 918 | 244 073 234 | 231 772 724 |
-| + Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |  |
 | 159 – Information géographique et cartographique | Prévision LFI y.c. FDC et ADP | 96 060 901 | 95 105 775 | 96 060 901 | 95 105 775 |
 | + | Consommation | 93 350 446 | 92 412 187 | 93 276 704 | 92 331 019 |
 | › 01 – Production de l'information géographique | Prévision LFI y.c. FDC et ADP | 81 186 901 | 80 410 659 | 81 186 901 | 80 410 659 |
@@ -434,12 +433,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 22 514 068 | 21 891 223 | 19 777 056 | 19 997 566 |
 | 05 – Politique des ressources humaines et formation | Prévision LFI y.c. FDC et ADP | 217 556 860 | 211 874 572 | 217 556 860 | 211 874 572 |
 | + | Consommation | 210 886 892 | 206 570 561 | 211 089 201 | 206 682 456 |
-| 06 – Action européenne et internationale | Prévision LFI y.c. FDC et ADP | 8 717 636 | 9 056 575 | 8 717 636 | 9 056 575 |
+| 06 – Action européenne et internationale Prévision LFI y.c. FDC et ADP Consommation | Prévision LFI y.c. FDC et ADP | 8 717 636 | 9 056 575 | 8 717 636 | 9 056 575 |
 | + | Consommation | 9 053 692 | 17 897 810 | 9 049 304 | 17 880 679 |
-| + Prévision LFI y.c. FDC et ADP Consommation |  |  |  |  |  |
-| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité | Prévision LFI y.c. FDC et ADP | 501 029 880 | 488 103 956 | 501 029 880 | 488 103 956 |
+| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables" | Prévision LFI y.c. FDC et ADP | 501 029 880 | 488 103 956 | 501 029 880 | 488 103 956 |
 | + | Consommation | 652 660 588 | 632 758 852 | 652 660 588 | 632 758 852 |
-| + durables" |  |  |  |  |  |
 | 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI y.c. FDC et ADP | 616 209 789 | 605 327 682 | 616 209 789 | 605 327 682 |
 | + | Consommation | 592 981 037 | 586 206 289 | 592 981 037 | 586 206 289 |
 | 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" | Prévision LFI y.c. FDC et ADP | 38 781 295 | 1 689 743 | 38 781 295 | 1 689 743 |
@@ -1518,12 +1515,10 @@ En 2016, le niveau de contrôle en bord de route est resté important, notamment
 | + | Consommation 2015 | 251 473 049 | 530 557 | 64 011 973 |  | 316 015 579 |
 | 12 – Entretien et exploitation du réseau routier national | Prévision LFI 2015 | 163 657 694 | 153 992 386 | 5 373 998 | 323 024 078 | 556 024 078 |
 | + | Consommation 2015 | 252 075 507 | 405 553 079 | 16 683 348 |  | 674 311 934 |
-| 13 – Soutien, régulation, contrôle et sécurité des services de transports | Prévision LFI 2015 | 1 029 483 | 2 314 040 | 44 364 013 | 47 707 536 | 84 707 536 |
+| 13 – Soutien, régulation, contrôle et sécurité des services de transports terrestres | Prévision LFI 2015 | 1 029 483 | 2 314 040 | 44 364 013 | 47 707 536 | 84 707 536 |
 | + | Consommation 2015 | 4 111 424 | 6 553 063 | 37 336 367 |  | 48 000 854 |
-| + terrestres |  |  |  |  |  |  |
-| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, | Prévision LFI 2015 |  |  | 23 745 126 | 23 745 126 | 39 745 126 |
+| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens | Prévision LFI 2015 |  |  | 23 745 126 | 23 745 126 | 39 745 126 |
 | + | Consommation 2015 | 116 753 |  | 19 021 054 |  | 19 137 807 |
-| + maritimes et aériens |  |  |  |  |  |  |
 | 15 – Stratégie et soutien | Prévision LFI 2015 | 17 750 000 |  | 8 000 | 17 758 000 | 19 608 000 |
 | + | Consommation 2015 | 45 879 239 | 1 694 470 | 3 354 343 |  | 50 928 052 |
 | Total des AE prévues en LFI |  | 442 632 985 | 159 253 204 | 2 598 345 210 | 3 200 231 399 | 4 525 928 259 |
@@ -1545,12 +1540,10 @@ En 2016, le niveau de contrôle en bord de route est resté important, notamment
 | + | Consommation 2015 | 251 733 449 | 2 399 162 | 106 979 975 |  | 361 112 586 |
 | 12 – Entretien et exploitation du réseau routier national | Prévision LFI 2015 | 163 657 694 | 159 682 386 | 5 373 998 | 328 714 078 | 569 055 745 |
 | + | Consommation 2015 | 246 650 786 | 401 800 304 | 14 181 287 |  | 662 632 377 |
-| 13 – Soutien, régulation, contrôle et sécurité des services de transports | Prévision LFI 2015 | 1 029 483 | 2 314 040 | 49 364 013 | 52 707 536 | 85 290 869 |
+| 13 – Soutien, régulation, contrôle et sécurité des services de transports terrestres | Prévision LFI 2015 | 1 029 483 | 2 314 040 | 49 364 013 | 52 707 536 | 85 290 869 |
 | + | Consommation 2015 | 3 139 494 | 5 751 840 | 60 447 773 |  | 69 339 107 |
-| + terrestres |  |  |  |  |  |  |
-| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, | Prévision LFI 2015 |  |  | 29 665 126 | 29 665 126 | 33 665 126 |
+| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens | Prévision LFI 2015 |  |  | 29 665 126 | 29 665 126 | 33 665 126 |
 | + | Consommation 2015 | 71 994 |  | 26 173 279 |  | 26 245 273 |
-| + maritimes et aériens |  |  |  |  |  |  |
 | 15 – Stratégie et soutien | Prévision LFI 2015 | 17 750 000 |  | 8 000 | 17 758 000 | 19 608 000 |
 | + | Consommation 2015 | 44 957 171 | 2 201 623 | 2 896 363 |  | 50 055 157 |
 | Total des CP prévus en LFI |  | 442 632 985 | 165 743 204 | 2 615 465 210 | 3 223 841 399 | 5 187 896 911 |
@@ -1788,12 +1781,10 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | + | Consommation |  | 368 822 066 | 368 822 066 |  | 326 352 290 | 326 352 290 |
 | 12 – Entretien et exploitation du réseau routier national | Prévision LFI |  | 315 493 461 | 602 493 461 |  | 321 283 461 | 649 519 531 |
 | + | Consommation |  | 717 121 965 | 717 121 965 |  | 743 313 085 | 743 313 085 |
-| 13 – Soutien, régulation, contrôle et sécurité des services de transports | Prévision LFI |  | 42 471 170 | 79 471 170 |  | 47 471 170 | 80 179 503 |
+| 13 – Soutien, régulation, contrôle et sécurité des services de transports terrestres | Prévision LFI |  | 42 471 170 | 79 471 170 |  | 47 471 170 | 80 179 503 |
 | + | Consommation |  | 74 907 206 | 74 907 206 |  | 53 211 933 | 53 211 933 |
-| + terrestres |  |  |  |  |  |  |  |
-| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, | Prévision LFI |  | 28 324 273 | 28 324 273 |  | 26 754 273 | 30 004 273 |
+| 14 – Soutien, régulation et contrôle dans les domaines des transports fluviaux, maritimes et aériens | Prévision LFI |  | 28 324 273 | 28 324 273 |  | 26 754 273 | 30 004 273 |
 | + | Consommation |  | 37 204 052 | 37 204 052 |  | 26 646 653 | 26 646 653 |
-| + maritimes et aériens |  |  |  |  |  |  |  |
 | 15 – Stratégie et soutien | Prévision LFI |  | 22 016 264 | 23 866 264 |  | 16 446 187 | 18 296 187 |
 | + | Consommation |  | 50 631 549 | 50 631 549 |  | 50 065 011 | 50 065 011 |
 | Total des crédits prévus en LFI |  |  | 3 182 434 059 | 4 664 884 059 |  | 3 182 000 282 | 4 617 336 584 |
@@ -5987,10 +5978,10 @@ On observe une progression régulière ces dernières années du nombre de publi
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Observation et prévision | Prévision LFI 2016 | 176 434 507 |  | 176 434 507 | 176 434 507 |
-| + météorologiques | Consommation 2016 | 169 060 957 | 130 457 | 169 191 414 |  |
-| 02 – Recherche dans le domaine | Prévision LFI 2016 | 21 806 512 |  | 21 806 512 | 21 806 512 |
-| + météorologique | Consommation 2016 | 20 895 176 | 150 000 | 21 045 176 |  |
+| 01 – Observation et prévision météorologiques | Prévision LFI 2016 | 176 434 507 |  | 176 434 507 | 176 434 507 |
+| + | Consommation 2016 | 169 060 957 | 130 457 | 169 191 414 |  |
+| 02 – Recherche dans le domaine météorologique | Prévision LFI 2016 | 21 806 512 |  | 21 806 512 | 21 806 512 |
+| + | Consommation 2016 | 20 895 176 | 150 000 | 21 045 176 |  |
 | Total des AE prévues en LFI |  | 198 241 019 |  | 198 241 019 | 198 241 019 |
 | Ouvertures par voie de FDC et ADP |  | \+128 086 |  | \+128 086 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -8 132 515 |  | -8 132 515 |  |
@@ -6005,10 +5996,10 @@ On observe une progression régulière ces dernières années du nombre de publi
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Observation et prévision | Prévision LFI 2016 | 176 434 507 |  | 176 434 507 | 176 434 507 |
-| + météorologiques | Consommation 2016 | 169 060 957 | 130 457 | 169 191 414 |  |
-| 02 – Recherche dans le domaine | Prévision LFI 2016 | 21 806 512 |  | 21 806 512 | 21 806 512 |
-| + météorologique | Consommation 2016 | 20 895 176 | 150 000 | 21 045 176 |  |
+| 01 – Observation et prévision météorologiques | Prévision LFI 2016 | 176 434 507 |  | 176 434 507 | 176 434 507 |
+| + | Consommation 2016 | 169 060 957 | 130 457 | 169 191 414 |  |
+| 02 – Recherche dans le domaine météorologique | Prévision LFI 2016 | 21 806 512 |  | 21 806 512 | 21 806 512 |
+| + | Consommation 2016 | 20 895 176 | 150 000 | 21 045 176 |  |
 | Total des CP prévus en LFI |  | 198 241 019 |  | 198 241 019 | 198 241 019 |
 | Ouvertures par voie de FDC et ADP |  | \+128 086 |  | \+128 086 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -8 132 515 |  | -8 132 515 |  |
@@ -6028,10 +6019,10 @@ On observe une progression régulière ces dernières années du nombre de publi
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Observation et prévision | Prévision LFI 2015 | 181 343 591 | 181 343 591 |
-| + météorologiques | Consommation 2015 | 174 041 956 | 174 041 956 |
-| 02 – Recherche dans le domaine | Prévision LFI 2015 | 22 415 169 | 22 415 169 |
-| + météorologique | Consommation 2015 | 21 510 805 | 21 510 805 |
+| 01 – Observation et prévision météorologiques | Prévision LFI 2015 | 181 343 591 | 181 343 591 |
+| + | Consommation 2015 | 174 041 956 | 174 041 956 |
+| 02 – Recherche dans le domaine météorologique | Prévision LFI 2015 | 22 415 169 | 22 415 169 |
+| + | Consommation 2015 | 21 510 805 | 21 510 805 |
 | Total des AE prévues en LFI |  | 203 758 760 | 203 758 760 |
 | Total des AE consommées |  | 195 552 761 | 195 552 761 |
 <!-- /tableau -->
@@ -6043,10 +6034,10 @@ On observe une progression régulière ces dernières années du nombre de publi
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Total y.c. FDC et ADP |
 | --- | --- | --- | --- |
-| 01 – Observation et prévision | Prévision LFI 2015 | 181 343 591 | 181 343 591 |
-| + météorologiques | Consommation 2015 | 174 041 956 | 174 041 956 |
-| 02 – Recherche dans le domaine | Prévision LFI 2015 | 22 415 169 | 22 415 169 |
-| + météorologique | Consommation 2015 | 21 510 805 | 21 510 805 |
+| 01 – Observation et prévision météorologiques | Prévision LFI 2015 | 181 343 591 | 181 343 591 |
+| + | Consommation 2015 | 174 041 956 | 174 041 956 |
+| 02 – Recherche dans le domaine météorologique | Prévision LFI 2015 | 22 415 169 | 22 415 169 |
+| + | Consommation 2015 | 21 510 805 | 21 510 805 |
 | Total des CP prévus en LFI |  | 203 758 760 | 203 758 760 |
 | Total des CP consommés |  | 195 552 761 | 195 552 761 |
 <!-- /tableau -->
@@ -6159,10 +6150,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Observation et prévision | Prévision LFI |  | 176 434 507 | 176 434 507 |  | 176 434 507 | 176 434 507 |
-| + météorologiques | Consommation |  | 169 191 414 | 169 191 414 |  | 169 191 414 | 169 191 414 |
-| 02 – Recherche dans le domaine | Prévision LFI |  | 21 806 512 | 21 806 512 |  | 21 806 512 | 21 806 512 |
-| + météorologique | Consommation |  | 21 045 176 | 21 045 176 |  | 21 045 176 | 21 045 176 |
+| 01 – Observation et prévision météorologiques | Prévision LFI |  | 176 434 507 | 176 434 507 |  | 176 434 507 | 176 434 507 |
+| + | Consommation |  | 169 191 414 | 169 191 414 |  | 169 191 414 | 169 191 414 |
+| 02 – Recherche dans le domaine météorologique | Prévision LFI |  | 21 806 512 | 21 806 512 |  | 21 806 512 | 21 806 512 |
+| + | Consommation |  | 21 045 176 | 21 045 176 |  | 21 045 176 | 21 045 176 |
 | Total des crédits prévus en LFI |  |  | 198 241 019 | 198 241 019 |  | 198 241 019 | 198 241 019 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -8 004 429 | -8 004 429 | 0 | -8 004 429 | -8 004 429 |
 | Total des crédits ouverts |  | 0 | 190 236 590 | 190 236 590 | 0 | 190 236 590 | 190 236 590 |
@@ -9673,8 +9664,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Administration générale et logistique | Budget initial 2016 | 146 | 149 | 150 | 0 | 0 | 5 | 5 | 300 | 301 |
-| + (support) | Compte de résultat 2016 (1) | 119 | 138 | 136 | 0 | 0 | 3 | 3 | 260 | 258 |
+| Administration générale et logistique (support) | Budget initial 2016 | 146 | 149 | 150 | 0 | 0 | 5 | 5 | 300 | 301 |
+| + | Compte de résultat 2016 (1) | 119 | 138 | 136 | 0 | 0 | 3 | 3 | 260 | 258 |
 | Gestion de l'eau | Budget initial 2016 | 318 | 165 | 137 | 479 | 850 | 0 | 141 | 962 | 1 446 |
 | + | Compte de résultat 2016 (1) | 259 | 222 | 38 | 430 | 1 025 | 0 | 75 | 911 | 1 397 |
 | Gestion de la biodiversité | Budget initial 2016 | 230 | 335 | 496 | 400 | 450 | 90 | 90 | 1 055 | 1 266 |
@@ -10722,8 +10713,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Accompagner les acteurs du territoire | Budget initial 2016 | 8 443 | 2 781 | 2 091 | 1 811 | 1 606 | 1 889 | 1 362 | 14 924 | 13 502 |
 | + | Compte de résultat 2016 (1) | 3 934 | 2 539 | 1 640 | 1 801 | 963 | 785 | 657 | 9 059 | 7 194 |
-| Centre de ressources et communication | Budget initial 2016 | 1 711 | 803 | 999 | 0 | 0 | 10 | 10 | 2 524 | 2 720 |
-| + (PNF) | Compte de résultat 2016 (1) | 1 669 | 1 098 | 1 152 | 0 | 0 | 10 | 10 | 2 777 | 2 831 |
+| Centre de ressources et communication (PNF) | Budget initial 2016 | 1 711 | 803 | 999 | 0 | 0 | 10 | 10 | 2 524 | 2 720 |
+| + | Compte de résultat 2016 (1) | 1 669 | 1 098 | 1 152 | 0 | 0 | 10 | 10 | 2 777 | 2 831 |
 | Connaître et diffuser les connaissances | Budget initial 2016 | 7 533 | 1 664 | 1 507 | 142 | 86 | 106 | 100 | 9 445 | 9 226 |
 | + | Compte de résultat 2016 (1) | 4 497 | 1 228 | 1 144 | 135 | 57 | 65 | 66 | 5 925 | 5 764 |
 | Faire connaître le patrimoine et accueillir les visiteurs | Budget initial 2016 | 9 489 | 3 730 | 3 116 | 908 | 139 | 2 798 | 1 639 | 16 925 | 14 383 |
@@ -11177,12 +11168,12 @@ L’indice de citation à trois ans des publications peut comporter de fortes va
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Production de l'information | Prévision LFI 2016 | 80 410 659 |  | 80 410 659 | 80 410 659 |
-| + géographique | Consommation 2016 | 77 526 340 |  | 77 526 340 |  |
-| 02 – Recherche dans le domaine de | Prévision LFI 2016 | 14 190 116 |  | 14 190 116 | 14 190 116 |
-| + l'information géographique | Consommation 2016 | 13 681 119 | 754 000 | 14 435 119 |  |
-| 03 – Pilotage de la politique d'information | Prévision LFI 2016 | 489 000 | 16 000 | 505 000 | 505 000 |
-| + géographique | Consommation 2016 | 371 728 | 79 000 | 450 728 |  |
+| 01 – Production de l'information géographique | Prévision LFI 2016 | 80 410 659 |  | 80 410 659 | 80 410 659 |
+| + | Consommation 2016 | 77 526 340 |  | 77 526 340 |  |
+| 02 – Recherche dans le domaine de l'information géographique | Prévision LFI 2016 | 14 190 116 |  | 14 190 116 | 14 190 116 |
+| + | Consommation 2016 | 13 681 119 | 754 000 | 14 435 119 |  |
+| 03 – Pilotage de la politique d'information géographique | Prévision LFI 2016 | 489 000 | 16 000 | 505 000 | 505 000 |
+| + | Consommation 2016 | 371 728 | 79 000 | 450 728 |  |
 | Total des AE prévues en LFI |  | 95 089 775 | 16 000 | 95 105 775 | 95 105 775 |
 | Ouvertures par voie de FDC et ADP |  | \+643 869 |  | \+643 869 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -3 313 505 |  | -3 313 505 |  |
@@ -11197,12 +11188,12 @@ L’indice de citation à trois ans des publications peut comporter de fortes va
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Production de l'information | Prévision LFI 2016 | 80 410 659 |  | 80 410 659 | 80 410 659 |
-| + géographique | Consommation 2016 | 77 526 340 |  | 77 526 340 |  |
-| 02 – Recherche dans le domaine de | Prévision LFI 2016 | 14 190 116 |  | 14 190 116 | 14 190 116 |
-| + l'information géographique | Consommation 2016 | 13 681 119 | 754 000 | 14 435 119 |  |
-| 03 – Pilotage de la politique d'information | Prévision LFI 2016 | 489 000 | 16 000 | 505 000 | 505 000 |
-| + géographique | Consommation 2016 | 340 560 | 29 000 | 369 560 |  |
+| 01 – Production de l'information géographique | Prévision LFI 2016 | 80 410 659 |  | 80 410 659 | 80 410 659 |
+| + | Consommation 2016 | 77 526 340 |  | 77 526 340 |  |
+| 02 – Recherche dans le domaine de l'information géographique | Prévision LFI 2016 | 14 190 116 |  | 14 190 116 | 14 190 116 |
+| + | Consommation 2016 | 13 681 119 | 754 000 | 14 435 119 |  |
+| 03 – Pilotage de la politique d'information géographique | Prévision LFI 2016 | 489 000 | 16 000 | 505 000 | 505 000 |
+| + | Consommation 2016 | 340 560 | 29 000 | 369 560 |  |
 | Total des CP prévus en LFI |  | 95 089 775 | 16 000 | 95 105 775 | 95 105 775 |
 | Ouvertures par voie de FDC et ADP |  | \+643 869 |  | \+643 869 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -3 313 505 |  | -3 313 505 |  |
@@ -11222,12 +11213,12 @@ L’indice de citation à trois ans des publications peut comporter de fortes va
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Production de l'information | Prévision LFI 2015 | 81 186 901 |  | 81 186 901 | 81 186 901 |
-| + géographique | Consommation 2015 | 78 893 995 |  |  | 78 893 995 |
-| 02 – Recherche dans le domaine de | Prévision LFI 2015 | 14 347 000 |  | 14 347 000 | 14 347 000 |
-| + l'information géographique | Consommation 2015 | 13 922 470 |  |  | 13 922 470 |
-| 03 – Pilotage de la politique d'information | Prévision LFI 2015 | 512 000 | 15 000 | 527 000 | 527 000 |
-| + géographique | Consommation 2015 | 518 981 | 15 000 |  | 533 981 |
+| 01 – Production de l'information géographique | Prévision LFI 2015 | 81 186 901 |  | 81 186 901 | 81 186 901 |
+| + | Consommation 2015 | 78 893 995 |  |  | 78 893 995 |
+| 02 – Recherche dans le domaine de l'information géographique | Prévision LFI 2015 | 14 347 000 |  | 14 347 000 | 14 347 000 |
+| + | Consommation 2015 | 13 922 470 |  |  | 13 922 470 |
+| 03 – Pilotage de la politique d'information géographique | Prévision LFI 2015 | 512 000 | 15 000 | 527 000 | 527 000 |
+| + | Consommation 2015 | 518 981 | 15 000 |  | 533 981 |
 | Total des AE prévues en LFI |  | 96 045 901 | 15 000 | 96 060 901 | 96 060 901 |
 | Total des AE consommées |  | 93 335 446 | 15 000 |  | 93 350 446 |
 <!-- /tableau -->
@@ -11239,12 +11230,12 @@ L’indice de citation à trois ans des publications peut comporter de fortes va
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Production de l'information | Prévision LFI 2015 | 81 186 901 |  | 81 186 901 | 81 186 901 |
-| + géographique | Consommation 2015 | 78 893 995 |  |  | 78 893 995 |
-| 02 – Recherche dans le domaine de | Prévision LFI 2015 | 14 347 000 |  | 14 347 000 | 14 347 000 |
-| + l'information géographique | Consommation 2015 | 13 922 470 |  |  | 13 922 470 |
-| 03 – Pilotage de la politique d'information | Prévision LFI 2015 | 512 000 | 15 000 | 527 000 | 527 000 |
-| + géographique | Consommation 2015 | 445 239 | 15 000 |  | 460 239 |
+| 01 – Production de l'information géographique | Prévision LFI 2015 | 81 186 901 |  | 81 186 901 | 81 186 901 |
+| + | Consommation 2015 | 78 893 995 |  |  | 78 893 995 |
+| 02 – Recherche dans le domaine de l'information géographique | Prévision LFI 2015 | 14 347 000 |  | 14 347 000 | 14 347 000 |
+| + | Consommation 2015 | 13 922 470 |  |  | 13 922 470 |
+| 03 – Pilotage de la politique d'information géographique | Prévision LFI 2015 | 512 000 | 15 000 | 527 000 | 527 000 |
+| + | Consommation 2015 | 445 239 | 15 000 |  | 460 239 |
 | Total des CP prévus en LFI |  | 96 045 901 | 15 000 | 96 060 901 | 96 060 901 |
 | Total des CP consommés |  | 93 261 704 | 15 000 |  | 93 276 704 |
 <!-- /tableau -->
@@ -11358,12 +11349,12 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Production de l'information | Prévision LFI |  | 80 410 659 | 80 410 659 |  | 80 410 659 | 80 410 659 |
-| + géographique | Consommation |  | 77 526 340 | 77 526 340 |  | 77 526 340 | 77 526 340 |
-| 02 – Recherche dans le domaine de | Prévision LFI |  | 14 190 116 | 14 190 116 |  | 14 190 116 | 14 190 116 |
-| + l'information géographique | Consommation |  | 14 435 119 | 14 435 119 |  | 14 435 119 | 14 435 119 |
-| 03 – Pilotage de la politique | Prévision LFI |  | 505 000 | 505 000 |  | 505 000 | 505 000 |
-| + d'information géographique | Consommation |  | 450 728 | 450 728 |  | 369 560 | 369 560 |
+| 01 – Production de l'information géographique | Prévision LFI |  | 80 410 659 | 80 410 659 |  | 80 410 659 | 80 410 659 |
+| + | Consommation |  | 77 526 340 | 77 526 340 |  | 77 526 340 | 77 526 340 |
+| 02 – Recherche dans le domaine de l'information géographique | Prévision LFI |  | 14 190 116 | 14 190 116 |  | 14 190 116 | 14 190 116 |
+| + | Consommation |  | 14 435 119 | 14 435 119 |  | 14 435 119 | 14 435 119 |
+| 03 – Pilotage de la politique d'information géographique | Prévision LFI |  | 505 000 | 505 000 |  | 505 000 | 505 000 |
+| + | Consommation |  | 450 728 | 450 728 |  | 369 560 | 369 560 |
 | Total des crédits prévus en LFI |  |  | 95 105 775 | 95 105 775 |  | 95 105 775 | 95 105 775 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -2 669 636 | -2 669 636 | 0 | -2 669 636 | -2 669 636 |
 | Total des crédits ouverts |  | 0 | 92 436 139 | 92 436 139 | 0 | 92 436 139 | 92 436 139 |
@@ -11899,18 +11890,14 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1. Produire des connaissances, des compétences et des innovations dans le | Budget initial 2016 | 16 615 | 1 889 | 1 417 |  |  | 1 361 | 736 | 19 865 | 18 768 |
+| 1. Produire des connaissances, des compétences et des innovations dans le domaine de la géomatique et de la foresterie | Budget initial 2016 | 16 615 | 1 889 | 1 417 |  |  | 1 361 | 736 | 19 865 | 18 768 |
 | + | Compte de résultat 2016 (1) | 16 427 | 2 026 | 1 626 |  |  | 474 | 425 | 18 927 | 18 478 |
-| + domaine de la géomatique et de la foresterie |  |  |  |  |  |  |  |  |  |  |
-| 2. Spécifier, produire ou agréger des données et des référentiels faisant | Budget initial 2016 | 46 768 | 19 561 | 12 549 |  |  | 3 174 | 1 339 | 69 503 | 60 656 |
+| 2. Spécifier, produire ou agréger des données et des référentiels faisant autorité sur la géodésie, la géolocalisation, les ressources ou écosystèmes forestiers | Budget initial 2016 | 46 768 | 19 561 | 12 549 |  |  | 3 174 | 1 339 | 69 503 | 60 656 |
 | + | Compte de résultat 2016 (1) | 46 249 | 6 016 | 4 833 |  |  | 1 800 | 2 070 | 54 065 | 53 152 |
-| + autorité sur la géodésie, la géolocalisation, les ressources ou écosystèmes forestiers |  |  |  |  |  |  |  |  |  |  |
-| 3. Stocker, gérer et diffuser des données multi-thématiques produites par l’IGN ou | Budget initial 2016 | 17 276 | 6 175 | 5 579 |  |  | 1 723 | 1 355 | 25 174 | 24 210 |
+| 3. Stocker, gérer et diffuser des données multi-thématiques produites par l’IGN ou provenant d’autres acteurs, éventuellement mises en cohérence par l’IGN | Budget initial 2016 | 17 276 | 6 175 | 5 579 |  |  | 1 723 | 1 355 | 25 174 | 24 210 |
 | + | Compte de résultat 2016 (1) | 17 085 | 6 219 | 5 930 |  |  | 923 | 2 049 | 24 227 | 25 064 |
-| + provenant d’autres acteurs, éventuellement mises en cohérence par l’IGN |  |  |  |  |  |  |  |  |  |  |
-| 4. Développer des services d’accès aux données et de croisement ou d’analyse | Budget initial 2016 | 8 766 | 412 | 364 |  |  | 178 | 111 | 9 356 | 9 241 |
+| 4. Développer des services d’accès aux données et de croisement ou d’analyse d’informations | Budget initial 2016 | 8 766 | 412 | 364 |  |  | 178 | 111 | 9 356 | 9 241 |
 | + | Compte de résultat 2016 (1) | 8 673 | 334 | 477 |  |  | 293 | 423 | 9 300 | 9 573 |
-| + d’informations |  |  |  |  |  |  |  |  |  |  |
 | 5. Participer à la défense nationale | Budget initial 2016 | 6 385 | 18 742 | 15 850 |  |  | 528 | 332 | 25 655 | 22 567 |
 | + | Compte de résultat 2016 (1) | 6 312 | 14 639 | 10 275 |  |  | 261 | 288 | 21 212 | 16 875 |
 | 6. Pilotage et administration générale | Budget initial 2016 | 19 000 | 25 744 | 13 041 |  |  | 5 036 | 4 127 | 49 780 | 36 168 |
@@ -12587,14 +12574,14 @@ L’objectif fixé sur les défaillances des installations hydrauliques vise à 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques | Prévision LFI 2016 |  | 57 204 075 | 100 000 | 93 031 895 | 150 335 970 | 150 335 970 |
-| + technologiques et des pollutions | Consommation 2016 |  | 46 638 997 | 159 968 | 39 960 097 | 86 759 062 |  |
-| 09 – Contrôle de la sûreté nucléaire et de | Prévision LFI 2016 | 41 931 062 | 11 325 438 | 150 000 | 1 454 300 | 54 860 800 | 55 360 800 |
-| + la radioprotection | Consommation 2016 | 33 543 495 | 16 592 757 | 406 045 | 1 138 640 | 51 680 937 |  |
-| 10 – Prévention des risques naturels et | Prévision LFI 2016 |  | 21 987 833 | 3 200 000 | 13 483 000 | 38 670 833 | 39 270 833 |
-| + hydrauliques | Consommation 2016 |  | 29 551 060 | 1 945 674 | 7 592 502 | 39 089 236 |  |
-| 11 – Gestion de l'après-mine et travaux | Prévision LFI 2016 |  | 29 380 000 | 520 000 | 8 800 000 | 38 700 000 | 38 700 000 |
-| + de mise en sécurité, indemnisations et expropriations sur les sites | Consommation 2016 |  | 38 861 631 |  | -232 564 680 | -193 703 049 |  |
+| 01 – Prévention des risques technologiques et des pollutions | Prévision LFI 2016 |  | 57 204 075 | 100 000 | 93 031 895 | 150 335 970 | 150 335 970 |
+| + | Consommation 2016 |  | 46 638 997 | 159 968 | 39 960 097 | 86 759 062 |  |
+| 09 – Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI 2016 | 41 931 062 | 11 325 438 | 150 000 | 1 454 300 | 54 860 800 | 55 360 800 |
+| + | Consommation 2016 | 33 543 495 | 16 592 757 | 406 045 | 1 138 640 | 51 680 937 |  |
+| 10 – Prévention des risques naturels et hydrauliques | Prévision LFI 2016 |  | 21 987 833 | 3 200 000 | 13 483 000 | 38 670 833 | 39 270 833 |
+| + | Consommation 2016 |  | 29 551 060 | 1 945 674 | 7 592 502 | 39 089 236 |  |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | Prévision LFI 2016 |  | 29 380 000 | 520 000 | 8 800 000 | 38 700 000 | 38 700 000 |
+| + | Consommation 2016 |  | 38 861 631 |  | -232 564 680 | -193 703 049 |  |
 | Total des AE prévues en LFI |  | 41 931 062 | 119 897 346 | 3 970 000 | 116 769 195 | 282 567 603 | 283 667 603 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+1 407 174 |  |  | \+1 407 174 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | 0 | -267 336 476 |  |  | -267 336 476 |  |
@@ -12609,14 +12596,14 @@ L’objectif fixé sur les défaillances des installations hydrauliques vise à 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques | Prévision LFI 2016 |  | 55 204 075 | 100 000 | 28 631 987 | 83 936 062 | 83 936 062 |
-| + technologiques et des pollutions | Consommation 2016 |  | 48 500 424 | 144 605 | 26 103 714 | 74 748 743 |  |
-| 09 – Contrôle de la sûreté nucléaire et de | Prévision LFI 2016 | 41 931 062 | 16 340 710 | 150 000 | 1 454 300 | 59 876 072 | 60 376 072 |
-| + la radioprotection | Consommation 2016 | 33 543 495 | 16 421 237 | 477 374 | 1 129 340 | 51 571 446 |  |
-| 10 – Prévention des risques naturels et | Prévision LFI 2016 |  | 21 987 833 | 3 200 000 | 13 483 000 | 38 670 833 | 39 720 833 |
-| + hydrauliques | Consommation 2016 |  | 30 422 656 | 1 299 584 | 11 619 475 | 43 341 715 |  |
-| 11 – Gestion de l'après-mine et travaux | Prévision LFI 2016 |  | 29 380 000 | 520 000 | 8 800 000 | 38 700 000 | 38 700 000 |
-| + de mise en sécurité, indemnisations et expropriations sur les sites | Consommation 2016 |  | 29 960 897 |  | -232 055 151 | -202 094 254 |  |
+| 01 – Prévention des risques technologiques et des pollutions | Prévision LFI 2016 |  | 55 204 075 | 100 000 | 28 631 987 | 83 936 062 | 83 936 062 |
+| + | Consommation 2016 |  | 48 500 424 | 144 605 | 26 103 714 | 74 748 743 |  |
+| 09 – Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI 2016 | 41 931 062 | 16 340 710 | 150 000 | 1 454 300 | 59 876 072 | 60 376 072 |
+| + | Consommation 2016 | 33 543 495 | 16 421 237 | 477 374 | 1 129 340 | 51 571 446 |  |
+| 10 – Prévention des risques naturels et hydrauliques | Prévision LFI 2016 |  | 21 987 833 | 3 200 000 | 13 483 000 | 38 670 833 | 39 720 833 |
+| + | Consommation 2016 |  | 30 422 656 | 1 299 584 | 11 619 475 | 43 341 715 |  |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | Prévision LFI 2016 |  | 29 380 000 | 520 000 | 8 800 000 | 38 700 000 | 38 700 000 |
+| + | Consommation 2016 |  | 29 960 897 |  | -232 055 151 | -202 094 254 |  |
 | Total des CP prévus en LFI |  | 41 931 062 | 122 912 618 | 3 970 000 | 52 369 287 | 221 182 967 | 222 732 967 |
 | Ouvertures par voie de FDC et ADP |  | 0 | \+1 681 614 |  |  | \+1 681 614 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | 0 | -231 388 242 |  |  | -231 388 242 |  |
@@ -12636,14 +12623,14 @@ L’objectif fixé sur les défaillances des installations hydrauliques vise à 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques | Prévision LFI 2015 |  | 59 041 266 | 200 000 | 105 087 500 | 164 328 766 | 164 328 766 |
-| + technologiques et des pollutions | Consommation 2015 |  | 53 336 598 | 52 305 | 40 413 480 |  | 93 802 383 |
-| 09 – Contrôle de la sûreté nucléaire et de la | Prévision LFI 2015 | 40 847 716 | 11 722 454 | 150 000 | 1 458 000 | 54 178 170 | 54 678 170 |
-| + radioprotection | Consommation 2015 | 32 177 586 | 18 038 067 | 459 521 | 1 055 120 |  | 51 730 294 |
-| 10 – Prévention des risques naturels et | Prévision LFI 2015 |  | 22 290 000 | 3 200 000 | 14 367 500 | 39 857 500 | 44 377 500 |
-| + hydrauliques | Consommation 2015 |  | 23 335 460 | 650 484 | 5 158 940 |  | 29 144 884 |
-| 11 – Gestion de l'après-mine et travaux de | Prévision LFI 2015 |  | 32 980 000 | 520 000 | 8 300 000 | 41 800 000 | 41 800 000 |
-| + mise en sécurité, indemnisations et expropriations sur les sites | Consommation 2015 |  | 31 355 456 |  | -153 800 000 |  | -122 444 544 |
+| 01 – Prévention des risques technologiques et des pollutions | Prévision LFI 2015 |  | 59 041 266 | 200 000 | 105 087 500 | 164 328 766 | 164 328 766 |
+| + | Consommation 2015 |  | 53 336 598 | 52 305 | 40 413 480 |  | 93 802 383 |
+| 09 – Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI 2015 | 40 847 716 | 11 722 454 | 150 000 | 1 458 000 | 54 178 170 | 54 678 170 |
+| + | Consommation 2015 | 32 177 586 | 18 038 067 | 459 521 | 1 055 120 |  | 51 730 294 |
+| 10 – Prévention des risques naturels et hydrauliques | Prévision LFI 2015 |  | 22 290 000 | 3 200 000 | 14 367 500 | 39 857 500 | 44 377 500 |
+| + | Consommation 2015 |  | 23 335 460 | 650 484 | 5 158 940 |  | 29 144 884 |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | Prévision LFI 2015 |  | 32 980 000 | 520 000 | 8 300 000 | 41 800 000 | 41 800 000 |
+| + | Consommation 2015 |  | 31 355 456 |  | -153 800 000 |  | -122 444 544 |
 | Total des AE prévues en LFI |  | 40 847 716 | 126 033 720 | 4 070 000 | 129 213 000 | 300 164 436 | 305 184 436 |
 | Total des AE consommées |  | 32 177 586 | 126 065 581 | 1 162 310 | -107 172 460 |  | 52 233 017 |
 <!-- /tableau -->
@@ -12655,14 +12642,14 @@ L’objectif fixé sur les défaillances des installations hydrauliques vise à 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Total hors FDC et ADP prévus en LFI | Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques | Prévision LFI 2015 |  | 57 973 266 | 200 000 | 46 087 500 | 104 260 766 | 104 260 766 |
-| + technologiques et des pollutions | Consommation 2015 |  | 58 000 192 | 522 502 | 27 113 194 |  | 85 635 888 |
-| 09 – Contrôle de la sûreté nucléaire et de la | Prévision LFI 2015 | 40 847 716 | 16 737 726 | 150 000 | 1 458 000 | 59 193 442 | 59 693 442 |
-| + radioprotection | Consommation 2015 | 32 177 586 | 18 220 998 | 413 400 | 1 295 643 |  | 52 107 627 |
-| 10 – Prévention des risques naturels et | Prévision LFI 2015 |  | 22 290 000 | 3 200 000 | 14 367 500 | 39 857 500 | 46 957 500 |
-| + hydrauliques | Consommation 2015 |  | 24 154 692 | 2 660 952 | 19 535 350 |  | 46 350 994 |
-| 11 – Gestion de l'après-mine et travaux de | Prévision LFI 2015 |  | 32 980 000 | 520 000 | 8 300 000 | 41 800 000 | 41 800 000 |
-| + mise en sécurité, indemnisations et expropriations sur les sites | Consommation 2015 |  | 31 711 735 |  | -149 710 297 |  | -117 998 562 |
+| 01 – Prévention des risques technologiques et des pollutions | Prévision LFI 2015 |  | 57 973 266 | 200 000 | 46 087 500 | 104 260 766 | 104 260 766 |
+| + | Consommation 2015 |  | 58 000 192 | 522 502 | 27 113 194 |  | 85 635 888 |
+| 09 – Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI 2015 | 40 847 716 | 16 737 726 | 150 000 | 1 458 000 | 59 193 442 | 59 693 442 |
+| + | Consommation 2015 | 32 177 586 | 18 220 998 | 413 400 | 1 295 643 |  | 52 107 627 |
+| 10 – Prévention des risques naturels et hydrauliques | Prévision LFI 2015 |  | 22 290 000 | 3 200 000 | 14 367 500 | 39 857 500 | 46 957 500 |
+| + | Consommation 2015 |  | 24 154 692 | 2 660 952 | 19 535 350 |  | 46 350 994 |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | Prévision LFI 2015 |  | 32 980 000 | 520 000 | 8 300 000 | 41 800 000 | 41 800 000 |
+| + | Consommation 2015 |  | 31 711 735 |  | -149 710 297 |  | -117 998 562 |
 | Total des CP prévus en LFI |  | 40 847 716 | 129 980 992 | 4 070 000 | 70 213 000 | 245 111 708 | 252 711 708 |
 | Total des CP consommés |  | 32 177 586 | 132 087 617 | 3 596 854 | -101 766 110 |  | 66 095 947 |
 <!-- /tableau -->
@@ -12878,14 +12865,14 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention des risques | Prévision LFI |  | 150 335 970 | 150 335 970 |  | 83 936 062 | 83 936 062 |
-| + technologiques et des pollutions | Consommation |  | 86 759 062 | 86 759 062 |  | 74 748 743 | 74 748 743 |
-| 09 – Contrôle de la sûreté nucléaire et | Prévision LFI | 41 931 062 | 12 929 738 | 55 360 800 | 41 931 062 | 17 945 010 | 60 376 072 |
-| + de la radioprotection | Consommation | 33 543 495 | 18 137 442 | 51 680 937 | 33 543 495 | 18 027 951 | 51 571 446 |
-| 10 – Prévention des risques naturels et | Prévision LFI |  | 38 670 833 | 39 270 833 |  | 38 670 833 | 39 720 833 |
-| + hydrauliques | Consommation |  | 39 089 236 | 39 089 236 |  | 43 341 715 | 43 341 715 |
-| 11 – Gestion de l'après-mine et travaux | Prévision LFI |  | 38 700 000 | 38 700 000 |  | 38 700 000 | 38 700 000 |
-| + de mise en sécurité, indemnisations et expropriations sur les sites | Consommation |  | -193 703 049 | -193 703 049 |  | -202 094 254 | -202 094 254 |
+| 01 – Prévention des risques technologiques et des pollutions | Prévision LFI |  | 150 335 970 | 150 335 970 |  | 83 936 062 | 83 936 062 |
+| + | Consommation |  | 86 759 062 | 86 759 062 |  | 74 748 743 | 74 748 743 |
+| 09 – Contrôle de la sûreté nucléaire et de la radioprotection | Prévision LFI | 41 931 062 | 12 929 738 | 55 360 800 | 41 931 062 | 17 945 010 | 60 376 072 |
+| + | Consommation | 33 543 495 | 18 137 442 | 51 680 937 | 33 543 495 | 18 027 951 | 51 571 446 |
+| 10 – Prévention des risques naturels et hydrauliques | Prévision LFI |  | 38 670 833 | 39 270 833 |  | 38 670 833 | 39 720 833 |
+| + | Consommation |  | 39 089 236 | 39 089 236 |  | 43 341 715 | 43 341 715 |
+| 11 – Gestion de l'après-mine et travaux de mise en sécurité, indemnisations et expropriations sur les sites | Prévision LFI |  | 38 700 000 | 38 700 000 |  | 38 700 000 | 38 700 000 |
+| + | Consommation |  | -193 703 049 | -193 703 049 |  | -202 094 254 | -202 094 254 |
 | Total des crédits prévus en LFI |  | 41 931 062 | 240 636 541 | 283 667 603 | 41 931 062 | 179 251 905 | 222 732 967 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -265 929 302 | -265 929 302 | 0 | -229 706 628 | -229 706 628 |
 | Total des crédits ouverts |  | 41 931 062 | -25 292 761 | 16 638 301 | 41 931 062 | -50 454 723 | -8 523 661 |
@@ -16822,12 +16809,10 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2016 (1) | 1 749 |  | 10 421 |  | 0 |  | 2 080 | 1 749 | 14 250 |
 | Centre de diffusion et de valorisation en |  | 1 337 |  | 2 184 |  | 0 |  | 0 | 1 337 | 3 521 |
 | France et à l'étranger |  | 921 |  | 1 849 |  | 0 |  | 0 | 921 | 2 770 |
-| Concepteur ensemblier innovant, disposant d'une recherche de haut | Budget initial 2016 | 44 597 |  | 167 373 |  | 0 |  | 20 433 | 44 597 | 232 403 |
+| Concepteur ensemblier innovant, disposant d'une recherche de haut niveau | Budget initial 2016 | 44 597 |  | 167 373 |  | 0 |  | 20 433 | 44 597 | 232 403 |
 | + | Compte de résultat 2016 (1) | 40 418 |  | 112 713 |  | 0 |  | 22 657 | 40 418 | 175 788 |
-| + niveau |  |  |  |  |  |  |  |  |  |  |
-| Expert public garant de l'exhaustivité des solutions de gestion des déchets | Budget initial 2016 | 1 384 |  | 3 414 |  | 0 |  | 20 | 1 384 | 4 818 |
+| Expert public garant de l'exhaustivité des solutions de gestion des déchets radioactifs | Budget initial 2016 | 1 384 |  | 3 414 |  | 0 |  | 20 | 1 384 | 4 818 |
 | + | Compte de résultat 2016 (1) | 1 135 |  | 1 539 |  | 0 |  | 0 | 1 135 | 2 674 |
-| + radioactifs |  |  |  |  |  |  |  |  |  |  |
 | Exploitant industriel exemplaire | Budget initial 2016 | 18 471 |  | 50 067 |  | 0 |  | 14 455 | 18 471 | 82 993 |
 | + | Compte de résultat 2016 (1) | 17 123 |  | 47 535 |  | 0 |  | 15 523 | 17 123 | 80 181 |
 | Budget initial 2016 |  | 66 334 |  | 232 208 |  | 0 |  | 37 327 | 66 334 | 335 869 |
@@ -17292,12 +17277,10 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Solidarité avec les zones non interconnectées au réseau | Prévision LFI 2016 |  | 1 072 700 000 | 1 072 700 000 | 1 072 700 000 |
+| 01 – Solidarité avec les zones non interconnectées au réseau métropolitain(nouveau) | Prévision LFI 2016 |  | 1 072 700 000 | 1 072 700 000 | 1 072 700 000 |
 | + | Consommation 2016 |  | 1 051 106 543 | 1 051 106 543 |  |
-| + métropolitain(nouveau) |  |  |  |  |  |
-| 02 – Protection des consommateurs en situation de précarité | Prévision LFI 2016 |  | 316 100 000 | 316 100 000 | 316 100 000 |
+| 02 – Protection des consommateurs en situation de précarité énergétique(nouveau) | Prévision LFI 2016 |  | 316 100 000 | 316 100 000 | 316 100 000 |
 | + | Consommation 2016 | 2 787 110 | 327 773 094 | 330 560 204 |  |
-| + énergétique(nouveau) |  |  |  |  |  |
 | 03 – Soutien à la cogénération(nouveau) | Prévision LFI 2016 |  | 468 200 000 | 468 200 000 | 468 200 000 |
 | + | Consommation 2016 |  | 468 786 234 | 468 786 234 |  |
 | 04 – Compensation carbone(nouveau) |  |  | 93 000 000 | 93 000 000 | 93 000 000 |
@@ -17319,12 +17302,10 @@ Concernant le CAS « Transition énergétique », 82 % des charges 2016 ont ét�
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 6 Dépenses d’intervention | Total | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- | --- | --- |
-| 01 – Solidarité avec les zones non interconnectées au réseau | Prévision LFI 2016 |  | 1 072 700 000 | 1 072 700 000 | 1 072 700 000 |
+| 01 – Solidarité avec les zones non interconnectées au réseau métropolitain(nouveau) | Prévision LFI 2016 |  | 1 072 700 000 | 1 072 700 000 | 1 072 700 000 |
 | + | Consommation 2016 |  | 1 051 106 543 | 1 051 106 543 |  |
-| + métropolitain(nouveau) |  |  |  |  |  |
-| 02 – Protection des consommateurs en situation de précarité | Prévision LFI 2016 |  | 316 100 000 | 316 100 000 | 316 100 000 |
+| 02 – Protection des consommateurs en situation de précarité énergétique(nouveau) | Prévision LFI 2016 |  | 316 100 000 | 316 100 000 | 316 100 000 |
 | + | Consommation 2016 | 2 787 110 | 327 773 094 | 330 560 204 |  |
-| + énergétique(nouveau) |  |  |  |  |  |
 | 03 – Soutien à la cogénération(nouveau) | Prévision LFI 2016 |  | 468 200 000 | 468 200 000 | 468 200 000 |
 | + | Consommation 2016 |  | 468 786 234 | 468 786 234 |  |
 | 04 – Compensation carbone(nouveau) |  |  | 93 000 000 | 93 000 000 | 93 000 000 |
@@ -17410,12 +17391,10 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Solidarité avec les zones non interconnectées au réseau | Prévision LFI |  | 1 072 700 000 | 1 072 700 000 |  | 1 072 700 000 | 1 072 700 000 |
+| 01 – Solidarité avec les zones non interconnectées au réseau métropolitain(nouveau) | Prévision LFI |  | 1 072 700 000 | 1 072 700 000 |  | 1 072 700 000 | 1 072 700 000 |
 | + | Consommation |  | 1 051 106 543 | 1 051 106 543 |  | 1 051 106 543 | 1 051 106 543 |
-| + métropolitain(nouveau) |  |  |  |  |  |  |  |
-| 02 – Protection des consommateurs en situation de précarité | Prévision LFI |  | 316 100 000 | 316 100 000 |  | 316 100 000 | 316 100 000 |
+| 02 – Protection des consommateurs en situation de précarité énergétique(nouveau) | Prévision LFI |  | 316 100 000 | 316 100 000 |  | 316 100 000 | 316 100 000 |
 | + | Consommation |  | 330 560 204 | 330 560 204 |  | 330 560 204 | 330 560 204 |
-| + énergétique(nouveau) |  |  |  |  |  |  |  |
 | 03 – Soutien à la cogénération(nouveau) | Prévision LFI |  | 468 200 000 | 468 200 000 |  | 468 200 000 | 468 200 000 |
 | + | Consommation |  | 468 786 234 | 468 786 234 |  | 468 786 234 | 468 786 234 |
 | 04 – Compensation carbone(nouveau) |  |  | 93 000 000 | 93 000 000 |  | 93 000 000 | 93 000 000 |
@@ -18193,12 +18172,10 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | + | Consommation 2016 | 131 154 525 | 73 810 227 | 64 371 | 1 541 438 | 206 570 561 |  |
 | 06 – Action européenne et internationale | Prévision LFI 2016 |  | 936 453 |  | 8 120 122 | 9 056 575 | 9 056 575 |
 | + | Consommation 2016 |  | 399 733 |  | 17 498 077 | 17 897 810 |  |
-| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, | Prévision LFI 2016 | 488 098 956 | 0 |  | 5 000 | 488 103 956 | 488 103 956 |
+| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables" | Prévision LFI 2016 | 488 098 956 | 0 |  | 5 000 | 488 103 956 | 488 103 956 |
 | + | Consommation 2016 | 632 757 659 | 1 193 |  |  | 632 758 852 |  |
-| + du développement et de la mobilité durables" |  |  |  |  |  |  |  |
-| 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de | Prévision LFI 2016 | 605 137 682 |  |  |  | 605 137 682 | 605 327 682 |
+| 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI 2016 | 605 137 682 |  |  |  | 605 137 682 | 605 327 682 |
 | + | Consommation 2016 | 586 206 289 |  |  |  | 586 206 289 |  |
-| + transports" |  |  |  |  |  |  |  |
 | 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" | Prévision LFI 2016 | 1 689 743 |  |  |  | 1 689 743 | 1 689 743 |
 | + | Consommation 2016 | 36 498 523 |  |  |  | 36 498 523 |  |
 | 11 – Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes" | Prévision LFI 2016 | 181 720 076 |  |  |  | 181 720 076 | 181 720 076 |
@@ -18218,8 +18195,8 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | + | Consommation 2016 | 1 961 160 |  |  |  | 1 961 160 |  |
 | 25 – Commission nationale du débat public | Prévision LFI 2016 | 1 630 000 | 785 069 |  |  | 2 415 069 | 2 415 069 |
 | + | Consommation 2016 | 1 249 520 | 620 317 |  | 24 999 | 1 894 836 |  |
-| 26 – Autorité de contrôle des nuisances | Prévision LFI 2016 | 1 200 000 | 479 145 |  |  | 1 679 145 | 1 679 145 |
-| + aéroportuaires (ACNUSA) | Consommation 2016 | 1 141 162 | 433 151 |  | 534 | 1 574 847 |  |
+| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | Prévision LFI 2016 | 1 200 000 | 479 145 |  |  | 1 679 145 | 1 679 145 |
+| + | Consommation 2016 | 1 141 162 | 433 151 |  | 534 | 1 574 847 |  |
 | Total des AE prévues en LFI |  | 1 943 546 165 | 438 169 168 | 6 855 289 | 16 685 688 | 2 405 256 310 | 2 485 496 310 |
 | Ouvertures par voie de FDC et ADP |  | \+47 222 253 | \+3 888 967 |  |  | \+51 111 220 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+802 117 432 | -10 801 119 |  |  | \+791 316 313 |  |
@@ -18252,12 +18229,10 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | + | Consommation 2016 | 131 154 525 | 73 579 407 | 144 281 | 1 804 243 | 206 682 456 |  |
 | 06 – Action européenne et internationale | Prévision LFI 2016 |  | 936 453 |  | 8 120 122 | 9 056 575 | 9 056 575 |
 | + | Consommation 2016 |  | 382 602 |  | 17 498 077 | 17 880 679 |  |
-| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, | Prévision LFI 2016 | 488 098 956 | 0 |  | 5 000 | 488 103 956 | 488 103 956 |
+| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables" | Prévision LFI 2016 | 488 098 956 | 0 |  | 5 000 | 488 103 956 | 488 103 956 |
 | + | Consommation 2016 | 632 757 659 | 1 193 |  |  | 632 758 852 |  |
-| + du développement et de la mobilité durables" |  |  |  |  |  |  |  |
-| 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de | Prévision LFI 2016 | 605 137 682 |  |  |  | 605 137 682 | 605 327 682 |
+| 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI 2016 | 605 137 682 |  |  |  | 605 137 682 | 605 327 682 |
 | + | Consommation 2016 | 586 206 289 |  |  |  | 586 206 289 |  |
-| + transports" |  |  |  |  |  |  |  |
 | 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" | Prévision LFI 2016 | 1 689 743 |  |  |  | 1 689 743 | 1 689 743 |
 | + | Consommation 2016 | 36 498 523 |  |  |  | 36 498 523 |  |
 | 11 – Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes" | Prévision LFI 2016 | 181 720 076 |  |  |  | 181 720 076 | 181 720 076 |
@@ -18277,8 +18252,8 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | + | Consommation 2016 | 1 961 160 |  |  |  | 1 961 160 |  |
 | 25 – Commission nationale du débat public | Prévision LFI 2016 | 1 630 000 | 785 069 |  |  | 2 415 069 | 2 415 069 |
 | + | Consommation 2016 | 1 249 520 | 657 283 |  | 24 999 | 1 931 802 |  |
-| 26 – Autorité de contrôle des nuisances | Prévision LFI 2016 | 1 200 000 | 479 145 |  |  | 1 679 145 | 1 679 145 |
-| + aéroportuaires (ACNUSA) | Consommation 2016 | 1 141 162 | 432 294 |  | 534 | 1 573 990 |  |
+| 26 – Autorité de contrôle des nuisances aéroportuaires (ACNUSA) | Prévision LFI 2016 | 1 200 000 | 479 145 |  |  | 1 679 145 | 1 679 145 |
+| + | Consommation 2016 | 1 141 162 | 432 294 |  | 534 | 1 573 990 |  |
 | Total des CP prévus en LFI |  | 1 943 546 165 | 482 778 867 | 5 874 484 | 16 685 688 | 2 448 885 204 | 2 529 125 204 |
 | Ouvertures par voie de FDC et ADP |  | \+47 222 253 | \+3 888 967 |  |  | \+51 111 220 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | \+802 117 432 | -18 359 764 |  |  | \+783 757 668 |  |
@@ -18305,42 +18280,33 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | + | Consommation 2015 |  | 228 380 248 | -837 856 | 8 634 902 |  | 236 177 294 |
 | 02 – Fonction juridique | Prévision LFI 2015 |  | 2 759 211 |  |  | 2 759 211 | 2 759 211 |
 | + | Consommation 2015 |  | 1 417 655 |  |  |  | 1 417 655 |
-| 03 – Politique et programmation de l'immobilier et des moyens de | Prévision LFI 2015 |  | 679 549 791 | 1 426 438 |  | 680 976 229 | 682 736 229 |
+| 03 – Politique et programmation de l'immobilier et des moyens de fonctionnement | Prévision LFI 2015 |  | 679 549 791 | 1 426 438 |  | 680 976 229 | 682 736 229 |
 | + | Consommation 2015 | -134 397 | 109 253 493 | 2 366 142 | 95 217 |  | 111 580 455 |
-| + fonctionnement |  |  |  |  |  |  |  |
-| 04 – Politique et gestion des systèmes d'information et des réseaux | Prévision LFI 2015 |  | 18 862 714 | 5 750 000 |  | 24 612 714 | 25 362 714 |
+| 04 – Politique et gestion des systèmes d'information et des réseaux informatiques | Prévision LFI 2015 |  | 18 862 714 | 5 750 000 |  | 24 612 714 | 25 362 714 |
 | + | Consommation 2015 |  | 18 467 767 | 4 046 301 |  |  | 22 514 068 |
-| + informatiques |  |  |  |  |  |  |  |
 | 05 – Politique des ressources humaines et formation | Prévision LFI 2015 | 137 328 933 | 79 392 927 |  | 35 000 | 216 756 860 | 217 556 860 |
 | + | Consommation 2015 | 136 158 797 | 73 590 135 | 103 908 | 1 034 052 |  | 210 886 892 |
 | 06 – Action européenne et internationale | Prévision LFI 2015 |  | 517 955 |  | 8 199 681 | 8 717 636 | 8 717 636 |
 | + | Consommation 2015 |  | 232 025 |  | 8 821 667 |  | 9 053 692 |
-| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et | Prévision LFI 2015 | 501 024 880 |  |  | 5 000 | 501 029 880 | 501 029 880 |
+| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables" | Prévision LFI 2015 | 501 024 880 |  |  | 5 000 | 501 029 880 | 501 029 880 |
 | + | Consommation 2015 | 652 660 207 | 381 |  |  |  | 652 660 588 |
-| + pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |
-| 08 – Personnels oeuvrant pour les politiques du programme | Prévision LFI 2015 | 616 019 789 |  |  |  | 616 019 789 | 616 209 789 |
+| 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI 2015 | 616 019 789 |  |  |  | 616 019 789 | 616 209 789 |
 | + | Consommation 2015 | 592 981 037 |  |  |  |  | 592 981 037 |
-| + "Infrastructures et services de transports" |  |  |  |  |  |  |  |
-| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2015 | 38 781 295 |  |  |  | 38 781 295 | 38 781 295 |
+| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" | Prévision LFI 2015 | 38 781 295 |  |  |  | 38 781 295 | 38 781 295 |
 | + | Consommation 2015 | 37 393 163 |  |  |  |  | 37 393 163 |
-| + éducation routières" |  |  |  |  |  |  |  |
-| 11 – Personnels oeuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2015 | 184 216 321 |  |  |  | 184 216 321 | 184 216 321 |
+| 11 – Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes" | Prévision LFI 2015 | 184 216 321 |  |  |  | 184 216 321 | 184 216 321 |
 | + | Consommation 2015 | 198 372 730 |  |  |  |  | 198 372 730 |
-| + affaires maritimes" |  |  |  |  |  |  |  |
-| 13 – Personnels oeuvrant pour les politiques du programme "Paysages, eau | Prévision LFI 2015 | 213 580 190 |  |  |  | 213 580 190 | 213 580 190 |
+| 13 – Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité" | Prévision LFI 2015 | 213 580 190 |  |  |  | 213 580 190 | 213 580 190 |
 | + | Consommation 2015 | 213 640 932 |  |  |  |  | 213 640 932 |
-| + et biodiversité" |  |  |  |  |  |  |  |
 | 15 – Personnels relevant du ministère du logement et de l'égalité des territoires | Prévision LFI 2015 |  |  |  |  |  | 120 000 |
 | + | Consommation 2015 | 607 904 957 |  |  |  |  | 607 904 957 |
-| 16 – Personnels oeuvrant pour les politiques du programme "Prévention | Prévision LFI 2015 | 233 720 377 |  |  |  | 233 720 377 | 233 720 377 |
+| 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2015 | 233 720 377 |  |  |  | 233 720 377 | 233 720 377 |
 | + | Consommation 2015 | 226 537 148 |  |  |  |  | 226 537 148 |
-| + des risques" |  |  |  |  |  |  |  |
 | 18 – Personnels relevant de programmes d'autres ministères |  | 8 314 149 | -11 271 |  |  |  | 8 302 878 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2015 | 8 276 998 |  |  |  | 8 276 998 | 173 546 998 |
 | + | Consommation 2015 | 89 044 963 |  |  |  |  | 89 044 963 |
-| 23 – Personnels oeuvrant pour les politiques des programmes "énergie, | Prévision LFI 2015 | 55 732 443 |  |  |  | 55 732 443 | 55 732 443 |
+| 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2015 | 55 732 443 |  |  |  | 55 732 443 | 55 732 443 |
 | + | Consommation 2015 | 56 654 852 |  |  |  |  | 56 654 852 |
-| + climat et après-mines" |  |  |  |  |  |  |  |
 | 24 – Personnels oeuvrant dans le domaine des transports aériens | Prévision LFI 2015 | 2 038 783 |  |  |  | 2 038 783 | 2 038 783 |
 | + | Consommation 2015 | 1 949 704 |  |  |  |  | 1 949 704 |
 | 25 – Commission nationale du débat public | Prévision LFI 2015 | 1 630 000 | 796 251 |  |  | 2 426 251 | 2 426 251 |
@@ -18365,42 +18331,33 @@ L’enquête de recensement des bénéficiaires de l’obligation d’emploi de 
 | + | Consommation 2015 |  | 228 515 098 | 234 210 | 8 481 535 |  | 237 230 843 |
 | 02 – Fonction juridique | Prévision LFI 2015 |  | 2 759 211 |  |  | 2 759 211 | 2 759 211 |
 | + | Consommation 2015 |  | 1 417 281 |  |  |  | 1 417 281 |
-| 03 – Politique et programmation de l'immobilier et des moyens de | Prévision LFI 2015 |  | 156 609 234 | 801 312 |  | 157 410 546 | 159 170 546 |
+| 03 – Politique et programmation de l'immobilier et des moyens de fonctionnement | Prévision LFI 2015 |  | 156 609 234 | 801 312 |  | 157 410 546 | 159 170 546 |
 | + | Consommation 2015 | -134 397 | 156 112 075 | 3 829 236 | 120 717 |  | 159 927 631 |
-| + fonctionnement |  |  |  |  |  |  |  |
-| 04 – Politique et gestion des systèmes d'information et des réseaux | Prévision LFI 2015 |  | 18 862 714 | 5 750 000 |  | 24 612 714 | 25 362 714 |
+| 04 – Politique et gestion des systèmes d'information et des réseaux informatiques | Prévision LFI 2015 |  | 18 862 714 | 5 750 000 |  | 24 612 714 | 25 362 714 |
 | + | Consommation 2015 |  | 16 461 850 | 3 315 206 |  |  | 19 777 056 |
-| + informatiques |  |  |  |  |  |  |  |
 | 05 – Politique des ressources humaines et formation | Prévision LFI 2015 | 137 328 933 | 79 392 927 |  | 35 000 | 216 756 860 | 217 556 860 |
 | + | Consommation 2015 | 136 158 797 | 73 693 354 | 52 778 | 1 184 272 |  | 211 089 201 |
 | 06 – Action européenne et internationale | Prévision LFI 2015 |  | 517 955 |  | 8 199 681 | 8 717 636 | 8 717 636 |
 | + | Consommation 2015 |  | 212 637 |  | 8 836 667 |  | 9 049 304 |
-| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et | Prévision LFI 2015 | 501 024 880 |  |  | 5 000 | 501 029 880 | 501 029 880 |
+| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables" | Prévision LFI 2015 | 501 024 880 |  |  | 5 000 | 501 029 880 | 501 029 880 |
 | + | Consommation 2015 | 652 660 207 | 381 |  |  |  | 652 660 588 |
-| + pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |
-| 08 – Personnels oeuvrant pour les politiques du programme | Prévision LFI 2015 | 616 019 789 |  |  |  | 616 019 789 | 616 209 789 |
+| 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI 2015 | 616 019 789 |  |  |  | 616 019 789 | 616 209 789 |
 | + | Consommation 2015 | 592 981 037 |  |  |  |  | 592 981 037 |
-| + "Infrastructures et services de transports" |  |  |  |  |  |  |  |
-| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2015 | 38 781 295 |  |  |  | 38 781 295 | 38 781 295 |
+| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" | Prévision LFI 2015 | 38 781 295 |  |  |  | 38 781 295 | 38 781 295 |
 | + | Consommation 2015 | 37 393 163 |  |  |  |  | 37 393 163 |
-| + éducation routières" |  |  |  |  |  |  |  |
-| 11 – Personnels oeuvrant pour les politiques du programme "Sécurité et | Prévision LFI 2015 | 184 216 321 |  |  |  | 184 216 321 | 184 216 321 |
+| 11 – Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes" | Prévision LFI 2015 | 184 216 321 |  |  |  | 184 216 321 | 184 216 321 |
 | + | Consommation 2015 | 198 372 730 |  |  |  |  | 198 372 730 |
-| + affaires maritimes" |  |  |  |  |  |  |  |
-| 13 – Personnels oeuvrant pour les politiques du programme "Paysages, eau | Prévision LFI 2015 | 213 580 190 |  |  |  | 213 580 190 | 213 580 190 |
+| 13 – Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité" | Prévision LFI 2015 | 213 580 190 |  |  |  | 213 580 190 | 213 580 190 |
 | + | Consommation 2015 | 213 640 932 |  |  |  |  | 213 640 932 |
-| + et biodiversité" |  |  |  |  |  |  |  |
 | 15 – Personnels relevant du ministère du logement et de l'égalité des territoires | Prévision LFI 2015 |  |  |  |  |  | 120 000 |
 | + | Consommation 2015 | 607 904 957 |  |  |  |  | 607 904 957 |
-| 16 – Personnels oeuvrant pour les politiques du programme "Prévention | Prévision LFI 2015 | 233 720 377 |  |  |  | 233 720 377 | 233 720 377 |
+| 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI 2015 | 233 720 377 |  |  |  | 233 720 377 | 233 720 377 |
 | + | Consommation 2015 | 226 537 148 |  |  |  |  | 226 537 148 |
-| + des risques" |  |  |  |  |  |  |  |
 | 18 – Personnels relevant de programmes d'autres ministères |  | 8 314 149 | -11 271 |  |  |  | 8 302 878 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI 2015 | 8 276 998 |  |  |  | 8 276 998 | 173 546 998 |
 | + | Consommation 2015 | 89 044 963 |  |  |  |  | 89 044 963 |
-| 23 – Personnels oeuvrant pour les politiques des programmes "énergie, | Prévision LFI 2015 | 55 732 443 |  |  |  | 55 732 443 | 55 732 443 |
+| 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI 2015 | 55 732 443 |  |  |  | 55 732 443 | 55 732 443 |
 | + | Consommation 2015 | 56 654 852 |  |  |  |  | 56 654 852 |
-| + climat et après-mines" |  |  |  |  |  |  |  |
 | 24 – Personnels oeuvrant dans le domaine des transports aériens | Prévision LFI 2015 | 2 038 783 |  |  |  | 2 038 783 | 2 038 783 |
 | + | Consommation 2015 | 1 949 704 |  |  |  |  | 1 949 704 |
 | 25 – Commission nationale du débat public | Prévision LFI 2015 | 1 630 000 | 796 251 |  |  | 2 426 251 | 2 426 251 |
@@ -18650,43 +18607,33 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
 | + | Consommation |  | 229 353 204 | 229 353 204 |  | 230 264 135 | 230 264 135 |
 | 02 – Fonction juridique | Prévision LFI |  | 2 586 743 | 2 586 743 |  | 2 586 743 | 2 586 743 |
 | + | Consommation |  | 1 356 574 | 1 356 574 |  | 1 303 514 | 1 303 514 |
-| 03 – Politique et programmation de l'immobilier et des moyens de | Prévision LFI |  | 111 455 417 | 113 215 417 |  | 155 434 311 | 157 194 311 |
+| 03 – Politique et programmation de l'immobilier et des moyens de fonctionnement | Prévision LFI |  | 111 455 417 | 113 215 417 |  | 155 434 311 | 157 194 311 |
 | + | Consommation |  | 95 173 224 | 95 173 224 |  | 143 197 411 | 143 197 411 |
-| + fonctionnement |  |  |  |  |  |  |  |
-| 04 – Politique et gestion des systèmes d'information et des réseaux | Prévision LFI |  | 22 435 884 | 22 635 884 |  | 22 085 884 | 22 285 884 |
+| 04 – Politique et gestion des systèmes d'information et des réseaux informatiques | Prévision LFI |  | 22 435 884 | 22 635 884 |  | 22 085 884 | 22 285 884 |
 | + | Consommation |  | 21 891 223 | 21 891 223 |  | 19 997 566 | 19 997 566 |
-| + informatiques |  |  |  |  |  |  |  |
 | 05 – Politique des ressources humaines et formation | Prévision LFI | 132 731 563 | 77 913 009 | 211 874 572 | 132 731 563 | 77 913 009 | 211 874 572 |
 | + | Consommation | 131 154 525 | 75 416 036 | 206 570 561 | 131 154 525 | 75 527 931 | 206 682 456 |
 | 06 – Action européenne et internationale | Prévision LFI |  | 9 056 575 | 9 056 575 |  | 9 056 575 | 9 056 575 |
 | + | Consommation |  | 17 897 810 | 17 897 810 |  | 17 880 679 | 17 880 679 |
-| 07 – Personnels oeuvrant pour les politiques du programme "Conduite | Prévision LFI | 488 098 956 | 5 000 | 488 103 956 | 488 098 956 | 5 000 | 488 103 956 |
+| 07 – Personnels oeuvrant pour les politiques du programme "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables" | Prévision LFI | 488 098 956 | 5 000 | 488 103 956 | 488 098 956 | 5 000 | 488 103 956 |
 | + | Consommation | 632 757 659 | 1 193 | 632 758 852 | 632 757 659 | 1 193 | 632 758 852 |
-| + et pilotage des politiques de l'écologie, du développement et de la mobilité durables" |  |  |  |  |  |  |  |
-| 08 – Personnels oeuvrant pour les politiques du programme | Prévision LFI | 605 137 682 | 0 | 605 327 682 | 605 137 682 | 0 | 605 327 682 |
+| 08 – Personnels oeuvrant pour les politiques du programme "Infrastructures et services de transports" | Prévision LFI | 605 137 682 | 0 | 605 327 682 | 605 137 682 | 0 | 605 327 682 |
 | + | Consommation | 586 206 289 | 0 | 586 206 289 | 586 206 289 | 0 | 586 206 289 |
-| + "Infrastructures et services de transports" |  |  |  |  |  |  |  |
-| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et | Prévision LFI | 1 689 743 | 0 | 1 689 743 | 1 689 743 | 0 | 1 689 743 |
+| 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières" | Prévision LFI | 1 689 743 | 0 | 1 689 743 | 1 689 743 | 0 | 1 689 743 |
 | + | Consommation | 36 498 523 | 0 | 36 498 523 | 36 498 523 | 0 | 36 498 523 |
-| + éducation routières" |  |  |  |  |  |  |  |
-| 11 – Personnels oeuvrant pour les politiques du programme "Sécurité et | Prévision LFI | 181 720 076 | 0 | 181 720 076 | 181 720 076 | 0 | 181 720 076 |
+| 11 – Personnels oeuvrant pour les politiques du programme "Sécurité et affaires maritimes" | Prévision LFI | 181 720 076 | 0 | 181 720 076 | 181 720 076 | 0 | 181 720 076 |
 | + | Consommation | 197 145 019 | 0 | 197 145 019 | 197 145 019 | 0 | 197 145 019 |
-| + affaires maritimes" |  |  |  |  |  |  |  |
-| 13 – Personnels oeuvrant pour les politiques du programme "Paysages, | Prévision LFI | 232 409 250 | 0 | 232 409 250 | 232 409 250 | 0 | 232 409 250 |
+| 13 – Personnels oeuvrant pour les politiques du programme "Paysages, eau et biodiversité" | Prévision LFI | 232 409 250 | 0 | 232 409 250 | 232 409 250 | 0 | 232 409 250 |
 | + | Consommation | 239 965 184 | 0 | 239 965 184 | 239 965 184 | 0 | 239 965 184 |
-| + eau et biodiversité" |  |  |  |  |  |  |  |
-| 15 – Personnels relevant du ministère du logement et de l'égalité des | Prévision LFI |  |  | 150 000 |  |  | 150 000 |
+| 15 – Personnels relevant du ministère du logement et de l'égalité des territoires | Prévision LFI |  |  | 150 000 |  |  | 150 000 |
 | + | Consommation | 594 283 681 | 0 | 594 283 681 | 594 283 681 | 0 | 594 283 681 |
-| + territoires |  |  |  |  |  |  |  |
-| 16 – Personnels oeuvrant pour les politiques du programme "Prévention | Prévision LFI | 232 576 473 | 0 | 232 576 473 | 232 576 473 | 0 | 232 576 473 |
+| 16 – Personnels oeuvrant pour les politiques du programme "Prévention des risques" | Prévision LFI | 232 576 473 | 0 | 232 576 473 | 232 576 473 | 0 | 232 576 473 |
 | + | Consommation | 234 372 966 | 0 | 234 372 966 | 234 372 966 | 0 | 234 372 966 |
-| + des risques" |  |  |  |  |  |  |  |
 | 18 – Personnels relevant de programmes d'autres ministères |  | 6 260 683 | 0 | 6 260 683 | 6 260 683 | 0 | 6 260 683 |
 | 22 – Personnels transférés aux collectivités territoriales | Prévision LFI | 9 436 273 | 0 | 85 146 273 | 9 436 273 | 0 | 85 146 273 |
 | + | Consommation | 49 984 669 | 0 | 49 984 669 | 49 984 669 | 0 | 49 984 669 |
-| 23 – Personnels oeuvrant pour les politiques des programmes "énergie, | Prévision LFI | 54 848 052 | 0 | 54 848 052 | 54 848 052 | 0 | 54 848 052 |
+| 23 – Personnels oeuvrant pour les politiques des programmes "énergie, climat et après-mines" | Prévision LFI | 54 848 052 | 0 | 54 848 052 | 54 848 052 | 0 | 54 848 052 |
 | + | Consommation | 56 838 851 | 0 | 56 838 851 | 56 838 851 | 0 | 56 838 851 |
-| + climat et après-mines" |  |  |  |  |  |  |  |
 | 24 – Personnels oeuvrant dans le domaine des transports aériens | Prévision LFI | 2 068 097 | 0 | 2 068 097 | 2 068 097 | 0 | 2 068 097 |
 | + | Consommation | 1 961 160 | 0 | 1 961 160 | 1 961 160 | 0 | 1 961 160 |
 | 25 – Commission nationale du débat public | Prévision LFI | 1 630 000 | 785 069 | 2 415 069 | 1 630 000 | 785 069 | 2 415 069 |

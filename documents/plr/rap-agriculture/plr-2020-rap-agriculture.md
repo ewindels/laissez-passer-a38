@@ -387,9 +387,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 201 556 307 | 199 457 285 | 206 365 770 | 203 762 515 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI y.c. FdC et AdP | 19 701 004 | 27 156 091 | 19 701 004 | 27 170 370 |
 | + | Consommation | 16 175 670 | 25 558 619 | 16 973 450 | 23 516 275 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de | Prévision LFI y.c. FdC et AdP | 347 906 425 | 327 893 955 | 347 906 425 | 327 898 113 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI y.c. FdC et AdP | 347 906 425 | 327 893 955 | 347 906 425 | 327 898 113 |
 | + | Consommation | 329 530 791 | 319 775 261 | 329 250 035 | 319 318 860 |
-| + l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI y.c. FdC et AdP | 68 493 814 | 67 569 385 | 69 855 015 | 67 184 408 |
 | + | Consommation | 70 972 117 | 73 178 054 | 72 879 081 | 72 091 031 |
 <!-- /tableau -->
@@ -1125,9 +1124,8 @@ Enfin le "ratio du nombre d’inspections en mer pilotées par le Centre Nationa
 | + | Consommation 2020 | 23 854 |  | 125 317 530 |  | 125 341 384 |  |
 | 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI 2020 | 194 114 319 | 4 614 491 | 42 339 138 |  | 241 067 948 | 241 067 948 |
 | + | Consommation 2020 | 191 815 784 | 2 788 184 | 39 457 331 | 990 094 | 235 051 394 |  |
-| 27 – Moyens de mise en œuvre des politiques publiques et gestion des | Prévision LFI 2020 | 449 032 941 |  | 295 480 | 37 723 889 | 487 052 310 | 487 052 310 |
+| 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions | Prévision LFI 2020 | 449 032 941 |  | 295 480 | 37 723 889 | 487 052 310 | 487 052 310 |
 | + | Consommation 2020 | 340 216 478 |  | 7 214 336 | 32 850 000 | 380 280 814 |  |
-| + interventions |  |  |  |  |  |  |  |
 | 28 – Pêche et aquaculture | Prévision LFI 2020 | 14 117 825 |  | 36 045 997 | 400 000 | 50 563 822 | 50 563 822 |
 | + | Consommation 2020 | 11 565 158 |  | 29 181 539 | 161 079 | 40 907 776 |  |
 | Total des AE prévues en LFI |  | 661 735 085 | 5 514 491 | 1 108 086 498 | 38 123 889 | 1 813 459 963 | 1 813 459 963 |
@@ -1156,9 +1154,8 @@ Enfin le "ratio du nombre d’inspections en mer pilotées par le Centre Nationa
 | + | Consommation 2020 | 23 854 |  | 125 315 729 |  | 125 339 583 |  |
 | 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI 2020 | 194 114 319 | 5 606 398 | 46 697 642 |  | 246 418 359 | 246 418 359 |
 | + | Consommation 2020 | 192 674 563 | 1 574 556 | 46 482 550 | 1 000 000 | 241 731 668 |  |
-| 27 – Moyens de mise en œuvre des politiques publiques et gestion des | Prévision LFI 2020 | 449 032 941 |  | 295 480 | 37 723 889 | 487 052 310 | 487 052 310 |
+| 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions | Prévision LFI 2020 | 449 032 941 |  | 295 480 | 37 723 889 | 487 052 310 | 487 052 310 |
 | + | Consommation 2020 | 340 238 373 |  | 11 771 842 | 32 850 000 | 384 860 215 |  |
-| + interventions |  |  |  |  |  |  |  |
 | 28 – Pêche et aquaculture | Prévision LFI 2020 | 14 127 394 |  | 36 045 997 | 400 000 | 50 573 391 | 50 573 391 |
 | + | Consommation 2020 | 10 305 099 |  | 24 211 804 | 6 880 | 34 523 784 |  |
 | Total des CP prévus en LFI 661 744 654 6 506 398 1 049 100 422 38 123 889 |  |  |  |  |  | 1 755 475 363 | 1 755 475 363 |
@@ -1192,9 +1189,8 @@ Enfin le "ratio du nombre d’inspections en mer pilotées par le Centre Nationa
 | + | Consommation 2019 | 74 757 |  | 177 930 832 |  |  | 178 005 589 |
 | 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI 2019 | 194 183 850 | 5 471 265 | 46 139 138 |  | 245 794 253 | 245 794 253 |
 | + | Consommation 2019 | 192 028 768 | 1 915 471 | 20 254 579 | 1 060 650 |  | 215 259 468 |
-| 27 – Moyens de mise en œuvre des politiques publiques et gestion des | Prévision LFI 2019 | 469 176 758 |  | 145 480 | 31 506 593 | 500 828 831 | 500 828 831 |
+| 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions | Prévision LFI 2019 | 469 176 758 |  | 145 480 | 31 506 593 | 500 828 831 | 500 828 831 |
 | + | Consommation 2019 | 379 440 505 |  | 11 631 842 | 28 986 066 |  | 420 058 413 |
-| + interventions |  |  |  |  |  |  |  |
 | 28 – Pêche et aquaculture | Prévision LFI 2019 | 14 612 000 |  | 34 532 320 | 555 000 | 49 699 320 | 49 699 320 |
 | + | Consommation 2019 | 14 863 266 |  | 25 006 858 | 407 000 |  | 40 277 124 |
 | Total des AE prévues en LFI 678 742 608 6 371 265 961 902 921 32 061 593 |  |  |  |  |  | 1 679 078 387 | 1 679 078 387 |
@@ -1223,9 +1219,8 @@ Enfin le "ratio du nombre d’inspections en mer pilotées par le Centre Nationa
 | + | Consommation 2019 | 57 872 |  | 177 930 832 |  |  | 177 988 704 |
 | 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI 2019 | 194 186 335 | 6 774 009 | 52 765 284 |  | 253 725 628 | 253 725 628 |
 | + | Consommation 2019 | 192 807 202 | 2 018 950 | 31 843 666 | 970 000 |  | 227 639 819 |
-| 27 – Moyens de mise en œuvre des politiques publiques et gestion des | Prévision LFI 2019 | 469 176 758 |  | 145 480 | 31 506 593 | 500 828 831 | 500 828 831 |
+| 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions | Prévision LFI 2019 | 469 176 758 |  | 145 480 | 31 506 593 | 500 828 831 | 500 828 831 |
 | + | Consommation 2019 | 379 406 013 |  | 7 574 336 | 28 986 066 |  | 415 966 415 |
-| + interventions |  |  |  |  |  |  |  |
 | 28 – Pêche et aquaculture | Prévision LFI 2019 | 14 622 000 |  | 34 531 889 | 555 000 | 49 708 889 | 49 708 889 |
 | + | Consommation 2019 | 15 020 516 |  | 19 810 779 | 299 023 |  | 35 130 318 |
 | Total des CP prévus en LFI 678 755 093 7 674 009 1 042 809 079 32 061 593 |  |  |  |  |  | 1 761 299 774 | 1 761 299 774 |
@@ -1495,9 +1490,8 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 | + | Consommation |  | 125 341 384 | 125 341 384 |  | 125 339 583 | 125 339 583 |
 | 26 – Gestion durable de la forêt et développement de la filière bois | Prévision LFI |  | 241 067 948 | 241 067 948 |  | 246 418 359 | 246 418 359 |
 | + | Consommation |  | 235 051 394 | 235 051 394 |  | 241 731 668 | 241 731 668 |
-| 27 – Moyens de mise en œuvre des politiques publiques et gestion des | Prévision LFI |  | 487 052 310 | 487 052 310 |  | 487 052 310 | 487 052 310 |
+| 27 – Moyens de mise en œuvre des politiques publiques et gestion des interventions | Prévision LFI |  | 487 052 310 | 487 052 310 |  | 487 052 310 | 487 052 310 |
 | + | Consommation |  | 380 280 814 | 380 280 814 |  | 384 860 215 | 384 860 215 |
-| + interventions |  |  |  |  |  |  |  |
 | 28 – Pêche et aquaculture | Prévision LFI |  | 50 563 822 | 50 563 822 |  | 50 573 391 | 50 573 391 |
 | + | Consommation |  | 40 907 776 | 40 907 776 |  | 34 523 784 | 34 523 784 |
 | Total des crédits prévus en LFI * |  | 0 | 1 813 459 963 | 1 813 459 963 | 0 | 1 755 475 363 | 1 755 475 363 |
@@ -2894,9 +2888,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 | FranceAgriMer | Réalisation 2019 | 0 | 1 024 | 11 | 11 | 0 | 0 |
 | + | Prévision 2020 | 0 | 1 006 | 10 | 8 | 2 | 0 |
 | + | Réalisation 2020 | 0 | 1 005 | 13 | 0 | 9 | 0 |
-| GIP - BIO - Agence française pour le développement et la promotion de | Réalisation 2019 | 0 | 17 | 2 | 0 | 0 | 0 |
+| GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique | Réalisation 2019 | 0 | 17 | 2 | 0 | 0 | 0 |
 | + | Prévision 2020 | 0 | 17 | 3 | 0 | 0 | 0 |
-| + l'agriculture biologique | Réalisation 2020 | 0 | 18 | 1 | 0 | 1 | 0 |
+| + | Réalisation 2020 | 0 | 18 | 1 | 0 | 1 | 0 |
 | IFCE - Institut français du cheval et de l'équitation | Réalisation 2019 | 0 | 709 | 13 | 0 | 11 | 0 |
 | + | Prévision 2020 | 0 | 673 | 22 | 0 | 14 | 8 |
 | + | Réalisation 2020 | 0 | 672 | 14 | 0 | 15 | 3 |
@@ -3243,8 +3237,8 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 0 | 8 988 | 8 192 | 0 | 0 | 2 455 | 1 895 | 11 443 | 10 087 |
 | 05 - Masse salariale | Budget initial | 146 659 | 0 | 0 | 0 | 0 | 0 | 0 | 146 659 | 146 659 |
 | + | Compte financier * | 143 685 | 0 | 0 | 0 | 0 | 0 | 0 | 143 685 | 143 685 |
-| 06 - Informatique : | Budget initial | 0 | 6 476 | 7 552 | 0 | 0 | 3 665 | 3 615 | 10 141 | 11 167 |
-| + infrastructure et architecture | Compte financier * | 0 | 8 374 | 10 579 | 0 | 0 | 5 301 | 5 589 | 13 674 | 16 168 |
+| 06 - Informatique : infrastructure et architecture | Budget initial | 0 | 6 476 | 7 552 | 0 | 0 | 3 665 | 3 615 | 10 141 | 11 167 |
+| + | Compte financier * | 0 | 8 374 | 10 579 | 0 | 0 | 5 301 | 5 589 | 13 674 | 16 168 |
 | 07 - Informatique opérationnelle | Budget initial | 0 | 11 431 | 15 584 | 0 | 0 | 41 485 | 36 969 | 52 916 | 52 552 |
 | + | Compte financier * | 0 | 11 024 | 10 535 | 0 | 0 | 35 937 | 29 695 | 46 961 | 40 230 |
 | 08 - Dépenses remboursables | Budget initial | 0 | 23 055 | 23 581 | 0 | 0 | 148 | 161 | 23 203 | 23 742 |
@@ -3758,16 +3752,16 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 0 | 3 677 | 3 798 | 0 | 0 | 195 | 322 | 3 872 | 4 120 |
 | 03 Moyens généraux | Budget initial | 0 | 8 533 | 9 402 | 0 | 0 | 379 | 836 | 8 912 | 10 238 |
 | + | Compte financier * | 0 | 5 654 | 6 575 | 0 | 0 | 8 153 | 7 262 | 13 807 | 13 837 |
-| 04 Ressources | Budget initial | 80 148 | 717 | 717 | 0 | 0 | 0 | 0 | 80 865 | 80 865 |
-| + Humaines | Compte financier * | 78 051 | 417 | 596 | 0 | 0 | 0 | 0 | 78 469 | 78 647 |
+| 04 Ressources Humaines | Budget initial | 80 148 | 717 | 717 | 0 | 0 | 0 | 0 | 80 865 | 80 865 |
+| + | Compte financier * | 78 051 | 417 | 596 | 0 | 0 | 0 | 0 | 78 469 | 78 647 |
 | 06 Expadon | Budget initial | 0 | 1 140 | 1 140 | 0 | 0 | 3 416 | 3 268 | 4 556 | 4 408 |
 | + | Compte financier * | 0 | 1 130 | 1 169 | 0 | 0 | 3 277 | 3 250 | 4 407 | 4 419 |
 | 07 Certiveto | Budget initial | 0 | 660 | 660 | 0 | 0 | 0 | 0 | 660 | 660 |
 | + | Compte financier * | 0 | 638 | 638 | 0 | 0 | 0 | 0 | 638 | 638 |
 | 08 Service public à l'équarrissage | Budget initial | 0 | 3 700 | 3 700 | 0 | 0 | 0 | 0 | 3 700 | 3 700 |
 | + | Compte financier * | 0 | 4 716 | 4 114 | 0 | 0 | 0 | 0 | 4 716 | 4 114 |
-| 09 Assistance technique | Budget initial | 0 | 600 | 600 | 0 | 0 | 0 | 0 | 600 | 600 |
-| + FEAD | Compte financier * | 0 | 0 | 562 | 0 | 0 | 0 | 0 | 0 | 562 |
+| 09 Assistance technique FEAD | Budget initial | 0 | 600 | 600 | 0 | 0 | 0 | 0 | 600 | 600 |
+| + | Compte financier * | 0 | 0 | 562 | 0 | 0 | 0 | 0 | 0 | 562 |
 | 10 Interventions | Budget initial | 0 | 0 | 0 | 138 266 | 140 925 | 0 | 0 | 138 266 | 140 925 |
 | + | Compte financier * | 0 | 500 | 421 | 220 286 | 152 120 | 0 | 0 | 220 786 | 152 541 |
 | Total | Budget initial | 80 148 | 24 490 | 40 491 | 138 266 | 140 925 | 12 446 | 12 222 | 255 351 | 273 786 |
@@ -3999,9 +3993,8 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 95 | 961 | 792 | 0 | 0 | 0 | 0 | 1 056 | 888 |
 | 2- Structuration des filières | Budget initial | 337 | 0 | 0 | 8 000 | 7 000 | 0 | 0 | 8 337 | 7 337 |
 | + | Compte financier * | 116 | 109 | 109 | 7 652 | 5 690 | 0 | 0 | 7 877 | 5 915 |
-| 3- Observatoire national de l'agriculture | Budget initial | 452 | 75 | 75 | 0 | 0 | 370 | 480 | 897 | 1 007 |
+| 3- Observatoire national de l'agriculture biologique | Budget initial | 452 | 75 | 75 | 0 | 0 | 370 | 480 | 897 | 1 007 |
 | + | Compte financier * | 241 | 328 | 206 | 0 | 0 | 449 | 587 | 1 017 | 1 034 |
-| + biologique |  |  |  |  |  |  |  |  |  |  |
 | Fonctions support | Budget initial | 447 | 401 | 401 | 0 | 0 | 35 | 35 | 882 | 882 |
 | + | Compte financier * | 788 | 222 | 199 | 0 | 0 | 8 | 1 | 1 017 | 987 |
 | Total | Budget initial | 1 489 | 1 226 | 1 226 | 8 000 | 7 000 | 405 | 515 | 11 119 | 10 229 |
@@ -4245,30 +4238,22 @@ DÉPENSES PAR DESTINATION
 
 | Destination |  | Personnel › AE = CP | Fonctionnement › AE | Fonctionnement › CP | Intervention › AE | Intervention › CP | Investissement › AE | Investissement › CP | Total › AE | Total › CP |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01-Expertise réglementaire et soutien | Budget initial | 0 | 69 | 69 | 0 | 0 | 0 | 0 | 69 | 69 |
+| 01-Expertise réglementaire et soutien à la filière | Budget initial | 0 | 69 | 69 | 0 | 0 | 0 | 0 | 69 | 69 |
 | + | Compte financier * | 0 | 56 | 55 | 0 | 0 | 0 | 0 | 56 | 55 |
-| + à la filière |  |  |  |  |  |  |  |  |  |  |
-| 02-Eclairer les décisions, contribuer à | Budget initial | 0 | 358 | 358 | 0 | 0 | 0 | 0 | 358 | 358 |
+| 02-Eclairer les décisions, contribuer à l'élaboration des stratégies de la filière équine | Budget initial | 0 | 358 | 358 | 0 | 0 | 0 | 0 | 358 | 358 |
 | + | Compte financier * | 0 | 76 | 122 | 0 | 0 | 0 | 0 | 76 | 122 |
-| + l'élaboration des stratégies de la filière équine |  |  |  |  |  |  |  |  |  |  |
-| 03-Former les compétences utiles aux | Budget initial | 0 | 979 | 946 | 0 | 0 | 0 | 0 | 979 | 946 |
+| 03-Former les compétences utiles aux acteurs professionnels de la filière | Budget initial | 0 | 979 | 946 | 0 | 0 | 0 | 0 | 979 | 946 |
 | + | Compte financier * | 0 | 707 | 692 | 0 | 0 | 5 | 5 | 711 | 697 |
-| + acteurs professionnels de la filière |  |  |  |  |  |  |  |  |  |  |
-| 04-Devenir l'institut technique de référence | Budget initial | 0 | 1 437 | 1 021 | 0 | 0 | 0 | 0 | 1 437 | 1 021 |
+| 04-Devenir l'institut technique de référence de la filière équine | Budget initial | 0 | 1 437 | 1 021 | 0 | 0 | 0 | 0 | 1 437 | 1 021 |
 | + | Compte financier * | 0 | 1 247 | 1 187 | 0 | 0 | 0 | 0 | 1 247 | 1 187 |
-| + de la filière équine |  |  |  |  |  |  |  |  |  |  |
-| 05-Contribuer au développement de la | Budget initial | 0 | 531 | 530 | 0 | 0 | 0 | 0 | 531 | 530 |
+| 05-Contribuer au développement de la pratique des sports équestres | Budget initial | 0 | 531 | 530 | 0 | 0 | 0 | 0 | 531 | 530 |
 | + | Compte financier * | 0 | 272 | 263 | 0 | 0 | 3 | 3 | 275 | 266 |
-| + pratique des sports équestres |  |  |  |  |  |  |  |  |  |  |
-| 06-Sécuriser la traçabilité zootechnique | Budget initial | 0 | 4 208 | 4 208 | 0 | 0 | 0 | 0 | 4 208 | 4 208 |
+| 06-Sécuriser la traçabilité zootechnique et sanitaire des équidés | Budget initial | 0 | 4 208 | 4 208 | 0 | 0 | 0 | 0 | 4 208 | 4 208 |
 | + | Compte financier * | 0 | 3 749 | 3 827 | 0 | 0 | 0 | 0 | 3 749 | 3 827 |
-| + et sanitaire des équidés |  |  |  |  |  |  |  |  |  |  |
-| 07-Valoriser le patrimoine équestre | Budget initial | 0 | 1 216 | 1 216 | 0 | 0 | 0 | 0 | 1 216 | 1 216 |
+| 07-Valoriser le patrimoine équestre français | Budget initial | 0 | 1 216 | 1 216 | 0 | 0 | 0 | 0 | 1 216 | 1 216 |
 | + | Compte financier * | 0 | 759 | 753 | 0 | 0 | 215 | 217 | 974 | 970 |
-| + français |  |  |  |  |  |  |  |  |  |  |
-| 08-Moderniser le fonctionnement et la | Budget initial | 0 | 1 161 | 1 153 | 0 | 0 | 0 | 0 | 1 161 | 1 153 |
+| 08-Moderniser le fonctionnement et la gouvernance de l'IFCE | Budget initial | 0 | 1 161 | 1 153 | 0 | 0 | 0 | 0 | 1 161 | 1 153 |
 | + | Compte financier * | 0 | 1 163 | 1 038 | 0 | 0 | 56 | 27 | 1 220 | 1 065 |
-| + gouvernance de l'IFCE |  |  |  |  |  |  |  |  |  |  |
 | 09-Achat et entretien des chevaux | Budget initial | 0 | 88 | 88 | 0 | 0 | 430 | 430 | 518 | 518 |
 | + | Compte financier * | 0 | 102 | 87 | 0 | 0 | 416 | 375 | 518 | 461 |
 | 10-Immobilier | Budget initial | 0 | 1 554 | 1 515 | 0 | 0 | 5 249 | 3 781 | 6 803 | 5 296 |
@@ -4496,9 +4481,8 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 0 | 4 | 2 | 0 | 0 | 0 | 0 | 4 | 2 |
 | 05 Déplacements | Budget initial | 0 | 620 | 620 | 0 | 0 | 0 | 0 | 620 | 620 |
 | + | Compte financier * | 0 | 258 | 258 | 0 | 0 | 0 | 0 | 258 | 258 |
-| 06 Locations, entretien, assurances, carburant, | Budget initial | 0 | 100 | 220 | 0 | 0 | 0 | 0 | 100 | 220 |
+| 06 Locations, entretien, assurances, carburant, péages des véhicules | Budget initial | 0 | 100 | 220 | 0 | 0 | 0 | 0 | 100 | 220 |
 | + | Compte financier * | 0 | 141 | 198 | 0 | 0 | 0 | 11 | 141 | 209 |
-| + péages des véhicules |  |  |  |  |  |  |  |  |  |  |
 | 07 Protection des SIQO | Budget initial | 0 | 924 | 889 | 0 | 0 | 0 | 0 | 924 | 889 |
 | + | Compte financier * | 0 | 889 | 796 | 0 | 0 | 0 | 0 | 889 | 796 |
 | 08 Communication | Budget initial | 0 | 122 | 122 | 0 | 0 | 0 | 0 | 122 | 122 |
@@ -5467,22 +5451,18 @@ En 2021, les données de plans relatifs à d'autres contaminants biologiques von
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques inhérents à la | Prévision LFI 2020 |  | 12 756 179 |  | 23 346 000 |  | 36 102 179 | 36 902 179 |
+| 01 – Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2020 |  | 12 756 179 |  | 23 346 000 |  | 36 102 179 | 36 902 179 |
 | + | Consommation 2020 |  | 8 816 571 | 19 810 | 22 099 849 |  | 30 936 230 |  |
-| + production végétale |  |  |  |  |  |  |  |  |
-| 02 – Lutte contre les maladies animales et protection des | Prévision LFI 2020 |  | 68 408 291 | 1 500 000 | 35 384 065 |  | 105 292 356 | 113 199 856 |
+| 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI 2020 |  | 68 408 291 | 1 500 000 | 35 384 065 |  | 105 292 356 | 113 199 856 |
 | + | Consommation 2020 |  | 66 277 185 | 269 568 | 33 308 123 |  | 99 854 875 |  |
-| + animaux |  |  |  |  |  |  |  |  |
-| 03 – Prévention et gestion des risques sanitaires liés aux | Prévision LFI 2020 |  | 13 907 696 |  | 6 779 005 |  | 20 686 701 | 22 686 701 |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2020 |  | 13 907 696 |  | 6 779 005 |  | 20 686 701 | 22 686 701 |
 | + | Consommation 2020 |  | 14 000 589 |  | 9 836 248 |  | 23 836 836 |  |
-| + denrées alimentaires |  |  |  |  |  |  |  |  |
 | 04 – Actions transversales | Prévision LFI 2020 |  | 70 728 496 | 6 500 000 | 3 285 478 |  | 80 513 974 | 80 513 974 |
 | + | Consommation 2020 |  | 71 585 537 | 439 917 | 2 496 641 | 1 223 720 | 75 745 816 |  |
 | 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI 2020 |  | 4 000 000 |  |  |  | 4 000 000 | 4 000 000 |
 | + | Consommation 2020 |  |  |  | 2 935 000 |  | 2 935 000 |  |
-| 06 – Mise en œuvre de la politique de sécurité et de | Prévision LFI 2020 | 316 967 114 | 1 294 000 |  |  |  | 318 261 114 | 318 261 114 |
+| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI 2020 | 316 967 114 | 1 294 000 |  |  |  | 318 261 114 | 318 261 114 |
 | + | Consommation 2020 | 317 986 869 | 1 643 217 |  | 6 187 |  | 319 636 273 |  |
-| + qualité sanitaires de l'alimentation |  |  |  |  |  |  |  |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2020 |  | 245 000 |  | 3 765 500 |  | 4 010 500 | 4 010 500 |
 | + | Consommation 2020 |  | 492 956 |  | 4 213 753 |  | 4 706 709 |  |
 | Total des AE prévues en LFI |  | 316 967 114 | 171 339 662 | 8 000 000 | 72 560 048 | 0 | 568 866 824 | 579 574 324 |
@@ -5499,23 +5479,20 @@ En 2021, les données de plans relatifs à d'autres contaminants biologiques von
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 2 Dépenses de personnel | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Prévention et gestion des risques inhérents à la | Prévision LFI 2020 |  | 12 479 409 |  | 23 390 000 |  | 35 869 409 | 36 669 409 |
+| 01 – Prévention et gestion des risques inhérents à la production végétale | Prévision LFI 2020 |  | 12 479 409 |  | 23 390 000 |  | 35 869 409 | 36 669 409 |
 | + | Consommation 2020 |  | 9 029 176 | 19 810 | 21 962 590 |  | 31 011 576 |  |
-| + production végétale |  |  |  |  |  |  |  |  |
-| 02 – Lutte contre les maladies animales et protection des | Prévision LFI 2020 |  | 67 891 373 | 1 500 000 | 35 384 065 |  | 104 775 438 | 112 682 938 |
+| 02 – Lutte contre les maladies animales et protection des animaux | Prévision LFI 2020 |  | 67 891 373 | 1 500 000 | 35 384 065 |  | 104 775 438 | 112 682 938 |
 | + | Consommation 2020 |  | 63 789 906 | 395 252 | 33 553 157 |  | 97 738 315 |  |
-| + animaux |  |  |  |  |  |  |  |  |
-| 03 – Prévention et gestion des risques sanitaires liés aux | Prévision LFI 2020 |  | 14 035 764 |  | 6 840 459 |  | 20 876 223 | 22 876 223 |
+| 03 – Prévention et gestion des risques sanitaires liés aux denrées alimentaires | Prévision LFI 2020 |  | 14 035 764 |  | 6 840 459 |  | 20 876 223 | 22 876 223 |
 | + | Consommation 2020 |  | 15 481 176 |  | 9 156 761 |  | 24 637 937 |  |
-| + denrées alimentaires |  |  |  |  |  |  |  |  |
 | 04 – Actions transversales | Prévision LFI 2020 |  | 70 728 496 | 6 500 000 | 3 336 978 |  | 80 565 474 | 80 565 474 |
 | + | Consommation 2020 |  | 70 763 099 | 559 855 | 3 274 464 | 1 223 720 | 75 821 138 |  |
-| 05 – Elimination des cadavres et | Prévision LFI 2020 |  | 4 000 000 |  |  |  | 4 000 000 | 4 000 000 |
-| + des sous-produits animaux | Consommation 2020 |  |  |  | 2 935 000 |  | 2 935 000 |  |
-| 06 – Mise en œuvre de la | Prévision LFI 2020 | 316 967 114 | 1 294 000 |  |  |  | 318 261 114 | 318 261 114 |
-| + politique de sécurité et de qualité sanitaires de l'alimentation | Consommation 2020 | 317 986 869 | 1 607 399 |  | 6 197 |  | 319 600 465 |  |
-| 08 – Qualité de l'alimentation et | Prévision LFI 2020 |  | 295 000 |  | 3 715 500 |  | 4 010 500 | 4 010 500 |
-| + offre alimentaire | Consommation 2020 |  | 412 000 |  | 3 428 147 |  | 3 840 147 |  |
+| 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI 2020 |  | 4 000 000 |  |  |  | 4 000 000 | 4 000 000 |
+| + | Consommation 2020 |  |  |  | 2 935 000 |  | 2 935 000 |  |
+| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI 2020 | 316 967 114 | 1 294 000 |  |  |  | 318 261 114 | 318 261 114 |
+| + | Consommation 2020 | 317 986 869 | 1 607 399 |  | 6 197 |  | 319 600 465 |  |
+| 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2020 |  | 295 000 |  | 3 715 500 |  | 4 010 500 | 4 010 500 |
+| + | Consommation 2020 |  | 412 000 |  | 3 428 147 |  | 3 840 147 |  |
 | Total des CP prévus en LFI |  | 316 967 114 | 170 724 042 | 8 000 000 | 72 667 002 | 0 | 568 358 158 | 579 065 658 |
 | Ouvertures / annulations +11 464 462 (hors titre 2) par FdC et AdP |  |  |  |  |  |  | \+11 464 462 |  |
 | Ouvertures / annulations +6 980 524 -11 543 719 (hors titre 2) hors FdC et AdP |  |  |  |  |  |  | -4 563 195 |  |
@@ -5545,9 +5522,8 @@ En 2021, les données de plans relatifs à d'autres contaminants biologiques von
 | + | Consommation 2019 |  | 68 465 262 | 437 084 | 2 682 999 |  | 71 585 345 |
 | 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI 2019 |  | 3 800 000 |  |  | 3 800 000 | 3 800 000 |
 | + | Consommation 2019 |  | 3 500 115 |  | 0 |  | 3 500 115 |
-| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de | Prévision LFI 2019 | 308 959 606 | 1 283 000 |  |  | 310 242 606 | 310 242 606 |
+| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI 2019 | 308 959 606 | 1 283 000 |  |  | 310 242 606 | 310 242 606 |
 | + | Consommation 2019 | 310 061 315 | 1 366 414 |  | 17 907 |  | 311 445 637 |
-| + l'alimentation |  |  |  |  |  |  |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2019 |  | 291 500 |  | 3 392 000 | 3 683 500 | 3 683 500 |
 | + | Consommation 2019 |  | 766 502 |  | 3 802 900 |  | 4 569 402 |
 | Total des AE prévues en LFI 308 959 606 160 742 978 6 500 000 59 653 000 |  |  |  |  |  | 535 855 584 | 535 855 584 |
@@ -5574,9 +5550,8 @@ En 2021, les données de plans relatifs à d'autres contaminants biologiques von
 | + | Consommation 2019 |  | 69 069 073 | 324 315 | 2 645 556 |  | 72 038 945 |
 | 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI 2019 |  | 3 800 000 |  |  | 3 800 000 | 3 800 000 |
 | + | Consommation 2019 |  | 3 500 115 |  |  |  | 3 500 115 |
-| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de | Prévision LFI 2019 | 308 959 606 | 1 283 000 |  |  | 310 242 606 | 310 242 606 |
+| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI 2019 | 308 959 606 | 1 283 000 |  |  | 310 242 606 | 310 242 606 |
 | + | Consommation 2019 | 310 061 315 | 1 353 052 |  | 17 919 |  | 311 432 287 |
-| + l'alimentation |  |  |  |  |  |  |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI 2019 |  | 291 500 |  | 3 391 000 | 3 682 500 | 3 682 500 |
 | + | Consommation 2019 |  | 769 928 |  | 3 483 785 |  | 4 253 713 |
 | Total des CP prévus en LFI 308 959 606 159 903 978 6 500 000 59 592 000 |  |  |  |  |  | 534 955 584 | 534 955 584 |
@@ -5782,9 +5757,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 75 745 816 | 75 745 816 |  | 75 821 138 | 75 821 138 |
 | 05 – Elimination des cadavres et des sous-produits animaux | Prévision LFI |  | 4 000 000 | 4 000 000 |  | 4 000 000 | 4 000 000 |
 | + | Consommation |  | 2 935 000 | 2 935 000 |  | 2 935 000 | 2 935 000 |
-| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de | Prévision LFI | 316 967 114 | 1 294 000 | 318 261 114 | 316 967 114 | 1 294 000 | 318 261 114 |
+| 06 – Mise en œuvre de la politique de sécurité et de qualité sanitaires de l'alimentation | Prévision LFI | 316 967 114 | 1 294 000 | 318 261 114 | 316 967 114 | 1 294 000 | 318 261 114 |
 | + | Consommation | 317 986 869 | 1 649 404 | 319 636 273 | 317 986 869 | 1 613 596 | 319 600 465 |
-| + l'alimentation |  |  |  |  |  |  |  |
 | 08 – Qualité de l'alimentation et offre alimentaire | Prévision LFI |  | 4 010 500 | 4 010 500 |  | 4 010 500 | 4 010 500 |
 | + | Consommation |  | 4 706 709 | 4 706 709 |  | 3 840 147 | 3 840 147 |
 | Total des crédits prévus en LFI * |  | 316 967 114 | 251 899 710 | 568 866 824 | 316 967 114 | 251 391 044 | 568 358 158 |
@@ -7361,9 +7335,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunérés par ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de | Réalisation 2019 | 0 | 1 303 | 52 | 0 | 8 | 3 |
+| ANSéS - Agence nationale de sécurité sanitaire, de l'alimentation, de l'environnement et du travail | Réalisation 2019 | 0 | 1 303 | 52 | 0 | 8 | 3 |
 | + | Prévision 2020 | 0 | 1 337 | 67 | 10 | 0 | 3 |
-| + l'environnement et du travail | Réalisation 2020 | 0 | 1 300 | 73 | 9 | 0 | 3 |
+| + | Réalisation 2020 | 0 | 1 300 | 73 | 9 | 0 | 3 |
 | Total | Réalisation 2019 | 0 | 1 303 | 52 | 0 | 8 | 3 |
 | + | Prévision 2020 | 0 | 1 337 | 67 | 10 | 0 | 3 |
 | + | Réalisation 2020 | 0 | 1 300 | 73 | 9 | 0 | 3 |
@@ -7580,9 +7554,8 @@ DÉPENSES PAR DESTINATION
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | A - Activité scientifique des laboratoires | Budget initial | 48 106 | 16 990 | 17 154 | 0 | 0 | 9 916 | 8 620 | 75 012 | 73 880 |
 | + | Compte financier * | 48 346 | 14 494 | 14 724 | 0 | 0 | 6 361 | 5 954 | 69 201 | 69 024 |
-| B - Activité d'expertise d'évaluation et | Budget initial | 39 308 | 20 035 | 19 821 | 0 | 0 | 1 168 | 1 503 | 60 511 | 60 632 |
+| B - Activité d'expertise d'évaluation et d'autorisation | Budget initial | 39 308 | 20 035 | 19 821 | 0 | 0 | 1 168 | 1 503 | 60 511 | 60 632 |
 | + | Compte financier * | 36 826 | 13 295 | 11 780 | 0 | 0 | 155 | 146 | 50 276 | 48 752 |
-| + d'autorisation |  |  |  |  |  |  |  |  |  |  |
 | C - Soutien aux activités de l'agence | Budget initial | 13 457 | 11 036 | 9 656 | 0 | 0 | 1 202 | 2 412 | 25 696 | 25 525 |
 | + | Compte financier * | 12 673 | 11 495 | 10 190 | 0 | 0 | 2 030 | 3 811 | 26 199 | 26 674 |
 | Total | Budget initial | 100 872 | 48 061 | 46 631 | 0 | 0 | 12 287 | 12 535 | 161 220 | 160 038 |
@@ -8253,9 +8226,8 @@ En effet, à la suite des décisions du COSINUM du 03 décembre 2020, la parutio
 | + | Consommation 2020 | 178 528 474 | 19 292 256 | 171 700 | 1 464 855 | 199 457 285 |  |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI 2020 | 12 649 427 | 10 006 664 | 1 000 000 |  | 23 656 091 | 27 156 091 |
 | + | Consommation 2020 | 13 421 253 | 11 576 071 | 12 000 | 549 295 | 25 558 619 |  |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la | Prévision LFI 2020 | 318 621 019 | 7 772 936 |  |  | 326 393 955 | 327 893 955 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI 2020 | 318 621 019 | 7 772 936 |  |  | 326 393 955 | 327 893 955 |
 | + | Consommation 2020 | 309 820 271 | 9 618 901 | 186 044 | 150 046 | 319 775 261 |  |
-| + forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI 2020 | 36 428 509 | 21 640 876 | 9 000 000 | 450 000 | 67 519 385 | 67 569 385 |
 | + | Consommation 2020 | 40 061 113 | 30 490 665 | 1 898 620 | 727 656 | 73 178 054 |  |
 | Total des AE prévues en LFI |  | 544 104 672 | 57 263 771 | 10 000 000 | 1 550 000 | 612 918 443 | 618 368 443 |
@@ -8276,9 +8248,8 @@ En effet, à la suite des décisions du COSINUM du 03 décembre 2020, la parutio
 | + | Consommation 2020 | 178 528 474 | 22 791 691 | 245 722 | 2 196 628 | 203 762 515 |  |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI 2020 | 12 649 427 | 10 020 943 | 1 000 000 |  | 23 670 370 | 27 170 370 |
 | + | Consommation 2020 | 13 421 253 | 9 542 626 | 12 000 | 540 396 | 23 516 275 |  |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la | Prévision LFI 2020 | 318 621 019 | 7 777 094 |  |  | 326 398 113 | 327 898 113 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI 2020 | 318 621 019 | 7 777 094 |  |  | 326 398 113 | 327 898 113 |
 | + | Consommation 2020 | 309 820 271 | 9 180 117 | 177 747 | 140 724 | 319 318 860 |  |
-| + forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI 2020 | 36 428 509 | 21 105 899 | 9 150 000 | 450 000 | 67 134 408 | 67 184 408 |
 | + | Consommation 2020 | 40 061 113 | 28 426 577 | 2 898 685 | 704 656 | 72 091 031 |  |
 | Total des CP prévus en LFI |  | 544 104 672 | 62 183 271 | 10 150 000 | 1 550 000 | 617 987 943 | 623 437 943 |
@@ -8302,12 +8273,10 @@ En effet, à la suite des décisions du COSINUM du 03 décembre 2020, la parutio
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Moyens de l'administration centrale | Prévision LFI 2019 | 168 165 862 | 16 690 013 |  | 1 150 000 |  | 186 005 875 | 186 425 875 |
 | + | Consommation 2019 | 180 567 351 | 19 355 636 | 66 025 | 1 567 295 |  |  | 201 556 307 |
-| 02 – Évaluation de l'impact des politiques publiques et information | Prévision LFI 2019 | 12 179 340 | 5 021 664 | 600 000 |  |  | 17 801 004 | 19 701 004 |
+| 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI 2019 | 12 179 340 | 5 021 664 | 600 000 |  |  | 17 801 004 | 19 701 004 |
 | + | Consommation 2019 | 11 392 202 | 4 249 526 |  | 533 943 |  |  | 16 175 670 |
-| + économique |  |  |  |  |  |  |  |  |
-| 03 – Moyens des directions régionales de l'alimentation, de | Prévision LFI 2019 | 335 488 886 | 10 917 539 |  |  |  | 346 406 425 | 347 906 425 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI 2019 | 335 488 886 | 10 917 539 |  |  |  | 346 406 425 | 347 906 425 |
 | + | Consommation 2019 | 315 658 608 | 13 540 851 | 205 842 | 125 491 |  |  | 329 530 791 |
-| + l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI 2019 | 39 740 155 | 22 895 708 | 4 431 951 | 450 000 |  | 67 517 814 | 68 493 814 |
 | + | Consommation 2019 | 39 144 972 | 26 561 062 | 3 212 281 | 553 802 | 1 500 000 |  | 70 972 117 |
 | Total des AE prévues en LFI 555 574 243 55 524 924 5 031 951 1 600 000 0 |  |  |  |  |  |  | 617 731 118 | 622 527 118 |
@@ -8323,12 +8292,10 @@ En effet, à la suite des décisions du COSINUM du 03 décembre 2020, la parutio
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Moyens de l'administration centrale | Prévision LFI 2019 | 168 165 862 | 23 053 161 |  | 1 150 000 |  | 192 369 023 | 192 789 023 |
 | + | Consommation 2019 | 180 567 351 | 23 526 006 | 37 119 | 2 235 295 |  |  | 206 365 770 |
-| 02 – Évaluation de l'impact des politiques publiques et information | Prévision LFI 2019 | 12 179 340 | 5 021 664 | 600 000 |  |  | 17 801 004 | 19 701 004 |
+| 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI 2019 | 12 179 340 | 5 021 664 | 600 000 |  |  | 17 801 004 | 19 701 004 |
 | + | Consommation 2019 | 11 392 202 | 4 924 471 |  | 656 778 |  |  | 16 973 450 |
-| + économique |  |  |  |  |  |  |  |  |
-| 03 – Moyens des directions régionales de l'alimentation, de | Prévision LFI 2019 | 335 488 886 | 10 917 539 |  |  |  | 346 406 425 | 347 906 425 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI 2019 | 335 488 886 | 10 917 539 |  |  |  | 346 406 425 | 347 906 425 |
 | + | Consommation 2019 | 315 658 608 | 13 241 330 | 219 165 | 130 933 |  |  | 329 250 035 |
-| + l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI 2019 | 39 740 155 | 23 638 806 | 5 050 054 | 450 000 |  | 68 879 015 | 69 855 015 |
 | + | Consommation 2019 | 39 144 972 | 27 955 839 | 3 724 468 | 553 802 | 1 500 000 |  | 72 879 081 |
 | Total des CP prévus en LFI 555 574 243 62 631 170 5 650 054 1 600 000 0 |  |  |  |  |  |  | 625 455 467 | 630 251 467 |
@@ -8527,9 +8494,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 178 528 474 | 20 928 811 | 199 457 285 | 178 528 474 | 25 234 041 | 203 762 515 |
 | 02 – Évaluation de l'impact des politiques publiques et information économique | Prévision LFI | 12 649 427 | 11 006 664 | 27 156 091 | 12 649 427 | 11 020 943 | 27 170 370 |
 | + | Consommation | 13 421 253 | 12 137 365 | 25 558 619 | 13 421 253 | 10 095 022 | 23 516 275 |
-| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, | Prévision LFI | 318 621 019 | 7 772 936 | 327 893 955 | 318 621 019 | 7 777 094 | 327 898 113 |
+| 03 – Moyens des directions régionales de l'alimentation, de l'agriculture et de la forêt, des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) | Prévision LFI | 318 621 019 | 7 772 936 | 327 893 955 | 318 621 019 | 7 777 094 | 327 898 113 |
 | + | Consommation | 309 820 271 | 9 954 991 | 319 775 261 | 309 820 271 | 9 498 589 | 319 318 860 |
-| + des directions de l'alimentation, de l'agriculture et de la forêt et directions départementales des territoires (et de la mer) |  |  |  |  |  |  |  |
 | 04 – Moyens communs | Prévision LFI | 36 428 509 | 31 090 876 | 67 569 385 | 36 428 509 | 30 705 899 | 67 184 408 |
 | + | Consommation | 40 061 113 | 33 116 941 | 73 178 054 | 40 061 113 | 32 029 918 | 72 091 031 |
 | Total des crédits prévus en LFI * |  | 544 104 672 | 68 813 771 | 612 918 443 | 544 104 672 | 73 883 271 | 617 987 943 |

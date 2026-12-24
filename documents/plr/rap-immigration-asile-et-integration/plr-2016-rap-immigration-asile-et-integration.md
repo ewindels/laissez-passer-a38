@@ -2195,16 +2195,14 @@ L’augmentation du délai d’instruction constatée en 2016, soit 322 jours, p
 | --- | --- | --- | --- | --- | --- |
 | 11 – Accueil des étrangers primo arrivants | Prévision LFI 2016 | 18 119 991 | 22 515 807 | 40 635 798 | 45 652 777 |
 | + | Consommation 2016 | 17 623 619 | 596 599 | 18 220 218 |  |
-| 12 – Actions d'accompagnement des étrangers en situation régulière(libellé | Prévision LFI 2016 |  | 24 538 500 | 24 538 500 | 35 994 187 |
+| 12 – Actions d'accompagnement des étrangers en situation régulière(libellé modifié) | Prévision LFI 2016 |  | 24 538 500 | 24 538 500 | 35 994 187 |
 | + | Consommation 2016 | 902 744 | 25 387 769 | 26 290 513 |  |
-| + modifié) |  |  |  |  |  |
 | 14 – Accès à la nationalité française | Prévision LFI 2016 | 1 204 515 |  | 1 204 515 | 1 204 515 |
 | + | Consommation 2016 | 1 094 543 |  | 1 094 543 |  |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2016 |  | 20 243 400 | 20 243 400 | 25 843 400 |
 | + | Consommation 2016 | 49 109 | 33 359 532 | 33 408 641 |  |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI 2016 |  | 8 987 000 | 8 987 000 | 8 987 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants(nouveau) | Prévision LFI 2016 |  | 8 987 000 | 8 987 000 | 8 987 000 |
 | + | Consommation 2016 |  | 8 433 520 | 8 433 520 |  |
-| + migrants(nouveau) |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 19 324 506 | 76 284 707 | 95 609 213 | 117 681 879 |
 | Ouvertures par voie de FDC et ADP |  | \+23 141 890 |  | \+23 141 890 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -25 529 709 |  | -25 529 709 |  |
@@ -2221,16 +2219,14 @@ L’augmentation du délai d’instruction constatée en 2016, soit 322 jours, p
 | --- | --- | --- | --- | --- | --- |
 | 11 – Accueil des étrangers primo arrivants | Prévision LFI 2016 | 18 119 991 | 22 515 807 | 40 635 798 | 45 652 777 |
 | + | Consommation 2016 | 17 623 619 | 596 599 | 18 220 218 |  |
-| 12 – Actions d'accompagnement des étrangers en situation régulière(libellé | Prévision LFI 2016 |  | 24 538 500 | 24 538 500 | 35 994 187 |
+| 12 – Actions d'accompagnement des étrangers en situation régulière(libellé modifié) | Prévision LFI 2016 |  | 24 538 500 | 24 538 500 | 35 994 187 |
 | + | Consommation 2016 | 793 654 | 25 318 371 | 26 112 025 |  |
-| + modifié) |  |  |  |  |  |
 | 14 – Accès à la nationalité française | Prévision LFI 2016 | 1 058 600 |  | 1 058 600 | 1 058 600 |
 | + | Consommation 2016 | 889 214 |  | 889 214 |  |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2016 |  | 20 243 400 | 20 243 400 | 25 843 400 |
 | + | Consommation 2016 | 49 110 | 33 768 656 | 33 817 766 |  |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI 2016 |  | 8 987 000 | 8 987 000 | 8 987 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants(nouveau) | Prévision LFI 2016 |  | 8 987 000 | 8 987 000 | 8 987 000 |
 | + | Consommation 2016 |  | 8 433 520 | 8 433 520 |  |
-| + migrants(nouveau) |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 19 178 591 | 76 284 707 | 95 463 298 | 117 535 964 |
 | Ouvertures par voie de FDC et ADP |  | \+23 141 890 |  | \+23 141 890 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -24 820 150 |  | -24 820 150 |  |
@@ -2252,9 +2248,8 @@ L’augmentation du délai d’instruction constatée en 2016, soit 322 jours, p
 | --- | --- | --- | --- | --- | --- |
 | 11 – Accueil des étrangers primo arrivants | Prévision LFI 2015 | 10 424 156 |  | 10 424 156 | 14 970 156 |
 | + | Consommation 2015 | 4 398 195 | 3 037 243 |  | 7 435 438 |
-| 12 – Actions d'accompagnement des étrangers en situation régulière(libellé | Prévision LFI 2015 |  | 30 954 876 | 30 954 876 | 36 831 260 |
+| 12 – Actions d'accompagnement des étrangers en situation régulière(libellé modifié) | Prévision LFI 2015 |  | 30 954 876 | 30 954 876 | 36 831 260 |
 | + | Consommation 2015 | 3 219 880 | 29 193 505 |  | 32 413 385 |
-| + modifié) |  |  |  |  |  |
 | 14 – Accès à la nationalité française | Prévision LFI 2015 | 1 153 737 |  | 1 153 737 | 1 153 737 |
 | + | Consommation 2015 | 1 047 548 | 88 224 |  | 1 135 772 |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2015 |  | 15 481 750 | 15 481 750 | 18 632 041 |
@@ -2272,9 +2267,8 @@ L’augmentation du délai d’instruction constatée en 2016, soit 322 jours, p
 | --- | --- | --- | --- | --- | --- |
 | 11 – Accueil des étrangers primo arrivants | Prévision LFI 2015 | 10 424 156 |  | 10 424 156 | 14 970 156 |
 | + | Consommation 2015 | 4 398 195 | 3 037 243 |  | 7 435 438 |
-| 12 – Actions d'accompagnement des étrangers en situation régulière(libellé | Prévision LFI 2015 |  | 30 954 876 | 30 954 876 | 36 831 260 |
+| 12 – Actions d'accompagnement des étrangers en situation régulière(libellé modifié) | Prévision LFI 2015 |  | 30 954 876 | 30 954 876 | 36 831 260 |
 | + | Consommation 2015 | 3 195 199 | 29 151 531 |  | 32 346 730 |
-| + modifié) |  |  |  |  |  |
 | 14 – Accès à la nationalité française | Prévision LFI 2015 | 1 716 737 |  | 1 716 737 | 1 716 737 |
 | + | Consommation 2015 | 1 586 328 | 88 224 |  | 1 674 552 |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2015 |  | 15 481 750 | 15 481 750 | 18 632 041 |
@@ -2423,16 +2417,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 – Accueil des étrangers primo arrivants | Prévision LFI |  | 40 635 798 | 45 652 777 |  | 40 635 798 | 45 652 777 |
 | + | Consommation |  | 18 220 218 | 18 220 218 |  | 18 220 218 | 18 220 218 |
-| 12 – Actions d'accompagnement des étrangers en situation régulière(libellé | Prévision LFI |  | 24 538 500 | 35 994 187 |  | 24 538 500 | 35 994 187 |
+| 12 – Actions d'accompagnement des étrangers en situation régulière(libellé modifié) | Prévision LFI |  | 24 538 500 | 35 994 187 |  | 24 538 500 | 35 994 187 |
 | + | Consommation |  | 26 290 513 | 26 290 513 |  | 26 112 025 | 26 112 025 |
-| + modifié) |  |  |  |  |  |  |  |
 | 14 – Accès à la nationalité française | Prévision LFI |  | 1 204 515 | 1 204 515 |  | 1 058 600 | 1 058 600 |
 | + | Consommation |  | 1 094 543 | 1 094 543 |  | 889 214 | 889 214 |
 | 15 – Accompagnement des réfugiés | Prévision LFI |  | 20 243 400 | 25 843 400 |  | 20 243 400 | 25 843 400 |
 | + | Consommation |  | 33 408 641 | 33 408 641 |  | 33 817 766 | 33 817 766 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI |  | 8 987 000 | 8 987 000 |  | 8 987 000 | 8 987 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants(nouveau) | Prévision LFI |  | 8 987 000 | 8 987 000 |  | 8 987 000 | 8 987 000 |
 | + | Consommation |  | 8 433 520 | 8 433 520 |  | 8 433 520 | 8 433 520 |
-| + migrants(nouveau) |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 95 609 213 | 117 681 879 |  | 95 463 298 | 117 535 964 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -2 387 819 | -2 387 819 | 0 | -1 678 260 | -1 678 260 |
 | Total des crédits ouverts |  | 0 | 93 221 394 | 93 221 394 | 0 | 93 785 038 | 93 785 038 |

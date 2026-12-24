@@ -184,9 +184,9 @@ La valeur cible de la part des départements disposant d’un stock de subventio
 | 793 - Électrification rurale | 2026 |  | 362 300 000 | 362 300 000 |  |
 | + | 2027 |  | 362 300 000 | 362 300 000 |  |
 | + | 2028 |  | 362 300 000 | 362 300 000 |  |
-| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou | 2026 |  | 3 000 000 | 3 000 000 |  |
+| 794 - Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | 2026 |  | 3 000 000 | 3 000 000 |  |
 | + | 2027 |  | 3 000 000 | 3 000 000 |  |
-| + de production de proximité dans les zones non interconnectées | 2028 |  | 3 000 000 | 3 000 000 |  |
+| + | 2028 |  | 3 000 000 | 3 000 000 |  |
 | Total | 2026 | 381 901 000 | 365 300 000 | 365 300 000 | \+16 601 000 |
 | + | 2027 | 388 584 268 | 365 300 000 | 365 300 000 | \+23 284 268 |
 | + | 2028 | 395 384 492 | 365 300 000 | 365 300 000 | \+30 084 492 |
@@ -239,9 +239,8 @@ La différence entre le niveau de recettes et de dépenses du CAS est affectée 
 | + | PLF 2026 | 18 000 000 | \+500,00 % |  | 18 000 000 | \+500,00 % |  |
 | 11 – Sécurisation de fils nus | LFI 2025 | 90 000 000 |  |  | 90 000 000 |  |  |
 | + | PLF 2026 | 90 000 000 |  |  | 90 000 000 |  |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | LFI 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | PLF 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées |  |  |  |  |  |  |  |
 | 02 – Sites isolés | LFI 2025 | 300 000 |  |  | 300 000 |  |  |
 | + | PLF 2026 | 500 000 | \+66,67 % |  | 500 000 | \+66,67 % |  |
 | 03 – Installations de proximité en zone non interconnectée | LFI 2025 | 500 000 |  |  | 500 000 |  |  |
@@ -276,9 +275,9 @@ La différence entre le niveau de recettes et de dépenses du CAS est affectée 
 | + | PLF 2026 | 361 600 000 |  |  | 361 600 000 |  |  |
 | + | Prévision indicative 2027 | 361 600 000 |  |  | 361 600 000 |  |  |
 | + | Prévision indicative 2028 | 361 600 000 |  |  | 361 600 000 |  |  |
-| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des | LFI 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
+| 794 – Opérations de maîtrise de la demande d'électricité, de production d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées | LFI 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | PLF 2026 | 3 000 000 |  |  | 3 000 000 |  |  |
-| + énergies renouvelables ou de production de proximité dans les zones non interconnectées | Prévision indicative 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
+| + | Prévision indicative 2027 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | Prévision indicative 2028 | 3 000 000 |  |  | 3 000 000 |  |  |
 | › Titre 6 – Dépenses d’intervention | LFI 2025 | 3 000 000 |  |  | 3 000 000 |  |  |
 | + | PLF 2026 | 3 000 000 |  |  | 3 000 000 |  |  |

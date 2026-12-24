@@ -187,8 +187,8 @@ Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (articl
 | Section : Prêts à des États étrangers pour consolidation de dettes envers la France | 2023 | 69 037 045 | 217 111 952 | 217 111 952 | -148 074 907 |
 | + | 2024 | 56 134 928 | 58 506 091 | 58 506 091 | -2 371 163 |
 | + | 2025 | 33 764 921 | 40 329 174 | 40 329 174 | -6 564 253 |
-| › 852 - Prêts à des États étrangers pour consolidation de dettes envers la | 2023 |  | 217 111 952 | 217 111 952 |  |
-| + France | 2024 |  | 58 506 091 | 58 506 091 |  |
+| › 852 - Prêts à des États étrangers pour consolidation de dettes envers la France | 2023 |  | 217 111 952 | 217 111 952 |  |
+| + | 2024 |  | 58 506 091 | 58 506 091 |  |
 | + | 2025 |  | 40 329 174 | 40 329 174 |  |
 | Section : Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | 2023 | 171 500 000 | 0 | 150 000 000 | \+21 500 000 |
 | + | 2024 | 131 500 000 | 0 | 110 000 000 | \+21 500 000 |
@@ -256,25 +256,18 @@ Le montant total de recettes restant à recouvrer fin 2022 sera donc de 9,7 Md�
 <!-- tableau id=p011-t250 pages=11 lignes="LFI 2022|PLF 2023" -->
 | Programme / Action / Sous-action |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services | LFI 2022 | 1 500 000 000 |  |  | 311 302 572 |  |  |
+| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | LFI 2022 | 1 500 000 000 |  |  | 311 302 572 |  |  |
 | + | PLF 2023 | 1 000 000 000 | -33,33 % |  | 647 512 269 | \+108,00 % |  |
-| + concourant au développement du commerce extérieur de la France |  |  |  |  |  |  |  |
-| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au | LFI 2022 | 1 500 000 000 |  |  | 311 302 572 |  |  |
+| 01 – Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | LFI 2022 | 1 500 000 000 |  |  | 311 302 572 |  |  |
 | + | PLF 2023 | 1 000 000 000 | -33,33 % |  | 647 512 269 | \+108,00 % |  |
-| + développement du commerce extérieur de la |  |  |  |  |  |  |  |
-| + France |  |  |  |  |  |  |  |
 | 852 – Prêts à des États étrangers pour consolidation de dettes envers la France | LFI 2022 | 224 028 997 |  |  | 224 028 997 |  |  |
 | + | PLF 2023 | 217 111 952 | -3,09 % |  | 217 111 952 | -3,09 % |  |
-| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et | LFI 2022 | 224 028 997 |  |  | 224 028 997 |  |  |
+| 01 – Prêts résultant de l'exécution d'accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France | LFI 2022 | 224 028 997 |  |  | 224 028 997 |  |  |
 | + | PLF 2023 | 217 111 952 | -3,09 % |  | 217 111 952 | -3,09 % |  |
-| + portant consolidation des dettes de leur pays envers la France |  |  |  |  |  |  |  |
-| 853 – Prêts à l'Agence française de développement en vue de favoriser le | LFI 2022 |  |  |  | 190 000 000 |  |  |
+| 853 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | LFI 2022 |  |  |  | 190 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 150 000 000 | -21,05 % |  |
-| + développement économique et social dans des |  |  |  |  |  |  |  |
-| + États étrangers |  |  |  |  |  |  |  |
-| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement | LFI 2022 |  |  |  | 190 000 000 |  |  |
+| 01 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | LFI 2022 |  |  |  | 190 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 150 000 000 | -21,05 % |  |
-| + économique et social dans des États étrangers |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 1 724 028 997 |  |  | 725 331 569 |  |  |
 | + | PLF 2023 | 1 217 111 952 | -29,40 % |  | 1 014 624 221 | \+39,88 % |  |
 <!-- /tableau -->
@@ -287,9 +280,9 @@ Le montant total de recettes restant à recouvrer fin 2022 sera donc de 9,7 Md�
 <!-- tableau id=p012-t250 pages=12 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 | Programme / Titre |  | Autorisations d'engagement › Ouvertures | Autorisations d'engagement › Variation annuelle | Autorisations d'engagement › FdC et AdP attendus | Crédits de paiement › Ouvertures | Crédits de paiement › Variation annuelle | Crédits de paiement › FdC et AdP attendus |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services | LFI 2022 | 1 500 000 000 |  |  | 311 302 572 |  |  |
+| 851 – Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | LFI 2022 | 1 500 000 000 |  |  | 311 302 572 |  |  |
 | + | PLF 2023 | 1 000 000 000 | -33,33 % |  | 647 512 269 | \+108,00 % |  |
-| + concourant au développement du commerce extérieur de la France | Prévision indicative 2024 | 1 000 000 000 |  |  | 762 002 804 | \+17,68 % |  |
+| + | Prévision indicative 2024 | 1 000 000 000 |  |  | 762 002 804 | \+17,68 % |  |
 | + | Prévision indicative 2025 | 1 000 000 000 |  |  | 815 580 617 | \+7,03 % |  |
 | › Titre 7 – Dépenses d’opérations financières | LFI 2022 | 1 500 000 000 |  |  | 311 302 572 |  |  |
 | + | PLF 2023 | 1 000 000 000 | -33,33 % |  | 647 512 269 | \+108,00 % |  |
@@ -303,10 +296,10 @@ Le montant total de recettes restant à recouvrer fin 2022 sera donc de 9,7 Md�
 | + | PLF 2023 | 217 111 952 | -3,09 % |  | 217 111 952 | -3,09 % |  |
 | + | Prévision indicative 2024 | 58 506 091 | -73,05 % |  | 58 506 091 | -73,05 % |  |
 | + | Prévision indicative 2025 | 40 329 174 | -31,07 % |  | 40 329 174 | -31,07 % |  |
-| 853 – Prêts à l'Agence française de développement en vue de favoriser le | LFI 2022 |  |  |  | 190 000 000 |  |  |
+| 853 – Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | LFI 2022 |  |  |  | 190 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 150 000 000 | -21,05 % |  |
-| + développement économique et social dans des | Prévision indicative 2024 |  |  |  | 110 000 000 | -26,67 % |  |
-| + États étrangers | Prévision indicative 2025 |  |  |  | 100 000 000 | -9,09 % |  |
+| + | Prévision indicative 2024 |  |  |  | 110 000 000 | -26,67 % |  |
+| + | Prévision indicative 2025 |  |  |  | 100 000 000 | -9,09 % |  |
 | Titre 7 – Dépenses d’opérations financières | LFI 2022 |  |  |  | 190 000 000 |  |  |
 | + | PLF 2023 |  |  |  | 150 000 000 | -21,05 % |  |
 | + | Prévision indicative 2024 |  |  |  | 110 000 000 | -26,67 % |  |

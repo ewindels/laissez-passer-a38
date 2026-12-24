@@ -153,9 +153,8 @@ La deuxième section, qui retrace l’exécution des accords conclus avec les go
 <!-- tableau id=p009-t243 pages=9 lignes="Prévision LFI|Exécution" -->
 | Section / Programme |  | Recettes | Autorisations d’engagement | Crédits de paiement | Solde |
 | --- | --- | --- | --- | --- | --- |
-| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la | Prévision LFI | 329 000 000 | 330 000 000 | 440 000 000 | -111 000 000 |
+| Section : Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI | 329 000 000 | 330 000 000 | 440 000 000 | -111 000 000 |
 | + | Exécution | 341 504 867 | 115 787 613 | 182 948 235 | \+158 556 632 |
-| + France |  |  |  |  |  |
 | Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France | Prévision LFI |  | 330 000 000 | 440 000 000 |  |
 | + | Exécution |  | 115 787 613 | 182 948 235 |  |
 | Section : Prêts à des États étrangers pour consolidation de dettes envers la |  | 258 140 000 | 652 100 000 | 652 100 000 | -393 960 000 |

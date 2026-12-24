@@ -193,9 +193,8 @@ En 2023, l’ANTAI a ainsi procédé à l’envoi de 360 000 amendes forfaitaire
 | + | Exécution | 1 454 782 398 | 1 363 686 384 | 1 363 289 004 | \+91 493 394 |
 | 753 - Contrôle et modernisation de la politique de la circulation et du stationnement routiers | Prévision LFI |  | 26 200 000 | 26 200 000 |  |
 | + | Exécution |  | 26 200 000 | 26 200 000 |  |
-| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la | Prévision LFI |  | 656 441 463 | 656 441 463 |  |
+| 754 - Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI |  | 656 441 463 | 656 441 463 |  |
 | + | Exécution |  | 646 685 460 | 646 288 080 |  |
-| + sécurité et de la circulation routières |  |  |  |  |  |
 | 755 - Désendettement de l'État | Prévision LFI |  | 618 165 071 | 618 165 071 |  |
 | + | Exécution |  | 690 800 924 | 690 800 924 |  |
 | Total et solde | Prévision LFI | 1 640 756 534 | 1 640 756 534 | 1 640 756 534 |  |
@@ -285,12 +284,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
 | 01 – Déploiement du procès-verbal électronique | Prévision LFI y.c. FdC et AdP | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
 | + | Consommation | 26 200 000 | 26 200 000 | 26 200 000 | 26 200 000 |
-| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 600 462 493 | 656 441 463 | 600 462 493 | 656 441 463 |
+| 754 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI y.c. FdC et AdP | 600 462 493 | 656 441 463 | 600 462 493 | 656 441 463 |
 | + | Consommation | 555 577 429 | 646 685 460 | 555 715 120 | 646 288 080 |
-| + circulation routières |  |  |  |  |  |
-| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la | Prévision LFI y.c. FdC et AdP | 600 462 493 | 656 441 463 | 600 462 493 | 656 441 463 |
+| 01 – Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières | Prévision LFI y.c. FdC et AdP | 600 462 493 | 656 441 463 | 600 462 493 | 656 441 463 |
 | + | Consommation | 555 577 429 | 646 685 460 | 555 715 120 | 646 288 080 |
-| + circulation routières |  |  |  |  |  |
 | 755 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 568 523 343 | 618 165 071 | 568 523 343 | 618 165 071 |
 | + | Consommation | 611 662 809 | 690 800 924 | 611 662 809 | 690 800 924 |
 | 01 – Désendettement de l'État | Prévision LFI y.c. FdC et AdP | 568 523 343 | 618 165 071 | 568 523 343 | 618 165 071 |
@@ -555,8 +552,7 @@ La moyenne annuelle du taux de disponibilité en 2023 est de 90,59 %, soit une h
 | 04 – Système d'information Education routière et permis de conduire | Prévision LFI 2023 | 30 650 000 | 13 450 000 |  | 44 100 000 | 44 100 000 |
 | + | Consommation 2023 | 33 148 942 | 24 254 531 |  | 57 403 473 |  |
 | Total des AE prévues en LFI 265 200 000 74 750 000 0 |  |  |  |  | 339 950 000 | 339 950 000 |
-| Ouvertures / annulations par FdC et AdP |  |  |  |  |  |  |
-| + Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
+| Ouvertures / annulations par FdC et AdP Ouvertures / annulations hors FdC et AdP |  |  |  |  |  |  |
 | Total des AE ouvertes |  | 339 950 000 (hors titre 2) |  |  | 339 950 000 |  |
 | Total des AE consommées 275 113 485 63 555 134 295 199 |  |  |  |  | 338 963 818 |  |
 <!-- /tableau -->

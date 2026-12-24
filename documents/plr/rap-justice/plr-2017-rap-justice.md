@@ -3724,9 +3724,8 @@ Les dépenses présentées par destination n’incluent pas les charges non déc
 | + | Compte de résultat 2017 (1) | 7 000 | 4 763 | 4 858 |  |  | 0 | 0 | 11 763 | 11 858 |
 | Action 3: Assurer la formation continue des magistrats français | Budget initial 2017 | 3 474 | 1 565 | 1 565 | 0 | 0 | 0 | 0 | 5 039 | 5 039 |
 | + | Compte de résultat 2017 (1) | 3 195 | 1 281 | 1 199 |  |  | 0 | 0 | 4 476 | 4 394 |
-| Action 4: Assurer la formation internationale des magistrats et | Budget initial 2017 | 1 266 | 1 221 | 1 221 | 0 | 0 | 0 | 0 | 2 487 | 2 487 |
+| Action 4: Assurer la formation internationale des magistrats et développer la coopération internationale | Budget initial 2017 | 1 266 | 1 221 | 1 221 | 0 | 0 | 0 | 0 | 2 487 | 2 487 |
 | + | Compte de résultat 2017 (1) | 1 132 | 1 581 | 940 |  |  | 0 | 0 | 2 713 | 2 072 |
-| + développer la coopération internationale |  |  |  |  |  |  |  |  |  |  |
 | Action 5 : Assurer la formation initiale et continue des collaborateurs de justice | Budget initial 2017 | 1 190 | 640 | 640 | 0 | 0 | 0 | 0 | 1 830 | 1 830 |
 | + | Compte de résultat 2017 (1) | 1 239 | 433 | 423 |  |  | 0 | 0 | 1 672 | 1 662 |
 | Action 6: Soutien | Budget initial 2017 | 4 867 | 3 516 | 3 609 | 0 | 0 | 396 | 396 | 8 779 | 8 872 |
@@ -4642,9 +4641,8 @@ En  2017, on note une augmentation du nombre des violences physiques sur personn
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2017 | 1 670 538 585 | 199 626 522 | 1 753 100 000 | 2 901 000 |  | 3 626 166 107 | 3 626 166 107 |
 | + | Consommation 2017 | 1 726 998 706 | 174 310 350 | 594 620 412 | -233 777 |  | 2 495 695 691 |  |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2017 | 462 599 302 | 1 183 046 143 |  | 142 944 700 |  | 1 788 590 145 | 1 788 890 145 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2017 | 462 599 302 | 1 183 046 143 |  | 142 944 700 |  | 1 788 590 145 | 1 788 890 145 |
 | + | Consommation 2017 | 343 427 756 | 912 247 732 | 3 786 407 | 99 052 912 |  | 1 358 514 807 |  |
-| + justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2017 | 216 339 754 | 126 756 377 |  | 106 500 | 5 140 000 | 348 342 631 | 348 442 631 |
 | + | Consommation 2017 | 265 418 133 | 122 493 820 | 2 587 545 | 450 554 | 2 250 000 | 393 200 052 |  |
 | Total des AE prévues en LFI |  | 2 349 477 641 | 1 509 429 042 | 1 753 100 000 | 145 952 200 | 5 140 000 | 5 763 098 883 | 5 763 498 883 |
@@ -4663,9 +4661,8 @@ En  2017, on note une augmentation du nombre des violences physiques sur personn
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2017 | 1 670 538 585 | 185 526 522 | 287 890 000 | 1 301 000 |  | 2 145 256 107 | 2 145 256 107 |
 | + | Consommation 2017 | 1 726 998 706 | 211 535 735 | 245 681 100 | 804 935 |  | 2 185 020 476 |  |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2017 | 462 599 302 | 524 521 994 |  | 142 944 700 |  | 1 130 065 996 | 1 130 365 996 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2017 | 462 599 302 | 524 521 994 |  | 142 944 700 |  | 1 130 065 996 | 1 130 365 996 |
 | + | Consommation 2017 | 343 427 756 | 530 913 072 | 4 262 239 | 99 119 871 |  | 977 722 938 |  |
-| + justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2017 | 216 339 754 | 120 756 377 |  | 106 500 | 1 800 000 | 339 002 631 | 339 102 631 |
 | + | Consommation 2017 | 265 418 133 | 100 529 324 | 2 809 105 | 364 313 | 99 440 | 369 220 315 |  |
 | Total des CP prévus en LFI |  | 2 349 477 641 | 830 804 893 | 287 890 000 | 144 352 200 | 1 800 000 | 3 614 324 734 | 3 614 724 734 |
@@ -4689,9 +4686,8 @@ En  2017, on note une augmentation du nombre des violences physiques sur personn
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2016 | 1 597 242 360 | 170 200 000 | 678 872 003 | 2 700 000 |  | 2 449 014 363 | 2 449 014 363 |
 | + | Consommation 2016 | 1 633 312 503 | 215 655 323 | 152 689 013 | 2 287 654 |  |  | 2 003 944 493 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2016 | 433 469 288 | 437 945 982 |  | 105 846 500 |  | 977 261 770 | 977 561 770 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2016 | 433 469 288 | 437 945 982 |  | 105 846 500 |  | 977 261 770 | 977 561 770 |
 | + | Consommation 2016 | 329 085 591 | 254 818 145 | 5 294 649 | 97 176 428 |  |  | 686 374 813 |
-| + justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2016 | 192 109 999 | 108 863 938 |  | 70 300 |  | 301 044 237 | 301 144 237 |
 | + | Consommation 2016 | 238 496 067 | 108 231 280 | 2 722 775 | 36 088 | 2 000 000 |  | 351 486 210 |
 | Total des AE prévues en LFI |  | 2 222 821 647 | 717 009 920 | 678 872 003 | 108 616 800 |  | 3 727 320 370 | 3 727 720 370 |
@@ -4707,9 +4703,8 @@ En  2017, on note une augmentation du nombre des violences physiques sur personn
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2016 | 1 597 242 360 | 173 770 000 | 320 927 786 | 2 700 000 |  | 2 094 640 146 | 2 094 640 146 |
 | + | Consommation 2016 | 1 633 312 503 | 194 743 059 | 243 438 361 | 1 887 572 |  |  | 2 073 381 495 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2016 | 433 469 288 | 534 602 269 |  | 105 846 500 |  | 1 073 918 057 | 1 074 218 057 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2016 | 433 469 288 | 534 602 269 |  | 105 846 500 |  | 1 073 918 057 | 1 074 218 057 |
 | + | Consommation 2016 | 329 085 591 | 497 407 450 | 4 331 765 | 97 047 667 |  |  | 927 872 473 |
-| + justice |  |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2016 | 192 109 999 | 102 993 938 |  | 70 300 |  | 295 174 237 | 295 274 237 |
 | + | Consommation 2016 | 238 496 067 | 96 425 681 | 2 723 127 | 29 425 | 2 000 000 |  | 339 674 300 |
 | Total des CP prévus en LFI |  | 2 222 821 647 | 811 366 207 | 320 927 786 | 108 616 800 |  | 3 463 732 440 | 3 464 132 440 |
@@ -4888,9 +4883,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI | 1 670 538 585 | 1 955 627 522 | 3 626 166 107 | 1 670 538 585 | 474 717 522 | 2 145 256 107 |
 | + | Consommation | 1 726 998 706 | 768 696 985 | 2 495 695 691 | 1 726 998 706 | 458 021 770 | 2 185 020 476 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI | 462 599 302 | 1 325 990 843 | 1 788 890 145 | 462 599 302 | 667 466 694 | 1 130 365 996 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI | 462 599 302 | 1 325 990 843 | 1 788 890 145 | 462 599 302 | 667 466 694 | 1 130 365 996 |
 | + | Consommation | 343 427 756 | 1 015 087 051 | 1 358 514 807 | 343 427 756 | 634 295 182 | 977 722 938 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI | 216 339 754 | 132 002 877 | 348 442 631 | 216 339 754 | 122 662 877 | 339 102 631 |
 | + | Consommation | 265 418 133 | 127 781 919 | 393 200 052 | 265 418 133 | 103 802 182 | 369 220 315 |
 | Total des crédits prévus en LFI |  | 2 349 477 641 | 3 413 621 242 | 5 763 498 883 | 2 349 477 641 | 1 264 847 093 | 3 614 724 734 |

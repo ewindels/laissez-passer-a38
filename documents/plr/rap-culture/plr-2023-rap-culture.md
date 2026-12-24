@@ -978,8 +978,8 @@ Concernant le taux de ressources propres des institutions patrimoniales et archi
 | + | Consommation 2022 | 355 521 | 120 760 513 | 73 028 081 | 168 867 508 | 122 405 996 |  | 485 417 619 |
 | 02 – Architecture et sites patrimoniaux | Prévision LFI 2022 |  | 17 717 775 |  | 16 702 000 | 685 313 | 35 105 088 | 35 105 088 |
 | + | Consommation 2022 |  | 22 164 772 |  | 11 265 971 | 757 111 |  | 34 187 854 |
-| 03 – Patrimoine des musées de | Prévision LFI 2022 |  | 298 124 990 | 9 259 249 | 35 579 959 | 25 763 738 | 368 727 936 | 368 727 936 |
-| + France | Consommation 2022 |  | 324 840 048 | 9 365 438 | 34 748 682 | 23 040 849 |  | 391 995 017 |
+| 03 – Patrimoine des musées de France | Prévision LFI 2022 |  | 298 124 990 | 9 259 249 | 35 579 959 | 25 763 738 | 368 727 936 | 368 727 936 |
+| + | Consommation 2022 |  | 324 840 048 | 9 365 438 | 34 748 682 | 23 040 849 |  | 391 995 017 |
 | 04 – Patrimoine archivistique | Prévision LFI 2022 |  | 13 411 024 | 4 133 174 | 8 480 050 |  | 26 024 248 | 26 024 248 |
 | + | Consommation 2022 |  | 16 020 782 | 16 746 647 | 9 618 784 |  |  | 42 386 213 |
 | 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2022 |  | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
@@ -1001,8 +1001,8 @@ Concernant le taux de ressources propres des institutions patrimoniales et archi
 | + | Consommation 2022 | 355 521 | 120 638 670 | 68 144 852 | 160 038 215 | 130 210 024 |  | 479 387 282 |
 | 02 – Architecture et sites patrimoniaux | Prévision LFI 2022 |  | 17 717 775 |  | 16 702 000 | 685 313 | 35 105 088 | 35 105 088 |
 | + | Consommation 2022 |  | 21 074 029 |  | 11 308 816 | 757 111 |  | 33 139 956 |
-| 03 – Patrimoine des musées de | Prévision LFI 2022 |  | 301 024 990 | 9 461 785 | 35 579 959 | 18 417 486 | 364 484 220 | 364 484 220 |
-| + France | Consommation 2022 |  | 320 344 071 | 7 807 188 | 29 905 704 | 25 819 613 |  | 383 876 576 |
+| 03 – Patrimoine des musées de France | Prévision LFI 2022 |  | 301 024 990 | 9 461 785 | 35 579 959 | 18 417 486 | 364 484 220 | 364 484 220 |
+| + | Consommation 2022 |  | 320 344 071 | 7 807 188 | 29 905 704 | 25 819 613 |  | 383 876 576 |
 | 04 – Patrimoine archivistique | Prévision LFI 2022 |  | 13 411 024 | 12 683 174 | 8 480 050 |  | 34 574 248 | 34 574 248 |
 | + | Consommation 2022 |  | 14 752 474 | 10 067 578 | 7 847 977 |  |  | 32 668 029 |
 | 08 – Acquisition et enrichissement des collections publiques | Prévision LFI 2022 |  | 50 000 | 2 546 448 | 3 925 118 | 3 253 745 | 9 775 311 | 9 775 311 |
@@ -7339,12 +7339,12 @@ Si certains établissements disposent de ratio en progression, la majorité des 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2023 | 265 872 231 | 68 384 000 | 484 014 280 |  | 818 270 511 | 818 270 511 |
-| + et à la diffusion du spectacle vivant | Consommation 2023 | 265 166 272 | 255 928 | 473 963 620 | 26 070 005 | 765 455 825 |  |
-| 02 – Soutien à la création, à la production | Prévision LFI 2023 | 47 452 353 | 18 253 891 | 64 292 807 |  | 129 999 051 | 129 999 051 |
-| + et à la diffusion des arts visuels | Consommation 2023 | 51 249 676 | 28 053 850 | 54 328 606 | 6 752 542 | 140 384 674 |  |
-| 06 – Soutien à l'emploi et structurations | Prévision LFI 2023 |  |  | 62 719 160 |  | 62 719 160 | 62 719 160 |
-| + des professions | Consommation 2023 | 2 990 351 |  | 94 103 943 |  | 97 094 294 |  |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2023 | 265 872 231 | 68 384 000 | 484 014 280 |  | 818 270 511 | 818 270 511 |
+| + | Consommation 2023 | 265 166 272 | 255 928 | 473 963 620 | 26 070 005 | 765 455 825 |  |
+| 02 – Soutien à la création, à la production et à la diffusion des arts visuels | Prévision LFI 2023 | 47 452 353 | 18 253 891 | 64 292 807 |  | 129 999 051 | 129 999 051 |
+| + | Consommation 2023 | 51 249 676 | 28 053 850 | 54 328 606 | 6 752 542 | 140 384 674 |  |
+| 06 – Soutien à l'emploi et structurations des professions | Prévision LFI 2023 |  |  | 62 719 160 |  | 62 719 160 | 62 719 160 |
+| + | Consommation 2023 | 2 990 351 |  | 94 103 943 |  | 97 094 294 |  |
 | Total des AE prévues en LFI 313 324 584 86 637 891 611 026 247 0 |  |  |  |  |  | 1 010 988 722 | 1 010 988 722 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+410 000 (hors titre 2) |  |  | \+410 000 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | -4 759 959 (hors titre 2) |  |  | -4 759 959 |  |
@@ -7359,12 +7359,12 @@ Si certains établissements disposent de ratio en progression, la majorité des 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2023 | 265 872 231 | 54 106 000 | 482 014 277 |  | 801 992 508 | 801 992 508 |
-| + et à la diffusion du spectacle vivant | Consommation 2023 | 265 162 177 | 1 428 354 | 472 342 204 | 35 680 005 | 774 612 739 |  |
-| 02 – Soutien à la création, à la production | Prévision LFI 2023 | 47 452 353 | 31 604 781 | 62 392 807 |  | 141 449 941 | 141 449 941 |
-| + et à la diffusion des arts visuels | Consommation 2023 | 50 551 380 | 26 536 254 | 55 721 211 | 6 752 542 | 139 561 387 |  |
-| 06 – Soutien à l'emploi et structurations | Prévision LFI 2023 |  |  | 62 719 160 |  | 62 719 160 | 62 719 160 |
-| + des professions | Consommation 2023 | 2 076 218 |  | 94 103 943 |  | 96 180 161 |  |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2023 | 265 872 231 | 54 106 000 | 482 014 277 |  | 801 992 508 | 801 992 508 |
+| + | Consommation 2023 | 265 162 177 | 1 428 354 | 472 342 204 | 35 680 005 | 774 612 739 |  |
+| 02 – Soutien à la création, à la production et à la diffusion des arts visuels | Prévision LFI 2023 | 47 452 353 | 31 604 781 | 62 392 807 |  | 141 449 941 | 141 449 941 |
+| + | Consommation 2023 | 50 551 380 | 26 536 254 | 55 721 211 | 6 752 542 | 139 561 387 |  |
+| 06 – Soutien à l'emploi et structurations des professions | Prévision LFI 2023 |  |  | 62 719 160 |  | 62 719 160 | 62 719 160 |
+| + | Consommation 2023 | 2 076 218 |  | 94 103 943 |  | 96 180 161 |  |
 | Total des CP prévus en LFI 313 324 584 85 710 781 607 126 244 0 |  |  |  |  |  | 1 006 161 609 | 1 006 161 609 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+410 000 (hors titre 2) |  |  | \+410 000 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | \+5 282 158 (hors titre 2) |  |  | \+5 282 158 |  |
@@ -7384,12 +7384,12 @@ Si certains établissements disposent de ratio en progression, la majorité des 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2022 | 258 853 451 | 48 099 839 | 460 932 559 | 14 466 000 | 782 351 849 | 782 351 849 |
-| + et à la diffusion du spectacle vivant | Consommation 2022 | 264 323 953 | 27 078 367 | 465 039 057 | 27 033 670 |  | 783 475 047 |
-| 02 – Soutien à la création, à la production | Prévision LFI 2022 | 23 415 718 | 5 217 000 | 57 341 468 | 3 387 781 | 89 361 967 | 89 761 967 |
-| + et à la diffusion des arts visuels | Consommation 2022 | 12 529 828 | 1 054 128 | 62 650 145 | 1 645 562 |  | 77 879 662 |
-| 06 – Soutien à l'emploi et structurations | Prévision LFI 2022 |  |  | 50 019 160 |  | 50 019 160 | 50 019 160 |
-| + des professions | Consommation 2022 | 1 351 938 |  | 99 452 352 |  |  | 100 804 290 |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2022 | 258 853 451 | 48 099 839 | 460 932 559 | 14 466 000 | 782 351 849 | 782 351 849 |
+| + | Consommation 2022 | 264 323 953 | 27 078 367 | 465 039 057 | 27 033 670 |  | 783 475 047 |
+| 02 – Soutien à la création, à la production et à la diffusion des arts visuels | Prévision LFI 2022 | 23 415 718 | 5 217 000 | 57 341 468 | 3 387 781 | 89 361 967 | 89 761 967 |
+| + | Consommation 2022 | 12 529 828 | 1 054 128 | 62 650 145 | 1 645 562 |  | 77 879 662 |
+| 06 – Soutien à l'emploi et structurations des professions | Prévision LFI 2022 |  |  | 50 019 160 |  | 50 019 160 | 50 019 160 |
+| + | Consommation 2022 | 1 351 938 |  | 99 452 352 |  |  | 100 804 290 |
 | Total des AE prévues en LFI 282 269 169 53 316 839 568 293 187 17 853 781 |  |  |  |  |  | 921 732 976 | 922 132 976 |
 | Total des AE consommées 278 205 718 28 132 495 627 141 554 28 679 232 |  |  |  |  |  |  | 962 158 999 |
 <!-- /tableau -->
@@ -7401,12 +7401,12 @@ Si certains établissements disposent de ratio en progression, la majorité des 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI 2022 | 258 853 451 | 25 849 839 | 458 932 556 | 14 466 000 | 758 101 846 | 758 101 846 |
-| + et à la diffusion du spectacle vivant | Consommation 2022 | 264 382 573 | 5 185 602 | 462 850 487 | 35 433 670 |  | 767 852 332 |
-| 02 – Soutien à la création, à la production | Prévision LFI 2022 | 22 666 608 | 25 217 000 | 55 441 468 | 3 387 781 | 106 712 857 | 107 112 857 |
-| + et à la diffusion des arts visuels | Consommation 2022 | 20 255 354 | 355 547 | 63 427 139 | 7 545 562 |  | 91 583 602 |
-| 06 – Soutien à l'emploi et structurations | Prévision LFI 2022 |  |  | 50 019 160 |  | 50 019 160 | 50 019 160 |
-| + des professions | Consommation 2022 | 1 395 018 |  | 99 452 352 |  |  | 100 847 370 |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI 2022 | 258 853 451 | 25 849 839 | 458 932 556 | 14 466 000 | 758 101 846 | 758 101 846 |
+| + | Consommation 2022 | 264 382 573 | 5 185 602 | 462 850 487 | 35 433 670 |  | 767 852 332 |
+| 02 – Soutien à la création, à la production et à la diffusion des arts visuels | Prévision LFI 2022 | 22 666 608 | 25 217 000 | 55 441 468 | 3 387 781 | 106 712 857 | 107 112 857 |
+| + | Consommation 2022 | 20 255 354 | 355 547 | 63 427 139 | 7 545 562 |  | 91 583 602 |
+| 06 – Soutien à l'emploi et structurations des professions | Prévision LFI 2022 |  |  | 50 019 160 |  | 50 019 160 | 50 019 160 |
+| + | Consommation 2022 | 1 395 018 |  | 99 452 352 |  |  | 100 847 370 |
 | Total des CP prévus en LFI 281 520 059 51 066 839 564 393 184 17 853 781 |  |  |  |  |  | 914 833 863 | 915 233 863 |
 | Total des CP consommés 286 032 945 5 541 149 625 729 978 42 979 232 |  |  |  |  |  |  | 960 283 304 |
 <!-- /tableau -->
@@ -7612,12 +7612,12 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien à la création, à la production | Prévision LFI |  | 818 270 511 | 818 270 511 |  | 801 992 508 | 801 992 508 |
-| + et à la diffusion du spectacle vivant | Consommation |  | 765 455 825 | 765 455 825 |  | 774 612 739 | 774 612 739 |
-| 02 – Soutien à la création, à la production | Prévision LFI |  | 129 999 051 | 129 999 051 |  | 141 449 941 | 141 449 941 |
-| + et à la diffusion des arts visuels | Consommation |  | 140 384 674 | 140 384 674 |  | 139 561 387 | 139 561 387 |
-| 06 – Soutien à l'emploi et structurations | Prévision LFI |  | 62 719 160 | 62 719 160 |  | 62 719 160 | 62 719 160 |
-| + des professions | Consommation |  | 97 094 294 | 97 094 294 |  | 96 180 161 | 96 180 161 |
+| 01 – Soutien à la création, à la production et à la diffusion du spectacle vivant | Prévision LFI |  | 818 270 511 | 818 270 511 |  | 801 992 508 | 801 992 508 |
+| + | Consommation |  | 765 455 825 | 765 455 825 |  | 774 612 739 | 774 612 739 |
+| 02 – Soutien à la création, à la production et à la diffusion des arts visuels | Prévision LFI |  | 129 999 051 | 129 999 051 |  | 141 449 941 | 141 449 941 |
+| + | Consommation |  | 140 384 674 | 140 384 674 |  | 139 561 387 | 139 561 387 |
+| 06 – Soutien à l'emploi et structurations des professions | Prévision LFI |  | 62 719 160 | 62 719 160 |  | 62 719 160 | 62 719 160 |
+| + | Consommation |  | 97 094 294 | 97 094 294 |  | 96 180 161 | 96 180 161 |
 | Total des crédits prévus en LFI * |  | 0 | 1 010 988 722 | 1 010 988 722 | 0 | 1 006 161 609 | 1 006 161 609 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | -4 349 959 | -4 349 959 |  | \+5 692 158 | \+5 692 158 |
 | Total des crédits ouverts |  | 0 | 1 006 638 763 | 1 006 638 763 | 0 | 1 011 853 767 | 1 011 853 767 |
@@ -12963,14 +12963,14 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements | Prévision LFI 2023 | 146 452 597 | 31 225 969 | 116 409 936 |  | 294 088 502 | 295 888 502 |
-| + d'enseignement supérieur et insertion professionnelle | Consommation 2023 | 151 539 666 | -5 997 987 | 101 887 477 | 40 106 711 | 287 535 867 |  |
-| 02 – Soutien à la démocratisation et à | Prévision LFI 2023 | 4 000 000 |  | 383 074 454 |  | 387 074 454 | 387 074 454 |
-| + l'éducation artistique et culturelle | Consommation 2023 | 9 261 736 | 49 755 | 415 288 906 |  | 424 600 397 |  |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2023 | 146 452 597 | 31 225 969 | 116 409 936 |  | 294 088 502 | 295 888 502 |
+| + | Consommation 2023 | 151 539 666 | -5 997 987 | 101 887 477 | 40 106 711 | 287 535 867 |  |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2023 | 4 000 000 |  | 383 074 454 |  | 387 074 454 | 387 074 454 |
+| + | Consommation 2023 | 9 261 736 | 49 755 | 415 288 906 |  | 424 600 397 |  |
 | 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
 | France |  | 438 745 |  | 4 002 832 |  | 4 441 577 |  |
-| 04 – Recherche culturelle et culture | Prévision LFI 2023 | 107 874 950 | 4 099 330 | 4 717 426 |  | 116 691 706 | 117 621 706 |
-| + scientifique et technique | Consommation 2023 | 68 526 868 | 376 856 | 36 844 207 | 5 448 358 | 111 196 289 |  |
+| 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2023 | 107 874 950 | 4 099 330 | 4 717 426 |  | 116 691 706 | 117 621 706 |
+| + | Consommation 2023 | 68 526 868 | 376 856 | 36 844 207 | 5 448 358 | 111 196 289 |  |
 | Total des AE prévues en LFI 258 327 547 35 325 299 508 426 154 0 |  |  |  |  |  | 802 079 000 | 804 809 000 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+323 647 (hors titre 2) |  |  | \+323 647 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | \+51 957 793 (hors titre 2) |  |  | \+51 957 793 |  |
@@ -12985,14 +12985,14 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total | Total y.c. FdC et AdP prévus en LFI |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements | Prévision LFI 2023 | 146 452 597 | 35 709 826 | 111 817 476 |  | 293 979 899 | 295 779 899 |
-| + d'enseignement supérieur et insertion professionnelle | Consommation 2023 | 151 462 414 | 7 275 700 | 96 280 295 | 35 756 711 | 290 775 120 |  |
-| 02 – Soutien à la démocratisation et à | Prévision LFI 2023 | 4 000 000 |  | 381 247 753 |  | 385 247 753 | 385 247 753 |
-| + l'éducation artistique et culturelle | Consommation 2023 | 9 176 846 | 70 898 | 417 457 314 |  | 426 705 059 |  |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2023 | 146 452 597 | 35 709 826 | 111 817 476 |  | 293 979 899 | 295 779 899 |
+| + | Consommation 2023 | 151 462 414 | 7 275 700 | 96 280 295 | 35 756 711 | 290 775 120 |  |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2023 | 4 000 000 |  | 381 247 753 |  | 385 247 753 | 385 247 753 |
+| + | Consommation 2023 | 9 176 846 | 70 898 | 417 457 314 |  | 426 705 059 |  |
 | 03 – Langue française et langues de |  |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
 | France |  | 468 712 |  | 4 002 832 |  | 4 471 544 |  |
-| 04 – Recherche culturelle et culture | Prévision LFI 2023 | 107 312 972 | 4 099 330 | 4 717 426 |  | 116 129 728 | 117 059 728 |
-| + scientifique et technique | Consommation 2023 | 68 661 100 | 525 114 | 36 857 902 | 5 448 358 | 111 492 474 |  |
+| 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2023 | 107 312 972 | 4 099 330 | 4 717 426 |  | 116 129 728 | 117 059 728 |
+| + | Consommation 2023 | 68 661 100 | 525 114 | 36 857 902 | 5 448 358 | 111 492 474 |  |
 | Total des CP prévus en LFI 257 765 569 39 809 156 502 006 993 0 |  |  |  |  |  | 799 581 718 | 802 311 718 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+1 703 647 (hors titre 2) |  |  | \+1 703 647 |  |
 | Ouvertures / annulations hors FdC et AdP |  |  | \+33 242 521 (hors titre 2) |  |  | \+33 242 521 |  |
@@ -13012,14 +13012,14 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements | Prévision LFI 2022 | 139 663 523 | 5 797 169 | 103 599 936 | 9 468 800 | 258 529 428 | 260 329 428 |
-| + d'enseignement supérieur et insertion professionnelle | Consommation 2022 | 145 776 940 | 1 410 000 | 91 389 322 | 13 878 991 |  | 252 455 253 |
-| 02 – Soutien à la démocratisation et à | Prévision LFI 2022 | 4 000 000 | 15 000 000 | 362 174 454 |  | 381 174 454 | 381 174 454 |
-| + l'éducation artistique et culturelle | Consommation 2022 | 9 294 845 | 57 420 | 385 727 024 |  |  | 395 079 289 |
-| 03 – Langue française et langues de | Prévision LFI 2022 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| + France | Consommation 2022 | 389 518 |  | 3 704 765 |  |  | 4 094 283 |
-| 04 – Recherche culturelle et culture | Prévision LFI 2022 | 105 628 216 | 451 140 | 4 692 058 | 1 648 190 | 112 419 604 | 113 349 604 |
-| + scientifique et technique | Consommation 2022 | 98 973 928 | 305 877 | 3 823 745 | 5 448 358 |  | 108 551 907 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2022 | 139 663 523 | 5 797 169 | 103 599 936 | 9 468 800 | 258 529 428 | 260 329 428 |
+| + | Consommation 2022 | 145 776 940 | 1 410 000 | 91 389 322 | 13 878 991 |  | 252 455 253 |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2022 | 4 000 000 | 15 000 000 | 362 174 454 |  | 381 174 454 | 381 174 454 |
+| + | Consommation 2022 | 9 294 845 | 57 420 | 385 727 024 |  |  | 395 079 289 |
+| 03 – Langue française et langues de France | Prévision LFI 2022 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation 2022 | 389 518 |  | 3 704 765 |  |  | 4 094 283 |
+| 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2022 | 105 628 216 | 451 140 | 4 692 058 | 1 648 190 | 112 419 604 | 113 349 604 |
+| + | Consommation 2022 | 98 973 928 | 305 877 | 3 823 745 | 5 448 358 |  | 108 551 907 |
 | Total des AE prévues en LFI 249 291 739 21 248 309 474 690 786 11 116 990 |  |  |  |  |  | 756 347 824 | 759 077 824 |
 | Total des AE consommées 254 435 231 1 773 297 484 644 856 19 327 349 |  |  |  |  |  |  | 760 180 732 |
 <!-- /tableau -->
@@ -13031,14 +13031,14 @@ Avec un taux de 18 % enregistré en 2023, le taux de ressources propres dépasse
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Titre 3 Dépenses de fonctionnement | Titre 5 Dépenses d’investissement | Titre 6 Dépenses d’intervention | Titre 7 Dépenses d’opérations financières | Total hors FdC et AdP prévus en LFI | Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements | Prévision LFI 2022 | 139 663 523 | 11 481 026 | 101 847 476 | 9 468 800 | 262 460 825 | 264 260 825 |
-| + d'enseignement supérieur et insertion professionnelle | Consommation 2022 | 145 955 229 | 17 132 177 | 91 205 708 | 16 361 206 |  | 270 654 320 |
-| 02 – Soutien à la démocratisation et à | Prévision LFI 2022 | 4 000 000 | 3 000 000 | 362 347 753 |  | 369 347 753 | 369 347 753 |
-| + l'éducation artistique et culturelle | Consommation 2022 | 9 434 093 | 57 420 | 376 808 838 |  |  | 386 300 351 |
-| 03 – Langue française et langues de | Prévision LFI 2022 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
-| + France | Consommation 2022 | 391 039 |  | 3 704 764 |  |  | 4 095 803 |
-| 04 – Recherche culturelle et culture | Prévision LFI 2022 | 105 066 238 | 451 140 | 4 692 058 | 1 648 190 | 111 857 626 | 112 787 626 |
-| + scientifique et technique | Consommation 2022 | 99 104 291 | 315 502 | 3 829 505 | 5 448 358 |  | 108 697 656 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI 2022 | 139 663 523 | 11 481 026 | 101 847 476 | 9 468 800 | 262 460 825 | 264 260 825 |
+| + | Consommation 2022 | 145 955 229 | 17 132 177 | 91 205 708 | 16 361 206 |  | 270 654 320 |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI 2022 | 4 000 000 | 3 000 000 | 362 347 753 |  | 369 347 753 | 369 347 753 |
+| + | Consommation 2022 | 9 434 093 | 57 420 | 376 808 838 |  |  | 386 300 351 |
+| 03 – Langue française et langues de France | Prévision LFI 2022 |  |  | 4 224 338 |  | 4 224 338 | 4 224 338 |
+| + | Consommation 2022 | 391 039 |  | 3 704 764 |  |  | 4 095 803 |
+| 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI 2022 | 105 066 238 | 451 140 | 4 692 058 | 1 648 190 | 111 857 626 | 112 787 626 |
+| + | Consommation 2022 | 99 104 291 | 315 502 | 3 829 505 | 5 448 358 |  | 108 697 656 |
 | Total des CP prévus en LFI 248 729 761 14 932 166 473 111 625 11 116 990 |  |  |  |  |  | 747 890 542 | 750 620 542 |
 | Total des CP consommés 254 884 652 17 505 099 475 548 815 21 809 564 |  |  |  |  |  |  | 769 748 130 |
 <!-- /tableau -->
@@ -13199,14 +13199,14 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 
 | Numéro et intitulé de l'action › ou de la sous-action |  | Autorisations d'engagement › Titre 2 * › Dépenses › de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total › y.c. FdC et AdP | Crédits de paiement › Titre 2 * › Dépenses › de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total › y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Soutien aux établissements | Prévision LFI |  | 294 088 502 | 295 888 502 |  | 293 979 899 | 295 779 899 |
-| + d'enseignement supérieur et insertion professionnelle | Consommation |  | 287 535 867 | 287 535 867 |  | 290 775 120 | 290 775 120 |
-| 02 – Soutien à la démocratisation et à | Prévision LFI |  | 387 074 454 | 387 074 454 |  | 385 247 753 | 385 247 753 |
-| + l'éducation artistique et culturelle | Consommation |  | 424 600 397 | 424 600 397 |  | 426 705 059 | 426 705 059 |
+| 01 – Soutien aux établissements d'enseignement supérieur et insertion professionnelle | Prévision LFI |  | 294 088 502 | 295 888 502 |  | 293 979 899 | 295 779 899 |
+| + | Consommation |  | 287 535 867 | 287 535 867 |  | 290 775 120 | 290 775 120 |
+| 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle | Prévision LFI |  | 387 074 454 | 387 074 454 |  | 385 247 753 | 385 247 753 |
+| + | Consommation |  | 424 600 397 | 424 600 397 |  | 426 705 059 | 426 705 059 |
 | 03 – Langue française et langues de |  |  | 4 224 338 | 4 224 338 |  | 4 224 338 | 4 224 338 |
 | France |  |  | 4 441 577 | 4 441 577 |  | 4 471 544 | 4 471 544 |
-| 04 – Recherche culturelle et culture | Prévision LFI |  | 116 691 706 | 117 621 706 |  | 116 129 728 | 117 059 728 |
-| + scientifique et technique | Consommation |  | 111 196 289 | 111 196 289 |  | 111 492 474 | 111 492 474 |
+| 04 – Recherche culturelle et culture scientifique et technique | Prévision LFI |  | 116 691 706 | 117 621 706 |  | 116 129 728 | 117 059 728 |
+| + | Consommation |  | 111 196 289 | 111 196 289 |  | 111 492 474 | 111 492 474 |
 | Total des crédits prévus en LFI * |  | 0 | 802 079 000 | 802 079 000 | 0 | 799 581 718 | 799 581 718 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+52 281 440 | \+52 281 440 |  | \+34 946 168 | \+34 946 168 |
 | Total des crédits ouverts |  | 0 | 854 360 440 | 854 360 440 | 0 | 834 527 886 | 834 527 886 |

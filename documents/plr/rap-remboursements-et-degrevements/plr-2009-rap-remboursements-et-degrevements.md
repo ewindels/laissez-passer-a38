@@ -755,9 +755,8 @@ L'indicateur portant sur les réclamations contentieuses relatives à l'impôt s
 | + | Consommation |  | 212 814 338 | 212 814 338 |  | 212 814 338 | 212 814 338 |
 | 05-34 Remises de débets | Prévision LFI |  | 44 000 000 | 44 000 000 |  | 44 000 000 | 44 000 000 |
 | + | Consommation |  | 81 620 028 | 81 620 028 |  | 81 620 028 | 81 620 028 |
-| 05-35 Taxe additionnelle à la taxe sur les certificats d’immatriculation | Prévision LFI |  | 9 000 000 | 9 000 000 |  | 9 000 000 | 9 000 000 |
+| 05-35 Taxe additionnelle à la taxe sur les certificats d’immatriculation (Ecotaxe) - restitutions de sommes indûment perçues | Prévision LFI |  | 9 000 000 | 9 000 000 |  | 9 000 000 | 9 000 000 |
 | + | Consommation |  | 854 422 | 854 422 |  | 854 422 | 854 422 |
-| + (Ecotaxe) - restitutions de sommes indûment perçues |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 84 640 000 000 | 84 640 000 000 |  | 84 640 000 000 | 84 640 000 000 |
 | Ouvertures / annulations y.c. FDC et ADP |  |  | \+11 451 880 000 | \+11 451 880 000 |  | \+11 451 880 000 | \+11 451 880 000 |
 | Total des crédits ouverts |  |  | 96 091 880 000 | 96 091 880 000 |  | 96 091 880 000 | 96 091 880 000 |

@@ -456,8 +456,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 194 872 469 | 153 433 458 | 194 468 032 | 151 486 520 |
 | 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI y.c. FdC et AdP | 487 500 | 1 732 621 | 487 500 | 1 732 621 |
 | + | Consommation | 300 000 | 1 000 000 | 300 000 | 1 000 000 |
-| 19 – Stratégie interministérielle de Prévention et de Lutte contre la | Prévision LFI y.c. FdC et AdP | 215 000 000 | 252 600 000 | 215 000 000 | 252 600 000 |
-| + Pauvreté des Enfants et des Jeunes | Consommation | 205 923 676 | 257 503 348 | 202 206 960 | 256 993 435 |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI y.c. FdC et AdP | 215 000 000 | 252 600 000 | 215 000 000 | 252 600 000 |
+| + | Consommation | 205 923 676 | 257 503 348 | 202 206 960 | 256 993 435 |
 | 157 – Handicap et dépendance | Prévision LFI y.c. FdC et AdP | 12 536 826 918 | 12 668 464 888 | 12 536 826 918 | 12 663 564 888 |
 | + | Consommation | 13 068 516 891 | 12 832 977 880 | 13 067 188 338 | 12 831 939 901 |
 | 12 – Allocations et aides en faveur des personnes handicapées | Prévision LFI y.c. FdC et AdP | 12 508 200 600 | 12 627 085 689 | 12 508 200 600 | 12 627 085 689 |
@@ -1131,10 +1131,10 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2021 |  | 638 522 | 727 124 933 | 727 763 454 |  |
 | 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2021 |  | 2 295 477 | 243 954 980 | 246 250 457 | 246 250 457 |
 | + | Consommation 2021 |  | 16 060 770 | 135 425 750 | 151 486 520 |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants | Prévision LFI 2021 |  |  | 1 732 621 | 1 732 621 | 1 732 621 |
-| + dans leur pays d'origine (AVFS) | Consommation 2021 |  |  | 1 000 000 | 1 000 000 |  |
-| 19 – Stratégie interministérielle de Prévention et de Lutte | Prévision LFI 2021 |  | 2 000 000 | 250 600 000 | 252 600 000 | 252 600 000 |
-| + contre la Pauvreté des Enfants et des Jeunes | Consommation 2021 |  | 1 394 111 | 255 599 324 | 256 993 435 |  |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI 2021 |  |  | 1 732 621 | 1 732 621 | 1 732 621 |
+| + | Consommation 2021 |  |  | 1 000 000 | 1 000 000 |  |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2021 |  | 2 000 000 | 250 600 000 | 252 600 000 | 252 600 000 |
+| + | Consommation 2021 |  | 1 394 111 | 255 599 324 | 256 993 435 |  |
 | Total des CP prévus en LFI 1 947 603 11 049 749 12 375 817 862 |  |  |  |  | 12 388 815 214 | 12 388 815 214 |
 | Ouvertures / annulations par FdC et AdP |  |  | \+2 050 000 (hors titre 2) |  | \+2 050 000 |  |
 | Ouvertures / annulations hors FdC et AdP -9 738 +141 075 662 (hors titre 2) |  |  |  |  | \+141 065 924 |  |
@@ -1164,15 +1164,12 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2020 | 1 091 724 | 1 581 730 | 1 067 308 |  |  | 3 740 763 |
 | 16 – Protection juridique des majeurs | Prévision LFI 2020 |  |  | 688 446 627 |  | 688 446 627 | 688 446 627 |
 | + | Consommation 2020 |  | 524 234 | 700 362 085 |  |  | 700 886 319 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles | Prévision LFI 2020 |  | 2 312 877 | 204 480 179 |  | 206 793 056 | 206 793 056 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2020 |  | 2 312 877 | 204 480 179 |  | 206 793 056 | 206 793 056 |
 | + | Consommation 2020 |  | 7 496 337 | 187 374 743 | 1 389 |  | 194 872 469 |
-| + vulnérables |  |  |  |  |  |  |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays | Prévision LFI 2020 |  |  | 487 500 |  | 487 500 | 487 500 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI 2020 |  |  | 487 500 |  | 487 500 | 487 500 |
 | + | Consommation 2020 |  | 8 738 | 291 262 |  |  | 300 000 |
-| + d'origine (AVFS) |  |  |  |  |  |  |  |
-| 19 – Stratégie interministérielle de | Prévision LFI 2020 |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
-| + Prévention et de Lutte contre la | Consommation 2020 |  | 1 551 174 | 204 372 502 |  |  | 205 923 676 |
-| + Pauvreté des Enfants et des Jeunes |  |  |  |  |  |  |  |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2020 |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
+| + | Consommation 2020 |  | 1 551 174 | 204 372 502 |  |  | 205 923 676 |
 | Total des AE prévues en LFI 1 947 603 9 165 134 12 399 633 800 0 |  |  |  |  |  | 12 410 746 537 | 12 410 746 537 |
 | Total des AE consommées 1 091 724 20 529 579 14 573 965 039 1 389 |  |  |  |  |  |  | 14 595 587 731 |
 <!-- /tableau -->
@@ -1197,15 +1194,12 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 | + | Consommation 2020 | 1 091 724 | 1 575 454 | 1 067 308 |  |  | 3 734 487 |
 | 16 – Protection juridique des majeurs | Prévision LFI 2020 |  |  | 688 446 627 |  | 688 446 627 | 688 446 627 |
 | + | Consommation 2020 |  | 524 234 | 701 085 366 |  |  | 701 609 600 |
-| 17 – Protection et accompagnement des enfants, des jeunes et des familles | Prévision LFI 2020 |  | 2 312 877 | 204 480 179 |  | 206 793 056 | 206 793 056 |
+| 17 – Protection et accompagnement des enfants, des jeunes et des familles vulnérables | Prévision LFI 2020 |  | 2 312 877 | 204 480 179 |  | 206 793 056 | 206 793 056 |
 | + | Consommation 2020 |  | 7 405 251 | 187 061 392 | 1 389 |  | 194 468 032 |
-| + vulnérables |  |  |  |  |  |  |  |
-| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays | Prévision LFI 2020 |  |  | 487 500 |  | 487 500 | 487 500 |
+| 18 – Aide à la vie familiale et sociale des anciens migrants dans leur pays d'origine (AVFS) | Prévision LFI 2020 |  |  | 487 500 |  | 487 500 | 487 500 |
 | + | Consommation 2020 |  | 8 738 | 291 262 |  |  | 300 000 |
-| + d'origine (AVFS) |  |  |  |  |  |  |  |
-| 19 – Stratégie interministérielle de | Prévision LFI 2020 |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
-| + Prévention et de Lutte contre la | Consommation 2020 |  | 1 072 218 | 201 134 742 |  |  | 202 206 960 |
-| + Pauvreté des Enfants et des Jeunes |  |  |  |  |  |  |  |
+| 19 – Stratégie interministérielle de Prévention et de Lutte contre la Pauvreté des Enfants et des Jeunes | Prévision LFI 2020 |  | 2 000 000 | 213 000 000 |  | 215 000 000 | 215 000 000 |
+| + | Consommation 2020 |  | 1 072 218 | 201 134 742 |  |  | 202 206 960 |
 | Total des CP prévus en LFI 1 947 603 9 165 134 12 399 633 800 0 |  |  |  |  |  | 12 410 746 537 | 12 410 746 537 |
 | Total des CP consommés 1 091 724 18 559 397 14 571 134 209 1 389 |  |  |  |  |  |  | 14 590 786 719 |
 <!-- /tableau -->
@@ -3252,10 +3246,10 @@ DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT 
 
 | Numéro et intitulé de l'action ou de la sous-action |  | Autorisations d'engagement › Titre 2 * Dépenses de personnel | Autorisations d'engagement › Autres titres * | Autorisations d'engagement › Total y.c. FdC et AdP | Crédits de paiement › Titre 2 * Dépenses de personnel | Crédits de paiement › Autres titres * | Crédits de paiement › Total y.c. FdC et AdP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 12 – Allocations et aides en faveur des | Prévision LFI |  | 12 627 085 689 | 12 627 085 689 |  | 12 627 085 689 | 12 627 085 689 |
-| + personnes handicapées | Consommation |  | 12 789 268 026 | 12 789 268 026 |  | 12 789 055 526 | 12 789 055 526 |
-| 13 – Pilotage du programme et animation | Prévision LFI |  | 41 379 199 | 41 379 199 |  | 36 479 199 | 36 479 199 |
-| + des politiques inclusives | Consommation |  | 43 709 854 | 43 709 854 |  | 42 884 375 | 42 884 375 |
+| 12 – Allocations et aides en faveur des personnes handicapées | Prévision LFI |  | 12 627 085 689 | 12 627 085 689 |  | 12 627 085 689 | 12 627 085 689 |
+| + | Consommation |  | 12 789 268 026 | 12 789 268 026 |  | 12 789 055 526 | 12 789 055 526 |
+| 13 – Pilotage du programme et animation des politiques inclusives | Prévision LFI |  | 41 379 199 | 41 379 199 |  | 36 479 199 | 36 479 199 |
+| + | Consommation |  | 43 709 854 | 43 709 854 |  | 42 884 375 | 42 884 375 |
 | Total des crédits prévus en LFI * |  | 0 | 12 668 464 888 | 12 668 464 888 | 0 | 12 663 564 888 | 12 663 564 888 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+165 913 422 | \+165 913 422 |  | \+170 466 224 | \+170 466 224 |
 | Total des crédits ouverts |  | 0 | 12 834 378 310 | 12 834 378 310 | 0 | 12 834 031 112 | 12 834 031 112 |
@@ -5196,9 +5190,8 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 | + | Consommation 2021 | 248 346 200 |  |  |  | 248 346 200 |  |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2021 | 13 789 153 |  |  |  | 13 789 153 | 13 789 153 |
 | + | Consommation 2021 | 13 901 000 |  |  |  | 13 901 000 |  |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2021 | 53 068 575 |  |  |  | 53 068 575 | 53 068 575 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI 2021 | 53 068 575 |  |  |  | 53 068 575 | 53 068 575 |
 | + | Consommation 2021 | 47 122 662 |  |  |  | 47 122 662 |  |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | Prévision LFI 2021 | 81 758 300 |  |  |  | 81 758 300 | 81 758 300 |
 | + | Consommation 2021 | 89 167 994 |  |  |  | 89 167 994 |  |
 | 23 – Politique des ressources humaines | Prévision LFI 2021 |  | 25 343 802 |  |  | 25 343 802 | 25 343 802 |
@@ -5238,9 +5231,8 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 | + | Consommation 2021 | 248 346 200 |  |  |  | 248 346 200 |  |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2021 | 13 789 153 |  |  |  | 13 789 153 | 13 789 153 |
 | + | Consommation 2021 | 13 901 000 |  |  |  | 13 901 000 |  |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2021 | 53 068 575 |  |  |  | 53 068 575 | 53 068 575 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI 2021 | 53 068 575 |  |  |  | 53 068 575 | 53 068 575 |
 | + | Consommation 2021 | 47 122 662 |  |  |  | 47 122 662 |  |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | Prévision LFI 2021 | 81 758 300 |  |  |  | 81 758 300 | 81 758 300 |
 | + | Consommation 2021 | 89 167 994 |  |  |  | 89 167 994 |  |
 | 23 – Politique des ressources humaines | Prévision LFI 2021 |  | 25 385 344 |  |  | 25 385 344 | 25 385 344 |
@@ -5279,9 +5271,8 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 | + | Consommation 2020 | 382 252 733 |  |  |  |  | 382 252 733 |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2020 | 13 496 941 |  |  |  | 13 496 941 | 13 496 941 |
 | + | Consommation 2020 | 14 300 577 |  |  |  |  | 14 300 577 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2020 | 55 348 024 |  |  |  | 55 348 024 | 55 348 024 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI 2020 | 55 348 024 |  |  |  | 55 348 024 | 55 348 024 |
 | + | Consommation 2020 | 55 209 827 |  |  |  |  | 55 209 827 |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | Prévision LFI 2020 | 118 977 912 |  |  |  | 118 977 912 | 118 977 912 |
 | + | Consommation 2020 | 126 697 114 |  |  |  |  | 126 697 114 |
 | 23 – Politique des ressources humaines | Prévision LFI 2020 |  | 25 703 168 |  |  | 25 703 168 | 25 703 168 |
@@ -5318,9 +5309,8 @@ Pour un quart des livrables, la date prévue initialement n’a pu être respect
 | + | Consommation 2020 | 382 252 733 |  |  |  |  | 382 252 733 |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI 2020 | 13 496 941 |  |  |  | 13 496 941 | 13 496 941 |
 | + | Consommation 2020 | 14 300 577 |  |  |  |  | 14 300 577 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI 2020 | 55 348 024 |  |  |  | 55 348 024 | 55 348 024 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI 2020 | 55 348 024 |  |  |  | 55 348 024 | 55 348 024 |
 | + | Consommation 2020 | 55 209 827 |  |  |  |  | 55 209 827 |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | Prévision LFI 2020 | 118 977 912 |  |  |  | 118 977 912 | 118 977 912 |
 | + | Consommation 2020 | 126 697 114 |  |  |  |  | 126 697 114 |
 | 23 – Politique des ressources humaines | Prévision LFI 2020 |  | 25 744 207 |  |  | 25 744 207 | 25 744 207 |
@@ -5538,9 +5528,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation | 248 346 200 |  | 248 346 200 | 248 346 200 |  | 248 346 200 |
 | 20 – Personnels mettant en oeuvre les politiques pour les droits des femmes | Prévision LFI | 13 789 153 |  | 13 789 153 | 13 789 153 |  | 13 789 153 |
 | + | Consommation | 13 901 000 |  | 13 901 000 | 13 901 000 |  | 13 901 000 |
-| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de | Prévision LFI | 53 068 575 |  | 53 068 575 | 53 068 575 |  | 53 068 575 |
+| 21 – Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement | Prévision LFI | 53 068 575 |  | 53 068 575 | 53 068 575 |  | 53 068 575 |
 | + | Consommation | 47 122 662 |  | 47 122 662 | 47 122 662 |  | 47 122 662 |
-| + l'hébergement |  |  |  |  |  |  |  |
 | 22 – Personnels transversaux et de soutien | Prévision LFI | 81 758 300 |  | 81 758 300 | 81 758 300 |  | 81 758 300 |
 | + | Consommation | 89 167 994 |  | 89 167 994 | 89 167 994 |  | 89 167 994 |
 | 23 – Politique des ressources humaines | Prévision LFI |  | 25 343 802 | 25 343 802 |  | 25 385 344 | 25 385 344 |

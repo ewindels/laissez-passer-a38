@@ -951,17 +951,16 @@ L’augmentation de la proportion d’étudiants issus de familles défavorisée
 | + | PLF 2023 | 213 500 200 | \+4,27 % |  | 213 500 200 | \+4,27 % |  |
 | 10 – Transports scolaires | LFI 2022 | 3 322 845 |  |  | 3 322 845 |  |  |
 | + | PLF 2023 | 3 322 845 |  |  | 3 322 845 |  |  |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et | LFI 2022 | 197 054 446 |  |  | 197 054 446 |  |  |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2022 | 197 054 446 |  |  | 197 054 446 |  |  |
 | + | PLF 2023 | 206 816 264 | \+4,95 % |  | 206 816 264 | \+4,95 % |  |
-| + de la vie associative |  |  |  |  |  |  |  |
 | 143 – Enseignement technique agricole | LFI 2022 | 1 527 060 787 |  |  | 1 527 144 319 |  |  |
 | + | PLF 2023 | 1 594 852 639 | \+4,44 % |  | 1 594 936 171 | \+4,44 % |  |
 | 01 – Mise en oeuvre de l'enseignement dans les établissements publics | LFI 2022 | 809 035 249 |  |  | 809 035 249 |  |  |
 | + | PLF 2023 | 854 677 971 | \+5,64 % |  | 854 677 971 | \+5,64 % |  |
 | 02 – Mise en oeuvre des enseignements dans les établissements privés | LFI 2022 | 598 785 530 |  |  | 598 785 530 |  |  |
 | + | PLF 2023 | 628 538 626 | \+4,97 % |  | 628 538 626 | \+4,97 % |  |
-| 03 – Aide sociale aux élèves et santé scolaire | LFI 2022 | 108 398 193 |  |  | 108 481 725 |  |  |
-| + (enseignement public et privé) | PLF 2023 | 81 476 805 | -24,84 % |  | 81 560 337 | -24,82 % |  |
+| 03 – Aide sociale aux élèves et santé scolaire (enseignement public et privé) | LFI 2022 | 108 398 193 |  |  | 108 481 725 |  |  |
+| + | PLF 2023 | 81 476 805 | -24,84 % |  | 81 560 337 | -24,82 % |  |
 | 04 – Mise en œuvre de l'enseignement agricole dans les territoires | LFI 2022 | 4 634 217 |  |  | 4 634 217 |  |  |
 | + | PLF 2023 | 8 034 032 | \+73,36 % |  | 8 034 032 | \+73,36 % |  |
 | 05 – Moyens communs à l'enseignement technique agricole (public et privé) | LFI 2022 | 6 207 598 |  |  | 6 207 598 |  |  |
@@ -13219,9 +13218,8 @@ AUTORISATIONS D'ENGAGEMENT
 | + | PLF 2023 | 185 239 695 | 28 260 505 | 0 | 0 | 213 500 200 | 0 |
 | 10 – Transports scolaires | LFI 2022 | 0 | 0 | 3 322 845 | 0 | 3 322 845 | 0 |
 | + | PLF 2023 | 0 | 0 | 3 322 845 | 0 | 3 322 845 | 0 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | LFI 2022 | 197 054 446 | 0 | 0 | 0 | 197 054 446 | 0 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2022 | 197 054 446 | 0 | 0 | 0 | 197 054 446 | 0 |
 | + | PLF 2023 | 206 816 264 | 0 | 0 | 0 | 206 816 264 | 0 |
-| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 1 819 092 034 | 591 684 174 | 8 315 535 | 140 743 775 | 2 559 835 518 | 7 880 000 |
 | + | PLF 2023 | 1 909 207 463 | 728 700 339 | 8 315 535 | 264 638 818 | 2 910 862 155 | 11 860 000 |
 <!-- /tableau -->
@@ -13256,9 +13254,8 @@ CRÉDITS DE PAIEMENTS
 | + | PLF 2023 | 185 239 695 | 28 260 505 | 0 | 0 | 213 500 200 | 0 |
 | 10 – Transports scolaires | LFI 2022 | 0 | 0 | 3 322 845 | 0 | 3 322 845 | 0 |
 | + | PLF 2023 | 0 | 0 | 3 322 845 | 0 | 3 322 845 | 0 |
-| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de | LFI 2022 | 197 054 446 | 0 | 0 | 0 | 197 054 446 | 0 |
+| 11 – Pilotage et mise œuvre des politiques du sport, de la jeunesse, de l'éducation populaire et de la vie associative | LFI 2022 | 197 054 446 | 0 | 0 | 0 | 197 054 446 | 0 |
 | + | PLF 2023 | 206 816 264 | 0 | 0 | 0 | 206 816 264 | 0 |
-| + l'éducation populaire et de la vie associative |  |  |  |  |  |  |  |
 | Totaux | LFI 2022 | 1 819 092 034 | 605 712 080 | 12 815 535 | 156 588 753 | 2 594 208 402 | 7 880 000 |
 | + | PLF 2023 | 1 909 207 463 | 673 943 235 | 14 215 535 | 159 801 336 | 2 757 167 569 | 11 860 000 |
 <!-- /tableau -->

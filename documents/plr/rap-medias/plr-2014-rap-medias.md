@@ -4512,13 +4512,12 @@ En 2014, la part des frais généraux rapportés aux charges d’exploitation a 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Audiovisuel extérieur de la France | Prévision LFI 2014 | 74 404 521 | 74 404 521 |
-| + (AEF)(libellé modifié) | Consommation 2014 | 74 404 521 |  |
+| 01 – Audiovisuel extérieur de la France (AEF)(libellé modifié) | Prévision LFI 2014 | 74 404 521 | 74 404 521 |
+| + | Consommation 2014 | 74 404 521 |  |
 | 02 – TV5 Monde(nouveau) | Prévision LFI 2014 | 76 233 306 | 76 233 306 |
 | + | Consommation 2014 | 76 233 306 |  |
 | Total des AE prévues en LFI |  | 150 637 827 | 150 637 827 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
 | Total des AE ouvertes |  | 150 637 827 |  |
 | Total des AE consommées |  | 150 637 827 |  |
 <!-- /tableau -->
@@ -4530,13 +4529,12 @@ En 2014, la part des frais généraux rapportés aux charges d’exploitation a 
 
 | Numéro et intitulé de l'action / sous-action |  | Titre 6 Dépenses d’intervention | Total y.c. FDC et ADP prévus en LFI |
 | --- | --- | --- | --- |
-| 01 – Audiovisuel extérieur de la France | Prévision LFI 2014 | 74 404 521 | 74 404 521 |
-| + (AEF)(libellé modifié) | Consommation 2014 | 74 404 521 |  |
+| 01 – Audiovisuel extérieur de la France (AEF)(libellé modifié) | Prévision LFI 2014 | 74 404 521 | 74 404 521 |
+| + | Consommation 2014 | 74 404 521 |  |
 | 02 – TV5 Monde(nouveau) | Prévision LFI 2014 | 76 233 306 | 76 233 306 |
 | + | Consommation 2014 | 76 233 306 |  |
 | Total des CP prévus en LFI |  | 150 637 827 | 150 637 827 |
-| Ouvertures par voie de FDC et ADP |  |  |  |
-| + Ouvertures / annulations (hors FDC et ADP) |  |  |  |
+| Ouvertures par voie de FDC et ADP Ouvertures / annulations (hors FDC et ADP) |  |  |  |
 | Total des CP ouverts |  | 150 637 827 |  |
 | Total des CP consommés |  | 150 637 827 |  |
 <!-- /tableau -->
@@ -4604,8 +4602,8 @@ PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Audiovisuel extérieur de la France | Prévision LFI |  | 74 404 521 | 74 404 521 |  | 74 404 521 | 74 404 521 |
-| + (AEF)(libellé modifié) | Consommation |  | 74 404 521 | 74 404 521 |  | 74 404 521 | 74 404 521 |
+| 01 – Audiovisuel extérieur de la France (AEF)(libellé modifié) | Prévision LFI |  | 74 404 521 | 74 404 521 |  | 74 404 521 | 74 404 521 |
+| + | Consommation |  | 74 404 521 | 74 404 521 |  | 74 404 521 | 74 404 521 |
 | 02 – TV5 Monde(nouveau) | Prévision LFI |  | 76 233 306 | 76 233 306 |  | 76 233 306 | 76 233 306 |
 | + | Consommation |  | 76 233 306 | 76 233 306 |  | 76 233 306 | 76 233 306 |
 | Total des crédits prévus en LFI |  |  | 150 637 827 | 150 637 827 |  | 150 637 827 | 150 637 827 |

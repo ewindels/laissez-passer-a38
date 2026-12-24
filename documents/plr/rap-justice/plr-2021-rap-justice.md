@@ -3777,9 +3777,9 @@ EMPLOIS EN FONCTION AU SEIN DES OPÉRATEURS DE L'ÉTAT
 
 | Opérateur |  | ETPT rémunéréspar › ce programme ou d'autres programmes | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés › par d'autres collectivités |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et | Réalisation 2020 | 0 | 0 | 0 | 0 | 0 | 0 |
+| AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués | Réalisation 2020 | 0 | 0 | 0 | 0 | 0 | 0 |
 | + | Prévision 2021 | 0 | 54 | 0 | 0 | 0 | 0 |
-| + confisqués | Réalisation 2021 | 0 | 50 | 0 | 0 | 0 | 0 |
+| + | Réalisation 2021 | 0 | 50 | 0 | 0 | 0 | 0 |
 | ENM - École nationale de la magistrature | Réalisation 2020 | 904 | 212 | 9 | 0 | 5 | 0 |
 | + | Prévision 2021 | 1 169 | 224 | 15 | 0 | 7 | 0 |
 | + | Réalisation 2021 | 768 | 215 | 7 | 0 | 0 | 0 |
@@ -4333,12 +4333,10 @@ DÉPENSES PAR DESTINATION
 | + | Compte financier * | 6 661 | 4 189 | 4 036 | 0 | 0 | 0 | 0 | 10 850 | 10 697 |
 | N°3 : Assurer la formation continue des magistrats français | Budget initial | 4 129 | 1 306 | 1 383 | 0 | 0 | 0 | 0 | 5 435 | 5 512 |
 | + | Compte financier * | 3 384 | 1 539 | 1 122 | 0 | 0 | 0 | 0 | 4 923 | 4 506 |
-| N°4 : Assurer la formation internationale et développer la | Budget initial | 1 771 | 1 068 | 1 108 | 168 | 168 | 0 | 0 | 3 007 | 3 047 |
+| N°4 : Assurer la formation internationale et développer la coopération internationale | Budget initial | 1 771 | 1 068 | 1 108 | 168 | 168 | 0 | 0 | 3 007 | 3 047 |
 | + | Compte financier * | 1 182 | 675 | 672 | 150 | 150 | 0 | 0 | 2 007 | 2 004 |
-| + coopération internationale |  |  |  |  |  |  |  |  |  |  |
-| N°5 : Assurer la formation initiale et continue des juges non | Budget initial | 1 950 | 505 | 525 | 0 | 0 | 0 | 0 | 2 455 | 2 475 |
+| N°5 : Assurer la formation initiale et continue des juges non professionnels | Budget initial | 1 950 | 505 | 525 | 0 | 0 | 0 | 0 | 2 455 | 2 475 |
 | + | Compte financier * | 1 535 | 1 580 | 124 | 0 | 0 | 0 | 0 | 3 115 | 1 659 |
-| + professionnels |  |  |  |  |  |  |  |  |  |  |
 | N°6 : Action soutien | Budget initial | 5 506 | 4 322 | 4 383 | 42 | 42 | 562 | 662 | 10 432 | 10 593 |
 | + | Compte financier * | 6 527 | 3 804 | 3 635 | 49 | 49 | 956 | 572 | 11 336 | 10 783 |
 | Total | Budget initial | 22 991 | 12 793 | 13 030 | 230 | 230 | 562 | 662 | 36 576 | 36 913 |
@@ -5313,9 +5311,8 @@ Par ailleurs, l’administration pénitentiaire déploie en 2022 un nouveau type
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2021 | 1 930 365 051 | 259 001 030 | 1 214 030 000 |  | 3 403 396 081 | 3 403 396 081 |
 | + | Consommation 2021 | 2 102 893 079 | 244 593 512 | 852 556 304 | 439 285 | 3 200 482 181 |  |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2021 | 572 623 066 | 1 885 332 698 |  | 13 732 414 | 2 471 688 178 | 2 471 688 178 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2021 | 572 623 066 | 1 885 332 698 |  | 13 732 414 | 2 471 688 178 | 2 471 688 178 |
 | + | Consommation 2021 | 341 522 399 | 376 761 013 | 6 279 577 | 12 056 163 | 736 619 153 |  |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2021 | 247 469 524 | 144 530 802 |  |  | 392 000 326 | 392 000 326 |
 | + | Consommation 2021 | 256 471 660 | 141 578 874 | 2 247 636 | 136 531 | 400 434 702 |  |
 | Total des AE prévues en LFI |  | 2 750 457 641 | 2 288 864 530 | 1 214 030 000 | 13 732 414 | 6 267 084 585 | 6 267 084 585 |
@@ -5334,9 +5331,8 @@ Par ailleurs, l’administration pénitentiaire déploie en 2022 un nouveau type
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2021 | 1 930 365 051 | 258 341 999 | 555 829 597 |  | 2 744 536 647 | 2 744 536 647 |
 | + | Consommation 2021 | 2 102 893 079 | 272 601 745 | 431 623 442 | 653 360 | 2 807 771 627 |  |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2021 | 572 623 066 | 559 243 352 |  | 13 732 414 | 1 145 598 832 | 1 145 598 832 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2021 | 572 623 066 | 559 243 352 |  | 13 732 414 | 1 145 598 832 | 1 145 598 832 |
 | + | Consommation 2021 | 341 522 399 | 566 693 726 | 6 128 118 | 10 391 855 | 924 736 097 |  |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2021 | 247 469 524 | 130 000 776 |  |  | 377 470 300 | 377 470 300 |
 | + | Consommation 2021 | 256 471 660 | 146 585 168 | 2 302 922 | 163 365 | 405 523 115 |  |
 | Total des CP prévus en LFI |  | 2 750 457 641 | 947 586 127 | 555 829 597 | 13 732 414 | 4 267 605 779 | 4 267 605 779 |
@@ -5360,9 +5356,8 @@ Par ailleurs, l’administration pénitentiaire déploie en 2022 un nouveau type
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2020 | 1 847 139 929 | 233 542 825 | 297 090 000 |  | 2 377 772 754 | 2 377 772 754 |
 | + | Consommation 2020 | 1 973 082 327 | 249 522 563 | 1 099 265 302 | 61 000 |  | 3 321 931 192 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2020 | 548 925 990 | 252 565 950 |  | 13 600 000 | 815 091 940 | 815 391 940 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2020 | 548 925 990 | 252 565 950 |  | 13 600 000 | 815 091 940 | 815 391 940 |
 | + | Consommation 2020 | 363 424 868 | 246 181 669 | 5 836 953 | 13 382 320 |  | 628 825 810 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2020 | 235 395 290 | 154 134 013 |  |  | 389 529 303 | 389 629 303 |
 | + | Consommation 2020 | 267 970 541 | 135 713 060 | 2 361 385 | 519 513 |  | 406 564 498 |
 | Total des AE prévues en LFI 2 631 461 209 640 242 788 297 090 000 13 600 000 |  |  |  |  |  | 3 582 393 997 | 3 582 793 997 |
@@ -5378,9 +5373,8 @@ Par ailleurs, l’administration pénitentiaire déploie en 2022 un nouveau type
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 – Garde et contrôle des personnes placées sous main de justice | Prévision LFI 2020 | 1 847 139 929 | 236 842 825 | 391 823 769 |  | 2 475 806 523 | 2 475 806 523 |
 | + | Consommation 2020 | 1 973 082 327 | 251 905 082 | 312 666 686 | 270 593 |  | 2 537 924 688 |
-| 02 – Accueil et accompagnement des personnes placées sous main de | Prévision LFI 2020 | 548 925 990 | 552 338 018 |  | 13 600 000 | 1 114 864 008 | 1 115 164 008 |
+| 02 – Accueil et accompagnement des personnes placées sous main de justice | Prévision LFI 2020 | 548 925 990 | 552 338 018 |  | 13 600 000 | 1 114 864 008 | 1 115 164 008 |
 | + | Consommation 2020 | 363 424 868 | 532 923 531 | 7 208 545 | 13 468 231 |  | 917 025 174 |
-| + justice |  |  |  |  |  |  |  |
 | 04 – Soutien et formation | Prévision LFI 2020 | 235 395 290 | 132 729 181 |  |  | 368 124 471 | 368 224 471 |
 | + | Consommation 2020 | 267 970 541 | 137 611 950 | 2 422 090 | 485 966 |  | 408 490 546 |
 | Total des CP prévus en LFI 2 631 461 209 921 910 024 391 823 769 13 600 000 |  |  |  |  |  | 3 958 795 002 | 3 959 195 002 |
@@ -13611,8 +13605,8 @@ DÉPENSES PAR DESTINATION
 | --- | --- | --- | --- | --- | --- | --- |
 | Études et recherches | Budget initial | 0 | 0 | 523 | 0 | 523 |
 | + | Compte financier * | 0 | 0 | 635 | 0 | 635 |
-| Fonctions support | Budget initial | 65 | 55 | 0 | 0 | 120 |
-| + (fonctionnement) | Compte financier * | 81 | 127 | 0 | 0 | 208 |
+| Fonctions support (fonctionnement) | Budget initial | 65 | 55 | 0 | 0 | 120 |
+| + | Compte financier * | 81 | 127 | 0 | 0 | 208 |
 | Pilotage des recherches | Budget initial | 0 | 0 | 8 | 0 | 8 |
 | + | Compte financier * | 0 | 0 | 1 | 0 | 1 |
 | Prix Carbonnier | Budget initial | 0 | 0 | 8 | 0 | 8 |

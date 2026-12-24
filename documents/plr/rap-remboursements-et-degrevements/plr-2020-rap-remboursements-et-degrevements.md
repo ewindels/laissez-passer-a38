@@ -218,9 +218,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 | + | Consommation | 13 856 196 255 | 19 510 894 338 | 13 850 847 752 | 19 516 324 391 |
 | 201 – Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) | Prévision LFI y.c. FdC et AdP | 19 858 000 000 | 23 162 000 000 | 19 858 000 000 | 23 162 000 000 |
 | + | Consommation | 18 886 996 319 | 22 929 707 389 | 18 887 408 519 | 22 928 799 087 |
-| 01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la | Prévision LFI y.c. FdC et AdP | 6 297 000 000 | 6 271 000 000 | 6 297 000 000 | 6 271 000 000 |
+| 01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI y.c. FdC et AdP | 6 297 000 000 | 6 271 000 000 | 6 297 000 000 | 6 271 000 000 |
 | + | Consommation | 6 174 124 860 | 6 118 753 802 | 6 174 537 417 | 6 117 847 623 |
-| + réforme de la taxe professionnelle |  |  |  |  |  |
 | 02 – Taxes foncières | Prévision LFI y.c. FdC et AdP | 1 594 000 000 | 1 560 000 000 | 1 594 000 000 | 1 560 000 000 |
 | + | Consommation | 1 668 110 170 | 1 884 013 532 | 1 668 110 706 | 1 884 011 993 |
 | 03 – Taxe d'habitation | Prévision LFI y.c. FdC et AdP | 11 454 000 000 | 14 793 000 000 | 11 454 000 000 | 14 793 000 000 |
@@ -518,8 +517,8 @@ En matière de contribution à l’audiovisuel public, plus de 376 000 décisio
 | + | Consommation 2020 | 3 443 | 3 818 519 975 | 3 818 523 417 |  |
 | › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 2 496 235 258 | 2 496 235 258 | 2 496 235 258 |
 | + | Consommation 2020 |  | 2 840 222 259 | 2 840 222 259 |  |
-| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | Prévision LFI 2020 |  | 800 000 000 | 800 000 000 | 800 000 000 |
-| + Dégrèvements et restitution de sommes indûment perçues | Consommation 2020 |  | 739 425 034 | 739 425 034 |  |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 800 000 000 | 800 000 000 | 800 000 000 |
+| + | Consommation 2020 |  | 739 425 034 | 739 425 034 |  |
 | › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI 2020 | 750 000 000 |  | 750 000 000 | 750 000 000 |
 | + | Consommation 2020 | 465 857 943 | 280 621 769 | 746 479 712 |  |
 | › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | Prévision LFI 2020 | 2 972 000 000 |  | 2 972 000 000 | 2 972 000 000 |
@@ -587,8 +586,8 @@ En matière de contribution à l’audiovisuel public, plus de 376 000 décisio
 | + | Consommation 2020 | 3 443 | 3 818 445 432 | 3 818 448 874 |  |
 | 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 2 496 235 258 | 2 496 235 258 | 2 496 235 258 |
 | + | Consommation 2020 |  | 2 840 222 259 | 2 840 222 259 |  |
-| 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - | Prévision LFI 2020 |  | 800 000 000 | 800 000 000 | 800 000 000 |
-| + Dégrèvements et restitution de sommes indûment perçues | Consommation 2020 |  | 739 032 414 | 739 032 414 |  |
+| 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI 2020 |  | 800 000 000 | 800 000 000 | 800 000 000 |
+| + | Consommation 2020 |  | 739 032 414 | 739 032 414 |  |
 | 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI 2020 | 750 000 000 |  | 750 000 000 | 750 000 000 |
 | + | Consommation 2020 | 467 039 774 | 280 635 578 | 747 675 352 |  |
 | 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l’État - Admissions en non valeur - Créances liées aux impôts | Prévision LFI 2020 | 2 972 000 000 |  | 2 972 000 000 | 2 972 000 000 |
@@ -771,9 +770,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 59 960 497 548 | 59 960 497 548 |  | 59 960 465 097 | 59 960 465 097 |
 | › 11.03 – Plafonnement des impositions directes | Prévision LFI |  | 5 000 000 | 5 000 000 |  | 5 000 000 | 5 000 000 |
 | + | Consommation |  | 1 500 629 | 1 500 629 |  | 1 500 629 | 1 500 629 |
-| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de | Prévision LFI |  | 221 000 000 | 221 000 000 |  | 221 000 000 | 221 000 000 |
+| › 11.04 – Autres remboursements et dégrèvements liés à la mécanique de l'impôt | Prévision LFI |  | 221 000 000 | 221 000 000 |  | 221 000 000 | 221 000 000 |
 | + | Consommation |  | 198 012 106 | 198 012 106 |  | 198 012 106 | 198 012 106 |
-| + l'impôt |  |  |  |  |  |  |  |
 | › 11.05 – Impôt sur le revenu | Prévision LFI |  | 9 715 000 000 | 9 715 000 000 |  | 9 715 000 000 | 9 715 000 000 |
 | + | Consommation |  | 11 516 592 771 | 11 516 592 771 |  | 11 516 592 771 | 11 516 592 771 |
 | 12 – Remboursements et dégrèvements liées à des politiques publiques | Prévision LFI |  | 22 604 201 679 | 22 604 201 679 |  | 22 604 201 679 | 22 604 201 679 |
@@ -800,24 +798,22 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 19 510 894 338 | 19 510 894 338 |  | 19 516 324 391 | 19 516 324 391 |
 | › 13.01 – Impôts sur le revenu - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI |  | 1 500 000 000 | 1 500 000 000 |  | 1 500 000 000 | 1 500 000 000 |
 | + | Consommation |  | 4 386 865 401 | 4 386 865 401 |  | 4 387 040 372 | 4 387 040 372 |
-| › 13.02 – Impôts sur les sociétés - | Prévision LFI |  | 1 919 239 359 | 1 919 239 359 |  | 1 919 239 359 | 1 919 239 359 |
-| + Dégrèvements et restitution de sommes indûment perçues | Consommation |  | 3 030 620 029 | 3 030 620 029 |  | 3 030 620 029 | 3 030 620 029 |
-| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de | Prévision LFI |  | 2 720 000 000 | 2 720 000 000 |  | 2 720 000 000 | 2 720 000 000 |
+| › 13.02 – Impôts sur les sociétés - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI |  | 1 919 239 359 | 1 919 239 359 |  | 1 919 239 359 | 1 919 239 359 |
+| + | Consommation |  | 3 030 620 029 | 3 030 620 029 |  | 3 030 620 029 | 3 030 620 029 |
+| › 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI |  | 2 720 000 000 | 2 720 000 000 |  | 2 720 000 000 | 2 720 000 000 |
 | + | Consommation |  | 3 818 523 417 | 3 818 523 417 |  | 3 818 448 874 | 3 818 448 874 |
-| + sommes indûment perçues |  |  |  |  |  |  |  |
-| › 13.04 – Taxe sur la valeur ajoutée - | Prévision LFI |  | 2 496 235 258 | 2 496 235 258 |  | 2 496 235 258 | 2 496 235 258 |
-| + Dégrèvements et restitution de sommes indûment perçues | Consommation |  | 2 840 222 259 | 2 840 222 259 |  | 2 840 222 259 | 2 840 222 259 |
-| › 13.05 – Enregistrement, timbre, autres | Prévision LFI |  | 800 000 000 | 800 000 000 |  | 800 000 000 | 800 000 000 |
-| + contributions et taxes indirectes - | Consommation |  | 739 425 034 | 739 425 034 |  | 739 032 414 | 739 032 414 |
-| + Dégrèvements et restitution de sommes indûment perçues |  |  |  |  |  |  |  |
-| › 13.06 – Autres remboursements et | Prévision LFI |  | 750 000 000 | 750 000 000 |  | 750 000 000 | 750 000 000 |
-| + dégrèvements liés à la gestion des produits de l'État | Consommation |  | 746 479 712 | 746 479 712 |  | 747 675 352 | 747 675 352 |
-| › 13.07 – Autres remboursements et | Prévision LFI |  | 2 972 000 000 | 2 972 000 000 |  | 2 972 000 000 | 2 972 000 000 |
-| + dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | Consommation |  | 1 674 473 858 | 1 674 473 858 |  | 1 674 473 858 | 1 674 473 858 |
-| › 13.08 – Autres remboursements et | Prévision LFI |  | 795 000 000 | 795 000 000 |  | 795 000 000 | 795 000 000 |
-| + dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | Consommation |  | 2 013 118 040 | 2 013 118 040 |  | 2 017 647 692 | 2 017 647 692 |
-| › 13.09 – Prélèvement à la source (PAS) : | Prévision LFI |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
-| + dégrèvements et restitutions | Consommation |  | 261 166 588 | 261 166 588 |  | 261 163 540 | 261 163 540 |
+| › 13.04 – Taxe sur la valeur ajoutée - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI |  | 2 496 235 258 | 2 496 235 258 |  | 2 496 235 258 | 2 496 235 258 |
+| + | Consommation |  | 2 840 222 259 | 2 840 222 259 |  | 2 840 222 259 | 2 840 222 259 |
+| › 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI |  | 800 000 000 | 800 000 000 |  | 800 000 000 | 800 000 000 |
+| + | Consommation |  | 739 425 034 | 739 425 034 |  | 739 032 414 | 739 032 414 |
+| › 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI |  | 750 000 000 | 750 000 000 |  | 750 000 000 | 750 000 000 |
+| + | Consommation |  | 746 479 712 | 746 479 712 |  | 747 675 352 | 747 675 352 |
+| › 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | Prévision LFI |  | 2 972 000 000 | 2 972 000 000 |  | 2 972 000 000 | 2 972 000 000 |
+| + | Consommation |  | 1 674 473 858 | 1 674 473 858 |  | 1 674 473 858 | 1 674 473 858 |
+| › 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | Prévision LFI |  | 795 000 000 | 795 000 000 |  | 795 000 000 | 795 000 000 |
+| + | Consommation |  | 2 013 118 040 | 2 013 118 040 |  | 2 017 647 692 | 2 017 647 692 |
+| › 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI |  | 200 000 000 | 200 000 000 |  | 200 000 000 | 200 000 000 |
+| + | Consommation |  | 261 166 588 | 261 166 588 |  | 261 163 540 | 261 163 540 |
 | Total des crédits prévus en LFI * |  | 0 | 117 668 325 376 | 117 668 325 37 6 | 0 | 117 668 325 376 | 117 668 325 376 |
 | Ouvertures / annulations y.c. FdC et AdP |  |  | \+11 500 730 602 | \+11 500 730 602 |  | \+11 500 730 602 | \+11 500 730 602 |
 | Total des crédits ouverts |  | 0 | 129 169 055 978 | 129 169 055 978 | 0 | 129 169 055 978 | 129 169 055 978 |
@@ -1175,19 +1171,18 @@ In fine, le montant exécuté s’établit à environ 0,2 Md€.
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 13 – Remboursements et | Prévision LFI y.c. FdC et AdP |  | 14 152 474 617 | 14 152 474 617 |  | 14 152 474 617 | 14 152 474 617 |
-| + dégrèvements liés à la gestion des produits de l'État | Réalisation |  | 19 510 894 338 | 19 510 894 338 |  | 19 516 324 391 | 19 516 324 391 |
+| 13 – Remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI y.c. FdC et AdP |  | 14 152 474 617 | 14 152 474 617 |  | 14 152 474 617 | 14 152 474 617 |
+| + | Réalisation |  | 19 510 894 338 | 19 510 894 338 |  | 19 516 324 391 | 19 516 324 391 |
 | 13.01 – Impôts sur le revenu - |  |  | 1 500 000 000 | 1 500 000 000 |  | 1 500 000 000 | 1 500 000 000 |
 | Dégrèvements et restitution de sommes indûment perçues |  |  | 4 386 865 401 | 4 386 865 401 |  | 4 387 040 372 | 4 387 040 372 |
 | 13.02 – Impôts sur les sociétés - |  |  | 1 919 239 359 | 1 919 239 359 |  | 1 919 239 359 | 1 919 239 359 |
 | Dégrèvements et restitution de sommes indûment perçues |  |  | 3 030 620 029 | 3 030 620 029 |  | 3 030 620 029 | 3 030 620 029 |
-| 13.03 – Autres impôts directs et taxes | Prévision LFI y.c. FdC et AdP |  | 2 720 000 000 | 2 720 000 000 |  | 2 720 000 000 | 2 720 000 000 |
-| + assimilées - Dégrèvements et restitution de sommes indûment perçues | Réalisation |  | 3 818 523 417 | 3 818 523 417 |  | 3 818 448 874 | 3 818 448 874 |
+| 13.03 – Autres impôts directs et taxes assimilées - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 2 720 000 000 | 2 720 000 000 |  | 2 720 000 000 | 2 720 000 000 |
+| + | Réalisation |  | 3 818 523 417 | 3 818 523 417 |  | 3 818 448 874 | 3 818 448 874 |
 | 13.04 – Taxe sur la valeur ajoutée - |  |  | 2 496 235 258 | 2 496 235 258 |  | 2 496 235 258 | 2 496 235 258 |
 | Dégrèvements et restitution de sommes indûment perçues |  |  | 2 840 222 259 | 2 840 222 259 |  | 2 840 222 259 | 2 840 222 259 |
-| 13.05 – Enregistrement, timbre, autres | Prévision LFI y.c. FdC et AdP |  | 800 000 000 | 800 000 000 |  | 800 000 000 | 800 000 000 |
-| + contributions et taxes indirectes - | Réalisation |  | 739 425 034 | 739 425 034 |  | 739 032 414 | 739 032 414 |
-| + Dégrèvements et restitution de sommes indûment perçues |  |  |  |  |  |  |  |
+| 13.05 – Enregistrement, timbre, autres contributions et taxes indirectes - Dégrèvements et restitution de sommes indûment perçues | Prévision LFI y.c. FdC et AdP |  | 800 000 000 | 800 000 000 |  | 800 000 000 | 800 000 000 |
+| + | Réalisation |  | 739 425 034 | 739 425 034 |  | 739 032 414 | 739 032 414 |
 <!-- /tableau -->
 
 <!-- p. 34 -->
@@ -1196,14 +1191,14 @@ In fine, le montant exécuté s’établit à environ 0,2 Md€.
 <!-- tableau id=p034-t114 pages=34 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autres titres | Total | Crédits de paiement › Titre 2 | Autres titres 750 000 000 747 675 352 2 972 000 000 1 674 473 858 795 000 000 2 017 647 692 200 000 000 261 163 540 | Total 750 000 000 747 675 352 2 972 000 000 1 674 473 858 795 000 000 2 017 647 692 200 000 000 261 163 540 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 13.06 – Autres remboursements et | Prévision LFI y.c. FdC et AdP |  | 750 000 000 | 750 000 000 |  |  |  |
-| + dégrèvements liés à la gestion des produits de l'État | Réalisation |  | 746 479 712 | 746 479 712 |  |  |  |
-| 13.07 – Autres remboursements et | Prévision LFI y.c. FdC et AdP |  | 2 972 000 000 | 2 972 000 000 |  |  |  |
-| + dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | Réalisation |  | 1 674 473 858 | 1 674 473 858 |  |  |  |
-| 13.08 – Autres remboursements et | Prévision LFI y.c. FdC et AdP |  | 795 000 000 | 795 000 000 |  |  |  |
-| + dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | Réalisation |  | 2 013 118 040 | 2 013 118 040 |  |  |  |
-| 13.09 – Prélèvement à la source | Prévision LFI y.c. FdC et AdP |  | 200 000 000 | 200 000 000 |  |  |  |
-| + (PAS) : dégrèvements et restitutions | Réalisation |  | 261 166 588 | 261 166 588 |  |  |  |
+| 13.06 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État | Prévision LFI y.c. FdC et AdP |  | 750 000 000 | 750 000 000 |  |  |  |
+| + | Réalisation |  | 746 479 712 | 746 479 712 |  |  |  |
+| 13.07 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Admissions en non valeur - Créances liées aux impôts | Prévision LFI y.c. FdC et AdP |  | 2 972 000 000 | 2 972 000 000 |  |  |  |
+| + | Réalisation |  | 1 674 473 858 | 1 674 473 858 |  |  |  |
+| 13.08 – Autres remboursements et dégrèvements liés à la gestion des produits de l'État - Dations en paiement, intérêts moratoires, remises de débets | Prévision LFI y.c. FdC et AdP |  | 795 000 000 | 795 000 000 |  |  |  |
+| + | Réalisation |  | 2 013 118 040 | 2 013 118 040 |  |  |  |
+| 13.09 – Prélèvement à la source (PAS) : dégrèvements et restitutions | Prévision LFI y.c. FdC et AdP |  | 200 000 000 | 200 000 000 |  |  |  |
+| + | Réalisation |  | 261 166 588 | 261 166 588 |  |  |  |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1563,9 +1558,8 @@ Le nombre de réclamations traitées par les services locaux diminue de 15 % en
 | 01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe | Prévision LFI 2019 |  | 6 297 000 000 | 6 297 000 000 | 6 297 000 000 |
 | + | Consommation 2019 | 8 172 726 | 6 165 952 134 |  | 6 174 124 860 |
 | professionnelle |  |  |  |  |  |
-| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe | Prévision LFI 2019 |  | 6 297 000 000 | 6 297 000 000 | 6 297 000 000 |
+| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI 2019 |  | 6 297 000 000 | 6 297 000 000 | 6 297 000 000 |
 | + | Consommation 2019 | 8 172 726 | 6 165 952 134 |  | 6 174 124 860 |
-| + professionnelle |  |  |  |  |  |
 | 02 – Taxes foncières | Prévision LFI 2019 |  | 1 594 000 000 | 1 594 000 000 | 1 594 000 000 |
 | + | Consommation 2019 |  | 1 668 110 170 |  | 1 668 110 170 |
 | › 02.01 – Taxes foncières | Prévision LFI 2019 |  | 1 594 000 000 | 1 594 000 000 | 1 594 000 000 |
@@ -1595,9 +1589,8 @@ Le nombre de réclamations traitées par les services locaux diminue de 15 % en
 | 01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe | Prévision LFI 2019 |  | 6 297 000 000 | 6 297 000 000 | 6 297 000 000 |
 | + | Consommation 2019 | 8 172 726 | 6 166 364 691 |  | 6 174 537 417 |
 | professionnelle |  |  |  |  |  |
-| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe | Prévision LFI 2019 |  | 6 297 000 000 | 6 297 000 000 | 6 297 000 000 |
+| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI 2019 |  | 6 297 000 000 | 6 297 000 000 | 6 297 000 000 |
 | + | Consommation 2019 | 8 172 726 | 6 166 364 691 |  | 6 174 537 417 |
-| + professionnelle |  |  |  |  |  |
 | 02 – Taxes foncières | Prévision LFI 2019 |  | 1 594 000 000 | 1 594 000 000 | 1 594 000 000 |
 | + | Consommation 2019 |  | 1 668 110 706 |  | 1 668 110 706 |
 | › 02.01 – Taxes foncières | Prévision LFI 2019 |  | 1 594 000 000 | 1 594 000 000 | 1 594 000 000 |
@@ -1678,9 +1671,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | 01 – Taxe professionnelle et contribution économique territoriale et autres impôts | Prévision LFI |  | 6 271 000 000 | 6 271 000 000 |  | 6 271 000 000 | 6 271 000 000 |
 | + | Consommation |  | 6 118 753 802 | 6 118 753 802 |  | 6 117 847 623 | 6 117 847 623 |
 | économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |  |
-| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts | Prévision LFI |  | 6 271 000 000 | 6 271 000 000 |  | 6 271 000 000 | 6 271 000 000 |
+| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI |  | 6 271 000 000 | 6 271 000 000 |  | 6 271 000 000 | 6 271 000 000 |
 | + | Consommation |  | 6 118 753 802 | 6 118 753 802 |  | 6 117 847 623 | 6 117 847 623 |
-| + économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle |  |  |  |  |  |  |  |
 | 02 – Taxes foncières | Prévision LFI |  | 1 560 000 000 | 1 560 000 000 |  | 1 560 000 000 | 1 560 000 000 |
 | + | Consommation |  | 1 884 013 532 | 1 884 013 532 |  | 1 884 011 993 | 1 884 011 993 |
 | › 02.01 – Taxes foncières | Prévision LFI |  | 1 560 000 000 | 1 560 000 000 |  | 1 560 000 000 | 1 560 000 000 |
@@ -1773,10 +1765,10 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 – Taxe professionnelle et | Prévision LFI y.c. FdC et AdP |  | 6 271 000 000 | 6 271 000 000 |  | 6 271 000 000 | 6 271 000 000 |
-| + contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Réalisation |  | 6 118 753 802 | 6 118 753 802 |  | 6 117 847 623 | 6 117 847 623 |
-| › 01.01 – Taxe professionnelle et | Prévision LFI y.c. FdC et AdP |  | 6 271 000 000 | 6 271 000 000 |  | 6 271 000 000 | 6 271 000 000 |
-| + contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Réalisation |  | 6 118 753 802 | 6 118 753 802 |  | 6 117 847 623 | 6 117 847 623 |
+| 01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI y.c. FdC et AdP |  | 6 271 000 000 | 6 271 000 000 |  | 6 271 000 000 | 6 271 000 000 |
+| + | Réalisation |  | 6 118 753 802 | 6 118 753 802 |  | 6 117 847 623 | 6 117 847 623 |
+| › 01.01 – Taxe professionnelle et contribution économique territoriale et autres impôts économiques créés ou modifiés dans le cadre de la réforme de la taxe professionnelle | Prévision LFI y.c. FdC et AdP |  | 6 271 000 000 | 6 271 000 000 |  | 6 271 000 000 | 6 271 000 000 |
+| + | Réalisation |  | 6 118 753 802 | 6 118 753 802 |  | 6 117 847 623 | 6 117 847 623 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1892,10 +1884,10 @@ L’économie d’impôt correspondante résultant de la suppression de la dépe
 
 | Action / Sous-action |  | Autorisations d'engagement › Titre 2 | Autorisations d'engagement › Autres titres | Autorisations d'engagement › Total | Crédits de paiement › Titre 2 | Crédits de paiement › Autres titres | Crédits de paiement › Total |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 04 – Admission en non valeur | Prévision LFI y.c. FdC et AdP |  | 538 000 000 | 538 000 000 |  | 538 000 000 | 538 000 000 |
-| + d'impôts locaux | Réalisation |  | 457 703 111 | 457 703 111 |  | 457 702 668 | 457 702 668 |
-| › 04.01 – Admission en non valeur | Prévision LFI y.c. FdC et AdP |  | 538 000 000 | 538 000 000 |  | 538 000 000 | 538 000 000 |
-| + d'impôts locaux | Réalisation |  | 457 703 111 | 457 703 111 |  | 457 702 668 | 457 702 668 |
+| 04 – Admission en non valeur d'impôts locaux | Prévision LFI y.c. FdC et AdP |  | 538 000 000 | 538 000 000 |  | 538 000 000 | 538 000 000 |
+| + | Réalisation |  | 457 703 111 | 457 703 111 |  | 457 702 668 | 457 702 668 |
+| › 04.01 – Admission en non valeur d'impôts locaux | Prévision LFI y.c. FdC et AdP |  | 538 000 000 | 538 000 000 |  | 538 000 000 | 538 000 000 |
+| + | Réalisation |  | 457 703 111 | 457 703 111 |  | 457 702 668 | 457 702 668 |
 <!-- /tableau -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE

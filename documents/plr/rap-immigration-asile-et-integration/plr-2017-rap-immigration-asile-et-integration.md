@@ -2279,9 +2279,8 @@ Il est à noter que pour 2018 cet indicateur a été modifié pour une meilleure
 | + | Consommation 2017 | 796 714 | 36 404 |  | 833 118 |  |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2017 |  |  | 26 743 400 | 26 743 400 | 30 166 726 |
 | + | Consommation 2017 |  |  | 31 264 205 | 31 264 205 |  |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI 2017 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2017 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
 | + | Consommation 2017 | 1 200 | 15 800 | 4 743 082 | 4 760 082 |  |
-| + migrants |  |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 163 945 600 |  | 75 542 720 | 239 488 320 | 248 631 646 |
 | Ouvertures par voie de FDC et ADP |  | \+5 542 157 |  |  | \+5 542 157 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -53 816 510 |  |  | -53 816 510 |  |
@@ -2304,9 +2303,8 @@ Il est à noter que pour 2018 cet indicateur a été modifié pour une meilleure
 | + | Consommation 2017 | 943 680 | 36 404 |  | 980 084 |  |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2017 |  |  | 26 743 400 | 26 743 400 | 30 166 726 |
 | + | Consommation 2017 |  |  | 31 262 479 | 31 262 479 |  |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI 2017 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2017 |  |  | 8 538 000 | 8 538 000 | 8 538 000 |
 | + | Consommation 2017 | 1 200 | 15 800 | 4 743 080 | 4 760 080 |  |
-| + migrants |  |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 164 005 600 |  | 75 542 720 | 239 548 320 | 248 691 646 |
 | Ouvertures par voie de FDC et ADP |  | \+5 542 157 |  |  | \+5 542 157 |  |
 | Ouvertures / annulations (hors FDC et ADP) |  | -53 650 137 |  |  | -53 650 137 |  |
@@ -2334,9 +2332,8 @@ Il est à noter que pour 2018 cet indicateur a été modifié pour une meilleure
 | + | Consommation 2016 | 1 094 543 |  |  | 1 094 543 |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2016 |  | 20 243 400 | 20 243 400 | 25 843 400 |
 | + | Consommation 2016 | 49 109 | 33 359 532 |  | 33 408 641 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI 2016 |  | 8 987 000 | 8 987 000 | 8 987 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2016 |  | 8 987 000 | 8 987 000 | 8 987 000 |
 | + | Consommation 2016 |  | 8 433 520 |  | 8 433 520 |
-| + migrants |  |  |  |  |  |
 | Total des AE prévues en LFI |  | 19 324 506 | 76 284 707 | 95 609 213 | 117 681 879 |
 | Total des AE consommées |  | 19 670 015 | 67 777 420 |  | 87 447 435 |
 <!-- /tableau -->
@@ -2356,9 +2353,8 @@ Il est à noter que pour 2018 cet indicateur a été modifié pour une meilleure
 | + | Consommation 2016 | 889 214 |  |  | 889 214 |
 | 15 – Accompagnement des réfugiés | Prévision LFI 2016 |  | 20 243 400 | 20 243 400 | 25 843 400 |
 | + | Consommation 2016 | 49 110 | 33 768 656 |  | 33 817 766 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI 2016 |  | 8 987 000 | 8 987 000 | 8 987 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI 2016 |  | 8 987 000 | 8 987 000 | 8 987 000 |
 | + | Consommation 2016 |  | 8 433 520 |  | 8 433 520 |
-| + migrants |  |  |  |  |  |
 | Total des CP prévus en LFI |  | 19 178 591 | 76 284 707 | 95 463 298 | 117 535 964 |
 | Total des CP consommés |  | 19 355 597 | 68 117 146 |  | 87 472 743 |
 <!-- /tableau -->
@@ -2503,9 +2499,8 @@ TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
 | + | Consommation |  | 833 118 | 833 118 |  | 980 084 | 980 084 |
 | 15 – Accompagnement des réfugiés | Prévision LFI |  | 26 743 400 | 30 166 726 |  | 26 743 400 | 30 166 726 |
 | + | Consommation |  | 31 264 205 | 31 264 205 |  | 31 262 479 | 31 262 479 |
-| 16 – Accompagnement du plan de traitement des foyers de travailleurs | Prévision LFI |  | 8 538 000 | 8 538 000 |  | 8 538 000 | 8 538 000 |
+| 16 – Accompagnement du plan de traitement des foyers de travailleurs migrants | Prévision LFI |  | 8 538 000 | 8 538 000 |  | 8 538 000 | 8 538 000 |
 | + | Consommation |  | 4 760 082 | 4 760 082 |  | 4 760 080 | 4 760 080 |
-| + migrants |  |  |  |  |  |  |  |
 | Total des crédits prévus en LFI |  |  | 239 488 320 | 248 631 646 |  | 239 548 320 | 248 691 646 |
 | Ouvertures / annulations y.c. FDC et ADP |  | 0 | -48 274 353 | -48 274 353 | 0 | -48 107 980 | -48 107 980 |
 | Total des crédits ouverts |  | 0 | 191 213 967 | 191 213 967 | 0 | 191 440 340 | 191 440 340 |
